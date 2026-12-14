@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-14T19:15:28.488Z",
+  "diperbarui": "2026-12-14T20:47:50.440Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
@@ -224,7 +224,12 @@ window.BERITA = {
       "cakupan": "Nasional",
       "topik": "Politik",
       "ringkasan": "",
-      "lain": [],
+      "lain": [
+        {
+          "sumber": "FPKB DPR RI",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQY2w2bklEMHhyODBDME0waGhibnEzTHVkNXVmX3otTnJWYlJRbFR2NXZJcC12TXJWaGFoREpiV2JId0l6SmNhNEhibWswWUxySDMxdzNBaVNiVWQ4WlpENG41RkJvUkRCNms0V3c1SzNSNFBtbG02Tjg3TkFvRHliQllUdE5kZW8tU2RTcF9rMnpCS1RVaUY1Wl96bENXaVRNNnVSVmMtS2gwY09jMHdoWkFJWTMxMjNJUTVkU2ln?oc=5"
+        }
+      ],
       "dpc": [],
       "judul": "Genjot produktivitas pertanian, legislator PKB salurkan 320 mesin pompa air konverter kit",
       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNTHVnWnpsWFcybVROMFhuZEZXZjd1UThCekc5Mi1rNHhJS2otSHlHTENqeVI5eFZDS1dSSmNQX0lIZ0x2Q3diaVZPZVFPVjd6UGlPZzQ1TFA1Q2o3cThHRHp3WWdNTTh2VmlZRGQwZVVmam9xRGlzcFdqcHd0MlpuV3VmRjAxVWJyenhmcl9GUTRJb0pyUUxyXzBRMXNzWXVMSGpuOGU3RXVBTm1IeGEzaTZGR2JvRndSSFkwZktuc2tQUlU4c3lZWmxXR2c0dUhk?oc=5",
@@ -258,6 +263,22 @@ window.BERITA = {
     },
     {
       "cakupan": "Nasional",
+      "topik": "Legislasi",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "Pikiran Rakyat Indramayu",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOWFJnZkQyemtPZ0lqNEc0VkJmeUZpRmJsZjFSUUdIV1duR3NEd09MNVNLekRaYmItZ1FUZGJhT05UZVZydndfQWlsZzlJc21MM1h6cDM0MDNzMlNxdkF6dXJGbjd6S193RzdicDVFc3FwOTZjUFh1OW1XdEVRWmZFa3JoZmpFTkQxRFZtV2xXX2ZvWXltdk5jNEV2SERpOVRseGxrUVVaOXNBWGZGNzFILVJaMkJ5dEtqdVdQbDJOQzVhdUR0N0E?oc=5"
+        }
+      ],
+      "dpc": [],
+      "judul": "PKB Targetkan Dua Kursi DPRD Tangsel Dari Dapil Pamulang Di Pileg 2029",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQeE9sRkwycDE5UERjdzJ0b0h0R1haT0RPcHFwM3JyNjZHM25NREkwRDRzeEVobTBfSml6OVNORWpCeUxXanVxRzBVckNkYWNzWlJLWGwtdXVVa0JRM21zX28yVUpaZWtNTDh1NjBPMmhndmdkVHRSVm1EMnYyd1lnLUR2bGhzVHJWcTNSaEpibmpyWXV5UTlqVlM1a3UyOTRfSjBBM21faHI?oc=5",
+      "tanggal": "2026-12-14T00:55:00.000Z",
+      "sumber": "tangselpos.id"
+    },
+    {
+      "cakupan": "Nasional",
       "topik": "Politik",
       "ringkasan": "",
       "lain": [],
@@ -271,7 +292,16 @@ window.BERITA = {
       "cakupan": "Jatim",
       "topik": "Pemilu",
       "ringkasan": "",
-      "lain": [],
+      "lain": [
+        {
+          "sumber": "BANGSAONLINE.com",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPMU54bHFIU2tlSmMzMlNydWdtM3dPWUIyajQtbm8xVVVpMHZ6UHg4Z0szV3RmMTJhaEtKaE9fN0V2cjdSMnJwckhQTzlZWkR1Y0lZTU9ES0tiVlltRDMwT1RJRjN5MjZnQktiM1pUdGExMElIcXIzVDBfMnJJSWhMRWRSczFuTVBlN2JoQ2RQZUtROG02LUE?oc=5"
+        },
+        {
+          "sumber": "Barometer Jatim",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNRGtkemdOWURkV3N2eGFtWnFYdE5BNzJET3pBSGF1V1dSTHo2WTNpTkoyUVljNVZwY1o5QTlyMjdBRGc0ZDBTbndhX1JCTWtxeEQ3RkRWSHFRVVRCdVUwaVhodFQzckVPa3VYdGdFVk9fTGNaV04zcVB1bEtzMnhBT0x1WEZiOFRsSzRaNVVURzFHQ19kRldjZkFsX2JPMGxpa0RyQUJqVVZzSE16ejdRZtIBtgFBVV95cUxONmtBeHhkYm1nZzVzYXIyRUJubWF4a3lMRVJMclZZaU92Z21KbWxtT1JhamN5clU3NXFkUENIUHZDaWdUaEhRcDdWRXR5WVUxN19NZFF5RHU1dVh6UWVTaHdKZTBCT1hIZnlEZ2x3WlNGSWVVWDFsRHVfOHF1RzM1dXhJSGY1U19tdGo1dlBlcVZHNnZoeWg3cDQxY3NwdkFDRXlpLTN5RmNhemhieHoxbXlmMDdqQQ?oc=5"
+        }
+      ],
       "dpc": [],
       "judul": "Garda Bangsa Jatim siapkan 38 daerah dukung Gus Halim di Pilgub",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZTl5eTJzVldsZXQyRTNQeXRVV1N4S0hjZmRwMHBuZF9VSUtENTlGek8xZUw2UDdfTWt1ZWVQSTVDN25rWnlHMURaSVdwaUc1aDRtb3J0ZXlPeGhldFQ4Z3p6emtZcC1LRGtJemZsZnItaE1zVTJnTmNoOS02REFlakdSQUxtZ0E4M0xoSXlDUHkxMHFWQ0hIWWxKQ2tzNExOR0Q0QVlzczlkVWPSAbABQVVfeXFMUFlXYk0zeXJFa3Vpc3MwRG9uLWxlYnhENHh3ekxoN3JyNlhONWlfRjZBQVh3eGxyUW1LdURqb0c1dHlpdnBJNnEyUFJULXJESlJKVEVKbkkzaTcwTVlTWFB6enpwZnliWjljVjl2djhBT0pJcjFTeGR1WFRyT1E0c2oyR21MUi1XdWZyclVpNWNfYXp3b2dGUWROdy1FWUpxcG1oXzZxNkZVQ2VkbllOVW4?oc=5",
@@ -480,17 +510,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOdHE2OWRFeW40eWd1bXJMU3lHUG5MT0hVWGU0REVielJGUzlZcWFDQVdIZncwX2RQUjY3ei1TUVpQUlo0ZjA5cDJYYjNiengwZHc1cXNuYlZJUVlMRTY1MmNRdzBuZmtlNEh0U2hYV1dvWTdwbm5sampxakJUU05iaGNwN3FKRWZqR2tsaURsOEZKbnZ6dnhiblQwZ2FZMDlDbmhZV0g0NUhqSDg4MjVkSmdCVVBmSHAyZUZScHd4Y1g3NWlhRmc?oc=5",
       "tanggal": "2026-12-13T08:24:46.000Z",
       "sumber": "Kempalan.com"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Organisasi",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Kukuhkan Garda Bangsa Se-Jatim, Gus Hilman Dorong Penguatan Akar Rumput hingga Adaptasi Kecerdasan Buatan",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOd2JiRHhsYXk0SzFFOG5NdVl5OUdaUU9wYlBxRFNJWC1XWW1YMVRjOUMzeEdDN01KNlhLOEZ6TGlaSW4yRXNyOHB2MHZDSWZrbkQ1WmdRaW9YanZUT0FqcXJyc1J5VENNWnlKNTdNUTFCTXdmeHdxZTYxcngxWVJxRVJHZ01Mbm1qWktEdDk3SGFsalZPaDY5LTFUVGE0TThlNHd3bFlBN2ZjVkFEQ09mZ2FyUEVIb1FiNmlwTkZzOEtReHhsNmdQa0VHS2V1MlpVUHh4R1hmMUw?oc=5",
-      "tanggal": "2026-12-13T08:13:49.000Z",
-      "sumber": "PANTURA7.com"
     }
   ]
 };
