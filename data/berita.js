@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-14T21:54:22.424Z",
+  "diperbarui": "2026-12-14T23:11:30.470Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
@@ -61,6 +61,20 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZk56WmhFcUFHcFNGbWpjNWJhNk83Z3NKVG5wMVVDY3VZX3NrZGltcEpUbmVtZjVCd0VxRWxMd05aTUZVS1BBNjZ5T3p6ZTZJQ1cwZDdsR1BkMUI4RmM0Q1VXODhjYklWRFV3ajFPY0QxcFkzWkVOMUgwOEtadnB4RHZHU0p5WDc4Q1liVkQ5YXlSLUtzc0sxVTRmYlB1dmNwTkE0M25oQ0hCMGtmYWFZVw?oc=5",
       "tanggal": "2026-12-14T13:17:52.000Z",
       "sumber": "Trotoar.id"
+    },
+    {
+      "cakupan": "Jatim",
+      "topik": "Organisasi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [
+        "sby",
+        "lmj"
+      ],
+      "judul": "Dilantik di Surabaya, Garda Bangsa Lumajang Siap Garap Ekraf Pemuda dan Kawal Solusi Problem Gen Z",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOYXhsNW90OENCNE92YWo2VFQzU1FnOWlKS0FIOXZ1WGJOQmdwbkVUaFFBclNId1lUVlhFMGdkRjFxU0V4WUNBczNUc2JvUTJUcnYwaVU4NktWdUpIcEdsOGZ0ZzJkLWhZUkVDVUViQllRX0RjM2JHRlpodGFaMmtMbjdfVmhvWTFVYkxOU19EeDFibVJrRzNCNFJkWk9kRXYybkVWdGpZeHlDaXBoR05TSU5mYml5ak5OVkdyVFdOQk5GSGltdHJQWHFyc1kwZ9IB0wFBVV95cUxNN2E3Z0hNYmdqeUd3STRVekpfczFQeE5wQkZDck5PUlY5NmJLVEdDTnlBM2xEcXFUNm5KOWcyZGd0MVZRbzc0RE9LUFpVQ3Y4RVBibkFwREx0NHd4bGNiTGgtNXl3ZWI0YWViOXprN0M5YkxrbHZPZ1dUUzJNVHFKMVhTV2dfRl96c1ZQNy1DVzhUckhvVlFpaEVuQzlKNkpDcWFaWjRFYzQ2aWtGSnNiSllVVlRoUkhpRlR4aXUxaEhSeDJCTmhodl9HTGF0Mm11c2dv?oc=5",
+      "tanggal": "2026-12-14T12:59:00.000Z",
+      "sumber": "Lumajang Satu"
     },
     {
       "cakupan": "Nasional",
@@ -504,17 +518,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNV0xLMS1ESWJhOVBwdkxHZ0dzRi1uOFdjSXZnZ2dSMXpxTnpfMlhmMEhzT1praHdGNW1BcmQ4VUtyTXlBYUlFLXByWFZLWkdIV0QybFJPaWtsR21EMlJ4bXh2OEhDUHdNampsMXBQeEVZWTVWVVp6anFVX2tlNDNkUjhuMjRPbW1FTVpFYnhFWjJ2UVRDbEM0TnhrZzl4eEtfNG03QmcyeFlWLWZEV1pJUEYyUmRFNEdKNTRWYw?oc=5",
       "tanggal": "2026-12-13T08:33:02.000Z",
       "sumber": "JATIM POS online"
-    },
-    {
-      "cakupan": "Nasional",
-      "topik": "Organisasi",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Rafi Wibisono dan Ujian Regenerasi Garda Bangsa: Dari Barisan Politik Menuju Kepemimpinan Nyata",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOdHE2OWRFeW40eWd1bXJMU3lHUG5MT0hVWGU0REVielJGUzlZcWFDQVdIZncwX2RQUjY3ei1TUVpQUlo0ZjA5cDJYYjNiengwZHc1cXNuYlZJUVlMRTY1MmNRdzBuZmtlNEh0U2hYV1dvWTdwbm5sampxakJUU05iaGNwN3FKRWZqR2tsaURsOEZKbnZ6dnhiblQwZ2FZMDlDbmhZV0g0NUhqSDg4MjVkSmdCVVBmSHAyZUZScHd4Y1g3NWlhRmc?oc=5",
-      "tanggal": "2026-12-13T08:24:46.000Z",
-      "sumber": "Kempalan.com"
     }
   ]
 };
