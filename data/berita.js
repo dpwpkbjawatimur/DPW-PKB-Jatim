@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-14T20:47:50.440Z",
+  "diperbarui": "2026-12-14T21:54:22.424Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
@@ -180,7 +180,12 @@ window.BERITA = {
       "cakupan": "Nasional",
       "topik": "Pemilu",
       "ringkasan": "",
-      "lain": [],
+      "lain": [
+        {
+          "sumber": "Fokus Satu",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPdDg4UUpfT1BkLXV0X0hLeWxsdzN0M3cyUjQyNWRubnVQTmNTdUYwa3JNeEFFSktTV2tqUGVBYW5fN3NEWFY4WU80d1JOZmo1ODEtLWI4ZXJuSG1QS2FTX0VhVk8ydEpfQ1JNaXBTOFd0U2F5a25TNjZZR1A0cFRXUVVZb1IzRDViVHNmYkljRUwwVlhsUWJ2VGRwMDNqWm9GUzVldmdtZThyNEU1S1l2STcyUjNFY0Fj0gG-AUFVX3lxTE81TkYtaWFsXzdaM2lYeENfOWs2aDhIN1dmUHN2TlNuS0NkZFlDWUlVODhiMktLZVNqNFVUZ3I5Y3J5LUlYaGZrcnVxX1MxbXBfNWgtR2tGNE5oYkJJWHVWdmY1ak5lWGY5cmF3bDl4T1dwNDd2LV9faEJ1S3AyaEpOMUgzQWtRQ29UcmtPcXJkaDNLeUZILXJzZlZjMzdIakpiV0VqVWh4WllTUXJmZWJTYzdyZTlvY2ZUdDU0OXc?oc=5"
+        }
+      ],
       "dpc": [],
       "judul": "Kembali Pimpin Perempuan Bangsa Kabupaten Bandung, Renie Rahayu Bidik 7 Kursi Perempuan PKB pada Pemilu 2029",
       "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNWThkQVdPZmtNZXRNSDRLUjE0bmZOQk5IT0JUWUZfOVVnWG9RaHo2VWxBOHpORmo3NE1zaVA4MDRxYWFPcTBaM2RoM3k1LWpKSUUyVmZEdTFobTBnYlNGbUgzb3IyenJnQW9nSnp3eGctak9IZndYMHFzU0pVT2tNSlNpdm5ZQU52Z2NBVlVscFUtdTlrMEd0YV8wQU9sUEpXdkprLXRIc3N4MV9rNDlGem9WdmxFc01QRGh1Y1Fzcm1BbEdkMXQxaTVyRW9oa3NtQ3lGNWl1ZlAzOTd0MFliU282N2Z5RkhiRHVmSkJjVS1uU2NvZVVPcHpubHpvdw?oc=5",
