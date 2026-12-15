@@ -1,8 +1,30 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-15T08:35:16.940Z",
+  "diperbarui": "2026-12-15T10:36:48.353Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Organisasi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "DPC PKB Bandung Barat Optimalkan Kader di Daerah Serap Aspirasi Masyarakat",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQeC1Ia2RhSTlsMW9GLVdwUmh1dUhOeHVwTzNRSm1yZVp3S3lJSktqNFQyeGVSeXJKZ1JCNEtyLTF2Vm5lLVdiV01rNlo5a1drZXBHZW5kR1JCNEdYb2ZoTzFvOXUtbUJuM1NpbGZBQlV2Ym5TbWp6aUJ6WEZYUXppQUhWcFZlVDdPdDJTT1d0WEwyN2s2eUphaHdJNC10YXF1dmNtZVNaeEtKNktIRGlySTBxMHTSAbwBQVVfeXFMTkVRUWFjX3FEQlhVbTZxMF9Cb0xFaTVmSGRZR3NYNUxBZFloV01zTlZncU1xMU1ySlpUUU0wRmZ2RjN3all1VFUzeEc2bDdhOVRKQUhRWTVlVGhsdUZjaFM4VWdiamRTQUVfdWxLX3dzMFk5bmtrajdDS3lNcEtMbzJIZ3NwRGVLSXZSWGlFMldaNk51alhUZFBkNFhDOU9VUjlfQTh3Zk85cDkxV1dSZWRXNV83OGZkdHZFM3Y?oc=5",
+      "tanggal": "2026-12-15T10:00:46.000Z",
+      "sumber": "Radar Bandung"
+    },
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "DPW Perempuan Bangsa Sumut Dikukuhkan, Bidik Kemenangan PKB 2029",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQQ0FkMG9BZm1CdVNiM1NNblBsbHBUZ0lCY0xRUWp0bVdoVTN3cXctbnEzeWs1SFF0WjFON1pPczdEWGJ4MnZ2c0xvaW1WYkhxTkdvUDZHc1lSakE5cmx1bWppS3lSa1FiMTVZNXd4S3lsWGd5ZzFlSEtadFBPb3RjUTdLY1I1T3YyeDFwZHdGallEaXVjd3hMOA?oc=5",
+      "tanggal": "2026-12-15T08:53:00.000Z",
+      "sumber": "Waspada.id"
+    },
     {
       "cakupan": "Nasional",
       "topik": "Ekonomi",
@@ -84,7 +106,12 @@ window.BERITA = {
       "cakupan": "Luar Jatim",
       "topik": "Ekonomi",
       "ringkasan": "",
-      "lain": [],
+      "lain": [
+        {
+          "sumber": "jabarekspres.com",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQak9tdzZHX1NfQ0RGdENvMkltaVg3V0ZtM0k4ajZIblJienBPWmU0cm9Pc0pLbEo5SE1qbGVpalRwTmNPTV9wZ21DbC1sRkI5MG82OUEtX3NjTXFoU2Z6SllqcFpScUdPOXM3SmhobmlWbFlKZFAxMDU1UTBqUkpNOXc3R1NPR0VBS2JnaHdzMWJVNDVycTMzQlRjSzNMNkNGek9vazA2NUtia3lNeUZwbFM4R2NxcktGTHc?oc=5"
+        }
+      ],
       "dpc": [],
       "judul": "PKB Bandung Barat Instruksikan Struktur Ranting Kawal Masalah Agraria hingga Jeratan Pinjol",
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOS2g4d3h5V1Z2ejNtVDBhZ3l6d3dhS3pQaGZNM3JVSzNMOUNHWTRNeEFRS0pOUURCU0UwZDVBRmVKTDdTTVFMbUxUVy12NjFnbmt1aXVWMk55LWRheXZuRTNTYkQ0MzlzdWRRc3ZvcGhpdi04ZEZyOVFTZDdvZjBmWC1tN1NuMmtoSmExMFVkNU1QR1RoNHptQTZBWFFfOU9nWldVaEhReDJmRzIzX0dlV2d1WGlVWUdzS251cTYtNE0talJlOVhxUFl3?oc=5",
@@ -409,6 +436,10 @@ window.BERITA = {
         {
           "sumber": "Pikiran Rakyat Indramayu",
           "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOWFJnZkQyemtPZ0lqNEc0VkJmeUZpRmJsZjFSUUdIV1duR3NEd09MNVNLekRaYmItZ1FUZGJhT05UZVZydndfQWlsZzlJc21MM1h6cDM0MDNzMlNxdkF6dXJGbjd6S193RzdicDVFc3FwOTZjUFh1OW1XdEVRWmZFa3JoZmpFTkQxRFZtV2xXX2ZvWXltdk5jNEV2SERpOVRseGxrUVVaOXNBWGZGNzFILVJaMkJ5dEtqdVdQbDJOQzVhdUR0N0E?oc=5"
+        },
+        {
+          "sumber": "opininews.com",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOaVYtYWNCRFNDUlZYRU8wak50dVZrQ0RkeFlMaW5VUU5jQWZKb0FlUEJqY2VLU1lPZllzWjhNcmJVSUJadUdld3VxSTNkU2stRXUteDlXMXZDNTlrTE14d1E0aHg5dEJDMm5VSEEwSVhuUllVWVlFSFRGZkxTZnJNQ1ZRM0paUjU3SFJmZUVjWGN6NWlQdWl2OFl5MlpIQmNwajFrT2d4OHQ3Z09FUmZJcWlLYVQxd1VXXzFNMEw2aThtQQ?oc=5"
         }
       ],
       "dpc": [],
@@ -1262,6 +1293,17 @@ window.BERITA = {
       "sumber": "Kedai Pena"
     },
     {
+      "cakupan": "Nasional",
+      "topik": "Ekonomi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Separuh Kredit Macet Pinjol Disumbang Anak Muda, Cak Imin Desak Penghentian Praktik 'Lintah Darat'",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOLWlKQy1lMFgyb29Fb3BXYm13QktWR1NkU1ZEZ2ZCQkF0Mi1UbVh3d3cyQW9FaVJiU3l6emVpR2FrNS13T3VoY2ZxUmR2Y085Znc0OVdVZTl3Y2dWY3lWTzdoLUx3emZVUkFZM24xbkVZTGE2cVgzUTFYVkdqdmU1c0txMi1ibjduOGIzcjNDSUZEc2QzMURjVFRMZ2hGVGNyS0Rna0hMRFpFaWFzczItUW0tZk5Za013ektmTjl4azkxSGdINW1vczZnQkxaWWVUZ3BRMVZqRdIB1wFBVV95cUxOdEl5c0dWVEZtbUZJeEZVbW1GWnR6M2pQU0w5UmtMV1J1Wk5oQWNsT1pWbE01NnAtQnhMZUwtVV9waG9vM2VMei1PT2Y4RTBoYVA3bUVhMV9XMnkyQUpfa2xGc3VFcGJBZi1vdGp3TS00TlFYVzNtbXVOeGdYeU5jTjVSNlRwaEp5aXNLS0toUUdUTXN5MjlzM3M0X1V3X2kydi1DMGZsRGRNRzVpOENRZ0o0LUwtbEEzWEZzM29HVlNVdVhYM3VyM3M1M2V1dlJteUpOeXpwbw?oc=5",
+      "tanggal": "2026-12-10T03:22:09.000Z",
+      "sumber": "Suara.com"
+    },
+    {
       "cakupan": "Luar Jatim",
       "topik": "Politik",
       "ringkasan": "",
@@ -1307,6 +1349,17 @@ window.BERITA = {
       "sumber": "Memorandum",
       "url": "https://memorandum.disway.id/situbondo/read/176879/warga-situbondo-datangi-posko-pengaduan-dpc-pkb-cemas-soal-batas-waktu-10-desember-di-papua",
       "tanggal": "2026-12-09T23:01:00+07:00"
+    },
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Kemanusiaan",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Ogah Ada Peluru Menembus Badan, PKB Dirikan Posko Agraria Rakyat",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNWDVRZF9aaENEMjRBTmRzSk9aTVprRURsVUgtb1czNzRNcVYtU3VXaVVFZTFOTUpsTm9hT2tDRi14MUtETktfSWF5bjR4WTJ6cFRtRjR1bnVOcy1yZjZHUmZDRTF6WTJyaVZfbFJDNzlXdVNhNE5YVGFhOTU1Zm90YnhTWmdIdHZnVnA2Ylc0dVc2ZzE4d1JqamV1djA2QlhBY3fSAaABQVVfeXFMT055RGFHQVhhUUpEdFJzbkgzelc3WXEweHdBZVJzbmhnZVlJWW5XV3lTdTNpZFJyRktBdzRXS1ZyMC1URDk3RXpZZ0hkSVJ5X01JbTRhR2kxX2JpS0tqRzBxSk1HbGhqbGVGMEVvQVIyMXoyWHJPdTc3UGlRMUE1OFpHSDB3eXRGMlBfQVBwTW1EblE4dThPWjU4S0NQcFVBSg?oc=5",
+      "tanggal": "2026-12-09T13:05:06.000Z",
+      "sumber": "MerahPutih"
     },
     {
       "cakupan": "Luar Jatim",
@@ -1524,66 +1577,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOa29ZNktOMlZjbmRtZ2VMSWJJc21DWUhDWkFCLUhDSGZ0OVg0dWJWVVY0SS11aE1IbUpsOVptUS1nVUFPdEV5cWxOZGVCYmVqUDRmQkxnUlUyQ1ZTN1Z6RUw5RHBnMUYxZ1Rwc2ROalRSM1pnUzV6QkFSMnZCU1NLLWYtbDBfbVlQam5Ea21rUXdhdGRueFNqT3hLamZBMFRCelYtZjF5THFaYWlRdm9DWHpZMUFYU3g1b3Y0Y1lDa1hmVVhvX1YzZGVtRUNIRWlqVmp5Y2pR?oc=5",
       "tanggal": "2026-12-08T11:20:39.000Z",
       "sumber": "Tribun-timur.com"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Organisasi",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Kader PKB Jatim Didorong untuk Wujudkan Sosialisme Islam dalam Kebijakan Publik",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQMHhfSGZYMmhMbmtGR2pJcUs0LVZrMW5iNVVwRG5XZEtCMU4zbWlfaE9SMVdwWHBFZUM5anJfZmNEYUtTS3BUeWpaNHhOaDg0b3NKdFFVNFZENHlNdENPdVkxUzU3SGV4OHp5ZE51SVIxMThBVXFjWG9zdEd5OE9NcGdVTHZnZ2FjTG5WbXpjbEkxeVprMUxZRzJBRlZTazFpZzl1bDRVZDF5dDEzUHV0bVRmclNYanZuUjBIa0kzZmc2cVBVNm5MWVZkVQ?oc=5",
-      "tanggal": "2026-12-08T10:13:59.000Z",
-      "sumber": "Jawa Pos"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Ekonomi",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Utang Pinjol Tembus Rp 106,48 Triliun, PKB Desak Penutupan Total Pinjaman Konsumtif",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQX3dvdEdabVdXUzFLWGF5NTAtVmZ0X3M5LTF6Y2NXd3dEQlU0SnY2ajBrUFA2N3BrTk01eTVrZFNXQ2NYdy1pQWJpLTFkWXFyd19nd3JhTklmTDM0RFk3b2RRU0tCRzRVY2k2NFF4TVU2T1Y3RExPUi12QjJVQlV3LXlRRmJIUThCRWxBallFWWxub1JKeDZIRXd2S2h1T3lpZ3BOd21wbGhyYk5ha3Z3UXVGVUxlZHZDTXFJRDRPd2dMVHVJRXpKZDdRT0xPQQ?oc=5",
-      "tanggal": "2026-12-08T09:51:56.000Z",
-      "sumber": "Jawa Pos"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Kemanusiaan",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "PKB Lampung Luncurkan Posko Sahabat Rakyat, Buka Layanan Pengaduan Gratis bagi Masyarakat",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNb2tyV2ljN1hGTDJ2ekJLNklXclNYc29ReEp1dzE1UDZXY3JpV0k1M1lSQ1ZrVTh4VWlhR3d6Q052ZmRjTnZZWUNVbjVLSXAtamxNXzVORFhsdnQ1cWVJRExSM0RuQW9ZSHQtTC1XZzRvNnZqOFA2OG1RYWJKcEhDSWROMGU0cEJZM2FVVVlfc1p6LTNsdkM0cmlHcHpud19JTFc4X1dpaE5hQ0Z0WG1Ob1JYUjJ2Zw?oc=5",
-      "tanggal": "2026-12-08T09:39:10.000Z",
-      "sumber": "radar way kanan"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "detikNews",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQ0QxUkt1anJnX055Sm9FcmNrVzktRVEwMlJYOUYtX1lsQXZJM3JRbHp2aS1pVTVYQ3FONHFqTFBmblRXdV81cU5STGozUzR6anRoLUUzNEd6YTRIRnNCNkxRWnk3Ykd1V1Z0eWFHX2RVWk04Y1I0M1VyU05fd1pmOXhmOUNXUEVGQWhQQmpqd3ljSWR0cHRWaWZmSjJSeWEwX2xtRzVaTFFKd9IBrwFBVV95cUxOM1VWTk9oY19yMWc5clVzSkMxZ0JXc0ZXVUUyVGt1QnhYZ0dGMHRxSVQ1am9EejZ6RVlQdUJqVmd2R2J1STVDamdMYzdyc1JDNkl3ZENaZVNfajBoWjZNZDVzam9yQXRTbW1EeVk0YWlYdjRxOHlia0ZWMjNWV3ZOcmV3R1ZzM2pUaHU4WXhLOTcwZnpNVkFjWWt2a1hpdlRxQlZncmo2SC1mYUlzbm1z?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "PKB: Pertemuan Sekjen KIM Jadi Petunjuk Dukungan Cawapres",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZEwtc21CVGhVbjdBVWdrX2VBOU1raTRYdndNTGR5TEtwVVRQbzJPeEwyS3pDU0FDMzIxbXFOTnMtRVZsa2Rod3h0UVQ2UzZVTFAxLWxjZGJVT2dOcXpiYU1zUFdBX1F5SGI1MjRPLWVIWDRUUGtSVmN1ZUhESnBNemZuMDQ2M3BCUFpBOWNRQWRkTEo4azlKTlhSbzVqQ3J6VzhkN2FNWGjSAZwBQVVfeXFMT1hjaXVZOXJ3QmZDVk1Gajl2RWhKM3lFU20yaWRiOWJURnMwRUZubFJVOGxPcUQ1SGI5bWhSVlJlX3o0Tl83U3F1bkFwd1pDTGI4ckI3UXQ2Y25Kam5zUElndWZMd3RlY2p5dHpLNXJiWDQxSzhCWERCWGlnN0REaWtPNG83YWJWdV8tdFg1REJmaXdDMmhFNzZaN3Vh?oc=5",
-      "tanggal": "2026-12-08T09:29:32.000Z",
-      "sumber": "Liputan6.com"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Jazilul Pastikan PKB Tak Bermanuver dalam Pemilihan Wapres",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5mX2FVV05mNVhRV05wX2JzUm0tb1Y4SXEzcEJNRzNWRXR2bGg3ZjRPXzJRTmNib3c0V3lyMzd6U2UyVmFybWVtejNuTmxSSk1XTFk0?oc=5",
-      "tanggal": "2026-12-08T09:14:42.000Z",
-      "sumber": "شبكة تواصل الإخبارية"
     }
   ]
 };
