@@ -30,6 +30,12 @@ def act(dates):
     dates=sorted([d for d in dates if d<=SNAP],reverse=True)
     age=lambda d:(SNAP-d).total_seconds()/86400
     return dict(p7=sum(age(d)<=7 for d in dates),p30=sum(age(d)<=30 for d in dates),last=dates[0].date().isoformat() if dates else None)
+YT={}
+for l in open(S+'yt_raw.txt'):
+    k,h,sub,v=l.rstrip('\n').split('|'); YT[k]=(h,sub,[x.split('~') for x in v.split(',') if x])
+UNIT={'h':1/24,'d':1,'w':7,'mo':30,'y':365}
+def rel(r):
+    m=re.match(r'(\d+)(mo|[hdwy])',r); return dt.timedelta(days=int(m.group(1))*UNIT[m.group(2)]) if m else None
 res={}; feed=[]
 for k,(ig,tt,x) in akun.items():
     r={}
@@ -49,6 +55,10 @@ for k,(ig,tt,x) in akun.items():
         ids=[i for i in (p[3].split(',') if len(p)>3 else []) if i]
         feed+=[(x_ts(i),k,'x','https://x.com/'+x+'/status/'+i) for i in ids]
         r['x']=dict(h=x,fol=num(p[2]) or 0,posts=num(p[1]) or 0,**act([x_ts(i) for i in ids]))
+    if k in YT:
+        h,sub,vs=YT[k]; ds=[SNAP-rel(r) for _,r,_ in vs if rel(r)]
+        r['yt']=dict(h=h,fol=num(sub) or 0,**act(ds))
+        if ds: r['yt']['lastApprox']=vs[0][1]
     if k in fb:
         h,f=fb[k]; r['fb']=dict(h=h,fol=f)
     res[k]=r
@@ -57,16 +67,16 @@ def pr(vals):  # peringkat persentil 0-100
     s=sorted(vals); n=len(s)
     return [round(100*(sum(v>x for x in s)+0.5*(s.count(v)-1))/(n-1)) if n>1 else 100 for v in vals]
 keys=list(res)
-fol=[sum((res[k].get(p) or {}).get('fol') or 0 for p in ('ig','tt','x','fb')) for k in keys]
+fol=[sum((res[k].get(p) or {}).get('fol') or 0 for p in ('ig','tt','x','fb','yt')) for k in keys]
 lik=[(res[k].get('tt') or {}).get('likes') or 0 for k in keys]
-p7=[sum((res[k].get(p) or {}).get('p7',0) for p in ('ig','tt','x')) for k in keys]
-p30=[sum((res[k].get(p) or {}).get('p30',0) for p in ('ig','tt','x')) for k in keys]
+p7=[sum((res[k].get(p) or {}).get('p7',0) for p in ('ig','tt','x','yt')) for k in keys]
+p30=[sum((res[k].get(p) or {}).get('p30',0) for p in ('ig','tt','x','yt')) for k in keys]
 views=[(res[k].get('tt') or {}).get('views') or 0 for k in keys]
 vr=[v/max(100,(res[k].get('tt') or {}).get('fol') or 0) for k,v in zip(keys,views)]
-plat=[sum(1 for p in ('ig','tt','x') if (res[k].get(p) or {}).get('p30',0)>0) for k in keys]
+plat=[sum(1 for p in ('ig','tt','x','yt') if (res[k].get(p) or {}).get('p30',0)>0) for k in keys]
 ins=[ (a+b)/2 for a,b in zip(pr([math.log1p(v) for v in fol]),pr([math.log1p(v) for v in lik]))]
 kua=[ 0.6*a+0.4*b for a,b in zip(pr([v for v in views]),pr(vr))]
-kun=[ 0.4*a+0.4*b+0.2*c*100/3 for a,b,c in zip(pr(p7),pr(p30),plat)]
+kun=[ 0.4*a+0.4*b+0.2*min(c,3)*100/3 for a,b,c in zip(pr(p7),pr(p30),plat)]
 for i,k in enumerate(keys):
     lasts=[(res[k].get(p) or {}).get('last') for p in ('ig','tt','x')]; lasts=[l for l in lasts if l]
     last=max(lasts) if lasts else None

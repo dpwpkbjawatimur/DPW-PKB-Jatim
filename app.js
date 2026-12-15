@@ -15,7 +15,7 @@ let rows = [], demo = true;
 const tick = () => { $("jam").textContent = new Date().toLocaleTimeString("id-ID", { ...TZ, hour: "2-digit", minute: "2-digit", second: "2-digit" }); };
 tick(); setInterval(tick, 1000);
 
-const PL = { ig: ["Instagram", "https://instagram.com/"], tt: ["TikTok", "https://tiktok.com/@"], x: ["X", "https://x.com/"], fb: ["Facebook", "https://facebook.com/"] };
+const PL = { ig: ["Instagram", "https://instagram.com/"], tt: ["TikTok", "https://tiktok.com/@"], x: ["X", "https://x.com/"], fb: ["Facebook", "https://facebook.com/"], yt: ["YouTube", "https://youtube.com/"] };
 const urlAkun = (p, h) => p === "fb" && /^ID\d+$/.test(h) ? "https://facebook.com/profile.php?id=" + h.slice(2) : PL[p][1] + h;
 const statusDari = age => age == null ? "Kosong" : age <= 2 ? "Aktif" : age <= 7 ? "Cukup" : age <= 30 ? "Pasif" : "Tidak aktif";
 let MS = {};
@@ -55,7 +55,7 @@ function renderKpi(items) {
   $("kpis").innerHTML = [
     [items.length, "Berita PKB trending", "7 hari terakhir"],
     ["38", "DPC dipantau", "29 kabupaten + 9 kota"],
-    [fmtK(tot), "Total pengikut", "IG + TikTok + X + Facebook"],
+    [fmtK(tot), "Total pengikut", "IG, TikTok, X, Facebook, YouTube"],
     [baruLalu(), "Unggahan terbaru", terbaruKet()]
   ].map(([b, s, m]) => `<div class="kpi"><b>${esc(b)}</b><span>${esc(s)}</span><small>${esc(m)}</small></div>`).join("");
 }
@@ -98,7 +98,7 @@ function renderJatim() {
   $("newsJ").innerHTML = list.length ? list.map((it, i) => kartuBerita(it, i, max, false)).join("") : `<p class="empty">Belum ada berita.</p>`;
 }
 
-const RK = { total: ["Skor gabungan", "Gabungan insight 35%, kualitas 30%, kuantitas 35%"], insight: ["Insight / jangkauan", "Total pengikut 4 platform + total suka TikTok"], kualitas: ["Kualitas konten", "Median tayangan video TikTok 30 hari + rasio tayangan per pengikut"], kuantitas: ["Kuantitas konten", "Unggahan 7 & 30 hari di IG, TikTok, X + jumlah platform yang aktif"] };
+const RK = { total: ["Skor gabungan", "Gabungan insight 35%, kualitas 30%, kuantitas 35%"], insight: ["Insight / jangkauan", "Total pengikut 5 platform (IG, TikTok, X, Facebook, YouTube) + total suka TikTok"], kualitas: ["Kualitas konten", "Median tayangan video TikTok 30 hari + rasio tayangan per pengikut"], kuantitas: ["Kuantitas konten", "Unggahan 7 & 30 hari di IG, TikTok, X, YouTube + jumlah platform yang aktif"] };
 const STW = { Aktif: "var(--g3)", Cukup: "var(--hot)", Pasif: "var(--warn)", "Tidak aktif": "var(--off)" };
 function renderRank() {
   const k = state.rk, top = [...rows].sort((a, b) => b[k] - a[k]).slice(0, 10);
@@ -108,9 +108,9 @@ function renderRank() {
   $("wil").innerHTML = w.map(([n, v]) => `<div class="row"><span>${esc(n)}</span><span class="t"><i style="width:${v}%"></i></span><b>${Math.round(v)}</b></div>`).join("") + `<p class="sub" style="font-size:13px">Rata-rata ${esc(RK[k][0].toLowerCase())} per DPC</p>`;
   $("stat").innerHTML = ["Aktif", "Cukup", "Pasif", "Tidak aktif"].map(s => [s, rows.filter(r => r.status === s).length]).map(([n, v]) => `<div class="row"><span>${n}</span><span class="t"><i style="width:${v / 38 * 100}%;background:${STW[n]}"></i></span><b>${v}</b></div>`).join("");
   // tabel lengkap
-  const P = ["ig", "tt", "x", "fb"];
+  const P = ["ig", "tt", "x", "fb", "yt"];
   $("tbl").innerHTML = `<thead><tr><th>#</th><th>DPC</th><th>Skor</th><th>Insight</th><th>Kualitas</th><th>Kuantitas</th>${P.map(p => `<th>${PL[p][0]}</th>`).join("")}<th>Unggahan 30 hari</th><th>Terakhir</th></tr></thead><tbody>` +
-    [...rows].sort((a, b) => b[k] - a[k]).map((r, i) => `<tr><td>${i + 1}</td><th scope="row">${esc(r.nama)}<span class="st ${r.status.replace(" ", "")}">${esc(r.status)}</span></th><td><b>${r.total}</b></td><td>${r.insight}</td><td>${r.kualitas}</td><td>${r.kuantitas}</td>${P.map(p => { const a = r.m[p]; return `<td>${a ? `<a href="${esc(urlAkun(p, a.h))}" target="_blank" rel="noopener">${fmtK(a.fol || 0)}</a>${a.p30 != null ? `<small>${a.p30} post/30h</small>` : ""}` : `<span class="na">–</span>`}</td>`; }).join("")}<td>${r.p30}</td><td>${r.lastT ? esc(lalu(r.lastT)) : "–"}</td></tr>`).join("") + "</tbody>";
+    [...rows].sort((a, b) => b[k] - a[k]).map((r, i) => `<tr><td>${i + 1}</td><th scope="row">${esc(r.nama)}<span class="st ${r.status.replace(" ", "")}">${esc(r.status)}</span></th><td><b>${r.total}</b></td><td>${r.insight}</td><td>${r.kualitas}</td><td>${r.kuantitas}</td>${P.map(p => { const a = r.m[p]; return `<td>${a ? `<a href="${esc(urlAkun(p, a.h))}" target="_blank" rel="noopener">${fmtK(a.fol || 0)}</a>${a.p30 != null ? `<small>${a.p30} post/30h${a.p30 === 0 && a.last ? " · " + esc(tgl(a.last)) : ""}</small>` : ""}` : `<span class="na">–</span>`}</td>`; }).join("")}<td>${r.p30}</td><td>${r.lastT ? esc(lalu(r.lastT)) : "–"}</td></tr>`).join("") + "</tbody>";
 }
 
 function renderCards(items) {
@@ -119,7 +119,7 @@ function renderCards(items) {
   list.sort(state.sort === "nama" ? (a, b) => a.nama.localeCompare(b.nama) : state.sort === "fol" ? (a, b) => b.fol - a.fol : state.sort === "baru" ? (a, b) => (b.lastT || 0) - (a.lastT || 0) : (a, b) => b.total - a.total);
   $("dpcSub").textContent = `Menampilkan ${list.length} dari 38 DPC`;
   $("cards").innerHTML = list.length ? list.map(r => {
-    const links = ["ig", "tt", "x", "fb"].map(p => r.m[p] ? `<a href="${esc(urlAkun(p, r.m[p].h))}" target="_blank" rel="noopener">${PL[p][0]} <b>${fmtK(r.m[p].fol || 0)}</b></a>` : "").join("");
+    const links = ["ig", "tt", "x", "fb", "yt"].map(p => r.m[p] ? `<a href="${esc(urlAkun(p, r.m[p].h))}" target="_blank" rel="noopener">${PL[p][0]} <b>${fmtK(r.m[p].fol || 0)}</b></a>` : "").join("");
     const m = mentions(r, items);
     return `<article class="cd">
       <header><div><h3>${esc(r.nama)}</h3><div class="w">${esc(r.wilayah)} · skor ${r.total}</div></div><span class="st ${r.status.replace(" ", "")}">${esc(r.status)}</span></header>

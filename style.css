@@ -126,7 +126,7 @@ input,select{font:inherit;font-size:16px;color:var(--ink);background:var(--card)
 .full{margin-top:26px;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:6px 6px 0}
 .full summary{cursor:pointer;font-weight:700;padding:12px 14px;min-height:44px}
 .tblwrap{overflow-x:auto;padding-bottom:6px}
-#tbl{border-collapse:collapse;width:100%;font-size:14px;font-variant-numeric:tabular-nums;min-width:1000px}
+#tbl{border-collapse:collapse;width:100%;font-size:14px;font-variant-numeric:tabular-nums;min-width:1120px}
 #tbl th,#tbl td{padding:9px 10px;border-top:1px solid var(--line);text-align:left;vertical-align:top;white-space:nowrap}
 #tbl thead th{position:sticky;top:0;background:var(--soft);font-size:13px}
 #tbl tbody th{font-weight:700}#tbl tbody th .st{margin-left:8px;font-size:11px;padding:2px 8px}
