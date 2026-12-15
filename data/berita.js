@@ -1,8 +1,30 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-15T14:18:29.388Z",
+  "diperbarui": "2026-12-15T16:00:57.885Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Nasional",
+      "topik": "Organisasi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Cak Imin Dukung Tindak Kader PKB di Kasus Intimidasi dr Icha",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSXYyUTlYMjZuTUxsRHFveHl0UmN5ZWtkaXgxMDVXUm80dGFBLWRNdkRKWGxWekp2dVhiclIyZ20tbExkc0JUbTNZN0ZhN3d4MnFQeFBvbFpoZ1dGNk9pQUlQMDd5ZzV3d0hNLWxiUjNtSThWM1hfdGdtaU40SWVqelhhdlFBMjRJWUJrMkRobnlSUFdWc0FJY2FQb3NsT3g2dzlRV2pn0gGrAUFVX3lxTE5rcXZOUV9qZ0owR1RhZnNYb0Itb2xGaXJfWEx4b3h0ekhRSmtqbXhtY01yUG5FcG1iYnp2Y0xFd2Q4MnlJVUg0QXpaX3JCaWRxQVFLaDlNWWhuaWxHVEtzdHVqMGFxenlLN0ktWm91cGFGNUgxOGV0RUhsYjJfd3hodndJNnNueWZsT3QxU3pjTGUzVk5ILUF3dzB0eWZvRHlGbWZBTmlMcWlzbw?oc=5",
+      "tanggal": "2026-12-15T15:14:17.000Z",
+      "sumber": "detikcom"
+    },
+    {
+      "cakupan": "Nasional",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Natal Lintas Agama di Kupang, Cak Imin Tekankan Kepedulian dan Pemberdayaan Masyarakat Kecil!",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOQnRhR1JBNE9qOGpiN3lIVHJfOVdSdmh1elFRNVFJeHkxUjNmVDRqb0M5VkhwdEdUaFNRV2ZXMVVWTXV1TGxGUmZLWTlobndPdGhFZkowYXJSWXlGSWxRc3pQcjBhS3AtREtpWnRZZlV1WHlnX3Z6bnpQdUxVckx3b1ZJRjd1VEg0NFlacFhPY04yTUFnQ1pKN282VFZ6TDlxal91NUE5bV94M2g2a3RkcVdTSjF2bUZlX0E?oc=5",
+      "tanggal": "2026-12-15T15:05:57.000Z",
+      "sumber": "Jarrakpos.com"
+    },
     {
       "cakupan": "Nasional",
       "topik": "Politik",
@@ -24,6 +46,17 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPc0RxdG9VOTZCdFc3RHlxUFJaa2E2WUx3cXhvYmg4WlZTRGowTl9HQjgwWm5uQzdETFdXRnJacEd4NnRzd2ZuRnRMT3hMTmRndWtBZ1Z4TnZNWC1hZHFJaTExUGVhNEpvaDVlcDFPckxSZE9Fa05tNzdlekR3NUZhWWtYcHJMU0lOemluMUhIMXhORmY4aVJlUGsxdWRIeGJHZE1QV045RlVzNUpydlNtcW5ZZVlMTExkRzZjNUUxN0JXZWZYV0VCX05uU2rSAcwBQVVfeXFMTURVaUJyNzFkREtUZ3Q2YlVJMDQ4RHh2Zll1dWowc2FPSHUwTS1XTVlNRTkwTWJZYWd1Mm1aSEJZVUdSdkJWanliZlZSU29KOVRuSkJjcVpMamVER0JJQjdUTEVDMzRDMTVLVU1wZWxZUmNvUXp5dVFXYVVnUnR3V0hlSngtNFcybmVzR2NOQmhEclVPWFIwSHZtV3BONVk3dTNGOUltMkFlbUpQdjRpa3J4elVZTi1mWTYtcXNvUFU1b2E0Vm9xWXI3LU5H?oc=5",
       "tanggal": "2026-12-15T12:20:57.000Z",
       "sumber": "Suara.com"
+    },
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Natal PKB Lintas Agama di GMIT Center, Muhaimin Iskandar Ajak Masyarakat Perkuat Toleransi - NTT Hits",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOSzUwbklqckstU2ljMzFUZUlyNGRCREc3NWYyNFc2Zm9FTlB4R1JkZDBCeFY5bk02c2hJUUdUU3A3VnVkM2JGaXRsLUZlU0ZUUUhjWjlXeUxLVHBzS3lzNkdaVFZkaWlaSG5Kc3JqazVOYUgzQkE2aGVBZzV6SE1uMFJhYkhxMG1vYmVGbm1JZl9ydS12Vmp1VHdQbm5OQ1VkSmVjQUlfT0ROaFlPa0lZcGVLU055eEJpZGtLVmN3VkRTemxaUWZPZDlySXhlVnpC0gHWAUFVX3lxTE1PS0taNUs4M2RiQjltc2J4WkZ5S1R0Tk5RVUtTWUVIajBpZ0NTUGZxVEZwT3NXS1VfbnY4ajRqTm8xZm16N2ZMT0tVX3Bxd3VTbWtCWnI4UkczV2dlQlQ5TndieFRwRk1DRzJCQzk2bWlhRUpYY1FOMzY0U3NDRDZZRWZ1dlpaWU10M2pCcnUtTnRzZlgxWG5ZNEhFYVVfQTVXdlUzb2gtV2NfbEVSWVZkeHJiT3lkWmhLcEs2MFU3a2tGWEVlYXMzYzkybl95T0hoSXZpUXc?oc=5",
+      "tanggal": "2026-12-15T11:49:04.000Z",
+      "sumber": "NTT Hits"
     },
     {
       "cakupan": "Luar Jatim",
@@ -1533,28 +1566,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNkVheGkxV0JQSXo1cFVfNjlHNUpQSDFfWkU2SXJRUTFDMVlRQjNaaEMzLXhNUlo2cTN4NXBrQVZLUXZZYmp5UXRtZ28zOWlVbU9oWGpBN2MyanJIbV9YMER4SFhFbW04VXdGYjgtR1JZdDFRT0tmckRrQ2s4cElQYk14ZWxmLTN3TC0zbUpHMFR4aWI2UUVDZXZveHNHdzhwM0dYNlpMY1hVLVUya0VFeFBVS0pmWktrbUJSaHRR?oc=5",
       "tanggal": "2026-12-08T22:38:47.000Z",
       "sumber": "Menit Indonesia"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Organisasi",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Ketua DPC PKB Dedi Ubes ​Siap Gerakkan Pengurus di Tingkat Ranting - Fokus Satu",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQOTJhdmRmeGZzRVgyVUVEY0dqQ19mMFRlNjNuRzhBS3pzMHVoS185VDNoaHFpeDhlUGxUMDdkMExHZUpMeUNNdFBpOUxSUWFENGhqV1ZTVi1lVUdoS3otWkY3TWlDa05xdGV2eTBRNTZhbWkwS1h6bE92OWpTQXkxb25JSFJYejFnSEVpeFQtRHg5c0thWmZocXJXcWN5UGtlX3g3V0tZOTVlZ9IBrwFBVV95cUxNMVh2ZXRrdDZjeXB6RmZaZGdTejRfRnFIck5kWUNDbnJsQmw4M2hhWFRDM0ZXZHlqQnh0OWJMM3REbFlmRVpyWERpMHhfY1hfNmt4WXRWM0N0U2hKSlhPdm90QXlpV2xFZWJoSTEtQ1d1Z0t2YmVLT0EyYlVoQ1ZYUGVCYlk2N3pBNVZEX2M3UWpsMkM3SjdsV1kwTFJSQjV3dDdOZ3RFd2wxbVMzQXBz?oc=5",
-      "tanggal": "2026-12-08T14:47:38.000Z",
-      "sumber": "Fokus Satu"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Ekonomi",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Fraksi PKB Dorong Penghentian Bertahap Pinjol, Siapkan Revisi UU P2SK",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPRUVyWlk3LVBmV21fODlza0d6SkZPZnNYdHVUbnh2LTNlYUpzdFAxZ3JHenNqQzdfQkxILUFsYXFzWHUtQ0tGLUpMYWZ4U3dEYjR3bVNjeDhqTHFvSmhwTFNPV1FZVlNTM1FfSnVnTGtQN3c0OElkLWxMU3pYNUNvQmM2RUtveFFWZndNOEpwbkdXOTM0MHJzLTNMazJMYzVieXpHMmFPbXQ1WFNWWU5mNWl3?oc=5",
-      "tanggal": "2026-12-08T14:28:00.000Z",
-      "sumber": "Tribunnews.com"
     }
   ]
 };
