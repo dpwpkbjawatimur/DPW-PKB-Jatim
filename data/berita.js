@@ -1,8 +1,19 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-15T07:14:41.789Z",
+  "diperbarui": "2026-12-15T07:28:07.314Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Ekonomi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Ketimpangan Reforma Agraria Hingga Masalah Pinjol, Ranting PKB KBB Diminta Turun ke Warga",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPT20waFZVTWtCeUhuZ2Rlc1pGVjZqLW1xTVZqZW04eEJGeGZsalJEZWN3bnlyWktCN1FiZ2Y5dlNiN19EeE9zWTdfazRZRWFOMzN0d2V6NV9tZEtaYlBnSWNaOS03ZFItcDRwTlpBcmViU1NuWmtXT2xxUXA2Sk83T1B2OVJJMFJzUEg5Y1dvdmhBRXY4UUZWNXhIVWRrdk0yRTB1ZjIyZkREMk93MGZlWlFtdw?oc=5",
+      "tanggal": "2026-12-15T07:23:07.000Z",
+      "sumber": "rmoljabar.id"
+    },
     {
       "cakupan": "Nasional",
       "topik": "Politik",
