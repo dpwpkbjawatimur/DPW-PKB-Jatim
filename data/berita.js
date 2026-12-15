@@ -1,10 +1,10 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-15T06:16:18.760Z",
+  "diperbarui": "2026-12-15T06:35:20.651Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
-      "cakupan": "Nasional",
+      "cakupan": "Luar Jatim",
       "topik": "Ekonomi",
       "ringkasan": "",
       "lain": [],
@@ -15,7 +15,7 @@ window.BERITA = {
       "sumber": "Kanalindonesia.com"
     },
     {
-      "cakupan": "Nasional",
+      "cakupan": "Luar Jatim",
       "topik": "Ekonomi",
       "ringkasan": "",
       "lain": [],
@@ -26,7 +26,7 @@ window.BERITA = {
       "sumber": "Inilahkoran.id"
     },
     {
-      "cakupan": "Nasional",
+      "cakupan": "Luar Jatim",
       "topik": "Organisasi",
       "ringkasan": "",
       "lain": [],
@@ -37,7 +37,7 @@ window.BERITA = {
       "sumber": "ANTARA News Makassar"
     },
     {
-      "cakupan": "Nasional",
+      "cakupan": "Luar Jatim",
       "topik": "Organisasi",
       "ringkasan": "",
       "lain": [],
@@ -48,7 +48,7 @@ window.BERITA = {
       "sumber": "Radar Jogja"
     },
     {
-      "cakupan": "Nasional",
+      "cakupan": "Luar Jatim",
       "topik": "Ekonomi",
       "ringkasan": "",
       "lain": [],
@@ -83,7 +83,7 @@ window.BERITA = {
       "tanggal": "2026-12-14T21:06:00+07:00"
     },
     {
-      "cakupan": "Nasional",
+      "cakupan": "Luar Jatim",
       "topik": "Organisasi",
       "ringkasan": "",
       "lain": [
@@ -121,7 +121,7 @@ window.BERITA = {
       "sumber": "Lumajang Satu"
     },
     {
-      "cakupan": "Nasional",
+      "cakupan": "Luar Jatim",
       "topik": "Ekonomi",
       "ringkasan": "",
       "lain": [],
@@ -132,7 +132,7 @@ window.BERITA = {
       "sumber": "Kr Jogja"
     },
     {
-      "cakupan": "Nasional",
+      "cakupan": "Luar Jatim",
       "topik": "Politik",
       "ringkasan": "",
       "lain": [],
@@ -143,7 +143,7 @@ window.BERITA = {
       "sumber": "Pikiran Rakyat Kuningan"
     },
     {
-      "cakupan": "Nasional",
+      "cakupan": "Luar Jatim",
       "topik": "Ekonomi",
       "ringkasan": "",
       "lain": [],
@@ -154,7 +154,7 @@ window.BERITA = {
       "sumber": "Radarbangsa.com"
     },
     {
-      "cakupan": "Nasional",
+      "cakupan": "Luar Jatim",
       "topik": "Pemilu",
       "ringkasan": "",
       "lain": [],
@@ -176,7 +176,7 @@ window.BERITA = {
       "sumber": "Teras Media"
     },
     {
-      "cakupan": "Nasional",
+      "cakupan": "Luar Jatim",
       "topik": "Organisasi",
       "ringkasan": "",
       "lain": [],
@@ -235,7 +235,7 @@ window.BERITA = {
       "sumber": "Tribunjatim.com"
     },
     {
-      "cakupan": "Nasional",
+      "cakupan": "Luar Jatim",
       "topik": "Pemilu",
       "ringkasan": "",
       "lain": [
@@ -251,7 +251,7 @@ window.BERITA = {
       "sumber": "Jurnal Soreang"
     },
     {
-      "cakupan": "Nasional",
+      "cakupan": "Luar Jatim",
       "topik": "Organisasi",
       "ringkasan": "",
       "lain": [],
@@ -262,7 +262,7 @@ window.BERITA = {
       "sumber": "Arah Kata"
     },
     {
-      "cakupan": "Nasional",
+      "cakupan": "Luar Jatim",
       "topik": "Organisasi",
       "ringkasan": "",
       "lain": [],
@@ -273,7 +273,7 @@ window.BERITA = {
       "sumber": "beritapasundan.com"
     },
     {
-      "cakupan": "Nasional",
+      "cakupan": "Luar Jatim",
       "topik": "Politik",
       "ringkasan": "",
       "lain": [],
@@ -284,7 +284,7 @@ window.BERITA = {
       "sumber": "RiauAktual.com"
     },
     {
-      "cakupan": "Nasional",
+      "cakupan": "Luar Jatim",
       "topik": "Politik",
       "ringkasan": "",
       "lain": [
@@ -314,7 +314,7 @@ window.BERITA = {
       "sumber": "Memo.co.id"
     },
     {
-      "cakupan": "Nasional",
+      "cakupan": "Luar Jatim",
       "topik": "Politik",
       "ringkasan": "",
       "lain": [],
@@ -325,7 +325,7 @@ window.BERITA = {
       "sumber": "dialogpublik.com"
     },
     {
-      "cakupan": "Nasional",
+      "cakupan": "Luar Jatim",
       "topik": "Legislasi",
       "ringkasan": "",
       "lain": [
@@ -341,7 +341,7 @@ window.BERITA = {
       "sumber": "tangselpos.id"
     },
     {
-      "cakupan": "Nasional",
+      "cakupan": "Luar Jatim",
       "topik": "Politik",
       "ringkasan": "",
       "lain": [],
@@ -454,7 +454,7 @@ window.BERITA = {
       "sumber": "Gempurnews.com"
     },
     {
-      "cakupan": "Nasional",
+      "cakupan": "Luar Jatim",
       "topik": "Politik",
       "ringkasan": "",
       "lain": [],
@@ -465,7 +465,7 @@ window.BERITA = {
       "sumber": "TemaNews"
     },
     {
-      "cakupan": "Nasional",
+      "cakupan": "Luar Jatim",
       "topik": "Pemilu",
       "ringkasan": "",
       "lain": [],
@@ -476,7 +476,7 @@ window.BERITA = {
       "sumber": "TINTAHIJAU.com"
     },
     {
-      "cakupan": "Nasional",
+      "cakupan": "Luar Jatim",
       "topik": "Organisasi",
       "ringkasan": "",
       "lain": [],
@@ -501,7 +501,7 @@ window.BERITA = {
       "sumber": "Jatim TIMES"
     },
     {
-      "cakupan": "Nasional",
+      "cakupan": "Luar Jatim",
       "topik": "Organisasi",
       "ringkasan": "",
       "lain": [],
@@ -510,6 +510,91 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5jWmsxYl95RmdiZjY1UmRHOWlYcjV3Y2RuZU5lSTJUTDF2WEJVZ1VYT2NkUkhyU1dXS1cyb19ieUtvNDk3cFVsNkJPMEt4ckpYYXRkcndLTDNqTHJCVklYQXd5bGExMUt5a2pNQXVDTnBiWGQ1VHA1Sk81VWc?oc=5",
       "tanggal": "2026-12-13T10:09:00.000Z",
       "sumber": "inijabar.com"
+    },
+    {
+      "cakupan": "Jatim",
+      "topik": "Organisasi",
+      "ringkasan": "Target pembentukan pengurus di 666 kecamatan dalam empat bulan, pelatihan 10.000 kader hingga akhir 2027, dan tim siber untuk literasi digital.",
+      "lain": [],
+      "dpc": [],
+      "judul": "Garda Bangsa Jatim siapkan empat navigasi konsolidasi, termasuk pasukan siber",
+      "sumber": "VIVA Jatim",
+      "url": "https://jatim.viva.co.id/kabar/29560-garda-bangsa-jatim-siapkan-empat-navigasi-konsolidasi",
+      "tanggal": "2026-12-13T14:22:00+07:00"
+    },
+    {
+      "cakupan": "Jatim",
+      "topik": "Politik",
+      "ringkasan": "Saat pelantikan pengurus Garda Bangsa Jatim (12/12), ketuanya Salim Azhar menyatakan kader siap memenangkan Ketua DPW PKB Jatim Abdul Halim Iskandar di Pilgub Jatim.",
+      "lain": [
+        {
+          "sumber": "VIVA Jatim",
+          "url": "https://jatim.viva.co.id/kabar/29560-garda-bangsa-jatim-siapkan-empat-navigasi-konsolidasi"
+        },
+        {
+          "sumber": "Barometer Jatim",
+          "url": "https://barometerjatim.com/news-12561-garda-bangsa-mulai-panasi-pilgub-jatim-siap-antar-gus-halim-jadi-gubernur"
+        }
+      ],
+      "dpc": [],
+      "judul": "Garda Bangsa Jatim siap antar Gus Halim menuju Grahadi",
+      "sumber": "Duta.co",
+      "url": "https://duta.co/pkb-siapkan-gus-halim-menuju-grahadi",
+      "tanggal": "2026-12-13T10:00:00+07:00"
+    },
+    {
+      "cakupan": "Jatim",
+      "topik": "Ekonomi",
+      "ringkasan": "Fraksi PKB mendorong Bank Jatim dan Bank UMKM Jatim memperluas kredit murah. Jatim mencatat 3.244 laporan pinjol ilegal pada Januari–Agustus 2026, terbanyak kedua setelah Jawa Barat.",
+      "lain": [
+        {
+          "sumber": "TIMES Indonesia",
+          "url": "https://timesindonesia.co.id/peristiwa-daerah/622012/fraksi-pkb-dprd-jatim-dorong-bank-jatim-dan-bank-umkm-perluas-akses-kredit-murah-untuk-tekan-pinjol-ilegal"
+        }
+      ],
+      "dpc": [
+        "sby"
+      ],
+      "judul": "Fraksi PKB DPRD Jatim minta bank daerah permudah kredit UMKM, cegah warga terjerat pinjol",
+      "sumber": "Jawa Pos",
+      "url": "https://www.jawapos.com/surabaya-raya/2612120190/fraksi-pkb-dprd-jatim-minta-bank-daerah-permudah-kredit-umkm-cegah-warga-terjerat-pinjol?page=all",
+      "tanggal": "2026-12-12T17:30:00+07:00"
+    },
+    {
+      "cakupan": "Jatim",
+      "topik": "Ekonomi",
+      "ringkasan": "Forum kebijakan di Surabaya pada Jumat (11/12) menghadirkan Bank Jatim dan Bank UMKM, membahas akses kredit berbunga rendah untuk menekan pinjol ilegal.",
+      "lain": [
+        {
+          "sumber": "TIMES Indonesia AI",
+          "url": "https://times.co.id/fraksi-pkb-dprd-jatim-dorong-bank-jatim-dan-bank-umkm-perluas-akses-kredit-murah-untuk-tekan-pinjol-ilegal"
+        }
+      ],
+      "dpc": [
+        "sby"
+      ],
+      "judul": "Fraksi PKB gelar Jatim Policy Forum soal pinjol ilegal",
+      "sumber": "TIMES Indonesia",
+      "url": "https://timesindonesia.co.id/peristiwa-daerah/622012/fraksi-pkb-dprd-jatim-dorong-bank-jatim-dan-bank-umkm-perluas-akses-kredit-murah-untuk-tekan-pinjol-ilegal",
+      "tanggal": "2026-12-11T15:00:00+07:00"
+    },
+    {
+      "cakupan": "Jatim",
+      "topik": "Kemanusiaan",
+      "ringkasan": "Keluarga perantau di Papua resah oleh pesan viral soal batas waktu 10 Desember. DPC PKB Situbondo membuka posko pengaduan; kerabat yang dihubungi lewat panggilan video dilaporkan aman.",
+      "lain": [
+        {
+          "sumber": "Maklumat",
+          "url": "https://maklumat.id/fraksi-pkb-dprd-jatim-desak-pemulangan-warga-terdampak-kerusuhan-di-papua/"
+        }
+      ],
+      "dpc": [
+        "sit"
+      ],
+      "judul": "Warga Situbondo datangi posko pengaduan DPC PKB, cemas soal batas waktu 10 Desember di Papua",
+      "sumber": "Memorandum",
+      "url": "https://memorandum.disway.id/situbondo/read/176879/warga-situbondo-datangi-posko-pengaduan-dpc-pkb-cemas-soal-batas-waktu-10-desember-di-papua",
+      "tanggal": "2026-12-09T23:01:00+07:00"
     }
   ]
 };

@@ -8,7 +8,7 @@ const tgl = d => new Date(d).toLocaleDateString("id-ID", { ...TZ, day: "numeric"
 const tglJam = d => new Date(d).toLocaleString("id-ID", { ...TZ, day: "numeric", month: "long", hour: "2-digit", minute: "2-digit" }) + " WIB";
 const C = window.CONFIG || {};
 const WIL = ["Arek", "Mataraman", "Pantura", "Tapal Kuda", "Madura"];
-const state = { berita: "", q: "", wil: "", stat: "", sort: "post" };
+const state = { tampil: 12, berita: "", q: "", wil: "", stat: "", sort: "post" };
 let rows = [], demo = true;
 
 // jam live
@@ -62,7 +62,7 @@ function beritaList() {
   const items = B.items.map(it => {
     const age = (ref - new Date(it.tanggal)) / 864e5;
     const liputan = 1 + (it.lain || []).length;
-    return { ...it, age, liputan, skor: liputan * 3 + Math.max(0, 7 - age) };
+    return { ...it, age, liputan, skor: liputan * 3 + Math.max(0, 7 - age) + (it.cakupan === "Jatim" ? 3 : it.cakupan === "Nasional" ? 1.5 : 0) };
   }).filter(it => it.age <= 7.5).sort((a, b) => b.skor - a.skor);
   return { B, items };
 }
@@ -80,9 +80,10 @@ function renderKpi(items) {
 }
 
 function renderNews(B, items) {
-  const list = items.filter(i => !state.berita || i.cakupan === state.berita);
+  const all = items.filter(i => !state.berita || i.cakupan === state.berita), list = all.slice(0, state.tampil);
   const max = Math.max(1, ...items.map(i => i.skor));
-  $("beritaSub").textContent = `Diurutkan dari jumlah media yang memberitakan dan kebaruan. Diperbarui ${tglJam(B.diperbarui)}.`;
+  $("beritaSub").textContent = `${all.length} berita, diurutkan dari jumlah media yang memberitakan, kebaruan, dan kedekatan dengan Jatim. Diperbarui ${tglJam(B.diperbarui)}.`;
+  $("more").hidden = all.length <= state.tampil;
   $("news").innerHTML = list.length ? list.map((it, i) => `
     <article class="nw${i === 0 ? " top" : ""}">
       <div class="meta"><span class="rk">#${i + 1}</span><span class="tag">${esc(it.cakupan)}</span><span class="tag">${esc(it.topik || "Berita")}</span><span>${esc(it.sumber)} · ${esc(tgl(it.tanggal))}</span></div>
@@ -130,9 +131,10 @@ function renderAll() {
 $("fWil").insertAdjacentHTML("beforeend", WIL.map(w => `<option>${w}</option>`).join(""));
 $("fBerita").addEventListener("click", e => {
   const b = e.target.closest("button"); if (!b) return;
-  state.berita = b.dataset.v; [...e.currentTarget.children].forEach(x => x.setAttribute("aria-pressed", x === b));
+  state.berita = b.dataset.v; state.tampil = 12; [...e.currentTarget.children].forEach(x => x.setAttribute("aria-pressed", x === b));
   const { B, items } = beritaList(); renderNews(B, items);
 });
+$("more").addEventListener("click", () => { state.tampil += 12; const { B, items } = beritaList(); renderNews(B, items); });
 $("q").addEventListener("input", e => { state.q = e.target.value.trim().toLowerCase(); renderCards(); });
 $("fWil").addEventListener("change", e => { state.wil = e.target.value; renderCards(); });
 $("fStat").addEventListener("change", e => { state.stat = e.target.value; renderCards(); });

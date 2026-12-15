@@ -30,7 +30,9 @@ const STOP = new Set("yang dan di ke dari untuk dengan pada dalam ini itu akan j
 const tok = s => new Set(s.toLowerCase().replace(/[^a-z0-9 ]/g, " ").split(/\s+/).filter(w => w.length > 2 && !STOP.has(w)));
 const mirip = (a, b) => { const A = tok(a), B = tok(b); let i = 0; A.forEach(w => B.has(w) && i++); return i / Math.max(1, Math.min(A.size, B.size)); };
 const kota = n => n.replace(/^(Kab\.|Kota) /, "");
-const cakupan = j => /jatim|jawa timur|surabaya/i.test(j) || DPC.some(d => new RegExp(`\\b${kota(d.nama)}\\b`, "i").test(j)) ? "Jatim" : "Nasional";
+const NASIONAL = /cak imin|muhaimin|dpp pkb|dpr ri|fpkb dpr|fraksi pkb dpr|menteri|kementerian|nasional|presiden|prabowo|pilkada lewat dprd|partai kebangkitan bangsa/i;
+const LUAR = /jawa barat|jabar|jawa tengah|jateng|diy|jogja|yogyakarta|bandung|sulsel|sulawesi|sumatera|kalimantan|riau|banten|jakarta|bali|ntb|ntt|papua barat|aceh|lampung|depok|bekasi|bogor|tangsel|karawang|kuningan|majalengka|kapuas|kuansing|gunungkidul|buton/i;
+const cakupan = j => /jatim|jawa timur|surabaya/i.test(j) || DPC.some(d => new RegExp(`\\b${kota(d.nama)}\\b`, "i").test(j)) ? "Jatim" : NASIONAL.test(j) && !LUAR.test(j) ? "Nasional" : "Luar Jatim";
 const TOPIK = [["Ekonomi", /pinjol|umkm|ekonomi|kredit|bank|petani|nelayan/i], ["Pemilu", /pilkada|pilgub|pemilu|caleg|elektabilitas|survei|koalisi/i],
   ["Organisasi", /muscab|muswil|pelantikan|kader|konsolidasi|garda bangsa|pengurus/i], ["Kemanusiaan", /bencana|banjir|posko|bantuan|papua|korban/i],
   ["Pendidikan", /pesantren|sekolah|guru|santri|pendidikan/i], ["Legislasi", /dprd|dpr|fraksi|perda|ruu|anggaran/i]];
@@ -52,7 +54,7 @@ const now = Date.now();
 const baru = (await ambil()).filter(b => b.judul && !BUANG.test(b.judul) && /pkb|kebangkitan bangsa|cak imin|muhaimin|garda bangsa|gus halim/i.test(b.judul));
 // gabungkan dengan item lama (menjaga ringkasan yang sudah ditulis manual), buang yang lewat 7 hari
 const kumpulan = [];
-for (const b of [...lama.items, ...baru]) {
+for (const b of [...lama.items.map(i => ({ ...i, cakupan: cakupan(i.judul) })), ...baru]) {
   if (now - new Date(b.tanggal) > HARI * 864e5) continue;
   const k = kumpulan.find(c => c.url === b.url || mirip(c.judul, b.judul) >= 0.6);
   if (!k) { kumpulan.push({ cakupan: cakupan(b.judul), topik: topik(b.judul), ringkasan: "", lain: [], dpc: dpcDari(b.judul), ...b }); continue; }
@@ -61,6 +63,6 @@ for (const b of [...lama.items, ...baru]) {
 }
 if (!kumpulan.length) { console.log("Tidak ada berita baru, file tidak diubah."); process.exit(0); }
 kumpulan.sort((a, b) => new Date(b.tanggal) - new Date(a.tanggal));
-const out = { diperbarui: new Date().toISOString(), metode: "Google News RSS otomatis", items: kumpulan.slice(0, 40) };
+const out = { diperbarui: new Date().toISOString(), metode: "Google News RSS otomatis", items: kumpulan.slice(0, 200) };
 fs.writeFileSync(FILE, "// Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.\nwindow.BERITA = " + JSON.stringify(out, null, 2) + ";\n");
 console.log(`Tersimpan ${out.items.length} kelompok berita dari ${baru.length} artikel baru.`);

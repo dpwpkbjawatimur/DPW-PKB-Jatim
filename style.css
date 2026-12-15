@@ -120,3 +120,4 @@ input,select{font:inherit;font-size:16px;color:var(--ink);background:var(--card)
 @media(max-width:600px){.nav{display:none}.live{margin-left:auto}.news{grid-template-columns:minmax(0,1fr)}.nw.top{grid-column:auto;grid-row:auto;padding:22px}.kpi{padding:14px}.row{grid-template-columns:80px minmax(0,1fr) 40px}.filters>*{flex:1 1 140px}.srch input{width:100%}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.live i{animation:none}}
 .filters label{display:flex}.filters select,.filters input{width:100%}@media(min-width:601px){.srch input{width:240px}}
+.morewrap{text-align:center;margin:22px 0 0}.more{font:inherit;font-weight:700;font-size:15px;min-height:44px;padding:0 22px;border-radius:99px;border:0;cursor:pointer;color:#fff;background:linear-gradient(135deg,var(--g2),var(--g3))}.more[hidden]{display:none}
