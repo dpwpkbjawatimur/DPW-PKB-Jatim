@@ -143,6 +143,6 @@ $("sort").addEventListener("change", e => { state.sort = e.target.value; renderC
 // muat ulang berkala: file data ditulis ulang oleh GitHub Actions / pembaruan medsos
 const muat = f => new Promise(res => { const s = document.createElement("script"); s.src = f + "?t=" + Date.now(); s.onload = s.onerror = () => { s.remove(); res(); }; document.body.appendChild(s); });
 const refresh = async () => { await Promise.all(["data/berita.js", "data/berita-jatim.js", "data/medsos.js"].map(muat)); loadMedsos(); renderAll(); };
-loadMedsos(); renderAll();
+loadMedsos(); renderAll(); refresh(); // langsung ambil versi terbaru (melewati cache browser)
 setInterval(refresh, Math.max(1, C.refreshMenit || 5) * 6e4);
 }
