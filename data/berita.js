@@ -1,8 +1,41 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-15T07:28:07.314Z",
+  "diperbarui": "2026-12-15T08:35:16.940Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Nasional",
+      "topik": "Ekonomi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Cak Imin Minta Tak Ada Izin Baru untuk Platform Pinjol: Bunganya Setahun 110 Persen",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOZVRWOFM1cnQ2bU1RcWhQcXM1QkVzb1VEcWg1YVN6eV9kcEhfWm40b3d2alFEcEU3TUlpNDF0MExmRkUtMFF5NzVFMEZFWGlQcHlhQkR0NHBDWVQzXzVPVnlhOVBJSjJQZEJqNl9GbEplQ2s4UWxuUUhQX2tnUnhhR0lybl90X2xjclVwQUt2dGd4TGJXR3dvdWZYX08ybUpFdVh6UjFSQURYeWVaeEV0S1FheVo3YnRkUzh2US1Tckx6V2tyMTBWR0trNFB1Rnc?oc=5",
+      "tanggal": "2026-12-15T08:03:57.000Z",
+      "sumber": "Jawa Pos"
+    },
+    {
+      "cakupan": "Nasional",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Cak Imin Ajak Tokoh Lintas Agama Bergerak Melawan Kemiskinan dan Ketimpangan Sosial",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQNE9ERV95bzZERlpBQ0J0eTlqbFpvTEV3a3dyVkluV04zSlFRWmdIVXc5Q3AtTHFNVU10OFhOTEM3V2lkaU9VUG5NR1dsQnBRNDZ2NVc0S2ZlMVJBMUdjMGl3bGVqajIta25RXy03MmV1cVE2R0oyX0RJR1J3Ulg1djZmQ2w5ZC1fZC1OUmh0bUlXOW1JbFdhNWN6RlJiWVRJaldRNnVOWW5RTzBXNGRJM3BkM3E4aHRmbDFlaDBrM0xabVp5V0E?oc=5",
+      "tanggal": "2026-12-15T07:40:00.000Z",
+      "sumber": "Tribunnews.com"
+    },
+    {
+      "cakupan": "Nasional",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Cak Imin: Sosialisme Bukan Milik 1 Agama, Semua Keyakinan Punya Semangat Membela",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPTVdudm1qcUV3SjFzcUZaSk9jUWQyTkJhb0lIb25LbkFCYThvZlpHOEdCMmJQU0pTOEk2cV9tdXlVRHllakNTcmNncTVqTTVPUlZyRTFBenNOTmI5N25Zai05MUNCRFVFNHVRQ1ktVHdIb3gwSzA1RWhTWjVZdExmZ0tvOXdFdnkta29MbWd3b2VIb3dDRkYyU3ZxbmJDX2FnVUtaSkk5bWlvS3VBYUd0TU9aTlZla0hhMTlfQVFTTFJ2VFd2VEJpLWJfVjN3YTExVXfSAdcBQVVfeXFMTjBubnlBQmJTRS1Ha19Yd3Q0bXpvV3dtZWxXeHhFY0RneWJqZmVLQVNFQ3dCclh3eVVVblFkdE52Yk00SEpQVS1FWFExQy1WZ25yLUhFcDVJQ0M1dGFEcmZNNkRTZUNDbzM0Vy1wMk5vYm9qZjFDQl9JWE5IQmo4ekpBbVVfeTBqRFJRU044NzljTXlEWlIwYU9ZRkd0S2RJRDJzNENfUkFaZzZQdUppWHNuNDNCNGNxaHpnRWNHNVJibTNON3EtM21VcWoxRXdfT2ttT3NzUXc?oc=5",
+      "tanggal": "2026-12-15T07:30:18.000Z",
+      "sumber": "SINDOnews Nasional"
+    },
     {
       "cakupan": "Luar Jatim",
       "topik": "Ekonomi",
@@ -1388,6 +1421,17 @@ window.BERITA = {
       "sumber": "Fokus Satu"
     },
     {
+      "cakupan": "Luar Jatim",
+      "topik": "Ekonomi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Fraksi PKB Dorong Penghentian Bertahap Pinjol, Siapkan Revisi UU P2SK",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPRUVyWlk3LVBmV21fODlza0d6SkZPZnNYdHVUbnh2LTNlYUpzdFAxZ3JHenNqQzdfQkxILUFsYXFzWHUtQ0tGLUpMYWZ4U3dEYjR3bVNjeDhqTHFvSmhwTFNPV1FZVlNTM1FfSnVnTGtQN3c0OElkLWxMU3pYNUNvQmM2RUtveFFWZndNOEpwbkdXOTM0MHJzLTNMazJMYzVieXpHMmFPbXQ1WFNWWU5mNWl3?oc=5",
+      "tanggal": "2026-12-08T14:28:00.000Z",
+      "sumber": "Tribunnews.com"
+    },
+    {
       "cakupan": "Jatim",
       "topik": "Politik",
       "ringkasan": "",
@@ -1540,17 +1584,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5mX2FVV05mNVhRV05wX2JzUm0tb1Y4SXEzcEJNRzNWRXR2bGg3ZjRPXzJRTmNib3c0V3lyMzd6U2UyVmFybWVtejNuTmxSSk1XTFk0?oc=5",
       "tanggal": "2026-12-08T09:14:42.000Z",
       "sumber": "شبكة تواصل الإخبارية"
-    },
-    {
-      "cakupan": "Nasional",
-      "topik": "Ekonomi",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Khoiril Anwar Dukung Langkah Gus Muhaimin yang Menyikapi Persoalan Pinjol",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPc0VYRTl3d3RTMzJscHhsRU9fRjd4ZTZCMzdRZG1Yem1vRGRfTHBKNDF2ZU1jMGwzSGNYaHBnTWEzZzNsN3F2eW1IMjRuRzh3YkEzS1p5dUdFVC1kNmp5X2JWbjRDUUJzbExYOV8zckluVkk0bjExVHpPbDRXUDZNc251em1XYkFMWDZqbUtPZjQ3TzVyR1NwZkNiWHVpUQ?oc=5",
-      "tanggal": "2026-12-08T08:22:22.000Z",
-      "sumber": "TemaNews"
     }
   ]
 };
