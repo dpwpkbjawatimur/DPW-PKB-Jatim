@@ -1,8 +1,19 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-15T00:40:09.239Z",
+  "diperbarui": "2026-12-15T02:36:45.338Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Nasional",
+      "topik": "Organisasi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "100 kader Pasukan Jihad PKB se-Sulsel dilatih perkuat militansi",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRXRCS2E2czZqUjZTbHBuYkpORDJibGVMaGRZYU1taXRBaEFzNENWa2REYVU5U3hTS1p3anZhWXdFTjAtaGhwd0Rod3cyYXNQN094MERqS2Roa0ZKNU0tZkRNaDdrQ295RUUyekxaM2U2ZUs1d21yVEN3WWVKNEo1RFVMRm1UdE9GUmY4SUtfczlnbjR2SktFMUMtdmx6c0tydnV1YzRIR3drQ2t6WXc?oc=5",
+      "tanggal": "2026-12-15T01:58:47.000Z",
+      "sumber": "ANTARA News Makassar"
+    },
     {
       "cakupan": "Nasional",
       "topik": "Organisasi",
@@ -492,17 +503,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQQU9PSUZrNUQ3ckQ1NV90N3RVbkhzNzg2ZG5KdDBIVWI2Qk9vT3hUVzZDdHhtOUVJdW9KV1RnSEI1ekQwaE1GMzFKSHdkdXdReEdnQzljdW1KZXR1dDVZWDFtUkV5eWpVY3lsd2RZcWZ2RUt2THNLOE15dG9vakY2cHh6NUlRTEhXa2NOUFVKMmRPc1FtM1FpSmlNcmlDc3U1OWhKb3AwRlVzY1hVc3ozV0kzU0wyQ3JSWm0zTnhBVU5rRkxF0gHKAUFVX3lxTE1wOGczNVBveVJ5Uzh3MnlzX2d4TU9IWWZCRGZNUDN3NG5IZ2JyeHJZRFNGTUhZUHdQS1E0S0g3VFVIWGNDRzZXVUVSM0pSOVRKdVFlRWhLNDhlQ1ZvT2JLQ3ZhT2Y4MXYzMEVmTkt4SDBLbnlxbTNuTXM1QURxVlQyY2t3MTE4XzNpTUhVUDl2LWpjVllnWmxpd1RGN21WYUw5alR6a1BQOG9ZVTdqSXFsV3hFNlZEQktpTE9PMkZHaFNIaDBvc0ItNFE?oc=5",
       "tanggal": "2026-12-13T09:11:00.000Z",
       "sumber": "VIVA Jatim"
-    },
-    {
-      "cakupan": "Nasional",
-      "topik": "Organisasi",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "2.500 Pengurus Berbasis RT Diklaim Hampir Tercapai di Musran PKB Depok",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE54NnVRc2RYWmZpb3g0VDVEdnRVdEo5X0wwSl9ETTAtSkRkTHZhcE5HbW10c3J4Ti0tRlNiWW5VSWtaSDZSbTF1WXFZTXdveVQ2WFBRc2NhVUxiTVNvMFhxMlZWM3NEMHpUbDFWUlRoNG9hOGZhd0J4U24yRQ?oc=5",
-      "tanggal": "2026-12-13T09:07:00.000Z",
-      "sumber": "inijabar.com"
     }
   ]
 };
