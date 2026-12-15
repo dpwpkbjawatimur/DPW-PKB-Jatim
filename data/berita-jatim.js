@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita-jatim.mjs.
 window.BERITA_JATIM = {
-  "diperbarui": "2026-12-15T07:14:53.424Z",
+  "diperbarui": "2026-12-15T07:15:44.735Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
@@ -171,45 +171,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOWVpJWURnRGQwVWhPRVZUUlA0dkNzcG5HSUwxMVVyYWNiUnBjUHh5bHd6X25ZTmxXUDRVS09NTnJ5UWtEeGRoQkNRWUd1M19kVjJOcXZvMFhGYWt4N0ZBdlhIb2xCMExuTGxVMzc2cmZlM0hfazMwY2tUQTdMbnhYWllMYVUweGg1N3F5b1NLQVZjRGU3bkhnblVPdW05aWo1SWdSOHZ0SmVwUW9RNFpiR2dVXzVscmdQZXlPSDN2Z2V2b25tYVdQOHVyNEJjWGVCNXc0RlVwSVoyejBlbllJVw?oc=5",
       "tanggal": "2026-12-14T22:29:37.000Z",
       "sumber": "Dinas Komunikasi dan Informatika Provinsi Jawa Timur"
-    },
-    {
-      "topik": "Olahraga",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "ANTARA Foto",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQaFJoQnJUS3dBNmpNNUllS2pPYWU1VHRWVzBwQmR3YXJ2aFJjQzV6U3RvcGs0WG1QeXVyNEtIZlNMb254bm1lV1RzdWd6WkxDSndyWTNWRjRrZ184cS1DNHBTdk9GX3JlX0J4MGxPUkVmSUdMeUY0MHlSZER2SjlpQUFXNGQxU0tod080SkpMQlkyMjFVMmctN2R6OEVaZmZDVnfSAaIBQVVfeXFMUGhSaEJyVEt3QTZqTTVJZUtqT2FlNVR0VlcwcEJkd2FydmhSY0M1elN0b3BrNFhtUHl1cjRLSGZTTG9ueG5tZVdUc3VnelpMQ0p3clkzVkY0a2dfOHEtQzRwU3ZPRl9yZV9CeDBsT1JFZklHTHlGNDB5UmREdko5aUFBVzRkMVNLaHdPNEpKTEJZMjIxVTJnLTdkejhFWmZmQ1Z3?oc=5"
-        },
-        {
-          "sumber": "CNN Indonesia",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcUlRTi1qVzVzTUVKMUFMS2hCNm84YnZuSXhDRHpvbEFNakE4X3hIWERRS1JIN3NtVThTcWJNX25KMm0wdHVkLUlydzdzTHNBWEJzSHdvZUZSVzdjb2g1LWd5T28tS29tT3ZTNlZpaHpKbFlxX2U1S1k4QXcwb1lpUFlHdzF1Q201U3pFY2dIVGNYNmV0ZTVSY1VzY1c0bWJCa1pUaFpKNDJ6Tkc4M21lTVBYZVZvRFpoeldJ0gHAAUFVX3lxTE1tSVBMYmE0RVBfczdjeWRwSGtGTGN6eGJ2d2JpcXgtNE9tVG1HNHU0RzlWcjdZQXFkMTl5QmUtRlFHNkdOa1pPMVo0STBHTThrd2NiNnBLX3VsLTB0N2syYjJrTGpTNkpsOUJ3ejR6Tk9WaHIxU1dIQzZRMmppcnd4YlQ5aHJTR3E5T1A3cUhMRmNBcTRWTEwtMnhFbEZJMzVtcDhxNm5IeEJuZDI5OTVqazdocG43R2hNVktESHJIdw?oc=5"
-        },
-        {
-          "sumber": "detikSport",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPa2RjcVB1dm01ZUxFVlhCalVuTGhqMVFvdnd6bWhxT3RfOFotczNmS0xHdHRQcEJXd3JlZTRmMDVhOURsZHljMWJ6WVpZNVlFSFA3YzMycWprUmhsdmgtcG9VTHUtMnFhS0xhTi1mc3h3ejhvWktLbzdqMnRHVkRRc0dXMEpZLUdvUFhOSHJ5N0c3dUptaHBNOHBoeHRxTmlWSmdxQXRMUlZjeU1HVUFUOHVB0gG3AUFVX3lxTE1oQjUwSnhnQnRmNUJqelFVcG5SMzJkMVBRSkZiOEJWV2hieVBEaXN6YnNEcnIxR3BTUHBLMWdJNnJFbTNjRjVSSXNteGlZNzExM25wTlZ3Ql9HcDM4NFc3QkZXZlhnRVdiMzlQR2o4ZG4xeUhLVmdBc1ltMFU0LVNRUGV6VThtcU1NUjQxZ01wc1IyQlNSVHJRXzl5ZTV2N2t0T0dqU1NtOWZMZ0tzSUVwbnhkclF5aw?oc=5"
-        },
-        {
-          "sumber": "Bewara",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQeGJlbFBtNnJDdC12NEFiRy1sTllqWnl4UWlpTnRZb0d6NWNJd1RnYUl2V0l1T2NXMFVwZV9VWmNSMDVPMnQ4c09ONWF3XzNuVkZMRm5FeEgyRHpQTkcwbTl0OTJld2JzcEx1MGotQWZWaHNkYkdFWEdCSXdKLVJ0cFhrdk83bWpVZEdQUjdGZ2JsdHdJQmZLVFZlTHZ5Uk9IUUgxWWQ5RlNhWVJ0VTlLNjln?oc=5"
-        },
-        {
-          "sumber": "rmbanten.com",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQV1MxNGw4a3Utamd3WnI4RUY5bVQzMlZISTNPaFFaVE5ObUxHSGhFem5rOEIyRmVVZWlVR3VobkFVQVVsbE5GTDRjdWFzbG0tZVpBX3pybFhjYjhvRE9tWTlqUlBnekhtbWN0Z2tHUUdzVGxKWDdCdk5LSWdScjEyOFhXVG1fRVNEd2g2RE5TTVdTZW5YZ3JfekFoNU1UUGtt?oc=5"
-        },
-        {
-          "sumber": "kaltengdaily",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNdjNvYkhNUTk2RG5vbXZPdGNMRjRBeXpsM1ZtM3U4S2N2a3ItcVgwdE0tTlFVRnBTeklkYUZlemhLanhXbE5WZk9SdU8ydlVnc0Q1VElHTXJOTS1lS0VmSFlRU3hXNTIyM2tZd1dJWnp0Z2liU1A5aEFXV2FuMms4R1oyU2dnMzNMNXdXN3R1VmRIb2h6MEVlOWs3clRkRVVOSXJHWnJtUDE1RnRpcUYwUkZ3?oc=5"
-        },
-        {
-          "sumber": "ANTARA News",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQeEoyOEc1cUpDZ1JLZ2FWdFAtR2duSjNjLUp1LXoxcWJ6SU5DREVIa251THZhM3VfZGsyaGpzUi12WFNYOUh3VWVWaEtGeE1oYkRLNFVEa1lnNXlENzVkYXhiamxmbVVEME1NczdoeUJaUEtIV1ZfMGxNRXdJR0t2cmk2d1hUWUpxZ2huNnl1RWR2NGF1M3NQdQ?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "Live Streaming Madura United FC vs Isenmulang Kalteng FC - BRI Super League",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9hQ1FrVWdaWkwyZ2ltSGl6MW1QbkZ0WFJELXVFS3NVaFpjWjVUZEMwNWllQm9WTjhFc3VzR1pObS15VGxHdVpibEtyb2tFaUwzRFVzU056UGxFYmNEUTRF?oc=5",
-      "tanggal": "2026-12-14T17:00:00.000Z",
-      "sumber": "Vidio"
     },
     {
       "topik": "Hukum & kriminal",
@@ -2165,24 +2126,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZ2F0cnh2MjNSdm44REc2VnFZcDhaOC0yci1ONHB4eEF6Q1JXc2FvN1NCQzhCTDVOZElWN3cyVjZTSjE2dS1mNllPS0d4VE15cnBDQmVublk1SWFCN0EwNHZYS2c0VjBIRVFCNWIzTVVjZDBDMUo4RDdUZU9vdWRGb1kzbDc4RTRCNEFfcEVuTkpkRmxtMTVQOTdOQ0ZpYnhPcGhqSXc3WkJpUQ?oc=5",
       "tanggal": "2026-12-14T03:16:19.000Z",
       "sumber": "Tebuireng Online"
-    },
-    {
-      "topik": "Olahraga",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Sekilas Media -",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNQlFEU2N4bHRfemVRQmwwZWNTVmFyX1ltNl9JNGhDbWFneHpzT0N1OVlHMGxfajFYcDBMbFlCbFpiU2tCdHQzS0trLVZ0OXZ1U2UxTE01QUMzT0NIdjFWSnJTRzJVSFoyb0JTTkh0UkwxanJiNXk5RnJrOWI2ZXF2a1hmMVZ4bG9relotR3NyN0d2SEdUTzJNM1UzanhNQQ?oc=5"
-        }
-      ],
-      "dpc": [
-        "kdr-k",
-        "kdr"
-      ],
-      "judul": "Prediksi Skor Persik Kediri vs Persijap Jepara di Super League: Misi Macan Putih Amankan Poin Penuh",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPanlNRXk0M1IxVkJnTEVkZGRpd05XcWtiNE5lemtyTTVhZm12OGZSQVJmNEpDMnRaNGNYZ0FEaWlHM3B4T1A2YUszdjltUnNJdnFRdkwyMk54N0t6LXNUdTFJbnB3dmpsVmpxY01fdTVzbzBqb3pZdmFOamJpaHk5c3hBcXhrdlJWTEhRY0V3VzQ0MlpSby13RkdKTkdPczc4V1dEcXA1bEhVS2EtUVZ3eUY2MGw3MVRJb2wtSmVUWXlrNGloMUN3TkJJM2NEWWx3cC14LWFYeFNJd0w3eFVuVGRoaXJfR0p0QmfSAe8BQVVfeXFMTW5NMVR0SU13SUN0Vl9wNHVZakVneW5EYU5OU0xGdkZ4MVkzNDBmQ3htcWNoQ0VhZ25YTTYweUo1RmdFZW43czl0a28xdTBKM2dMalZnTFZid0FRZndEbHhsRnM5VjBaM1RfXzRJSU9ySWRuc3lqYlFsOWFkWXJSalFEaURjMElNUmE0ZEpNR2l1ZzRLbllzcGNWeWQ5dWlBX05NOHZGVDc0b1MwS0JZdDRoTkpkZGNKeDFOd1ZUY1I3aUt2UllXM2xsakRTLWhKRENpZ0VzNDBlLTEyQ2dmMnZLN3B5akFNUnFDN3dvbWM?oc=5",
-      "tanggal": "2026-12-14T02:24:17.000Z",
-      "sumber": "Pontianak Post"
     },
     {
       "topik": "Olahraga",

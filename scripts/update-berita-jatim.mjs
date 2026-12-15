@@ -11,6 +11,7 @@ const QUERIES = ['"Jawa Timur"', "Jatim", "Surabaya", '"Pemprov Jatim"', "Khofif
   "Malang", "Sidoarjo", "Jember", "Banyuwangi", "Kediri", "Madura", "Gresik", "Pasuruan", "Probolinggo", "Tuban Bojonegoro", "Madiun Ponorogo"];
 // bukan berita PKB, dan bukan "PKB" = Pajak Kendaraan Bermotor yang tetap boleh masuk sebagai berita umum
 const PARTAI = /\bpkb\b|kebangkitan bangsa|cak imin|muhaimin|garda bangsa|gus halim/i;
+const SAMPAH = /live streaming|link nonton|nonton gratis|jadwal acara|siaran langsung|prediksi skor|togel|slot/i;
 const PAJAK = /pajak|samsat|kendaraan|bbnkb|pemutihan/i;
 
 const load = (file, key) => { const ctx = { window: {} }; try { vm.runInNewContext(fs.readFileSync(file, "utf8"), ctx); } catch {} return ctx.window[key]; };
@@ -52,10 +53,10 @@ async function ambil() {
 }
 
 const now = Date.now();
-const baru = (await ambil()).filter(b => b.judul && !PARTAI.test(b.judul) && JATIM.test(b.judul) && !LUAR.test(b.judul) && !(PAJAK.test(b.judul) && /\bpkb\b/i.test(b.judul)));
+const baru = (await ambil()).filter(b => b.judul && !PARTAI.test(b.judul) && JATIM.test(b.judul) && !LUAR.test(b.judul) && !SAMPAH.test(b.judul) && !(PAJAK.test(b.judul) && /\bpkb\b/i.test(b.judul)));
 const kumpulan = [];
 for (const b of [...lama.items, ...baru]) {
-  if (now - new Date(b.tanggal) > HARI * 864e5 || PARTAI.test(b.judul)) continue;
+  if (now - new Date(b.tanggal) > HARI * 864e5 || PARTAI.test(b.judul) || SAMPAH.test(b.judul)) continue;
   const k = kumpulan.find(c => c.url === b.url || mirip(c.judul, b.judul) >= 0.6);
   if (!k) { kumpulan.push({ topik: topik(b.judul), ringkasan: "", lain: [], dpc: dpcDari(b.judul), ...b, lain: b.lain || [] }); continue; }
   if (k.url === b.url || k.sumber === b.sumber || k.lain.some(l => l.sumber === b.sumber)) continue;
