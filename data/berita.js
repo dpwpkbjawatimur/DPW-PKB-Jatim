@@ -1,8 +1,19 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-15T20:42:31.774Z",
+  "diperbarui": "2026-12-15T22:02:11.322Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Nasional",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Foto PKB Usulkan Cak Imin sebagai Pengganti Gibran Jadi Wapres: Kita Tunggu Saja",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTzFESG4xOUs1aVEtckh4Z3FzYUtCdzNQNjFsUXp2X1JIT2drNHRudW9neVNoQlpUd1BFUnFoRVpEQkY5REZfWWZvM19fYmFMd1J4N1Z2ZXZKRmdpTGdYTTFzUGZoOGttWjRpUXhaeTU0WThhNnVvTk9QSUlaNWF3MnRZdXJGV2p2Vkx4V09TUS1FRVoxWXZuRFkxckEyaWw0RF85OG9fTWUteHRfazR3?oc=5",
+      "tanggal": "2026-12-15T16:56:35.000Z",
+      "sumber": "VIVA.co.id"
+    },
     {
       "cakupan": "Luar Jatim",
       "topik": "Politik",
