@@ -8,7 +8,7 @@ Dijalankan oleh tugas terjadwal Claude. Hanya berjalan bila Chrome pengguna ters
    - TikTok: `[data-e2e=followers-count]`, `[data-e2e=likes-count]`, `[data-e2e=user-post-item]` (id video + `[data-e2e=video-views]`).
    - X: teks `main` ("postingan", "Pengikut") + id dari tautan `/<handle>/status/<id>`.
    - Jangan memakai API privat (mis. /api/v1/users/...). Jangan keluarkan query string / cookie di hasil JS.
-3. Gabungkan ke `ig_raw.txt`, `tt_raw.txt`, `x_raw.txt` (union id lama + baru; angka pengikut terbaru).
+3. Tulis hasil baru ke file sementara lalu `python3 scripts/medsos/merge.py ig|tt|x file.txt` (union id lama + baru). Maks 3 akun per panggilan JS (batas 45 detik). Akun X/TikTok yang sudah lama tidak aktif boleh dilewati.
 4. Set `SNAP` di `build_medsos.py` ke waktu UTC selesai mengambil data, jalankan `python3 scripts/medsos/build_medsos.py`.
 5. Commit & push ke main (fetch dulu; bot berita juga commit). Tutup tab.
 Facebook & YouTube cukup diperbarui sehari sekali (jarang berubah).
