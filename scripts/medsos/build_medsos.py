@@ -2,7 +2,7 @@
 import json, re, math, datetime as dt, sys
 import os
 S=os.path.dirname(os.path.abspath(__file__))+'/'; OUT=sys.argv[1] if len(sys.argv)>1 else S+'../../data/medsos.js'
-SNAP=dt.datetime(2026,12,15,8,0,tzinfo=dt.timezone.utc)  # waktu pengambilan
+SNAP=dt.datetime(2026,12,15,7,5,tzinfo=dt.timezone.utc)  # waktu pengambilan
 A='ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789-_'
 def ig_ts(c):
     n=0
@@ -30,21 +30,24 @@ def act(dates):
     dates=sorted([d for d in dates if d<=SNAP],reverse=True)
     age=lambda d:(SNAP-d).total_seconds()/86400
     return dict(p7=sum(age(d)<=7 for d in dates),p30=sum(age(d)<=30 for d in dates),last=dates[0].date().isoformat() if dates else None)
-res={}
+res={}; feed=[]
 for k,(ig,tt,x) in akun.items():
     r={}
     p=IG.get(ig.lower()) if ig else None
     if p and len(p)>=4 and p[1]!='NOTFOUND':
         r['ig']=dict(h=ig,fol=num(p[2]),posts=num(p[1]),**act([ig_ts(c) for c in p[3].split(',') if c]))
+        feed+=[(ig_ts(c),k,'ig','https://www.instagram.com/p/'+c+'/') for c in p[3].split(',') if c]
     p=TT.get(tt.lower()) if tt else None
     if p and len(p)>=4 and p[1]!='NOTFOUND':
         vids=[(tt_ts(a.split(':')[0]),num(a.split(':')[1]) or 0) for a in p[3].split(',') if ':' in a]
         rec=[v for d,v in vids if (SNAP-d).days<=30] or [v for d,v in sorted(vids,reverse=True)[:5]]
         rec=sorted(rec); med=rec[len(rec)//2] if rec else 0
+        feed+=[(d,k,'tt','https://www.tiktok.com/@'+tt+'/video/'+a.split(':')[0],v) for (d,v),a in zip(vids,[a for a in p[3].split(',') if ':' in a])]
         r['tt']=dict(h=tt,fol=num(p[1]),likes=num(p[2]),views=med,**act([d for d,_ in vids]))
     p=X.get(x.lower()) if x else None
     if p and len(p)>=3 and p[1]!='NOTFOUND':
         ids=[i for i in (p[3].split(',') if len(p)>3 else []) if i]
+        feed+=[(x_ts(i),k,'x','https://x.com/'+x+'/status/'+i) for i in ids]
         r['x']=dict(h=x,fol=num(p[2]) or 0,posts=num(p[1]) or 0,**act([x_ts(i) for i in ids]))
     if k in fb:
         h,f=fb[k]; r['fb']=dict(h=h,fol=f)
@@ -70,7 +73,9 @@ for i,k in enumerate(keys):
     age=(SNAP.date()-dt.date.fromisoformat(last)).days if last else None
     res[k]['skor']=dict(insight=round(ins[i]),kualitas=round(kua[i]),kuantitas=round(kun[i]),total=round(0.35*ins[i]+0.30*kua[i]+0.35*kun[i]),
         pengikut=fol[i],p7=p7[i],p30=p30[i],last=last,umur=age,platformAktif=plat[i])
-out=dict(diambil=SNAP.isoformat().replace('+00:00','Z'),metode='Dibaca dari profil publik Instagram, TikTok, X dan Facebook (12 unggahan terbaru IG, ±30 video TikTok, linimasa X).',dpc=res)
+feed=sorted([f for f in feed if f[0]<=SNAP],key=lambda f:f[0],reverse=True)[:80]
+feed=[dict(t=f[0].isoformat().replace('+00:00','Z'),k=f[1],p=f[2],u=f[3],**({'v':f[4]} if len(f)>4 else {})) for f in feed]
+out=dict(feed=feed,diambil=SNAP.isoformat().replace('+00:00','Z'),metode='Dibaca dari profil publik Instagram, TikTok, X dan Facebook (12 unggahan terbaru IG, ±30 video TikTok, linimasa X).',dpc=res)
 open(OUT,'w').write('// Snapshot medsos DPC. Dibuat oleh scripts/build_medsos.py dari data profil publik.\nwindow.MEDSOS = '+json.dumps(out,ensure_ascii=False,separators=(',',':'))+';\n')
 top=sorted(keys,key=lambda k:-res[k]['skor']['total'])
 for k in top: s=res[k]['skor']; print(k,s['total'],s['insight'],s['kualitas'],s['kuantitas'],s['pengikut'],s['p7'],s['p30'],s['last'])

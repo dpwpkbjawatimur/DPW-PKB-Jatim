@@ -52,6 +52,17 @@ async function ambil() {
   return all;
 }
 
+// Tren pencarian Google Trends khusus Jawa Timur (geo ID-JI): kata kunci yang sedang naik + berita terkait
+async function ambilTren() {
+  const xml = process.argv[3] ? fs.readFileSync(process.argv[3], "utf8") : await fetch("https://trends.google.com/trending/rss?geo=ID-JI", { headers: { "user-agent": "Mozilla/5.0 (monitoring-bot)" } }).then(r => r.ok ? r.text() : "").catch(() => "");
+  return [...xml.matchAll(/<item>([\s\S]*?)<\/item>/g)].map(([, x]) => ({
+    kata: tag(x, "title"), volume: tag(x, "ht:approx_traffic"), tanggal: new Date(tag(x, "pubDate") || Date.now()).toISOString(),
+    berita: [...x.matchAll(/<ht:news_item>([\s\S]*?)<\/ht:news_item>/g)].slice(0, 3).map(([, n]) => ({ judul: tag(n, "ht:news_item_title"), url: tag(n, "ht:news_item_url"), sumber: tag(n, "ht:news_item_source") }))
+  })).filter(t => t.kata);
+}
+const tren = await ambilTren();
+const angka = v => parseInt(String(v).replace(/\D/g, "")) || 0;
+tren.sort((a, b) => angka(b.volume) - angka(a.volume));
 const now = Date.now();
 const baru = (await ambil()).filter(b => b.judul && !PARTAI.test(b.judul) && JATIM.test(b.judul) && !LUAR.test(b.judul) && !SAMPAH.test(b.judul) && !(PAJAK.test(b.judul) && /\bpkb\b/i.test(b.judul)));
 const kumpulan = [];
@@ -63,7 +74,9 @@ for (const b of [...lama.items, ...baru]) {
   k.lain.push({ sumber: b.sumber, url: b.url });
 }
 if (!kumpulan.length) { console.log("Tidak ada berita Jatim, file tidak diubah."); process.exit(0); }
+const kunciTren = tren.map(t => t.kata.toLowerCase().split(/\s+/).filter(w => w.length > 2)).filter(w => w.length);
+for (const k of kumpulan) { const j = k.judul.toLowerCase(); k.hot = kunciTren.some(ws => ws.every(w => j.includes(w))); }
 kumpulan.sort((a, b) => (b.lain.length - a.lain.length) || (new Date(b.tanggal) - new Date(a.tanggal)));
-const out = { diperbarui: new Date().toISOString(), metode: "Google News RSS otomatis", items: kumpulan.slice(0, 150) };
+const out = { diperbarui: new Date().toISOString(), metode: "Google News RSS + Google Trends (Jawa Timur) otomatis", tren: tren.length ? tren.slice(0, 20) : (lama.tren || []), items: kumpulan.slice(0, 150) };
 fs.writeFileSync(FILE, "// Ditulis otomatis oleh scripts/update-berita-jatim.mjs.\nwindow.BERITA_JATIM = " + JSON.stringify(out, null, 2) + ";\n");
 console.log(`Tersimpan ${out.items.length} kelompok berita Jatim dari ${baru.length} artikel.`);

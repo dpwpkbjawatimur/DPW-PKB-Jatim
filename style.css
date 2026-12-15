@@ -137,3 +137,21 @@ input,select{font:inherit;font-size:16px;color:var(--ink);background:var(--card)
 .bars b{color:var(--ink);text-align:right;font-variant-numeric:tabular-nums}
 .acc a b{color:var(--g2)}
 @media(prefers-color-scheme:dark){#tbl a,.acc a b{color:var(--lime)}}
+.dot{display:inline-block;width:12px;height:12px;border-radius:50%;background:#e8273b;margin-right:10px;vertical-align:middle;animation:p2 1.6s infinite}
+@keyframes p2{0%{box-shadow:0 0 0 0 rgba(232,39,59,.6)}100%{box-shadow:0 0 0 12px rgba(232,39,59,0)}}
+.feed{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(340px,1fr));gap:10px}
+.feed li{display:grid;grid-template-columns:auto minmax(0,1fr) auto auto;gap:12px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px 14px}
+.feed b{display:block;font-size:15px}.feed small{color:var(--mute);font-size:12px}
+.feed time{font-size:13px;font-weight:700;color:var(--g2);white-space:nowrap}
+.feed a{font-size:13px;font-weight:700;padding:6px 12px;border-radius:99px;background:var(--soft);text-decoration:none;min-height:32px;display:inline-flex;align-items:center}
+.pf{font-size:11px;font-weight:800;padding:4px 8px;border-radius:8px;color:#fff;min-width:74px;text-align:center}
+.pf.ig{background:linear-gradient(135deg,#f58529,#dd2a7b,#8134af)}.pf.tt{background:#111}.pf.x{background:#2b2b2b}
+.tag.hot{background:#ffe1d6;color:#b3261e}
+.tren{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:18px 20px;margin-bottom:18px}
+.tren h3 small{font-weight:600;color:var(--mute);font-size:13px;margin-left:6px}
+.tren ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:10px}
+.tren li{display:grid;grid-template-columns:34px minmax(0,1fr);gap:10px;align-items:start}
+.tren b{display:block;text-transform:capitalize}.tren small{display:block;color:var(--mute);font-size:12px}
+.tren a{display:block;font-size:13px;margin-top:2px}.tren a i{color:var(--mute);font-style:normal}
+@media(max-width:600px){.feed{grid-template-columns:minmax(0,1fr)}.feed li{grid-template-columns:auto minmax(0,1fr) auto}.feed time{display:none}}
+@media(prefers-color-scheme:dark){.feed time{color:var(--lime)}}
