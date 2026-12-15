@@ -1,8 +1,30 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-15T12:22:26.587Z",
+  "diperbarui": "2026-12-15T14:18:29.388Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Nasional",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Gus Muhaimin Ajak Pemuka Agama Perkuat Solidaritas dan Pemberdayaan Masyarakat",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdy1JaHlOSUlsTEQ1M1diSEY2YTRTbUF1MWtRRlVrZDlIbHoyOWdMVWxCbzA0Y2lpOU5XbFdFVWJ1ZG5oRXBZcE9EM0p5RllpVGNxX29wUjRWeVp4RDdaVkdKR0w3ZHA1bi15SkZvSmNUTGUxM3EwQXVPUWVQVHY4TnRmOGNOMUFTMG9Ub3hTbWZvNzRyVk5YWW9BY25xSkdUdWhqejdXWkZXNWhxM3ZlRXptSHo?oc=5",
+      "tanggal": "2026-12-15T13:15:10.000Z",
+      "sumber": "Lentera.co"
+    },
+    {
+      "cakupan": "Nasional",
+      "topik": "Ekonomi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Bunga Tembus 110 Persen per Tahun, Cak Imin Minta Penerbitan Izin Baru Pinjol Dihentikan",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPc0RxdG9VOTZCdFc3RHlxUFJaa2E2WUx3cXhvYmg4WlZTRGowTl9HQjgwWm5uQzdETFdXRnJacEd4NnRzd2ZuRnRMT3hMTmRndWtBZ1Z4TnZNWC1hZHFJaTExUGVhNEpvaDVlcDFPckxSZE9Fa05tNzdlekR3NUZhWWtYcHJMU0lOemluMUhIMXhORmY4aVJlUGsxdWRIeGJHZE1QV045RlVzNUpydlNtcW5ZZVlMTExkRzZjNUUxN0JXZWZYV0VCX05uU2rSAcwBQVVfeXFMTURVaUJyNzFkREtUZ3Q2YlVJMDQ4RHh2Zll1dWowc2FPSHUwTS1XTVlNRTkwTWJZYWd1Mm1aSEJZVUdSdkJWanliZlZSU29KOVRuSkJjcVpMamVER0JJQjdUTEVDMzRDMTVLVU1wZWxZUmNvUXp5dVFXYVVnUnR3V0hlSngtNFcybmVzR2NOQmhEclVPWFIwSHZtV3BONVk3dTNGOUltMkFlbUpQdjRpa3J4elVZTi1mWTYtcXNvUFU1b2E0Vm9xWXI3LU5H?oc=5",
+      "tanggal": "2026-12-15T12:20:57.000Z",
+      "sumber": "Suara.com"
+    },
     {
       "cakupan": "Luar Jatim",
       "topik": "Organisasi",
@@ -1457,7 +1479,20 @@ window.BERITA = {
       "cakupan": "Jatim",
       "topik": "Politik",
       "ringkasan": "",
-      "lain": [],
+      "lain": [
+        {
+          "sumber": "Radar Gresik",
+          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNMDFnVW91WVJUSlV4cG1YZkdFZllkQjBsalgtU25tNUY0bzBqTDdhYVROdjNxS2Q4emkzMjVVcTNVRnNudlVIcUNvSkVPTFZwZmdsMUdhMy1ablRhSFJMLU5TSGVzVmJld0cwaDE2a3hmd0dPNnJWam5IVmlkWnFuaXpzdk9JeHZuSFgwdE1zMzBpeTZjNl9iSDNrc2xmdUk4WVdRNVJMLXdlSDJkSDJGTm1WQWR6d0xGQm4tRzlZMURyMmpsTjdfclNEbmtDM0VJRU5fX2kzRVE0Tng3WTF5dWxGQ0g5ci1vRFREeGx30gHzAUFVX3lxTE9uNE9CbVM3TTQ1SC1idE5lUExOWEoyeG9kdkZsOXAxckN3U1VpLVZsN3ZITFU1Wlg4SE5wSENDTjRleTdhb3hnbVQ4eTBOMDBaY00xanZJbzlDQ2dSbjYyT2FLNEk2WWx3SFFaczZrb1ZtWFNhTGwxOUpFMWp1UWh3TmpjeC1SVDktbk0xTF9wVC1EWFdtbkhXZUVnZlliaGxMYzhiWlVFVHVtS1FJOXgwLWZUekVmZS0zWkpHcDdfbkNUVFprWS1zc3RkcHo0b1dPOThrdzFpQVZlaWl0YWtCX0J4WkYzVnJKTlp5eEo3TVVOSQ?oc=5"
+        },
+        {
+          "sumber": "Beritautama.co",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOVVlfYUNtSGhRYklISGhYT2VYcVMteWhVbXdCeDZGSXZnY3I5Yl9DNVlxLVNJSWZlQ3BvNDdwYk9VZkhQa0FwelhmN19lVXBrT3l3TkdlY1FYRUQzQ3RxMFdoV1JxNGo3TnBla2FOUmFhQmc3QlhLMGVsMTQxUWVoYXVLbW5aRWvSAYwBQVVfeXFMUERXRGE3V2ZyZG5iVWFmeU03cy1LdVZaWGd1VEFIWTh1M19MSThIX2Rvd1pELWI4Y3F5Zk9MY0NvcU9ZT2ROUG5KTVZTdzV2LUhiS3VxRXBnWVdxb3pfYjU5RGNrTGZScWE3c2RVVkMybTd6WTlwX0h5X3RiR2R0M1NsR29RblI5dGlYOHc?oc=5"
+        },
+        {
+          "sumber": "Harian Bhirawa",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZFUxLUhOTkRQaFI5QmFLMlNCQzdXYUUxOHduTkQ5SEVSUDFvUmZQUk9qYWNGYTNhX0hadEg5ZXpGRk1nN09scWU5WEI0Tk1IR2lna3d6YlZHZ1BzT3BDSW53UVNaazAwZkJocnhtSVVSbkN5eFVRdmxwOTVTUWp4ZFpGYnpOSW1iNFhn?oc=5"
+        }
+      ],
       "dpc": [
         "gsk"
       ],
@@ -1520,43 +1555,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPRUVyWlk3LVBmV21fODlza0d6SkZPZnNYdHVUbnh2LTNlYUpzdFAxZ3JHenNqQzdfQkxILUFsYXFzWHUtQ0tGLUpMYWZ4U3dEYjR3bVNjeDhqTHFvSmhwTFNPV1FZVlNTM1FfSnVnTGtQN3c0OElkLWxMU3pYNUNvQmM2RUtveFFWZndNOEpwbkdXOTM0MHJzLTNMazJMYzVieXpHMmFPbXQ1WFNWWU5mNWl3?oc=5",
       "tanggal": "2026-12-08T14:28:00.000Z",
       "sumber": "Tribunnews.com"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Radar Gresik",
-          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNMDFnVW91WVJUSlV4cG1YZkdFZllkQjBsalgtU25tNUY0bzBqTDdhYVROdjNxS2Q4emkzMjVVcTNVRnNudlVIcUNvSkVPTFZwZmdsMUdhMy1ablRhSFJMLU5TSGVzVmJld0cwaDE2a3hmd0dPNnJWam5IVmlkWnFuaXpzdk9JeHZuSFgwdE1zMzBpeTZjNl9iSDNrc2xmdUk4WVdRNVJMLXdlSDJkSDJGTm1WQWR6d0xGQm4tRzlZMURyMmpsTjdfclNEbmtDM0VJRU5fX2kzRVE0Tng3WTF5dWxGQ0g5ci1vRFREeGx30gHzAUFVX3lxTE9uNE9CbVM3TTQ1SC1idE5lUExOWEoyeG9kdkZsOXAxckN3U1VpLVZsN3ZITFU1Wlg4SE5wSENDTjRleTdhb3hnbVQ4eTBOMDBaY00xanZJbzlDQ2dSbjYyT2FLNEk2WWx3SFFaczZrb1ZtWFNhTGwxOUpFMWp1UWh3TmpjeC1SVDktbk0xTF9wVC1EWFdtbkhXZUVnZlliaGxMYzhiWlVFVHVtS1FJOXgwLWZUekVmZS0zWkpHcDdfbkNUVFprWS1zc3RkcHo0b1dPOThrdzFpQVZlaWl0YWtCX0J4WkYzVnJKTlp5eEo3TVVOSQ?oc=5"
-        },
-        {
-          "sumber": "Beritautama.co",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOVVlfYUNtSGhRYklISGhYT2VYcVMteWhVbXdCeDZGSXZnY3I5Yl9DNVlxLVNJSWZlQ3BvNDdwYk9VZkhQa0FwelhmN19lVXBrT3l3TkdlY1FYRUQzQ3RxMFdoV1JxNGo3TnBla2FOUmFhQmc3QlhLMGVsMTQxUWVoYXVLbW5aRWvSAYwBQVVfeXFMUERXRGE3V2ZyZG5iVWFmeU03cy1LdVZaWGd1VEFIWTh1M19MSThIX2Rvd1pELWI4Y3F5Zk9MY0NvcU9ZT2ROUG5KTVZTdzV2LUhiS3VxRXBnWVdxb3pfYjU5RGNrTGZScWE3c2RVVkMybTd6WTlwX0h5X3RiR2R0M1NsR29RblI5dGlYOHc?oc=5"
-        },
-        {
-          "sumber": "Harian Bhirawa",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZFUxLUhOTkRQaFI5QmFLMlNCQzdXYUUxOHduTkQ5SEVSUDFvUmZQUk9qYWNGYTNhX0hadEg5ZXpGRk1nN09scWU5WEI0Tk1IR2lna3d6YlZHZ1BzT3BDSW53UVNaazAwZkJocnhtSVVSbkN5eFVRdmxwOTVTUWp4ZFpGYnpOSW1iNFhn?oc=5"
-        }
-      ],
-      "dpc": [
-        "gsk"
-      ],
-      "judul": "Wujud Perkhidmatan, PKB Serahkan Dukungan Operasional untuk Konfercab ke-XXI PCNU Gresik",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNYjF0NUZoYmpMMllmR1BtY0RYZHY5UGd5Y3NPZlBRc2YtUllQYVpLdmQzcGlrS3h4OEhjQlQ1Znd1VkhLNjd2VEUzY2RtZUJqMWZhYUtfNFBLU085YkU5ZWdZZEJsOFB0b3dFbW14UnJfd3dUODRpYWtfakgzdnlFcWt6X2hvcUJzQW1GczhfR2lzYm4wTzVLWTVuVTh4bXNoM0g1RjJqZENBYmc5LVZsUUtKaElWTUxKSE03edIBwgFBVV95cUxNZ05HVnJSaFo3ekN5d0NfYWlEZ1BRVV9EdmNtRXhVRWF0aE5mWEFMM3dGY3dhX0tYQVR0Y3NVOFVZLW1RRmFRaU9XWVp2SW1hay1zeUtySWUwRWY0X0FRaHRzMFZWN1drWmdWS2s2WTFUMm1kQ2VycVZ1RmZTZVRLU1dXR3hlamtxOG5WR2hzd04xUXExd2phN3pUcmhpeXNiQy1lWktlMzExb2RiM2IzWjBCalZkbzRabzg4ZGlQejY2Zw?oc=5",
-      "tanggal": "2026-12-08T13:23:00.000Z",
-      "sumber": "KlikJatim"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Ekonomi",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "PKB Usul Moratorium Pinjol Legal dan Ilegal, Dorong Revisi UU P2SK",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaEZXV1BIbmZzQkcybnR4NUVGRUIwMi03eDBvRUwzZ2c1MDJUNk9teU9QbWR1VFlwNWcydVpvdzZPUTgxNmF1dnkwWk03Yi01TWtQU3FDWUpOejNiR1JxQnd4UzdRR19aYS1WQTJlQ1pTbTBlb2VyTHRKR1QxczJHbEkxemlTcjFrNmZPU3d4NElucWRLOTNQZWp4S1RvZFA4YUlZSHJxU3rSAa4BQVVfeXFMTmFtZ2h1OE1jTGFJRHl3b1BST2xueVNBSkhIRUM4OUhLZzVhV0M3TDJzN1JaVXZOQV92U2ZPUVhqRTZTR1UwSTBLQ19hcDRFNjM4YXlBUm1MSHZlV2RhNWtERWp0cWNUMFdqcWIyLUNIVEF5Njc1RHhmVTBJMlI4dno2UHI5TlRyQVVpb19qcndZeVNJQmdvNEFubDlkTU1jRUFuQlVocEk1S2ZINzZn?oc=5",
-      "tanggal": "2026-12-08T13:16:15.000Z",
-      "sumber": "detikNews"
     }
   ]
 };
