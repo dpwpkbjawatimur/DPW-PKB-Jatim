@@ -62,7 +62,7 @@ function beritaList() {
   const items = B.items.map(it => {
     const age = (ref - new Date(it.tanggal)) / 864e5;
     const liputan = 1 + (it.lain || []).length;
-    return { ...it, age, liputan, skor: liputan * 3 + Math.max(0, 7 - age) + (it.cakupan === "Jatim" ? 3 : it.cakupan === "Nasional" ? 1.5 : 0) };
+    return { ...it, age, liputan, skor: liputan * 2 + Math.max(0, 7 - age) + (it.cakupan === "Jatim" ? 5 : it.cakupan === "Nasional" ? 2.5 : 0) };
   }).filter(it => it.age <= 7.5).sort((a, b) => b.skor - a.skor);
   return { B, items };
 }
