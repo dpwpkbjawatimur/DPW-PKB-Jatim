@@ -1,8 +1,19 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-14T23:11:30.470Z",
+  "diperbarui": "2026-12-15T00:40:09.239Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Nasional",
+      "topik": "Organisasi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Anak Muda Gunungkidul Berkumpul, Bentuk Garda Bangsa PKB Gunungkidul",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPM19KX2c4OTNVRS1FZDlSM3JBMWt1eGRBX3VtSUdfQWlFVVA0SnlVUGgwWDlCNThtREdjd1FtZGZQN3Rqa0c3RnpTNlMwM2V1QW96UVQtd0dGWEp5RFQ2Rk5ZNHA2VmlEUXAzRXlyZlc4cXVvVTBwSVc0T1AtRW5mbmxQVjZZbDdyeE05VFhPYXlrb0ZhOExSYThrYTQ3czJtMFlzM01YN0FMS1VXVFB5S2tRQjdob01L0gG-AUFVX3lxTFA4TkdscHZpSThGMks0UjlDZUxiSVhSYmdZeUFEWGhaVl9DTXJnTldjdkFndldUN2NCRklpcUZnQ2d6cDBuNnlBZ1o1QS02SlU0R3FiY2NvVXM1OVRvSG5nd3U2N3JFLU5JOEFRamMxbFQ2Vk9NenBndE00ZGR6alhkR0RyM0hHamE2c2MyYXZnMl9XaGpVMGFIOUU3TmQyZThxS1BSTjhtV052bjJRYXlFRk1zZzZmcDBET2dVbWc?oc=5",
+      "tanggal": "2026-12-14T23:07:39.000Z",
+      "sumber": "Radar Jogja"
+    },
     {
       "cakupan": "Nasional",
       "topik": "Ekonomi",
@@ -414,6 +425,17 @@ window.BERITA = {
       "sumber": "TINTAHIJAU.com"
     },
     {
+      "cakupan": "Nasional",
+      "topik": "Organisasi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Penguatan Akar Rumput, PKB Kuningan Konsolidasi Kader Partai",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQl9TbHZfTHFfSTlDMy1NOWs0aW8xSlJZczBod3lLa19obzZtRVh0R1J2bFBWR0taM0NtbEFUVVVubVJ6eGdIM0RQSDNybU95Rzh4TDFfZU4xTzVFZFdIakdUckdBMG9kSDBPZ2NjMVJyblkwdEZaOWVqaThrZEhmYlk2THZfTkVmLUVQQVNzaUZHVlI1TUctYw?oc=5",
+      "tanggal": "2026-12-13T10:38:25.000Z",
+      "sumber": "Ciremai Today"
+    },
+    {
       "cakupan": "Jatim",
       "topik": "Pemilu",
       "ringkasan": "",
@@ -481,43 +503,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE54NnVRc2RYWmZpb3g0VDVEdnRVdEo5X0wwSl9ETTAtSkRkTHZhcE5HbW10c3J4Ti0tRlNiWW5VSWtaSDZSbTF1WXFZTXdveVQ2WFBRc2NhVUxiTVNvMFhxMlZWM3NEMHpUbDFWUlRoNG9hOGZhd0J4U24yRQ?oc=5",
       "tanggal": "2026-12-13T09:07:00.000Z",
       "sumber": "inijabar.com"
-    },
-    {
-      "cakupan": "Nasional",
-      "topik": "Organisasi",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Panaskan Mesin Politik di Cilodong - Tapos, PKB Depok Andalkan Kader Muda dan Struktur RT untuk Bidik Target Kursi Legislatif - Wanodia",
-      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPbFBlalpsMV9uNHZxNHk1RXRpMDJrWEhDeUx6b0p4R253OVlZQXdyYktnc3NGbTdCNmtCVEdqZkpjd2x0aVNmUUhIUXRmMVFISWU5cF84aURqNkZBdWEyVDB1RUFEaDZ5STVValBZQU0tejZSV2J1VWlEdXhuLUx4RTZ2eTFkakhXMWlqNll3LVZiTDRma1BnRDFXVm4yQ1FZSGdJVjVlSUJnMVB6RTJMMGhraWtvWXJXNVQ5VTdBZmVkMktya0d0SFd3aGtvR3lHekQ2SkhTajI3MkNFRFN1VVA5MzVGSW12R29UdTEzVDVhdXRTZ1hiX0ZCZ0stSHNXVGfSAYcCQVVfeXFMTk1ZWGhPMTczdkRoWXp3U0sxVHVVMWNvYzNpTzhXaGhWWFMtQTVjeW1KM3d5OHhIYnJES01iUDk0S0JKWDJidC1WQm1BR0RNRV9ReEtzTURQSms1cjFoaDlrWEFJZWMzQUtUOV9ScUZLcFp6amFQWGc0S3daVXZ4SnpsWTFGTFA0Ymg3VnZoU0dVci1wLW8yMjhsOGZtRUo5Rm05UXlvMEZacFVtNE5jRFN1dTNmbHpmVFd6T3U2SFZJN3RNemNfYkhtdmJOSVNlNzhjaUFJNy1sdEVNVnNtYUoySmlsM0xxQkdSYkY3bzVSYjlZVVhpOEhOMGFSWmxrUlU3RVg1bWM?oc=5",
-      "tanggal": "2026-12-13T08:54:56.000Z",
-      "sumber": "Bicara Berita"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Kemanusiaan",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "suara indonesia",
-          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNS2Y2RDdqOHJmb1Q2Y0RhMU5mR3NVbU1EVFk5ZDM5WEYxeDVLNGFRQlNaa2V6WFhYSnFKX19Oc0VGSXpDaVJqMDVfQVZwQlBwVGt0a3l0bFlLNl84aUpTWmhOLXA4dHhzZmpKYkZhUU5DQ05TSkVfbEhzb0J4MDVPZzhkN256bmcyUDdJZl9Yem9nNEt4cXRfdDlaNVVxWjNyWE03WVFRYlBnZTJoUkFRTEJiaElyMGZwNkwtQ01DNDN2ZU9fV0s5QlRzSUhONy1FeHU3ZnlYNUpXLUhHVl84?oc=5"
-        },
-        {
-          "sumber": "TIMES Indonesia",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNSkhNMHRSQURsRzhJSThXWVBxeTBzSjROWVRmT05keXBVS0JuR2JYMlNfdXUzRTRHcnFvS1h0bk5QVkEtY19FYzgtLVBZSnlTeXhkYmE1TU1jMDVRY0UyQ0JoZVlhdlNYM2h2VHhLZ0pTV19uOTdjMDgyODRXV2gtMWVsV3F5a3R2c0Q0SW1DUzFOUmVtVFdHOUJNSEVjMjRYSU1jYWRFS00xM3pCM19PTDI1eXN3dV9BRW9odHR2OFJDbmVWTXM4bTBUV1M1TzhfSmk3ZzJ3?oc=5"
-        },
-        {
-          "sumber": "KABAR RAKYAT",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNS2I3QzIwX1J3TUI1TU1hdXhWM2JjcWlDMGVIMVJKanpFeldvN1hiTzZjRlIySDRBMnJqbWd4ZXd4LUZlNDZXeEtjWUdHWFZ1bEc5TkZhRmV1NEUyYVFGSWxGdWJsdjR3SGtoSEhNSmp0Ym1fdkZUVEN3YWxBSHNudVhIb2FQOEJZekdYY3dzSWtTcnpKMHRnLVZFcw?oc=5"
-        }
-      ],
-      "dpc": [
-        "bws"
-      ],
-      "judul": "Empat Warga Sudah Pulang, PKB Bondowoso Siapkan Pemulangan 21 Penyintas Papua",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNV0xLMS1ESWJhOVBwdkxHZ0dzRi1uOFdjSXZnZ2dSMXpxTnpfMlhmMEhzT1praHdGNW1BcmQ4VUtyTXlBYUlFLXByWFZLWkdIV0QybFJPaWtsR21EMlJ4bXh2OEhDUHdNampsMXBQeEVZWTVWVVp6anFVX2tlNDNkUjhuMjRPbW1FTVpFYnhFWjJ2UVRDbEM0TnhrZzl4eEtfNG03QmcyeFlWLWZEV1pJUEYyUmRFNEdKNTRWYw?oc=5",
-      "tanggal": "2026-12-13T08:33:02.000Z",
-      "sumber": "JATIM POS online"
     }
   ]
 };
