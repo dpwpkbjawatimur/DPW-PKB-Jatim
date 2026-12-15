@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-15T10:36:48.353Z",
+  "diperbarui": "2026-12-15T12:22:26.587Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
@@ -130,6 +130,19 @@ window.BERITA = {
       "sumber": "Inilahkoran.id"
     },
     {
+      "cakupan": "Jatim",
+      "topik": "Legislasi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [
+        "bwi"
+      ],
+      "judul": "Anggota DPRD Banyuwangi Fraksi PKB, Hj.Anita Rani Berharap Pemkab Beri Perhatian Atlet Berprestasi",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPVldrVDhwd3h6T2MzN2JodW9RODBSRHV3OXBkbDVFMlRvRE1fNGhpOVg3UTg0aGV3VVRaUjA3NVdGN2E1WTdVbFBZVmR6MlB2YWQ5U0dPUXZnSDVyNERLQ094TmN6UWQxY3Bwb25BSzQ1eVRHUzJ1bmphZ2ZIdTZzcFNacXFmMWIxN1kxMWNkRDZ2V0U2aGlGUXlsdmtkWlpSdGZIZFA0Y0pFT2JGdVlQMXM0TzJ6aHpCVEk0?oc=5",
+      "tanggal": "2026-12-15T02:23:00.000Z",
+      "sumber": "KABAR RAKYAT"
+    },
+    {
       "cakupan": "Luar Jatim",
       "topik": "Organisasi",
       "ringkasan": "",
@@ -185,6 +198,17 @@ window.BERITA = {
       "sumber": "Suara.com",
       "url": "https://www.suara.com/news/2026/12/14/210601/cak-imin-usul-sekjen-di-semua-kementerian-dihapus-ini-alasannya",
       "tanggal": "2026-12-14T21:06:00+07:00"
+    },
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Kemanusiaan",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "DPC PKB Lahat Salurkan Bantuan kepada Keluarga Korban Keracunan Sumur di Desa Arahan",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQNG9vMVMyaVhKdDFjQXYxS1E5ZThNak1XX1hJYWJ6WjVGQ2NKcnp1R1k5VUtuLS05MXRjNmJCR1RaQ0p1dnYwaDloUW50QkVNejJyLTZWVHRCcGZpeXFKN1laYllFN05objFJdFl6U00yWGVzWnIwai1BQV9oY2E2eHVqMUp5TzVJWl9OTWtHbTgwZEh4YnNTVS1wVGxLcTlNRDNUQ2ZrMFVrb2tOYnNibXJaUi1KTm1JZGNxVA?oc=5",
+      "tanggal": "2026-12-14T13:28:00.000Z",
+      "sumber": "HaluanSumatera.com"
     },
     {
       "cakupan": "Luar Jatim",
@@ -1430,6 +1454,19 @@ window.BERITA = {
       "sumber": "Medinaslampungnews"
     },
     {
+      "cakupan": "Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [
+        "gsk"
+      ],
+      "judul": "PKB Gresik Bantu Rp30 Juta untuk Sukseskan Konfercab XXI PCNU",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOdkJyX3FIc0xXRDJ0TTZ5cEs3anJVbXppbmRJZk04al9uelhvMDFCWkI0Umh4TzVUV1p6TElXZzJkRlNMdTBuTlpnQ0d4b0FfNjlRT0p1TXZwS2I5cWt1ZjVNZ21xSW42NkNJc3ljUE5VX3FyOXRWdkJjcGd3eXNnVlk4c3VGYW9wdTNKdnhfZ1lvWjQ?oc=5",
+      "tanggal": "2026-12-09T05:18:40.000Z",
+      "sumber": "Gresik Satu"
+    },
+    {
       "cakupan": "Luar Jatim",
       "topik": "Ekonomi",
       "ringkasan": "",
@@ -1520,63 +1557,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaEZXV1BIbmZzQkcybnR4NUVGRUIwMi03eDBvRUwzZ2c1MDJUNk9teU9QbWR1VFlwNWcydVpvdzZPUTgxNmF1dnkwWk03Yi01TWtQU3FDWUpOejNiR1JxQnd4UzdRR19aYS1WQTJlQ1pTbTBlb2VyTHRKR1QxczJHbEkxemlTcjFrNmZPU3d4NElucWRLOTNQZWp4S1RvZFA4YUlZSHJxU3rSAa4BQVVfeXFMTmFtZ2h1OE1jTGFJRHl3b1BST2xueVNBSkhIRUM4OUhLZzVhV0M3TDJzN1JaVXZOQV92U2ZPUVhqRTZTR1UwSTBLQ19hcDRFNjM4YXlBUm1MSHZlV2RhNWtERWp0cWNUMFdqcWIyLUNIVEF5Njc1RHhmVTBJMlI4dno2UHI5TlRyQVVpb19qcndZeVNJQmdvNEFubDlkTU1jRUFuQlVocEk1S2ZINzZn?oc=5",
       "tanggal": "2026-12-08T13:16:15.000Z",
       "sumber": "detikNews"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Kemanusiaan",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Gresik Satu",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOdkJyX3FIc0xXRDJ0TTZ5cEs3anJVbXppbmRJZk04al9uelhvMDFCWkI0Umh4TzVUV1p6TElXZzJkRlNMdTBuTlpnQ0d4b0FfNjlRT0p1TXZwS2I5cWt1ZjVNZ21xSW42NkNJc3ljUE5VX3FyOXRWdkJjcGd3eXNnVlk4c3VGYW9wdTNKdnhfZ1lvWjQ?oc=5"
-        },
-        {
-          "sumber": "Surya.co.id",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPYmk3TkRGZG1UY21TQ2xhUWZTUl9CSkFvTE0yNmVMZTNIMnpoWE92T1FuUUtRUEFqTXZZcEllOUNpRXdob3c0dDBkLVV5SDA2NE9ZVGRVTndxWXBRZmxOYnNqTVJ5b1I0TmZoclFDbHZpVUhTUkhrdGNLQWdCUWJWbEVUYU5od3R1N1VhNTZubnF5NTlrZjNPRmpPMHFSZW82MGo1SGVZQ1ZYb0kyQnRGSjhScFZnNzNwLV9ZbWZxVzBsdnFYT2pGajJmQQ?oc=5"
-        }
-      ],
-      "dpc": [
-        "gsk"
-      ],
-      "judul": "PKB Gresik Salurkan Bantuan Rp 30 Juta untuk Dukung Konfercab XXI PCNU",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZ1dWSWFyTGctMWFxclpUSjc0WmRqelIwekpuNlh0eFR1NjFValkxaEdTczNJYm1WN3JPUjk5U2h2SVdBb29tWGZueEdYLTUwYXRrOXBlXzRRNXFxV3QwbEpGcERBOGtuLXVqUWZodW14VDhYUkpFb3BqWTZEWDNQVThiWXR1bkJYYWtXVzltclFPQ25JVERUU0ZoSHVtelhyRFpnbGNpcFVCcG4tWVE?oc=5",
-      "tanggal": "2026-12-08T12:08:00.000Z",
-      "sumber": "BANGSAONLINE.com"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Legislasi",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Fraksi PKB DPR RI Setuju Perubahan UU Provinsi NTT, Usman Husin Sampaikan Catatan Penting!",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNNUFZNXM5VVN3V25DektETDk1NERfdDRwUjZ4ZE1rYUVQWWtDa0E4a3E1RDl6dWtOcW9FbmY4VDluMnI4WDNnZlB0bUVoQU5sUEdCUDRyb3NVVUdEZXV5ZkFMUmUzZlJ3SjRnRDNUZ24tY05CR2FqYmVsTG82ZzlRVDBkQ3ZFcWkwc3VtaERvelZmTWxnaEdXbUtEbDI1bjdMbDA0R0pCVDduX3pfYmlCYXlVTjFMdw?oc=5",
-      "tanggal": "2026-12-08T12:03:31.000Z",
-      "sumber": "Jarrakpos.com"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Organisasi",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [
-        "jbg"
-      ],
-      "judul": "Anas Burhani Ingatkan Kader PKB Jombang: Jangan Biarkan Rakyat Kelaparan",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPR2J0UFFjWWpOamtCRHJyXzlJQ3dLX2VleUVSRWVBY1huRXhzRFRPVlY5VHIxZTdpWWJudUsxUW9jWE9Pa05XeVRTLW53VDlGaG9pOTFQcURxUGZMS0RaRHBMTklWMXcxUEZlZXRscmxhaTJmQUJNVHR2SWhVeFZzU3c4MUI5UUwtLVNlc1RYeTV3VGpiNFNmc3hwdTlpM0w3NzRVNVBTSVRGODY5YlVjN2hUSm5PQQ?oc=5",
-      "tanggal": "2026-12-08T11:42:00.000Z",
-      "sumber": "TIMES Indonesia"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "BREAKING NEWS: Innalillah, Ketua DPC PKB Maros Wawan Mattaliu Meninggal Dunia Selepas Magrib",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOa29ZNktOMlZjbmRtZ2VMSWJJc21DWUhDWkFCLUhDSGZ0OVg0dWJWVVY0SS11aE1IbUpsOVptUS1nVUFPdEV5cWxOZGVCYmVqUDRmQkxnUlUyQ1ZTN1Z6RUw5RHBnMUYxZ1Rwc2ROalRSM1pnUzV6QkFSMnZCU1NLLWYtbDBfbVlQam5Ea21rUXdhdGRueFNqT3hLamZBMFRCelYtZjF5THFaYWlRdm9DWHpZMUFYU3g1b3Y0Y1lDa1hmVVhvX1YzZGVtRUNIRWlqVmp5Y2pR?oc=5",
-      "tanggal": "2026-12-08T11:20:39.000Z",
-      "sumber": "Tribun-timur.com"
     }
   ]
 };
