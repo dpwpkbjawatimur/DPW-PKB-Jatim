@@ -1,8 +1,30 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-15T16:00:57.885Z",
+  "diperbarui": "2026-12-15T17:54:12.597Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Menko Muhaimin Janjikan Pusat Bahasa Jepang di Kupang untuk Pekerja Migran NTT",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNYVMxakthOUJMSVJYSXg4U0FTSDF1ZmxJOWNyaVNvQ3JfS3N0UVdHblN2dTV6NnoyeTFKV1pYTHFWNzREVEtlTUVpWlZXdEloNFpwblk2VnY3d1lEeHJwWUNrM2Yzc3MzRHMyS0hOLWJMd2lJQzVWSHhDWVJYVVlYOEFmMmFmcV9icG1Ncl9CTEZXcFJ5eWJSdjNYVV94cTJXRVk4US1UYk14eWFqR05xNHNxSVNBU0dfWE1kS1hn0gHDAUFVX3lxTE5JR0txZW54UF9zMGNCY2dEMUxvLTB5andoWXBQMFRoY3h2RTQybUg1RTY4eFpSYnQwMnl5Mi1NWTNsNjVfNzJrR0RNZk5uaG9UNUZ3a3N2bDkzd0xvMThOemxyX2NhQnlyU1YySmZQTGVWVVNSUUZFRnkyc1NwcEFmazJMRlhMZGRxcGdDWlBudzFsYkFBWlRhWnpCR2hwWnh6U3VlZllwYl8wOW1PY2F0akhTYlFuX0ZVLTZEdDFSWnJSTQ?oc=5",
+      "tanggal": "2026-12-15T15:55:46.000Z",
+      "sumber": "detikcom"
+    },
+    {
+      "cakupan": "Nasional",
+      "topik": "Ekonomi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Dulu Gelap, Kini Jadi Pusat Ekonomi Rakyat! Cak Imin Apresiasi Gebrakan Wali Kota Kupang Hidupkan Taman Nostalgia",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQOElmb25TQTdVZW5ZMlRULUF3eGdoaXQ0eGstSzRXaExDcXlTT3N0aUJPSHlaWVBSQkZmVFhVWGU3RF9XNktfem9MQzFoNjViWlJKOVIwcE1UeFV6YVJDWUZ3Z3EzOGJjaThHZlNFRzdqUExiWkxJT0dsT0R2WnF1akM1eUo2QW9NcXNUNG9naGZJazRjR3NtWXdnUC10X3pwMFlRWmMwSk5BWl95QV9oS05OUURaVkFoR0FSYUpnLUlSeEl2NEZvZkxSb3h2WDBlRW4zZg?oc=5",
+      "tanggal": "2026-12-15T15:30:57.000Z",
+      "sumber": "Jarrakpos.com"
+    },
     {
       "cakupan": "Nasional",
       "topik": "Organisasi",
@@ -24,6 +46,41 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOQnRhR1JBNE9qOGpiN3lIVHJfOVdSdmh1elFRNVFJeHkxUjNmVDRqb0M5VkhwdEdUaFNRV2ZXMVVWTXV1TGxGUmZLWTlobndPdGhFZkowYXJSWXlGSWxRc3pQcjBhS3AtREtpWnRZZlV1WHlnX3Z6bnpQdUxVckx3b1ZJRjd1VEg0NFlacFhPY04yTUFnQ1pKN282VFZ6TDlxal91NUE5bV94M2g2a3RkcVdTSjF2bUZlX0E?oc=5",
       "tanggal": "2026-12-15T15:05:57.000Z",
       "sumber": "Jarrakpos.com"
+    },
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Ekonomi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Ketua DPC PKB KBB Prihatin Banyak Masyarakat Terjerat Pinjol, Minta Kader Turun Cari Solusi",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQLTRta1AyNnBfSTRCUXZ0WkhTMzdDNVdrckROYXJ6ZUVnU0pLcXg1Vk9wa3YzeUpGZVBkNFJnN0pYLUNnb0h0X18zcmtvcG14ckJHcVBBbWVPUGdxS0VYdFFGbjhEOVlwaHlCLWtEWTRPSVFUUm85RmRJYmxsWmhZVVZZM3FjT3pzRHZBQU1aWktHdnFoZHBqTnZ4dzQwYWNfb29YamVkWUwtRldJaXo0T2QzVFREZ3JJY3doVk9DSVU4WnlWb1otTGJ0QdIBygFBVV95cUxQQmtUeGtkLUh6cTk2S2JtRUUwaXBjTkZDT3ZZWWFWMHRMbktMbFZMdjA3SkFmelZSaVQxcmNpdWZ4T1hTVm5EbnZpYTBkVHVTNkxmeXY5WGNIRXphclZJR0dyNWp0Y2owN29NZUV1SXdVMDJ2ZkxEdndYZ3dGTXhUZVFwVUR3QV9jVEtWZ2tDdEp0SjJFSDR2dGtYMzhQdm9rOGIxczludFYwdDkyQmRxaGd5YmpLR252LVJlRUI2dGM5dWZiZUNEX09n?oc=5",
+      "tanggal": "2026-12-15T14:41:07.000Z",
+      "sumber": "iNews.ID"
+    },
+    {
+      "cakupan": "Jatim",
+      "topik": "Pendidikan",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [
+        "smp"
+      ],
+      "judul": "Fraksi PKB DPRD Sumenep Terus Perjuangkan Raperda Pengembangan Pondok Pesantren",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNTUFFdzJMcS00SEp4dWRtdFVsUTZuSlBPWklLVmpMLVhDM1c1d01xVUxsaC1zTnBRUWJkTENXdGo3NXN6NzlIX1V6VFRBRFZaWU9IMm9yX2tHWGhXWGZlRVRPdTVFaHJmaGRINTlzWXg0VjdsSDhxWGVYNV9KTWZlQWZfV2JtZC1mY2NPdG5Ycmw0RVJNSnZWZXNCUTRRbUNkUF9RdVpnczVLRDR2SFNuSWVtVU4xUkxpemc?oc=5",
+      "tanggal": "2026-12-15T14:41:00.000Z",
+      "sumber": "Portal JTV"
+    },
+    {
+      "cakupan": "Nasional",
+      "topik": "Ekonomi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Gus Muhaimin Tekankan Pemberdayaan Ekonomi Rakyat dan Toleransi di Kota Kupang - Victory News",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTVdoNUxnU2I0UlZFWWVCQ09aMWY4UEgyVElkNE53MUhoQld2akFKTTRacFc5S2UxUXdhb3dwaWRJRmkzTHFFYWFOLVZDbHNnTXFxYk5JYjZvWEdaM0drb3NYeTlaX19QTmZkT05lQm44Tm9oODZhNERadDJEV3ZLRjJCcVNhcy0yazJSYk10WHJ3T3hjaUk4R2RoRjdXVFFOU1libDJqNE5vZDd5bmtkTmI3RFVFYzA5X3BHaEVJY0RfcDR20gHKAUFVX3lxTE9RZFJOVGhtWEZnNlQwWkhwR1VGSHdwVnhXRFFUNzlHQUprN2ZkSGF0aGtfMGFwRzFjTDV4NHoxWnh2SGhTRWFOYm5HeTdETnBTNDgwWWl5NlhZZG44NHFwNG84Xy0xV3VoN2FIMDlyWUtEaUlXWkJOY0NIeTktXy1wM1ZGQkJ5UHdOX00wbVJOcVV5VWhEdjNRM09hTkgtTkhRVEZyQ202NjljVVVvZllhZUpIN21oMXJwRHFEclRtMTJZRWg5Q0ZMcWc?oc=5",
+      "tanggal": "2026-12-15T13:50:06.000Z",
+      "sumber": "Victory News"
     },
     {
       "cakupan": "Nasional",
@@ -79,6 +136,17 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQQ0FkMG9BZm1CdVNiM1NNblBsbHBUZ0lCY0xRUWp0bVdoVTN3cXctbnEzeWs1SFF0WjFON1pPczdEWGJ4MnZ2c0xvaW1WYkhxTkdvUDZHc1lSakE5cmx1bWppS3lSa1FiMTVZNXd4S3lsWGd5ZzFlSEtadFBPb3RjUTdLY1I1T3YyeDFwZHdGallEaXVjd3hMOA?oc=5",
       "tanggal": "2026-12-15T08:53:00.000Z",
       "sumber": "Waspada.id"
+    },
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "PKB: Audit Hunian Berimbang Berpotensi Hasilkan 500 Ribu Rumah Murah untuk Gen Z",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSC1UcjVlT3g1MkUzZnJ0ajZ1ejdUQklrWVJQNjdxS3g2eUg3XzZYTnM5TUw4bURLeFBLcXhfVTVkMUdRdFRKT1pPendPYmlLUzRfRUJsWmd3TjBfLUFBNUl5MzRjZk9YV21PcEphd1pBcU9YdUp4cjVJekhEMGJfNU80U3JZQmx3b1NxUU9CTzJIOFp2aUtwMXpiYzR3Q0ZKckNnTWlreVnSAasBQVVfeXFMUFZScVNTYnVrcHI4eGRSbGVtcTdsdXNWRE9SRG1vb2kzUm1sVlczcHRncUI3emV5d01adERIUWdmT28xUmRLYmp3bVJTaUxxZlctZG4yX1h6NkgzUW5zNFhqNEpoX3V0eTZxV0RnWG1EaGsyQUIwb2ZfeXZhQ0lqR3hZaDEyalBtOFVBUXE1Y2pXR0JZeW9nVUliZDM2ZC1NbFJfa3l4M0x0RW1Z?oc=5",
+      "tanggal": "2026-12-15T08:40:50.000Z",
+      "sumber": "JPNN.com"
     },
     {
       "cakupan": "Nasional",
@@ -1324,6 +1392,17 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQanlVb2RjaXpGVG1veVJBc255dzdXRzhiRkRkODNxdjYzS09lbG9hNE9kaEFJX1hGNE1vQi0taHhTM0JWVEl0eHktLVkxektHUTgxZjE0TUdEVnRyVmVQMHR5Q0FsakJYMnZZQTFXMGZBV0VMQTgtcGlRNktfdklNUmhzWDNyaFBnSERUdnFPblVpTm5NdnUtMk1oczBoTnlfSUVFZdIBqgFBVV95cUxPMHNhRTY2YkU4TExqemNUdGh4Q2hDVjh1WEhsUzNZY216WlBOZWZGQUcyUTVrdkNlTmh5ZEhzcmMxRU40NnlYc2JIRTZRTHBWaVlvZDRUMDVPOV9QUnV0am9ZSGExd0ZfYXB5RW02bzdrb2JUTUZBWjdyczVoX0E1eUlHaFBJV25UY0tfS1Buc2ZJT0U5eFRmUWcybjRUZEkyb2tZWWdudTJBZw?oc=5",
       "tanggal": "2026-12-11T02:34:27.000Z",
       "sumber": "Indragirione.com"
+    },
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Anggota F-PKB MPR RI Bentangkan Poster Bawa Aspirasi Implementasi UUD 1945 Saat Pemilihan Wapres",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPVXJaWC1LMzJKVUpZZ1RuXzdCN0tfd3V0NkpERlZOc25XZmVoMTV4V0x4Um9TZlRHbkhoN0NQZVMyXzBuMTFZYzNyZ01TMUtKZk1KZlZwS3g4b0g2RkJrcVZlV2Z0OENBR2FZSnBlS21LRjBTZWRWT0RXbU85Vnp2MHNPd0NwU3E5Y19KUFVfc0kwUTMtQUprTE92TTMtczFYUU14VHJXSFdqZkFsZ0hldmVIVFdKdVhzemx2YWdRQUlZUQ?oc=5",
+      "tanggal": "2026-12-10T16:08:00.000Z",
+      "sumber": "Batamtoday.com"
     },
     {
       "cakupan": "Luar Jatim",
