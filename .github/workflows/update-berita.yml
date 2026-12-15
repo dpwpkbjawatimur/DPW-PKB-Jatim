@@ -1,4 +1,4 @@
-name: Perbarui berita PKB
+name: Perbarui berita PKB dan Jatim
 on:
   schedule:
     - cron: "*/30 * * * *"   # tiap 30 menit
@@ -13,9 +13,10 @@ jobs:
       - uses: actions/setup-node@v4
         with: { node-version: 20 }
       - run: node scripts/update-berita.mjs
+      - run: node scripts/update-berita-jatim.mjs
       - name: Simpan jika ada perubahan
         run: |
           git config user.name "monitoring-bot"
           git config user.email "monitoring-bot@users.noreply.github.com"
-          git add data/berita.js
+          git add data/berita.js data/berita-jatim.js
           git diff --cached --quiet || (git commit -m "Perbarui berita $(date -u +%Y-%m-%dT%H:%MZ)" && git push)

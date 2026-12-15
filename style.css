@@ -121,3 +121,19 @@ input,select{font:inherit;font-size:16px;color:var(--ink);background:var(--card)
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.live i{animation:none}}
 .filters label{display:flex}.filters select,.filters input{width:100%}@media(min-width:601px){.srch input{width:240px}}
 .morewrap{text-align:center;margin:22px 0 0}.more{font:inherit;font-weight:700;font-size:15px;min-height:44px;padding:0 22px;border-radius:99px;border:0;cursor:pointer;color:#fff;background:linear-gradient(135deg,var(--g2),var(--g3))}.more[hidden]{display:none}
+.rank .n small{font-weight:600;color:var(--mute);font-size:12px;margin-left:4px}
+.st.Tidakaktif{background:#3a1a16;color:#ffd6cf}
+.full{margin-top:26px;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:6px 6px 0}
+.full summary{cursor:pointer;font-weight:700;padding:12px 14px;min-height:44px}
+.tblwrap{overflow-x:auto;padding-bottom:6px}
+#tbl{border-collapse:collapse;width:100%;font-size:14px;font-variant-numeric:tabular-nums;min-width:1000px}
+#tbl th,#tbl td{padding:9px 10px;border-top:1px solid var(--line);text-align:left;vertical-align:top;white-space:nowrap}
+#tbl thead th{position:sticky;top:0;background:var(--soft);font-size:13px}
+#tbl tbody th{font-weight:700}#tbl tbody th .st{margin-left:8px;font-size:11px;padding:2px 8px}
+#tbl td small{display:block;color:var(--mute);font-size:12px}#tbl a{font-weight:700;color:var(--g2)}
+#tbl .na{color:var(--mute)}
+.bars{display:grid;grid-template-columns:70px minmax(0,1fr) 28px;gap:6px 8px;align-items:center;font-size:12px;font-weight:600;color:var(--mute)}
+.bars i{height:8px;border-radius:9px;background:linear-gradient(90deg,var(--g3) var(--v),var(--soft) var(--v))}
+.bars b{color:var(--ink);text-align:right;font-variant-numeric:tabular-nums}
+.acc a b{color:var(--g2)}
+@media(prefers-color-scheme:dark){#tbl a,.acc a b{color:var(--lime)}}

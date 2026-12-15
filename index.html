@@ -19,7 +19,7 @@
       <span>Monitoring<b>DPC PKB Jatim</b></span>
     </a>
     <div class="nav">
-      <a href="#dpc">DPC</a><a href="#peringkat">Peringkat</a><a href="#berita">Berita trending</a>
+      <a href="#peringkat">Peringkat</a><a href="#dpc">DPC</a><a href="#berita">Berita PKB</a><a href="#jatim">Berita Jatim</a>
     </div>
     <span class="live" id="live"><i></i>Live · <time id="jam">--:--</time> WIB</span>
   </nav>
@@ -27,12 +27,11 @@
     <div class="intro">
       <p class="kicker">Akses bebas untuk publik dan pengurus</p>
       <h1>Pantau denyut media sosial 38 DPC PKB se-Jawa Timur</h1>
-      <p class="lead">Aktivitas akun Instagram dan TikTok tiap DPC, peringkat keaktifan, dan berita Partai Kebangkitan Bangsa yang paling ramai diberitakan seminggu terakhir.</p>
+      <p class="lead">Instagram, TikTok, X dan Facebook tiap DPC digabung jadi satu: peringkat insight, kualitas dan kuantitas konten, plus berita PKB dan berita Jawa Timur yang paling ramai seminggu terakhir.</p>
       <p class="upd" id="upd">Memuat data…</p>
     </div>
     <div class="kpis" id="kpis"></div>
   </div>
-  <div class="wrap"><p class="demo" id="demo" hidden>Angka media sosial di bawah masih contoh untuk pratinjau tampilan. Hubungkan Google Sheet tim media (lihat README) agar angka asli tampil otomatis.</p></div>
   <svg class="wave" viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true"><path d="M0 40c240 40 480 40 720 10s480-40 720 0v30H0z"/></svg>
 </header>
 
@@ -50,7 +49,8 @@
 
   <section class="band" id="peringkat">
     <div class="wrap sec">
-      <div class="sechead"><div><h2>Peringkat keaktifan DPC</h2><p class="sub">Jumlah unggahan Instagram + TikTok dalam 7 hari terakhir</p></div></div>
+      <div class="sechead"><div><h2>Peringkat medsos DPC</h2><p class="sub" id="rkSub"></p></div>
+        <div class="chips" role="group" aria-label="Jenis peringkat" id="fRank"><button aria-pressed="true" data-v="total">Gabungan</button><button aria-pressed="false" data-v="insight">Insight</button><button aria-pressed="false" data-v="kualitas">Kualitas konten</button><button aria-pressed="false" data-v="kuantitas">Kuantitas konten</button></div></div>
       <div class="rank-grid">
         <ol class="rank" id="rank"></ol>
         <div class="side">
@@ -58,6 +58,7 @@
           <h3>Status akun</h3><div id="stat"></div>
         </div>
       </div>
+      <details class="full" open><summary>Tabel lengkap 38 DPC per platform</summary><div class="tblwrap"><table id="tbl"></table></div></details>
     </div>
   </section>
 
@@ -67,25 +68,37 @@
       <div class="filters">
         <label class="srch"><span class="sr">Cari DPC</span><input id="q" type="search" placeholder="Cari kabupaten/kota…"></label>
         <label><span class="sr">Wilayah</span><select id="fWil"><option value="">Semua wilayah</option></select></label>
-        <label><span class="sr">Status</span><select id="fStat"><option value="">Semua status</option><option>Aktif</option><option>Cukup</option><option>Pasif</option></select></label>
-        <label><span class="sr">Urutkan</span><select id="sort"><option value="post">Paling aktif</option><option value="fol">Pengikut terbanyak</option><option value="nama">Nama A–Z</option></select></label>
+        <label><span class="sr">Status</span><select id="fStat"><option value="">Semua status</option><option>Aktif</option><option>Cukup</option><option>Pasif</option><option>Tidak aktif</option></select></label>
+        <label><span class="sr">Urutkan</span><select id="sort"><option value="total">Skor tertinggi</option><option value="post">Paling aktif 7 hari</option><option value="fol">Pengikut terbanyak</option><option value="nama">Nama A–Z</option></select></label>
       </div>
     </div>
     <div class="cards" id="cards"></div>
+  </section>
+
+  <section class="band" id="jatim">
+    <div class="wrap sec">
+      <div class="sechead">
+        <div><h2>Berita trending Jawa Timur</h2><p class="sub" id="jatimSub"></p></div>
+        <div class="chips" role="group" aria-label="Filter topik berita Jatim" id="fJatim"></div>
+      </div>
+      <div class="news" id="newsJ"></div>
+      <p class="morewrap"><button id="moreJ" class="more" hidden>Tampilkan berita lainnya</button></p>
+    </div>
   </section>
 </main>
 
 <footer class="foot">
   <div class="wrap">
-    <p><b>Cara membaca:</b> Aktif = unggahan terakhir 0–2 hari lalu, Cukup = 3–7 hari, Pasif = lebih dari 7 hari. Berita dihimpun dari Google News dan media daring, diurutkan menurut jumlah media yang memberitakan dan kebaruan. Klik judul untuk membaca di sumber aslinya.</p>
+    <p><b>Cara membaca:</b> Aktif = unggahan terakhir 0–2 hari lalu, Cukup = 3–7 hari, Pasif = 8–30 hari, Tidak aktif = lebih dari 30 hari. Angka medsos dibaca dari profil publik tiap akun (pengikut, tanggal unggahan terbaru, tayangan TikTok); skor 0–100 adalah peringkat relatif antar-38 DPC. Facebook hanya dihitung pengikut/teman karena tanggal unggahannya tidak terbaca. Berita dihimpun dari Google News dan media daring, diurutkan menurut jumlah media yang memberitakan dan kebaruan. Klik judul untuk membaca di sumber aslinya.</p>
     <p class="small">Data diperbarui otomatis. Halaman ini hanya menampilkan data publik.</p>
   </div>
 </footer>
 
 <script src="config.js"></script>
 <script src="data/dpc.js"></script>
-<script src="data/medsos-contoh.js"></script>
+<script src="data/medsos.js"></script>
 <script src="data/berita.js"></script>
+<script src="data/berita-jatim.js"></script>
 <script src="app.js"></script>
 </body>
 </html>
