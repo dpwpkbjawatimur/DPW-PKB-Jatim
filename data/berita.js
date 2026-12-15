@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-15T02:36:45.338Z",
+  "diperbarui": "2026-12-15T04:28:53.082Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
@@ -391,6 +391,19 @@ window.BERITA = {
     },
     {
       "cakupan": "Jatim",
+      "topik": "Kemanusiaan",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [
+        "bws"
+      ],
+      "judul": "PKB Bondowoso Data 25 Penyintas Kerusuhan Papua, 4 Orang Pulang dan 21 Tunggu Proses",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNOVJtOGs2WTZnNC04QkVkbzdPOVUtSEwzWEJhZkNJYXdjT014RjVIaE5NRHRMRW1TNmtJblZtQmN0TEpjX0ptSVRSVEtVQnh1NDlPcEo4NFpBbDNiRlVQYk9WdlhTUW51Y1RzRnhhUDlsd2ZnT3VzWFBqczdFYkJKVmc1Wk1KRDVsWDJKUnRhMzNCd01QNzhMZEJSWHlfVjJTNmZvN1VONkZuaEgw?oc=5",
+      "tanggal": "2026-12-13T14:46:01.000Z",
+      "sumber": "rmoljatim.id"
+    },
+    {
+      "cakupan": "Jatim",
       "topik": "Organisasi",
       "ringkasan": "",
       "lain": [],
@@ -492,17 +505,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxOSWt0M1JzOUdhSUg2VmtEVDlSTHk0M1VBZGM4eFQxQkJmdVgzSU9GclQ4cDBDQVNfNzVnWjlueWI3Mk8wWlFlTzN0S2ZsU3NXTXA1ZWxuMGNBbkE2TU9TYjhUYWtLbW04TVowTTlJLUIxQThHVk1ZblJFb1EwQlJsenBZeW5TNHJqRDhUVXItZGVoOFc1NUItaWhhRzJ6RGhrb2tzQ0RyS3NfQm9pUmp0MVZnVmpPdmt2MVoySnlGTFNfZVlVZlMyTWNTNUV0Mm1rZVp2MkN3MEtVSXQwa2dUOXdWdExTRDlWYlFFcGNvekVZQlQtTkRuX21GVnF1ZGZ1LXdIYl9NUWpZR2d2cmxhdUQ0RXVsT3RCaTZhRGlBN2N6OHRaYlp5UFF1MkVuNGM1aHpJOTJkajEyN2JoMFVF?oc=5",
       "tanggal": "2026-12-13T09:15:11.000Z",
       "sumber": "Lendoot.com"
-    },
-    {
-      "cakupan": "Nasional",
-      "topik": "Organisasi",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Mengenal Imtiyaz Zay Balqis, Wakil Ketua DPP PKB yang Terpilih Jadi Pengurus RMI PBNU",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQQU9PSUZrNUQ3ckQ1NV90N3RVbkhzNzg2ZG5KdDBIVWI2Qk9vT3hUVzZDdHhtOUVJdW9KV1RnSEI1ekQwaE1GMzFKSHdkdXdReEdnQzljdW1KZXR1dDVZWDFtUkV5eWpVY3lsd2RZcWZ2RUt2THNLOE15dG9vakY2cHh6NUlRTEhXa2NOUFVKMmRPc1FtM1FpSmlNcmlDc3U1OWhKb3AwRlVzY1hVc3ozV0kzU0wyQ3JSWm0zTnhBVU5rRkxF0gHKAUFVX3lxTE1wOGczNVBveVJ5Uzh3MnlzX2d4TU9IWWZCRGZNUDN3NG5IZ2JyeHJZRFNGTUhZUHdQS1E0S0g3VFVIWGNDRzZXVUVSM0pSOVRKdVFlRWhLNDhlQ1ZvT2JLQ3ZhT2Y4MXYzMEVmTkt4SDBLbnlxbTNuTXM1QURxVlQyY2t3MTE4XzNpTUhVUDl2LWpjVllnWmxpd1RGN21WYUw5alR6a1BQOG9ZVTdqSXFsV3hFNlZEQktpTE9PMkZHaFNIaDBvc0ItNFE?oc=5",
-      "tanggal": "2026-12-13T09:11:00.000Z",
-      "sumber": "VIVA Jatim"
     }
   ]
 };
