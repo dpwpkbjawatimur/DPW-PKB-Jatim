@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-15T19:09:42.101Z",
+  "diperbarui": "2026-12-15T20:42:31.774Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
@@ -1239,6 +1239,17 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSmg1N1M2YzlNdmFNSklya1ZiYXVOdVdlenhnYmFOTnZOYW9Qd1FFYXVnT0xXSWZxMnZzM0k0dGFmM2xHNlp4TEtyTnFGeUZTUkRYV3ExRjlTUkg0VHl1bkJxSWYtbmRqTEJrNHN2ZFJTMVhhaDdYZ00xaGRoMm15TzVMck5ORFpEb2dKY083OHI4R2ZsT3p2MTRrLWJiOFF6WnJKZkNpelbSAa4BQVVfeXFMTWVqcWh2WjFTamdIamVMcGJGbl9mN2gxVUgtN3JqS3ZxZlY0WXEzX29lVDZPajB6YU5kU1pHS0otaWcwdVdIclhZVW9Od0hFeWhSaXZuQnNHb2V0ay1uQ0stSUxPOGxhaW5lSmVlSk9DaWFKMHlLZnI5bUthS3RPSEZzejNOTlBYdUdzZFhvTGRhMmg5TWNGeC1IUUpxX252djV1RF9lUHJNSEw5d0Z3?oc=5",
       "tanggal": "2026-12-11T13:40:00.000Z",
       "sumber": "selalu.id"
+    },
+    {
+      "cakupan": "Nasional",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Cak Imin Puji Keikhlasan Sugiono Persilakan Amran Jadi Wapres",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNdzdqRk5HV2dwZXVkVFozSEswVE8xZHNpUi1CUGZJZFFHcFNCbUUzNUxFY0E0MEt3UGJSNUljZTQ2eWJPdVlXdXhObEVTTDBSbDF2UVZyc1FLZEEwNGl5V2ZhaTZyMHVQQWpZVDZOOWd2TTA3SWhlUUhPTEpCR2Y2RUE2b3UyQXc4SjhwLVY3MEN2S2k5RnFwZ2cwMzRVOVRlWXV4TXhR?oc=5",
+      "tanggal": "2026-12-11T13:38:09.000Z",
+      "sumber": "MetroTVNews.com"
     },
     {
       "cakupan": "Luar Jatim",
