@@ -1,8 +1,30 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-15T04:28:53.082Z",
+  "diperbarui": "2026-12-15T06:16:18.760Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Nasional",
+      "topik": "Ekonomi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "PKB Bandung Barat Instruksikan Struktur Ranting Kawal Masalah Agraria hingga Jeratan Pinjol",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOS2g4d3h5V1Z2ejNtVDBhZ3l6d3dhS3pQaGZNM3JVSzNMOUNHWTRNeEFRS0pOUURCU0UwZDVBRmVKTDdTTVFMbUxUVy12NjFnbmt1aXVWMk55LWRheXZuRTNTYkQ0MzlzdWRRc3ZvcGhpdi04ZEZyOVFTZDdvZjBmWC1tN1NuMmtoSmExMFVkNU1QR1RoNHptQTZBWFFfOU9nWldVaEhReDJmRzIzX0dlV2d1WGlVWUdzS251cTYtNE0talJlOVhxUFl3?oc=5",
+      "tanggal": "2026-12-15T03:14:26.000Z",
+      "sumber": "Kanalindonesia.com"
+    },
+    {
+      "cakupan": "Nasional",
+      "topik": "Ekonomi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "PKB Bandung Barat Soroti Data Kemiskinan Tak Akurat hingga Jeratan Pinjol Ilegal",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZnBwM2xhMzhaZFBwcm9PN1Y1YTg5Wng3WUhsd3hGeENTOWZGbDZpRDFrZjFoWnF6SUlrOUdXMi0zVnFuOUtUSUxOT1c1M3Z0a2t4RjNaWC1DUGVBSWpwXzVZZkkxVkdZc0dvQTFDVE5wQ193YTNhbmduLU5vVEtWeFkxeFZ1dUViUEJNVE1qYTRuSEtHYzBKYzNrMnN6cGJkMk9ZTlhIRW41eFk?oc=5",
+      "tanggal": "2026-12-15T02:36:21.000Z",
+      "sumber": "Inilahkoran.id"
+    },
     {
       "cakupan": "Nasional",
       "topik": "Organisasi",
@@ -393,7 +415,12 @@ window.BERITA = {
       "cakupan": "Jatim",
       "topik": "Kemanusiaan",
       "ringkasan": "",
-      "lain": [],
+      "lain": [
+        {
+          "sumber": "TIMES Indonesia",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNSkhNMHRSQURsRzhJSThXWVBxeTBzSjROWVRmT05keXBVS0JuR2JYMlNfdXUzRTRHcnFvS1h0bk5QVkEtY19FYzgtLVBZSnlTeXhkYmE1TU1jMDVRY0UyQ0JoZVlhdlNYM2h2VHhLZ0pTV19uOTdjMDgyODRXV2gtMWVsV3F5a3R2c0Q0SW1DUzFOUmVtVFdHOUJNSEVjMjRYSU1jYWRFS00xM3pCM19PTDI1eXN3dV9BRW9odHR2OFJDbmVWTXM4bTBUV1M1TzhfSmk3ZzJ3?oc=5"
+        }
+      ],
       "dpc": [
         "bws"
       ],
@@ -483,28 +510,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5jWmsxYl95RmdiZjY1UmRHOWlYcjV3Y2RuZU5lSTJUTDF2WEJVZ1VYT2NkUkhyU1dXS1cyb19ieUtvNDk3cFVsNkJPMEt4ckpYYXRkcndLTDNqTHJCVklYQXd5bGExMUt5a2pNQXVDTnBiWGQ1VHA1Sk81VWc?oc=5",
       "tanggal": "2026-12-13T10:09:00.000Z",
       "sumber": "inijabar.com"
-    },
-    {
-      "cakupan": "Nasional",
-      "topik": "Organisasi",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "PKB Depok Perkuat Kaderisasi, 700 Peserta Militan Guncang Musran Tapos dan Cilodong - Radar Depok",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOelg0R3A0VXhPWlRsZ0NrYm5icldVcHV4WHc4djBfbm05eGNJX2tZVkpfREZEdlZVZzdwX2Y0SnRZd1hpcWZmTVJfMkJlek1nMXd6SjdSVlhSaUlfS1J6bmVLcDk0TXRKc1FHd1BwRmw0S0JqMXJtdUhwSVJlOWNSWHk1bnpjbVRqZGhTNzNmRGNfOHo5M195cUpSQkxfU3VtXzB5V2hBMmVrRVA3RDdVTV8yaG9FbkV0dE56YkJhM25LdDJoekVSTtIBzgFBVV95cUxQUmpncFBlcE9nYTlxM0dGdVhBcTZuSzNSWW1VQVN3VURrREtlamhNV0o2WEhHMUdyXzZuZTgtS255dlRMMlZqbG0yZWlqcUFlNkNSRjBNN2EybDhBdW50S0w1alprYlNrVVY0RjVZWVlZcEEzUWVUVVhmZ1JvT0NYN3BVWlJEQlRXMXotOXNpYUNzSWR4WnFaNHFPRERpQ3FBRi1YNlhJa25BUVpfdklqX0dadHp3Ym92WjdIR1c1NHBPaFhjVjJ3YzlOcjFFZw?oc=5",
-      "tanggal": "2026-12-13T10:08:04.000Z",
-      "sumber": "Radar Depok"
-    },
-    {
-      "cakupan": "Nasional",
-      "topik": "Pemilu",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Rocky M Bawole saat mendaftarkan diri ke DPC PKB sebagai bakal calon Bupati Karimun di Pilkada 2024 mendatang. (ft aman)",
-      "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxOSWt0M1JzOUdhSUg2VmtEVDlSTHk0M1VBZGM4eFQxQkJmdVgzSU9GclQ4cDBDQVNfNzVnWjlueWI3Mk8wWlFlTzN0S2ZsU3NXTXA1ZWxuMGNBbkE2TU9TYjhUYWtLbW04TVowTTlJLUIxQThHVk1ZblJFb1EwQlJsenBZeW5TNHJqRDhUVXItZGVoOFc1NUItaWhhRzJ6RGhrb2tzQ0RyS3NfQm9pUmp0MVZnVmpPdmt2MVoySnlGTFNfZVlVZlMyTWNTNUV0Mm1rZVp2MkN3MEtVSXQwa2dUOXdWdExTRDlWYlFFcGNvekVZQlQtTkRuX21GVnF1ZGZ1LXdIYl9NUWpZR2d2cmxhdUQ0RXVsT3RCaTZhRGlBN2N6OHRaYlp5UFF1MkVuNGM1aHpJOTJkajEyN2JoMFVF?oc=5",
-      "tanggal": "2026-12-13T09:15:11.000Z",
-      "sumber": "Lendoot.com"
     }
   ]
 };
