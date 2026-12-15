@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-15T22:02:11.322Z",
+  "diperbarui": "2026-12-15T23:44:45.105Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
@@ -1656,17 +1656,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQMVYxM3ZzbXQxa3pXYmh3clM2UmVaSV8zd25XS2RmdFFERFNjZnhTeEYxODJXWTIwNDNkRHZtTG9yNThMZUZZejJxTkQ4aXNOb0tXRHhhdVJjUlZNRll4d1Y3elBQVlhXSDRPVmxjUmtiZ1ZlbDc5a0VNTEh2R0t5QmRpTWl4N0JVQkVRaDc0WFhVTkJsZ2Y5MXc0STBrZ251SVE1VkZCSHhTTno3dlFBWHFZMVRvVlI3NkM1VTBTOXFlQmdTcl9FeFNmZ9IB0AFBVV95cUxNNFcxRXlUTXBMaFMxWTgwQmR3cWlmWXJIS1BUVV95NjhGTUxHWXFHVWZQNUw3bU1NcXpFcDdacmZRNGxsVHBQNG5jRjVmYk9qX0pLZVozcGk5QTA5cHpxeHVmMDVaT3B4SXBhaVdKWi03ZXlvZlJQVnNxVkZhNGNLR21kOVBBYU9IZmtSYTdJYUNyeExlRmlnRjdmOGZYTUY5dUpVMVUxWXZHRWtmZjNpbUxOV2dDenBUdW9MSHFZenlMN3o1MnI5dGhfMWU5Z1la?oc=5",
       "tanggal": "2026-12-09T00:14:44.000Z",
       "sumber": "CNN Indonesia"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Ketua PKB Maros Wawan Mattaliu Tutup Usia, Chaidir Syam: Kami Kehilangan Sosok Kakak",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNkVheGkxV0JQSXo1cFVfNjlHNUpQSDFfWkU2SXJRUTFDMVlRQjNaaEMzLXhNUlo2cTN4NXBrQVZLUXZZYmp5UXRtZ28zOWlVbU9oWGpBN2MyanJIbV9YMER4SFhFbW04VXdGYjgtR1JZdDFRT0tmckRrQ2s4cElQYk14ZWxmLTN3TC0zbUpHMFR4aWI2UUVDZXZveHNHdzhwM0dYNlpMY1hVLVUya0VFeFBVS0pmWktrbUJSaHRR?oc=5",
-      "tanggal": "2026-12-08T22:38:47.000Z",
-      "sumber": "Menit Indonesia"
     }
   ]
 };
