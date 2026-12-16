@@ -12,3 +12,8 @@ Dijalankan oleh tugas terjadwal Claude. Hanya berjalan bila Chrome pengguna ters
 4. Set `SNAP` di `build_medsos.py` ke waktu UTC selesai mengambil data, jalankan `python3 scripts/medsos/build_medsos.py`.
 5. Commit & push ke main (fetch dulu; bot berita juga commit). Tutup tab.
 Facebook & YouTube cukup diperbarui sehari sekali (jarang berubah).
+
+## Tambahan (16 Des 2026)
+- **Reels Instagram** (tayangan, untuk skor insight & tren): buka `instagram.com/<akun>/reels/`, pindah akun dengan pushState; baca `a[href*="/reel/"]` milik akun itu → `ig_reels.txt` baris `akun|kode:tayangan,...`. Akun: fraksipkbjatim, dpwpkbjatim + 38 IG DPC (akun.json).
+- **Facebook** (interaksi, untuk skor insight): halaman vanity dibaca lewat iframe same-origin; `profile.php?id=` harus navigate (simpan kode baca di localStorage lalu `await eval(localStorage.fbcode)`, pindah dengan location.href). Tiap postingan `[aria-posinset]`: angka "N tanggapan" + "N komentar", waktu bila terbaca → `fb_raw.txt` baris `handle|pengikut|suka/komentar@waktu,...`. Tab latar belakang sangat lambat: jalankan di depan, 1 akun per panggilan.
+- **Tren medsos**: TikTok akun lingkup (dpwpkbjatim, pekabemudajatim, dibaliklayar.pkbjatim, mas__abduh, cakthoriqofficial) dengan keterangan dari `img[alt]` → `tt_tren.txt`; hasil pencarian TikTok "pkb jatim" dsb. (hanya yang relevan PKB Jatim) → `tt_cari.txt`. Lalu `python3 scripts/medsos/build_tren.py <SNAP ISO>` → data/tren-medsos.js.

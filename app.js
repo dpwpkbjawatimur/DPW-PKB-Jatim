@@ -98,7 +98,7 @@ function renderJatim() {
   $("newsJ").innerHTML = list.length ? list.map((it, i) => kartuBerita(it, i, max, false)).join("") : `<p class="empty">Belum ada berita.</p>`;
 }
 
-const RK = { total: ["Skor gabungan", "Gabungan insight 50% dan kuantitas konten 50%"], insight: ["Insight 7 hari", "Jangkauan unggahan 7 hari terakhir: tayangan video TikTok, rasio tayangan per pengikut, dan interaksi X (balasan, repost, suka)"], kuantitas: ["Kuantitas konten", "Unggahan 7 & 30 hari di IG, TikTok, X, YouTube + jumlah platform yang aktif"] };
+const RK = { total: ["Skor gabungan", "Gabungan insight 50% dan kuantitas konten 50%"], insight: ["Insight 7 hari", "Jangkauan 7 hari terakhir: tayangan video TikTok dan Reels Instagram, rasio tayangan per pengikut, interaksi Facebook (suka dan komentar postingan terbaru), dan interaksi X"], kuantitas: ["Kuantitas konten", "Unggahan 7 & 30 hari di IG, TikTok, X, YouTube + jumlah platform yang aktif"] };
 const STW = { Aktif: "var(--g3)", Cukup: "var(--hot)", Pasif: "var(--warn)", "Tidak aktif": "var(--off)" };
 function renderRank() {
   const k = state.rk, top = [...rows].sort((a, b) => b[k] - a[k]).slice(0, 10);
@@ -131,9 +131,17 @@ function renderCards(items) {
   }).join("") : `<p class="empty">Tidak ada DPC yang cocok.</p>`;
 }
 
+function renderTren() {
+  const T = window.TREN_MEDSOS || { tt: [], ig: [] };
+  $("tmSub").textContent = T.diambil ? `Konten dari akun DPW, Fraksi, 38 DPC dan tokoh PKB Jatim, ditambah hasil pencarian TikTok "PKB Jatim". Dibaca ${tglJam(T.diambil)}.` : "Data sedang dihimpun.";
+  const li = (x, i) => `<li><span class="rk">${i + 1}</span><div><b>${esc(x.nama)}</b>${x.cap ? `<p>${esc(x.cap)}</p>` : ""}<small>${nf.format(x.v)} ${esc(x.m)} · ${esc(lalu(x.t))}</small></div><a href="${esc(x.u)}" target="_blank" rel="noopener">Tonton</a></li>`;
+  $("tmTT").innerHTML = (T.tt || []).slice(0, 10).map(li).join("") || `<li class="empty">Belum ada data.</li>`;
+  $("tmIG").innerHTML = (T.ig || []).slice(0, 10).map(li).join("") || `<li class="empty">Belum ada data.</li>`;
+}
+
 function renderAll() {
   const { B, items } = beritaList();
-  renderKpi(items); renderNews(B, items); renderLive(); renderJatim(); renderRank(); renderCards(items);
+  renderKpi(items); renderNews(B, items); renderLive(); renderTren(); renderJatim(); renderRank(); renderCards(items);
   $("upd").textContent = `Data medsos diambil ${tglJam(MS.diambil)} · berita diperbarui ${tglJam(B.diperbarui)}`;
 }
 
@@ -162,7 +170,7 @@ const muat = f => new Promise(res => { const s = document.createElement("script"
 // jika index.html di server sudah versi baru (cache browser masih lama), muat ulang halaman otomatis
 const versi = document.querySelector('meta[name="versi"]')?.content;
 const cekVersi = async () => { try { const t = await (await fetch("index.html?t=" + Date.now(), { cache: "no-store" })).text(); const m = t.match(/name="versi" content="([^"]+)"/); if (m && versi && m[1] !== versi) location.reload(); } catch (e) {} };
-const refresh = async () => { cekVersi(); await Promise.all(["data/berita.js", "data/berita-jatim.js", "data/medsos.js"].map(muat)); loadMedsos(); renderAll(); };
+const refresh = async () => { cekVersi(); await Promise.all(["data/berita.js", "data/berita-jatim.js", "data/medsos.js", "data/tren-medsos.js"].map(muat)); loadMedsos(); renderAll(); };
 loadMedsos(); renderAll(); refresh(); // langsung ambil versi terbaru (melewati cache browser)
 setInterval(refresh, Math.max(1, C.refreshMenit || 5) * 6e4);
 

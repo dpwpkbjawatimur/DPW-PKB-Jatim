@@ -2,7 +2,7 @@
 <html lang="id">
 <head>
 <meta charset="utf-8">
-<meta name="versi" content="9">
+<meta name="versi" content="10">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Media Monitoring DPC PKB se-Jawa Timur</title>
 <meta name="claude:search" content="Dasbor pemantauan media sosial 38 DPC partai se-Jawa Timur dan berita partai yang sedang ramai selama tujuh hari terakhir. Pengunjung bisa mencari DPC, memfilter per wilayah dan status keaktifan, serta membaca berita trending dengan tautan sumber. Tampilan hijau bergradasi, mirip pusat pemantauan media atau social listening.">
@@ -25,7 +25,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=9">
+<link rel="stylesheet" href="style.css?v=10">
 </head>
 <body>
 <header class="hero">
@@ -35,7 +35,7 @@
       <span>Monitoring<b>DPC PKB Jatim</b></span>
     </a>
     <div class="nav">
-      <a href="#live">Live</a><a href="#peringkat">Peringkat</a><a href="#berita">Berita PKB</a><a href="#jatim">Berita Jatim</a><a href="#dpc">DPC</a>
+      <a href="#live">Live</a><a href="#peringkat">Peringkat</a><a href="#berita">Berita PKB</a><a href="#trenmedsos">Tren Medsos</a><a href="#jatim">Berita Jatim</a><a href="#dpc">DPC</a>
     </div>
     <button type="button" class="pdf" id="pdf" title="Simpan halaman ini sebagai PDF"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M5 19h14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Ekspor PDF</button>
     <span class="live" id="liveBadge"><i></i>Live · <time id="jam">--:--</time> WIB</span>
@@ -86,8 +86,17 @@
     <p class="morewrap"><button id="more" class="more" hidden>Tampilkan berita lainnya</button></p>
   </section>
 
-  <section class="band" id="jatim">
+  <section class="band" id="trenmedsos">
     <div class="wrap sec">
+      <div class="sechead"><div><h2>Trending di medsos PKB Jatim</h2><p class="sub" id="tmSub"></p></div></div>
+      <div class="tm">
+        <div><h3><span class="pf tt">TikTok</span> Video paling banyak ditonton, 7 hari</h3><ol id="tmTT"></ol></div>
+        <div><h3><span class="pf ig">Instagram</span> Reels paling banyak ditonton, 7 hari</h3><ol id="tmIG"></ol></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap sec" id="jatim">
       <div class="sechead">
         <div><h2>Berita trending Jawa Timur</h2><p class="sub" id="jatimSub"></p></div>
         <div class="chips" role="group" aria-label="Filter topik berita Jatim" id="fJatim"></div>
@@ -95,10 +104,10 @@
       <div class="tren" id="tren"></div>
       <div class="news" id="newsJ"></div>
       <p class="morewrap"><button id="moreJ" class="more" hidden>Tampilkan berita lainnya</button></p>
-    </div>
   </section>
 
-  <section class="wrap sec" id="dpc">
+  <section class="band" id="dpc">
+    <div class="wrap sec">
     <div class="sechead">
       <div><h2>Semua DPC</h2><p class="sub" id="dpcSub"></p></div>
       <div class="filters">
@@ -109,6 +118,7 @@
       </div>
     </div>
     <div class="cards" id="cards"></div>
+    </div>
   </section>
 </main>
 
@@ -119,11 +129,12 @@
   </div>
 </footer>
 
-<script src="config.js?v=9"></script>
-<script src="data/dpc.js?v=9"></script>
-<script src="data/medsos.js?v=9"></script>
-<script src="data/berita.js?v=9"></script>
-<script src="data/berita-jatim.js?v=9"></script>
-<script src="app.js?v=9"></script>
+<script src="config.js?v=10"></script>
+<script src="data/dpc.js?v=10"></script>
+<script src="data/medsos.js?v=10"></script>
+<script src="data/berita.js?v=10"></script>
+<script src="data/berita-jatim.js?v=10"></script>
+<script src="data/tren-medsos.js?v=10"></script>
+<script src="app.js?v=10"></script>
 </body>
 </html>

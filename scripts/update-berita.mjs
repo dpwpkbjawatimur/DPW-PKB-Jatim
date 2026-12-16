@@ -6,10 +6,29 @@ import vm from "node:vm";
 
 const FILE = new URL("../data/berita.js", import.meta.url);
 const DPC_FILE = new URL("../data/dpc.js", import.meta.url);
+// Anggota Fraksi PKB DPRD Jatim 2024-2029 (sumber: daftar caleg terpilih, suarasurabaya.net)
+const DPRD = ["Musyafak Rouf", "Anik Maslachah", "Sriatun", "Aida Fitriati", "Multazamudz Dzikri", "Ma'mulah Harun", "Ubaidillah", "Yoyok Mulyadi",
+  "Anang Akhmad Syaifuddin", "Lailatul Qodriyah", "Hikmah Bafaqih", "Khofidah", "Ahmad Tamim", "Laili Abidah", "Erjik Bintoro", "Siti Mukiyarti",
+  "Ahmad Athoillah", "Salim Azhar", "Muhammad Ashari", "Abdullah Muhdi", "Fauzan Fuadi", "Muhammad Mughni", "Makin Abbas", "Abdul Qodir",
+  "Fauzan Ja'far", "Nur Faizin"];
+// Anggota Fraksi PKB DPR RI dapil Jatim 2024-2029 (sumber: merdeka.com, pergantian KPU via rmol.id)
+const DPR = ["Arzeti Bilbina", "Faisol Riza", "Anisah Syakur", "Nihayatul Wafiroh", "Nasim Khan", "Rivqy Abdul Halim", "Muhammad Khozin",
+  "Hasanuddin Wahid", "Rino Lande", "Anggia Erma Rini", "An'im Falachuddin", "Iman Sukri", "Rusdi Kirana", "Halim Iskandar", "Anna Mu'awanah",
+  "Ratna Juwita Sari", "Jazilul Fawaid", "Syafiuddin"];
+const atau = (L, n) => { const g = []; for (let i = 0; i < L.length; i += n) g.push("(" + L.slice(i, i + n).map(x => `"${x}"`).join(" OR ") + ")"); return g; };
+const KOTA_DPC = ["Surabaya", "Sidoarjo", "Gresik", "Mojokerto", "Jombang", "Malang", "Batu", "Kediri", "Blitar", "Tulungagung", "Trenggalek", "Nganjuk",
+  "Madiun", "Magetan", "Ngawi", "Ponorogo", "Pacitan", "Tuban", "Lamongan", "Bojonegoro", "Pasuruan", "Probolinggo", "Lumajang", "Jember", "Bondowoso",
+  "Situbondo", "Banyuwangi", "Bangkalan", "Sampang", "Pamekasan", "Sumenep"];
+const MEDIA = ["beritajatim.com", "jatimtimes.com", "detik.com/jatim", "jatim.antaranews.com", "suarasurabaya.net", "liputanjatim.com", "radarsurabaya.jawapos.com",
+  "jatim.times.co.id", "kompas.com", "surabaya.kompas.com", "jatimnow.com", "lensajatim.id", "surya.co.id", "memorandum.co.id", "kabarjatim.com", "nu.or.id"];
 const QUERIES = [
-  '"PKB" "Jawa Timur"', '"PKB Jatim"', '"Fraksi PKB" Jatim', '"DPC PKB"',
-  '"Partai Kebangkitan Bangsa"', '"Cak Imin" PKB', '"Gus Halim" PKB', '"Garda Bangsa"'
+  '"PKB" "Jawa Timur"', '"PKB Jatim"', '"DPW PKB Jatim"', '"DPW PKB Jawa Timur"', '"Fraksi PKB" Jatim', '"Fraksi PKB" "DPRD Jatim"', '"FPKB" Jatim', '"DPC PKB"',
+  '"Partai Kebangkitan Bangsa" Jatim', '"Cak Imin" Jatim', '"Gus Halim" PKB', '"Garda Bangsa" Jatim', '"Perempuan Bangsa" Jatim', '"PKB" DPRD Jatim',
+  ...atau(KOTA_DPC, 8).map(g => '"DPC PKB" ' + g), ...atau(KOTA_DPC, 8).map(g => '"Fraksi PKB" ' + g),
+  ...atau(DPRD, 6).map(g => g + " DPRD"), ...atau(DPR, 6).map(g => g + " (PKB OR DPR)"),
+  ...MEDIA.map(m => `PKB site:${m}`)
 ];
+const NAMA = new RegExp([...DPRD, ...DPR].map(n => n.replace(/[.*+?^${}()|[\]\\']/g, ".?")).join("|"), "i");
 // "PKB" juga singkatan Pajak Kendaraan Bermotor: buang judul seperti ini
 const BUANG = /pajak|kendaraan|bbnkb|pemutihan|samsat|denda pkb|tunggakan/i;
 const HARI = 7;
@@ -32,7 +51,7 @@ const mirip = (a, b) => { const A = tok(a), B = tok(b); let i = 0; A.forEach(w =
 const kota = n => n.replace(/^(Kab\.|Kota) /, "");
 const NASIONAL = /cak imin|muhaimin|dpp pkb|dpr ri|fpkb dpr|fraksi pkb dpr|menteri|kementerian|nasional|presiden|prabowo|pilkada lewat dprd|partai kebangkitan bangsa/i;
 const LUAR = /jawa barat|jabar|jawa tengah|jateng|diy|jogja|yogyakarta|bandung|sulsel|sulawesi|sumatera|kalimantan|riau|banten|jakarta|bali|ntb|ntt|papua barat|aceh|lampung|depok|bekasi|bogor|tangsel|karawang|kuningan|majalengka|kapuas|kuansing|gunungkidul|buton/i;
-const cakupan = j => /jatim|jawa timur|surabaya/i.test(j) || DPC.some(d => new RegExp(`\\b${kota(d.nama)}\\b`, "i").test(j)) ? "Jatim" : NASIONAL.test(j) && !LUAR.test(j) ? "Nasional" : "Luar Jatim";
+const cakupan = j => NAMA.test(j) || /jatim|jawa timur|surabaya/i.test(j) || DPC.some(d => new RegExp(`\\b${kota(d.nama)}\\b`, "i").test(j)) ? "Jatim" : NASIONAL.test(j) && !LUAR.test(j) ? "Nasional" : "Luar Jatim";
 const TOPIK = [["Ekonomi", /pinjol|umkm|ekonomi|kredit|bank|petani|nelayan/i], ["Pemilu", /pilkada|pilgub|pemilu|caleg|elektabilitas|survei|koalisi/i],
   ["Organisasi", /muscab|muswil|pelantikan|kader|konsolidasi|garda bangsa|pengurus/i], ["Kemanusiaan", /bencana|banjir|posko|bantuan|papua|korban/i],
   ["Pendidikan", /pesantren|sekolah|guru|santri|pendidikan/i], ["Legislasi", /dprd|dpr|fraksi|perda|ruu|anggaran/i]];
@@ -46,12 +65,13 @@ async function ambil() {
     const url = `https://news.google.com/rss/search?q=${encodeURIComponent(q + " when:" + HARI + "d")}&hl=id&gl=ID&ceid=ID:id`;
     try { const r = await fetch(url, { headers: { "user-agent": "Mozilla/5.0 (monitoring-bot)" } }); if (r.ok) all.push(...parseRSS(await r.text())); else console.warn(q, r.status); }
     catch (e) { console.warn(q, e.message); }
+    await new Promise(r => setTimeout(r, 400));
   }
   return all;
 }
 
 const now = Date.now();
-const baru = (await ambil()).filter(b => b.judul && !BUANG.test(b.judul) && /pkb|kebangkitan bangsa|cak imin|muhaimin|garda bangsa|gus halim/i.test(b.judul));
+const baru = (await ambil()).filter(b => b.judul && !BUANG.test(b.judul) && (/pkb|kebangkitan bangsa|cak imin|muhaimin|garda bangsa|gus halim|perempuan bangsa/i.test(b.judul) || NAMA.test(b.judul)));
 // gabungkan dengan item lama (menjaga ringkasan yang sudah ditulis manual), buang yang lewat 7 hari
 const kumpulan = [];
 for (const b of [...lama.items.map(i => ({ ...i, cakupan: cakupan(i.judul) })), ...baru]) {
@@ -63,6 +83,6 @@ for (const b of [...lama.items.map(i => ({ ...i, cakupan: cakupan(i.judul) })), 
 }
 if (!kumpulan.length) { console.log("Tidak ada berita baru, file tidak diubah."); process.exit(0); }
 kumpulan.sort((a, b) => new Date(b.tanggal) - new Date(a.tanggal));
-const out = { diperbarui: new Date().toISOString(), metode: "Google News RSS otomatis", items: kumpulan.slice(0, 200) };
+const out = { diperbarui: new Date().toISOString(), metode: "Google News RSS otomatis", items: kumpulan.slice(0, 300) };
 fs.writeFileSync(FILE, "// Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.\nwindow.BERITA = " + JSON.stringify(out, null, 2) + ";\n");
 console.log(`Tersimpan ${out.items.length} kelompok berita dari ${baru.length} artikel baru.`);
