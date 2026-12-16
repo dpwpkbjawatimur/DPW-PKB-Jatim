@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-15T23:44:45.105Z",
+  "diperbarui": "2026-12-16T00:57:00.825Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
@@ -1645,17 +1645,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQYlNwNHMxT3A5VEVOT3JNdi1ndjFLSmNjY1VwaUVaVV83bmJUQ1hkRFJzQkx4bXR6NjlJYUU0c2NLaTIxMkNpOXZPaVdzM0ZfYmZZMmFMMzZkcnlvb3ZqUXYwVWI1WHE1NzBXeEZhYWxzSzRObVc2Nkx3QUlLY2tkYnFkbEhhcEdaOHREMXhYcmM0a0FBYWpEQVlpdl9vMVNHd2FvYXU5MTRheEZNVENvelFqaktaNjduOVHSAcIBQVVfeXFMTXdLQXA0dFNXeHJZN1RnMUZ3NUxxN19pdkJXc2FOTHdvMWFFNmtHb3BfVXJpazByT2FmN09Xd1lsTlJTQWYwVzE2LVl2RDJ2YmcyajhvUUY1RVcxUjliZ1BHUDVSdXlsN3N0Umh0WlZ3U1BleldjMFZYTzFSaFhQTTdTaERucVA1cmpTc3BRVXFQTVVKSTZrTXhEMm5Rdm8wQ1d2TjI2Q00zSXhJS1RJOTJSUUE4cllPUkN6dk1iU0pqVkE?oc=5",
       "tanggal": "2026-12-09T02:04:00.000Z",
       "sumber": "Kumparan.com"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Ekonomi",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Kecam Praktik Bisnis Lintah Darat, PKB Desak Pemerintah Setop Pinjol",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQMVYxM3ZzbXQxa3pXYmh3clM2UmVaSV8zd25XS2RmdFFERFNjZnhTeEYxODJXWTIwNDNkRHZtTG9yNThMZUZZejJxTkQ4aXNOb0tXRHhhdVJjUlZNRll4d1Y3elBQVlhXSDRPVmxjUmtiZ1ZlbDc5a0VNTEh2R0t5QmRpTWl4N0JVQkVRaDc0WFhVTkJsZ2Y5MXc0STBrZ251SVE1VkZCSHhTTno3dlFBWHFZMVRvVlI3NkM1VTBTOXFlQmdTcl9FeFNmZ9IB0AFBVV95cUxNNFcxRXlUTXBMaFMxWTgwQmR3cWlmWXJIS1BUVV95NjhGTUxHWXFHVWZQNUw3bU1NcXpFcDdacmZRNGxsVHBQNG5jRjVmYk9qX0pLZVozcGk5QTA5cHpxeHVmMDVaT3B4SXBhaVdKWi03ZXlvZlJQVnNxVkZhNGNLR21kOVBBYU9IZmtSYTdJYUNyeExlRmlnRjdmOGZYTUY5dUpVMVUxWXZHRWtmZjNpbUxOV2dDenBUdW9MSHFZenlMN3o1MnI5dGhfMWU5Z1la?oc=5",
-      "tanggal": "2026-12-09T00:14:44.000Z",
-      "sumber": "CNN Indonesia"
     }
   ]
 };
