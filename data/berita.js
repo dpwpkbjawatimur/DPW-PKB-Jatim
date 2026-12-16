@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-16T00:57:00.825Z",
+  "diperbarui": "2026-12-16T01:57:13.351Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
@@ -1414,6 +1414,17 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQanlVb2RjaXpGVG1veVJBc255dzdXRzhiRkRkODNxdjYzS09lbG9hNE9kaEFJX1hGNE1vQi0taHhTM0JWVEl0eHktLVkxektHUTgxZjE0TUdEVnRyVmVQMHR5Q0FsakJYMnZZQTFXMGZBV0VMQTgtcGlRNktfdklNUmhzWDNyaFBnSERUdnFPblVpTm5NdnUtMk1oczBoTnlfSUVFZdIBqgFBVV95cUxPMHNhRTY2YkU4TExqemNUdGh4Q2hDVjh1WEhsUzNZY216WlBOZWZGQUcyUTVrdkNlTmh5ZEhzcmMxRU40NnlYc2JIRTZRTHBWaVlvZDRUMDVPOV9QUnV0am9ZSGExd0ZfYXB5RW02bzdrb2JUTUZBWjdyczVoX0E1eUlHaFBJV25UY0tfS1Buc2ZJT0U5eFRmUWcybjRUZEkyb2tZWWdudTJBZw?oc=5",
       "tanggal": "2026-12-11T02:34:27.000Z",
       "sumber": "Indragirione.com"
+    },
+    {
+      "cakupan": "Nasional",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Pilpres 2024, Cak Imin Ungkap Pesan Wapres Ma’ruf Amin: Saatnya Kamu Sekarang!",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQeGhwTFV6Sy1iMkxrVjJHbzJrUEN2QnBGaDczQ2FiTE10MnBvUE4zSnR1bjRvMTJhbkpON1M1NjNQUC1ZMnlra1NVcE85UExmbUlTNUh2ZDdGQkN5N1dCVkxZbTdxNnk5eE9RNHBGS1JEWWVubzNiZ3U0UXZTdzdfOGsyRlhwbHA0ZUNucEVEUlVOY2ZueWczcUFiNWFNczYtWTVkZDlJVGpzU0tnaDJ3?oc=5",
+      "tanggal": "2026-12-11T02:22:02.000Z",
+      "sumber": "Lingkar"
     },
     {
       "cakupan": "Luar Jatim",
