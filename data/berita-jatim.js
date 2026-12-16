@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita-jatim.mjs.
 window.BERITA_JATIM = {
-  "diperbarui": "2026-12-16T02:40:07.511Z",
+  "diperbarui": "2026-12-16T03:34:30.102Z",
   "metode": "Google News RSS + Google Trends (Jawa Timur) otomatis",
   "tren": [
     {
@@ -9,9 +9,9 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-15T21:10:00.000Z",
       "berita": [
         {
-          "judul": "Adiós a la Copa",
-          "url": "https://villarrealcf.es/cronica-antequera-copa-rey-dieciseisavos-2627/",
-          "sumber": "Villarreal CF"
+          "judul": "El Villarreal se pega un batacazo y cae frente a equipo de tercera división",
+          "url": "https://www.beinsports.com/es-us/football/copa-del-rey/articles/el-villarreal-se-pega-un-batacazo-y-cae-frente-a-equipo-de-tercera-divisi%C3%B3n-2026-12-16",
+          "sumber": "beIN SPORTS"
         },
         {
           "judul": "El Antequera no se pone techo: \"Hemos escrito otra página, ahora a por el siguiente\"",
@@ -19,31 +19,9 @@ window.BERITA_JATIM = {
           "sumber": "Málaga Hoy"
         },
         {
-          "judul": "Iñigo Pérez: \"Tenemos que intentar que la derrota no rompa el estado de forma del equipo\"",
-          "url": "https://plazadeportiva.valenciaplaza.com/plazadeportiva/futbol/inigo-perez-tenemos-que-intentar-que-la-derrota-no-rompa-el-estado-de-forma-del-equipo",
-          "sumber": "Plaza Deportiva"
-        }
-      ]
-    },
-    {
-      "kata": "bologna vs palermo",
-      "volume": "1000+",
-      "tanggal": "2026-12-15T20:10:00.000Z",
-      "berita": [
-        {
-          "judul": "Le parole di Samuel Mbangula",
-          "url": "https://www.bolognafc.it/le-parole-di-samuel-mbangula/",
-          "sumber": "Bolognafc"
-        },
-        {
-          "judul": "Si torna sempre a San Lukasz. Ma questo Bologna ha bisogno di rinforzi. Ora giocarsela a Milano",
-          "url": "https://www.tuttobolognaweb.it/editoriale/si-torna-sempre-a-san-lukasz-ma-questo-bologna-ha-bisogno-di-rinforzi-ora-giocarsela-a-milano/",
-          "sumber": "Tutto Bologna Web"
-        },
-        {
-          "judul": "Inzaghi: “Meritavamo la vittoria e andare a San Siro. Se giochiamo così sarà dura per tutti”",
-          "url": "https://palermo.repubblica.it/sport/2026/12/15/news/inzaghi_meritavamo_la_vittoria_e_andare_a_san_siro_se_giochiamo_cosi_sara_dura_per_tutti-425798642/",
-          "sumber": "la Repubblica"
+          "judul": "El Villarreal y el Málaga, eliminados de la Copa",
+          "url": "https://www.diariodenavarra.es/noticias/deportes/futbol/2026/12/15/villarreal-malaga-eliminados-copa-846020-31.html",
+          "sumber": "Diario de Navarra"
         }
       ]
     },
@@ -70,24 +48,46 @@ window.BERITA_JATIM = {
       ]
     },
     {
+      "kata": "rio ferdinand",
+      "volume": "200+",
+      "tanggal": "2026-12-16T00:40:00.000Z",
+      "berita": [
+        {
+          "judul": "\"Maaf, Cristiano\": Rio Ferdinand Jelaskan Alasan Tak Memilih Sahabatnya di Ballon d'Or",
+          "url": "https://www.goal.com/id/berita/maaf-cristiano-rio-ferdinand-jelaskan-alasan-tak-memilih-sahabatnya-di-ballon-d-or/blte6769ca37d421517",
+          "sumber": "Goal.com"
+        },
+        {
+          "judul": "Terungkap! Ini Daftar Pemain Tak Pernah Pilih Cristiano Ronaldo di Ballon d'Or, Hasilnya Bikin Kaget!",
+          "url": "https://www.owrite.id/olahraga/2026/12/14/terungkap-ini-daftar-pemain-tak-pernah-pilih-cristiano-ronaldo-di-ballon-dor-hasilnya-bikin-kaget/",
+          "sumber": "OWRITE"
+        },
+        {
+          "judul": "Ronaldo dan Messi Tak Pernah Saling Memilih di Ballon d'Or",
+          "url": "https://www.beritasatu.com/sport/3047192/ronaldo-dan-messi-tak-pernah-saling-memilih-di-ballon-dor",
+          "sumber": "BeritaSatu.com"
+        }
+      ]
+    },
+    {
       "kata": "cuaca hari ini",
       "volume": "200+",
       "tanggal": "2026-12-15T23:50:00.000Z",
       "berita": [
         {
-          "judul": "Peringatan Dini Cuaca Riau: Hujan Lebat Disertai Petir Malam Ini, Mulai Pukul 22.40 WIB",
-          "url": "https://databoks.katadata.co.id/lingkungan/statistik/e39889c0fe34030/peringatan-dini-cuaca-riau-hujan-lebat-disertai-petir-malam-ini-mulai-pukul-22-40-wib",
+          "judul": "Sejumlah Wilayah di Jateng Berpotensi Diguyur Hujan Lebat 15-16 Desember, Ini Daftarnya",
+          "url": "https://www.kompas.com/jawa-tengah/read/2026/12/15/072837688/sejumlah-wilayah-di-jateng-berpotensi-diguyur-hujan-lebat-15-16",
+          "sumber": "Kompas.com"
+        },
+        {
+          "judul": "Prakiraan cuaca Kota Semarang hari ini",
+          "url": "https://jateng.antaranews.com/berita/659177/prakiraan-cuaca-kota-semarang-hari-ini",
+          "sumber": "ANTARA News Jateng"
+        },
+        {
+          "judul": "Surakarta, Kabupaten Cilacap, Kabupaten Boyolali, dan Sekitarnya Berpotensi Diguyur Hujan Lebat Disertai Petir Malam Ini, BMKG Terbitkan Peringatan Dini, Mulai Pukul 18.00 WIB",
+          "url": "https://databoks.katadata.co.id/lingkungan/statistik/a72afac4231a754/surakarta-kabupaten-cilacap-kabupaten-boyolali-dan-sekitarnya-berpotensi-diguyur-hujan-lebat-disertai-petir-malam-ini-bmkg-terbitkan-peringatan-dini-mulai-pukul-18-00-wib",
           "sumber": "Databoks"
-        },
-        {
-          "judul": "BMKG Peringatkan Hujan Lebat Disertai Petir Delapan Wilayah di Riau",
-          "url": "https://www.metrotvnews.com/read/KZmC4gD6-bmkg-peringatkan-hujan-lebat-disertai-petir-delapan-wilayah-di-riau",
-          "sumber": "MetroTVNews.com"
-        },
-        {
-          "judul": "Warga Kabupaten Kampar Diimbau Waspada Hujan Sedang hingga Lebat",
-          "url": "https://riaupos.jawapos.com/kampar/2612150065/warga-kabupaten-kampar-diimbau-waspada-hujan-sedang-hingga-lebat",
-          "sumber": "Riau Pos"
         }
       ]
     },
@@ -107,9 +107,9 @@ window.BERITA_JATIM = {
           "sumber": "BBC"
         },
         {
-          "judul": "'Avengers: Doomsday' Review: Messy but Diverting Dystopian Fan Service",
-          "url": "https://variety.com/2026/film/reviews/avengers-doomsday-review-robert-downey-jr-chris-hemsworth-1236974335/",
-          "sumber": "Variety"
+          "judul": "Avengers: Doomsday First Reviews: Messy and Overstuffed, but Packed with Action and Memorable Moments",
+          "url": "https://editorial.rottentomatoes.com/article/avengers-doomsday-first-reviews/",
+          "sumber": "Rotten Tomatoes"
         }
       ]
     },
@@ -124,80 +124,80 @@ window.BERITA_JATIM = {
           "sumber": "ANTARA News"
         },
         {
+          "judul": "Rekor Enrique dan Ironi Pique: Barcelona Singkirkan Algojo Historisnya di Copa del Rey",
+          "url": "https://www.goal.com/id/berita/rekor-enrique-dan-ironi-pique-barcelona-singkirkan-algojo-historisnya-di-copa-del-rey/bltcb988a2f7c1c4cd7",
+          "sumber": "Goal.com"
+        },
+        {
           "judul": "Gestur 'Kacamata' Bikin Joao Cancelo Dikartu Merah Wasit",
           "url": "https://sport.detik.com/sepakbola/liga-spanyol/d-8800016/gestur-kacamata-bikin-joao-cancelo-dikartu-merah-wasit",
           "sumber": "detikSport"
-        },
-        {
-          "judul": "Peluang Barcelona Pesta Gol Lagi Lawan Zaragoza di Copa del Rey",
-          "url": "https://tirto.id/peluang-barcelona-pesta-gol-lagi-lawan-zaragoza-di-copa-del-rey-ieQH",
-          "sumber": "Tirto.id"
         }
       ]
     },
     {
-      "kata": "klasemen al-ahli vs al-ettifaq",
-      "volume": "200+",
-      "tanggal": "2026-12-15T22:30:00.000Z",
-      "berita": [
-        {
-          "judul": "Walid Al-Faraj Menjawab: Tuduhan Terkait Natal Kepung Ivan Toney Usai Laga Kontra Al-Ettifaq",
-          "url": "https://www.goal.com/id/berita/walid-al-faraj-menjawab-tuduhan-terkait-natal-kepung-ivan-toney-usai-laga-kontra-al-ettifaq/bltfbd7d082a0123549",
-          "sumber": "Goal.com"
-        },
-        {
-          "judul": "Pušić Beri Selamat Sekaligus Kritik Pemain Al-Ahli Usai Menang 3-1 atas Al-Ettifaq, Lontarkan Janji untuk Piala Super",
-          "url": "https://twaslnews1.twaslnews.com/9647163/",
-          "sumber": "شبكة تواصل الإخبارية"
-        },
-        {
-          "judul": "Al-Ettifaq Hadapi Al-Hazm dalam Laga Pekan Penuh Serangan",
-          "url": "https://bsinews.id/al-ettifaq-hadapi-al-hazm",
-          "sumber": "bsinews.id"
-        }
-      ]
-    },
-    {
-      "kata": "piala italia",
-      "volume": "200+",
-      "tanggal": "2026-12-15T21:10:00.000Z",
-      "berita": [
-        {
-          "judul": "Saksikan Bologna vs Palermo secara langsung hari ini: tayang di TV dan streaming mana?",
-          "url": "https://www.goal.com/id/berita/saksikan-bologna-vs-palermo-secara-langsung-hari-ini-tayang-di-tv-dan-streaming-mana/bltec8a211c05a3bc0e",
-          "sumber": "Goal.com"
-        },
-        {
-          "judul": "Bologna singkirkan Palermo untuk ke perempat final Piala Italia",
-          "url": "https://www.antaranews.com/berita/5923025/bologna-singkirkan-palermo-untuk-ke-perempat-final-piala-italia",
-          "sumber": "ANTARA News"
-        },
-        {
-          "judul": "Mantan Bek Persib Gugur via Adu Penalti, Penakluk AC Milan Jumpa Inter di Perempat Final Coppa Italia",
-          "url": "https://www.bolasport.com/read/314440563/mantan-bek-persib-gugur-via-adu-penalti-penakluk-ac-milan-jumpa-inter-di-perempat-final-coppa-italia",
-          "sumber": "Bolasport.com"
-        }
-      ]
-    },
-    {
-      "kata": "rio ferdinand",
+      "kata": "cavaliers vs spurs",
       "volume": "100+",
-      "tanggal": "2026-12-16T00:40:00.000Z",
+      "tanggal": "2026-12-16T02:50:00.000Z",
       "berita": [
         {
-          "judul": "\"Maaf, Cristiano\": Rio Ferdinand Jelaskan Alasan Tak Memilih Sahabatnya di Ballon d'Or",
-          "url": "https://www.goal.com/id/berita/maaf-cristiano-rio-ferdinand-jelaskan-alasan-tak-memilih-sahabatnya-di-ballon-d-or/blte6769ca37d421517",
-          "sumber": "Goal.com"
+          "judul": "It’s time for Basketball: San Antonio Spurs at Cleveland Cavaliers",
+          "url": "https://www.poundingtherock.com/spurs-discussion-threads/112063/its-time-for-basketball-san-antonio-spurs-at-cleveland-cavaliers",
+          "sumber": "Pounding The Rock"
         },
         {
-          "judul": "Terungkap! Ini Daftar Pemain Tak Pernah Pilih Cristiano Ronaldo di Ballon d'Or, Hasilnya Bikin Kaget!",
-          "url": "https://www.owrite.id/olahraga/2026/12/14/terungkap-ini-daftar-pemain-tak-pernah-pilih-cristiano-ronaldo-di-ballon-dor-hasilnya-bikin-kaget/",
-          "sumber": "OWRITE"
+          "judul": "Licensable picture: NBA: San Antonio Spurs at Cleveland Cavaliers",
+          "url": "https://www.reutersconnect.com/item/nba-san-antonio-spurs-at-cleveland-cavaliers/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVVTQVRPREFZMzA1OTgxNTA",
+          "sumber": "Reuters Connect"
         },
         {
-          "judul": "Ronaldo dan Messi Tak Pernah Saling Memilih di Ballon d'Or",
-          "url": "https://www.beritasatu.com/sport/3047192/ronaldo-dan-messi-tak-pernah-saling-memilih-di-ballon-dor",
-          "sumber": "BeritaSatu.com"
+          "judul": "Polymarket Promo Code FOX: Get a $25 Bonus When You Trade on Spurs vs. Cavaliers",
+          "url": "https://www.foxsports.com/stories/predictions/polymarket-promo-code-fox-get-25-bonus-when-you-trade-spurs-vs-cavaliers",
+          "sumber": "FOX Sports"
+        }
+      ]
+    },
+    {
+      "kata": "identitas kependudukan digital",
+      "volume": "100+",
+      "tanggal": "2026-12-16T01:40:00.000Z",
+      "berita": [
+        {
+          "judul": "Digitalisasi Identitas Kependudukan Menghubungkan Berbagai Layanan Pemerintah",
+          "url": "https://www.bandung.go.id/news/read/14845/digitalisasi-identitas-kependudukan-menghubungkan-berbagai-layanan-pem",
+          "sumber": "Website Resmi Kota Bandung"
+        },
+        {
+          "judul": "Mengenal IKD, Identitas Digital yang Bisa Dibuka Lewat HP",
+          "url": "https://metropekalongan.jawapos.com/pemerintahan/2612160013/mengenal-ikd-identitas-digital-yang-bisa-dibuka-lewat-hp",
+          "sumber": "Metro Pekalongan"
+        },
+        {
+          "judul": "Aktivasi IKD di Kota Sukabumi Baru 12 Persen, Disdukcapil Ingatkan Warga Waspadai Penipuan Data",
+          "url": "https://mediaaksara.id/aktivasi-ikd-di-kota-sukabumi-baru-12-persen-disdukcapil-ingatkan-warga-waspadai-penipuan-data/",
+          "sumber": "MediaAksara.id"
+        }
+      ]
+    },
+    {
+      "kata": "nico paz",
+      "volume": "100+",
+      "tanggal": "2026-12-16T00:50:00.000Z",
+      "berita": [
+        {
+          "judul": "El presidente del Como: \"Todo puede pasar con Nico Paz\"",
+          "url": "https://www.marca.com/futbol/real-madrid/2026/12/15/presidente-pasar-nico-paz.html",
+          "sumber": "MARCA"
+        },
+        {
+          "judul": "\"El Real Madrid tiene derecho a recomprarlo\"",
+          "url": "https://www.mundodeportivo.com/futbol/real-madrid/20261215/1004263332/nico-paz.html",
+          "sumber": "Mundo Deportivo"
+        },
+        {
+          "judul": "Licensable video: El presidente del Como elogia al Barça y deja en manos del Madrid el futuro de Nico Paz",
+          "url": "https://www.reutersconnect.com/item/el-presidente-del-como-elogia-al-barca-y-deja-en-manos-del-madrid-el-futuro-de-nico-paz/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX09XRUZWQzcwMDE2MzkzMjEwMDE",
+          "sumber": "Reuters Connect"
         }
       ]
     },
@@ -2230,6 +2230,30 @@ window.BERITA_JATIM = {
       "ringkasan": "",
       "lain": [
         {
+          "sumber": "Detak.co",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPenI1dTBFaFBXN0xydjF3R1EyNGlfLVdoVVVYOWdidkpNaHJLTEhTbFpJMVI0ZXdMSTY4YVZLRU5MRVlQX1JYSEZoc21hSnpJTjcwYktLcmh2NV91ZEFQN0pPdDV2YWlxZTQ4eXRFclN2MVZpZEtOVFJLcEJFSE9EN1J2RXN3dzNGaDdzWnl3eEhaaFdrY2J0MGJYZlA5VjhKY0NuX1hRMFVUN21fSEg0WXVTZVFCdTJSaXlwdGMyZk45dWJEM3Vvd3NJTENmakN1RkhIY3hmT2U1cGlUZFBOQnNB?oc=5"
+        },
+        {
+          "sumber": "Radar Bangsa",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVVk2eTJoNWw1ajB1aFJPZHFlSEd5dElVdldUVF9PVDJUNDItUzNGdFFkZDhmRWFVYU16VjNzOE9aMEc2UV8xVk1qdWNDM05RNVFwbXBxcFh3M2dsbUpyOVVyUXRma2JPNlZ1aEpLSWJiZ01HWjNtNG1QWVJ0Y09sMlVYV1Z1aUtEZ1MyOWFEYUZmX0ZxN1ZhVmRoMGZ5a0xnd2g5ZFZPLXU3NFBXZkE?oc=5"
+        },
+        {
+          "sumber": "Suarajatim.id",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPNnNQa291N01WVVhoc2JnX3VOR1VKNHZOU3F0X3NCU2Y5aWlYRjdVRk5LX01OR3VpNG93ajdYbGtHcmg4TlFtMEVZZUU2VGhSR3ZJdUZVZlZlQmQya1dDSS11VTM4X25ITTVfRmxfOWhuMW5QakQ3Tk1Wby02Wl9MNzdUSlJYUzVoM0huMVRJNklGN203NXJ1TVE0VEV5OUZDcXp6eGI1bmMyUmw2Qm04Qm1XZHNEclJnU3RBUktDLWVpNFNDcUNF0gHMAUFVX3lxTE4xOE0zOW94TWVRWXV5N1ZPZXVnRWZPR2tIdU0tclZlQjdoVlJNT05WNTdwT08xRU16MUFiNWQ4TEJYclVPakJ5T0l2bVNxQ1VIR0hLUWhZMm9rNDhybGlkOGRMRGJhRUhNZFZfa3c5dmRhQ1hqX2tZNDBGRC1McjN0Vy1LZDBWWjRLR0RoOXNodFZTZE5pdFdLemF1S1hnVUphNDh5ZTc4bDNGN1RYSGh4SXJqYWJqNWJXLXZNcXMwUTlIQ1BmX2RERjB2dg?oc=5"
+        }
+      ],
+      "dpc": [],
+      "judul": "Gubernur Khofifah : Jatim Tertarik Kerjasama Pengembagan Ayam Alope Unhas I Sebagai Galur Ayam Lokal Pedaging Unggul",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNd2g5Q3YtU1gxSGZkYVktOEhlMUdINTFRYlZYNDJfOE1ZYVNpQUUxRTlFMi1DNUJpdURDd2FOcE9LREowSTRlcW05Vnp6RkdBaUFGQXZkbUJvTldrSGlYUGhqRkpzd2xJa293c3Jrc0JSdGpuU2hrel9BWUUzS3k2QW9jZWhDWGNIQUFic3dXdEdjVHVkb0xwRWxmaG54NGNDOG9aZHpTLW1najB4X3Fra0lqektlbFA1eWpzZXcyMEsxTEhDc1g1N2lsVGJWQWw2Unhn?oc=5",
+      "tanggal": "2026-12-13T15:34:54.000Z",
+      "sumber": "Sabdanews",
+      "hot": false
+    },
+    {
+      "topik": "Pemerintahan",
+      "ringkasan": "",
+      "lain": [
+        {
           "sumber": "FaktualNews.co",
           "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPVTNZQ0VrNE93OHpUWmxwYWxob3hrSjZuNDBVbkxRNmpLRWNvS2VzRkRRSTEzTi1hdWxtWHpROWZaOVRtbEZsNnNUUWFwMm5RUElTcHRPV3U1S0F1bGx2WEtFUGw2UDFzeG5uTlBuN0JWd3UwSjhmNDBfcmZ0UGVGQy1LTExNVmZOVmRHTzZfdGlmWVR0WWpqdUxaR3lpclg2enA0dXhnbTRzTHFOQzFYdUxwUUpheXNieUh4ZWxYSGE1enduS21tZw?oc=5"
         },
@@ -2451,6 +2475,29 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdjYxNl8zd2hXQ1FnTmJFSVF1MmpybXpBTWFUTlJFMDF5U29uc18tQlUwUEk4RXNOQktlQWdiNC1ZOUd2d2xVTWwyQzBDREJha25CN1FETWJXSmxGWVU5TjhVVXNRbloxbVJBN01OUVRmaEE1WXJpbDlvSi00b2IxaTBJQ29feml5MV95dlE1MnNwMmNwcGlqS2NZRG1kZ1k3QnkxT1A2S0nSAasBQVVfeXFMUEZuS3lwc2xVMU11bUpPZXN5X3VaOVl4OTJZN0VydU5JZnlRTkw5amJtZS1mb2ZxakxhUlZmbnE4NXBqY0NTMGk4QmRFemlVNm9PTFFsdW5mVER3M19YTmRId1J1ajY0UW5oc2djaERneFhGREoxLVdPRWNIeGNaemw5YWg5MFJKbHEtdGhVRHdwYk9RYm9udms2bHpBZlRiVTh4aWpGZFJ6MUlN?oc=5",
       "tanggal": "2026-12-11T05:04:22.000Z",
       "sumber": "ANTARA News",
+      "hot": false
+    },
+    {
+      "topik": "Hukum & kriminal",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "KilasJatim.com",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPc0ZfcHg4Sk5hZ2NoakNhR3lrREVzYzh3UTRZNG5JZmg4ZUhsRGxtLUJUWE1qM0M4WjRzUWE1SC1FVHpaWmRNenUyUXdjQ1B1QVozLW5Rb0JRZWZRd0FwRDVoSlJWRGRkTVhwVjlxMllHS2xUM3d5SEZxT28tWl8ta3VGMmJMd3Jzc0U4U2lma1Bnd3M4T3Z3Mlk2eFljOFJBcEhiRE5ZM1QwV2xY?oc=5"
+        },
+        {
+          "sumber": "Suara Surabaya",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQeHRPeU1NSUdBeW5ySHp2VWs4ZUFNNmxZWnRucFJPWnZaUFRwbjFNbGpkelZzbWd4Q2t3WnNfZDQ3cVR4TWNNQ3VOeXhkSmw3aDY1SnRacUFvck1wUGJENTRoc04yRXR2MDJOSWdCUGQyZDhWc210N0I1Qk91eGpFaEc2U2JGRzRtc1NKRjY4amRJci0xMWNyTC1pVmd3M2xVZVNRc2JQdHNOQkdlbFgtWk5sSWV2M0h1ZUgwT2ZwX2RZVFNwV3hHUQ?oc=5"
+        }
+      ],
+      "dpc": [
+        "mlg-k",
+        "mlg"
+      ],
+      "judul": "Polda Jatim Periksa Mahasiswa Unair Terkait Dugaan Penghasutan Kerusuhan Malang",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPVmVnWEJaOGxMMEZkVmdNWFBiWVYxOVRnQnRtOWR6NWtrTnZXajg4N2FEY2E0ckRCU3JFaEpGRzdpWmV0Ylo2LVhWdWlsOHR1a1d3dkFFN0FKaEQ4WmdoSXVVcG5UTWpINmV2VDRva3BfUW5iUmRjNjFoQ01kbU45blZpZlg1T054NElBMUY1aDBCY3NienRxamVjVm9VVVdLcWNtanNfd0k1bVVQaDNEZTNrRFR0R1gySGV0MUtlZ2U5UQ?oc=5",
+      "tanggal": "2026-12-16T03:01:00.000Z",
+      "sumber": "Bicara Surabaya",
       "hot": false
     },
     {
@@ -3187,26 +3234,6 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
-      "topik": "Pemerintahan",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Detak.co",
-          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPenI1dTBFaFBXN0xydjF3R1EyNGlfLVdoVVVYOWdidkpNaHJLTEhTbFpJMVI0ZXdMSTY4YVZLRU5MRVlQX1JYSEZoc21hSnpJTjcwYktLcmh2NV91ZEFQN0pPdDV2YWlxZTQ4eXRFclN2MVZpZEtOVFJLcEJFSE9EN1J2RXN3dzNGaDdzWnl3eEhaaFdrY2J0MGJYZlA5VjhKY0NuX1hRMFVUN21fSEg0WXVTZVFCdTJSaXlwdGMyZk45dWJEM3Vvd3NJTENmakN1RkhIY3hmT2U1cGlUZFBOQnNB?oc=5"
-        },
-        {
-          "sumber": "Radar Bangsa",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVVk2eTJoNWw1ajB1aFJPZHFlSEd5dElVdldUVF9PVDJUNDItUzNGdFFkZDhmRWFVYU16VjNzOE9aMEc2UV8xVk1qdWNDM05RNVFwbXBxcFh3M2dsbUpyOVVyUXRma2JPNlZ1aEpLSWJiZ01HWjNtNG1QWVJ0Y09sMlVYV1Z1aUtEZ1MyOWFEYUZmX0ZxN1ZhVmRoMGZ5a0xnd2g5ZFZPLXU3NFBXZkE?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "Gubernur Khofifah : Jatim Tertarik Kerjasama Pengembagan Ayam Alope Unhas I Sebagai Galur Ayam Lokal Pedaging Unggul",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNd2g5Q3YtU1gxSGZkYVktOEhlMUdINTFRYlZYNDJfOE1ZYVNpQUUxRTlFMi1DNUJpdURDd2FOcE9LREowSTRlcW05Vnp6RkdBaUFGQXZkbUJvTldrSGlYUGhqRkpzd2xJa293c3Jrc0JSdGpuU2hrel9BWUUzS3k2QW9jZWhDWGNIQUFic3dXdEdjVHVkb0xwRWxmaG54NGNDOG9aZHpTLW1najB4X3Fra0lqektlbFA1eWpzZXcyMEsxTEhDc1g1N2lsVGJWQWw2Unhn?oc=5",
-      "tanggal": "2026-12-13T15:34:54.000Z",
-      "sumber": "Sabdanews",
-      "hot": false
-    },
-    {
       "topik": "Hukum & kriminal",
       "ringkasan": "",
       "lain": [
@@ -3628,6 +3655,25 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
+      "topik": "Umum",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "malang-post.com",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxON2l6Q3NLb0tDMFFBaVZfbVMwYzducnl3WlpHYVBzMEpRbWFwdlRob2g5OTdIREE4bG5QUTZWZGFVekhzeVBqR0NMbFpsSUJZMEIzNE0tNHVjOGc4aFo5d2h1UzloSU9TRDhvYVU3U082SHJQR3VjYW1jTkhFRUw1c3d2MEd6cmEweXNxUUFObHRhQVA5Mm4yZkg1elNGQQ?oc=5"
+        }
+      ],
+      "dpc": [
+        "mlg-k",
+        "mlg"
+      ],
+      "judul": "ITN Malang Jadi Tuan Rumah Konferensi Internasional ICOT 2026, Bahas Teknologi untuk Kebahagiaan Manusia",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOdzdfdEJiQW1ad0tua2Y1eFUwTDhOMjZxWFN0N0V4MFcxQk9VY0Z0ZFl4UU43NVk3Sm5ULXlLQUlNVU1KUkpwTjVZYjJ2RWk2QUI1c3BmYndXQmtETXE2a2duQlRCY0t2MVRtaF9RLU5XVjdiVnptT0g3eW5sMUNyU04ydDR2OEluVFp1MXpkcnpERWs1a1hWZ0dkWXpVeVlLVVhOWjlfMkZJU3RHdjJuN0VIS1FEcV9nUi12ZTVGa2RYSlNsNTMyeUpYdi1wdGNqVWZpQ0NyUVBKWXp4?oc=5",
+      "tanggal": "2026-12-16T03:20:31.000Z",
+      "sumber": "Institut Teknologi Nasional Malang",
+      "hot": false
+    },
+    {
       "topik": "Pemerintahan",
       "ringkasan": "",
       "lain": [
@@ -3707,6 +3753,25 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWUJ2M3dVeWFZLURHN2JNLV9QcTZydjA1RTdheGJ5UzUxUXd6SGxWcVRVeUZ6aWZqZU5OUGZpUENWNGxSUlZGMVNsRnMyQmN0Q1BzSlcwbE1VcUVTa0FfMXZkWklNRlh4R3BoUUttaFg5T3Y4clRFeEFSRkg3cXRnLUtkZVNPemhiQWlxT2dUNTVFR2l4TUxLeGFGT25yeVV0b1FtZUhjLWhtYW4ySlE?oc=5",
       "tanggal": "2026-12-15T18:21:40.000Z",
       "sumber": "SURYAKABAR.com",
+      "hot": false
+    },
+    {
+      "topik": "Pemerintahan",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "Ngopibareng.id",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZGFEQmlQdEY5RWpaSzlfd3lBQXRFcmU2X3ZqUk0wMnRSd3VhZWxGZkZLdkJEZlFGNkwyeWVUZG5lalFOSkpxTUk4UkZScEI1RTR3MU1BSXlGUktueHdSYi00Z2VMT3loMzNSdnNhRVFMNEtDTmNMQmJRRzMwMFp0enozQVlYazdYd3ZBSDBadlNFZ0I3NU1WZTFtcVBxNlpvVXZyMGg2b1hsMjZ5REJ5YUJkYUFpTjRnLUFBWDFGMEY1UFk?oc=5"
+        }
+      ],
+      "dpc": [
+        "kdr-k",
+        "kdr"
+      ],
+      "judul": "DPRD Jatim dorong mitigasi kemacetan Simpang Mengkreng Kediri saat Nataru",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPN21hUll3Qy1iQV9veVctNXpqRGxkZDY3M1Y5MGxfY0ljTGxXbm80WkRvYWhNVTZaSFd0a0lTZ0ZHMnF6NnF1N2Z5WHppbXpSZzVSQTEyQy1PaHZHSUpKUmpaLXpETk5CSE9FS184emVQOVhicF82bk1ER2FydEpsRE5kLU9IampINzctZExNN0NLS09jNHRyZkM5U09qczB0R1hKNjRxak1DVmZ3djRSWnpLSQ?oc=5",
+      "tanggal": "2026-12-15T17:40:52.000Z",
+      "sumber": "Elshinta",
       "hot": false
     },
     {
@@ -4071,57 +4136,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMGhIR01wenBrWWt6UWZsYkJkNXpqVTBWT2ZILVRBd20yNDZlMUxLUXpjU2ZkQ29xNkljSUFsM2I0UHphSVNqUVozbDd5M29vbEplQ2U1ZGRNWThadUFEOEdCeC1MbHBrdHhNUWVWZG9jVmJaVWVIdVRENXF5NDBGOTl6MzBRUHZXakdmdW8xQS12VWNHVlZoZmJESUhwWUZ2V242T1dSZ9IBrAFBVV95cUxNM2QtNTNMZ2ZlZlBoWjZTZ2ZwdkZzTW04VWxxdlFSMHZrRGNhSnJ0MHYtSWd2WklPN1BCdnhNZ0xiVVRmOHdPQ1VhX3FtUE1XLXBTbVpwX0t3cV8tMTN3V0hiNko2TG8yTzNWd1UyOGxud3hFd1lXeDFvVzlzbWhwVTVVczdfeEhQQThGaVdQZmNNNzJRQ2dCV0tLYzE0bjRMbUZHNEV5V1NsaVJh?oc=5",
       "tanggal": "2026-12-15T07:06:31.000Z",
       "sumber": "Antara News jatim",
-      "hot": false
-    },
-    {
-      "topik": "Umum",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "KilasJatim.com",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQN0wwRHhjMS11amhYZFRyc1V3U3BRdWpxcTFJa0NfckVXZmZRTm10SnJNOXhfUFNDUFd1QTkycjFfXzZBUy1UUXBiQTN3S3JlTkI3ZjZmVTN6Tmc4QnNKNFhiRFpJUlhQeUlhbVE4c1BYOXBPTWlhVXcxRDBNSEs2ZlJpMkxCU0FNTzdrQXVWSVB5LUVLc3diNl9oWmJ0cXI3bjhwaW9seGotem1uQll6TGlJQnowdGdqSFZr?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "Misi Dagang Jatim-Banten Catat Transaksi Rp 2,84 Triliun, Produk Peternakan Mendominasi",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQWFVmUnFOWElnLWV6dmswV2tlZWN4RHJScWxmNlBhMEpfQ255YUh1TEoyamxKZFlieXFWLVlleU1EZUVyQWFsdmRMRzBBY3k2RlRoVnhDSVdTZmhucXhMZmQxRFhKVy10ZERoMlZjZkhSeDhGajg4RG9TRGt5c1hvejlUSkxUU2dIeUpCbFdSQ0VIUllXYjNVWUNYLUdQUkdkSkItVndUaTJ2YVhsRUttQTMxUHV2VVl4UHfSAb8BQVVfeXFMTW1aaW1tWENBbFhjekNNRUdzNTBVRDJndHBMU1FxYWVWSFhVd204TTVWeG1McC1lNm5XcnlNZmd2aVFOM05reGExcko0X0txSllrTmRVelNJSWotMC14UnZYbGRPTHhvbG1iZzJYSFU5a011VHE1a1Fjc0pXdXZJcUkxbWlqR2pGbXJzeFpLTmI5UWhPWjlsQThaZXQ5d0hnLVJ3T3ZuZjY5VTd1MzROUUlxVWNuNjJjYl9qQ1VfR00?oc=5",
-      "tanggal": "2026-12-15T06:46:00.000Z",
-      "sumber": "KlikJatim",
-      "hot": false
-    },
-    {
-      "topik": "Pendidikan & kesehatan",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "JATIM POS online",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNam1IZl9lN0UzMmdreDctSm5jVG1hVkR4UjVxRUxWMWRNZTBSRHhxczYwN1U0emNOak9CNXN3S1BvaWRmOEYyX2xaVFFMT0RKUVB5eTEydktkRFF3WVZXSFJHY1JoZ2V0U1VRRGtLSWt3MFVTc2pxcEJxN0NCbWpqSTVlaGF3TjJjQk9tR05XNVZKT3RkbDVBbWZHYkpDYUl2UnZ3dUstYXFwekc4c0tfbA?oc=5"
-        }
-      ],
-      "dpc": [
-        "psr-k",
-        "psr"
-      ],
-      "judul": "Lia Istifhama Ajak Mahasiswa UNU Pasuruan Kawal Penegakan HAM",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPSi1rdUhMb1lHVWlqTk5sUmFYMGZqZldWUDk2eDZveV9qdkFEQW1XRHhVaXRpZmx4UlY1bV9MNi1hbm5GVjR5QmgtSnRYSEFLajZvRGtQMFpuNlpqOU5aRVpLYXRwcWlOX1RXMmRRVFU2ZnY4RWtIRFpXRTM3V1plYmJFWmhPOE5FY0prYzZkVGZDRGRuVjZj?oc=5",
-      "tanggal": "2026-12-15T06:09:09.000Z",
-      "sumber": "News Satu",
-      "hot": false
-    },
-    {
-      "topik": "Hukum & kriminal",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Liputan Jatim",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSFFQUU0wQ2xWdFFINGE4WDJTcEk1bF9POHQzLTdpYWRkUGd4YnlId0EzeG42SWgtQjhMYTR5TGdETUF3MEVaN2VGUnk3YVFfUWZtanc0VjBnUmFuaUNCekpQa2E3ZFZaZDhZeWFYbjZzU0JJV1Qwam0zT0hFUVppbE1BZmhNb0xaTVVhSUxYUjN5a3l5ZG9TVEJnVDlvTGNSSWg2VWRXNA?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "Polda Jatim Minta Humas Polres Lebih Terbuka kepada Media",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZldlZ29kZGt0OFhfai1EQ25vcFZNQVEzMFdNcmZ1TVZZeUJfUzlLakd0MVRaM292TTR6RHpmUks1LVJvSUktdS0wTEVkN0tncmhSQlhvemVwTlJWM1lMdzVDdDFIYmlERzZUbEIyYlJZS0dYbkY0N0FnVVc5WHhpenZNZkVSY3VYeFVxLVU1NGxFWTFqMkhYb3RLONIBmgFBVV95cUxNTWxMS1NMTGpEQWxLV08zYnBDem05bHpXSjZRbEZTRHozVzNPbG1iYkZaUERDOU9URlI1U3lLR0hKV2hReEExVW15WnI5WnprZkhfX3BlOGJEUFZSWmRkWmxqdG5tV0ROVE5SZ09FSnlWajM2MGVFMEdoY0x0d1lnNS1jN1BWWjhpaDFGX2lCcXV1YjNjZktxbkt3?oc=5",
-      "tanggal": "2026-12-15T05:37:05.000Z",
-      "sumber": "iNews.ID",
       "hot": false
     }
   ]

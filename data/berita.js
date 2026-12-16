@@ -1,8 +1,19 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-16T02:39:56.785Z",
+  "diperbarui": "2026-12-16T03:34:17.471Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Nasional",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Cak Imin Minta PKB Terus Berpihak pada Masyarakat Lemah",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOT2Z6bkNFSi15NHl0S0FYN0Y3VGh1Y1dWQ18zdXRPVXZqWGlRR2hLUkU2Zkk0OEotanpob3FKbWZLUFgzbWtqTlNYYkZPWEVGQTVtNjR0OEFIRnF6TUctTXhQaklnQnhuZEJKTWF1WnlnUV85RVMyRVhTSDhLbTNGckZyRDU3Y0JHT3J1SXZHZEhtQW1kcmZHbWR3aEZkT0Ja?oc=5",
+      "tanggal": "2026-12-16T03:10:00.000Z",
+      "sumber": "Timex Kupang"
+    },
     {
       "cakupan": "Nasional",
       "topik": "Politik",
@@ -1384,6 +1395,17 @@ window.BERITA = {
     },
     {
       "cakupan": "Luar Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "PKB Putuskan Dukung Amran Dalam Pemilihan Wapres",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPTGs0dUxranRKRjB6OWRSaFRUdVp3bmR6a01iTVFWR3kydmNscFpJeTdWeVp5anY5cGNMS0toNmt2VUF3Skd6czhfMVZUdG94c0hmWGJ5c0ZGakVlWjB6ZXB0clNfUTJSYURjam5yc2wwUGVkX0lzMHpjUWtHNXZISXAzeGY4MGtDcXp6VTNWSVVvR1gtNmo3V0oxYw?oc=5",
+      "tanggal": "2026-12-11T03:25:00.000Z",
+      "sumber": "Rmol.id"
+    },
+    {
+      "cakupan": "Luar Jatim",
       "topik": "Organisasi",
       "ringkasan": "",
       "lain": [],
@@ -1392,6 +1414,17 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTzZUUVFBdG5HN053RFJGU3N0ckZQNFF1MzJXMXlMdmVJdGl1QXlFVy1kZm53RWhvck9DWk5abVpCZ18zYWkzNmZRMDhFN2dUWDh1dGpTWm9YQkNMb25WVHdUMElRVDBCSFVBcmhSVllfemJxcmVra3RFai0xNk5IdGR5Qk9oMGF5bVFhendLNWNFX1RNTkw0V2htMEo3azE5VU9WWDk0RlBzMmhZdGtyN1l2cWFfNERS?oc=5",
       "tanggal": "2026-12-11T03:15:00.000Z",
       "sumber": "Radarbangsa.com"
+    },
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Gus Jazil Ungkap Sosok Wapres Pilihan PKB di Sidang Paripurna MPR Hari Ini",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOU0p3dmdmQlRPRVFtdGlMZWZQU2ZtRHRCMTBLWHZRNXZWOWc0QTBiQ0RYVkpyRmRWZjBwX1puaDE5eko2NkdVSEZLNEs4dWVLZGc1aUQ5LV9rTWhZa2x1bnB6b3REenptcURkcnEwQUdPYU5CaE1RQ000dzlud1RBZGpQSm5oVEN2WjV0N3dKWGdRLVIwV3JxZkpkQVA0R1hFV1EzMFZuaHlGcEpqUkVnMzYycUE4QQ?oc=5",
+      "tanggal": "2026-12-11T02:52:28.000Z",
+      "sumber": "Berita Nasional - Media Pencerah Bangsa"
     },
     {
       "cakupan": "Luar Jatim",
@@ -1531,6 +1564,10 @@ window.BERITA = {
         {
           "sumber": "Maklumat",
           "url": "https://maklumat.id/fraksi-pkb-dprd-jatim-desak-pemulangan-warga-terdampak-kerusuhan-di-papua/"
+        },
+        {
+          "sumber": "Memorandum.co.id",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQbGZFZHpodjd6VWZfZl82NW50cGhKTkV1d2x5bFpQSW5IN1hQSXg1eTQ1b0dvZk04dlkySXIwUmF6MmZHVnNsOXpFSW1BdGN1QVpRQ0dTSTF2ZDdIQzNRaWt6X2NUelFDMGxqZ1VPd0tHUXFOQVEtQnhkMkJvT2Z5RE1UcVIzOE5GV3pkSHBhZDhHMlZERmN1WHhwUW1JQXUyT1cyemY2cVdteTJ1Q19seDZzeFNSNHhid291S1ByOUxGVVNRZmRfZ1luRVIxc3hRaE0xSkJQSWNGZ9IBywFBVV95cUxNR2FvOFI4ekx3aHhvSWMxUE1vdFdkSkxNdlJBZ1p3Z0ZpVjA1R0FnblhyN0lmdDBqMmdUbFJDbFBaR3gtblJsVXVMNmlUOHpwM044alBvWjZXZUpUTXU0TWljbWtsX1FkWGVybnVRN1g4aWlTTm5ZTFg5SnQwVndkZDZxMzg1RkxIbUNLXzRma01vbUpIbC14YVkzT3VKX2tzZTY1eFZoRnhlaW84WVdnVGZGN0swTHFMZXRaMXZlcDZKQ0ZBZ0piWHpRdw?oc=5"
         }
       ],
       "dpc": [
