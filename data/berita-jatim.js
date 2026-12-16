@@ -1,8 +1,30 @@
 // Ditulis otomatis oleh scripts/update-berita-jatim.mjs.
 window.BERITA_JATIM = {
-  "diperbarui": "2026-12-16T21:31:12.788Z",
+  "diperbarui": "2026-12-16T22:27:18.283Z",
   "metode": "Google News RSS + Google Trends (Jawa Timur) otomatis",
   "tren": [
+    {
+      "kata": "arosa vs atlético madrid",
+      "volume": "2000+",
+      "tanggal": "2026-12-16T20:10:00.000Z",
+      "berita": [
+        {
+          "judul": "Simeone alinea un once con rotaciones condicionado por las bajas",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/16/simeone-alinea-un-once-con-rotaciones-condicionado-por-las-bajas/",
+          "sumber": "Infobae"
+        },
+        {
+          "judul": "Copa del Rey | El Atlético de Madrid se apunta a otra ronda con una goleada",
+          "url": "https://www.fichajes.com/a3755100730984385858-copa-del-rey-el-atletico-de-madrid-se-apunta-a-otra-ronda-con-una-goleada",
+          "sumber": "Fichajes.com"
+        },
+        {
+          "judul": "Tensión y problemas de acceso en A Lomba por sobreaforo",
+          "url": "https://as.com/futbol/copa_del_rey/problemas-de-acceso-en-a-lomba-por-sobreaforo-f202612-n/",
+          "sumber": "Diario AS"
+        }
+      ]
+    },
     {
       "kata": "niat puasa qadha ramadhan",
       "volume": "1000+",
@@ -14,48 +36,26 @@ window.BERITA_JATIM = {
           "sumber": "detikcom"
         },
         {
-          "judul": "Rajab, Amaliah NU, dan Psikologi Islam: Meneguhkan Tradisi Ibadah Tanpa Harus Memusuhi Perbedaan",
-          "url": "https://lampung.nu.or.id/keislaman/rajab-amaliah-nu-dan-psikologi-islam-meneguhkan-tradisi-ibadah-tanpa-harus-memusuhi-perbedaan-Szten",
-          "sumber": "NU Online Lampung"
+          "judul": "Mengapa Bulan Rajab Begitu Istimewa dalam Islam? Ini Penjelasannya",
+          "url": "https://cahaya.kompas.com/aktual/26L16101500690/mengapa-bulan-rajab-begitu-istimewa-dalam-islam-ini-penjelasannya",
+          "sumber": "Kompas.com"
         },
         {
-          "judul": "Menanam ‘Benih’ di Bulan Rajab, Memanen Kebaikan di Bulan Ramadan",
-          "url": "https://rakyatsulsel.fajar.co.id/2026/12/16/menanam-benih-di-bulan-rajab-memanen-kebaikan-di-bulan-ramadan/",
-          "sumber": "Rakyat Sulsel"
-        }
-      ]
-    },
-    {
-      "kata": "arosa vs atlético madrid",
-      "volume": "1000+",
-      "tanggal": "2026-12-16T20:10:00.000Z",
-      "berita": [
-        {
-          "judul": "Con gol de Cuti, el Atlético de Madrid está avanzando en la Copa del Rey :: Olé - ole.com.ar",
-          "url": "https://www.ole.com.ar/futbol-internacional/espana/arosa-vs-atletico-madrid-vivo-copa-rey-cuti-romero-titular_0_0WDYfk7zaM.html",
-          "sumber": "Olé"
-        },
-        {
-          "judul": "Colapso en A Lomba: Aficionados con entrada no pueden acceder al recinto por exceso de aforo",
-          "url": "https://www.farodevigo.es/arousa/2026/12/16/colapso-lomba-aficionados-entrada-acceder-137574208.html",
-          "sumber": "Faro de Vigo"
-        },
-        {
-          "judul": "Carmen, presidenta de la Peña Atlética de Alemania, denuncia que hay centenares de aficionados que no pueden entrar a ver el Arosa-Atlético, a pesar de tener entrada: \"Es un escándalo, una vergüenza\"",
-          "url": "https://www.cope.es/programas/tiempo-de-juego/audios/carmen-presidenta-pena-atletica-alemania-denuncia-hay-centenares-aficionados-no-entrar-ver-arosa-atletico-pesar-entrada-escandalo-vergueenza-20261216_3495333.html",
-          "sumber": "COPE"
+          "judul": "7 Teks Ceramah Subuh Bulan Rajab, Tema-Tema Kekinian Lengkap Dalil",
+          "url": "https://www.liputan6.com/islami/read/8353634/7-teks-ceramah-subuh-bulan-rajab-tema-tema-kekinian-lengkap-dalil",
+          "sumber": "Liputan6.com"
         }
       ]
     },
     {
       "kata": "napoli vs fiorentina",
-      "volume": "500+",
+      "volume": "1000+",
       "tanggal": "2026-12-16T20:10:00.000Z",
       "berita": [
         {
-          "judul": "LIVE Napoli-Fiorentina 0-1: ancora super De Gea su Alisson",
-          "url": "https://www.gazzetta.it/Calcio/Serie-A/Napoli/16-12-2026/napoli-fiorentina-live-risultato-e-gol-in-diretta-coppa-italia.shtml",
-          "sumber": "La Gazzetta dello Sport"
+          "judul": "Napoli-Fiorentina, il Maradona mezzo vuoto nonostante i prezzi bassi",
+          "url": "https://www.tufutbolero.com/it/notizie/napoli-fiorentina-il-maradona-mezzo-vuoto-nonostante-i-063bdd",
+          "sumber": "Tu Futbolero"
         },
         {
           "judul": "Rafa Marin a Mediaset: “Non ci spieghiamo perché stiamo faticando”",
@@ -63,20 +63,20 @@ window.BERITA_JATIM = {
           "sumber": "Pianeta Napoli"
         },
         {
-          "judul": "Rigore revocato contro il Napoli e calcio d'angolo negato alla Fiorentina, Beto e Vanoli ammoniti: caos in Coppa Italia",
-          "url": "https://www.corrieredellosport.it/foto/calcio/coppa-italia/2026/12/16-153350209/rigore_revocato_contro_il_napoli_e_calcio_d_angolo_negato_alla_fiorentina_beto_e_vanoli_ammoniti_caos_in_coppa_italia",
-          "sumber": "Corriere dello Sport"
+          "judul": "Coppa Italia: Vanoli: \"Teniamo molto alla Coppa Italia\" Video",
+          "url": "https://mediasetinfinity.mediaset.it/video/coppaitalia/vanoli-teniamo-molto-alla-coppa-italia_F313474502029C03",
+          "sumber": "Mediaset Infinity"
         }
       ]
     },
     {
       "kata": "fc bayern münchen vs fc barcelona femení",
-      "volume": "500+",
+      "volume": "1000+",
       "tanggal": "2026-12-16T20:00:00.000Z",
       "berita": [
         {
-          "judul": "Confirmed UEFA Women’s Champions League Lineups: Bayern Munich vs. Barcelona",
-          "url": "https://sports.yahoo.com/womens-college-basketball/articles/confirmed-uefa-women-champions-league-195600148.html",
+          "judul": "Bayern Munich 4-2 Barcelona, Women’s Champions League: Barça Femení suffer tough defeat in league phase finale",
+          "url": "https://sports.yahoo.com/womens-college-basketball/articles/bayern-munich-4-2-barcelona-215802408.html",
           "sumber": "Yahoo Sports"
         },
         {
@@ -85,53 +85,75 @@ window.BERITA_JATIM = {
           "sumber": "Barca Blaugranes"
         },
         {
-          "judul": "Licensable picture: GER, FC Bayern Muenchen Frauen vs. FC Barcelona, UEFA Womans Champions League, Ligaphase, 6. Spieltag, Spielzeit 2026/2027, 16.12.2026",
-          "url": "https://www.reutersconnect.com/item/ger-fc-bayern-muenchen-frauen-vs-fc-barcelona-uefa-womans-champions-league-ligaphase-6-spieltag-spielzeit-20262027-16122026/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVNJUEEwMDBCWENKNDM",
+          "judul": "Preview, Champions League: FC Bayern Women vs. Barcelona",
+          "url": "https://fcbayern.com/frauen/en/news/previews/2026/12/preview-fc-bayern-women-vs.-barcelona-champions-league-md-6",
+          "sumber": "FC Bayern"
+        }
+      ]
+    },
+    {
+      "kata": "as roma wanita vs real madrid femenino",
+      "volume": "200+",
+      "tanggal": "2026-12-16T21:10:00.000Z",
+      "berita": [
+        {
+          "judul": "Traders work on the floor of the NYSE in New York",
+          "url": "https://www.reutersconnect.com/item/traders-work-on-the-floor-of-the-nyse-in-new-york/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMjE5UEFCOTZPTg%3D%3D?utm_medium=rcom-article-media&utm_campaign=rcom-rcp-lead",
+          "sumber": "Reuters Connect"
+        },
+        {
+          "judul": "Licensable picture: UEFA Women's Champions League - Paris St Germain v Juventus",
+          "url": "https://www.reutersconnect.com/item/uefa-womens-champions-league-paris-st-germain-v-juventus/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQ0cxUDNZSUk",
+          "sumber": "Reuters Connect"
+        },
+        {
+          "judul": "Licensable picture: Chilean police detain to criminal organization to stolen copper in Concepcion",
+          "url": "https://www.reutersconnect.com/item/chilean-police-detain-to-criminal-organization-to-stolen-copper-in-concepcion/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMlg4UEFNQkVLSg",
           "sumber": "Reuters Connect"
         }
       ]
     },
     {
-      "kata": "copa del rey",
+      "kata": "piala italia",
       "volume": "200+",
-      "tanggal": "2026-12-16T21:20:00.000Z",
+      "tanggal": "2026-12-16T21:00:00.000Z",
       "berita": [
         {
-          "judul": "Dónde ver en televisión y online el Girona - Alavés y a qué hora es el partido de Copa del Rey hoy",
-          "url": "https://www.abc.es/espana/cataluna/ver-television-online-girona-alaves-hora-partido-copa-rey-20261216050000-nt.html",
-          "sumber": "ABC"
+          "judul": "Napoli Pertaruhkan Nasib Allegri di Coppa Italia",
+          "url": "https://epaper.mediaindonesia.com/detail/napoli-pertaruhkan-nasib-allegri-di-coppa-italia",
+          "sumber": "Epaper Media Indonesia"
         },
         {
-          "judul": "Quique: \"Hay que estar felices, pero nosotros debemos aparcar la euforia\"",
-          "url": "https://www.noticiasdealava.eus/alaves/2026/12/16/quique-hay-felices-debemos-aparcar-11864928.html",
-          "sumber": "Diario de Noticias de Álava"
+          "judul": "Saksikan Napoli vs Fiorentina secara langsung hari ini: tayang di TV dan streaming di mana?",
+          "url": "https://www.goal.com/id/berita/saksikan-napoli-vs-fiorentina-secara-langsung-hari-ini-tayang-di-tv-dan-streaming-di-mana/bltac02348ad21d99f7",
+          "sumber": "Goal.com"
         },
         {
-          "judul": "Aleñá vale unos octavos de Copa",
-          "url": "https://www.marca.com/futbol/copa-rey/cronica/2026/12/16/alena-vale-octavos-copa.html",
-          "sumber": "MARCA"
+          "judul": "Prediksi Napoli vs Fiorentina: Keuntungan Kandang Jadi Modal Partenopei",
+          "url": "https://batampos.jawapos.com/olahraga/2612160045/prediksi-napoli-vs-fiorentina-keuntungan-kandang-jadi-modal-partenopei",
+          "sumber": "Jawa Pos"
         }
       ]
     },
     {
-      "kata": "subuh",
+      "kata": "efl cup",
       "volume": "200+",
-      "tanggal": "2026-12-16T20:30:00.000Z",
+      "tanggal": "2026-12-16T20:40:00.000Z",
       "berita": [
         {
-          "judul": "Jadwal Sholat di Cirebon Hari Ini, Kamis 17 Desember 2026",
-          "url": "https://www.detik.com/jabar/cirebon-raya/d-8800084/jadwal-sholat-di-cirebon-hari-ini-kamis-17-desember-2026",
-          "sumber": "detikcom"
+          "judul": "EFL Cup: Liverpool hit four past Bournemouth to reach semi-finals, while Palace win",
+          "url": "https://www.bbc.com/sport/football/live/cmj4r5ex5r2yt",
+          "sumber": "BBC"
         },
         {
-          "judul": "Jadwal Shalat Palembang 14 Desember 2026 Dari Imsak Hingga Isya",
-          "url": "https://gadget.qoo10.co.id/news/jadwal-shalat-palembang-14-desember-2026-2/",
-          "sumber": "gadget.qoo10.co.id"
+          "judul": "Liverpool v Bournemouth: Carabao Cup quarter-final – live",
+          "url": "https://www.theguardian.com/football/live/2026/dec/16/liverpool-v-bournemouth-carabao-cup-quarter-final-live",
+          "sumber": "The Guardian"
         },
         {
-          "judul": "Jadwal Magrib Jakarta dan Palembang Tercatat 18.04 WIB",
-          "url": "https://www.limapagi.id/jadwal-magrib-jakarta-palembang",
-          "sumber": "Limapagi"
+          "judul": "Team news: Confirmed Liverpool line-up v AFC Bournemouth",
+          "url": "https://www.liverpoolfc.com/news/team-news-confirmed-liverpool-line-up-v-afc-bournemouth",
+          "sumber": "Liverpool FC"
         }
       ]
     },
@@ -146,80 +168,58 @@ window.BERITA_JATIM = {
           "sumber": "ANTARA News Sumbar"
         },
         {
+          "judul": "Jadwal Sholat Padang Rabu 9 Desember 2026: Panduan Ibadah",
+          "url": "https://journalarta.com/news/2026/12/09/jadwal-sholat-padang-rabu-9-desember-2026/",
+          "sumber": "JournalArta"
+        },
+        {
           "judul": "Jadwal sholat wilayah Kota Padang, hari ini Rabu (16/12/2026)",
           "url": "https://sumbar.antaranews.com/berita/795851/jadwal-sholat-wilayah-kota-padang-hari-ini-rabu-16-12-2026",
           "sumber": "ANTARA News Sumbar"
-        },
-        {
-          "judul": "Jadwal sholat wilayah Kota Padang, hari ini Jumat (11/12/2026)",
-          "url": "https://sumbar.antaranews.com/berita/795003/jadwal-sholat-wilayah-kota-padang-hari-ini-jumat-11122026",
-          "sumber": "ANTARA News Sumbar"
         }
       ]
     },
     {
-      "kata": "as roma wanita vs real madrid femenino",
+      "kata": "psv vs vitesse",
       "volume": "100+",
-      "tanggal": "2026-12-16T21:10:00.000Z",
+      "tanggal": "2026-12-16T22:00:00.000Z",
       "berita": [
         {
-          "judul": "Licensable picture: SOCCER - Women's Champions League - AS Roma vs. Real Madrid",
-          "url": "https://www.reutersconnect.com/item/soccer-womens-champions-league-as-roma-vs-real-madrid/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVNJUEEwMDBCWEQzTk4",
-          "sumber": "Reuters Connect"
+          "judul": "PSV Rotates Starting Lineup Against Vitesse in KNVB Cup",
+          "url": "https://cwibc.co.id/en/psv-rotates-lineup-vitesse-cup",
+          "sumber": "cwibc.co.id"
         },
         {
-          "judul": "Matchday 6 | League phase | UEFA Women's Champions League",
-          "url": "https://www.uefa.com/womenschampionsleague/matchday-live/36653--md-6/",
-          "sumber": "UEFA.com"
+          "judul": "Nick Olij is PSV's cup keeper again, Bosz confirms",
+          "url": "https://www.tufutbolero.com/en/news/nick-olij-is-psv-s-cup-keeper-again-bosz-confirms-512afe",
+          "sumber": "Tu Futbolero"
         },
         {
-          "judul": "Roma vs Real Madrid Femenino: Where to watch on TV and live stream",
-          "url": "https://www.goal.com/en/news/watch-roma-vs-real-madrid-femenino-live-today-tv-channel-and-live-stream/blt73a4f52d615f5489",
+          "judul": "Predicted PSV line-up: Bosz chooses between Pepi and Lammers",
+          "url": "https://www.goal.com/en/news/predicted-psv-line-up-bosz-chooses-between-pepi-and-lammers/blt4e1186d2657678a5",
           "sumber": "Goal.com"
         }
       ]
     },
     {
-      "kata": "carabao cup",
+      "kata": "rayo majadahonda vs osasuna",
       "volume": "100+",
-      "tanggal": "2026-12-16T19:50:00.000Z",
+      "tanggal": "2026-12-16T21:30:00.000Z",
       "berita": [
         {
-          "judul": "Cara mendapatkan tiket Liverpool vs Bournemouth: Jadwal Piala Carabao pada Desember, harga tiket, informasi Anfield, dan lainnya",
-          "url": "https://www.goal.com/id/tiket-perjalanan/pertandingan/cara-mendapatkan-tiket-liverpool-vs-bournemouth-jadwal-piala-carabao-pada-desember-harga-tiket-informasi-anfield-dan-lainnya/A~blt46fd50ed35e685e3",
-          "sumber": "Goal.com"
+          "judul": "Debacle defensiva de Osasuna ante un equipo penúltimo en Primera Federación (2-1)",
+          "url": "https://www.naiz.eus/eu/info/noticia/20261216/debacle-defensiva-de-osasuna-ante-un-equipo-penultimo-en-primera-federacion-2-1",
+          "sumber": "naiz:"
         },
         {
-          "judul": "Prediksi Skor Liverpool vs Bournemouth di EFL Cup: The Cherries Buru Hasil Manis di Anfield",
-          "url": "https://pontianakpost.jawapos.com/sepak-bola/2612160006/prediksi-skor-liverpool-vs-bournemouth-di-efl-cup-the-cherries-buru-hasil-manis-di-anfield",
-          "sumber": "Pontianak Post"
+          "judul": "La Copa se pone seria",
+          "url": "https://www.diariodenavarra.es/noticias/deportes/futbol/osasuna/2026/12/16/copa-pone-seria-846007-32.html",
+          "sumber": "Diario de Navarra"
         },
         {
-          "judul": "Van Dijk Masih Absen, Liverpool Kehilangan Kapten di Perempat Final Carabao Cup",
-          "url": "https://www.medcom.id/olahraga/liga-inggris/ybJdx94K-van-dijk-masih-absen-liverpool-kehilangan-kapten-di-perempat-final-carabao-cup",
-          "sumber": "Medcom.id"
-        }
-      ]
-    },
-    {
-      "kata": "gvvv vs feyenoord",
-      "volume": "100+",
-      "tanggal": "2026-12-16T19:20:00.000Z",
-      "berita": [
-        {
-          "judul": "Preview: GVVV vs. Feyenoord - prediction, team news, lineups",
-          "url": "https://www.sportsmole.co.uk/football/gvvv/knvb-beker/preview/gvvv-vs-feyenoord-prediction-team-news-lineups_611192.html",
-          "sumber": "Sports Mole"
-        },
-        {
-          "judul": "Hulshoff: Valente ill and out of Feyenoord's cup tie at GVVV",
-          "url": "https://m.dongqiudi.com/en/news/443618",
-          "sumber": "懂球帝"
-        },
-        {
-          "judul": "Major alert ahead of Feyenoord cup tie as police share deeply concerning information",
-          "url": "https://www.goal.com/en-za/news/major-alert-ahead-of-feyenoord-cup-tie-as-police-share-deeply-concerning-information/blt3256dbb369012650",
-          "sumber": "Goal.com"
+          "judul": "Jagoba Arrasate: “El equipo está convencido de que mañana es un día importante”",
+          "url": "https://www.osasuna.es/ruedaprensa-rayomajadahondaosasuna-jagobaarrasate-copadelrey-previa",
+          "sumber": "Osasuna"
         }
       ]
     }
