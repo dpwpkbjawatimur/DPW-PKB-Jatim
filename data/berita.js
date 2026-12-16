@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-16T04:38:02.765Z",
+  "diperbarui": "2026-12-16T05:34:01.688Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
@@ -1539,6 +1539,24 @@ window.BERITA = {
       "sumber": "Bacasaja.id"
     },
     {
+      "cakupan": "Jatim",
+      "topik": "Kemanusiaan",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "Harian Bhirawa",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZFUxLUhOTkRQaFI5QmFLMlNCQzdXYUUxOHduTkQ5SEVSUDFvUmZQUk9qYWNGYTNhX0hadEg5ZXpGRk1nN09scWU5WEI0Tk1IR2lna3d6YlZHZ1BzT3BDSW53UVNaazAwZkJocnhtSVVSbkN5eFVRdmxwOTVTUWp4ZFpGYnpOSW1iNFhn?oc=5"
+        }
+      ],
+      "dpc": [
+        "gsk"
+      ],
+      "judul": "DPC PKB Gresik Serahkan Bantuan Operasional Rp 30 Juta untuk Sukseskan Konfercab XXI PCNU",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNMDFnVW91WVJUSlV4cG1YZkdFZllkQjBsalgtU25tNUY0bzBqTDdhYVROdjNxS2Q4emkzMjVVcTNVRnNudlVIcUNvSkVPTFZwZmdsMUdhMy1ablRhSFJMLU5TSGVzVmJld0cwaDE2a3hmd0dPNnJWam5IVmlkWnFuaXpzdk9JeHZuSFgwdE1zMzBpeTZjNl9iSDNrc2xmdUk4WVdRNVJMLXdlSDJkSDJGTm1WQWR6d0xGQm4tRzlZMURyMmpsTjdfclNEbmtDM0VJRU5fX2kzRVE0Tng3WTF5dWxGQ0g5ci1vRFREeGx30gHzAUFVX3lxTE9uNE9CbVM3TTQ1SC1idE5lUExOWEoyeG9kdkZsOXAxckN3U1VpLVZsN3ZITFU1Wlg4SE5wSENDTjRleTdhb3hnbVQ4eTBOMDBaY00xanZJbzlDQ2dSbjYyT2FLNEk2WWx3SFFaczZrb1ZtWFNhTGwxOUpFMWp1UWh3TmpjeC1SVDktbk0xTF9wVC1EWFdtbkhXZUVnZlliaGxMYzhiWlVFVHVtS1FJOXgwLWZUekVmZS0zWkpHcDdfbkNUVFprWS1zc3RkcHo0b1dPOThrdzFpQVZlaWl0YWtCX0J4WkYzVnJKTlp5eEo3TVVOSQ?oc=5",
+      "tanggal": "2026-12-10T07:02:58.000Z",
+      "sumber": "Radar Gresik"
+    },
+    {
       "cakupan": "Luar Jatim",
       "topik": "Politik",
       "ringkasan": "",
@@ -1689,32 +1707,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPLUhzVmYxUHpMZ25ybENpcldSd285UGZNNEs1ZVVkWnBvTGRSZ20zOV9YcDYxMnZ2anRWZWxYc2pXUmNLbnJIaW5nRGRYQzNTLUNsc1VyM2VOaFdnLTljTHphdF9ZUndTb1dRMUVCS1pxR2loXzY1QkUzZkdvcW5LdzRJOEg2YVRPdWdyVzV4MDFBRVFuck96QlUzQTh4NF9XekNEUnVwUDR6YkJxMXpHcUZSQUsyM0pPbl9jMC1zZFpYamtDS3psbDNmY2FWVURjYllqSm1ZVHNwQ1pYTno2c2pqVUVhSWRfS1pZSTI2MjdKZENBVVhwbXk1UnJhbUlsQzE4?oc=5",
       "tanggal": "2026-12-09T06:49:07.000Z",
       "sumber": "Medinaslampungnews"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Radar Gresik",
-          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNMDFnVW91WVJUSlV4cG1YZkdFZllkQjBsalgtU25tNUY0bzBqTDdhYVROdjNxS2Q4emkzMjVVcTNVRnNudlVIcUNvSkVPTFZwZmdsMUdhMy1ablRhSFJMLU5TSGVzVmJld0cwaDE2a3hmd0dPNnJWam5IVmlkWnFuaXpzdk9JeHZuSFgwdE1zMzBpeTZjNl9iSDNrc2xmdUk4WVdRNVJMLXdlSDJkSDJGTm1WQWR6d0xGQm4tRzlZMURyMmpsTjdfclNEbmtDM0VJRU5fX2kzRVE0Tng3WTF5dWxGQ0g5ci1vRFREeGx30gHzAUFVX3lxTE9uNE9CbVM3TTQ1SC1idE5lUExOWEoyeG9kdkZsOXAxckN3U1VpLVZsN3ZITFU1Wlg4SE5wSENDTjRleTdhb3hnbVQ4eTBOMDBaY00xanZJbzlDQ2dSbjYyT2FLNEk2WWx3SFFaczZrb1ZtWFNhTGwxOUpFMWp1UWh3TmpjeC1SVDktbk0xTF9wVC1EWFdtbkhXZUVnZlliaGxMYzhiWlVFVHVtS1FJOXgwLWZUekVmZS0zWkpHcDdfbkNUVFprWS1zc3RkcHo0b1dPOThrdzFpQVZlaWl0YWtCX0J4WkYzVnJKTlp5eEo3TVVOSQ?oc=5"
-        },
-        {
-          "sumber": "Beritautama.co",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOVVlfYUNtSGhRYklISGhYT2VYcVMteWhVbXdCeDZGSXZnY3I5Yl9DNVlxLVNJSWZlQ3BvNDdwYk9VZkhQa0FwelhmN19lVXBrT3l3TkdlY1FYRUQzQ3RxMFdoV1JxNGo3TnBla2FOUmFhQmc3QlhLMGVsMTQxUWVoYXVLbW5aRWvSAYwBQVVfeXFMUERXRGE3V2ZyZG5iVWFmeU03cy1LdVZaWGd1VEFIWTh1M19MSThIX2Rvd1pELWI4Y3F5Zk9MY0NvcU9ZT2ROUG5KTVZTdzV2LUhiS3VxRXBnWVdxb3pfYjU5RGNrTGZScWE3c2RVVkMybTd6WTlwX0h5X3RiR2R0M1NsR29RblI5dGlYOHc?oc=5"
-        },
-        {
-          "sumber": "Harian Bhirawa",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZFUxLUhOTkRQaFI5QmFLMlNCQzdXYUUxOHduTkQ5SEVSUDFvUmZQUk9qYWNGYTNhX0hadEg5ZXpGRk1nN09scWU5WEI0Tk1IR2lna3d6YlZHZ1BzT3BDSW53UVNaazAwZkJocnhtSVVSbkN5eFVRdmxwOTVTUWp4ZFpGYnpOSW1iNFhn?oc=5"
-        }
-      ],
-      "dpc": [
-        "gsk"
-      ],
-      "judul": "PKB Gresik Bantu Rp30 Juta untuk Sukseskan Konfercab XXI PCNU",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOdkJyX3FIc0xXRDJ0TTZ5cEs3anJVbXppbmRJZk04al9uelhvMDFCWkI0Umh4TzVUV1p6TElXZzJkRlNMdTBuTlpnQ0d4b0FfNjlRT0p1TXZwS2I5cWt1ZjVNZ21xSW42NkNJc3ljUE5VX3FyOXRWdkJjcGd3eXNnVlk4c3VGYW9wdTNKdnhfZ1lvWjQ?oc=5",
-      "tanggal": "2026-12-09T05:18:40.000Z",
-      "sumber": "Gresik Satu"
     }
   ]
 };
