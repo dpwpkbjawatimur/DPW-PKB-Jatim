@@ -1,77 +1,11 @@
 // Ditulis otomatis oleh scripts/update-berita-jatim.mjs.
 window.BERITA_JATIM = {
-  "diperbarui": "2026-12-16T20:32:09.048Z",
+  "diperbarui": "2026-12-16T21:31:12.788Z",
   "metode": "Google News RSS + Google Trends (Jawa Timur) otomatis",
   "tren": [
     {
-      "kata": "liverpool vs bournemouth",
-      "volume": "1000+",
-      "tanggal": "2026-12-16T19:10:00.000Z",
-      "berita": [
-        {
-          "judul": "Cara mendapatkan tiket Liverpool vs Bournemouth: Jadwal Piala Carabao pada Desember, harga tiket, informasi Anfield, dan lainnya",
-          "url": "https://www.goal.com/id/tiket-perjalanan/pertandingan/cara-mendapatkan-tiket-liverpool-vs-bournemouth-jadwal-piala-carabao-pada-desember-harga-tiket-informasi-anfield-dan-lainnya/A~blt46fd50ed35e685e3",
-          "sumber": "Goal.com"
-        },
-        {
-          "judul": "Prediksi Skor Liverpool vs Bournemouth di EFL Cup: The Cherries Buru Hasil Manis di Anfield",
-          "url": "https://pontianakpost.jawapos.com/sepak-bola/2612160006/prediksi-skor-liverpool-vs-bournemouth-di-efl-cup-the-cherries-buru-hasil-manis-di-anfield",
-          "sumber": "Pontianak Post"
-        },
-        {
-          "judul": "Jadwal Lengkap 8 Besar EFL Cup: Liverpool vs Bournemouth, Fleetwood Beri Kejutan?",
-          "url": "https://www.metrotvnews.com/read/KRXCzgLl-jadwal-lengkap-8-besar-efl-cup-liverpool-vs-bournemouth-fleetwood-beri-kejutan",
-          "sumber": "MetroTVNews.com"
-        }
-      ]
-    },
-    {
-      "kata": "arosa vs atlético madrid",
-      "volume": "500+",
-      "tanggal": "2026-12-16T20:10:00.000Z",
-      "berita": [
-        {
-          "judul": "El Atlético viaja a Galicia sin Grimaldo, Julián Alvarez, Sorloth, Lookman y Baena",
-          "url": "https://www.marca.com/futbol/atletico/2026/12/16/atletico-viaja-galicia-grimaldo-julian-alvarez-sorloth-lookman-baena.html",
-          "sumber": "MARCA"
-        },
-        {
-          "judul": "Simeone alinea un once con rotaciones condicionado por las bajas",
-          "url": "https://www.infobae.com/espana/agencias/2026/12/16/simeone-alinea-un-once-con-rotaciones-condicionado-por-las-bajas/",
-          "sumber": "Infobae"
-        },
-        {
-          "judul": "Descubre las alineaciones titulares del Arosa-Atlético de Madrid",
-          "url": "https://www.atleticodemadrid.com/noticias/descubre-las-alineaciones-titulares-del-arosa-atletico-de-madrid",
-          "sumber": "Página oficial del Atlético de Madrid"
-        }
-      ]
-    },
-    {
-      "kata": "crystal palace vs sunderland",
-      "volume": "500+",
-      "tanggal": "2026-12-16T18:50:00.000Z",
-      "berita": [
-        {
-          "judul": "Prediksi Skor Crystal Palace vs Sunderland di EFL Cup: The Eagles Terbang Usai Tumbangkan Red Devil",
-          "url": "https://pontianakpost.jawapos.com/sepak-bola/2612160007/prediksi-skor-crystal-palace-vs-sunderland-di-efl-cup-the-eagles-terbang-usai-tumbangkan-red-devil",
-          "sumber": "Pontianak Post"
-        },
-        {
-          "judul": "Chelsea Hadapi Aston Villa pada Pekan Ke-16 Liga Inggris",
-          "url": "https://bsinews.id/jadwal-liga-inggris-pekan-enam-belas",
-          "sumber": "bsinews.id"
-        },
-        {
-          "judul": "Cara membeli tiket Sunderland vs Crystal Palace: Harga Liga Primer, informasi pertandingan, penjualan menit terakhir, dan lainnya",
-          "url": "https://www.goal.com/id/tiket-perjalanan/pertandingan/cara-membeli-tiket-sunderland-vs-crystal-palace-harga-liga-primer-informasi-pertandingan-penjualan-menit-terakhir-dan-lainnya/A~blt181e5cd2d07b009a",
-          "sumber": "Goal.com"
-        }
-      ]
-    },
-    {
       "kata": "niat puasa qadha ramadhan",
-      "volume": "200+",
+      "volume": "1000+",
       "tanggal": "2026-12-16T20:20:00.000Z",
       "berita": [
         {
@@ -92,30 +26,52 @@ window.BERITA_JATIM = {
       ]
     },
     {
-      "kata": "napoli vs fiorentina",
-      "volume": "200+",
+      "kata": "arosa vs atlético madrid",
+      "volume": "1000+",
       "tanggal": "2026-12-16T20:10:00.000Z",
       "berita": [
         {
-          "judul": "LIVE Coppa Italia - Alle 21 Napoli-Fiorentina, le ufficiali: Allegri rilancia Lucca, Vanoli con Beto",
+          "judul": "Con gol de Cuti, el Atlético de Madrid está avanzando en la Copa del Rey :: Olé - ole.com.ar",
+          "url": "https://www.ole.com.ar/futbol-internacional/espana/arosa-vs-atletico-madrid-vivo-copa-rey-cuti-romero-titular_0_0WDYfk7zaM.html",
+          "sumber": "Olé"
+        },
+        {
+          "judul": "Colapso en A Lomba: Aficionados con entrada no pueden acceder al recinto por exceso de aforo",
+          "url": "https://www.farodevigo.es/arousa/2026/12/16/colapso-lomba-aficionados-entrada-acceder-137574208.html",
+          "sumber": "Faro de Vigo"
+        },
+        {
+          "judul": "Carmen, presidenta de la Peña Atlética de Alemania, denuncia que hay centenares de aficionados que no pueden entrar a ver el Arosa-Atlético, a pesar de tener entrada: \"Es un escándalo, una vergüenza\"",
+          "url": "https://www.cope.es/programas/tiempo-de-juego/audios/carmen-presidenta-pena-atletica-alemania-denuncia-hay-centenares-aficionados-no-entrar-ver-arosa-atletico-pesar-entrada-escandalo-vergueenza-20261216_3495333.html",
+          "sumber": "COPE"
+        }
+      ]
+    },
+    {
+      "kata": "napoli vs fiorentina",
+      "volume": "500+",
+      "tanggal": "2026-12-16T20:10:00.000Z",
+      "berita": [
+        {
+          "judul": "LIVE Napoli-Fiorentina 0-1: ancora super De Gea su Alisson",
           "url": "https://www.gazzetta.it/Calcio/Serie-A/Napoli/16-12-2026/napoli-fiorentina-live-risultato-e-gol-in-diretta-coppa-italia.shtml",
           "sumber": "La Gazzetta dello Sport"
         },
         {
-          "judul": "Coppa Italia: Vanoli: \"Teniamo molto alla Coppa Italia\" Video",
-          "url": "https://mediasetinfinity.mediaset.it/video/coppaitalia/vanoli-teniamo-molto-alla-coppa-italia_F313474502029C03",
-          "sumber": "Mediaset Infinity"
+          "judul": "Rafa Marin a Mediaset: “Non ci spieghiamo perché stiamo faticando”",
+          "url": "https://pianetanapoli.it/rafa-marin-a-mediaset-non-ci-spieghiamo-perche-stiamo-faticando/",
+          "sumber": "Pianeta Napoli"
         },
         {
-          "judul": "Le scelte di Allegri per la sfida contro la Viola",
-          "url": "https://pianetanapoli.it/le-scelte-di-allegri-per-la-sfida-contro-la-viola/",
-          "sumber": "Pianeta Napoli"
+          "judul": "Rigore revocato contro il Napoli e calcio d'angolo negato alla Fiorentina, Beto e Vanoli ammoniti: caos in Coppa Italia",
+          "url": "https://www.corrieredellosport.it/foto/calcio/coppa-italia/2026/12/16-153350209/rigore_revocato_contro_il_napoli_e_calcio_d_angolo_negato_alla_fiorentina_beto_e_vanoli_ammoniti_caos_in_coppa_italia",
+          "sumber": "Corriere dello Sport"
         }
       ]
     },
     {
       "kata": "fc bayern münchen vs fc barcelona femení",
-      "volume": "200+",
+      "volume": "500+",
       "tanggal": "2026-12-16T20:00:00.000Z",
       "berita": [
         {
@@ -130,74 +86,118 @@ window.BERITA_JATIM = {
         },
         {
           "judul": "Licensable picture: GER, FC Bayern Muenchen Frauen vs. FC Barcelona, UEFA Womans Champions League, Ligaphase, 6. Spieltag, Spielzeit 2026/2027, 16.12.2026",
-          "url": "https://www.reutersconnect.com/item/ger-fc-bayern-muenchen-frauen-vs-fc-barcelona-uefa-womans-champions-league-ligaphase-6-spieltag-spielzeit-20262027-16122026/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVNJUEEwMDBCV1hVN1o",
+          "url": "https://www.reutersconnect.com/item/ger-fc-bayern-muenchen-frauen-vs-fc-barcelona-uefa-womans-champions-league-ligaphase-6-spieltag-spielzeit-20262027-16122026/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVNJUEEwMDBCWENKNDM",
           "sumber": "Reuters Connect"
         }
       ]
     },
     {
-      "kata": "reus fcr vs real sociedad",
+      "kata": "copa del rey",
       "volume": "200+",
-      "tanggal": "2026-12-16T18:40:00.000Z",
+      "tanggal": "2026-12-16T21:20:00.000Z",
       "berita": [
         {
-          "judul": "Reus FCR vs. Real Sociedad (Dec 16, 2026) Live Score",
-          "url": "https://www.espn.com/soccer/match/_/gameId/401938082/real-sociedad-reus-fc-reddis",
-          "sumber": "ESPN"
+          "judul": "Dónde ver en televisión y online el Girona - Alavés y a qué hora es el partido de Copa del Rey hoy",
+          "url": "https://www.abc.es/espana/cataluna/ver-television-online-girona-alaves-hora-partido-copa-rey-20261216050000-nt.html",
+          "sumber": "ABC"
         },
         {
-          "judul": "Why Stephen A. sees Rams as a bigger disappointment than the Cowboys",
-          "url": "https://www.espn.com.au/video/clip/_/id/50799946/why-stephen-sees-rams-bigger-disappointment-cowboys",
-          "sumber": "ESPN"
+          "judul": "Quique: \"Hay que estar felices, pero nosotros debemos aparcar la euforia\"",
+          "url": "https://www.noticiasdealava.eus/alaves/2026/12/16/quique-hay-felices-debemos-aparcar-11864928.html",
+          "sumber": "Diario de Noticias de Álava"
         },
         {
-          "judul": "Castellón vs. Albacete (16 Dec, 2026) Team Stats",
-          "url": "https://www.espn.co.uk/football/team-stats/_/gameId/401938088/league/esp.copa_del_rey",
-          "sumber": "ESPN"
+          "judul": "Aleñá vale unos octavos de Copa",
+          "url": "https://www.marca.com/futbol/copa-rey/cronica/2026/12/16/alena-vale-octavos-copa.html",
+          "sumber": "MARCA"
         }
       ]
     },
     {
-      "kata": "real sociedad",
+      "kata": "subuh",
       "volume": "200+",
-      "tanggal": "2026-12-16T18:40:00.000Z",
+      "tanggal": "2026-12-16T20:30:00.000Z",
       "berita": [
         {
-          "judul": "Preview: Reddis vs Real Sociedad - prediction, team news, lineups",
-          "url": "https://www.sportsmole.co.uk/football/real-sociedad/copa-del-rey/preview/reddis-vs-real-sociedad-prediction-team-news-lineups_611206.html",
-          "sumber": "Sports Mole"
+          "judul": "Jadwal Sholat di Cirebon Hari Ini, Kamis 17 Desember 2026",
+          "url": "https://www.detik.com/jabar/cirebon-raya/d-8800084/jadwal-sholat-di-cirebon-hari-ini-kamis-17-desember-2026",
+          "sumber": "detikcom"
         },
         {
-          "judul": "Real Sociedad's opponents combine football with their day jobs",
-          "url": "https://www.idman.biz/en/news/world-football/172113",
-          "sumber": "İdman.Biz"
-        },
-        {
-          "judul": "🚨 Reus v Real Sociedad: the line-ups for the Copa del Rey last 32",
-          "url": "https://onefootball.com/en/news/reus-v-real-sociedad-the-line-ups-for-the-copa-del-rey-last-32-43973010",
-          "sumber": "OneFootball"
-        }
-      ]
-    },
-    {
-      "kata": "girona vs alavés",
-      "volume": "200+",
-      "tanggal": "2026-12-16T18:20:00.000Z",
-      "berita": [
-        {
-          "judul": "Prediksi Skor Girona vs Alaves: El Glorioso Diunggulkan Menang, Toni Martinez Jadi Andalan",
-          "url": "https://www.jawapos.com/sepak-bola-dunia/2612160388/prediksi-skor-girona-vs-alaves-el-glorioso-diunggulkan-menang-toni-martinez-jadi-andalan?page=all",
-          "sumber": "Jawa Pos"
-        },
-        {
-          "judul": "Carles Aleñá Cetak Dua Gol di Sekitar Jeda, Alavés Kunci Tiket 16 Besar Copa del Rey",
-          "url": "https://gadget.qoo10.co.id/berita-utama/carles-alena-dua-gol-alaves-di-montilivi-copa-del-rey/",
+          "judul": "Jadwal Shalat Palembang 14 Desember 2026 Dari Imsak Hingga Isya",
+          "url": "https://gadget.qoo10.co.id/news/jadwal-shalat-palembang-14-desember-2026-2/",
           "sumber": "gadget.qoo10.co.id"
         },
         {
-          "judul": "Girona FC Siapkan Rotasi Pemain Hadapi Deportivo Alavés",
-          "url": "https://bsinews.id/girona-siapkan-rotasi-alaves",
-          "sumber": "bsinews.id"
+          "judul": "Jadwal Magrib Jakarta dan Palembang Tercatat 18.04 WIB",
+          "url": "https://www.limapagi.id/jadwal-magrib-jakarta-palembang",
+          "sumber": "Limapagi"
+        }
+      ]
+    },
+    {
+      "kata": "jadwal sholat",
+      "volume": "200+",
+      "tanggal": "2026-12-16T20:30:00.000Z",
+      "berita": [
+        {
+          "judul": "Jadwal sholat wilayah Kota Padang, hari ini Kamis (17/12/2026)",
+          "url": "https://sumbar.antaranews.com/berita/795995/jadwal-sholat-wilayah-kota-padang-hari-ini-kamis-17-12-2026",
+          "sumber": "ANTARA News Sumbar"
+        },
+        {
+          "judul": "Jadwal sholat wilayah Kota Padang, hari ini Rabu (16/12/2026)",
+          "url": "https://sumbar.antaranews.com/berita/795851/jadwal-sholat-wilayah-kota-padang-hari-ini-rabu-16-12-2026",
+          "sumber": "ANTARA News Sumbar"
+        },
+        {
+          "judul": "Jadwal sholat wilayah Kota Padang, hari ini Jumat (11/12/2026)",
+          "url": "https://sumbar.antaranews.com/berita/795003/jadwal-sholat-wilayah-kota-padang-hari-ini-jumat-11122026",
+          "sumber": "ANTARA News Sumbar"
+        }
+      ]
+    },
+    {
+      "kata": "as roma wanita vs real madrid femenino",
+      "volume": "100+",
+      "tanggal": "2026-12-16T21:10:00.000Z",
+      "berita": [
+        {
+          "judul": "Licensable picture: SOCCER - Women's Champions League - AS Roma vs. Real Madrid",
+          "url": "https://www.reutersconnect.com/item/soccer-womens-champions-league-as-roma-vs-real-madrid/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVNJUEEwMDBCWEQzTk4",
+          "sumber": "Reuters Connect"
+        },
+        {
+          "judul": "Matchday 6 | League phase | UEFA Women's Champions League",
+          "url": "https://www.uefa.com/womenschampionsleague/matchday-live/36653--md-6/",
+          "sumber": "UEFA.com"
+        },
+        {
+          "judul": "Roma vs Real Madrid Femenino: Where to watch on TV and live stream",
+          "url": "https://www.goal.com/en/news/watch-roma-vs-real-madrid-femenino-live-today-tv-channel-and-live-stream/blt73a4f52d615f5489",
+          "sumber": "Goal.com"
+        }
+      ]
+    },
+    {
+      "kata": "carabao cup",
+      "volume": "100+",
+      "tanggal": "2026-12-16T19:50:00.000Z",
+      "berita": [
+        {
+          "judul": "Cara mendapatkan tiket Liverpool vs Bournemouth: Jadwal Piala Carabao pada Desember, harga tiket, informasi Anfield, dan lainnya",
+          "url": "https://www.goal.com/id/tiket-perjalanan/pertandingan/cara-mendapatkan-tiket-liverpool-vs-bournemouth-jadwal-piala-carabao-pada-desember-harga-tiket-informasi-anfield-dan-lainnya/A~blt46fd50ed35e685e3",
+          "sumber": "Goal.com"
+        },
+        {
+          "judul": "Prediksi Skor Liverpool vs Bournemouth di EFL Cup: The Cherries Buru Hasil Manis di Anfield",
+          "url": "https://pontianakpost.jawapos.com/sepak-bola/2612160006/prediksi-skor-liverpool-vs-bournemouth-di-efl-cup-the-cherries-buru-hasil-manis-di-anfield",
+          "sumber": "Pontianak Post"
+        },
+        {
+          "judul": "Van Dijk Masih Absen, Liverpool Kehilangan Kapten di Perempat Final Carabao Cup",
+          "url": "https://www.medcom.id/olahraga/liga-inggris/ybJdx94K-van-dijk-masih-absen-liverpool-kehilangan-kapten-di-perempat-final-carabao-cup",
+          "sumber": "Medcom.id"
         }
       ]
     },
@@ -212,14 +212,14 @@ window.BERITA_JATIM = {
           "sumber": "Sports Mole"
         },
         {
-          "judul": "Luciano Valente out sick for Feyenoord, not punished",
-          "url": "https://www.tufutbolero.com/en/news/luciano-valente-out-sick-for-feyenoord-not-punished-aeb42e",
-          "sumber": "Tu Futbolero"
+          "judul": "Hulshoff: Valente ill and out of Feyenoord's cup tie at GVVV",
+          "url": "https://m.dongqiudi.com/en/news/443618",
+          "sumber": "懂球帝"
         },
         {
-          "judul": "KNVB Beker News: GVVV vs Feyenoord Confirmed Line-ups",
-          "url": "https://footballpredictions.net/feyenoord-v-gvvv-team-news-confirmed-lineups",
-          "sumber": "FootballPredictions.NET"
+          "judul": "Major alert ahead of Feyenoord cup tie as police share deeply concerning information",
+          "url": "https://www.goal.com/en-za/news/major-alert-ahead-of-feyenoord-cup-tie-as-police-share-deeply-concerning-information/blt3256dbb369012650",
+          "sumber": "Goal.com"
         }
       ]
     }
@@ -676,6 +676,10 @@ window.BERITA_JATIM = {
         {
           "sumber": "Warta Garut",
           "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5JaTdXbFFYeHk4YzhITmpjTHNSQXJBMmt4Tzk0RVpHQ0UzaHVOaTBxQWE0czZHQ0VCcWtGN0tpUjMyLV94VloyR0tJMlRjdFU0MjRIUXNxVnVhVFBKTkp6V0hweUMwZnhKa3ZyRUpRbS14TW1OWXlYWmxB?oc=5"
+        },
+        {
+          "sumber": "Ngopibareng.id",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQXNVTmFsRDU3Rm11VzRmUGFFWThzaGlHeS1CTnhmbEZrRk4xcTdUNlR5azc1Z1h3dkhKcTA2YjFuYTBHTnNNSXNuaGRhd1NtdVNyQWtfWnF4VEEzQmpIakpDS0hGNS13V01UZDRVM1NVZDJBOVFYUEk2SG1URTBranZYekpuTVpqYmI3OVFrSVJPcXNjTWtRTENiUVp5b0ZTRzVSVFdZLU4wRGpFQkE?oc=5"
         }
       ],
       "dpc": [],
@@ -1508,6 +1512,73 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
+      "topik": "Olahraga",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "شبكة تواصل الإخبارية",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE13bVNSbUN5cmhXTWdhbXhJSU5QazJSblpPVjZ1ZXdCdVlPeEZacmVISVJFRTl2VVc1bTdHeG1lUWtWMVRvUEpvaWUyd2h1YXdoWWpB?oc=5"
+        },
+        {
+          "sumber": "Howl.Link",
+          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9NdXJyaGc0UERqTURFbDVKZ1p5ejhmS25OeUtLd09ERmdCcU1zRWJtaWU3bnp0clJ0eld3?oc=5"
+        },
+        {
+          "sumber": "Kompas.com",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOeloyLUdfRkhFelFpZWNQa3IzZlhjVTVpdEVfZEFVU2FWYzR4TkdrUTkxN2VrTlRHUmRRbl9qcEtRdzJCVzVzeGFZd1ItMUpkOHNFZzRZZjd1NmFaNE1pY2Z6a3cwQkQwNmk0Z0VtZHJBYWl4a0ttMDBpNjFjcmIzaFg4Y1JvSXdpNnhCbWNaRFZMb2hrbk9WYUFjRlc4THFmNXNWREhua0FYWUdYZkEzR3FfWjViMk4xd0JhR1MzeWIzRE53SGhKV005bi1IdEdHcXc?oc=5"
+        },
+        {
+          "sumber": "Nusa Daily",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPd1V5WFBWVEJ3SF9RM1RlRWV0eDhLaVdadjFsZGpteWtxOFg2Mm93MFNiMEwzNnRaU2JnWEplYmFkRTBmTUx1NnlldTIwb2RPbU5RNEFYNDBVcmN4SEpweG1WZWUwenRJc0pvc3dXeUdpRFZIcmJScnF6MlpjZGVIOHIzWWI5N1psdlE?oc=5"
+        },
+        {
+          "sumber": "Persija.id",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVEU1TmVJLWY2cGNTVWlmOVpHLXJ6VzU0OWZqYzYyOUt2djZwUHNyMDJZV0cxR2gwdTlPc3ZWTTJRdDRXVDdPYllOWDhub2RSeFhMWldzZ2dHdElGbng4MXpPLXpDckdlMnZYQ3dPLTVoelFJTTJja1EtWEF3NG5FMzhBMmY1WC1fZDdXVHUtd28yNUFPNFEzUQ?oc=5"
+        }
+      ],
+      "dpc": [],
+      "judul": "Persija vs Madura United: Tekad Macan Kemayoran, Jaga Rekor Sempurna di Kandang Sendiri",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdEM2cGladjBpX1FGM3lfZUhXSHpoLUEzMVpqSmJjUFQ5dU1IdFpkWEwzSzYwbGE1bFhPamZyTVlTNXlkVDVicnUwclZKR2ExS1hCMnJQUXF0V2ROOU5INnl1VFRqSVRqSnBSZWlwdW1HWVJVaVJITnJ2T19BNjd4VFFDcGdkTG9VRGZGb3ZEQkt4eVZob1FqR1VVcEpsZDVZdXhoRE0zWjZEVFBvcTlUc0pTbDlvMUJIUzFfVjJ5Uy3SAbwBQVVfeXFMTmtwcFRDTmx6RlU4eFkwVWNxNTZYLWR0UldtRHJISlBCU1FhYkpZbVpoRlVoekxaaE9UT1RLRVZRQlV2RU90UllSekVYTWVpTjJoa2dmYVU4VkoxYThvU2I3LU1vZHNWMFp0aXBKWlhzQVJIZF9xTjJ4MGJ2S3BSZTNDSWVWMENmM3ota1doZXBkLWJQRWFzYmFjMWtKZTlzZ3d3LUFTV2puUEw4b2lmS3RXYzlzSWJEem4tbkw?oc=5",
+      "tanggal": "2026-12-16T00:16:45.000Z",
+      "sumber": "Kalamanthana",
+      "hot": false
+    },
+    {
+      "topik": "Umum",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "CNN Indonesia",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNOEhmTkRCbXMwT1pRcm9iSHB1czBERVd2SGhjT3lmUWJzWnd5bFFjT2kwa29NbnZuTExBSmk2WmIwdWVLTjQzUGxnbDZYUk54T1lUUGRUT2NYLUZxN0NBWmdLNjhmaWtFU3VPdTY3S00xLW56T0pTTlVwLUsxYmhOaUc3R1hvTFVqclEtY0tCZGNBZVJHcnlNZDlwdFQzRUVtYlVHWHpsLV9XUENqQ1Jka1NSMmJyQnfSAbwBQVVfeXFMTS1rVDd3N21RZTF1ZzVSeXlrSTdpSnBFQ0dyMDh5cS1idFJrYTUtd1Z2YzBGV2x2RnBRcVdLSWtwOUlpYmhHbmw4T0M4dkx3Qm9nODBIQmZyNllnRHhWU0R5TG00aDdvZ1pLUG04b3NvWWF2REttZVJRX0VKQk1kUjVRakxiWi16YW1tZ05MZ2xEbDlSM3VwTGpvSlhJNXVSQnhFLUYxTW1WdVJ3Ym01Mmc4ZjVCNFluMWdzN1A?oc=5"
+        },
+        {
+          "sumber": "Kompas.com",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPREtUcnJjSzIyV2JzUWloRzl3cU9EbkVhZjMxYnI4TnY1UkJnUU5mVU9pNnpqTnpJWGZXMS0yQkZfcFdpZjU0Yjh6MURNbXliUExRWXBMNkZBZDBueHdQMVRSaFhqZUZlZVZQYXNVdVZKenloeXRtWDFoSThNUVQ2ODdpajlLS01OanBNN05JQ3J5TU5uc1o1ckRCMHhTbmVvOXk4LThRaHBmbUs5LUFjNlVpT0I1Z2l0MkU5Rk5fZkhHNEppYjBZUUF2V1Rwbm92aUk0?oc=5"
+        },
+        {
+          "sumber": "Bisnis.com - Surabaya",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNOXd1Yks0YXp4SmFMY0l3RnVjbXlVdDRLQ25hRmhqS0g1SEE2UjNnR0tDbEFiLUY4OVh4QTF2XzJOeFg3ZnhvWjRhQ2hqTzdXX2lJbmFmTDRGUGxWR0FaU25PWWpRZUFXWVQzdkNtaUdIUE9HaTh1Q3c0MGtSdV9HY2VhLUpmaTdwM1lWelp5R0pFQl9BWVJEWnN5LXJueVVlVHNuaXZHNnN6WGJwVHptTFM2WmtFM2hIbUp0OQ?oc=5"
+        },
+        {
+          "sumber": "Validnews",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNQk5VVGJ2S21oOTJCQUxVNnZKaDN6Qkt2SndlekY5RXlCbnJ6TkZDOXNaXzZhaU0xWExuREp3Y3l2M3FudHZ6d2pZQV9Ca2p2SXBVMHduVGJwa29GenVtc24yZ0J0UzJsaWoyMXFIQzdDWnRzNElwMzRLcWNUODlRNzJtVVFIWnI3b2ktSldLdDhCSnNMaUp3eGFsejJsM1AzZG5Pd1g5bw?oc=5"
+        },
+        {
+          "sumber": "malutpost.id",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5zMmRHdmFoZklMVlhJUmp5R25aNjVqaGNnaTByXzJoQm0tUmZaOHZxNGZlMFJqVDVfYWVwQjN4LTlOUDRhUHRfUHF4dmlxZnVPTXNEeWdPZjhjQnM3VFIyaGF2bWppOFM4U1JBRU01MmtmRHpo?oc=5"
+        }
+      ],
+      "dpc": [
+        "mlg-k",
+        "mlg"
+      ],
+      "judul": "Publik Resah Kala Sidang Kasus Silva di Malang Digelar Tertutup",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTzBzdEJ1Sl80RlBtb0NmeV9DNmFoendZTV9RRm5VczJVZjdocjRISEVMRXVYdmZnYTFhLXJtSU9WRTBMV3RWMzR6QUNuX3lfVi10ckk2Nm5vcUZTZ2VYa2dZQnFLYjRYOFJ6ZWRIb1kzRmtNQmNCYzBZSGU5OVJWSExzZnItQno1TWd3cmJBLXkwbmN0aDBLNg?oc=5",
+      "tanggal": "2026-12-14T07:26:02.000Z",
+      "sumber": "Kompas.id",
+      "hot": false
+    },
+    {
       "topik": "Pemerintahan",
       "ringkasan": "",
       "lain": [
@@ -1996,34 +2067,6 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
-      "topik": "Olahraga",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "شبكة تواصل الإخبارية",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE13bVNSbUN5cmhXTWdhbXhJSU5QazJSblpPVjZ1ZXdCdVlPeEZacmVISVJFRTl2VVc1bTdHeG1lUWtWMVRvUEpvaWUyd2h1YXdoWWpB?oc=5"
-        },
-        {
-          "sumber": "Howl.Link",
-          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9NdXJyaGc0UERqTURFbDVKZ1p5ejhmS25OeUtLd09ERmdCcU1zRWJtaWU3bnp0clJ0eld3?oc=5"
-        },
-        {
-          "sumber": "Kompas.com",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOeloyLUdfRkhFelFpZWNQa3IzZlhjVTVpdEVfZEFVU2FWYzR4TkdrUTkxN2VrTlRHUmRRbl9qcEtRdzJCVzVzeGFZd1ItMUpkOHNFZzRZZjd1NmFaNE1pY2Z6a3cwQkQwNmk0Z0VtZHJBYWl4a0ttMDBpNjFjcmIzaFg4Y1JvSXdpNnhCbWNaRFZMb2hrbk9WYUFjRlc4THFmNXNWREhua0FYWUdYZkEzR3FfWjViMk4xd0JhR1MzeWIzRE53SGhKV005bi1IdEdHcXc?oc=5"
-        },
-        {
-          "sumber": "Nusa Daily",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPd1V5WFBWVEJ3SF9RM1RlRWV0eDhLaVdadjFsZGpteWtxOFg2Mm93MFNiMEwzNnRaU2JnWEplYmFkRTBmTUx1NnlldTIwb2RPbU5RNEFYNDBVcmN4SEpweG1WZWUwenRJc0pvc3dXeUdpRFZIcmJScnF6MlpjZGVIOHIzWWI5N1psdlE?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "Persija vs Madura United: Tekad Macan Kemayoran, Jaga Rekor Sempurna di Kandang Sendiri",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdEM2cGladjBpX1FGM3lfZUhXSHpoLUEzMVpqSmJjUFQ5dU1IdFpkWEwzSzYwbGE1bFhPamZyTVlTNXlkVDVicnUwclZKR2ExS1hCMnJQUXF0V2ROOU5INnl1VFRqSVRqSnBSZWlwdW1HWVJVaVJITnJ2T19BNjd4VFFDcGdkTG9VRGZGb3ZEQkt4eVZob1FqR1VVcEpsZDVZdXhoRE0zWjZEVFBvcTlUc0pTbDlvMUJIUzFfVjJ5Uy3SAbwBQVVfeXFMTmtwcFRDTmx6RlU4eFkwVWNxNTZYLWR0UldtRHJISlBCU1FhYkpZbVpoRlVoekxaaE9UT1RLRVZRQlV2RU90UllSekVYTWVpTjJoa2dmYVU4VkoxYThvU2I3LU1vZHNWMFp0aXBKWlhzQVJIZF9xTjJ4MGJ2S3BSZTNDSWVWMENmM3ota1doZXBkLWJQRWFzYmFjMWtKZTlzZ3d3LUFTV2puUEw4b2lmS3RXYzlzSWJEem4tbkw?oc=5",
-      "tanggal": "2026-12-16T00:16:45.000Z",
-      "sumber": "Kalamanthana",
-      "hot": false
-    },
-    {
       "topik": "Ekonomi",
       "ringkasan": "",
       "lain": [
@@ -2163,37 +2206,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNV3lHWlBrTlhZaDkxdDkwWHpXR0hYcXNXRFpJSzRwU2ZreVRuRlAtNWY5Smhabld5Y0ZwNW9LZHJqWjVfMXd6dmVIQnA0V2hJVkE0QkxsZUhOV1BoMmJyZVBUNTByQlJnZGk3Mi1meE5QWXd1cmlIRU5SY19ST1N4akRrQ3oxM2MxTkNKTjF3SXluNFlJcFNySHhscDRxWXVEaXM3NnFLbDJTWFE5Y3JOT1A2eWI3dkJpOXh2LS1NSXJvYjEtRFlWcg?oc=5",
       "tanggal": "2026-12-14T09:07:00.000Z",
       "sumber": "Kompas.com",
-      "hot": false
-    },
-    {
-      "topik": "Umum",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "CNN Indonesia",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNOEhmTkRCbXMwT1pRcm9iSHB1czBERVd2SGhjT3lmUWJzWnd5bFFjT2kwa29NbnZuTExBSmk2WmIwdWVLTjQzUGxnbDZYUk54T1lUUGRUT2NYLUZxN0NBWmdLNjhmaWtFU3VPdTY3S00xLW56T0pTTlVwLUsxYmhOaUc3R1hvTFVqclEtY0tCZGNBZVJHcnlNZDlwdFQzRUVtYlVHWHpsLV9XUENqQ1Jka1NSMmJyQnfSAbwBQVVfeXFMTS1rVDd3N21RZTF1ZzVSeXlrSTdpSnBFQ0dyMDh5cS1idFJrYTUtd1Z2YzBGV2x2RnBRcVdLSWtwOUlpYmhHbmw4T0M4dkx3Qm9nODBIQmZyNllnRHhWU0R5TG00aDdvZ1pLUG04b3NvWWF2REttZVJRX0VKQk1kUjVRakxiWi16YW1tZ05MZ2xEbDlSM3VwTGpvSlhJNXVSQnhFLUYxTW1WdVJ3Ym01Mmc4ZjVCNFluMWdzN1A?oc=5"
-        },
-        {
-          "sumber": "Kompas.com",
-          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPREtUcnJjSzIyV2JzUWloRzl3cU9EbkVhZjMxYnI4TnY1UkJnUU5mVU9pNnpqTnpJWGZXMS0yQkZfcFdpZjU0Yjh6MURNbXliUExRWXBMNkZBZDBueHdQMVRSaFhqZUZlZVZQYXNVdVZKenloeXRtWDFoSThNUVQ2ODdpajlLS01OanBNN05JQ3J5TU5uc1o1ckRCMHhTbmVvOXk4LThRaHBmbUs5LUFjNlVpT0I1Z2l0MkU5Rk5fZkhHNEppYjBZUUF2V1Rwbm92aUk0?oc=5"
-        },
-        {
-          "sumber": "Bisnis.com - Surabaya",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNOXd1Yks0YXp4SmFMY0l3RnVjbXlVdDRLQ25hRmhqS0g1SEE2UjNnR0tDbEFiLUY4OVh4QTF2XzJOeFg3ZnhvWjRhQ2hqTzdXX2lJbmFmTDRGUGxWR0FaU25PWWpRZUFXWVQzdkNtaUdIUE9HaTh1Q3c0MGtSdV9HY2VhLUpmaTdwM1lWelp5R0pFQl9BWVJEWnN5LXJueVVlVHNuaXZHNnN6WGJwVHptTFM2WmtFM2hIbUp0OQ?oc=5"
-        },
-        {
-          "sumber": "Validnews",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNQk5VVGJ2S21oOTJCQUxVNnZKaDN6Qkt2SndlekY5RXlCbnJ6TkZDOXNaXzZhaU0xWExuREp3Y3l2M3FudHZ6d2pZQV9Ca2p2SXBVMHduVGJwa29GenVtc24yZ0J0UzJsaWoyMXFIQzdDWnRzNElwMzRLcWNUODlRNzJtVVFIWnI3b2ktSldLdDhCSnNMaUp3eGFsejJsM1AzZG5Pd1g5bw?oc=5"
-        }
-      ],
-      "dpc": [
-        "mlg-k",
-        "mlg"
-      ],
-      "judul": "Publik Resah Kala Sidang Kasus Silva di Malang Digelar Tertutup",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTzBzdEJ1Sl80RlBtb0NmeV9DNmFoendZTV9RRm5VczJVZjdocjRISEVMRXVYdmZnYTFhLXJtSU9WRTBMV3RWMzR6QUNuX3lfVi10ckk2Nm5vcUZTZ2VYa2dZQnFLYjRYOFJ6ZWRIb1kzRmtNQmNCYzBZSGU5OVJWSExzZnItQno1TWd3cmJBLXkwbmN0aDBLNg?oc=5",
-      "tanggal": "2026-12-14T07:26:02.000Z",
-      "sumber": "Kompas.id",
       "hot": false
     },
     {
@@ -2370,6 +2382,30 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
+      "topik": "Transportasi & infrastruktur",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "Kompas.com",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOaGdveVZ4T1liVGxMSnczZXFCUkk0VlJKOEZUYnVSeXJNclI4QmVlLTZoYjVMdmhnM0RBQVBTWGp6a0pHRmM0bnRSNlZNUHl6UWR6enJUdk5DMmRTb0NncHgtRkRTNU5sQ0VZMDlidzFSNnBub2lmMnF5V2QyalgtQXRkSkR6MFpZbnhLV2gzUlJqUDdRXzgtNHh3MGdqcjdIeFh4Q0VuVWp0by02dFpYVC1UNnNPSDlyYWpiZl9Paw?oc=5"
+        },
+        {
+          "sumber": "Bisnis.com - Surabaya",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNRjlDOVRnRnFkNnpwalFjYi1telE0Qi05V0czQm1uQkFlNlgwNkF3LUYzUUFaLWlCUVA2TG5CcDl5eVhJc25CLVhjUmtFLUFTN3JXekxLMXdPU196ejNTS3hhcFlRWFFISGQtZkpuSF9tMzV2eVg5VnFlUmJTNnVwUFgxSVFzd0ZJZEtRbm14ZE43RzhGdl9GaEhEMjRubS1jcUhFUDhSOWN0TUgyWV96U1ZvbkVwX1pzaVZTTHBn?oc=5"
+        },
+        {
+          "sumber": "Bisnis Indonesia e-Paper",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPYUlVZkIzeEh6NFYweWZKNzZxSWdnLVZTeHVKbVE0Z25NRElLNjd5ZE9kYWRiM1BhYkxIREhCV1NFOFNwTWFXSkNENFRPUEJWQ3RVTmM1OXJqdGdadUR2Q0lwM01FNUl2R2RQRGM4MFA4NHN1eGN1XzA1aTM1c2xqVUhYTFFid0ZnWTZuNTRJTGl0VFNIcVl5QmZkV21QQkViQmxVTEVuRXZJTEJ5OW1rcA?oc=5"
+        }
+      ],
+      "dpc": [],
+      "judul": "18 Juta Orang Diprediksi Menuju ke Jawa Timur pada Momen Libur Nataru 2027",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQTlhaVIxN2hyLWhqeHFRQld2QTBpb0hfWTJJOFhaX2pUM1huck5qcVJKU2oyUVdfd1h2TFVYalJKbmJuOXV5Qzd0ZHd0RnJYZURBU292akJaQXNMN2tTTDhPNEliUG5pWVphbTVwcTBaSFZMR3pMc0szM1JXc1EwYnlvSXB2WGM4SEJrVXFOaktLc3JJeTJDenVGX2UxX183TkhCUl93bXdNeHB1QnU3MHdUVExQM0hLZmZjRlp3?oc=5",
+      "tanggal": "2026-12-16T08:38:37.000Z",
+      "sumber": "Suara Surabaya",
+      "hot": false
+    },
+    {
       "topik": "Hukum & kriminal",
       "ringkasan": "",
       "lain": [
@@ -2421,6 +2457,32 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOQ3JnbkhRdFBYWnBZSU9Xd3NzMm5IeGZLUXhwNmtGTkQ3Rk1XUXRZYTZTYWc5TjhEcXlBYWxHSjRYazFXMGtSdlFsY1A0dFRHb3RpcjRmOGpPekd5ME11RkdlZzBqajNIa05JYnlscUMzR25sTElwaWJmVUlHRk56YS1IN3pIaDM1S3pQaHdVRnNMTUpFRkJSRnE3Z0lwZDVMcTNkR04yVVBiZi1jQ1V1ZGhPelYwMEMzQy1QNVZLdjduMHM?oc=5",
       "tanggal": "2026-12-16T05:55:00.000Z",
       "sumber": "Kompas.com",
+      "hot": false
+    },
+    {
+      "topik": "Ekonomi",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "RRI.co.id",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPcXU1VVg5bWxidzFOdzdNV0dqeFNFYWFjVHhIQlRSaWF4ZnJkbjRRdWQzejdKQk1vQ25UOGF3YU9LWVdiNTBDd29mVGFib1FKckpVSFY3RDNQQ3lKb043V1hVdWI2V0EzaENrYVVJRFRGUmNRTXdaQUJ6Yzd3ZFZqZVUzOUZsVmdLQUhyMGlCWmxQaE9nanp5TXo3a1hueW15Ync?oc=5"
+        },
+        {
+          "sumber": "Sinergia Mediatama",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNUHBFRTJkckdRREFYSUdhV0lUbGNSTFJySXFQRjlVSXdhWDc4QmwyNUh1cHVCNlhSUDZ2a1J1R0UxS2VTSWt4WHhlMkl3QWFLbG1YZk9RRWlpWFk4QlptaHIwWm04Y2FhRS1RY29ZU29HY25YSTRkVFhRQU1qd2VQX09qSWQ1VnByd3FiN21UQk9FbTFYY2sxTDRHSjNJMnNtVVhMOHNTZw?oc=5"
+        },
+        {
+          "sumber": "Kompas.com",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPRE5hMHh0QUpFcGNDcEJOM3FDaUd2ZmpVZTNOMzhPR21paVp1am9pY0tWTXhzRlB3cENOcDF0MnU2TldXY3gxQnBKOWxQaDRYaUxmOHA3SERHTmxwek5DbjB5Y3ZjMGJGX1dybHFqXzR4WGxEZzhGTkdTR2tTblR3SjNtNW1oWkVaNVFPeE5NTzVENGg2T2ZRZC1rTmQ3WG0zTGRuRVVaNS15OWpmQm41NUFzdU5CcTlOOEt6YmFSYjlTUS16UjdZ?oc=5"
+        }
+      ],
+      "dpc": [
+        "bwi"
+      ],
+      "judul": "Bulog Banyuwangi Pastikan Stok Beras Aman Jelang Nataru hingga Lebaran",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSlZiZmdQcW9JMWNvX0x3aHQ2UElvcE1QQzhFQ004UkNpRFdvRXVGZE9Jb3RRcEYxLUtDS3hMVzV5aFJvcmFZRldIc0lCd3Iza19YVlZmdXVTNERLa2JhalNTbWIwMjRMeTliaDhMdEZGRHVKNWlyWXkyalVwckltLWxnNkYybGpZMEo5WW51REw2a3dtZTFKeUlTRzhrLTNSc2c?oc=5",
+      "tanggal": "2026-12-16T05:01:54.000Z",
+      "sumber": "Kabar Banyuwangi",
       "hot": false
     },
     {
@@ -3482,23 +3544,25 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
-      "topik": "Transportasi & infrastruktur",
+      "topik": "Umum",
       "ringkasan": "",
       "lain": [
         {
-          "sumber": "Kompas.com",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOaGdveVZ4T1liVGxMSnczZXFCUkk0VlJKOEZUYnVSeXJNclI4QmVlLTZoYjVMdmhnM0RBQVBTWGp6a0pHRmM0bnRSNlZNUHl6UWR6enJUdk5DMmRTb0NncHgtRkRTNU5sQ0VZMDlidzFSNnBub2lmMnF5V2QyalgtQXRkSkR6MFpZbnhLV2gzUlJqUDdRXzgtNHh3MGdqcjdIeFh4Q0VuVWp0by02dFpYVC1UNnNPSDlyYWpiZl9Paw?oc=5"
+          "sumber": "Memontum",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNOWc5MGtDZTJwMUVDMzhNT3ljcmJpTXl2XzE0Rlo3UTVDaXp5czl5Q3VER2N2NmJrRmVxOTU3a3d4eXIzRmVVdWV2QkRwV3BoR3RRbGhGSWZMQ2psYk1pSXctNWVheDlQMDdERkloa3drbEZqaWRSSVY0eG1BMFliSENpTnJXeEJ5cG5V?oc=5"
         },
         {
-          "sumber": "Bisnis.com - Surabaya",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNRjlDOVRnRnFkNnpwalFjYi1telE0Qi05V0czQm1uQkFlNlgwNkF3LUYzUUFaLWlCUVA2TG5CcDl5eVhJc25CLVhjUmtFLUFTN3JXekxLMXdPU196ejNTS3hhcFlRWFFISGQtZkpuSF9tMzV2eVg5VnFlUmJTNnVwUFgxSVFzd0ZJZEtRbm14ZE43RzhGdl9GaEhEMjRubS1jcUhFUDhSOWN0TUgyWV96U1ZvbkVwX1pzaVZTTHBn?oc=5"
+          "sumber": "Kabarpas",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbzFtN2lhcVl1OEZ4cm9qaWRvOUpuMkNQMHBzQTA3bWd3UUduenJyTjk4RU9ZZmNZWUtoMDk0RjRTSUt6YjVYOEZUd2VYcTlCNkt1bE5KX1NKRWN1RHNNYUwyRWlKM3B1T3hwelZGMGZ5d0lucWlGSG1lRlZSWFNoR1RxblUxMVp3SnNLMF9OcTlyNG5OS1ZXUE8wOTI2dFVqT2RLaTFXbmxMWHc?oc=5"
         }
       ],
-      "dpc": [],
-      "judul": "18 Juta Orang Diprediksi Menuju ke Jawa Timur pada Momen Libur Nataru 2027",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQTlhaVIxN2hyLWhqeHFRQld2QTBpb0hfWTJJOFhaX2pUM1huck5qcVJKU2oyUVdfd1h2TFVYalJKbmJuOXV5Qzd0ZHd0RnJYZURBU292akJaQXNMN2tTTDhPNEliUG5pWVphbTVwcTBaSFZMR3pMc0szM1JXc1EwYnlvSXB2WGM4SEJrVXFOaktLc3JJeTJDenVGX2UxX183TkhCUl93bXdNeHB1QnU3MHdUVExQM0hLZmZjRlp3?oc=5",
-      "tanggal": "2026-12-16T08:38:37.000Z",
-      "sumber": "Suara Surabaya",
+      "dpc": [
+        "jbr"
+      ],
+      "judul": "Jember Wakili Jawa Timur di SMESCO Festival 2026 Lewat Kolaborasi Batik dan Sentuhan JFC",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZ1h1Z2dVTy10Zk80bWlqbjZ5MHV4WUE1bno3SzZoMUFQS0htT182NUJhUWVwSi1QZmpjem12ZmpVUENzYUwtVU5Ydlk1ZmtFVWhZNjV3NkFLTTcza19OWlR2cHFybUN1S3lJdTJxaDJNanNGb3JyTjVTcllGUXM5ZFV5YlBRNzlFaC1ZOHdKLW1rU3JsblB3NjV6NHJxU0tWY0hIbF80Q3hoQ0gxTjBmRFljcw?oc=5",
+      "tanggal": "2026-12-16T09:04:00.000Z",
+      "sumber": "Nusantara News",
       "hot": false
     },
     {
@@ -3543,28 +3607,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPYUxCdFNRNjVIWnA2V1NGcW50WmEyczhEYmo3QnVYY0F0Rld5TnhpX3FzUEpTcThtQnMtTWV5a0RZakFKWHY4aEtSM0NmNi1xM0w4VlI1YmFCTV9BLTI2MnFFdGkwek1qOHhOY1c4ZFhsZHVhcTNRbWNrbUFkYWV6SFdWajMyMF8xV0FPMEM1SUxZaVhlQWFwbDhJSzRPMmJRaHZGejNYeTdGRlBLNXlmTXRDbUNsdThwSlppVmYxREUtQTZNamJlbFRzd0hLRTTSAdQBQVVfeXFMTkltaUMxcmNkcDJKRDdFeHBHd1dHeWRpZUZGMk13Q2hITTMxR1h0VExYbHZZUEFNUkI4dWE4U3k5d1MwNDNLLVFtUjAycmR6MEptRjFPeWtBVHFKU2cxbld3clNlamtGOU1faGQzRF9lSFZBN3hIdDlybmFobGEtTFdiSU0xS3pRUFFnb05sQmV0aFBmaEFWT0V6UHptQ1BYbW1PR0FCeF9LOFM3Zk9xNXRGRTJCb19WNEo1T3pVT19WRWdwakNyU2Y2ejRxNEI0Q3ZJSHQ?oc=5",
       "tanggal": "2026-12-16T07:20:18.000Z",
       "sumber": "Radar Gresik",
-      "hot": false
-    },
-    {
-      "topik": "Ekonomi",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "RRI.co.id",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPcXU1VVg5bWxidzFOdzdNV0dqeFNFYWFjVHhIQlRSaWF4ZnJkbjRRdWQzejdKQk1vQ25UOGF3YU9LWVdiNTBDd29mVGFib1FKckpVSFY3RDNQQ3lKb043V1hVdWI2V0EzaENrYVVJRFRGUmNRTXdaQUJ6Yzd3ZFZqZVUzOUZsVmdLQUhyMGlCWmxQaE9nanp5TXo3a1hueW15Ync?oc=5"
-        },
-        {
-          "sumber": "Sinergia Mediatama",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNUHBFRTJkckdRREFYSUdhV0lUbGNSTFJySXFQRjlVSXdhWDc4QmwyNUh1cHVCNlhSUDZ2a1J1R0UxS2VTSWt4WHhlMkl3QWFLbG1YZk9RRWlpWFk4QlptaHIwWm04Y2FhRS1RY29ZU29HY25YSTRkVFhRQU1qd2VQX09qSWQ1VnByd3FiN21UQk9FbTFYY2sxTDRHSjNJMnNtVVhMOHNTZw?oc=5"
-        }
-      ],
-      "dpc": [
-        "bwi"
-      ],
-      "judul": "Bulog Banyuwangi Pastikan Stok Beras Aman Jelang Nataru hingga Lebaran",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSlZiZmdQcW9JMWNvX0x3aHQ2UElvcE1QQzhFQ004UkNpRFdvRXVGZE9Jb3RRcEYxLUtDS3hMVzV5aFJvcmFZRldIc0lCd3Iza19YVlZmdXVTNERLa2JhalNTbWIwMjRMeTliaDhMdEZGRHVKNWlyWXkyalVwckltLWxnNkYybGpZMEo5WW51REw2a3dtZTFKeUlTRzhrLTNSc2c?oc=5",
-      "tanggal": "2026-12-16T05:01:54.000Z",
-      "sumber": "Kabar Banyuwangi",
       "hot": false
     },
     {
@@ -4590,26 +4632,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOTnY1SF9ZRWhkSmRUWlZmaFM0SUVFRHRLZ2xFZWhidXFRSDk5THM4OGpUOTRhTHdRNVhjS3FLdWM1UzNwa3pBamJMVE1hc3piQ2hZZGxCN3Y2RDg5T1B4WjhpeDhIV0ctVTI2WWNYVFY5dEwzSm5kVDJYUDhYeEV2dzhxM09MZnpaWDc5MGcybVpWMkV5V0NNSHpUNnY5NXdraGo0c2tlX292ZnIxemFKdV92VHh1Z1UxY2JoT3RoYjhUdw?oc=5",
       "tanggal": "2026-12-11T04:18:42.000Z",
       "sumber": "Pemerintah Kabupaten Sidoarjo",
-      "hot": false
-    },
-    {
-      "topik": "Pemerintahan",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "TIMES Indonesia",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQMm9HTkc2TDl4dzM1MTl5NE0xUmZ4R0tUMlVzTVdxMmUzZUZaYlB4OVR5V1Vlc3B0WnA2MzNQYjJYWWxBRHd4TWtFNzgzLVYwbXdiNDVoSlJkNDk0ZzZfNnFtcGNJYldoclp5aFZKem1iMDYwZkhwQ2RwSzZsS2FPZ3FyNEQyaENMbzBZV29vRlB0VFdNSzB5dVdrSUpTMjM1V1kwZ2xsYUtucDh0Q0tpT0JR?oc=5"
-        },
-        {
-          "sumber": "Harnas.id",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOaVJiTzdGc2hNaXNZam1HQWxILVFKM3hZbVlVRGF4SzlDMDYxLVpmdzNISVhUM3BPaDItb0s4cDhmdjFmN1JqNEJWQUpUY2RNOHZWTlpwRHY1YWkyUGhOa2RXcG9nNWNhSlpORGFiTHNIdUlGeVhZUWFPR3FNSHNvQVoybzFWTHB4T2NXbDFmcHozTEMyRGl6Z0M3OFFTOTJUc3dzdGt5SE14TTBtY1JOdThkaWVPalJYZ2ZZWEt3NFYxeHJBNXJYRnVXMmdOWWvSAdQBQVVfeXFMTWdNNlE5NG85bkt6bXFJVVo3OVRkWjBxR3lSS2tJZzNMclpTY05WTWE0M0pGUktqNGpkSUl5Wk9La1FvMTBscS02WVgwWlhxRG9ocnhNbHlBZmFJc0JzMDVHQmxTS2d4cG9tc1kyblRTVG82eXZGY052YW5WbFR6NlcwR014NUFJY2Y3MnN3XzNIN3VrcVpZSnNta3c0SGlkRkRxMkZWSXdxX2lIcHpHdHB2UE1jUmI2YTNPbVZaUlRmcWpGbWM3THVDelE3RjdFbk5HSWY?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "Khofifah Berangkatkan 218 Warga Jatim dari Bandara Sentani, Pastikan Pelayanan hingga Daerah Tujuan",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxONzFlRHpMMy05SnlOS0lDVko2QlJmRU42WTVHVVMtSDVhU1UtRW5fR2xsRXN1WFgtY01BMDh5VU92MVI1SHIyTzNjMFdXcDZTSWNlZTV5REFRR1NSWGR6MF9TQVNpVFBvc19nUHQweElQbG5HeVlBbjRFT2lmZWJKTld4Wkc3T1I2QW5B?oc=5",
-      "tanggal": "2026-12-11T02:48:00.000Z",
-      "sumber": "Kabar Nusantara",
       "hot": false
     }
   ]
