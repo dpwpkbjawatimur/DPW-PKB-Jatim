@@ -1,8 +1,22 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-16T07:05:01.543Z",
+  "diperbarui": "2026-12-16T07:50:43.891Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [
+        "psr-k",
+        "psr"
+      ],
+      "judul": "PKB Pasuruan Siap Kerahkan Kekuatan Dukung Gus Halim ke Grahadi",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPRUdWQ1RFbDZpZjJaSlE0WkxEZjNYNDRWWWxLYnJGNWNfdVdJV0IyU1N5bV9IMVhRWnYxa01mVVJPV0t0ZXVrQnZYdFNxLThrTkxmNjZnNlBEVDFvbTJrRFhRR1ZmbzJ1cENKaWpsRXdOQTNEOVlUSTFRMC1lUUVmNUtuVW9JSmdGWmFKQmZQcHZ4cXlIdG82Zmd1QjFPWVVsbmxoUDdZUktNRDZrTE5BZEk1cw?oc=5",
+      "tanggal": "2026-12-16T07:33:38.000Z",
+      "sumber": "tribunjatim-timur.com"
+    },
     {
       "cakupan": "Jatim",
       "topik": "Ekonomi",
@@ -46,6 +60,19 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOTkM2OExKRHEtUkhOallmNS04bElqRlN1dWVkRExOaFMyUklfUEVYTmpCU001bjQyaERaeGFaMEJrbjJycF9nSmI2N3huS2x0cXRHQWhaTHRlTjdvUG1MZ2d3R0dJYllGczBUT0wwNU8tMmpZQUstaFFXQ2xjT29KWTNQa2FCQUlDTDhnYWRGWWFoM1U3NjVYeEtkOWhORllpbjd2VnJkWUJweEw4dFEzc2pPRV9aNzNGY2NJUTBJbjlWY0lTeGhILQ?oc=5",
       "tanggal": "2026-12-16T05:17:00.000Z",
       "sumber": "Liputan Jatim"
+    },
+    {
+      "cakupan": "Jatim",
+      "topik": "Legislasi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [
+        "mgt"
+      ],
+      "judul": "PKB Usulkan Dwi Heruyanto Jabat Ketua Komisi D DPRD Magetan",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRDU0cHZhOW1Ja1NNQ1Zac0ZCNzhCRXNweGJFMVVJT3NjMjBWR1RMdzFTRlZYbzVSNC0tVXk0clFlS21LczRaSW1ncEcwcEVGNms4LUR1eTBuTVQxbjgxYk1IbVlFYktJN3pmUFBwdTdBa1o3VnhkTjNzZ2UteS1OWVd0cHVETE5zR0ZLQTc5alVuaDhZYkw5MG1BWFlrN1RtTENVNVhBX2hraWc3UmtF0gG0AUFVX3lxTE1mLW9OX0FQUEhxSkFad2lwaVhXbF9QY1hpdUZKWEVNR0tpZURaczRWempNbHdaSF9Hd0lEaHVfbDlOX0VRTnZCU2g4c01CaHM0dHE2YVZ3MTZkbmRKYjlZMUFCa09FM18zdG84SDktTURzb2U5ZklRUUpvWmZvUDQzWTMxaVZuMlNlLS0wRG9ZTnliRGZFRU1RLVMtTjdFaklEeEdmY2xwWFI0d3dxSGtEMHUxdQ?oc=5",
+      "tanggal": "2026-12-16T04:33:01.000Z",
+      "sumber": "Radar Madiun"
     },
     {
       "cakupan": "Luar Jatim",
@@ -1636,7 +1663,12 @@ window.BERITA = {
       "cakupan": "Nasional",
       "topik": "Politik",
       "ringkasan": "",
-      "lain": [],
+      "lain": [
+        {
+          "sumber": "Kompas.com",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPV1AxcWpuLUtOZGJqQjItNEpFT01OaS1OclVKNlZZbTdOQ0FIdmJEZUc1di1NUlo1TU54R1R4UE8xY2VXbXFHejBKVTBCcWFBek5yVGM0cFNSbmZmX2txbElMSzJMa3k0cHNzQ2p5LURLcFR1WEk2ckN6Z3FTMzRVcUxrZktEcERtTEI4Y3dyVDFmWDAtYmkzSkVVTXIzdVEtYlJHYUs5cTBtYmFSdHJCS21yLU92TWtrUGsxeTRFazJLZw?oc=5"
+        }
+      ],
       "dpc": [],
       "judul": "Legislator PKB Yakin Kolaborasi Prabowo dan Andi Amran Perkuat Pertanian Nasional",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNLWNkLXJjMUFWdDlZR0pnLXB1b2hWcnQzWXlGSVVkVW1QaWQ5UFprRWNBbXhkYzlMRnVuM3l0ZzdoS2RtUklKQ2ZGUnRiVGJnUmFOQmotM2UzZlVKNENkXzlxSHkwMWtqdWRVLUZfMHkyTUVHN0luM2dQMnE1d1ZPenhkZXpwMWpZVXNFdWFsNjRmQ0JiX0VFeGNTOEp4eXRJVWJBdDZyNklvTXpz?oc=5",
@@ -1974,6 +2006,10 @@ window.BERITA = {
         {
           "sumber": "MediaKompeten",
           "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE12alozQ05pTnY1VWgxS1N0d0xwNFZkMGRIcWZQZHpLRUZRcUswNkdobVBMSWdrMFNvMktZUWlfVmQ4UldRczctMTIzWE1ZZHNhZVRPSnpocWVya241QXdRM0R3TUVNSHoxa01nRGp0dHVKeDFsbTc2U1FhYw?oc=5"
+        },
+        {
+          "sumber": "pantau.com",
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQblY0YW01d2JmWjQwaWR5dlkzeEduMG84T2VrZlBhaHdGdlFZZU9zQWFoX3hnUkR3Tjdjd2RmdXRJMHFscGxQckZRWm5HcHNOTjBwQ0dCODdLQlctd3hMenhqOHNBTHlIb194LTZ5Wmw3ejRSX1hKeWdqZkRldTNLdFFISjZMcm5EcDIxWWs1MXFRTkNpWnd6bmtJbUFXVTd1ZEhIbDhCbVkyQXFfNTRoZ3ZPY2JETzJzS2JuOWluVVVEc09wZ3BlNG9vY0R2SkxYbnl6NjhrcTBoZG4zaHNhWVB3VW5HYVE?oc=5"
         }
       ],
       "dpc": [],
@@ -2135,6 +2171,10 @@ window.BERITA = {
         {
           "sumber": "Tribunnews.com",
           "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPWWtJRkZTSkJfcWlEdk1YekM1YlZFV2s2RVpmd29pd3FPVWpGM0FXX0Nucmhmam82LVNYNU9lQkVfaE5STW1yMG9pNGMtZndsYkh5V01kYXJYVi0wLU5RODlBUlN4cGFvRWMxLTVWMzl1S3pFLTBEZTc3NWFnb0hYeHQtREtCLWFyRWYzTGxwcXRHUVZiUzB4bHpiWDQ0Mmphc2d2RVJ0X1JUMG55NS1uRjNfRVJucnRFVzU1aC1RSHVzSEx6T3ZveHdMeVJTZVNQRGFCNA?oc=5"
+        },
+        {
+          "sumber": "republika.co.id",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNV1ZsSXR5LTdaTFFybENxWW1JVTQxeHJWczgzdU5ZZUpFTVlCU2JvdXFLMXE3cWhuX3Zsb2ZBSmlxdWFYczlmcTRBcHpPREhjNkF4cVhOcm5vUkc2anJfQnlzZzZyMU1tNnB6NGkxS3daV3ZfZ2lwZ1dldHk4MGNyWkQ0X2JFalB4V2J1WjVqd3U1MGZ5aWxHdFRfa1U0OHVMbS1yUVQ2Q1dyM1pNYkxBWWpRa0huMVE3cTVZcFE4eER1MHVMZ21kVmtRTmJSTlI2T2JF?oc=5"
         }
       ],
       "dpc": [],
@@ -2142,6 +2182,17 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPV1p2dEIxcWVHWEdPak1ITEVFQ1RoNGhJbzBXTU9ZWTlhZm05Y2RBdjVld19RejhCbDJDOUdxNnRmQlQ5NTNlck54R2RnMU5JTXpTaFVFUjFqMVJwV29iVzhSVlYyaUo3NEl1OXZqTTM1bmI4QUVRZlphSkQyc3hkbXlza3ZsSkpVMmNsbEhid2pHV0x1d00wTGd2SGxQOEpvT1lWWjVwM21rSURGeFNfam1OWjkwMEdRM3hXWEFQb3hPZlk4b3ZJOWhZSUM?oc=5",
       "tanggal": "2026-12-11T07:50:00.000Z",
       "sumber": "InvestorTrust"
+    },
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "4 Partai Belum Ungkap Dukung Amran atau Sugiono: Ada PDI-P, PKB, PKS, dan Demokrat",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZVVDekF2dzNEcEc3NXhPcnZ5YU5OYl9fZmNRM1dTVmhHc0MxUmRFX1ZzWjdXR2tfQlc4c1drTlljby1rb1FsbG9kYW9aMlpYeUVMRW1jR3FtckxxNEpVd2JaOWJGV0xMTGFsb1hrdmc0akRzUkE3a1U3aW5YNzAxVUl4Zl9pZ2ZCeG1HdGFNdGxKWkc2d09UQ0pjbHpVel9FX0tnSDJCVXJ5OWltZnhYMnFhVUMtb19QS2FiUzRsTQ?oc=5",
+      "tanggal": "2026-12-11T06:33:00.000Z",
+      "sumber": "Kompas.com"
     },
     {
       "cakupan": "Luar Jatim",
@@ -2470,6 +2521,17 @@ window.BERITA = {
       "sumber": "Jombang Banget"
     },
     {
+      "cakupan": "Luar Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Foto : PKB: Agrarian Reform Law is Strong Enough to Overrule Sectoral Laws Halaman 1",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNWFNvRzZndUUxa3Y4dGFxOHBkZUpham1VdW9tVWZMMElvb21KUE1POVpoNkpXVEIxdmltTXJkRGhjRk1hUUt2Z1l6ZnphYWNYUUc2UDVOVzNCeGlja2NibmNIbFJGbTRFQnlkaTJPcU5ZN3VjU1d4M3gtUEE1N2NsX2laN0VqM0Vtd3k1YUJ6aW9oNElYaW5EdVpnVUpUWXVUdWl4XzVXOWl5aTlHRDVOWXlfR1lrcWY1dlBKbEpTUQ?oc=5",
+      "tanggal": "2026-12-09T18:23:33.000Z",
+      "sumber": "Kompas.com"
+    },
+    {
       "cakupan": "Jatim",
       "topik": "Kemanusiaan",
       "ringkasan": "Keluarga perantau di Papua resah oleh pesan viral soal batas waktu 10 Desember. DPC PKB Situbondo membuka posko pengaduan; kerabat yang dihubungi lewat panggilan video dilaporkan aman.",
@@ -2523,6 +2585,17 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOa1lqMTRKT0RsNG00b2UydWdYLVZVVkxpa0lTRjFSWjFDTWRQYzhnZ0JqczVMeEg5YmRIMDB5YTQxUXk1Q2FzLTRDRmlmNXdiU2dmVmk1N1RoYlNDQ0VyN2VIMjA1cmNkakZ2cE5LYldXS29DOTc4T3dGM09lWEZWS0JRdHRqMFVYMHBrclIzSXk2MlZFUGJJMXNGMU1WTnAybVdWbnB1blpfaFYtaDhJT3ZJNlprVG1tbzBKU25hMzd4akJH0gHKAUFVX3lxTE5XR2tIYTBHdGp5ZEhKQ0dtQm5lUXpVdS1PTkc2anZDT0NSNFkwUzZ4bXdMRUNtNVNvSk51aHVIb2IyR3BpdnZtQ2h4SHRZVnYyanJTdXVBeEFfek8xNWFWZWp0OEVJSFYzM1BMazVaRHNJYmhhTFR2SEhCeWNQVVFPZ0FyOHBHWEt3TWI2Z1UtTEZVYk1zYWtrVXNyM3AyV1BROEZNaGhDRGozd3loVUpxblpCdWEzMFZ4TF8tc25ua0ZFSFllZmo4N1E?oc=5",
       "tanggal": "2026-12-09T12:21:31.000Z",
       "sumber": "VIVA.co.id"
+    },
+    {
+      "cakupan": "Jatim",
+      "topik": "Ekonomi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Iman Sukri Desak Komdigi Percepat Lembaga PDP, Amankan Data dari Pinjol Nakal",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPeGtnSy16dTBGbjZkM0ltNnpkQ2w2MDhjenJNOU5JS1RmbHEwQmZxei1XUjR3SzdaTHo5ekJ1ZXFRbHV2a3hRczZIbFJCMTAyVG9CVXpicXpBWF9OeEFYRlAxa1U2RGNZTnViZ1k3Y2o4U0xiWXpTYmJqeHQydExSTkNTU2lrMnN6X1FXRW5MRVY3NTRlRDFEZWRHZ3U3ODRsRGZoYnFyYU1yMThvVDJfQUdWQ0VCQQ?oc=5",
+      "tanggal": "2026-12-09T12:02:00.000Z",
+      "sumber": "Radarbangsa.com"
     },
     {
       "cakupan": "Luar Jatim",
@@ -2589,6 +2662,28 @@ window.BERITA = {
     },
     {
       "cakupan": "Luar Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Politikus PKB Dorong Warga Tanah Merah Daftarkan 5.000 Bidang Tanah ke BRAN",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOd0RVdG5HV3hFSFNXRnBLeHh5WEdNLTJVcXhZYjJKb1dyc2FkZXB1UGVBcWJKMjgyM2xXTGRBbUhrYXhSQV93QTlJd0traUZoYmF2RE9YZ1pJSTFXZG1Ba0hpVVdoZDgxV2VuLVlqY2ZBVmJ0SmRlaHU5d0JDeFRwTHltekJpWEQ5MzZTWFBSWnBkZ3JrbFh6LWZSTGY1d3BJT3RrRjgwcU5qS3loZUQ0bWFoa0hISy14U0VhQWpGX3JBVWp0bVE?oc=5",
+      "tanggal": "2026-12-09T08:55:00.000Z",
+      "sumber": "Kompas.com"
+    },
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Foto : PKB Ajak Masyarakat Berkonflik Agraria Mengadu ke Kantor-kantornya Halaman 1",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQMWhLdDFoNHd2QVlnd0tvcjdJUXN0Y3BzSHRNV0s3WnRGaGxuN2RlSHVOTXU1SXZwcE5malBfaVJlSUYtX3FzX1pNMlZYMkZlZWhSZnh6UUVpWXZqRC1iOXVjWk5UVmwyd1ZzcDIzN3Awb0d6V1VpZUFpbFV0aXZVTVRNSVRQd3NrbVpRUXdhUlpMWERCYmxoOXBaR3JWdmNKWWxNbUhVNloyZkJVV1hWenk4M2lKSldNRGgyaVI5U3lER0xheEE?oc=5",
+      "tanggal": "2026-12-09T08:47:20.000Z",
+      "sumber": "Kompas.com"
+    },
+    {
+      "cakupan": "Luar Jatim",
       "topik": "Kemanusiaan",
       "ringkasan": "",
       "lain": [],
@@ -2597,17 +2692,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPdDhsdTJMUDJzVGdNWWlPc2JVVWtWakpPazRUcXlUUUxxT0xvWmEzTm9SRDM0cVo0SlBOXy1ZcXhlM3dna2NKY1I5c3Zod09WSUdLc0hlM1dXdm5LdGQ4bWZmQUU5UVlxQTI5N1BHMXhiVWJna3JHUGFaNGhWdjNiVFZIRnQ4RHM3dDJ4TnJuZUtuTjFyTDdBcU84ak5zOXhNM1dteTZTdmVIYlo1TWpidnFzUklGVkdUTE5fYXhR0gG-AUFVX3lxTE5JTXZmM2lIVnZhdzZMRVdBVDFCSnd2MV9Ha1lpMk9TYkI3RGpaWmdjUk16dXJPdjBEdmhsd20yVDhtbC16LVhPNXhNNmcyU0ZLY1FoQVNLdG9RNGNsYmdIR2RRR2t4Wk5NRVM0YXNWMm1DWUZ2ck8tYk5hTE42Uko0UEVsRmI4V0JhZjU4R1JCbFlvSWN4TFVzRXVxNzZOOTJPSW56eGZFbWtpdzdEOTNyd2pUMWJoNWpqc2NmX0E?oc=5",
       "tanggal": "2026-12-09T07:50:57.000Z",
       "sumber": "Suara.com"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Ekonomi",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Iman Sukri Desak Komdigi Percepat Lembaga PDP, Amankan Data dari Pinjol Nakal",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPeGRpTFM4Ynp4TERtUDJoU3dDWmRzT0lkZHQ1Y0Z5alFCUmZyV2pURG52UmRaM0pTVm9ScUptTXlrZFJ4TUQwYkUtOGVWTElSVEJRSlVBVnFYNG9FSU5SRkg1TXdXRnpLbzI3emJDU3dVUVl3VXBhczhzcEdjUzZlcUxyRFZuWjJRWUFPaDJ0Z05LRjljbmI5MDNYOHhreEVkLVhQWDdIY3BXMVhDTkliTnNGWC0?oc=5",
-      "tanggal": "2026-12-09T07:05:35.000Z",
-      "sumber": "FPKB DPR RI"
     }
   ]
 };
