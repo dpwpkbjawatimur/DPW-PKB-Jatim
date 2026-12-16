@@ -1,8 +1,30 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-16T13:48:31.582Z",
+  "diperbarui": "2026-12-16T14:43:44.254Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Jatim",
+      "topik": "Legislasi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Fraksi PKB DPRD Jatim Soroti Ketimpangan Harga Telur, Produksi Besar Belum Jamin Kesejahteraan Peternak",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNNE1PbXJyYjBnbVJiT3BNTS0yeVA5dDlWYTZmNm1iVk1aUUk0Q1dsWUgtbE1qR1NQNmVNa1YxMlgxZmZDT0wxQl9yb3VJTHI1azNLOFFyc3lKQ2E4NS1HRlV3WXhNWndKS3dEQzNFTldFSjhpeE9ZaGcwUXh4b3c5bVo3WUthUGthSGtJOTAxb3pEYVdQZ1gtTjRtMjN1RFlzM1daYldHcjlmbnhPYkVPOGU3dEpXQTUtdFB6NmtWdENURWtIMnNiZDZ4WGRIR0E?oc=5",
+      "tanggal": "2026-12-16T14:35:17.000Z",
+      "sumber": "Liputan Jatim"
+    },
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Organisasi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Solidkan Struktur Sampai Ke Ranting! DPC PKB Kota Langsa Gelar Konsolidasi Bersama DPAC, DPRT Dan Banom",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQYjhRa1o2bkNQcFA3ZE1UbExxZnZuLWRkZHJrZ3FjYlFiaGdGeERZUHZlLUZmX2t0aXdpLXpIWTZZYzFDNHNScFB5d2tyejdqaTIxZGU0SjZYVGtTbEEtVEZNa3ZOV19hTUhodjdoY2EwYlR1RmFjcVBib3VXQS11UVNwSFhnbTdzaWFQa2FKT21vQ3JOV0NzeE5ZaEVjY0xaQ0M3U0JDcl93TVZQU1Y5bjBwREtOOHZqWW9DYmxHU2xJRFpHYVF6bE42Zw?oc=5",
+      "tanggal": "2026-12-16T14:05:57.000Z",
+      "sumber": "DETIK PERISTIWA -"
+    },
     {
       "cakupan": "Jatim",
       "topik": "Politik",
@@ -1209,6 +1231,14 @@ window.BERITA = {
         {
           "sumber": "Barometer Jatim",
           "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNRGtkemdOWURkV3N2eGFtWnFYdE5BNzJET3pBSGF1V1dSTHo2WTNpTkoyUVljNVZwY1o5QTlyMjdBRGc0ZDBTbndhX1JCTWtxeEQ3RkRWSHFRVVRCdVUwaVhodFQzckVPa3VYdGdFVk9fTGNaV04zcVB1bEtzMnhBT0x1WEZiOFRsSzRaNVVURzFHQ19kRldjZkFsX2JPMGxpa0RyQUJqVVZzSE16ejdRZtIBtgFBVV95cUxONmtBeHhkYm1nZzVzYXIyRUJubWF4a3lMRVJMclZZaU92Z21KbWxtT1JhamN5clU3NXFkUENIUHZDaWdUaEhRcDdWRXR5WVUxN19NZFF5RHU1dVh6UWVTaHdKZTBCT1hIZnlEZ2x3WlNGSWVVWDFsRHVfOHF1RzM1dXhJSGY1U19tdGo1dlBlcVZHNnZoeWg3cDQxY3NwdkFDRXlpLTN5RmNhemhieHoxbXlmMDdqQQ?oc=5"
+        },
+        {
+          "sumber": "Tribunjatim.com",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxORVBhVXlndVowMWNoeGRwTjdjNy1aaWdncnZMQmNaZVkzUmNGVkFCekxBaE50V2ZLNjFCSVBwNGl4RXhvQlRDdEVBQWtZd3BNREtvWGJoZU9fek9BeXY1UjdWeUU4NlJLZmdUNzAxQXhWRC16RURXcm81THFoSWdlR3lfaEJTWEY3UnRiUFBVR3Awc0tKaUNvUkExcHJzbFVVTlV6WkwxcUg3SG5yMllxN0Z2R3NkRGNCMk9QYlFhSnMzVFRPQmxsLTJQWUY0Z0E?oc=5"
+        },
+        {
+          "sumber": "Surya.co.id",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOX3V5SnZWMnR3MnhNeUhhTy1Bc3BlRHRCQ1Q0dXgzYTRjZXV4bmtaZDlLaUVSQlk0SDhVV3lyTk5nQkRsa19QU0RJcGRrZHVYTzdPY0FvaGZhWFhoVHE2amxWSFR6dlNvaG1aVmtTTzllNm85QzVKb0JGNDdOOE1vMXp0MXpFajZyMDIzUFpnckQzLXhGWC03d2ZmcUkxaFZxNjV5UWdncWpnMFkzaElZR3hDS0JsMmc?oc=5"
         }
       ],
       "dpc": [],
