@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-16T14:43:44.254Z",
+  "diperbarui": "2026-12-16T15:34:21.180Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
@@ -1888,6 +1888,10 @@ window.BERITA = {
         {
           "sumber": "Bacasaja.id",
           "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOSWdwX2ZyOFcxdkhZeExXYlVJeWpyNk14ODBGQ0V4X2UxWFo1R21PVU5sMkVsN2lJaF8zR0FLN0dRZU9Yd2plNmp4dW1JWHY4NWlTWkcxdHptNG5QSmp6TXZKV1pVYW5qT0p1UUFobDliUUczak1yN2ctR3FScWZpRUVPMG4tWGJkeUVPUkp2ZnBuRHV6TllfRm9IQUFmQ1UzS1FMUE82eGVEcEdCaGZHVjNDd1lDdHlVLWoyQ09hQUVFeGfSAcgBQVVfeXFMTTlkTzVaZUg3ZV9Obnc1NTNoZ3VKaVpHcjZUMDBtczJRbEFlVHBydVJYbG9maFZKWUlDNHRlYXFULWxyV2l6aWg0bWJzVTY1dE4yNzhydEZNaWdwNG9GNXhlX1VEbVdnMVhOaGNuUE9yWUI4a1RfY3djazFrTlBMY0tCRlpzRWxGQXg0VW45XzZ3eXRUNkZRbElTMkFqZHhnYXpYeldpMHNIWWZhbWdidXVzRFNuaGl6bFpWT0U2NkpHeXJfa3VaUWk?oc=5"
+        },
+        {
+          "sumber": "Tribunjatim.com",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNRG5tcDN6TUl3dkFCZnpMcUJQVW1FTFBmX1JkYzJjejlfZ2RIRUFCcEhtV1h0OGpUZVdwQ214TUx3YnpyUnl3YWVjdGtlMlI0dFppcWxpSVlrSE1qakc4cDZPMXdqM1p5M09fdmpmakktRVVGbzgtR09pMFdKQldKYU82bXpGUUxHZGkxek5fdFpOV2padkxZZU9wWVVESGM3T1lLTVQ5ZzBGaUh4RVB1R1c4VnNzYjlma2VGekFpVkN1YWs?oc=5"
         }
       ],
       "dpc": [
@@ -1952,6 +1956,17 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSGh1ckRyWHFZbGNHQ01zU3RSdk41ZFFqbnExSk9BR0p0U1RJcWxZdDBtZWFBZHpyWVJtWVlrZGZyYnY0N3J2b1Y3NE1uWk1PTjRqNHg2VzZDOWM3cnVCeEZad2pWMXhkM25pSWJpOUplV2FZX1YwSWs2aUpvcUJNV3BJLXJfd0haOTJRbUpJVnJUOXRfMGZHNmYwTVBxNEJlZ24xTUxqZjRMY0dtemVLWFlxVUVvdw?oc=5",
       "tanggal": "2026-12-12T04:27:31.000Z",
       "sumber": "FPKB DPR RI"
+    },
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Legislasi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Harapan Fraksi PDIP, PKS dan PKB Usai Amran Terpilih Jadi Wapres",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQWUtQQXNjU3hselB4Umd6QUFBOEhKUjBDZzZDX0U3ajlaVDFWTFhwWTQxSXRESWlZVlJYTTIwaklOM0RaZVlvcHJsSGprQ2pGend1eERPVU5BVkUtUzdnTzdiTWFfcnNjNE1rMzJoTlQ5QXdiY1FBN3I2aHVRY3Y3UXp0MzVCX1VFZDZ5akhn?oc=5",
+      "tanggal": "2026-12-12T03:46:00.000Z",
+      "sumber": "Tirto.id"
     },
     {
       "cakupan": "Nasional",
