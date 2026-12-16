@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-16T19:31:43.470Z",
+  "diperbarui": "2026-12-16T20:31:57.214Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
@@ -2088,6 +2088,10 @@ window.BERITA = {
         {
           "sumber": "Lentera Today",
           "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQUVSMzNPVHRoWHpsNDFrODVxX1ZWdWd5eExXOVNfVG9tQ0VHNXRaNmtXb3c0X21lNnhoakZ5M1ZvclhHazBlS1paS3V3cEdmMzMwMVlRN1AxVlM5QUZ1VGFVNG1DVHUyMFlEUFBLTlJvT2tjX1F5ZUhEdi1Na0xPM0I5eldtamhnUi1qN05aZ1JQR0VDVVN6ZThTQ0xQcGYtYjd2dG9obFZBX09NMTV1Ny1n?oc=5"
+        },
+        {
+          "sumber": "LiraNews.com",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONC1KWHVtM2JaZ3E1dGhoU18xZ2UwZktnanpoOFZSaWtEeFNDMFRKZy1GNWJJa0hBU1JZS09XM29qUU1VVTZxNzA3UGpNekdBMGNwbEYwRHZQa1FkaFJRT0xkaFNkN0xfdnZUNjhHbFZTWTlVMUFVMUk5eGM2RGhmc0M1V0k1dFJyUjVEbVc5Y19YRDJtNS1JT3BxaUk0NklSeWc?oc=5"
         }
       ],
       "dpc": [],
@@ -2803,26 +2807,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOb2pOYVJLazFobUNvVV9aRnM5Q21kSFRtRnBQalNvdnRtT25GNUhyQ0VIVWN6M2xXM21vQXl2Q2h0X1RtS1hpYl9PclhhbE8tUkFpLVVQdGU5ZGF4Q0xzaHlXR0N3Z216R3lrSjdrUnduNk5VckxvbnVLZGltRGpXZWJQZGF3aHVwTU94aE9hTHJLNjRrZXp4MUVYbVpYTXNUT2hxUTBBaWVkcWxwaGpaSdIBsAFBVV95cUxOb2pOYVJLazFobUNvVV9aRnM5Q21kSFRtRnBQalNvdnRtT25GNUhyQ0VIVWN6M2xXM21vQXl2Q2h0X1RtS1hpYl9PclhhbE8tUkFpLVVQdGU5ZGF4Q0xzaHlXR0N3Z216R3lrSjdrUnduNk5VckxvbnVLZGltRGpXZWJQZGF3aHVwTU94aE9hTHJLNjRrZXp4MUVYbVpYTXNUT2hxUTBBaWVkcWxwaGpaSQ?oc=5",
       "tanggal": "2026-12-09T23:06:30.000Z",
       "sumber": "Jombang Banget"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Kemanusiaan",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "tvbangsa.id",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNcTgxWl9KU2ZVWVFCZXlOQ0I3UnhaemZ0bG5wcEU2UHlSLVlvUzVrRWJScmw2Znp2MmstZ0ZsbjB2X1ZHRnB6NGdDdHFFR3UtOGxGRHhpb1RWc3p4RVNwQ3Nxb2VLZmExVklUd1ltNklaUkN2WF9nQjZhU0E4VDVPNE1yYmxuS0VnR0xFQVg3UHJxTWtRYzFvMHp5QkVOTXRVZFVjSkhvTEtCcEtGVEhqUW5lOUg0dE0?oc=5"
-        },
-        {
-          "sumber": "SINDOnews Nasional",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQdElrbEdsTGFKUzluU3FfdktybkNEcVNmM2luVVMzdk1FWkVfajBZZjlnbGNfSlRaYjVacUFpWUljd2phRFdmNWhUNWduSE56cExtUWRzamJEby01QTQxTjQ1UjVGNUV6RHZ5Uld3TUsxQVNoN0tQNUVoTkloRmFBZ0NGb0h4Q2JWSUM4SUNHWWo4dW8ycnFqQ0dlTXVid0Y3WHFuLVJSTjFOQW1YR2pWYkhiU3RsTjJ0ajVGWVVPR1czVDV0MTdnTXQtTVhLd9IB0wFBVV95cUxNS04zYk5xOTFTTTA2RmhaRVN4VjFzUG5EbnowSHVZX3dJemg5eUtSOEg3ZUhzUTRsUFdHUU5WcXQ4SUh4b3d4U09lU3M0M2pWdW5yNmpiZEMtZUkweU1iSC03MWE0VFh2TGRkMTgzOUFaV3N0U2JNVXdraEYyNi1yT00yUE9FTzVmNWR2akx5eGhObDVTSnZmdlNORmVyOTZWbG5LWEpNbnMzenlrdE1ybzE4Tlh6TUVpQnprS25TZDVfTHZDeVFHREZ3OWNON0F3M2lV?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "Posko Reforma Agraria PKB Kawal Sengketa Lahan Rakyat",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPQkpvODV3NU9vdkVRV05WVW10TVp5WXV6UUwyd2ZjbmFoLUdsQnFLbU5PUWdmTElxZ1FsdS1NZHpKZnB1RG5iNHZpR0tvaGplbzQtN19KYXcwa2I3V29MaHdwUXpiQ3oza0E3dXBMTkVBUTdVbkJlaVJhYmZtUFl1UnF6ZEticXoyd1ByMldiV2V3MWd3Vnhn?oc=5",
-      "tanggal": "2026-12-09T20:17:56.000Z",
-      "sumber": "Harapan Rakyat"
     }
   ]
 };
