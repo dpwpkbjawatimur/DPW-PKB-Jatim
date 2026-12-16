@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-16T10:41:28.819Z",
+  "diperbarui": "2026-12-16T11:38:19.941Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
@@ -2475,6 +2475,19 @@ window.BERITA = {
       "sumber": "Tribunjabar.id"
     },
     {
+      "cakupan": "Jatim",
+      "topik": "Pendidikan",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [
+        "jbg"
+      ],
+      "judul": "Perda Pesantren Jombang Mandek Sejak 2021, PKB Desak Bupati Segera Terbitkan Perbup",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPWk5jX1lkcU8wMFhrbXJTSXl5MDVLNDBtN0tuTGZfejhzaWFtZ3loQWxwVndGMWhCci03cDBISE5ISFZJRXZ6eERjdG5jZmJONUsxY1MxYVc5OG0zNEd3dXNuZUJYYUhOUThWRjgyRmo4RnhUMVdLbVhTTVhtYndGWDE0Q1BRTGVCeDYxSnNhRnB3REQycGNKT0RDSHZZUTZmd2lCWkUyRkZCcGNHLTlGY016ZEhQRmxDZ2JxMXdva0NBcGVt?oc=5",
+      "tanggal": "2026-12-10T09:32:08.000Z",
+      "sumber": "Tribunjatim.com"
+    },
+    {
       "cakupan": "Luar Jatim",
       "topik": "Politik",
       "ringkasan": "",
@@ -2726,17 +2739,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPS3hSU2NUeUJINFNwOXVhcG12ZUxINk82eW9BSXFvX2VjNC1CbG5nQWdXRmNvaG5JVWZnaWlrb19VNnR5WEpuUUZDcThjSmw0bHR2RXZEZ3psbkZZMU9SY2RYbGszOEZPSXUwTTExR3ExdkM1WFJCdktqeGhfdF9NdjZ1YWxvX2Z6N1NIekJVOC0xb0VndDVRNklzaXlvZFpSN09hZW0zcHJNS0lCc2F6T2JLeEV4d2UydWZadGhBTWs2akxvVGVUdFJubVY?oc=5",
       "tanggal": "2026-12-09T11:56:56.000Z",
       "sumber": "republika.co.id"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Legislasi",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Ingatkan Bahaya Kesewenang-wenangan Eksekusi Mati, Fraksi PKB Desak Pengawasan Lebih Ketat",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNYll4MTRXanRMa05qY3ZFREVlTG1rV3BNN3l2RWc3UjlhYU11cDZzSGZvMFlRc2xJZ0MwQWxieWc5U3JRSGdtUlNGeW9PXy1IUkdQMWRBWjJhNnZpV01TTXpYc2p2Q1hZSV9DbU1rcEFMcjV1dndaWDdEODd4OTNyTktYQzZWZUtibkxhSnZjX0dmTk1nM0psbXA0eENGNzVkUHdfU2RhRkhDVG9LT0xxaFNjamFpZEx6TVcwdFdjWG9kSldRNGsxeFd5RjNTZw?oc=5",
-      "tanggal": "2026-12-09T11:08:45.000Z",
-      "sumber": "Suara Surabaya"
     }
   ]
 };
