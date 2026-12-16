@@ -1,8 +1,35 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-16T11:38:19.941Z",
+  "diperbarui": "2026-12-16T12:42:27.591Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "duta.co",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9POUpXaEJvS05fVndsWnpoeVdsOHcwcEQzRFQ5RThCT1ZGeG5HOHRmTlp5c3JXeHYwakRvVU9tWDRwb0lwamp3S2x5RHZiQTN6Sk1JdE91MFBWbkhqSEhnT0Q2V1ZDZkJxbVpCQ0JfOVhPMFk?oc=5"
+        }
+      ],
+      "dpc": [],
+      "judul": "Gus Halim Dinilai Punya Modal Pengalaman untuk Pimpin Jawa Timur",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQdzBNQXphMkZwV3ZLUldBRGFZaW1fT1lwY1BqdF83eng3RG5tNGNlcHdFd3ZnTjh6TlZPbmdXUlA1S2xlX2FQVkQ1LWlmUnk4bF9Jd0RFbUZlelcwOFh1VU9jc2EzZEFjZU9wSWpCQnRPRHd2Z3NBRW13d0tDRFpXSXFBTkticnAwQmxXVkROTE9GckdpdjhtdlBsWknSAaIBQVVfeXFMUF95VHBTY3FOWXFtR0x2OWMwUEk2ZVJtbEpPZzRTSWkwbnlyWklqU0doZkRMandyUDB2cjlQdy1UaEQxSXg2aERNMjdlcTdLNU9VeXg5dkZJTENIbEFiX3djZXQyTlBYYnFtNGNBVE5lRjQtbS05NXU3NUZrQXR4YW5VaWVOZ24zWWg5S050S1cxQmVkZk5XN3dtSEFkNTNxMkN3?oc=5",
+      "tanggal": "2026-12-16T12:06:00.000Z",
+      "sumber": "jatimnow.com"
+    },
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Dikritik PKB soal Harga Telur, Gubernur Khofifah Sebut Kondisi November Sudah Berubah",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOTW51ZVBINm1SMEpFblpjMDFPVjAzRU9QRHVWRWkxZnRFRnVGY0NIX3BzV0lvVDA0QVdKblNCN2lKSEFJWjJOSE9NV21sNTBOR2p5VWcxckdjWFFnb1JjWFJrSVhCcjMxSzZfcjI5SmIyLVM1ZmZkU0hUamRlbnhzbUJsUmVKMnowakVqdTRtdk5oNXQ1NkE5SGVHUXJjOFFqWDcwdnEyYy1rUlZzSFlqMUNPX3VFR1RaUjBlSVc4ckF4MUE?oc=5",
+      "tanggal": "2026-12-16T11:56:23.000Z",
+      "sumber": "JATIM POS online"
+    },
     {
       "cakupan": "Jatim",
       "topik": "Pemilu",
@@ -18,7 +45,12 @@ window.BERITA = {
       "cakupan": "Nasional",
       "topik": "Legislasi",
       "ringkasan": "",
-      "lain": [],
+      "lain": [
+        {
+          "sumber": "republika.co.id",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWExuMk1wNXVFMVQzVUpVdlFlbFFrWnRfaTVxeUZlSVd5bEk0eUNqRHAyX0Q3dlh3eHZJNnJDaktwNWY5bHNYb2M1ZWhiMXlHSzdaTV96MjdqWkV0aXJsRXZhcVdZVVphXzJnWE5Qb09JNWRGZ0FrM3dwdTF1WDVuZXVxRlNIeHhIdmx0WGZpMnZpYW1xaGhLV1dvQzlXdU82RDJkdS1leW9rZw?oc=5"
+        }
+      ],
       "dpc": [],
       "judul": "Fraksi PKB DPR Kawal Daulat Negara dalam RUU Komoditas Strategis",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPYUgtbUJMVjZhNzFwYlMtVk1YN21JTzYzQ1FKUUdkTklOdl9UTlJRS2xGOUlZUC1nRnYybmM4NWdmXzJKQVU2eGtEdmtiaHoxNURla2g2QS1sT2xiN25vSk80bUM1Q1RuaWY5VzFsa0haYWNPWTI4aGNOOHJoQzctMzkyOF9zRk4taDJ2S3Fqb1FsUnhPSmluWXlFMm56R2NsU1R2NG03bmZabFo4?oc=5",
@@ -60,6 +92,10 @@ window.BERITA = {
         {
           "sumber": "MediaKompeten",
           "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1xTExqaDZTNHVjeTRuMnJXdk54WEQ3dDVIQko4WWtBMkwxS0Z0QkpJbmhoOWpyalpXcjJldUZqT0tOeHk4am1qRnI2T09JbE9WVVdnOF8wZzhuOXFhcmpxRUZBVG9sZ0xqcmtnNkVqTQ?oc=5"
+        },
+        {
+          "sumber": "RM.ID",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxONU8yX1dRZVRSWWg5SHB3S0tDalBlZllGbUNxOW9jNEIxRGZ4TGRQWFBqT3dlVzAxNkZqdGRnYkU5WWJLRzQyRUdWekZCOTZXUkhBRnhBMmlXMEVOTm85SU1kSmJJNjZJSm83cnJpdTJLaXJzYW1Ldm96SURPNEtnSHpsTFhHOGJqek83RUNIeVJ2QWxsNzF0cHR5S0dPZEVqMHNPR1RZVWJFS011TGJ5X1NoQl8?oc=5"
         }
       ],
       "dpc": [],
@@ -1895,6 +1931,10 @@ window.BERITA = {
         {
           "sumber": "Kabar Madura",
           "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQaWxvTXYzQjlUUXM4Wm1NdDRyb3hnMjlaV1BQYUdoSTVsOGVBQUVpbmo1ZVZpZmNQQW9FS1RCanJsakI3aDZIVnBYMlh0OTliRF9DR1V5elZrb200MGJBbU5vRWItSzJzcDJoZjBpd1FtclZBS1RhWE5zOUNxMmJDYmZIUDhESV96UFZ4YTNfUGVKb3BwRXpGdXRFSjUzeV9rSW4xemFR?oc=5"
+        },
+        {
+          "sumber": "BANGSAONLINE.com",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPY191eHEwamtib2x0OEN3YTBCNnp1TExTTndqeHdsWk9FcVYtekw0eHlKWkZoQkNyQzRJWVpKQ0RuTGFtN0dfYnBOZ1ZFNG9SNTRReWt6TGdTMzVxbkUwNTRUeGJ6NzBHWEthVHgyaU9ENXVGNkJ1ZWdJRVJzRVhhbHZEMUJ3RnV3UGtMdV9IdE5hblVlLTlCajRIS0dOM09waUZ5LVVzQ2RpQlRPV0NfM3VhVEU1R1ZJbUh5b2JoNDVMVjZXSWNJekVR?oc=5"
         }
       ],
       "dpc": [],
@@ -2626,6 +2666,22 @@ window.BERITA = {
     },
     {
       "cakupan": "Luar Jatim",
+      "topik": "Kemanusiaan",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "tvbangsa.id",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNcTgxWl9KU2ZVWVFCZXlOQ0I3UnhaemZ0bG5wcEU2UHlSLVlvUzVrRWJScmw2Znp2MmstZ0ZsbjB2X1ZHRnB6NGdDdHFFR3UtOGxGRHhpb1RWc3p4RVNwQ3Nxb2VLZmExVklUd1ltNklaUkN2WF9nQjZhU0E4VDVPNE1yYmxuS0VnR0xFQVg3UHJxTWtRYzFvMHp5QkVOTXRVZFVjSkhvTEtCcEtGVEhqUW5lOUg0dE0?oc=5"
+        }
+      ],
+      "dpc": [],
+      "judul": "Posko Reforma Agraria PKB Kawal Sengketa Lahan Rakyat",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPQkpvODV3NU9vdkVRV05WVW10TVp5WXV6UUwyd2ZjbmFoLUdsQnFLbU5PUWdmTElxZ1FsdS1NZHpKZnB1RG5iNHZpR0tvaGplbzQtN19KYXcwa2I3V29MaHdwUXpiQ3oza0E3dXBMTkVBUTdVbkJlaVJhYmZtUFl1UnF6ZEticXoyd1ByMldiV2V3MWd3Vnhn?oc=5",
+      "tanggal": "2026-12-09T20:17:56.000Z",
+      "sumber": "Harapan Rakyat"
+    },
+    {
+      "cakupan": "Luar Jatim",
       "topik": "Politik",
       "ringkasan": "",
       "lain": [],
@@ -2689,56 +2745,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNWDVRZF9aaENEMjRBTmRzSk9aTVprRURsVUgtb1czNzRNcVYtU3VXaVVFZTFOTUpsTm9hT2tDRi14MUtETktfSWF5bjR4WTJ6cFRtRjR1bnVOcy1yZjZHUmZDRTF6WTJyaVZfbFJDNzlXdVNhNE5YVGFhOTU1Zm90YnhTWmdIdHZnVnA2Ylc0dVc2ZzE4d1JqamV1djA2QlhBY3fSAaABQVVfeXFMT055RGFHQVhhUUpEdFJzbkgzelc3WXEweHdBZVJzbmhnZVlJWW5XV3lTdTNpZFJyRktBdzRXS1ZyMC1URDk3RXpZZ0hkSVJ5X01JbTRhR2kxX2JpS0tqRzBxSk1HbGhqbGVGMEVvQVIyMXoyWHJPdTc3UGlRMUE1OFpHSDB3eXRGMlBfQVBwTW1EblE4dThPWjU4S0NQcFVBSg?oc=5",
       "tanggal": "2026-12-09T13:05:06.000Z",
       "sumber": "MerahPutih"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Kemanusiaan",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Resmikan Posko Agraria Rakyat, PKB Minta Warga Tak Khawatir soal Konflik Agraria",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOa1lqMTRKT0RsNG00b2UydWdYLVZVVkxpa0lTRjFSWjFDTWRQYzhnZ0JqczVMeEg5YmRIMDB5YTQxUXk1Q2FzLTRDRmlmNXdiU2dmVmk1N1RoYlNDQ0VyN2VIMjA1cmNkakZ2cE5LYldXS29DOTc4T3dGM09lWEZWS0JRdHRqMFVYMHBrclIzSXk2MlZFUGJJMXNGMU1WTnAybVdWbnB1blpfaFYtaDhJT3ZJNlprVG1tbzBKU25hMzd4akJH0gHKAUFVX3lxTE5XR2tIYTBHdGp5ZEhKQ0dtQm5lUXpVdS1PTkc2anZDT0NSNFkwUzZ4bXdMRUNtNVNvSk51aHVIb2IyR3BpdnZtQ2h4SHRZVnYyanJTdXVBeEFfek8xNWFWZWp0OEVJSFYzM1BMazVaRHNJYmhhTFR2SEhCeWNQVVFPZ0FyOHBHWEt3TWI2Z1UtTEZVYk1zYWtrVXNyM3AyV1BROEZNaGhDRGozd3loVUpxblpCdWEzMFZ4TF8tc25ua0ZFSFllZmo4N1E?oc=5",
-      "tanggal": "2026-12-09T12:21:31.000Z",
-      "sumber": "VIVA.co.id"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Ekonomi",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Iman Sukri Desak Komdigi Percepat Lembaga PDP, Amankan Data dari Pinjol Nakal",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPeGtnSy16dTBGbjZkM0ltNnpkQ2w2MDhjenJNOU5JS1RmbHEwQmZxei1XUjR3SzdaTHo5ekJ1ZXFRbHV2a3hRczZIbFJCMTAyVG9CVXpicXpBWF9OeEFYRlAxa1U2RGNZTnViZ1k3Y2o4U0xiWXpTYmJqeHQydExSTkNTU2lrMnN6X1FXRW5MRVY3NTRlRDFEZWRHZ3U3ODRsRGZoYnFyYU1yMThvVDJfQUdWQ0VCQQ?oc=5",
-      "tanggal": "2026-12-09T12:02:00.000Z",
-      "sumber": "Radarbangsa.com"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Kemanusiaan",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Harapan Rakyat",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPQkpvODV3NU9vdkVRV05WVW10TVp5WXV6UUwyd2ZjbmFoLUdsQnFLbU5PUWdmTElxZ1FsdS1NZHpKZnB1RG5iNHZpR0tvaGplbzQtN19KYXcwa2I3V29MaHdwUXpiQ3oza0E3dXBMTkVBUTdVbkJlaVJhYmZtUFl1UnF6ZEticXoyd1ByMldiV2V3MWd3Vnhn?oc=5"
-        },
-        {
-          "sumber": "tvbangsa.id",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNcTgxWl9KU2ZVWVFCZXlOQ0I3UnhaemZ0bG5wcEU2UHlSLVlvUzVrRWJScmw2Znp2MmstZ0ZsbjB2X1ZHRnB6NGdDdHFFR3UtOGxGRHhpb1RWc3p4RVNwQ3Nxb2VLZmExVklUd1ltNklaUkN2WF9nQjZhU0E4VDVPNE1yYmxuS0VnR0xFQVg3UHJxTWtRYzFvMHp5QkVOTXRVZFVjSkhvTEtCcEtGVEhqUW5lOUg0dE0?oc=5"
-        },
-        {
-          "sumber": "ANTARA News",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNc2dyZmEybmRXS1BPQUQ3N0Znb2VJWUt3QTVzRzlCQXQwUEc3RjFqa1ZDWjBWeTNHVURVTklRMTZjT3hUUXZJdkZ2V2RXN3BseDQxbVUyV252bG45elk2UHZJWTBBTVFSUjVTVXBnUHhCcmZEZjBnQV9RYmhXYkNpU1hXUUdPbVN2UU9sbUhRS1Vha3pIRmlGTmkxUE81VVByVjNVd3BRd1RQbzVTSXR30gGyAUFVX3lxTFA5TjQwUE9heEN4U1dnTTN5WlJneTRhb2xZdU1zQmpUbkc0eWhrQmUtRWsza1BJSnZ6WkZmM2xZRkxPWEQ0amRKUVRUTE16WDJKRUhTOXFiVE9pVWlSQXRiOWlEdXk1N3VBU2t4bFd5RFlhbm1paHFFNkd2QUtaMncwT0xVMkk2ZmhNc3E2ODFPWWgxcUxHX1NBbGdSV1Z0XzlnNWs1azJyaGJhSVJSaXBVUlE?oc=5"
-        },
-        {
-          "sumber": "Tribunnews.com",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNN2NDWTBYM2dJOWRwUkdLekdUZUtvLUNfc0VnajUzYUNpYWtvRnJLb19BSVhNYkYxSzJDazg2dmhsVV9HOTAxTGJnQ1BaTUdfSDl4VWNuV1Vwb0VRR0l3OEw0MTFCVmJoZkdmVkMyMjB5RUpIdVZTMjFnWEpKSVNVWlRIYVVXekFOSGJYcVdFc1VOazAtdWlINkxveEM4Rl9IVUQ3YlZaTlZRSkkxZUdGakxoNTRndk9pZm9J?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "Bentuk Posko Reforma Agraria di Seluruh DPC, Fraksi PKB Kawal Hak Rakyat Dapatkan Lahan",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPS3hSU2NUeUJINFNwOXVhcG12ZUxINk82eW9BSXFvX2VjNC1CbG5nQWdXRmNvaG5JVWZnaWlrb19VNnR5WEpuUUZDcThjSmw0bHR2RXZEZ3psbkZZMU9SY2RYbGszOEZPSXUwTTExR3ExdkM1WFJCdktqeGhfdF9NdjZ1YWxvX2Z6N1NIekJVOC0xb0VndDVRNklzaXlvZFpSN09hZW0zcHJNS0lCc2F6T2JLeEV4d2UydWZadGhBTWs2akxvVGVUdFJubVY?oc=5",
-      "tanggal": "2026-12-09T11:56:56.000Z",
-      "sumber": "republika.co.id"
     }
   ]
 };
