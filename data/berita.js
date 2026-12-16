@@ -1,8 +1,30 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-16T05:34:01.688Z",
+  "diperbarui": "2026-12-16T06:43:00.269Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Tolak Bebani Rakyat lewat Tarif Suramadu, Legislator PKB Minta CCTV dan Penjagaan Diperkuat",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQQ0xnVzJvNUlsT0hmc3BzcnpJYmRpNS1rb1FZUmRiZmFVcDJJcEt6QmpDdFJieUJnQVJ5SFZCVS13Nk5Bc1RNSzJEZThvcU81ZlFKdDJhOHYzM2NZeVpJTHdBcEptTlZwZkFtUGtLOEZiSWxsS2JHWHo3WjMxVzFnWVFPVWl5bjktMG14Zm1ESTRpMTViaTZ2WHhMZmk0QWNSemhFMEcxaTN5V0lEVGJWWktfUjBfS245ZXhCa2c4V2lMcGJEUFJzcXpYRHpHUGc0cFRhZnY3Y09sNG9RUlE?oc=5",
+      "tanggal": "2026-12-16T06:14:00.000Z",
+      "sumber": "Jatim TIMES"
+    },
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Ekonomi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Lebarkan Sayap Hingga Kabupaten, PKB DIY Instruksikan 'Garda Bangsa' Advokasi Korban Pinjol",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPb25FTi1wZ0NfVFBwcm5zWFhjbE16cHkxR3luWnZaUGdlTUI2bXhWd1ptTjl0UU15eXFVUzd2aDRsSGp4VVNzczdndzZSY2hXem1aUm1hQUd3NFdfME9wLThKb0JDUmlnSXF2cVRYMHhkTlp1bml2SjJRTXJwVllIMXZPMmlOQ3o3aTFDWlV2YlBFdkRTZXNXNkhSQlpLT1pBdnVKa2xNZHJvVlVTR2x3Wlh5SFZkYnotdWpIM3FFQm8tV044SnA4Sg?oc=5",
+      "tanggal": "2026-12-16T06:12:45.000Z",
+      "sumber": "Tribunjogja.com"
+    },
     {
       "cakupan": "Nasional",
       "topik": "Politik",
@@ -13,6 +35,17 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUHAtdzVSOUNDV0Q0X182M2FvRlRVMlBzdUdYQWhydkZlZ1lDcl9oX1NEUlJobWExVU9yb1lSU2I4UkRWMy13bGZRcWtwNEJJc3VTU0tOR2p0WFFDR25hUGV4ZEFKNHNSMENaS1g5ZGVRcmRvalloM3REbzlmSkZGOTI1SzRvUnRYeU96MVZ2VGRYTmVKcFJfMlBKelluWlAxS1ZSUW5IeDZrR0JONklaZnd1X3ZEU282TGhSalEyNUI?oc=5",
       "tanggal": "2026-12-16T04:13:24.000Z",
       "sumber": "Pos-kupang.com"
+    },
+    {
+      "cakupan": "Nasional",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Cak Imin: Indonesia Negara Sosialistik, Kedepankan Gotong Royong Bukan Kompetisi - kumparan.com",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQT0I0TFFtOTRuUXEwekR6ZkpQejFSVjJ1Y3dKczJfbEhaT0dKRW8yWE5BcUtBQ1Q5d2RlY1dlbnlMcFgxQmlzdDlLcC1Pb0xxYXNReTdVTElLZVN1WUdyWEZWd05DS1BFOHR4U05fZGNZUFI5czBqcG1zUHZBRzFncmEza3ItM0JmaE5wdFN5TlBaMFdkWmc5TDQ5dEhTQjZDcDNxbjcwNTlzVkFwaXpKNEpKY3p6aWJyUTczanAzRVdWQdIBygFBVV95cUxOdzdFc1FTbVBUSExEbmhWdDZRQXNqY3libzYwendIc2lKVjA5cWlSRG15RGJZWVJuWVY5YTBNeTl0ZEpqVXp3YTMyN0xmU0pUNXE5ZEJQMG13UFNLUkxqd2dzeXVmbjVKdGtJRnp3bVdCZFdURkoxZDVfU2tKZXBJQmttQUswTElEaUVPMC1xM2xINVdGdGZ6VEV2RWdpcEIxY2UwQ3pQX0xWbVlvUVU2bVk1UWxGd0dkOXFMRTNna2JKUnFPdlpVZlhn?oc=5",
+      "tanggal": "2026-12-16T04:08:00.000Z",
+      "sumber": "Kumparan.com"
     },
     {
       "cakupan": "Luar Jatim",
@@ -95,7 +128,12 @@ window.BERITA = {
       "cakupan": "Nasional",
       "topik": "Politik",
       "ringkasan": "",
-      "lain": [],
+      "lain": [
+        {
+          "sumber": "Kumparan.com",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNbk85cnNkYkQ5aVdldHN1T3RsSEh0YWV4RG9NNVZ6cWJab25lZnlGVW5pcFVqVXkyVlQxTnVXeXhOTXRQdlk3SGRLOTdiNVdTWTBzeEpmaHNOYWJ2X1VYMzNEVzJwYlJpOVMtYVJfRnVZRG0wOVhPVFVsZDZ3VnJBZnYzekczUnpXandLS0V0b0EzLVNZMkx3TUdJbkxrM0lGRmZPbzFqdlpSeHg3cW1YTUNURk9uYUtHcVhidDhkcnZLakRXWnluddIB0AFBVV95cUxQbGlEaTRlaVFyN1hCVFFRRGZLSm5COVhZbDR3cS1kSGZaTHJ5V3I3UkhTMzljbDBiMlN0U1Y3M2t5bXRiVXpRSm1mUzNPZzlhNGMyc0g2OVpETEFYcXhxRkRkbXJXcldPSEdjN1lYN3JEbG1ST20wT3RmVG81MUM4amlGTk5ibzlxUXc2VUltUkh6MzZIcmZ4N3VJVk16Y2xUN005S2t0eUZRMmk5bl9PUmFxUndxdmo2VUotMnVnMTRzRml1bGpkTjQ0dVR0R0lK?oc=5"
+        }
+      ],
       "dpc": [],
       "judul": "Natal Lintas Agama di Kupang, Cak Imin Tekankan Kepedulian dan Pemberdayaan Masyarakat Kecil!",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOQnRhR1JBNE9qOGpiN3lIVHJfOVdSdmh1elFRNVFJeHkxUjNmVDRqb0M5VkhwdEdUaFNRV2ZXMVVWTXV1TGxGUmZLWTlobndPdGhFZkowYXJSWXlGSWxRc3pQcjBhS3AtREtpWnRZZlV1WHlnX3Z6bnpQdUxVckx3b1ZJRjd1VEg0NFlacFhPY04yTUFnQ1pKN282VFZ6TDlxal91NUE5bV94M2g2a3RkcVdTSjF2bUZlX0E?oc=5",
