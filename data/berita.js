@@ -1,8 +1,30 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-16T09:44:11.829Z",
+  "diperbarui": "2026-12-16T10:41:28.819Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Jatim",
+      "topik": "Pemilu",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "GEMPAR LAGI! Isu Loyalitas Koalisi Prabowo dan Jokowi, Jazilul Fawaid: PKB Tegas di Barisan Pemerintahan",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPNnhUYUNyZWhWMTFQdDdTX1NaU25BUVd5cGVwMDVmc1VBcTZSTEtnNkdsRHlGRWxiLUhJRjdudW1MZVNlNU1aa1g3TzN2ckRtNGEyZUVPa0IxemhzZzU2d3VzOXZJbWZxTjY3M0VLd0JDTFhjb29YMHdBanhiZWJud0Z2ZG5OYUtrQU1NYzJQMmtDT1JocjRmekFGcXFzc1dQSU1zVWJnakNXb1B6OE1iODYwRGdSTm85TlpCS25VdjBJVDJWbkt3LUtjeFlsdXFPV1F6T2VEcTRSZGFsSHU2ZDNTZzRJTmVNblhQYl82aV8xUTcwbXVuaHZ3?oc=5",
+      "tanggal": "2026-12-16T10:01:00.000Z",
+      "sumber": "Mantra Sukabumi"
+    },
+    {
+      "cakupan": "Nasional",
+      "topik": "Legislasi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Fraksi PKB DPR Kawal Daulat Negara dalam RUU Komoditas Strategis",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPYUgtbUJMVjZhNzFwYlMtVk1YN21JTzYzQ1FKUUdkTklOdl9UTlJRS2xGOUlZUC1nRnYybmM4NWdmXzJKQVU2eGtEdmtiaHoxNURla2g2QS1sT2xiN25vSk80bUM1Q1RuaWY5VzFsa0haYWNPWTI4aGNOOHJoQzctMzkyOF9zRk4taDJ2S3Fqb1FsUnhPSmluWXlFMm56R2NsU1R2NG03bmZabFo4?oc=5",
+      "tanggal": "2026-12-16T09:57:51.000Z",
+      "sumber": "Tribunnews.com"
+    },
     {
       "cakupan": "Jatim",
       "topik": "Kemanusiaan",
@@ -18,7 +40,28 @@ window.BERITA = {
       "cakupan": "Luar Jatim",
       "topik": "Legislasi",
       "ringkasan": "",
-      "lain": [],
+      "lain": [
+        {
+          "sumber": "Peradaban.id",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9sT1RMdHRGUmVuOFZFMWEyRFZPVkpod3ZwUHdUeG5tYmVHVmR4a08yZVZxWjgwdUJsZWllTmpGSDFXQ0ZfQXllakhYMGtNSnVWNjI3OE5hSEVGZ1BFVW0zY2VkOWg?oc=5"
+        },
+        {
+          "sumber": "Demokratis.co.id",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE00Mm13Uk9GOVlGNVJuYWJNNmgtTGVLY0Vlb25nVTJ2TU5JX3Rab2U2MTJob2NjTjlROThHdEN5SmZUeGlJVTNtUDR4UzNUb1FxM0Y4c04tM3EzZDE1ZFh1WURaLTZwQm5WX2s1aw?oc=5"
+        },
+        {
+          "sumber": "gadget.qoo10.co.id",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZ2ZOT3RGMnEzQVlIbHI3dHlGWVJTV2FSUEpUazJtOXVLcUROTXhtYktNSGNMS0VxYWVFUjJzRGx2VUNvVmpuR3Y0MDluYXhUS1IyOU9ZWENaODNJVk5DTEZJbFpOcUVzNkt3OGVMUzhmVXZqRHo0cDVqeDV3U1ZKdUpEcy1aeXdMWlEtWE9OV09mUQ?oc=5"
+        },
+        {
+          "sumber": "BeritaJejaring.co.id",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBTSFM1Sm1JdFJBOUZNRkZ6OTBRV1pMZmkwcTZKSzI2dXJzRGdwd3I4VTVxdGd6aUp5ZnVnWmFEeVRsV3hCNF9tdXhaV0RDakpndENRbDJwQm9YQ1pnRVBlRERFRjJiOHVsczAwRFVaaFo4dUp1?oc=5"
+        },
+        {
+          "sumber": "MediaKompeten",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1xTExqaDZTNHVjeTRuMnJXdk54WEQ3dDVIQko4WWtBMkwxS0Z0QkpJbmhoOWpyalpXcjJldUZqT0tOeHk4am1qRnI2T09JbE9WVVdnOF8wZzhuOXFhcmpxRUZBVG9sZ0xqcmtnNkVqTQ?oc=5"
+        }
+      ],
       "dpc": [],
       "judul": "Ketua FPKB DPR: Negara Harus Kuasai 70 Persen Komoditas Strategis, Kekayaan Alam Wajib Kembali ke Rakyat",
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOLWlMSk1YcWJ1Uk1Wa29LRWZMSFk3MGt5TDNWN0RRZmRMVFd1MXpQREhsSHBXU3VCVk1oNEN1SER3TmttVG5RQkg1a0Y5akp0MlFDcmVwcDdReC1DdGNTQVpBMll4MGo2M1hqQVBTdmIxNnR5S2had2gyUjlqU25ZbXdhVUpMRXl5dENmRGhjRFl3cWhRaTJnWUVxRnV1U1Y5RkdINkV0VF82UXdTV0FDcEc1Qmh2Q3dlbjNtb0FUTXhRcGVwSklV?oc=5",
@@ -137,6 +180,10 @@ window.BERITA = {
         {
           "sumber": "Liputan Jatim",
           "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdDdHb0ZaSVhvd0REVkZOdkh2MnIyNm4tVFdVbUJScjRFUENXZzB3LUI1RE1PTG0wLTBqUFhQckdUd0VVUHBLY0xIRVZ2Y05kZUNWUzc4NEFIMUhkdThCX0RHRjBFQlI0VjJ0aC04OGRIMmx1ZkJtNXdpV3hjelNQUEZPcmhxU3ZDSEd3T0xrMW1VdFBPTklsS09rNHBNUVp4R1QtdmlBTWR0Rm56anFOU2NzYWx6UQ?oc=5"
+        },
+        {
+          "sumber": "Radarbangsa.com",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOUUhWMEtRX3FrWWpIc2hhcVVBVE9kWF9Lamp0cW9fMlc1Z3JOWTZSUW56RVJSQWJPREdtSkIycEoxZWJpeFY4cEZHTF9oY2ltYkpBcG5WRkE5ZFN6RXdiTWhVdnk3akU0VXZrR2IzZERQcW1BSXBqVEhENGlxeVphbkE1N1NkSlQ2VVhUNExCVzhLQl9tUU1mQV8wSTVXQk5KS3MxS2pJSUdoeHByRG9uQXQ5X2psRktoVURkRThZY3hTZw?oc=5"
         }
       ],
       "dpc": [],
@@ -2682,14 +2729,14 @@ window.BERITA = {
     },
     {
       "cakupan": "Luar Jatim",
-      "topik": "Politik",
+      "topik": "Legislasi",
       "ringkasan": "",
       "lain": [],
       "dpc": [],
-      "judul": "PKB: UU Reforma Agraria Kuat Sekal, Bisa Kalahkan UU Sektoral",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOb1BlMVdxY3YxdkktcURaV0EzVkxTODNEbzJvOUVHeFVaNE83cnNrUUdOd3BsQjIzTFpfeGJWNF8xMmp6YWQzQ1VSVmROX3JQZHYyUnJjZnpjc1lnSWN0MXpTMlppZm9DVTJFZWI1cEpGZ0E2Zjk4Zy1UeW9KR3lkU3Y5d0hDWHNZRGpab0ZZelFsa29hZ2dxRVlUaUc0emVJcFJFRDBHZ1U0UVRWUVVfVWtB?oc=5",
-      "tanggal": "2026-12-09T09:54:00.000Z",
-      "sumber": "Kompas.com"
+      "judul": "Ingatkan Bahaya Kesewenang-wenangan Eksekusi Mati, Fraksi PKB Desak Pengawasan Lebih Ketat",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNYll4MTRXanRMa05qY3ZFREVlTG1rV3BNN3l2RWc3UjlhYU11cDZzSGZvMFlRc2xJZ0MwQWxieWc5U3JRSGdtUlNGeW9PXy1IUkdQMWRBWjJhNnZpV01TTXpYc2p2Q1hZSV9DbU1rcEFMcjV1dndaWDdEODd4OTNyTktYQzZWZUtibkxhSnZjX0dmTk1nM0psbXA0eENGNzVkUHdfU2RhRkhDVG9LT0xxaFNjamFpZEx6TVcwdFdjWG9kSldRNGsxeFd5RjNTZw?oc=5",
+      "tanggal": "2026-12-09T11:08:45.000Z",
+      "sumber": "Suara Surabaya"
     }
   ]
 };
