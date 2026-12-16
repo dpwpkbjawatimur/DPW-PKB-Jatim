@@ -81,11 +81,11 @@ for i,k in enumerate(keys):
     lasts=[(res[k].get(p) or {}).get('last') for p in ('ig','tt','x')]; lasts=[l for l in lasts if l]
     last=max(lasts) if lasts else None
     age=(SNAP.date()-dt.date.fromisoformat(last)).days if last else None
-    res[k]['skor']=dict(insight=round(ins[i]),kualitas=round(kua[i]),kuantitas=round(kun[i]),total=round(0.35*ins[i]+0.30*kua[i]+0.35*kun[i]),
+    res[k]['skor']=dict(insight=round(ins[i]),kuantitas=round(kun[i]),total=round(0.5*ins[i]+0.5*kun[i]),
         pengikut=fol[i],p7=p7[i],p30=p30[i],last=last,umur=age,platformAktif=plat[i])
 feed=sorted([f for f in feed if f[0]<=SNAP],key=lambda f:f[0],reverse=True)[:80]
 feed=[dict(t=f[0].isoformat().replace('+00:00','Z'),k=f[1],p=f[2],u=f[3],**({'v':f[4]} if len(f)>4 else {})) for f in feed]
 out=dict(feed=feed,diambil=SNAP.isoformat().replace('+00:00','Z'),metode='Dibaca dari profil publik Instagram, TikTok, X dan Facebook (12 unggahan terbaru IG, ±30 video TikTok, linimasa X).',dpc=res)
 open(OUT,'w').write('// Snapshot medsos DPC. Dibuat oleh scripts/build_medsos.py dari data profil publik.\nwindow.MEDSOS = '+json.dumps(out,ensure_ascii=False,separators=(',',':'))+';\n')
 top=sorted(keys,key=lambda k:-res[k]['skor']['total'])
-for k in top: s=res[k]['skor']; print(k,s['total'],s['insight'],s['kualitas'],s['kuantitas'],s['pengikut'],s['p7'],s['p30'],s['last'])
+for k in top: s=res[k]['skor']; print(k,s['total'],s['insight'],s['kuantitas'],s['pengikut'],s['p7'],s['p30'],s['last'])

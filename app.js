@@ -32,7 +32,7 @@ function loadMedsos() {
     const m = MS.dpc[d.kode] || {}, s = m.skor || {};
     const age = s.last ? Math.max(0, Math.floor((snap - new Date(s.last + "T12:00:00+07:00")) / 864e5)) : null;
     const lt = (MS.feed || []).find(f => f.k === d.kode);
-    return { ...d, m, lastT: lt ? new Date(lt.t) : (s.last ? new Date(s.last + "T12:00:00+07:00") : null), fol: s.pengikut || 0, post: s.p7 || 0, p30: s.p30 || 0, total: s.total || 0, insight: s.insight || 0, kualitas: s.kualitas || 0, kuantitas: s.kuantitas || 0,
+    return { ...d, m, lastT: lt ? new Date(lt.t) : (s.last ? new Date(s.last + "T12:00:00+07:00") : null), fol: s.pengikut || 0, post: s.p7 || 0, p30: s.p30 || 0, total: s.total || 0, insight: s.insight || 0, kuantitas: s.kuantitas || 0,
       last: s.last ? new Date(s.last + "T12:00:00+07:00") : null, age, status: statusDari(age) };
   });
   demo = false;
@@ -98,7 +98,7 @@ function renderJatim() {
   $("newsJ").innerHTML = list.length ? list.map((it, i) => kartuBerita(it, i, max, false)).join("") : `<p class="empty">Belum ada berita.</p>`;
 }
 
-const RK = { total: ["Skor gabungan", "Gabungan insight 35%, kualitas 30%, kuantitas 35%"], insight: ["Insight / jangkauan", "Total pengikut 5 platform (IG, TikTok, X, Facebook, YouTube) + total suka TikTok"], kualitas: ["Kualitas konten", "Median tayangan video TikTok 30 hari + rasio tayangan per pengikut"], kuantitas: ["Kuantitas konten", "Unggahan 7 & 30 hari di IG, TikTok, X, YouTube + jumlah platform yang aktif"] };
+const RK = { total: ["Skor gabungan", "Gabungan insight 50% dan kuantitas konten 50%"], insight: ["Insight / jangkauan", "Total pengikut 5 platform (IG, TikTok, X, Facebook, YouTube) + total suka TikTok"], kuantitas: ["Kuantitas konten", "Unggahan 7 & 30 hari di IG, TikTok, X, YouTube + jumlah platform yang aktif"] };
 const STW = { Aktif: "var(--g3)", Cukup: "var(--hot)", Pasif: "var(--warn)", "Tidak aktif": "var(--off)" };
 function renderRank() {
   const k = state.rk, top = [...rows].sort((a, b) => b[k] - a[k]).slice(0, 10);
@@ -109,8 +109,8 @@ function renderRank() {
   $("stat").innerHTML = ["Aktif", "Cukup", "Pasif", "Tidak aktif"].map(s => [s, rows.filter(r => r.status === s).length]).map(([n, v]) => `<div class="row"><span>${n}</span><span class="t"><i style="width:${v / 38 * 100}%;background:${STW[n]}"></i></span><b>${v}</b></div>`).join("");
   // tabel lengkap
   const P = ["ig", "tt", "x", "fb", "yt"];
-  $("tbl").innerHTML = `<thead><tr><th>#</th><th>DPC</th><th>Skor</th><th>Insight</th><th>Kualitas</th><th>Kuantitas</th>${P.map(p => `<th>${PL[p][0]}</th>`).join("")}<th>Unggahan 30 hari</th><th>Terakhir</th></tr></thead><tbody>` +
-    [...rows].sort((a, b) => b[k] - a[k]).map((r, i) => `<tr><td>${i + 1}</td><th scope="row">${esc(r.nama)}<span class="st ${r.status.replace(" ", "")}">${esc(r.status)}</span></th><td><b>${r.total}</b></td><td>${r.insight}</td><td>${r.kualitas}</td><td>${r.kuantitas}</td>${P.map(p => { const a = r.m[p]; return `<td>${a ? `<a href="${esc(urlAkun(p, a.h))}" target="_blank" rel="noopener">${fmtK(a.fol || 0)}</a>${a.p30 != null ? `<small>${a.p30} post/30h${a.p30 === 0 && a.last ? " · " + esc(tgl(a.last)) : ""}</small>` : ""}` : `<span class="na">–</span>`}</td>`; }).join("")}<td>${r.p30}</td><td>${r.lastT ? esc(lalu(r.lastT)) : "–"}</td></tr>`).join("") + "</tbody>";
+  $("tbl").innerHTML = `<thead><tr><th>#</th><th>DPC</th><th>Skor</th><th>Insight</th><th>Kuantitas</th>${P.map(p => `<th>${PL[p][0]}</th>`).join("")}<th>Unggahan 30 hari</th><th>Terakhir</th></tr></thead><tbody>` +
+    [...rows].sort((a, b) => b[k] - a[k]).map((r, i) => `<tr><td>${i + 1}</td><th scope="row">${esc(r.nama)}<span class="st ${r.status.replace(" ", "")}">${esc(r.status)}</span></th><td><b>${r.total}</b></td><td>${r.insight}</td><td>${r.kuantitas}</td>${P.map(p => { const a = r.m[p]; return `<td>${a ? `<a href="${esc(urlAkun(p, a.h))}" target="_blank" rel="noopener">${fmtK(a.fol || 0)}</a>${a.p30 != null ? `<small>${a.p30} post/30h${a.p30 === 0 && a.last ? " · " + esc(tgl(a.last)) : ""}</small>` : ""}` : `<span class="na">–</span>`}</td>`; }).join("")}<td>${r.p30}</td><td>${r.lastT ? esc(lalu(r.lastT)) : "–"}</td></tr>`).join("") + "</tbody>";
 }
 
 function renderCards(items) {
@@ -124,7 +124,7 @@ function renderCards(items) {
     return `<article class="cd">
       <header><div><h3>${esc(r.nama)}</h3><div class="w">${esc(r.wilayah)} · skor ${r.total}</div></div><span class="st ${r.status.replace(" ", "")}">${esc(r.status)}</span></header>
       <div class="nums"><div><b>${fmtK(r.fol)}</b><span>Total pengikut</span></div><div><b>${r.last ? lalu(r.lastT) : "–"}</b><span>Unggahan terakhir</span></div><div><b>${r.p30}</b><span>Unggahan 30 hari</span></div><div><b>${m}</b><span>Disebut di berita</span></div></div>
-      <div class="bars"><span>Insight</span><i style="--v:${r.insight}%"></i><b>${r.insight}</b><span>Kualitas</span><i style="--v:${r.kualitas}%"></i><b>${r.kualitas}</b><span>Kuantitas</span><i style="--v:${r.kuantitas}%"></i><b>${r.kuantitas}</b></div>
+      <div class="bars"><span>Insight</span><i style="--v:${r.insight}%"></i><b>${r.insight}</b><span>Kuantitas</span><i style="--v:${r.kuantitas}%"></i><b>${r.kuantitas}</b></div>
       <div class="acc">${links || `<span>Akun belum ditemukan</span>`}</div>
       <div class="foot2"><span>Unggahan terakhir: ${r.last ? esc(tgl(r.last)) : "–"}</span>${r.age != null ? `<span>${r.age === 0 ? "hari ini" : r.age + " hari lalu"}</span>` : ""}</div>
     </article>`;

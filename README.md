@@ -56,7 +56,7 @@ berita otomatis tetap butuh GitHub Actions atau penjadwal sejenis.
 ## Data medsos (IG, TikTok, X, Facebook)
 - `data/medsos.js` adalah snapshot dari profil publik tiap akun DPC (daftar akun dari spreadsheet tim media + pencarian manual).
 - Bahan mentah dan rumus skor ada di `scripts/medsos/` (`akun.json` = handle per DPC). Perbarui angka lalu jalankan `python3 scripts/medsos/build_medsos.py`.
-- Skor 0-100 = peringkat persentil antar-38 DPC: Insight (pengikut 4 platform + suka TikTok), Kualitas (median tayangan TikTok 30 hari + tayangan per pengikut), Kuantitas (unggahan 7/30 hari IG+TikTok+X + jumlah platform aktif). Gabungan = 35/30/35.
+- Skor 0-100 = peringkat persentil antar-38 DPC: Insight (pengikut 4 platform + suka TikTok), Kuantitas (unggahan 7/30 hari IG+TikTok+X + jumlah platform aktif). Gabungan = 50/50 (kualitas tidak dinilai, atas permintaan pengguna).
 - Facebook hanya pengikut/teman (tanggal unggahan tidak terbaca).
 
 ## Berita trending Jawa Timur (umum)
