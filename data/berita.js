@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-16T01:57:13.351Z",
+  "diperbarui": "2026-12-16T02:39:56.785Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
@@ -1645,17 +1645,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOdkJyX3FIc0xXRDJ0TTZ5cEs3anJVbXppbmRJZk04al9uelhvMDFCWkI0Umh4TzVUV1p6TElXZzJkRlNMdTBuTlpnQ0d4b0FfNjlRT0p1TXZwS2I5cWt1ZjVNZ21xSW42NkNJc3ljUE5VX3FyOXRWdkJjcGd3eXNnVlk4c3VGYW9wdTNKdnhfZ1lvWjQ?oc=5",
       "tanggal": "2026-12-09T05:18:40.000Z",
       "sumber": "Gresik Satu"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Ekonomi",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "PKB Usulkan 5 Langkah Atasi Pinjol, dari Audit hingga Rehabilitasi Korban - kumparan.com",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQYlNwNHMxT3A5VEVOT3JNdi1ndjFLSmNjY1VwaUVaVV83bmJUQ1hkRFJzQkx4bXR6NjlJYUU0c2NLaTIxMkNpOXZPaVdzM0ZfYmZZMmFMMzZkcnlvb3ZqUXYwVWI1WHE1NzBXeEZhYWxzSzRObVc2Nkx3QUlLY2tkYnFkbEhhcEdaOHREMXhYcmM0a0FBYWpEQVlpdl9vMVNHd2FvYXU5MTRheEZNVENvelFqaktaNjduOVHSAcIBQVVfeXFMTXdLQXA0dFNXeHJZN1RnMUZ3NUxxN19pdkJXc2FOTHdvMWFFNmtHb3BfVXJpazByT2FmN09Xd1lsTlJTQWYwVzE2LVl2RDJ2YmcyajhvUUY1RVcxUjliZ1BHUDVSdXlsN3N0Umh0WlZ3U1BleldjMFZYTzFSaFhQTTdTaERucVA1cmpTc3BRVXFQTVVKSTZrTXhEMm5Rdm8wQ1d2TjI2Q00zSXhJS1RJOTJSUUE4cllPUkN6dk1iU0pqVkE?oc=5",
-      "tanggal": "2026-12-09T02:04:00.000Z",
-      "sumber": "Kumparan.com"
     }
   ]
 };
