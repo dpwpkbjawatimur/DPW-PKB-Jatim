@@ -1,4 +1,4 @@
-/pkbsurabaya/|315|639|Dg-FRfoRgVK,Dg637KYJpOA,Dg4ZoZmytaU,Dg32k3YEvCN,Dgzoxw2Etdf,DgsX0B3vfwh,DgkD50tEv2v,Dgj2nuJErZk,Dgjww8qvDcI,DgjYSxDvOwv,Dgha_QaPa_f,DgfTOkAv98n,DgcdXoCEq0k,DgaIUuKkouj
+/pkbsurabaya/|316|639|DhAMNb6Sm11,Dg-FRfoRgVK,Dg637KYJpOA,Dg4ZoZmytaU,Dg32k3YEvCN,Dgzoxw2Etdf,DgsX0B3vfwh,DgkD50tEv2v,Dgj2nuJErZk,Dgjww8qvDcI,DgjYSxDvOwv,Dgha_QaPa_f,DgfTOkAv98n,DgcdXoCEq0k,DgaIUuKkouj
 /dpcpkbsidoarjo/|663|7,105|Dg98WeMpSC4,Dg9fnYGJYry,Dg9TlCnmqKI,Dg6cFhVGKKY,Dg4wc4UJ9of,Dg2o0h6puS2,Dg2N5HMiGhS,Dg2IcFkEszm,Dg1fBHUk5i3,DgzqU7gEZOq,DgzhHzZpHLx,Dgvt9bxEXcR,DguW6wBGOHd,DeRDH5RJzjZ,DdQXFzOJZnN
 /dpcpkbgresik/|1,966|4,675|Dg9pHPAoPW0,Dg5EEKTSGev,Dg4gTJ0RgAC,Dgz00uyR4p7,Dgy-4sCS_NT,Dgwf6dvyL-d,DguWpEaShPv,DguSPsFILca,DguIBU2SiBD,DgoQswTCGzu,DgnNwOayC7U,DglxnbupHDR,CmocPT7PA5g
 /pkbkabmojokerto/|890|943|Dg_puhxGGTN,Dg94WAjy0xO,Dg9GKMGS9Cx,Dg7yq9tSDJe,Dgz4wrmzhfS,DgpGCPUGIKZ,DghNxAOBXOU,DggcMfjBvu7,DgOnaA8hS6N,DgJ9FovhZqt,DgAXFY9ywbd,Dfzk1hOynEQ,DfyDdsbzo5v,Ddi6B7yTH9q
@@ -21,7 +21,7 @@
 /pkb_ponorogo/|993|3,637|Dg-gGNxTCmM,Dg-fdD5T8PH,Dg-dUeWTvkw,Dg-YLAjTjbJ,Dg-WWBiTDcB,Dg-St6rzx_F,Dg-P3q3TcoD,Dg-MhOETXeH,Dg-JQP0T33O,Dg-G3fMTFWB,Dg-Dv4UT1Bl,Dg1mYKDT_Rg,DggUorik6qZ,DgY1z4Dnz_P,DgJq0QMzofb,DgJmWALTe6-,DgJltoTTBnG,DgJlebSk95r,DgJdIngzWiV,DgJdDA4Exru,Df9B0yBTy4y,Df9Bu82k7ad,DfWEUr7zZpi
 /pkbpacitan/|759|379|C_kpsZOvkKU,C_knNkwvlUp,C_klU1xvOo4,C_FvhLTvSij,C_FOX4DvaxF,C9zh34wvP_q,C9zgjAsPfiO,C9wXVdLPp5n,C9bw2QnPSEj,CznJ1gbLjpD,CznC76hvT0L,Cy97dr7r_E-
 /dpcpkbtuban/|727|762|Dg_90pmPBvU,Dg-FKaoPJiH,Dg9iOjYEy2L,Dg7UpiNP4zz,Dg623lfGtvS,Dg4uDc0PC0o,Dg4QfIMmvIU,DgztTb4zrts,DgzkZnav2sC,DgzMhaQE0n-,DgycccIoOsF,DgxXIN5mkqc,Dgw47yTGr2F,DgwRAntPEKE,DgusmcMvX_0
-/dpc_pkb_lamongan/|1,983|1,916|Dg_U9HOEmcW,Dg86SnSEjBv,Dg7QynEklbh,Dg6T1QpEnLE,Dg2fuVHkrah,Dg2RKs_S4_E,DgzihNahMbS,DgzXbuTIMFd,DgyeD7SSFi_,DguSZPwTa7q,DgtsxHboBUu,DgovOtgzGAR,DgloQN1ErJa
+/dpc_pkb_lamongan/|1,982|1,916|Dg_U9HOEmcW,Dg86SnSEjBv,Dg7QynEklbh,Dg6T1QpEnLE,Dg2fuVHkrah,Dg2RKs_S4_E,DgzihNahMbS,DgzXbuTIMFd,DgyeD7SSFi_,DguSZPwTa7q,DgtsxHboBUu,DgovOtgzGAR,DgloQN1ErJa
 /mediapkbbojonegoro/|2,492|1,786|Dg_bZRyk2fK,Dg_S983TN2Y,Dg9Q-2OzBLI,Dg9Jzoez_lv,Dg4T8ODzOat,Dg2hIquzAJx,Dg06cjaEzwF,DgzeKc_Rp7q,DgzVoV1zC2T,DgzTkmRE97E,DgzGtEIzbPB,DguUWvLhQlP,DYR52kZDYwQ,DNX0bFSTJyF
 /pkbpasuruan/|1,097|2,173|Dg9wjY6hNwD,Dg9AnBWn3UP,Dg8wBnPn-Nh,Dg7lU7phqfJ,Dg7R8pwn-p_,Dg32-IoBTyh,Dg2nZsXhz8B,Dg2MQ3zhWLA,DgzeX6Yhecs,DgzL-VtxbjU,DgkO5HppZ01,DTrquk0ktKN,DTpsjTOkhE-
 /dpcpkbkotapasuruan/|387|2,328|Dg06Xz4TZux,DgyrlXMz-J0,DgwVSpcT_mn,Dgt4hOyTaF2,Dgrps-MgCTr,DgmWpivzhQa,DgjvMq8n03g,DgiGkVJTeLi,DgZ0MmMTMPk,DgW4LK1TYXs,DgUDP08Hybl,DgRIUtsnzPc
@@ -31,7 +31,7 @@
 /pkbjember/|2,901|5,194|Dg97O4gzDj4,Dg9myu8TCvg,Dg7AxzpzQFE,Dg69UR5BAYw,Dg6Q9lIzlVG,Dg4b421TFJo,Dg3z4bxTH-2,Dg16-aKTDwJ,Dg03pkST_uP,Dgz4Fv3z-ZE,DgzQ8pbk-Eu,DfbgnJtFOxF,DXlypZTjygb,DXX_qEgE3_6
 /pkb_bondowoso/|1,279|1,307|DhAAXdsxbyk,Dg_fLaAxucd,Dg9MdZCx7Ba,Dg7XuBlhrtd,Dg3YE-VBPlo,Dg1XRB_RQwZ,Dg0FR6AxqmT,DgwoG0kxqv9,DgtKIybzVXj,DgpI0ASRXIb,Dgj-orfx6_T,DgSs-NLhNH5,Df9EcRQGnCr,DfjRQdFpu6x
 /pkbsitubondo/|351|1,569|DJf0-_rTsTR,DI8to_ITcLk,DH0R7lBzNaP,DH0RslhTrSC,DHQtcJ0zDp2,DHQtODhz667,DG8ag8hzPmc,DGnZYc5ztv8,DGQdEAzz-zo,DGQcya0TEvA,DGPiEGdTLR6,DGAug1LSveA
-/pkb.bwi/|657|1,143|Dg91kHVhvAV,Dg9JgxRBayX,Dg8szRmkoi_,Dg726eKMnbL,Dg7XI4EiWmI,Dg7Be93mlkB,Dg67SueGqEn,Dg4yE4Lu71T,Dg2yRKvNdwC,Dg13g1Dio5l,Dg111LXRpgM,DfexAO6GmRZ,DeW7DvUPAf8
+/pkb.bwi/|658|1,143|DhALrW2h-xF,Dg91kHVhvAV,Dg9JgxRBayX,Dg8szRmkoi_,Dg726eKMnbL,Dg7XI4EiWmI,Dg7Be93mlkB,Dg67SueGqEn,Dg4yE4Lu71T,Dg2yRKvNdwC,Dg13g1Dio5l,Dg111LXRpgM,DfexAO6GmRZ,DeW7DvUPAf8
 /dpcpkbbangkalan/|1,748|1,560|Dg7Y9xBz1nQ,Dg4vs6fTome,Dg09k8DzTL0,Dgz4tOKz4cu,DgwO70uziEP,Dgly5wdk0Vr,DglwHcFzkoi,DgebkTBAEYG,Dgbgi_7BHUf,DgJPTMsznZ7,Df3OHwez2S7,DfmZdnETnBD
 /dpcpkb_sampang/|403|810|DgxTtVFS-Ak,Dgrv8J5GkoB,DgpTqizhZHP,DgkV5cIBd4w,DgKZsiUSqSa,DgH7hIdyo99,Dfw0H2zo30P,DfqTn1njz_9,DflNTAJhj6m,Dfj4JGcS7Ps,DfVq3NiBMKN,De9S7EKI2rG
 /dpc_pkbpamekasan/|356|1,143|Dg_lqVtjO9b,Dg23AJsyyYW,Dg1tKcwy5Y8,DgzjQAsyl0g,Dgzgu-dFJ8k,DgzVXxDypw6,DgzE1AJEoiA,DgywLNWklNy,DgvyEr5EpIz,DguxCuWMYaz,DguqUPyh2U3,Dgrv8J5GkoB,DgrmRR2PApg
