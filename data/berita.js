@@ -1,8 +1,19 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-16T06:43:00.269Z",
+  "diperbarui": "2026-12-16T07:05:01.543Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Jatim",
+      "topik": "Ekonomi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "HM Nasim Khan : Skema 70 Persen Negara – 30 Persen Swasta di RUU Komoditas Strategis Perkuat Daulat Ekonomi Rakyat",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPekRkNndOSDVmMGRsZXRsbkpWeG9QaU82SFJ2RVBNVkYxNTZGTFpLU1lBLVhjVXJPdHFmbm1PeGp2WGM5UnppN1daU3A4aVZGS2ZOMGtPaGNvVzNsSlV2c3RlVGxxZ3EyY2VrN1Q0MnhpVXdiTkl0cl9yR1pJTHlVTGtIWlZTRFBtX0xJaTRIdXgtNExIWXh1VlBqLWhsYWpCNTZPSU53d0ZDckRoalBFQU5WQWR2WFdmV3pBTkVHcEtyUFpIa2h3amRTT0JLN1dISkFmVE9B?oc=5",
+      "tanggal": "2026-12-16T06:24:53.000Z",
+      "sumber": "Harian Bhirawa"
+    },
     {
       "cakupan": "Luar Jatim",
       "topik": "Politik",
@@ -24,6 +35,28 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPb25FTi1wZ0NfVFBwcm5zWFhjbE16cHkxR3luWnZaUGdlTUI2bXhWd1ptTjl0UU15eXFVUzd2aDRsSGp4VVNzczdndzZSY2hXem1aUm1hQUd3NFdfME9wLThKb0JDUmlnSXF2cVRYMHhkTlp1bml2SjJRTXJwVllIMXZPMmlOQ3o3aTFDWlV2YlBFdkRTZXNXNkhSQlpLT1pBdnVKa2xNZHJvVlVTR2x3Wlh5SFZkYnotdWpIM3FFQm8tV044SnA4Sg?oc=5",
       "tanggal": "2026-12-16T06:12:45.000Z",
       "sumber": "Tribunjogja.com"
+    },
+    {
+      "cakupan": "Jatim",
+      "topik": "Ekonomi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Politisi Madura Nur Faizin: Suramadu Kembali Berbayar Bukan Solusi, Ekonomi Masyarakat Sedang Sulit",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOTkM2OExKRHEtUkhOallmNS04bElqRlN1dWVkRExOaFMyUklfUEVYTmpCU001bjQyaERaeGFaMEJrbjJycF9nSmI2N3huS2x0cXRHQWhaTHRlTjdvUG1MZ2d3R0dJYllGczBUT0wwNU8tMmpZQUstaFFXQ2xjT29KWTNQa2FCQUlDTDhnYWRGWWFoM1U3NjVYeEtkOWhORllpbjd2VnJkWUJweEw4dFEzc2pPRV9aNzNGY2NJUTBJbjlWY0lTeGhILQ?oc=5",
+      "tanggal": "2026-12-16T05:17:00.000Z",
+      "sumber": "Liputan Jatim"
+    },
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Kemanusiaan",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "PKB soal Banjir Berulang di Tangerang dan Bogor, Pemberian Izin Pembangunan Dikritik - GenPI.co",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOelRTUW5ncW00T2FvdURQbFo5c3RzWnhQeC0zZkhVZ083ZGhPeFZvQ0xlanY2eDJObkZUelR0LUVBd0EwcE5pQXQ3WUFpN0dTbThQcG5Vc1Z4cXZKa1NNMjZndHhtMWZFbEd5MEd4SXpROGdKSnB3NW5NSHlCU3BMb2NsT3VYSG9tQnFGTVVoVDZpdjRzaFVxcVkzNzVGYnBYUzBEdFJpOFRad0s0cU9IZUFSZEY2M181b0Q0btIBwgFBVV95cUxPUFp5MXdWV3RJTWtCYmVac294Z0E3bl9xSW02SGdRWG9jR2wwOFpXMWxobEVKbVJwcFVYZHdSVkt5Y0xleVhIUktVVUVHcDVxTHdGWmFzdXJEeFRSdlN0VmI0Y0xtb1RrXzhQSV9BRnBYWkRTUTV4a3Q3U3EtUTA3VkRaampwNFg2QmpoY182WjR0N21Uc1VQd1l6T2FDUUFVek1ZSzNlTXppZnpQcXQyYTNucFFFS0ZUZi1PUE91b2d5UQ?oc=5",
+      "tanggal": "2026-12-16T04:20:38.000Z",
+      "sumber": "GenPI.co"
     },
     {
       "cakupan": "Nasional",
@@ -51,12 +84,28 @@ window.BERITA = {
       "cakupan": "Luar Jatim",
       "topik": "Politik",
       "ringkasan": "",
-      "lain": [],
+      "lain": [
+        {
+          "sumber": "Liputan Jatim",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdDdHb0ZaSVhvd0REVkZOdkh2MnIyNm4tVFdVbUJScjRFUENXZzB3LUI1RE1PTG0wLTBqUFhQckdUd0VVUHBLY0xIRVZ2Y05kZUNWUzc4NEFIMUhkdThCX0RHRjBFQlI0VjJ0aC04OGRIMmx1ZkJtNXdpV3hjelNQUEZPcmhxU3ZDSEd3T0xrMW1VdFBPTklsS09rNHBNUVp4R1QtdmlBTWR0Rm56anFOU2NzYWx6UQ?oc=5"
+        }
+      ],
       "dpc": [],
       "judul": "Gus Halim Minta Bongkar Aktor Utama di Balik Jaringan Judol Internasional Hayam Wuruk",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdmwyVnBxRUJZWVhZMG1zM3hqWWdKTjVDM1NSa1dfQVRXMU5GRmxXcENqaFpEUUZ4UmVkdF9ocGxJakVWUlFLTWR5WEFubHBVMXRBaWotVTZMMkI1QlBoZkJXR3ROdHp0NjVaS2tIbGxIMkkxRXFxOUx2eEpLTUVyT0lwc2NUdGY1UFhaWmQwVE5SajhJOGVvRUtHZGRyQXVPRWM0RjJyM09DZnBoWVdIemlkeUJNaUt0X2VNNXNuSEY?oc=5",
       "tanggal": "2026-12-16T04:07:10.000Z",
       "sumber": "FPKB DPR RI"
+    },
+    {
+      "cakupan": "Nasional",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Bertemu Tokoh Agama di Kupang, Gus Muhaimin Serukan Solidaritas untuk Perkuat Kemanusiaan",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNM05sS1NqNkxCNFNQcDhxWGFTZ3RmY1JFc1lCUGJoOTdGeHpoY29uOUxIMkFESGlxbExPWjlWVTN6TjcxQkxTY2FETElqTVM4dHBOcm5MLWFMeHhQUG5NblpyQmdwTzl1SlFzbmg0ZlBEdnRoSmVDWmFuN3Y0OXVUT1pvV0FIOWZZLWNzQi1qeG9Ra1VQT3BhRVV4TGw3WWpobF9rZUxYdDcwUmJyNnh2MEktR1FOSWdGVE93ZA?oc=5",
+      "tanggal": "2026-12-16T04:07:00.000Z",
+      "sumber": "Liputan Jatim"
     },
     {
       "cakupan": "Luar Jatim",
@@ -70,6 +119,17 @@ window.BERITA = {
       "sumber": "FPKB DPR RI"
     },
     {
+      "cakupan": "Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Isu Intrik Istana Era Prabowo dan Jokowi MAKIN MEMANAS! Jazilul Fawaid: Sejak Zaman Ken Arok Selalu Ada Musuh",
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNNzUzYUNERkh2N1NRRzJUbFFZczBFWDdUbVpwRTRURmpSdnlIdnJyV1pGUEF4bXVCbDdQVHZ1UVE4Uzk1Vlgzd3pZYVdOX2ZwQ3hfN2w0T2ZRcGZSSTlZU08tcUh6ZVNick9SNHg0cFc4UWM0TUNLSmpiT0FlczZ1aXp2SkZoOEZtMjN3YkZOQUYyNmhWNXFOMTM0SE9qUzFmbHZkcTUtTzZINDZkN0x2eFVCdl9kNmFCWmFDYmVlVlVmb1ZCeEhvaXJhclU5Q1BKNExvQ3J4NFVhRXBiSGVvWXZRRUZSb2dlNzE1M3FPZ3B3NzFpT1JJLUp3dlNfaTBPU0E?oc=5",
+      "tanggal": "2026-12-16T03:20:00.000Z",
+      "sumber": "Mantra Sukabumi"
+    },
+    {
       "cakupan": "Nasional",
       "topik": "Politik",
       "ringkasan": "",
@@ -79,6 +139,47 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOT2Z6bkNFSi15NHl0S0FYN0Y3VGh1Y1dWQ18zdXRPVXZqWGlRR2hLUkU2Zkk0OEotanpob3FKbWZLUFgzbWtqTlNYYkZPWEVGQTVtNjR0OEFIRnF6TUctTXhQaklnQnhuZEJKTWF1WnlnUV85RVMyRVhTSDhLbTNGckZyRDU3Y0JHT3J1SXZHZEhtQW1kcmZHbWR3aEZkT0Ja?oc=5",
       "tanggal": "2026-12-16T03:10:00.000Z",
       "sumber": "Timex Kupang"
+    },
+    {
+      "cakupan": "Nasional",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "PKB Kritik Kontrak BUMN ke PT RANS Rp 324,8 Miliar, Pidato Prabowo Disinggung - GenPI.co",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWXB6SHFHVVdLVDJQWDcycEN3RUcwb09vYzB1Tkd2eGZmWDFNNXJfRmp2QjRTYm94Wk92cDUtUVJFUklUMmhudkNJRkNWSFkwYnVQREFmTnh0ZkR6OG1Pa2t5V2paeG50VEM1SGVtN1oyVEpKbGd3NHRqNERGT0p6ZTB0MnUyVC0zVnFZRnRyNXJoQ3ZCTldnaTRsLVZDUkc3LWtEeFVMdVp2Qk5UeHNUSjJB0gG3AUFVX3lxTE9VbldyLTBCdlBZR0lYaHBLM2Fxc0d3a01ENmFwLTRXVDFyRTl1NEpHNGhJZzFVOXNOeDJBdDJLa1pzandZWERwTktEbUYzbGlPWm9BRDZqYXFvWWtsRWhfcDE3X3U0bzZLVEYyRV9lLU56aHVJcVY3SWl2d2h2Z0d3VVV6aklBRWFUR0p3SU5GcFNKZzZzVHBJS0w0TktqREdOVnloV3psLWkwVERvdUZfYVNIU3l3MA?oc=5",
+      "tanggal": "2026-12-16T01:20:53.000Z",
+      "sumber": "GenPI.co"
+    },
+    {
+      "cakupan": "Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Anggia Erma Rini Desak Kemendag Perketat Pengawasan Impor Ilegal",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPbE1tRXhtQkdGdmRNMTB4Qmk4cERETzZab19kUmFGakgtcTd0bE4tQWF1bjVXcGdyZVhCR1lQS0x4VnpPek9nbi03WkFxT2dWNm0taGxQVy1TS2ExLVJBYWxOWHZ0aGhfY01STHJsM1RCUnJKMzhWOFBlZFF6R0w4RnRJZ2k3NjZIa0Z2NmJLSnJ1cUl4NlhV?oc=5",
+      "tanggal": "2026-12-16T00:53:21.000Z",
+      "sumber": "Nusantaraterkini.co"
+    },
+    {
+      "cakupan": "Jatim",
+      "topik": "Pendidikan",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "JatimSatuNews",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1sZGdERExLbVdOSkdwdFltcmhndmt1OGw5d3JjSmYyNDhCZXlPYnZXZWVvWm5EYjdxTzNPR0dTWWk0aVpHOU1KZzd0QWlIUkhMQmdUenljUlFGTko3bkFDSXMtbjVCeDNmdmFudjFibFJma0RFWEpsS3cyYm4tZFk?oc=5"
+        }
+      ],
+      "dpc": [
+        "mlg-k",
+        "mlg"
+      ],
+      "judul": "Hikmah Bafaqih Ingatkan Guru di Malang Tak Abaikan Sekecil Apa Pun Kekerasan terhadap Siswa",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPT21yVERKTjhJOGxGYm1pd1pCRHBnaWpMQnc0WWNhV3MyQm9yWEFqVU11RU4wWmxSeWtWQzVsdmdqcno2SkpOcHRTdzRDYkswNUdCVTRiT0x3MUxYNHJCVFpmV2daUEExdzdUTWZrS2dXalh2YXhwYTBNT2QyWERDeGVsa05JZHdrc2c2QVZHX19rZk93V1NPeHJ4WHo4cTdNUkY5eEJHVXk5NWM?oc=5",
+      "tanggal": "2026-12-15T20:22:26.000Z",
+      "sumber": "Malang Pariwara"
     },
     {
       "cakupan": "Nasional",
@@ -112,6 +213,17 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQOElmb25TQTdVZW5ZMlRULUF3eGdoaXQ0eGstSzRXaExDcXlTT3N0aUJPSHlaWVBSQkZmVFhVWGU3RF9XNktfem9MQzFoNjViWlJKOVIwcE1UeFV6YVJDWUZ3Z3EzOGJjaThHZlNFRzdqUExiWkxJT0dsT0R2WnF1akM1eUo2QW9NcXNUNG9naGZJazRjR3NtWXdnUC10X3pwMFlRWmMwSk5BWl95QV9oS05OUURaVkFoR0FSYUpnLUlSeEl2NEZvZkxSb3h2WDBlRW4zZg?oc=5",
       "tanggal": "2026-12-15T15:30:57.000Z",
       "sumber": "Jarrakpos.com"
+    },
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Bedah Buku Retak Bukan Akhir, Perempuan Bangsa Soroti Kelelahan Emosional Perempuan",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNV19VdW5GUlYxSTRfYTkwYlpUVnBFSDdOenVwRTkzQjgydFpYNnJIM3BYMjg0N0NaWDdnelFEeVJiODBqSWw3QlhNTzNlNWhNVHpySGo2RTdKYk9xYUpiSURKRURIcmpuVjdsa0Z4dHE4ck5SNmhhRjBMbk85SWRMVWtGMkhJd1hra3hWcjl1aDNwRjhYRXpxb1hWY0xmT1F4NVU2ZmhGNmFLLUFuUGxnLWVpSDFmX1Z6WW1UZ1Aydjl0Snc?oc=5",
+      "tanggal": "2026-12-15T15:22:00.000Z",
+      "sumber": "JPNN.com"
     },
     {
       "cakupan": "Nasional",
@@ -220,6 +332,17 @@ window.BERITA = {
       "sumber": "Radar Bandung"
     },
     {
+      "cakupan": "Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Abdullah Muhdi Ingatkan Potensi Kenakalan Remaja Meningkat Saat Libur Nataru",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQSE5EY1IxMG1qVDU2VDdXU1NQUVJ3N3dOWlZkbFZaQ0Q4Z0dYVlBPOEo3T0NaZ01Uc3gzN09ISzV5MVc3R2JaMDBjTk9zREhQSTJCRDVNcnV3WHpNRW9XbGFWVnQxVWViNnlOY3ZzWWVYMXJZUGd6Q2RTWEhmRkoxNmlBMVZzYThtYkpORUU2aVQyUXdBdlBpY1psLWFOeHNTMGpLYU5ZVXR2OE83?oc=5",
+      "tanggal": "2026-12-15T09:39:00.000Z",
+      "sumber": "Liputan Jatim"
+    },
+    {
       "cakupan": "Luar Jatim",
       "topik": "Politik",
       "ringkasan": "",
@@ -229,6 +352,22 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQQ0FkMG9BZm1CdVNiM1NNblBsbHBUZ0lCY0xRUWp0bVdoVTN3cXctbnEzeWs1SFF0WjFON1pPczdEWGJ4MnZ2c0xvaW1WYkhxTkdvUDZHc1lSakE5cmx1bWppS3lSa1FiMTVZNXd4S3lsWGd5ZzFlSEtadFBPb3RjUTdLY1I1T3YyeDFwZHdGallEaXVjd3hMOA?oc=5",
       "tanggal": "2026-12-15T08:53:00.000Z",
       "sumber": "Waspada.id"
+    },
+    {
+      "cakupan": "Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "BeritaNasional.ID",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPcTFVYm5sRVhaekRmU2F4VGRuNUs1Zk5Wc2dST0ljZkdXSmJ4OWpGWHF3U1pZeWdkcEx5ZW5wdzRPNzF4Uk90OTFWeDVPekV1Xzc2WDZvYW90eXo2VXRVZE1nV3p0eG1RSnp6WHRyeEU3X0puSzBwRFpSYmJQNWtIbTFUZlczeGh4d1FIZk0wdmstZ0FyMjQ5Sm1QSHRMaktHY2NsclZKX0s0QlRsZ0ZnMmVsQ3JQRGZIbFRXc2JkYXlyNVM3WHNN?oc=5"
+        }
+      ],
+      "dpc": [],
+      "judul": "Jelang Nataru, Nasim Khan Minta Satgas Pangan Lakukan Pengawasan MinyaKita",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPdVpCc1FkbXNFVEM2cDVpNUgwQlZnejlqdVlqeldVeTJQYUZsSjltaTNSbDBkbkM4eFo3RlVfSm5CSXhBRXBxMjc4UG5CYlBQTF8tNC02dHFzS25RQldkdjNKVk9YeGdfRk1XZVBhbW42VkRpalFhZjNuVFFPbkVtYjFlWTZ2dzk3MzVLaHJOWW04a3EtNlAtRmVRTUJnZXhpSE1VcFE1TVpTX1ZHaWtyOWl4QmprLWhWZ0JweElB?oc=5",
+      "tanggal": "2026-12-15T08:53:00.000Z",
+      "sumber": "TIMES Jatim"
     },
     {
       "cakupan": "Luar Jatim",
@@ -242,6 +381,17 @@ window.BERITA = {
       "sumber": "JPNN.com"
     },
     {
+      "cakupan": "Luar Jatim",
+      "topik": "Legislasi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Korupsi Klaten: KPK Panggil Ketua DPRD hingga Ketua Fraksi PDIP, Gerindra, PKB, PKS, dan Golkar",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNZkhYUVlaSnVRZzJhT0dELXNhWUdkajFHLWJSMWJHM1Bvam9IZkVjcUVPVUdqUVRzdmNJcHJYWUdYSzA5a3RaSk5na1hDR1FyVXYwUG1vUldRdE85bFlmUDNpOTJGbjJ2ZDZfa2p2YjVIT0Vrd1VabUd3LU1DQTFjTl85aEhNX21FSU1VR3lKOEpzSTB0RUcxYTZ0dThJWmIwZGRKMXRPWUk0N3FXOGJvYUprbzFQVC13b0pUVHFEbkFrY1dDLVIyOXpRTzMwWGc?oc=5",
+      "tanggal": "2026-12-15T08:40:24.000Z",
+      "sumber": "Tribunnews.com"
+    },
+    {
       "cakupan": "Nasional",
       "topik": "Ekonomi",
       "ringkasan": "",
@@ -251,6 +401,17 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOZVRWOFM1cnQ2bU1RcWhQcXM1QkVzb1VEcWg1YVN6eV9kcEhfWm40b3d2alFEcEU3TUlpNDF0MExmRkUtMFF5NzVFMEZFWGlQcHlhQkR0NHBDWVQzXzVPVnlhOVBJSjJQZEJqNl9GbEplQ2s4UWxuUUhQX2tnUnhhR0lybl90X2xjclVwQUt2dGd4TGJXR3dvdWZYX08ybUpFdVh6UjFSQURYeWVaeEV0S1FheVo3YnRkUzh2US1Tckx6V2tyMTBWR0trNFB1Rnc?oc=5",
       "tanggal": "2026-12-15T08:03:57.000Z",
       "sumber": "Jawa Pos"
+    },
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Ketua DPC Perempuan Bangsa H. Renie Rahayu Optimis Target 7 Kursi Parlemen Terpenuhi",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPd1dOdWtOSUFsQV9zSXk1cjgxVEdRMW5BZEJmVUNhQkNyUGNiUklMUWNkNzJsUHVMN292WFZZaU8yZlVBTTB1aERKejNXdUk0RWRVckctNUs3aWJIMWU0NEVxNGpNU0FURXhTN1hEeUpVMlVoYVpwT1hnQWM3dmdlUFlDeGM2SjF1eE00VFNFU3NUbnlsRWhDSmRzZURSaUI0QWd4WTVicTc?oc=5",
+      "tanggal": "2026-12-15T08:00:57.000Z",
+      "sumber": "Bedanews"
     },
     {
       "cakupan": "Nasional",
@@ -286,6 +447,28 @@ window.BERITA = {
       "sumber": "rmoljabar.id"
     },
     {
+      "cakupan": "Jatim",
+      "topik": "Legislasi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Lindungi Konsumen, Anggota DPR Nasim Khan Minta Distribusi Minyakita Diawasi Ketat",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOakpRY0Y1UzE5NmxjSU9IQmUyOGUwQUJ3TVVfenMwemM5SE84bjVfbGhtZHg3a2lhS0ZQUno3andfcG5NUHBQQnpVWXkydlhtbUdCNFk2aHRqNFhDSjFTazcwOFdZVFozUFFLMHo4OV91Y01CVUJCckZvRGNoTzVUN1V1R3JTUG1zb2dNOE1md2NQUDViWWlISFRHeTltdlJwTUNQRWRn?oc=5",
+      "tanggal": "2026-12-15T07:09:00.000Z",
+      "sumber": "Afederasi"
+    },
+    {
+      "cakupan": "Jatim",
+      "topik": "Kemanusiaan",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Iman Sukri: Pemerintah Harus Dampingi Keluarga WNI Korban Meninggal di Pabrik Bahan Peledak Serbia",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbjBiS0RIcHVmeXRBTHV4TDRuc3NmTVNDeHMwZ0pLTllKUzZVTWZNR2hZeVAwVHVvZDdIdlpPY0ZyUzVtNjdJYTJfR2w5dWNLZ2ZlQUtoSnJERzlFT0xPbDJUV2pGX3JFbzV5U1hjVEg1b0hNYTRRbjZiUjhpbFJERDQ2N0h2VGYtM21iTmZQN1NfS1B3aE80bXNkczhISXFkYU1VZEw1M1FsbEhsU0VMbjhKUW50cEpFWWc5SWoxZ1I?oc=5",
+      "tanggal": "2026-12-15T06:51:32.000Z",
+      "sumber": "Kabarpolitik.com"
+    },
+    {
       "cakupan": "Nasional",
       "topik": "Politik",
       "ringkasan": "",
@@ -317,6 +500,39 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNFlzZGdEWE1xem1CS0xldjVVMGxOaDU0YVROWU9EbWViTTFEMVdnVjZSOGVTYjJIeTROSnF2VkJBMmx5VHNiVmdjMVkzbWNpOTVBdFRYQTVSWGROTS1jcmhMVi1Oa2N6Tm03UU0zSFdFbTNiX2xGczEyU1ZmbWIyN1R2QnFtNXZSYS1VNUVtRVNzQzZ6cmh1QVhTcw?oc=5",
       "tanggal": "2026-12-15T06:23:00.000Z",
       "sumber": "PKB.ID"
+    },
+    {
+      "cakupan": "Jatim",
+      "topik": "Ekonomi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Jangan Tunggu Korban! Iman Sukri Desak Platform Digital Setop Iklan Pinjol Ilegal",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPQURTRmZSSE9fZloza0FCY0JMVG44bVI3UFlDN1VudXI5Zk5GY0p5M0ZTaDI2TGJWTUZZZnM0czFrc20tVFNuenpZTXlYRW50d05RN3dUWEl1NEUwSE5VRTRxRVV6eHgtUXVIU2JDaVItUkVHSlR4U0lOeWxfUU50WF9haEtYS3VVcFRicjdBbk9LVGlTcGIyMy1WS0pfTVJwclBLSlZuQ2R2WDRDZXJkMTZPMVVOZ241bmc?oc=5",
+      "tanggal": "2026-12-15T05:25:26.000Z",
+      "sumber": "FPKB DPR RI"
+    },
+    {
+      "cakupan": "Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Di Tengah Ancaman Polarisasi Digital, Abah H. Syafiuddin Asmoro Ajak Masyarakat Perkuat Empat Pilar Kebangsaan",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPcjliWHlaU1Q2VmppZFpSekZqNjA4cjhqYWkyOVE1NURrQzFMM190WEQxelhQcExMN3NDR05FUXJmVTZnQVNzVzZxRndMWUtKLVRMZzBVVFMtdGdRYXJfckpqQVBIVF9QZ3kzZXYzSl93X2ZROEpNcktkQ0tRNHhFSExQOTFFcTVIMUhiRUR0NkhwMnB0X3JvSmgwOGt4QjVZQWJjZjBsSFdKNW83YVQwOXhZRHhfX2R6ODFRbXVDYkJISlFydjk4TTBhenFZZnBZNFJaTVJwTE1wQQ?oc=5",
+      "tanggal": "2026-12-15T05:21:00.000Z",
+      "sumber": "Limadetik"
+    },
+    {
+      "cakupan": "Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Minyakita Dijual di Atas Rp15.700, Nasim Khan Minta Satgas Pangan Turun Tangan",
+      "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE5HMDNlaV9wMGpBbnVSOWhIT2poNVB4RU9pUHA2aUhjUEZCQ3lGcnZFdkRGcjdpeTdMbDdqRXVVNA?oc=5",
+      "tanggal": "2026-12-15T03:27:00.000Z",
+      "sumber": "rentak.id"
     },
     {
       "cakupan": "Luar Jatim",
@@ -359,6 +575,17 @@ window.BERITA = {
       "sumber": "KABAR RAKYAT"
     },
     {
+      "cakupan": "Jatim",
+      "topik": "Legislasi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Nasim Khan: Satgas Pangan Harus Aktif Awasi Distribusi Minyakita, Tindak Tegas Pelanggaran",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxORDJ2emlBbThLaWliN2VldXpMX0ZVX2MwNmFLTF9lb3B5bFhwNi03cUdQWUlaRExuejhmempKdTJ6clNGajdjTmxQY3d5c2FTaU40LUEzWXdFbTFuUU9xdXkwZWJhN09vRFFSX2h6VlY5TFdoeUoyWWF2R2VGUmMtaVRVZ1F3OEVPOTZoc21HRTVNUnNXQzl6dEZDZjdEQmxieVhobmN1SGFqOEFhS3lBOHBUc3lhSjZFc3gxMVFpSnBvcl85?oc=5",
+      "tanggal": "2026-12-15T02:09:27.000Z",
+      "sumber": "FPKB DPR RI"
+    },
+    {
       "cakupan": "Luar Jatim",
       "topik": "Organisasi",
       "ringkasan": "",
@@ -368,6 +595,17 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRXRCS2E2czZqUjZTbHBuYkpORDJibGVMaGRZYU1taXRBaEFzNENWa2REYVU5U3hTS1p3anZhWXdFTjAtaGhwd0Rod3cyYXNQN094MERqS2Roa0ZKNU0tZkRNaDdrQ295RUUyekxaM2U2ZUs1d21yVEN3WWVKNEo1RFVMRm1UdE9GUmY4SUtfczlnbjR2SktFMUMtdmx6c0tydnV1YzRIR3drQ2t6WXc?oc=5",
       "tanggal": "2026-12-15T01:58:47.000Z",
       "sumber": "ANTARA News Makassar"
+    },
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Legislasi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "RANS Raup Rp324,8 Miliar, Legislator PKB Heran BUMN Begitu Mudah Gelontorkan Anggaran untuk Satu Perusahaan",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOaFo1UXIxdWxFRXFHNW9GcHJDRWF5SnJfZnFReU1yVUlPUHVTYlNrci1PSGh5NTJGSjBqbjItQnFFWF9pelhfUzBER0VsQkMzcUhCZEFDS3NRajFYNDVjZHdvaGZIVFlaVWh0WERkaXRXS0VoeThfbkVHN0dJNmhyWmVVdzl0bk9ITmpjTTRzZ29wQ1hfSkJiaVhyOHJpbTctQUFBNmZOUHhJY292d3AwZFNGbWJ3ZjRkRjZ1MXU3dERYdGZVMGdESGc3Umw?oc=5",
+      "tanggal": "2026-12-14T23:35:41.000Z",
+      "sumber": "Kedai Pena"
     },
     {
       "cakupan": "Luar Jatim",
@@ -465,6 +703,28 @@ window.BERITA = {
       "sumber": "Lumajang Satu"
     },
     {
+      "cakupan": "Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Korupsi Fiktif Telkom Rugikan Negara Rp333,6 Miliar, Anggia Erma Rini Peringatkan Seluruh BUMN",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPNDZ4VEJIVklmdkVFV18xak1Ma0dVMUluU1R1NVYwN3BESkFFRFVtUzlnYmdKb1MxQ1VLdGFkWW1xaUF3OWtpLWZmcGJIWGwwODdQMlZORlNFdWRDOUl5b2E4VjlkSTN0NTVfdnRFMG9HY0ZUYUJvNGw2UmpDQ005MkZNaUYwRExlUDgtZ1hVTElrTW1SaVJXcUdETFItT3ZqVXNlWWZsY20yQmFKVVBuc3RrTmkyN3dYOW1PcA?oc=5",
+      "tanggal": "2026-12-14T12:06:15.000Z",
+      "sumber": "Nusantaraterkini.co"
+    },
+    {
+      "cakupan": "Jatim",
+      "topik": "Legislasi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Ketua Komisi VI DPR Anggia Erma Rini: Kasus Proyek Fiktif BUMN Jadi Alarm Serius Pembenahan Pengawasan",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPTnNZRjN1ejduVGNwZ2JUaS1VZU4ycGoyMFpKTUFQWU9NUWpoLUNsQjhhQXFCQzRIR2E4SlhzLXpCM05RVXZIVnphUzM5RU9ycEN2QkZoTjFFdUlpclBzVWpUbWlNeFRVSEJ1bjFQeTN2S0Z2aG9TRS1WRWNXTXBrc0I4UlpuQXNSejR1YlY0Y25qZXRFalhBTXdMNGlOZDAzNU9QWHVMa083cnJrdmVfZ2RKLWtOLV9IZjJpVzB6XzV1c0NLc25tSFNOZjk?oc=5",
+      "tanggal": "2026-12-14T11:55:02.000Z",
+      "sumber": "Suara Investor"
+    },
+    {
       "cakupan": "Luar Jatim",
       "topik": "Ekonomi",
       "ringkasan": "",
@@ -488,6 +748,47 @@ window.BERITA = {
     },
     {
       "cakupan": "Luar Jatim",
+      "topik": "Pendidikan",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "PKB Dorong Pendidikan Dayah Diperkuat dalam Revisi UUPA, Dana Otsus Aceh Menjadi 2,25 Persen, Berlaku hingga 20 Tahun",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxORGswN01xcjRRZFZhT1RlWEZVVUF0NFBKLUdhVFJXWFQtVlRVSFM4dXk5Zk5aVThHYVplUkVpWEtZdzlOWGQ2Z0ZWOU5malNURGtNVVEwNENsSUYzUjdweVJzTmFXS0JfVUJQMGw3RFllcDU1amhqTXN1OV9acVl6cldtRHZnUUxVVlBTdXdLMWFhU0dYTTZoclJ3YllxTTJ0VnpocFczVW01ZnF1MHRYVzZxTEsyQmhBWjY4RWFfUEtNenZmYWY3ZlhxcVBsZGhZSElia3d3NGlYYWp6c2xkdElQdFpVVWdqLXVV?oc=5",
+      "tanggal": "2026-12-14T11:03:29.000Z",
+      "sumber": "acehnews.id"
+    },
+    {
+      "cakupan": "Jatim",
+      "topik": "Kemanusiaan",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "JatimSatuNews",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBybDl0RTJiclo2bTZrSmdIYm9CZ2lYdFA1ZEpUN0dpSTVtN3hnSzJ2OHB2aktySnVnM1ZTTkhpUVotX3pEZWVUTW91LUZoQU1rZ0lhbGUxdGp5TVdNMTRXTFFFeTVtemlreWwxTy02amlaV0ViUXgxNGFxak8zZjg?oc=5"
+        }
+      ],
+      "dpc": [
+        "mlg-k",
+        "mlg"
+      ],
+      "judul": "Serius Tangani Perundungan di Malang Raya, Hikmah Bafaqih: Visum Wajib Gratis Bagi Korban!",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZ0Q4cHVoSE9ERUs0b3h4cm5vaU1fSEQ2N1R0ZUdpNHRvZ055M1V4MmVqSzFCejdqOTZ2Qm5HeWc2M2dPV19MUVFIekltcXF4d1F3MUdodzE4ZXM1cTRPUlgzY0d6bTJTQ0pBTDdpZkNBZ0xUeWx4bzh2TmtrVTRzOTVTRlRtLTVidTNiSEZKOWRXRGRiMkh5dmNFd0tQWFIwUTFZOUx4Tlh1SUtFRWs0LVlReS1IdS1mZmw40gGuAUFVX3lxTFBXblJhUUYwRGVIOE1aUGxmcVlxTFg5VDhEUkoxRnpwNEc5cDV5TkJlNk9adFV5UGJOSnl6QlcwYUdfREd4UHRSZ21lNTZ1NnVCNnVTb1dGQlBtVjhrRWgwdFpEQkJOZVZPbUdfc3hNV1NzdUl0OUtCYTQyZk81ajdJUHpIVnpKcE1Jdmh1azVKOWgwNzBySFJrdzFSc0U1ZEREVlE5QmF5bnZ1d2liQQ?oc=5",
+      "tanggal": "2026-12-14T10:38:00.000Z",
+      "sumber": "Ketik"
+    },
+    {
+      "cakupan": "Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Berita Terkini Topik Hikmah Bafaqih",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5iRGNfblhnNV9Sa1RlOFBOVTJQRUtkUkxPMzJ4YWM1Y0tLaXBjbHUwTWlNdTlXTVI4OGhjMlpERFNwT0ZRcXl1OVpqNFdic3oxRHd2VFBB?oc=5",
+      "tanggal": "2026-12-14T09:25:33.000Z",
+      "sumber": "Jatim TIMES"
+    },
+    {
+      "cakupan": "Luar Jatim",
       "topik": "Ekonomi",
       "ringkasan": "",
       "lain": [],
@@ -496,6 +797,17 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQLVpFeE1JSXlkekJ0NmdJQUg5ZHZTRVdDalBSYWpKenQyb2pYeTRHUXo1SWlhZ09qTzVocVlmcWNIa3l5ZzN0S0xLSkN5YllZZC1rdXZUTHdxQ0g2ZXNzaHEyWkc2cElFb0hvZjA5Y2NNeTFqM1BURWN5ZU9QQng1OXlQd2N1NVhROFFUNmFDTHhDUUl2Sk9FVmwtWWwtM2dTalVMX2FSOEdUN0RTZ1pSeHl3?oc=5",
       "tanggal": "2026-12-14T09:01:00.000Z",
       "sumber": "Radarbangsa.com"
+    },
+    {
+      "cakupan": "Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Arzeti Bilbina Minta Desa Jadi Garda Depan Cegah PMI Ilegal",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRHlCenhXcUllRzgtbHQyRkFEeHVaLTRCMXExMnZOYmdKQ1pkcjFpRDA1UElRNDFqN3dETkZ6YzFxYk9aWUNqTnBhaG02Q2Nna1FiWFJvSlJWdEhKUkFNQ051WDdqM0tsbzBuZGZuc29VR0xuWTlrRWNxSWw1VktTUF92NFJ4SnE1?oc=5",
+      "tanggal": "2026-12-14T08:33:05.000Z",
+      "sumber": "sudut kota"
     },
     {
       "cakupan": "Luar Jatim",
@@ -534,7 +846,12 @@ window.BERITA = {
       "cakupan": "Jatim",
       "topik": "Politik",
       "ringkasan": "",
-      "lain": [],
+      "lain": [
+        {
+          "sumber": "Kabarpolitik.com",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQUjB5dEIzYUVQUktPN0xmSFl5QjE5RFhLR1F4WXNvYXc5SzFKMVFiN1Q4UjJLR2R4YWRXSVI3R1VhTTNGM0dmcXRQa0JZZ1hxcDIzdVh1MGZXWlVlbkVLTDgxbXFXREdGUXpTRWJGOHZSdi1pU1ZpSFdQZDhMRS1wWHBDd3V0MVBhSXpHa3ZXdXNnaE1rU0tjc0VKQXh2cmVPMzJvSGxPcXZtY1NpZTBxM1doemlIbHBCQVF5eA?oc=5"
+        }
+      ],
       "dpc": [
         "spg"
       ],
@@ -542,6 +859,17 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQVlE2dHhTR2plZDF6R3RsMWRZdE40NVB3Nlc1RWJKWW9nWjJzMEo2OXE3ZUxfNmFiVnlSVzdHaHI0ZmU3QXhuVXFPQVlQU3NMSkdCZS1jZHREdHEzTTI0ajQyT2VlVUhyWnVrRTZGLW9ETW5kOTJPaGlzUC13SHYtTjZhd3ZOLVo4cUx5SXVzVkxpRXBnLXZqWV9pU0t1cmI1bEpvdGNFdWU4YkRKU002dFU0VGtTaS1ScmU1LVZyS2FoM2tsOEhF?oc=5",
       "tanggal": "2026-12-14T07:04:24.000Z",
       "sumber": "FPKB DPR RI"
+    },
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Tragedi Helikopter Jatuh di Ciwidey, Gus Halim Minta Ada Evaluasi Total Alutsista TNI yang Menua",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQQ2NFMkRQMlZ5S3hDbW16WWd6OGFJbDlpMTlYYy15c0xvcWN3MnByd0tDWkM5NUJQWDhMZEpqNjdwbnFDM2ZqZWdwLUpuSmxCYTBWNXVwclRWdnN1bGFSaEFwRWZoTkJVdTFZblpSNFl6bjN3eVJjR3NGbS1HenF0SkppM1ZibUx3djRuU2dYMWsxbmpHWDYwLVhaeXdrcTFCNzNxd0NNeEI2V3A2SDJlS25uNTR0NnZUVFkweFVfRGxxdEtWMnc?oc=5",
+      "tanggal": "2026-12-14T06:57:00.000Z",
+      "sumber": "Liputan Jatim"
     },
     {
       "cakupan": "Jatim",
@@ -629,6 +957,17 @@ window.BERITA = {
     },
     {
       "cakupan": "Luar Jatim",
+      "topik": "Legislasi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Ketua Fraksi PKB MPR RI Desak Pemerintah Tutup Pinjaman Online",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTzRsUGVUYU5HUVJKbmNtWVNHanBxT25sQ090NDdLSmtKX1oxZ3F4REtkOWVyU2NaVzRHYTg5bzNrTmRrVmtpd01KaUozSkkyR0NzZU5lYlNtUTJubFg2TzJIWFlTbVFudnE2TlduaEhMRjlMX21XcG9aWnNGbGQ3endGakZpSVpBUWViMlgtcFVwQUR5YkE?oc=5",
+      "tanggal": "2026-12-14T03:59:00.000Z",
+      "sumber": "Harian Bhirawa"
+    },
+    {
+      "cakupan": "Luar Jatim",
       "topik": "Politik",
       "ringkasan": "",
       "lain": [
@@ -656,6 +995,17 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMHIzZU8yOGlfMUJWN3MyRFpMN3FRQTZLVUhMZTJZOEN3aDB1eDZ6WHJkTEF2a25JeEJzQVFsUGpkMGxtaWJiVU14MGNHeVNtU1phd3BoYWFVUXh3aEx1YzZYTFJCZ3ZSNzlKMVY1LUh0bDVGWnFjY01GeFgwX0dGdXZLemFLc3ZzRWhKQlRYMWFrRklka1lYbjNpVnFsT09aS3U3N3hubkxkcUp2UWNHQzM0ZFB0bGZv?oc=5",
       "tanggal": "2026-12-14T03:39:27.000Z",
       "sumber": "Memo.co.id"
+    },
+    {
+      "cakupan": "Nasional",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Prabowo Titip Pemerintahan ke Amran Selama KTT G20, PKB: Sinyal Soliditas Presiden-Wapres",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNanFja2c3NnUwNXJ0MUdIQ2dXYTVMRmJGbFdpRTNTX0pQcll4Q0JnbmZVcVRUa0FpYU5hZ3FSUmhkQ0UwUVZZT0xrbEVJUUdFSnVxcWtfcVF6UjB0NG4xcVJJMXJHbmtmcUF4NXVmTkgtbWk1R1RFQkRGVEVnTHdMY21rZkYydjU1TUlEdU5WR0xvVzE2UXJIbExESkpRS0lDdGxBdEZwUlRuVk56MXBYR0NwWFpzbXpNZnRWQmx1bU4yalHSAcgBQVVfeXFMUHZGVnYzOU9xYXV1VnFzZVk2cHpOeEh0QmtvMmlJWWgzM1MxcXk1RTBFUm1FV3VJaC1jMS1abVA4VHZwTS1OZjZNLXRLTXQtTlREa3FWdUE1cDl2SVhRZ2pMVFFaUElac194NG5vRnpHRTM4UWxxTkcxUTJ2dXB4YWhYYzd4bHlZMXRiTkVuU3lzdkRjMUx6Mk1hLWhGbEZ1cnM4Zk1XXzFXeHBFam9WTFRKRkJ4T3pRZGhwcEQ4UXBzbkhFNUFzRUY?oc=5",
+      "tanggal": "2026-12-14T02:43:00.000Z",
+      "sumber": "Kompas.tv"
     },
     {
       "cakupan": "Luar Jatim",
@@ -744,6 +1094,17 @@ window.BERITA = {
       "sumber": "BWI24JAM"
     },
     {
+      "cakupan": "Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Alumni PTKN Ditolak CPNS Gegara Beda Nama Prodi, An’im Falachuddin Desak Percepatan Sinkronisasi Nomenklatur",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOcXFRUlBuTXlwTFU5ZEM1dUVueWcxdktEWmZoQnowU3d6NmpMME43NjlPbnEzVmlyRVg3WHRQN2Znb25CbDhGZWF5NHdiOG5BbTlkaHNNcG1iVlZKdDljZG9nd3VoNXllYnpKU29hNld6TFJkN252VF90OVZyQkJ5NUVrcUtsTU9BdjBjcl9CSHNzdlk0dkYyNE1TaFBrdVozOVBLWTV4cUhRT3BoTThnNTBPNFcyLTNLWG9JdGh1YWtpUEQ5QzR6bEZMdEo?oc=5",
+      "tanggal": "2026-12-13T18:06:46.000Z",
+      "sumber": "Kabarpolitik.com"
+    },
+    {
       "cakupan": "Nasional",
       "topik": "Politik",
       "ringkasan": "",
@@ -802,6 +1163,28 @@ window.BERITA = {
       "sumber": "Gempurnews.com"
     },
     {
+      "cakupan": "Jatim",
+      "topik": "Ekonomi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Nasim Khan ke Pemerintah : Tutup Pinjol di Indonesia",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBoVFM1U1drUjIxRFV4cExMZnpuQ1Flc3AybHhlY0x2bzJ2dXBUSVk0OFFKY2R2VHBrWGhOYnFaQ0puOTc5SWRqOXpHT2tuMjRuZ2xzLVo0V1hEX21aVTdXR3JPZWVpQjJEeWRBdDI0dGdwLXk5ZFhLYlJiRWNKUQ?oc=5",
+      "tanggal": "2026-12-13T12:24:15.000Z",
+      "sumber": "Pojokkiri"
+    },
+    {
+      "cakupan": "Nasional",
+      "topik": "Ekonomi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "PKB Minta Prabowo-Amran Percepat Reforma Agraria, NTP Petani Bisa Meningkat",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZEZ0bVk3RlVIZERpc00zdFpzMllkdHhhbnFWeFpQYU80dERQeDFvUm93MVdTLWRfY0NoeFRMSXFCcjA3eW5xWGdVZ2s0SlFGQXlkRUktSnRxU0F0cUxUeWVJTl8wekpTdUFLVHpnUW9CN0JTb0VPSWRDMjZDcmEzZ0lNczB5cnlUaHB1Q2laT0pTOFFnd194c2xURTdpcGJYYU9ucUFyOW9lRVJub1pVYmFKZGVOZkU?oc=5",
+      "tanggal": "2026-12-13T12:00:00.000Z",
+      "sumber": "OWRITE"
+    },
+    {
       "cakupan": "Luar Jatim",
       "topik": "Politik",
       "ringkasan": "",
@@ -850,6 +1233,22 @@ window.BERITA = {
     },
     {
       "cakupan": "Luar Jatim",
+      "topik": "Ekonomi",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "Head Topics",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOSmo1S3RUcmRSMHNhSFppdXROOGdzOTJJZFE0MlY2T0lsUWk1STlwaGxFSTJMVW1ZYm5VYVMxdUI2dlJ0LUZneFAxSzNiT1JUNmNEa1VDbUIxTVoxV3VWRTFucExGeHBVdlZMb2hsTFdPMmVCU2NPbFFMWUlPZXd1UjJVdzZWZnkydUx3Z0I2bmNOdUtpdDlR?oc=5"
+        }
+      ],
+      "dpc": [],
+      "judul": "PKB Beberkan PR Amran Usai Jadi Wapres: Pinjol hingga Kesejahteraan Guru dan Petani",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQUDV5MGViSWwwM3FBTEpaNTM5dkNqMVlPdUVybDQ5dE1YU20xNGJJeFJfclRtZno2NXFpcWJLOUllM3hHOGdZa05rajdNNXNDSVh3RkU0aXlmT0R3aVZQQWdTa2tHcGJlNy01UDYwcllRVXRYUjVHOFNWUmZ6d0k0T2cwM3hucm0zT2VHLTVfUTRDZUttTVhjRWhvUnQwUEpOR19jS1NIcTZCSXNGOEpRbFoxYnN0bThub3dTV9IBwgFBVV95cUxQOXM2Um9lREhnYUNpV3VMMWhvMXZycWgxaldoQ3RmaFdyLTJBY0NkUWR1bXRnUjE2M2VXNkRqZjlzNjNuazhVYUNmcVFGbHYwb1RfVXhZUjVnWEh2ZWZuaVpkWjlKYjBXX2w1WC1vV1FxVnJpSE5HZDdZVGJzVGVoc1RGQ3h5YlhaVU1hb1dTR1RxbDhlbW5USE9oWHNCZERaNndxZFh3TFFHOEF1N0pockw5blYwZGF3bkE3N243VUwwZw?oc=5",
+      "tanggal": "2026-12-13T10:24:00.000Z",
+      "sumber": "Kompas.tv"
+    },
+    {
+      "cakupan": "Luar Jatim",
       "topik": "Organisasi",
       "ringkasan": "",
       "lain": [],
@@ -869,6 +1268,17 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOelg0R3A0VXhPWlRsZ0NrYm5icldVcHV4WHc4djBfbm05eGNJX2tZVkpfREZEdlZVZzdwX2Y0SnRZd1hpcWZmTVJfMkJlek1nMXd6SjdSVlhSaUlfS1J6bmVLcDk0TXRKc1FHd1BwRmw0S0JqMXJtdUhwSVJlOWNSWHk1bnpjbVRqZGhTNzNmRGNfOHo5M195cUpSQkxfU3VtXzB5V2hBMmVrRVA3RDdVTV8yaG9FbkV0dE56YkJhM25LdDJoekVSTtIBzgFBVV95cUxQUmpncFBlcE9nYTlxM0dGdVhBcTZuSzNSWW1VQVN3VURrREtlamhNV0o2WEhHMUdyXzZuZTgtS255dlRMMlZqbG0yZWlqcUFlNkNSRjBNN2EybDhBdW50S0w1alprYlNrVVY0RjVZWVlZcEEzUWVUVVhmZ1JvT0NYN3BVWlJEQlRXMXotOXNpYUNzSWR4WnFaNHFPRERpQ3FBRi1YNlhJa25BUVpfdklqX0dadHp3Ym92WjdIR1c1NHBPaFhjVjJ3YzlOcjFFZw?oc=5",
       "tanggal": "2026-12-13T10:08:04.000Z",
       "sumber": "Radar Depok"
+    },
+    {
+      "cakupan": "Nasional",
+      "topik": "Legislasi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Ketua Fraksi PKB DPRD Sulteng Desak Polisi Tindak Tegas Dugaan Bullying di Bahodopi Morowali",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPUE5IV1RCd2hRT0JHdmtYLXFtLXc4YkpDZ2FNcGxXcjczUm1tbzhpSmJIRmxnR1M5MmtwSTVvQ0puejM4SDRsT2FYTjIydmJZbmFaUElZYTYtQXpxVm1LdUFtZkpHeVFndXBMcmJ2OEVWSF9VZUJuQXlSVmdKcnk3bWJCRjVMOXgzdllIZE44VWl4alFla0ZydXRMb0J3T0dBNGkxWHdBOE1fTy1HTmloeEtEaW9WdDFULVBOS2x2VXBCTHpaVE8yQkRTYWptbmpT?oc=5",
+      "tanggal": "2026-12-13T09:29:03.000Z",
+      "sumber": "Tribunpalu.com"
     },
     {
       "cakupan": "Luar Jatim",
@@ -1010,6 +1420,17 @@ window.BERITA = {
       "sumber": "beritajatim.com"
     },
     {
+      "cakupan": "Luar Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "PKB soal Dinamika Pemilihan Wapres: Terjadi Adu Pendapat dan Saling Ngotot",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQU2k2b0l1UUd4OW1BbmVOeVJ2UFRXbWg3QW5aR1RPSE9sSnk2V0hKWXdnVDRIMVMybmVGSVdSRG5Xcm5zckdvWkFVd1JJX1RlOHZqZ1BGQnNwZVVsS09GV3gxakpETGtSYUNQYXJoU1NiZVpITzY0c1VIWTgzR2EtdHFyLVE2ZGZWRG12Vm1TYkQ1X2tvYlZkM29acEszT2cta0YzYXFiUUg4ZkRLMEZsd9IBtgFBVV95cUxNM2p4OG1KQU9WVXF6WkZjQ0ltZzZIeTdLZ2VRWDczMm9TcmdOTi1OZXBFczZRQWd6MzR6aHBPcXNwVHBzQU1FUFBQclo4dUVwM0RKdzBUQ2lOWUFnbVFPS2dsN2dpZURkNlc5cjFad0E1SjNXSmtWdmstU0c5cWh0bzkzai1Oalh1QVB0YndJSVZKMExkTlRPM2dFU0tfaks2TDRrWUY3UTBwUGduVFJkQk9YSmk2dw?oc=5",
+      "tanggal": "2026-12-13T03:54:00.000Z",
+      "sumber": "Kompas.tv"
+    },
+    {
       "cakupan": "Jatim",
       "topik": "Politik",
       "ringkasan": "Saat pelantikan pengurus Garda Bangsa Jatim (12/12), ketuanya Salim Azhar menyatakan kader siap memenangkan Ketua DPW PKB Jatim Abdul Halim Iskandar di Pilgub Jatim.",
@@ -1029,6 +1450,18 @@ window.BERITA = {
         {
           "sumber": "jurnal9.tv",
           "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPZGVQbnVWc1VLTThDODdpb1pYSEFPMzktdHh5QWNxaFhTVW5xV1hLcWNINWg2aTVDTHM1eXJXMmtFSVpsR3U1ZFdpWFFIaGhRTWRJVEhyVF9QMGFHOTVWZEF6bDd5ZzVlRFRjc0otc0Jmc2RiS1hZc2Z6MzRCV2N4UUw1a1pId3pnanNzOEhvSWFjazBlTndPUDkyeHFQQ2dzZjVYV19zckxZTFFJY0tQQWkwMW41X0N6cDZ3QWRBNE1TdmpldXVCVVBCSnI?oc=5"
+        },
+        {
+          "sumber": "Ketik",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOR0g2STI4ckEyaU5VY1l6VUdEWEN4c3U5Nzhaa2dwZXhaUU9ycUhPaUNpU3ZhUG9XRURkXzJEUXFNVjBGY2p1WDZoSVJ2MS1yajRMdHFTSlkzZjF4VG9UVDdiRV9MRUx2d3JnWG5CNnpJOTVKVGlSLUVldDZ4SVE3Rjd4c2xXVVowdXNGR1VxRzZTMnlYN3pmWUJkRk9OVi1aaXF5R0ROM0Y4OXFHVzRxSWRnR1hpYm8wX2Rtb0tBR3ptM21lOUR0YtIBpgFBVV95cUxNSTYzeDRJNDRVQ3J5MnFId1RwcHRrcEhYS0xZalRGTkU0WFRkdDBxR3FoZ3Z1NDZZOW9ydi12MTB2cnZnWGZZa3gycTdDTUNQNDJyUXBYMlREdW9KSkhYVGhpdm9GN2lFeEY5WkJtTTM2S2dhZi02NGs4TXpVWjJsUFU4QVlrNkdKUkVtR3F0VWFseGhNV1lFVkF1SmlnZ0JyMjlOZ2N3?oc=5"
+        },
+        {
+          "sumber": "beritajatim.com",
+          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1nSkhMNkZWa0N3VU53aEdDXzJ2SDFFMmVyRVlfQmpma2VMVHRBYktDUjF6Rk9CTU9FOXZfMk9nbW5EWWhMb0NZQg?oc=5"
+        },
+        {
+          "sumber": "Lensajatim.id",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZnhVakJWSllDeFJxakREZmdLRjZFUGJ1UElES1Jhc0hCZGFkVHpObjM5bnJIN3N1THFvbncyd0htNVFWR0taUElKQ1lQTkdwXzBlREFobF96cGhsOFdWUDRzUWZ0YjRZRTdQOEZxODNlS1dKUFFCS2FXUUFtNVBMS19LQzM3bnVQSGliNW9vek9FUGdBYmcyLWl5MjlDUUg3X3M4QTNpMHdTVTVCcjN3eWx3d3pOaWc?oc=5"
         }
       ],
       "dpc": [],
@@ -1094,6 +1527,17 @@ window.BERITA = {
     },
     {
       "cakupan": "Luar Jatim",
+      "topik": "Legislasi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Pesan Ketua Fraksi PKB MPR untuk Amran: Pastikan Kekayaan Alam untuk Kemakmuran Rakyat",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxObXMwMERBUnh5ME9lWlNQMVJNUTlHQWNkWjQ4SUxYV09lS2ZuNEt6MVF4a1FKdzVkR1VmdlhGMnlUUldIWVg0SFBfbEpNTFlNM0dNR1BBa1JsOXNvZnpTYTZua09HVk9GcjYzSVYxMlBEYU5WTGd0c2FYd1hwdng1dE5tSlQza1kwSldOQmJPYWlZOTByWEI0MF84RklsX19tbjZ6WUhRWlFyUHV4b0ozZ2xxZ1FQYzZQR0tLSmI4YmVuTGMyQUNCag?oc=5",
+      "tanggal": "2026-12-12T23:28:00.000Z",
+      "sumber": "Tribunnews.com"
+    },
+    {
+      "cakupan": "Luar Jatim",
       "topik": "Organisasi",
       "ringkasan": "",
       "lain": [],
@@ -1113,6 +1557,17 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMXN0emRYTEhVYTJ6X09jYmNmTkFFNVphYWp1OS0zQ0dNVmNVWXdYVnhqenNKeklfQ24wYklMdE0yZHFxdVFONElVTW5hNkdWYW1oeG5nbzVtTnNyOV9CLW9jZHpSY3IyVlVrS1BOR3FoRHNaWnlQQl9fYXd4RGhOZ2Q1ekVnWlhSeHREYndsaElfYURjcnNxMlAtWEx1Wl9ONlhLcHZMNzROcDdJUEVqNUZleTPSAboBQVVfeXFMTUNxX1dVOU0ya18wOFlIRUdKNGkxMUxWakEtWk5SRzd1UUt6bUV3M29WSFBxVXBBZEN2U2NObFVuZkhKNVAzMFRDUUpqOWpXQlI3QVRYMVh4R2VwOE9mc0F1RnZNeHQ0SDc5dzZPLWpWX0JOYXc5S0FENkZ1MDRQUWlpWVo4dWNuLV9yc0Z5RU1xQ05TTFJCOVJUQWc5YW9vNVhCRV9VQ3l3NDBpUjRLd0hvcFVCNjlnbjdB?oc=5",
       "tanggal": "2026-12-12T15:25:40.000Z",
       "sumber": "Info Mase"
+    },
+    {
+      "cakupan": "Jatim",
+      "topik": "Ekonomi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Jazilul Fawaid Harap Kepemimpinan Prabowo–Andi Amran Bawa Harapan Baru bagi Ekonomi Rakyat",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPdTJvSXdOSUotWmFYUFNvbkE0dkt1Nk5Lb29SNHUxNHhiWldYUG1HSmlyM0dIWUppNmFNOUNTN0V6UTIySmRpdkNDM1NsYU96dkEwYXRjWHh6cWhOSHFsazlCLWVyQmZTU2VpOF9uc2lMNndiNWJtWjB1bXV3YkVybFYySQ?oc=5",
+      "tanggal": "2026-12-12T13:25:00.000Z",
+      "sumber": "mpr.go.id"
     },
     {
       "cakupan": "Luar Jatim",
@@ -1163,6 +1618,10 @@ window.BERITA = {
         {
           "sumber": "Head Topics",
           "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNVmxJS09zYTJ4eGF1OENXUlBVOVk0MW93WG1scHF4ZThjU3kyRU1UaXdJdWQtTWZZVVp4YTB0TTNSdVllWTlkdVJYb09HdGVEMlRnMGZnQjVqWUp4TVdNTlZ0Q3NocjNIaG1oQ3NHazY5RE9VdElvei16QnJCLUhYYnA5c1ZlZGVOTFFOTno0TWZmdmpRZzFqdDZUOA?oc=5"
+        },
+        {
+          "sumber": "TIMES Network AI",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQSVRxeUlBTEdYVzRZMTVJcnlMYzdVakJmTjZnVHRwaGN4bGhTazBJcDJSNjhPcFhISGtaR1hhZUswdWUxaTJONm9vZ1BXU3BJel9nRHJvNmlORDJPQ2lpUzczYXF3al9SdzVPVlRZMHJHd2RDODVQUGlVb3M2WTI2VGdiVGdFTVFVdi1oNTNKakpUTlgwcHNyRkZ6VFA0czVLcUlwTzZIMENWVEI2VXFFeFdnRXRJdGdibHBVV3VDSDM4d2NG?oc=5"
         }
       ],
       "dpc": [
@@ -1188,7 +1647,12 @@ window.BERITA = {
       "cakupan": "Jatim",
       "topik": "Politik",
       "ringkasan": "",
-      "lain": [],
+      "lain": [
+        {
+          "sumber": "Bacaini.id",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5wcVBrcG9RTEdHdl9OQWJVWjAwU2dZdUE4dEtreURqS2tzOTk5MWdjQzhfQVl4Qnd3NkJnNzJ5U0xKSkhSUlRFMzA0RzZsV0ljaXh5WUZuMzUwUlBndF85eXhya3VjdmtsUlg5bFk3a3pMdw?oc=5"
+        }
+      ],
       "dpc": [
         "blt-k",
         "blt"
@@ -1197,6 +1661,30 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQV3FhSkVTSURpSmM5ZGp5SGUtRnFLSWhIbG1FNURaMW5vTlNTTWRMeFZDRUwzSFhKNmFraEJJdndpVUZ2Q1lldDNwQzEzSlVBUXZyemJjLVp3LTFWTU5fT3EybnBKUWRsUjNuVFhmMGpNcVZFS0ZqWU0zVHhOZDExUkNZdWg2SU1pcjVuWDJ0bw?oc=5",
       "tanggal": "2026-12-12T08:53:01.000Z",
       "sumber": "beritajatim.com"
+    },
+    {
+      "cakupan": "Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [
+        "gsk"
+      ],
+      "judul": "Abdul Qodir Inisiasi Forum Sinergitas Ma’arif NU Gresik",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOWjFHbjZUeUt3ZmJ3TTBHUVpFMTlTYWVvOEY3VXFQdVRQSnNXTUREMHhjb3Y2dE5aX2xDam9LS2xLVk5aQVppckdhWEgzVEJ4NFlNNTNHcFc4OXFCaGtaYmlzSHVydDdZQUFGV0JTYjRtME5BcDRlRnFrMktiTFNEaFNjc1ZQOW1oMWJFRENqUlpPQUFHQjlCN1dNSWJSYS01VTBV?oc=5",
+      "tanggal": "2026-12-12T08:00:00.000Z",
+      "sumber": "https://dprd.jatimprov.go.id"
+    },
+    {
+      "cakupan": "Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Syafiuddin Minta Wapres Amran Pastikan Madura Masuk Proyek Strategis Nasional Lewat Perpres",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQbVRmYmlwLWZqeTlsNGNOaGR5MVhNZWxURXdKSVVYNHZMVjVQOV9vazFPYlNSMEpteXB6ZUlmREE5eHRoeWRESkJJWV90eUs5Um5TVzk2YURkQml4NWJMeldsTHJmTlRQWURUM3lJQlZtMWQ1UmRDOTNEX0pIb0c1T19iQ29vVmIzczQzOHpjY0lVTHkxWkJkdmgyaDdUdnBqWUp2MGMxaXNOakZPX3ltZDZVS2piMlVyVXlZRFN4RnF5OWRH?oc=5",
+      "tanggal": "2026-12-12T07:51:03.000Z",
+      "sumber": "Media Jatim"
     },
     {
       "cakupan": "Jatim",
@@ -1215,6 +1703,17 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQYS1xb3pDeFBnaWR2NF9pNXoyekZIUDdfdVpBMmhDMmNZNGNnUk9PcjZ0cDBXVjNTUlhkMjJKYnA4cDJXeWJYNTczbER6UFpJUGFTMVoxQl9GMkxYT2VTb0dSVUp6UjNRS0dDSjRzbV83NDduZjRrM1JCaUN4MEJuNzJjT0U2NjhucnJhdkdQYWtrNngxQzZVeFJESGtXbGNoWm9DUFlQRDhEUQ?oc=5",
       "tanggal": "2026-12-12T07:37:06.000Z",
       "sumber": "Kabar Jawa Timur"
+    },
+    {
+      "cakupan": "Jatim",
+      "topik": "Ekonomi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Anggia Erma Rini Titip Agenda Ekonomi kepada Wakil Presiden Amran",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdzBTcE1iTlRUZDd3QldIZ05sWWNxMTRmU1FPOVY0bE9iMVJSWjhlLUpSWjc4bGtFanYxN1FvVkpaRHZzdkRfOEVNd3RkS2tsaUhTY0QwaTA2YTBzS0l3X0tZU3Z2Q2pvZ3dzWWZaU285UXVvQmdPNDkzMWFxa3BuNjNnc2ZYZjNCa2NyaHA1dXc?oc=5",
+      "tanggal": "2026-12-12T07:22:01.000Z",
+      "sumber": "sudut kota"
     },
     {
       "cakupan": "Luar Jatim",
@@ -1239,6 +1738,17 @@ window.BERITA = {
       "sumber": "detikNews"
     },
     {
+      "cakupan": "Jatim",
+      "topik": "Ekonomi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Jazilul Fawaid Dukung Prabowo dan Andi Amran, PKB Soroti Nasib Petani hingga Korban Pinjol - Pilihan indonesia",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOTU03OGpxVE9UMWE0bk5WT2Y3bnYtM0RHcThLcXNPakJiUW5fOFBmdk9RektTci1iZktGVWdYTzByNnlhRWZxa2R5OWhGMk1PNUFjMkxZbFByVVFycDl0bVVHU21SV0FwZFpkcDcyNF9mYVNmUUxGOVpxbnhMMWJNYTc1aVNIelBiTTBjMlJ1czVZdGRwaXVmaGg2YktzWGVrLWZ0aTlxT3dQdjl3LVZxamhYbzNULWgtZW1rSVFxVXRBVUNmMk5mcmpOdjVudHJXaFFtWVQzOHJQaXfSAeABQVVfeXFMTU10WHJjQU1XMFY5VGZ5a01sSFA1MWZmdERmV05VRHVCdnpqWE8tcHBXUGNTZ3ZaMWU3YkpheER0a1dHaXhvQ0FxLXFXUWp0Y2lJMTJ3Sk5mWk93bWhPRUVyMERfR0hzME5wTzhPbzE2NHkwaDk0Y05PNkNGRXVfVUpGakV2dnlSUWZnOHJhdktFWWJEUVFhZFF1a1E5MWpiVXRiNm85VnZVMjBiNDBiZXAzeTJDOTRVcmpvcm5nc3Y3bkQzVEZiWk94NVZnUmJIQmVsRm5aVGF4eVd5ZkJDa1E?oc=5",
+      "tanggal": "2026-12-12T05:51:26.000Z",
+      "sumber": "Pilihan Indonesia"
+    },
+    {
       "cakupan": "Nasional",
       "topik": "Politik",
       "ringkasan": "",
@@ -1250,10 +1760,31 @@ window.BERITA = {
       "sumber": "FPKB DPR RI"
     },
     {
-      "cakupan": "Luar Jatim",
+      "cakupan": "Nasional",
       "topik": "Ekonomi",
       "ringkasan": "",
-      "lain": [],
+      "lain": [
+        {
+          "sumber": "Pikiran-Rakyat.com",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPWE9Xb3lmZFAxTVR2MXlmSmVkTTRaNXhHRmNUUEN3TklxNFlDdnhUTWZQOUtPLVYyQW84ODAwVUtfNEVaNFBIRXo3YzFYX3RoVG03dldmTmVTblY2eFZOc040WXViX2MtNFcxbkVOQmgxN0xXSG1tMVJUZXFwOGR0MTFHcTNiakNTdzB6N0NHaHctTEZuaTEzV0xLcWdwM09Ib3BGUG5VN1RORWZKM0pHYUFocUtGbGp5Sk5ZeUdLRWRBSjlvUFE?oc=5"
+        }
+      ],
+      "dpc": [],
+      "judul": "PKB Dukung Duet Presiden Prabowo-Amran, Harapan Baru bagi Ekonomi Indonesia",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOdTU5NHNuS3ZzRlRtSG5OOEJaN3pNbnZLTmx5SzVuRy1YLVZ2UlJscFlJNFZ6MWl6c1V6TXVHTWV4RHhaNmVxX0lHWW1HdXdPWHB1MWJzS1prSE5oc09fekZ1Tm96TGoxX0ZQOE5ibURJN0dONEprT3BRZ2NDbmFfSkhhNUg5emJwRkhiNW9lc0kzVEMwLTdNRkJZTkZpdmN5bmo1c2g5YmJNNEFPNmM4eG5WcjZZb1JOTVE?oc=5",
+      "tanggal": "2026-12-12T02:51:00.000Z",
+      "sumber": "TVRI News"
+    },
+    {
+      "cakupan": "Jatim",
+      "topik": "Ekonomi",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "Kabar Madura",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQaWxvTXYzQjlUUXM4Wm1NdDRyb3hnMjlaV1BQYUdoSTVsOGVBQUVpbmo1ZVZpZmNQQW9FS1RCanJsakI3aDZIVnBYMlh0OTliRF9DR1V5elZrb200MGJBbU5vRWItSzJzcDJoZjBpd1FtclZBS1RhWE5zOUNxMmJDYmZIUDhESV96UFZ4YTNfUGVKb3BwRXpGdXRFSjUzeV9rSW4xemFR?oc=5"
+        }
+      ],
       "dpc": [],
       "judul": "Syafiuddin PKB Minta Wapres Amran Kawal Perpres dan PSN Pengembangan Ekonomi Madura",
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQRm1VS0dfRmcxZDVMX055bEpReEdyclFzSldXV3pYYlMwR3dxbXY4T1pYMzVvckhvU3Jibm1Da0ZobWFuNnhrYmxHWHJhQ2FvWUtaMWdsLWpXU3pHLXVCTndULTlib3Uyc1ZRREliRW50Uzd3OUszUHVYY3Y3NThwUjRWYzJhSm1oeXRkMi1MbXNFcWpVNGRraUJreERESUUtNmRZZHFnaGdKM0ZQUDJmRFo5TTRBR2tkN0FxRkRn?oc=5",
@@ -1270,6 +1801,22 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOc3hQLTFFNU1ZRnBMUUNMY292UEFjdVVsZEd4OWtkWDRHMlRUMHZzTXdiYnRPdVVtZ3ZvTjNnMmtHX3pSY0tSbW5ENHN5eHlkaGxhQVN2QWIyNjRIR1NrcUxaQ2x4ZEd1QlMyX1NXVHZOczF2b0VRa2lOenR2c3dacy1ScmxqRnZoNU1fOWRqVUJaeGkyTFF1ajVYdTByZ1p0aE9JTGZvOVRYbkl1NlNlYjZBc2g1X091YWRZ0gG7AUFVX3lxTE5zeFAtMUU1TVlGcExRQ0xjb3ZQQWN1VWxkR3g5a2RYNEcyVFQwdnNNd2JidE91VW1ndm9OM2cya0dfelJjS1JtbkQ0c3l4eWRobGFBU3ZBYjI2NEhHU2txTFpDbHhkR3VCUzJfU1dUdk5zMXZvRVFraU56dHZzd1pzLVJybGpGdmg1TV85ZGpVQlp4aTJMUXVqNVh1MHJnWnRoT0lMZm85VFhuSXU2U2ViNkFzaDVfT3VhZFk?oc=5",
       "tanggal": "2026-12-12T00:17:00.000Z",
       "sumber": "HARIAN DISWAY"
+    },
+    {
+      "cakupan": "Nasional",
+      "topik": "Legislasi",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "Lentera Today",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQUVSMzNPVHRoWHpsNDFrODVxX1ZWdWd5eExXOVNfVG9tQ0VHNXRaNmtXb3c0X21lNnhoakZ5M1ZvclhHazBlS1paS3V3cEdmMzMwMVlRN1AxVlM5QUZ1VGFVNG1DVHUyMFlEUFBLTlJvT2tjX1F5ZUhEdi1Na0xPM0I5eldtamhnUi1qN05aZ1JQR0VDVVN6ZThTQ0xQcGYtYjd2dG9obFZBX09NMTV1Ny1n?oc=5"
+        }
+      ],
+      "dpc": [],
+      "judul": "Fraksi PKB DPR RI Optimistis Wapres Amran Mampu Mempercepat Swasembada Pangan",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPcDV4dTZZbWJKWk4wZTg0VlRoNGRmWXoxaTBQaVAwOWxUUVVzWng4T3M1aHhLT3FGNzVyRERWUkhkSEVObzZCWjc4aXdrYnl4anE0X1B0MzhkZVltQ1VCYzlQNU1zaHFrcUZ0OGpyZ25vODRSZ1Fnb3B0d3k5N0dMaG5Bc0MzWnhQbkh0WTFMaFhhWHJNVlJ0cldxMVAzN2p0WGZFNmFNZUE0aElRTmNlZkx5TQ?oc=5",
+      "tanggal": "2026-12-12T00:02:09.000Z",
+      "sumber": "Lentera.co"
     },
     {
       "cakupan": "Luar Jatim",
@@ -1321,6 +1868,17 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPaHlLUGNaSGxadkpTQjB1TDJjZ1l0MS1fc0w5aUlmc1E0UDBkUUdjTXN2UnF3bDQxRDlfZE9WQVlFaE1OOURGLWhDUi1CVVVtUmpmdDZGcmxpU2psQkdBZzk4VEFpREJ6emJvUDg5NDIwcTJoVFhBTTFFOHVabG5CR1l5Z3l6NjFwcjUtS1hBb092My1LclRsUWx2bUlLVXQyNlp1bzdmeU9wUUZzOUV4QkQtRDA?oc=5",
       "tanggal": "2026-12-11T14:13:00.000Z",
       "sumber": "Bursa Kota"
+    },
+    {
+      "cakupan": "Jatim",
+      "topik": "Pemilu",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Muhammad Khozin Ungkap Pertemuan Presiden dengan PKB dan Partai Koalisi Jelang Penetapan Wapres",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPeFBjY25iVjdtNU40V2FhNTBYTmxNaVlqQjVnTHlSWTNJdkp5eHFCcXA5SzlVUWpiNU53LW9WOWNJRDdUMWRmdDJLZ0VvbmNTbFFjMnNnQ1FfQ3dBZjRDbFh0THM2YWt5VldnYjg1Sl9SX2IzR1JYbzBUNXlqanVQQlprdzRXQXFHeHMtcHphazhDTTVPNlB1V2xJbDk0ZExWZHp4MVlzcngya0tteExITFBHeHUtY3J0U19DdXhLYlBmaFNWRUxxYnpfWUZ3d9IB0wFBVV95cUxPeDhiMDZ0cWhQc2gxaUJ5VzdjTk03eWNMajYtYW55VVFxc3ZLYVRxWUpvbjNGQUJkOU5Yand2MmdITFhGazFQMzkzRkFfS1JFTEZma1ZpcDNmMnAxV2RuRUhFdUNJNTRoRTJEalJqa0FncUEzUGtWdUZOWldTRFp2UnVWUFl1M0VnZUQ5MUh6Rkl3WDFSUEhGTGRralNOQkRscTh6VEhTY0k0N191bVJNY09qLU40MWdBT0pRR2VjNEIzdXYyenkzdTdQZ3FkMkZUNkNn?oc=5",
+      "tanggal": "2026-12-11T13:53:00.000Z",
+      "sumber": "Kompas.tv"
     },
     {
       "cakupan": "Jatim",
@@ -1393,6 +1951,71 @@ window.BERITA = {
       "sumber": "Tribunjatim.com"
     },
     {
+      "cakupan": "Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "CNN Indonesia",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNcWNSUUJCcVZyMU5Na094TkQ0azRFYzZMdGVRVTdBT3R1OWFMN01xQk5heWItYVF1c0RaTENpb3JrMzRsd200UnJmNEJ2bmJDT2E2QzFyZExtVjR2czJ1Tm5UY3UxNTZwMkstREN6WlpEcmxvcy1TRGVvQjVDdmxiSlBjYVVvejBNVHlQNDM5eW05Yi1qMDBoaXJIQURSNDNzRGpBODQ0Q3YyUXc4ZmZteTZOdjBEbVZDME1RNFZVQklUNUtuUlhNTkFmVXpfblnSAdQBQVVfeXFMTU9qV1R2MG5McDZDRERPYUdIazlDZHZJYVlfdlMwZl9pTHJsSGZiT0hmOUtJSy0zVmFoNmkzQkYxRUZXSUFHQlJqQUVMYVZaSjlQSG1kQTNSaTdDekxPOWZETEZ5NlRUam42WmZmLVIxNmR3M042R2ZnS2dKZ21RY3NzbVNzT2V4YnhqYmRqSTU0WjU2LVMtSUlqc2Z6ZFozaTEyVHB6NEdmV1RxR1RKVURBNld2bWVmQkd6THBGS29TbkdIXzRwWXJUZVdGTzZGVGhkamQ?oc=5"
+        },
+        {
+          "sumber": "RRI.co.id",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQc1FwMUVHTVpCMFE5c0ZzMjUtTjh2RUlKcFZ6STNvTUZ3ZVhJZTRLNWlZVGhLNGMyakE2NVNPMkdxRnJjVVc2cG8tS0xJcDFNbWNjaXNKTkdzY1diSUJPbG1LeXRPRmdVcmFOOUZVR3FIYzktSmtNRGNObFZzRlNBelY0OUJjb3haNUtQWk43T3doXzhLeGt3ZDh6YmQ1UXN6UkNpbGxOeTk?oc=5"
+        },
+        {
+          "sumber": "IDN Times",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZlpJd05sSDZadmJXTGZPTk9neUJVXzJ0MS1la1U2UXVwZzhDNjZ0blpGY1VFdjEzcmlFMmNVMXNWU05wQ2NnR2hGeVR6TE04eUZsVmk2VW43VDQwSHJDRUR3MkRDT19zd29GV0czeTlKOHpQMnVpX3VRd0xackd3R2ktd1pzSm5fdjV2dTd2NGRidENsQkMtYkE1cE9sajIxTlpYWVRSV251eHNKYUdRUVg5NTJpaDNjWEHSAb8BQVVfeXFMUDdWRlpOZzZxMnk5cklIcWltSlNRZGhjV3ZPby1QTnNjYkFHRW1oX0pLd2FoM09ldHBSejZnZVpYUVpOVnVCNlExSFNSeV9maDV2aXFUQktJWk9VTl9vMmZEWk5xWmtmcm15cDZ2Ulp3NEEwLXNfbmxaWTRqQ05pVlBFNnZfUDRzcmlPOEVZMlJaaVVMVTBkcmppOFZ0MzJSdWdfSXY2UFZ2bHBocFR4VGZzSkl0bGdIUjU1eldMa2M?oc=5"
+        },
+        {
+          "sumber": "Kr Jogja",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQWHlRcHVPRFg2SkRjLXJ3d29yWkdrYl9kLWVhS2k4N1VJcl9rUFRoaDM0Z0VFWk5ic2t6Z3dIZDBaRGJWa2NNbGV5QVU0R2FaamRjYnZiRFl3UkxTMi1USlNNR2hyOVRaQ3ljNUhUTFUyTlZqRG55MEhIMDdOVHJRZEEzUVdrbklDek1CUVg4ZWpJdVZwN21jR1B2OVVxLW9seE4yVUEwVzNkUF9yYjBMMTRuTWpOQ1dzVkI4Ul9LVDJmWi1aeDJrakFpQ3ZVSTdYVHpz0gHYAUFVX3lxTE14a3VYYzVvOHF0MFFLTk5jNHl5ZEFSa2NqcE5zZ2RKT2MxNlQzNkRGVTlReE03WnFpdHRhZE1QQ25ibW9ZX2Q5Mk9ER1JjWjRndWNkMWZxdUNCa1pfR2RaMEc1SnlpSDBHWEhpSHlEWjAxMjd2b1pDbWdlMERJbHFVOS1OQ2NuZnVDbW53M2VaQXRkenpIXzhrekYtOVRLQTFNSzJVUnJ4Y3R2ZVpKb3hZQi0wS2V2RmVlb1RnRDliOHFhV1lQVnhwTTVBYlRPcFZ2Z1VyeGVVdg?oc=5"
+        },
+        {
+          "sumber": "MediaKompeten",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE12alozQ05pTnY1VWgxS1N0d0xwNFZkMGRIcWZQZHpLRUZRcUswNkdobVBMSWdrMFNvMktZUWlfVmQ4UldRczctMTIzWE1ZZHNhZVRPSnpocWVya241QXdRM0R3TUVNSHoxa01nRGp0dHVKeDFsbTc2U1FhYw?oc=5"
+        }
+      ],
+      "dpc": [],
+      "judul": "Nihayatul Wafiroh Berharap Wapres Baru Percepat Program Kesejahteraan Rakyat",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQUnZwaHJkcUw3UTV3Zmtqb1dBbkRBVDBiRThROGlCLXNNel9lNnlGRmE0SGZUazIySGlJZF9JQ1h2RVo5RDBqbjZBbERKS21BRlViR3FKU0FKUWVITHNhRXJYTTVnczBKZml4TFBYMnlaLWdSQzh3TVpsYnJLaV91U2EzdU8tOEg1dWNWRW4tY1dWcDU3ZWF0dmJ1MG5uWklzODBn?oc=5",
+      "tanggal": "2026-12-11T11:07:16.000Z",
+      "sumber": "Sudutpandang.id"
+    },
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Ekonomi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "PKB Harap Wapres Amran Bawa Perubahan bagi Petani hingga Nelayan",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOYkhRMkoxNlNrMGl4Z1hnTmdBQV95SnZmR2czbTJHUzBETTgweTk2SVRyMW81T3dMbGlrNHNhVmh5TVBoek9rYVdDS05vOVJDWExZV1ZiZXhSTi05WDNzei1KNGx2c05yalB4ckdGOWZxbXRuZ29EQzR1MW0wazVQN0hMajNQaXJ5Qk5VVTI1Y1g?oc=5",
+      "tanggal": "2026-12-11T11:06:00.000Z",
+      "sumber": "Inilah.com"
+    },
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "PKB Ungkap Peran Sugiono di Balik Terpilihnya Wapres Amran",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOWHBnV1l3dVVVcjlwa0FtUmM2RHdCcHlSUDNaMjhGS2R1YzZZZkx5alJod1phMjZkaUxta3kzWXlYWjZkOWYwUm40TlhIT1NWdTh0MjBORnhtZEtkZDVHWEpiZllGUEhSV1VicV9RY0Rfam1PelU3eG9XekZHN1VVVXdSR2FYQklFbjd2eHVXNmhULW9PU21jZNIBngFBVV95cUxNM0htRHZXWG15R0FBaXI0UXNyTU03ZHdRSVZTSTl0SGhST0tIYnpDekpObGd6cXZobWhZSTVXRW5obmxFbm92bWMzWWpzWS1lQnliaWhhUGtjNFk4QkxZQjJDSDdpLVhLRzBGVDE3OVNPMjltNWptUS1yYldBNkhXZTB3TnNzTW85bkRNMDJ1d3RHMTFSNjYtcXNodnM5dw?oc=5",
+      "tanggal": "2026-12-11T11:02:00.000Z",
+      "sumber": "iNews.ID"
+    },
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Legislasi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Fraksi PKB Optimis Terhadap Kebijakan Pangan di Bawah Wapres Baru Andi Amran",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNUHIwa3BtaG9pNlY5UkZBUWRyZlZSVVR2SEVQckhIMGFsM1ZtZkhZeTU3VEItUzA2RTlMUWJoUkdmY2g2cnhfWjktWUwxaGV1b0ZESWZDYzl1MEk1T1BGWnZpMXV1Tm1kblpFQkRMdk5zU3JjNktCczltVVhOTFItRkU4SzJ5TmhjLWRLZVZfckwwWmp0ek84Zi1pNnB3c1RjWXBvcXN1Q0d2Z28xOWI3WGRyUFhCa3k0Z0wweXZzb2JpVTVCcHlN?oc=5",
+      "tanggal": "2026-12-11T10:41:38.000Z",
+      "sumber": "Jawa Pos"
+    },
+    {
       "cakupan": "Luar Jatim",
       "topik": "Pemilu",
       "ringkasan": "",
@@ -1402,6 +2025,37 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQQVRvZE1qYnVXWjVQQi1pcEd3U0JJRTFJQmQ5N1dIcW9wcFMtM2VhWVVDR0Q5U1huU2lWNDkxcjM5YnR5UzdBVTdfT3BXUm5zUG5WRW5kLW93RnU0cThFcHlJOG43UHE5MUl2dzJvTS0tTmRRa1RkdENwUlV3R1h0UG1SUG9TSDlHRHJiYm9TRXV1Y29WQktYQU9ra1VEcTNQdXA0WV9fVGpPSWZXeEJaUVZRWWhURnJtYkw3MFJuRQ?oc=5",
       "tanggal": "2026-12-11T09:55:49.000Z",
       "sumber": "TINTAHIJAU.com"
+    },
+    {
+      "cakupan": "Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Anggia Erma Rini Dorong Wapres Terpilih Lanjutkan Perampingan BUMN dan Perkuat Tata Kelola Perusahaan Negara",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPYmMwMnNqaWd6M01ZdUtCZV9Jb1BsMkd5Tk9welVhU01ZSm80WkJQRUpJM0VLRkxHSHVMc0tkQ3c0Q21xVUdVZ0pZdG9PZDg2Zm51ZDZseHVQT210U1BfclhtSnhFajl6bUFpRnVzWmhySUdIOVkzUkhGN0xQWG5mYll5aTdjeFlHR3VVYUtfWVltNEYzckNHaDhWWkhGYmVINFNkZW9BbGI4aTRVT09oOURrMzNKYnB5STNtU3pHS3dlcGF0TXdrR2NjNkJoV05KVjltYlppRUM4dzNuNzJCZw?oc=5",
+      "tanggal": "2026-12-11T09:37:00.000Z",
+      "sumber": "pantau.com"
+    },
+    {
+      "cakupan": "Jatim",
+      "topik": "Legislasi",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "beritajatim.com",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOblZHVmF2aTFzUkxfWFpwekZZY2w0MnRrNmRJa1JqU2IxUElYcVJtczBRYTJpY01kNTBPT0R4dXBzZnVlMjZVb1M4YUw3aFB3RmhJelRINE1VRmpVanBMdkt5Zkl1X0tWVXVDVFhROVpidEhKT0d2UjdEZ3NLdHdGTGFsVk1MekZzd1N3SmFFZkZSeGEwYl9fLTN4aFpKUDlOYTF3?oc=5"
+        },
+        {
+          "sumber": "Nusantaraterkini.co",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNURRMEFNTXhxRkNIcWFmcjVrWm5UdVdmYTk2UmR4al9HTHpkS2pVMS01Nm9kdUlaTEZDc2VhYzQ0TEU2WjRrTG9WaE9YVEE3Vi1qQVBTUnZTLXBoeVliRXM2eDZzNXBkZ183TV94ZFlkMzk3aC1FR3I3R0F5cU9IWDZzQ284aFFaOHpHeW9xazVSTWtubUV1SEhJTXdELTBlaXFXNTg1NGFZU211NHY5aTZnbnFUZnkz?oc=5"
+        }
+      ],
+      "dpc": [],
+      "judul": "Anggia Erma Rini: Terpilihnya Amran Sulaiman Jadi Momentum Perkuat Sinergi Pangan, Perdagangan dan Industri",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPeVo5RGV0WFRlcTNqUFVzT2sxZ3ZZc05IeHVWM3EwZXRRMVkzcnF5aDBVbTRQekh5bDhNcW10MmVHZmEyM200cGJUREFMZG1TN1lwcWNIU2FBLVpDRmpTQXJoVy1ad1N4WXFuaGNZOWlBbWg4YkJPTlY0aHZCc00yQ0J0YzE0MF9LeU9yUGQ0QUZOZU90eGNmU3VRRWF2MVh4TlN0Rnhpa2JPQ2ZJQWtka3d3QzFGZUE5eW1OQkRYcV9lM01fTy1DMVBUVTIyckdSeHRCT0xPZzE3Rzg?oc=5",
+      "tanggal": "2026-12-11T09:15:51.000Z",
+      "sumber": "FPKB DPR RI"
     },
     {
       "cakupan": "Luar Jatim",
@@ -1445,6 +2099,77 @@ window.BERITA = {
       "topik": "Politik",
       "ringkasan": "",
       "lain": [],
+      "dpc": [],
+      "judul": "Amran Terpilih Wapres, Musyafak Rouf Harap TKD Dikembalikan seperti Semula",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRGlFcWtSVzJ2cWZzbXRHYkFMLV9SaW9aczktSHByYlZYY1BGNjEyN1NzNHBUYU5iZFg1b282Z0lsMGZ5a090M0hHLW9qZHhKeFp5TkE4R2V1Z3lIX0lNVnVHNW9vd2k1Q25fMkNSR3pheFFRcm82amZYSjNEc0UxdzJNazMtWXlPblFyd0F3S3BWNVZGTWNHZg?oc=5",
+      "tanggal": "2026-12-11T08:00:00.000Z",
+      "sumber": "https://dprd.jatimprov.go.id"
+    },
+    {
+      "cakupan": "Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "TKD Berkurang, Musyafak Rouf Minta Pemerintah Pusat Evaluasi Kebijakan",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNcjcxV0tudnAyVWYyQ2o3UzNyNTB2ZDhsU3QxQWFBYlItNFd2Q0NJRzlBMFJ6d2h5OEFZdUJsQzk3emVkU0JWR0FqQ0ZQZjJpOWQ3RFpNSXdheE9kOXdaM256VXhHTVh1SjMzVGxjVTFYTktrSkJFcGpld3dQbkxGZ04wcExLRHJqcGx6S3dESXQ3NUMxcmdnT0tCaXduYzhjdUxNNWN6REJ4dTFtem1DZw?oc=5",
+      "tanggal": "2026-12-11T08:00:00.000Z",
+      "sumber": "https://dprd.jatimprov.go.id"
+    },
+    {
+      "cakupan": "Jatim",
+      "topik": "Ekonomi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Anggia Erma Rini Minta Amran Pastikan Petani hingga UMKM Nikmati Manfaat Hilirisasi Pangan",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRjgxNjhXdVFHTTkwWnVHODVscHlkS2VGRXJnUWdOeEt4Q2xjYmpqUEN5ZTcwUFB3NklDNmN6SGoya3oyTHUxU1JEOTFVTE5aX3dCWU8yWjhXbHNKUWR5ZEZwOVYwWHlZYm1LcGpldWtUQ19LbXpaT1R3djFWalFaQ1cyZmtZbVRrMVU2S0d0eDRpd0dqN3ZISl9UdGhDdE5hcUZiR0JMVE80dlEwLXdqa3Nfazg?oc=5",
+      "tanggal": "2026-12-11T08:00:00.000Z",
+      "sumber": "Bela Rakyat"
+    },
+    {
+      "cakupan": "Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "Tribunnews.com",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPWWtJRkZTSkJfcWlEdk1YekM1YlZFV2s2RVpmd29pd3FPVWpGM0FXX0Nucmhmam82LVNYNU9lQkVfaE5STW1yMG9pNGMtZndsYkh5V01kYXJYVi0wLU5RODlBUlN4cGFvRWMxLTVWMzl1S3pFLTBEZTc3NWFnb0hYeHQtREtCLWFyRWYzTGxwcXRHUVZiUzB4bHpiWDQ0Mmphc2d2RVJ0X1JUMG55NS1uRjNfRVJucnRFVzU1aC1RSHVzSEx6T3ZveHdMeVJTZVNQRGFCNA?oc=5"
+        }
+      ],
+      "dpc": [],
+      "judul": "Nihayatul Wafiroh: Wapres Terpilih Harus Perkuat Percepatan Program Kesejahteraan Masyarakat",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPV1p2dEIxcWVHWEdPak1ITEVFQ1RoNGhJbzBXTU9ZWTlhZm05Y2RBdjVld19RejhCbDJDOUdxNnRmQlQ5NTNlck54R2RnMU5JTXpTaFVFUjFqMVJwV29iVzhSVlYyaUo3NEl1OXZqTTM1bmI4QUVRZlphSkQyc3hkbXlza3ZsSkpVMmNsbEhid2pHV0x1d00wTGd2SGxQOEpvT1lWWjVwM21rSURGeFNfam1OWjkwMEdRM3hXWEFQb3hPZlk4b3ZJOWhZSUM?oc=5",
+      "tanggal": "2026-12-11T07:50:00.000Z",
+      "sumber": "InvestorTrust"
+    },
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Ekonomi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Legislator PKB Tenteng Poster 'Berani Hapus Pinjol' Jelang Pemilihan Wapres di MPR",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZ3FDR2pIUUVWczcxQ2txd3k1OTc4Y3dtb0kzZTJyNVYtR0FBaUhXQXZBYXQySE14U0tWTWNxM2diV3BVVFRzbmYySlVaNHMyYVJoLTZPNUpnM0FFaHVhUkZIU1VlY1BBeFRUQ3dpdkN4ZE9uTGxkR2lKb3k0TDVJS21Wd2owbTNzU29OZHltVnZCaEZzcnBDTHJRa2F6NG5VT2gyb25Eb1FLRUR3NWpGc2VKMUQyZjFia25hMVcwS2Q4QW_SAcMBQVVfeXFMUDhtejlVdmJkRS1UUGhXejdMR2pTNmtsOEFRdWJvYlhmUktheTY4UTF0a1N3d3gtQUJHdGhoaXFkR3dCNGtuNGphQVdLQW5ac1ZiN0xxR3VJYWtRTmo3NEpVTjNZNVZVd2R1LVEyWGxpbjFSbGhFYUtNSmJlSEJiNnZfSU5rcWgyNkpsV1lzWEZfaUxib0hqNDRIZUgxcTBNVkU1SmVrMlBzNGhfZDBTRjMxSzRkbUVGQUc3V3ZEeUJrT0Q0?oc=5",
+      "tanggal": "2026-12-11T06:21:43.000Z",
+      "sumber": "Suara.com"
+    },
+    {
+      "cakupan": "Jatim",
+      "topik": "Ekonomi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Nasim Khan: UU Perkoperasian Harus Perkuat Ekonomi Kerakyatan",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPV200M3pGUV9KZmhZcnhlSkZXVlpwSkU3elFFNHRlVVZrUGZBYzZZckxianBBdmVNNzB3UGFDR0tWR1dLeHJCTVBpY2tOaEk0dEljaXZMNk5aZkxsZ0lmVGJQUGI4VDI5cmk1aE1oYnVRSU9JcURQMVVRRjlILW0yMnl1X2JiU1F5dnhLSVRtZ0VSdTRselVxZDd3ZENIemhk?oc=5",
+      "tanggal": "2026-12-11T06:02:00.000Z",
+      "sumber": "Radarbangsa.com"
+    },
+    {
+      "cakupan": "Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
       "dpc": [
         "lmj"
       ],
@@ -1452,6 +2177,17 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSnRybDRSQThjc1pIVElwUktEZk16TXFDY1dkLVUzT0xIMmU4UnJScjdoVlhYV21LSG1HQ29CR1h4ZjVOMFFjZWdUbHZ1VGg3SmdoWXpYakJFaC00Z0hDRWhYX3NYeGUyckdvQjBCdnNyU2F6SXZZRUdsOGhTN0haQmlPdko4RmdFX2xNZTJaQVkyUWxMU3BwVXVOLUh5MXg5Z2Z3aHhXQkk0d0xTaWNjeE5UaTFOWmxPV2JB?oc=5",
       "tanggal": "2026-12-11T05:49:50.000Z",
       "sumber": "Gempurnews.com"
+    },
+    {
+      "cakupan": "Nasional",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "PKB Telah Kantongi Nama Dukungan Cawapres: Orangnya Prabowo!",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZEJEdFlmSlRBLThCekp5eGNYYmt0Qm5UMm9COGJuQnN2aEw1bzZlSnhmTEFSYks1b09CbGR0eXl1MFktLU1yU1ZZNnlGbEVPd2ZQLWd4a0dqWFZ6TjBOMUtyWHFFTXRXQ0FUcmRJVWNwNEV6cTlKQ19qZmJlSGJYZmctNmZ2NU1IQmtOREJB?oc=5",
+      "tanggal": "2026-12-11T04:15:19.000Z",
+      "sumber": "Kedai Pena"
     },
     {
       "cakupan": "Luar Jatim",
@@ -1492,6 +2228,17 @@ window.BERITA = {
       "ringkasan": "",
       "lain": [],
       "dpc": [],
+      "judul": "PKB Telah Kantongi Nama yang Didukung dalam Pemilihan Wapres",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPUURWVlFacWZZVU9vaEp3SnhPSHhvM3ZfaEluc01YblFDZk1wWkE1WnFsZGdmNGpUTEIyYTlJVEMwYzgzNXVqUWlXNDhsSi1fdmxqSzh4ZC1YcUExaFhzOUpfRHM5YktYVWdlTzlMTVVDQU1YLU5CT2FjdWs5ekxXek1VUENUYkxRNEE?oc=5",
+      "tanggal": "2026-12-11T02:58:00.000Z",
+      "sumber": "Tirto.id"
+    },
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
       "judul": "Gus Jazil Ungkap Sosok Wapres Pilihan PKB di Sidang Paripurna MPR Hari Ini",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOU0p3dmdmQlRPRVFtdGlMZWZQU2ZtRHRCMTBLWHZRNXZWOWc0QTBiQ0RYVkpyRmRWZjBwX1puaDE5eko2NkdVSEZLNEs4dWVLZGc1aUQ5LV9rTWhZa2x1bnB6b3REenptcURkcnEwQUdPYU5CaE1RQ000dzlud1RBZGpQSm5oVEN2WjV0N3dKWGdRLVIwV3JxZkpkQVA0R1hFV1EzMFZuaHlGcEpqUkVnMzYycUE4QQ?oc=5",
       "tanggal": "2026-12-11T02:52:28.000Z",
@@ -1507,6 +2254,28 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSkhWRGFjMk1tWWtvaVVpUWFPQTZEMy11ZDV3MWlXc0duVXlZWEdfejc2U0xOWHo5b0pvUjhQMTlQdUxqcGVJbFF6dUg0UWVaeHh2c2wtOWdaR1BQZ004Y0dpWkNIYWs0b3A5SVpQUS1OYU82ek5UUjg0bGx0QkxsOWxJN3dRZ01xM2kxM3lzSHlicHZsdk82bWVFa3NKM0hzdks5WEIwN1IxN1QwSzR4Tnc0N0NGam5LZWfSAboBQVVfeXFMTUpIVkRhYzJNbVlrb2lVaVFhT0E2RDMtdWQ1dzFpV3NHblV5WVhHX3o3NlNMTlh6OW9Kb1I4UDE5UHVManBlSWxRenVINFFlWnh4dnNsLTlnWkdQUGdNOGNHaVpDSGFrNG9wOUlaUFEtTmFPNnpOVFI4NGxsdEJMbDlsSTd3UWdNcTNpMTN5c0h5YnB2bHZPNm1lRWtzSjNIc3ZLOVhCMDdSMTdUMEs0eE53NDdDRmpuS2Vn?oc=5",
       "tanggal": "2026-12-11T02:49:13.000Z",
       "sumber": "SINDOnews Nasional"
+    },
+    {
+      "cakupan": "Nasional",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Wakil Presiden Pilihan PKB Mirip Golkar, Amran Sulaiman? - Harian Terbit",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNU2Z0TmRDY3M1MWVwU2c1WVBfbEFBU2FIQjdvVkd0Y3JJM1l3UV9WMnpKWFJ0cEQzLWlNWGdOZUt3Z3BkYmdBQVA2dTVlQkFId3FmSThPUkdKT3hmNDhyOE9nRFZnN0I4X2NLay1GVXkyb3ZlV1p6ZWRGVExPWFlRX2g1bGxXOVgweG0wNy1Ic2hNamJ5NU9WSDFNNFlmWEZOUlJfNUdTMNIBrAFBVV95cUxPZHRiQldMb0RmTHhuX0htY2VLa3dLVmN6X1FjTUs3dGhYWURkdEpCUEI5Y2gwc0Rha1QwOWc4cW1EV3M5TVQ4STIyU0xEZ0NiRHliblVMUWJILTA1UFNEWTBFNEUxcWY3SE81QkQ5bUdlVDlwT1BrWVFJZ2R5bjhBTkxLV1kzb1NTR0VOOGxYT1RpWngyUUx0RHM1SWdqdkR1TUt4UV9LN1k4dkQ5?oc=5",
+      "tanggal": "2026-12-11T02:43:59.000Z",
+      "sumber": "Harian Terbit"
+    },
+    {
+      "cakupan": "Nasional",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Waketum PKB soal Pemilihan Wapres: Kriteria Utama Itu Orangnya Pak Prabowo",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPbnppNHNiQ0Iza1RsTUpCVG9TaVRINmRTU00zTXpZcTJsaTVFMUJIY1dnMzVubzQwU0VCRnlSdW8tbjAwLUMyc0QwcG9kcUhZUEUyZExNN1Z0dnc3c09aMzU5NWpNbHUtbnBKaTc2Mjg3TmstUWtsTWk3MXpOa3ByMHdleHJhNGwyUVM0ODdNdFRiZWVIcFZoQ3FyOUZqSjFzdnN0akRSaFVtNkxnbEVYb9IBtgFBVV95cUxNREJldV92NV9qRjBDdURUVVNudmFFb0FTQ2syalVqS0dkME1aWWgzZ1drUk14Vk9KV3I1bGZpN2lUZnBTQVlzOHN2NmVIZnlWMFZwM3pGcy0yczNnTWVZS3I0TE9JLXh3cUxjLUNtMnR0MnpvOHdEc1pXWjVNOVpIcjdXeldrRUtqUzNfMko5UTJJdTJFU1pPMFNYa3N4R0JGQUFrdjJlemY4bVNNblNvTXZRcmxxQQ?oc=5",
+      "tanggal": "2026-12-11T02:35:00.000Z",
+      "sumber": "Kompas.tv"
     },
     {
       "cakupan": "Luar Jatim",
@@ -1540,6 +2309,17 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPVXJaWC1LMzJKVUpZZ1RuXzdCN0tfd3V0NkpERlZOc25XZmVoMTV4V0x4Um9TZlRHbkhoN0NQZVMyXzBuMTFZYzNyZ01TMUtKZk1KZlZwS3g4b0g2RkJrcVZlV2Z0OENBR2FZSnBlS21LRjBTZWRWT0RXbU85Vnp2MHNPd0NwU3E5Y19KUFVfc0kwUTMtQUprTE92TTMtczFYUU14VHJXSFdqZkFsZ0hldmVIVFdKdVhzemx2YWdRQUlZUQ?oc=5",
       "tanggal": "2026-12-10T16:08:00.000Z",
       "sumber": "Batamtoday.com"
+    },
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Hari HAM Sedunia, Khozin PKB: Momentum BRAN Jadi Penggerak Penyelesaian Konflik Agraria",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNkd4ZDJuSFlSaU9uYlZ3RjNMb2puRmstdmVwRmZSQVZqdFdITmlNblRNcDI5eVNzWTFpdmNGN0JZd2hITGRGbjNIQkZ5S1J2a3ZxNFYtLW9VX0FKWnNqLWd3NFF6a3g1YU5WeWllaXNnd1V6VlNjY2Njdnlqb3BJUDRPU1gzbnhIa3VscGJ3YUNNTThNM2ZEYUNpSFFlai1FanRmdTBzZTBqQ3Nka2xqdnJBemZCMlRsVGZXU3RORnBzQQ?oc=5",
+      "tanggal": "2026-12-10T13:06:00.000Z",
+      "sumber": "Radarbangsa.com"
     },
     {
       "cakupan": "Luar Jatim",
@@ -1578,6 +2358,17 @@ window.BERITA = {
     },
     {
       "cakupan": "Jatim",
+      "topik": "Ekonomi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Anik Maslachah Dorong UMKM Jatim Manfaatkan Sertifikasi Halal Gratis untuk Perluas Pasar Ekspor",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNV1oxNHFLRVJ5QUlMdGFBdi1XNVo0QUpWQ0pDdEcyYzYxVkJuZG9GZ190VDVSaFNLVC1RYzQ3LWxKZnlCMEM3WU4tSGFZcndrT3BWQ0xYNE5YeHAtLWZpdUlUT250Smh6X0V3U2JfaWRyZEg4b1ZueGJ2R2tEeWd2VEZoUlhmWnhOQmM1WVMzUGw2NmJoZE13NDZ1TWlOX2JDdG80em51QldlZF9Cb3VF?oc=5",
+      "tanggal": "2026-12-10T08:00:00.000Z",
+      "sumber": "https://dprd.jatimprov.go.id"
+    },
+    {
+      "cakupan": "Jatim",
       "topik": "Kemanusiaan",
       "ringkasan": "",
       "lain": [
@@ -1596,6 +2387,17 @@ window.BERITA = {
     },
     {
       "cakupan": "Luar Jatim",
+      "topik": "Pendidikan",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Soroti Rp 11 Triliun Anggaran Kemenag, Mahdalena PKB Desak Hak Guru dan Madrasah Diprioritaskan",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNN1ZrVGlROWlEdTdKZXlzVHVXb2ptR2V1UGpoZmVId2Z0VlJmMVpPZVBvNUVYTFZtdkVHUFo1SU5ZZldHLXBsV2xYOUtQZWpIUzdQcS1OUENHSVY2X2FOVDljOVJPb1o2a2VPVE5NRFA1WHItMXR0eDVROEQ0d1F0RHp6Wk9DZGtCamd3b1JjYzZLeWotX1doblRyWjVhTTdIMnRLQ0NkU1VvX1R0OUtsRFNkT1ZObVRYZFdTZVhIeFZ4bjR1Vmw5d3FubDRHUQ?oc=5",
+      "tanggal": "2026-12-10T06:02:00.000Z",
+      "sumber": "Radarbangsa.com"
+    },
+    {
+      "cakupan": "Luar Jatim",
       "topik": "Politik",
       "ringkasan": "",
       "lain": [],
@@ -1604,6 +2406,28 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQaGt3TzAtVUlXdElIaWFUQnE1QXh4bU1RaXpjQkR2NlhhNmpIZWxuckduWU9ScmJvUWdqQlBkaTc0T2p5dEMyLVQwM2pSSlcwc2xsczJQczJuYWZiMXgzVEhjT0VwMjUtNFdXNWNoWjhmU2pjcjRpRTlBdlVkZ0Q2OF9mc2hrdW1leVFaZjhZbGRqVlFVU1ZmeXRIcGJxdnpEN3Nsa1VKWmI0RGRQS1dPQkdGV2N1b2xPaTZmVHVVR0FkQQ?oc=5",
       "tanggal": "2026-12-10T05:57:28.000Z",
       "sumber": "Kedai Pena"
+    },
+    {
+      "cakupan": "Jatim",
+      "topik": "Kemanusiaan",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Pasar Indonesia Makin Terbuka, Nasim Khan Minta Industri Lokal Jangan Jadi Korban IEU-CEPA",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORUszaFpCSEtHV2VZQzdFTU4ySnoyUEI4V1pydzhVeXFnZWY1MUw5MEVYU2dGVE5nclRoMEJrMmRTWUtSUTFFZEVoWkNfWDZPd09VSUp6VVZRb0hYWTBOaU5xWF9id01SaWwwcWJUdXVQOFFUMFhtR2xBbnVXdUlCM1F5bTlhQW94TTF4VmE4NWNLN3k0YmlfUjRCbVVyZFM1eDdDb0JyTWRZYVd1?oc=5",
+      "tanggal": "2026-12-10T05:00:00.000Z",
+      "sumber": "rentak.id"
+    },
+    {
+      "cakupan": "Jatim",
+      "topik": "Legislasi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Komisi VI DPR Nasim Khan: IEU-CEPA Jangan Buat Industri Nasional Kalah di Kandang Sendiri",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNei1adVNCUURkdTA2T0NadGJCUlNzakFpQ1gyRlhRMjB1NlN4VmhPaFlQanVBQVRFWUV2ekpxRFRnblNacV9UdDAtX2FXVXpxLS1sYWF1U1JXRVo2WHBQbGdENmh3RUJtVE1JZEhVLW1PeVUwRzJrYjFJekxRcE1pWnRNekd5UDA5RVc0bW0tZ3JvLXBSTEExSU9IdUxiMXlEdnZHQ3B4UGNsQU44cFZrd0poRm9USEZfTUVj?oc=5",
+      "tanggal": "2026-12-10T04:11:57.000Z",
+      "sumber": "Suara Investor"
     },
     {
       "cakupan": "Nasional",
@@ -1668,6 +2492,17 @@ window.BERITA = {
       "tanggal": "2026-12-09T23:01:00+07:00"
     },
     {
+      "cakupan": "Nasional",
+      "topik": "Legislasi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Fraksi PKB DPRD Kayong Utara Usulkan Pembukaan Jalan Baru Kamboja –Dusun Kecil Sepanjang 19 Km - SuaraGlobal.id",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQZ2dMbkxhLWxtMGlnY0M1MGhEU2FqOVpuLUwzUVRic3kyVVVzREVQTjVlenAteWd4SWZpQXlaT29rckI2Qkh3bWZDSmJRXzRkaDFfemtmM0VoYy1LZV80UlBfdDdfc3YwYTNZTmZiU3BmVWNuSWI4aC0wUjlLejVHSUZ4d2NlT2J1VVp4VEtGR0dHU3FBZVBtSHEyZHBBUEtjUFlVdjU3R3VwaWVTaW9kLVczQnNucVFJck05b3RKUkZzWmJkOGJZbzR6RTJnbmVncXfSAdcBQVVfeXFMTVRjeEUzS2cxMDQ0ZGhWb3kzR3FvejhkNGFxejBQbHZyWjNXeHVCM1NoaFZ0WUZZa29tYTlIQUIzQWVSNTl1RnhBaTNsUEpaV3lqMkIzTHVwY2Y4N25BdVhNcXhaeXdrc2c4d1FwTHQ0aVlLcW1GTzNqTld6RDFNbXZuRTUteWFTYmtCcWlqa054QlVzM182QTA4SnIzekphaVpGUndGVGdYMGdydS16SF9PU3Q3QnhRTXlwWXEycHJOUnNJb29Ia2Z3NU9uSjVZZWd1SEJwZ28?oc=5",
+      "tanggal": "2026-12-09T15:58:47.000Z",
+      "sumber": "SuaraGlobal.id"
+    },
+    {
       "cakupan": "Luar Jatim",
       "topik": "Kemanusiaan",
       "ringkasan": "",
@@ -1705,6 +2540,10 @@ window.BERITA = {
         {
           "sumber": "ANTARA News",
           "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNc2dyZmEybmRXS1BPQUQ3N0Znb2VJWUt3QTVzRzlCQXQwUEc3RjFqa1ZDWjBWeTNHVURVTklRMTZjT3hUUXZJdkZ2V2RXN3BseDQxbVUyV252bG45elk2UHZJWTBBTVFSUjVTVXBnUHhCcmZEZjBnQV9RYmhXYkNpU1hXUUdPbVN2UU9sbUhRS1Vha3pIRmlGTmkxUE81VVByVjNVd3BRd1RQbzVTSXR30gGyAUFVX3lxTFA5TjQwUE9heEN4U1dnTTN5WlJneTRhb2xZdU1zQmpUbkc0eWhrQmUtRWsza1BJSnZ6WkZmM2xZRkxPWEQ0amRKUVRUTE16WDJKRUhTOXFiVE9pVWlSQXRiOWlEdXk1N3VBU2t4bFd5RFlhbm1paHFFNkd2QUtaMncwT0xVMkk2ZmhNc3E2ODFPWWgxcUxHX1NBbGdSV1Z0XzlnNWs1azJyaGJhSVJSaXBVUlE?oc=5"
+        },
+        {
+          "sumber": "Tribunnews.com",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNN2NDWTBYM2dJOWRwUkdLekdUZUtvLUNfc0VnajUzYUNpYWtvRnJLb19BSVhNYkYxSzJDazg2dmhsVV9HOTAxTGJnQ1BaTUdfSDl4VWNuV1Vwb0VRR0l3OEw0MTFCVmJoZkdmVkMyMjB5RUpIdVZTMjFnWEpKSVNVWlRIYVVXekFOSGJYcVdFc1VOazAtdWlINkxveEM4Rl9IVUQ3YlZaTlZRSkkxZUdGakxoNTRndk9pZm9J?oc=5"
         }
       ],
       "dpc": [],
@@ -1712,6 +2551,30 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPS3hSU2NUeUJINFNwOXVhcG12ZUxINk82eW9BSXFvX2VjNC1CbG5nQWdXRmNvaG5JVWZnaWlrb19VNnR5WEpuUUZDcThjSmw0bHR2RXZEZ3psbkZZMU9SY2RYbGszOEZPSXUwTTExR3ExdkM1WFJCdktqeGhfdF9NdjZ1YWxvX2Z6N1NIekJVOC0xb0VndDVRNklzaXlvZFpSN09hZW0zcHJNS0lCc2F6T2JLeEV4d2UydWZadGhBTWs2akxvVGVUdFJubVY?oc=5",
       "tanggal": "2026-12-09T11:56:56.000Z",
       "sumber": "republika.co.id"
+    },
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "PKB: UU Reforma Agraria Kuat Sekal, Bisa Kalahkan UU Sektoral",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOb1BlMVdxY3YxdkktcURaV0EzVkxTODNEbzJvOUVHeFVaNE83cnNrUUdOd3BsQjIzTFpfeGJWNF8xMmp6YWQzQ1VSVmROX3JQZHYyUnJjZnpjc1lnSWN0MXpTMlppZm9DVTJFZWI1cEpGZ0E2Zjk4Zy1UeW9KR3lkU3Y5d0hDWHNZRGpab0ZZelFsa29hZ2dxRVlUaUc0emVJcFJFRDBHZ1U0UVRWUVVfVWtB?oc=5",
+      "tanggal": "2026-12-09T09:54:00.000Z",
+      "sumber": "Kompas.com"
+    },
+    {
+      "cakupan": "Jatim",
+      "topik": "Pendidikan",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [
+        "jbg"
+      ],
+      "judul": "Lima Tahun Perda Pesantren Jombang Tak Jelas Implementasinya, PKB Desak Bupati Segera Terbitkan Perbup",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTHg2ZS1BTHVILXNqeWtzY3JRZkEweE5vbmtnTkhkbmZxTGpsV19hUXNpQ2dEbTVQeUIwR1VoY0J4ekw1Zkt1X0x4Xy1rbGsxYUVFWGtnQmE4c0tKTC1XeUFYQ1czVDdNVm8wa3JaRUk1UVB5dm40ZFdMbVlKaVhiN05ENW9pWEQzREtUTXRpYzM5amlzNzY1VUh6WTNLcC1ZY0ZFNWp4Z19MTmxjaEtQQW40MkNmVFZMNXR2WE5GWVZzbDlU?oc=5",
+      "tanggal": "2026-12-09T09:12:36.000Z",
+      "sumber": "duta.co"
     },
     {
       "cakupan": "Luar Jatim",
@@ -1736,15 +2599,15 @@ window.BERITA = {
       "sumber": "Suara.com"
     },
     {
-      "cakupan": "Luar Jatim",
-      "topik": "Politik",
+      "cakupan": "Jatim",
+      "topik": "Ekonomi",
       "ringkasan": "",
       "lain": [],
       "dpc": [],
-      "judul": "DPC PKB Tanggamus Ucapkan Selamat HUT ke-12 Medinas Lampung, Zulki Korniawan: Pers Harus Jadi Kekuatan Penjaga Aspirasi Rakyat!",
-      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPLUhzVmYxUHpMZ25ybENpcldSd285UGZNNEs1ZVVkWnBvTGRSZ20zOV9YcDYxMnZ2anRWZWxYc2pXUmNLbnJIaW5nRGRYQzNTLUNsc1VyM2VOaFdnLTljTHphdF9ZUndTb1dRMUVCS1pxR2loXzY1QkUzZkdvcW5LdzRJOEg2YVRPdWdyVzV4MDFBRVFuck96QlUzQTh4NF9XekNEUnVwUDR6YkJxMXpHcUZSQUsyM0pPbl9jMC1zZFpYamtDS3psbDNmY2FWVURjYllqSm1ZVHNwQ1pYTno2c2pqVUVhSWRfS1pZSTI2MjdKZENBVVhwbXk1UnJhbUlsQzE4?oc=5",
-      "tanggal": "2026-12-09T06:49:07.000Z",
-      "sumber": "Medinaslampungnews"
+      "judul": "Iman Sukri Desak Komdigi Percepat Lembaga PDP, Amankan Data dari Pinjol Nakal",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPeGRpTFM4Ynp4TERtUDJoU3dDWmRzT0lkZHQ1Y0Z5alFCUmZyV2pURG52UmRaM0pTVm9ScUptTXlrZFJ4TUQwYkUtOGVWTElSVEJRSlVBVnFYNG9FSU5SRkg1TXdXRnpLbzI3emJDU3dVUVl3VXBhczhzcEdjUzZlcUxyRFZuWjJRWUFPaDJ0Z05LRjljbmI5MDNYOHhreEVkLVhQWDdIY3BXMVhDTkliTnNGWC0?oc=5",
+      "tanggal": "2026-12-09T07:05:35.000Z",
+      "sumber": "FPKB DPR RI"
     }
   ]
 };
