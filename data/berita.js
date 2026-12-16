@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-16T23:00:23.913Z",
+  "diperbarui": "2026-12-16T23:33:11.535Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
@@ -2789,24 +2789,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZi03UnU3Mk9lLUk2bzQzR1JNV2FxQ2g0N0E4QlRYNEFmY2M3S1Z2OFJCT0E3UVdGX1h2S0hqS3VaX004elhENnFQRWplbUFGOTdxblR5U2dGVEdjQl9yVDQ2M2VuOFoySmxzUVhXNDNmNEQ5OEp1NWZ4VWJvM0NpYXVfSUlieUZGUVlCajhOeU5DYjE2d1FXX3BGVTFYZFlXcXU5eFQ4aWkyUG8?oc=5",
       "tanggal": "2026-12-10T01:34:33.000Z",
       "sumber": "FPKB DPR RI"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Organisasi",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Tribunjatim.com",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOalBBWEtzMGh0VHdPbThiajZ0Z3h0MjRlTDZOZzhqLWxUbi1ieXY2LXctamhOYTFUb1FkMUx6cHdkck1GOW1IdU9SYVJNWWpRTlg5eEVVUG9pVUtyYXBUaW1DQkZmQk1vUDkwUW9aejU1Q0d5bDB6MmczS0FydkFHWmdobDZ0VjlwdXVWeWtwcjEtM2prNVRQV1lmV24tTk1DaU9qaTQ0dERMVTVubXZxRmpPNTFBU2V6T2s3RmNtOHRvSFJ1emFFQmtGRQ?oc=5"
-        }
-      ],
-      "dpc": [
-        "jbg"
-      ],
-      "judul": "PKB Jombang Kukuhkan 2.300 Pengurus hingga Tingkat Desa",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOb2pOYVJLazFobUNvVV9aRnM5Q21kSFRtRnBQalNvdnRtT25GNUhyQ0VIVWN6M2xXM21vQXl2Q2h0X1RtS1hpYl9PclhhbE8tUkFpLVVQdGU5ZGF4Q0xzaHlXR0N3Z216R3lrSjdrUnduNk5VckxvbnVLZGltRGpXZWJQZGF3aHVwTU94aE9hTHJLNjRrZXp4MUVYbVpYTXNUT2hxUTBBaWVkcWxwaGpaSdIBsAFBVV95cUxOb2pOYVJLazFobUNvVV9aRnM5Q21kSFRtRnBQalNvdnRtT25GNUhyQ0VIVWN6M2xXM21vQXl2Q2h0X1RtS1hpYl9PclhhbE8tUkFpLVVQdGU5ZGF4Q0xzaHlXR0N3Z216R3lrSjdrUnduNk5VckxvbnVLZGltRGpXZWJQZGF3aHVwTU94aE9hTHJLNjRrZXp4MUVYbVpYTXNUT2hxUTBBaWVkcWxwaGpaSQ?oc=5",
-      "tanggal": "2026-12-09T23:06:30.000Z",
-      "sumber": "Jombang Banget"
     }
   ]
 };
