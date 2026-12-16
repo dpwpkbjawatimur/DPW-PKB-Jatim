@@ -1,8 +1,30 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-16T08:47:29.287Z",
+  "diperbarui": "2026-12-16T09:44:11.829Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Jatim",
+      "topik": "Kemanusiaan",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Banjir Perumahan Berulang, Muhammad Khozin Minta Kemendagri dan ATR/BPN Awasi Pemda »",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZTN1YllFcnIxTDQtWlFLNzcxQ0J6a21CODlLVUJyOFdnSTdwQzc5UFF2OVV4cVgtTHNmclp0OWtrVGpMdThNTmJYYXA1cjBfU1Zkd1JMVjhPd2o1OC0yMmpMckt3bnREaWJwbi1DR1lNYWEwLWtwNTFHOFloMWlMNFNlUEctd3g3QnhQSC1BVWVjVHlwNXJqTmZPZTJsRGxmMDNZRno3alJCOW5SdGlpVFQyQnBraHdr0gG-AUFVX3lxTE9WZmx5VGNIMWN6NjZwUHNzLU5Zc0FQVDdyREM4TnpDNE4xaXVnTE9pN0FEOUJDZ0hvbzFZbV9GNHNGNjNGcnRPazJtRmtZRkNadUVlT1IydG5DT1lvWjFKN213a2NQbHJlMW41d2ZXc3BWN2d5dzNMZlozUTR2TkE2ZW94Y3JsS2IwbnIxWDlFNlhIOUZTSWNHXzBPUURWYThEVUt6dFVLaUk0SDdGOUR6UzBfMmZjb3lnZDh4cGc?oc=5",
+      "tanggal": "2026-12-16T09:00:00.000Z",
+      "sumber": "dialeksis.com"
+    },
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Legislasi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Ketua FPKB DPR: Negara Harus Kuasai 70 Persen Komoditas Strategis, Kekayaan Alam Wajib Kembali ke Rakyat",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOLWlMSk1YcWJ1Uk1Wa29LRWZMSFk3MGt5TDNWN0RRZmRMVFd1MXpQREhsSHBXU3VCVk1oNEN1SER3TmttVG5RQkg1a0Y5akp0MlFDcmVwcDdReC1DdGNTQVpBMll4MGo2M1hqQVBTdmIxNnR5S2had2gyUjlqU25ZbXdhVUpMRXl5dENmRGhjRFl3cWhRaTJnWUVxRnV1U1Y5RkdINkV0VF82UXdTV0FDcEc1Qmh2Q3dlbjNtb0FUTXhRcGVwSklV?oc=5",
+      "tanggal": "2026-12-16T07:50:48.000Z",
+      "sumber": "SumselPost"
+    },
     {
       "cakupan": "Jatim",
       "topik": "Politik",
@@ -2555,6 +2577,17 @@ window.BERITA = {
     },
     {
       "cakupan": "Jatim",
+      "topik": "Ekonomi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Anggia Erma Rini: RUU Kadin Jadi Kunci Buka Lapangan Kerja dan Putus Jerat Pinjol",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTlhsbTNKemhFOG9xQUdqQ2IyaVhwYVY2OHVVZ3lOeFY0WW9WSlBsZURGOWpCTDRWa1VzYUZieU1NRlB6REhFY1FyWU9KQk1jX1ZIVjBNTkFxQUQ5cGllWC1uYWtSTmtwMzBIb2tINFNPOFI0ZWp6X1N0YURlZjlab2pZUURTZG5mYUpqUzFGVGJUbUh4M09ZRlR2Q1RiTHRXempvWlMtbG0?oc=5",
+      "tanggal": "2026-12-09T16:17:22.000Z",
+      "sumber": "Barometer99"
+    },
+    {
+      "cakupan": "Jatim",
       "topik": "Kemanusiaan",
       "ringkasan": "Keluarga perantau di Papua resah oleh pesan viral soal batas waktu 10 Desember. DPC PKB Situbondo membuka posko pengaduan; kerabat yang dihubungi lewat panggilan video dilaporkan aman.",
       "lain": [
@@ -2656,52 +2689,6 @@ window.BERITA = {
       "judul": "PKB: UU Reforma Agraria Kuat Sekal, Bisa Kalahkan UU Sektoral",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOb1BlMVdxY3YxdkktcURaV0EzVkxTODNEbzJvOUVHeFVaNE83cnNrUUdOd3BsQjIzTFpfeGJWNF8xMmp6YWQzQ1VSVmROX3JQZHYyUnJjZnpjc1lnSWN0MXpTMlppZm9DVTJFZWI1cEpGZ0E2Zjk4Zy1UeW9KR3lkU3Y5d0hDWHNZRGpab0ZZelFsa29hZ2dxRVlUaUc0emVJcFJFRDBHZ1U0UVRWUVVfVWtB?oc=5",
       "tanggal": "2026-12-09T09:54:00.000Z",
-      "sumber": "Kompas.com"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Pendidikan",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [
-        "jbg"
-      ],
-      "judul": "Lima Tahun Perda Pesantren Jombang Tak Jelas Implementasinya, PKB Desak Bupati Segera Terbitkan Perbup",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTHg2ZS1BTHVILXNqeWtzY3JRZkEweE5vbmtnTkhkbmZxTGpsV19hUXNpQ2dEbTVQeUIwR1VoY0J4ekw1Zkt1X0x4Xy1rbGsxYUVFWGtnQmE4c0tKTC1XeUFYQ1czVDdNVm8wa3JaRUk1UVB5dm40ZFdMbVlKaVhiN05ENW9pWEQzREtUTXRpYzM5amlzNzY1VUh6WTNLcC1ZY0ZFNWp4Z19MTmxjaEtQQW40MkNmVFZMNXR2WE5GWVZzbDlU?oc=5",
-      "tanggal": "2026-12-09T09:12:36.000Z",
-      "sumber": "duta.co"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Kemanusiaan",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Gerak Cepat! Ketua DPC PKB Lahat Bantu Korban Dugaan Begal dengan Sepeda Motor Baru - Liputan7.id",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQbzdUZklMYW45SXFTZUtnbm10Zk5YdVYyLU01aHJqbGFkNEdSM3FncVhGZHlPc0xhT1BwcnFEbTNZM1ZzVEgtS1BxVi0waERzME9rQThLcWQ0aVRJem9JMno1RVEwMVRLNWItYzJJRjZRZWRzR3VLMkxrSGVybGRNVWd1WW5ERFdnTTJkWlQ3VWZkeTg3MWc5N0FqeTdpSGdwMV9tby0zemJTUGtiSk1oVTlqZmhnYm5YM29haUJOV0REUdIBxwFBVV95cUxObGo1OFA1NXU4aVBoRHB6OE02QkZXMENUaEpIbmRzWTN6SXN1YmJVcjdsb3lhcVM2QTJ4bzQ1NnBLSUxqV1J5LTYzT0sxZ3cxSWxnQi1nMU5nT1FnNmlCYWM2X3NsZUFjVmx6Qi11TVZELV9xQU5SVkM1M1M0bFktRFlCcV9jVXRJNFlpZERGVWlFeTU4M2g1T3k2YzY5Zy0ybEEyb1l1TS0tUXYwVnBPLU9Gc0dzSGtRZC1OWWxORmwxb1RLVFRr?oc=5",
-      "tanggal": "2026-12-09T09:00:21.000Z",
-      "sumber": "Liputan7.id"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Politikus PKB Dorong Warga Tanah Merah Daftarkan 5.000 Bidang Tanah ke BRAN",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOd0RVdG5HV3hFSFNXRnBLeHh5WEdNLTJVcXhZYjJKb1dyc2FkZXB1UGVBcWJKMjgyM2xXTGRBbUhrYXhSQV93QTlJd0traUZoYmF2RE9YZ1pJSTFXZG1Ba0hpVVdoZDgxV2VuLVlqY2ZBVmJ0SmRlaHU5d0JDeFRwTHltekJpWEQ5MzZTWFBSWnBkZ3JrbFh6LWZSTGY1d3BJT3RrRjgwcU5qS3loZUQ0bWFoa0hISy14U0VhQWpGX3JBVWp0bVE?oc=5",
-      "tanggal": "2026-12-09T08:55:00.000Z",
-      "sumber": "Kompas.com"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Foto : PKB Ajak Masyarakat Berkonflik Agraria Mengadu ke Kantor-kantornya Halaman 1",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQMWhLdDFoNHd2QVlnd0tvcjdJUXN0Y3BzSHRNV0s3WnRGaGxuN2RlSHVOTXU1SXZwcE5malBfaVJlSUYtX3FzX1pNMlZYMkZlZWhSZnh6UUVpWXZqRC1iOXVjWk5UVmwyd1ZzcDIzN3Awb0d6V1VpZUFpbFV0aXZVTVRNSVRQd3NrbVpRUXdhUlpMWERCYmxoOXBaR3JWdmNKWWxNbUhVNloyZkJVV1hWenk4M2lKSldNRGgyaVI5U3lER0xheEE?oc=5",
-      "tanggal": "2026-12-09T08:47:20.000Z",
       "sumber": "Kompas.com"
     }
   ]
