@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-16T07:50:43.891Z",
+  "diperbarui": "2026-12-16T08:47:29.287Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
@@ -1676,6 +1676,17 @@ window.BERITA = {
       "sumber": "Kedai Pena"
     },
     {
+      "cakupan": "Luar Jatim",
+      "topik": "Organisasi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "MUSRAN PKB Tapos-Cilodong Himpun 700 Kader, M. Faizin Tegaskan Target Penguatan Struktur hingga Tingkat RT",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNeTBzSWhLcHZxRTRMWkREQ3BWVlB0aldmN3hvN2JUZTF0UkVsY1g5bHpwYk85ODVqdzdibGZtMTBvMkE5TDlQSFlULU5fTzh6eS1KZWNDX3ViblJBeE5CZTlGZjFGLWZkQkVOSlY3dHNRUTJrdG5BUTZXLTVCSHBTWWR2ajIwT0JvMXBkNTJOYm1pRXBXWml6bEk3VlY4b1Z2OUFYSjRfbjJEb1JUWDdGOWw2cWliaGdIcGJmeVBLaTZQaG0tTXBj?oc=5",
+      "tanggal": "2026-12-12T09:01:00.000Z",
+      "sumber": "Beritalima.com"
+    },
+    {
       "cakupan": "Jatim",
       "topik": "Politik",
       "ringkasan": "",
@@ -2340,6 +2351,17 @@ window.BERITA = {
       "sumber": "Indragirione.com"
     },
     {
+      "cakupan": "Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Anggia Erma Rini Dorong 72 Produk Indikasi Geografis Indonesia Perluas Pasar hingga Uni Eropa",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNaU05enNHR0l5dGhQM1BqQ19FeXJXVGxHSndNMXFJdElndlFXeHBvVlFSdENMZWVoLWdwd2RHQkFrQUxpMzgtNVdIcGFTdlRsZi1pU0R3V2lwVjlPM2J3QkR6d0xjekgyUVRKOHJsX014OHh0Tnk0X09keTVXVm9JM091M25Vd1MxSUczU3NWTkp2aHVjSmYtcWEtajRlUXo3dGsxR3NnZ0dmTDBQVExnQm5CTXM3ZWpocVBvb2xUR24wOExvMDZWaHdRbw?oc=5",
+      "tanggal": "2026-12-11T02:23:40.000Z",
+      "sumber": "FPKB DPR RI"
+    },
+    {
       "cakupan": "Nasional",
       "topik": "Politik",
       "ringkasan": "",
@@ -2681,17 +2703,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQMWhLdDFoNHd2QVlnd0tvcjdJUXN0Y3BzSHRNV0s3WnRGaGxuN2RlSHVOTXU1SXZwcE5malBfaVJlSUYtX3FzX1pNMlZYMkZlZWhSZnh6UUVpWXZqRC1iOXVjWk5UVmwyd1ZzcDIzN3Awb0d6V1VpZUFpbFV0aXZVTVRNSVRQd3NrbVpRUXdhUlpMWERCYmxoOXBaR3JWdmNKWWxNbUhVNloyZkJVV1hWenk4M2lKSldNRGgyaVI5U3lER0xheEE?oc=5",
       "tanggal": "2026-12-09T08:47:20.000Z",
       "sumber": "Kompas.com"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Kemanusiaan",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Sengketa Lahan Tak Kunjung Usai, PKB Buka Posko Agraria Rakyat di Tanah Merah",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPdDhsdTJMUDJzVGdNWWlPc2JVVWtWakpPazRUcXlUUUxxT0xvWmEzTm9SRDM0cVo0SlBOXy1ZcXhlM3dna2NKY1I5c3Zod09WSUdLc0hlM1dXdm5LdGQ4bWZmQUU5UVlxQTI5N1BHMXhiVWJna3JHUGFaNGhWdjNiVFZIRnQ4RHM3dDJ4TnJuZUtuTjFyTDdBcU84ak5zOXhNM1dteTZTdmVIYlo1TWpidnFzUklGVkdUTE5fYXhR0gG-AUFVX3lxTE5JTXZmM2lIVnZhdzZMRVdBVDFCSnd2MV9Ha1lpMk9TYkI3RGpaWmdjUk16dXJPdjBEdmhsd20yVDhtbC16LVhPNXhNNmcyU0ZLY1FoQVNLdG9RNGNsYmdIR2RRR2t4Wk5NRVM0YXNWMm1DWUZ2ck8tYk5hTE42Uko0UEVsRmI4V0JhZjU4R1JCbFlvSWN4TFVzRXVxNzZOOTJPSW56eGZFbWtpdzdEOTNyd2pUMWJoNWpqc2NmX0E?oc=5",
-      "tanggal": "2026-12-09T07:50:57.000Z",
-      "sumber": "Suara.com"
     }
   ]
 };
