@@ -1,8 +1,19 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-16T17:14:40.649Z",
+  "diperbarui": "2026-12-16T18:00:26.934Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Legislator PKB Soroti Besarnya Ekspor SDA, Minta Negara Kuasai 70 Persen Komoditas Strategis",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPd1RBclhCODlrSW5KTmR1Q0FKM3BIY1ZQWDFSZkItNm5PZXpjaG9zVDhYYTlJdUk1MGkzYkpKR0Z2MlJRcWJ3U0tTVjJXcWxFY3hXRmc0SnBSdWpPeEJiRWNJRV8ydlN2SmlxNEFsUC1mX040OHM2ay1XNHRqcVlScEhFcHhSSm42Uk9Hd1NCWU93Y2hmVlJBVDBmcEQyMFJlYWlKUXdjbU1xWkw5TXppVDA1M1ZqbGkxYzZoUNIBwgFBVV95cUxQeHFfTUQtUDAxSVU1VjRkNmxrcGFhbk94VUxnNklxM3FiOVQ5Z1FLMEdRVXJHRkVpcW9QSHBMMzk5bjVfMy1WNlNPZkF4Y0hhVXRlcUV4V1ZaWHRYek9RUHlkX0NqME5BNUladnc2WjlRSXdMbHZlUzJPc1hUOHhnMGxnMFFWa09oUEZzXzZUYlRBaVBYMUNlYWFYNFF5WWxpbnZCbTRVMmhfTy05a3NkWExjTVBlTlV1cFlSV0RYOFYtQQ?oc=5",
+      "tanggal": "2026-12-16T16:45:55.000Z",
+      "sumber": "FIN.CO.ID"
+    },
     {
       "cakupan": "Jatim",
       "topik": "Politik",

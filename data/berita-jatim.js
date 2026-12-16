@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita-jatim.mjs.
 window.BERITA_JATIM = {
-  "diperbarui": "2026-12-16T17:14:51.906Z",
+  "diperbarui": "2026-12-16T18:00:42.191Z",
   "metode": "Google News RSS + Google Trends (Jawa Timur) otomatis",
   "tren": [
     {
@@ -27,7 +27,7 @@ window.BERITA_JATIM = {
     },
     {
       "kata": "psg vs mamelodi sundowns",
-      "volume": "2000+",
+      "volume": "5000+",
       "tanggal": "2026-12-16T15:10:00.000Z",
       "berita": [
         {
@@ -36,9 +36,9 @@ window.BERITA_JATIM = {
           "sumber": "Goal.com"
         },
         {
-          "judul": "PSG Hadapi Mamelodi Sundowns di Final Intercontinental Cup 2026",
-          "url": "https://tirto.id/psg-hadapi-mamelodi-sundowns-di-final-intercontinental-cup-2026-ieQ8",
-          "sumber": "Tirto.id"
+          "judul": "PSG vs Mamelodi Sundowns: Les Parisiens Bidik Kemenangan 3-0, Siap Angkat Trofi Lagi?",
+          "url": "https://sumutpos.jawapos.com/sepak-bola/2612160010/psg-vs-mamelodi-sundowns-les-parisiens-bidik-kemenangan-3-0-siap-angkat-trofi-lagi",
+          "sumber": "Sumut Pos"
         },
         {
           "judul": "Cara Mudah Luis Enrique Jaga Rasa Lapar PSG",
@@ -48,46 +48,68 @@ window.BERITA_JATIM = {
       ]
     },
     {
-      "kata": "liga saudi",
-      "volume": "200+",
-      "tanggal": "2026-12-16T17:00:00.000Z",
+      "kata": "al-fayha vs al-nassr",
+      "volume": "500+",
+      "tanggal": "2026-12-16T16:50:00.000Z",
       "berita": [
         {
-          "judul": "Kapan pertandingan Al-Faisaly vs Al Riyadh di Liga Pro Saudi dimulai?",
-          "url": "https://twaslnews1.twaslnews.com/9670735/",
-          "sumber": "شبكة تواصل الإخبارية"
-        },
-        {
-          "judul": "Al Diriyah Hadapi Al Shabab di Liga Arab Saudi 2027",
-          "url": "https://bsinews.id/al-diriyah-hadapi-al-shabab",
-          "sumber": "bsinews.id"
-        },
-        {
-          "judul": "Cara membeli tiket Al Kholood vs Al Ittihad: Harga, jadwal Liga Arab Saudi, penjualan menjelang laga, dan lainnya",
-          "url": "https://www.goal.com/id/tiket-perjalanan/pertandingan/cara-membeli-tiket-al-kholood-vs-al-ittihad-harga-jadwal-liga-arab-saudi-penjualan-menjelang-laga-dan-lainnya/A~blteff48b8f2335c457",
+          "judul": "Kesalahan Wasit dan Aksi Tanpa Sportivitas: \"Pengagum Ronaldo\" Picu Kontroversi lewat Gol ke Gawang Al Nassr",
+          "url": "https://www.goal.com/id/berita/kesalahan-wasit-dan-aksi-tanpa-sportivitas-pengagum-ronaldo-picu-kontroversi-lewat-gol-ke-gawang-al-nassr/blt761098a6e3a5874e",
           "sumber": "Goal.com"
+        },
+        {
+          "judul": "Prediksi Al-Fayha vs Al-Nassr: Peluang untuk merebut posisi puncak",
+          "url": "https://www.vietnam.vn/id/nhan-dinh-al-fayha-vs-al-nassr-co-hoi-bam-duoi-ngoi-dau",
+          "sumber": "Vietnam.vn"
+        },
+        {
+          "judul": "Rakan Al-Ghamdi Hindari Offside Saat Gol Al Nassr ke Gawang Al Fayha",
+          "url": "https://gadget.qoo10.co.id/olahraga/rakan-al-ghamdi-hindari-offside-gol-al-nassr-al-fayha/",
+          "sumber": "gadget.qoo10.co.id"
         }
       ]
     },
     {
       "kata": "psg",
-      "volume": "200+",
+      "volume": "500+",
       "tanggal": "2026-12-16T16:40:00.000Z",
       "berita": [
         {
-          "judul": "PSG - Mamelodi Sundowns : une grande première dans l'histoire va être inaugurée lors de la finale",
-          "url": "https://www.onzemondial.com/coupe-du-monde/psg-mamelodi-sundowns-une-grande-premiere-dans-lhistoire-va-etre-inauguree-lors-de-la-finale-1015564",
-          "sumber": "Onze Mondial"
+          "judul": "Vidéo - Coupe intercontinentale de la FIFA : Le PSG ouvre le score sur une inspiration géniale",
+          "url": "https://www.beinsports.com/fr-fr/football/championnat-du-monde-des-clubs/articles-video/coupe-intercontinentale-de-la-fifa-le-psg-ouvre-le-score-sur-une-inspiration-g%C3%A9niale-2026-12-16",
+          "sumber": "beIN SPORTS"
+        },
+        {
+          "judul": "Le manager des Mamelodi Sundowns souhaite laisser un héritage durable.",
+          "url": "https://www.vietnam.vn/fr/hlv-cua-mamelodi-sundowns-muon-tao-nen-di-san-truyen-doi",
+          "sumber": "Vietnam.vn"
         },
         {
           "judul": "Onze de départ à Al Rayyan",
           "url": "https://www.psg.fr/content/composition-paris-saint-germain-mamelodi-sundowns-fc-road-to-the-final-by-visit-qatar-coupe-intercontinentale-de-la-fifa-2026/",
           "sumber": "Paris Saint-Germain"
+        }
+      ]
+    },
+    {
+      "kata": "liga saudi",
+      "volume": "200+",
+      "tanggal": "2026-12-16T17:00:00.000Z",
+      "berita": [
+        {
+          "judul": "Cara mendapatkan tiket Al Diriyah vs Al Shabab: harga, jadwal, penjualan menit terakhir, dan lainnya",
+          "url": "https://www.goal.com/id/tiket-perjalanan/pertandingan/cara-mendapatkan-tiket-al-diriyah-vs-al-shabab-harga-jadwal-penjualan-menit-terakhir-dan-lainnya/A~blt39abe568c25e6022",
+          "sumber": "Goal.com"
         },
         {
-          "judul": "Une finale de Coupe intercontinentale PSG-Mamelodi Sundowns jouée dans un stade peu rempli ?",
-          "url": "https://www.lequipe.fr/Football/Actualites/Une-finale-de-coupe-intercontinentale/1751035",
-          "sumber": "L'Équipe"
+          "judul": "Dua Laga Liga Arab Saudi Sajikan Persaingan Berbeda pada Januari 2027",
+          "url": "https://www.mediakompeten.co.id/jadwal-laga-liga-arab-saudi-januari-2027",
+          "sumber": "MediaKompeten"
+        },
+        {
+          "judul": "Kapan pertandingan Al-Faisaly vs Al Riyadh di Liga Pro Saudi dimulai?",
+          "url": "https://twaslnews1.twaslnews.com/9670735/",
+          "sumber": "شبكة تواصل الإخبارية"
         }
       ]
     },
@@ -97,41 +119,41 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-16T13:30:00.000Z",
       "berita": [
         {
-          "judul": "Borneo FC Tertinggal 0-1 dari Ratchaburi di Babak Pertama",
-          "url": "https://www.detik.com/kalimantan/sepakbola/d-8801369/borneo-fc-tertinggal-0-1-dari-ratchaburi-di-babak-pertama",
-          "sumber": "detikcom"
+          "judul": "ASEAN Club Championship: Borneo Takluk 1-2 dari 10 Pemain Ratchaburi",
+          "url": "https://sport.detik.com/sepakbola/liga-indonesia/d-8801484/asean-club-championship-borneo-takluk-1-2-dari-10-pemain-ratchaburi",
+          "sumber": "detikSport"
         },
         {
-          "judul": "Jadwal Borneo FC vs Ratchaburi FC: Duel Perdana di Shopee Cup, Simak Jam Tayangnya?",
-          "url": "https://bewara.co.id/jadwal-borneo-fc-vs-ratchaburi-fc-duel-perdana-di-shopee-cup-simak-jam-tayangnya",
-          "sumber": "Bewara"
+          "judul": "LIVE Skor Hasil Akhir Borneo FC vs Ratchaburi FC Hari Ini di Shopee Cup, Siapa Naik ke Puncak Klasemen Grup A? - Suara Merdeka",
+          "url": "https://www.suaramerdeka.com/bola/0418048303/live-skor-hasil-akhir-borneo-fc-vs-ratchaburi-fc-hari-ini-di-shopee-cup-siapa-naik-ke-puncak-klasemen-grup-a?page=3",
+          "sumber": "Suara Merdeka"
         },
         {
-          "judul": "Klasemen ACC Usai Borneo FC Takluk dari Ratchaburi: Pesut Etam Terjun Bebas!",
-          "url": "https://www.inilah.com/klasemen-acc-usai-borneo-fc-takluk-dari-ratchaburi-pesut-etam-terjun-bebas",
-          "sumber": "Inilah.com"
+          "judul": "Pesan Joaquin Gomez Untuk Fans: Ayo Penuhi Segiri, Bikin Jadi Neraka Buat Semua Lawan",
+          "url": "https://kaltim.tribunnews.com/superball/1178139/pesan-joaquin-gomez-untuk-fans-ayo-penuhi-segiri-bikin-jadi-neraka-buat-semua-lawan",
+          "sumber": "Tribunkaltim.co"
         }
       ]
     },
     {
-      "kata": "al-fayha vs al-nassr",
+      "kata": "al shabab vs neom sc",
       "volume": "100+",
-      "tanggal": "2026-12-16T16:50:00.000Z",
+      "tanggal": "2026-12-16T16:10:00.000Z",
       "berita": [
         {
-          "judul": "Klasemen Liga Arab Saudi: 3 Tim Punya Poin Identik, Al Nassr dan Al Hilal Belum Beraksi",
-          "url": "https://www.tribunnews.com/superskor/7925493/klasemen-liga-arab-saudi-3-tim-punya-poin-identik-al-nassr-dan-al-hilal-belum-beraksi",
-          "sumber": "Tribunnews.com"
+          "judul": "Galtier warns his players ahead of Al-Shabab clash: I watched them against Al-Nassr",
+          "url": "https://www.goal.com/en-za/news/galtier-warns-his-players-ahead-of-al-shabab-clash-i-watched-them-against-al-nassr/blta73ef0732700422b",
+          "sumber": "Goal.com"
         },
         {
-          "judul": "Skor Al-Fayha vs Al-Nassr 0-1, Mohamed Simakan Cetak Gol Menit ke-8",
-          "url": "https://www.mediafakta.id/skor-al-fayha-vs-al-nassr-0-1-mohamed-simakan-cetak-gol-menit-ke-8/",
-          "sumber": "Media Fakta"
+          "judul": "Al Shabab vs Neom Preview & Prediction",
+          "url": "https://www.thestatszone.com/al-shabab-vs-neom-preview-prediction-250871",
+          "sumber": "The Stats Zone"
         },
         {
-          "judul": "Usai Kebangkitan di Derbi, Al Nassr Dapat Suntikan Kekuatan Baru Jelang Hadapi Al Fayha",
-          "url": "https://twaslnews1.twaslnews.com/9467884/",
-          "sumber": "شبكة تواصل الإخبارية"
+          "judul": "Ghana star Thomas Partey nets maiden Al Shabab goal in win over Neom SC",
+          "url": "https://ghanasoccernet.com/ghana-star-thomas-partey-nets-maiden-al-shabab-goal-in-win-over-neom-sc",
+          "sumber": "GhanaSoccernet"
         }
       ]
     },
@@ -141,19 +163,19 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-16T15:20:00.000Z",
       "berita": [
         {
-          "judul": "Manchester United umumkan rekrutan pertama era Mauricio Pochettino, datangkan striker untuk memperkuat perjuangan menghindari degradasi",
-          "url": "https://www.goal.com/id/berita/manchester-united-umumkan-rekrutan-pertama-era-mauricio-pochettino-datangkan-striker-untuk-memperkuat-perjuangan-menghindari-degradasi/bltf9a7da3e831f5c2d",
-          "sumber": "Goal.com"
+          "judul": "Manchester United Rekrut Penyerang Muda Tyler Adjei",
+          "url": "https://www.suaralandak.co.id/manchester-united-rekrut-tyler-adjei",
+          "sumber": "www.suaralandak.co.id"
         },
         {
-          "judul": "Manchester United Amankan Wonderkid 16 Tahun, Tyler Adjei Resmi Merapat!",
-          "url": "https://www.medcom.id/olahraga/liga-inggris/zNAdP7wK-manchester-united-amankan-wonderkid-16-tahun-tyler-adjei-resmi-merapat",
-          "sumber": "Medcom.id"
+          "judul": "Manchester United Umumkan Rekrutan Pertama di Era Mauricio Pochettino",
+          "url": "https://www.bola.net/inggris/manchester-united-umumkan-rekrutan-pertama-di-era-mauricio-pochettino-c2fec8.html",
+          "sumber": "Bola.net"
         },
         {
-          "judul": "Romano: Manchester United Rekrut Ajayi Setelah Pemain Tinggalkan Reading",
-          "url": "https://m.dongqiudi.com/id/article/100091837",
-          "sumber": "懂球帝"
+          "judul": "Manchester United Rekrut Tyler Adjei di Era Pochettino, tetapi untuk Akademi",
+          "url": "https://gadget.qoo10.co.id/berita-utama/manchester-united-rekrut-tyler-adjei-di-era-pochettino-tetapi-untuk-akademi/",
+          "sumber": "gadget.qoo10.co.id"
         }
       ]
     },
@@ -198,28 +220,6 @@ window.BERITA_JATIM = {
           "judul": "I just installed iOS 27.3 on my iPhone Duo — here’s what I think so far about Face Unlock, Reachability, and Auto Lock",
           "url": "https://www.tomsguide.com/phones/iphones/i-just-installed-ios-27-3-on-my-iphone-duo-heres-what-i-think-so-far-about-face-unlock-reachability-and-auto-lock",
           "sumber": "Tom's Guide"
-        }
-      ]
-    },
-    {
-      "kata": "post credit scene avengers doomsday",
-      "volume": "100+",
-      "tanggal": "2026-12-16T12:20:00.000Z",
-      "berita": [
-        {
-          "judul": "‘Avengers: Doomsday’ Has A Post-Credits Scene Only In ‘Infinity Vision’",
-          "url": "https://www.forbes.com/sites/paultassi/2026/12/16/avengers-doomsday-has-a-post-credits-scene-only-in-infinity-vision/",
-          "sumber": "Forbes"
-        },
-        {
-          "judul": "Avengers: Doomsday Post-Credits Scene Is Exclusive To Certain Theaters",
-          "url": "https://kotaku.com/avengers-doomsday-post-credits-scene-infinity-vision-exclusive-2001009515",
-          "sumber": "Kotaku"
-        },
-        {
-          "judul": "\"DLCs for movies\": Netizens react as Disney's attempt to promote Infinity Vision fuels debate",
-          "url": "https://www.soapcentral.com/entertainment/dlcs-movies-netizens-react-disney-s-attempt-promote-infinity-vision-fuels-debate",
-          "sumber": "Soap Central"
         }
       ]
     }
@@ -1916,6 +1916,34 @@ window.BERITA_JATIM = {
       "ringkasan": "",
       "lain": [
         {
+          "sumber": "Infokini.id",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNYkdSMHJGbWpfTmRLckFkc3ZzbnFoMldvTE9ESDJUYnlpVXQ1UjZFbGNGMGZnMVRLM1d6UzYzamdkQnhYTklwNTA0aUg1OHBVYWdMTldLZGhYNy1oNHhjTjl6WXVlTjZCVmlTRlBteVFzbGFNS0FnTmp3U1c0cWJ0ZUdPS0wxbjQxcDBiQW9ndTN0cUIxZ2RHU1gwWFkwbWgybEVHTTZ2bnllMXJ6TFFpYkFqRzNqbWVQ?oc=5"
+        },
+        {
+          "sumber": "MerahPutih",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNeDRCQ1p0eUtNSmtTZVdSS2VXM0I3U04wZjVmTFAtNXRnUEF2SmtYWG9ZcUhwWmRTeTI2VHF4aGU2d3ZZRllpcENjN0tZZlBaS2FDYVJXRk00MmNPZURCclBiNUlJc0UxR2szVDdlMjBWYWlTWGdpX2E4Nm9JZU5lbmhOSlVOSFJKSmQ5NzhDTTZrUWVQR1dfM1RR0gGYAUFVX3lxTE1RTGdkVnY0QnVFSE1rZGFOVkNvWUlhanNmWnB1RlVzcUZHZ29oc3dVaW9BSzBDY2lNRXV2MEViSTh2YU9IY0xBSEVsWWdPbXJra216WkloeDlqaEExVzZ6WkdmQjkxZFpJTDl5aW5VZHZPc3l1bnMwZ1FVQ3dYTW93bUo0bmd6VnRFLU9WN1V2UTgycElDdWQ5?oc=5"
+        },
+        {
+          "sumber": "indoposco.id",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWTFKc0VLMFZ6cENxN2pobGJldzk3dFR6YXdQUW1fZGlUd2dhcWh6SEJQN1VUOXhIU2h2M0g3S1JxUGs0ME1xWVk1RDltVldwaXlqbXpqWHVybWN2amdzd2o1NEp1SXBEOVpxcWtaaVkweDRJYmdHNEVYcHplRG1QcG5XVUY5OVNsd1dLV0d2YTdBZUtnY1VNakpld1hlbHRHQjZEVDI3YUtLUQ?oc=5"
+        },
+        {
+          "sumber": "VIVA.co.id",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNMU5QUzJHV0ktQVlGVHBlQUtFbzZiMzRYU2ZaZTRDcXpOSEtNalhnV3Y0WDZidGF0VTk2WFpEaVJCeUxjU0VnQ0Y0SW1wNndFX1pYUGZSMG9XaGtTUy14TE8tUDVqYU5TVk9WbHhDcDNyR3FOT0tXSjE3RGFmU3ZmZjdFZEVNb180VDlZZkpwMHFPNVAzS0dCdW13WXItd3ZYb2Q5MUl2YnB4bERCTGlzTzd2b2tlbVVqNk54LUhFN2NZejBmQ09iMzduRkRWNVHSAdQBQVVfeXFMUFIyTzllR1p0emtPdlpiNjk0Qy1pV0VWNndEQTJyMmhsclExeG5FQlRzVkVMMG1sNGtmVmF0OVB5U0pQZWdqbk04SEEzQ094LUVFakU4RFZwYndBdFMzMmdWVHNOSUJVSWlycHI5N3lrS2NSMTIxVWREYlBOdS1xbEdFdGVxR19tcjBVdm1sVXlYWFR3NXhWZTV1aUVmMGFvVk5vRDNMd3ZhQXN1T3lXT3l3T3lUYW5aNjhfYjlsYmZKVGpPTzBzbEx2MnloUjNaY21tRkQ?oc=5"
+        }
+      ],
+      "dpc": [],
+      "judul": "Shin Tae-yong Waspadai Madura United, Persija Tak Mau Kehilangan Momentum",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNY1dlV2pSVFFYT1k0R1VxaHRpeW9tRTEzdWRNckRtbnROREhvUlptOVFRc0JHeTdTZkE5VTZuaW5FRFZkTmVxOEtYRkRzX1V6VEVVMFVJZTJreUlzS3BHYnQ1V1pvRU1TSjJ0TzczeHVfYzhPbXk2ck1zRFhyenpMOHFPOWdSUnlKZnV2dDBBX1FpWGJTNnJ2NWNqQWc1dWlSenJZMEdpS3FiWFNfZ0E0?oc=5",
+      "tanggal": "2026-12-16T00:17:48.000Z",
+      "sumber": "Satumedia.id",
+      "hot": false
+    },
+    {
+      "topik": "Olahraga",
+      "ringkasan": "",
+      "lain": [
+        {
           "sumber": "شبكة تواصل الإخبارية",
           "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE13bVNSbUN5cmhXTWdhbXhJSU5QazJSblpPVjZ1ZXdCdVlPeEZacmVISVJFRTl2VVc1bTdHeG1lUWtWMVRvUEpvaWUyd2h1YXdoWWpB?oc=5"
         },
@@ -2259,6 +2287,30 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
+      "topik": "Olahraga",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "ANTARA News",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNFBtLTVHWEFRdTVSSnRNTTVha1d3eldKcFNqUktwMERfX0dqUHg0THNwVmJhdVQ1bVJaR2ZtUVM1RXFydGwzcTBjNE9aMEVrSk9mMVlmYTZMeHlsak5WSU45a0VFczJ0RnN0UFBxUlExdG1kdXRWUHVYNTN3eUNGOUZRMmFqVldZWkcxaVplT3ZyZjNIVnRoTl9IRWdRS2VqYzZjR0UxeHhvQdIBrAFBVV95cUxNbjdUWGFxcW8tZXlKLVgtMHEyTFBmVEJNaWE1THNQcTR4b2kwZjFQbGdEbjRtZVFoZU9RZEtpdE1nN3U5NVpsNnFHejdOazA2SG9uQ3pibU5EeXBTUEhIVXdZNS1JU01tak8xYXFKRm5xMTFGMTY0XzJpZkszN0pZVUdVRGx4S1U1c1pMMXgzb1FybmRsNTFLVklLRC1RUk9ITTh5Y2s1cjFVdnlQ?oc=5"
+        },
+        {
+          "sumber": "MerahPutih",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOSi1UT1VGV2dkOWpJZU1qVlExbW1lR2xqdjliT3F1UW9wem1FckJRQm1RR3RBelFoLXgyQkRGbFl0SDNHczBVY3VaVEU5R3BTb2VEZEJRX1hrRVJ2WmpidTR6bHJmSVdkODRJT2YwWWdiVDZma0RmRzdlX05XLU9raDhwM2tRUUZhcFhJRjY5cVkzUEUtME5ST1hwbVQwWXN50gGfAUFVX3lxTE5LaVFXamZUaU0xdS1WUTczdDNKNm5kWmhQV2VMN2dCa3VMYldVRDlES3Z1QnRvQmJ2cEZuNTc4bDE2OVlBdVJhc05CVjdUWWlKcjU3N2FBZTFSaUw0MzZRNE8xU0tTVDRtODlyb0dRSVo1TG82NTN4VmlTeVVnU3NtV21oRXhiZGJ2dDZ2VGFBcXhCZVpJMFFfYU45cVRDTQ?oc=5"
+        },
+        {
+          "sumber": "MetroTVNews.com",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOYXJibjI2cU13Zi1BRUhfaXk4ekRVWHlnQ1M5YXFTaDdUajBmb0tpWGJHdmpGb3VzYy1Bd25keEtobF9wTHpIbHVTOXNBSFBXc25UaEh3X2F2d2lmcklXZ2pHUXBRYXFOTFJlSDl1MjBDMFAxNDRSTUN6dE5MYW90bTZfNFNtczd1VlduaDBRX0VDTnVvSGxWVlg0UQ?oc=5"
+        }
+      ],
+      "dpc": [],
+      "judul": "Persija Taklukkan Madura United, Shin Tae-yong Sebut Masa Sulit Terlewati",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOaC1FWGZ6d0wxMmxPTFNLbm5NZEpqdk1QTWZ3ckRJZENCUVJDNTZqTUhOZGxKcDBGNjZ5R1pDT3lhSEtnT29Ra09fa041Zy13SDhIMUZYdEtqVmx3LW1QM05TOW5xOGRScXJPbmRFM2V0TTZMclZZTWVqVzlUR2JxYWVkb0N4SmJvRXdfc3hkOTA5Y2ZIdENIdw?oc=5",
+      "tanggal": "2026-12-16T13:44:56.000Z",
+      "sumber": "Bewara",
+      "hot": false
+    },
+    {
       "topik": "Umum",
       "ringkasan": "",
       "lain": [
@@ -2387,30 +2439,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZ0xFOHl3Y3lfT1VrVGdZUUNDbzlxbzhTMWZDbVRTZ1NqM0ZKU0ktaEkwbDdCODRyVjRFczNISXJIYU5iSzlFRWJhVE1OYmt0NzJtZ0RUOERhOGkwcUNteWxoalU1cjJfa3hfSmlSeVVaeTZfQU1nSVlWb2xWOWhHa0NZd0RPNS16QkxZTUs3U1NYY1F4VGhJZ0xGYXZyQmhtZ28wVTFHN3U3dXNtY3pRbU9B?oc=5",
       "tanggal": "2026-12-16T02:05:33.000Z",
       "sumber": "Bisnis.com - Surabaya",
-      "hot": false
-    },
-    {
-      "topik": "Olahraga",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Infokini.id",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNYkdSMHJGbWpfTmRLckFkc3ZzbnFoMldvTE9ESDJUYnlpVXQ1UjZFbGNGMGZnMVRLM1d6UzYzamdkQnhYTklwNTA0aUg1OHBVYWdMTldLZGhYNy1oNHhjTjl6WXVlTjZCVmlTRlBteVFzbGFNS0FnTmp3U1c0cWJ0ZUdPS0wxbjQxcDBiQW9ndTN0cUIxZ2RHU1gwWFkwbWgybEVHTTZ2bnllMXJ6TFFpYkFqRzNqbWVQ?oc=5"
-        },
-        {
-          "sumber": "MerahPutih",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNeDRCQ1p0eUtNSmtTZVdSS2VXM0I3U04wZjVmTFAtNXRnUEF2SmtYWG9ZcUhwWmRTeTI2VHF4aGU2d3ZZRllpcENjN0tZZlBaS2FDYVJXRk00MmNPZURCclBiNUlJc0UxR2szVDdlMjBWYWlTWGdpX2E4Nm9JZU5lbmhOSlVOSFJKSmQ5NzhDTTZrUWVQR1dfM1RR0gGYAUFVX3lxTE1RTGdkVnY0QnVFSE1rZGFOVkNvWUlhanNmWnB1RlVzcUZHZ29oc3dVaW9BSzBDY2lNRXV2MEViSTh2YU9IY0xBSEVsWWdPbXJra216WkloeDlqaEExVzZ6WkdmQjkxZFpJTDl5aW5VZHZPc3l1bnMwZ1FVQ3dYTW93bUo0bmd6VnRFLU9WN1V2UTgycElDdWQ5?oc=5"
-        },
-        {
-          "sumber": "indoposco.id",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWTFKc0VLMFZ6cENxN2pobGJldzk3dFR6YXdQUW1fZGlUd2dhcWh6SEJQN1VUOXhIU2h2M0g3S1JxUGs0ME1xWVk1RDltVldwaXlqbXpqWHVybWN2amdzd2o1NEp1SXBEOVpxcWtaaVkweDRJYmdHNEVYcHplRG1QcG5XVUY5OVNsd1dLV0d2YTdBZUtnY1VNakpld1hlbHRHQjZEVDI3YUtLUQ?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "Shin Tae-yong Waspadai Madura United, Persija Tak Mau Kehilangan Momentum",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNY1dlV2pSVFFYT1k0R1VxaHRpeW9tRTEzdWRNckRtbnROREhvUlptOVFRc0JHeTdTZkE5VTZuaW5FRFZkTmVxOEtYRkRzX1V6VEVVMFVJZTJreUlzS3BHYnQ1V1pvRU1TSjJ0TzczeHVfYzhPbXk2ck1zRFhyenpMOHFPOWdSUnlKZnV2dDBBX1FpWGJTNnJ2NWNqQWc1dWlSenJZMEdpS3FiWFNfZ0E0?oc=5",
-      "tanggal": "2026-12-16T00:17:48.000Z",
-      "sumber": "Satumedia.id",
       "hot": false
     },
     {
@@ -3164,6 +3192,32 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
+      "topik": "Umum",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "Kompas.com",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOblBPNFZfenh2VWUxb0I2bFlSV1luXzVXS1YyODRhT21KWG91cFo2bkx3RUMwTWREQkthTjR5bUtmLU9CLW9iVFZ2VktKMmFDaGFNN3pPdGU5bnFEZFhIOVZQTVEwQTJUUkN6OVJzNURiSHltMGJ6eGt5OHBEM1FESVBnUWljaWxGRXJOSWZOemxZOFc4R1JtMUxPTWNxNDA4WDJhNkx2a05IQlUwY3NkSHotNGNubHY4dzhCRTE5X1RqeDc5c1c3OW9Kbw?oc=5"
+        },
+        {
+          "sumber": "Antara News jatim",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPdHAxR3dPOU1LcFViSDVvUWRWaWJjT0RsSzNfYzBncjM1NDZsVEFoRHNUQ210SnY2ZGVpTmRBMFFMYzZybGJjUDNRb2JFWndGTUhTdDdFRE8yZTVCaDVudW4yWVA3d3NHYlhTNkRKRUdpTWFxejI3bmxGV0toVmVIODFIVVlVc3RsNmZrQnhrZmxZTzhHOW42VWtzc2xZUE3SAaQBQVVfeXFMUEZFRG41SGIzTURoamRObWZoRDV1REtIRkVXR19KUWdzS2JZSjFPZXdraGoxVkp0UXItYTN4TkJ6UllrUWZXbC16QlIwNDJhZnlJaU5iaHNjWTlDWGJxYVlkZk5CdFZXSkhwbG1OSXh6TjlUVDhhZlpraVN0UE9SY0Ewb0JTQ0hxdi16c1dnMV9lamludk9xRW5MTk00cGFKVjZSMDE?oc=5"
+        },
+        {
+          "sumber": "detikcom",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNeVpVamVtVHFJb0hoNzBBS19zekdaTVhQa2pSUk54d1J0cFVXc0c0bG1hVmNJcDcyR3djWi1MT0JpOEJNXzlyT1BMemN1cnB3QXJMSzR1RmpHUlcxUnhzSjYyVUo4VzRfeUdiSzZ1Nmo3Ni1BQUZiN2ZuWG9YYWRveWw1WEpHMDhtTW9UdEItckdEWDRDNWI4bGRGdkFUSkY1Yjdnb2RoUVpHNUpZ0gGyAUFVX3lxTFBjc3ZqNWpvMW5paXVsNGtJUHdzY19SZFk5SDBHTzIyeUYwUFpQVUtfWXZ2djkzazY2c1B4dmRoNmI0N2ctblA4UGNtRXRiTmFtSFhBSlVCeVRoTWVKM0ZoYjlseExDSU5uOC03RU04R2ZlMEtpRXJmWWJRTWlKbzZURmZYQy1zYmVYZ1FQUlZqYjlpU0doTnV4YXJZTjcyaG1IbkVVcFdTLWJIc0IzTlowTGc?oc=5"
+        }
+      ],
+      "dpc": [
+        "sby"
+      ],
+      "judul": "Bidik Pelaku Pembuangan Sampah Liar, DLH Surabaya Pasang CCTV Portabel di 94 Titik Rawan",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNQ1p0MUw2aVdVeTd1Y2kzdHNickxLNzRCQUUxb2E1R0xLSUlaTjF4NjVlQnFlam1KZF9iVXdaSHZ3aklfUjhZMzg4bF81cUdhYUtISEhmLTdjSnZXUF84b1E2RjhpRHo4YUM4aFJsc1RSamhXWHI2bjlrOFF4QzlVY2VrSmhSZ01QVGtSUDVzU2JnRGFjeEJVYnpkZVB4ZEpNYjAyRmgxNnYyckZtZjladjhlZWF5T3RnQVprSkstZGRoWGlE?oc=5",
+      "tanggal": "2026-12-12T08:00:00.000Z",
+      "sumber": "Pemerintah Kota Surabaya",
+      "hot": false
+    },
+    {
       "topik": "Ekonomi",
       "ringkasan": "",
       "lain": [
@@ -3261,26 +3315,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdjYxNl8zd2hXQ1FnTmJFSVF1MmpybXpBTWFUTlJFMDF5U29uc18tQlUwUEk4RXNOQktlQWdiNC1ZOUd2d2xVTWwyQzBDREJha25CN1FETWJXSmxGWVU5TjhVVXNRbloxbVJBN01OUVRmaEE1WXJpbDlvSi00b2IxaTBJQ29feml5MV95dlE1MnNwMmNwcGlqS2NZRG1kZ1k3QnkxT1A2S0nSAasBQVVfeXFMUEZuS3lwc2xVMU11bUpPZXN5X3VaOVl4OTJZN0VydU5JZnlRTkw5amJtZS1mb2ZxakxhUlZmbnE4NXBqY0NTMGk4QmRFemlVNm9PTFFsdW5mVER3M19YTmRId1J1ajY0UW5oc2djaERneFhGREoxLVdPRWNIeGNaemw5YWg5MFJKbHEtdGhVRHdwYk9RYm9udms2bHpBZlRiVTh4aWpGZFJ6MUlN?oc=5",
       "tanggal": "2026-12-11T05:04:22.000Z",
       "sumber": "ANTARA News",
-      "hot": false
-    },
-    {
-      "topik": "Olahraga",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "ANTARA News",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNFBtLTVHWEFRdTVSSnRNTTVha1d3eldKcFNqUktwMERfX0dqUHg0THNwVmJhdVQ1bVJaR2ZtUVM1RXFydGwzcTBjNE9aMEVrSk9mMVlmYTZMeHlsak5WSU45a0VFczJ0RnN0UFBxUlExdG1kdXRWUHVYNTN3eUNGOUZRMmFqVldZWkcxaVplT3ZyZjNIVnRoTl9IRWdRS2VqYzZjR0UxeHhvQdIBrAFBVV95cUxNbjdUWGFxcW8tZXlKLVgtMHEyTFBmVEJNaWE1THNQcTR4b2kwZjFQbGdEbjRtZVFoZU9RZEtpdE1nN3U5NVpsNnFHejdOazA2SG9uQ3pibU5EeXBTUEhIVXdZNS1JU01tak8xYXFKRm5xMTFGMTY0XzJpZkszN0pZVUdVRGx4S1U1c1pMMXgzb1FybmRsNTFLVklLRC1RUk9ITTh5Y2s1cjFVdnlQ?oc=5"
-        },
-        {
-          "sumber": "MerahPutih",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOSi1UT1VGV2dkOWpJZU1qVlExbW1lR2xqdjliT3F1UW9wem1FckJRQm1RR3RBelFoLXgyQkRGbFl0SDNHczBVY3VaVEU5R3BTb2VEZEJRX1hrRVJ2WmpidTR6bHJmSVdkODRJT2YwWWdiVDZma0RmRzdlX05XLU9raDhwM2tRUUZhcFhJRjY5cVkzUEUtME5ST1hwbVQwWXN50gGfAUFVX3lxTE5LaVFXamZUaU0xdS1WUTczdDNKNm5kWmhQV2VMN2dCa3VMYldVRDlES3Z1QnRvQmJ2cEZuNTc4bDE2OVlBdVJhc05CVjdUWWlKcjU3N2FBZTFSaUw0MzZRNE8xU0tTVDRtODlyb0dRSVo1TG82NTN4VmlTeVVnU3NtV21oRXhiZGJ2dDZ2VGFBcXhCZVpJMFFfYU45cVRDTQ?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "Persija Taklukkan Madura United, Shin Tae-yong Sebut Masa Sulit Terlewati",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOaC1FWGZ6d0wxMmxPTFNLbm5NZEpqdk1QTWZ3ckRJZENCUVJDNTZqTUhOZGxKcDBGNjZ5R1pDT3lhSEtnT29Ra09fa041Zy13SDhIMUZYdEtqVmx3LW1QM05TOW5xOGRScXJPbmRFM2V0TTZMclZZTWVqVzlUR2JxYWVkb0N4SmJvRXdfc3hkOTA5Y2ZIdENIdw?oc=5",
-      "tanggal": "2026-12-16T13:44:56.000Z",
-      "sumber": "Bewara",
       "hot": false
     },
     {
@@ -4309,28 +4343,6 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
-      "topik": "Umum",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Kompas.com",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOblBPNFZfenh2VWUxb0I2bFlSV1luXzVXS1YyODRhT21KWG91cFo2bkx3RUMwTWREQkthTjR5bUtmLU9CLW9iVFZ2VktKMmFDaGFNN3pPdGU5bnFEZFhIOVZQTVEwQTJUUkN6OVJzNURiSHltMGJ6eGt5OHBEM1FESVBnUWljaWxGRXJOSWZOemxZOFc4R1JtMUxPTWNxNDA4WDJhNkx2a05IQlUwY3NkSHotNGNubHY4dzhCRTE5X1RqeDc5c1c3OW9Kbw?oc=5"
-        },
-        {
-          "sumber": "Antara News jatim",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPdHAxR3dPOU1LcFViSDVvUWRWaWJjT0RsSzNfYzBncjM1NDZsVEFoRHNUQ210SnY2ZGVpTmRBMFFMYzZybGJjUDNRb2JFWndGTUhTdDdFRE8yZTVCaDVudW4yWVA3d3NHYlhTNkRKRUdpTWFxejI3bmxGV0toVmVIODFIVVlVc3RsNmZrQnhrZmxZTzhHOW42VWtzc2xZUE3SAaQBQVVfeXFMUEZFRG41SGIzTURoamRObWZoRDV1REtIRkVXR19KUWdzS2JZSjFPZXdraGoxVkp0UXItYTN4TkJ6UllrUWZXbC16QlIwNDJhZnlJaU5iaHNjWTlDWGJxYVlkZk5CdFZXSkhwbG1OSXh6TjlUVDhhZlpraVN0UE9SY0Ewb0JTQ0hxdi16c1dnMV9lamludk9xRW5MTk00cGFKVjZSMDE?oc=5"
-        }
-      ],
-      "dpc": [
-        "sby"
-      ],
-      "judul": "Bidik Pelaku Pembuangan Sampah Liar, DLH Surabaya Pasang CCTV Portabel di 94 Titik Rawan",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNQ1p0MUw2aVdVeTd1Y2kzdHNickxLNzRCQUUxb2E1R0xLSUlaTjF4NjVlQnFlam1KZF9iVXdaSHZ3aklfUjhZMzg4bF81cUdhYUtISEhmLTdjSnZXUF84b1E2RjhpRHo4YUM4aFJsc1RSamhXWHI2bjlrOFF4QzlVY2VrSmhSZ01QVGtSUDVzU2JnRGFjeEJVYnpkZVB4ZEpNYjAyRmgxNnYyckZtZjladjhlZWF5T3RnQVprSkstZGRoWGlE?oc=5",
-      "tanggal": "2026-12-12T08:00:00.000Z",
-      "sumber": "Pemerintah Kota Surabaya",
-      "hot": false
-    },
-    {
       "topik": "Ekonomi",
       "ringkasan": "",
       "lain": [
@@ -4539,22 +4551,21 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
-      "topik": "Umum",
+      "topik": "Pendidikan & kesehatan",
       "ringkasan": "",
       "lain": [
         {
-          "sumber": "TIMES Jatim",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdy01Mzh5MTZ3clNyYkRWYlA4NG9VeUVMMnNlRGVycm8yZ1d4MmRXR2RlcHc5SlZvVTJsbW8xSUtxS2FOQ193TU91MnhLYXgtaEZKQ3paQVpVVEs5djJYMzFUbU5xenhYY3V0RTh5VGJmMlBhdW00S25WNkxZUWFJd0ZRdFBSdUN2cGt1bUpHR1NOSUdpdGZpSzNVZmp5MEJ2dmlKdWo1cjZSV19OaDViMVdKckpKUXlsb0Rv?oc=5"
+          "sumber": "Radar Gresik",
+          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPYXBuT2xjYXphWWszSWRjc3RneHpkNW1tN3p4dVNnUzkzTGFmZGNxQXZibDJIY012VEx5R09Nc3E0SFBjMldEOUF5RGkxYkZWUDdLSkh2eDM5RDF3S2pTZWdTNXNWZ1BPVHJTQnhmN3oyMFlvaDJTNXFickUyMlE4VEtVM0Y4MmtTcUtSSjB6Rm5zU21vOXFmYjhPbWYteUdGdGo5dGszYnFlY0wybnNSYjBwdFN4WFBRWXcxdkd6SVQ0ajQ2SUxMNUs5ZTBBSENxVGxxNk5WSWVtZlNiNDlQWmc5N2ZxQdIB6wFBVV95cUxPQTBibFlQc2xMMzNFcW91YkZ5RjFLZmtqdUpFOW1OY0dOcTFzbkxkTFhpckYtUV9nRkdOSlpYTksyOHJQcHo1ZWFIWmJEWVRzUXdqVldaUmZQcUU3YTVYSUZKc3FGWktESDFzeTE1RXYzeE1kSXdneUJ0aEc4UnZiVF9FN1BHcjRyZHF3MkRaYjYtWGNqbkZhaExmdEJhUjZFUVZqckNkdnVhT2VwZDBWVE54RE9zaHFCc0hHTEo0QXJGUHNuU3EybjI0ZUhmaUFjaEtjX1BVVzhqamE5SXVnc0hvWUNJVWpqU2d3?oc=5"
         }
       ],
       "dpc": [
-        "mlg-k",
-        "mlg"
+        "gsk"
       ],
-      "judul": "Heboh Karwayan Startup di Malang Pasang Spycam dalam Kamar Mandi Kantor",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPa2x4eGJRY0pLVmlQVGw1SEdxLVhqZHFVdDZ5elVTX0g5SG9ZV3hXNlNoRVZMUUVGQ3NxMzlWNlQ5VWlMeWlWRWIwd0pzSzJ5Ul8xb1R2VlhqeXZISTNXblVIenlRMW84dm1ZaG9aMi1XaXFIVHZzVjFZWkpLbHJVdFFmU2dfazdmWm9RN3NzTXRfdDZTMTkxUW1qZ1F5NEN3X0FuM19KcVFfQXRURlZ6bNIBtgFBVV95cUxOeENSSTRLaU9pWFRMZkNqaWQ1aHBvcEkzTkFIMlk3SUNtTm5mMzVfaWJEMUlEbzVDcXlmSy00RTZiRVZrbHF3UGJUX2V4dS01c2ZQcmZnZFRjend2NTgxcVBNa1NCVHgtN2xqZWd1NUo0VTgxd3ZvWFpYcTJNeDVZZ1VZS2hWR2JxX2V1U29fSTZEbjI5bmNIRmlEeUtjRlMyZ1M0UlJfTlN2SHZwZ2V4X1B2V1pZUQ?oc=5",
-      "tanggal": "2026-12-16T16:00:54.000Z",
-      "sumber": "detikNews",
+      "judul": "Pelajar NU Ujungpangkah Gresik Deklarasikan Gerakan Anti-Perundungan di Sekolah",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWHRWV05CaFpBVDlBQlZidDBjeXVkVDFHeHh5NkNNQ1VoVVBPdGVMbS1qM1dabHdQQ3FocnItazE4cUZEZ3BiTVdxeVZFTVBFMDYxZjRsbzZDX1lfb1BIM3JwSzJwelM1MzVKM21EZHdYb3JZS2hhYTJXTGxOTXRDWm9rM2dXUjdUSTNQaWxIcW83R1pYNDIxcU1SdlVULU1va2NMY0JramtGbXM?oc=5",
+      "tanggal": "2026-12-16T16:44:07.000Z",
+      "sumber": "NUGres",
       "hot": false
     }
   ]
