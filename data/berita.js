@@ -1,8 +1,19 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-16T15:34:21.180Z",
+  "diperbarui": "2026-12-16T16:29:40.477Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Gus Halim Layak Diperhitungkan Jadi Kandidat Gubernur Jawa Timur",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPckQtVGIyYlhKbkNaZ2ZnMDNXNkM3a1F2Skt1cHQydUlXbnhXeVZ5alk1ODA3YkdtdVpMYVVEQThma3dzOHhHREd0LXV5ZVZUNVFGdk9YXzhVME0zNUZUM24yZDE5aFFuZUd1THN0TVVzdTBiZXNBRllZYXoxQjAtV0RtUnRUNXZIUkJHQ2k4UThEaGpmekVQblRrZE51cWU4QUVZRU9B?oc=5",
+      "tanggal": "2026-12-16T16:19:09.000Z",
+      "sumber": "SuaraData.com"
+    },
     {
       "cakupan": "Jatim",
       "topik": "Legislasi",
@@ -71,6 +82,10 @@ window.BERITA = {
         {
           "sumber": "republika.co.id",
           "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWExuMk1wNXVFMVQzVUpVdlFlbFFrWnRfaTVxeUZlSVd5bEk0eUNqRHAyX0Q3dlh3eHZJNnJDaktwNWY5bHNYb2M1ZWhiMXlHSzdaTV96MjdqWkV0aXJsRXZhcVdZVVphXzJnWE5Qb09JNWRGZ0FrM3dwdTF1WDVuZXVxRlNIeHhIdmx0WGZpMnZpYW1xaGhLV1dvQzlXdU82RDJkdS1leW9rZw?oc=5"
+        },
+        {
+          "sumber": "SINDOnews Nasional",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNMjZ4NGdiV080LU56dDh5TUJvRWs4ZWxfeEs3MWx4c3Q3MncyNTFzS0o5UVM3NG15WDJFRlVwa3I1dVJISDhqLU01eFlfYlRTRF9PQld3ZDRyTG56azJPSkVuRUd2NkJZTXlFS0xXU2tSRGJ6NlJOTVlOQWRKdHBrRVJTZE5sQS1KVjNUajZYdnhUWW9zSE9vTXRCQ0IzWE9MOUJRUjhZdW5NdTZuaHlCVzE5b2RkODZyZXfSAb8BQVVfeXFMTkhYYWhfU1pvMFF6U0Z5em9ScXdfMW9vZkJZdy1vSnNnZlUwbGRDUVBpQnR0TWpHbTU5T2lqWHVqZ0hWMTl0cE1Vd0JHYWp0dlZ0aU5kT1p0LUNBN1pLRU94eHk4T2I4bkdIT0ozV0J1VlVNLThyV2hoOGJya2V2RXZTX1prQ1VveEFwQXhia0ZKZlZlQTFTUWVKU1FpZXpUNlZwdkJVU1RsdlZxZXdINHdvbGxDMkEyakhWakF1NGs?oc=5"
         }
       ],
       "dpc": [],
@@ -1355,7 +1370,12 @@ window.BERITA = {
       "cakupan": "Nasional",
       "topik": "Ekonomi",
       "ringkasan": "",
-      "lain": [],
+      "lain": [
+        {
+          "sumber": "https://www.politikindonesia.id/",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdFd0MEtOa0hpU0U5OGcxRjBqR0NvckgzSFhWVGIxU0kwRlVxdl85WlFEQk5JSGZHRnY0Nks1QUhBb0tZVnpXdTBjcGtiT2lya1FZekJRVGZfTGpVbFdjWnF5NkJwRG9ibTdRSHdPTDhJNlVqQjhDdlF0TTBKalpzaHpzb3lFSHFXVktRYk9YYmIxZExLcGNUemktbw?oc=5"
+        }
+      ],
       "dpc": [],
       "judul": "PKB Minta Prabowo-Amran Percepat Reforma Agraria, NTP Petani Bisa Meningkat",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZEZ0bVk3RlVIZERpc00zdFpzMllkdHhhbnFWeFpQYU80dERQeDFvUm93MVdTLWRfY0NoeFRMSXFCcjA3eW5xWGdVZ2s0SlFGQXlkRUktSnRxU0F0cUxUeWVJTl8wekpTdUFLVHpnUW9CN0JTb0VPSWRDMjZDcmEzZ0lNczB5cnlUaHB1Q2laT0pTOFFnd194c2xURTdpcGJYYU9ucUFyOW9lRVJub1pVYmFKZGVOZkU?oc=5",
@@ -2769,50 +2789,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNWFNvRzZndUUxa3Y4dGFxOHBkZUpham1VdW9tVWZMMElvb21KUE1POVpoNkpXVEIxdmltTXJkRGhjRk1hUUt2Z1l6ZnphYWNYUUc2UDVOVzNCeGlja2NibmNIbFJGbTRFQnlkaTJPcU5ZN3VjU1d4M3gtUEE1N2NsX2laN0VqM0Vtd3k1YUJ6aW9oNElYaW5EdVpnVUpUWXVUdWl4XzVXOWl5aTlHRDVOWXlfR1lrcWY1dlBKbEpTUQ?oc=5",
       "tanggal": "2026-12-09T18:23:33.000Z",
       "sumber": "Kompas.com"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Ekonomi",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Anggia Erma Rini: RUU Kadin Jadi Kunci Buka Lapangan Kerja dan Putus Jerat Pinjol",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTlhsbTNKemhFOG9xQUdqQ2IyaVhwYVY2OHVVZ3lOeFY0WW9WSlBsZURGOWpCTDRWa1VzYUZieU1NRlB6REhFY1FyWU9KQk1jX1ZIVjBNTkFxQUQ5cGllWC1uYWtSTmtwMzBIb2tINFNPOFI0ZWp6X1N0YURlZjlab2pZUURTZG5mYUpqUzFGVGJUbUh4M09ZRlR2Q1RiTHRXempvWlMtbG0?oc=5",
-      "tanggal": "2026-12-09T16:17:22.000Z",
-      "sumber": "Barometer99"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Kemanusiaan",
-      "ringkasan": "Keluarga perantau di Papua resah oleh pesan viral soal batas waktu 10 Desember. DPC PKB Situbondo membuka posko pengaduan; kerabat yang dihubungi lewat panggilan video dilaporkan aman.",
-      "lain": [
-        {
-          "sumber": "Maklumat",
-          "url": "https://maklumat.id/fraksi-pkb-dprd-jatim-desak-pemulangan-warga-terdampak-kerusuhan-di-papua/"
-        },
-        {
-          "sumber": "Memorandum.co.id",
-          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQbGZFZHpodjd6VWZfZl82NW50cGhKTkV1d2x5bFpQSW5IN1hQSXg1eTQ1b0dvZk04dlkySXIwUmF6MmZHVnNsOXpFSW1BdGN1QVpRQ0dTSTF2ZDdIQzNRaWt6X2NUelFDMGxqZ1VPd0tHUXFOQVEtQnhkMkJvT2Z5RE1UcVIzOE5GV3pkSHBhZDhHMlZERmN1WHhwUW1JQXUyT1cyemY2cVdteTJ1Q19seDZzeFNSNHhid291S1ByOUxGVVNRZmRfZ1luRVIxc3hRaE0xSkJQSWNGZ9IBywFBVV95cUxNR2FvOFI4ekx3aHhvSWMxUE1vdFdkSkxNdlJBZ1p3Z0ZpVjA1R0FnblhyN0lmdDBqMmdUbFJDbFBaR3gtblJsVXVMNmlUOHpwM044alBvWjZXZUpUTXU0TWljbWtsX1FkWGVybnVRN1g4aWlTTm5ZTFg5SnQwVndkZDZxMzg1RkxIbUNLXzRma01vbUpIbC14YVkzT3VKX2tzZTY1eFZoRnhlaW84WVdnVGZGN0swTHFMZXRaMXZlcDZKQ0ZBZ0piWHpRdw?oc=5"
-        }
-      ],
-      "dpc": [
-        "sit"
-      ],
-      "judul": "Warga Situbondo datangi posko pengaduan DPC PKB, cemas soal batas waktu 10 Desember di Papua",
-      "sumber": "Memorandum",
-      "url": "https://memorandum.disway.id/situbondo/read/176879/warga-situbondo-datangi-posko-pengaduan-dpc-pkb-cemas-soal-batas-waktu-10-desember-di-papua",
-      "tanggal": "2026-12-09T23:01:00+07:00"
-    },
-    {
-      "cakupan": "Nasional",
-      "topik": "Legislasi",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Fraksi PKB DPRD Kayong Utara Usulkan Pembukaan Jalan Baru Kamboja –Dusun Kecil Sepanjang 19 Km - SuaraGlobal.id",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQZ2dMbkxhLWxtMGlnY0M1MGhEU2FqOVpuLUwzUVRic3kyVVVzREVQTjVlenAteWd4SWZpQXlaT29rckI2Qkh3bWZDSmJRXzRkaDFfemtmM0VoYy1LZV80UlBfdDdfc3YwYTNZTmZiU3BmVWNuSWI4aC0wUjlLejVHSUZ4d2NlT2J1VVp4VEtGR0dHU3FBZVBtSHEyZHBBUEtjUFlVdjU3R3VwaWVTaW9kLVczQnNucVFJck05b3RKUkZzWmJkOGJZbzR6RTJnbmVncXfSAdcBQVVfeXFMTVRjeEUzS2cxMDQ0ZGhWb3kzR3FvejhkNGFxejBQbHZyWjNXeHVCM1NoaFZ0WUZZa29tYTlIQUIzQWVSNTl1RnhBaTNsUEpaV3lqMkIzTHVwY2Y4N25BdVhNcXhaeXdrc2c4d1FwTHQ0aVlLcW1GTzNqTld6RDFNbXZuRTUteWFTYmtCcWlqa054QlVzM182QTA4SnIzekphaVpGUndGVGdYMGdydS16SF9PU3Q3QnhRTXlwWXEycHJOUnNJb29Ia2Z3NU9uSjVZZWd1SEJwZ28?oc=5",
-      "tanggal": "2026-12-09T15:58:47.000Z",
-      "sumber": "SuaraGlobal.id"
     }
   ]
 };
