@@ -98,7 +98,7 @@ function renderJatim() {
   $("newsJ").innerHTML = list.length ? list.map((it, i) => kartuBerita(it, i, max, false)).join("") : `<p class="empty">Belum ada berita.</p>`;
 }
 
-const RK = { total: ["Skor gabungan", "Gabungan insight 50% dan kuantitas konten 50%"], insight: ["Insight / jangkauan", "Total pengikut 5 platform (IG, TikTok, X, Facebook, YouTube) + total suka TikTok"], kuantitas: ["Kuantitas konten", "Unggahan 7 & 30 hari di IG, TikTok, X, YouTube + jumlah platform yang aktif"] };
+const RK = { total: ["Skor gabungan", "Gabungan insight 50% dan kuantitas konten 50%"], insight: ["Insight 7 hari", "Jangkauan unggahan 7 hari terakhir: tayangan video TikTok, rasio tayangan per pengikut, dan interaksi X (balasan, repost, suka)"], kuantitas: ["Kuantitas konten", "Unggahan 7 & 30 hari di IG, TikTok, X, YouTube + jumlah platform yang aktif"] };
 const STW = { Aktif: "var(--g3)", Cukup: "var(--hot)", Pasif: "var(--warn)", "Tidak aktif": "var(--off)" };
 function renderRank() {
   const k = state.rk, top = [...rows].sort((a, b) => b[k] - a[k]).slice(0, 10);
@@ -162,4 +162,13 @@ const muat = f => new Promise(res => { const s = document.createElement("script"
 const refresh = async () => { await Promise.all(["data/berita.js", "data/berita-jatim.js", "data/medsos.js"].map(muat)); loadMedsos(); renderAll(); };
 loadMedsos(); renderAll(); refresh(); // langsung ambil versi terbaru (melewati cache browser)
 setInterval(refresh, Math.max(1, C.refreshMenit || 5) * 6e4);
+
+// Ekspor PDF: buka semua daftar lalu pakai dialog cetak browser (pilih "Simpan sebagai PDF")
+$("pdf").addEventListener("click", () => {
+  const tgl = new Date().toLocaleDateString("id-ID", { ...TZ, day: "2-digit", month: "2-digit", year: "numeric" }).replace(/\//g, "-");
+  const judul = document.title; document.title = "Monitoring DPC PKB Jatim " + tgl;
+  document.querySelectorAll("details").forEach(d => d.open = true);
+  window.addEventListener("afterprint", () => { document.title = judul; }, { once: true });
+  window.print();
+});
 }

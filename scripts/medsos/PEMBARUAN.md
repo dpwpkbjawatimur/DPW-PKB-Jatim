@@ -1,4 +1,4 @@
-# Pembaruan data medsos otomatis (tiap 2 jam, lewat Chrome pengguna)
+# Pembaruan data medsos otomatis (tiap 1 jam, lewat Chrome pengguna)
 
 Dijalankan oleh tugas terjadwal Claude. Hanya berjalan bila Chrome pengguna tersambung (ekstensi Claude in Chrome).
 
@@ -6,7 +6,7 @@ Dijalankan oleh tugas terjadwal Claude. Hanya berjalan bila Chrome pengguna ters
 2. Buka tab baru. Baca profil per platform tanpa reload (history.pushState + popstate), handle dari `akun.json` (kolom: ig, tiktok, x):
    - Instagram: header (posts, followers) + kode unggahan grid `main a[href*="/p/"],a[href*="/reel/"]`.
    - TikTok: `[data-e2e=followers-count]`, `[data-e2e=likes-count]`, `[data-e2e=user-post-item]` (id video + `[data-e2e=video-views]`).
-   - X: teks `main` ("postingan", "Pengikut") + id dari tautan `/<handle>/status/<id>`.
+   - X: teks `main` ("postingan", "Pengikut") + id dari tautan `/<handle>/status/<id>`, ditulis `id:interaksi` (jumlah angka aria-label tombol Balasan + posting ulang + Menyukai di tiap article). Interaksi X dan tayangan TikTok 7 hari terakhir dipakai untuk skor insight.
    - Jangan memakai API privat (mis. /api/v1/users/...). Jangan keluarkan query string / cookie di hasil JS.
 3. Tulis hasil baru ke file sementara lalu `python3 scripts/medsos/merge.py ig|tt|x file.txt` (union id lama + baru). Maks 3 akun per panggilan JS (batas 45 detik). Akun X/TikTok yang sudah lama tidak aktif boleh dilewati.
 4. Set `SNAP` di `build_medsos.py` ke waktu UTC selesai mengambil data, jalankan `python3 scripts/medsos/build_medsos.py`.
