@@ -1,8 +1,41 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-16T03:34:17.471Z",
+  "diperbarui": "2026-12-16T04:38:02.765Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Nasional",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Cak Imin Serahkan Alkitab dan Kalungkan Rosario ke Pemuka Agama di Kupang",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUHAtdzVSOUNDV0Q0X182M2FvRlRVMlBzdUdYQWhydkZlZ1lDcl9oX1NEUlJobWExVU9yb1lSU2I4UkRWMy13bGZRcWtwNEJJc3VTU0tOR2p0WFFDR25hUGV4ZEFKNHNSMENaS1g5ZGVRcmRvalloM3REbzlmSkZGOTI1SzRvUnRYeU96MVZ2VGRYTmVKcFJfMlBKelluWlAxS1ZSUW5IeDZrR0JONklaZnd1X3ZEU282TGhSalEyNUI?oc=5",
+      "tanggal": "2026-12-16T04:13:24.000Z",
+      "sumber": "Pos-kupang.com"
+    },
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Gus Halim Minta Bongkar Aktor Utama di Balik Jaringan Judol Internasional Hayam Wuruk",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdmwyVnBxRUJZWVhZMG1zM3hqWWdKTjVDM1NSa1dfQVRXMU5GRmxXcENqaFpEUUZ4UmVkdF9ocGxJakVWUlFLTWR5WEFubHBVMXRBaWotVTZMMkI1QlBoZkJXR3ROdHp0NjVaS2tIbGxIMkkxRXFxOUx2eEpLTUVyT0lwc2NUdGY1UFhaWmQwVE5SajhJOGVvRUtHZGRyQXVPRWM0RjJyM09DZnBoWVdIemlkeUJNaUt0X2VNNXNuSEY?oc=5",
+      "tanggal": "2026-12-16T04:07:10.000Z",
+      "sumber": "FPKB DPR RI"
+    },
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Temuan 33 Obat Bahan Alam Ber-BKO, Arzeti PKB: Lindungi Pekerja dari Jamu Berbahaya",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZ1Y5cERSOXI1YmgwOTBIaTRYYjNHcVkxd09WbW4yODk2RjZsb1laNmh4TTZ5X2c0S0g5MFlaa1Zpcl9FQ25YVW04VmU4MHBqM3RqVTZ3QmZCckI3YnhLTHlqRnlVR1R1VFVyWUh6RkR5SjBEYV96bzAzMUdNcTlIeURBWU8zQVlpbWFwWUdHdzBOUE1Tb1B4OWtNcDhIV0pXZFNveWFhTXNpblNaeTF6RnBTc1JHYUsxQkk4?oc=5",
+      "tanggal": "2026-12-16T03:47:08.000Z",
+      "sumber": "FPKB DPR RI"
+    },
     {
       "cakupan": "Nasional",
       "topik": "Politik",
