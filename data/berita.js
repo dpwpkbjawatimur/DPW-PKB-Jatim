@@ -1,13 +1,38 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-16T18:00:26.934Z",
+  "diperbarui": "2026-12-16T18:43:20.550Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
       "cakupan": "Luar Jatim",
       "topik": "Politik",
       "ringkasan": "",
-      "lain": [],
+      "lain": [
+        {
+          "sumber": "RM.ID",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxONU8yX1dRZVRSWWg5SHB3S0tDalBlZllGbUNxOW9jNEIxRGZ4TGRQWFBqT3dlVzAxNkZqdGRnYkU5WWJLRzQyRUdWekZCOTZXUkhBRnhBMmlXMEVOTm85SU1kSmJJNjZJSm83cnJpdTJLaXJzYW1Ldm96SURPNEtnSHpsTFhHOGJqek83RUNIeVJ2QWxsNzF0cHR5S0dPZEVqMHNPR1RZVWJFS011TGJ5X1NoQl8?oc=5"
+        },
+        {
+          "sumber": "Peradaban.id",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9sT1RMdHRGUmVuOFZFMWEyRFZPVkpod3ZwUHdUeG5tYmVHVmR4a08yZVZxWjgwdUJsZWllTmpGSDFXQ0ZfQXllakhYMGtNSnVWNjI3OE5hSEVGZ1BFVW0zY2VkOWg?oc=5"
+        },
+        {
+          "sumber": "BeritaJejaring.co.id",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBTSFM1Sm1JdFJBOUZNRkZ6OTBRV1pMZmkwcTZKSzI2dXJzRGdwd3I4VTVxdGd6aUp5ZnVnWmFEeVRsV3hCNF9tdXhaV0RDakpndENRbDJwQm9YQ1pnRVBlRERFRjJiOHVsczAwRFVaaFo4dUp1?oc=5"
+        },
+        {
+          "sumber": "Demokratis.co.id",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE00Mm13Uk9GOVlGNVJuYWJNNmgtTGVLY0Vlb25nVTJ2TU5JX3Rab2U2MTJob2NjTjlROThHdEN5SmZUeGlJVTNtUDR4UzNUb1FxM0Y4c04tM3EzZDE1ZFh1WURaLTZwQm5WX2s1aw?oc=5"
+        },
+        {
+          "sumber": "gadget.qoo10.co.id",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZ2ZOT3RGMnEzQVlIbHI3dHlGWVJTV2FSUEpUazJtOXVLcUROTXhtYktNSGNMS0VxYWVFUjJzRGx2VUNvVmpuR3Y0MDluYXhUS1IyOU9ZWENaODNJVk5DTEZJbFpOcUVzNkt3OGVMUzhmVXZqRHo0cDVqeDV3U1ZKdUpEcy1aeXdMWlEtWE9OV09mUQ?oc=5"
+        },
+        {
+          "sumber": "MediaKompeten",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1xTExqaDZTNHVjeTRuMnJXdk54WEQ3dDVIQko4WWtBMkwxS0Z0QkpJbmhoOWpyalpXcjJldUZqT0tOeHk4am1qRnI2T09JbE9WVVdnOF8wZzhuOXFhcmpxRUZBVG9sZ0xqcmtnNkVqTQ?oc=5"
+        }
+      ],
       "dpc": [],
       "judul": "Legislator PKB Soroti Besarnya Ekspor SDA, Minta Negara Kuasai 70 Persen Komoditas Strategis",
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPd1RBclhCODlrSW5KTmR1Q0FKM3BIY1ZQWDFSZkItNm5PZXpjaG9zVDhYYTlJdUk1MGkzYkpKR0Z2MlJRcWJ3U0tTVjJXcWxFY3hXRmc0SnBSdWpPeEJiRWNJRV8ydlN2SmlxNEFsUC1mX040OHM2ay1XNHRqcVlScEhFcHhSSm42Uk9Hd1NCWU93Y2hmVlJBVDBmcEQyMFJlYWlKUXdjbU1xWkw5TXppVDA1M1ZqbGkxYzZoUNIBwgFBVV95cUxQeHFfTUQtUDAxSVU1VjRkNmxrcGFhbk94VUxnNklxM3FiOVQ5Z1FLMEdRVXJHRkVpcW9QSHBMMzk5bjVfMy1WNlNPZkF4Y0hhVXRlcUV4V1ZaWHRYek9RUHlkX0NqME5BNUladnc2WjlRSXdMbHZlUzJPc1hUOHhnMGxnMFFWa09oUEZzXzZUYlRBaVBYMUNlYWFYNFF5WWxpbnZCbTRVMmhfTy05a3NkWExjTVBlTlV1cFlSV0RYOFYtQQ?oc=5",
@@ -22,6 +47,10 @@ window.BERITA = {
         {
           "sumber": "jurnal9.tv",
           "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPZGVQbnVWc1VLTThDODdpb1pYSEFPMzktdHh5QWNxaFhTVW5xV1hLcWNINWg2aTVDTHM1eXJXMmtFSVpsR3U1ZFdpWFFIaGhRTWRJVEhyVF9QMGFHOTVWZEF6bDd5ZzVlRFRjc0otc0Jmc2RiS1hZc2Z6MzRCV2N4UUw1a1pId3pnanNzOEhvSWFjazBlTndPUDkyeHFQQ2dzZjVYV19zckxZTFFJY0tQQWkwMW41X0N6cDZ3QWRBNE1TdmpldXVCVVBCSnI?oc=5"
+        },
+        {
+          "sumber": "jatimnow.com",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9LSm9FTDRFU3N4TEs3MkZzclNyaTdKMEw3YzU5WkNTSWlVUzFIYld5cnVZcDh1YWNmRU1qUTd2U0pFOTltRWZqMFpfenV2azdE?oc=5"
         }
       ],
       "dpc": [],
@@ -2794,17 +2823,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPQkpvODV3NU9vdkVRV05WVW10TVp5WXV6UUwyd2ZjbmFoLUdsQnFLbU5PUWdmTElxZ1FsdS1NZHpKZnB1RG5iNHZpR0tvaGplbzQtN19KYXcwa2I3V29MaHdwUXpiQ3oza0E3dXBMTkVBUTdVbkJlaVJhYmZtUFl1UnF6ZEticXoyd1ByMldiV2V3MWd3Vnhn?oc=5",
       "tanggal": "2026-12-09T20:17:56.000Z",
       "sumber": "Harapan Rakyat"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Foto : PKB: Agrarian Reform Law is Strong Enough to Overrule Sectoral Laws Halaman 1",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNWFNvRzZndUUxa3Y4dGFxOHBkZUpham1VdW9tVWZMMElvb21KUE1POVpoNkpXVEIxdmltTXJkRGhjRk1hUUt2Z1l6ZnphYWNYUUc2UDVOVzNCeGlja2NibmNIbFJGbTRFQnlkaTJPcU5ZN3VjU1d4M3gtUEE1N2NsX2laN0VqM0Vtd3k1YUJ6aW9oNElYaW5EdVpnVUpUWXVUdWl4XzVXOWl5aTlHRDVOWXlfR1lrcWY1dlBKbEpTUQ?oc=5",
-      "tanggal": "2026-12-09T18:23:33.000Z",
-      "sumber": "Kompas.com"
     }
   ]
 };

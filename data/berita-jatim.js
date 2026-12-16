@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita-jatim.mjs.
 window.BERITA_JATIM = {
-  "diperbarui": "2026-12-16T18:00:42.191Z",
+  "diperbarui": "2026-12-16T18:43:33.445Z",
   "metode": "Google News RSS + Google Trends (Jawa Timur) otomatis",
   "tren": [
     {
@@ -9,19 +9,19 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-16T15:20:00.000Z",
       "berita": [
         {
-          "judul": "Pertemuan Kedua: Inzaghi Tantang Ben Zekri Jelang Laga Al-Hilal Kontra Abha",
-          "url": "https://www.goal.com/id/berita/pertemuan-kedua-inzaghi-tantang-ben-zekri-jelang-laga-al-hilal-kontra-abha/blt521a664fdce9852a",
+          "judul": "Kesalahan Wasit dan Aksi Tanpa Sportivitas: \"Pengagum Ronaldo\" Picu Kontroversi lewat Gol ke Gawang Al Nassr",
+          "url": "https://www.goal.com/id/berita/kesalahan-wasit-dan-aksi-tanpa-sportivitas-pengagum-ronaldo-picu-kontroversi-lewat-gol-ke-gawang-al-nassr/blt761098a6e3a5874e",
           "sumber": "Goal.com"
         },
         {
-          "judul": "Al Hilal Diperkuat Summerville Dan Tambakti Jelang Derbi Lawan Al Nassr",
-          "url": "https://gadget.qoo10.co.id/olahraga/al-hilal-diperkuat-summerville-tambakti-jelang-derbi-al-nassr/",
-          "sumber": "gadget.qoo10.co.id"
+          "judul": "Al Fayha Vs Al Nassr: Brace Ronaldo Menangkan Timnya 4-2",
+          "url": "https://sport.detik.com/sepakbola/bola-dunia/d-8801563/al-fayha-vs-al-nassr-brace-ronaldo-menangkan-timnya-4-2",
+          "sumber": "detikSport"
         },
         {
-          "judul": "Kekhawatiran Akan Sirna? Al Hilal Menanti Kabar Gembira",
-          "url": "https://twaslnews1.twaslnews.com/9460713/",
-          "sumber": "شبكة تواصل الإخبارية"
+          "judul": "Prediksi Skor Al Fayha vs Al Nassr di Liga Arab Saudi, Misi Ronaldo Cs Kudeta Puncak Klasemen",
+          "url": "https://www.tribunnews.com/superskor/7925705/prediksi-skor-al-fayha-vs-al-nassr-di-liga-arab-saudi-misi-ronaldo-cs-kudeta-puncak-klasemen",
+          "sumber": "Tribunnews.com"
         }
       ]
     },
@@ -31,41 +31,41 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-16T15:10:00.000Z",
       "berita": [
         {
-          "judul": "PSG diperingatkan soal penyergapan 'Semir Sepatu & Piano'! Bos Sundowns Miguel Cardoso serukan perjuangan habis-habisan melawan mesin gol Prancis",
-          "url": "https://www.goal.com/id/berita/psg-diperingatkan-soal-penyergapan-semir-sepatu-and-piano-bos-sundowns-miguel-cardoso-serukan-perjuangan-habis-habisan-melawan-mesin-gol-prancis/blta8ffdaa55e2044f8",
+          "judul": "Intercontinental Cup: Luis Enrique sends PSG warning over 'surprise' finalists",
+          "url": "https://www.espn.com/soccer/story/_/id/50791035/intercontinental-cup-final-2026-psg-mamelodi-sundowns",
+          "sumber": "ESPN"
+        },
+        {
+          "judul": "Mamelodi Sundowns Chase the World Title That Has Eluded Africa",
+          "url": "https://www.beinsports.com/en-us/soccer/fifa-intercontinental-cup/articles/los-clubes-africanos-que-estuvieron-a-un-paso-de-conquistar-el-mundo-2026-12-16",
+          "sumber": "beIN SPORTS"
+        },
+        {
+          "judul": "PSG warned of 'Shoe Shine & Piano' ambush! Sundowns boss Miguel Cardoso demands total war against French scoring machine",
+          "url": "https://www.goal.com/en-ca/news/paris-saint-germain-miguel-cardoso-mamelodi-sundowns-challenge/blta8ffdaa55e2044f8",
           "sumber": "Goal.com"
-        },
-        {
-          "judul": "PSG vs Mamelodi Sundowns: Les Parisiens Bidik Kemenangan 3-0, Siap Angkat Trofi Lagi?",
-          "url": "https://sumutpos.jawapos.com/sepak-bola/2612160010/psg-vs-mamelodi-sundowns-les-parisiens-bidik-kemenangan-3-0-siap-angkat-trofi-lagi",
-          "sumber": "Sumut Pos"
-        },
-        {
-          "judul": "Cara Mudah Luis Enrique Jaga Rasa Lapar PSG",
-          "url": "https://sport.detik.com/sepakbola/bola-dunia/d-8799955/cara-mudah-luis-enrique-jaga-rasa-lapar-psg",
-          "sumber": "detikSport"
         }
       ]
     },
     {
-      "kata": "al-fayha vs al-nassr",
+      "kata": "liga saudi",
       "volume": "500+",
-      "tanggal": "2026-12-16T16:50:00.000Z",
+      "tanggal": "2026-12-16T17:00:00.000Z",
       "berita": [
         {
-          "judul": "Kesalahan Wasit dan Aksi Tanpa Sportivitas: \"Pengagum Ronaldo\" Picu Kontroversi lewat Gol ke Gawang Al Nassr",
-          "url": "https://www.goal.com/id/berita/kesalahan-wasit-dan-aksi-tanpa-sportivitas-pengagum-ronaldo-picu-kontroversi-lewat-gol-ke-gawang-al-nassr/blt761098a6e3a5874e",
+          "judul": "Cara mendapatkan tiket Al Diriyah vs Al Shabab: harga, jadwal, penjualan menit terakhir, dan lainnya",
+          "url": "https://www.goal.com/id/tiket-perjalanan/pertandingan/cara-mendapatkan-tiket-al-diriyah-vs-al-shabab-harga-jadwal-penjualan-menit-terakhir-dan-lainnya/A~blt39abe568c25e6022",
           "sumber": "Goal.com"
         },
         {
-          "judul": "Prediksi Al-Fayha vs Al-Nassr: Peluang untuk merebut posisi puncak",
-          "url": "https://www.vietnam.vn/id/nhan-dinh-al-fayha-vs-al-nassr-co-hoi-bam-duoi-ngoi-dau",
-          "sumber": "Vietnam.vn"
+          "judul": "Al Shabab Hadapi Al Diriyah Usai Catat Empat Kemenangan",
+          "url": "https://bsinews.id/al-shabab-al-diriyah-performa-liga",
+          "sumber": "bsinews.id"
         },
         {
-          "judul": "Rakan Al-Ghamdi Hindari Offside Saat Gol Al Nassr ke Gawang Al Fayha",
-          "url": "https://gadget.qoo10.co.id/olahraga/rakan-al-ghamdi-hindari-offside-gol-al-nassr-al-fayha/",
-          "sumber": "gadget.qoo10.co.id"
+          "judul": "Cara membeli tiket Al Kholood vs Al Ittihad: Harga, jadwal Liga Arab Saudi, penjualan menjelang laga, dan lainnya",
+          "url": "https://www.goal.com/id/tiket-perjalanan/pertandingan/cara-membeli-tiket-al-kholood-vs-al-ittihad-harga-jadwal-liga-arab-saudi-penjualan-menjelang-laga-dan-lainnya/A~blteff48b8f2335c457",
+          "sumber": "Goal.com"
         }
       ]
     },
@@ -75,91 +75,47 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-16T16:40:00.000Z",
       "berita": [
         {
-          "judul": "Vidéo - Coupe intercontinentale de la FIFA : Le PSG ouvre le score sur une inspiration géniale",
-          "url": "https://www.beinsports.com/fr-fr/football/championnat-du-monde-des-clubs/articles-video/coupe-intercontinentale-de-la-fifa-le-psg-ouvre-le-score-sur-une-inspiration-g%C3%A9niale-2026-12-16",
-          "sumber": "beIN SPORTS"
+          "judul": "PSG : l’ouverture du score de Ferran Torres face au Mamelodi",
+          "url": "https://www.footmercato.net/a6852300164759388098-psg-louverture-du-score-de-ferran-torres-face-au-mamelodi",
+          "sumber": "Foot Mercato"
         },
         {
-          "judul": "Le manager des Mamelodi Sundowns souhaite laisser un héritage durable.",
-          "url": "https://www.vietnam.vn/fr/hlv-cua-mamelodi-sundowns-muon-tao-nen-di-san-truyen-doi",
-          "sumber": "Vietnam.vn"
+          "judul": "VIDEO : les Parisiens soulèvent le trophée",
+          "url": "https://news.maxifoot.fr/video/les-parisiens-soulevent-le-trophee-foot-469753.htm",
+          "sumber": "Maxifoot"
         },
         {
-          "judul": "Onze de départ à Al Rayyan",
-          "url": "https://www.psg.fr/content/composition-paris-saint-germain-mamelodi-sundowns-fc-road-to-the-final-by-visit-qatar-coupe-intercontinentale-de-la-fifa-2026/",
-          "sumber": "Paris Saint-Germain"
+          "judul": "DIRECT - Finale de la Coupe Intercontinentale : PSG - Mamelodi Sundowns",
+          "url": "https://www.ici.fr/ile-de-france/paris-75/paris/direct-finale-de-la-coupe-intercontinentale-psg-mamelodi-sundowns-8618736",
+          "sumber": "ici.fr"
         }
       ]
     },
     {
-      "kata": "liga saudi",
+      "kata": "girona vs alavés",
       "volume": "200+",
-      "tanggal": "2026-12-16T17:00:00.000Z",
+      "tanggal": "2026-12-16T18:20:00.000Z",
       "berita": [
         {
-          "judul": "Cara mendapatkan tiket Al Diriyah vs Al Shabab: harga, jadwal, penjualan menit terakhir, dan lainnya",
-          "url": "https://www.goal.com/id/tiket-perjalanan/pertandingan/cara-mendapatkan-tiket-al-diriyah-vs-al-shabab-harga-jadwal-penjualan-menit-terakhir-dan-lainnya/A~blt39abe568c25e6022",
-          "sumber": "Goal.com"
+          "judul": "Alaves Tantang Girona pada Babak 32 Besar Copa del Rey 2026",
+          "url": "https://www.limapagi.id/alaves-tantang-girona-copa-del-rey",
+          "sumber": "Limapagi"
         },
         {
-          "judul": "Dua Laga Liga Arab Saudi Sajikan Persaingan Berbeda pada Januari 2027",
-          "url": "https://www.mediakompeten.co.id/jadwal-laga-liga-arab-saudi-januari-2027",
-          "sumber": "MediaKompeten"
+          "judul": "Prediksi Girona vs Alaves: Head To Head, Susunan Pemain, Tebak Skor",
+          "url": "https://www.indosport.com/sepakbola/20261216/prediksi-girona-vs-alaves-head-to-head-susunan-pemain-tebak-skor",
+          "sumber": "Indosport.com"
         },
         {
-          "judul": "Kapan pertandingan Al-Faisaly vs Al Riyadh di Liga Pro Saudi dimulai?",
-          "url": "https://twaslnews1.twaslnews.com/9670735/",
-          "sumber": "شبكة تواصل الإخبارية"
-        }
-      ]
-    },
-    {
-      "kata": "borneo fc",
-      "volume": "200+",
-      "tanggal": "2026-12-16T13:30:00.000Z",
-      "berita": [
-        {
-          "judul": "ASEAN Club Championship: Borneo Takluk 1-2 dari 10 Pemain Ratchaburi",
-          "url": "https://sport.detik.com/sepakbola/liga-indonesia/d-8801484/asean-club-championship-borneo-takluk-1-2-dari-10-pemain-ratchaburi",
-          "sumber": "detikSport"
-        },
-        {
-          "judul": "LIVE Skor Hasil Akhir Borneo FC vs Ratchaburi FC Hari Ini di Shopee Cup, Siapa Naik ke Puncak Klasemen Grup A? - Suara Merdeka",
-          "url": "https://www.suaramerdeka.com/bola/0418048303/live-skor-hasil-akhir-borneo-fc-vs-ratchaburi-fc-hari-ini-di-shopee-cup-siapa-naik-ke-puncak-klasemen-grup-a?page=3",
-          "sumber": "Suara Merdeka"
-        },
-        {
-          "judul": "Pesan Joaquin Gomez Untuk Fans: Ayo Penuhi Segiri, Bikin Jadi Neraka Buat Semua Lawan",
-          "url": "https://kaltim.tribunnews.com/superball/1178139/pesan-joaquin-gomez-untuk-fans-ayo-penuhi-segiri-bikin-jadi-neraka-buat-semua-lawan",
-          "sumber": "Tribunkaltim.co"
-        }
-      ]
-    },
-    {
-      "kata": "al shabab vs neom sc",
-      "volume": "100+",
-      "tanggal": "2026-12-16T16:10:00.000Z",
-      "berita": [
-        {
-          "judul": "Galtier warns his players ahead of Al-Shabab clash: I watched them against Al-Nassr",
-          "url": "https://www.goal.com/en-za/news/galtier-warns-his-players-ahead-of-al-shabab-clash-i-watched-them-against-al-nassr/blta73ef0732700422b",
-          "sumber": "Goal.com"
-        },
-        {
-          "judul": "Al Shabab vs Neom Preview & Prediction",
-          "url": "https://www.thestatszone.com/al-shabab-vs-neom-preview-prediction-250871",
-          "sumber": "The Stats Zone"
-        },
-        {
-          "judul": "Ghana star Thomas Partey nets maiden Al Shabab goal in win over Neom SC",
-          "url": "https://ghanasoccernet.com/ghana-star-thomas-partey-nets-maiden-al-shabab-goal-in-win-over-neom-sc",
-          "sumber": "GhanaSoccernet"
+          "judul": "Alaves Tantang Girona pada 32 Besar Copa del Rey 2026",
+          "url": "https://bsinews.id/alaves-tantang-girona-copa-del-rey-2026",
+          "sumber": "bsinews.id"
         }
       ]
     },
     {
       "kata": "mauricio pochettino",
-      "volume": "100+",
+      "volume": "200+",
       "tanggal": "2026-12-16T15:20:00.000Z",
       "berita": [
         {
@@ -176,6 +132,72 @@ window.BERITA_JATIM = {
           "judul": "Manchester United Rekrut Tyler Adjei di Era Pochettino, tetapi untuk Akademi",
           "url": "https://gadget.qoo10.co.id/berita-utama/manchester-united-rekrut-tyler-adjei-di-era-pochettino-tetapi-untuk-akademi/",
           "sumber": "gadget.qoo10.co.id"
+        }
+      ]
+    },
+    {
+      "kata": "borneo fc",
+      "volume": "200+",
+      "tanggal": "2026-12-16T13:30:00.000Z",
+      "berita": [
+        {
+          "judul": "Klasemen ASEAN Club Championship setelah Borneo Dikalahkan Ratchaburi",
+          "url": "https://www.cnnindonesia.com/olahraga/20261216214645-142-1439779/klasemen-asean-club-championship-setelah-borneo-dikalahkan-ratchaburi",
+          "sumber": "CNN Indonesia"
+        },
+        {
+          "judul": "Borneo FC Tertinggal 0-1 dari Ratchaburi di Babak Pertama",
+          "url": "https://www.detik.com/kalimantan/sepakbola/d-8801369/borneo-fc-tertinggal-0-1-dari-ratchaburi-di-babak-pertama",
+          "sumber": "detikcom"
+        },
+        {
+          "judul": "LIVE Skor Hasil Akhir Borneo FC vs Ratchaburi FC Hari Ini di Shopee Cup, Siapa Naik ke Puncak Klasemen Grup A? - Suara Merdeka",
+          "url": "https://www.suaramerdeka.com/bola/0418048303/live-skor-hasil-akhir-borneo-fc-vs-ratchaburi-fc-hari-ini-di-shopee-cup-siapa-naik-ke-puncak-klasemen-grup-a?page=3",
+          "sumber": "Suara Merdeka"
+        }
+      ]
+    },
+    {
+      "kata": "cristiano ronaldo",
+      "volume": "100+",
+      "tanggal": "2026-12-16T18:00:00.000Z",
+      "berita": [
+        {
+          "judul": "Raja Sundulan: Ronaldo Tinggal 9 Gol Lagi Menuju 1.000 Gol Bersejarah",
+          "url": "https://www.goal.com/id/berita/raja-sundulan-ronaldo-tinggal-9-gol-lagi-menuju-1-000-gol-bersejarah/blta0806eccbfec06d7",
+          "sumber": "Goal.com"
+        },
+        {
+          "judul": "Begini Aksi Motivator Cristiano Ronaldo",
+          "url": "https://sport.detik.com/sepakbola/bola-dunia/d-8800817/begini-aksi-motivator-cristiano-ronaldo",
+          "sumber": "detikSport"
+        },
+        {
+          "judul": "Ronaldo Pimpin Comeback Al Nassr di Tengah Krisis Cedera",
+          "url": "https://bsinews.id/ronaldo-comeback-krisis-cedera-al-nassr",
+          "sumber": "bsinews.id"
+        }
+      ]
+    },
+    {
+      "kata": "al shabab vs neom sc",
+      "volume": "100+",
+      "tanggal": "2026-12-16T16:10:00.000Z",
+      "berita": [
+        {
+          "judul": "Galtier warns his players ahead of Al-Shabab clash: I watched them against Al-Nassr",
+          "url": "https://www.goal.com/en-za/news/galtier-warns-his-players-ahead-of-al-shabab-clash-i-watched-them-against-al-nassr/blta73ef0732700422b",
+          "sumber": "Goal.com"
+        },
+        {
+          "judul": "Thomas Partey scores maiden Al Shabab goal in 4-2 victory over Neom SC",
+          "url": "https://sportsworldghana.com/thomas-partey-scores-maiden-al-shabab-goal-in-4-2-victory-over-neom-sc/",
+          "sumber": "SportsWorldGhana"
+        },
+        {
+          "judul": "Al-Shabab FC vs NEOM SC Odds: 1X2 (1.98 / 3.51 / 3.24), Asian Handicap & Over/Under | Saudi Pro League",
+          "url": "https://m.dongqiudi.com/en/odds/54533712",
+          "sumber": "懂球帝"
         }
       ]
     },
@@ -198,28 +220,6 @@ window.BERITA_JATIM = {
           "judul": "Al Fateh Face Al Kholood in Saudi Pro League Clash",
           "url": "https://demokratis.co.id/en/al-fateh-al-kholood-saudi-clash",
           "sumber": "Demokratis.co.id"
-        }
-      ]
-    },
-    {
-      "kata": "update ios 27.3",
-      "volume": "100+",
-      "tanggal": "2026-12-16T12:40:00.000Z",
-      "berita": [
-        {
-          "judul": "The iPhone Duo's Face ID Fix Is Welcome, But It's Not Enough for Me",
-          "url": "https://www.pcmag.com/opinions/the-iphone-duos-face-id-fix-is-welcome-but-its-not-enough-for-me",
-          "sumber": "PCMag"
-        },
-        {
-          "judul": "More than 500,000 apps and games are now optimized for iPhone Duo, Apple says",
-          "url": "https://www.theapplepost.com/2026/12/14/74890/more-than-500000-apps-and-games-are-now-optimized-for-iphone-duo-apple-says/",
-          "sumber": "The Apple Post"
-        },
-        {
-          "judul": "I just installed iOS 27.3 on my iPhone Duo — here’s what I think so far about Face Unlock, Reachability, and Auto Lock",
-          "url": "https://www.tomsguide.com/phones/iphones/i-just-installed-ios-27-3-on-my-iphone-duo-heres-what-i-think-so-far-about-face-unlock-reachability-and-auto-lock",
-          "sumber": "Tom's Guide"
         }
       ]
     }
@@ -396,6 +396,10 @@ window.BERITA_JATIM = {
         {
           "sumber": "Kuningan Mass",
           "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8wX25ndmpKZEJNTnlBWV9XcE1KSTlFdGhxTEZVNkhva3FiM3hvSXl6NDRMOUUtc050ZTFHLXFKQzJ5UTBXaGI2dmM1cGhvRG5GYjA1bGhDVlVzSHc?oc=5"
+        },
+        {
+          "sumber": "Flashscore.com",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9Pby1XcmN5R09sdHBmdndaY3BhSXUxcm1WZVNUdEo2bEJaY0Fqd2Y5ZldheG5nN2ZQejlmaGdlRFRGLVNnLTNaalpqak4tXzNRUjlsQWFFM1I?oc=5"
         }
       ],
       "dpc": [],
@@ -949,6 +953,46 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
+      "topik": "Olahraga",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "ANTARA News",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVmNBbDdDUm1WRk1zWVM5elptdWJhamJjZWtreWZDdjBEVTZuc09VYVFNR1Y3RjBydnp1U3JBbFpSaHBRSW9OVEUxZzN0MXMwSmxjT0F3VEZrcnVxa3dqS2FHZjEyVV8zQVRJaDdUaGo4aHdBS05UYTlXVWhEOVExVHJ4UHJ0d3BjaDh0NkpVOUt0N1pLbGVXaTIwY1BBZVg0akVNbHZkX1ZwNmIzek9HSWNR?oc=5"
+        },
+        {
+          "sumber": "MerahPutih",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOLXBxZzE0QXdUaHZlWlVlMGxwVENPeFFTSXBVaW9tWV9DQTlBd3VDTy1GWHdmWHF0Q3psbHg1LVVsYUxnMThsWkxJQ2ZZZjZ5TXlpUWljX1RUa2dfdXpIbG5BSlVtZEh4aWFDb1pOX2lJYjV0aUFsV1RlNVZiN1JaZTREWjFBOUI3TVlwMl9oR3FmOUphSFZkT1pB0gGYAUFVX3lxTE9qTXE4eHVobjNfWlJWNVptbVF4dkNtUy1LQXdMOFl0QlY5b3ZUOGlGOGpUelBuNlAyQzYtSVYyVVgyWGdCX1ZQNWtEZkNpcHZuQnRTbUNQWDZhYWVYLXJwT2R3MTFELUpjMzEzTFFvanJLLV9NdjB1YWxYN3RxYURtTHpkNE9iNXphSHdjY0owbjFIUHA1UUxZ?oc=5"
+        },
+        {
+          "sumber": "tangselpos.id",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOT3NISEE1dml6UmlrLVl3bmxCQk1oWG9uNGlaTHJDWXRfMjVCMHQ1NUpqcEFuTlBYV2RHTzUyZk9aLXc2SkhnVFhWRWpkaERLMDhaR3U3ekIzRjhoUmlJVFFMQmxLbDllbDRSVEVtMm9OcWxRZVVCNGZaOVZHaDc5TFFSU291UXFrc25Ed0syQnhIWHRpNXJyMWVR?oc=5"
+        },
+        {
+          "sumber": "Minanews.net",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPR1Fpekgyb2lXYUR2T3pvTFNuRDdrQ085OURDWi1rOXUyaEYyYmk2TnlrNWJ6eTFTU1Q2dk9LV1I2enlXckpXaXpxRTJQZjJRRDduemE4NUdSMmxad0dqVWdjdVlJUDBQNzhON0lycUdNVDU3QVVfZzRUemdfWEZ3ZDFPWnQ5ZEpsMlI0?oc=5"
+        },
+        {
+          "sumber": "Howl.Link",
+          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1pOWVMTlpsTWdJYW5ZdW4ycUtIbkhwaXJ6ci1YVC1oZ21LVm9qZWVZbUV6U3lIekxIWDc4?oc=5"
+        },
+        {
+          "sumber": "cwibc.co.id",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9ScTFuNC1LWGMyUGpqODM4R2MyM3J3Rk1FMUNTVUszbFRBN1A4Q0ZjamozOWcxY0FVQnpyaFpVRGRmV1o5NWprdC10NE1IZTBILUE3R3MwRkhSR01Zc3I4?oc=5"
+        },
+        {
+          "sumber": "شبكة تواصل الإخبارية",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBzWmY3N1ozVFRDc25haGZ5U1FpT2NMWnlKZlNNQjVjajQ0NnIxeUw5ZUxCMjlvRllkMUwtRXRfSzhzMnhEeXR3UWRjRzA1M3R0cmI0?oc=5"
+        }
+      ],
+      "dpc": [],
+      "judul": "Dramatis! Gol Telat Victor Dethan Bawa Persija Kalahkan Madura United 1-0",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNSUt0aUZFUEszYjYwT1NJWXFnVndWVFdCOGZFeTVGMlhDUUNTa0RZWmdtOXVzQVpsUlFGdkh6Y0dPR1AyX3RUei1VRFhYOHk2YTFmYXpQWkJSVUNJNUpDLWxrZVpzLW9Pd0wwbmphYmd2WlZIYlF0RDNwdkJ0bS1uX0Vpb19QdWhTeVNtV0tlZnVXMy1zb0ozM3RYNDBST3cyN2c?oc=5",
+      "tanggal": "2026-12-16T10:48:47.000Z",
+      "sumber": "Telusur.co.id",
+      "hot": false
+    },
+    {
       "topik": "Hukum & kriminal",
       "ringkasan": "",
       "lain": [
@@ -1114,42 +1158,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNdmYtT1FUWHhCWnlRYldvR0U5YkFObFRRS2FQNHktLTUwZWltNWxHZTBkbDdYRmVVRTNnNEs4WXl3N2JkSHpHTFN1Q3Fya0JPWTcyU1ZqTkhsZGFWSWszZ2hNUmhfd2hPOURaU0lSZ3p5OHBNUDNyYkFVT01Ic2lBRzlwSWxGc212MjV2ZTliYVJWRWY2dlVuUEljdEtiUQ?oc=5",
       "tanggal": "2026-12-11T14:08:00.000Z",
       "sumber": "Jatimnet.com",
-      "hot": false
-    },
-    {
-      "topik": "Olahraga",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "ANTARA News",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVmNBbDdDUm1WRk1zWVM5elptdWJhamJjZWtreWZDdjBEVTZuc09VYVFNR1Y3RjBydnp1U3JBbFpSaHBRSW9OVEUxZzN0MXMwSmxjT0F3VEZrcnVxa3dqS2FHZjEyVV8zQVRJaDdUaGo4aHdBS05UYTlXVWhEOVExVHJ4UHJ0d3BjaDh0NkpVOUt0N1pLbGVXaTIwY1BBZVg0akVNbHZkX1ZwNmIzek9HSWNR?oc=5"
-        },
-        {
-          "sumber": "MerahPutih",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOLXBxZzE0QXdUaHZlWlVlMGxwVENPeFFTSXBVaW9tWV9DQTlBd3VDTy1GWHdmWHF0Q3psbHg1LVVsYUxnMThsWkxJQ2ZZZjZ5TXlpUWljX1RUa2dfdXpIbG5BSlVtZEh4aWFDb1pOX2lJYjV0aUFsV1RlNVZiN1JaZTREWjFBOUI3TVlwMl9oR3FmOUphSFZkT1pB0gGYAUFVX3lxTE9qTXE4eHVobjNfWlJWNVptbVF4dkNtUy1LQXdMOFl0QlY5b3ZUOGlGOGpUelBuNlAyQzYtSVYyVVgyWGdCX1ZQNWtEZkNpcHZuQnRTbUNQWDZhYWVYLXJwT2R3MTFELUpjMzEzTFFvanJLLV9NdjB1YWxYN3RxYURtTHpkNE9iNXphSHdjY0owbjFIUHA1UUxZ?oc=5"
-        },
-        {
-          "sumber": "tangselpos.id",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOT3NISEE1dml6UmlrLVl3bmxCQk1oWG9uNGlaTHJDWXRfMjVCMHQ1NUpqcEFuTlBYV2RHTzUyZk9aLXc2SkhnVFhWRWpkaERLMDhaR3U3ekIzRjhoUmlJVFFMQmxLbDllbDRSVEVtMm9OcWxRZVVCNGZaOVZHaDc5TFFSU291UXFrc25Ed0syQnhIWHRpNXJyMWVR?oc=5"
-        },
-        {
-          "sumber": "Minanews.net",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPR1Fpekgyb2lXYUR2T3pvTFNuRDdrQ085OURDWi1rOXUyaEYyYmk2TnlrNWJ6eTFTU1Q2dk9LV1I2enlXckpXaXpxRTJQZjJRRDduemE4NUdSMmxad0dqVWdjdVlJUDBQNzhON0lycUdNVDU3QVVfZzRUemdfWEZ3ZDFPWnQ5ZEpsMlI0?oc=5"
-        },
-        {
-          "sumber": "Howl.Link",
-          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1pOWVMTlpsTWdJYW5ZdW4ycUtIbkhwaXJ6ci1YVC1oZ21LVm9qZWVZbUV6U3lIekxIWDc4?oc=5"
-        },
-        {
-          "sumber": "cwibc.co.id",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9ScTFuNC1LWGMyUGpqODM4R2MyM3J3Rk1FMUNTVUszbFRBN1A4Q0ZjamozOWcxY0FVQnpyaFpVRGRmV1o5NWprdC10NE1IZTBILUE3R3MwRkhSR01Zc3I4?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "Dramatis! Gol Telat Victor Dethan Bawa Persija Kalahkan Madura United 1-0",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNSUt0aUZFUEszYjYwT1NJWXFnVndWVFdCOGZFeTVGMlhDUUNTa0RZWmdtOXVzQVpsUlFGdkh6Y0dPR1AyX3RUei1VRFhYOHk2YTFmYXpQWkJSVUNJNUpDLWxrZVpzLW9Pd0wwbmphYmd2WlZIYlF0RDNwdkJ0bS1uX0Vpb19QdWhTeVNtV0tlZnVXMy1zb0ozM3RYNDBST3cyN2c?oc=5",
-      "tanggal": "2026-12-16T10:48:47.000Z",
-      "sumber": "Telusur.co.id",
       "hot": false
     },
     {
@@ -2468,6 +2476,54 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
+      "topik": "Olahraga",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "ANTARA News",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZUQ3cWQycThHN0tkZ0hMZUJFVXh2c0k0elhjYXQ2TEpTZWI0cU91Q0s2aV9fdzRXNVlNZnNRQUxTcEdhYVJJcW1wMjFTTnJZZGhaLUhqY1VMQ05pU2wtS1M5VnYydGhZZEEtLTNscjFNa09mdlpMV0dxNGZEdFRjSm02TmRGcm84MGZadGRiUEFaa2xDazAtV2RWTDZhNm1ZNm11M3VJZU1pQdIBrAFBVV95cUxQbGNxdmtsbzk4MDBYLXJWSGJNSFlVYUxPM2RsMTcyNVdXMkY5ZUlDWW1PRnloUnJnVnE0MDhTdWJnVXF1UWtLUWh3dzR3TTUxMC05SmxMNkx6d0tsZkhsSU9Gc3RyMURWdG1iaTRtWG5FS2ZwLTFSSjU2a1JSOEF1bkhhTXA2bTJqZExHc3ZfUVNEelVxZDlLdno5cWVVT21mUHlLMnJ4Z1duLWxr?oc=5"
+        },
+        {
+          "sumber": "BeritaSatu.com",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZUJCMlNPcGFkQzF6WTRSNzVicGlYblA1cmpwR0thWnZaNG0wTUp3eHFqc2FZQjFQYm1WLTNtNHNaVklER3NWYUNRTWw0bzhaQWxnc3lKeXdKSFJpNUNHTjhTdllMbTUyeWF2MVJnd0l1cHZhcktTOFBFRFBsS1JyUVR2Und0UldzYjhyR29iQ19ybWFZOHlfdlQ0eDE1djFocXJXYS1kMDFiZ1NIR2c?oc=5"
+        },
+        {
+          "sumber": "شبكة تواصل الإخبارية",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE03eWM4VFVpQ1hwTmRVSXBvMVRWZW9USC1lUFVLcWVxd2lGbFhCSXNPZ1pvVmlsdW1pcnRWYUlwYXBWRXpxb0RHNVYxUnlyc3NBaWpR?oc=5"
+        }
+      ],
+      "dpc": [],
+      "judul": "Persija Bertekad Lanjutkan Tren Positif saat Menjamu Madura United di Pekan 15 Liga Super - Jakarta Raya",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNRURGT2oyT1lRTE95UnQ5TzZPdWFMSThIUnZKU3J4NW9USVRqRThJbWo3QkFLOE5WTWRtR2lhdUhoWTdqQkVYTGUwSXVFY2tUZFhaeGs5UHI3VmcyOE9WaUJvUGtFM0lJMW8zd0lXRHVZcGFtVzlPUUFGTnp1QW8zdk5BTVNsLVhtZHdMSUJDRldwaHBRYzQ0LU52N3FCMjcyVjh0RWhKN09Ibmp0OTh2WlFvM1FVT2hIVTdKbVNmZEQ3TWtkbzJlNDJJanZsRHp5Y1Jnd1NDS2duLWxGQUdld9IB5gFBVV95cUxQWUMxTm5kR3lCd3hic1h5VjFKSzBHZ3RZWVIzSVNFdmM2d1o1SUdVdXM1NWY3ZWJvMl9IdFF6VVFNNE5adTZ0TVBMS3piWWtianFwdjNZQlJadE4zUERQVmNzSUlKbVd6WF96bjRHbG1FZnJUVURsT1plZW01RDhZSi0yQWhnSHR1SjBxaEJVeDZmRC1IMDZlRFQyWjcwU0FCazR4UVVnWEJzV3FoMkNwSkRySUVJQm5nQ1FVcnQyWEN5RFg0UkttNWdXSE00YVZtQnF0WFJZeGdzYXJQdFd1cXhLbUFwUQ?oc=5",
+      "tanggal": "2026-12-15T13:49:54.000Z",
+      "sumber": "Indonesiaraya.co.id",
+      "hot": false
+    },
+    {
+      "topik": "Pemerintahan",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "KlikJatim",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOXzVzVDgxeGY3d3F1eS15ZkVzSm8xZDFGa3FrSzFsc3hDY0sxdlhhX2hKVzZNMTJWNkNBMl9FNG5kTElhTEk2Sm5QbFhrWUxONjdjdVhnUVlEZElaRVpTQ3lDck0zR3dwYkxscWRHckJUV3ZyYXpONW5ZUTFsWE1Da1ZTYzYtTTg3aVR6Z3VRdEV6SElPRC1LX2IzOFB6VTRSV29lSnNJWW96TmVZbldDa254U3ZDRlR0MlZoUVo4OEhsY2FTaktkaHBkQWJMLW1LMjFjV29oemVJLXdZay1EU1RR0gHnAUFVX3lxTE9TaURkTjdZUzd4aDgzdHBkZ0trN19ya0VMSXl5UHU4MEpsSktCRW9xVXZWb2dlRDZhdHA0Q2t5Q1Y2OFBFQlhXSXJ3QndHVlVuaUcwcEpzLVN4dm5PaFgyUGNjb3JmaVhSMXBYTm9vcmdEV0luRmN1aDV2TWh2VGdvM09OLWIzcllEd1NXMVdhQ3RwZFByV21rUk1tTmpYNUpiWExodExXVllPWDBlWTE1RDJOTXg4dHA5SXR0enItdk9mWF9Sb2phTmVidkVKeE0yY3ZYT21yS1poS0xZc0hjTVJ6TVdLOA?oc=5"
+        },
+        {
+          "sumber": "Radar Bangsa",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQX3NpekF5U2hnS2V4cEl5T2hFVUdmYmc1REI0MTB0aEJmSEJqeDFsQXNkNUljN2F5WGdSSzZpQ2xOdkE4aUVibVZtS0htWUdsem4yd0VfcTdBRGoySldBSDE3ejJ5Z1pyN3JuSUN3Z0t6bVg5TWRnUG04Mzl3ZGVzRlREcFF6d0t6VEgzUVdzTVRiY25VQUMxUzZOOXptYzVpS1ctVU03YnNUVHlZNEdWNFNjbmx2OE1qOGc3NTlCR1BIX2Jxd2dYRGhIeTh0bVFO?oc=5"
+        },
+        {
+          "sumber": "Sabdanews",
+          "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxNa21jdHJhMVVNLWVnc09oUDVVUUkxa21DbV9YaEJBNFVkM1pENFIxN1VhRkR2b28wNEtfTDgyZ1RySnY2VkVWQ3gyTEhTMXIwNHdFTXBKZkw2M1l2cjFHbndsNVBkTlM4R2QtMm1iMVVHTnBjdG5sOVhZZVQzRlN6d3NuTXNna19EY3VLalRNem5nNnRUVlRlVEtmd1EzT1lWR0RSM01fVkdNbWpiMnAta3FWeWw3MkFCSGZJMlBDLW4zaWRmNmFNVVVJNm1WTmpsOC1VY1N4Q3NNWUZBUGM3aWkzUFhsQlgwUWFmVGZEeERsQWY2NFJTX2ZZUm16VDAxbGJYMUlSTmZZZlItXzZjbjBVRURzQS01Y1AxVjZqQ0drMklRckZpdlhR?oc=5"
+        }
+      ],
+      "dpc": [],
+      "judul": "Pemprov Jatim Raih Skor Kapabilitas Kelembagaan 4,44, Tertinggi Nasional Berkat Reformasi Birokrasi",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNOTVqaEs1UDN0WXNZcFJwRGNkLVZkRTNSXzhWZXZ3NUhvWGY5bVgwc1hDZFNiUnVCUU9zeGlvQVNqa1JJWFg1SEZ3Q21vVHpTNW1TMDhNenl0N0diTUsyNUV6Qk1abGRYNDZvVC0ybWFCQVctMkxyNzBNZHRkSF9oc1pFS3FTSTFFdjhvWDRVWTNrVVROdy05VF80ZHoyWE93RDAtOW5SS01IMmdydFFybS1kb0RVV0V3OEd2LWpaa2JiOUJPVmVEUDVhNE0?oc=5",
+      "tanggal": "2026-12-15T12:11:54.000Z",
+      "sumber": "KilasJatim.com",
+      "hot": false
+    },
+    {
       "topik": "Ekonomi",
       "ringkasan": "",
       "lain": [
@@ -3533,26 +3589,6 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
-      "topik": "Olahraga",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "ANTARA News",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZUQ3cWQycThHN0tkZ0hMZUJFVXh2c0k0elhjYXQ2TEpTZWI0cU91Q0s2aV9fdzRXNVlNZnNRQUxTcEdhYVJJcW1wMjFTTnJZZGhaLUhqY1VMQ05pU2wtS1M5VnYydGhZZEEtLTNscjFNa09mdlpMV0dxNGZEdFRjSm02TmRGcm84MGZadGRiUEFaa2xDazAtV2RWTDZhNm1ZNm11M3VJZU1pQdIBrAFBVV95cUxQbGNxdmtsbzk4MDBYLXJWSGJNSFlVYUxPM2RsMTcyNVdXMkY5ZUlDWW1PRnloUnJnVnE0MDhTdWJnVXF1UWtLUWh3dzR3TTUxMC05SmxMNkx6d0tsZkhsSU9Gc3RyMURWdG1iaTRtWG5FS2ZwLTFSSjU2a1JSOEF1bkhhTXA2bTJqZExHc3ZfUVNEelVxZDlLdno5cWVVT21mUHlLMnJ4Z1duLWxr?oc=5"
-        },
-        {
-          "sumber": "BeritaSatu.com",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZUJCMlNPcGFkQzF6WTRSNzVicGlYblA1cmpwR0thWnZaNG0wTUp3eHFqc2FZQjFQYm1WLTNtNHNaVklER3NWYUNRTWw0bzhaQWxnc3lKeXdKSFJpNUNHTjhTdllMbTUyeWF2MVJnd0l1cHZhcktTOFBFRFBsS1JyUVR2Und0UldzYjhyR29iQ19ybWFZOHlfdlQ0eDE1djFocXJXYS1kMDFiZ1NIR2c?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "Persija Bertekad Lanjutkan Tren Positif saat Menjamu Madura United di Pekan 15 Liga Super - Jakarta Raya",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNRURGT2oyT1lRTE95UnQ5TzZPdWFMSThIUnZKU3J4NW9USVRqRThJbWo3QkFLOE5WTWRtR2lhdUhoWTdqQkVYTGUwSXVFY2tUZFhaeGs5UHI3VmcyOE9WaUJvUGtFM0lJMW8zd0lXRHVZcGFtVzlPUUFGTnp1QW8zdk5BTVNsLVhtZHdMSUJDRldwaHBRYzQ0LU52N3FCMjcyVjh0RWhKN09Ibmp0OTh2WlFvM1FVT2hIVTdKbVNmZEQ3TWtkbzJlNDJJanZsRHp5Y1Jnd1NDS2duLWxGQUdld9IB5gFBVV95cUxQWUMxTm5kR3lCd3hic1h5VjFKSzBHZ3RZWVIzSVNFdmM2d1o1SUdVdXM1NWY3ZWJvMl9IdFF6VVFNNE5adTZ0TVBMS3piWWtianFwdjNZQlJadE4zUERQVmNzSUlKbVd6WF96bjRHbG1FZnJUVURsT1plZW01RDhZSi0yQWhnSHR1SjBxaEJVeDZmRC1IMDZlRFQyWjcwU0FCazR4UVVnWEJzV3FoMkNwSkRySUVJQm5nQ1FVcnQyWEN5RFg0UkttNWdXSE00YVZtQnF0WFJZeGdzYXJQdFd1cXhLbUFwUQ?oc=5",
-      "tanggal": "2026-12-15T13:49:54.000Z",
-      "sumber": "Indonesiaraya.co.id",
-      "hot": false
-    },
-    {
       "topik": "Ekonomi",
       "ringkasan": "",
       "lain": [
@@ -3663,26 +3699,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMnpzOVc5eW5aa2NQVFV3SGJMcGVFSkNuX0hWOVN2RUlPeGFUQ0FxZXAtRUJFdXZzWFdIeWZyTy0yRmFnWWR1RUdPQ1pQLUQwQ0NObnhwekttWjMyTURidUFScV9Db3dZekU0T2hlZ24wY3NJMUY0VHJZUlFPdi1EcVRic2VVZ0ZtYml0ZDVvUDVpQmtnZlljbmREZ0RabEN2UU5neDNnak1PcGtyYzFxRy1lMjJfeHFma2fSAb8BQVVfeXFMTlVrMmpMeXZtek1WRksxUmJ6eWVyMDVhd0FOazkzYzNOODA0SlpiT3VBR1JvSGpVVlVjS1lnbzZxeDVQWC1rckpISEMtWFZPc3pMZnRkdmxtS0pUVjhlcnFFUUtyZmtlTkk3TkNPZkQzdk1EY20tR2JqcUR0MXFPZThOOC1nTV8zS0h1SnBzc0oxSFcyYkJtbXR2OXluTm81VlNSZEhJUF9rQ1BhUDBZV0lKMnNNZXVmdGtuR2RHMk0?oc=5",
       "tanggal": "2026-12-15T12:26:42.000Z",
       "sumber": "detikcom",
-      "hot": false
-    },
-    {
-      "topik": "Pemerintahan",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "KlikJatim",
-          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOXzVzVDgxeGY3d3F1eS15ZkVzSm8xZDFGa3FrSzFsc3hDY0sxdlhhX2hKVzZNMTJWNkNBMl9FNG5kTElhTEk2Sm5QbFhrWUxONjdjdVhnUVlEZElaRVpTQ3lDck0zR3dwYkxscWRHckJUV3ZyYXpONW5ZUTFsWE1Da1ZTYzYtTTg3aVR6Z3VRdEV6SElPRC1LX2IzOFB6VTRSV29lSnNJWW96TmVZbldDa254U3ZDRlR0MlZoUVo4OEhsY2FTaktkaHBkQWJMLW1LMjFjV29oemVJLXdZay1EU1RR0gHnAUFVX3lxTE9TaURkTjdZUzd4aDgzdHBkZ0trN19ya0VMSXl5UHU4MEpsSktCRW9xVXZWb2dlRDZhdHA0Q2t5Q1Y2OFBFQlhXSXJ3QndHVlVuaUcwcEpzLVN4dm5PaFgyUGNjb3JmaVhSMXBYTm9vcmdEV0luRmN1aDV2TWh2VGdvM09OLWIzcllEd1NXMVdhQ3RwZFByV21rUk1tTmpYNUpiWExodExXVllPWDBlWTE1RDJOTXg4dHA5SXR0enItdk9mWF9Sb2phTmVidkVKeE0yY3ZYT21yS1poS0xZc0hjTVJ6TVdLOA?oc=5"
-        },
-        {
-          "sumber": "Radar Bangsa",
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQX3NpekF5U2hnS2V4cEl5T2hFVUdmYmc1REI0MTB0aEJmSEJqeDFsQXNkNUljN2F5WGdSSzZpQ2xOdkE4aUVibVZtS0htWUdsem4yd0VfcTdBRGoySldBSDE3ejJ5Z1pyN3JuSUN3Z0t6bVg5TWRnUG04Mzl3ZGVzRlREcFF6d0t6VEgzUVdzTVRiY25VQUMxUzZOOXptYzVpS1ctVU03YnNUVHlZNEdWNFNjbmx2OE1qOGc3NTlCR1BIX2Jxd2dYRGhIeTh0bVFO?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "Pemprov Jatim Raih Skor Kapabilitas Kelembagaan 4,44, Tertinggi Nasional Berkat Reformasi Birokrasi",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNOTVqaEs1UDN0WXNZcFJwRGNkLVZkRTNSXzhWZXZ3NUhvWGY5bVgwc1hDZFNiUnVCUU9zeGlvQVNqa1JJWFg1SEZ3Q21vVHpTNW1TMDhNenl0N0diTUsyNUV6Qk1abGRYNDZvVC0ybWFCQVctMkxyNzBNZHRkSF9oc1pFS3FTSTFFdjhvWDRVWTNrVVROdy05VF80ZHoyWE93RDAtOW5SS01IMmdydFFybS1kb0RVV0V3OEd2LWpaa2JiOUJPVmVEUDVhNE0?oc=5",
-      "tanggal": "2026-12-15T12:11:54.000Z",
-      "sumber": "KilasJatim.com",
       "hot": false
     },
     {
