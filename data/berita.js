@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-16T12:42:27.591Z",
+  "diperbarui": "2026-12-16T13:48:31.582Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
@@ -120,6 +120,17 @@ window.BERITA = {
     },
     {
       "cakupan": "Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Nur Faizin Tolak Tarif Suramadu dan Usulkan Penguatan Keamanan Jembatan - Indonesians.id",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMjJkYjJpQmFHX2pEaWRxbmZ4Rlo3WTRxeFJ1cS12OWpfVEFHb21fTUt0QklVM0pjdV8ySm9jWE1MYlludjl6Z0J4blpwTUE0MHlNN1VINVRJckVRSHRubTlXV3F1LXRQX0xCb2haNmNvM2lTank1R2VjZWVseWw1QjJQalVpZEw0ZWdXckRNNExPUTZFNmRjLXB4Vm42dFNEam1aaThJQnAtd2VRV3kxMlQyYU9NcmxL0gG-AUFVX3lxTFAtOE9zTGNfS0VNYlI2UzNweDU2NjlCa2tjb2NqY3c0cnJLbk16dlNMU2VONnp3VjQyUTZ2aUJSTlU3N1kybWlrVlVnTURVOHBHWHZnWi04VDFQd01rb1F0M2JLRHBqZ1lnWW1vZTRnUjA0ekpfNVp1cUdDeDBMMU15ajBVT3g2Ym91TzRtaHVXdzdYeV9PMTV4U2FDX3BlbHlxb19DOXZVbm4xbTkwNFpsaWlVYnE1Rk1NelRmRlE?oc=5",
+      "tanggal": "2026-12-16T06:36:01.000Z",
+      "sumber": "Indonesians.id"
+    },
+    {
+      "cakupan": "Jatim",
       "topik": "Ekonomi",
       "ringkasan": "",
       "lain": [],
@@ -166,7 +177,12 @@ window.BERITA = {
       "cakupan": "Jatim",
       "topik": "Legislasi",
       "ringkasan": "",
-      "lain": [],
+      "lain": [
+        {
+          "sumber": "beritajatim.com",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVk9mRTRzdmt0d1ZpOG5mZmFjdDJKbWhPNHlXeUJQczFZcmJ5NmNFOG5hS3lmdFowQmJLdTBoelh2bFJ3Vl92TUV1N2lWWGZ6bkE2MlVuclplZ2NDVG9YS09jYW5hbVhEbFBnV1hJTF9BMWNfYkRneEc3bDJHcW5DaUs4NmpmY3psQndRTzBzWXdacjlIc3ZpLXp4Um1VZnRZcGc3RA?oc=5"
+        }
+      ],
       "dpc": [
         "mgt"
       ],
@@ -1971,6 +1987,20 @@ window.BERITA = {
       "sumber": "Lentera.co"
     },
     {
+      "cakupan": "Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [
+        "blt-k",
+        "blt"
+      ],
+      "judul": "Masjid Rp15 Miliar Jadi Prioritas 2027, PKB Ingatkan Jalan Rusak di Blitar",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5wcVBrcG9RTEdHdl9OQWJVWjAwU2dZdUE4dEtreURqS2tzOTk5MWdjQzhfQVl4Qnd3NkJnNzJ5U0xKSkhSUlRFMzA0RzZsV0ljaXh5WUZuMzUwUlBndF85eXhya3VjdmtsUlg5bFk3a3pMdw?oc=5",
+      "tanggal": "2026-12-11T14:58:00.000Z",
+      "sumber": "Bacaini.id"
+    },
+    {
       "cakupan": "Luar Jatim",
       "topik": "Politik",
       "ringkasan": "",
@@ -2672,6 +2702,10 @@ window.BERITA = {
         {
           "sumber": "tvbangsa.id",
           "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNcTgxWl9KU2ZVWVFCZXlOQ0I3UnhaemZ0bG5wcEU2UHlSLVlvUzVrRWJScmw2Znp2MmstZ0ZsbjB2X1ZHRnB6NGdDdHFFR3UtOGxGRHhpb1RWc3p4RVNwQ3Nxb2VLZmExVklUd1ltNklaUkN2WF9nQjZhU0E4VDVPNE1yYmxuS0VnR0xFQVg3UHJxTWtRYzFvMHp5QkVOTXRVZFVjSkhvTEtCcEtGVEhqUW5lOUg0dE0?oc=5"
+        },
+        {
+          "sumber": "SINDOnews Nasional",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQdElrbEdsTGFKUzluU3FfdktybkNEcVNmM2luVVMzdk1FWkVfajBZZjlnbGNfSlRaYjVacUFpWUljd2phRFdmNWhUNWduSE56cExtUWRzamJEby01QTQxTjQ1UjVGNUV6RHZ5Uld3TUsxQVNoN0tQNUVoTkloRmFBZ0NGb0h4Q2JWSUM4SUNHWWo4dW8ycnFqQ0dlTXVid0Y3WHFuLVJSTjFOQW1YR2pWYkhiU3RsTjJ0ajVGWVVPR1czVDV0MTdnTXQtTVhLd9IB0wFBVV95cUxNS04zYk5xOTFTTTA2RmhaRVN4VjFzUG5EbnowSHVZX3dJemg5eUtSOEg3ZUhzUTRsUFdHUU5WcXQ4SUh4b3d4U09lU3M0M2pWdW5yNmpiZEMtZUkweU1iSC03MWE0VFh2TGRkMTgzOUFaV3N0U2JNVXdraEYyNi1yT00yUE9FTzVmNWR2akx5eGhObDVTSnZmdlNORmVyOTZWbG5LWEpNbnMzenlrdE1ybzE4Tlh6TUVpQnprS25TZDVfTHZDeVFHREZ3OWNON0F3M2lV?oc=5"
         }
       ],
       "dpc": [],
@@ -2734,17 +2768,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQZ2dMbkxhLWxtMGlnY0M1MGhEU2FqOVpuLUwzUVRic3kyVVVzREVQTjVlenAteWd4SWZpQXlaT29rckI2Qkh3bWZDSmJRXzRkaDFfemtmM0VoYy1LZV80UlBfdDdfc3YwYTNZTmZiU3BmVWNuSWI4aC0wUjlLejVHSUZ4d2NlT2J1VVp4VEtGR0dHU3FBZVBtSHEyZHBBUEtjUFlVdjU3R3VwaWVTaW9kLVczQnNucVFJck05b3RKUkZzWmJkOGJZbzR6RTJnbmVncXfSAdcBQVVfeXFMTVRjeEUzS2cxMDQ0ZGhWb3kzR3FvejhkNGFxejBQbHZyWjNXeHVCM1NoaFZ0WUZZa29tYTlIQUIzQWVSNTl1RnhBaTNsUEpaV3lqMkIzTHVwY2Y4N25BdVhNcXhaeXdrc2c4d1FwTHQ0aVlLcW1GTzNqTld6RDFNbXZuRTUteWFTYmtCcWlqa054QlVzM182QTA4SnIzekphaVpGUndGVGdYMGdydS16SF9PU3Q3QnhRTXlwWXEycHJOUnNJb29Ia2Z3NU9uSjVZZWd1SEJwZ28?oc=5",
       "tanggal": "2026-12-09T15:58:47.000Z",
       "sumber": "SuaraGlobal.id"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Kemanusiaan",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Ogah Ada Peluru Menembus Badan, PKB Dirikan Posko Agraria Rakyat",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNWDVRZF9aaENEMjRBTmRzSk9aTVprRURsVUgtb1czNzRNcVYtU3VXaVVFZTFOTUpsTm9hT2tDRi14MUtETktfSWF5bjR4WTJ6cFRtRjR1bnVOcy1yZjZHUmZDRTF6WTJyaVZfbFJDNzlXdVNhNE5YVGFhOTU1Zm90YnhTWmdIdHZnVnA2Ylc0dVc2ZzE4d1JqamV1djA2QlhBY3fSAaABQVVfeXFMT055RGFHQVhhUUpEdFJzbkgzelc3WXEweHdBZVJzbmhnZVlJWW5XV3lTdTNpZFJyRktBdzRXS1ZyMC1URDk3RXpZZ0hkSVJ5X01JbTRhR2kxX2JpS0tqRzBxSk1HbGhqbGVGMEVvQVIyMXoyWHJPdTc3UGlRMUE1OFpHSDB3eXRGMlBfQVBwTW1EblE4dThPWjU4S0NQcFVBSg?oc=5",
-      "tanggal": "2026-12-09T13:05:06.000Z",
-      "sumber": "MerahPutih"
     }
   ]
 };
