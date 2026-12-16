@@ -1,13 +1,18 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-16T16:29:40.477Z",
+  "diperbarui": "2026-12-16T17:14:40.649Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
       "cakupan": "Jatim",
       "topik": "Politik",
       "ringkasan": "",
-      "lain": [],
+      "lain": [
+        {
+          "sumber": "jurnal9.tv",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPZGVQbnVWc1VLTThDODdpb1pYSEFPMzktdHh5QWNxaFhTVW5xV1hLcWNINWg2aTVDTHM1eXJXMmtFSVpsR3U1ZFdpWFFIaGhRTWRJVEhyVF9QMGFHOTVWZEF6bDd5ZzVlRFRjc0otc0Jmc2RiS1hZc2Z6MzRCV2N4UUw1a1pId3pnanNzOEhvSWFjazBlTndPUDkyeHFQQ2dzZjVYV19zckxZTFFJY0tQQWkwMW41X0N6cDZ3QWRBNE1TdmpldXVCVVBCSnI?oc=5"
+        }
+      ],
       "dpc": [],
       "judul": "Gus Halim Layak Diperhitungkan Jadi Kandidat Gubernur Jawa Timur",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPckQtVGIyYlhKbkNaZ2ZnMDNXNkM3a1F2Skt1cHQydUlXbnhXeVZ5alk1ODA3YkdtdVpMYVVEQThma3dzOHhHREd0LXV5ZVZUNVFGdk9YXzhVME0zNUZUM24yZDE5aFFuZUd1THN0TVVzdTBiZXNBRllZYXoxQjAtV0RtUnRUNXZIUkJHQ2k4UThEaGpmekVQblRrZE51cWU4QUVZRU9B?oc=5",

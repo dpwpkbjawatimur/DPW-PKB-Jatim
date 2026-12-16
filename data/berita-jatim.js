@@ -1,11 +1,11 @@
 // Ditulis otomatis oleh scripts/update-berita-jatim.mjs.
 window.BERITA_JATIM = {
-  "diperbarui": "2026-12-16T16:29:53.261Z",
+  "diperbarui": "2026-12-16T17:14:51.906Z",
   "metode": "Google News RSS + Google Trends (Jawa Timur) otomatis",
   "tren": [
     {
       "kata": "al feiha vs al-nassr",
-      "volume": "2000+",
+      "volume": "5000+",
       "tanggal": "2026-12-16T15:20:00.000Z",
       "berita": [
         {
@@ -36,14 +36,58 @@ window.BERITA_JATIM = {
           "sumber": "Goal.com"
         },
         {
-          "judul": "PSG vs Mamelodi Sundowns: Les Parisiens Bidik Kemenangan 3-0, Siap Angkat Trofi Lagi?",
-          "url": "https://sumutpos.jawapos.com/sepak-bola/2612160010/psg-vs-mamelodi-sundowns-les-parisiens-bidik-kemenangan-3-0-siap-angkat-trofi-lagi",
-          "sumber": "Sumut Pos"
+          "judul": "PSG Hadapi Mamelodi Sundowns di Final Intercontinental Cup 2026",
+          "url": "https://tirto.id/psg-hadapi-mamelodi-sundowns-di-final-intercontinental-cup-2026-ieQ8",
+          "sumber": "Tirto.id"
         },
         {
           "judul": "Cara Mudah Luis Enrique Jaga Rasa Lapar PSG",
           "url": "https://sport.detik.com/sepakbola/bola-dunia/d-8799955/cara-mudah-luis-enrique-jaga-rasa-lapar-psg",
           "sumber": "detikSport"
+        }
+      ]
+    },
+    {
+      "kata": "liga saudi",
+      "volume": "200+",
+      "tanggal": "2026-12-16T17:00:00.000Z",
+      "berita": [
+        {
+          "judul": "Kapan pertandingan Al-Faisaly vs Al Riyadh di Liga Pro Saudi dimulai?",
+          "url": "https://twaslnews1.twaslnews.com/9670735/",
+          "sumber": "شبكة تواصل الإخبارية"
+        },
+        {
+          "judul": "Al Diriyah Hadapi Al Shabab di Liga Arab Saudi 2027",
+          "url": "https://bsinews.id/al-diriyah-hadapi-al-shabab",
+          "sumber": "bsinews.id"
+        },
+        {
+          "judul": "Cara membeli tiket Al Kholood vs Al Ittihad: Harga, jadwal Liga Arab Saudi, penjualan menjelang laga, dan lainnya",
+          "url": "https://www.goal.com/id/tiket-perjalanan/pertandingan/cara-membeli-tiket-al-kholood-vs-al-ittihad-harga-jadwal-liga-arab-saudi-penjualan-menjelang-laga-dan-lainnya/A~blteff48b8f2335c457",
+          "sumber": "Goal.com"
+        }
+      ]
+    },
+    {
+      "kata": "psg",
+      "volume": "200+",
+      "tanggal": "2026-12-16T16:40:00.000Z",
+      "berita": [
+        {
+          "judul": "PSG - Mamelodi Sundowns : une grande première dans l'histoire va être inaugurée lors de la finale",
+          "url": "https://www.onzemondial.com/coupe-du-monde/psg-mamelodi-sundowns-une-grande-premiere-dans-lhistoire-va-etre-inauguree-lors-de-la-finale-1015564",
+          "sumber": "Onze Mondial"
+        },
+        {
+          "judul": "Onze de départ à Al Rayyan",
+          "url": "https://www.psg.fr/content/composition-paris-saint-germain-mamelodi-sundowns-fc-road-to-the-final-by-visit-qatar-coupe-intercontinentale-de-la-fifa-2026/",
+          "sumber": "Paris Saint-Germain"
+        },
+        {
+          "judul": "Une finale de Coupe intercontinentale PSG-Mamelodi Sundowns jouée dans un stade peu rempli ?",
+          "url": "https://www.lequipe.fr/Football/Actualites/Une-finale-de-coupe-intercontinentale/1751035",
+          "sumber": "L'Équipe"
         }
       ]
     },
@@ -70,90 +114,46 @@ window.BERITA_JATIM = {
       ]
     },
     {
-      "kata": "persib vs jdt",
-      "volume": "200+",
-      "tanggal": "2026-12-16T11:50:00.000Z",
+      "kata": "al-fayha vs al-nassr",
+      "volume": "100+",
+      "tanggal": "2026-12-16T16:50:00.000Z",
       "berita": [
         {
-          "judul": "JDT Ungkap Alasan Turunkan Tim Kedua Lawan Persib",
-          "url": "https://www.detik.com/jabar/sepakbola/d-8801381/jdt-ungkap-alasan-turunkan-tim-kedua-lawan-persib",
-          "sumber": "detikcom"
+          "judul": "Klasemen Liga Arab Saudi: 3 Tim Punya Poin Identik, Al Nassr dan Al Hilal Belum Beraksi",
+          "url": "https://www.tribunnews.com/superskor/7925493/klasemen-liga-arab-saudi-3-tim-punya-poin-identik-al-nassr-dan-al-hilal-belum-beraksi",
+          "sumber": "Tribunnews.com"
         },
         {
-          "judul": "Pelatih Persib Bandingkan Liga Malaysia dan Liga Indonesia Jelang Laga Kontra JDT",
-          "url": "https://bola.kompas.com/read/2026/12/16/17222348/pelatih-persib-bandingkan-liga-malaysia-dan-liga-indonesia-jelang-laga-kontra",
-          "sumber": "Kompas.com"
+          "judul": "Skor Al-Fayha vs Al-Nassr 0-1, Mohamed Simakan Cetak Gol Menit ke-8",
+          "url": "https://www.mediafakta.id/skor-al-fayha-vs-al-nassr-0-1-mohamed-simakan-cetak-gol-menit-ke-8/",
+          "sumber": "Media Fakta"
         },
         {
-          "judul": "Igor Tolic pastikan seluruh pemain Persib siap hadapi JDT",
-          "url": "https://www.antaranews.com/berita/5923721/igor-tolic-pastikan-seluruh-pemain-persib-siap-hadapi-jdt",
-          "sumber": "ANTARA News"
+          "judul": "Usai Kebangkitan di Derbi, Al Nassr Dapat Suntikan Kekuatan Baru Jelang Hadapi Al Fayha",
+          "url": "https://twaslnews1.twaslnews.com/9467884/",
+          "sumber": "شبكة تواصل الإخبارية"
         }
       ]
     },
     {
-      "kata": "avengers secret wars",
-      "volume": "200+",
-      "tanggal": "2026-12-16T10:50:00.000Z",
+      "kata": "mauricio pochettino",
+      "volume": "100+",
+      "tanggal": "2026-12-16T15:20:00.000Z",
       "berita": [
         {
-          "judul": "Kevin Feige Konfirmasi 'Avengers: Secret Wars' Sudah Mulai Syuting Beberapa Adegan Sebelum Produksi Penuh Tahun 2027",
-          "url": "https://hypebeast.com/id/2026/12/kevin-feige-confirms-avengers-secret-wars-already-filmed-scenes-ahead-of-2027-production-start",
-          "sumber": "Hypebeast"
+          "judul": "Manchester United umumkan rekrutan pertama era Mauricio Pochettino, datangkan striker untuk memperkuat perjuangan menghindari degradasi",
+          "url": "https://www.goal.com/id/berita/manchester-united-umumkan-rekrutan-pertama-era-mauricio-pochettino-datangkan-striker-untuk-memperkuat-perjuangan-menghindari-degradasi/bltf9a7da3e831f5c2d",
+          "sumber": "Goal.com"
         },
         {
-          "judul": "Sutradara Avengers: Secret Wars Tegaskan Tak Akan Ubah Cerita Meski Doomsday Tuai Kritik Penonton!",
-          "url": "https://portalmadura.com/sutradara-avengers-secret-wars-tegaskan-tak-akan-ubah-cerita-meski-doomsday-tuai-kritik-penonton-349313/",
-          "sumber": "PortalMadura.com"
+          "judul": "Manchester United Amankan Wonderkid 16 Tahun, Tyler Adjei Resmi Merapat!",
+          "url": "https://www.medcom.id/olahraga/liga-inggris/zNAdP7wK-manchester-united-amankan-wonderkid-16-tahun-tyler-adjei-resmi-merapat",
+          "sumber": "Medcom.id"
         },
         {
-          "judul": "Avengers: Secret Wars Tentang Apa?",
-          "url": "https://entertainment.kompas.com/read/2026/12/16/190916966/avengers-secret-wars-tentang-apa",
-          "sumber": "Kompas.com"
-        }
-      ]
-    },
-    {
-      "kata": "hasil liga 1",
-      "volume": "200+",
-      "tanggal": "2026-12-16T10:50:00.000Z",
-      "berita": [
-        {
-          "judul": "Klasemen Super League: Dewa United di posisi puncak",
-          "url": "https://jogja.antaranews.com/berita/875705/klasemen-super-league-dewa-united-di-posisi-puncak",
-          "sumber": "ANTARA News Yogyakarta"
-        },
-        {
-          "judul": "Dewa United Puncaki Klasemen Super League Usai Menang 6-0",
-          "url": "https://borneonews.co.id/berita/10006183-dewa-united-puncaki-klasemen-super-league-usai-menang-6-0",
-          "sumber": "borneonews"
-        },
-        {
-          "judul": "Hasil Garudayaksa Vs Dewa United 0-6: Banten Warriors Pesta Gol dan Naik ke Puncak",
-          "url": "https://bola.kompas.com/read/2026/12/13/21121148/hasil-garudayaksa-vs-dewa-united-0-6-banten-warriors-pesta-gol-dan-naik-ke?page=all",
-          "sumber": "Kompas.com"
-        }
-      ]
-    },
-    {
-      "kata": "pertandingan liga 1",
-      "volume": "200+",
-      "tanggal": "2026-12-16T10:30:00.000Z",
-      "berita": [
-        {
-          "judul": "Persib Bandung Menang Telak hadapi PSS Sleman 4-2",
-          "url": "https://tribratanews.polri.go.id/article/persib-bandung-menang-telak-hadapi-pss-sleman-4-2",
-          "sumber": "Tribratanews"
-        },
-        {
-          "judul": "Persib rotasi pemain untuk tetap bugar hadapi jadwal ekstrem",
-          "url": "https://sulteng.antaranews.com/berita/404663/persib-rotasi-pemain-untuk-tetap-bugar-hadapi-jadwal-ekstrem",
-          "sumber": "ANTARA News Sumbar"
-        },
-        {
-          "judul": "Igor Tolic Akui Permainan Persib Sempat Merosot saat Kalahkan PSS",
-          "url": "https://www.cnnindonesia.com/olahraga/20261215100910-142-1438944/igor-tolic-akui-permainan-persib-sempat-merosot-saat-kalahkan-pss",
-          "sumber": "CNN Indonesia"
+          "judul": "Romano: Manchester United Rekrut Ajayi Setelah Pemain Tinggalkan Reading",
+          "url": "https://m.dongqiudi.com/id/article/100091837",
+          "sumber": "懂球帝"
         }
       ]
     },
@@ -185,19 +185,19 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-16T12:40:00.000Z",
       "berita": [
         {
-          "judul": "There are now over 500,000 native iPhone Duo apps",
-          "url": "https://appleinsider.com/articles/26/12/14/there-are-now-over-500000-native-iphone-duo-apps",
-          "sumber": "AppleInsider"
+          "judul": "The iPhone Duo's Face ID Fix Is Welcome, But It's Not Enough for Me",
+          "url": "https://www.pcmag.com/opinions/the-iphone-duos-face-id-fix-is-welcome-but-its-not-enough-for-me",
+          "sumber": "PCMag"
+        },
+        {
+          "judul": "More than 500,000 apps and games are now optimized for iPhone Duo, Apple says",
+          "url": "https://www.theapplepost.com/2026/12/14/74890/more-than-500000-apps-and-games-are-now-optimized-for-iphone-duo-apple-says/",
+          "sumber": "The Apple Post"
         },
         {
           "judul": "I just installed iOS 27.3 on my iPhone Duo — here’s what I think so far about Face Unlock, Reachability, and Auto Lock",
           "url": "https://www.tomsguide.com/phones/iphones/i-just-installed-ios-27-3-on-my-iphone-duo-heres-what-i-think-so-far-about-face-unlock-reachability-and-auto-lock",
           "sumber": "Tom's Guide"
-        },
-        {
-          "judul": "There are now more than half a million iPhone Duo-ready apps",
-          "url": "https://9to5mac.com/2026/12/14/there-are-now-more-than-half-a-million-iphone-duo-ready-apps/",
-          "sumber": "9to5Mac"
         }
       ]
     },
@@ -207,9 +207,9 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-16T12:20:00.000Z",
       "berita": [
         {
-          "judul": "Why Is the Avengers: Doomsday Post-Credits Scene Only Available in Infinity Vision Screenings?",
-          "url": "https://en.tempo.co/read/2125774/why-is-the-avengers-doomsday-post-credits-scene-only-available-in-infinity-vision-screenings",
-          "sumber": "Tempo.co English"
+          "judul": "‘Avengers: Doomsday’ Has A Post-Credits Scene Only In ‘Infinity Vision’",
+          "url": "https://www.forbes.com/sites/paultassi/2026/12/16/avengers-doomsday-has-a-post-credits-scene-only-in-infinity-vision/",
+          "sumber": "Forbes"
         },
         {
           "judul": "Avengers: Doomsday Post-Credits Scene Is Exclusive To Certain Theaters",
@@ -217,9 +217,9 @@ window.BERITA_JATIM = {
           "sumber": "Kotaku"
         },
         {
-          "judul": "Why ‘Avengers: Doomsday’ Isn’t Playing in IMAX in the U.S. & How ‘Dune: Part Three’ Secured the Screens",
-          "url": "https://www.yahoo.com/entertainment/movies/articles/why-avengers-doomsday-isn-t-152551930.html",
-          "sumber": "Yahoo"
+          "judul": "\"DLCs for movies\": Netizens react as Disney's attempt to promote Infinity Vision fuels debate",
+          "url": "https://www.soapcentral.com/entertainment/dlcs-movies-netizens-react-disney-s-attempt-promote-infinity-vision-fuels-debate",
+          "sumber": "Soap Central"
         }
       ]
     }
@@ -4539,19 +4539,22 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
-      "topik": "Pemerintahan",
+      "topik": "Umum",
       "ringkasan": "",
       "lain": [
         {
-          "sumber": "Antara News jatim",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQcmIyMUJJZG9DUUFibmNmUlJtM3Y4czBtLTMzWml0aVV4cmttRGIwaS1nQ1hxbEtOel9CSS1VZUFhUGVuWmdqdTVIbll2VzJ2empXbkZzQW41dTBhTExLTG80TUxPQ2lOeGRsX1o4dmdsQXcwa0ZNQWtPX3MxZWdQenItalZ5ZUZ1dmNucjNIR2d4aW1HMG53LXJFQU5MNTNvTFFz0gGoAUFVX3lxTFB0bllhYkI0OVRQQkxCN3JxYUw2eUUzUnRJWVBrdzJKZEFMUkZuYTJTdzUxaXgyV1VBcGRhV3dXbm9QTFJEbnlNM2Zuei1TNW0wNVFWaFk2dE5vbHVPa0ZDeDMzNjUwTUdmdHpLWDVfbGIwck1IVWMyOXRWSEh4VnpDZ2E0RXJYYzczRzYybVJMbXRHMmFRUERfSzVEb01ZNlNPTXRFRGNySw?oc=5"
+          "sumber": "TIMES Jatim",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdy01Mzh5MTZ3clNyYkRWYlA4NG9VeUVMMnNlRGVycm8yZ1d4MmRXR2RlcHc5SlZvVTJsbW8xSUtxS2FOQ193TU91MnhLYXgtaEZKQ3paQVpVVEs5djJYMzFUbU5xenhYY3V0RTh5VGJmMlBhdW00S25WNkxZUWFJd0ZRdFBSdUN2cGt1bUpHR1NOSUdpdGZpSzNVZmp5MEJ2dmlKdWo1cjZSV19OaDViMVdKckpKUXlsb0Rv?oc=5"
         }
       ],
-      "dpc": [],
-      "judul": "DPRD dan Pemprov Jatim Setujui Dua Raperda Hilirisasi Peternakan dan Produk Halal",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNS1Q3NllQMGVVZU5WS3M3Rzdrdnl6bU1KS0FwbG5mY3JIZmR5T2ZNR3NhVFIxUTZoSHFRMlNqTDdzX2hibEtkeEt3VFBDZzBUejJqU21OZDlSU3FNMnJVNjhROUR0eVkzM3dlSk1peEpTbzl2ajZ1Q21rMVZnYm8yVU5sMkcyZEJOWU1fWGQ0X1NWVnoyVVBielAzcHlBaXg3SGRZS1Bhc2N6QkJyS0E0cFN0TUhyUVJScTMxSw?oc=5",
-      "tanggal": "2026-12-16T15:12:56.000Z",
-      "sumber": "Dinas Komunikasi dan Informatika Provinsi Jawa Timur",
+      "dpc": [
+        "mlg-k",
+        "mlg"
+      ],
+      "judul": "Heboh Karwayan Startup di Malang Pasang Spycam dalam Kamar Mandi Kantor",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPa2x4eGJRY0pLVmlQVGw1SEdxLVhqZHFVdDZ5elVTX0g5SG9ZV3hXNlNoRVZMUUVGQ3NxMzlWNlQ5VWlMeWlWRWIwd0pzSzJ5Ul8xb1R2VlhqeXZISTNXblVIenlRMW84dm1ZaG9aMi1XaXFIVHZzVjFZWkpLbHJVdFFmU2dfazdmWm9RN3NzTXRfdDZTMTkxUW1qZ1F5NEN3X0FuM19KcVFfQXRURlZ6bNIBtgFBVV95cUxOeENSSTRLaU9pWFRMZkNqaWQ1aHBvcEkzTkFIMlk3SUNtTm5mMzVfaWJEMUlEbzVDcXlmSy00RTZiRVZrbHF3UGJUX2V4dS01c2ZQcmZnZFRjend2NTgxcVBNa1NCVHgtN2xqZWd1NUo0VTgxd3ZvWFpYcTJNeDVZZ1VZS2hWR2JxX2V1U29fSTZEbjI5bmNIRmlEeUtjRlMyZ1M0UlJfTlN2SHZwZ2V4X1B2V1pZUQ?oc=5",
+      "tanggal": "2026-12-16T16:00:54.000Z",
+      "sumber": "detikNews",
       "hot": false
     }
   ]
