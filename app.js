@@ -159,7 +159,10 @@ $("sort").addEventListener("change", e => { state.sort = e.target.value; renderC
 
 // muat ulang berkala: file data ditulis ulang oleh GitHub Actions / pembaruan medsos
 const muat = f => new Promise(res => { const s = document.createElement("script"); s.src = f + "?t=" + Date.now(); s.onload = s.onerror = () => { s.remove(); res(); }; document.body.appendChild(s); });
-const refresh = async () => { await Promise.all(["data/berita.js", "data/berita-jatim.js", "data/medsos.js"].map(muat)); loadMedsos(); renderAll(); };
+// jika index.html di server sudah versi baru (cache browser masih lama), muat ulang halaman otomatis
+const versi = document.querySelector('meta[name="versi"]')?.content;
+const cekVersi = async () => { try { const t = await (await fetch("index.html?t=" + Date.now(), { cache: "no-store" })).text(); const m = t.match(/name="versi" content="([^"]+)"/); if (m && versi && m[1] !== versi) location.reload(); } catch (e) {} };
+const refresh = async () => { cekVersi(); await Promise.all(["data/berita.js", "data/berita-jatim.js", "data/medsos.js"].map(muat)); loadMedsos(); renderAll(); };
 loadMedsos(); renderAll(); refresh(); // langsung ambil versi terbaru (melewati cache browser)
 setInterval(refresh, Math.max(1, C.refreshMenit || 5) * 6e4);
 
