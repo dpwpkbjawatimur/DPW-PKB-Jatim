@@ -1,8 +1,22 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-17T14:40:33.420Z",
+  "diperbarui": "2026-12-17T15:32:30.349Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Jatim",
+      "topik": "Organisasi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [
+        "mlg-k",
+        "mlg"
+      ],
+      "judul": "PKB Dukung Regenerasi Karang Taruna Kabupaten Malang, Siapkan Kader Muda untuk Berkarya",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPVmpSa2UwUGx6cG12Um9nS2RBMzd2R1g3azQ1NGZyU1VIWVpSX0ljZFJoME5Xa0UyNTBqRTlMRzFTUUJJb3B4bnpNZzFyTXBxMzFXcnRpWjg2cndxamZJYXZyb211YzFpZEU0NDk3R21TM1dvLVBKaWdWa0RUX2JuelhxV2NDbUpUckdQMVcydmc0RDl0QWZZOXRfeVlWUllwaklDQ0pfM00zWGhZNmhLcklCUF9udDZ3RW9OQ1Zfa3hyb0poNnZNcm9B?oc=5",
+      "tanggal": "2026-12-17T14:46:00.000Z",
+      "sumber": "TIMES Indonesia"
+    },
     {
       "cakupan": "Jatim",
       "topik": "Kemanusiaan",
@@ -20,6 +34,17 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOd0VLVUt1U3JDWlNtTVg3bVI5aGkzNXdINm5sRmVKRTgxdW5aMDlvTTlmeUJNajRZbnhqRnlGdzFYOUo2cm1hYUlERzdZR3pqekRuNkQ2LVNsYlJMc1lGNXpkT3RzV1hPb0Z6QXNvNnFQSUVjZnRxb3pxaTQ5QVhwR0RWSi1vdFB5S3FxNXR2WVcwR19rZHhKRElBT1pqX080elVpM0dJVTFGWkFwR0JSbUxXWWdKZU55b3BoODJraVVsWUgzczE5di1R?oc=5",
       "tanggal": "2026-12-17T13:21:00.000Z",
       "sumber": "TIMES Indonesia"
+    },
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Perkuat Struktur Akar Rumput, DPC PKB Kabupaten Pekalongan Terima SK DPAC Se-Kabupaten dari DPW PKB Jateng - radarpekalongan.disway.id",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNT3RKUGczek1NcGw2eUc2RWJacTM4dDRKRnNQWDQ0b3JxZnBXeWI2Tm1TV0FvN1FybzRlY2JQbHpiYjBsS1BkMllzcm5IR3l4MlFvSzdubm4xX2owd25hQjFGWF91YlVSMzFieV9KdnZlel9HZ3AyQjdJV0laR3FZbU5XeWhsSXBtRnNaYThyN0R2NTRfcjRnZk96OXhtS183bjUwSy02bi1CdnBlWFUtN3Z6Y3FneUZrVGpaVTREc3pSelVJemxLQWFvWWlMTFpJbEdLOEVfdkNnV2lyWFBJbDhEWFN5VllINkVFbDB30gHkAUFVX3lxTFBVUFExY3FvLVVvNG0wcXl6YjdRTjUzWXN2NEsyLW5KVW9Vd2U3elNpalFKQkJmMlgxRTVwdlhhSE9fWWpzb1dhc2x4Q3oteGpDbU1wSHVOYllYai1pU3BjbDlhWHd2Zk51S0UzNUNuZlk0bzh5UmpWMTZ6MnVRX0ZqU2t3VEg5SlFKa3RhSmlVQmkxSEVzSmN6dEJCamoxYlpkVF9rVkQySWd4N2tNUzFNbHU3RFc0SVl0bGk1c2gzdjV4OGNKSEJQbXJTNUE1U0FuLUxBMVp5Y0ZBQ1B2MzlvTXZHag?oc=5",
+      "tanggal": "2026-12-17T13:05:00.000Z",
+      "sumber": "Radar Pekalongan"
     },
     {
       "cakupan": "Luar Jatim",
@@ -82,7 +107,16 @@ window.BERITA = {
       "cakupan": "Jatim",
       "topik": "Legislasi",
       "ringkasan": "",
-      "lain": [],
+      "lain": [
+        {
+          "sumber": "republika.co.id",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWExuMk1wNXVFMVQzVUpVdlFlbFFrWnRfaTVxeUZlSVd5bEk0eUNqRHAyX0Q3dlh3eHZJNnJDaktwNWY5bHNYb2M1ZWhiMXlHSzdaTV96MjdqWkV0aXJsRXZhcVdZVVphXzJnWE5Qb09JNWRGZ0FrM3dwdTF1WDVuZXVxRlNIeHhIdmx0WGZpMnZpYW1xaGhLV1dvQzlXdU82RDJkdS1leW9rZw?oc=5"
+        },
+        {
+          "sumber": "SINDOnews Nasional",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNMjZ4NGdiV080LU56dDh5TUJvRWs4ZWxfeEs3MWx4c3Q3MncyNTFzS0o5UVM3NG15WDJFRlVwa3I1dVJISDhqLU01eFlfYlRTRF9PQld3ZDRyTG56azJPSkVuRUd2NkJZTXlFS0xXU2tSRGJ6NlJOTVlOQWRKdHBrRVJTZE5sQS1KVjNUajZYdnhUWW9zSE9vTXRCQ0IzWE9MOUJRUjhZdW5NdTZuaHlCVzE5b2RkODZyZXfSAb8BQVVfeXFMTkhYYWhfU1pvMFF6U0Z5em9ScXdfMW9vZkJZdy1vSnNnZlUwbGRDUVBpQnR0TWpHbTU5T2lqWHVqZ0hWMTl0cE1Vd0JHYWp0dlZ0aU5kT1p0LUNBN1pLRU94eHk4T2I4bkdIT0ozV0J1VlVNLThyV2hoOGJya2V2RXZTX1prQ1VveEFwQXhia0ZKZlZlQTFTUWVKU1FpZXpUNlZwdkJVU1RsdlZxZXdINHdvbGxDMkEyakhWakF1NGs?oc=5"
+        }
+      ],
       "dpc": [],
       "judul": "Nasim Khan Dorong Penguatan Daulat Negara dalam RUU Komoditas Strategis, Jangan Sampai Kaya SDA Tetapi Kehilangan Kendali",
       "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOZEdGejBjdUJEc0lCeW1DSnE2ZTlhc2QxZ1dWQ05GTUJ0M0NEUHB4ZXh2eWQ0Q2kzR203YzRncFNheVd3Si1tdTk2Tng1SFF4OXVQd1d1SkU4RVJmWk5ORzFTRnNVMFVLSEEyME1pVW5KTTFnbXp0RVhucVZkblN3SzFWZTlrTVRTTHRQTU5xZGR1TnY1dU5rLTVPM0p4MDdXeGstcDNfWnZtaGVMNEVUWjlmQTRwbUh4T00yN2NCa2pOMW9aMFBKZWVyRU52TDZOeERONjAtcWZVRkFkNVQweXhJSQ?oc=5",
@@ -544,7 +578,12 @@ window.BERITA = {
       "cakupan": "Jatim",
       "topik": "Politik",
       "ringkasan": "",
-      "lain": [],
+      "lain": [
+        {
+          "sumber": "Radarbangsa.com",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNQ2Z0Y3BYbUE5MzlJYVpUekJZRHBlQUJPZDBNNk9uNTdBRXE5cXBFTXFCMGtmLTNYbExXeVBNNE4tQ2VLcW01V1lnbGNxUWpEdGhISnlyVXZNaEtaXzdQc2VnUUg2UzN5dFF6aGxuc1g2M0Z4ZlUxMjFMNXJQYXctdzZieFRwNW40VzBEaXltTndEM3lwTjItY2lqdTdJdHJ4X2VBTThNMGFFdGtjcEpOYVV6akpqbUNINV9j?oc=5"
+        }
+      ],
       "dpc": [],
       "judul": "Nur Faizin Tolak Tarif Suramadu dan Usulkan Penguatan Keamanan Jembatan - Indonesians.id",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMjJkYjJpQmFHX2pEaWRxbmZ4Rlo3WTRxeFJ1cS12OWpfVEFHb21fTUt0QklVM0pjdV8ySm9jWE1MYlludjl6Z0J4blpwTUE0MHlNN1VINVRJckVRSHRubTlXV3F1LXRQX0xCb2haNmNvM2lTank1R2VjZWVseWw1QjJQalVpZEw0ZWdXckRNNExPUTZFNmRjLXB4Vm42dFNEam1aaThJQnAtd2VRV3kxMlQyYU9NcmxL0gG-AUFVX3lxTFAtOE9zTGNfS0VNYlI2UzNweDU2NjlCa2tjb2NqY3c0cnJLbk16dlNMU2VONnp3VjQyUTZ2aUJSTlU3N1kybWlrVlVnTURVOHBHWHZnWi04VDFQd01rb1F0M2JLRHBqZ1lnWW1vZTRnUjA0ekpfNVp1cUdDeDBMMU15ajBVT3g2Ym91TzRtaHVXdzdYeV9PMTV4U2FDX3BlbHlxb19DOXZVbm4xbTkwNFpsaWlVYnE1Rk1NelRmRlE?oc=5",
