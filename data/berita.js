@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-17T20:35:26.841Z",
+  "diperbarui": "2026-12-17T22:07:59.093Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
@@ -466,6 +466,10 @@ window.BERITA = {
         {
           "sumber": "Portal JTV",
           "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRUloUE1iOV82Q1gyMmU3aDc2b1Q5QWRLSmVvS3EtSU1JeFZ1R1RDb0xNZEZ2a2dUTjBwcnMwYUMxOWJlSURJelVLbGFhTFd2a2c2S0xWTHdVVS1UV2RIWnB2Z3lmcjBqNDNaVlBibTZvLTE1SFJxWVcwSHF6Z3F0MjZVR1owUmtSQjltNkZXQkJESkF3V2I0SklGODFrNl9tMDRmZg?oc=5"
+        },
+        {
+          "sumber": "BANGSAONLINE.com",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOcXV0V0VJNWxMRXMyOFJGQndjc1htc0tmNTVxSWoyakpLS3pHR1l1bzMtbF9KSklBRFhaU2h0LW1CTXhLRDMzbzZnU2xzM2VpQXluZ19OWHh1clJoMUZRUy0tSElrZ2xMWjI2anpObHVwU3EtekhncHRpZC0yUVhsd3V3MDVVLUlvVnRmWHg4RnAtVkJJSlZBVGk0ZTI2RDlyR0FJcXBSYWp4WFpMTC1meXE5dGlqakhDb3I1Yko3N2hTQVVNdnc?oc=5"
         }
       ],
       "dpc": [],
@@ -485,6 +489,10 @@ window.BERITA = {
         },
         {
           "sumber": "times.co.id",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZS1USzN4Z0FselVyTDNXM19CTUhTM3FXdl9aZmlLN040akNtNkJEQnoxdGJoQmRibFowWDhYUzAtcW93Uk04YWdWc1B4WEF0eTE4RFNHLS1oWUZEbUtKM0ZsR2hMWFpBTjlHUUp0YVJSbzNSZUs0ZklJRjZCall4UWVzTmRzTnhpOGVmbWE4enBxNV8xTjF2YWZyMFZMcHl6UWFZUVlSVWVEaGtYeEJuZGluTEZ2UDJZOE01RW41MUlLS2pGc1Iw?oc=5"
+        },
+        {
+          "sumber": "TIMES Network AI",
           "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZS1USzN4Z0FselVyTDNXM19CTUhTM3FXdl9aZmlLN040akNtNkJEQnoxdGJoQmRibFowWDhYUzAtcW93Uk04YWdWc1B4WEF0eTE4RFNHLS1oWUZEbUtKM0ZsR2hMWFpBTjlHUUp0YVJSbzNSZUs0ZklJRjZCall4UWVzTmRzTnhpOGVmbWE4enBxNV8xTjF2YWZyMFZMcHl6UWFZUVlSVWVEaGtYeEJuZGluTEZ2UDJZOE01RW41MUlLS2pGc1Iw?oc=5"
         }
       ],
@@ -783,6 +791,17 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNM05sS1NqNkxCNFNQcDhxWGFTZ3RmY1JFc1lCUGJoOTdGeHpoY29uOUxIMkFESGlxbExPWjlWVTN6TjcxQkxTY2FETElqTVM4dHBOcm5MLWFMeHhQUG5NblpyQmdwTzl1SlFzbmg0ZlBEdnRoSmVDWmFuN3Y0OXVUT1pvV0FIOWZZLWNzQi1qeG9Ra1VQT3BhRVV4TGw3WWpobF9rZUxYdDcwUmJyNnh2MEktR1FOSWdGVE93ZA?oc=5",
       "tanggal": "2026-12-16T04:07:00.000Z",
       "sumber": "Liputan Jatim"
+    },
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Harga Cabai dan Beras Naik Jelang Nataru, Usman Husin PKB: Pemerintah Harus Jaga Daya Beli Masyarakat",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQXzBqX1JRWE50dGR6QW5YbkM0NHBZcnV3b3hUeDVyalVSTTJkNDB0c0RtbXN3T3Rkbk1KU3V0eUtBc1Y2dWJpT0h2ZGVpZ0pQRFJaN1N2RFN6cTNkLVAyMGVZU3dNaHBQdm5zZDMyNHpsRE5FLTdMcnY3bHJJZWg4UEtwcy1DSDIwLTU1NHo5Sjk1aHhyZHl5N0pXX3Y1cFFyTDh0aURnRmRLTDVpdXpkQVJfUEdEVDlsWkRRX0ltQktXVnZnbnBfZ05aNHF3cWJLcjlz?oc=5",
+      "tanggal": "2026-12-16T03:56:44.000Z",
+      "sumber": "FPKB DPR RI"
     },
     {
       "cakupan": "Luar Jatim",
