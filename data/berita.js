@@ -1,8 +1,19 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-17T03:33:19.272Z",
+  "diperbarui": "2026-12-17T04:38:04.557Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "PKB-PKS Bongkar Persoalan Tata Ruang, Mitigasi dan Konservasi Jadi Taruhan",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOOEFPX202MjNPbFh1djhfa2NXaHhoNk8wSXdFOEFQdko3eWY4bm9IQS15STlINFd0b0Fjb1NTSE1URk56TDk4OC1fOE9QUTFVSmJSbjRUSGhnd0M5Mlh6dlFSaE9jdWJsOXNvS25DZG4tTVQ4bVpraE1PM1IxMmNzNEhteUN4QTAxX2U1cHFnVTZEQVlDSGl3OHh4TmhURzQ1bGVQM1dUbXJpWUVCbnRhVDdRZWxDZWM?oc=5",
+      "tanggal": "2026-12-17T03:39:00.000Z",
+      "sumber": "RRI.co.id"
+    },
     {
       "cakupan": "Luar Jatim",
       "topik": "Politik",
@@ -106,7 +117,12 @@ window.BERITA = {
       "cakupan": "Luar Jatim",
       "topik": "Organisasi",
       "ringkasan": "",
-      "lain": [],
+      "lain": [
+        {
+          "sumber": "1Kabar.com",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPUmpBbkpzcThFZlBBUFo4SGI4U0gwaVN5R3RpZlM3VnlkR2R3ZVBLS1dvTFpGU1pzcGtrcFduYlNPRGhidlNPNzlaTFJJamQ1NW81U3BQUVdVSkFvamZPZ3JreEczVnl3VGpTVmlkSVk5RmtHaDFtZUdoN1RKSzFOU1IyVndnSzNZVzhFdkpIa0ZSUTg4SUpGa2NwbV8xWGEtUmpCcFJMN2JWSXdEWkdGdHctU2RveXBEQXUtMg?oc=5"
+        }
+      ],
       "dpc": [],
       "judul": "Solidkan Struktur Sampai Ke Ranting! DPC PKB Kota Langsa Gelar Konsolidasi Bersama DPAC, DPRT Dan Banom",
       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQYjhRa1o2bkNQcFA3ZE1UbExxZnZuLWRkZHJrZ3FjYlFiaGdGeERZUHZlLUZmX2t0aXdpLXpIWTZZYzFDNHNScFB5d2tyejdqaTIxZGU0SjZYVGtTbEEtVEZNa3ZOV19hTUhodjdoY2EwYlR1RmFjcVBib3VXQS11UVNwSFhnbTdzaWFQa2FKT21vQ3JOV0NzeE5ZaEVjY0xaQ0M3U0JDcl93TVZQU1Y5bjBwREtOOHZqWW9DYmxHU2xJRFpHYVF6bE42Zw?oc=5",
@@ -121,6 +137,10 @@ window.BERITA = {
         {
           "sumber": "duta.co",
           "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9POUpXaEJvS05fVndsWnpoeVdsOHcwcEQzRFQ5RThCT1ZGeG5HOHRmTlp5c3JXeHYwakRvVU9tWDRwb0lwamp3S2x5RHZiQTN6Sk1JdE91MFBWbkhqSEhnT0Q2V1ZDZkJxbVpCQ0JfOVhPMFk?oc=5"
+        },
+        {
+          "sumber": "Liputan Jatim",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNdDhCSFUwSEhnSFN3dGxHbGVZYktTREhfVGc1VW5TbmVYeTRkMzUxemlPM0ltSUY0R3FKMzhjMEJqdjQyQjE2eXRFQjVJMHVQZDJxeDVObVJTbHJYNXI5Q2wzNjNycVlvUlozV0o4VnZOeG5BVkZFVkNGekdfSVBzNTh3aVU3SEtqd3ktLWlBOXRSUS1sU0dJWXJ3OEhlNGVFMFhESzBQaHkxamJj?oc=5"
         }
       ],
       "dpc": [],
@@ -2788,17 +2808,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORUszaFpCSEtHV2VZQzdFTU4ySnoyUEI4V1pydzhVeXFnZWY1MUw5MEVYU2dGVE5nclRoMEJrMmRTWUtSUTFFZEVoWkNfWDZPd09VSUp6VVZRb0hYWTBOaU5xWF9id01SaWwwcWJUdXVQOFFUMFhtR2xBbnVXdUlCM1F5bTlhQW94TTF4VmE4NWNLN3k0YmlfUjRCbVVyZFM1eDdDb0JyTWRZYVd1?oc=5",
       "tanggal": "2026-12-10T05:00:00.000Z",
       "sumber": "rentak.id"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Legislasi",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Komisi VI DPR Nasim Khan: IEU-CEPA Jangan Buat Industri Nasional Kalah di Kandang Sendiri",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNei1adVNCUURkdTA2T0NadGJCUlNzakFpQ1gyRlhRMjB1NlN4VmhPaFlQanVBQVRFWUV2ekpxRFRnblNacV9UdDAtX2FXVXpxLS1sYWF1U1JXRVo2WHBQbGdENmh3RUJtVE1JZEhVLW1PeVUwRzJrYjFJekxRcE1pWnRNekd5UDA5RVc0bW0tZ3JvLXBSTEExSU9IdUxiMXlEdnZHQ3B4UGNsQU44cFZrd0poRm9USEZfTUVj?oc=5",
-      "tanggal": "2026-12-10T04:11:57.000Z",
-      "sumber": "Suara Investor"
     }
   ]
 };
