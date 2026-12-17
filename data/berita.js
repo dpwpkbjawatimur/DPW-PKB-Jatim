@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-17T08:42:48.764Z",
+  "diperbarui": "2026-12-17T09:39:48.644Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
@@ -2061,6 +2061,10 @@ window.BERITA = {
         {
           "sumber": "TIMES Network AI",
           "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQSVRxeUlBTEdYVzRZMTVJcnlMYzdVakJmTjZnVHRwaGN4bGhTazBJcDJSNjhPcFhISGtaR1hhZUswdWUxaTJONm9vZ1BXU3BJel9nRHJvNmlORDJPQ2lpUzczYXF3al9SdzVPVlRZMHJHd2RDODVQUGlVb3M2WTI2VGdiVGdFTVFVdi1oNTNKakpUTlgwcHNyRkZ6VFA0czVLcUlwTzZIMENWVEI2VXFFeFdnRXRJdGdibHBVV3VDSDM4d2NG?oc=5"
+        },
+        {
+          "sumber": "times.co.id",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQSVRxeUlBTEdYVzRZMTVJcnlMYzdVakJmTjZnVHRwaGN4bGhTazBJcDJSNjhPcFhISGtaR1hhZUswdWUxaTJONm9vZ1BXU3BJel9nRHJvNmlORDJPQ2lpUzczYXF3al9SdzVPVlRZMHJHd2RDODVQUGlVb3M2WTI2VGdiVGdFTVFVdi1oNTNKakpUTlgwcHNyRkZ6VFA0czVLcUlwTzZIMENWVEI2VXFFeFdnRXRJdGdibHBVV3VDSDM4d2NG?oc=5"
         }
       ],
       "dpc": [
@@ -2853,43 +2857,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOMWZwemFZY1pEdzBSTlUyR0R4WWVWT2sycTRYSlhTSW5CemRBZ2RlZm1OclRnTW9nR05yV0h4NDhtemxqRnJ6RHVOM3lPWjJ0blJ0RjZ6U0JtbHZuQU9RaEpVMDJPVGc0N1ZlQjBORzdSeERra1VuUmxnT2xjYUlJSkI3Sl9pTXN5SnlVdVY1NXZEVGNCWG5vNVBTQUZHekRQcjdDQUhzYWlpdnR1X2FPal90RTN1V1VsUjV0Zi1KczdoQWY0SlJQYWdmSVRaWi1kYkYtNDN3SQ?oc=5",
       "tanggal": "2026-12-10T12:00:12.000Z",
       "sumber": "Tribunjabar.id"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Pendidikan",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [
-        "jbg"
-      ],
-      "judul": "Perda Pesantren Jombang Mandek Sejak 2021, PKB Desak Bupati Segera Terbitkan Perbup",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPWk5jX1lkcU8wMFhrbXJTSXl5MDVLNDBtN0tuTGZfejhzaWFtZ3loQWxwVndGMWhCci03cDBISE5ISFZJRXZ6eERjdG5jZmJONUsxY1MxYVc5OG0zNEd3dXNuZUJYYUhOUThWRjgyRmo4RnhUMVdLbVhTTVhtYndGWDE0Q1BRTGVCeDYxSnNhRnB3REQycGNKT0RDSHZZUTZmd2lCWkUyRkZCcGNHLTlGY016ZEhQRmxDZ2JxMXdva0NBcGVt?oc=5",
-      "tanggal": "2026-12-10T09:32:08.000Z",
-      "sumber": "Tribunjatim.com"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "PKB Siapkan Mobil Siaga dan Ambulans untuk Warga Kabupaten BekasI",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVTFpV2x6cl9wQXJoQ3o4VW9KNGJ4YVYtbk5xQWItQ3lxTE1oUkwtb24tNVlROWpnR2w3bGZRMDBxXzZNSjNPcGQwd2Q3SkVFeDhNUFFPSnVaNi1yakhUUnBjckZoZjhlQ1RIb2dmTVR5T0Jpb0MxLU04NVFCLWlOY1ctU25YbFgtd2ZkdkJjSGxTc0VURFBF?oc=5",
-      "tanggal": "2026-12-10T09:28:00.000Z",
-      "sumber": "Mediakarya.id"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [
-        "sby"
-      ],
-      "judul": "Agenda Rutin, PKB Surabaya Berbagi Kebahagiaan dengan Anak Yatim",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMGZSZ1ZXYjZOci1FTmpoZTBMWTlxTE5BMml3ZklZQmI4MjJfQTBKN3lkRUMyUEhuYzc0UGY5VUtRaGNIV0ZuektkSFJ0U0U2Y1E5QmZwQldMdXZrOGRRdHV0ZlVoMGZKa3dwUHpZNXB6ckdTalFKcmpEemhLdFhjSWk5MnM4aEU2Q0JfNjg3NHgycU4tLXVGTXhR0gGfAUFVX3lxTFBCRHBaVUVvaG9pY1A4cEZDSXU4cVRWSmZ4eUwtMTVBUUZIb0xDM3NlY0JTbEhVQTVfU2VmcEk1NDUybkZ2QjBWdzg0MGZhTmNtY0s2WldUd19peE5nYWxjal9sX2RrUU0wcEF4cnl5TGlhTFVzVHRxUjNnRjMwRzNTZWhfLU84X3R2TWpVWnNRNGVZVmViZTE2NzhwU3B2UQ?oc=5",
-      "tanggal": "2026-12-10T09:17:00.000Z",
-      "sumber": "Bacasaja.id"
     }
   ]
 };
