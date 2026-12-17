@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita-jatim.mjs.
 window.BERITA_JATIM = {
-  "diperbarui": "2026-12-17T17:27:46.605Z",
+  "diperbarui": "2026-12-17T18:02:11.173Z",
   "metode": "Google News RSS + Google Trends (Jawa Timur) otomatis",
   "tren": [
     {
@@ -9,19 +9,19 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-17T11:30:00.000Z",
       "berita": [
         {
+          "judul": "Jadwal Siaran Langsung Dewa United vs Isenmulang di Super League",
+          "url": "https://www.cnnindonesia.com/olahraga/20261216150736-142-1439585/jadwal-siaran-langsung-dewa-united-vs-isenmulang-di-super-league",
+          "sumber": "CNN Indonesia"
+        },
+        {
+          "judul": "Hasil Dewa United Vs Isenmulang 2-1: Banten Warriors Rebut Puncak dari Persija",
+          "url": "https://bola.kompas.com/read/2026/12/17/21493128/hasil-dewa-united-vs-isenmulang-2-1-banten-warriors-rebut-puncak-dari-persija",
+          "sumber": "Kompas.com"
+        },
+        {
           "judul": "Isenmulang Vs Klub Papan Atas: Persija-Madura Keok, Dewa United?",
           "url": "https://www.detik.com/kalimantan/sepakbola/d-8801830/isenmulang-vs-klub-papan-atas-persija-madura-keok-dewa-united",
           "sumber": "detikcom"
-        },
-        {
-          "judul": "Prediksi Skor Dewa United vs Isenmulang Kalteng FC di Super League: Ancaman dari The Killing Giant",
-          "url": "https://pontianakpost.jawapos.com/sepak-bola/2612170012/prediksi-skor-dewa-united-vs-isenmulang-kalteng-fc-di-super-league-ancaman-dari-the-killing-giant",
-          "sumber": "Pontianak Post"
-        },
-        {
-          "judul": "Klasemen Super League Terbaru: Dewa United ke Puncak, Persebaya Terlempar ke Zona Degradasi!",
-          "url": "https://www.merahputih.com/post/read/klasemen-super-league-dewa-united-puncak-persebaya-zona-degradasi",
-          "sumber": "MerahPutih"
         }
       ]
     },
@@ -48,9 +48,9 @@ window.BERITA_JATIM = {
       ]
     },
     {
-      "kata": "shopee cup",
+      "kata": "persib bandung",
       "volume": "2000+",
-      "tanggal": "2026-12-17T12:00:00.000Z",
+      "tanggal": "2026-12-17T12:50:00.000Z",
       "berita": [
         {
           "judul": "Persib vs. JDT: A Match Lacking Star Players Ends in a Draw",
@@ -102,14 +102,14 @@ window.BERITA_JATIM = {
           "sumber": "Goal.com"
         },
         {
-          "judul": "Al Riyadh Hadapi Al Ittihad dengan Kondisi Tim Belum Stabil",
-          "url": "https://twaslnews1.twaslnews.com/9791094/",
-          "sumber": "شبكة تواصل الإخبارية"
+          "judul": "Richard Ríos Jalani Tes Fisik Penentu untuk Laga Al Ittihad vs Al Riyadh",
+          "url": "https://gadget.qoo10.co.id/olahraga/richard-rios-tes-fisik-al-ittihad-vs-al-riyadh/",
+          "sumber": "gadget.qoo10.co.id"
         },
         {
-          "judul": "Prediksi Al Riyadh vs Al Ittihad, Skor dan Jadwal Liga Arab Saudi",
-          "url": "https://cyrustimes.com/jadwal-al-riyadh-vs-al-ittihad-17-desember-2026/",
-          "sumber": "Cyrustimes.com"
+          "judul": "Prediksi Al Riyadh vs Al-Ittihad FC: Pertandingan Sengit di Puncak Klasemen",
+          "url": "https://www.vietnam.vn/id/nhan-dinh-al-riyadh-vs-al-ittihad-fc-diem-nong-cuoc-dua-top-dau",
+          "sumber": "Vietnam.vn"
         }
       ]
     },
@@ -119,19 +119,19 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-17T10:00:00.000Z",
       "berita": [
         {
-          "judul": "BKN Bantah Kerja Sama dengan Bimbel CPNS: Tak Ada yang Bisa Jamin Kelulusan!",
-          "url": "https://finance.detik.com/cpns/d-8800395/bkn-bantah-kerja-sama-dengan-bimbel-cpns-tak-ada-yang-bisa-jamin-kelulusan",
-          "sumber": "detikFinance"
+          "judul": "Kepala BKN Luruskan Isu PPPK 35 Tahun Bisa Diangkat PNS Tanpa Tes",
+          "url": "https://www.liputan6.com/bisnis/read/8355717/kepala-bkn-luruskan-isu-pppk-35-tahun-bisa-diangkat-pns-tanpa-tes",
+          "sumber": "Liputan6.com"
         },
         {
-          "judul": "BKN Tak Terafiliasi Bimbel CPNS 2026: Jangan Percaya Janji Kelulusan",
-          "url": "https://www.cnbcindonesia.com/news/20261217172928-4-795180/bkn-tak-terafiliasi-bimbel-cpns-2026-jangan-percaya-janji-kelulusan",
-          "sumber": "CNBC Indonesia"
+          "judul": "Guru PPPK di Atas 35 Tahun Bisa Ikut Seleksi CPNS, Ini Skemanya!",
+          "url": "https://www.idntimes.com/life/career/guru-pppk-di-atas-35-tahun-bisa-ikut-seleksi-cpns-c1c2-01-zn5b2-w7mwd5",
+          "sumber": "IDN Times"
         },
         {
-          "judul": "5 Pesan Penting BKN untuk Pelamar CPNS 2026, Menyinggung soal Bocoran Soal",
-          "url": "https://www.jpnn.com/news/5-pesan-penting-bkn-untuk-pelamar-cpns-2026-menyinggung-soal-bocoran-soal",
-          "sumber": "JPNN.com"
+          "judul": "Pemerintah Siapkan Seleksi CPNS 2027 Bertahap",
+          "url": "https://www.suaralandak.co.id/pemerintah-siapkan-seleksi-cpns-2027",
+          "sumber": "www.suaralandak.co.id"
         }
       ]
     },
@@ -158,30 +158,8 @@ window.BERITA_JATIM = {
       ]
     },
     {
-      "kata": "kemnaker ri",
-      "volume": "100+",
-      "tanggal": "2026-12-17T15:30:00.000Z",
-      "berita": [
-        {
-          "judul": "Kemendikdasmen-XLSMART perkuat kompetensi digital pendidikan menengah",
-          "url": "https://www.antaranews.com/berita/5925788/kemendikdasmen-xlsmart-perkuat-kompetensi-digital-pendidikan-menengah",
-          "sumber": "ANTARA News"
-        },
-        {
-          "judul": "XLSMART Perluas Pelatihan IoT bagi Talenta Muda Bersama Kemnaker",
-          "url": "https://beritajejaring.co.id/xlsmart-perluas-pelatihan-iot",
-          "sumber": "BeritaJejaring.co.id"
-        },
-        {
-          "judul": "XLSMART Gandeng Kemnaker Targetkan 15000 Talenta Tersertifikasi",
-          "url": "https://twaslnews1.twaslnews.com/9783482/",
-          "sumber": "شبكة تواصل الإخبارية"
-        }
-      ]
-    },
-    {
       "kata": "harga bbm subsidi",
-      "volume": "100+",
+      "volume": "200+",
       "tanggal": "2026-12-17T10:10:00.000Z",
       "berita": [
         {
@@ -195,31 +173,53 @@ window.BERITA_JATIM = {
           "sumber": "KONTAN"
         },
         {
-          "judul": "BI simulasikan dampak terhadap inflasi jika harga BBM subsidi naik",
-          "url": "https://jambi.antaranews.com/berita/678308/bi-simulasikan-dampak-terhadap-inflasi-jika-harga-bbm-subsidi-naik",
-          "sumber": "ANTARA News Jambi"
+          "judul": "Wacana Harga BBM Subsidi Naik, Ekonom Ingatkan Ancaman Daya Beli dan Harga Pokok",
+          "url": "https://www.kompas.com/tren/read/2026/12/17/133000565/wacana-harga-bbm-subsidi-naik-ekonom-ingatkan-ancaman-daya-beli-dan-harga?page=all",
+          "sumber": "Kompas.com"
         }
       ]
     },
     {
-      "kata": "arema vs persib",
+      "kata": "al hilal",
       "volume": "100+",
-      "tanggal": "2026-12-17T08:30:00.000Z",
+      "tanggal": "2026-12-17T17:20:00.000Z",
       "berita": [
         {
-          "judul": "Jelang Arema vs Persib, Polres Malang Matangkan Pengamanan di Kanjuruhan",
-          "url": "https://tribratanews.resmalang.jatim.polri.go.id/jelang-arema-vs-persib-polres-malang-matangkan-pengamanan-di-kanjuruhan",
-          "sumber": "Tribratanews Polres Malang"
+          "judul": "Watch Al Hilal vs Abha live today: Who is broadcasting the match on TV and via live stream?",
+          "url": "https://www.goal.com/en-ca/news/live-stream-online-tv-where-to-watch-al-hilal-v-abha/blt090210a8c23ec225",
+          "sumber": "Goal.com"
         },
         {
-          "judul": "Kickoff Arema vs Persib Resmi Dimajukan: Cegah Tragedi Terulang",
-          "url": "https://www.cnnindonesia.com/olahraga/20261216142238-142-1439563/kickoff-arema-vs-persib-resmi-dimajukan-cegah-tragedi-terulang",
-          "sumber": "CNN Indonesia"
+          "judul": "Al Hilal vs Abha: Earlier Kick-Off as Hilal Chase Al Nassr’s 40 Points",
+          "url": "https://houseofsaud.com/al-hilal-vs-abha-kick-off-time-december-17-2026/",
+          "sumber": "https://houseofsaud.com/"
         },
         {
-          "judul": "4.000 Bobotoh Tempati Tribun Selatan Kanjuruhan saat Arema FC Jamu Persib",
-          "url": "https://www.metrotvnews.com/read/KRXCzaad-4-000-bobotoh-tempati-tribun-selatan-kanjuruhan-saat-arema-fc-jamu-persib",
-          "sumber": "MetroTVNews.com"
+          "judul": "Head coach Simone Inzaghi Speaks Ahead of Abha Match",
+          "url": "https://alhilal.com/en/news/head-coach-simone-inzaghi-speaks-ahead-of-abha-match",
+          "sumber": "الموقع الرسمي لنادي الهلال السعودي"
+        }
+      ]
+    },
+    {
+      "kata": "kemnaker ri",
+      "volume": "100+",
+      "tanggal": "2026-12-17T15:30:00.000Z",
+      "berita": [
+        {
+          "judul": "Kemendikdasmen-XLSMART perkuat kompetensi digital pendidikan menengah",
+          "url": "https://www.antaranews.com/berita/5925788/kemendikdasmen-xlsmart-perkuat-kompetensi-digital-pendidikan-menengah",
+          "sumber": "ANTARA News"
+        },
+        {
+          "judul": "Dari Rumah Pintar hingga Hemat Energi, Kemnaker Gandeng XLSMART Kenalkan Teknologi IoT",
+          "url": "https://www.tribunnews.com/bisnis/7925081/dari-rumah-pintar-hingga-hemat-energi-kemnaker-gandeng-xlsmart-kenalkan-teknologi-iot",
+          "sumber": "Tribunnews.com"
+        },
+        {
+          "judul": "Press Release: Universal Participation of the Ministry of Elementary and Secondary Education and XLSMART Strengthens Digital Competence in Secondary Education",
+          "url": "https://www.kemendikdasmen.go.id/en/siaran-pers/16688-universal-participation-of-the-ministry-of-elementary-and-se",
+          "sumber": "Kemendikdasmen"
         }
       ]
     }
@@ -1547,6 +1547,45 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
+      "topik": "Umum",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "1minute.id",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQay1yXzdPQ09jVmhzT0tPNGt4aEc5aFJvRlVEdDk4d0dQcHFYc2NRaHZuOFJHM0w5bEVtX1E4amFHUXZhRDdkODBibzFUS2ZlOENEV3NFNDFTaWdYVHBuOWl3cmd4bmYxM1dKd2Z1TE4zeXhWRWpOTjMyVDFqSl9DNWZRTVlOeFNITk5wQkN4TDBuNERQQ3RfaGdEM3RPODU4WmlYQkpHaFJlWm9HRjdVTnMwOTc?oc=5"
+        },
+        {
+          "sumber": "Javasatu.com",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMWp1QUp0Wmpna0M0U2lOc2c0TlFISXFCQ2ZWTVhaTHBoQzlLOTlhcDBqSF9xZmMtcWVJV2x5SFhHYy1YdzVnWVNTdk1HV285aUpiZHRXQ3FqUWxmTzd6dVE1a0ZrQlVWRTU5bk1BaTl4bEpVZ095QnlpZC1oOG1lcWE5dURYWk9tN01CVkdFTU1fSjhsYThrclg3ZXZGTjdHaVE?oc=5"
+        },
+        {
+          "sumber": "Radar Gresik",
+          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQazBMcFJQUlRnRVQ2OFVaeVpIaGhGZFlJaXZFWEo2eGNwakh5ajdtMkpIOXF6Qi1aRTQxWVZVRmRqNlpUdjlIN1lacFRnY3hUTGdCcDhNQl92Nks5MlFidWRJb0NTdXhlTnhuZWhNdUxha0Q2NjYzVkQ4blFFSDhEYUJnOWJRek04dms4QWU3YVdJeTc0djdZVEhUcTVIb1lENXRtQmtIOEctVHBrMDFpQVRFQU9HR0pQRkhtaXJEVk1kOTl5UDhiVVZVNER6WU5OUWJfbGFYSTFWS1phTEVKYnprWThPU0xpSzM2UGxB0gHzAUFVX3lxTE4zMjZ1UUYycTZDbkJFdEF1bkVpbWYzY1FGS0xaRUZsR0tqcGRjSHNENGdjLWxEb2xxNkc1VnJ5OW9FeUpTRDJxbUp4N29WWXBhOXFkLU5BdlNvYmQyemhYaGVSWnBBUXVNNjJkV2FXWTFEQlhleVdGUVA1UTNvSjl0WHE0V3FUVG9Mc0VvUzRzSnR5aGdZUDJHRlVpMHpSVmZtLVdRaHp1c1llM0d6UW9majF2b090ekJUcWNyZUYwRklUWF8wOXFIdkpoMHdhY2NJWjl0QjY0WExLanVXUFNFUXpGUFc5dVN5TW5Ld1lYVFVXSQ?oc=5"
+        },
+        {
+          "sumber": "Republika Online",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOc292OTNCbmd0YzNlVHVaWDQtZE00eEVoMzA1alkybWJjMEZFQkswczFmWXh0U3BpVmFPaGpIQXpwejFsaVdpdElsT3BaSlFzNVVnazFydTNiV0dXNE9udjZnM1hkRGxzNXktR1AwMkdSRkNadktITllJYXpEZHRnOW4wd3Q4MGxNLUNNVjREZVdqQmZiaGRfYXFfZVdERDNhUW44S0ZacFI2Um1NRm1SQ3o1eXRIdw?oc=5"
+        },
+        {
+          "sumber": "detikNews",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSmltemljZ1ZkczlSd2Qxc1RhU0czVzE0SWw1QnJnb3liOGxRZUJEbnNGamNyOXlNT0xySnFWM2paeXZ6WTg1cExzS2dHeDRGWWJEakU0MTJXTkRvdmFFSDdTQ2xnYjE4NEVrUzhhMmV4aWVlNDg5Z0dMV0lrNk50RmtJNUM0enU3cElwTEZ3ejFxcGoyQXk2NF9nQy1lM1BJNUtFZHAzdGtRNVJPTEHSAbMBQVVfeXFMTmhtanNac0o3c0xKNU9IdWZRNU9ndDFsekxvYzZXemRhYVkwZzZ0S3g3b2hNaVE2cldxeTAyV201dVdoREt6UUFjbFFwMkcxbjU1dTdQMXpTRHZOaS0zUnJoSndDR2pkNTU5STBVU3pObWY0Q1B2UzM5MFZIV0V2eVp4clhxcTVYd0RvV21aT2dpSG1KcWcyRmNGTEhnWVRsZUMwLW5RVzdGRmtvTEs1U0RFeTg?oc=5"
+        },
+        {
+          "sumber": "Antara News jatim",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOOWVoNjY2cGo4WXgyZ3hrVUY0bEhmd0xfc0lvMHJldjItRFNoLUR3M3N1REUzSkJnUnFuOTd0c2xWWFpqZ004U0tOMU1tb256NUl1c2Q0YlZ0MjVhZWJoLXVrVm9ZdGtHdXVPRGxpTDhOVUF5czlfMFdMRDlxTU0wSDdrWFZuVC1mT01VVjNsYWVPMFdWT1E4ZDItd1pnM3ppeGQ5ZWdVUdIBrAFBVV95cUxOTmpDX01tLS1qQTVwUVRpajNiaVVaNW1LeVR2eWd2X0VCeXR0aUN1LWhKbWw5LXltZEdqZy14Ri1DRXZERW45dkNYYTNjYnVsNW10RldpZGhjNUQyVTRiM3hQY1JPaWNFSmRYbHRvWEs2azBPZXg0NVZCMVpVejZJMjN1bUFDRHRLTTVlVlZOekVRTExtQ29ubUhPZndRTmdxdjJDcGRQYU5OTGUy?oc=5"
+        }
+      ],
+      "dpc": [
+        "kdr-k",
+        "kdr"
+      ],
+      "judul": "Bea Cukai Kediri Sita 1,5 Juta Batang Rokok Ilegal, Cegah Potensi Kerugian Negara Rp 1,47 Miliar",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPbG1HdDQweWk1bTNKTnB5V2NLVnh1cUlYRXhkdU5rbmtxMGx0cmNma3BuOE5YT1FfM2xySENrZ2lBZzZIREZDNkxxb2g5cDQzRjR1a3p6cXdmaXhFVlAySzJHOGM1QlJvbGhJS0E2UlBBZmVJc19haWZwOGVrbVJjNzNDOUZJYk9PUGhyNzFZS1FiRDZpekJ3LTM4X2dwcjhkNENvY1VsejlvUzgzSDhkdl9rVkdDcE5saW03ZUxDOW9xZw?oc=5",
+      "tanggal": "2026-12-15T06:02:00.000Z",
+      "sumber": "Kompas.com",
+      "hot": false
+    },
+    {
       "topik": "Hukum & kriminal",
       "ringkasan": "",
       "lain": [
@@ -1801,41 +1840,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOVDFjMlJfUFRZYnprR1dZdlF5Q1M4RHViSi1rVDVsX2VrZ3R3aDRzXzZyYmsyT0dTYW5mSm9WVFJOTzR0VkZ1S0QxcFhPdXZlNEttN0Rpc0E2R1RQLWlib2pXUG9jNGt0Rkk5MERVejJfS1lzbFVWc1pfNC1way1DZkRnWlVsVWVJVlk4V0UtR1lWSU83dmNmNW1fNzByRXZkWlJTQjUwU05RRWtWUjM5LW9IYXRpSGN6SE1mZTY4M1Rua29ZMXlheF9ranpNZVlXS2d0M3FTeU5lTnQ2cjd0ZFY3Zk9BRzRX?oc=5",
       "tanggal": "2026-12-16T01:18:47.000Z",
       "sumber": "Suara Gresik",
-      "hot": false
-    },
-    {
-      "topik": "Umum",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "1minute.id",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQay1yXzdPQ09jVmhzT0tPNGt4aEc5aFJvRlVEdDk4d0dQcHFYc2NRaHZuOFJHM0w5bEVtX1E4amFHUXZhRDdkODBibzFUS2ZlOENEV3NFNDFTaWdYVHBuOWl3cmd4bmYxM1dKd2Z1TE4zeXhWRWpOTjMyVDFqSl9DNWZRTVlOeFNITk5wQkN4TDBuNERQQ3RfaGdEM3RPODU4WmlYQkpHaFJlWm9HRjdVTnMwOTc?oc=5"
-        },
-        {
-          "sumber": "Javasatu.com",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMWp1QUp0Wmpna0M0U2lOc2c0TlFISXFCQ2ZWTVhaTHBoQzlLOTlhcDBqSF9xZmMtcWVJV2x5SFhHYy1YdzVnWVNTdk1HV285aUpiZHRXQ3FqUWxmTzd6dVE1a0ZrQlVWRTU5bk1BaTl4bEpVZ095QnlpZC1oOG1lcWE5dURYWk9tN01CVkdFTU1fSjhsYThrclg3ZXZGTjdHaVE?oc=5"
-        },
-        {
-          "sumber": "Radar Gresik",
-          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQazBMcFJQUlRnRVQ2OFVaeVpIaGhGZFlJaXZFWEo2eGNwakh5ajdtMkpIOXF6Qi1aRTQxWVZVRmRqNlpUdjlIN1lacFRnY3hUTGdCcDhNQl92Nks5MlFidWRJb0NTdXhlTnhuZWhNdUxha0Q2NjYzVkQ4blFFSDhEYUJnOWJRek04dms4QWU3YVdJeTc0djdZVEhUcTVIb1lENXRtQmtIOEctVHBrMDFpQVRFQU9HR0pQRkhtaXJEVk1kOTl5UDhiVVZVNER6WU5OUWJfbGFYSTFWS1phTEVKYnprWThPU0xpSzM2UGxB0gHzAUFVX3lxTE4zMjZ1UUYycTZDbkJFdEF1bkVpbWYzY1FGS0xaRUZsR0tqcGRjSHNENGdjLWxEb2xxNkc1VnJ5OW9FeUpTRDJxbUp4N29WWXBhOXFkLU5BdlNvYmQyemhYaGVSWnBBUXVNNjJkV2FXWTFEQlhleVdGUVA1UTNvSjl0WHE0V3FUVG9Mc0VvUzRzSnR5aGdZUDJHRlVpMHpSVmZtLVdRaHp1c1llM0d6UW9majF2b090ekJUcWNyZUYwRklUWF8wOXFIdkpoMHdhY2NJWjl0QjY0WExLanVXUFNFUXpGUFc5dVN5TW5Ld1lYVFVXSQ?oc=5"
-        },
-        {
-          "sumber": "Republika Online",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOc292OTNCbmd0YzNlVHVaWDQtZE00eEVoMzA1alkybWJjMEZFQkswczFmWXh0U3BpVmFPaGpIQXpwejFsaVdpdElsT3BaSlFzNVVnazFydTNiV0dXNE9udjZnM1hkRGxzNXktR1AwMkdSRkNadktITllJYXpEZHRnOW4wd3Q4MGxNLUNNVjREZVdqQmZiaGRfYXFfZVdERDNhUW44S0ZacFI2Um1NRm1SQ3o1eXRIdw?oc=5"
-        },
-        {
-          "sumber": "detikNews",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSmltemljZ1ZkczlSd2Qxc1RhU0czVzE0SWw1QnJnb3liOGxRZUJEbnNGamNyOXlNT0xySnFWM2paeXZ6WTg1cExzS2dHeDRGWWJEakU0MTJXTkRvdmFFSDdTQ2xnYjE4NEVrUzhhMmV4aWVlNDg5Z0dMV0lrNk50RmtJNUM0enU3cElwTEZ3ejFxcGoyQXk2NF9nQy1lM1BJNUtFZHAzdGtRNVJPTEHSAbMBQVVfeXFMTmhtanNac0o3c0xKNU9IdWZRNU9ndDFsekxvYzZXemRhYVkwZzZ0S3g3b2hNaVE2cldxeTAyV201dVdoREt6UUFjbFFwMkcxbjU1dTdQMXpTRHZOaS0zUnJoSndDR2pkNTU5STBVU3pObWY0Q1B2UzM5MFZIV0V2eVp4clhxcTVYd0RvV21aT2dpSG1KcWcyRmNGTEhnWVRsZUMwLW5RVzdGRmtvTEs1U0RFeTg?oc=5"
-        }
-      ],
-      "dpc": [
-        "kdr-k",
-        "kdr"
-      ],
-      "judul": "Bea Cukai Kediri Sita 1,5 Juta Batang Rokok Ilegal, Cegah Potensi Kerugian Negara Rp 1,47 Miliar",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPbG1HdDQweWk1bTNKTnB5V2NLVnh1cUlYRXhkdU5rbmtxMGx0cmNma3BuOE5YT1FfM2xySENrZ2lBZzZIREZDNkxxb2g5cDQzRjR1a3p6cXdmaXhFVlAySzJHOGM1QlJvbGhJS0E2UlBBZmVJc19haWZwOGVrbVJjNzNDOUZJYk9PUGhyNzFZS1FiRDZpekJ3LTM4X2dwcjhkNENvY1VsejlvUzgzSDhkdl9rVkdDcE5saW03ZUxDOW9xZw?oc=5",
-      "tanggal": "2026-12-15T06:02:00.000Z",
-      "sumber": "Kompas.com",
       "hot": false
     },
     {

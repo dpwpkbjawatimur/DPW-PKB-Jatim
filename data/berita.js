@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-17T17:27:34.163Z",
+  "diperbarui": "2026-12-17T18:02:01.440Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
@@ -2159,6 +2159,10 @@ window.BERITA = {
         {
           "sumber": "Lensajatim.id",
           "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZnhVakJWSllDeFJxakREZmdLRjZFUGJ1UElES1Jhc0hCZGFkVHpObjM5bnJIN3N1THFvbncyd0htNVFWR0taUElKQ1lQTkdwXzBlREFobF96cGhsOFdWUDRzUWZ0YjRZRTdQOEZxODNlS1dKUFFCS2FXUUFtNVBMS19LQzM3bnVQSGliNW9vek9FUGdBYmcyLWl5MjlDUUg3X3M4QTNpMHdTVTVCcjN3eWx3d3pOaWc?oc=5"
+        },
+        {
+          "sumber": "pusaran.net",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQOUxsdFJnODJLS0EyRGxFSG9YTUozNldiRlp2YjZDSy1mMTZ2ODRpV1I3bjUyMlJjdW9Odll0MWpMZ01wc2Zuak1jWk9tU0JpUXp5VjhhNDVQTHJncnJZTXJPNGFwSTNGVVRFOXZjY3h1SnB2LWp3ZWtqWXlEb3R4WEN6RWVrVkRoanlWNHJ4Tkc1ZTJUVHBYcFZkWi0xUlRzOUllb1BR0gGrAUFVX3lxTE9iSTFiRnNZdVdLUkQxanZZaVJBa29mYVNWYm1xVV9CTndrUnhHSnJ3RzFtb0FSelNsSEJsaG5UWVFmbk4tc19HcGdWLW1razNCaGVySHN4bUY1eUk1VWZmSTVobEE3YkJvc3hDcFVJZEJhYmNNMWROWW8tQnJ4RzZyYTZ5Y3hCdFJ4a05kMms5anhlbE5ZRTJ0am1lRlZyanpDUHhmZTNROGRFcw?oc=5"
         }
       ],
       "dpc": [],
