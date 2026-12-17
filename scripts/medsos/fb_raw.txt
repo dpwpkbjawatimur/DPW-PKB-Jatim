@@ -1,16 +1,16 @@
-pkbkabmalang|5,2 rb|14/1,28/0,10/0,4/0,9/0
+pkbkabmalang|5,2 rb|14/1,29/0,10/0,4/0,9/0
 pkbmlg|2,1 rb|1/0,26/4,11/0,5/1,3/1
-mediapkbjombang|2,5 rb|4/1,8/2,76/3,2/1,3/1
+mediapkbjombang|2,5 rb|4/1,9/2,82/3,2/1,3/1
 pkb.kotaprobolinggo|2 rb|3/0,25/4,4/0,26/2,30/3
 pkb.magetan.54|3,2 rb|0/0,0/0,1/0,0/0,0/0
 pkbtulungagung98|1,9 rb|29/2,5/1,23/0,4/0,59/11
-PKBDPCJember|2,7 rb|3/0,253/5,18/4,11/0,18/2
+PKBDPCJember|2,7 rb|3/0,255/5,18/4,11/0,18/2
 pkbkotakediri|816|8/0,7/0,7/3,11/0,1/1
 pkbblitar.id|277 |0/0,0/0,8/0,1/0,6/0
 MediaCenterPKBNgawi|273|3/0,6/1,3/0,2/0,4/0
 lebahkreatif|4,1 rb|6/0,8/0,3/0,2/2,1/1
 pkbpasuruan|1,6 rb|1/1,5/0,2/1,0/0,4/1
-pkbkotamojokerto|2,1 rb|1/0,2/0,0/0,3/2,0/0
+pkbkotamojokerto|2,1 rb|1/0,4/0,0/0,3/2,1/0
 pkbpamekasan|2,8 rb|1/0,0/0,17/1,49/2,5/3
 bee.moker|659 |0/0,2/0,1/0,294/11,11/0
 pagepkbkopas|1,4 rb|0/0,0/0,0/0,0/0,0/0
