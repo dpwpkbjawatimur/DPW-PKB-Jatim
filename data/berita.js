@@ -1,8 +1,19 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-17T11:29:22.092Z",
+  "diperbarui": "2026-12-17T12:08:49.013Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Nasim Khan: Integrasi Data Jadi Dasar Kebijakan Komoditas Strategis yang Tepat",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNM0dUMHB4dEFxdWtfMjM1dW1UM1NxNVJJcG5xUk5qY0kyREhfSmdsUmhNRVlUY3l5OEc2UFVwVkpYWFo1OWRJZFIyODdIb0hES2lLazAzYkNtV0NkQTljWXdwbDJCYklTaDV0UlRTQVcwYXZMYXZwT0lkcU1TeDYyTkpqSS1KV1pfQW9jY3VpTHhIcTlzRjRPUEwtVURDNTNpSjFXT19vMndDVWJ5ZlE?oc=5",
+      "tanggal": "2026-12-17T11:29:18.000Z",
+      "sumber": "Media Nikel Indonesia"
+    },
     {
       "cakupan": "Luar Jatim",
       "topik": "Legislasi",
@@ -39,6 +50,10 @@ window.BERITA = {
         {
           "sumber": "FPKB DPR RI",
           "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNNVVHZXJMRmpuQUhSWDNYY3ZzU3FqLVBhQkNGVVdMM3BCWmJQOUVEcXVMQzZxb1lQcmRyT0Q5UlVrZGRBempVUlFDUEhPdHItdXhTU09UbU1DV1VhQndYeDdRRjV0cEZ4eGp0dmZ5V2RwQktFY3NLa3BENGpRVlcxY3JjUWxrY3VTbFZpVHBMX3Rrcy1qYVpUbkFXN0NEc3NBYXN3MzJDZ1BTdW9MM1A1ZkNuR2FhZkVuWm9QT0tUNURZM2ZidWFCaWF3?oc=5"
+        },
+        {
+          "sumber": "PKB.ID",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZ2t2MXQ2MFZXX2ZPS1lGVDJoMWFJWklBY29qc0NDT3JpMmUxb215X1JVMFYxVDhvLVVEQmFfZ0ZjZU1DbExRWHlrOGFyVEVqVlViMnY3VkZwZFFPOWpHT0JYQmV2RGg4S2ljQjNzblBEZzNyTDZXMWdQNUhCbjVkSHpHVi1uSEplLWt1WGprVVd3NC1SZ2IyVnY0LTQzalBjN0Yyd3B1bGZYb0h0NTR2V3RsbHZqb1doVVdF?oc=5"
         }
       ],
       "dpc": [
@@ -2909,17 +2924,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNkd4ZDJuSFlSaU9uYlZ3RjNMb2puRmstdmVwRmZSQVZqdFdITmlNblRNcDI5eVNzWTFpdmNGN0JZd2hITGRGbjNIQkZ5S1J2a3ZxNFYtLW9VX0FKWnNqLWd3NFF6a3g1YU5WeWllaXNnd1V6VlNjY2Njdnlqb3BJUDRPU1gzbnhIa3VscGJ3YUNNTThNM2ZEYUNpSFFlai1FanRmdTBzZTBqQ3Nka2xqdnJBemZCMlRsVGZXU3RORnBzQQ?oc=5",
       "tanggal": "2026-12-10T13:06:00.000Z",
       "sumber": "Radarbangsa.com"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Kemanusiaan",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Taufik Nurrohim Serahkan Bantuan PKB Sumedang untuk Korban Puting Beliung Rancakalong",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOMWZwemFZY1pEdzBSTlUyR0R4WWVWT2sycTRYSlhTSW5CemRBZ2RlZm1OclRnTW9nR05yV0h4NDhtemxqRnJ6RHVOM3lPWjJ0blJ0RjZ6U0JtbHZuQU9RaEpVMDJPVGc0N1ZlQjBORzdSeERra1VuUmxnT2xjYUlJSkI3Sl9pTXN5SnlVdVY1NXZEVGNCWG5vNVBTQUZHekRQcjdDQUhzYWlpdnR1X2FPal90RTN1V1VsUjV0Zi1KczdoQWY0SlJQYWdmSVRaWi1kYkYtNDN3SQ?oc=5",
-      "tanggal": "2026-12-10T12:00:12.000Z",
-      "sumber": "Tribunjabar.id"
     }
   ]
 };
