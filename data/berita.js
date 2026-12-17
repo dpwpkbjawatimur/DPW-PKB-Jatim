@@ -1,13 +1,18 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-17T13:32:22.390Z",
+  "diperbarui": "2026-12-17T14:40:33.420Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
       "cakupan": "Jatim",
       "topik": "Kemanusiaan",
       "ringkasan": "",
-      "lain": [],
+      "lain": [
+        {
+          "sumber": "TIMES Network AI",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQeFFmdWVsZnROSF81Y25EeHdWdWdKRE40R0I5U19yb0FrMWdXX2xIb0c2RFNvWFU2eWNxckZaSnZKTVZNQlJkeXJEdVVtMTdSTXpNekhLdUwxUmhKQWVDWGp1ZmZZTVNjOEdhVHpWYThxdkRCWWZCUHhMN0E3QzVWN3FFNWg2Z3JibUJ3cEJnNUJGUVl4SmdXNXdPT0JaQQ?oc=5"
+        }
+      ],
       "dpc": [
         "bwi"
       ],
@@ -72,6 +77,28 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVHJYcVZRdEZGNFhmWmk4a0xjUlNic09SUEtsQVhCZnBjVDAzY00yRXJWbmlUVUZ3M2hTejJWazY1d0pUQTZzQmVXN2s1NHlXUW1RdVRIYV9WVmxZcnY2dk5NcHBDTnNIRFlQNGg5bHN5TjZHZzBLMjlkSXdWdlhGV3pHeVNGVk16Ykl2Z1YyRm84QTAydFdR?oc=5",
       "tanggal": "2026-12-17T11:08:00.000Z",
       "sumber": "Nusa Daily"
+    },
+    {
+      "cakupan": "Jatim",
+      "topik": "Legislasi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Nasim Khan Dorong Penguatan Daulat Negara dalam RUU Komoditas Strategis, Jangan Sampai Kaya SDA Tetapi Kehilangan Kendali",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOZEdGejBjdUJEc0lCeW1DSnE2ZTlhc2QxZ1dWQ05GTUJ0M0NEUHB4ZXh2eWQ0Q2kzR203YzRncFNheVd3Si1tdTk2Tng1SFF4OXVQd1d1SkU4RVJmWk5ORzFTRnNVMFVLSEEyME1pVW5KTTFnbXp0RVhucVZkblN3SzFWZTlrTVRTTHRQTU5xZGR1TnY1dU5rLTVPM0p4MDdXeGstcDNfWnZtaGVMNEVUWjlmQTRwbUh4T00yN2NCa2pOMW9aMFBKZWVyRU52TDZOeERONjAtcWZVRkFkNVQweXhJSQ?oc=5",
+      "tanggal": "2026-12-17T11:01:02.000Z",
+      "sumber": "Harian Bhirawa"
+    },
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "PKB Soroti Pelaksanaan APBD Klaten 2027, Jangan Sampai Program Terlambat dan Tak Maksimal",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPbk1ESUIwN1J3U0hhMmZnMVk0WWsxcDRwZlRSNU5OX09rSldYc0R6M3ZPSExuajVLaWFtczRBM01YOHFheHdQQzJlekdmaVBWOXNlS1JuQU5PYjI3SDlSbmVXV2syVklRcmtJSVFBSFB0MHlVbEV3aWdtV0xqYU0xdy1RVU1GRnVubXJYMlZjRTFheHR4aVBhNkNUT3JqUXZLZVBJdmRTMDIyd2ItODI1eDVvYk4wVF9rbTRKZktpVzJsUkM3TlhTZlpn?oc=5",
+      "tanggal": "2026-12-17T10:54:03.000Z",
+      "sumber": "TribunTrends.com"
     },
     {
       "cakupan": "Jatim",
@@ -170,6 +197,17 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNd1pqSExPeXM0RTlTWTR0TnBxLUI2Y0xBOHVOLXI0eGdWVDdwdDJsekRCWVNERl9DNVlYOHVDUW1Ldk03bEpzc1VIV01EaXZFd1JESmVxOTM0ek51VHVpVFRiRGZVQ195bjVPbFR6ZXhHMjVVek1hdVdaMnU5N21rWmtIZkNMUzZRZlk4b0lMUHJJYXR3N0VvZG9Nd1d5UmVGZ3c?oc=5",
       "tanggal": "2026-12-17T06:54:49.000Z",
       "sumber": "jurnas.com"
+    },
+    {
+      "cakupan": "Nasional",
+      "topik": "Pendidikan",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Dorong Pesantren Hijau dalam Transisi Energi Nasional, Fauqi PKB: Pemerintah Harus Berperan Aktif",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNQTd2V2VlQWpUV19fRzJ0bUQ0M0JacWFVRk5XeUprVTI0d0NoM2ZZWHNqZ0hudzNpS2Z6NUkyNlh4RGNPUTlKcXRYN0dVTDVlOTQ1SW1MQ0tpVUVJb3k3ME1rVmJ6WmkxR0NyWjdXX1dzdXhRMjJoVVVzVDB6c0ZCYm1ES010d0xSNi1yejJaWnR1dU9WTHhEc1NyTno2X2xoM0kyWHdjaV9rUUJXWG4yeEtIVHVVS2RwQkVta2pqVkRBZC1yMm85eEdERFJjdw?oc=5",
+      "tanggal": "2026-12-17T06:39:47.000Z",
+      "sumber": "FPKB DPR RI"
     },
     {
       "cakupan": "Jatim",
@@ -1690,6 +1728,10 @@ window.BERITA = {
         {
           "sumber": "TIMES Indonesia",
           "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNSkhNMHRSQURsRzhJSThXWVBxeTBzSjROWVRmT05keXBVS0JuR2JYMlNfdXUzRTRHcnFvS1h0bk5QVkEtY19FYzgtLVBZSnlTeXhkYmE1TU1jMDVRY0UyQ0JoZVlhdlNYM2h2VHhLZ0pTV19uOTdjMDgyODRXV2gtMWVsV3F5a3R2c0Q0SW1DUzFOUmVtVFdHOUJNSEVjMjRYSU1jYWRFS00xM3pCM19PTDI1eXN3dV9BRW9odHR2OFJDbmVWTXM4bTBUV1M1TzhfSmk3ZzJ3?oc=5"
+        },
+        {
+          "sumber": "TIMES Network AI",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxONl9IZFRxVEtobnVZeWRKUG1PTEhlU0V2REZnOXhuQlhRZ2Q5aUVFbTJYTEkyTy04ZjRHbzZJTHVMS2sybzdqZWxyX1NlV0tTcWZvSVdCajFleEtoSWFhbWNoZ1BVWWFZQkU3ZlIzWE1Bc2RkZnlOY2dMSUdTc2YyQUZZLVFqMUtFOGVxZHVYdnMzbWZRTE92NEROMTdQUnRXLV9iY2huYTcyUQ?oc=5"
         }
       ],
       "dpc": [
