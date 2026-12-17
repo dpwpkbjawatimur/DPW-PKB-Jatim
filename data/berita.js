@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-17T22:58:10.773Z",
+  "diperbarui": "2026-12-17T23:29:15.107Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
@@ -41,6 +41,20 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNV0JPdFhleWdZM2pCcHp4VUdJejZ1U0ttb2k1NmdPWjJDYXl1REJUemJ3WmxESFdfMTMtWF93RjN6aVlzMG9rTGM0V2ktanBVdkFNcGg0WnFmU2RmVmtDQVFLWFpuUnNIRWxKUm9aVkFJUlFlS1N6YmM5SGR3S0l1MWg2WnVTNjdlSnBvNEpwZEhoYVhFVVpTVDNWazlhNVVDT0dYcExR?oc=5",
       "tanggal": "2026-12-17T15:33:33.000Z",
       "sumber": "beritajatim.com"
+    },
+    {
+      "cakupan": "Jatim",
+      "topik": "Kemanusiaan",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [
+        "kdr-k",
+        "kdr"
+      ],
+      "judul": "DPC PKB Kota Kediri Resmikan Posko Sahabat Rakyat, Siap Tampung Aspirasi dan Berikan Pendampingan kepada Masyarakat - Dhaha News",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQRTN1MlpNQ1lhUHdwa091UVBiWVNOdXZaUVU0TmNSTXZZV19kQkh1UDRGRnl1VGMyYzYxcFZwNzVDYkZRTFJ2clBPekVmNWFua21TckJWVnVFNGxzUlhuTXp1XzVBVUhiWjN6NTFXVHFfcFdNbFpGRGp1SVpNcFliSDJ6SEZYZTVNMm1ZYjVRVTZ3REFBNEdqekZMZ1VCX0k5c0JMYjFpY0RuNnUzMjBhanh4YnQ5bjNQMzlqVDhBdFE1UHNIZ1hza0NKVWtJWkpCRFJLV1lQOGZDNjMyWmhFNjI2RHo0YXMwYTBEaVZOSWZ4TS1HZE1r0gH8AUFVX3lxTE41UkJsOEhVSDh3Sl9XZmZJSU9LeTl2MXdLbDJTR3VGT3FJN0xlNlFzS1huZm03aUkyVnNsNlBwLVo5cnNtaWdwb294akh0SFBqTkxRYTk2dXVCR1lFN0U4SDIyV0Q2X2FzWjRPc3A2cG0yVm5ibGpXU2tjZHRJZ1QzaWZQVEJFd293SUtub2szY2syYkd3NmYtMTlXTFBxd3pKWm5IS0J0LXZ0VWcta1BQbkJZaXpFWDRhekVkY1FXamZ1cTZXTWgzUWI5QU1yZXFycEFUZlV2ekFmeVBqRVFjX3p5UU5hRHh1R05VTldJbWxNWEJzUDhncVVxTw?oc=5",
+      "tanggal": "2026-12-17T14:49:29.000Z",
+      "sumber": "Dhaha News"
     },
     {
       "cakupan": "Jatim",
@@ -177,7 +191,12 @@ window.BERITA = {
       "cakupan": "Luar Jatim",
       "topik": "Ekonomi",
       "ringkasan": "",
-      "lain": [],
+      "lain": [
+        {
+          "sumber": "Kompas.com",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOU1QtRjV3V2laUk9VV3RCeFYzcDV2bS1iU1Y0T05ha2ExbmhEZFVJOUkxbGJkcDkyUjN3OHZfaldNdGxqWEFFeTVfTjM2aEYzbnBCZl9sYVhNOHpDNGcwRklDeHFvQjhYODZrd0lBcklIV1lHY0dHT2k4VS1tSnFMWWxaTEV3TXJuZTQxdWVxWVNBQ045am82NDBNQk5GNUwyWTV1NTYxRUhEVkZWUllhQnM1bw?oc=5"
+        }
+      ],
       "dpc": [],
       "judul": "Sekjen PKB Tantang OJK: Samakan Skema Bunga Pinjol dengan Kartu Kredit atau Tutup!",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNktnbHp3Qzdidk5HcGVUZW1oTnZXWVppTW0yNGxMSG5ERXZGZVBPWlc0ZU1BNkRxVk1yTm1hbmZsZVNGaGlodDhaUFZ4Ql9Xbjdya2xZdDlFMzJZUnF0LXBPVWpQY0l0dl8yRktBbVVDTndXV1l5bVI1LURmMmcxR29OSEQyaVB0enI0clVmU0l5RzNUekhzbVFlRVNDZ0pXcTVuV3lHRjNodXg1Mjd0ZmtFanl0Uy1wekE?oc=5",
