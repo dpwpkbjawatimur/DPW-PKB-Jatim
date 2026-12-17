@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-17T02:39:17.664Z",
+  "diperbarui": "2026-12-17T03:33:19.272Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
@@ -2799,17 +2799,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNei1adVNCUURkdTA2T0NadGJCUlNzakFpQ1gyRlhRMjB1NlN4VmhPaFlQanVBQVRFWUV2ekpxRFRnblNacV9UdDAtX2FXVXpxLS1sYWF1U1JXRVo2WHBQbGdENmh3RUJtVE1JZEhVLW1PeVUwRzJrYjFJekxRcE1pWnRNekd5UDA5RVc0bW0tZ3JvLXBSTEExSU9IdUxiMXlEdnZHQ3B4UGNsQU44cFZrd0poRm9USEZfTUVj?oc=5",
       "tanggal": "2026-12-10T04:11:57.000Z",
       "sumber": "Suara Investor"
-    },
-    {
-      "cakupan": "Nasional",
-      "topik": "Ekonomi",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Separuh Kredit Macet Pinjol Disumbang Anak Muda, Cak Imin Desak Penghentian Praktik 'Lintah Darat'",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOLWlKQy1lMFgyb29Fb3BXYm13QktWR1NkU1ZEZ2ZCQkF0Mi1UbVh3d3cyQW9FaVJiU3l6emVpR2FrNS13T3VoY2ZxUmR2Y085Znc0OVdVZTl3Y2dWY3lWTzdoLUx3emZVUkFZM24xbkVZTGE2cVgzUTFYVkdqdmU1c0txMi1ibjduOGIzcjNDSUZEc2QzMURjVFRMZ2hGVGNyS0Rna0hMRFpFaWFzczItUW0tZk5Za013ektmTjl4azkxSGdINW1vczZnQkxaWWVUZ3BRMVZqRdIB1wFBVV95cUxOdEl5c0dWVEZtbUZJeEZVbW1GWnR6M2pQU0w5UmtMV1J1Wk5oQWNsT1pWbE01NnAtQnhMZUwtVV9waG9vM2VMei1PT2Y4RTBoYVA3bUVhMV9XMnkyQUpfa2xGc3VFcGJBZi1vdGp3TS00TlFYVzNtbXVOeGdYeU5jTjVSNlRwaEp5aXNLS0toUUdUTXN5MjlzM3M0X1V3X2kydi1DMGZsRGRNRzVpOENRZ0o0LUwtbEEzWEZzM29HVlNVdVhYM3VyM3M1M2V1dlJteUpOeXpwbw?oc=5",
-      "tanggal": "2026-12-10T03:22:09.000Z",
-      "sumber": "Suara.com"
     }
   ]
 };
