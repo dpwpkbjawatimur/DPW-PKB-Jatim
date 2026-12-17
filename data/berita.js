@@ -1,8 +1,43 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-17T12:08:49.013Z",
+  "diperbarui": "2026-12-17T13:32:22.390Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Jatim",
+      "topik": "Kemanusiaan",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [
+        "bwi"
+      ],
+      "judul": "Kecam Bullying Pelajar di Kalipuro, PKB Banyuwangi Siap Kawal Pemulihan Korban",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOd0VLVUt1U3JDWlNtTVg3bVI5aGkzNXdINm5sRmVKRTgxdW5aMDlvTTlmeUJNajRZbnhqRnlGdzFYOUo2cm1hYUlERzdZR3pqekRuNkQ2LVNsYlJMc1lGNXpkT3RzV1hPb0Z6QXNvNnFQSUVjZnRxb3pxaTQ5QVhwR0RWSi1vdFB5S3FxNXR2WVcwR19rZHhKRElBT1pqX080elVpM0dJVTFGWkFwR0JSbUxXWWdKZU55b3BoODJraVVsWUgzczE5di1R?oc=5",
+      "tanggal": "2026-12-17T13:21:00.000Z",
+      "sumber": "TIMES Indonesia"
+    },
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Pendidikan",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "RUU Sistem Perbukuan Jadi Usul Inisiatif DPR, Fraksi PKB Perjuangkan Hak Literasi Santri dan Pesantren",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNeXh4YkZzZ2t1MHpJZmRBQ2Q0VThXM1lDSUYwMExGaG9QdHpRejZZVVB3QVFUTjFyQWw5SzF3U1BSWjFnN3FnQ2xrZ0hZT1hlVDlVNWJQQU9OMVhGVFU1TlpLMkJnTEFxclg3Vl9YZ2lBXzY4amt2NV9BbFptR2c4WlNlVGpIMnhna3A1cnl2MWtIVDR4c3VKSzY4WFE5bzFjT0lRc3JyS3FLR3NOc3VYUFFPWW95dEhCQ2JSZzI2VXIyRUFZWHFBUmZ6QU1vcUlNNXJVd3h3?oc=5",
+      "tanggal": "2026-12-17T12:11:34.000Z",
+      "sumber": "FPKB DPR RI"
+    },
+    {
+      "cakupan": "Jatim",
+      "topik": "Ekonomi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Nasim Khan Minta BINA Great Sale 2026 Tak Sekadar Kejar Transaksi, UMKM Harus Diuntungkan",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOeFlwRTZUSHNldHUtbl9TNFk2X0hkeGlyX0RZNVBQREQ2NEdpSHJPYUpqMGhWUUl1c0tHSlZWWWljNl9nTFZrbzQ2LVFSdGo0dEZ3MHlRZjdjc05kM044cXBtSEhZZTZSS2Jvakk0eFM0Y0pQaElaTG5QUDVrVzNBNzU3bEp3U0F6dkM3YVdtSjN4aGdOaW1hdV8zZ0JFbmdYZnpBeDA1NERIa2tfdW5vclNsUGVEWGVNOVRKX3h4bUJBdURyaFdKQVpWWkxpOVVuVjVHMDBaUDJYTlhBTUtyNTRrbnI?oc=5",
+      "tanggal": "2026-12-17T11:47:42.000Z",
+      "sumber": "Monitor Indonesia"
+    },
     {
       "cakupan": "Jatim",
       "topik": "Politik",
@@ -54,6 +89,10 @@ window.BERITA = {
         {
           "sumber": "PKB.ID",
           "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZ2t2MXQ2MFZXX2ZPS1lGVDJoMWFJWklBY29qc0NDT3JpMmUxb215X1JVMFYxVDhvLVVEQmFfZ0ZjZU1DbExRWHlrOGFyVEVqVlViMnY3VkZwZFFPOWpHT0JYQmV2RGg4S2ljQjNzblBEZzNyTDZXMWdQNUhCbjVkSHpHVi1uSEplLWt1WGprVVd3NC1SZ2IyVnY0LTQzalBjN0Yyd3B1bGZYb0h0NTR2V3RsbHZqb1doVVdF?oc=5"
+        },
+        {
+          "sumber": "rmoljatim.id",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNU1BmT19HdjZxQUgzRkF5NVd4T1RhWWNySURwZkswY1piMTBqYXp6NDFubzN6NFBqZUNwdnZiQmlTRkltU0JKRGU2NVh2b1FLdE4xb01IV1RtTjZBdDFHS0ZpV1NsVlduMTZ0NHR0QXIzVGpJRW96dmJZSFRwYUd4ZmhoYnUxUHVPdDVzRlB2RTh0LVJ1cllGdWk0bTE5MUJOWDUyQlgxYUxTV1NfWlV4aE9CdnB4VnM5?oc=5"
         }
       ],
       "dpc": [
@@ -76,6 +115,17 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQRGFFZlRVX0NuOWhCU0xpaWstMm5BNVZvbGExSHNzeWc1aDNWSzhaZW9RdzNIMXRTRV9udThxM0xCb3JQSEp3ODdxMlBmalNTa2xvcjlJbDF5Nm5kd2JMbjBZMFMzQWhReF9uUkNFOGViUFYzVmdudjN6eTBoM0xuUUFhZV9MTXBtWDlLdDlOQ1pTejZMN1VBdTVoeDdKUWI5VWs0Unc4NGFQMFBMc09aUVYzR1d6X0pZVlFYV1hDdE9SVTNjbi1Ma1JseVNxajI0dUVCUUEyQnlPUVNSWUxJZGs3SXhHZw?oc=5",
       "tanggal": "2026-12-17T10:31:25.000Z",
       "sumber": "Pikiran Rakyat Jatim"
+    },
+    {
+      "cakupan": "Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Ahmad Tamim Dorong Sinergi Pemprov, Pemkab, dan Masyarakat Percepat Penanganan Perlintasan Kereta Api",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPejFpUkVUYVYtSW9sbWwtNjVFWk9jdFo0S3NEY0VQcEd0Tk5xWXFBb1hTUFhJekxMeXNJa3ZQbWhVOVlycXBYMmhHTWM4TWE4UG05b2d1Rk5IclVvOHdJbFVnQlI0MUE1a29EMVRTX0hHVFRINERJbTZZUGNtOVV1TmpIRC13dDJwempFUGtvM1d3WGpLTEljX0tlSlpWVmtXTXgzSzdBMUh1dzhDZndCODEzVkExcUwySUF5d3pjOXM?oc=5",
+      "tanggal": "2026-12-17T09:36:00.000Z",
+      "sumber": "Beritalima.com"
     },
     {
       "cakupan": "Luar Jatim",
@@ -222,6 +272,17 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSWxyZVhLRWVOQTdfTEUwbW1UZElCekJwemt5cmdHeGExMC1GeDVuZjNYZ2IwbjdUM1EyMUIxbGYtaFhNZlZaMFBsMnd5UkZIMm9uRDFLTUF2MXhGeGhQaEl2ZVIxYW91Z3J1MFplWW1tWUNkQ21aT3g1c1QtZWVsTTF3RmZ4ZEFtazRZRWJiN2h1SnRZeFJoeHV6SElDc1ZmM0NJNW10WE44Zw?oc=5",
       "tanggal": "2026-12-17T01:18:00.000Z",
       "sumber": "Inilah.com"
+    },
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Polemik Proyek Rumput Laut di Karimunjawa, Hindun PKB Desak KKP Beri Kepastian Zonasi",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPQklSUGM1aDMyUzhxRGQ4U0NMSW1ESU1aVGFKMkJiUktfMVhYY21nQnFMdnhsYUVnYk9US3loSGJ0N3lWdnFBLWtIMEhObzFBY3FQQjd4LUNWQVlqRlMwSUNuTnN3ajBreWFnY05OUDh2SmNFT2hHU1BJaEFiOUcySUlNazhjb2dsem4tenRxem9FTWx6bHByS1BjNDZfRkY5c1E3aWxHNERzNmhQZ2NPLU1xUmdwTkl6UDA0LVhOYw?oc=5",
+      "tanggal": "2026-12-17T00:57:28.000Z",
+      "sumber": "FPKB DPR RI"
     },
     {
       "cakupan": "Luar Jatim",
@@ -2913,17 +2974,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPVXJaWC1LMzJKVUpZZ1RuXzdCN0tfd3V0NkpERlZOc25XZmVoMTV4V0x4Um9TZlRHbkhoN0NQZVMyXzBuMTFZYzNyZ01TMUtKZk1KZlZwS3g4b0g2RkJrcVZlV2Z0OENBR2FZSnBlS21LRjBTZWRWT0RXbU85Vnp2MHNPd0NwU3E5Y19KUFVfc0kwUTMtQUprTE92TTMtczFYUU14VHJXSFdqZkFsZ0hldmVIVFdKdVhzemx2YWdRQUlZUQ?oc=5",
       "tanggal": "2026-12-10T16:08:00.000Z",
       "sumber": "Batamtoday.com"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Hari HAM Sedunia, Khozin PKB: Momentum BRAN Jadi Penggerak Penyelesaian Konflik Agraria",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNkd4ZDJuSFlSaU9uYlZ3RjNMb2puRmstdmVwRmZSQVZqdFdITmlNblRNcDI5eVNzWTFpdmNGN0JZd2hITGRGbjNIQkZ5S1J2a3ZxNFYtLW9VX0FKWnNqLWd3NFF6a3g1YU5WeWllaXNnd1V6VlNjY2Njdnlqb3BJUDRPU1gzbnhIa3VscGJ3YUNNTThNM2ZEYUNpSFFlai1FanRmdTBzZTBqQ3Nka2xqdnJBemZCMlRsVGZXU3RORnBzQQ?oc=5",
-      "tanggal": "2026-12-10T13:06:00.000Z",
-      "sumber": "Radarbangsa.com"
     }
   ]
 };

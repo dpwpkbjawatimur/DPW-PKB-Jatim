@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita-jatim.mjs.
 window.BERITA_JATIM = {
-  "diperbarui": "2026-12-17T12:09:01.364Z",
+  "diperbarui": "2026-12-17T13:32:32.836Z",
   "metode": "Google News RSS + Google Trends (Jawa Timur) otomatis",
   "tren": [
     {
@@ -9,47 +9,25 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-17T07:40:00.000Z",
       "berita": [
         {
-          "judul": "Hasil Super League: Comeback Luar Biasa, Garudayaksa Hajar PSM 3-2",
-          "url": "https://www.cnnindonesia.com/olahraga/20261217172821-142-1440135/hasil-super-league-comeback-luar-biasa-garudayaksa-hajar-psm-3-2",
-          "sumber": "CNN Indonesia"
+          "judul": "Garudayaksa FC menang atas PSM Makassar",
+          "url": "https://www.antarafoto.com/id/view/2932106/garudayaksa-fc-menang-atas-psm-makassar",
+          "sumber": "ANTARA Foto"
+        },
+        {
+          "judul": "Garudayaksa lakukan remontada kalahkan PSM 3-2",
+          "url": "https://megapolitan.antaranews.com/berita/570179/garudayaksa-lakukan-remontada-kalahkan-psm-3-2",
+          "sumber": "ANTARA News Megapolitan"
         },
         {
           "judul": "Suporter Masuk Lapangan Kejar Wasit Usai PSM Kalah dari Garudayaksa",
           "url": "https://www.detik.com/sulsel/sepakbola/d-8802694/suporter-masuk-lapangan-kejar-wasit-usai-psm-kalah-dari-garudayaksa",
           "sumber": "detikcom"
-        },
-        {
-          "judul": "Hasil PSM Vs Garudayaksa: Juku Eja Kena Comeback Dramatis di Ujung Laga",
-          "url": "https://www.medcom.id/olahraga/liga-indonesia/Zke1j1qk-hasil-psm-vs-garudayaksa-juku-eja-kena-comeback-dramatis-di-ujung-laga",
-          "sumber": "Medcom.id"
-        }
-      ]
-    },
-    {
-      "kata": "badan kepegawaian negara",
-      "volume": "2000+",
-      "tanggal": "2026-12-17T04:40:00.000Z",
-      "berita": [
-        {
-          "judul": "BKN TEGASKAN: TIDAK ADA BIMBEL CPNS YANG TERKAIT DENGAN BKN, JANGAN PERCAYA JANJI KELULUSAN",
-          "url": "https://www.bkn.go.id/bkn-tegaskan-tidak-ada-bimbel-cpns-yang-terkait-dengan-bkn-jangan-percaya-janji-kelulusan/",
-          "sumber": "Badan Kepegawaian Negara"
-        },
-        {
-          "judul": "5 Pesan Penting BKN untuk Pelamar CPNS 2026, Menyinggung soal Bocoran Soal",
-          "url": "https://m.jpnn.com/news/5-pesan-penting-bkn-untuk-pelamar-cpns-2026-menyinggung-soal-bocoran-soal?page=2",
-          "sumber": "JPNN.com"
-        },
-        {
-          "judul": "Seleksi CPNS 2026, BKN Ingatkan Pelamar Jangan Tergiur Janji Kelulusan",
-          "url": "https://kepripedia.com/seleksi-cpns-2026-bkn-ingatkan-pelamar-jangan-tergiur-janji-kelulusan/",
-          "sumber": "kepripedia.com"
         }
       ]
     },
     {
       "kata": "dewa united vs adhyaksa",
-      "volume": "1000+",
+      "volume": "2000+",
       "tanggal": "2026-12-17T11:30:00.000Z",
       "berita": [
         {
@@ -70,30 +48,52 @@ window.BERITA_JATIM = {
       ]
     },
     {
-      "kata": "abdul karim",
-      "volume": "500+",
-      "tanggal": "2026-12-17T05:00:00.000Z",
+      "kata": "magrib",
+      "volume": "2000+",
+      "tanggal": "2026-12-17T10:40:00.000Z",
       "berita": [
         {
-          "judul": "Eks Kadiv Propam Polri Disidang Etik atas Dugaan Penyalahgunaan Wewenang dan Intervensi Mutasi",
-          "url": "https://tribratanews.polri.go.id/article/eks-kadiv-propam-polri-disidang-etik-atas-dugaan-penyalahgunaan-wewenang-dan-intervensi-mutasi",
-          "sumber": "Tribratanews"
+          "judul": "Ayo Tepat Waktu! Ini Jadwal Sholat Surabaya untuk 17 Desember 2026",
+          "url": "https://www.detik.com/jatim/berita/d-8800547/ayo-tepat-waktu-ini-jadwal-sholat-surabaya-untuk-17-desember-2026",
+          "sumber": "detikcom"
         },
         {
-          "judul": "Mantan Kadiv Propam Polri Irjen Abdul Karim Jalani Sidang Etik Hari Ini",
-          "url": "https://news.detik.com/berita/d-8801800/mantan-kadiv-propam-polri-irjen-abdul-karim-jalani-sidang-etik-hari-ini",
-          "sumber": "detikNews"
+          "judul": "JADWAL SALAT UNTUK DENPASAR DAN SEKITARNYA RABU (16/12/2026)",
+          "url": "https://radarbali.jawapos.com/bali/2612160001/jadwal-salat-untuk-denpasar-dan-sekitarnya-rabu-16122026",
+          "sumber": "Radar Bali"
         },
         {
-          "judul": "Profil Irjen Abdul Karim, Eks Kadiv Propam yang Diduga Intervensi Mutasi Polri",
-          "url": "https://nasional.kompas.com/read/2026/12/17/13292671/profil-irjen-abdul-karim-eks-kadiv-propam-yang-diduga-intervensi-mutasi",
+          "judul": "Jadwal Isya Denpasar, Badung, dan Gianyar Rabu 16 Desember 2026",
+          "url": "https://www.inforiau.co/jadwal-isya-denpasar-badung-dan-gianyar-rabu-16-desember-2026-35658",
+          "sumber": "Inforiau"
+        }
+      ]
+    },
+    {
+      "kata": "shopee cup",
+      "volume": "1000+",
+      "tanggal": "2026-12-17T12:00:00.000Z",
+      "berita": [
+        {
+          "judul": "Hujan Deras Guyur GBLA, Persib vs JDT Ditunda 30 Menit",
+          "url": "https://www.cnnindonesia.com/olahraga/20261217190744-142-1440177/hujan-deras-guyur-gbla-persib-vs-jdt-ditunda-30-menit",
+          "sumber": "CNN Indonesia"
+        },
+        {
+          "judul": "Pemain JDT Tak Peduli Kehadiran Pemain Naturalisasi di Skuad Persib",
+          "url": "https://bola.kompas.com/read/2026/12/17/14442718/pemain-jdt-tak-peduli-kehadiran-pemain-naturalisasi-di-skuad-persib",
           "sumber": "Kompas.com"
+        },
+        {
+          "judul": "Kejutan! Pengakuan Pelatih JDT Malaysia Soal Keputusan Turunkan Pemain Lapis Dua Saat Hadapi Persib",
+          "url": "https://enamplus.liputan6.com/bola/read/8355946/kejutan-pengakuan-pelatih-jdt-malaysia-soal-keputusan-turunkan-pemain-lapis-dua-saat-hadapi-persib",
+          "sumber": "Enamplus"
         }
       ]
     },
     {
       "kata": "bkn",
-      "volume": "200+",
+      "volume": "500+",
       "tanggal": "2026-12-17T10:00:00.000Z",
       "berita": [
         {
@@ -124,58 +124,58 @@ window.BERITA_JATIM = {
           "sumber": "BBC"
         },
         {
+          "judul": "Last year it was the site of Australia’s worst terror attack. This year Bondi beach saw tears, laughter – and defiance",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/06/bondi-beach-anniversary-terror-attack-we-are-one-event-ntwnfb",
+          "sumber": "The Guardian"
+        },
+        {
           "judul": "For a new airline to Australia, Finnair needs to improve its attitude",
           "url": "https://www.watoday.com.au/traveller/travel-news/for-a-new-airline-to-australia-finnair-needs-to-improve-its-attitude-20261212-p61jwf.html",
           "sumber": "WAtoday"
-        },
-        {
-          "judul": "“A flood of kindness” - Lifeblood remembers nation's generosity one year on from Bondi",
-          "url": "https://www.lifeblood.com.au/news-and-stories/media-centre/flood-kindness-lifeblood-remembers-nations-generosity-one-year-on",
-          "sumber": "Lifeblood"
         }
       ]
     },
     {
-      "kata": "jadwal persib",
+      "kata": "pemblokiran",
       "volume": "100+",
-      "tanggal": "2026-12-17T11:40:00.000Z",
+      "tanggal": "2026-12-17T11:10:00.000Z",
       "berita": [
         {
-          "judul": "Ini Lawan dan Jadwal Laga PERSIB di Babak 16 Besar ACL Two 2026/2",
-          "url": "https://persib.co.id/article-details/ini-lawan-dan-jadwal-laga-persib-di-babak-16-besar-acl-two-202627",
-          "sumber": "Persib.co.id"
-        },
-        {
-          "judul": "Hasil Drawing ACL 2 Pertemukan Persib Bandung Melawan BG Pathum United Di Babak 16 Besar Zona Timur",
-          "url": "https://janalokajournal.id/hasil-drawing-acl-2-persib-bandung-melawan-bg-pathum-united-di-babak-16-besar-zona-timur/",
-          "sumber": "https://janalokajournal.id/"
-        },
-        {
-          "judul": "Profil BG Pathum United, Klub Thailand Lawan Persib di 16 Besar ACL 2",
-          "url": "https://www.cnnindonesia.com/olahraga/20261217152754-142-1440076/profil-bg-pathum-united-klub-thailand-lawan-persib-di-16-besar-acl-2",
-          "sumber": "CNN Indonesia"
-        }
-      ]
-    },
-    {
-      "kata": "jadwal persib vs jdt",
-      "volume": "100+",
-      "tanggal": "2026-12-17T10:30:00.000Z",
-      "berita": [
-        {
-          "judul": "Rekor Buruk JDT Hadapi Klub Indonesia, Persib Jadi Lawan Keempat",
-          "url": "https://bola.kompas.com/read/2026/12/17/13463848/rekor-buruk-jdt-hadapi-klub-indonesia-persib-jadi-lawan-keempat",
+          "judul": "Kemenhaj Segera Proses Pemblokiran 1.499 Travel Umrah yang Bermasalah",
+          "url": "https://nasional.kompas.com/read/2026/12/17/13375901/kemenhaj-segera-proses-pemblokiran-1499-travel-umrah-yang-bermasalah",
           "sumber": "Kompas.com"
         },
         {
-          "judul": "Persib Vs JDT, Duel Dua Harimau yang Kelelahan",
-          "url": "https://www.kompas.id/artikel/persib-vs-jdt-duel-dua-harimau-yang-kelelahan",
-          "sumber": "Kompas.id"
+          "judul": "Uhud Tour Buka Cabang ke-8 di Banjarmasin, Jaminan Hotel Tanpa Istilah “Setara”",
+          "url": "https://www.kanalkalimantan.com/uhud-tour-buka-cabang-ke-8-di-banjarmasin-jaminan-hotel-tanpa-istilah-setara/",
+          "sumber": "Kanal Kalimantan"
         },
         {
-          "judul": "Kata Pelatih Persib soal JDT yang Akan Turunkan Skuad Lapis Kedua",
-          "url": "https://www.kompas.tv/olahraga/708238/kata-pelatih-persib-soal-jdt-yang-akan-turunkan-skuad-lapis-kedua?medium=headline&so=4",
-          "sumber": "Kompas.tv"
+          "judul": "Marak Kasus Travel Umrah Bermasalah di Kalsel, Khalid Basalamah Imbau Jemaah Cek Legalitas",
+          "url": "https://banjarmasin.tribunnews.com/kalsel/1387992/marak-kasus-travel-umrah-bermasalah-di-kalsel-khalid-basalamah-imbau-jemaah-cek-legalitas",
+          "sumber": "Tribunnews.com"
+        }
+      ]
+    },
+    {
+      "kata": "asiana airlines",
+      "volume": "100+",
+      "tanggal": "2026-12-17T10:40:00.000Z",
+      "berita": [
+        {
+          "judul": "Timeline: Asiana Airlines bows out after 38 years in the skies",
+          "url": "https://www.channelnewsasia.com/east-asia/asiana-airlines-final-flight-oz1073-south-korea-aviation-6722076",
+          "sumber": "CNA"
+        },
+        {
+          "judul": "Korean Air unveils special livery as integrated airline takes flight — in pictures",
+          "url": "https://www.koreajoongangdaily.com/business/korean-air-unveils-special-livery-as-integrated-airline-takes-flight-in-pictures/13028052",
+          "sumber": "Korea JoongAng Daily"
+        },
+        {
+          "judul": "Korean Air secures its integrated AOC on the eve of the takeover of Asiana, approved by the South Korean Ministry of Transport",
+          "url": "https://www.air-journal.fr/en/2026-12-17-korean-air-secures-its-integrated-aoc-on-the-eve-of-the-takeover-of-asiana-approved-by-the-south-korean-ministry-of-transport-5282010.html",
+          "sumber": "Air Journal"
         }
       ]
     },
@@ -190,14 +190,14 @@ window.BERITA_JATIM = {
           "sumber": "Kompas.id"
         },
         {
-          "judul": "Wacana Harga BBM Subsidi Naik, Ekonom Ingatkan Ancaman Daya Beli dan Harga Pokok",
-          "url": "https://www.kompas.com/tren/read/2026/12/17/133000565/wacana-harga-bbm-subsidi-naik-ekonom-ingatkan-ancaman-daya-beli-dan-harga",
-          "sumber": "Kompas.com"
-        },
-        {
           "judul": "Menguji Inflasi Bila Harga BBM Naik di 2027",
           "url": "https://insight.kontan.co.id/news/menguji-inflasi-bila-harga-bbm-naik-di-2027",
           "sumber": "KONTAN"
+        },
+        {
+          "judul": "BI simulasikan dampak terhadap inflasi jika harga BBM subsidi naik",
+          "url": "https://jambi.antaranews.com/berita/678308/bi-simulasikan-dampak-terhadap-inflasi-jika-harga-bbm-subsidi-naik",
+          "sumber": "ANTARA News Jambi"
         }
       ]
     },
@@ -212,8 +212,8 @@ window.BERITA_JATIM = {
           "sumber": "Tribratanews Polres Malang"
         },
         {
-          "judul": "Laga Arema vs Persib: Pakta Integritas Pengamanan hingga Kreativitas Suporter",
-          "url": "https://timesindonesia.co.id/olahraga/622933/laga-arema-vs-persib-pakta-integritas-pengamanan-hingga-kreativitas-suporter",
+          "judul": "Sambut Saudara, Panpel Arema Tempatkan 4 Ribu Fans Persib di Kanjuruhan",
+          "url": "https://timesindonesia.co.id/olahraga/622855/sambut-saudara-panpel-arema-tempatkan-4-ribu-fans-persib-di-kanjuruhan",
           "sumber": "TIMES Indonesia"
         },
         {
@@ -1383,6 +1383,45 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
+      "topik": "Hukum & kriminal",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "malang-post.com",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNOXFSREJwMlRMSDFiRjNwX0MzZ0tGTkxPd0NwOVpDTS1jYkI2ZE1kQWJqSFB0N3hNcjhYRDZYZW5ZM05YQTJEZVdiRWhHTGxRNlAxeFZ3U1Q5U3o0cDhkTFR5N2ZVcl9MaE5kblQ2VnJycXM3Q1dWd1htSllVZ3l5WVJqUUExRzJqVFV6cG1kcmptLXdxeFlHWk9YM295X29OSl9kQWt4VVBKcnB0TGpKNDhaMEtlQWZEMHRqYWJaemtLZThCOE1OTHYwdDNtekVrY1l4azFR?oc=5"
+        },
+        {
+          "sumber": "Media Hub | POLRI",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNdWNDdUpjdXhlTGZjdFJwRFpBbkJ4elltSjQyQm02WDJuUnpfQUNwQzJpNlpPaVQ5MFlJRkF6c1pCY1BOZTRVQ2RCWkcyZ0VxS045SU1mbHdleEQybjNDTzg0d2QwdTkyRy1yVHNxcVRoRG9qYmUtbmlRaUdlb1ZWY21ueGtVNkxrcWRSQkdsLXVVVDU3LTFlaHRfbmNwRjJ2RGpCZElZRlZoZjhMM0FyclJoc1h3ekV5UUtIblhaUHpnc0Q1UXRkTnFqV1BPZW9rSWJHcExMVUdFaDFx?oc=5"
+        },
+        {
+          "sumber": "Korlantas Polri",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNOWZ4ZVRWYnhORzR3Z05ma2tFYU14ZUZ3a1NpeUdjdG1RNHBiQ1Q5RklRN0tIOUR3LUVkT2xJRWRsSWJNaDdTazJjMzd5SmVXTzNwQWwxNmhRQy1RdzRPUDRrUjVXUWxrdmVWblVRUTJndkVOSVFZWDBRekdFeVY0a3JkamNmMldURzd0SmFTMkw5OGtTX3dSTWZsVmNJeGFBRmhEUUhBT1E0Y0I5N3VYTw?oc=5"
+        },
+        {
+          "sumber": "Metara News",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQQ2VhV1ZuSlhpOXJndGk2ZmVWRGtTNGFfOXd0dExPWTduVVJHVWNOZlhFM1ZCejlSSkJwVTR4VElXVG1Fc0dkODNWQTRaSzVNallBSkEySkM0b2tWWU5RSmdzcUFvQ09BdWJPWDh6ZjU5ZHJPSUhiTnRIUi0xTDVVZWpRU2VXVVZ3SGJmVkRfVmRhNzQzMVFEd0tUYjBrNFRsdmFuX2FtOTVBWmU4LXYtc0V2NEl3STA2Z1lGNHVFMkdUcjA?oc=5"
+        },
+        {
+          "sumber": "Polri",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPNUw1M1dJLWNGM1N6WGpfWl9YZ2xCYUE5bzBhbEdJRWZiM3p5Wm9LMlAxS3prQWxWYVFLeGF2QXRHVzlOY3hPdFhIZmFQNGFMTVUtVjhFcDdONERWanpJc1dyVEFxNVhPaVFsWGF1ek9JSXdMRDNZVWQ1R1gyM09wS0pDd3lSNWl2Tzg4YzRkaWtkeVBSUTBlRW5icTJmU1FoRDl2TXVYbkJzaTF3eW42X0ZFSVVKbFRtR01SSnQyM3hYNFN2WFVlU0swdHRnRXpxMVpLaUpDUF9rRVk?oc=5"
+        },
+        {
+          "sumber": "Website Resmi Polri",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPNUw1M1dJLWNGM1N6WGpfWl9YZ2xCYUE5bzBhbEdJRWZiM3p5Wm9LMlAxS3prQWxWYVFLeGF2QXRHVzlOY3hPdFhIZmFQNGFMTVUtVjhFcDdONERWanpJc1dyVEFxNVhPaVFsWGF1ek9JSXdMRDNZVWQ1R1gyM09wS0pDd3lSNWl2Tzg4YzRkaWtkeVBSUTBlRW5icTJmU1FoRDl2TXVYbkJzaTF3eW42X0ZFSVVKbFRtR01SSnQyM3hYNFN2WFVlU0swdHRnRXpxMVpLaUpDUF9rRVk?oc=5"
+        }
+      ],
+      "dpc": [
+        "kdr-k",
+        "kdr"
+      ],
+      "judul": "Jelang Nataru, Polda Jatim di Kediri Gelar Pemeriksaan Kesehatan dan Ramp Check Pengemudi Bus",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPUzdRYXVvbDk1UHdjRDIxWEtJR3dfcTNwTDB4TDBsVm81WHpQeU5DVnlpcjd0R2padjJnVXNxd0VjZUd6S19FeG9lREJvanlCUjNVNXRlTFVvRFNqRjVrTktEbmVGZkNxUXppTEhYR0s3V2tGNTE4dVBUMmc3VEJKQWVVZ0RWaTI2Ui1uZ3pYWHdoLUZxUmMwTkUxTE1pcnAta01KNTU4R1lwYVVxS0ZUeWVpNHdobkxJNHdQcmNHbVVhbXc?oc=5",
+      "tanggal": "2026-12-16T07:25:00.000Z",
+      "sumber": "FaktualNews.co",
+      "hot": false
+    },
+    {
       "topik": "Umum",
       "ringkasan": "",
       "lain": [
@@ -1639,41 +1678,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOcS1SZV84TENod0VfeFdEVmg1a0VTVzlKUG1IUVQwUkZ3NXJsdnR6bkVZYXVsOENKOTE4SDBXUWpDeDRYRGZ6WWt5SFNjNkhXT0xYdGdBZk0zSy16RVlJTnJMNWZSc0gyVThmbWptZl9wUVFuME5sWk9neDBFV3ZwZ0NHYTd0aFpSMXptdDB4Qkl3YVNfbHNPVXVfRQ?oc=5",
       "tanggal": "2026-12-16T09:30:14.000Z",
       "sumber": "BeritaSatu.com",
-      "hot": false
-    },
-    {
-      "topik": "Hukum & kriminal",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "malang-post.com",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNOXFSREJwMlRMSDFiRjNwX0MzZ0tGTkxPd0NwOVpDTS1jYkI2ZE1kQWJqSFB0N3hNcjhYRDZYZW5ZM05YQTJEZVdiRWhHTGxRNlAxeFZ3U1Q5U3o0cDhkTFR5N2ZVcl9MaE5kblQ2VnJycXM3Q1dWd1htSllVZ3l5WVJqUUExRzJqVFV6cG1kcmptLXdxeFlHWk9YM295X29OSl9kQWt4VVBKcnB0TGpKNDhaMEtlQWZEMHRqYWJaemtLZThCOE1OTHYwdDNtekVrY1l4azFR?oc=5"
-        },
-        {
-          "sumber": "Media Hub | POLRI",
-          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNdWNDdUpjdXhlTGZjdFJwRFpBbkJ4elltSjQyQm02WDJuUnpfQUNwQzJpNlpPaVQ5MFlJRkF6c1pCY1BOZTRVQ2RCWkcyZ0VxS045SU1mbHdleEQybjNDTzg0d2QwdTkyRy1yVHNxcVRoRG9qYmUtbmlRaUdlb1ZWY21ueGtVNkxrcWRSQkdsLXVVVDU3LTFlaHRfbmNwRjJ2RGpCZElZRlZoZjhMM0FyclJoc1h3ekV5UUtIblhaUHpnc0Q1UXRkTnFqV1BPZW9rSWJHcExMVUdFaDFx?oc=5"
-        },
-        {
-          "sumber": "Korlantas Polri",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNOWZ4ZVRWYnhORzR3Z05ma2tFYU14ZUZ3a1NpeUdjdG1RNHBiQ1Q5RklRN0tIOUR3LUVkT2xJRWRsSWJNaDdTazJjMzd5SmVXTzNwQWwxNmhRQy1RdzRPUDRrUjVXUWxrdmVWblVRUTJndkVOSVFZWDBRekdFeVY0a3JkamNmMldURzd0SmFTMkw5OGtTX3dSTWZsVmNJeGFBRmhEUUhBT1E0Y0I5N3VYTw?oc=5"
-        },
-        {
-          "sumber": "Metara News",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQQ2VhV1ZuSlhpOXJndGk2ZmVWRGtTNGFfOXd0dExPWTduVVJHVWNOZlhFM1ZCejlSSkJwVTR4VElXVG1Fc0dkODNWQTRaSzVNallBSkEySkM0b2tWWU5RSmdzcUFvQ09BdWJPWDh6ZjU5ZHJPSUhiTnRIUi0xTDVVZWpRU2VXVVZ3SGJmVkRfVmRhNzQzMVFEd0tUYjBrNFRsdmFuX2FtOTVBWmU4LXYtc0V2NEl3STA2Z1lGNHVFMkdUcjA?oc=5"
-        },
-        {
-          "sumber": "Polri",
-          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPNUw1M1dJLWNGM1N6WGpfWl9YZ2xCYUE5bzBhbEdJRWZiM3p5Wm9LMlAxS3prQWxWYVFLeGF2QXRHVzlOY3hPdFhIZmFQNGFMTVUtVjhFcDdONERWanpJc1dyVEFxNVhPaVFsWGF1ek9JSXdMRDNZVWQ1R1gyM09wS0pDd3lSNWl2Tzg4YzRkaWtkeVBSUTBlRW5icTJmU1FoRDl2TXVYbkJzaTF3eW42X0ZFSVVKbFRtR01SSnQyM3hYNFN2WFVlU0swdHRnRXpxMVpLaUpDUF9rRVk?oc=5"
-        }
-      ],
-      "dpc": [
-        "kdr-k",
-        "kdr"
-      ],
-      "judul": "Jelang Nataru, Polda Jatim di Kediri Gelar Pemeriksaan Kesehatan dan Ramp Check Pengemudi Bus",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPUzdRYXVvbDk1UHdjRDIxWEtJR3dfcTNwTDB4TDBsVm81WHpQeU5DVnlpcjd0R2padjJnVXNxd0VjZUd6S19FeG9lREJvanlCUjNVNXRlTFVvRFNqRjVrTktEbmVGZkNxUXppTEhYR0s3V2tGNTE4dVBUMmc3VEJKQWVVZ0RWaTI2Ui1uZ3pYWHdoLUZxUmMwTkUxTE1pcnAta01KNTU4R1lwYVVxS0ZUeWVpNHdobkxJNHdQcmNHbVVhbXc?oc=5",
-      "tanggal": "2026-12-16T07:25:00.000Z",
-      "sumber": "FaktualNews.co",
       "hot": false
     },
     {
@@ -2666,6 +2670,33 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQVDNsa21RTW5QWjRIRXY0WkxkRzctTnpLRWpKcFU0U1RnZ3hkZWFycjFQdkxYOHBTQllXbGZ2MmdkdkhLZVhueGE5MWw0Qm5WaGJaTEhiWXdlcmpEMmhETzVnSWplYlFZUHdkNHAwd3VFTHNhalU4QVduSC1ybFhWRnlNcEN6YWFDYVQtTVJ5dnJTdjZrQWFuS21qVWJkQmF1TkM2d2MwVWk5UjBTZFJKUHhIS0VGLUtwSUNmQXFaSDRMRjAyVnlMd3h0VXFSOEhaRktBb0F1cTdKM2RMTjF5eXZyTE90VVk?oc=5",
       "tanggal": "2026-12-17T09:08:18.000Z",
       "sumber": "Pemkab Bojonegoro",
+      "hot": false
+    },
+    {
+      "topik": "Hukum & kriminal",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "20detik",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQanJTNUx1Um5TVU9McEVOQTM5ZzF5WlBmSHlGNUUya2FZQ1Bfc1BtMTFzLWlPcFBTRmh0ai1WdUppZmY2XzFVcUZGQ1hwS0xYLXBma01WMjU2U2RkdE5yMHJoMFg0cF9BTFJwS1ByVERrdG9oa2lTU01FVl80dGw3NExjNEItRFFHZ2Ita25KNm45MG5Hd0xqdmg5bnFMZTY0SVV3SWNUR2ZKMDcxMjZMaDRR?oc=5"
+        },
+        {
+          "sumber": "detikcom",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQ2VvOVJlTGdWaE9RaXRhRmxHS3hGdlJXWUZ6dl96SXczRUtxV28tYUFCaFNTelc5VmpKR2VBeHVsOFFEUHlpQkxUcUZyZno4ZVhONTNPcTNVczZJM0ZHcXljVkx1LWdqMG9WdWVGUFpaYVRpeVdQbVB5SERHc0ZSS0dXMnNLMml5V1MzS0lrdU5UX0ZUYlIzWXVucEJoYU5NR1JJZm9vVWxGSEZ5QWZQT2tR0gG3AUFVX3lxTFBSR1BodmdmOHN2cklJS2k2eE1zY29NUVNfWUxOeWdZZnVUMUQ2ZnBHTVBOOEpFM2pDcWhraTliUzBseGVsNXdqQXM3YlJvakM4Vk9BVm8yWFRsTnlEb1U5OTBwYmU2U3hTUWxEdTNYMUhHcEhObnQ1aHJKOXdCdy1hb21KZmE5ZEoyZXFhX0phemIwNl80eDE3THpNOVRhTl9XcFB3NGc2NFNCQnNqTHE2Q3VQaTR1UQ?oc=5"
+        },
+        {
+          "sumber": "Lentera Today",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVXNpTFlKcFBrMzgtWjUtSlEzcGtjbHRPYTJZZEhvYnptQlh2SWYzTkE3UmdiQTBuemo4UDV4WUdTd1Ezdl9PZFZ2MUZna2x6Y1lFYU9rWWpxY1Y2ZTl2TVBuOGNSUTlFTkQtVUlfTDN4X2ZwZzM1Y2podGZZQllaUkN5RS00Q3ZaYmJMT1RoYzd6ZjF4TXYtVWtrdTNHNzFyamh6NVdfZndGWDJqanc?oc=5"
+        }
+      ],
+      "dpc": [
+        "psr-k",
+        "psr"
+      ],
+      "judul": "Tabrakan Beruntun di Pasuruan: 6 Tewas, 18 Korban Dirawat",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQYVlFLUg5ODB6bG1TRDh0ZlZXeDU0MkMyeS05dTRCMk1LSkNCVUpfLVBTRDZ1NjhvalJ2NVFSUUhRLWNKeE5PeXd1TmVnV3VORkJ1ZlNQWjVBY0pfS3loTzk2Yl9Hd0U4MEU1N2lvU2ZRWlFNN21ZeUlTbnQyMVVqMnVDamVZVnBvWkEtOS12SGo1ckdXb0FTRnpYZkNoM0haUlFMczR6bEp4cWIxZXAtVi13OG84Z0d1ODhJ0gHAAUFVX3lxTE1ZMjNueUg1QmpoeG9MMUh3WlktenFpTTA4VERMU2ZXMFpaUkFMb2Uxa3hjX3hLZko3eS14cmtReWFJRGRyeXU2WUUtbDFGT2oybXBlM3V3MHdrbzRoeHIxZnJiUS0wN0QwQnozUTVjb0VFbE1Yc0dabU55UU55Y0VTS0xpWVJ1aHlQV2tjcDFRZ3FlVXMzYmN1aVBnWG9DOXM3NFJ2SGhKSVY2bFZTYUl5d2JPRFh4RWViU1YxTTZhYQ?oc=5",
+      "tanggal": "2026-12-17T07:39:30.000Z",
+      "sumber": "CNN Indonesia",
       "hot": false
     },
     {
@@ -3988,6 +4019,28 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
+      "topik": "Umum",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "VIVA Jakarta",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQYXBkaU5UYzZ5S29lajlGVFp5RWtCNVZ3VzRJR0k3U2hOdXk5WTZGcTlUSEpDdXR5Ui1ZRTljYXZYSUN3UGE4T1lQTTZVVXV2WEVSdHJpV2NzcHdFbHdTVFNMLUViNXlXWm5xVFpaVXAzYnlJS00xb0V5WXJBdXB5ejJ0cllPN0dDNG1wT0V4cFhxZzVhNXRFQ2JibWw4MUVYRVBuMmpoTk9vcFRZTU1zdGlOd0xUZXMtYk1aM2szRk5qcHpmUGRBUUxn0gHPAUFVX3lxTE1wZlRscG8wVU5fMVFpOVJVZUlkeG10eEJhRkU2VVNqajM3eFpGZTB6d3FYSkxydkdtc01YZ2VXd1FfYkU5OThuVXBwRnFSQ2FaYWlVbGs4VUJ4bU5sV2R5bmc5UkR3OWJoRDdPcmpYV1kzbUZ2bnZXUk9Sa0pENFBCM3V4ZHUyRThzbm9UUG5xT2toMUpxX0hZZUk4NkhaYkhaOGpWRlc5ZGxpek5WaVhvMU16N0dGckd6ZmY2R0Ziek8wVC1GTlpKQVlacks5cw?oc=5"
+        },
+        {
+          "sumber": "Olenka",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONzNLYm5HNmNJYVhpU3gzRFBRbGZiTUV0N0tVSnUtR2p5dXpxcndDTlE0Y3NlNWtKOF8wOEdnRDZTeUFzdFVEMElVRXZ3X2IxZHNSTTBSV2xzUFNZTnRNWWR2aHdrWm9kVE1pMkkwYnlvQzJzS0NwUlJkWnp2YW9jN2xYbzczaTlmN1hPbFMyY3RjUUFtMFFrNDJ1T0tpQknSAaQBQVVfeXFMTzI3TF85RnREWmJvY1ZsRUdSbTV6QWY2aDFkTFZjNmlZdTMxaHhsY1l4ZzQ3Q2xYZFBqU1p2aXUzRlVIY0h2QnE2VnA1OFVnRkY3Qk53cnh6SGlCWFc3S1RwbUltbmJkVlN6SmNkazNpX2xodzhTcTZEY2dfVzMwZ0FxTzk0OGJvMjZ0WTNQVUxhd3NDd1padm5VVXVxaEl0QTNrWGY?oc=5"
+        }
+      ],
+      "dpc": [
+        "jbr"
+      ],
+      "judul": "Marriott International kolaborasi Lippo hadirkan Fairfield Jember",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMm0xYmxUZzR6OW45MUVYT2FlaVo0LXJSeDV4YUtJRHc2MWhWeFM3UHRvdS1IbWJVclRnX0pJTTNNc2NmMzZUaTlSWmpncl9GY2Npc2pDMUJTNXVZNGMya2FIU1pCRlhYeXBmSExRdTNpUVBnWEQ4bTlOMTJibkFiM2tIdHE2RWRaRFR3WlQ2NVVMOFc4WEVzRXZEakpGUkFlYTN1ZUVZTFdoMWhXX2ZDLWhueHbSAboBQVVfeXFMT3V2dVJPeU14eERINUhQSG9sYVlHWmdFd0U3V3FKMXZubm9Od3JOWm9jWTg3TkVyMDdNaGp2YUpmakRRd0hlZnF0UGFrLXFtdzRLMjBCenQzWGVwMzJvMWpoNFhSTUVqcElNS0NJcFpRc044b3ROcEdUbWY0MnZzc1k5dTVld1pWSFRkVEtBamlueUFRbndEQzN0c0NvYW5pdlhydkxSZVprcHpadEZ1WjB0U3JBNjhTRFpR?oc=5",
+      "tanggal": "2026-12-17T04:51:30.000Z",
+      "sumber": "ANTARA News Megapolitan",
+      "hot": false
+    },
+    {
       "topik": "Pemerintahan",
       "ringkasan": "",
       "lain": [
@@ -4047,6 +4100,28 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQm1OLWRTMTdOLURaR0VnY0tYV1RpQTVWd2o1UENwZG5xcWxON2VyZ05hWHVVX3JOWVZqc1hvd2paUDh2UmFrUG1DeXYtSHMxSHI5U1lLYlhyTWUtN0JHb2ljRnRmV0ZGTWQ5NjZDbmI5dWhLU3BSZjBlUTlOa1ZuYmIwcXFZU01UMkp3bXJzUURGT1pHLWFNVjBDMmxaeUMxbkxJaWJXYw?oc=5",
       "tanggal": "2026-12-17T00:38:00.000Z",
       "sumber": "Bicara Surabaya",
+      "hot": false
+    },
+    {
+      "topik": "Bencana & cuaca",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "Kempalan.com",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNQVdDdWx3eXQ1SnBuRHdRMjZhWFNWUzdtMEExUFloNEMyQmZyRE8yZTRMeVNTUUhLZ1RxaVVOYVpNYV9Rd1NoRFhTejdUSVdwdnV6QzNEWEtwY2Fvb1BIMmhxMmxLbTQwZEZnMHZWMmk3UlQtR01JZ2xseVVzV3ZfWjZ2NFgwdGRrVWswemQtdFIwcGMzS283VmhhMDN2RzRPZ3pmZ3JDQ2hpOEE5d1cwZ09oRjRHZDdTZWRiODltdVN5STlNbUNhNTRsWnBQbUZ1Ui1lcnlqcUhoYzQyeFAteA?oc=5"
+        },
+        {
+          "sumber": "Antara News jatim",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNd2gxUmlKX0RqbWstQTEwMWpMRGxYQTNXeFFYODN3aUJ4OXJ0Y0ZBblJqNFJ5QnI2V1RlOWlzZ0ZtODRyNG81cHo3UE5vV2JpajhGamNlYkMtSzVZWHRwd0NLNDA5LWd4VjZaSkx4d2xSTXBrZUFGeEprN0NQTEt1UDBaZS1jcGY2S3dpbjVhbktuSncwYTlmVGFPcC15R3pOaVlwVGJnYURiZVBQYnFzVFZsaVhaMFgw0gG-AUFVX3lxTE5HWHJXTXhFSW9LMWhadWFWYlM2ZklaZmhvcHo1Y3RLYk9MTzhVeDNqaUNJRVZ1RmprWmRHNWNiNXRmVkVUdnBLd3pZZzYtT1loYlRKdEhwcm9OYVc4NDVSQ3hSdEJWVUJWZ05maWZzSUM5c2s3eklVam9MY2RBSC1INno4OGZwOEN0amRsUGhweUhPdlcyWGw3b2QxbUJUX2RhTExNNlFkc29mbEduekVXdl91c2JyeHRpOUk1M3c?oc=5"
+        }
+      ],
+      "dpc": [
+        "bjn"
+      ],
+      "judul": "Jaga Ketahanan Pangan, Gubernur Jatim Maksimalkan Musim Hujan dengan Percepatan Tanam & Panen Padi Bersama Bupati Bojonegoro",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNODhRY0pNY1VUR190QTVkQUhNVU5vNlFPZ0Vadl9TeUhlZ3lYMzIzd2tKLVBoWlRDampxUGNBUWJfVHZ1dWxPUUxpa3ZzTEhpWHNYZlFoQzN2UUVib2ppakl5c21WU2JFOVNNRU9WMXhocUhyXzB5akhDX0xER2Fkd0JWM2szT3RxM2RydVp6aW5taGxxcklqVkdHVlBqcm0zSElhdFRyX0MxN1pQV1FSbVdxQ3pnYWhjZ2hVdHc5SDlOblY1Y0pMZXdUamtRMHJtUFFfVjRjS21McFNCNmJzajdldlRyRkMwek9DNy1lTEx5ZUtCTENINg?oc=5",
+      "tanggal": "2026-12-16T17:00:00.000Z",
+      "sumber": "Pemkab Bojonegoro",
       "hot": false
     },
     {
@@ -4709,74 +4784,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNQ1FoeGF3TG1zNm01b054SVJhZFBRN1dWY01iUVJmSzE1azE1Q2k2TUVfcXZuMUt0QWw4M05NTTZ6UXBZUzJFX0JGYTZ5c1Vha3RfbVlQaVBTSjE2Q2RldEh2aW1fMndpZjdUdXpjd01TSEIxeVllV1paRnpHS0hUSlNyVFlKdnFIS2Q4SExoTWpmN0ljeWlNWG91aTAtaHZLa01sQmdRVTdGeVBXcU1NVnp3?oc=5",
       "tanggal": "2026-12-14T05:23:40.000Z",
       "sumber": "Sudutpandang.id",
-      "hot": false
-    },
-    {
-      "topik": "Hukum & kriminal",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Kanalindonesia.com",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxONGVBUDZtcTczQnZyWl9IWW5kV0NVUFdEMjJaNDFDQ1k5cERlX0sxQ1NJUFVYVlB1STlhdDllZWlIRFBmRExZLW1hRkJya1JlXzk4cDAxdHBnZHRkM2pzNXJhLUVab0NieGRhWEs4MVJQSlFxX25qc2o5aXExVzBFd1EyNkhPWmZrOTBuS1RhSlNtYWw1dGdzWDNmVkFDaTNRSW5mX1FwSG1xa1dONlFjeXUxZFQ5NkowMTFhSQ?oc=5"
-        },
-        {
-          "sumber": "Garda Jatim",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRnA0Mk96dlZ3elU3cWVZeGxUQmtYbDdVUmVaWHZhanVjLXcyOE0zMHNzSWpPcGZfNTFpOGRYUndUdDhMWll6RENNa2xndTMtQUFQaHFEOHVYeFA0RzFwbFFjWnhPdzJXMThJX0hiN1hrZWlTaGphX2VjNjJxbFd1RG1HOW9ZaVdFZzZHWlpjbmhnZTI3T0YzMDJ4YklhcTBYc0pfemJ1WnRKakljZXQzSlVqMjY?oc=5"
-        }
-      ],
-      "dpc": [
-        "pon"
-      ],
-      "judul": "Bank Mandiri Serahkan Ambulans untuk Polres Ponorogo, Perkuat Layanan Kemanusiaan",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTmVHZ2VxYjEzQkF4TFFEYkpUVWFJckNETkhHRlFRQV83QzFzd1dNbVVLSlhtWUNEVDVMMjRpYTRuQVhIblhHb3ZneTUzRjN4THItREtHVXdJLWhIN2doV2c2Y0ZRM0JJc2M4Z3ROTHFHN1M0QWJCUW5Oc1BLdHA0YzVXa3pCblFST2RfV0hOSVZ3ay03Rkh5ZE1LNGdmaVI1NVpuWXpMYmNMN1FtakE?oc=5",
-      "tanggal": "2026-12-14T05:22:00.000Z",
-      "sumber": "Duta Nusantara FM",
-      "hot": false
-    },
-    {
-      "topik": "Ekonomi",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Madu TV",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUm9VYllQOEtFaXp1ZzhVUENIWjlYdjBUd1hraDFVMGN4RUZQSV9NU1haV1pVbHA2X0hOdm1NZ0h1a3E4SHVOMi1BU0IyN1hGQW9PanJfdm5EcHgyWmNtNEkyOWpBaDJJLVVKRHVmb0twUE9SYWZjdVVUbFd6Zmx3RWxwYk1Sa3ZZZzNuTFNjR0tLeWZWUGRMSEdFcw?oc=5"
-        },
-        {
-          "sumber": "Dinas Komunikasi dan Informatika Provinsi Jawa Timur",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPOVdyWG5lLTFybXBMeEFZMnNneVhEU2FUX09PT1FiOGZVNzV3VXFMSFg1SnV0RUlDanNkLWdjOGRGZDlEZ19TMXozOEhrQWF5RThkNzJLN2Nqbmg1NXlfcHFEdUFhUElJUnRmMVd2T0dtWUJaWVFOd2V1c29Rc1RqUGFDcHdMWWFGWWJmLUQwbFFlZXgyNHVBNGg5SmphWk1KR3VVSA?oc=5"
-        }
-      ],
-      "dpc": [
-        "kdr-k",
-        "kdr"
-      ],
-      "judul": "Tekan Lonjakan Harga Jelang Nataru, Pemkot Kediri Gelar Operasi Pangan Murah di 10 Kelurahan",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOVUY5X1ByOUFCMksycmEtdm52R0lkX1lIUnNFLTdSS0RLUTAwOW1NSTVWUGUxRElIdXpOMlpRSHptQ0s5ZEhnMkFQWkxPeHJoTVFFenlhX0E5Y0RCaE9ucUtrMUZVN3BhSUpFMWtHVnRaOHdlbGNkejNudzdhUkllMUlhYUpYcEpaNkpGYVVCR0swc0FwTlZfYko0U2tSTUpyckZrNUhJbm1Pd2txWk9YT1ZTbnQ?oc=5",
-      "tanggal": "2026-12-14T03:47:05.000Z",
-      "sumber": "arahJATIM.com",
-      "hot": false
-    },
-    {
-      "topik": "Umum",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Harian Bhirawa",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOV0ZqbkdoZ1ZMSFp0WG5INDF5aWFyLUZIWkNZcEl4UzQwa25YVE90T21ib1RGd2ZUOFExalNpV2hBbW96a2tkZ1c1MTYzRXAzTEJLSHlOSUs4OW1CU0Njamx1Qkh3Ylh1ZmVISVpzZ2pNTFJLcFM2aW9UZXdjMTZRYlJKeW9ENWpXU2FLZEJKTDJpVDg2OFB5NkZrQTVveTB1Mk83aHl5ZzdQTmY2?oc=5"
-        },
-        {
-          "sumber": "Kompas.com",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQQ1VfWXFpN0hyZDdvcElQdUtYT21JclJkWWkxTWU0bzZsV0NSM3VjZ0JYMldyM3h2aGc1eXpVQXVob1pzYl9pNW56SU5PT3VlZ1gwWW53MXRSUTZ2emZvTW5YWWUxalFKNUQ5cmRMdGxCQTdxQ0lnRVU2akVSUmw0bkpLaElpa01WOXpCSVBlQXVYMmtTWkFWZnZTZmZrMXdoMkVVYmM3UFRZRm5xZXljSUxDQmJfV2pNNFBSMWViUQ?oc=5"
-        }
-      ],
-      "dpc": [
-        "kdr-k",
-        "kdr"
-      ],
-      "judul": "Napak Tilas Gerilya Jenderal Soedirman Kediri–Bajulan Diikuti 1.110 Peserta dan 67 Kelompok",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNM1dHOFgxYks1MGh1SjJyUzVWUWxLSEY2MG53LUk0cVNqc1p0N181clhuUGpQdnotZTBjTWt2bHc4M19VVFJob1pYeVdSYldSQXVaMFdfd28wQ0tFdDRjeEFDZkxMV1RHV0RiVHAyUEtaN3B6Z0lMSHh6ZkVaeDRzUWYtMWJMMFppU210X0FsWG1FNTRhUHhpVXkzXzdzeHNmdHRmZVNzSkkwZDkzQ2NEQk9fRkpOWjNzMlE0?oc=5",
-      "tanggal": "2026-12-14T03:30:00.000Z",
-      "sumber": "Serayu Nusantara",
       "hot": false
     }
   ]
