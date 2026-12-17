@@ -1,35 +1,139 @@
 // Ditulis otomatis oleh scripts/update-berita-jatim.mjs.
 window.BERITA_JATIM = {
-  "diperbarui": "2026-12-17T05:37:16.061Z",
+  "diperbarui": "2026-12-17T06:44:12.779Z",
   "metode": "Google News RSS + Google Trends (Jawa Timur) otomatis",
   "tren": [
+    {
+      "kata": "badan kepegawaian negara",
+      "volume": "500+",
+      "tanggal": "2026-12-17T04:40:00.000Z",
+      "berita": [
+        {
+          "judul": "BKN TEGASKAN: TIDAK ADA BIMBEL CPNS YANG TERKAIT DENGAN BKN, JANGAN PERCAYA JANJI KELULUSAN",
+          "url": "https://bedanews.com/bkn-tegaskan-tidak-ada-bimbel-cpns-yang-terkait-dengan-bkn-jangan-percaya-janji-kelulusan/",
+          "sumber": "Bedanews"
+        },
+        {
+          "judul": "Jangan Percaya Bimbel yang Janjikan Kelulusan CPNS 2026",
+          "url": "https://www.liputan6.com/bisnis/read/8354876/jangan-percaya-bimbel-yang-janjikan-kelulusan-cpns-2026",
+          "sumber": "Liputan6.com"
+        },
+        {
+          "judul": "5 Pesan Penting BKN untuk Pelamar CPNS 2026, Menyinggung soal Bocoran Soal",
+          "url": "https://m.jpnn.com/news/5-pesan-penting-bkn-untuk-pelamar-cpns-2026-menyinggung-soal-bocoran-soal?page=2",
+          "sumber": "JPNN.com"
+        }
+      ]
+    },
+    {
+      "kata": "bsu kemnaker go id cek penerima bsu 2026",
+      "volume": "500+",
+      "tanggal": "2026-12-17T04:20:00.000Z",
+      "berita": [
+        {
+          "judul": "Kemnaker: Pencairan BSU 2026 kepada pekerja masih berlangsung",
+          "url": "https://sulteng.antaranews.com/berita/404861/kemnaker-pencairan-bsu-2026-kepada-pekerja-masih-berlangsung",
+          "sumber": "ANTARA News Sulteng"
+        },
+        {
+          "judul": "Ini Gaji Maksimal Penerima Bantuan Subsidi Upah 2026",
+          "url": "https://www.cnbcindonesia.com/market/20261216064423-17-794565/ini-gaji-maksimal-penerima-bantuan-subsidi-upah-2026",
+          "sumber": "CNBC Indonesia"
+        },
+        {
+          "judul": "1,7 Juta Buruh Belum Terima BSU, Penyaluran via Pos Masih Berlangsung",
+          "url": "https://www.cnnindonesia.com/ekonomi/20261217114152-92-1439954/17-juta-buruh-belum-terima-bsu-penyaluran-via-pos-masih-berlangsung",
+          "sumber": "CNN Indonesia"
+        }
+      ]
+    },
     {
       "kata": "timberwolves vs lakers",
       "volume": "500+",
       "tanggal": "2026-12-17T03:10:00.000Z",
       "berita": [
         {
-          "judul": "Live: Lakers nip Wolves late in playoff-like atmosphere at Target Center",
-          "url": "https://www.startribune.com/minnesota-timberwolves-los-angeles-lakers-score-today-live-lamelo-ball-ayo-dosunmu-stats-nba/601938950",
-          "sumber": "Star Tribune"
+          "judul": "Doncic pecahkan rekor Kobe, Lakers kalahkan Timberwolves 121-118",
+          "url": "https://sulteng.antaranews.com/berita/404906/doncic-pecahkan-rekor-kobe-lakers-kalahkan-timberwolves-121-118",
+          "sumber": "ANTARA News Sulteng"
         },
         {
-          "judul": "“We Want To Be On Top Of The West.” | Rudy Gobert Shootaround Sound | 12.16.26",
-          "url": "https://bvmsports.com/2026/12/16/we-want-to-be-on-top-of-the-west-rudy-gobert-shootaround-sound-12-16-26/",
-          "sumber": "BVM Sports"
+          "judul": "Austin Reaves Sempurna dari Garis Lemparan Bebas, Dua Poin Terakhir Kunci Kemenangan Lakers",
+          "url": "https://gadget.qoo10.co.id/berita-utama/austin-reaves-sempurna-dari-garis-lemparan-bebas-dua-poin-terakhir-kunci-kemenangan-lakers/",
+          "sumber": "gadget.qoo10.co.id"
         },
         {
-          "judul": "Trade $25 on Los Angeles vs. Minnesota, Get a $60 Prediction Market Bonus at Kalshi",
-          "url": "https://www.si.com/prediction-markets/trade-25-on-los-angeles-vs-minnesota-get-a-60-prediction-market-bonus-at-kalshi-01m9x4fwywey-dp?utm_source=RSS",
-          "sumber": "Sports Illustrated"
+          "judul": "Doncic Kembali Perkuat Lakers Usai Absen karena Cedera",
+          "url": "https://www.mediakompeten.co.id/doncic-kembali-perkuat-lakers-usai-absen-karena-cedera",
+          "sumber": "MediaKompeten"
         }
       ]
     },
     {
-      "kata": "badan kepegawaian negara",
+      "kata": "marvel avengers doomsday",
+      "volume": "500+",
+      "tanggal": "2026-12-17T02:20:00.000Z",
+      "berita": [
+        {
+          "judul": "'Avengers: Doomsday' Review: Messy but Diverting Dystopian Fan Service",
+          "url": "https://variety.com/2026/film/reviews/avengers-doomsday-review-robert-downey-jr-chris-hemsworth-1236974335/",
+          "sumber": "Variety"
+        },
+        {
+          "judul": "‘Avengers: Doomsday’: Doomed To Repeat History Over Again",
+          "url": "https://www.forbes.com/sites/laurasirikul/2026/12/16/avengers-doomsday-doomed-to-repeat-history-over-again/",
+          "sumber": "Forbes"
+        },
+        {
+          "judul": "‘Avengers: Doomsday’ Review: Robert Downey Jr. Tries to Destroy the Marvel Cinematic Universe in a Movie So Bad You’ll Wish the Superheroes Let Him",
+          "url": "https://www.indiewire.com/criticism/movies/avengers-doomsday-movie-review-1235236613/",
+          "sumber": "IndieWire"
+        }
+      ]
+    },
+    {
+      "kata": "abdul karim",
+      "volume": "200+",
+      "tanggal": "2026-12-17T05:00:00.000Z",
+      "berita": [
+        {
+          "judul": "Eks Kadiv Propam Polri Disidang Etik atas Dugaan Penyalahgunaan Wewenang dan Intervensi Mutasi",
+          "url": "https://tribratanews.polri.go.id/article/eks-kadiv-propam-polri-disidang-etik-atas-dugaan-penyalahgunaan-wewenang-dan-intervensi-mutasi",
+          "sumber": "Tribratanews"
+        },
+        {
+          "judul": "Penampakan Eks Kadiv Propam Polri Irjen Abdul Karim Jalani Sidang Etik",
+          "url": "https://news.detik.com/berita/d-8802026/penampakan-eks-kadiv-propam-polri-irjen-abdul-karim-jalani-sidang-etik",
+          "sumber": "detikNews"
+        },
+        {
+          "judul": "Profil Irjen Abdul Karim, Eks Kadiv Propam yang Diduga Intervensi Mutasi Polri",
+          "url": "https://nasional.kompas.com/read/2026/12/17/13292671/profil-irjen-abdul-karim-eks-kadiv-propam-yang-diduga-intervensi-mutasi",
+          "sumber": "Kompas.com"
+        }
+      ]
+    },
+    {
+      "kata": "saldo",
       "volume": "200+",
       "tanggal": "2026-12-17T04:40:00.000Z",
-      "berita": []
+      "berita": [
+        {
+          "judul": "Infografis: Cek Desil Bansos Kemensos Desember 2026",
+          "url": "https://www.detik.com/sumbagsel/berita/d-8797136/infografis-cek-desil-bansos-kemensos-desember-2026",
+          "sumber": "detikcom"
+        },
+        {
+          "judul": "Kemensos Salurkan PKH Tahap IV hingga Desember 2026",
+          "url": "https://www.suaralandak.co.id/kemensos-salurkan-pkh-tahap-iv",
+          "sumber": "www.suaralandak.co.id"
+        },
+        {
+          "judul": "Cek Bansos KTP Desember 2026, PKH dan BPNT Tahap 4 Cair Sampai 20 Desember, Ini Cara Ceknya",
+          "url": "https://journalarta.com/news/2026/12/16/cek-bansos-ktp-desember-2026-pkh-bpnt-cair/",
+          "sumber": "JournalArta"
+        }
+      ]
     },
     {
       "kata": "kapan hari ibu",
@@ -47,53 +151,9 @@ window.BERITA_JATIM = {
           "sumber": "Peradaban.id"
         },
         {
-          "judul": "30 Tema Hari Ibu 2026 Peringatan ke-98 yang Penuh Makna dan Harapan, Bisa Jadi Referensi! - disway.id",
-          "url": "https://disway.id/read/984888/30-tema-hari-ibu-2026-peringatan-ke-98-yang-penuh-makna-dan-harapan-bisa-jadi-referensi",
-          "sumber": "Disway"
-        }
-      ]
-    },
-    {
-      "kata": "bsu kemnaker go id cek penerima bsu 2026",
-      "volume": "200+",
-      "tanggal": "2026-12-17T04:20:00.000Z",
-      "berita": [
-        {
-          "judul": "Kemnaker: Pencairan BSU 2026 kepada pekerja masih berlangsung",
-          "url": "https://sulteng.antaranews.com/berita/404861/kemnaker-pencairan-bsu-2026-kepada-pekerja-masih-berlangsung",
-          "sumber": "ANTARA News Sulteng"
-        },
-        {
-          "judul": "Cara Cek BSU 2026 di Pospay dan Website Pos Indonesia, Cukup Pakai NIK KTP",
-          "url": "https://money.kompas.com/read/2026/12/14/070509726/cara-cek-bsu-2026-di-pospay-dan-website-pos-indonesia-cukup-pakai-nik-ktp?page=all",
-          "sumber": "Kompas.com"
-        },
-        {
-          "judul": "Simak, Ini Cara Cek Bantuan BSU 2026 dengan NIK",
-          "url": "https://www.cnnindonesia.com/edukasi/20261217120047-561-1439961/simak-ini-cara-cek-bantuan-bsu-2026-dengan-nik",
-          "sumber": "CNN Indonesia"
-        }
-      ]
-    },
-    {
-      "kata": "marvel avengers doomsday",
-      "volume": "200+",
-      "tanggal": "2026-12-17T02:20:00.000Z",
-      "berita": [
-        {
-          "judul": "'Avengers: Doomsday' Review: Messy but Diverting Dystopian Fan Service",
-          "url": "https://variety.com/2026/film/reviews/avengers-doomsday-review-robert-downey-jr-chris-hemsworth-1236974335/",
-          "sumber": "Variety"
-        },
-        {
-          "judul": "Avengers: Doomsday is the worst film in Marvel history – review",
-          "url": "https://www.independent.co.uk/arts-entertainment/films/reviews/avengers-doomsday-review-marvel-robert-downey-jr-chris-evans-b3104255.html",
-          "sumber": "The Independent"
-        },
-        {
-          "judul": "‘Avengers: Doomsday’ Review: Robert Downey Jr. Tries to Destroy the Marvel Cinematic Universe in a Movie So Bad You’ll Wish the Superheroes Let Him",
-          "url": "https://www.indiewire.com/criticism/movies/avengers-doomsday-movie-review-1235236613/",
-          "sumber": "IndieWire"
+          "judul": "10 Link Twibbon Hari Ibu 2026 Gratis, Cara Pakai, dan Contoh Ucapan",
+          "url": "https://gadget.qoo10.co.id/teknologi/10-link-twibbon-hari-ibu-2026-gratis-cara-pakai-ucapan/",
+          "sumber": "gadget.qoo10.co.id"
         }
       ]
     },
@@ -120,68 +180,24 @@ window.BERITA_JATIM = {
       ]
     },
     {
-      "kata": "abdul karim",
-      "volume": "100+",
-      "tanggal": "2026-12-17T05:00:00.000Z",
-      "berita": [
-        {
-          "judul": "Eks Kadiv Propam Abdul Karim Disidang Etik soal Dugaan Intervensi Mutasi Perwira",
-          "url": "https://news.detik.com/berita/d-8801843/eks-kadiv-propam-abdul-karim-disidang-etik-soal-dugaan-intervensi-mutasi-perwira",
-          "sumber": "detikNews"
-        },
-        {
-          "judul": "Eks Kadiv Propam Polri menjalani sidang etik atas penyalahgunaan wewenang",
-          "url": "https://kupang.antaranews.com/berita/209990/eks-kadiv-propam-polri-menjalani-sidang-etik-atas-penyalahgunaan-wewenang",
-          "sumber": "ANTARA News"
-        },
-        {
-          "judul": "Irjen Abdul Karim Disidang Etik, Diduga Intervensi Mutasi Polri",
-          "url": "https://tirto.id/irjen-abdul-karim-disidang-etik-diduga-intervensi-mutasi-polri-ieVK",
-          "sumber": "Tirto.id"
-        }
-      ]
-    },
-    {
-      "kata": "saldo",
-      "volume": "100+",
-      "tanggal": "2026-12-17T04:40:00.000Z",
-      "berita": [
-        {
-          "judul": "Cek Bansos PKH Kemensos 2026 Lengkap Syarat Penerima dan Jadwal Cair",
-          "url": "https://www.detik.com/sulsel/berita/d-8796431/cek-bansos-pkh-kemensos-2026-lengkap-syarat-penerima-dan-jadwal-cair",
-          "sumber": "detikcom"
-        },
-        {
-          "judul": "Cek Bansos KTP Desember 2026, PKH dan BPNT Tahap 4 Cair Sampai 20 Desember, Ini Cara Ceknya",
-          "url": "https://journalarta.com/news/2026/12/16/cek-bansos-ktp-desember-2026-pkh-bpnt-cair/",
-          "sumber": "JournalArta"
-        },
-        {
-          "judul": "5 Bansos Cair Akhir 2026 Selain BSU, Lengkap dengan Cara Penyalurannya",
-          "url": "https://radarpati.jawapos.com/ekonomi/2612150017/5-bansos-cair-akhir-2026-selain-bsu-lengkap-dengan-cara-penyalurannya",
-          "sumber": "Radar Pati"
-        }
-      ]
-    },
-    {
       "kata": "catatan wali kelas",
       "volume": "100+",
       "tanggal": "2026-12-17T01:30:00.000Z",
       "berita": [
         {
-          "judul": "100 Contoh Catatan Wali Kelas di E-Rapor, Lengkap dan Mudah Disesuaikan",
-          "url": "https://www.kompas.com/skola/read/2026/12/15/150000869/100-contoh-catatan-wali-kelas-di-e-rapor-lengkap-dan-mudah-disesuaikan",
-          "sumber": "Kompas.com"
-        },
-        {
-          "judul": "50 Contoh Catatan Wali Kelas untuk Siswa Berprestasi, Rajin, dan Penuh Semangat",
-          "url": "https://www.detik.com/sumut/berita/d-8799178/50-contoh-catatan-wali-kelas-untuk-siswa-berprestasi-rajin-dan-penuh-semangat",
-          "sumber": "detikcom"
-        },
-        {
           "judul": "45 Contoh Catatan Wali Kelas 2 SD Semester 1 untuk Rapor, dari Sikap hingga Hasil Belajar",
           "url": "https://www.kompas.com/skola/read/2026/12/15/170000669/45-contoh-catatan-wali-kelas-2-sd-semester-1-untuk-rapor-dari-sikap-hingga",
           "sumber": "Kompas.com"
+        },
+        {
+          "judul": "7 Contoh Sambutan Wali Kelas untuk Pembagian Rapor yang Singkat dan Padat",
+          "url": "https://www.detik.com/jogja/kota-pelajar/d-8801777/7-contoh-sambutan-wali-kelas-untuk-pembagian-rapor-yang-singkat-dan-padat",
+          "sumber": "detikcom"
+        },
+        {
+          "judul": "30 Contoh Catatan Wali Kelas untuk Rapor Siswa Berprestasi, Kreatif hingga Penuh Pesan Semangat! - disway.id",
+          "url": "https://disway.id/read/985093/30-contoh-catatan-wali-kelas-untuk-rapor-siswa-berprestasi-kreatif-hingga-penuh-pesan-semangat",
+          "sumber": "Disway"
         }
       ]
     },
@@ -191,8 +207,8 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-17T00:20:00.000Z",
       "berita": [
         {
-          "judul": "Kalender 2027 Lengkap dengan Tanggal Merah dan Cuti Bersama, Catat Jadwalnya",
-          "url": "https://money.kompas.com/read/2026/12/17/085724326/kalender-2027-lengkap-dengan-tanggal-merah-dan-cuti-bersama-catat-jadwalnya",
+          "judul": "Download Kalender 2027 Lengkap dengan Tanggal Merah dan Cuti Bersama, Ada 26 Hari Libur",
+          "url": "https://www.kompas.com/jawa-tengah/read/2026/12/16/063000988/download-kalender-2027-lengkap-dengan-tanggal-merah-dan-cuti-bersama",
           "sumber": "Kompas.com"
         },
         {
@@ -1193,6 +1209,48 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
+      "topik": "Umum",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "Lingkar TV",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPMFBFN0lWT01nUk9DUG5DRlFhQ0pxN193SHN3clBDVzBJcnlrS0Z1NzJzeGtockVVckJVNHRPWWg2V01PaWUyc2FMVmVxYnpaMm9Za1pUSXdWaVVzbGlKWEZkbGFUUVJfdTlMTFBWaFdVamRRUUFBazVrZFFmbmIyQndfU0p3eEM2NnZJS1Y5TWhtRzgxSlFlMDM3Q2NEb3BJR3phUE1oS3FjU1ozYUpHTzgwS3g5Y0NXWFlz?oc=5"
+        },
+        {
+          "sumber": "kabarjagad",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOajhwQkNCTWc5UHRLT2JnTUxLRnBVeXhyekhfZUhTSVV3TldXWEdQOW9hNXZHUm1JR1dONUszOXgwSm9QcnVodDdKd25MSWZpaDdIWURyX2xnUW5HMjdYejcteWRQckZCbEVRaHpDWE9kaTR3M1haQ3ktQVNVQTlNV1RlMWNHZk5hU2h3dnJMRWNJQmR1LXhMYTVTb181bXlTM005aWJwNFBqWkQzT2hlUHNvTlNpaEp6aWc?oc=5"
+        },
+        {
+          "sumber": "tNews.co.id",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSHB2bDV2czJ6T1JoYTg1SGdIbUtVb0lOcWhvUTByNWNHamI3bDU4YUhNYkZmVVh6Q1NNbnZkRF9idWZrUmZmQjJVa1hfX1BFalBqQzdPcXlFbmZCNkY2Nlc5c2MtbW1jSDFrM2JNWkdRakZvRGNBN19QTVVPUGd5alNkYzd2RDR6QVJFcHE0UUx0RzJMNWZ0T3dPZUVNU1lfZGxwQWhLYVczWWU1c05BSkM4c3hCUEgwM18ybWMxWkk?oc=5"
+        },
+        {
+          "sumber": "Suara Gresik",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOcHNNWVNMNS1EODQ5VmItbVRsZkpVSTVCd2M4aVNnVDNjUl9ZTEFDOXgtT2gxXzRoWG1jNnNVdURyMkJVZUFFc2FCOFI2cW9uSTMtcDJVcXVuaDRFQXY4NWVxR3JEanluUnlNdVhMUUN2M0pRNGtRLXBYOTdXQ2V5MUVpaldqZUhNUzR2Q1lNTVYxT0pwU1hyT0F2dlpJUWNCUTlLV1JVTVhEOXNDMEdWdzBuY2VqaG1NLUVrRVpOZVFGZjIxQ2c?oc=5"
+        },
+        {
+          "sumber": "Javasatu.com",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMWp1QUp0Wmpna0M0U2lOc2c0TlFISXFCQ2ZWTVhaTHBoQzlLOTlhcDBqSF9xZmMtcWVJV2x5SFhHYy1YdzVnWVNTdk1HV285aUpiZHRXQ3FqUWxmTzd6dVE1a0ZrQlVWRTU5bk1BaTl4bEpVZ095QnlpZC1oOG1lcWE5dURYWk9tN01CVkdFTU1fSjhsYThrclg3ZXZGTjdHaVE?oc=5"
+        },
+        {
+          "sumber": "Radar Gresik",
+          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQazBMcFJQUlRnRVQ2OFVaeVpIaGhGZFlJaXZFWEo2eGNwakh5ajdtMkpIOXF6Qi1aRTQxWVZVRmRqNlpUdjlIN1lacFRnY3hUTGdCcDhNQl92Nks5MlFidWRJb0NTdXhlTnhuZWhNdUxha0Q2NjYzVkQ4blFFSDhEYUJnOWJRek04dms4QWU3YVdJeTc0djdZVEhUcTVIb1lENXRtQmtIOEctVHBrMDFpQVRFQU9HR0pQRkhtaXJEVk1kOTl5UDhiVVZVNER6WU5OUWJfbGFYSTFWS1phTEVKYnprWThPU0xpSzM2UGxB0gHzAUFVX3lxTE4zMjZ1UUYycTZDbkJFdEF1bkVpbWYzY1FGS0xaRUZsR0tqcGRjSHNENGdjLWxEb2xxNkc1VnJ5OW9FeUpTRDJxbUp4N29WWXBhOXFkLU5BdlNvYmQyemhYaGVSWnBBUXVNNjJkV2FXWTFEQlhleVdGUVA1UTNvSjl0WHE0V3FUVG9Mc0VvUzRzSnR5aGdZUDJHRlVpMHpSVmZtLVdRaHp1c1llM0d6UW9majF2b090ekJUcWNyZUYwRklUWF8wOXFIdkpoMHdhY2NJWjl0QjY0WExLanVXUFNFUXpGUFc5dVN5TW5Ld1lYVFVXSQ?oc=5"
+        },
+        {
+          "sumber": "1minute.id",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQay1yXzdPQ09jVmhzT0tPNGt4aEc5aFJvRlVEdDk4d0dQcHFYc2NRaHZuOFJHM0w5bEVtX1E4amFHUXZhRDdkODBibzFUS2ZlOENEV3NFNDFTaWdYVHBuOWl3cmd4bmYxM1dKd2Z1TE4zeXhWRWpOTjMyVDFqSl9DNWZRTVlOeFNITk5wQkN4TDBuNERQQ3RfaGdEM3RPODU4WmlYQkpHaFJlWm9HRjdVTnMwOTc?oc=5"
+        }
+      ],
+      "dpc": [
+        "gsk"
+      ],
+      "judul": "7 Juta Batang Rokok Ilegal Senilai Rp10,46 Miliar Dimusnahkan di Gresik",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPSEFLbFJuQ21MTFlNSFdJV0VlUW5oMlZOY210WXh6X0NzdFA2QjVQNHUtNmVIUkItTExrZHgxbkZGWndtZ29oTDlJbWs4TXpTR0I0UDJjXzlSdXhwSnNjT3E0dHNzSXNPRU1Vbk05N2t0b2RjQ2s4WF9DaVRfc3Q1NWgyRUFFOHM1ak9aVTNNeEJubThCc0E?oc=5",
+      "tanggal": "2026-12-14T09:00:00.000Z",
+      "sumber": "Jatimnet.com",
+      "hot": false
+    },
+    {
       "topik": "Hukum & kriminal",
       "ringkasan": "",
       "lain": [
@@ -1390,44 +1448,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTHJNN2ZiQWNyZ0YzTExkd1hNdkltdExRd01TSjk2cnh0b1BZT1Fjd0FJNk5EeEEzUHNiamx2X2V4bWg2VXlWMUNFRG9iMnFjeGhqV2lxMHQxdjhkV3JzQkVKOENSN0lPeHdvWHJxa1NoU2hVUlEtM0RRQk1lZXlteXVfdGpLbmRWVjJVUEFJV0hEeWZfbzNveHFCTmJoTVVvU21BSTZMcmFmZ9IBrwFBVV95cUxPOHE5YTFkVm5ad1dBem5HMDdOczFfamNjbWh4QnpOaW5Tdk5STFVVdGpUd01uZkNZXzM3MjNENTA0aGdmQnlnY3NiWjRGNnctbkRRSGhyc3IyWWlPSk0xNXdoVHNFUWNNQUdIaGlwaG91UHgwNFNKOS01aUFtT3o4YmZQUTJrZFJsSS1RTmV2QVhNWUlReEpwMHNVZEN4X1Q1QmRJQXppaG9Qd0hVem9j?oc=5",
       "tanggal": "2026-12-14T09:14:01.000Z",
       "sumber": "detikcom",
-      "hot": false
-    },
-    {
-      "topik": "Umum",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Lingkar TV",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPMFBFN0lWT01nUk9DUG5DRlFhQ0pxN193SHN3clBDVzBJcnlrS0Z1NzJzeGtockVVckJVNHRPWWg2V01PaWUyc2FMVmVxYnpaMm9Za1pUSXdWaVVzbGlKWEZkbGFUUVJfdTlMTFBWaFdVamRRUUFBazVrZFFmbmIyQndfU0p3eEM2NnZJS1Y5TWhtRzgxSlFlMDM3Q2NEb3BJR3phUE1oS3FjU1ozYUpHTzgwS3g5Y0NXWFlz?oc=5"
-        },
-        {
-          "sumber": "kabarjagad",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOajhwQkNCTWc5UHRLT2JnTUxLRnBVeXhyekhfZUhTSVV3TldXWEdQOW9hNXZHUm1JR1dONUszOXgwSm9QcnVodDdKd25MSWZpaDdIWURyX2xnUW5HMjdYejcteWRQckZCbEVRaHpDWE9kaTR3M1haQ3ktQVNVQTlNV1RlMWNHZk5hU2h3dnJMRWNJQmR1LXhMYTVTb181bXlTM005aWJwNFBqWkQzT2hlUHNvTlNpaEp6aWc?oc=5"
-        },
-        {
-          "sumber": "tNews.co.id",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSHB2bDV2czJ6T1JoYTg1SGdIbUtVb0lOcWhvUTByNWNHamI3bDU4YUhNYkZmVVh6Q1NNbnZkRF9idWZrUmZmQjJVa1hfX1BFalBqQzdPcXlFbmZCNkY2Nlc5c2MtbW1jSDFrM2JNWkdRakZvRGNBN19QTVVPUGd5alNkYzd2RDR6QVJFcHE0UUx0RzJMNWZ0T3dPZUVNU1lfZGxwQWhLYVczWWU1c05BSkM4c3hCUEgwM18ybWMxWkk?oc=5"
-        },
-        {
-          "sumber": "Suara Gresik",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOcHNNWVNMNS1EODQ5VmItbVRsZkpVSTVCd2M4aVNnVDNjUl9ZTEFDOXgtT2gxXzRoWG1jNnNVdURyMkJVZUFFc2FCOFI2cW9uSTMtcDJVcXVuaDRFQXY4NWVxR3JEanluUnlNdVhMUUN2M0pRNGtRLXBYOTdXQ2V5MUVpaldqZUhNUzR2Q1lNTVYxT0pwU1hyT0F2dlpJUWNCUTlLV1JVTVhEOXNDMEdWdzBuY2VqaG1NLUVrRVpOZVFGZjIxQ2c?oc=5"
-        },
-        {
-          "sumber": "Javasatu.com",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMWp1QUp0Wmpna0M0U2lOc2c0TlFISXFCQ2ZWTVhaTHBoQzlLOTlhcDBqSF9xZmMtcWVJV2x5SFhHYy1YdzVnWVNTdk1HV285aUpiZHRXQ3FqUWxmTzd6dVE1a0ZrQlVWRTU5bk1BaTl4bEpVZ095QnlpZC1oOG1lcWE5dURYWk9tN01CVkdFTU1fSjhsYThrclg3ZXZGTjdHaVE?oc=5"
-        },
-        {
-          "sumber": "Radar Gresik",
-          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQazBMcFJQUlRnRVQ2OFVaeVpIaGhGZFlJaXZFWEo2eGNwakh5ajdtMkpIOXF6Qi1aRTQxWVZVRmRqNlpUdjlIN1lacFRnY3hUTGdCcDhNQl92Nks5MlFidWRJb0NTdXhlTnhuZWhNdUxha0Q2NjYzVkQ4blFFSDhEYUJnOWJRek04dms4QWU3YVdJeTc0djdZVEhUcTVIb1lENXRtQmtIOEctVHBrMDFpQVRFQU9HR0pQRkhtaXJEVk1kOTl5UDhiVVZVNER6WU5OUWJfbGFYSTFWS1phTEVKYnprWThPU0xpSzM2UGxB0gHzAUFVX3lxTE4zMjZ1UUYycTZDbkJFdEF1bkVpbWYzY1FGS0xaRUZsR0tqcGRjSHNENGdjLWxEb2xxNkc1VnJ5OW9FeUpTRDJxbUp4N29WWXBhOXFkLU5BdlNvYmQyemhYaGVSWnBBUXVNNjJkV2FXWTFEQlhleVdGUVA1UTNvSjl0WHE0V3FUVG9Mc0VvUzRzSnR5aGdZUDJHRlVpMHpSVmZtLVdRaHp1c1llM0d6UW9majF2b090ekJUcWNyZUYwRklUWF8wOXFIdkpoMHdhY2NJWjl0QjY0WExLanVXUFNFUXpGUFc5dVN5TW5Ld1lYVFVXSQ?oc=5"
-        }
-      ],
-      "dpc": [
-        "gsk"
-      ],
-      "judul": "7 Juta Batang Rokok Ilegal Senilai Rp10,46 Miliar Dimusnahkan di Gresik",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPSEFLbFJuQ21MTFlNSFdJV0VlUW5oMlZOY210WXh6X0NzdFA2QjVQNHUtNmVIUkItTExrZHgxbkZGWndtZ29oTDlJbWs4TXpTR0I0UDJjXzlSdXhwSnNjT3E0dHNzSXNPRU1Vbk05N2t0b2RjQ2s4WF9DaVRfc3Q1NWgyRUFFOHM1ak9aVTNNeEJubThCc0E?oc=5",
-      "tanggal": "2026-12-14T09:00:00.000Z",
-      "sumber": "Jatimnet.com",
       "hot": false
     },
     {
@@ -2150,6 +2170,62 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
+      "topik": "Pemerintahan",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "Antara News jatim",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQcmIyMUJJZG9DUUFibmNmUlJtM3Y4czBtLTMzWml0aVV4cmttRGIwaS1nQ1hxbEtOel9CSS1VZUFhUGVuWmdqdTVIbll2VzJ2empXbkZzQW41dTBhTExLTG80TUxPQ2lOeGRsX1o4dmdsQXcwa0ZNQWtPX3MxZWdQenItalZ5ZUZ1dmNucjNIR2d4aW1HMG53LXJFQU5MNTNvTFFz0gGoAUFVX3lxTFB0bllhYkI0OVRQQkxCN3JxYUw2eUUzUnRJWVBrdzJKZEFMUkZuYTJTdzUxaXgyV1VBcGRhV3dXbm9QTFJEbnlNM2Zuei1TNW0wNVFWaFk2dE5vbHVPa0ZDeDMzNjUwTUdmdHpLWDVfbGIwck1IVWMyOXRWSEh4VnpDZ2E0RXJYYzczRzYybVJMbXRHMmFRUERfSzVEb01ZNlNPTXRFRGNySw?oc=5"
+        },
+        {
+          "sumber": "cakrawalanews.co",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNd19XNUNSMEVRcllZQWs4Tjg3OE01c29ERlVhdW5nR2hLWFJWZkFNRExkcktoVTdQcE02cWVGZnBHNUtMeEZ1eUlpME1qYVd2MTYxVDMzM255MXlObU1QQXVSRFlVUG04UGRZT1lDWUZUM3hsdFNOTmRZanJMY2l2aGZuMXN0WFhYV0xxaGpVTmFGMjNCS1BkQkM4OHRMWmFQQ2RtRC1Wa2NjM0pBVjA0?oc=5"
+        },
+        {
+          "sumber": "Serayu Nusantara",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOMDdBYzhnbUVyTEJWRjR4bHYtUHltYjhILXpjNlNCeDF5SFJmQjhZdmF6QzFTZlFDeTNEdzY1a2hjN2c3dUl6T3Z1MVl1Sl9WeHdLa3lSN3JuTGc4dkJUOVc2dzJiNHJOMVEwcVQ1dDZSNWMtbC01SXlQNko0dVpXbVNJQ3hncHJTNzB3ZHl4b3BCaDExclBjWjJjMDQtaWVDMjhoX3FqRXpZZ3Z1dmJ2Zks4TXlWWkNtV2YxSlBVcklCTDNaUllTOTJFcVo1cHlGY1lTRzZ3?oc=5"
+        },
+        {
+          "sumber": "JATIM POS online",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNN3dQN1R2bFlWWkZud1NHTnBIb3lpb0poYUJTVHFUNEY4eTdIbjJXZkN1V3BmakVud2F1UE5BRXdYSDl6UkJhYXBZLUlwdmQ3X2VwWUEyZGMtbUdUbGg5TjlFdnEzVmdxWEU0UVZydWkzSFUtNVpWYm1YdlpXZklKMG9wR0FlbWhlTVhObERDT2RKS0ZfbTBfZ2dsQ1pDUlh5SERDcHpXUmFwdTI0cldyaW1RVm5IejdPSkE?oc=5"
+        }
+      ],
+      "dpc": [],
+      "judul": "DPRD dan Pemprov Jatim Setujui Dua Raperda Hilirisasi Peternakan dan Produk Halal",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNS1Q3NllQMGVVZU5WS3M3Rzdrdnl6bU1KS0FwbG5mY3JIZmR5T2ZNR3NhVFIxUTZoSHFRMlNqTDdzX2hibEtkeEt3VFBDZzBUejJqU21OZDlSU3FNMnJVNjhROUR0eVkzM3dlSk1peEpTbzl2ajZ1Q21rMVZnYm8yVU5sMkcyZEJOWU1fWGQ0X1NWVnoyVVBielAzcHlBaXg3SGRZS1Bhc2N6QkJyS0E0cFN0TUhyUVJScTMxSw?oc=5",
+      "tanggal": "2026-12-16T15:12:56.000Z",
+      "sumber": "Dinas Komunikasi dan Informatika Provinsi Jawa Timur",
+      "hot": false
+    },
+    {
+      "topik": "Olahraga",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "GoodStats",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZHp3TWhyazhUZ1djek40M0YxS25rOGw4Uk1rcXd5eVplUGVPOWhBaHFHazFGeS03bWhuZExkVElicjBZbDNTRFY2SWVVM0RjZHdOWmtyaVh0YW1sb3JJckRDUnRlVWZBTnU4OU01UTRwTXBUZlpIMzB5MU5lNk80SWhrZnYyMGZ4MFhzRmdVNkhhNlFSdkladVY3SlFOY2VzTHNadTZTX2pDTFdOdDV6Q0lR?oc=5"
+        },
+        {
+          "sumber": "AFU.id",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQbUNpQ2kteU41Um0tUjhQczlpZEdSSnE2V3ZwbWNSZWNXTG1WYWFFUnpjamdyNGxvTzhVSG1GQ0lqeEdUbW9ZSXh1SzhPMjg2enZBdnlHMF9QRklySEx4LUJvNjBER0pYNEs4UHZoamh6N0daXzBBNGlXTElyWloxa3RBOTNUV2QzQUxjWjRqd0NNZzNubDgwWW9IMlMzSzBCN2hZeW11UWdWbjFva05fVU5ZZmtpY3dEdDc5Zk1pUmtFZUFsdnowNExMZlRLQQ?oc=5"
+        },
+        {
+          "sumber": "ANTARA Foto",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZEkxNFQzaUg4THZfSnAtRU9oRS1fZjJOajFBUm96c2ppTGNMb0ZXUWp3UnR4Ykt2THBhN3I2REpxdUw5NVhLdnVmRmlRRXp5QnlCS1Y2ZFdRYTdpejg0TEZ3NDhsQ1R4Ni03VnhxMndnTDZCdHdUWV9Bdm1pazZDMGNYYmRPOUFh0gGOAUFVX3lxTE1neXU3QnY3SXVUOXZuZ2tPNTh1R1RMd3IxenBPLWRTZ0NwaUdLTF9nTDFiemJDV0JKNy1VTENkQnBXcnZWTmpzRjdFUHlFSEZ0LS1uR3cycDdfYXhUWUtBc285LUtJa3V2UG9tUVZ6VHUtWU9ka21CYl84Y2NGRVQ4SGl0VG1jTHNRS2lfOWc?oc=5"
+        },
+        {
+          "sumber": "Koran Jakarta",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPUndIY2JvXzVQbW5mUWpJZFgzdDR6TjlGb1BGLVhBcGt4bmN1UzlyQ0RKWnZENUtGZ0JNd3BRYXlFLVlHSEdxTEhjZVNzbUZOWGQ4RWFUSVRtRnJyNDZlTEZkNWNHVEh0TFJTSWwteW5wVl9DSS0tRG02RGUzSllfNVB3YmNobXlpa21wYzlZSXdhTC1N0gGaAUFVX3lxTE9IQnFfa1d1OWQ4aXBTbUhXT256dzdVX2pLeW8zV25mOVV2SHFYNjQ3N3ZjczdpMVExTEhRRURlZnZ6SjJmQ283N3ZNQUNuaHVZQ3V4OGJVMEhTYkNXbVlwa2ZuMEl2c1IzVkthREFQcmtCMFJvZUgxUXQxRXlFQzlQUTRzZXVFdFdYWTlUVEZBcGVuQTVlOW9yVHc?oc=5"
+        }
+      ],
+      "dpc": [],
+      "judul": "Persija vs Madura United 16 Desember: Misi Berat Laskar Sape Kerrab di Jakarta",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMEpKekZfM1NzQzJhQlY3cXM2OEJlY2UyOEh0alZCUTBRS3JfckJRbmtRYm9EbG5ZVEttVW5pWW9mcUE1NzJaV0lidjdhZkNFWG9JTWg1RTcxYnJvekxuSGdGN3IzZnJMMnVYdHJlek9KTDhmQ1VVckl4aDBFS3oxOGhaMjR0Ri1VVUFaRFV2cXdHOHhkLW9HbG5kVXdoQWFBTGlJUU41NmdkTmRuRFE?oc=5",
+      "tanggal": "2026-12-16T03:25:00.000Z",
+      "sumber": "Ngopibareng.id",
+      "hot": false
+    },
+    {
       "topik": "Olahraga",
       "ringkasan": "",
       "lain": [
@@ -2468,30 +2544,6 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
-      "topik": "Pemerintahan",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Antara News jatim",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQcmIyMUJJZG9DUUFibmNmUlJtM3Y4czBtLTMzWml0aVV4cmttRGIwaS1nQ1hxbEtOel9CSS1VZUFhUGVuWmdqdTVIbll2VzJ2empXbkZzQW41dTBhTExLTG80TUxPQ2lOeGRsX1o4dmdsQXcwa0ZNQWtPX3MxZWdQenItalZ5ZUZ1dmNucjNIR2d4aW1HMG53LXJFQU5MNTNvTFFz0gGoAUFVX3lxTFB0bllhYkI0OVRQQkxCN3JxYUw2eUUzUnRJWVBrdzJKZEFMUkZuYTJTdzUxaXgyV1VBcGRhV3dXbm9QTFJEbnlNM2Zuei1TNW0wNVFWaFk2dE5vbHVPa0ZDeDMzNjUwTUdmdHpLWDVfbGIwck1IVWMyOXRWSEh4VnpDZ2E0RXJYYzczRzYybVJMbXRHMmFRUERfSzVEb01ZNlNPTXRFRGNySw?oc=5"
-        },
-        {
-          "sumber": "cakrawalanews.co",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNd19XNUNSMEVRcllZQWs4Tjg3OE01c29ERlVhdW5nR2hLWFJWZkFNRExkcktoVTdQcE02cWVGZnBHNUtMeEZ1eUlpME1qYVd2MTYxVDMzM255MXlObU1QQXVSRFlVUG04UGRZT1lDWUZUM3hsdFNOTmRZanJMY2l2aGZuMXN0WFhYV0xxaGpVTmFGMjNCS1BkQkM4OHRMWmFQQ2RtRC1Wa2NjM0pBVjA0?oc=5"
-        },
-        {
-          "sumber": "Serayu Nusantara",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOMDdBYzhnbUVyTEJWRjR4bHYtUHltYjhILXpjNlNCeDF5SFJmQjhZdmF6QzFTZlFDeTNEdzY1a2hjN2c3dUl6T3Z1MVl1Sl9WeHdLa3lSN3JuTGc4dkJUOVc2dzJiNHJOMVEwcVQ1dDZSNWMtbC01SXlQNko0dVpXbVNJQ3hncHJTNzB3ZHl4b3BCaDExclBjWjJjMDQtaWVDMjhoX3FqRXpZZ3Z1dmJ2Zks4TXlWWkNtV2YxSlBVcklCTDNaUllTOTJFcVo1cHlGY1lTRzZ3?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "DPRD dan Pemprov Jatim Setujui Dua Raperda Hilirisasi Peternakan dan Produk Halal",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNS1Q3NllQMGVVZU5WS3M3Rzdrdnl6bU1KS0FwbG5mY3JIZmR5T2ZNR3NhVFIxUTZoSHFRMlNqTDdzX2hibEtkeEt3VFBDZzBUejJqU21OZDlSU3FNMnJVNjhROUR0eVkzM3dlSk1peEpTbzl2ajZ1Q21rMVZnYm8yVU5sMkcyZEJOWU1fWGQ0X1NWVnoyVVBielAzcHlBaXg3SGRZS1Bhc2N6QkJyS0E0cFN0TUhyUVJScTMxSw?oc=5",
-      "tanggal": "2026-12-16T15:12:56.000Z",
-      "sumber": "Dinas Komunikasi dan Informatika Provinsi Jawa Timur",
-      "hot": false
-    },
-    {
       "topik": "Ekonomi",
       "ringkasan": "",
       "lain": [
@@ -2723,30 +2775,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSlZiZmdQcW9JMWNvX0x3aHQ2UElvcE1QQzhFQ004UkNpRFdvRXVGZE9Jb3RRcEYxLUtDS3hMVzV5aFJvcmFZRldIc0lCd3Iza19YVlZmdXVTNERLa2JhalNTbWIwMjRMeTliaDhMdEZGRHVKNWlyWXkyalVwckltLWxnNkYybGpZMEo5WW51REw2a3dtZTFKeUlTRzhrLTNSc2c?oc=5",
       "tanggal": "2026-12-16T05:01:54.000Z",
       "sumber": "Kabar Banyuwangi",
-      "hot": false
-    },
-    {
-      "topik": "Olahraga",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "GoodStats",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZHp3TWhyazhUZ1djek40M0YxS25rOGw4Uk1rcXd5eVplUGVPOWhBaHFHazFGeS03bWhuZExkVElicjBZbDNTRFY2SWVVM0RjZHdOWmtyaVh0YW1sb3JJckRDUnRlVWZBTnU4OU01UTRwTXBUZlpIMzB5MU5lNk80SWhrZnYyMGZ4MFhzRmdVNkhhNlFSdkladVY3SlFOY2VzTHNadTZTX2pDTFdOdDV6Q0lR?oc=5"
-        },
-        {
-          "sumber": "AFU.id",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQbUNpQ2kteU41Um0tUjhQczlpZEdSSnE2V3ZwbWNSZWNXTG1WYWFFUnpjamdyNGxvTzhVSG1GQ0lqeEdUbW9ZSXh1SzhPMjg2enZBdnlHMF9QRklySEx4LUJvNjBER0pYNEs4UHZoamh6N0daXzBBNGlXTElyWloxa3RBOTNUV2QzQUxjWjRqd0NNZzNubDgwWW9IMlMzSzBCN2hZeW11UWdWbjFva05fVU5ZZmtpY3dEdDc5Zk1pUmtFZUFsdnowNExMZlRLQQ?oc=5"
-        },
-        {
-          "sumber": "ANTARA Foto",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZEkxNFQzaUg4THZfSnAtRU9oRS1fZjJOajFBUm96c2ppTGNMb0ZXUWp3UnR4Ykt2THBhN3I2REpxdUw5NVhLdnVmRmlRRXp5QnlCS1Y2ZFdRYTdpejg0TEZ3NDhsQ1R4Ni03VnhxMndnTDZCdHdUWV9Bdm1pazZDMGNYYmRPOUFh0gGOAUFVX3lxTE1neXU3QnY3SXVUOXZuZ2tPNTh1R1RMd3IxenBPLWRTZ0NwaUdLTF9nTDFiemJDV0JKNy1VTENkQnBXcnZWTmpzRjdFUHlFSEZ0LS1uR3cycDdfYXhUWUtBc285LUtJa3V2UG9tUVZ6VHUtWU9ka21CYl84Y2NGRVQ4SGl0VG1jTHNRS2lfOWc?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "Persija vs Madura United 16 Desember: Misi Berat Laskar Sape Kerrab di Jakarta",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMEpKekZfM1NzQzJhQlY3cXM2OEJlY2UyOEh0alZCUTBRS3JfckJRbmtRYm9EbG5ZVEttVW5pWW9mcUE1NzJaV0lidjdhZkNFWG9JTWg1RTcxYnJvekxuSGdGN3IzZnJMMnVYdHJlek9KTDhmQ1VVckl4aDBFS3oxOGhaMjR0Ri1VVUFaRFV2cXdHOHhkLW9HbG5kVXdoQWFBTGlJUU41NmdkTmRuRFE?oc=5",
-      "tanggal": "2026-12-16T03:25:00.000Z",
-      "sumber": "Ngopibareng.id",
       "hot": false
     },
     {
@@ -3471,6 +3499,32 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZXd2Vi1pN2x2SU1aLUE0dS1HQzhFOC1vYnlBUGZlTThCcTVnQ2ZNUURMQ1lPUVM4bDd0OEtWM0xRdi16aG12SEloeVRBQXdUeWxzVjQ0QkJVd2xrUVRhVUgyMUdORGVkRkFxRGtYNGFsbThfLWlWdjNscW42QzJrWXdJZzZORnV6NEVyX3JIU2JZTU05TFBpX3pjSmpZU1lTX2c?oc=5",
       "tanggal": "2026-12-14T04:05:19.000Z",
       "sumber": "BeritaSatu.com",
+      "hot": false
+    },
+    {
+      "topik": "Umum",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "SWA.co.id",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQYWUzaHdiQUEzWS1FSFVVcWlXZ05mYXIyN2hCY3pVTnN4YU1YNTd5X0Zpb1QzbTdZcnVTa3J5ZGdQN29sSkpiUFJld0M5blFJcUVMUndHd2JBaEZpTjhaSUZlWENUWnhrYVV1SjRLZlRqQ2NvM3RHazM0VGNWeVpycWJaVkNtb2NSZU5FbXBxbGJGb0xlM1hwMFhNTlppNzhuVGJqdEYzRjJuM2RGbFpj?oc=5"
+        },
+        {
+          "sumber": "Iconomics",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPeThQdHdCQUxSQUlockFONEZXTnNya01wblRNSFhhTlhvbG15M1BWZktQWjVLbjdMR1JpUDh3ck9MQjBoblBNQ1hNbWQ0NUtxWjF1Q1lYWVI3aDJ0UFJkdUJGbTdJZFFJcEROOXphYnR3c3JJZjhpZVA2V1FHRXZVME5oY0MzeDB5YU5NcVdBM2hZM1A2RUM0Q2RaZ1JqUk5mRklCMzdLMUdIUFZESzFpNFU0cXdFdDhzRXh1SWJaaW4xYmQyVlJXakZB?oc=5"
+        },
+        {
+          "sumber": "SINDOnews Ekbis",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOQlBYY05pZ2pkWDNWVWxyVGtvOXpsQTNyYW1PTTNwQmdQbjA3d1hacFRpSDdJanZITFlUOXQ1cmhLSl9CeXZQeFpYS1JiM0txaXFXYUd0VGZhYjJwS25IWlN2c2NnSW9hcnVQU2xVNi1KNUVSY2FROTdRbHAyb3M0RHVhZ1dKdHhYWlJRSmtMekJJQmFhUkNjTW5FYy1jQ0E2MFhNbFBiYjJYNEw4VDUxbEFHR1BoQU1RZTZmYTdPdEXSAcYBQVVfeXFMT1NqVkFBbTRZSnR0eG5TVlNMdDJRUkpzTllPZjYtZklITjRhMkVtNUF2LWhXWEsxd2F5Z1RTdUV3NTFCZW5ILTlycGpsdjlzelpTWU15Y0FSVEU1UjdWc3hhNXFaRGlSNHh4NXhfMU0xOExNTnkwNS1nZUNiYW5XSGk2cjJ5YUU1dm9Tbl9qWXAxUkVkdVQtNUt4dURTbERpWTAxVWtwYkZ0eE5DU0tnLXJEVDh4RDE1Z25Gd2duRXZmVTBROG5B?oc=5"
+        }
+      ],
+      "dpc": [
+        "jbr"
+      ],
+      "judul": "Gandeng Lippo, Marriott International Siapkan Ekspansi Hotel ke Jember",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOeS1Yd0JHdkYwLTJaRS15d0s3YnpoR2piTXVBUFViOUNQQVh4Vl9QUi05enNkSl9sSTY4ZXpLRFBXRVNCS0ZLWFFCMy13aFZTMHNFX3E4bWMwWEt6Vm04aG13OG93a19vQ3hIdlJ1dHFreHJfQ3JEUmJpQTlTblNiWk1VMkw5bVdQdVlaUDBBWUJlSUFBWmw2Y3I2RFFnX0tjT0VlN0dCR0RrdjZxMGRCTEtSZ3pNRDA4OUZMSjB3?oc=5",
+      "tanggal": "2026-12-13T22:09:49.000Z",
+      "sumber": "Bisnis.com - Ekonomi",
       "hot": false
     },
     {
@@ -4661,28 +4715,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOdThJV2VpN3ZRVVRsUEVERUNSRHRwY19XaU9TcHItYjlvUGo1b1dGemZGUlBoUWJLWUViOXNrbmhwNkFYVUQ1RGpGWkJzQXRYR3p4TWd5bUIxMWtIZC1DX0FhQWMzUmgzZlVRT3N5ZGVYRUZMblVNTmYwZ0RDNmtEQmVjeWMzR2NtYnNjeU9PMGQzX2Fmam54QXpsWG1qRUZTcTVudlVvbG03RjRYdnFxdjVQQXA?oc=5",
       "tanggal": "2026-12-14T00:52:34.000Z",
       "sumber": "Pemerintah Kota Pasuruan",
-      "hot": false
-    },
-    {
-      "topik": "Umum",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "SWA.co.id",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQYWUzaHdiQUEzWS1FSFVVcWlXZ05mYXIyN2hCY3pVTnN4YU1YNTd5X0Zpb1QzbTdZcnVTa3J5ZGdQN29sSkpiUFJld0M5blFJcUVMUndHd2JBaEZpTjhaSUZlWENUWnhrYVV1SjRLZlRqQ2NvM3RHazM0VGNWeVpycWJaVkNtb2NSZU5FbXBxbGJGb0xlM1hwMFhNTlppNzhuVGJqdEYzRjJuM2RGbFpj?oc=5"
-        },
-        {
-          "sumber": "Iconomics",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPeThQdHdCQUxSQUlockFONEZXTnNya01wblRNSFhhTlhvbG15M1BWZktQWjVLbjdMR1JpUDh3ck9MQjBoblBNQ1hNbWQ0NUtxWjF1Q1lYWVI3aDJ0UFJkdUJGbTdJZFFJcEROOXphYnR3c3JJZjhpZVA2V1FHRXZVME5oY0MzeDB5YU5NcVdBM2hZM1A2RUM0Q2RaZ1JqUk5mRklCMzdLMUdIUFZESzFpNFU0cXdFdDhzRXh1SWJaaW4xYmQyVlJXakZB?oc=5"
-        }
-      ],
-      "dpc": [
-        "jbr"
-      ],
-      "judul": "Gandeng Lippo, Marriott International Siapkan Ekspansi Hotel ke Jember",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOeS1Yd0JHdkYwLTJaRS15d0s3YnpoR2piTXVBUFViOUNQQVh4Vl9QUi05enNkSl9sSTY4ZXpLRFBXRVNCS0ZLWFFCMy13aFZTMHNFX3E4bWMwWEt6Vm04aG13OG93a19vQ3hIdlJ1dHFreHJfQ3JEUmJpQTlTblNiWk1VMkw5bVdQdVlaUDBBWUJlSUFBWmw2Y3I2RFFnX0tjT0VlN0dCR0RrdjZxMGRCTEtSZ3pNRDA4OUZMSjB3?oc=5",
-      "tanggal": "2026-12-13T22:09:49.000Z",
-      "sumber": "Bisnis.com - Ekonomi",
       "hot": false
     },
     {

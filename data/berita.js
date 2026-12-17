@@ -1,8 +1,21 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-17T05:37:03.413Z",
+  "diperbarui": "2026-12-17T06:44:02.324Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Jatim",
+      "topik": "Legislasi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [
+        "mgt"
+      ],
+      "judul": "PKB Sudah Ajukan Pengganti, Kursi Ketua Komisi D DPRD Magetan Masih Lowong",
+      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5SZXM1elBUekhhZXJyUXZxT0d3U3daU2ZENGYtME9ncFV1LWpOMlNPYko0TnZQSnRDa1ZJbVpyeTZRcEo1?oc=5",
+      "tanggal": "2026-12-17T06:33:26.000Z",
+      "sumber": "JTV Madiun"
+    },
     {
       "cakupan": "Jatim",
       "topik": "Legislasi",
@@ -100,6 +113,10 @@ window.BERITA = {
         {
           "sumber": "MediaKompeten",
           "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1xTExqaDZTNHVjeTRuMnJXdk54WEQ3dDVIQko4WWtBMkwxS0Z0QkpJbmhoOWpyalpXcjJldUZqT0tOeHk4am1qRnI2T09JbE9WVVdnOF8wZzhuOXFhcmpxRUZBVG9sZ0xqcmtnNkVqTQ?oc=5"
+        },
+        {
+          "sumber": "Pikiran Rakyat Garut",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxObXNSdk5acm9GNFR6OFFEZjBxMDhKTW41QlpJb1VxWWMtbldzNlJwalc5VDBhLV83WmE3Yk5pWFRWOFV2QWQ0bHctaU1FVmJCVzJCRkduZElrc2pqc1dyelNNeWZfTHhqcmg3ejlDdVNVTzYtZHdiTVVwMWVkSGtvZ2REdFkwdXFrR0FKVlpJUWxxNmF4Y282WTdYYXRubEZ3RVZZOG9oLU93QjdheE0tZHBiU2FoR1lOeHlTWkVuenBFa3RuLVZPcTY0ajJReHJodnAzRDFUOA?oc=5"
         }
       ],
       "dpc": [],
@@ -966,6 +983,17 @@ window.BERITA = {
       "tanggal": "2026-12-14T21:06:00+07:00"
     },
     {
+      "cakupan": "Nasional",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Legislator PKB Soroti Aliran Dana BUMN dan Kementerian ke RANS Entertainment Capai Rp324,8 Miliar",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOX0IxSmJOcDh6ZFE1ZUJscU9LcVhaX3lkRXY2X19Qa0w4OW9hRF9uWERyTF9ka2d3Nm5vYVBSSl9sNThDOUJ6SHJWcHB4aFF3VXY4UldFRFJsdFBtSHQ5VkVFa3h3QmcwV0xkSVh2RTFhNjBZTzgybGVUN2tGbFB6SGZ3NHprYjJTZWJDbFZjVlUtZi00b09IMWg5YUI3eXA2QmdfTy1yMFpBTC1TRXFIRE5MelVJRHBzQzZtaHF4RXVNelBYNnlMZzByeXMxcnBmU292ZDB5eDdweW9NTnlTX2Jn?oc=5",
+      "tanggal": "2026-12-14T13:50:07.000Z",
+      "sumber": "Pikiran Rakyat Garut"
+    },
+    {
       "cakupan": "Luar Jatim",
       "topik": "Kemanusiaan",
       "ringkasan": "",
@@ -1441,6 +1469,17 @@ window.BERITA = {
       "sumber": "JPNN.com"
     },
     {
+      "cakupan": "Luar Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Selamat dan Sukses! Hj. Renie Rahayu Fauzi, S.H Terpilih Sebagai Ketua DPC Perempuan Bangsa Kabupaten Bandung",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZ1N1Ul9ORzhidDh4Z1ZQZlhyUFc2VkxNdDJ4UXJIbGJScnBtQU5LZ1E1NExHcWtRZHNtSDVQcEJEcll5V01Ob01tVjEzSS1tQ05nX3ZwOVZZWmRfenF2b2t3Vzd4UDBYS2E5X0FZUWJlcjA1V3hYNEFsUjVwZW5zbU8xajAwQ3ZwMnRSVHVaMDVwWDVoZG5iUW52VFdoTnA3QnJWNHVnajNHLVN0UHV1T2FpV1I1TkM3bi10Y0U0N3R3WEpUYjJLdQ?oc=5",
+      "tanggal": "2026-12-13T15:48:01.000Z",
+      "sumber": "TemaNews"
+    },
+    {
       "cakupan": "Jatim",
       "topik": "Kemanusiaan",
       "ringkasan": "",
@@ -1849,6 +1888,17 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQOHVvOEM1MDYydlBzNmhoc28xdlVvRjdFb3Y3SkpkR0p4ZWNLWU5OeWVjc2lxUmlDNUotNUtXRkpEZGNvbEw4OUQ3clItMUxTM3ZGUVVpYWc1Y3hZZmc1TGUxNmFkemRKUWtidGFzMElOTjBVc1NxZmpCUWh3UnJGVVlVdFpoNjEwOVZDOTlMX0RneVotRXJNY0RGakN3enB1Ukw1RGppQ2xHMEUteUE?oc=5",
       "tanggal": "2026-12-13T00:30:21.000Z",
       "sumber": "Baca kabar"
+    },
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Organisasi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Perkuat Soliditas dan Peran Perempuan: Selamat dan Sukses Muscab III DPC Perempuan Bangsa Kabupaten Bandung",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQNk8wZEFRNndiT2lsT2lENkpQX3h2WUs2MTVHdzBSZVRWeFNfX194STlFQS1DZ3EwSzFpN1U2a05qTW1aWUJCQWVOTmtJV0dUemtld1VET21mOHpfeWs2czNYRThFVzYxaHlxYmNUVVgyLUtqUnA2T2FnNFc4M1c0ejluaDRkdmhRTHdaeGNBcExUSU5VemIzeU9wU0FqZEZxSzF0Q2MtNnkyM2xUVzhMa2lQRExxN3V0UGlROWN1MGVYWVEtQWlIVk1B?oc=5",
+      "tanggal": "2026-12-13T00:23:16.000Z",
+      "sumber": "TemaNews"
     },
     {
       "cakupan": "Luar Jatim",
@@ -2805,28 +2855,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNMDFnVW91WVJUSlV4cG1YZkdFZllkQjBsalgtU25tNUY0bzBqTDdhYVROdjNxS2Q4emkzMjVVcTNVRnNudlVIcUNvSkVPTFZwZmdsMUdhMy1ablRhSFJMLU5TSGVzVmJld0cwaDE2a3hmd0dPNnJWam5IVmlkWnFuaXpzdk9JeHZuSFgwdE1zMzBpeTZjNl9iSDNrc2xmdUk4WVdRNVJMLXdlSDJkSDJGTm1WQWR6d0xGQm4tRzlZMURyMmpsTjdfclNEbmtDM0VJRU5fX2kzRVE0Tng3WTF5dWxGQ0g5ci1vRFREeGx30gHzAUFVX3lxTE9uNE9CbVM3TTQ1SC1idE5lUExOWEoyeG9kdkZsOXAxckN3U1VpLVZsN3ZITFU1Wlg4SE5wSENDTjRleTdhb3hnbVQ4eTBOMDBaY00xanZJbzlDQ2dSbjYyT2FLNEk2WWx3SFFaczZrb1ZtWFNhTGwxOUpFMWp1UWh3TmpjeC1SVDktbk0xTF9wVC1EWFdtbkhXZUVnZlliaGxMYzhiWlVFVHVtS1FJOXgwLWZUekVmZS0zWkpHcDdfbkNUVFprWS1zc3RkcHo0b1dPOThrdzFpQVZlaWl0YWtCX0J4WkYzVnJKTlp5eEo3TVVOSQ?oc=5",
       "tanggal": "2026-12-10T07:02:58.000Z",
       "sumber": "Radar Gresik"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Pendidikan",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Soroti Rp 11 Triliun Anggaran Kemenag, Mahdalena PKB Desak Hak Guru dan Madrasah Diprioritaskan",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNN1ZrVGlROWlEdTdKZXlzVHVXb2ptR2V1UGpoZmVId2Z0VlJmMVpPZVBvNUVYTFZtdkVHUFo1SU5ZZldHLXBsV2xYOUtQZWpIUzdQcS1OUENHSVY2X2FOVDljOVJPb1o2a2VPVE5NRFA1WHItMXR0eDVROEQ0d1F0RHp6Wk9DZGtCamd3b1JjYzZLeWotX1doblRyWjVhTTdIMnRLQ0NkU1VvX1R0OUtsRFNkT1ZObVRYZFdTZVhIeFZ4bjR1Vmw5d3FubDRHUQ?oc=5",
-      "tanggal": "2026-12-10T06:02:00.000Z",
-      "sumber": "Radarbangsa.com"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Masih Tunggu Keputusan Partai soal Dukungan, Syafruddin PKB Nilai Amran dan Sugiono Sama-sama Baik",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQaGt3TzAtVUlXdElIaWFUQnE1QXh4bU1RaXpjQkR2NlhhNmpIZWxuckduWU9ScmJvUWdqQlBkaTc0T2p5dEMyLVQwM2pSSlcwc2xsczJQczJuYWZiMXgzVEhjT0VwMjUtNFdXNWNoWjhmU2pjcjRpRTlBdlVkZ0Q2OF9mc2hrdW1leVFaZjhZbGRqVlFVU1ZmeXRIcGJxdnpEN3Nsa1VKWmI0RGRQS1dPQkdGV2N1b2xPaTZmVHVVR0FkQQ?oc=5",
-      "tanggal": "2026-12-10T05:57:28.000Z",
-      "sumber": "Kedai Pena"
     }
   ]
 };
