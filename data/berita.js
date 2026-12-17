@@ -1,8 +1,30 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-17T04:38:04.557Z",
+  "diperbarui": "2026-12-17T05:37:03.413Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Jatim",
+      "topik": "Legislasi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Iman Sukri DPR: Perdamaian Aceh Harus Dijaga Lewat Kesejahteraan",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWFBsNEZ0dDZzRVF3MjJiQ3Q2eVgtSE5pUTRNNVVoaUFRZ1dnbnlVenhkRXZfdndYT05KV1NjNjZxZmtrSjhaM0RoT2hweVRqeUlPMVo3WXQ2aWQtbktnT0lRZ3dHMXl5VDBHY2tySUlZQVpkMXdwQ0tqaHVmTS02aVZIYVA2MEQtdUZOY25VYnlkUkhNR0k5NlR3SjZObHBpM1RsU1pWYjN0bi0teGxKd3k2STZvX01J?oc=5",
+      "tanggal": "2026-12-17T05:10:31.000Z",
+      "sumber": "jurnas.com"
+    },
+    {
+      "cakupan": "Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Anggia Erma Rini Minta Investasi RI-AS Rp62,56 Triliun Serap Tenaga Kerja",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOYTNoTmZKWGFZUVhCNWszek5mZHZqeTlQbXVTbktLQ0lmSmViNEd6LTRGRlNEbkw3N2Z4WGlOQ2ZaWEJZY2ppQ3RRZGRNdlpTOXJZVlpsSnRGN1FmTUI0SkMwWi1MTXFJRnZiQjZpeDg4bkFPMlFsTUNiczVETVdzMWR6UktxNXBMc3FSX01fNXB3b3EtYzVWRGFFbENjTGtTX1E?oc=5",
+      "tanggal": "2026-12-17T04:47:19.000Z",
+      "sumber": "Nusantaraterkini.co"
+    },
     {
       "cakupan": "Luar Jatim",
       "topik": "Politik",
@@ -38,6 +60,10 @@ window.BERITA = {
         {
           "sumber": "MediaKompeten",
           "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1xTExqaDZTNHVjeTRuMnJXdk54WEQ3dDVIQko4WWtBMkwxS0Z0QkpJbmhoOWpyalpXcjJldUZqT0tOeHk4am1qRnI2T09JbE9WVVdnOF8wZzhuOXFhcmpxRUZBVG9sZ0xqcmtnNkVqTQ?oc=5"
+        },
+        {
+          "sumber": "BeritaJejaring.co.id",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBTSFM1Sm1JdFJBOUZNRkZ6OTBRV1pMZmkwcTZKSzI2dXJzRGdwd3I4VTVxdGd6aUp5ZnVnWmFEeVRsV3hCNF9tdXhaV0RDakpndENRbDJwQm9YQ1pnRVBlRERFRjJiOHVsczAwRFVaaFo4dUp1?oc=5"
         }
       ],
       "dpc": [],
@@ -183,6 +209,10 @@ window.BERITA = {
         {
           "sumber": "SINDOnews Nasional",
           "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNMjZ4NGdiV080LU56dDh5TUJvRWs4ZWxfeEs3MWx4c3Q3MncyNTFzS0o5UVM3NG15WDJFRlVwa3I1dVJISDhqLU01eFlfYlRTRF9PQld3ZDRyTG56azJPSkVuRUd2NkJZTXlFS0xXU2tSRGJ6NlJOTVlOQWRKdHBrRVJTZE5sQS1KVjNUajZYdnhUWW9zSE9vTXRCQ0IzWE9MOUJRUjhZdW5NdTZuaHlCVzE5b2RkODZyZXfSAb8BQVVfeXFMTkhYYWhfU1pvMFF6U0Z5em9ScXdfMW9vZkJZdy1vSnNnZlUwbGRDUVBpQnR0TWpHbTU5T2lqWHVqZ0hWMTl0cE1Vd0JHYWp0dlZ0aU5kT1p0LUNBN1pLRU94eHk4T2I4bkdIT0ozV0J1VlVNLThyV2hoOGJya2V2RXZTX1prQ1VveEFwQXhia0ZKZlZlQTFTUWVKU1FpZXpUNlZwdkJVU1RsdlZxZXdINHdvbGxDMkEyakhWakF1NGs?oc=5"
+        },
+        {
+          "sumber": "news.okezone.com",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxORUw5a3ZTSDV6bzNwaTVMZUI3V0NtdnhpWktKemJBbEQ1NnEwTHFLNWc4cy03ZERZM2RJRVZhUm1LS1NUZHhrU1I1ZmxZaUFBck1vNlQxWGdWMTlCdlNXWXVNOXMtOFFfdm1HXzRBUS1aMUUxNE9kMGEtZ2ZhNTNmLVVnQUd4eEEwT1pFN3E5MFQySHdKeGRUSkVRX2xfMjRxcE5Ecm0ya3B5T0xMalJYb29PNnE3VWFsSHR0cDRJM2IzQlHSAcIBQVVfeXFMTnI0QU9qZVBmZGhrVi1aaUJ3dTFtb1R2WmhyQ1lJd0hWamlfNGNraHg2Tms4cXBvV1JQdjQwMzJpUDM5NEtEZ1l4SkxMRTNqWGozSXFGdGFqQUhmVFJTcFZnTTJXSnFMSEVCdVJJaWFGOHZYdDdhTGhBWGtwZUpYX1I4NXhyMGR5TE5ZVHJzNUplTjJmZFdrQzR1d28xN1RQdVJwYXZQVHBmRFpWSFBXNExrUEFuSEVyc0ttU1RqOUVZT3c?oc=5"
         }
       ],
       "dpc": [],
@@ -2797,17 +2827,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQaGt3TzAtVUlXdElIaWFUQnE1QXh4bU1RaXpjQkR2NlhhNmpIZWxuckduWU9ScmJvUWdqQlBkaTc0T2p5dEMyLVQwM2pSSlcwc2xsczJQczJuYWZiMXgzVEhjT0VwMjUtNFdXNWNoWjhmU2pjcjRpRTlBdlVkZ0Q2OF9mc2hrdW1leVFaZjhZbGRqVlFVU1ZmeXRIcGJxdnpEN3Nsa1VKWmI0RGRQS1dPQkdGV2N1b2xPaTZmVHVVR0FkQQ?oc=5",
       "tanggal": "2026-12-10T05:57:28.000Z",
       "sumber": "Kedai Pena"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Kemanusiaan",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Pasar Indonesia Makin Terbuka, Nasim Khan Minta Industri Lokal Jangan Jadi Korban IEU-CEPA",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORUszaFpCSEtHV2VZQzdFTU4ySnoyUEI4V1pydzhVeXFnZWY1MUw5MEVYU2dGVE5nclRoMEJrMmRTWUtSUTFFZEVoWkNfWDZPd09VSUp6VVZRb0hYWTBOaU5xWF9id01SaWwwcWJUdXVQOFFUMFhtR2xBbnVXdUlCM1F5bTlhQW94TTF4VmE4NWNLN3k0YmlfUjRCbVVyZFM1eDdDb0JyTWRZYVd1?oc=5",
-      "tanggal": "2026-12-10T05:00:00.000Z",
-      "sumber": "rentak.id"
     }
   ]
 };
