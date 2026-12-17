@@ -1,8 +1,19 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-17T00:42:31.425Z",
+  "diperbarui": "2026-12-17T01:46:30.411Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "PKB Beberkan Komoditas Strategis yang Harus Dikuasai Negara, Usulkan Porsi 70 Persen",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSWxyZVhLRWVOQTdfTEUwbW1UZElCekJwemt5cmdHeGExMC1GeDVuZjNYZ2IwbjdUM1EyMUIxbGYtaFhNZlZaMFBsMnd5UkZIMm9uRDFLTUF2MXhGeGhQaEl2ZVIxYW91Z3J1MFplWW1tWUNkQ21aT3g1c1QtZWVsTTF3RmZ4ZEFtazRZRWJiN2h1SnRZeFJoeHV6SElDc1ZmM0NJNW10WE44Zw?oc=5",
+      "tanggal": "2026-12-17T01:18:00.000Z",
+      "sumber": "Inilah.com"
+    },
     {
       "cakupan": "Luar Jatim",
       "topik": "Politik",
@@ -2778,17 +2789,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOLWlKQy1lMFgyb29Fb3BXYm13QktWR1NkU1ZEZ2ZCQkF0Mi1UbVh3d3cyQW9FaVJiU3l6emVpR2FrNS13T3VoY2ZxUmR2Y085Znc0OVdVZTl3Y2dWY3lWTzdoLUx3emZVUkFZM24xbkVZTGE2cVgzUTFYVkdqdmU1c0txMi1ibjduOGIzcjNDSUZEc2QzMURjVFRMZ2hGVGNyS0Rna0hMRFpFaWFzczItUW0tZk5Za013ektmTjl4azkxSGdINW1vczZnQkxaWWVUZ3BRMVZqRdIB1wFBVV95cUxOdEl5c0dWVEZtbUZJeEZVbW1GWnR6M2pQU0w5UmtMV1J1Wk5oQWNsT1pWbE01NnAtQnhMZUwtVV9waG9vM2VMei1PT2Y4RTBoYVA3bUVhMV9XMnkyQUpfa2xGc3VFcGJBZi1vdGp3TS00TlFYVzNtbXVOeGdYeU5jTjVSNlRwaEp5aXNLS0toUUdUTXN5MjlzM3M0X1V3X2kydi1DMGZsRGRNRzVpOENRZ0o0LUwtbEEzWEZzM29HVlNVdVhYM3VyM3M1M2V1dlJteUpOeXpwbw?oc=5",
       "tanggal": "2026-12-10T03:22:09.000Z",
       "sumber": "Suara.com"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "PHK Tembus 80 Ribu, Arzeti PKB: JKP Harus Benar-Benar Sampai ke Pekerja",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZi03UnU3Mk9lLUk2bzQzR1JNV2FxQ2g0N0E4QlRYNEFmY2M3S1Z2OFJCT0E3UVdGX1h2S0hqS3VaX004elhENnFQRWplbUFGOTdxblR5U2dGVEdjQl9yVDQ2M2VuOFoySmxzUVhXNDNmNEQ5OEp1NWZ4VWJvM0NpYXVfSUlieUZGUVlCajhOeU5DYjE2d1FXX3BGVTFYZFlXcXU5eFQ4aWkyUG8?oc=5",
-      "tanggal": "2026-12-10T01:34:33.000Z",
-      "sumber": "FPKB DPR RI"
     }
   ]
 };
