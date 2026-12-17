@@ -1,8 +1,67 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-17T10:40:20.016Z",
+  "diperbarui": "2026-12-17T11:29:22.092Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Legislasi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Transfer ke Daerah Turun, Fraksi PKB Minta Pemkab Klaten Lebih Cermat Atur APBD 2027",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPT3dfUUdUQ2RDSFM0SUZScjNMOGVTck1lTVhodU56MGRNcWV0R2lVOG0tNURFeWFJRlhDTFZQUUV5WHVxdFRib1dyTXRFMW1HVHI4SHo2NXotMzdXZ01MRm9POEVRdzhYTFFhS0RoblFrR2duaVZLMnpVMVZFNEVueUJUTS1MbU1KcGI2aC05eElsUjRDUFRvTktZRVQxTWdQR0p1LXBSS3BmTTBsY2dLYkdhaTMyNHdSYnVub2RmV2MxUTA?oc=5",
+      "tanggal": "2026-12-17T11:24:24.000Z",
+      "sumber": "TribunTrends.com"
+    },
+    {
+      "cakupan": "Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [
+        "mgt"
+      ],
+      "judul": "Tiga Bulan Ketua Komisi D Kosong, PKB Magetan Klaim Sudah Ajukan Usulan",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVHJYcVZRdEZGNFhmWmk4a0xjUlNic09SUEtsQVhCZnBjVDAzY00yRXJWbmlUVUZ3M2hTejJWazY1d0pUQTZzQmVXN2s1NHlXUW1RdVRIYV9WVmxZcnY2dk5NcHBDTnNIRFlQNGg5bHN5TjZHZzBLMjlkSXdWdlhGV3pHeVNGVk16Ykl2Z1YyRm84QTAydFdR?oc=5",
+      "tanggal": "2026-12-17T11:08:00.000Z",
+      "sumber": "Nusa Daily"
+    },
+    {
+      "cakupan": "Jatim",
+      "topik": "Kemanusiaan",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "Radarbangsa.com",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQNk1yOWIxRm1LN0dDSTJoU3F2YktIX3lOeDBSSWVWZVA5NjQyOVRFeUk2Wm5hUmd0M3NaM0VnVmd3eVJuM191Y25PaVF6anVCREowMl9vbTNxaV9Wa3BESUdsdlFTSHp1c0lTZ3pfUkdYSjNhYWd3RjVkclptMVZjVGJ5TnNSVkdqR2tiMkRlRWdoVWJrZDl5VS05WlpRWWRrMW9hclBOTVZiVXhBazF2N0Y1dk9CM0d1aE9UQzgya0VxaHNGQU03cTB6QTVNZnU2LUE?oc=5"
+        },
+        {
+          "sumber": "FPKB DPR RI",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNNVVHZXJMRmpuQUhSWDNYY3ZzU3FqLVBhQkNGVVdMM3BCWmJQOUVEcXVMQzZxb1lQcmRyT0Q5UlVrZGRBempVUlFDUEhPdHItdXhTU09UbU1DV1VhQndYeDdRRjV0cEZ4eGp0dmZ5V2RwQktFY3NLa3BENGpRVlcxY3JjUWxrY3VTbFZpVHBMX3Rrcy1qYVpUbkFXN0NEc3NBYXN3MzJDZ1BTdW9MM1A1ZkNuR2FhZkVuWm9QT0tUNURZM2ZidWFCaWF3?oc=5"
+        }
+      ],
+      "dpc": [
+        "bwi"
+      ],
+      "judul": "Nihayatul Wafiroh Kecam Bullying di Banyuwangi, Instruksikan Perempuan Bangsa Sambangi Korban",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOMXVFcnd3enVyNWxtdWdlOFBGOHA3TlAyZGVWQU5aSS1xTTdOM2dTWnYyM3lwc1EyUGhCSzRmYzhLQ0xXbkZoUGFWclRBN3ZTT3I1dnpkMG1KTUlWcnluNGx5OFMtSnhRWEYzZ0hqR0txellWVHNzS2NyV29lZmZPcUhycFBLX25ZMGpFZldBeENISHE3ME9XcXJVX2EwUXVtY05lMWpJb19IVmVxcDMyOE1uRFZrZ01JZm9hdzBTWlJXTjNDVmx4VtIBzgFBVV95cUxOU2U0WklBY19EUW9xQWozQzl2S3BLdnRGTzl3Z3hYa2RsdmViVmVDS19nbDdQOWZYX3VmaGM1b0tzVnRrQ2xjZFNtRmMwRFJqNFhpOXRBbXVsWmJGVjQ1bU9iWFgzdUc5bjBjZGNiend2XzNUNk9kWl81SHBwVXZkdVFyNG50dkw1eUh0cHJzWG9EVzF4UDk4WUVGdHFJajBEaVB0bkhBUzUzUktuY3c1RXdleXRLZ1dUaFlJd251NGZydzNLd3RBSHdBUUQ2QQ?oc=5",
+      "tanggal": "2026-12-17T10:40:00.000Z",
+      "sumber": "VIVA Jatim"
+    },
+    {
+      "cakupan": "Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [
+        "bwi"
+      ],
+      "judul": "Perundungan Remaja di Banyuwangi Berujung Kekerasan, Perempuan Bangsa Desak Penanganan Tuntas",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQRGFFZlRVX0NuOWhCU0xpaWstMm5BNVZvbGExSHNzeWc1aDNWSzhaZW9RdzNIMXRTRV9udThxM0xCb3JQSEp3ODdxMlBmalNTa2xvcjlJbDF5Nm5kd2JMbjBZMFMzQWhReF9uUkNFOGViUFYzVmdudjN6eTBoM0xuUUFhZV9MTXBtWDlLdDlOQ1pTejZMN1VBdTVoeDdKUWI5VWs0Unc4NGFQMFBMc09aUVYzR1d6X0pZVlFYV1hDdE9SVTNjbi1Ma1JseVNxajI0dUVCUUEyQnlPUVNSWUxJZGs3SXhHZw?oc=5",
+      "tanggal": "2026-12-17T10:31:25.000Z",
+      "sumber": "Pikiran Rakyat Jatim"
+    },
     {
       "cakupan": "Luar Jatim",
       "topik": "Kemanusiaan",
@@ -201,6 +260,10 @@ window.BERITA = {
         {
           "sumber": "jatimnow.com",
           "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9LSm9FTDRFU3N4TEs3MkZzclNyaTdKMEw3YzU5WkNTSWlVUzFIYld5cnVZcDh1YWNmRU1qUTd2U0pFOTltRWZqMFpfenV2azdE?oc=5"
+        },
+        {
+          "sumber": "Portal JTV",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRUloUE1iOV82Q1gyMmU3aDc2b1Q5QWRLSmVvS3EtSU1JeFZ1R1RDb0xNZEZ2a2dUTjBwcnMwYUMxOWJlSURJelVLbGFhTFd2a2c2S0xWTHdVVS1UV2RIWnB2Z3lmcjBqNDNaVlBibTZvLTE1SFJxWVcwSHF6Z3F0MjZVR1owUmtSQjltNkZXQkJESkF3V2I0SklGODFrNl9tMDRmZg?oc=5"
         }
       ],
       "dpc": [],
