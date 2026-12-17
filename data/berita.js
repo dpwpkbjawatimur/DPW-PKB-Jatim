@@ -1,8 +1,22 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-17T15:32:30.349Z",
+  "diperbarui": "2026-12-17T16:32:52.410Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Jatim",
+      "topik": "Kemanusiaan",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [
+        "kdr-k",
+        "kdr"
+      ],
+      "judul": "PKB Kota Kediri Sambangi Keluarga Warga di Papua, Berikan Dukungan dan Penguatan",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNV0JPdFhleWdZM2pCcHp4VUdJejZ1U0ttb2k1NmdPWjJDYXl1REJUemJ3WmxESFdfMTMtWF93RjN6aVlzMG9rTGM0V2ktanBVdkFNcGg0WnFmU2RmVmtDQVFLWFpuUnNIRWxKUm9aVkFJUlFlS1N6YmM5SGR3S0l1MWg2WnVTNjdlSnBvNEpwZEhoYVhFVVpTVDNWazlhNVVDT0dYcExR?oc=5",
+      "tanggal": "2026-12-17T15:33:33.000Z",
+      "sumber": "beritajatim.com"
+    },
     {
       "cakupan": "Jatim",
       "topik": "Organisasi",
@@ -154,6 +168,10 @@ window.BERITA = {
         {
           "sumber": "rmoljatim.id",
           "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNU1BmT19HdjZxQUgzRkF5NVd4T1RhWWNySURwZkswY1piMTBqYXp6NDFubzN6NFBqZUNwdnZiQmlTRkltU0JKRGU2NVh2b1FLdE4xb01IV1RtTjZBdDFHS0ZpV1NsVlduMTZ0NHR0QXIzVGpJRW96dmJZSFRwYUd4ZmhoYnUxUHVPdDVzRlB2RTh0LVJ1cllGdWk0bTE5MUJOWDUyQlgxYUxTV1NfWlV4aE9CdnB4VnM5?oc=5"
+        },
+        {
+          "sumber": "beritajatim.com",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNOFcyRHlWX0t4aHRSM1A2ellxQjdDMkRKaVE3LU1qTGY1bTNPaWNCeWVuLTVtZWVJWk9YNDRhVVRtRkprZEJmR0JLeHU2cE5jbkdoQzhadUluS3YxaFcxRVlmMWx0bDR5Um1JdnBHWGJBUWgwWmVGY3hNREtqZ2tSeGN2V2U5RHdGMWpPM01aQjdaZzhHdFd4MzdVYXllelg3Y1NNLVFENHBzaUZxWGtEbVA3N05hVGctN3lXY0VCeHQ?oc=5"
         }
       ],
       "dpc": [
@@ -424,7 +442,16 @@ window.BERITA = {
       "cakupan": "Jatim",
       "topik": "Legislasi",
       "ringkasan": "",
-      "lain": [],
+      "lain": [
+        {
+          "sumber": "TIMES Indonesia",
+          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOM0N2OUxaSm9qbEtvTEcyeGxmTTJvbm1ROUk0MFJ5MDZpbXBZMUd3ZDMyWnF3SHRMazB4OXROR0xQbWlwVXBZSGl6TXVLaHRLU1JqZ2poN0ZoZk1kcDMzNzFwc3pTdzBKb0NjSXVLNlRoQTJFaWhwdjNzVjlGQ3JSQ2IzbjV3cnBPNkI3cWFXUWVZTmo3UWlPZ3J6bVlNU3VSZ1g3ZnYwV1hBdUZsZXk3Zm05Zm5melRPNm5SVEtaNEJFekw0N3QxckZOZTZJZUNYczh6YndGcUdMQWxTSjlUTVdqZ2FGVzg5UndPUnlxaldnLWc?oc=5"
+        },
+        {
+          "sumber": "times.co.id",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZS1USzN4Z0FselVyTDNXM19CTUhTM3FXdl9aZmlLN040akNtNkJEQnoxdGJoQmRibFowWDhYUzAtcW93Uk04YWdWc1B4WEF0eTE4RFNHLS1oWUZEbUtKM0ZsR2hMWFpBTjlHUUp0YVJSbzNSZUs0ZklJRjZCall4UWVzTmRzTnhpOGVmbWE4enBxNV8xTjF2YWZyMFZMcHl6UWFZUVlSVWVEaGtYeEJuZGluTEZ2UDJZOE01RW41MUlLS2pGc1Iw?oc=5"
+        }
+      ],
       "dpc": [],
       "judul": "Fraksi PKB DPRD Jatim Soroti Ketimpangan Harga Telur, Produksi Besar Belum Jamin Kesejahteraan Peternak",
       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNNE1PbXJyYjBnbVJiT3BNTS0yeVA5dDlWYTZmNm1iVk1aUUk0Q1dsWUgtbE1qR1NQNmVNa1YxMlgxZmZDT0wxQl9yb3VJTHI1azNLOFFyc3lKQ2E4NS1HRlV3WXhNWndKS3dEQzNFTldFSjhpeE9ZaGcwUXh4b3c5bVo3WUthUGthSGtJOTAxb3pEYVdQZ1gtTjRtMjN1RFlzM1daYldHcjlmbnhPYkVPOGU3dEpXQTUtdFB6NmtWdENURWtIMnNiZDZ4WGRIR0E?oc=5",
@@ -3044,17 +3071,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQeGhwTFV6Sy1iMkxrVjJHbzJrUEN2QnBGaDczQ2FiTE10MnBvUE4zSnR1bjRvMTJhbkpON1M1NjNQUC1ZMnlra1NVcE85UExmbUlTNUh2ZDdGQkN5N1dCVkxZbTdxNnk5eE9RNHBGS1JEWWVubzNiZ3U0UXZTdzdfOGsyRlhwbHA0ZUNucEVEUlVOY2ZueWczcUFiNWFNczYtWTVkZDlJVGpzU0tnaDJ3?oc=5",
       "tanggal": "2026-12-11T02:22:02.000Z",
       "sumber": "Lingkar"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Anggota F-PKB MPR RI Bentangkan Poster Bawa Aspirasi Implementasi UUD 1945 Saat Pemilihan Wapres",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPVXJaWC1LMzJKVUpZZ1RuXzdCN0tfd3V0NkpERlZOc25XZmVoMTV4V0x4Um9TZlRHbkhoN0NQZVMyXzBuMTFZYzNyZ01TMUtKZk1KZlZwS3g4b0g2RkJrcVZlV2Z0OENBR2FZSnBlS21LRjBTZWRWT0RXbU85Vnp2MHNPd0NwU3E5Y19KUFVfc0kwUTMtQUprTE92TTMtczFYUU14VHJXSFdqZkFsZ0hldmVIVFdKdVhzemx2YWdRQUlZUQ?oc=5",
-      "tanggal": "2026-12-10T16:08:00.000Z",
-      "sumber": "Batamtoday.com"
     }
   ]
 };
