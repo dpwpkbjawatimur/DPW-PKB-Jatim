@@ -1,8 +1,41 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-17T06:44:02.324Z",
+  "diperbarui": "2026-12-17T07:51:11.755Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Jatim",
+      "topik": "Kemanusiaan",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Banjir Berulang, Muhammad Khozin: Izin Pembangunan Jangan Ugal-ugalan",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOQUxreGk5bS13ZU13Mklqb1pyYmpNUGh5cEc2dVNWeFVnOWF0ZWhyWDgzSG5pYlVMZVRROGZ1aG9UenNDanlrcnMzTHd2N2hBTUc5NzRaMDRoTmNySHFSV3pkb1dDLTlEOXFrQjZ0X2NKdDVOeTE1Q2I0QTZkQ0dEcWhncF9JakRzd00yMko4TTJLZl9HUEJtdw?oc=5",
+      "tanggal": "2026-12-17T07:28:02.000Z",
+      "sumber": "Kabarpolitik.com"
+    },
+    {
+      "cakupan": "Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Kurangi Ketergantungan Asing, Nasim Khan Minta Indonesia Perkuat Kapasitas Pengujian Mineral",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMlZ5VTBYdnRSbDAtdWFXYk9naDdGYjg0djFjS0E0ZWljbXpsOEZLXzI3ZFlkelBud01oZUEydnV1YlhwQnpBMTQ2Rkp4TWRHWXFOVGZKOVJHVlh0d2pWOXdfSXl2WWxRc1AyQTAwd2xrUWJIVXVKOER4TWVJcDF0c3drSGF6cEFTa3RseXJVZk42bVRvRTJMb3lmN3lkZFJ6Z0o1VVd3YmNOT3FkUlcxVzBCYThtc0lu?oc=5",
+      "tanggal": "2026-12-17T07:14:14.000Z",
+      "sumber": "Kabarpolitik.com"
+    },
+    {
+      "cakupan": "Jatim",
+      "topik": "Legislasi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Iman Sukri DPR: Tiap Pasal Bawa Harapan dan Keadilan Rakyat Aceh",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNd1pqSExPeXM0RTlTWTR0TnBxLUI2Y0xBOHVOLXI0eGdWVDdwdDJsekRCWVNERl9DNVlYOHVDUW1Ldk03bEpzc1VIV01EaXZFd1JESmVxOTM0ek51VHVpVFRiRGZVQ195bjVPbFR6ZXhHMjVVek1hdVdaMnU5N21rWmtIZkNMUzZRZlk4b0lMUHJJYXR3N0VvZG9Nd1d5UmVGZ3c?oc=5",
+      "tanggal": "2026-12-17T06:54:49.000Z",
+      "sumber": "jurnas.com"
+    },
     {
       "cakupan": "Jatim",
       "topik": "Legislasi",
@@ -15,6 +48,17 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5SZXM1elBUekhhZXJyUXZxT0d3U3daU2ZENGYtME9ncFV1LWpOMlNPYko0TnZQSnRDa1ZJbVpyeTZRcEo1?oc=5",
       "tanggal": "2026-12-17T06:33:26.000Z",
       "sumber": "JTV Madiun"
+    },
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Ekonomi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "UMKM Pekanbaru Didorong Naik Kelas, FPKB Siapkan Pelatihan Gratis",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNVmlWbEJ1UXU0QWhIVjc0M3pSRHozYkhfTEVycnBxdnQ4QUNBTjJkaTRobEc5QkJBeVJnMEttdHFTNEZKTWpLbFlqRzBDeFBCX2RuVGVrV3lmTGQ4NHNJcXhuLUVRdW5nTElYamkyUGdJOTZmVXRlZjJhSlJPWFpQTm9zdnZud1VTT3p1ZEp3Yw?oc=5",
+      "tanggal": "2026-12-17T05:21:42.000Z",
+      "sumber": "prudensi"
     },
     {
       "cakupan": "Jatim",
@@ -31,7 +75,12 @@ window.BERITA = {
       "cakupan": "Jatim",
       "topik": "Politik",
       "ringkasan": "",
-      "lain": [],
+      "lain": [
+        {
+          "sumber": "Kabarpolitik.com",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOT2JTZjcwaVVXVjAxTmptcU92MkF2UUhSMFRRbXZLWVdsdDNSRG9xSTdPbElud25vSlNFQ2sxM0dtNHN0OUVhQUxVS1BaWmNFeTZDaDJrRHQwR0g2bUhsZHMzOGpCSU1LeEd6Zm5tN2VkUE1pZHk0MURUWmcyZWdjZGs4UlkxTTRsUnMyRnhfMlN3UjY1cUFBVDlQWUJtM0lWLWxr?oc=5"
+        }
+      ],
       "dpc": [],
       "judul": "Anggia Erma Rini Minta Investasi RI-AS Rp62,56 Triliun Serap Tenaga Kerja",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOYTNoTmZKWGFZUVhCNWszek5mZHZqeTlQbXVTbktLQ0lmSmViNEd6LTRGRlNEbkw3N2Z4WGlOQ2ZaWEJZY2ppQ3RRZGRNdlpTOXJZVlpsSnRGN1FmTUI0SkMwWi1MTXFJRnZiQjZpeDg4bkFPMlFsTUNiczVETVdzMWR6UktxNXBMc3FSX01fNXB3b3EtYzVWRGFFbENjTGtTX1E?oc=5",
@@ -77,6 +126,10 @@ window.BERITA = {
         {
           "sumber": "BeritaJejaring.co.id",
           "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBTSFM1Sm1JdFJBOUZNRkZ6OTBRV1pMZmkwcTZKSzI2dXJzRGdwd3I4VTVxdGd6aUp5ZnVnWmFEeVRsV3hCNF9tdXhaV0RDakpndENRbDJwQm9YQ1pnRVBlRERFRjJiOHVsczAwRFVaaFo4dUp1?oc=5"
+        },
+        {
+          "sumber": "Kabarpolitik.com",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOYjBwZV9HcTJhaGFVN2xkV0ZXYmFKS05LcWc5R3lWV2pCU3hCbU1TQ0czLXZfQW4tT29qSkk2VDVBZGFQN2RTXzZGaUQ4MU5ySldadTYzV1NvTFRJRWxZN0hBWE5lS0ZvOXBNZVZ4OUpBanVGejhRWmRVeVNUY3R3WHlEREVzRkRCYXRIUmx1Qnp0Uzc2dkFzd0p4YjFXdDZ6ZjVlVXppbEdpT1FVNU1IYjZUNUF2TmpfRVhtWWtsWVZRSmFDUU1ncndGakx1UHhHUUNfUGhuM3FrbEk?oc=5"
         }
       ],
       "dpc": [],
@@ -2837,24 +2890,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNV1oxNHFLRVJ5QUlMdGFBdi1XNVo0QUpWQ0pDdEcyYzYxVkJuZG9GZ190VDVSaFNLVC1RYzQ3LWxKZnlCMEM3WU4tSGFZcndrT3BWQ0xYNE5YeHAtLWZpdUlUT250Smh6X0V3U2JfaWRyZEg4b1ZueGJ2R2tEeWd2VEZoUlhmWnhOQmM1WVMzUGw2NmJoZE13NDZ1TWlOX2JDdG80em51QldlZF9Cb3VF?oc=5",
       "tanggal": "2026-12-10T08:00:00.000Z",
       "sumber": "https://dprd.jatimprov.go.id"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Kemanusiaan",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Harian Bhirawa",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZFUxLUhOTkRQaFI5QmFLMlNCQzdXYUUxOHduTkQ5SEVSUDFvUmZQUk9qYWNGYTNhX0hadEg5ZXpGRk1nN09scWU5WEI0Tk1IR2lna3d6YlZHZ1BzT3BDSW53UVNaazAwZkJocnhtSVVSbkN5eFVRdmxwOTVTUWp4ZFpGYnpOSW1iNFhn?oc=5"
-        }
-      ],
-      "dpc": [
-        "gsk"
-      ],
-      "judul": "DPC PKB Gresik Serahkan Bantuan Operasional Rp 30 Juta untuk Sukseskan Konfercab XXI PCNU",
-      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNMDFnVW91WVJUSlV4cG1YZkdFZllkQjBsalgtU25tNUY0bzBqTDdhYVROdjNxS2Q4emkzMjVVcTNVRnNudlVIcUNvSkVPTFZwZmdsMUdhMy1ablRhSFJMLU5TSGVzVmJld0cwaDE2a3hmd0dPNnJWam5IVmlkWnFuaXpzdk9JeHZuSFgwdE1zMzBpeTZjNl9iSDNrc2xmdUk4WVdRNVJMLXdlSDJkSDJGTm1WQWR6d0xGQm4tRzlZMURyMmpsTjdfclNEbmtDM0VJRU5fX2kzRVE0Tng3WTF5dWxGQ0g5ci1vRFREeGx30gHzAUFVX3lxTE9uNE9CbVM3TTQ1SC1idE5lUExOWEoyeG9kdkZsOXAxckN3U1VpLVZsN3ZITFU1Wlg4SE5wSENDTjRleTdhb3hnbVQ4eTBOMDBaY00xanZJbzlDQ2dSbjYyT2FLNEk2WWx3SFFaczZrb1ZtWFNhTGwxOUpFMWp1UWh3TmpjeC1SVDktbk0xTF9wVC1EWFdtbkhXZUVnZlliaGxMYzhiWlVFVHVtS1FJOXgwLWZUekVmZS0zWkpHcDdfbkNUVFprWS1zc3RkcHo0b1dPOThrdzFpQVZlaWl0YWtCX0J4WkYzVnJKTlp5eEo3TVVOSQ?oc=5",
-      "tanggal": "2026-12-10T07:02:58.000Z",
-      "sumber": "Radar Gresik"
     }
   ]
 };
