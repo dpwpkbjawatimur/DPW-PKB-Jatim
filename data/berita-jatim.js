@@ -1,56 +1,34 @@
 // Ditulis otomatis oleh scripts/update-berita-jatim.mjs.
 window.BERITA_JATIM = {
-  "diperbarui": "2026-12-17T19:59:08.654Z",
+  "diperbarui": "2026-12-17T20:35:39.118Z",
   "metode": "Google News RSS + Google Trends (Jawa Timur) otomatis",
   "tren": [
     {
-      "kata": "dewa united vs adhyaksa",
-      "volume": "5000+",
-      "tanggal": "2026-12-17T11:30:00.000Z",
-      "berita": [
-        {
-          "judul": "Jadwal Siaran Langsung Dewa United vs Isenmulang di Super League",
-          "url": "https://www.cnnindonesia.com/olahraga/20261216150736-142-1439585/jadwal-siaran-langsung-dewa-united-vs-isenmulang-di-super-league",
-          "sumber": "CNN Indonesia"
-        },
-        {
-          "judul": "Dewa United geser Persija Jakarta dari puncak klasemen Super League",
-          "url": "https://banten.antaranews.com/berita/400946/dewa-united-geser-persija-jakarta-dari-puncak-klasemen-super-league",
-          "sumber": "ANTARA News Banten"
-        },
-        {
-          "judul": "Hasil Dewa United Vs Isenmulang 2-1: Banten Warriors Rebut Puncak dari Persija",
-          "url": "https://bola.kompas.com/read/2026/12/17/21493128/hasil-dewa-united-vs-isenmulang-2-1-banten-warriors-rebut-puncak-dari-persija",
-          "sumber": "Kompas.com"
-        }
-      ]
-    },
-    {
       "kata": "real ávila vs madrid",
-      "volume": "2000+",
+      "volume": "5000+",
       "tanggal": "2026-12-17T19:30:00.000Z",
       "berita": [
         {
-          "judul": "Mbappé no juega ante el Real Ávila: el motivo de su ausencia en el Real Madrid",
-          "url": "https://www.365scores.com/es/news/por-que-no-juega-mbappe-real-avila-copa/",
+          "judul": "Real Ávila - Real Madrid, en directo, el partido de la Copa del Rey en vivo",
+          "url": "https://elpais.com/deportes/futbol/2026-12-17/real-avila-real-madrid-en-directo-el-partido-de-la-copa-del-rey-en-vivo.html",
+          "sumber": "EL PAÍS"
+        },
+        {
+          "judul": "¿Qué pasó con Arda Güler? Por qué no es titular hoy con Real Madrid",
+          "url": "https://www.365scores.com/es/news/por-que-no-juega-arda-guler-real-avila/",
           "sumber": "365Scores"
         },
         {
-          "judul": "La sorpresa de Mourinho destaca en el once del Real Madrid ante el Real Ávila",
-          "url": "https://es-us.noticias.yahoo.com/deportes/sorpresa-mourinho-destaca-once-real-190947911.html",
-          "sumber": "Yahoo"
-        },
-        {
-          "judul": "Mbappé, Bellingham, Courtois, Valverde, Cucurella y Konaté no viajan a Ávila para el estreno en Copa",
-          "url": "https://www.infobae.com/america/agencias/2026/12/17/mbappe-bellingham-courtois-valverde-cucurella-y-konate-no-viajan-a-avila-para-el-estreno-en-copa/",
-          "sumber": "Infobae"
+          "judul": "¿De dónde es el Real Ávila y en qué división juega? Rival de Real Madrid en Copa del Rey",
+          "url": "https://www.reporteindigo.com/deportes/de-donde-es-el-real-avila-en-que-division-juega-20261216-0154.html",
+          "sumber": "Reporte Indigo"
         }
       ]
     },
     {
-      "kata": "pengumuman hasil seleksi administrasi",
+      "kata": "sscasn",
       "volume": "2000+",
-      "tanggal": "2026-12-17T18:00:00.000Z",
+      "tanggal": "2026-12-17T13:30:00.000Z",
       "berita": [
         {
           "judul": "7 Kesalahan yang Perlu Dihindari Pelamar CPNS 2026",
@@ -70,46 +48,46 @@ window.BERITA_JATIM = {
       ]
     },
     {
-      "kata": "persib vs johor",
-      "volume": "2000+",
-      "tanggal": "2026-12-17T12:50:00.000Z",
-      "berita": [
-        {
-          "judul": "Persib vs. JDT: A Match Lacking Star Players Ends in a Draw",
-          "url": "https://www.kompas.id/artikel/persib-vs-jdt-match-lapu-kurang-main-player-akhir-gambar",
-          "sumber": "Kompas.id"
-        },
-        {
-          "judul": "Pemain JDT Tak Peduli Kehadiran Pemain Naturalisasi di Skuad Persib",
-          "url": "https://bola.kompas.com/read/2026/12/17/14442718/pemain-jdt-tak-peduli-kehadiran-pemain-naturalisasi-di-skuad-persib?page=all",
-          "sumber": "Kompas.com"
-        },
-        {
-          "judul": "Igor Tolic pastikan seluruh pemain Persib siap hadapi JDT",
-          "url": "https://www.antaranews.com/berita/5923721/igor-tolic-pastikan-seluruh-pemain-persib-siap-hadapi-jdt",
-          "sumber": "ANTARA News"
-        }
-      ]
-    },
-    {
       "kata": "al-hilal vs abha",
-      "volume": "500+",
+      "volume": "1000+",
       "tanggal": "2026-12-17T16:00:00.000Z",
       "berita": [
         {
-          "judul": "Video: Al Hilal Terhindar dari Hasil Buruk Lagi, Rebut Kembali Puncak Klasemen lewat Gol di Menit Akhir",
-          "url": "https://www.goal.com/id/berita/video-al-hilal-terhindar-dari-hasil-buruk-lagi-rebut-kembali-puncak-klasemen-lewat-gol-di-menit-akhir/blt74d15d94540a0bab",
+          "judul": "Ben Zekri Awali Kiprah bersama Abha dengan Analogi Berapi-api: Kami Memerankan Al-Hilal saat Melawan Manchester City",
+          "url": "https://www.goal.com/id/berita/ben-zekri-awali-kiprah-bersama-abha-dengan-analogi-berapi-api-kami-memerankan-al-hilal-saat-melawan-manchester-city/blt606b669b5f805df8",
           "sumber": "Goal.com"
-        },
-        {
-          "judul": "Inzaghi Tantang Abha Jelang Laga Al Hilal di Riyadh",
-          "url": "https://bsinews.id/inzaghi-tantang-abha-al-hilal",
-          "sumber": "bsinews.id"
         },
         {
           "judul": "Kekhawatiran Akan Sirna? Al Hilal Menanti Kabar Gembira",
           "url": "https://twaslnews1.twaslnews.com/9460713/",
           "sumber": "شبكة تواصل الإخبارية"
+        },
+        {
+          "judul": "Inzaghi Tantang Abha Jelang Laga Al Hilal di Riyadh",
+          "url": "https://bsinews.id/inzaghi-tantang-abha-al-hilal",
+          "sumber": "bsinews.id"
+        }
+      ]
+    },
+    {
+      "kata": "ajax vs getafe",
+      "volume": "500+",
+      "tanggal": "2026-12-17T19:20:00.000Z",
+      "berita": [
+        {
+          "judul": "Preview: Ajax vs Getafe - prediction, team news, lineups",
+          "url": "https://www.sportsmole.co.uk/football/getafe/europa-conference-league/preview/ajax-vs-getafe-prediction-team-news-lineups_611241.html",
+          "sumber": "Sports Mole"
+        },
+        {
+          "judul": "How to watch Ajax vs Getafe: TV channel, live stream, kick-off time and recent form",
+          "url": "https://www.goal.com/en-ca/news/how-to-watch-ajax-vs-getafe-tv-channel-live-stream-kick-off-time-and-recent-form/blt5214812dfb95df90",
+          "sumber": "Goal.com"
+        },
+        {
+          "judul": "Ter Stegen and Leonardo back in training ahead of Getafe clash",
+          "url": "https://www.tufutbolero.com/en/news/ter-stegen-and-leonardo-back-in-training-ahead-of-getafe-3755cf",
+          "sumber": "Tu Futbolero"
         }
       ]
     },
@@ -136,46 +114,68 @@ window.BERITA_JATIM = {
       ]
     },
     {
-      "kata": "ajax vs getafe",
+      "kata": "panathinaikos vs brighton",
       "volume": "200+",
-      "tanggal": "2026-12-17T19:20:00.000Z",
+      "tanggal": "2026-12-17T20:20:00.000Z",
       "berita": [
         {
-          "judul": "Preview: Ajax vs Getafe - prediction, team news, lineups",
-          "url": "https://www.sportsmole.co.uk/football/getafe/europa-conference-league/preview/ajax-vs-getafe-prediction-team-news-lineups_611241.html",
-          "sumber": "Sports Mole"
-        },
-        {
-          "judul": "How to watch Ajax vs Getafe: TV channel, live stream, kick-off time and recent form",
-          "url": "https://www.goal.com/en-ca/news/how-to-watch-ajax-vs-getafe-tv-channel-live-stream-kick-off-time-and-recent-form/blt5214812dfb95df90",
+          "judul": "Fabian Hurzeler siapkan Brighton hadapi atmosfer panas Panathinaikos usai ungkap Lewis Dunk kembali cedera",
+          "url": "https://www.goal.com/id/berita/fabian-hurzeler-siapkan-brighton-hadapi-atmosfer-panas-panathinaikos-usai-ungkap-lewis-dunk-kembali-cedera/bltac7462b8ecbfad30",
           "sumber": "Goal.com"
         },
         {
-          "judul": "Ter Stegen and Leonardo back in training ahead of Getafe clash",
-          "url": "https://www.tufutbolero.com/en/news/ter-stegen-and-leonardo-back-in-training-ahead-of-getafe-3755cf",
-          "sumber": "Tu Futbolero"
+          "judul": "Jack Hinshelwood Jadikan Pengalaman Athena Sebagai Bekal Lawan Panathinaikos",
+          "url": "https://rri.co.id/sepak-bola/2989499/jack-hinshelwood-jadikan-pengalaman-athena-sebagai-bekal-lawan-panathinaikos",
+          "sumber": "RRI.co.id"
+        },
+        {
+          "judul": "Brighton Hadapi Panathinaikos di Athena pada Liga Konferensi",
+          "url": "https://www.limapagi.id/panathinaikos-brighton-athena-2026",
+          "sumber": "Limapagi"
         }
       ]
     },
     {
-      "kata": "al hilal",
-      "volume": "100+",
-      "tanggal": "2026-12-17T17:20:00.000Z",
+      "kata": "everton",
+      "volume": "200+",
+      "tanggal": "2026-12-17T19:40:00.000Z",
       "berita": [
         {
-          "judul": "Watch Al Hilal vs Abha live today: Who is broadcasting the match on TV and via live stream?",
-          "url": "https://www.goal.com/en-ca/news/live-stream-online-tv-where-to-watch-al-hilal-v-abha/blt090210a8c23ec225",
+          "judul": "'We moved our Christmas do' - now Cod Army aim to spoil Everton's party",
+          "url": "https://www.bbc.com/sport/articles/cm93rvwpg4r4o",
+          "sumber": "BBC"
+        },
+        {
+          "judul": "Preview: Fleetwood Town vs Everton - prediction, team news, lineups",
+          "url": "https://www.sportsmole.co.uk/football/fleetwood-town/league-cup/preview/fleetwood-vs-everton-prediction-team-news-lineups_611227.html",
+          "sumber": "Sports Mole"
+        },
+        {
+          "judul": "James Garner warns Everton not to underestimate League Two giant-killers Fleetwood Town in Carabao Cup clash",
+          "url": "https://www.goal.com/en-ca/news/james-garner-everton-league-two-fleetwood-town-carabao-cup/bltcdc91220c808ec36",
+          "sumber": "Goal.com"
+        }
+      ]
+    },
+    {
+      "kata": "real madrid c.f.",
+      "volume": "100+",
+      "tanggal": "2026-12-17T20:20:00.000Z",
+      "berita": [
+        {
+          "judul": "\"Bertelanjang Kaki dan Ibunya Menjual Arang\": Kisah Bak Dongeng Oscar Naasei, Senjata Terbaru Mourinho",
+          "url": "https://www.goal.com/id/berita/bertelanjang-kaki-dan-ibunya-menjual-arang-kisah-bak-dongeng-oscar-naasei-senjata-terbaru-mourinho/blt47f2a00890b9de82",
           "sumber": "Goal.com"
         },
         {
-          "judul": "Head coach Simone Inzaghi Speaks Ahead of Abha Match",
-          "url": "https://alhilal.com/en/news/head-coach-simone-inzaghi-speaks-ahead-of-abha-match",
-          "sumber": "الموقع الرسمي لنادي الهلال السعودي"
+          "judul": "Real Avila vs Real Madrid Tayang Live di Mana? Cek Tempat Nonton Siaran Copa del Rey Malam Ini dan Link Streaming - Suara Merdeka",
+          "url": "https://www.suaramerdeka.com/bola/0418053702/real-avila-vs-real-madrid-tayang-live-di-mana-cek-tempat-nonton-siaran-copa-del-rey-malam-ini-dan-link-streaming?page=2",
+          "sumber": "Suara Merdeka"
         },
         {
-          "judul": "Al Hilal vs Abha: Earlier Kick-Off as Hilal Chase Al Nassr’s 40 Points",
-          "url": "https://houseofsaud.com/al-hilal-vs-abha-kick-off-time-december-17-2026/",
-          "sumber": "https://houseofsaud.com/"
+          "judul": "Saatnya Endrick, Thiago Pitarch, dan Eder Militao Unjuk Kemampuan",
+          "url": "https://www.liputan6.com/bola/read/8355714/saatnya-endrick-thiago-pitarch-dan-eder-militao-unjuk-kemampuan",
+          "sumber": "Liputan6.com"
         }
       ]
     },
@@ -4190,6 +4190,28 @@ window.BERITA_JATIM = {
       "ringkasan": "",
       "lain": [
         {
+          "sumber": "ANTARA Foto",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbTg5WHViUmR0WHNxbUFmOTlQdWJJVUJuVGRneTAxOWtUWWozUjJ2NHhYTjJiVHlVcVhUTlBMRHVVMWVoZnhKTXJXOVFGMVBRczQzbjAzT0V4R3FpT0tvU1AwVk8wQXM4S2hGeXExRW53aVVEZUNtZEJPWW5td0Ztd210c2FiUUNjUHM3UFVuQdIBjwFBVV95cUxPbTg5WHViUmR0WHNxbUFmOTlQdWJJVUJuVGRneTAxOWtUWWozUjJ2NHhYTjJiVHlVcVhUTlBMRHVVMWVoZnhKTXJXOVFGMVBRczQzbjAzT0V4R3FpT0tvU1AwVk8wQXM4S2hGeXExRW53aVVEZUNtZEJPWW5td0Ztd210c2FiUUNjUHM3UFVuQQ?oc=5"
+        },
+        {
+          "sumber": "Antara News jatim",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNS3JJbTRhX3ZRbS1UNTh0aFdPcXk2U0VxMGRrakxDZDdFVDdyZU5CXzZRQ2FkWUxaT1llUFEwVmc1TTFrdjRqQ3JWMm8xYzE1c1BhSHhOMDhFemsyMVg4TWluWHVpdmd3WGdoY1lHMVBoeURGTWlwU0o4ZmJsTk5RVDZYNHVjRnB5eldrOGppZGxRYUFKb1R5OEo4ZmtfNlIzaEx2VDQ0VFp1Zm_SAbABQVVfeXFMTlpMdWtNVWxHV0xRWkQzeFNlYUxiQ3pjSjhWckF5TnZ0Q2tYcGt1eFh5UUc3WTNFQXVWeDFmVHZHVW9SNS0wdTRRMTlRNGZjT0dROURZbDNJeUpXYldxUk9uejZpcWtNWUtiSVBqdGoycC1la3laV3pzMjVfbjh6Y25PazgyMmRIekRxWHliS3hXRjBKeHFlYkdwT0o1VUJMNHZFZlB2dkFOOVp3OUlzOUQ?oc=5"
+        }
+      ],
+      "dpc": [
+        "bwi"
+      ],
+      "judul": "Festival Ancak Agung, Simbol Kerukunan dan Kebersamaan Warga Banyuwangi di Harjaba ke-255",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPbTQ4UEs5d1NYaE5MWHg1T3ItTWlRYlh0U1VsQWQ3YUZJWVlqVl9weVhhQm9zSEZpeXhGemZ1V3RaTDRFX1BrY2d2WlpkRmR4VWROQkNvSWV5dnp0dnBILTUwZXl2cklaVklJUy1EYldoMmZsN0xCS3ZMRGRvWnc4UDlqR0wzb1BXTFVpLVMzNmlfVmd4WVpUT1o3RjBLR3h1VUYzQWtoUkd6TWtPbjZ3cFpBcjVNa3FKX3hGbDdqeFM?oc=5",
+      "tanggal": "2026-12-17T18:48:46.000Z",
+      "sumber": "Portal Banyuwangi",
+      "hot": false
+    },
+    {
+      "topik": "Umum",
+      "ringkasan": "",
+      "lain": [
+        {
           "sumber": "1minute.id",
           "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPOTZRd2FwX0tCLUhoMW9QOFU5VFRaUTZvTEI4VVFjUDF2QW95STh1NWNrc0hVOWV0R09nMGg3dDdKMXZmT0tDbUF3VzNLVmJqZXI5RXJBV2pmTml4dzBmR1VhYXpmUExaOFkxTGdmSnNudUxzM2hIWmRhcUZFUjYzR0JUbUVPbXVCWE5TczJYNi1ZSWNxYzFEOEp0YXNVb0hWb3A2STZBa2R5LTFGZm5ESlJGc3NaVXFMRDhFWVpJQU92X2M?oc=5"
         },
@@ -4251,6 +4273,28 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNdHVHTmYzVURWNEZvYi1uQ2RMUWcyN2RqYzBocWVNUlhfSndvNzRFUkpYQnd3OXlXdU1WRnJXNjZwQU94TUxTX3VrS21lWWhUMHNRYUdBcU5MbUdjem05Ml8ycy1FZTlFMGRnZDNOTldrZGluVm02ZnUwa3RzUUo3Mjd0VktDRWYxT2RheFZmTy1FNFRxTFY4X0U3MVhnNW9RcUlXdXYxdXBiTjlzc1FEYUI1NGx3ZWM?oc=5",
       "tanggal": "2026-12-17T15:01:55.000Z",
       "sumber": "20detik",
+      "hot": false
+    },
+    {
+      "topik": "Ekonomi",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "Radar Sidoarjo",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNLVdkMUhaSjE4RVF3cVdpc1Q1X2wwam16OE4tM25JUGNWdnpiZDE5OUVDTnVnelFmb3VWT3hRUGVrc2RmUHd6bWpqdnZYejdmQ2JnZVN5MlpPQTlwZ3lRTS1ScVp2YU05T2hlY3FRdXcyV2ZqTEUzRENlbnBOeE5GdERTNDFpM0pfMzVySTFnc0hPcC1Hd1ZfR01QNEVRRVdLSTdPS0RFSkNlRHRZVDNCMjVfdFfSAboBQVVfeXFMUFZ1S0xLVWJ2ajNXblV0ellNOWtqNDdOcUNEYjdzcndNRzdkc2FTUUJYUGJJM3JkallfT3RVNWNUMktXMEl4Ql9qTDc2NGkxX1ZXQkNrbVVrbC00Z0pjNm1tWHZlT2tINFRnZjVETEJ0NXpqQkY3RTNsMW9icmJGNzhjT3ZKbTh1VndiZjVyc2w4OXY5cllvNmVMUjYzZzZnZjJlUlY2MklpQkJEUjNUUTZlanV6NmRmRktR?oc=5"
+        },
+        {
+          "sumber": "HARIAN DISWAY",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPa00wX3hpOGhiajN4Zk1WbVN3WXZRcmoxNFZBN1FDYnZnSnlnTXY3Q1VxNjJydXhJLWw2VkloTjZaWVNQMGVncmtndEZuU2Q5cmItZXlWb2NIR2RIU0RGUFpzWDVreGZUeHcwZDFzY00wUVBNc3lxYmRXMFkwNVJndVZVdnNrWkN6cDJWd2N1MXRkY0xFMW5rU01ubkgxYkU3eV8ybG5UX2RuSEpENWfSAawBQVVfeXFMTlNiZ3VFV2xSWXV5eDZvQzBnZURNQ1FWUHVUSjlDZzhMal9vN3U2NmhyTVNsZF9pUXo0VFl2NEVFTTctaTVzVjJfUWtrdnpWRjZ1eUZwc2d5d1VtMU9ZSXlUblEzVkEwVnhwOEJKbUdYekFheGI1ZnFiV2hYdENSMkpZVmI5bldPWm02WF9iQUFLMVBrOUVRcDBwT2hIWGZCS1k0cnpKQzZEa2dKaw?oc=5"
+        }
+      ],
+      "dpc": [
+        "sda"
+      ],
+      "judul": "Pasar Porong Sidoarjo Terbakar Hebat!",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNU9HYXRYaVdkWThmTWYwZ19kSFV3eWtVbS05TDhjdFU5Q195eHN2Y1Z3c0xHWDJTdHVCb21PaW83QWwxZ3NJdlltcGFacUZ3b1VYc3lVcm9vUUx3UERaeGFPODJEUmgzMHExMkxGcUdpMHBHZkNIT1NuSkpvb2JSS3ZaMHpiVXAy0gGOAUFVX3lxTE1HZVFwWXZHbm52aVI4VXIwdGpLVzRsdDU1NVBNN2JrNFJVX1JIcjlQbXdoRlFFQkRxM2JINDZXZ1FiMGRZWXhEMVRUZ1lnUkwzMzd0VnhvQnhpUU1SMjVLTjdCWDR4ajFYZWxpWkF2QURDdVZSeldkbzBXdWJleGRHOHNUbmRKdnFNdm56WHc?oc=5",
+      "tanggal": "2026-12-17T13:36:00.000Z",
+      "sumber": "detikcom",
       "hot": false
     },
     {
@@ -4857,49 +4901,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE0wQjNXRUl5MHhKWl92bkJqaDh0SWN5a3FnSF9aUHM3QkFlUTZFTG43RlhJTDlwQ24wUUYxbzY0amJjeklv?oc=5",
       "tanggal": "2026-12-15T09:29:34.000Z",
       "sumber": "JTV Madiun",
-      "hot": false
-    },
-    {
-      "topik": "Hukum & kriminal",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "lampung corner",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZHhvOGZCbTF2cFUwWjhySTVZZEtVZ2ZKZjB6cE1PUlRuNVZ1LWF0RWJsTkkxc2RFcEFyejE1YWtKT3FDZTh1MnI5UGlSOUl0U2FpQTZMdmJBYVNHd2dVRVlPR3Z6V2JBZTRhNDl3RjBadlpuSDlmaXkzcGRHeTEtQUNYbGV2dWRnUDZZXzdKdmtWSjNMbzVtam51RmZudXNoc2p5Y0NiWjRDaTFoSGpidTdERQ?oc=5"
-        },
-        {
-          "sumber": "Ngopibareng.id",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNU2s4X1hRR2NOSEh2aGt5ZVhtY0JkbWJELXdUUmZKbVJQbWt6T0I1QWdEd0o5NkM5eHd3aXRjOXE1WnppTFZtd0ZDRUNWUGxkeHVsVTl6TFlYbmRpQzZqTTRHNTV0RUZoRF90dXBDWXdQeDlTQjNVaHZDZGN2TXZzNDJ4bG5ZNTNlSjllQ0JUOGEtU001cWJjNVZkb3lhM3piN3JQbW9heC1RQ2x5Z1ZxWnhlMTZqWkc2NFY3MHRldGMtaEU?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "Kades di Madura Jadi Pengendali Jaringan Narkoba di Jawa Timur, Polri Sita Aset Pencucian Uang Rp400 Miliar",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPWHlSWlpudnhwa1FFU19CcFV1U1dxWWV4ZjVET3ZBV0liQzZWSHlUTzRpeXFwWFJFSWdfV3U2NFF1UmQzNGhMcWhWR0NtdlFQMlNQczNPUHh2Rkg3dzZKQ2stQlJhRWgyU25PVWszQmdjeWNDSGtkNTRKWFpUd3NHbC1fd1FPSFdWdGNmZndsdU9PVklkajcyc1dfb2V0NkxGZngyMzBid1ZNc0N1S0FXMzRkQzFIallqMEVrYm5OYnJ0QzNvUGdBTXljWjlibkxSbndtMnA3VdIB3AFBVV95cUxNMm5TckRGaE9BcUpseUpTXzBrbzFFcFNfZXBROTlVNHdCc1RCbXYyeWE5MzhjdGFVaHpZc1V4WXNaczNUNTItMGU2bEdyRjJvcEFxWjViWWVVaWl6MFZLelIzVFhpdVZaMlBReHdETFU2eDlCbXlTSVBWUHZ2MVlFb1hUaVRza0MtRmRLeVBBRVBuWlBMT1JVaVdoejcyOUQyRGVJT2FzT2ROS3I0OS1RMnBhbUh2QnExSUJIbzZwamI5ODhMWDV5NG5YdjhzY0VENGNsZEtLaEN1OFJV?oc=5",
-      "tanggal": "2026-12-15T09:20:25.000Z",
-      "sumber": "Portal Media",
-      "hot": false
-    },
-    {
-      "topik": "Pemerintahan",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "arahJATIM.com",
-          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOcWxVWUFIeXpKSloteWxMMEd1ckVTcjQ4TU1rd0RxUEdRZU84MVZieWtkQkJXSXp5SVNjQlYxUVN4M0VCZGc3S1A0a3RVTmNaZ2pMVlJKZjZDeE1ZVWZYZWFyU3IwWTRTQXZjb2VXR19kVVIwZW5rcTRpU0ZibkU5d3doSy15MldsQnFfVml6TlpwazlIQlBsNXR4VzU0TVRlckpmYmtyZVRBdG1RUzNKWGV3UmJ3MVQ2WE43S0tERnpSdEFMWEpuOWpIemtneWhKbHNvY3VHWnAxejg?oc=5"
-        },
-        {
-          "sumber": "Memontum",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPMmhCbnRXeksxRHJIaFQ1b21sYmZhQS1hWndsXzU4X3NrQURHekpWT3V5cW44bE15T1JaQTNxbmZzbUF5cjhuYU9aVE9paFFrb1ZIdVQ5dEJhMEJFTkJRZUtnOXhxNGpOclFnZGF2RmNPT29RNjZYYlVEWmZZMjR4aGVndTVQaGgxZnBWU0NTZjFoTmhJZ2pVVkZXUDR5WEVHdGcyTGFGRzVFTWNRYkUybGpaYkUyM01GR2c?oc=5"
-        }
-      ],
-      "dpc": [
-        "kdr-k",
-        "kdr"
-      ],
-      "judul": "Fraksi NasDem DPRD Kediri Desak Perda Pemerintahan Desa Segera Diundangkan, Soroti Pengisian Perangkat Desa Nanggungan dan Senden",
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPMDdjR1BaeHdSeWRRdnkxRzFJOWpyd3p2dGFlZGFxdFZCOThXY0pkSTZGZWpMdTVJRlA3emw4cUhVV2tpQnJOcjNKRXBtd3Q3LWtrak55MFoxNGt4OHpnZnNQVk5jR1k0VXVLSmMtRHN5RTQ2dVYzOXZ3c0JwVXNkelFETW94SXhURDNKX3ZmbXRVVllhOVo1Wm0xNG5XV1EwSW9QYllBUHVRUmpSS2VaSXZtZHVWYTNReXJ0eUFVUkk2TkZHS0pOYnlINkowOWpvQzk2OW45cm1xd21DNTdGMHFmaUFqdHNEQzhQeGd1TnhqUQ?oc=5",
-      "tanggal": "2026-12-15T09:00:10.000Z",
-      "sumber": "Metara News",
       "hot": false
     }
   ]
