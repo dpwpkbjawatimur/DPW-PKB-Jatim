@@ -1,8 +1,19 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-17T07:51:11.755Z",
+  "diperbarui": "2026-12-17T08:42:48.764Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Kemanusiaan",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Perkuat Pelayanan Konstituen, Fauzi Andi Wawo Bentuk Posko Sahabat Rakyat dan Terbitkan KTA PKB",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdmR6NWxWa2xkMXhoU2VYNnNGalFuZTVoZk9XSVoyS0hBbVFjNDI0MHVrVTF5VDIzN1MyWGMzd1REa3FrcHNqQnh5M3UzWmFGMlBDN1RkY3daUUFteUJWMjJwRnFrUUlEQ096ZVNtVkRJZl9qYzBsRlFkQWp0bXhOX0oySzZna3R5aWpkWFRXZkpPenozTUpUcXE5QlV0Zk1Ma19EUG5pXzB3dlBWMkZWekJzdmxON0dBMDQ4ZjJPd0g?oc=5",
+      "tanggal": "2026-12-17T08:19:34.000Z",
+      "sumber": "Makassar Terkini"
+    },
     {
       "cakupan": "Jatim",
       "topik": "Kemanusiaan",
@@ -2879,17 +2890,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMGZSZ1ZXYjZOci1FTmpoZTBMWTlxTE5BMml3ZklZQmI4MjJfQTBKN3lkRUMyUEhuYzc0UGY5VUtRaGNIV0ZuektkSFJ0U0U2Y1E5QmZwQldMdXZrOGRRdHV0ZlVoMGZKa3dwUHpZNXB6ckdTalFKcmpEemhLdFhjSWk5MnM4aEU2Q0JfNjg3NHgycU4tLXVGTXhR0gGfAUFVX3lxTFBCRHBaVUVvaG9pY1A4cEZDSXU4cVRWSmZ4eUwtMTVBUUZIb0xDM3NlY0JTbEhVQTVfU2VmcEk1NDUybkZ2QjBWdzg0MGZhTmNtY0s2WldUd19peE5nYWxjal9sX2RrUU0wcEF4cnl5TGlhTFVzVHRxUjNnRjMwRzNTZWhfLU84X3R2TWpVWnNRNGVZVmViZTE2NzhwU3B2UQ?oc=5",
       "tanggal": "2026-12-10T09:17:00.000Z",
       "sumber": "Bacasaja.id"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Ekonomi",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Anik Maslachah Dorong UMKM Jatim Manfaatkan Sertifikasi Halal Gratis untuk Perluas Pasar Ekspor",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNV1oxNHFLRVJ5QUlMdGFBdi1XNVo0QUpWQ0pDdEcyYzYxVkJuZG9GZ190VDVSaFNLVC1RYzQ3LWxKZnlCMEM3WU4tSGFZcndrT3BWQ0xYNE5YeHAtLWZpdUlUT250Smh6X0V3U2JfaWRyZEg4b1ZueGJ2R2tEeWd2VEZoUlhmWnhOQmM1WVMzUGw2NmJoZE13NDZ1TWlOX2JDdG80em51QldlZF9Cb3VF?oc=5",
-      "tanggal": "2026-12-10T08:00:00.000Z",
-      "sumber": "https://dprd.jatimprov.go.id"
     }
   ]
 };
