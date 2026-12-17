@@ -1,8 +1,19 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-17T16:32:52.410Z",
+  "diperbarui": "2026-12-17T17:27:34.163Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Nasional",
+      "topik": "Pendidikan",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Muhaimin: Pesantren Harus Lakukan Revolusi, Jangan Normalisasi Ketertinggalan",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQQ2VpWVdGSTFYbkJGck1WOGhremRqRW01bXlyNU1HWl80WmxlWXJ4aGcyXzk3YTl4WVJlYm12R3BndllnelRmU0xXY1I4bUpuU0ttYnZEcEQwWlppMGRWSlA3TENWbFM3ZVg4SFZZR0dPMHdCcGowX2Y0blB0Wi1wMTVyRDZ4WlFjWl8zMU0zVlM0SFNWVVNXVzFtYkhqWUtzY091QjUzMmFQcTZLVWVaR1ZtNFB5WWJDSWc?oc=5",
+      "tanggal": "2026-12-17T17:16:13.000Z",
+      "sumber": "Jawa Pos"
+    },
     {
       "cakupan": "Jatim",
       "topik": "Kemanusiaan",
@@ -147,6 +158,17 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPbk1ESUIwN1J3U0hhMmZnMVk0WWsxcDRwZlRSNU5OX09rSldYc0R6M3ZPSExuajVLaWFtczRBM01YOHFheHdQQzJlekdmaVBWOXNlS1JuQU5PYjI3SDlSbmVXV2syVklRcmtJSVFBSFB0MHlVbEV3aWdtV0xqYU0xdy1RVU1GRnVubXJYMlZjRTFheHR4aVBhNkNUT3JqUXZLZVBJdmRTMDIyd2ItODI1eDVvYk4wVF9rbTRKZktpVzJsUkM3TlhTZlpn?oc=5",
       "tanggal": "2026-12-17T10:54:03.000Z",
       "sumber": "TribunTrends.com"
+    },
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Ekonomi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Sekjen PKB Tantang OJK: Samakan Skema Bunga Pinjol dengan Kartu Kredit atau Tutup!",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNktnbHp3Qzdidk5HcGVUZW1oTnZXWVppTW0yNGxMSG5ERXZGZVBPWlc0ZU1BNkRxVk1yTm1hbmZsZVNGaGlodDhaUFZ4Ql9Xbjdya2xZdDlFMzJZUnF0LXBPVWpQY0l0dl8yRktBbVVDTndXV1l5bVI1LURmMmcxR29OSEQyaVB0enI0clVmU0l5RzNUekhzbVFlRVNDZ0pXcTVuV3lHRjNodXg1Mjd0ZmtFanl0Uy1wekE?oc=5",
+      "tanggal": "2026-12-17T10:51:12.000Z",
+      "sumber": "FPKB DPR RI"
     },
     {
       "cakupan": "Jatim",
