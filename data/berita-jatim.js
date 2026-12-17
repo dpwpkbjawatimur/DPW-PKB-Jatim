@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita-jatim.mjs.
 window.BERITA_JATIM = {
-  "diperbarui": "2026-12-17T23:29:29.573Z",
+  "diperbarui": "2026-12-17T23:58:27.604Z",
   "metode": "Google News RSS + Google Trends (Jawa Timur) otomatis",
   "tren": [
     {
@@ -14,86 +14,42 @@ window.BERITA_JATIM = {
           "sumber": "Goal.com"
         },
         {
-          "judul": "Real Avila Vs Madrid: Los Blancos Menang 3-1",
-          "url": "https://sport.detik.com/sepakbola/liga-spanyol/d-8803110/real-avila-vs-madrid-los-blancos-menang-3-1",
-          "sumber": "detikSport"
+          "judul": "Real Madrid pastikan tempat di 16 besar setelah kalah Real Avila 3-1",
+          "url": "https://bali.antaranews.com/berita/421979/real-madrid-pastikan-tempat-di-16-besar-setelah-kalah-real-avila-3-1",
+          "sumber": "ANTARA News Bali"
         },
         {
-          "judul": "Hasil Copa del Rey: Vinicius Jr. Cetak Gol, Real Madrid Menang",
-          "url": "https://www.cnnindonesia.com/olahraga/20261218045427-142-1440255/hasil-copa-del-rey-vinicius-jr-cetak-gol-real-madrid-menang",
-          "sumber": "CNN Indonesia"
+          "judul": "Saatnya Endrick, Thiago Pitarch, dan Eder Militao Unjuk Kemampuan",
+          "url": "https://www.liputan6.com/bola/read/8355714/saatnya-endrick-thiago-pitarch-dan-eder-militao-unjuk-kemampuan",
+          "sumber": "Liputan6.com"
         }
       ]
     },
     {
-      "kata": "panathinaikos vs brighton",
-      "volume": "1000+",
-      "tanggal": "2026-12-17T20:20:00.000Z",
-      "berita": [
-        {
-          "judul": "Fabian Hurzeler siapkan Brighton hadapi atmosfer panas Panathinaikos usai ungkap Lewis Dunk kembali cedera",
-          "url": "https://www.goal.com/id/berita/fabian-hurzeler-siapkan-brighton-hadapi-atmosfer-panas-panathinaikos-usai-ungkap-lewis-dunk-kembali-cedera/bltac7462b8ecbfad30",
-          "sumber": "Goal.com"
-        },
-        {
-          "judul": "Jack Hinshelwood Jadikan Pengalaman Athena Sebagai Bekal Lawan Panathinaikos",
-          "url": "https://rri.co.id/sepak-bola/2989499/jack-hinshelwood-jadikan-pengalaman-athena-sebagai-bekal-lawan-panathinaikos",
-          "sumber": "RRI.co.id"
-        },
-        {
-          "judul": "Brighton Hadapi Panathinaikos di Liga Konferensi Eropa dengan Rekor Tak Terkalahkan",
-          "url": "https://gadget.qoo10.co.id/news/brighton-hadapi-panathinaikos-liga-konferensi-eropa/",
-          "sumber": "gadget.qoo10.co.id"
-        }
-      ]
-    },
-    {
-      "kata": "granada vs bilbao",
+      "kata": "abdul karim kadiv propam polri",
       "volume": "500+",
-      "tanggal": "2026-12-17T20:50:00.000Z",
+      "tanggal": "2026-12-17T23:20:00.000Z",
       "berita": [
         {
-          "judul": "El Athletic golea al Granada 0-6 dieciseisavos Copa del Rey",
-          "url": "https://kirolakeitb.eus/es/futbol/equipos/athletic-club/2026/12/17/el-athletic-golea-al-granada-0-6-dieciseisavos-copa-del-rey/",
-          "sumber": "kirolakeitb.eus"
+          "judul": "Eks Kadiv Propam Polri Irjen Abdul Karim Dipecat",
+          "url": "https://news.detik.com/berita/d-8802854/eks-kadiv-propam-polri-irjen-abdul-karim-dipecat",
+          "sumber": "detikNews"
         },
         {
-          "judul": "Terzic: “Está aumentando el nivel de confianza de los jugadores”",
-          "url": "https://www.infobae.com/espana/agencias/2026/12/17/terzic-esta-aumentando-el-nivel-de-confianza-de-los-jugadores/",
-          "sumber": "Infobae"
+          "judul": "Eks Kadiv Propam Polri Disidang Etik atas Dugaan Penyalahgunaan Wewenang dan Intervensi Mutasi",
+          "url": "https://tribratanews.polri.go.id/article/eks-kadiv-propam-polri-disidang-etik-atas-dugaan-penyalahgunaan-wewenang-dan-intervensi-mutasi",
+          "sumber": "Tribratanews"
         },
         {
-          "judul": "Las cosas bien hechas",
-          "url": "https://www.elcorreo.com/athletic/jon-rivas-bien-hechas-20261217234113-nt.html",
-          "sumber": "El Correo"
-        }
-      ]
-    },
-    {
-      "kata": "fleetwood vs everton",
-      "volume": "500+",
-      "tanggal": "2026-12-17T20:50:00.000Z",
-      "berita": [
-        {
-          "judul": "Everton to play Man City in semi-finals after ending Fleetwood’s Carabao Cup dream – as it happened",
-          "url": "https://www.theguardian.com/football/live/2026/dec/17/fleetwood-town-v-everton-carabao-cup-quarter-final-live",
-          "sumber": "The Guardian"
-        },
-        {
-          "judul": "Carabao Cup semi-final draw: Everton handed holders Man City test as Liverpool face Crystal Palace",
-          "url": "https://www.goal.com/en-sa/news/carabao-cup-semi-final-draw-everton-handed-holders-man-city-test-liverpool-face-crystal-palace/blt2b442453078d6cbe",
-          "sumber": "Goal.com"
-        },
-        {
-          "judul": "Liverpool to play Crystal Palace in Carabao Cup semi-finals",
-          "url": "https://www.liverpoolfc.com/news/liverpool-to-play-crystal-palace-in-carabao-cup-semi-finals",
-          "sumber": "Liverpool FC"
+          "judul": "The Indonesian National Police dismissed the former Head of the Professional and Security Division (Kadiv Propam) AK.",
+          "url": "https://www.antarafoto.com/view/2932199/the-indonesian-national-police-dismissed-the-former-head-of-the-professional-and-security-division-kadiv-propam-ak",
+          "sumber": "ANTARA Foto"
         }
       ]
     },
     {
       "kata": "atalanta vs mjällby",
-      "volume": "200+",
+      "volume": "500+",
       "tanggal": "2026-12-17T21:00:00.000Z",
       "berita": [
         {
@@ -114,74 +70,74 @@ window.BERITA_JATIM = {
       ]
     },
     {
-      "kata": "ajax",
+      "kata": "granada vs bilbao",
+      "volume": "500+",
+      "tanggal": "2026-12-17T20:50:00.000Z",
+      "berita": [
+        {
+          "judul": "Terzic: “Está aumentando el nivel de confianza de los jugadores”",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/17/terzic-esta-aumentando-el-nivel-de-confianza-de-los-jugadores/",
+          "sumber": "Infobae"
+        },
+        {
+          "judul": "Granada - Athletic | El análisis de José Manuel Monje",
+          "url": "https://www.ondavasca.com/granada-athletic-el-analisis-de-jose-manuel-monje/",
+          "sumber": "Onda Vasca"
+        },
+        {
+          "judul": "Las cosas bien hechas",
+          "url": "https://www.elcorreo.com/athletic/jon-rivas-bien-hechas-20261217234113-nt.html",
+          "sumber": "El Correo"
+        }
+      ]
+    },
+    {
+      "kata": "fleetwood vs everton",
+      "volume": "500+",
+      "tanggal": "2026-12-17T20:50:00.000Z",
+      "berita": [
+        {
+          "judul": "Everton melaju ke semifinal setelah hajar Fleetwood Town 4-0",
+          "url": "https://www.antaranews.com/berita/5926583/everton-melaju-ke-semifinal-setelah-hajar-fleetwood-town-4-0",
+          "sumber": "ANTARA News"
+        },
+        {
+          "judul": "Prediksi Skor Fleetwood Town vs Everton di Carabao Cup: Misi Kejutan The Cod Army Usai Gebuk Arsenal",
+          "url": "https://pontianakpost.jawapos.com/sepak-bola/2612170018/prediksi-skor-fleetwood-town-vs-everton-di-carabao-cup-misi-kejutan-the-cod-army-usai-gebuk-arsenal",
+          "sumber": "Pontianak Post"
+        },
+        {
+          "judul": "Fleetwood Town singkirkan Arsenal lewat adu penalti, kini hadapi Everton",
+          "url": "https://m.dongqiudi.com/id/news/437940",
+          "sumber": "懂球帝"
+        }
+      ]
+    },
+    {
+      "kata": "bi pintar",
       "volume": "200+",
-      "tanggal": "2026-12-17T20:20:00.000Z",
+      "tanggal": "2026-12-17T23:00:00.000Z",
       "berita": [
         {
-          "judul": "Getafe-coach wordt voor pikant duel met Ajax nu ook gehaat door zijn eigen club | Voetbal | NU.nl",
-          "url": "https://www.nu.nl/voetbal/6419927/getafe-coach-wordt-voor-pikant-duel-met-ajax-nu-ook-gehaat-door-zijn-eigen-club.html",
-          "sumber": "NU"
+          "judul": "BI Buka Penukaran Uang Baru untuk Natal 2026 dan Tahun Baru 2027, Begini Cara Pesannya",
+          "url": "https://www.kompas.com/tren/read/2026/12/17/193000665/bi-buka-penukaran-uang-baru-untuk-natal-2026-dan-tahun-baru-2027-begini",
+          "sumber": "Kompas.com"
         },
         {
-          "judul": "Jaap Stam hekelt Ajax-spits Tolu Arokodare na rode kaart",
-          "url": "https://www.telegraaf.nl/sport/voetbal/ajax-spits-tolu-arokodare-gaat-door-het-stof-en-wordt-aangepakt-door-jaap-stam-als-je-een-beetje-nadenkt-weet-je-wel-hoe-je-moet-reageren/166422834.html",
-          "sumber": "De Telegraaf"
+          "judul": "Jelang Nataru, Bank Indonesia Siapkan Paket Tukar Uang Baru Rp 7,5 Juta - kumparan.com",
+          "url": "https://kumparan.com/kumparanbisnis/jelang-nataru-bank-indonesia-siapkan-paket-tukar-uang-baru-rp-7-5-juta-28mBXP8fDLs",
+          "sumber": "Kumparan.com"
         },
         {
-          "judul": "Hélène Hendriks schrikt van uitspraken Wesley Sneijder over Ajax: ‘Oeh…’",
-          "url": "https://www.fcupdate.nl/voetbalnieuws/2026/12/ajax-getafe-wesley-sneijder-helene-hendriks",
-          "sumber": "FCUpdate.nl"
-        }
-      ]
-    },
-    {
-      "kata": "benfica vs tondela",
-      "volume": "100+",
-      "tanggal": "2026-12-17T22:40:00.000Z",
-      "berita": [
-        {
-          "judul": "Prestianni entrou e fez estragos: o golo do empate do Benfica (vídeo)",
-          "url": "https://www.abola.pt/noticias/prestianni-entrou-e-fez-estragos-o-golo-do-empate-do-benfica-video-2026121722041457549",
-          "sumber": "A Bola"
-        },
-        {
-          "judul": "Marco Silva: \"Não pode ser um jogo que vai definir o nosso mercado de janeiro\"",
-          "url": "https://maisfutebol.iol.pt/taca-portugal/benfica/marco-silva-nao-pode-ser-um-jogo-que-vai-definir-o-nosso-mercado-de-janeiro",
-          "sumber": "Maisfutebol"
-        },
-        {
-          "judul": "Conferência de imprensa",
-          "url": "https://www.slbenfica.pt/pt-pt/agora/noticias/2026/12/17/futebol-marco-silva-pos-jogo-benfica-tondela-oitavos-de-final-da-taca-de-portugal",
-          "sumber": "Site Oficial do Sport Lisboa e Benfica"
-        }
-      ]
-    },
-    {
-      "kata": "red star vs trabzonspor",
-      "volume": "100+",
-      "tanggal": "2026-12-17T21:50:00.000Z",
-      "berita": [
-        {
-          "judul": "Red Star Belgrade vs Trabzonspor live today: How to watch on TV and online",
-          "url": "https://www.goal.com/en-ca/news/red-star-belgrade-vs-trabzonspor-live-today-how-to-watch-on-tv-and-online/blt061e044a687b241e",
-          "sumber": "Goal.com"
-        },
-        {
-          "judul": "Preview: Red Star Belgrade vs Trabzonspor - prediction, team news, lineups",
-          "url": "https://www.sportsmole.co.uk/football/red-star-belgrade/europa-conference-league/preview/red-star-vs-trabzonspor-prediction-team-news-lineups_611264.html",
-          "sumber": "Sports Mole"
-        },
-        {
-          "judul": "Licensable picture: Crvena zvezda v Trabzonspor - UEFA Conference League",
-          "url": "https://www.reutersconnect.com/item/crvena-zvezda-v-trabzonspor-uefa-conference-league/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMUFOQURMMDAwREYxU05P",
-          "sumber": "Reuters Connect"
+          "judul": "Simak! Ini Jadwal Operasional Bank Indonesia Jelang Natal-Akhir 2026",
+          "url": "https://www.cnbcindonesia.com/news/20261217204420-4-795204/simak-ini-jadwal-operasional-bank-indonesia-jelang-natal-akhir-2026",
+          "sumber": "CNBC Indonesia"
         }
       ]
     },
     {
       "kata": "dana",
-      "volume": "100+",
+      "volume": "200+",
       "tanggal": "2026-12-17T21:00:00.000Z",
       "berita": [
         {
@@ -202,24 +158,68 @@ window.BERITA_JATIM = {
       ]
     },
     {
-      "kata": "madrid vs",
+      "kata": "korupsi",
       "volume": "100+",
-      "tanggal": "2026-12-17T20:50:00.000Z",
+      "tanggal": "2026-12-17T23:30:00.000Z",
       "berita": [
         {
-          "judul": "Real Madrid beat semi-pro Avila to reach last 16",
-          "url": "https://sports.yahoo.com/soccer/articles/real-madrid-beat-semi-pro-215534063.html",
-          "sumber": "Yahoo Sports"
+          "judul": "Tersangka soal Aliran Fee Proyek DJKA ke Anggota DPR: Sebagian Benar",
+          "url": "https://nasional.kompas.com/read/2026/12/18/05160751/tersangka-soal-aliran-fee-proyek-djka-ke-anggota-dpr-sebagian-benar",
+          "sumber": "Kompas.com"
         },
         {
-          "judul": "Real Madrid Name Rotated XI for Copa del Rey Clash With Avila",
-          "url": "https://www.suaralandak.co.id/en/real-madrid-avila-copa-lineup",
-          "sumber": "www.suaralandak.co.id"
+          "judul": "KPK Tahan Eks Pejabat Kemenhub Tersangka Kasus Korupsi Proyek Jalur KA",
+          "url": "https://news.detik.com/berita/d-8802912/kpk-tahan-eks-pejabat-kemenhub-tersangka-kasus-korupsi-proyek-jalur-ka",
+          "sumber": "detikNews"
         },
         {
-          "judul": "Real Madrid Names Starting XI for Copa del Rey Clash With Avila",
-          "url": "https://beritajejaring.co.id/en/real-madrid-avila-copa-lineup",
-          "sumber": "BeritaJejaring.co.id"
+          "judul": "Tersangka Mantan Terpidana Harno Trimadi Janji Bongkar Keterlibatan Belasan Anggota Komisi V DPR",
+          "url": "https://www.inilah.com/tersangka-mantan-terpidana-harno-trimadi-janji-bongkar-keterlibatan-belasan-anggota-komisi-v-dpr",
+          "sumber": "Inilah.com"
+        }
+      ]
+    },
+    {
+      "kata": "benfica vs tondela",
+      "volume": "100+",
+      "tanggal": "2026-12-17T22:40:00.000Z",
+      "berita": [
+        {
+          "judul": "Muro verde e amarelo sem defesa para pesos pesados encarnados: as notas do Tondela",
+          "url": "https://sapo.pt/artigo/muro-verde-e-amarelo-sem-defesa-para-pesos-pesados-encarnados-as-notas-do-tondela-6b2471945c76fca25feba026",
+          "sumber": "SAPO"
+        },
+        {
+          "judul": "Marco Silva: \"Não pode ser um jogo que vai definir o nosso mercado de janeiro\"",
+          "url": "https://maisfutebol.iol.pt/taca-portugal/benfica/marco-silva-nao-pode-ser-um-jogo-que-vai-definir-o-nosso-mercado-de-janeiro",
+          "sumber": "Maisfutebol"
+        },
+        {
+          "judul": "Conferência de imprensa",
+          "url": "https://www.slbenfica.pt/pt-pt/agora/noticias/2026/12/17/futebol-marco-silva-pos-jogo-benfica-tondela-oitavos-de-final-da-taca-de-portugal",
+          "sumber": "Site Oficial do Sport Lisboa e Benfica"
+        }
+      ]
+    },
+    {
+      "kata": "red star vs trabzonspor",
+      "volume": "100+",
+      "tanggal": "2026-12-17T21:50:00.000Z",
+      "berita": [
+        {
+          "judul": "Tanpa Salah, Trabzonspor Kehilangan Taji Serangan Saat Hadapi Red Star",
+          "url": "https://www.goal.com/id/berita/tanpa-salah-trabzonspor-kehilangan-taji-serangan-saat-hadapi-red-star/blt3cece18d32d720ff",
+          "sumber": "Goal.com"
+        },
+        {
+          "judul": "Prediksi Skor Red Star Belgrade vs Trabzonspor di Conference League: Menolak Kalah Tanpa Salah",
+          "url": "https://pontianakpost.jawapos.com/sepak-bola/2612170009/prediksi-skor-red-star-belgrade-vs-trabzonspor-di-conference-league-menolak-kalah-tanpa-salah",
+          "sumber": "Pontianak Post"
+        },
+        {
+          "judul": "Crvena Zvezda Hadapi Trabzonspor demi Tiket 16 Besar",
+          "url": "https://www.limapagi.id/crvena-zvezda-hadapi-trabzonspor",
+          "sumber": "Limapagi"
         }
       ]
     }
@@ -3250,6 +3250,33 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
+      "topik": "Pemerintahan",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "Metara News",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZzJydUt1UGlBcEhVVk1zUlhKeTBnQThrUTlNd0FmNHY3S1lybng3YnFSZnJoNHRXa2Zoa0VXckRJcWJadlZjWFV0LURfbTVuTWlqaXdoZGpVS0JhNjRPb1lvQW1HRngtREYyOXh4WUZVYkVFcU9Na0dpaHNGVl81Vzhn?oc=5"
+        },
+        {
+          "sumber": "TagarJatim.id",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQTmtrYU1sU1NLT0xfcE1YemlVVnJmc1UyRlAwbmU3M0dhbnNxWUdoRkRYX1VEbzJ4bV9ZU010QmM5Z0pfR3FhOGVQUGRoMnhHMGJycjNkYzlIR0MzTG81aHhqYVpVVXRQVnRZSnRmZnlpb3FUeW90OXNmemlfdTVyRmdrSjFkNm9fZEpGUGRqUHZUdFV1RUpyeGw4aXgyVE9NRnFNUnNrcDhmT1NsTFZ0Q3RMem00TWd5TUp2ZEgzRVNhaUtHclVn?oc=5"
+        },
+        {
+          "sumber": "FaktualNews.co",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOVElmWjhfMzJya3NfUVNKYVB2WEg0cXdhTGp5SzdkTmdMbWFQbm9SM0V5SzF6NmVmaG9YOGNGaU1VUURzWE1KY2duYjdWSTF1dDVhLTlmMk5HNDlzOFZfUWMySkxiTnpoUkdNcFZYUGFTalZiWmZYd2M0MGI4REctN3UxN1A3aXRwWktqTG1fRXN5VGQ0RlZvZGNJc0hTVVc5Y1RBUVg4OEJocDVwaXY1c2NmUU1Uclp5bW1GNFVtTlNtT0U?oc=5"
+        }
+      ],
+      "dpc": [
+        "kdr-k",
+        "kdr"
+      ],
+      "judul": "Pemkab Kediri anggarkan Rp75 miliar lanjutkan pembangunan stadion",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTXd1LVR4VjFyaWhBQ0FRdi1yWnphX0hiTFpYTzZnaHhwSWN4dGNtV0dXWkJ1Xzk0VTFMaHowYnI2dWtqNjZIUThKeHlpTHgySTV0bjZENnlzekVoQk9tdjZUTzNLNXBrQTExTmQ5dHNPYTZ1ai1NZG91ZlVRMFZLb2NuRHR1UUgzSlNPR0F1d01NTG01WVZpeXBfNE5tRUNBYzlTQXJ3bzNOTDZqSWfSAbMBQVVfeXFMTzJPdjFTWmJudW51R2E3UUlwWFpENkNMYWhqUEFOSFNkNkN3ZVp4SjV5bHplcmljSXMyOWt3a2xtVTAtRDF6Yno2NU5xMDJla3pyMlFSc29JU3BicjRsbnZnOUxWZ0ZmX25pSFhnTDFGUGZJa3R2TDlySXNMOWZGck4xQ3M0dHlfRVp1bEFZUl8yTWRqbnpfbzEzU0Q3YzU1Vm9jNHh2TFhNXy14WXlLQUdKYlU?oc=5",
+      "tanggal": "2026-12-17T15:20:00.000Z",
+      "sumber": "Antara News jatim",
+      "hot": false
+    },
+    {
       "topik": "Hukum & kriminal",
       "ringkasan": "",
       "lain": [
@@ -3298,6 +3325,30 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOSzVDMDNadEZ4RFNSaEFzTTVTdTF6c0kxRUd6YUFJLTlSSGhQVHRXbVR5aVNMNVBvN2tvX2VWeG5iZFBBanZBbjdUM011c2V2dDEyNF9lcjlXS3BwbGpwdTJWaW9tSWx5Q1BoMUZneXB3WW12aVFra0dDQmtnNFlQSlpoRHo5WnNJZ2QwdmNRU0N1UGlmWjBOeVQ1b2xkZzlkSzREcmhXVmxDcHExNmI1R2dkeEd0YktHVVRsTlZocjZlNTgzVG1iUkQtX1luSFFrWFpOOEtpSQ?oc=5",
       "tanggal": "2026-12-17T11:02:00.000Z",
       "sumber": "TIMES Indonesia",
+      "hot": false
+    },
+    {
+      "topik": "Ekonomi",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "Bisnis.com - Surabaya",
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOaFY2RmVYZDVxY3JrOGh3X01xMkluZ1U0NWFNaTJ6Um1RdVkzLWJqMVF5VEFtYVl1Y2NKYXp5U2drcEZDX3hobU1HaGp1dllTckFmMDNYVENWZTV5Q0puMG51ZlhsRUFnclZleVVEU3oySVJ6dl9xTnk4MlljZXF4enRWQWxmdjN3TEZ2U1lhbEkydUc4RFJ5NmlzMW5FUlN5UG9KeWMwSklybWpsTEJIekVlRUhjSF9LMGs5Z1p1NHdJR19PbXVpUi04TVctUUlwWVlSRDFMN3dZMXZUQV9CMFljbw?oc=5"
+        },
+        {
+          "sumber": "Barometer Jatim",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQczFZaVRPQzdtd0Nsd2hMZzUyZUEtNk9ULXU4bjE1ZnJ5SzhkUURnYlVZSTN6VjNwLUtlUFdRSTlYUlRoNlNHZjlxSTBIYm5VN192VkIzaUZVY0cydUZtX0haQWJtc0NFZEdVN1lkVlkyNFZJOTl0RnQwdThMUllwU3hUd2F6SS1YdDduVXZrUUZlRnUzWXFSU3pqV2NSTGdwZVVNTk9lTzVWaVdFNmQzekdabm80XzTSAbwBQVVfeXFMT3RXekxQYTl3Z0VoRG5vQVVONkNsMXUwbVB3d3VLamhnT1RXbzd2UHpKSjZnMHJlNWFuZ1E1ZzVtb2Y1WTBoTXh6WEN6R0lKcGFyUkZvN0FEZ0t3YndjY1cwRmlhS09TZVpmNmxUa2RJb092UDROcVVXSWNLQzEzblNZMFh2TldzT2lpbjZxbGxkbU1tbTJYdGFYUUJLSmFKV0xsU0lvT2ZzeEV0QzFRaXZfckQzOF85V1A3M3Q?oc=5"
+        },
+        {
+          "sumber": "lensaindonesia",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcHRuWEU5YTR3enhPalRiOE5fakdiZlROSWNnZlBTUGk3Z0w4WFpqTlk2UmVVNDR2dEhscGFfVThTRzBVU3JCYkxRM3VIQkN1Z3NCUzJhcmpRZTJuZTR5N0FJRzI3RVdXaXU2aUxUTzVrTWRITktNQkxWV1owdlRzb0pLMHFfMWg3Qlo3OWpEclRXT3FEU1pvcncxVWpRcjQ2aEliVVBUS0pXUUJsRnI1TQ?oc=5"
+        }
+      ],
+      "dpc": [],
+      "judul": "Bank Jatim Jalin Kerja Sama Trade Processing Agent dengan Bank Banten",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZ19hUF9YZmRVcklZZW1sNUZpN012cWFjck9ZdlRlUmwtekcwUGZmMThOeUlGSjQybjdrRXpYX2hyWU5obTR3NjE0LW4xRElxUXVRMFl3RldpQ1NUcGRlMXhYWFF5aDJzb0lKYnZ1R3QxMlhtbHhtRnZFNTBmc0hCTloyRE43MTYwYmUtdXhZQzVlYjZQYW1SZTlmallscllaMHpxSDdLZHYzVXEx?oc=5",
+      "tanggal": "2026-12-17T08:00:17.000Z",
+      "sumber": "Dinas Komunikasi dan Informatika Provinsi Jawa Timur",
       "hot": false
     },
     {
@@ -3350,7 +3401,7 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOVFpqbzRmelhKcUZWdHg2S3hHbmJ0NmRkYmJZVVJKNkt2ZGJjbHBfNTA2TDRjcTNQbWFUREVLVGxqNmNpWTdHMzhuRFA2N2NpLVFtZGVQaTZVM2xWejUyTi1XYWUya3JMWG1Bc05IODFSYUpfSXNqc3B2a2VDNFIwWGFNYW4yaEVnemlNR3VWOWRDTGJYYURlZGRBVlDSAaIBQVVfeXFMTXBwREU5c013c216NENMQzhQZ3Z4VVJlYS1Hck9hTWRjcWRaREU5YTc1c3NnNksyOG5Sc3RoMC1wc3VYc3dORDJTTlg5NTBILXhPQWFrUDNkVFlWdW9Da2VRUW1pNHA3SERVb2lQNk10YVNwMnBRSFRHMXFLV1YtSlJUeWhiVDBBWnZTOURrVHJQa2stRkFBcElldWZTQ2tESk9n?oc=5",
       "tanggal": "2026-12-16T09:08:05.000Z",
       "sumber": "Antara News jatim",
-      "hot": false
+      "hot": true
     },
     {
       "topik": "Hukum & kriminal",
@@ -4354,29 +4405,6 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
-      "topik": "Pemerintahan",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Metara News",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZzJydUt1UGlBcEhVVk1zUlhKeTBnQThrUTlNd0FmNHY3S1lybng3YnFSZnJoNHRXa2Zoa0VXckRJcWJadlZjWFV0LURfbTVuTWlqaXdoZGpVS0JhNjRPb1lvQW1HRngtREYyOXh4WUZVYkVFcU9Na0dpaHNGVl81Vzhn?oc=5"
-        },
-        {
-          "sumber": "TagarJatim.id",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQTmtrYU1sU1NLT0xfcE1YemlVVnJmc1UyRlAwbmU3M0dhbnNxWUdoRkRYX1VEbzJ4bV9ZU010QmM5Z0pfR3FhOGVQUGRoMnhHMGJycjNkYzlIR0MzTG81aHhqYVpVVXRQVnRZSnRmZnlpb3FUeW90OXNmemlfdTVyRmdrSjFkNm9fZEpGUGRqUHZUdFV1RUpyeGw4aXgyVE9NRnFNUnNrcDhmT1NsTFZ0Q3RMem00TWd5TUp2ZEgzRVNhaUtHclVn?oc=5"
-        }
-      ],
-      "dpc": [
-        "kdr-k",
-        "kdr"
-      ],
-      "judul": "Pemkab Kediri anggarkan Rp75 miliar lanjutkan pembangunan stadion",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTXd1LVR4VjFyaWhBQ0FRdi1yWnphX0hiTFpYTzZnaHhwSWN4dGNtV0dXWkJ1Xzk0VTFMaHowYnI2dWtqNjZIUThKeHlpTHgySTV0bjZENnlzekVoQk9tdjZUTzNLNXBrQTExTmQ5dHNPYTZ1ai1NZG91ZlVRMFZLb2NuRHR1UUgzSlNPR0F1d01NTG01WVZpeXBfNE5tRUNBYzlTQXJ3bzNOTDZqSWfSAbMBQVVfeXFMTzJPdjFTWmJudW51R2E3UUlwWFpENkNMYWhqUEFOSFNkNkN3ZVp4SjV5bHplcmljSXMyOWt3a2xtVTAtRDF6Yno2NU5xMDJla3pyMlFSc29JU3BicjRsbnZnOUxWZ0ZmX25pSFhnTDFGUGZJa3R2TDlySXNMOWZGck4xQ3M0dHlfRVp1bEFZUl8yTWRqbnpfbzEzU0Q3YzU1Vm9jNHh2TFhNXy14WXlLQUdKYlU?oc=5",
-      "tanggal": "2026-12-17T15:20:00.000Z",
-      "sumber": "Antara News jatim",
-      "hot": false
-    },
-    {
       "topik": "Hukum & kriminal",
       "ringkasan": "",
       "lain": [
@@ -4438,26 +4466,6 @@ window.BERITA_JATIM = {
       "judul": "Legislator Jatim Dorong Reformasi BUMD untuk Perkuat Investasi Daerah",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPQWhVRnJ0dV91UmtTQ0pOTVVSVUUyTTNVYi1Nb19RQ2p1VFNmek44dHpRLVdibzdHRURscndjTTN4NW9DOWR2dVRRa3lWaldXOXlYeVBScGhPRnp4TEw3WDVxcnJXVWdiYno4N0hxb3d6LU0tbEdHUlpSaC1ucFdSUzF1SV9kX2VnVmZ2QTYtcU9QcUVDc01oWFduem1ISnl5WnpxdEoybndHdUZx?oc=5",
       "tanggal": "2026-12-17T09:06:41.000Z",
-      "sumber": "Dinas Komunikasi dan Informatika Provinsi Jawa Timur",
-      "hot": false
-    },
-    {
-      "topik": "Ekonomi",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Bisnis.com - Surabaya",
-          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOaFY2RmVYZDVxY3JrOGh3X01xMkluZ1U0NWFNaTJ6Um1RdVkzLWJqMVF5VEFtYVl1Y2NKYXp5U2drcEZDX3hobU1HaGp1dllTckFmMDNYVENWZTV5Q0puMG51ZlhsRUFnclZleVVEU3oySVJ6dl9xTnk4MlljZXF4enRWQWxmdjN3TEZ2U1lhbEkydUc4RFJ5NmlzMW5FUlN5UG9KeWMwSklybWpsTEJIekVlRUhjSF9LMGs5Z1p1NHdJR19PbXVpUi04TVctUUlwWVlSRDFMN3dZMXZUQV9CMFljbw?oc=5"
-        },
-        {
-          "sumber": "Barometer Jatim",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQczFZaVRPQzdtd0Nsd2hMZzUyZUEtNk9ULXU4bjE1ZnJ5SzhkUURnYlVZSTN6VjNwLUtlUFdRSTlYUlRoNlNHZjlxSTBIYm5VN192VkIzaUZVY0cydUZtX0haQWJtc0NFZEdVN1lkVlkyNFZJOTl0RnQwdThMUllwU3hUd2F6SS1YdDduVXZrUUZlRnUzWXFSU3pqV2NSTGdwZVVNTk9lTzVWaVdFNmQzekdabm80XzTSAbwBQVVfeXFMT3RXekxQYTl3Z0VoRG5vQVVONkNsMXUwbVB3d3VLamhnT1RXbzd2UHpKSjZnMHJlNWFuZ1E1ZzVtb2Y1WTBoTXh6WEN6R0lKcGFyUkZvN0FEZ0t3YndjY1cwRmlhS09TZVpmNmxUa2RJb092UDROcVVXSWNLQzEzblNZMFh2TldzT2lpbjZxbGxkbU1tbTJYdGFYUUJLSmFKV0xsU0lvT2ZzeEV0QzFRaXZfckQzOF85V1A3M3Q?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "Bank Jatim Jalin Kerja Sama Trade Processing Agent dengan Bank Banten",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZ19hUF9YZmRVcklZZW1sNUZpN012cWFjck9ZdlRlUmwtekcwUGZmMThOeUlGSjQybjdrRXpYX2hyWU5obTR3NjE0LW4xRElxUXVRMFl3RldpQ1NUcGRlMXhYWFF5aDJzb0lKYnZ1R3QxMlhtbHhtRnZFNTBmc0hCTloyRE43MTYwYmUtdXhZQzVlYjZQYW1SZTlmallscllaMHpxSDdLZHYzVXEx?oc=5",
-      "tanggal": "2026-12-17T08:00:17.000Z",
       "sumber": "Dinas Komunikasi dan Informatika Provinsi Jawa Timur",
       "hot": false
     },

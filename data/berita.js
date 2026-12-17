@@ -1,8 +1,19 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-17T23:29:15.107Z",
+  "diperbarui": "2026-12-17T23:58:16.477Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Jatim",
+      "topik": "Ekonomi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Nasim Khan Ingatkan Bahaya Diskon Semu di BINA Great Sale 2026, UMKM Jangan Dikesampingkan",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNdk5mb3pPUmtyc1pJbERwZFhDZ1dNeDYwVVl5aWdDcnBqZEJ4ZlVnUzdFbkxkelZxbk05QlVGMFVBSVhRYlpteC1Wd3VSZWN0cVhWT2lCS2NZaHFjZ2EzcDlUSHl2UDMzT1p2VV81dFkzQjBBOVREZmh5RGhQV3A1TElva0dYSnlYTVVlS3QwQURySjIzbkJOZFlhSFdqN0NyUkJvdVp1V3BEa0c2?oc=5",
+      "tanggal": "2026-12-17T23:30:00.000Z",
+      "sumber": "rentak.id"
+    },
     {
       "cakupan": "Jatim",
       "topik": "Politik",
