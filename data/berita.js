@@ -1,13 +1,34 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-17T01:46:30.411Z",
+  "diperbarui": "2026-12-17T02:39:17.664Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
       "cakupan": "Luar Jatim",
       "topik": "Politik",
       "ringkasan": "",
-      "lain": [],
+      "lain": [
+        {
+          "sumber": "RM.ID",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxONU8yX1dRZVRSWWg5SHB3S0tDalBlZllGbUNxOW9jNEIxRGZ4TGRQWFBqT3dlVzAxNkZqdGRnYkU5WWJLRzQyRUdWekZCOTZXUkhBRnhBMmlXMEVOTm85SU1kSmJJNjZJSm83cnJpdTJLaXJzYW1Ldm96SURPNEtnSHpsTFhHOGJqek83RUNIeVJ2QWxsNzF0cHR5S0dPZEVqMHNPR1RZVWJFS011TGJ5X1NoQl8?oc=5"
+        },
+        {
+          "sumber": "Warta Ekonomi",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNd29KcC1RWDcyZmlaVFllZWExLWl1cHFENGxGZnAzM2pBMW1XNldudkJ1WV9QUUZ2eHliYWpOTXlTTXlrTXBMVndZdXdfMUNFUUxBaHhGSDh4OVFneVNXVHlBWXFfM1p5eWJwb3RjSXRnV0ZBcGFVbno5VjFDcmNLOS1MLWI4Nl9KTWgtZGdGbFhKNjFxN1VPU0tvT05TTlNlUmJydTBpZXhWRjdCR2N4UXJGbEtOc1nSAbwBQVVfeXFMTmZmeVpEcWFHU3A0VmFlXzMwVzRkM1VyYTVna2Q0OHljZnFpZXAtVG1zbGRvSGlJckxUYnc2Tk9XOTRXM0tCSGpQZ2xVTHduUk9jUU9GUnlfT3htb2FOa2NvY2ZCVE9RckRieHpQZ0N0N3BoLVV3UGxWMEhyVFRMdzhWUkxTcndYeW43ZXdnLXBFVGpETEp5dHNtQ2p5MXU1M0JFWUh6WDJ1TmtrQ2FCTE5ZMHFZRFVmTi1nbDU?oc=5"
+        },
+        {
+          "sumber": "Demokratis.co.id",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE00Mm13Uk9GOVlGNVJuYWJNNmgtTGVLY0Vlb25nVTJ2TU5JX3Rab2U2MTJob2NjTjlROThHdEN5SmZUeGlJVTNtUDR4UzNUb1FxM0Y4c04tM3EzZDE1ZFh1WURaLTZwQm5WX2s1aw?oc=5"
+        },
+        {
+          "sumber": "gadget.qoo10.co.id",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZ2ZOT3RGMnEzQVlIbHI3dHlGWVJTV2FSUEpUazJtOXVLcUROTXhtYktNSGNMS0VxYWVFUjJzRGx2VUNvVmpuR3Y0MDluYXhUS1IyOU9ZWENaODNJVk5DTEZJbFpOcUVzNkt3OGVMUzhmVXZqRHo0cDVqeDV3U1ZKdUpEcy1aeXdMWlEtWE9OV09mUQ?oc=5"
+        },
+        {
+          "sumber": "MediaKompeten",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1xTExqaDZTNHVjeTRuMnJXdk54WEQ3dDVIQko4WWtBMkwxS0Z0QkpJbmhoOWpyalpXcjJldUZqT0tOeHk4am1qRnI2T09JbE9WVVdnOF8wZzhuOXFhcmpxRUZBVG9sZ0xqcmtnNkVqTQ?oc=5"
+        }
+      ],
       "dpc": [],
       "judul": "PKB Beberkan Komoditas Strategis yang Harus Dikuasai Negara, Usulkan Porsi 70 Persen",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSWxyZVhLRWVOQTdfTEUwbW1UZElCekJwemt5cmdHeGExMC1GeDVuZjNYZ2IwbjdUM1EyMUIxbGYtaFhNZlZaMFBsMnd5UkZIMm9uRDFLTUF2MXhGeGhQaEl2ZVIxYW91Z3J1MFplWW1tWUNkQ21aT3g1c1QtZWVsTTF3RmZ4ZEFtazRZRWJiN2h1SnRZeFJoeHV6SElDc1ZmM0NJNW10WE44Zw?oc=5",

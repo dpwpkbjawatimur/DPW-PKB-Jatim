@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita-jatim.mjs.
 window.BERITA_JATIM = {
-  "diperbarui": "2026-12-17T01:46:41.875Z",
+  "diperbarui": "2026-12-17T02:39:29.569Z",
   "metode": "Google News RSS + Google Trends (Jawa Timur) otomatis",
   "tren": [
     {
@@ -14,14 +14,36 @@ window.BERITA_JATIM = {
           "sumber": "ESPN"
         },
         {
+          "judul": "Barça head to Munich",
+          "url": "https://www.fcbarcelona.com/en/football/womens-football/news/4624080/barca-head-to-munich",
+          "sumber": "FC Barcelona"
+        },
+        {
           "judul": "Bayern Munich in dreamland after 4-2 Women’s Champions League demolition of FC Barcelona Frauen",
           "url": "https://sports.yahoo.com/womens-college-basketball/articles/bayern-munich-dreamland-4-2-225000149.html",
           "sumber": "Yahoo Sports"
+        }
+      ]
+    },
+    {
+      "kata": "copa del rey",
+      "volume": "1000+",
+      "tanggal": "2026-12-16T21:20:00.000Z",
+      "berita": [
+        {
+          "judul": "Sant Andreu da la nota y ya le gana a Valencia por Copa del Rey",
+          "url": "https://es-us.noticias.yahoo.com/deportes/sant-andreu-nota-gana-valencia-204200228.html",
+          "sumber": "Yahoo"
         },
         {
-          "judul": "Preview, Champions League: FC Bayern Women vs. Barcelona",
-          "url": "https://fcbayern.com/frauen/en/news/previews/2026/12/preview-fc-bayern-women-vs.-barcelona-champions-league-md-6",
-          "sumber": "FC Bayern"
+          "judul": "El golazo de Alexis García que no olvidará jamás",
+          "url": "https://www.marca.com/futbol/2026/12/17/golazo-alexis-garcia-olvidara-jamas-video.html",
+          "sumber": "MARCA"
+        },
+        {
+          "judul": "Javier Aguirre: \"No estuvimos a la altura durante buena parte del partido\"",
+          "url": "https://plazadeportiva.valenciaplaza.com/plazadeportiva/valenciacf/aguirre-jugador-sant-andreu-valencia-cf-copa-del-rey",
+          "sumber": "Plaza Deportiva"
         }
       ]
     },
@@ -48,24 +70,68 @@ window.BERITA_JATIM = {
       ]
     },
     {
-      "kata": "piala italia",
-      "volume": "500+",
-      "tanggal": "2026-12-16T21:00:00.000Z",
+      "kata": "marvel avengers doomsday",
+      "volume": "200+",
+      "tanggal": "2026-12-17T02:20:00.000Z",
       "berita": [
         {
-          "judul": "Fiorentina singkirkan Napoli dari Piala Italia",
-          "url": "https://jogja.antaranews.com/berita/876053/fiorentina-singkirkan-napoli-dari-piala-italia",
-          "sumber": "ANTARA News Yogyakarta"
+          "judul": "'Avengers: Doomsday' Review: Messy but Diverting Dystopian Fan Service",
+          "url": "https://variety.com/2026/film/reviews/avengers-doomsday-review-robert-downey-jr-chris-hemsworth-1236974335/",
+          "sumber": "Variety"
         },
         {
-          "judul": "Napoli Pertaruhkan Nasib Allegri di Coppa Italia",
-          "url": "https://epaper.mediaindonesia.com/detail/napoli-pertaruhkan-nasib-allegri-di-coppa-italia",
-          "sumber": "Epaper Media Indonesia"
+          "judul": "‘Avengers: Doomsday’ Review: Robert Downey Jr. Tries to Destroy the Marvel Cinematic Universe in a Movie So Bad You’ll Wish the Superheroes Let Him",
+          "url": "https://www.indiewire.com/criticism/movies/avengers-doomsday-movie-review-1235236613/",
+          "sumber": "IndieWire"
         },
         {
-          "judul": "Napoli, Allegri: \"Ini alasan saya memilih Lucca sejak awal, lalu kami sedikit kacau\"",
-          "url": "https://www.goal.com/id/berita/napoli-allegri-ini-alasan-saya-memilih-lucca-sejak-awal-lalu-kami-sedikit-kacau/bltf2f8bd32e93a3493",
-          "sumber": "Goal.com"
+          "judul": "‘Avengers: Doomsday’ Review: Everything the Russo Brothers Learned on the Unexpectedly Satisfying ‘Endgame’ Has Been Discarded in Another Universe",
+          "url": "https://www.hollywoodreporter.com/movies/movie-reviews/avengers-doomsday-review-robert-downey-jr-chris-evans-1236777702/",
+          "sumber": "The Hollywood Reporter"
+        }
+      ]
+    },
+    {
+      "kata": "pacers vs warriors",
+      "volume": "200+",
+      "tanggal": "2026-12-17T01:00:00.000Z",
+      "berita": [
+        {
+          "judul": "Stephen Curry out vs. Pacers with right elbow soreness",
+          "url": "https://www.nba.com/news/stephen-curry-out-vs-pacers-with-right-elbow-soreness",
+          "sumber": "NBA.com"
+        },
+        {
+          "judul": "Polymarket Promo Code: Deposit $10, Get a $25 Bonus on Golden State Warriors at Indiana Pacers",
+          "url": "https://www.oddschecker.com/us/insight/nba/cng205-20261216-polymarket-promo-code-deposit-$10-get-a-$25-bonus-on-golden-state-warriors-at-indiana-pacers",
+          "sumber": "Oddschecker"
+        },
+        {
+          "judul": "“A Mystery”: Steve Kerr Reveals Shocking Details Behind Stephen Curry’s Sudden Injury",
+          "url": "https://twaslnews1.twaslnews.com/9739541/",
+          "sumber": "شبكة تواصل الإخبارية"
+        }
+      ]
+    },
+    {
+      "kata": "hari ibu tanggal berapa",
+      "volume": "200+",
+      "tanggal": "2026-12-16T23:00:00.000Z",
+      "berita": [
+        {
+          "judul": "Hari Ibu 22 Desember, Ini Sejarah dan Makna di Balik Peringatannya",
+          "url": "https://www.detik.com/bali/berita/d-8800944/hari-ibu-22-desember-ini-sejarah-dan-makna-di-balik-peringatannya",
+          "sumber": "detikcom"
+        },
+        {
+          "judul": "Pemkot Denpasar Dorong Perempuan Berdaya menuju Indonesia Emas 2045",
+          "url": "https://rri.co.id/denpasar/regional/2981322/pemkot-denpasar-dorong-perempuan-berdaya-menuju-indonesia-emas-2045",
+          "sumber": "RRI.co.id"
+        },
+        {
+          "judul": "30 Tema Hari Ibu 2026 Peringatan ke-98 yang Penuh Makna dan Harapan, Bisa Jadi Referensi! - disway.id",
+          "url": "https://disway.id/read/984888/30-tema-hari-ibu-2026-peringatan-ke-98-yang-penuh-makna-dan-harapan-bisa-jadi-referensi",
+          "sumber": "Disway"
         }
       ]
     },
@@ -75,19 +141,19 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-16T22:50:00.000Z",
       "berita": [
         {
-          "judul": "Lima Model AI Prediksi Deportivo Kalahkan Mirandes",
-          "url": "https://www.mediakompeten.co.id/prediksi-deportivo-kalahkan-mirandes",
-          "sumber": "MediaKompeten"
+          "judul": "Deportivo Bidik Kemenangan atas Mirandes di Copa del Rey",
+          "url": "https://www.limapagi.id/deportivo-mirandes-copa-del-rey",
+          "sumber": "Limapagi"
+        },
+        {
+          "judul": "Prediksi Skor CD Mirandés Vs Deportivo La Coruña: Statistik dan Head-to-head Copa del Rey",
+          "url": "https://jambi.tribunnews.com/superball/1213359/prediksi-skor-cd-mirand-s-vs-deportivo-la-coru-a-statistik-dan-head-to-head-copa-del-rey",
+          "sumber": "Tribunjambi.com"
         },
         {
           "judul": "Prediksi Skor Mirandes vs Deportivo La Coruna: Super Depor Punya Modal Kuat",
           "url": "https://www.jawapos.com/sepak-bola-dunia/2612160484/prediksi-skor-mirandes-vs-deportivo-la-coruna-super-depor-punya-modal-kuat?page=all",
           "sumber": "Jawa Pos"
-        },
-        {
-          "judul": "Deportivo Bidik Kemenangan atas Mirandes di Copa del Rey",
-          "url": "https://www.limapagi.id/deportivo-mirandes-copa-del-rey",
-          "sumber": "Limapagi"
         }
       ]
     },
@@ -97,85 +163,19 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-16T22:00:00.000Z",
       "berita": [
         {
-          "judul": "Sam Lammers kembali cetak gol untuk PSV setelah hampir tujuh tahun, PSV melaju mudah di Piala KNVB",
-          "url": "https://www.goal.com/id/berita/sam-lammers-kembali-cetak-gol-untuk-psv-setelah-hampir-tujuh-tahun-psv-melaju-mudah-di-piala-knvb/blte58e3bda6b3b5d5b",
-          "sumber": "Goal.com"
+          "judul": "PSV Rotates Starting Lineup Against Vitesse in KNVB Cup",
+          "url": "https://cwibc.co.id/en/psv-rotates-lineup-vitesse-cup",
+          "sumber": "cwibc.co.id"
         },
         {
-          "judul": "Prediksi Skor PSV Eindhoven vs Vitesse: Skuad Peter Bosz Melesat ke Babak 16 Besar",
-          "url": "https://radarjember.jawapos.com/bola-internasional/2612160040/prediksi-skor-psv-eindhoven-vs-vitesse-skuad-peter-bosz-melesat-ke-babak-16-besar",
-          "sumber": "Radar Jember"
+          "judul": "Licensable picture: Netherlands: PSV vs Vitesse",
+          "url": "https://www.reutersconnect.com/item/netherlands-psv-vs-vitesse/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVNJUEEwMDBCWEY1V1E",
+          "sumber": "Reuters Connect"
         },
         {
-          "judul": "PSV Rotasi Pemain Saat Hadapi Vitesse di Piala KNVB",
-          "url": "https://www.limapagi.id/psv-hadapi-vitesse-piala-knvb",
-          "sumber": "Limapagi"
-        }
-      ]
-    },
-    {
-      "kata": "as roma wanita vs real madrid femenino",
-      "volume": "200+",
-      "tanggal": "2026-12-16T21:10:00.000Z",
-      "berita": [
-        {
-          "judul": "Roma vs Real Madrid: UEFA Women's Champions League stats & head-to-head",
-          "url": "https://www.bbc.com/sport/football/live/cqrmgr7l81p4t",
-          "sumber": "BBC"
-        },
-        {
-          "judul": "Matchday 6 | League phase | UEFA Women's Champions League",
-          "url": "https://www.uefa.com/womenschampionsleague/matchday-live/36653--md-6/",
-          "sumber": "UEFA.com"
-        },
-        {
-          "judul": "Roma vs Real Madrid Femenino prediction and betting tips 16 December 2026",
-          "url": "https://dailysports.net/predictions/roma-are-building-momentum-ahead-of-clash-with-the-favorites-roma-w-vs-real-madrid-w-prediction/",
-          "sumber": "Dailysports"
-        }
-      ]
-    },
-    {
-      "kata": "efl cup",
-      "volume": "200+",
-      "tanggal": "2026-12-16T20:40:00.000Z",
-      "berita": [
-        {
-          "judul": "Liverpool vs Bournemouth: League Cup stats & head-to-head",
-          "url": "https://www.bbc.com/sport/football/live/ckj0532ndnrpt",
-          "sumber": "BBC"
-        },
-        {
-          "judul": "Andoni Iraola press conference: Liverpool 4-2 Bournemouth, Munoz, Nyoni and more",
-          "url": "https://www.liverpoolfc.com/news/andoni-iraola-press-conference-bournemouth-carabao-cup",
-          "sumber": "Liverpool FC"
-        },
-        {
-          "judul": "Liverpool 4-2 Bournemouth: Carabao Cup quarter-final – as it happened",
-          "url": "https://www.theguardian.com/football/live/2026/dec/16/liverpool-v-bournemouth-carabao-cup-quarter-final-live",
-          "sumber": "The Guardian"
-        }
-      ]
-    },
-    {
-      "kata": "pacers vs warriors",
-      "volume": "100+",
-      "tanggal": "2026-12-17T01:00:00.000Z",
-      "berita": [
-        {
-          "judul": "Steph Curry ruled out for Pacers-Warriors with new injury",
-          "url": "https://www.mercurynews.com/2026/12/16/steph-curry-ruled-out-of-pacers-warriors/",
-          "sumber": "The Mercury News"
-        },
-        {
-          "judul": "Polymarket Promo Code: Deposit $10, Get a $25 Bonus on Golden State Warriors at Indiana Pacers",
-          "url": "https://www.oddschecker.com/us/insight/nba/cng205-20261216-polymarket-promo-code-deposit-$10-get-a-$25-bonus-on-golden-state-warriors-at-indiana-pacers",
-          "sumber": "Oddschecker"
-        },
-        {
-          "judul": "Stephen Curry to miss Warriors' game in Indiana with elbow injury, but Tyrese Haliburton will play",
-          "url": "https://www.foxsports.com/articles/nba/stephen-curry-to-miss-warriors-game-in-indiana-with-elbow-injury-but-tyrese-haliburton-will-play",
-          "sumber": "FOX Sports"
+          "judul": "Nick Olij is PSV's cup keeper again, Bosz confirms",
+          "url": "https://www.tufutbolero.com/en/news/nick-olij-is-psv-s-cup-keeper-again-bosz-confirms-512afe",
+          "sumber": "Tu Futbolero"
         }
       ]
     },
@@ -202,24 +202,24 @@ window.BERITA_JATIM = {
       ]
     },
     {
-      "kata": "hari ibu tanggal berapa",
+      "kata": "bpjs kesehatan",
       "volume": "100+",
-      "tanggal": "2026-12-16T23:00:00.000Z",
+      "tanggal": "2026-12-16T22:50:00.000Z",
       "berita": [
         {
-          "judul": "Hari Ibu 22 Desember, Ini Sejarah dan Makna di Balik Peringatannya",
-          "url": "https://www.detik.com/bali/berita/d-8800944/hari-ibu-22-desember-ini-sejarah-dan-makna-di-balik-peringatannya",
-          "sumber": "detikcom"
+          "judul": "Sakit Saat Liburan ke Luar Kota, Bisakah Berobat Pakai BPJS Kesehatan?",
+          "url": "https://travel.kompas.com/read/2026/12/14/105233127/sakit-saat-liburan-ke-luar-kota-bisakah-berobat-pakai-bpjs-kesehatan",
+          "sumber": "Kompas.com"
         },
         {
-          "judul": "Pemkot Denpasar Dorong Perempuan Berdaya menuju Indonesia Emas 2045",
-          "url": "https://rri.co.id/denpasar/regional/2981322/pemkot-denpasar-dorong-perempuan-berdaya-menuju-indonesia-emas-2045",
-          "sumber": "RRI.co.id"
+          "judul": "Mudik Nataru Lebih Tenang, BPJS Kesehatan Rencanakan Posko Layanan Terpadu",
+          "url": "https://pontianak.tribunnews.com/metropolis/1195328/mudik-nataru-lebih-tenang-bpjs-kesehatan-rencanakan-posko-layanan-terpadu",
+          "sumber": "Tribunpontianak.co.id"
         },
         {
-          "judul": "30 Tema Hari Ibu 2026 Peringatan ke-98 yang Penuh Makna dan Harapan, Bisa Jadi Referensi! - disway.id",
-          "url": "https://disway.id/read/984888/30-tema-hari-ibu-2026-peringatan-ke-98-yang-penuh-makna-dan-harapan-bisa-jadi-referensi",
-          "sumber": "Disway"
+          "judul": "Mudik Nataru Tak Perlu Khawatir, BPJS Kesehatan Pastikan Peserta Bisa Berobat di Luar Domisili",
+          "url": "https://mistar.id/news/kesehatan/mudik-nataru-2026-bpjs-pastikan-peserta-bisa-berobat-luar-domisili",
+          "sumber": "HARIAN MISTAR"
         }
       ]
     }
@@ -3727,6 +3727,29 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
+      "topik": "Hukum & kriminal",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "detikcom",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQTDFjV09INXhfTlE4WTdBVWx2cENuYmgtVk1qYWZ6N2FlM1ZWT29ZSlZNbHV1OFd4OXRETThUVnI3MDJzWmU2YTZyY1ZJWnJjUGkxbjUwM3RMc0trczI5QmJQNmdoQ3BxaUU5bnl5WnRCLXZMRTdsWVZjWVRBMlhhbVI1aFBVQTZGUnYxcDQ1TkNjQkE5QnRuaEp4WmE3OHVhY3BnQ3RHWm9TUkNYRmdOc2g0VEZVdFh5UUdjemhjYTU0TVHSAcgBQVVfeXFMT1E2RWFaSzd6Slh3clRkT1pXX1VNOHFwNVVsaWViUEt0RGJPaGNkMGpEM3h1U1NzYUZPWW1FeTRRbV9mWnBJem9IcVlEZmI5VWZ5X0RSUUJDanl6NlVOc1EwNmdIdFU5SkVQSlM1dXJnWXpPMGZqNWxhRlU2cUpvN1Z4NnE4bFRuZEpKdklfNEJtdmN6dmVhN3I4TlZ3aFJ6WkltNmE1UndoZjdXd2dTYmFSeHJDS240SnF3RmtBTVA1OFg1YUZic3k?oc=5"
+        },
+        {
+          "sumber": "Sekilas Media -",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZjR6WE5IRkhGd0tDcnhYSFNaRzJsY3l6Qy00MUtBdXdWODVETENPYTJTNnNuc280dFRNVHQyZ3NkRWVsR0VyTllUejJYQTdzeE13R085NVVqdkphSGZ4QlBzdjZQbnlsM3BIZHBKQzc3d3c3VzhmZkVTQndKdVZ2Qk1IRzdLdU44X2djZXRvd29QUXJBX1NhUDdYcGVwYktlTkluSmlzSWxmdlFq?oc=5"
+        }
+      ],
+      "dpc": [
+        "sby",
+        "gsk"
+      ],
+      "judul": "Curi Kotak Amal Masjid di Manyar Gresik, Dua Pelaku Ditangkap di Surabaya",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNcllrV1FReS0ySVUzaHRDd0x2Q0R6M3B4V1Jka2V4WUctLVJMZ3ZVVU1COUpSbVF1MjJWVnlrT1QzYmNmTGszUjQxV2NRaDBJZUlRZWxHZnNkVl9WRkZYTmJBMkxrV2RqdDdlVVIzaF9xYWp0bC1GOHZ3aUVFckppeGNqYXh0LTJDNkZCNUV2MHBILXVfQmpOWA?oc=5",
+      "tanggal": "2026-12-16T08:44:00.000Z",
+      "sumber": "Jatimnet.com",
+      "hot": false
+    },
+    {
       "topik": "Bencana & cuaca",
       "ringkasan": "",
       "lain": [
@@ -4668,26 +4691,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5lSkh6d0d6b2Z1NkJqU01NcUlHQ0RpZ3pySHlKakZJQjlRYlhiNllOaXgySFFpd0lfVVAzMTVYT3RTQ3k3R291eTBSS3RkMGxUdjN6cDY0YXNzSEpGcEp3MWJXS2hMRXc?oc=5",
       "tanggal": "2026-12-12T18:32:00.000Z",
       "sumber": "Demokratis.co.id",
-      "hot": false
-    },
-    {
-      "topik": "Pemerintahan",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "KlikJatim",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPeU96SUpiWHI0SmFxYlIxWXlWb3h6d2pXLWxEenMwOUFsdzVLYzM2ZXpFSEZrYnluRWpMNTNzemVMUVY5Z19OVjB4ZkVEdGJyUGo3UXlEdFFQZ3c3SDB2TmdFSGJMWmhzeTg1c1otM1pLcEZkd0U5dUQ1b0E3NExmYWZmN2VVMXduSkhkR3NHX3pNNWE0YTdMX3VzS0NQRDFsUmNxdDRRV2VzeVpMbV96TVNUSWhBcFVjdGlYUVJYNm9VZm8tLU5XcnlwaVJ2YlB1czE2cEJn0gHbAUFVX3lxTE8wS0EzU1REVURxb2l0TllRRmlzVnd5SFB0YU5JSFdyY1pBc1pLVDF6RGV5VUJNSXBiVUttZlpvT0llZzRhVHVHVTVueEpmTFRnS2VpT3oxOUVGYmZYZXU0MG1aZFlTNGtvUTZibG93cFRMRXNTd1M3RllSSDVNRXdER0l6aU9BSzFDOHZUb0ppZE8yQTJIbWJHblFGdVM5N3dZRnVUaDRNZmFvQkZULVM1Zk8yY05UMTQ2MHJ4NlVzbHlWYXR2OHRXTWVuTGUzbVhaOVcxTTkwOHhkZw?oc=5"
-        },
-        {
-          "sumber": "KilasJatim.com",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQc0hXMXNSV29HYThOUklZamhYSV8tcmhlRkJkYVd5NmQwVTRLX2M5UjBYei1TTHpMdXdfbVUxN1NETEJMMFlwMGVjY1VILVliVW8tTDdudTBIenRuNnh4LXFxMWQyMlJtX3h3Q1FDUTZQS2ZHUmg2dmpfOE9ibi1HYm92aFIwRlhqQlg5NXJuOUxTaDMxVEZfM0RRSXpsbVlTU3dPTFl2WnhESU9vNEtxaWJxa0pmdm40?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "Teken MoU, Unhas dan Pemprov Jatim Perkuat Riset Ketahanan Pangan",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQWnVZY0RJRl9yRzgxZlkxVHNBdTczbXRMeG01bHRWb2JfcEp1aG92cWNITWE4WENHMnpWd3Q1ZGo5bFBrZUNqVXpncGk2TjNxODJqUnMxY0JWeGU4YXUzaFRaNmowSW40NC01a0tvVXRUb1N6LVRTY0dSVGZ1T2lqMWVST05uZ3l3b29pQ2pkTVlzQWFPd1hB?oc=5",
-      "tanggal": "2026-12-12T17:27:54.000Z",
-      "sumber": "identitas Unhas",
       "hot": false
     }
   ]
