@@ -1,8 +1,22 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-17T19:15:30.416Z",
+  "diperbarui": "2026-12-17T19:58:56.676Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [
+        "kdr-k",
+        "kdr"
+      ],
+      "judul": "Responsif Keluhan Warga, PKB Kota Kediri Bersihkan 300 Meter Selokan di Bangsal",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQQlpHQ0NYc2lKSF9jMkFqNU5tTGpYZFI5YnF0LXVlbFhDWmpWVlN5RFBBalNEQTBJekc4OTBBVGtVejlfT3I3VkJNdmMtem9raElURTFEMzY5MDBZbkU3bXRKdHNrMzk5NElyN0lYcWlPYkdVcHZ5X3Y0MlZLTmNmU2ZrSFFiTDhXc010TlF0RFEzRnpIM3oyZnc4TTVXaENSb1NyWmdn?oc=5",
+      "tanggal": "2026-12-17T17:30:14.000Z",
+      "sumber": "rmoljatim.id"
+    },
     {
       "cakupan": "Nasional",
       "topik": "Pendidikan",

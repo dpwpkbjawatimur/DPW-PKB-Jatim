@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita-jatim.mjs.
 window.BERITA_JATIM = {
-  "diperbarui": "2026-12-17T19:15:41.513Z",
+  "diperbarui": "2026-12-17T19:59:08.654Z",
   "metode": "Google News RSS + Google Trends (Jawa Timur) otomatis",
   "tren": [
     {
@@ -22,6 +22,28 @@ window.BERITA_JATIM = {
           "judul": "Hasil Dewa United Vs Isenmulang 2-1: Banten Warriors Rebut Puncak dari Persija",
           "url": "https://bola.kompas.com/read/2026/12/17/21493128/hasil-dewa-united-vs-isenmulang-2-1-banten-warriors-rebut-puncak-dari-persija",
           "sumber": "Kompas.com"
+        }
+      ]
+    },
+    {
+      "kata": "real ávila vs madrid",
+      "volume": "2000+",
+      "tanggal": "2026-12-17T19:30:00.000Z",
+      "berita": [
+        {
+          "judul": "Mbappé no juega ante el Real Ávila: el motivo de su ausencia en el Real Madrid",
+          "url": "https://www.365scores.com/es/news/por-que-no-juega-mbappe-real-avila-copa/",
+          "sumber": "365Scores"
+        },
+        {
+          "judul": "La sorpresa de Mourinho destaca en el once del Real Madrid ante el Real Ávila",
+          "url": "https://es-us.noticias.yahoo.com/deportes/sorpresa-mourinho-destaca-once-real-190947911.html",
+          "sumber": "Yahoo"
+        },
+        {
+          "judul": "Mbappé, Bellingham, Courtois, Valverde, Cucurella y Konaté no viajan a Ávila para el estreno en Copa",
+          "url": "https://www.infobae.com/america/agencias/2026/12/17/mbappe-bellingham-courtois-valverde-cucurella-y-konate-no-viajan-a-avila-para-el-estreno-en-copa/",
+          "sumber": "Infobae"
         }
       ]
     },
@@ -70,41 +92,19 @@ window.BERITA_JATIM = {
       ]
     },
     {
-      "kata": "real madrid vs real avila",
-      "volume": "1000+",
-      "tanggal": "2026-12-17T18:30:00.000Z",
-      "berita": [
-        {
-          "judul": "Mourinho se lleva a Vini y se deja en casa a su guardia pretoriana: Mbappé, Courtois, Konaté, Cucurella, Valverde, Bellingham...",
-          "url": "https://www.marca.com/futbol/real-madrid/2026/12/17/mourinho-deja-casa-guardia-pretoriana-mbappe-courtois-konate-cucurella-valverde-bellingham.html",
-          "sumber": "MARCA"
-        },
-        {
-          "judul": "¿Por qué no juegan Kylian Mbappé y Jude Bellingham en Real Ávila vs. Real Madrid por la Copa del Rey?",
-          "url": "https://bolavip.com/mx/futbol-internacional/por-que-no-juegan-kylian-mbappe-y-jude-bellingham-en-real-avila-vs-real-madrid-por-la-copa-del-rey",
-          "sumber": "Bolavip México"
-        },
-        {
-          "judul": "Los no convocados para Ávila se entrenan en Valdebebas junto a un grupo de canteranos",
-          "url": "https://es-us.noticias.yahoo.com/deportes/convocados-%C3%A1vila-entrenan-valdebebas-grupo-121059119.html",
-          "sumber": "Yahoo"
-        }
-      ]
-    },
-    {
       "kata": "al-hilal vs abha",
       "volume": "500+",
       "tanggal": "2026-12-17T16:00:00.000Z",
       "berita": [
         {
-          "judul": "Video: Momen Tak Biasa, Apakah Salem Al-Dawsari Menjadi Penyebab Kegagalan Penalti Watkins?",
-          "url": "https://www.goal.com/id/berita/video-momen-tak-biasa-apakah-salem-al-dawsari-menjadi-penyebab-kegagalan-penalti-watkins/blt26929ee74ea80027",
+          "judul": "Video: Al Hilal Terhindar dari Hasil Buruk Lagi, Rebut Kembali Puncak Klasemen lewat Gol di Menit Akhir",
+          "url": "https://www.goal.com/id/berita/video-al-hilal-terhindar-dari-hasil-buruk-lagi-rebut-kembali-puncak-klasemen-lewat-gol-di-menit-akhir/blt74d15d94540a0bab",
           "sumber": "Goal.com"
         },
         {
-          "judul": "Al Hilal Hadapi Abha pada 17 Desember 2026 di Riyadh",
-          "url": "https://www.limapagi.id/al-hilal-hadapi-abha-riyadh",
-          "sumber": "Limapagi"
+          "judul": "Inzaghi Tantang Abha Jelang Laga Al Hilal di Riyadh",
+          "url": "https://bsinews.id/inzaghi-tantang-abha-al-hilal",
+          "sumber": "bsinews.id"
         },
         {
           "judul": "Kekhawatiran Akan Sirna? Al Hilal Menanti Kabar Gembira",
@@ -136,24 +136,24 @@ window.BERITA_JATIM = {
       ]
     },
     {
-      "kata": "asiana airlines",
+      "kata": "ajax vs getafe",
       "volume": "200+",
-      "tanggal": "2026-12-17T10:40:00.000Z",
+      "tanggal": "2026-12-17T19:20:00.000Z",
       "berita": [
         {
-          "judul": "Timeline: Asiana Airlines bows out after 38 years in the skies",
-          "url": "https://www.channelnewsasia.com/east-asia/asiana-airlines-final-flight-oz1073-south-korea-aviation-6722076",
-          "sumber": "CNA"
+          "judul": "Preview: Ajax vs Getafe - prediction, team news, lineups",
+          "url": "https://www.sportsmole.co.uk/football/getafe/europa-conference-league/preview/ajax-vs-getafe-prediction-team-news-lineups_611241.html",
+          "sumber": "Sports Mole"
         },
         {
-          "judul": "“Admit you worked for a failed airline”: Korean Air employees mock former Asiana staff",
-          "url": "https://www.koreaherald.com/article/10973127",
-          "sumber": "The Korea Herald"
+          "judul": "How to watch Ajax vs Getafe: TV channel, live stream, kick-off time and recent form",
+          "url": "https://www.goal.com/en-ca/news/how-to-watch-ajax-vs-getafe-tv-channel-live-stream-kick-off-time-and-recent-form/blt5214812dfb95df90",
+          "sumber": "Goal.com"
         },
         {
-          "judul": "New routes, new dining, new aircraft – a new Korean Air takes flight",
-          "url": "https://www.bbc.com/storyworks/bound-for-more/korean-air-new-routes-chefs-aircraft",
-          "sumber": "BBC"
+          "judul": "Ter Stegen and Leonardo back in training ahead of Getafe clash",
+          "url": "https://www.tufutbolero.com/en/news/ter-stegen-and-leonardo-back-in-training-ahead-of-getafe-3755cf",
+          "sumber": "Tu Futbolero"
         }
       ]
     },
@@ -163,19 +163,19 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-17T17:20:00.000Z",
       "berita": [
         {
-          "judul": "Video: Dwigol En-Nesyri, Al-Ittihad Manfaatkan Hadiah Trezeguet dan Mendekati Empat Besar",
-          "url": "https://www.goal.com/id/berita/video-dwigol-en-nesyri-al-ittihad-manfaatkan-hadiah-trezeguet-dan-mendekati-empat-besar/bltcb04cdec8d0d2404",
+          "judul": "Watch Al Hilal vs Abha live today: Who is broadcasting the match on TV and via live stream?",
+          "url": "https://www.goal.com/en-ca/news/live-stream-online-tv-where-to-watch-al-hilal-v-abha/blt090210a8c23ec225",
           "sumber": "Goal.com"
         },
         {
-          "judul": "\"Saya Belum Melihat Insidennya\": Pelatih Al Riyadh Menahan Diri soal Kartu Merah Trezeguet Kontra Al Ittihad",
-          "url": "https://twaslnews1.twaslnews.com/9806324/",
-          "sumber": "شبكة تواصل الإخبارية"
+          "judul": "Head coach Simone Inzaghi Speaks Ahead of Abha Match",
+          "url": "https://alhilal.com/en/news/head-coach-simone-inzaghi-speaks-ahead-of-abha-match",
+          "sumber": "الموقع الرسمي لنادي الهلال السعودي"
         },
         {
-          "judul": "Trezeguet Terima Kartu Merah Usai Tekel Aouar, Absen Lawan Al-Hilal",
-          "url": "https://gadget.qoo10.co.id/news/trezeguet-kartu-merah-absen-lawan-al-hilal/",
-          "sumber": "gadget.qoo10.co.id"
+          "judul": "Al Hilal vs Abha: Earlier Kick-Off as Hilal Chase Al Nassr’s 40 Points",
+          "url": "https://houseofsaud.com/al-hilal-vs-abha-kick-off-time-december-17-2026/",
+          "sumber": "https://houseofsaud.com/"
         }
       ]
     },
@@ -212,14 +212,14 @@ window.BERITA_JATIM = {
           "sumber": "ANTARA News"
         },
         {
-          "judul": "Dari Rumah Pintar hingga Hemat Energi, Kemnaker Gandeng XLSMART Kenalkan Teknologi IoT",
-          "url": "https://www.tribunnews.com/bisnis/7925081/dari-rumah-pintar-hingga-hemat-energi-kemnaker-gandeng-xlsmart-kenalkan-teknologi-iot",
-          "sumber": "Tribunnews.com"
+          "judul": "XLSMART Perluas Pelatihan IoT bagi Talenta Muda Bersama Kemnaker",
+          "url": "https://beritajejaring.co.id/xlsmart-perluas-pelatihan-iot",
+          "sumber": "BeritaJejaring.co.id"
         },
         {
-          "judul": "Press Release: Universal Participation of the Ministry of Elementary and Secondary Education and XLSMART Strengthens Digital Competence in Secondary Education",
-          "url": "https://www.kemendikdasmen.go.id/en/siaran-pers/16688-universal-participation-of-the-ministry-of-elementary-and-se",
-          "sumber": "Kemendikdasmen"
+          "judul": "XLSMART Gandeng Kemnaker Targetkan 15000 Talenta Tersertifikasi",
+          "url": "https://twaslnews1.twaslnews.com/9783482/",
+          "sumber": "شبكة تواصل الإخبارية"
         }
       ]
     }
@@ -2464,6 +2464,34 @@ window.BERITA_JATIM = {
       "ringkasan": "",
       "lain": [
         {
+          "sumber": "Dinas Komunikasi dan Informatika Provinsi Jawa Timur",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSnVVQWNDZHF0YmwxN0RYbTdlUnN0NnlPRkNiSjR6V2ZldDNUb2lUYmJLTEtwdHNCQUFvMjdicktSTjI1ZWVQMjBzMVk3T2ZyUmhOZFZYaWY2blVwLUx3RGNKS2RlQXRlMk1hSkE0Rk5mUlRuc0gxX1NlOHpaWmxCRmdwV28zQTk0dVJiaXBEek1PUlUyMzQ2RHZVMU1zQQ?oc=5"
+        },
+        {
+          "sumber": "Antara News jatim",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZkpYWF84Q0p6ZHZBMmpRNkZRZE1DQ1otbXZPUUlsNUJBNHJRZ3FkZE9kNWhKYl80SExQUkhBZ2NpcDVkM3BfbkxPclJubHRjYWxXT0JTNUxCSXhSVzBnLUR6Q2lHXzd3RTFYYVowNzM4OXdrUk1xLVN2aTQ3Y0QxaGFRTWRod1Q4bHhybFh3Skl2d084djhtQ3h5eXRyR0w00gGmAUFVX3lxTE5NLXJmMnZvc2RnR1dKUXJCa25oVkJiSWstdm1IT3dMaHJKMEhMTWMwLUFZN2pMNmdDcTZFUmxoVERYMDgzczBsRE15eUMyTXZITnZpbE9rSUR1aHFsWUhmZnNJYmlhOXlZRG1ELTlhMlJZM255a3VrcV9DUzdSZ0x5LTUtRS1peU9VWTVaSjAtci1JLXNaOEtZalRsSmxDYVZTX0VuMXc?oc=5"
+        },
+        {
+          "sumber": "Deliknews.com",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMTRnN2RCMUJ4MExPNWtUbkZXMW9vV1Z2Wm5kMnlxRkpTNVdnMHNXQUxSaklBTHRfN0dmYlkwV0FFOC1uakpXQ3pPRXM0bzZBXzNrSjd1UVVLSGlpbngtVURfRy1KU1NsRkFzUkNMZE9Mb1gwME5JUHk1d0VEWlp3WlBmUWV2NFlBS2s4S1dhSGNCeUdwV1REeTRMVGFyaE9wV0w0aUpKLS0?oc=5"
+        },
+        {
+          "sumber": "suara-publik.com",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMUlaVlBJejlXYW9SYlRxXzlVSG04dlpVeWxPLTl3MERtOEM2bTJtV1BLWTh6Qy1WT1IyN2pHaTZUQV9sd3pTbkk1U1hvT21qdlVxS0d1VGRicFZ3eUVnajFtZmY5R3hrN3NrcVdtWjkxZDA4OExobGlTZjJ6TWRUWVlIWWJQSDNTYWxudjFDSmpxLXBwV3E0aVlR0gGfAUFVX3lxTFBQUEVMS3FUdjBQbkxDUDhWR0xBcFJWT255Vzc4bndBX2ZiUW0yVFhwZXc1ZGgzQ0pLR3VLSDJaUE5rSjlZMGx3dW9lU1JsNEZZZFZ1NFVZWXBUQlVUUHlZdzZVMXY3ZzhqVEhUWGRqUGh4MHNlRktOUXNYV3E1eEFXRy10OFJqYjZNVDRhWS1fS3gzN0M3YnJTTlFwd2lIcw?oc=5"
+        }
+      ],
+      "dpc": [],
+      "judul": "Gubernur: Perda Halal dorong UMKM Jatim naik kelas",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOTFVEeEZER1RfNGRUN0Rha2Q0UmZUUXUydWtuMTNlUGM0T1FhVEstcWpUSFZoa2VNNDMxVDlscU9jT09Bb3dkUFhBYkM5dm9SYno3RGVseVkzLUZsTTlkaTNUdkxUZ0lxaGRwdWktdkthTTBMYUNMbm54X2VVQllBc1M1cmtwTW9lYXhoVHVhT3lZRHFkd3dHQ9IBmAFBVV95cUxOTFVEeEZER1RfNGRUN0Rha2Q0UmZUUXUydWtuMTNlUGM0T1FhVEstcWpUSFZoa2VNNDMxVDlscU9jT09Bb3dkUFhBYkM5dm9SYno3RGVseVkzLUZsTTlkaTNUdkxUZ0lxaGRwdWktdkthTTBMYUNMbm54X2VVQllBc1M1cmtwTW9lYXhoVHVhT3lZRHFkd3dHQw?oc=5",
+      "tanggal": "2026-12-16T13:22:22.000Z",
+      "sumber": "ANTARA News",
+      "hot": false
+    },
+    {
+      "topik": "Ekonomi",
+      "ringkasan": "",
+      "lain": [
+        {
           "sumber": "KilasJatim.com",
           "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxON2FDcEMyOFg2eWRNSUhRNzFYaXJuN25pb1ZNZ2lubnI2M1QyTEJFYmlwUEhsRDduemVoRlZPOUdWcWVMMXNGTjlMcmk0TWxRUE4tMmxVaVRCQ2U3ZFpON2pHb1kxT0R4QVVTMnktLVNWT0wydDBQVFNtZU9udVRqSE05bmtMOHhjRWswTG1mMGtVNXNWa25tZVQ1a2RjejN5VndTdG9LOUN2dFJpcWFvZXQ3Vy0zRV8wYXNXZzRDZXYxZDNJTlJoTTlpWi1LY3ZWcXV4dmJ1Zw?oc=5"
         },
@@ -2690,6 +2718,34 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVnFQYjR2Rkl2TnBhbGdXRDFzSWRrWV9wZXdfblhKWlhsc2pOaXdPUjdCaWVCMERkVHZvU3hXOUNrUVlSZzY5cElpcFlOcTlnVFR6WHRVRWlxbGFlbkFDbG1yaUNwQWhEZklVaFF0UjNubGhISkFzRFdtbmFJRVNoM29qdjQ1WW5IaFhCMVF5M0xHanlFc0VKQmpCXzE4T2xtVU9wWjBld1RqdlpwUHc?oc=5",
       "tanggal": "2026-12-15T04:38:35.000Z",
       "sumber": "Lingkar TV",
+      "hot": false
+    },
+    {
+      "topik": "Ekonomi",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "Harian Bhirawa",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNVI1TEtCMHdSclhMa1FlbEYwZUdQYWtoLWtUWURtWk9SZDRNMVRqNUk5dUVkVjZuSkJwV0I1dlplck93NlRvREppLXo1SXRaQTN0V0ZBWWl6MTlFdTlpRl90eDJSVXVTMVVlcDdydE42SE5NZmtzM0g1VXcwSVA1RDZ2R2JNTFpBamZnbUJ4dFdwZTJWVkUzeXhBTnBXQU4tMTFj?oc=5"
+        },
+        {
+          "sumber": "ANTARA News",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPalZUcEVnWVdGSWVvZGExNjgyVDNLd2YxcjZmNVFtSUFneEJtRTFLSHdobjNpVlhoNG16ZjE5dl8yOE96d0pwTHVwRDhkUUFDUDRlQklFdnl4bWtMSU5aOXE1NXQ4QUpjTk9lbkpOalZzUVVDSnQtWUFPdjNvMmlWUlJBbXBtbFZmbEVzTFRxa09wSi1TbjRwSWxySTIzbEVCS2F6Q00wcUE?oc=5"
+        },
+        {
+          "sumber": "Radar Surabaya Bisnis",
+          "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNRG5tbmpud0kwV2JhU1Y1SGdMM2lraUVMeXZIYU9kWUZHM1JmcnR5Z2tPNXhJMVBuQmZfd0VOdWh2djM1SDlCWnFOSDhSQ0Q5MEZwOEYzMWFCNTZsaTVfQ0hrTTF6S0d3SVl4ZVNKSXdWVENOMVZKczJTMWZtS1RYNkdqeDg2bFhqS19QWURleVlXQWlNY0lGNVZjYWEzMmJIRUFPMG9QNWdYYWxraFpESFhhdGdUZ2oyc0F1NXZhLTFMTXZJTUtwcTFrcXJKd29GY085dW0xb2wyRzN0TkVEZjNzalV2LS1KQmMyakd4WVgzM1c4c2huczdjZFrSAYICQVVfeXFMTzlMVzEyaV81bG81alhFdFladWEtZlJ3ZV95SVVkWGgybnZYMllhd0VHMFlRQXE1YnNPNWVZTTlxWkt2ckk2Vy1XTkNKVWhMSTdmX3VyM0MySzBQRnlRSTdEMHVtTnZ3WXBhRTh5U2tZTVJobnQzS1A4RVgxY2dVWk1mNGl1eGxtT3VSSHRKc0NFRzJGVUZWUjc2RlcxanBlV19vNk9KdFowekhBM1N3ckR5UDcwaEVTb0RpN1ptWE1FN1R5anhvYXFNLW11QjR3dkF4NEwtOGRsOGVJd0NQMmFhbXFMY2lIeXdkYm5vSndlNXluTy1oa3I3b2lxRVh0LXFn?oc=5"
+        },
+        {
+          "sumber": "Antara News jatim",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPNVNoTnNFVHNIaU4tZjJYSWE3d1Ftc0p6SUl3UHl0dS15a3VMOXdmeW1GZ2I4N0hNQkJYN091UGZlNFI2M3BpUWx2NlB6blQ1aTZSMjZyZE1hSzNfWUFhcGpTbmxYVTUyN0drZFFveEZJazlaa1NkY2FfUFRYNVFxRDNCSDZ2OGpPMkI4QlR6dXU2dnVxcUlKdkhLdXBNcDZaZ2U5b3dpdVhTRWPSAbABQVVfeXFMTUFUdFJSR1dDRjc0bTRtekNoZmZ3cDhhTjRVZzdjMFA1bGtBU1dWeWl6c0Q2UlhlYmlZWjRDcFhsd3V6ZU5yTlEtUVZ4UVFlcHNNSF9kTmN3T211dHJOeGdZYmV4UkJ3cngwc0dKcC02VEt0clh2M1ZXalliMUpPX3JEVE1hUERIN3J5TkUwbWFtd2xBMlhEV0pIeHVxVms3WWpwV1UyM01OOEVvZnBnNHU?oc=5"
+        }
+      ],
+      "dpc": [],
+      "judul": "Perluas Pasar Wastra Madura, Pemprov Jatim Kenalkan Batik Gentongan ke Banten",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPZE5kUDhZSXZyczZfc0d5RkZYbC1icHNBTk90eTRMRi1IMy1OSUtBWUYzamxRTWhmbjBjTTJUN0ozMmV3OV8xaVBDY1k0UzZKWFduSnNQNWN0MjVfc2NmdkY0UmIxajlyb0l4dUg2Vk9adEZQSjFWVUd3N2hoY2RaNTlVQnB0YnpyVUpDUEZQREFQUjE2N09yZ0l2NVlnRnBodi15TFI0Mjhzb1lzTE81TUpLQTR5SEFWS0hsd1poTjdYcDJDOVBkZFln?oc=5",
+      "tanggal": "2026-12-15T01:01:22.000Z",
+      "sumber": "Bisnis.com - Surabaya",
       "hot": false
     },
     {
@@ -3122,30 +3178,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQOVBFODc1N2RlZDNVSExwOE15ZlRTSkJGanN6Tm5JNU5ZZkdjSTVLQ3A4N293WFhwZUw2QXFsRHEwcjR5Z3B5d2gwMHItRm11SkNqUm5saHBYZy1MU2NOZU5JeWJQSlM4bWt6d2VoMGVad191cVVLY1lSbkZzZnlPNFUwVGNKOGoxUFBIb3MtaUEyU0FMZnpULUtLdzJfanZPN29BSHE5b2ZieFMyVXhlazBRMEhqbnFUemZubXRfOFpDQlcxM3B0MUV3aDdBQVJWWFpielltUQ?oc=5",
       "tanggal": "2026-12-17T00:58:31.000Z",
       "sumber": "Pemerintah Kota Surabaya",
-      "hot": false
-    },
-    {
-      "topik": "Ekonomi",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Dinas Komunikasi dan Informatika Provinsi Jawa Timur",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSnVVQWNDZHF0YmwxN0RYbTdlUnN0NnlPRkNiSjR6V2ZldDNUb2lUYmJLTEtwdHNCQUFvMjdicktSTjI1ZWVQMjBzMVk3T2ZyUmhOZFZYaWY2blVwLUx3RGNKS2RlQXRlMk1hSkE0Rk5mUlRuc0gxX1NlOHpaWmxCRmdwV28zQTk0dVJiaXBEek1PUlUyMzQ2RHZVMU1zQQ?oc=5"
-        },
-        {
-          "sumber": "Antara News jatim",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZkpYWF84Q0p6ZHZBMmpRNkZRZE1DQ1otbXZPUUlsNUJBNHJRZ3FkZE9kNWhKYl80SExQUkhBZ2NpcDVkM3BfbkxPclJubHRjYWxXT0JTNUxCSXhSVzBnLUR6Q2lHXzd3RTFYYVowNzM4OXdrUk1xLVN2aTQ3Y0QxaGFRTWRod1Q4bHhybFh3Skl2d084djhtQ3h5eXRyR0w00gGmAUFVX3lxTE5NLXJmMnZvc2RnR1dKUXJCa25oVkJiSWstdm1IT3dMaHJKMEhMTWMwLUFZN2pMNmdDcTZFUmxoVERYMDgzczBsRE15eUMyTXZITnZpbE9rSUR1aHFsWUhmZnNJYmlhOXlZRG1ELTlhMlJZM255a3VrcV9DUzdSZ0x5LTUtRS1peU9VWTVaSjAtci1JLXNaOEtZalRsSmxDYVZTX0VuMXc?oc=5"
-        },
-        {
-          "sumber": "Deliknews.com",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMTRnN2RCMUJ4MExPNWtUbkZXMW9vV1Z2Wm5kMnlxRkpTNVdnMHNXQUxSaklBTHRfN0dmYlkwV0FFOC1uakpXQ3pPRXM0bzZBXzNrSjd1UVVLSGlpbngtVURfRy1KU1NsRkFzUkNMZE9Mb1gwME5JUHk1d0VEWlp3WlBmUWV2NFlBS2s4S1dhSGNCeUdwV1REeTRMVGFyaE9wV0w0aUpKLS0?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "Gubernur: Perda Halal dorong UMKM Jatim naik kelas",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOTFVEeEZER1RfNGRUN0Rha2Q0UmZUUXUydWtuMTNlUGM0T1FhVEstcWpUSFZoa2VNNDMxVDlscU9jT09Bb3dkUFhBYkM5dm9SYno3RGVseVkzLUZsTTlkaTNUdkxUZ0lxaGRwdWktdkthTTBMYUNMbm54X2VVQllBc1M1cmtwTW9lYXhoVHVhT3lZRHFkd3dHQ9IBmAFBVV95cUxOTFVEeEZER1RfNGRUN0Rha2Q0UmZUUXUydWtuMTNlUGM0T1FhVEstcWpUSFZoa2VNNDMxVDlscU9jT09Bb3dkUFhBYkM5dm9SYno3RGVseVkzLUZsTTlkaTNUdkxUZ0lxaGRwdWktdkthTTBMYUNMbm54X2VVQllBc1M1cmtwTW9lYXhoVHVhT3lZRHFkd3dHQw?oc=5",
-      "tanggal": "2026-12-16T13:22:22.000Z",
-      "sumber": "ANTARA News",
       "hot": false
     },
     {
@@ -3691,30 +3723,6 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
-      "topik": "Ekonomi",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Harian Bhirawa",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNVI1TEtCMHdSclhMa1FlbEYwZUdQYWtoLWtUWURtWk9SZDRNMVRqNUk5dUVkVjZuSkJwV0I1dlplck93NlRvREppLXo1SXRaQTN0V0ZBWWl6MTlFdTlpRl90eDJSVXVTMVVlcDdydE42SE5NZmtzM0g1VXcwSVA1RDZ2R2JNTFpBamZnbUJ4dFdwZTJWVkUzeXhBTnBXQU4tMTFj?oc=5"
-        },
-        {
-          "sumber": "ANTARA News",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPalZUcEVnWVdGSWVvZGExNjgyVDNLd2YxcjZmNVFtSUFneEJtRTFLSHdobjNpVlhoNG16ZjE5dl8yOE96d0pwTHVwRDhkUUFDUDRlQklFdnl4bWtMSU5aOXE1NXQ4QUpjTk9lbkpOalZzUVVDSnQtWUFPdjNvMmlWUlJBbXBtbFZmbEVzTFRxa09wSi1TbjRwSWxySTIzbEVCS2F6Q00wcUE?oc=5"
-        },
-        {
-          "sumber": "Radar Surabaya Bisnis",
-          "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNRG5tbmpud0kwV2JhU1Y1SGdMM2lraUVMeXZIYU9kWUZHM1JmcnR5Z2tPNXhJMVBuQmZfd0VOdWh2djM1SDlCWnFOSDhSQ0Q5MEZwOEYzMWFCNTZsaTVfQ0hrTTF6S0d3SVl4ZVNKSXdWVENOMVZKczJTMWZtS1RYNkdqeDg2bFhqS19QWURleVlXQWlNY0lGNVZjYWEzMmJIRUFPMG9QNWdYYWxraFpESFhhdGdUZ2oyc0F1NXZhLTFMTXZJTUtwcTFrcXJKd29GY085dW0xb2wyRzN0TkVEZjNzalV2LS1KQmMyakd4WVgzM1c4c2huczdjZFrSAYICQVVfeXFMTzlMVzEyaV81bG81alhFdFladWEtZlJ3ZV95SVVkWGgybnZYMllhd0VHMFlRQXE1YnNPNWVZTTlxWkt2ckk2Vy1XTkNKVWhMSTdmX3VyM0MySzBQRnlRSTdEMHVtTnZ3WXBhRTh5U2tZTVJobnQzS1A4RVgxY2dVWk1mNGl1eGxtT3VSSHRKc0NFRzJGVUZWUjc2RlcxanBlV19vNk9KdFowekhBM1N3ckR5UDcwaEVTb0RpN1ptWE1FN1R5anhvYXFNLW11QjR3dkF4NEwtOGRsOGVJd0NQMmFhbXFMY2lIeXdkYm5vSndlNXluTy1oa3I3b2lxRVh0LXFn?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "Perluas Pasar Wastra Madura, Pemprov Jatim Kenalkan Batik Gentongan ke Banten",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPZE5kUDhZSXZyczZfc0d5RkZYbC1icHNBTk90eTRMRi1IMy1OSUtBWUYzamxRTWhmbjBjTTJUN0ozMmV3OV8xaVBDY1k0UzZKWFduSnNQNWN0MjVfc2NmdkY0UmIxajlyb0l4dUg2Vk9adEZQSjFWVUd3N2hoY2RaNTlVQnB0YnpyVUpDUEZQREFQUjE2N09yZ0l2NVlnRnBodi15TFI0Mjhzb1lzTE81TUpLQTR5SEFWS0hsd1poTjdYcDJDOVBkZFln?oc=5",
-      "tanggal": "2026-12-15T01:01:22.000Z",
-      "sumber": "Bisnis.com - Surabaya",
-      "hot": false
-    },
-    {
       "topik": "Olahraga",
       "ringkasan": "",
       "lain": [
@@ -4197,6 +4205,29 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNQlJNcnZPQ1ZqMDRfRWM2LXRPSkw3cVlqTnMzQTJYVVlEeHBmQzBjaExnTUZiU2g3bHE2YmhNb2oxSWsyX3dPbTlIWXUwNVliV3RFcmZEbUJBaDkyMjNoeXdZM2k1c3UzcUI3VGNpSEdXZl9VUjJIQmxVYl9hdmVlSGc5RlVsZWljaW1SZmVRdTdTNlc4OTF1QXQ0a3RRYXh6Q3RXOTNJWm1ZR01yLUVOUjNnTWR5MVoyaEdMa1E2aDViUTBUakN3MVpqT3hRakdfWEd4ZlFCVXA3bmZkTEE?oc=5",
       "tanggal": "2026-12-17T15:38:18.000Z",
       "sumber": "Gresikkab.go.id",
+      "hot": false
+    },
+    {
+      "topik": "Pemerintahan",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "Metara News",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZzJydUt1UGlBcEhVVk1zUlhKeTBnQThrUTlNd0FmNHY3S1lybng3YnFSZnJoNHRXa2Zoa0VXckRJcWJadlZjWFV0LURfbTVuTWlqaXdoZGpVS0JhNjRPb1lvQW1HRngtREYyOXh4WUZVYkVFcU9Na0dpaHNGVl81Vzhn?oc=5"
+        },
+        {
+          "sumber": "TagarJatim.id",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQTmtrYU1sU1NLT0xfcE1YemlVVnJmc1UyRlAwbmU3M0dhbnNxWUdoRkRYX1VEbzJ4bV9ZU010QmM5Z0pfR3FhOGVQUGRoMnhHMGJycjNkYzlIR0MzTG81aHhqYVpVVXRQVnRZSnRmZnlpb3FUeW90OXNmemlfdTVyRmdrSjFkNm9fZEpGUGRqUHZUdFV1RUpyeGw4aXgyVE9NRnFNUnNrcDhmT1NsTFZ0Q3RMem00TWd5TUp2ZEgzRVNhaUtHclVn?oc=5"
+        }
+      ],
+      "dpc": [
+        "kdr-k",
+        "kdr"
+      ],
+      "judul": "Pemkab Kediri anggarkan Rp75 miliar lanjutkan pembangunan stadion",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTXd1LVR4VjFyaWhBQ0FRdi1yWnphX0hiTFpYTzZnaHhwSWN4dGNtV0dXWkJ1Xzk0VTFMaHowYnI2dWtqNjZIUThKeHlpTHgySTV0bjZENnlzekVoQk9tdjZUTzNLNXBrQTExTmQ5dHNPYTZ1ai1NZG91ZlVRMFZLb2NuRHR1UUgzSlNPR0F1d01NTG01WVZpeXBfNE5tRUNBYzlTQXJ3bzNOTDZqSWfSAbMBQVVfeXFMTzJPdjFTWmJudW51R2E3UUlwWFpENkNMYWhqUEFOSFNkNkN3ZVp4SjV5bHplcmljSXMyOWt3a2xtVTAtRDF6Yno2NU5xMDJla3pyMlFSc29JU3BicjRsbnZnOUxWZ0ZmX25pSFhnTDFGUGZJa3R2TDlySXNMOWZGck4xQ3M0dHlfRVp1bEFZUl8yTWRqbnpfbzEzU0Q3YzU1Vm9jNHh2TFhNXy14WXlLQUdKYlU?oc=5",
+      "tanggal": "2026-12-17T15:20:00.000Z",
+      "sumber": "Antara News jatim",
       "hot": false
     },
     {
@@ -4869,29 +4900,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPMDdjR1BaeHdSeWRRdnkxRzFJOWpyd3p2dGFlZGFxdFZCOThXY0pkSTZGZWpMdTVJRlA3emw4cUhVV2tpQnJOcjNKRXBtd3Q3LWtrak55MFoxNGt4OHpnZnNQVk5jR1k0VXVLSmMtRHN5RTQ2dVYzOXZ3c0JwVXNkelFETW94SXhURDNKX3ZmbXRVVllhOVo1Wm0xNG5XV1EwSW9QYllBUHVRUmpSS2VaSXZtZHVWYTNReXJ0eUFVUkk2TkZHS0pOYnlINkowOWpvQzk2OW45cm1xd21DNTdGMHFmaUFqdHNEQzhQeGd1TnhqUQ?oc=5",
       "tanggal": "2026-12-15T09:00:10.000Z",
       "sumber": "Metara News",
-      "hot": false
-    },
-    {
-      "topik": "Hukum & kriminal",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Arah Kata",
-          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNR2F5YVQ5SUo5YXZQWVdlSzhKSVgwZF9QZXZzMkV5dEl3U1ZMdnJORm5Jc1hQYVl5V2JfT3pqOXI0NldubFJBWGVQV1FWTUJ0b0hFNldBSDRPMjlndUhFYWhNS3VrdlZObTh3dzZTU1NLNzZpbkk0X2FzTlI3aU5qQVAwV1ZNOUFlN3N5ZVhDYUlwUkE5cWx1Qmt6MWdCRWhwU2liVWRKQVMtN0lSWllCSjY4TGZFRFlxZEZuZXh6X1dTa1ZXczRCXzRRMm9vUzJTa3pN?oc=5"
-        },
-        {
-          "sumber": "Kompas.tv",
-          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOMmxmZEZDVEp0UmJSVmxGeWhVNTE1RlhyQklhMXk2b0RSR3kxR2NYWWNlZ2YwMnVvZGh6XzdMZENCVlpmTmdUUFJfOVZDRDV0OU4xZkpVeF9FU3RGdVd0MUkxaTJvNnZwSmRnaFBPMkl1SXZ1YS03akxpV1Nud1VFRjl1NUotbXRHSFlsanB5NDRJTkpYWGlnSzVEZTRQZE9YUmo3OWliZldlNVdVWW1wbnFDOHVpWWQwcjg0VlYxS0lSTm9iR0hoSWktZU11V2V2WDdWStIBzgFBVV95cUxPLTRreTdGNF9vUV9rUWZUMk1RRWV5QVEtbTRGRGdJRkNLVXc5MTFYZmtSMEU3S2xpYUp2c296M1ZWckViM0VJSzQ5eUFTdjhJUjBwM1JaVEpjQ01YSDc2Mlo2QlVjSDBNUWJ5eHhnUmI1OE1pS19wRUZLUmUtbWV5bmZRZjlxNk4xanFpYjNZYVpnWWtzbWhZUTRBVXZEUmZVLWRCM29Hb2ZlejdfOHhRaGJnQ0ZVV1NQcE9BZXhfZXhJMXNuWWFGTkNKYi1BQQ?oc=5"
-        }
-      ],
-      "dpc": [
-        "mlg-k",
-        "mlg"
-      ],
-      "judul": "Hotman Paris Ungkap Chat Para Pelaku Pembunuhan Silva Malang: Sudah Melebihi Mafia",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNRGZOdDNhUUdqR3RWTmExSTBuVmNaWEFtdHpERnBkX0JPWGppZ0p4Q2pjUmNVcVZjYWtQT0VfUnVUc2hhYTRxMlo3X04zRWNoWDVDVTh5ZUp4Qmo0Q2gxT0J2R3p2V1NXdXFpelhLOU1NRV96ZmhGejhGSC0wNXpXRy1fM0NveDFWSjFqMjRRRjBwbXFfWlJKYkNSNTg4MG0yMzhOTlNGTkMzNkRaTnVWQlQzZUtqYS0xRGk3eWVqU3pKOVJRdV9n?oc=5",
-      "tanggal": "2026-12-15T06:45:00.000Z",
-      "sumber": "Kompas.com",
       "hot": false
     }
   ]
