@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-17T18:02:01.440Z",
+  "diperbarui": "2026-12-17T19:15:30.416Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
@@ -613,7 +613,12 @@ window.BERITA = {
       "cakupan": "Jatim",
       "topik": "Politik",
       "ringkasan": "",
-      "lain": [],
+      "lain": [
+        {
+          "sumber": "duta.co",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBxRldTVng2WmN4RjVPeUV6b2ZHQmg5Q0NVS1ZoTDF4cVVMQmRMLWFfUFJVWVlIcmt5ZVNTM1FBOXNJMTh6MmE5NUtraDkxMGNHeDM3aEpDcDd1V2JqRHcwZnZZME9mUFBYQ0xhQWdR?oc=5"
+        }
+      ],
       "dpc": [
         "psr-k",
         "psr"
