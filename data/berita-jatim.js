@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita-jatim.mjs.
 window.BERITA_JATIM = {
-  "diperbarui": "2026-12-18T22:33:35.375Z",
+  "diperbarui": "2026-12-18T23:22:57.283Z",
   "metode": "Google News RSS + Google Trends (Jawa Timur) otomatis",
   "tren": [
     {
@@ -36,8 +36,8 @@ window.BERITA_JATIM = {
           "sumber": "detikSport"
         },
         {
-          "judul": "Bayern Munich kabarnya harus bermain tanpa Aleksandar Pavlovic melawan Werder Bremen | Goal.com Indonesia",
-          "url": "https://www.goal.com/id/berita/kabar-buruk-lagi-bayern-munich-kabarnya-terancam-kehilangan-pemain-penting-lainnya/blt4659a21df2c83c25",
+          "judul": "\"Sayangnya Tidak Berhasil\": Tom Bischof Gagal Capai Target Rekan Setim di Bayern Munich",
+          "url": "https://www.goal.com/id/berita/sayangnya-tidak-berhasil-tom-bischof-gagal-capai-target-rekan-setim-di-bayern-munich/bltbbe344581085991e",
           "sumber": "Goal.com"
         },
         {
@@ -75,19 +75,19 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-18T19:20:00.000Z",
       "berita": [
         {
-          "judul": "The official line-ups for Lecce vs. Inter",
-          "url": "https://www.inter.it/en/news/official-lineups-lecce-inter-serie-a-2026-27",
+          "judul": "Inter run riot in Lecce with 5-1 win",
+          "url": "https://www.inter.it/en/news/lecce-inter-serie-a-2026-27",
           "sumber": "Inter.it"
         },
         {
-          "judul": "Gaspar: \"Momento difficile. Dispiace per i tifosi. Conta la testa\"",
-          "url": "https://trnews.it/2026/12/18/gaspar-momento-difficile-dispiace-per-i-tifosi-conta-la-testa",
-          "sumber": "Telerama News"
+          "judul": "Chivu: \"La Lazio è la favorita, giocano una volta a settimana e hanno energia. Noi dobbiamo trovare equilibrio\"",
+          "url": "https://www.eurosport.it/calcio/serie-a/2026-2027/chivu-la-lazio-e-la-favorita-giocano-una-volta-a-settimana-e-hanno-energia.-noi-dobbiamo-trovare-equilibrio_sto23366071/story.shtml",
+          "sumber": "Eurosport.it"
         },
         {
-          "judul": "Pio Esposito apre le danze, Bonny le chiude: l'Inter schiaffeggia il Lecce con una manita",
-          "url": "https://www.tuttosport.com/foto/calcio/serie-a/2026/12/18-153393647/pio_esposito_apre_le_danze_bonny_le_chiude_l_inter_schiaffeggia_il_lecce_con_una_manita",
-          "sumber": "Tuttosport"
+          "judul": "Lecce-Inter, Pio Esposito e l'assist col doppio tacco",
+          "url": "https://sport.sky.it/calcio/serie-a/video/2026/12/19/lecce-inter-pio-esposito-assist-tacco-1148411",
+          "sumber": "Sky Sport"
         }
       ]
     },
@@ -97,19 +97,19 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-18T20:10:00.000Z",
       "berita": [
         {
-          "judul": "FC Bayern: Trotz Sieg gegen Werder Bremen: 3 Mal Note 5 für die Kompany-Stars",
-          "url": "https://www.bild.de/sport/fussball/fc-bayern-trotz-sieg-gegen-werder-bremen-3-mal-note-5-fuer-die-kompany-stars-6b25861627544939c2f0ecdf",
+          "judul": "Alle Infos und Aufstellungen zum 14. Spieltag: Jetzt fällt dieser Bundesliga-Star aus!",
+          "url": "https://www.bild.de/sport/fussball/alle-infos-und-aufstellungen-zum-14-spieltag-jetzt-faellt-dieser-bundesliga-star-aus-6b24f4a26c464769a4e83831",
           "sumber": "BILD"
+        },
+        {
+          "judul": "Werder Bremen verliert unglücklich mit 0:2 beim FC Bayern München",
+          "url": "https://www.ndr.de/sport/fussball/Bundesliga-Werder-Bremen,werder-782.html",
+          "sumber": "NDR.de"
         },
         {
           "judul": "Nach Auswärtsniederlage: Bremens Lynen - \"Die Qualität war nicht da\"",
           "url": "https://www.sportschau.de/fussball/bundesliga/spieltag/bremens-lynen-die-qualitaet-war-nicht-da,interview-bayern-bremen-106.html",
           "sumber": "sportschau.de"
-        },
-        {
-          "judul": "Spielbericht FC Bayern - Werder Bremen | Bundesliga",
-          "url": "https://fcbayern.com/de/news/spielberichte/2026/12/spielbericht-bundesliga-fc-bayern-werder-bremen",
-          "sumber": "FC Bayern"
         }
       ]
     },
@@ -119,41 +119,63 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-18T17:20:00.000Z",
       "berita": [
         {
-          "judul": "Nathan Ake: Daha istikrarlı olmamız gerekiyor - Fenerbahçe Haberleri - HT Spor",
-          "url": "https://www.haberturk.com/spor/nathan-ake-daha-istikrarli-olmamiz-gerekiyor-3936144",
-          "sumber": "Habertürk"
+          "judul": "Fenerbahçe bir iyi bir kötü: Kasımpaşa ile berabere kaldı",
+          "url": "https://notbir.com.tr/spor/fenerbahce-bir-iyi-bir-kotu-kasimpasa-ile-berabere-kaldi",
+          "sumber": "Notbir"
         },
         {
-          "judul": "İlginç takım - Gökhan Aktürk",
-          "url": "https://www.karar.com/yazarlar/gokhan-akturk/ilginc-takim-1610264",
-          "sumber": "KARAR"
+          "judul": "Fenerbahçe Süper Lig’de Tat Vermiyor! Fenerbahçe 2026’yı Kayıpla Bitirdi! (Kasımpaşa 0-0 Fenerbahçe) - A Spor",
+          "url": "https://www.aspor.com.tr/video/program/aspor/fenerbahce-super-ligde-tat-vermiyor-fenerbahce-2026yi-kayipla-bitirdi-kasimpasa-0-0-fenerbahce",
+          "sumber": "A Spor"
         },
         {
-          "judul": "O sene bu sene (de) değil!",
-          "url": "https://gazeteoksijen.com/spor/o-sene-bu-sene-de-degil-300070",
-          "sumber": "Gazete Oksijen"
+          "judul": "Fenerbahçe'de Nathan Ake: '3-4 maç arka arkaya kazanmalıyız' - Fenerbahçe - Spor Haberleri",
+          "url": "https://www.milliyet.com.tr/skorer/fenerbahcede-nathan-ake-3-4-mac-arka-arkaya-kazanmaliyiz-7724710",
+          "sumber": "Milliyet"
         }
       ]
     },
     {
       "kata": "cpns",
-      "volume": "500+",
+      "volume": "200+",
       "tanggal": "2026-12-18T14:20:00.000Z",
       "berita": [
         {
-          "judul": "Pelamar CPNS 2026 Tembus 1,9 Juta Orang, Ini 10 Instansi Paling Diminati",
-          "url": "https://www.detik.com/sumut/berita/d-8803086/pelamar-cpns-2026-tembus-1-9-juta-orang-ini-10-instansi-paling-diminati",
-          "sumber": "detikcom"
+          "judul": "Anggota DPR minta Panselnas CPNS objektif nilai jejak digital pelamar",
+          "url": "https://www.antaranews.com/berita/5928263/anggota-dpr-minta-panselnas-cpns-objektif-nilai-jejak-digital-pelamar",
+          "sumber": "ANTARA News"
         },
         {
-          "judul": "Jelang Penutupan Pendaftaran Seleksi CPNS 2026, Ini 10 Instansi yang Sepi Peminat",
-          "url": "https://nasional.kontan.co.id/news/jelang-penutupan-pendaftaran-seleksi-cpns-2026-ini-10-instansi-yang-sepi-peminat",
-          "sumber": "kontan.co.id"
+          "judul": "Ramai Calon Pelamar CPNS Hapus Jejak Digital, Panselnas Diminta Lebih Selektif dan Objektif",
+          "url": "https://akurat.co/nasional/916136/ramai-calon-pelamar-cpns-hapus-jejak-digital-panselnas-diminta-lebih-selektif-dan-objektif",
+          "sumber": "Akurat.co"
         },
         {
-          "judul": "Batas Akhir Pendaftaran CPNS 2026 dan Update Jumlah Pelamar",
-          "url": "https://tirto.id/batas-akhir-pendaftaran-cpns-2026-update-jumlah-pelamar-ieUJ",
-          "sumber": "Tirto.id"
+          "judul": "Panselnas Diminta Objektif Menilai Jejak Digital Pelamar CPNS 2026",
+          "url": "https://www.jpnn.com/news/panselnas-diminta-objektif-menilai-jejak-digital-pelamar-cpns-2026",
+          "sumber": "JPNN.com"
+        }
+      ]
+    },
+    {
+      "kata": "pospay bsu 2026",
+      "volume": "100+",
+      "tanggal": "2026-12-18T21:50:00.000Z",
+      "berita": [
+        {
+          "judul": "Pos Indonesia salurkan BSU 18 ribu penerima di Sultra",
+          "url": "https://sultra.antaranews.com/berita/550445/pos-indonesia-salurkan-bsu-18-ribu-penerima-di-sultra",
+          "sumber": "ANTARA News Sultra"
+        },
+        {
+          "judul": "Dukung Program Pemerintah, BRI Salurkan BSU Rp 1,96 T buat 3,25 Juta Pekerja",
+          "url": "https://finance.detik.com/berita-ekonomi-bisnis/d-8803897/dukung-program-pemerintah-bri-salurkan-bsu-rp-1-96-t-buat-3-25-juta-pekerja",
+          "sumber": "detikFinance"
+        },
+        {
+          "judul": "Ini Gaji Maksimal Penerima Bantuan Subsidi Upah 2026",
+          "url": "https://www.cnbcindonesia.com/market/20261216064423-17-794565/ini-gaji-maksimal-penerima-bantuan-subsidi-upah-2026",
+          "sumber": "CNBC Indonesia"
         }
       ]
     },
@@ -182,28 +204,6 @@ window.BERITA_JATIM = {
           "judul": "Man arrested, accused of assaulting ICE agent in South LA",
           "url": "https://www.foxla.com/news/south-la-ice-agent-assaulted",
           "sumber": "FOX 11 Los Angeles"
-        }
-      ]
-    },
-    {
-      "kata": "liga 2",
-      "volume": "100+",
-      "tanggal": "2026-12-18T14:20:00.000Z",
-      "berita": [
-        {
-          "judul": "Pelatih PSMS Medan Bawa 23 Pemain ke Markas Persiraja, Incar Hasil Terbaik",
-          "url": "https://www.detik.com/sumut/sepakbola/d-8803791/pelatih-psms-medan-bawa-23-pemain-ke-markas-persiraja-incar-hasil-terbaik",
-          "sumber": "detikcom"
-        },
-        {
-          "judul": "Duel Klasik Sumatera! PSMS Medan Waspadai Kebangkitan Persiraja di Lampineung",
-          "url": "https://medan.inews.id/read/738203/duel-klasik-sumatera-psms-medan-waspadai-kebangkitan-persiraja-di-lampineung",
-          "sumber": "iNews.ID"
-        },
-        {
-          "judul": "Jadwal Pekan Ke-14 Grup B Championship 2026/2027, Persela dan Deltras Main Kapan?",
-          "url": "https://beritajatim.com/jadwal-pekan-ke-14-grup-b-championship-2026-2027-persela-dan-deltras-main-kapan",
-          "sumber": "beritajatim.com"
         }
       ]
     }
@@ -3973,7 +3973,7 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNRURGT2oyT1lRTE95UnQ5TzZPdWFMSThIUnZKU3J4NW9USVRqRThJbWo3QkFLOE5WTWRtR2lhdUhoWTdqQkVYTGUwSXVFY2tUZFhaeGs5UHI3VmcyOE9WaUJvUGtFM0lJMW8zd0lXRHVZcGFtVzlPUUFGTnp1QW8zdk5BTVNsLVhtZHdMSUJDRldwaHBRYzQ0LU52N3FCMjcyVjh0RWhKN09Ibmp0OTh2WlFvM1FVT2hIVTdKbVNmZEQ3TWtkbzJlNDJJanZsRHp5Y1Jnd1NDS2duLWxGQUdld9IB5gFBVV95cUxQWUMxTm5kR3lCd3hic1h5VjFKSzBHZ3RZWVIzSVNFdmM2d1o1SUdVdXM1NWY3ZWJvMl9IdFF6VVFNNE5adTZ0TVBMS3piWWtianFwdjNZQlJadE4zUERQVmNzSUlKbVd6WF96bjRHbG1FZnJUVURsT1plZW01RDhZSi0yQWhnSHR1SjBxaEJVeDZmRC1IMDZlRFQyWjcwU0FCazR4UVVnWEJzV3FoMkNwSkRySUVJQm5nQ1FVcnQyWEN5RFg0UkttNWdXSE00YVZtQnF0WFJZeGdzYXJQdFd1cXhLbUFwUQ?oc=5",
       "tanggal": "2026-12-15T13:49:54.000Z",
       "sumber": "Indonesiaraya.co.id",
-      "hot": true
+      "hot": false
     },
     {
       "topik": "Hukum & kriminal",

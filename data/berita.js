@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-18T22:33:22.626Z",
+  "diperbarui": "2026-12-18T23:22:45.294Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
@@ -214,7 +214,12 @@ window.BERITA = {
       "cakupan": "Luar Jatim",
       "topik": "Politik",
       "ringkasan": "",
-      "lain": [],
+      "lain": [
+        {
+          "sumber": "Head Topics",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxObWpEaUtPOElwTDFtamVOck5yOGlFNWJwUG9QQTltMVJRQldzOHh3QklqQWpMNG9Iai1oX2xYWXZZOVJGWU5KRVF3SHp2OGJpVHFiUGRnLThoU0JUcm5UR1otMmdGcmlwYTVpWDZoMmNzSTZ1VVRDRllzT0EwU0dtaGlwLW1KdlQxZDNfN0QtdV9YWmEyNlQ4dnN3?oc=5"
+        }
+      ],
       "dpc": [],
       "judul": "Ramai Hapus Jejak Digital Jelang CPNS 2026, Khozin PKB Minta Panselnas Selektif dan Objektif",
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNMExRQ3AtWnh5eFBQNV9wR3lEZFk0Q1BqTVR0MmJHMGtPR0p5VUdJLVU4VkVJYlVWcmdLREVIMTRybnFwZVNNM1B6TnJmZjN6N2ZGVmVkbmdGSXpNbnhIUGV1Y0hSeHhyTEp0c013YXpzbzVWbThPcldoSWZ3R0pNNlNhd2xLZ2RQVDI1WUlHLW1yc09XSmhXb1FnZlRySnlTVXZwT1E3X3Z5aU9aN3FMMDdpWHFpdkFmWnBTTk5PTGV3ZENPYmFDOHlR?oc=5",
