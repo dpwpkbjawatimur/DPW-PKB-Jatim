@@ -1,8 +1,30 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-18T09:39:11.681Z",
+  "diperbarui": "2026-12-18T10:36:37.234Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Legislasi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Gandeng Relawan, Fraksi PKB Majalengka Bersihkan dan Tata Drainase",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdTBjNmZweWRFVDBvVzdHeXBqMnRzbGVveHBQY2VOUXlIMHo3S2JTQjJkaV9nemJGbkp0b1RyS2FvcDRJVXA4eUx2N0hrYW9zcVpiN3E1LWJMTHh6QkczU0pkdFlIc1FXRGIxb0oxS2FkMG1NdEstRE13cHRmaWp6V0FxVVVUMGpzOWdGOGNNY0Z2aUNSYjdjaXF5WkhvdGZK?oc=5",
+      "tanggal": "2026-12-18T09:44:33.000Z",
+      "sumber": "TINTAHIJAU.com"
+    },
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Kemanusiaan",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "PKB Kukar Bersihkan Drainase di Tenggarong, Ajak Warga Cegah Banjir saat Musim Hujan",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNQm1jRHBVNGYtX3BOd1BKSHpuWFhMbnI3WHljdG5XeDl3ak9OOGwyaGZsWDBhYTE0azdFR0ZmVGlaMUVnVjVzeUtCTlBiSDZPcl90SGdTeFdSRDlBYmZVV1RuaWR6S3NNWDNyX1FBTFV3QUktcTVNaGR3a2U2OXlERzBFNlgyTWxPVmdxMDhtRmxLR1U4cXdmYVU0eURXdHAwdnV5UDRWUFFTM3k5VTBvZ0FLOFZ6NDZMLWM0Z2JOWDRkazIwRFFkaTdxZWtLdw?oc=5",
+      "tanggal": "2026-12-18T09:39:29.000Z",
+      "sumber": "Tribunkaltim.co"
+    },
     {
       "cakupan": "Luar Jatim",
       "topik": "Organisasi",
@@ -3119,17 +3141,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNUHIwa3BtaG9pNlY5UkZBUWRyZlZSVVR2SEVQckhIMGFsM1ZtZkhZeTU3VEItUzA2RTlMUWJoUkdmY2g2cnhfWjktWUwxaGV1b0ZESWZDYzl1MEk1T1BGWnZpMXV1Tm1kblpFQkRMdk5zU3JjNktCczltVVhOTFItRkU4SzJ5TmhjLWRLZVZfckwwWmp0ek84Zi1pNnB3c1RjWXBvcXN1Q0d2Z28xOWI3WGRyUFhCa3k0Z0wweXZzb2JpVTVCcHlN?oc=5",
       "tanggal": "2026-12-11T10:41:38.000Z",
       "sumber": "Jawa Pos"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Pemilu",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Sambut Pemilu 2029, PKB Subang Kaderisasi 4.043 Peserta dari 253 Desa dan Kelurahan",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQQVRvZE1qYnVXWjVQQi1pcEd3U0JJRTFJQmQ5N1dIcW9wcFMtM2VhWVVDR0Q5U1huU2lWNDkxcjM5YnR5UzdBVTdfT3BXUm5zUG5WRW5kLW93RnU0cThFcHlJOG43UHE5MUl2dzJvTS0tTmRRa1RkdENwUlV3R1h0UG1SUG9TSDlHRHJiYm9TRXV1Y29WQktYQU9ra1VEcTNQdXA0WV9fVGpPSWZXeEJaUVZRWWhURnJtYkw3MFJuRQ?oc=5",
-      "tanggal": "2026-12-11T09:55:49.000Z",
-      "sumber": "TINTAHIJAU.com"
     }
   ]
 };

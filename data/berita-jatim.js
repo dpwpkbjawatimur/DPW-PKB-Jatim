@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita-jatim.mjs.
 window.BERITA_JATIM = {
-  "diperbarui": "2026-12-18T09:39:22.351Z",
+  "diperbarui": "2026-12-18T10:36:47.862Z",
   "metode": "Google News RSS + Google Trends (Jawa Timur) otomatis",
   "tren": [
     {
@@ -19,31 +19,53 @@ window.BERITA_JATIM = {
           "sumber": "Tribunjateng.com"
         },
         {
-          "judul": "Persik Kediri Turunkan Jose Enrique dan Sergio Castel sebagai Starter",
-          "url": "https://beritajejaring.co.id/persik-jose-enrique-sergio-castel-starter",
-          "sumber": "BeritaJejaring.co.id"
+          "judul": "Prediksi Persik vs Java United BRI Super League 2026/27 & Skor",
+          "url": "https://www.merahputih.com/post/read/prediksi-persik-vs-java-united-bri-super-league-2026-2027",
+          "sumber": "MerahPutih"
         }
       ]
     },
     {
       "kata": "pss vs persijap",
-      "volume": "500+",
+      "volume": "2000+",
       "tanggal": "2026-12-18T08:00:00.000Z",
       "berita": [
         {
-          "judul": "Jadwal Super League Hari Ini 18 Desember 2026: Empat Laga Digelar",
-          "url": "https://www.medcom.id/olahraga/liga-indonesia/1bVzBQ1b-jadwal-super-league-hari-ini-18-desember-2026-empat-laga-digelar",
-          "sumber": "Medcom.id"
-        },
-        {
-          "judul": "PSS Sleman Ungguli Persijap 1-0 di Babak Pertama",
-          "url": "https://www.detik.com/jogja/sepakbola/d-8804020/pss-sleman-ungguli-persijap-1-0-di-babak-pertama",
-          "sumber": "detikcom"
+          "judul": "Prediksi Skor PSS Sleman vs Persijap di Super League: Laskar Kalinyamat Terancam Tamat",
+          "url": "https://pontianakpost.jawapos.com/sepak-bola/2612180008/prediksi-skor-pss-sleman-vs-persijap-di-super-league-laskar-kalinyamat-terancam-tamat",
+          "sumber": "Pontianak Post"
         },
         {
           "judul": "Jadwal BRI Super League Hari ini: Sajikan Duel Persita vs Persebaya",
           "url": "https://www.kompas.tv/olahraga/708423/jadwal-bri-super-league-hari-ini-sajikan-duel-persita-vs-persebaya",
           "sumber": "Kompas.tv"
+        },
+        {
+          "judul": "Susunan pemain PSS vs Persijap Jepara",
+          "url": "https://jabar.antaranews.com/berita/725780/susunan-pemain-pss-vs-persijap-jepara",
+          "sumber": "ANTARA News Jawa Barat"
+        }
+      ]
+    },
+    {
+      "kata": "enji baskoro",
+      "volume": "500+",
+      "tanggal": "2026-12-18T09:00:00.000Z",
+      "berita": [
+        {
+          "judul": "Polisi Ungkap Kronologi Bos Showroom Tewas Luka Tembak di Rumah Enji",
+          "url": "https://news.detik.com/berita/d-8804000/polisi-ungkap-kronologi-bos-showroom-tewas-luka-tembak-di-rumah-enji",
+          "sumber": "detikNews"
+        },
+        {
+          "judul": "Polisi Ungkap Kronologi Kematian Bos Showroom di Rumah Enji Baskoro",
+          "url": "https://www.cnnindonesia.com/nasional/20261218155113-12-1440544/polisi-ungkap-kronologi-kematian-bos-showroom-di-rumah-enji-baskoro",
+          "sumber": "CNN Indonesia"
+        },
+        {
+          "judul": "Kronologi Bos Showroom Tewas di Rumah Enji Anak Eks Kapolri Bambang Hendarso",
+          "url": "https://megapolitan.kompas.com/read/2026/12/18/17131291/kronologi-bos-showroom-tewas-di-rumah-enji-anak-eks-kapolri-bambang",
+          "sumber": "Kompas.com"
         }
       ]
     },
@@ -51,23 +73,7 @@ window.BERITA_JATIM = {
       "kata": "kementerian sosial republik indonesia",
       "volume": "500+",
       "tanggal": "2026-12-18T05:00:00.000Z",
-      "berita": [
-        {
-          "judul": "2.454 Warga Terima Bansos, Bupati Agara Salim Fakhry: Jangan Potong Hak Masyarakat Sedikit Pun",
-          "url": "https://golkarpedia.com/2-454-warga-terima-bansos-bupati-agara-salim-fakhry-jangan-potong-hak-masyarakat-sedikit-pun/",
-          "sumber": "Golkarpedia"
-        },
-        {
-          "judul": "Ribuan Warga Agara Terima Bantuan, Bupati Ancam Jika Ada yang Berani Potong",
-          "url": "https://www.waspada.id/berita/ribuan-warga-agara-terima-bantuan-bupati-ancam-jika-ada-yang-berani-potong",
-          "sumber": "Waspada.id"
-        },
-        {
-          "judul": "PEMKAB ACEH SINGKIL TERIMA ASPIRASI WARGA SOAL JADUP, TEGASKAN DANA BANTUAN RP26,22 MILIAR BERSUMBER DARI KEMENSOS RI",
-          "url": "https://acehsingkilkab.go.id/berita/kategori/sosial-kemasyarakatan/pemkab-aceh-singkil-terima-aspirasi-warga-soal-jadup-tegaskan-dana-bantuan-rp26-22-miliar-bersumber-dari-kemensos-ri",
-          "sumber": "acehsingkilkab.go.id"
-        }
-      ]
+      "berita": []
     },
     {
       "kata": "dividen",
@@ -92,24 +98,24 @@ window.BERITA_JATIM = {
       ]
     },
     {
-      "kata": "enji baskoro",
+      "kata": "pertandingan liga 1",
       "volume": "200+",
-      "tanggal": "2026-12-18T09:00:00.000Z",
+      "tanggal": "2026-12-18T09:40:00.000Z",
       "berita": [
         {
-          "judul": "Polisi Ungkap Kronologi Bos Showroom Tewas Luka Tembak di Rumah Enji",
-          "url": "https://news.detik.com/berita/d-8804000/polisi-ungkap-kronologi-bos-showroom-tewas-luka-tembak-di-rumah-enji",
-          "sumber": "detikNews"
+          "judul": "Malang Police Deploy 1,554 Officers for Arema vs Persib Match",
+          "url": "https://inp.polri.go.id/artikel/malang-police-deploy-1554-officers-for-arema-vs-persib-match",
+          "sumber": "Website Resmi Polri"
         },
         {
-          "judul": "Bos Showroom Mobil Tewas dengan Luka Tembak di Rumah Anak Eks Kapolri di Depok",
-          "url": "https://megapolitan.kompas.com/read/2026/12/18/13441361/bos-showroom-mobil-tewas-dengan-luka-tembak-di-rumah-anak-eks-kapolri-di",
+          "judul": "Jelang Arema vs Persib, Polres Malang Matangkan Pengamanan di Kanjuruhan",
+          "url": "https://tribratanews.resmalang.jatim.polri.go.id/jelang-arema-vs-persib-polres-malang-matangkan-pengamanan-di-kanjuruhan-1031",
+          "sumber": "Tribratanews Polres Malang"
+        },
+        {
+          "judul": "Arema Vs Persib di Kanjuruhan: 4.000 Bobotoh Dapat Kuota, Pintu 13 Tetap Kosong",
+          "url": "https://bola.kompas.com/read/2026/12/18/09075468/arema-vs-persib-di-kanjuruhan-4000-bobotoh-dapat-kuota-pintu-13-tetap-kosong",
           "sumber": "Kompas.com"
-        },
-        {
-          "judul": "TKP Bos Showroom Mobil Tewas Luka Tembak di Depok: Rumah Enji",
-          "url": "https://news.detik.com/berita/d-8803846/tkp-bos-showroom-mobil-tewas-luka-tembak-di-depok-rumah-enji",
-          "sumber": "detikNews"
         }
       ]
     },
@@ -141,41 +147,41 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-18T03:10:00.000Z",
       "berita": [
         {
-          "judul": "Alfamart Promo 17-31 Des 2026 Diskon Hingga 40 Persen Untuk Kebutuhan Dapur",
-          "url": "https://kupang.tribunnews.com/bisnis/990657/alfamart-promo-17-31-des-2026-diskon-hingga-40-persen-untuk-kebutuhan-dapur",
+          "judul": "Promo Minyak Goreng Hemat Alfamart hingga 24 Desember 2026, Tropical Rp32.900",
+          "url": "https://kupang.tribunnews.com/bisnis/990782/promo-minyak-goreng-hemat-alfamart-hingga-24-desember-2026-tropical-rp32900",
           "sumber": "Pos-kupang.com"
+        },
+        {
+          "judul": "Alfamart Tawarkan Diskon PSM untuk Berbagai Kebutuhan",
+          "url": "https://www.suaralandak.co.id/promo-psm-alfamart-diskon-produk",
+          "sumber": "www.suaralandak.co.id"
         },
         {
           "judul": "Alfamart Tawarkan Promo PSM Susu SGM Mulai Rp80.900",
           "url": "https://www.mediakompeten.co.id/promo-psm-alfamart-susu-sgm",
           "sumber": "MediaKompeten"
-        },
-        {
-          "judul": "Alfamart Tawarkan Promo JSM 18-20 Desember 2026",
-          "url": "https://www.suaralandak.co.id/promo-jsm-18-desember-2026",
-          "sumber": "www.suaralandak.co.id"
         }
       ]
     },
     {
-      "kata": "aparatur sipil negara",
-      "volume": "200+",
-      "tanggal": "2026-12-18T02:20:00.000Z",
+      "kata": "bbca",
+      "volume": "100+",
+      "tanggal": "2026-12-18T10:00:00.000Z",
       "berita": [
         {
-          "judul": "Kejar Target Kerja, ASN Pemko Banjarbaru Diminta Tak Ambil Cuti Natal dan Tahun Baru",
-          "url": "https://radarbanjarmasin.jawapos.com/radar-kota/2612160049/kejar-target-kerja-asn-pemko-banjarbaru-diminta-tak-ambil-cuti-natal-dan-tahun-baru",
-          "sumber": "Radar Banjarmasin"
+          "judul": "Breaking! Jelang Akhir Pekan, IHSG Dibuka Melesat 1%, Ini Penyebabnya",
+          "url": "https://www.cnbcindonesia.com/market/20261218085830-17-795270/breaking-jelang-akhir-pekan-ihsg-dibuka-melesat-1-ini-penyebabnya",
+          "sumber": "CNBC Indonesia"
         },
         {
-          "judul": "Pemkot Serang Larang Warga Nyalakan Petasan saat Malam Tahun Baru 2026, Ikuti Instruksi Gubernur Banten",
-          "url": "https://ppid.serangkota.go.id/detailpost/pemkot-serang-larang-warga-nyalakan-petasan-saat-malam-tahun-baru-2026-ikuti-instruksi-gubernur-banten",
-          "sumber": "PPID Kota Serang"
+          "judul": "IHSG menguat di tengah bank sentral global yang naikkan suku bunga",
+          "url": "https://ambon.antaranews.com/berita/359684/ihsg-menguat-di-tengah-bank-sentral-global-yang-naikkan-suku-bunga",
+          "sumber": "ANTARA News"
         },
         {
-          "judul": "Zakiyah Larang Pejabat Pemkab Serang Keluar Daerah saat Libur Nataru, Pelanggar Terancam Sanksi",
-          "url": "https://www.bantenekspres.co.id/2026/12/13/zakiyah-larang-pejabat-pemkab-serang-keluar-daerah-saat-libur-nataru-pelanggar-terancam-sanksi/",
-          "sumber": "Banten Ekspres"
+          "judul": "IHSG Ditutup Naik 130 Poin ke Level 5.191 Hari Ini",
+          "url": "https://www.metrotvnews.com/read/kELCy1Mz-ihsg-ditutup-naik-130-poin-ke-level-5-191-hari-ini",
+          "sumber": "MetroTVNews.com"
         }
       ]
     },
@@ -198,28 +204,6 @@ window.BERITA_JATIM = {
           "judul": "Mother's Day vs Hari Ibu, Sama-sama untuk Ibu, Beda Kisah di Baliknya",
           "url": "https://cimahi.pikiran-rakyat.com/ragam/pr-5110619995/mothers-day-vs-hari-ibu-sama-sama-untuk-ibu-beda-kisah-di-baliknya",
           "sumber": "Kilas Cimahi"
-        }
-      ]
-    },
-    {
-      "kata": "76ers vs mavericks",
-      "volume": "100+",
-      "tanggal": "2026-12-18T02:30:00.000Z",
-      "berita": [
-        {
-          "judul": "76ers 111-108 Mavericks (Dec 17, 2026) Game Recap",
-          "url": "https://www.espn.com/nba/recap?gameId=401910131",
-          "sumber": "ESPN"
-        },
-        {
-          "judul": "Cooper Flagg follows Luka Doncic in major NBA historic feats after LeBron showdown",
-          "url": "https://basketnews.com/news-261478-cooper-flagg-follows-luka-doncic-in-major-nba-historic-feats-after-lebron-showdown.html",
-          "sumber": "BasketNews.com"
-        },
-        {
-          "judul": "LeBron James: “I’m not worried at all” about Tyrese Maxey",
-          "url": "https://www.talkbasket.net/234882-lebron-james-im-not-worried-at-all-about-tyrese-maxey",
-          "sumber": "TalkBasket.net"
         }
       ]
     }
@@ -2736,6 +2720,37 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
+      "topik": "Hukum & kriminal",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "Akurat Jatim",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNOUtXZ0JMc01KZ2RLdVpLV2hjZmdORTh3MTBndEgzR3VLaTJkNmVjQ1ZNNjdNR3Mwb2JlX29teWdxTDBRMlo5QzR3RnozUzZuWkt0eDhLVE1EUXZFRWNfWkdBbE4ta2RtSFpTbDBWa2RZWnhON3pzV2JUYVBrSEFXb0pnRVFJM1A2cmRZZUlkc3lyVU5VREhnOVZubGFiSkpRX2w1VXNmZUVRVnpOcVhr?oc=5"
+        },
+        {
+          "sumber": "Kompas.com",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNQlM2YlZjNV9kVVFDa2liTlVMaU5pNGU4NnZyUkFaMGFPVFdNRUw0QkpHLVg2VVd5YjdMMGlXaUMzeS1SU0s0N0o0WXp1Qm9uRnM3TWozSnkxbzhLUEV3Z3E2MGl5LWZQSC1BMjk3UHdRdmFYcVNUOFNrallVU3BrMnlJZjF3djByUzhYWU9RRjlNaThlMkxucE1sNU52eFA1dU5KZlA1bUxHRG9TUlFJdGJHU3d3LWNkckh6VlNmMVVIU2M?oc=5"
+        },
+        {
+          "sumber": "detikcom",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPVG5HYWk4TXRHWHRZdUh1M2xwZEQzQUg0ZHNVZTNPU1RZV2NfalB0TFBJOXdnWUc1Zjg5UEhsYm1BU3dyMFZ2ZUZza2Nmbkt4WHRFWndCLXF5X0lrRVhyMC1hVlkxYlQtVmVBclg4RVc0OXFrZkU3R3U5QlVLdUJRWkJOUWxsYkhQb1ZjeDBiM29KVFBrOWZOY2dmTDNKZ3dYb3lRWjNjTGlOWkJXTlI4NE5PONIBuAFBVV95cUxNeTBzUDVjTnhzWm40N2dXblRYZFM1aDZmdnVFcFB4YVVOZmRMRFljd0ZIazYzamJZVEhZWC1iQ2tNTDZYZ0lIZTBNZkFNUkFNN1lVQXhodVBTMXJTYUhwTW04MThweUgtTi1JNDI2M25tY2JUUWR4aWdYVDktaDRBZFdnaUJlTlJsMUJ1UXN3TVJhbENiaDdxMXI5d1dwaUdYcnNnOWVxeE5vUkZLTmhYaXNveU5BOFc5?oc=5"
+        },
+        {
+          "sumber": "20detik",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPQVV5UEw5VzRDUmZvTy1Ma2UzTURJTlVfcDdlRjJvdTR4WEgtZXFaWGhXT1l4VTA1ZWlhYWl4SkFpZU50ZkE3Wm1JSjliWWJaZVRpTVA3am41eVM1WGNUSmQtTHB6akl3R29FWW1ZMUxMMlg4LXU2RGQzeXpESnR2UkNGV2hfcHBadTgwT1JhOW5jWUxrWloxRTdhbU5ZTFMxTU80MURic1dGa042bU8waWZDRGNRUDg?oc=5"
+        }
+      ],
+      "dpc": [
+        "psr-k",
+        "psr"
+      ],
+      "judul": "Polisi Usut Penyebab Kecelakaan Maut di Pasuruan yang Tewaskan 6 Orang",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUDhFTkMzZUFmZHFfNFViRjl4Q250bGpVdC1lNFk2cTJRemwtZ1h5S2RHQmk0ZndqOXBIR2g5enBzWHdXemFxT01UTjhMMXd5MU9yaVptVUJOdEhMUFVZZ3ZVcHZkd2hFNWZvUU9uYk1XOWE1Z2hKSFBmcFk0SjNBNmM1NV9QQUZFQTJ2M3F5TC1kc0pLMmdqOEI4SEJ6SEphV2NpZEFUd3lISktvYmQw0gG0AUFVX3lxTE5LMTZIclF5QlZlMmZhVzd4Njc4MFdlRjc3c0QyS0lWbHJ3YV84eFdEa1VLc1NGcEdEbC1Ga3NNVkRvTnZFdUhQMW9yQkR4QjYzRUV1SVJDblZNTG5wU1dWNlZ6dVNSYTdUbmwtQ1lTVTRJSHE2YUtveHpfaEtiTEZvUWx2QU54ZnlHX01MbE5XamFmaWxtZTBGdG51d05udGp4SGZicEhjeTdweDJ1LTlnMlFKUQ?oc=5",
+      "tanggal": "2026-12-17T08:45:18.000Z",
+      "sumber": "detikNews",
+      "hot": false
+    },
+    {
       "topik": "Ekonomi",
       "ringkasan": "",
       "lain": [
@@ -3496,6 +3511,32 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
+      "topik": "Transportasi & infrastruktur",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "Kompas.com",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNT204ajFnZ1dJRTdHWW1KdkZsU1ItMHJxbVRFVXFiRWZ0bjd0elVjQXcwUUhMclQ2NnJZc0JSb1M2UE92NHZBNmpLbGFZWWxGVEsxMW9sdDRwT29XcHc4QWdnNEI3VEpOdy1kT05oUmc2UmxTeUswU2hYREtFYkdRMWtNMVFCVDFGd3V4WTBVQndRaUduN3FBMXpCY3Fpa2gwMTl3OFpDeE9NVFRlTVM4?oc=5"
+        },
+        {
+          "sumber": "Sinergia Mediatama",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUmNHaVBjQk1wekNsNEdaaGhFbzBVZEdhZV9Rd2stQXN1NEtGWU93QjdkeDdlN3plYUFrZFptSHI1bW82YTRhUGVvWXJzZWI4eTV1WUQzUEZLcGxVWk5WYnZCNE1aYWY2bE96Uy1NMkc3OGh0WGlxWjFFTFFoaDN0S2JyY2xlMHpyQUNBQ29PQUozZzZDMXJxakluZWF2V25JSnc?oc=5"
+        },
+        {
+          "sumber": "ANTARA News",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQdC1oYzNKbFQxQWJlQngtV1hZaFlOWTRzRWhBM3NBazFSUEUzaGk4Tk9RVk1mZGtGdVBHS1dUTVl5X0MwdlZaTDNnNGpxMWUybUxacVREc2FodzVIYWNDd0paQzVsTFVhcTJEUUFVbTc0aVFOUXVwd2FKVWthczZQSTRWZFk3Y0I5ODZ3QXVnbTZIZFdmbUNjYS0zNlVudmZCY01kcWtzRGJKTjh1X2R5NFNhNW4zb2lnN1E?oc=5"
+        }
+      ],
+      "dpc": [
+        "jbr"
+      ],
+      "judul": "KAI Daop 9 Jember Siapkan 36 Perjalanan Tambahan Selama Nataru",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNRXZBVUNmc2h4Ry16SXRzQVpJTzNJU0c3b2ZtSjZlNElNcVNRSzNJSXZOVDg3UldXcXJHaTllWmJuUGZ1NmxuTmNPVDVLOThMQ0hfREFENFJjS2ZQcFplYXlPcHRNVUM4Ykd5S0lSd1E4M0d1b2tRM2s5dm1IdFJweWVlTVpUQVFoQXBObVo2ZkdCZzhFaHNfUzh4WklobzAySnJqTzE3UQ?oc=5",
+      "tanggal": "2026-12-18T09:14:02.000Z",
+      "sumber": "MetroTVNews.com",
+      "hot": false
+    },
+    {
       "topik": "Ekonomi",
       "ringkasan": "",
       "lain": [
@@ -3517,33 +3558,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOSzVDMDNadEZ4RFNSaEFzTTVTdTF6c0kxRUd6YUFJLTlSSGhQVHRXbVR5aVNMNVBvN2tvX2VWeG5iZFBBanZBbjdUM011c2V2dDEyNF9lcjlXS3BwbGpwdTJWaW9tSWx5Q1BoMUZneXB3WW12aVFra0dDQmtnNFlQSlpoRHo5WnNJZ2QwdmNRU0N1UGlmWjBOeVQ1b2xkZzlkSzREcmhXVmxDcHExNmI1R2dkeEd0YktHVVRsTlZocjZlNTgzVG1iUkQtX1luSFFrWFpOOEtpSQ?oc=5",
       "tanggal": "2026-12-17T11:02:00.000Z",
       "sumber": "TIMES Indonesia",
-      "hot": false
-    },
-    {
-      "topik": "Hukum & kriminal",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Akurat Jatim",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNOUtXZ0JMc01KZ2RLdVpLV2hjZmdORTh3MTBndEgzR3VLaTJkNmVjQ1ZNNjdNR3Mwb2JlX29teWdxTDBRMlo5QzR3RnozUzZuWkt0eDhLVE1EUXZFRWNfWkdBbE4ta2RtSFpTbDBWa2RZWnhON3pzV2JUYVBrSEFXb0pnRVFJM1A2cmRZZUlkc3lyVU5VREhnOVZubGFiSkpRX2w1VXNmZUVRVnpOcVhr?oc=5"
-        },
-        {
-          "sumber": "Kompas.com",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNQlM2YlZjNV9kVVFDa2liTlVMaU5pNGU4NnZyUkFaMGFPVFdNRUw0QkpHLVg2VVd5YjdMMGlXaUMzeS1SU0s0N0o0WXp1Qm9uRnM3TWozSnkxbzhLUEV3Z3E2MGl5LWZQSC1BMjk3UHdRdmFYcVNUOFNrallVU3BrMnlJZjF3djByUzhYWU9RRjlNaThlMkxucE1sNU52eFA1dU5KZlA1bUxHRG9TUlFJdGJHU3d3LWNkckh6VlNmMVVIU2M?oc=5"
-        },
-        {
-          "sumber": "detikcom",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPVG5HYWk4TXRHWHRZdUh1M2xwZEQzQUg0ZHNVZTNPU1RZV2NfalB0TFBJOXdnWUc1Zjg5UEhsYm1BU3dyMFZ2ZUZza2Nmbkt4WHRFWndCLXF5X0lrRVhyMC1hVlkxYlQtVmVBclg4RVc0OXFrZkU3R3U5QlVLdUJRWkJOUWxsYkhQb1ZjeDBiM29KVFBrOWZOY2dmTDNKZ3dYb3lRWjNjTGlOWkJXTlI4NE5PONIBuAFBVV95cUxNeTBzUDVjTnhzWm40N2dXblRYZFM1aDZmdnVFcFB4YVVOZmRMRFljd0ZIazYzamJZVEhZWC1iQ2tNTDZYZ0lIZTBNZkFNUkFNN1lVQXhodVBTMXJTYUhwTW04MThweUgtTi1JNDI2M25tY2JUUWR4aWdYVDktaDRBZFdnaUJlTlJsMUJ1UXN3TVJhbENiaDdxMXI5d1dwaUdYcnNnOWVxeE5vUkZLTmhYaXNveU5BOFc5?oc=5"
-        }
-      ],
-      "dpc": [
-        "psr-k",
-        "psr"
-      ],
-      "judul": "Polisi Usut Penyebab Kecelakaan Maut di Pasuruan yang Tewaskan 6 Orang",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUDhFTkMzZUFmZHFfNFViRjl4Q250bGpVdC1lNFk2cTJRemwtZ1h5S2RHQmk0ZndqOXBIR2g5enBzWHdXemFxT01UTjhMMXd5MU9yaVptVUJOdEhMUFVZZ3ZVcHZkd2hFNWZvUU9uYk1XOWE1Z2hKSFBmcFk0SjNBNmM1NV9QQUZFQTJ2M3F5TC1kc0pLMmdqOEI4SEJ6SEphV2NpZEFUd3lISktvYmQw0gG0AUFVX3lxTE5LMTZIclF5QlZlMmZhVzd4Njc4MFdlRjc3c0QyS0lWbHJ3YV84eFdEa1VLc1NGcEdEbC1Ga3NNVkRvTnZFdUhQMW9yQkR4QjYzRUV1SVJDblZNTG5wU1dWNlZ6dVNSYTdUbmwtQ1lTVTRJSHE2YUtveHpfaEtiTEZvUWx2QU54ZnlHX01MbE5XamFmaWxtZTBGdG51d05udGp4SGZicEhjeTdweDJ1LTlnMlFKUQ?oc=5",
-      "tanggal": "2026-12-17T08:45:18.000Z",
-      "sumber": "detikNews",
       "hot": false
     },
     {
@@ -4650,28 +4664,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdDZmZHlRTVZtUEp6dEFyUjBfZ3hORlJGbTh4anFrZXZhNHNOengtbDRfdXViSUZWQW1OR051TFo1RXdfdVAyVWNadHF0REFvVzA4VW01Vk5TaHBLMWlfQ2RnUXBURVdlUG9nZl9fdXZGUlhpdHc2Sk5xcGMyZXZXSVJQQ0cyUU1yRWU0V0tTeWdTZnVlV3JkV1ZBSFNqbXRacDg4Y1VGXzRfYjVZZ2p1MFlQcGc4TjJKSGxB?oc=5",
       "tanggal": "2026-12-11T10:43:35.000Z",
       "sumber": "Portal Banyuwangi",
-      "hot": false
-    },
-    {
-      "topik": "Transportasi & infrastruktur",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Kompas.com",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNT204ajFnZ1dJRTdHWW1KdkZsU1ItMHJxbVRFVXFiRWZ0bjd0elVjQXcwUUhMclQ2NnJZc0JSb1M2UE92NHZBNmpLbGFZWWxGVEsxMW9sdDRwT29XcHc4QWdnNEI3VEpOdy1kT05oUmc2UmxTeUswU2hYREtFYkdRMWtNMVFCVDFGd3V4WTBVQndRaUduN3FBMXpCY3Fpa2gwMTl3OFpDeE9NVFRlTVM4?oc=5"
-        },
-        {
-          "sumber": "Sinergia Mediatama",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUmNHaVBjQk1wekNsNEdaaGhFbzBVZEdhZV9Rd2stQXN1NEtGWU93QjdkeDdlN3plYUFrZFptSHI1bW82YTRhUGVvWXJzZWI4eTV1WUQzUEZLcGxVWk5WYnZCNE1aYWY2bE96Uy1NMkc3OGh0WGlxWjFFTFFoaDN0S2JyY2xlMHpyQUNBQ29PQUozZzZDMXJxakluZWF2V25JSnc?oc=5"
-        }
-      ],
-      "dpc": [
-        "jbr"
-      ],
-      "judul": "KAI Daop 9 Jember Siapkan 36 Perjalanan Tambahan Selama Nataru",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNRXZBVUNmc2h4Ry16SXRzQVpJTzNJU0c3b2ZtSjZlNElNcVNRSzNJSXZOVDg3UldXcXJHaTllWmJuUGZ1NmxuTmNPVDVLOThMQ0hfREFENFJjS2ZQcFplYXlPcHRNVUM4Ykd5S0lSd1E4M0d1b2tRM2s5dm1IdFJweWVlTVpUQVFoQXBObVo2ZkdCZzhFaHNfUzh4WklobzAySnJqTzE3UQ?oc=5",
-      "tanggal": "2026-12-18T09:14:02.000Z",
-      "sumber": "MetroTVNews.com",
       "hot": false
     },
     {
