@@ -1,26 +1,48 @@
 // Ditulis otomatis oleh scripts/update-berita-jatim.mjs.
 window.BERITA_JATIM = {
-  "diperbarui": "2026-12-18T20:28:02.454Z",
+  "diperbarui": "2026-12-18T21:06:39.943Z",
   "metode": "Google News RSS + Google Trends (Jawa Timur) otomatis",
   "tren": [
+    {
+      "kata": "lecce vs inter",
+      "volume": "1000+",
+      "tanggal": "2026-12-18T19:00:00.000Z",
+      "berita": [
+        {
+          "judul": "Chivu: Inter absolutely have to return to winning ways at Lecce",
+          "url": "https://www.beinsports.com/en-us/soccer/serie-a/articles/chivu-inter-absolutely-have-to-return-to-winning-ways-at-lecce-2026-12-17",
+          "sumber": "beIN SPORTS"
+        },
+        {
+          "judul": "Watch Lecce vs Inter live today: TV channel and streaming details",
+          "url": "https://www.goal.com/en-ca/news/watch-lecce-vs-inter-live-today-tv-channel-and-streaming-details/blt7c4fa3106c752259",
+          "sumber": "Goal.com"
+        },
+        {
+          "judul": "Di Francesco: Gaspar doubtful, Gandelman and Berisha out",
+          "url": "https://www.tufutbolero.com/en/news/di-francesco-gaspar-doubtful-gandelman-and-berisha-out-2991e1",
+          "sumber": "Tu Futbolero"
+        }
+      ]
+    },
     {
       "kata": "bayern vs bremen",
       "volume": "1000+",
       "tanggal": "2026-12-18T18:50:00.000Z",
       "berita": [
         {
+          "judul": "Licensable picture: Fumigation against the dengue outbreak in Lima",
+          "url": "https://www.reutersconnect.com/item/fumigation-against-the-dengue-outbreak-in-lima/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMktBUEFOSkpWSQ",
+          "sumber": "Reuters Connect"
+        },
+        {
+          "judul": "Licensable picture: Joint press conference of Raphael Glucksmann and Bernard Cazeneuve in Paris",
+          "url": "https://www.reutersconnect.com/item/joint-press-conference-of-raphael-glucksmann-and-bernard-cazeneuve-in-paris/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMkFBUEFHTTEyVg",
+          "sumber": "Reuters Connect"
+        },
+        {
           "judul": "Bundesliga - Bayern Munich v Werder Bremen",
-          "url": "https://www.reutersconnect.com/item/bundesliga-bayern-munich-v-werder-bremen/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQ0kxSkVMRkY",
-          "sumber": "Reuters Connect"
-        },
-        {
-          "judul": "Licensable picture: Serie A - Frosinone v Lazio",
-          "url": "https://www.reutersconnect.com/item/serie-a-frosinone-v-lazio/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQ0kxRlVURDU",
-          "sumber": "Reuters Connect"
-        },
-        {
-          "judul": "Licensable picture: Serie A - Lecce v Inter Milan",
-          "url": "https://www.reutersconnect.com/item/serie-a-lecce-v-inter-milan/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQ0kxSkczRkg",
+          "url": "https://www.reutersconnect.com/item/bundesliga-bayern-munich-v-werder-bremen/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQ0kxSEozRFU",
           "sumber": "Reuters Connect"
         }
       ]
@@ -48,90 +70,24 @@ window.BERITA_JATIM = {
       ]
     },
     {
-      "kata": "lecce vs inter",
+      "kata": "serie a",
       "volume": "500+",
-      "tanggal": "2026-12-18T19:00:00.000Z",
+      "tanggal": "2026-12-18T19:20:00.000Z",
       "berita": [
         {
-          "judul": "Watch Lecce vs Inter live today: TV channel and streaming details",
-          "url": "https://www.goal.com/en-ca/news/watch-lecce-vs-inter-live-today-tv-channel-and-streaming-details/blt7c4fa3106c752259",
-          "sumber": "Goal.com"
+          "judul": "Serie A: in campo Frosinone-Lazio 0-0 DIRETTA",
+          "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/18/serie-a-in-campo-frosinone-lazio-0-0-diretta_f8d1d2b7-6d61-447a-963e-7430dfc07e62.html",
+          "sumber": "ANSA"
         },
         {
-          "judul": "Chivu brings back Bisseck and Bastoni as winless Inter head to Lecce",
-          "url": "https://www.livescore.com/en/news/football/serie-a/chivu-brings-back-bisseck-and-bastoni-as-winless-inter-head-to-lecce-sempreinter/",
-          "sumber": "LiveScore"
+          "judul": "Alvini: «Per un tempo siamo stati alla pari»",
+          "url": "https://www.ciociariaoggi.it/news/sport/320705/alvini-per-un-tempo-siamo-stati-alla-pari.html",
+          "sumber": "Ciociaria Oggi"
         },
         {
-          "judul": "Di Francesco recovers Gaspar for Inter clash: 24 called up",
-          "url": "https://www.tufutbolero.com/en/news/di-francesco-recovers-gaspar-for-inter-clash-24-called-up-c113d5",
-          "sumber": "Tu Futbolero"
-        }
-      ]
-    },
-    {
-      "kata": "lazio",
-      "volume": "500+",
-      "tanggal": "2026-12-18T17:40:00.000Z",
-      "berita": [
-        {
-          "judul": "Alvini ammette: \"Lazio miglior squadra vista finora. Il Frosinone merita la salvezza\"",
-          "url": "https://www.corrieredellosport.it/news/calcio/serie-a/frosinone/2026/12/18-153384726/alvini_ammette_lazio_miglior_squadra_vista_finora_il_frosinone_merita_la_salvezza",
+          "judul": "I tifosi della Lazio chiamano Gattuso sotto la curva: le emozionanti foto dopo il trionfo con il Frosinone",
+          "url": "https://www.corrieredellosport.it/foto/calcio/serie-a/lazio/2026/12/18-153389389/i_tifosi_della_lazio_chiamano_gattuso_sotto_la_curva_le_emozionanti_foto_dopo_il_trionfo_con_il_frosinone",
           "sumber": "Corriere dello Sport"
-        },
-        {
-          "judul": "\"Resteremo in Serie A\" e il cane-salvezza di Frattesi: la \"festa\" dei tifosi della Lazio a Frosinone",
-          "url": "https://www.gianlucadimarzio.com/news-calcio/lazio-coro-ironico-tifosi-frosinone-500886",
-          "sumber": "Gianluca Di Marzio"
-        },
-        {
-          "judul": "Classifica serie A: Lazio a +8 su Inter e Milan",
-          "url": "https://askanews.it/2026/12/18/classifica-serie-a-lazio-a-8-su-inter-e-milan/",
-          "sumber": "Askanews"
-        }
-      ]
-    },
-    {
-      "kata": "cpns",
-      "volume": "500+",
-      "tanggal": "2026-12-18T14:20:00.000Z",
-      "berita": [
-        {
-          "judul": "Jelang Penutupan, Ini 10 Instansi CPNS 2026 Paling Sepi Peminat",
-          "url": "https://www.kompas.com/tren/read/2026/12/18/193000765/jelang-penutupan-ini-10-instansi-cpns-2026-paling-sepi-peminat",
-          "sumber": "Kompas.com"
-        },
-        {
-          "judul": "Pelamar CPNS 2026 Tembus 1,9 Juta Orang, Ini 10 Instansi Paling Diminati",
-          "url": "https://www.detik.com/sumut/berita/d-8803086/pelamar-cpns-2026-tembus-1-9-juta-orang-ini-10-instansi-paling-diminati",
-          "sumber": "detikcom"
-        },
-        {
-          "judul": "Jelang Penutupan Pendaftaran Seleksi CPNS 2026, Ini 10 Instansi yang Sepi Peminat",
-          "url": "https://nasional.kontan.co.id/news/jelang-penutupan-pendaftaran-seleksi-cpns-2026-ini-10-instansi-yang-sepi-peminat",
-          "sumber": "kontan.co.id"
-        }
-      ]
-    },
-    {
-      "kata": "bayern",
-      "volume": "200+",
-      "tanggal": "2026-12-18T20:10:00.000Z",
-      "berita": [
-        {
-          "judul": "Bundesliga-Liveticker: Bayern München trifft auf Werder Bremen - Alle Highlights!",
-          "url": "https://www.zdfheute.de/sport/fussball-bundesliga/bayern-muenchen-werder-bremen-liveticker-bundesliga-highlights-saison-2026-27-102.html",
-          "sumber": "ZDFheute"
-        },
-        {
-          "judul": "FC Bayern München vs. Werder Bremen - Torsten Frings macht Werder Mut: \"Bayern kommt zur rechten Zeit\"",
-          "url": "https://ran.joyn.de/sports/fussball/bundesliga/fc-bayern-muenchen-vs-werder-bremen-torsten-frings-macht-werder-mut-bayern-kommt-zur-rechten-zeit-233658",
-          "sumber": "Joyn"
-        },
-        {
-          "judul": "FC Bayern: Pavlovic fehlt – Urbig und Gnabry starten",
-          "url": "https://www.sport1.de/news/fussball/bundesliga/2026/12/fc-bayern-pavlovic-fehlt-urbig-und-gnabry-starten",
-          "sumber": "SPORT1"
         }
       ]
     },
@@ -141,63 +97,107 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-18T17:20:00.000Z",
       "berita": [
         {
+          "judul": "Lukaku, 90+1'de fırsatı değerlendiremedi: Kasımpaşa-Fenerbahçe rekabetinde bir ilk yaşandı!",
+          "url": "https://www.hurriyet.com.tr/sporarena/lukaku-90-1de-firsati-degerlendiremedi-kasimpasa-fenerbahce-rekabetinde-bir-ilk-yasandi-43419286",
+          "sumber": "Hürriyet"
+        },
+        {
           "judul": "Nathan Ake: Daha istikrarlı olmamız gerekiyor - Fenerbahçe Haberleri - HT Spor",
           "url": "https://www.haberturk.com/spor/nathan-ake-daha-istikrarli-olmamiz-gerekiyor-3936144",
           "sumber": "Habertürk"
         },
         {
-          "judul": "Alfred Schreuder: \"5. sıra için mücadele verdik\"",
-          "url": "https://www.sporx.com/alfred-schreuder-5-sira-icin-mucadele-verdik-SXHBQ1187151SXQ",
-          "sumber": "Sporx.com"
-        },
-        {
-          "judul": "O sene bu sene (de) değil!",
-          "url": "https://gazeteoksijen.com/spor/o-sene-bu-sene-de-degil-300070",
-          "sumber": "Gazete Oksijen"
+          "judul": "Fenerbahçe taraftarı, Aziz Yıldırım ve yönetimini istifaya çağırdı",
+          "url": "https://t24.com.tr/spor/fenerbahce-taraftari-aziz-yildirim-ve-yonetimini-istifaya-cagirdi,1364973",
+          "sumber": "T24"
         }
       ]
     },
     {
-      "kata": "hasil liga 1",
+      "kata": "cpns",
       "volume": "200+",
-      "tanggal": "2026-12-18T14:00:00.000Z",
+      "tanggal": "2026-12-18T14:20:00.000Z",
       "berita": [
         {
-          "judul": "Gol Calonego Dianulir, Persija Tuntut PSSI Sanksi Wasit VAR",
-          "url": "https://www.cnnindonesia.com/olahraga/20261217170125-142-1440125/gol-calonego-dianulir-persija-tuntut-pssi-sanksi-wasit-var",
-          "sumber": "CNN Indonesia"
+          "judul": "Anggota DPR minta Panselnas CPNS objektif nilai jejak digital pelamar",
+          "url": "https://www.antaranews.com/berita/5928263/anggota-dpr-minta-panselnas-cpns-objektif-nilai-jejak-digital-pelamar",
+          "sumber": "ANTARA News"
         },
         {
-          "judul": "Victor Dethan bersyukur cetak gol kemenangan untuk Persija",
-          "url": "https://kaltim.antaranews.com/berita/273530/victor-dethan-bersyukur-cetak-gol-kemenangan-untuk-persija",
-          "sumber": "ANTARA News Kalimantan Timur - Berita Terkini Kalimantan Timur"
+          "judul": "Bersih-Bersih Jejak Digital",
+          "url": "https://malangposcomedia.id/bersih-bersih-jejak-digital/",
+          "sumber": "Malang Posco Media"
         },
         {
-          "judul": "Putaran Pertama Super League: Persija Sempurna di Kandang",
-          "url": "https://sport.detik.com/sepakbola/liga-indonesia/d-8802179/putaran-pertama-super-league-persija-sempurna-di-kandang",
-          "sumber": "detikSport"
+          "judul": "Panselnas Diminta Objektif Menilai Jejak Digital Pelamar CPNS 2026",
+          "url": "https://www.jpnn.com/news/panselnas-diminta-objektif-menilai-jejak-digital-pelamar-cpns-2026",
+          "sumber": "JPNN.com"
         }
       ]
     },
     {
-      "kata": "semen padang",
-      "volume": "200+",
-      "tanggal": "2026-12-18T13:20:00.000Z",
+      "kata": "inter",
+      "volume": "100+",
+      "tanggal": "2026-12-18T20:40:00.000Z",
       "berita": [
         {
-          "judul": "PSGC Ciamis Tumbang di Markas Semen Padang",
-          "url": "https://www.detik.com/jabar/sepakbola/d-8804485/psgc-ciamis-tumbang-di-markas-semen-padang",
-          "sumber": "detikcom"
+          "judul": "Lecce-Inter LIVE, susunan pemain resmi: Provedel dan Stankovic sejak awal, Bisseck tampil",
+          "url": "https://www.goal.com/id/berita/lecce-inter-live-susunan-pemain-resmi-provedel-dan-stankovic-sejak-awal-bisseck-tampil/bltded8460e03e27cf4",
+          "sumber": "Goal.com"
         },
         {
-          "judul": "DPP IKM Bagikan Tiket Gratis Semen Padang vs PSGC",
-          "url": "https://www.limapagi.id/dpp-ikm-tiket-gratis-semen-padang",
-          "sumber": "Limapagi"
+          "judul": "Prediksi Skor Lecce vs Inter Milan di Serie A: Ramuan Chivu Berburu Kemenangan",
+          "url": "https://pontianakpost.jawapos.com/sepak-bola/2612180013/prediksi-skor-lecce-vs-inter-milan-di-serie-a-ramuan-chivu-berburu-kemenangan",
+          "sumber": "Pontianak Post"
         },
         {
-          "judul": "Jadwal Liga 2 Pekan 14 Semen Padang vs PSGC Ciamis, Ditayangkan Siaran Langsung Sin Po TV? - Suara Merdeka",
-          "url": "https://www.suaramerdeka.com/bola/0418051957/jadwal-liga-2-pekan-14-semen-padang-vs-psgc-ciamis-ditayangkan-siaran-langsung-sin-po-tv?page=2",
-          "sumber": "Suara Merdeka"
+          "judul": "Link Live Streaming Lecce vs Inter di Serie A, Main Jam 02.45 WIB",
+          "url": "https://www.kompas.tv/olahraga/708579/link-live-streaming-lecce-vs-inter-di-serie-a-main-jam-02-45-wib",
+          "sumber": "Kompas.tv"
+        }
+      ]
+    },
+    {
+      "kata": "bayern",
+      "volume": "100+",
+      "tanggal": "2026-12-18T20:10:00.000Z",
+      "berita": [
+        {
+          "judul": "Mit Offensivzauber aus der Krise! Bayern-Star macht den Gegner nass",
+          "url": "https://onefootball.com/de/news/mit-offensivzauber-aus-der-krise-bayern-star-macht-den-gegner-nass-43987528",
+          "sumber": "OneFootball"
+        },
+        {
+          "judul": "«Was Mensch sein wirklich heißt»: Kompanys bewegtes Jahr",
+          "url": "https://www.radiowmw.de/dpa/was-mensch-sein-wirklich-heisst-kompanys-bewegtes-jahr-2835668",
+          "sumber": "radio wmw"
+        },
+        {
+          "judul": "FC Bayern München vs. Werder Bremen - Torsten Frings macht Werder Mut: \"Bayern kommt zur rechten Zeit\"",
+          "url": "https://ran.joyn.de/sports/fussball/bundesliga/fc-bayern-muenchen-vs-werder-bremen-torsten-frings-macht-werder-mut-bayern-kommt-zur-rechten-zeit-233658",
+          "sumber": "Joyn"
+        }
+      ]
+    },
+    {
+      "kata": "bundesliga",
+      "volume": "100+",
+      "tanggal": "2026-12-18T20:10:00.000Z",
+      "berita": [
+        {
+          "judul": "2. Bundesliga im Überblick: Nächster Klose-Patzer im Aufstiegsrennen",
+          "url": "https://www.bild.de/sport/fussball/2-bundesliga-im-ueberblick-naechster-klose-patzer-im-aufstiegsrennen-6b2581ae9b79b6c7ac3e968a",
+          "sumber": "BILD"
+        },
+        {
+          "judul": "Club muss sich zum Jahresabschluss mit einem Punkt begnügen",
+          "url": "https://www.fcn.de/news/artikel/club-muss-sich-zum-jahresabschluss-mit-einem-punkt-begnuegen/",
+          "sumber": "fcn.de"
+        },
+        {
+          "judul": "Störche-Serie reißt: Nürnberg stolpert über Osnabrück in die Winterpause",
+          "url": "https://www.n-tv.de/sport/fussball/Nuernberg-stolpert-ueber-Osnabrueck-in-die-Winterpause-id31662556.html",
+          "sumber": "n-tv.de"
         }
       ]
     },
@@ -207,6 +207,11 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-18T17:40:00.000Z",
       "berita": [
         {
+          "judul": "Onvis Matter over Thread smart plug with energy monitoring for Apple Home",
+          "url": "https://9to5mac.com/2026/12/18/onvis-matter-thread-smart-plug-apple-home/",
+          "sumber": "9to5Mac"
+        },
+        {
           "judul": "Republican leaders kick journalists out of their offices at Kansas Statehouse",
           "url": "https://kansasreflector.com/2026/12/18/republican-leaders-kick-journalists-out-of-their-offices-at-kansas-statehouse/",
           "sumber": "Kansas Reflector"
@@ -215,11 +220,6 @@ window.BERITA_JATIM = {
           "judul": "Republican leaders kick journalists out of their offices at Kansas Statehouse",
           "url": "https://www.kake.com/home/republican-leaders-kick-journalists-out-of-their-offices-at-kansas-statehouse/article_33d11541-e461-45b0-aafe-55b43bbeb122.html",
           "sumber": "KAKE"
-        },
-        {
-          "judul": "Tamarac North Lauderdale Chamber to Kick Off 2027 With Networking Breakfast, Board Installation",
-          "url": "https://tamaractalk.com/tamarac-chamber-breakfast-58987",
-          "sumber": "Tamarac Talk"
         }
       ]
     }
@@ -2393,7 +2393,7 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOeS1Yd0JHdkYwLTJaRS15d0s3YnpoR2piTXVBUFViOUNQQVh4Vl9QUi05enNkSl9sSTY4ZXpLRFBXRVNCS0ZLWFFCMy13aFZTMHNFX3E4bWMwWEt6Vm04aG13OG93a19vQ3hIdlJ1dHFreHJfQ3JEUmJpQTlTblNiWk1VMkw5bVdQdVlaUDBBWUJlSUFBWmw2Y3I2RFFnX0tjT0VlN0dCR0RrdjZxMGRCTEtSZ3pNRDA4OUZMSjB3?oc=5",
       "tanggal": "2026-12-13T22:09:49.000Z",
       "sumber": "Bisnis.com - Ekonomi",
-      "hot": false
+      "hot": true
     },
     {
       "topik": "Hukum & kriminal",
@@ -2953,7 +2953,7 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOVG44U2dRRnQxb1huSGs0Y2hNdkU0NUJGb2tZUGNNbDFzSHFnUU1aelZoNzRWUFVUaTBjN2IwZTNQaDJhTFBIdkdUUjhqVTVRd2JlU3VMdnlob09Qcnp2c3VVY1BKX1RvdTkyOUtXcTBQTzVsalZQTU1lT0l0VFhUZnBrLW1xVTMySnZwVTlLRTZNN2dPYndpYU9iOXVmb2hHQngxcDl3clJWZzl1WnVKbGUxbGNtbUhkN1VYYWpoSVN5MThFQkHSAcsBQVVfeXFMUE9NNE1UUVk1LTE1cEdQUG9TcGZEOUZ3ZzhVMFQwd1RRUncyNTIzUEZVZ1dfVWFRS1ZOSjZRY1l0X0JjMDR5NGJualVyVFlfejdqWnhtbWxJNmVuM2ZNN0xqX2xtVmtYOVpoRXJnem0tZ3lITFBzTUlvekx4alpzLUNqTG1wSnphUFZiYjJISFBZWDRkQ3gyY19IUFRUMkpOcG9Ha1hJdG5Ub1AzNzFiNW1JSjV6NGJoU2RDWFNSWmpzSGdMVUFPWUNuRjQ?oc=5",
       "tanggal": "2026-12-16T09:17:00.000Z",
       "sumber": "Koran Jakarta",
-      "hot": false
+      "hot": true
     },
     {
       "topik": "Transportasi & infrastruktur",
@@ -3502,6 +3502,32 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOb04tYlJtd2RFY1ZMcVZzNUo3dkpIRzMtUWg5ek1IVHpreGgtV3ROX21SbXk4RGlHeGE1bnpwU2lYUlZZVW5oMHNhRUhmdl9QVF9iNE9za2hsTHRZRldmNUFNYUMzNzJ6dkI0WDlnVEJzVU9aUDVqVmFJdWVxWlY2cTlhRlVPczdKVVlYSVpqbzQ3S28zVmNYTWV5M0I0bHNzLVhPa2NwYmpDa28tMDkwanVqbHFBUVpsSFpGX3J0VHNvNDljRkFNVnQ4N1g0VFVaYUxpd1pIdw?oc=5",
       "tanggal": "2026-12-18T11:50:00.000Z",
       "sumber": "FaktualNews.co",
+      "hot": false
+    },
+    {
+      "topik": "Umum",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "Kabar Banyuwangi",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQa21NbmFJM0lOMFg3QkhTeHlFVlp4S3FVRHEyWS05QkUwU1Q5N1AxenNubjZUSlk4TWxCNko3bmhKNHp1WS13T3B5Z1ZTeTZWNm81M3dIMEpOaDJUZVp3WUhmaHlRYWFwb29YUW9FaEZDbElEd2lJNkp1Y3BqQWRWMXNaZmlsenhNcW5zdlpUeGRqMllnOC1sY25ncGpyQQ?oc=5"
+        },
+        {
+          "sumber": "Pelopor Wiratama",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOTnFqVTVydndhY2xKbnlRZm1OeWtvQWpjYTBBdlhaZ1F0dV80Zkduekxnb1Ytb1A0SmlrSlgySVBhSGx2T3d1aGlWV2dSSVg0d3ByUXhaek9NejlKVlZBWG1sbUdyOS1CRzZJM3dTVEkwQkxTYzJYSTR5d3d0MF83dndFTWR6engyZDVwSjd2NzZ0QXB4Y3h3czZxU3p6YTUwY3RxS1NiOWJfNy1QbTlyNWZnbi1pNEd4TEpXN2NXUllQTVRPVmpndGxGVm5QX1ZwY19BV01OdGM?oc=5"
+        },
+        {
+          "sumber": "detikcom",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQ1NIT1c4bGg1YVR6Yll1d2gtOGZFcnJnay1SaTl4ODJVYTBoZ01LVlNMcEZLWGYzTW5zUG5sZDNLUmktM1pYWjVnenNqemowY2lsNzNTUWoycDh1ZTdxWGZTVE9IdVZmSzN1eHpJbEZoTnlsMnlkdTNmRUZvTTM5VXMzUFgyajFpdmY4cWRfMUxTU0FJeDVGY283WUtqY1BYQ0pXNW15X2NMYTNTcVdv0gG0AUFVX3lxTFByZU1oTXpUcmdFSTZ3QlR1RWtXOFE0d2l6RzBnQzlscUpxTHVhR2RqRHRvdWlnaFRzcXZuaG41REpGYnpzY0NuazlBQ3FiOFpFa2JDNkdRMlpYOEZhUjYzUUU1a0NEbVlXWF9sM1lLMm5fLWwwZ01NOFBHWHdPQ2FSUUZ0ZXp5cGFRbWdQVGg2YWMta04xRE5vNFVtUDRNQkRqLTI0QjZUM3Y0eEZpY21kODRLcQ?oc=5"
+        }
+      ],
+      "dpc": [
+        "bwi"
+      ],
+      "judul": "Peringatan Hari Jadi Banyuwangi ke-255",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBJN2tKQzBtZUpGeFNuQkx6NnlpLUNiaThkTmFFN0liSW1lR2xTZkZ1TVpHNW1aRWJ3RE8yNndWNlNxdHBvZHNDYVZVelJsWWtCcFJZM2RvNA?oc=5",
+      "tanggal": "2026-12-18T10:34:05.000Z",
+      "sumber": "Jurnal News",
       "hot": false
     },
     {
@@ -4625,28 +4651,6 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
-      "topik": "Umum",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Kabar Banyuwangi",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQa21NbmFJM0lOMFg3QkhTeHlFVlp4S3FVRHEyWS05QkUwU1Q5N1AxenNubjZUSlk4TWxCNko3bmhKNHp1WS13T3B5Z1ZTeTZWNm81M3dIMEpOaDJUZVp3WUhmaHlRYWFwb29YUW9FaEZDbElEd2lJNkp1Y3BqQWRWMXNaZmlsenhNcW5zdlpUeGRqMllnOC1sY25ncGpyQQ?oc=5"
-        },
-        {
-          "sumber": "Pelopor Wiratama",
-          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOTnFqVTVydndhY2xKbnlRZm1OeWtvQWpjYTBBdlhaZ1F0dV80Zkduekxnb1Ytb1A0SmlrSlgySVBhSGx2T3d1aGlWV2dSSVg0d3ByUXhaek9NejlKVlZBWG1sbUdyOS1CRzZJM3dTVEkwQkxTYzJYSTR5d3d0MF83dndFTWR6engyZDVwSjd2NzZ0QXB4Y3h3czZxU3p6YTUwY3RxS1NiOWJfNy1QbTlyNWZnbi1pNEd4TEpXN2NXUllQTVRPVmpndGxGVm5QX1ZwY19BV01OdGM?oc=5"
-        }
-      ],
-      "dpc": [
-        "bwi"
-      ],
-      "judul": "Peringatan Hari Jadi Banyuwangi ke-255",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBJN2tKQzBtZUpGeFNuQkx6NnlpLUNiaThkTmFFN0liSW1lR2xTZkZ1TVpHNW1aRWJ3RE8yNndWNlNxdHBvZHNDYVZVelJsWWtCcFJZM2RvNA?oc=5",
-      "tanggal": "2026-12-18T10:34:05.000Z",
-      "sumber": "Jurnal News",
-      "hot": false
-    },
-    {
       "topik": "Pemerintahan",
       "ringkasan": "",
       "lain": [
@@ -4847,6 +4851,28 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
+      "topik": "Transportasi & infrastruktur",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "Radar Gresik",
+          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQQ09JZjd2Z0cxZXMwbEhmN01tdGpaOF9xMW84c1hQdXkzdnpDT3VMU2REWkRfdzRiSXI5UVBNSkpJSkV0M0VzMTZoYS1VM3hHWXlIcWg1RVI3dVR6dmpFZmpaSElPeUdCSmh3bUdDc0h5NGtlTG5hQnR6c212V0I1ZjVLaXlFc1cySUlLTEtsN0szOXI3RjFUVmJqQlpIclltNWV3NnNIbUc4eWdBeVBDWDBIbER6TmlzUEJycW5FNk83cUVzN2s1SVBBd3d3YnNPYWdaWjZONGxOY2JMN1pHV1luM1k3N2pDOGNtMXN30gHzAUFVX3lxTE41U2ZkSTJVN1RVTWNGRGczWWF3QkZ0b1BhZ1VocjhYN0lKN0NWc2lGeEc3MHpFM2FxSUlhdWJRLWMwOUtmVExYZjVYdWhhUV9LYVBtbWlnZi1RSnZXMUozYVk0Q0ZIOTNER1Rxdm1jbVZsaDBzcGV2ZmFQR214XzEycWFmS1E3ZGtFaERaNUNQWUhwSm1HOVhsZU55ckx6NkVQZGpoZVlWWkZFNFY0ZHJfblhvNDJJM1B3WjI4cUNVQU5rX3NqZEV4c25LdTZhazg1YVcyWXR6ZGZQdGZoTTZmV3ljRlByakhnZjJJbUdMYTN6MA?oc=5"
+        },
+        {
+          "sumber": "detikcom",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNS3ZreE4zVzRCQ09uMlR3VDFMNXlIRmpvenc2VTJsVW5HY2NTYXoxaUpZaVZsdTEyUXpqdHN4cDlOaGRiMlFyR1c4Y0JMUWR5NEVkbG1sdVNZX3dyQzQ5MDF0dS1OUElPQ19ya1JQN3BBUndpdUItNXk1UkFIMUptQVRLajBaWk02ZWIwM1Y0MkRqc2ZqaWRiWnU5N3l0M3V3M24wSkFXckM2NnlBeHdMcEV30gG3AUFVX3lxTE42aDNCcWMxbTZrMk8tM0lQMEhZRGlkUXNaZFVSLUFIN19hbDNiX3VVbmpHMl90SHZJOUo5aElnOFlRNHd2QU5XeFFGOG9pOE1ra3UzNjhwOEZIVDYtQ2FBOGxiUFItS1VDRGZmWVBpUENlMUVFRlFUa2ZWRGI5OENYbzJLbkZYYWdyRTcyeFRWUUtyeFVsYVhkdWkyX3A3TGM0T2hPV0VYOE9DMHNpQnI1T29HaE1NZw?oc=5"
+        }
+      ],
+      "dpc": [
+        "gsk"
+      ],
+      "judul": "PN Gresik tolak eksepsi terdakwa penyelundupan ganja 3,37 ton",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQMWZWMGk3V3VPd2tFeUhpa0I2RmRSVDdYQ2lWZkZqcWEyRUpZS01Ublc1NW9Qa3VuZEFuVGNOa1hIYTlJQmZtN3JMaE1NT3Uzb1pOUFZqaTNiSHdIX1I1U1Y3NEdlU2puNVY0LXJITzc2LTV4b3dvb29tYUZoNkZEMVVrTnRfLVZuelduLVg3VVdMS216a1pCUk1zRVBqYlIyenNreFY0TdIBrAFBVV95cUxPYXkzOEcwSjJUZFJhT0prVEh4ZktyNzNSdjI2MzZ5ZGtNU05qT2E4NXZfOElrZThoaV93SENDbjVPSWZoNUlRY1k3U2ZpVDlJLWVLZnQ1UWt0TXRKbVNOM2xYNE00X1dRaXRJUV9ISDBWdUE3MW16aUhrMlpfYUFjbzVUQi05TlJSQ1g2SWlrcVN2TEFpWTJWS2JGMzZpZTZSenpUa3A1NWotUEJJ?oc=5",
+      "tanggal": "2026-12-17T11:37:07.000Z",
+      "sumber": "Antara News jatim",
+      "hot": false
+    },
+    {
       "topik": "Pendidikan & kesehatan",
       "ringkasan": "",
       "lain": [
@@ -4951,7 +4977,7 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMm0xYmxUZzR6OW45MUVYT2FlaVo0LXJSeDV4YUtJRHc2MWhWeFM3UHRvdS1IbWJVclRnX0pJTTNNc2NmMzZUaTlSWmpncl9GY2Npc2pDMUJTNXVZNGMya2FIU1pCRlhYeXBmSExRdTNpUVBnWEQ4bTlOMTJibkFiM2tIdHE2RWRaRFR3WlQ2NVVMOFc4WEVzRXZEakpGUkFlYTN1ZUVZTFdoMWhXX2ZDLWhueHbSAboBQVVfeXFMT3V2dVJPeU14eERINUhQSG9sYVlHWmdFd0U3V3FKMXZubm9Od3JOWm9jWTg3TkVyMDdNaGp2YUpmakRRd0hlZnF0UGFrLXFtdzRLMjBCenQzWGVwMzJvMWpoNFhSTUVqcElNS0NJcFpRc044b3ROcEdUbWY0MnZzc1k5dTVld1pWSFRkVEtBamlueUFRbndEQzN0c0NvYW5pdlhydkxSZVprcHpadEZ1WjB0U3JBNjhTRFpR?oc=5",
       "tanggal": "2026-12-17T04:51:30.000Z",
       "sumber": "ANTARA News Megapolitan",
-      "hot": false
+      "hot": true
     },
     {
       "topik": "Pemerintahan",
@@ -5037,28 +5063,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPa2x4eGJRY0pLVmlQVGw1SEdxLVhqZHFVdDZ5elVTX0g5SG9ZV3hXNlNoRVZMUUVGQ3NxMzlWNlQ5VWlMeWlWRWIwd0pzSzJ5Ul8xb1R2VlhqeXZISTNXblVIenlRMW84dm1ZaG9aMi1XaXFIVHZzVjFZWkpLbHJVdFFmU2dfazdmWm9RN3NzTXRfdDZTMTkxUW1qZ1F5NEN3X0FuM19KcVFfQXRURlZ6bNIBtgFBVV95cUxOeENSSTRLaU9pWFRMZkNqaWQ1aHBvcEkzTkFIMlk3SUNtTm5mMzVfaWJEMUlEbzVDcXlmSy00RTZiRVZrbHF3UGJUX2V4dS01c2ZQcmZnZFRjend2NTgxcVBNa1NCVHgtN2xqZWd1NUo0VTgxd3ZvWFpYcTJNeDVZZ1VZS2hWR2JxX2V1U29fSTZEbjI5bmNIRmlEeUtjRlMyZ1M0UlJfTlN2SHZwZ2V4X1B2V1pZUQ?oc=5",
       "tanggal": "2026-12-16T16:00:54.000Z",
       "sumber": "detikNews",
-      "hot": false
-    },
-    {
-      "topik": "Pemerintahan",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Suara Surabaya",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQSnVHaUp1MDN2c3R3SzdfUFV1TnRmWWhDZmFVSkdRaUd5TXluUjJ4V0xCTExlV2VUdTg4dzlSN3lwcEhNaE4tN3NfM2xsQ0RqMlRQVm95MW91OUhiODJzV2tDRk5TbU42WVpET2VVU1NncEE4QXBzLTBvNGwwbzVRc0lFV2VzblJEWGVwQ1RkSy1fb094b2NwTGVNT0Q2dmpjVkZydk0xMG1yV3pVMDdmTGRDa3VFQk1CNXMwNm9tZFpweTBkVF9vNlRMWUY0Rmc?oc=5"
-        },
-        {
-          "sumber": "KlikJatim",
-          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNaDBFMURnU1RhMFpxeUVuTGpHZFFvZTFES1FaNTJrNDBxUWtXZjVTbExwaGhYVmJFcHpycW1mdmRoclplcThJdkEyVVVXTlBYQnZzZkRnZERWTTI5RzNLVHJIQ0VQTmpaR2FtLXB6bVBPeHpKdkxnVXB1aUFWME55TVR6V050SDREM1BMTTJUeWVRLURzMjFESFdxMnBkZV9KR1VXVm1TNUJRNDM1aEZaNjNfMFRGMkFFanIyMTZYclRFamRJR2tJNU1JX0tWUzhURE8wNXpwUDJyakw2QXI4SkpR0gHnAUFVX3lxTE9VNWFNWU1qdTViTmxOQjNzNXZrMzhNMHRVVHFjc185cGIteFlzX1E0VTA4ZnJJZjd4cU1WSm53N3FTU2V2NF81VktFaWFsMkdIdFhWRVJhWVVzNDhOQmJQQ1A0dEQ0QnlWNS0tb2lsX1M2ZXR3ZU5nbUU0ZTd3SUJpMl96a3dqNTE1R3VfRDN6Wl9jX01VZW8tMTctSDBKYzFUd1R3SjRmYXd2U0cySWtuMVE2VjUyWUhjMXFob2c2RFdIT2RJVmo4VHhOMUdBSTVPbkdDLVhrZ0R3RXlsZDNPOE0zdmZDRQ?oc=5"
-        }
-      ],
-      "dpc": [
-        "sby"
-      ],
-      "judul": "Wali Kota Surabaya dan Wakil Dubes Inggris bahas transportasi publik",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPWUstUGZ5NVNZZm84NzVfSHBuaGpVb0Q1eXdCWnI4aXhCeXZ4eGhqOU5sTGwwYTJtOS1hdndWcGE2N28yWEFqMXdaMWpDRTNaejRPZ1g0RXdzcDFaTXBxRWFzZTlIaG9KY21XU0lNZWVMb1JaZzZyejdhVDlIX3BpVll2Z0V5bm14c29kNWJtc19qNGd3c1RRVGg1WUZqMGgyWjU3alAtMlRSVDVENVRF0gGyAUFVX3lxTFAzRUExRmdSRVR2X0h6d2xnUWFabE9iVnlTdko5SjZmQmowYzhrWmM2V192bjlwbFotbDBXQVZld0pNMUVIbWNMNzdpaDNzbFpJR0dnMXlJcGhGUVVSMWZ1ZUdjMWFvZEFhUE9zcnJPUVJISzd3blZwTndNMUlScFhvZjhDQ1BYSkJ6aXR1cUlSalRxaUppRzhWTXJBMzNQd1dDT2VGUGhqTlo4YWN6bWVzNnc?oc=5",
-      "tanggal": "2026-12-16T13:44:15.000Z",
-      "sumber": "ANTARA News",
       "hot": false
     }
   ]
