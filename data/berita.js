@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-18T19:37:52.386Z",
+  "diperbarui": "2026-12-18T20:27:50.064Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
@@ -324,6 +324,10 @@ window.BERITA = {
         {
           "sumber": "MediaKompeten",
           "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1xTExqaDZTNHVjeTRuMnJXdk54WEQ3dDVIQko4WWtBMkwxS0Z0QkpJbmhoOWpyalpXcjJldUZqT0tOeHk4am1qRnI2T09JbE9WVVdnOF8wZzhuOXFhcmpxRUZBVG9sZ0xqcmtnNkVqTQ?oc=5"
+        },
+        {
+          "sumber": "Warta Ekonomi",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNd29KcC1RWDcyZmlaVFllZWExLWl1cHFENGxGZnAzM2pBMW1XNldudkJ1WV9QUUZ2eHliYWpOTXlTTXlrTXBMVndZdXdfMUNFUUxBaHhGSDh4OVFneVNXVHlBWXFfM1p5eWJwb3RjSXRnV0ZBcGFVbno5VjFDcmNLOS1MLWI4Nl9KTWgtZGdGbFhKNjFxN1VPU0tvT05TTlNlUmJydTBpZXhWRjdCR2N4UXJGbEtOc1nSAbwBQVVfeXFMTmZmeVpEcWFHU3A0VmFlXzMwVzRkM1VyYTVna2Q0OHljZnFpZXAtVG1zbGRvSGlJckxUYnc2Tk9XOTRXM0tCSGpQZ2xVTHduUk9jUU9GUnlfT3htb2FOa2NvY2ZCVE9RckRieHpQZ0N0N3BoLVV3UGxWMEhyVFRMdzhWUkxTcndYeW43ZXdnLXBFVGpETEp5dHNtQ2p5MXU1M0JFWUh6WDJ1TmtrQ2FCTE5ZMHFZRFVmTi1nbDU?oc=5"
         }
       ],
       "dpc": [],

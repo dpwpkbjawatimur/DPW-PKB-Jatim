@@ -1,8 +1,30 @@
 // Ditulis otomatis oleh scripts/update-berita-jatim.mjs.
 window.BERITA_JATIM = {
-  "diperbarui": "2026-12-18T19:38:06.728Z",
+  "diperbarui": "2026-12-18T20:28:02.454Z",
   "metode": "Google News RSS + Google Trends (Jawa Timur) otomatis",
   "tren": [
+    {
+      "kata": "bayern vs bremen",
+      "volume": "1000+",
+      "tanggal": "2026-12-18T18:50:00.000Z",
+      "berita": [
+        {
+          "judul": "Bundesliga - Bayern Munich v Werder Bremen",
+          "url": "https://www.reutersconnect.com/item/bundesliga-bayern-munich-v-werder-bremen/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQ0kxSkVMRkY",
+          "sumber": "Reuters Connect"
+        },
+        {
+          "judul": "Licensable picture: Serie A - Frosinone v Lazio",
+          "url": "https://www.reutersconnect.com/item/serie-a-frosinone-v-lazio/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQ0kxRlVURDU",
+          "sumber": "Reuters Connect"
+        },
+        {
+          "judul": "Licensable picture: Serie A - Lecce v Inter Milan",
+          "url": "https://www.reutersconnect.com/item/serie-a-lecce-v-inter-milan/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQ0kxSkczRkg",
+          "sumber": "Reuters Connect"
+        }
+      ]
+    },
     {
       "kata": "frosinone vs lazio",
       "volume": "1000+",
@@ -26,24 +48,46 @@ window.BERITA_JATIM = {
       ]
     },
     {
-      "kata": "bayern vs bremen",
+      "kata": "lecce vs inter",
       "volume": "500+",
-      "tanggal": "2026-12-18T18:50:00.000Z",
+      "tanggal": "2026-12-18T19:00:00.000Z",
       "berita": [
         {
-          "judul": "Bundesliga - Bayern Munich v Werder Bremen",
-          "url": "https://www.reutersconnect.com/item/bundesliga-bayern-munich-v-werder-bremen/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQ0kxSExORFY",
-          "sumber": "Reuters Connect"
+          "judul": "Watch Lecce vs Inter live today: TV channel and streaming details",
+          "url": "https://www.goal.com/en-ca/news/watch-lecce-vs-inter-live-today-tv-channel-and-streaming-details/blt7c4fa3106c752259",
+          "sumber": "Goal.com"
         },
         {
-          "judul": "Licensable picture: Joint press conference of Raphael Glucksmann and Bernard Cazeneuve in Paris",
-          "url": "https://www.reutersconnect.com/item/joint-press-conference-of-raphael-glucksmann-and-bernard-cazeneuve-in-paris/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMkFBUEFHTTEyVg%3D%3D?utm_medium=rcom-article-media&utm_campaign=rcom-rcp-lead",
-          "sumber": "Reuters Connect"
+          "judul": "Chivu brings back Bisseck and Bastoni as winless Inter head to Lecce",
+          "url": "https://www.livescore.com/en/news/football/serie-a/chivu-brings-back-bisseck-and-bastoni-as-winless-inter-head-to-lecce-sempreinter/",
+          "sumber": "LiveScore"
         },
         {
-          "judul": "Licensable picture: A sign reading \"Welcome to Kafar Chouba\" at the entrance of Kfarchouba",
-          "url": "https://www.reutersconnect.com/item/a-sign-reading-welcome-to-kafar-chouba-at-the-entrance-of-kfarchouba/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMjFaT0E4RUxOMA",
-          "sumber": "Reuters Connect"
+          "judul": "Di Francesco recovers Gaspar for Inter clash: 24 called up",
+          "url": "https://www.tufutbolero.com/en/news/di-francesco-recovers-gaspar-for-inter-clash-24-called-up-c113d5",
+          "sumber": "Tu Futbolero"
+        }
+      ]
+    },
+    {
+      "kata": "lazio",
+      "volume": "500+",
+      "tanggal": "2026-12-18T17:40:00.000Z",
+      "berita": [
+        {
+          "judul": "Alvini ammette: \"Lazio miglior squadra vista finora. Il Frosinone merita la salvezza\"",
+          "url": "https://www.corrieredellosport.it/news/calcio/serie-a/frosinone/2026/12/18-153384726/alvini_ammette_lazio_miglior_squadra_vista_finora_il_frosinone_merita_la_salvezza",
+          "sumber": "Corriere dello Sport"
+        },
+        {
+          "judul": "\"Resteremo in Serie A\" e il cane-salvezza di Frattesi: la \"festa\" dei tifosi della Lazio a Frosinone",
+          "url": "https://www.gianlucadimarzio.com/news-calcio/lazio-coro-ironico-tifosi-frosinone-500886",
+          "sumber": "Gianluca Di Marzio"
+        },
+        {
+          "judul": "Classifica serie A: Lazio a +8 su Inter e Milan",
+          "url": "https://askanews.it/2026/12/18/classifica-serie-a-lazio-a-8-su-inter-e-milan/",
+          "sumber": "Askanews"
         }
       ]
     },
@@ -70,68 +114,46 @@ window.BERITA_JATIM = {
       ]
     },
     {
-      "kata": "lecce vs inter",
+      "kata": "bayern",
       "volume": "200+",
-      "tanggal": "2026-12-18T19:00:00.000Z",
+      "tanggal": "2026-12-18T20:10:00.000Z",
       "berita": [
         {
-          "judul": "Lecce-Inter LIVE pukul 20.45: kabar terbaru susunan pemain",
-          "url": "https://www.goal.com/id/berita/lecce-inter-live-pukul-20-45-kabar-terbaru-susunan-pemain/bltded8460e03e27cf4",
-          "sumber": "Goal.com"
+          "judul": "Bundesliga-Liveticker: Bayern München trifft auf Werder Bremen - Alle Highlights!",
+          "url": "https://www.zdfheute.de/sport/fussball-bundesliga/bayern-muenchen-werder-bremen-liveticker-bundesliga-highlights-saison-2026-27-102.html",
+          "sumber": "ZDFheute"
         },
         {
-          "judul": "Prediksi Skor Lecce vs Inter Milan di Serie A: Ramuan Chivu Berburu Kemenangan",
-          "url": "https://pontianakpost.jawapos.com/sepak-bola/2612180013/prediksi-skor-lecce-vs-inter-milan-di-serie-a-ramuan-chivu-berburu-kemenangan",
-          "sumber": "Pontianak Post"
+          "judul": "FC Bayern München vs. Werder Bremen - Torsten Frings macht Werder Mut: \"Bayern kommt zur rechten Zeit\"",
+          "url": "https://ran.joyn.de/sports/fussball/bundesliga/fc-bayern-muenchen-vs-werder-bremen-torsten-frings-macht-werder-mut-bayern-kommt-zur-rechten-zeit-233658",
+          "sumber": "Joyn"
         },
         {
-          "judul": "Jadwal Serie A 19 Desember: Hadirkan Tiga Pertandingan Pekan Ke-16 Termasuk Lecce vs Inter Milan",
-          "url": "https://bewara.co.id/jadwal-serie-a-19-desember-hadirkan-tiga-pertandingan-pekan-ke-16-termasuk-lecce-vs-inter-milan",
-          "sumber": "Bewara"
+          "judul": "FC Bayern: Pavlovic fehlt – Urbig und Gnabry starten",
+          "url": "https://www.sport1.de/news/fussball/bundesliga/2026/12/fc-bayern-pavlovic-fehlt-urbig-und-gnabry-starten",
+          "sumber": "SPORT1"
         }
       ]
     },
     {
-      "kata": "fenerbahce",
+      "kata": "kasımpasa vs fenerbahçe",
       "volume": "200+",
-      "tanggal": "2026-12-18T18:20:00.000Z",
+      "tanggal": "2026-12-18T17:20:00.000Z",
       "berita": [
         {
-          "judul": "Fenerbahçe efsanesinden maç sonu sert eleştiri: ‘Ligin bittiği tarih bu tarihtir’",
-          "url": "https://www.yenisafak.com/spor/fenerbahce-efsanesinden-mac-sonu-sert-elestiri-ligin-bittigi-tarih-bu-tarihtir-4884017",
-          "sumber": "Yeni Şafak"
+          "judul": "Nathan Ake: Daha istikrarlı olmamız gerekiyor - Fenerbahçe Haberleri - HT Spor",
+          "url": "https://www.haberturk.com/spor/nathan-ake-daha-istikrarli-olmamiz-gerekiyor-3936144",
+          "sumber": "Habertürk"
         },
         {
-          "judul": "Ederson: Daha fazlasını vermeliydik!",
-          "url": "https://www.sabah.com.tr/spor/futbol/2026/12/18/ederson-daha-fazlasini-vermeliydik",
-          "sumber": "Sabah"
+          "judul": "Alfred Schreuder: \"5. sıra için mücadele verdik\"",
+          "url": "https://www.sporx.com/alfred-schreuder-5-sira-icin-mucadele-verdik-SXHBQ1187151SXQ",
+          "sumber": "Sporx.com"
         },
         {
-          "judul": "Fenerbahçe deplasmanda ışık vermiyor. Dışarda Kasımpaşa’ya da takıldı",
-          "url": "https://www.ntv.com.tr/sporskor/galeri-fenerbahce-deplasmanda-isik-vermiyor-disarda-kasimpasaya-da-takildi-1756176",
-          "sumber": "NTV Haber"
-        }
-      ]
-    },
-    {
-      "kata": "lazio",
-      "volume": "200+",
-      "tanggal": "2026-12-18T17:40:00.000Z",
-      "berita": [
-        {
-          "judul": "Serie A: in campo Frosinone-Lazio 0-0 DIRETTA",
-          "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/18/serie-a-in-campo-frosinone-lazio-0-0-diretta_f8d1d2b7-6d61-447a-963e-7430dfc07e62.html",
-          "sumber": "ANSA"
-        },
-        {
-          "judul": "Alvini su Gattuso: «Spero di fargli un po' di male»",
-          "url": "https://www.tufutbolero.com/it/notizie/alvini-su-gattuso-spero-di-fargli-un-po-di-male-08c8ca",
-          "sumber": "Tu Futbolero"
-        },
-        {
-          "judul": "Gattuso: \"Vi spiego perché Frattesi e Taylor in panchina! Il nuovo ruolo di Rovella...\"",
-          "url": "https://www.sosfanta.com/news/gattuso-lazio-frosinone-taylor-frattesi/",
-          "sumber": "SOS Fanta"
+          "judul": "O sene bu sene (de) değil!",
+          "url": "https://gazeteoksijen.com/spor/o-sene-bu-sene-de-degil-300070",
+          "sumber": "Gazete Oksijen"
         }
       ]
     },
@@ -180,46 +202,24 @@ window.BERITA_JATIM = {
       ]
     },
     {
-      "kata": "viettel fc vs hoang anh gia lai",
-      "volume": "200+",
-      "tanggal": "2026-12-18T12:40:00.000Z",
-      "berita": [
-        {
-          "judul": "TRỰC TIẾP Thể Công Viettel - HAGL: Thế trận giằng co, hai đội chưa thể ghi thêm bàn thắng",
-          "url": "https://baolaocai.vn/truc-tiep-the-cong-viettel-hagl-the-tran-giang-co-hai-doi-chua-the-ghi-them-ban-thang-post917674.html",
-          "sumber": "Báo Lào Cai điện tử"
-        },
-        {
-          "judul": "Thể Công không thắng 11 trận liên tiếp ở V-League",
-          "url": "https://vnexpress.net/the-cong-khong-thang-11-tran-lien-tiep-o-v-league-5157785.html",
-          "sumber": "VnExpress"
-        },
-        {
-          "judul": "HLV Lê Quang Trãi lên tiếng về trọng tài sau trận hòa Viettel",
-          "url": "https://bongda24h.vn/bong-da-viet-nam/hlv-le-quang-trai-len-tieng-ve-trong-tai-sau-khi-hagl-bi-tu-choi-2-ban-thang-168-467549.html",
-          "sumber": "Bongda24h"
-        }
-      ]
-    },
-    {
-      "kata": "serie a",
+      "kata": "kick",
       "volume": "100+",
-      "tanggal": "2026-12-18T19:20:00.000Z",
+      "tanggal": "2026-12-18T17:40:00.000Z",
       "berita": [
         {
-          "judul": "The official line-ups for Lecce vs. Inter",
-          "url": "https://www.inter.it/en/news/official-lineups-lecce-inter-serie-a-2026-27",
-          "sumber": "Inter.it"
+          "judul": "Republican leaders kick journalists out of their offices at Kansas Statehouse",
+          "url": "https://kansasreflector.com/2026/12/18/republican-leaders-kick-journalists-out-of-their-offices-at-kansas-statehouse/",
+          "sumber": "Kansas Reflector"
         },
         {
-          "judul": "Lecce, Veiga a Dazn: \"Giochiamo contro una grande squadra ma vogliamo vincere\"",
-          "url": "https://www.fcinternews.it/l-avversario/lecce-veiga-dazn-giochiamo-squadra-vogliamo-vincere-1025809",
-          "sumber": "FC Inter News"
+          "judul": "Republican leaders kick journalists out of their offices at Kansas Statehouse",
+          "url": "https://www.kake.com/home/republican-leaders-kick-journalists-out-of-their-offices-at-kansas-statehouse/article_33d11541-e461-45b0-aafe-55b43bbeb122.html",
+          "sumber": "KAKE"
         },
         {
-          "judul": "Lecce-Inter diretta: DiFra contro Chivu per l'impresa. Le formazioni",
-          "url": "https://www.quotidianodipuglia.it/sport/news/lecce_inter_diretta_live_calcio_formazioni_ufficiali-9959818.html",
-          "sumber": "Quotidiano Di Puglia"
+          "judul": "Tamarac North Lauderdale Chamber to Kick Off 2027 With Networking Breakfast, Board Installation",
+          "url": "https://tamaractalk.com/tamarac-chamber-breakfast-58987",
+          "sumber": "Tamarac Talk"
         }
       ]
     }
