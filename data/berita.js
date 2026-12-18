@@ -1,8 +1,43 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-18T02:44:12.154Z",
+  "diperbarui": "2026-12-18T03:39:20.013Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [
+        "bwi"
+      ],
+      "judul": "Nihayatul Wafiroh Kecam Perundungan Brutal Remaja di Banyuwangi",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOckQyTTdCZXdxZWxfdVNmd2IzZ1ZzWEp4S0licEF6MXdDRmtlVDNBdV9PVFFpRERBeVE2cnZ0elltRXNhVGtVTlF5dTNJWXNnRVpkZHM0ZzBsRVNnd1o3TVdNcmRUQ2czQlhFLV9zYVoxY1ZNVFpwSFBiQWRoYVI0N3dhZnpkZExmU24wMVUzVlBQU0NGOFZscjRBQQ?oc=5",
+      "tanggal": "2026-12-18T03:17:46.000Z",
+      "sumber": "Liputan Jatim"
+    },
+    {
+      "cakupan": "Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Nasim Khan Soroti Under-Invoicing, Negara Berpotensi Kehilangan Penerimaan Ekspor Komoditas",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQWDJiR2RidEtqTUFzaDNScnNIMzVEMnh4UzNZTkRPaXZUMDdQbGlieFJLcnpITkFWMVRMNkdGb1BtTGJpbHQ1R0VyYkItdm4wQjRVSW4tMTBSb3pac25DbVlCdk9vVTZiY2c4M2FFU0V1SVdqV3hvcTFCbVhWSVJxNWF6dFFTZDdRSDBSZzFyWEhJaWxYODRWWGpGOEdpZ0h1MENzeW1tVTNKZjk5aHNMX3ZHSDdoNEdkN3FhcVlsUQ?oc=5",
+      "tanggal": "2026-12-18T02:17:18.000Z",
+      "sumber": "Media Nikel Indonesia"
+    },
+    {
+      "cakupan": "Jatim",
+      "topik": "Ekonomi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Nasim Khan: Hilirisasi Kunci Tingkatkan Nilai Tambah dan Perkuat Ekonomi Nasional",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdnI1dTltSFY5aDdoN2FMRXJpdVJkbkJMRGpWdnFZSUI4UUJZLWJxdTJoSldYTGJqcFEtVWxyQU1uVDZNZEs5Q3dDb2RVZ01yc1dEVVBnNlc5eXo4cmxfT0tGdFBtaUZaM0hhNjdRaUF1dGdjZ3NGM0xyLWlHVk03YXFsckdSRHdOVTY5ZUpIWWl4eVVJUGRodkZzN09tWmM3RHlaR0NROWpVT0FqdExfTWZB?oc=5",
+      "tanggal": "2026-12-18T01:55:06.000Z",
+      "sumber": "Media Nikel Indonesia"
+    },
     {
       "cakupan": "Luar Jatim",
       "topik": "Politik",
@@ -57,7 +92,12 @@ window.BERITA = {
       "cakupan": "Jatim",
       "topik": "Ekonomi",
       "ringkasan": "",
-      "lain": [],
+      "lain": [
+        {
+          "sumber": "Penarakyat.Com",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWkg4M1NsbE90MkNpekhfZ2ZUSld4VTU2NUI5TTN2X1hvaDFHSzJ3bFRyUFBnMjdKN0hDbHlVUjVqSGpoNEtrdzNsRFRmQ0ZuU0F0Tk5jcFlHMjBNdFpvSDZocm42cVN0NGFoTlBuaGcxb3I5Ym9EZ1NZZkdYaGdMMF9qYnN5X2NNd2JITHdfNFV5R2pJWlhmbXc4SzlGMjVGb3hzZVpEeDVZY1M4M2RLVlB3NkhoZw?oc=5"
+        }
+      ],
       "dpc": [],
       "judul": "Nasim Khan Ingatkan Bahaya Diskon Semu di BINA Great Sale 2026, UMKM Jangan Dikesampingkan",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNdk5mb3pPUmtyc1pJbERwZFhDZ1dNeDYwVVl5aWdDcnBqZEJ4ZlVnUzdFbkxkelZxbk05QlVGMFVBSVhRYlpteC1Wd3VSZWN0cVhWT2lCS2NZaHFjZ2EzcDlUSHl2UDMzT1p2VV81dFkzQjBBOVREZmh5RGhQV3A1TElva0dYSnlYTVVlS3QwQURySjIzbkJOZFlhSFdqN0NyUkJvdVp1V3BEa0c2?oc=5",
@@ -68,7 +108,12 @@ window.BERITA = {
       "cakupan": "Jatim",
       "topik": "Politik",
       "ringkasan": "",
-      "lain": [],
+      "lain": [
+        {
+          "sumber": "beritajatim.com",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPTzNncFpMS1FLNC00cE5tLVZiQ0J6R2Y2UnlldmlxV0x1NDBMdzdmUTlFRWhsb1JSbE5kSm5yeVd4bXc2QW9JdkRGWUdRTjFKUU5RdE4xLVZsRGtRWVAtT2pHRnlUNTNUdnRvQWJyYmFsaXFpRV9zOVBtb3dkUjVtZDV6V2dBbDRORFhnVGRMOHphbXVnX1hpWEI2bnJhaVVsWnRNY2plOWsxT00?oc=5"
+        }
+      ],
       "dpc": [
         "kdr-k",
         "kdr"
@@ -102,6 +147,19 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNV0JPdFhleWdZM2pCcHp4VUdJejZ1U0ttb2k1NmdPWjJDYXl1REJUemJ3WmxESFdfMTMtWF93RjN6aVlzMG9rTGM0V2ktanBVdkFNcGg0WnFmU2RmVmtDQVFLWFpuUnNIRWxKUm9aVkFJUlFlS1N6YmM5SGR3S0l1MWg2WnVTNjdlSnBvNEpwZEhoYVhFVVpTVDNWazlhNVVDT0dYcExR?oc=5",
       "tanggal": "2026-12-17T15:33:33.000Z",
       "sumber": "beritajatim.com"
+    },
+    {
+      "cakupan": "Jatim",
+      "topik": "Kemanusiaan",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [
+        "bwi"
+      ],
+      "judul": "Pulihkan Trauma, Perempuan Bangsa Banyuwangi Siapkan Psikolog untuk Korban Bullying Kalipuro",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNThRbGg5TXJmMkF2YnJ4SElFbTA5ckhwMzRWbWQ0b2h2N0gtOUxtS2FuWGVrbDNjM0lpby1IRUI5Z29VWmFkSGxBS0w0SEEzVHIySmpZcUJ2N050TzkzdGRxN1F3eGd3QVlzN2Z4UnlnSjB6RWZ6bG9EV2ZRV3NEelkzYzNhV2hKbGtwQXc3MERicmZCWGg0MTdlZHYwSmZSOFpteWUtNEVmRW1ZSnU4UA?oc=5",
+      "tanggal": "2026-12-17T15:30:02.000Z",
+      "sumber": "TIMES Network AI"
     },
     {
       "cakupan": "Jatim",
@@ -1991,6 +2049,10 @@ window.BERITA = {
         {
           "sumber": "https://www.politikindonesia.id/",
           "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdFd0MEtOa0hpU0U5OGcxRjBqR0NvckgzSFhWVGIxU0kwRlVxdl85WlFEQk5JSGZHRnY0Nks1QUhBb0tZVnpXdTBjcGtiT2lya1FZekJRVGZfTGpVbFdjWnF5NkJwRG9ibTdRSHdPTDhJNlVqQjhDdlF0TTBKalpzaHpzb3lFSHFXVktRYk9YYmIxZExLcGNUemktbw?oc=5"
+        },
+        {
+          "sumber": "Tribunnews.com",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZF9mczBCS083dVdIX290SnBCM1JRdWZhQU1RUTRiQW1GdTlVVTdIMHdwRzJ6OUdaaTcwV29VYXBaanhSNVZGVVFEdnRzR2FaRkNDSmJVWVYzLU9Oem5pMFRLbnktSU1zTTdmLTRWdHBaNkpnLUZJSkltdUtpNk4yZTNGaUN3NmFpSEZwOGdaRFZBZTEwUm5MREVaRUo0aXRfbDJSLXZ6cXpjNFpldEFtd2pn?oc=5"
         }
       ],
       "dpc": [],
@@ -3105,72 +3167,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPWnREU0tMcDRwWkUxeHVMNS1uWWFEVlVHUElMYk1IdmF2ZmxaQ2hDb2gwNmEyVHlkMTJmS1JQUDRTSTg3U3pLQUZQNk5VbHJoX1AxQWdXMGxFMVNVdXNEQjJXSjJLYncxaW42ZEJLbTd1TXZPdHg4YXRYNzhUSjllZUdGbzE5T01vTkdoem04aGFtM3NUdGpLSndEc2hJcVVDT0xDR041SHV3ZzczWFdJdUw1ZXA5MVJrYW9MT1Z3Z09xcFVfNlBYZHhpdmIyWjFhSWE5N1dyX0hWV1A1UkxaaEVR0gHnAUFVX3lxTFA4V3JlTFpYUmJ0Nm5wOE93cFVKOTRZeDNQdFE4SFhIZlZVQVhUWVZzWEh0cUpvMnVHMzhZanFjcThSYTV3eFJTa3lXQXFwRThNWW4td1dlNUhwX0c1Y3VnTGEzWEptSTB6bGYwQVcxU21Ha0QtWnl1QjdJSWxPTnB3OS14Y1FVWmdEdFFmQWxyX3pjZkhlanZFNmpWT21qY3RYOEpEN0lnMWV4eFdtRDAwOGRkcUp4dkhFcm1ySV95Z09TWWp3Nlo4TmZ6QmFLa09RaE01VjZjMzlhb1EtOHZ2cUlTN0ozdw?oc=5",
       "tanggal": "2026-12-11T03:43:00.000Z",
       "sumber": "Indragirione.com"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "PKB Putuskan Dukung Amran Dalam Pemilihan Wapres",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPTGs0dUxranRKRjB6OWRSaFRUdVp3bmR6a01iTVFWR3kydmNscFpJeTdWeVp5anY5cGNMS0toNmt2VUF3Skd6czhfMVZUdG94c0hmWGJ5c0ZGakVlWjB6ZXB0clNfUTJSYURjam5yc2wwUGVkX0lzMHpjUWtHNXZISXAzeGY4MGtDcXp6VTNWSVVvR1gtNmo3V0oxYw?oc=5",
-      "tanggal": "2026-12-11T03:25:00.000Z",
-      "sumber": "Rmol.id"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Organisasi",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "PKB Tak Mau Terjebak Seremoni, Bawa Suara Rakyat ke Pemilihan-Pelantikan Wapres",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTzZUUVFBdG5HN053RFJGU3N0ckZQNFF1MzJXMXlMdmVJdGl1QXlFVy1kZm53RWhvck9DWk5abVpCZ18zYWkzNmZRMDhFN2dUWDh1dGpTWm9YQkNMb25WVHdUMElRVDBCSFVBcmhSVllfemJxcmVra3RFai0xNk5IdGR5Qk9oMGF5bVFhendLNWNFX1RNTkw0V2htMEo3azE5VU9WWDk0RlBzMmhZdGtyN1l2cWFfNERS?oc=5",
-      "tanggal": "2026-12-11T03:15:00.000Z",
-      "sumber": "Radarbangsa.com"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "PKB Telah Kantongi Nama yang Didukung dalam Pemilihan Wapres",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPUURWVlFacWZZVU9vaEp3SnhPSHhvM3ZfaEluc01YblFDZk1wWkE1WnFsZGdmNGpUTEIyYTlJVEMwYzgzNXVqUWlXNDhsSi1fdmxqSzh4ZC1YcUExaFhzOUpfRHM5YktYVWdlTzlMTVVDQU1YLU5CT2FjdWs5ekxXek1VUENUYkxRNEE?oc=5",
-      "tanggal": "2026-12-11T02:58:00.000Z",
-      "sumber": "Tirto.id"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Gus Jazil Ungkap Sosok Wapres Pilihan PKB di Sidang Paripurna MPR Hari Ini",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOU0p3dmdmQlRPRVFtdGlMZWZQU2ZtRHRCMTBLWHZRNXZWOWc0QTBiQ0RYVkpyRmRWZjBwX1puaDE5eko2NkdVSEZLNEs4dWVLZGc1aUQ5LV9rTWhZa2x1bnB6b3REenptcURkcnEwQUdPYU5CaE1RQ000dzlud1RBZGpQSm5oVEN2WjV0N3dKWGdRLVIwV3JxZkpkQVA0R1hFV1EzMFZuaHlGcEpqUkVnMzYycUE4QQ?oc=5",
-      "tanggal": "2026-12-11T02:52:28.000Z",
-      "sumber": "Berita Nasional - Media Pencerah Bangsa"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Dukungan PKB di Pemilihan Wapres Mengerucut ke Satu Nama",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSkhWRGFjMk1tWWtvaVVpUWFPQTZEMy11ZDV3MWlXc0duVXlZWEdfejc2U0xOWHo5b0pvUjhQMTlQdUxqcGVJbFF6dUg0UWVaeHh2c2wtOWdaR1BQZ004Y0dpWkNIYWs0b3A5SVpQUS1OYU82ek5UUjg0bGx0QkxsOWxJN3dRZ01xM2kxM3lzSHlicHZsdk82bWVFa3NKM0hzdks5WEIwN1IxN1QwSzR4Tnc0N0NGam5LZWfSAboBQVVfeXFMTUpIVkRhYzJNbVlrb2lVaVFhT0E2RDMtdWQ1dzFpV3NHblV5WVhHX3o3NlNMTlh6OW9Kb1I4UDE5UHVManBlSWxRenVINFFlWnh4dnNsLTlnWkdQUGdNOGNHaVpDSGFrNG9wOUlaUFEtTmFPNnpOVFI4NGxsdEJMbDlsSTd3UWdNcTNpMTN5c0h5YnB2bHZPNm1lRWtzSjNIc3ZLOVhCMDdSMTdUMEs0eE53NDdDRmpuS2Vn?oc=5",
-      "tanggal": "2026-12-11T02:49:13.000Z",
-      "sumber": "SINDOnews Nasional"
-    },
-    {
-      "cakupan": "Nasional",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Wakil Presiden Pilihan PKB Mirip Golkar, Amran Sulaiman? - Harian Terbit",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNU2Z0TmRDY3M1MWVwU2c1WVBfbEFBU2FIQjdvVkd0Y3JJM1l3UV9WMnpKWFJ0cEQzLWlNWGdOZUt3Z3BkYmdBQVA2dTVlQkFId3FmSThPUkdKT3hmNDhyOE9nRFZnN0I4X2NLay1GVXkyb3ZlV1p6ZWRGVExPWFlRX2g1bGxXOVgweG0wNy1Ic2hNamJ5NU9WSDFNNFlmWEZOUlJfNUdTMNIBrAFBVV95cUxPZHRiQldMb0RmTHhuX0htY2VLa3dLVmN6X1FjTUs3dGhYWURkdEpCUEI5Y2gwc0Rha1QwOWc4cW1EV3M5TVQ4STIyU0xEZ0NiRHliblVMUWJILTA1UFNEWTBFNEUxcWY3SE81QkQ5bUdlVDlwT1BrWVFJZ2R5bjhBTkxLV1kzb1NTR0VOOGxYT1RpWngyUUx0RHM1SWdqdkR1TUt4UV9LN1k4dkQ5?oc=5",
-      "tanggal": "2026-12-11T02:43:59.000Z",
-      "sumber": "Harian Terbit"
     }
   ]
 };
