@@ -1,8 +1,14 @@
 // Ditulis otomatis oleh scripts/update-berita-jatim.mjs.
 window.BERITA_JATIM = {
-  "diperbarui": "2026-12-18T05:34:53.720Z",
+  "diperbarui": "2026-12-18T06:43:26.682Z",
   "metode": "Google News RSS + Google Trends (Jawa Timur) otomatis",
   "tren": [
+    {
+      "kata": "kementerian sosial republik indonesia",
+      "volume": "200+",
+      "tanggal": "2026-12-18T05:00:00.000Z",
+      "berita": []
+    },
     {
       "kata": "dividen",
       "volume": "200+",
@@ -19,8 +25,8 @@ window.BERITA_JATIM = {
           "sumber": "JournalArta"
         },
         {
-          "judul": "Bank Mandiri bagi dividen interim, Danantara siap terima Rp6 triliun",
-          "url": "https://www.idnfinancials.com/id/news/73434/bank-mandiri-bagi-dividen-interim-danantara-siap-terima-rp6-triliun",
+          "judul": "Bank Mandiri bagi dividen interim, Danantara siap terima Rp6,2 triliun",
+          "url": "https://www.idnfinancials.com/id/news/73434/bank-mandiri-bagi-dividen-interim-danantara-siap-terima-rp6-2-triliun",
           "sumber": "IDNFinancials"
         }
       ]
@@ -31,9 +37,9 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-18T03:10:00.000Z",
       "berita": [
         {
-          "judul": "Promo JSM Alfamart 18-20 Desember 2026, Cek Diskon Popok, Skincare, dan Detergen",
-          "url": "https://www.pikiran-rakyat.com/ekonomi/pr-0110619426/promo-jsm-alfamart-18-20-desember-2026-cek-diskon-popok-skincare-dan-detergen",
-          "sumber": "Pikiran-Rakyat.com"
+          "judul": "Alfamart Promo 17-31 Des 2026 Diskon Hingga 40 Persen Untuk Kebutuhan Dapur",
+          "url": "https://kupang.tribunnews.com/bisnis/990657/alfamart-promo-17-31-des-2026-diskon-hingga-40-persen-untuk-kebutuhan-dapur",
+          "sumber": "Pos-kupang.com"
         },
         {
           "judul": "Alfamart Tawarkan Promo PSM Susu SGM Mulai Rp80.900",
@@ -41,87 +47,15 @@ window.BERITA_JATIM = {
           "sumber": "MediaKompeten"
         },
         {
-          "judul": "Alfamart Promo 17-31 Des 2026 Diskon Hingga 40 Persen Untuk Kebutuhan Dapur",
-          "url": "https://kupang.tribunnews.com/bisnis/990657/alfamart-promo-17-31-des-2026-diskon-hingga-40-persen-untuk-kebutuhan-dapur",
-          "sumber": "Pos-kupang.com"
-        }
-      ]
-    },
-    {
-      "kata": "cek pip",
-      "volume": "200+",
-      "tanggal": "2026-12-18T02:10:00.000Z",
-      "berita": [
-        {
-          "judul": "Dana PIP Desember 2026 Sudah Cair? Cara Cairkan di Bank dan Aktivasi SimPel Sebelum 31 Desember",
-          "url": "https://kabar24.bisnis.com/read/20261216/243/2030102/dana-pip-desember-2026-sudah-cair-cara-cairkan-di-bank-dan-aktivasi-simpel-sebelum-31-desember",
-          "sumber": "Kabar24"
-        },
-        {
-          "judul": "Tiga Murid MTsN 9 Bantul Cairkan PIP Tahun 2026",
-          "url": "https://www.kompasiana.com/kabarmasemba/6b239341ed64152e6f35d60c/tiga-murid-mtsn-9-bantul-cairkan-pip-tahun-2026",
-          "sumber": "Kompasiana.com"
-        },
-        {
-          "judul": "Cara Cek PIP Lewat HP 2026, Pakai NISN dan NIK",
-          "url": "https://www.merahputih.com/post/read/cara-cek-pip-lewat-hp-2026",
-          "sumber": "MerahPutih"
-        }
-      ]
-    },
-    {
-      "kata": "kepolisian daerah",
-      "volume": "200+",
-      "tanggal": "2026-12-18T02:00:00.000Z",
-      "berita": [
-        {
-          "judul": "Antisipasi Potensi Gangguan Kamtibmas, Polda Papua Tingkatkan Patroli Cipta Kondisi di Jayapura",
-          "url": "https://mediahub.polri.go.id/in/image/detail/637034-antisipasi-potensi-gangguan-kamtibmas-polda-papua-tingkatkan-patroli-cipta-kondisi-di-jayapura",
-          "sumber": "Media Hub | POLRI"
-        },
-        {
-          "judul": "Gelar Operasi Aman Nusa I Cartenz 2026, Polda Papua Siagakan Personel dan Intensifkan Patroli Kamtibmas",
-          "url": "https://fajarpapua.com/2026/12/15/gelar-operasi-aman-nusa-i-cartenz-2026-polda-papua-siagakan-personel-dan-intensifkan-patroli-kamtibmas/",
-          "sumber": "Fajar Papua"
-        },
-        {
-          "judul": "Satgas Aman Nusa Patroli Dini Hari di Sejumlah Titik Jayapura",
-          "url": "https://rri.co.id/jayapura/regional/2980203/satgas-aman-nusa-patroli-dini-hari-di-sejumlah-titik-jayapura",
-          "sumber": "RRI.co.id"
-        }
-      ]
-    },
-    {
-      "kata": "kementerian sosial republik indonesia",
-      "volume": "100+",
-      "tanggal": "2026-12-18T05:00:00.000Z",
-      "berita": []
-    },
-    {
-      "kata": "76ers vs mavericks",
-      "volume": "100+",
-      "tanggal": "2026-12-18T02:30:00.000Z",
-      "berita": [
-        {
-          "judul": "LeBron James sends strong message to Cooper Flagg after epic matchup",
-          "url": "https://basketnews.com/news-261480-lebron-james-sends-strong-message-to-cooper-flagg-after-epic-matchup.html",
-          "sumber": "BasketNews.com"
-        },
-        {
-          "judul": "76ers Player Ratings: Philadelphia Ends 4-Game Losing Streak With Win Over Mavericks",
-          "url": "https://fadeawayworld.net/nba/philadelphia-76ers/76ers-player-ratings-philadelphia-ends-4-game-losing-streak-with-win-over-mavericks",
-          "sumber": "Fadeaway World"
-        },
-        {
-          "judul": "Tyrese Maxey News: Drains five triples in win",
-          "url": "https://www.rotowire.com/basketball/headlines/tyrese-maxey-news-drains-five-triples-in-win-544238",
-          "sumber": "RotoWire"
+          "judul": "Alfamart Tawarkan Promo JSM 18-20 Desember 2026",
+          "url": "https://www.suaralandak.co.id/promo-jsm-18-desember-2026",
+          "sumber": "www.suaralandak.co.id"
         }
       ]
     },
     {
       "kata": "aparatur sipil negara",
-      "volume": "100+",
+      "volume": "200+",
       "tanggal": "2026-12-18T02:20:00.000Z",
       "berita": [
         {
@@ -143,7 +77,7 @@ window.BERITA_JATIM = {
     },
     {
       "kata": "peraturan pemerintah",
-      "volume": "100+",
+      "volume": "200+",
       "tanggal": "2026-12-18T02:10:00.000Z",
       "berita": [
         {
@@ -164,46 +98,112 @@ window.BERITA_JATIM = {
       ]
     },
     {
+      "kata": "cek pip",
+      "volume": "200+",
+      "tanggal": "2026-12-18T02:10:00.000Z",
+      "berita": [
+        {
+          "judul": "Dana PIP Desember 2026 Sudah Cair? Cara Cairkan di Bank dan Aktivasi SimPel Sebelum 31 Desember",
+          "url": "https://kabar24.bisnis.com/read/20261216/243/2030102/dana-pip-desember-2026-sudah-cair-cara-cairkan-di-bank-dan-aktivasi-simpel-sebelum-31-desember",
+          "sumber": "Kabar24"
+        },
+        {
+          "judul": "Tiga Murid MTsN 9 Bantul Cairkan PIP Tahun 2026",
+          "url": "https://www.kompasiana.com/kabarmasemba/6b239341ed64152e6f35d60c/tiga-murid-mtsn-9-bantul-cairkan-pip-tahun-2026",
+          "sumber": "Kompasiana.com"
+        },
+        {
+          "judul": "Sebanyak 3.500 siswa di Jakbar terima bantuan PIP tahap kedua",
+          "url": "https://www.antaranews.com/berita/5920631/sebanyak-3500-siswa-di-jakbar-terima-bantuan-pip-tahap-kedua",
+          "sumber": "ANTARA News"
+        }
+      ]
+    },
+    {
+      "kata": "kepolisian daerah",
+      "volume": "200+",
+      "tanggal": "2026-12-18T02:00:00.000Z",
+      "berita": [
+        {
+          "judul": "Antisipasi Potensi Gangguan Kamtibmas, Polda Papua Tingkatkan Patroli Cipta Kondisi di Jayapura",
+          "url": "https://mediahub.polri.go.id/in/image/detail/637034-antisipasi-potensi-gangguan-kamtibmas-polda-papua-tingkatkan-patroli-cipta-kondisi-di-jayapura",
+          "sumber": "Media Hub | POLRI"
+        },
+        {
+          "judul": "Gelar Operasi Aman Nusa I Cartenz 2026, Polda Papua Siagakan Personel dan Intensifkan Patroli Kamtibmas",
+          "url": "https://fajarpapua.com/2026/12/15/gelar-operasi-aman-nusa-i-cartenz-2026-polda-papua-siagakan-personel-dan-intensifkan-patroli-kamtibmas/",
+          "sumber": "Fajar Papua"
+        },
+        {
+          "judul": "Situasi Terkini di Jayapura Pascakerusuhan, Polda Papua Tingkatkan Patroli Keamanan & Jaga Warga",
+          "url": "https://video.tribunnews.com/news/980036/situasi-terkini-di-jayapura-pascakerusuhan-polda-papua-tingkatkan-patroli-keamanan-jaga-warga",
+          "sumber": "Tribun Video"
+        }
+      ]
+    },
+    {
+      "kata": "hari ibu kapan",
+      "volume": "100+",
+      "tanggal": "2026-12-18T04:20:00.000Z",
+      "berita": [
+        {
+          "judul": "Sejarah Peringatan Hari Ibu 22 Desember, Lengkap dengan 50 Ucapan Penuh Makna",
+          "url": "https://www.kompas.com/tren/read/2026/12/17/213000065/sejarah-peringatan-hari-ibu-22-desember-lengkap-dengan-50-ucapan-penuh",
+          "sumber": "Kompas.com"
+        },
+        {
+          "judul": "15 Prompt AI untuk Bikin Kartu Ucapan Hari Ibu",
+          "url": "https://www.detik.com/kalimantan/berita/d-8801150/15-prompt-ai-untuk-bikin-kartu-ucapan-hari-ibu",
+          "sumber": "detikcom"
+        },
+        {
+          "judul": "Lirik Lagu Kasih Ibu - S. M. Mochtar Lengkap Makna, Spesial Hari Ibu 2026 Ungkapan Kasih Sayang - disway.id",
+          "url": "https://disway.id/read/985181/lirik-lagu-kasih-ibu-s-m-mochtar-lengkap-makna-spesial-hari-ibu-2026-ungkapan-kasih-sayang",
+          "sumber": "Disway"
+        }
+      ]
+    },
+    {
+      "kata": "76ers vs mavericks",
+      "volume": "100+",
+      "tanggal": "2026-12-18T02:30:00.000Z",
+      "berita": [
+        {
+          "judul": "76ers 111-108 Mavericks (Dec 17, 2026) Game Recap",
+          "url": "https://www.espn.com/nba/recap?gameId=401910131",
+          "sumber": "ESPN"
+        },
+        {
+          "judul": "Cooper Flagg follows Luka Doncic in major NBA historic feats after LeBron showdown",
+          "url": "https://basketnews.com/news-261478-cooper-flagg-follows-luka-doncic-in-major-nba-historic-feats-after-lebron-showdown.html",
+          "sumber": "BasketNews.com"
+        },
+        {
+          "judul": "Marvel-ous Maxey guides Sixers past Mavs",
+          "url": "https://www.rfi.fr/en/sports/20261218-marvel-ous-maxey-guides-sixers-past-mavs",
+          "sumber": "RFI"
+        }
+      ]
+    },
+    {
       "kata": "daya beli",
       "volume": "100+",
       "tanggal": "2026-12-18T01:30:00.000Z",
       "berita": [
         {
-          "judul": "Kondisi Lapangan Sulit-Daya Beli Seret, Apindo Ungkap Keanehan di RI",
-          "url": "https://www.cnbcindonesia.com/news/20261217181859-4-795189/kondisi-lapangan-sulit-daya-beli-seret-apindo-ungkap-keanehan-di-ri",
-          "sumber": "CNBC Indonesia"
+          "judul": "Cara Ambil BSU 2026 Rp600.000 Pakai QR Code Pospay, Siapkan NIK & Cek Syarat",
+          "url": "https://kabar24.bisnis.com/read/20261218/243/2030653/cara-ambil-bsu-2026-rp600000-pakai-qr-code-pospay-siapkan-nik-cek-syarat",
+          "sumber": "Kabar24"
         },
         {
-          "judul": "Survei APINDO: 29% Usaha Alami Penurunan, 58% Stagnan Di 2026",
-          "url": "https://www.validnews.id/ekonomi/2026/12/11/survei-apindo-29-usaha-alami-penurunan-58-stagnan-di-2026-203000617",
-          "sumber": "Validnews.id"
-        },
-        {
-          "judul": "Apindo Soroti Daya Beli, Mengapa Penjualan Eceran BI Masih Bisa Tumbuh?",
-          "url": "https://gadget.qoo10.co.id/berita-utama/apindo-soroti-daya-beli-mengapa-penjualan-eceran-bi-masih-bisa-tumbuh/",
-          "sumber": "gadget.qoo10.co.id"
-        }
-      ]
-    },
-    {
-      "kata": "calon pegawai negeri sipil",
-      "volume": "100+",
-      "tanggal": "2026-12-18T01:20:00.000Z",
-      "berita": [
-        {
-          "judul": "Update BKN, Ini 10 Instansi CPNS 2026 Paling Sepi Peminat",
-          "url": "https://www.kompas.com/tren/read/2026/12/17/151641765/update-bkn-ini-10-instansi-cpns-2026-paling-sepi-peminat?page=all",
+          "judul": "Pekerja Kena PHK dan Resign Berhak Dapat BSU? Ini Aturannya",
+          "url": "https://video.kompas.com/watch/1974786/pekerja-kena-phk-dan-resign-berhak-dapat-bsu-ini-aturannya",
           "sumber": "Kompas.com"
         },
         {
-          "judul": "Pelamar CPNS 2026 Tembus 1,9 Juta Orang, Ini 10 Instansi Paling Diminati",
-          "url": "https://www.detik.com/sumut/berita/d-8803086/pelamar-cpns-2026-tembus-1-9-juta-orang-ini-10-instansi-paling-diminati",
-          "sumber": "detikcom"
-        },
-        {
-          "judul": "Pendaftar CPNS 2026 Capai 1,65 Juta, Ini 15 Instansi Ramai Peminat (15 Desember 2026)",
-          "url": "https://databoks.katadata.co.id/ketenagakerjaan/statistik/6b21df5a3f2ca/pendaftar-cpns-2026-capai-165-juta-ini-15-instansi-ramai-peminat-15-desember-2026",
-          "sumber": "Databoks"
+          "judul": "Pos Indonesia salurkan BSU 18 ribu penerima di Sultra",
+          "url": "https://sultra.antaranews.com/berita/550445/pos-indonesia-salurkan-bsu-18-ribu-penerima-di-sultra",
+          "sumber": "ANTARA News Sultra"
         }
       ]
     }
@@ -1879,6 +1879,42 @@ window.BERITA_JATIM = {
       "ringkasan": "",
       "lain": [
         {
+          "sumber": "majalahfakta.id",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNV2hhY3pwRUx5QndfWm9WX21ibGZsWWFITmMwSGgwRzFlaWZFMXpxZWlHcFc1MWQ3ZEptMjBNWE9nT0s5UGdUbnBGV1RJeXl4c2JfQnAzYjFtUTVrY1h5VmFfQjF2R2RIYkppWTVhSjVpQU1tR3Z6UnBaTy1FSG9nUVcwX3l5VFB1TENUQU0zOG1hNjdUejFGNy13YTZMdUdFaE01eDdtWnV3UkpsMjlUaWZnY3hXNkkybHhuTGVTcWVEd01obVZZNWszQks3Mkh5Q3VnREhKUXo?oc=5"
+        },
+        {
+          "sumber": "Universitas Muhammadiyah Malang",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPODdfNXNSREdLMm8wVDl3bUw1em93dUM2UHdsRklCY05UMVdFdWlsSVhIWnlMcEJWaEFFU2JNUVhEMTFxN05QZWdMam1xX1Jsc2k3eVNHNFJPcXBOOFlJTFpWcjVrYzl0LUlOTlJjeWFoT2VKRFAwVTNQTUZ0UjFRdDd4SVdNRC1GRmFkU1dzVlpySHJsV3d3cDlqVm5oRi1ONmQwUUZ3VzV5LXZhbkFOUFU3b3JueTFQdjNSTlBkazQzT2kwVldwNV9Fcnk5UQ?oc=5"
+        },
+        {
+          "sumber": "malang-post.com",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPMTNCcndqb21iYXA5cDFBeTFoaVkyYlJySDBOQ21OODZ5Nkx3VnpJZWZwU2l1bjZBc3hMbUJDZ2lWbVhLWVVqcmJiamRjX0EwczcxblNoWXdjRDNaekNmTGNwUE44ZmdnVjJQOXJlcWNURFE4MWw2M2U0RWRBb2lSZUg3eG1jemV0S0ZsaWRUdDdMZWxyM0xrMkZNUHhjbEFpZTNDb2lJSEhIUjhlYmZIbFl0UHdlQ1FzQWdXOWRERUdBZ1E4?oc=5"
+        },
+        {
+          "sumber": "harianbangsa.net",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZWtPZWJoNHZMa1BRbDhENTR4LTFGYzRla0hqX1ZEbWp5VTA0d3lEMFBjNDBxUDNUZ3ZKNW45WEJULWhJd192N2IxcjB1VWtXRWFYc001VFhEMGRCTzdqTE5sYXRxQ0c1ejYzLVFNY0VxclNyTmJLdndDWTlxa2FQemxXTjA2Q2ItVE9uXzlKYVQ?oc=5"
+        },
+        {
+          "sumber": "BACAMALANG.COM -",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOLVVVcGoyX2U4a2JUckhsdkVrOU9vTV9OREVXNEJDeFdUbUtQUDNudTRxXzZkbmVHYzZfcG5kNkRDbU1zMUhMSEVhbzVEdmFsUXpZNTJZMWhXTHJMYkhKVXVzUnRwUWVBU1puOHRVWms0UXBtQnV4UEpoUFNxeVp1OWY2TEh0N1drd0NjQ2gxc1dYRDlJbEhhV0JuMmFUbjNWRUZPUGlYQlBnc2lyWDJpcE9B?oc=5"
+        },
+        {
+          "sumber": "Radar Malang",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQQnRFczFJSEgyVjJMb002M2tIQ2MxbjI3RFBTVDFINjd1Qkt2Q2FGdzJBS1FDM0g0czdrbFVMQWoyOHdQbThuR3BVeHZlcE5DQUtwOHpaUFZKZEQ5dE9FWjJ1eGtlc3JIdzI4cG5PbVo0YmRtdWJacHBBaUV1RExOd1BySmJBTWRvTGJTa1RsWUplWnhwMVhPajdZbUxYdVp5LWd4aGl5YVpORlNRZEhrcHEzU2JkRjdpTFpZeDM2c3lPLTVkTEZyYVNuam9MV1FMcUdmR2NCLW5lZDN3SWVpY9IB5gFBVV95cUxOT3dwc2I1WFVPXzVBVjFOMGNDR1NFT1YyUmY1LVVZeFM4MFlXTGVERjE4MGcyTWpjQW5mUDRJU2hmR1dIZTJhMG9mdVB2Vl9MM3M5RkV6LWk3Q2pfaVloR1A5MWp3Q3hSa1hDUGtGbGdfVzVpek5yYXNzb05UMUVHX0VuaTlCZngwMHRaeHhHMW9UcUR4bVk1QnowZmI1NXpYbHlmcU52YlNvLWNOZ1U4LWw5WWliMTNuTExzQUJISFA4SVVzU3NWblduaXBkamo4T2lWS3lDOXBPeUk5akdRQnczdXRoQQ?oc=5"
+        }
+      ],
+      "dpc": [],
+      "judul": "Abdul Mu’ti dan Khofifah Serukan Persatuan Muhammadiyah-NU di Milad ke-114 Muhammadiyah",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObDlyeHBCcTRHNTR6bkt4UlhGMV9EY2hDNkZuVTFsVGVzMWhkUTBQQkJ1NjV3YkpSN3ZHYnljdVhtQ3NlOHZUNUFrdWFtWHA1LUNKRTNkbTlnREF6Yk56cG9neVk1RmJUaVlaUTBaZ1AyZUlIem9tUGd3RmRBRnBtRmZ4WDhFYWlqVzAteHZYNUhubnJEdEpUa3N1VVJwOWRyNUplY2dR?oc=5",
+      "tanggal": "2026-12-14T06:41:26.000Z",
+      "sumber": "PWMU.CO",
+      "hot": false
+    },
+    {
+      "topik": "Pemerintahan",
+      "ringkasan": "",
+      "lain": [
+        {
           "sumber": "Jatimnet.com",
           "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZXZrZTd3UzBhNW5wc1pleTNuN045UlBHQU5YZDRrekVkbFR5V1ZXVjRBNTVvVElYb0xIVmJtZS1uWE5xcWlXaUpZVmZOdEd6ZmFmaGlIQ2NWS0d4M1dzODZ0cUcydDhtRlg1Z041Si15akwxOURjVFZJTkg4RXRobTc1RERyTWpvc3Fmc3Ixd2lyRHc?oc=5"
         },
@@ -2262,38 +2298,6 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
-      "topik": "Pemerintahan",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "majalahfakta.id",
-          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNV2hhY3pwRUx5QndfWm9WX21ibGZsWWFITmMwSGgwRzFlaWZFMXpxZWlHcFc1MWQ3ZEptMjBNWE9nT0s5UGdUbnBGV1RJeXl4c2JfQnAzYjFtUTVrY1h5VmFfQjF2R2RIYkppWTVhSjVpQU1tR3Z6UnBaTy1FSG9nUVcwX3l5VFB1TENUQU0zOG1hNjdUejFGNy13YTZMdUdFaE01eDdtWnV3UkpsMjlUaWZnY3hXNkkybHhuTGVTcWVEd01obVZZNWszQks3Mkh5Q3VnREhKUXo?oc=5"
-        },
-        {
-          "sumber": "Universitas Muhammadiyah Malang",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPODdfNXNSREdLMm8wVDl3bUw1em93dUM2UHdsRklCY05UMVdFdWlsSVhIWnlMcEJWaEFFU2JNUVhEMTFxN05QZWdMam1xX1Jsc2k3eVNHNFJPcXBOOFlJTFpWcjVrYzl0LUlOTlJjeWFoT2VKRFAwVTNQTUZ0UjFRdDd4SVdNRC1GRmFkU1dzVlpySHJsV3d3cDlqVm5oRi1ONmQwUUZ3VzV5LXZhbkFOUFU3b3JueTFQdjNSTlBkazQzT2kwVldwNV9Fcnk5UQ?oc=5"
-        },
-        {
-          "sumber": "malang-post.com",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPMTNCcndqb21iYXA5cDFBeTFoaVkyYlJySDBOQ21OODZ5Nkx3VnpJZWZwU2l1bjZBc3hMbUJDZ2lWbVhLWVVqcmJiamRjX0EwczcxblNoWXdjRDNaekNmTGNwUE44ZmdnVjJQOXJlcWNURFE4MWw2M2U0RWRBb2lSZUg3eG1jemV0S0ZsaWRUdDdMZWxyM0xrMkZNUHhjbEFpZTNDb2lJSEhIUjhlYmZIbFl0UHdlQ1FzQWdXOWRERUdBZ1E4?oc=5"
-        },
-        {
-          "sumber": "harianbangsa.net",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZWtPZWJoNHZMa1BRbDhENTR4LTFGYzRla0hqX1ZEbWp5VTA0d3lEMFBjNDBxUDNUZ3ZKNW45WEJULWhJd192N2IxcjB1VWtXRWFYc001VFhEMGRCTzdqTE5sYXRxQ0c1ejYzLVFNY0VxclNyTmJLdndDWTlxa2FQemxXTjA2Q2ItVE9uXzlKYVQ?oc=5"
-        },
-        {
-          "sumber": "BACAMALANG.COM -",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOLVVVcGoyX2U4a2JUckhsdkVrOU9vTV9OREVXNEJDeFdUbUtQUDNudTRxXzZkbmVHYzZfcG5kNkRDbU1zMUhMSEVhbzVEdmFsUXpZNTJZMWhXTHJMYkhKVXVzUnRwUWVBU1puOHRVWms0UXBtQnV4UEpoUFNxeVp1OWY2TEh0N1drd0NjQ2gxc1dYRDlJbEhhV0JuMmFUbjNWRUZPUGlYQlBnc2lyWDJpcE9B?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "Abdul Mu’ti dan Khofifah Serukan Persatuan Muhammadiyah-NU di Milad ke-114 Muhammadiyah",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObDlyeHBCcTRHNTR6bkt4UlhGMV9EY2hDNkZuVTFsVGVzMWhkUTBQQkJ1NjV3YkpSN3ZHYnljdVhtQ3NlOHZUNUFrdWFtWHA1LUNKRTNkbTlnREF6Yk56cG9neVk1RmJUaVlaUTBaZ1AyZUlIem9tUGd3RmRBRnBtRmZ4WDhFYWlqVzAteHZYNUhubnJEdEpUa3N1VVJwOWRyNUplY2dR?oc=5",
-      "tanggal": "2026-12-14T06:41:26.000Z",
-      "sumber": "PWMU.CO",
-      "hot": false
-    },
-    {
       "topik": "Umum",
       "ringkasan": "",
       "lain": [
@@ -2560,6 +2564,65 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSTlHbDlYRUtmbVhqbVdrRllYYmhDMGRoaHBBU1JmWnF5Q0JpSm5tX3lYOFFzWlotTE0zYlgxNnpjRUZzUEI5cHBjempvTXRMZGtFVDZfRE5fQ0NGdk93WFVaTEkxQ2VlU2ZlUVZmR1k4U19kUFA5UTlYUC05TDlzNS1QTUZrN295aFJpNFNHWmgxQ1FYY0xhODhVRnB4NHg5eEF6UC1ZMDlVUGdjMU1leGx0WUQ3S2c?oc=5",
       "tanggal": "2026-12-11T07:11:43.000Z",
       "sumber": "Suara Surabaya",
+      "hot": false
+    },
+    {
+      "topik": "Hukum & kriminal",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "Suara Surabaya",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQalZrUFNkU3g5b1RDWmZJZE1OTWpkaGxSSDVpam9pdGJKSFFRS3pxVjhlSEl2d1ZleEJFUDZsYkFfbmpkZUVWbmFjU3N3Ukt5bUNCd1M2b0lTR1NYLVJ0NDhHcXFuT1gyajJpRzZCSUNUdUJMcGR4SW5Ea0ZRS21kaTM0MU50MlZkakF5S1VDWmRqdWlaWWhuZlNLbEdjd3NpT1ZGYXNqcWhXYTlkX3ByWXJLNkliTmtJTTFHY0x1NTdUOGNVaEZiX1ZvMUNmQ0JLTHc?oc=5"
+        },
+        {
+          "sumber": "MetroTVNews.com",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNWtXMHdsWlhJUDlfUlI2aVd5NzAxU1kxN2RsUGY0U29vN2U3V1ZXbEVXS3BxWnlVZGw3RHRDVTlIU2RmQjdzQndLcFoxU1JBX3JmZUR5bEJOczBaRnJXb0FiRFZ1UjcyNlBqLUhhdF9VS1BQb0J6cU1CM0R3QWtJUGhkdldtdmVibTk3YW44ZlRCLURLa2ZtSjNVSU10ZTRlQnZzMmIzS3ZrazB4ZTlEclVSdk1Ed3ZJbEpIVUF6dEM?oc=5"
+        },
+        {
+          "sumber": "Website Resmi Polri",
+          "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOSUdMcnNkWTRZSVBHb295cGp4VmlMeTR2cmdrWUEzY3g3ckVSemZOcGVhaEtVcDlHOWpLQk0xeWMtX3A0NGhGMXRHVkF2SHZ6cU9UckxjRWs0ZzRwLTh2LWdDR3BvSGxWY0FQcXlKT0lUV2M3QkdBbDFidlBwZ1NUbDNENHhZY09JaUFJbEVEYnRSOVZxNEUxZGt6TWJRak9TYlJ2S2JhZ1lVRml2dWg2dFl5Nm0tWC1lQ2lBdzhlVEY1dnk4MVMxVVFHWm8wR2N5WlhmMnBseXpkdWR4TzExZVQ5N0FmVUNtV01TUng4WE4?oc=5"
+        },
+        {
+          "sumber": "Kompas.com",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQemVYR0FlSnpxR3MzTkk1elVJNlFFZHhXMGVJaG16WmxhM1AwREdObjJqdXFCRHEyMVM1Rm13ajRxcTRjOGY4QnBNbTZJOUZYaGVxdXpxYUVMLTIxQ2FnaTAwX2wtOXNMQ184MmhmczZKWE91UV85UUVDclctY2JfZFRZQ3o3a1pGSjlZTExKYnA3WnlsMF9hWHZKN3RNZHBMY3FvU0NCeHBLVTN1XzhiNjlZZFRzMzFQRzZoTGhwTzhFQWhVQmJv?oc=5"
+        }
+      ],
+      "dpc": [],
+      "judul": "Polda Jatim Siapkan 13 Buffer Zone ke Ketapang",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSnFDaWVOOUdBeDFqM3puem9HWWF3cVVPdXlpazc3dHpUemExTklvUHNEQjJOd1FrRDBDcHFsZmNwYTBKTGlUVEVOeGwzYVRTR25UTjl6c0wzQ2QzM1hXYW9VZWxEbWE3bDA3TXBNOTRPS2lCRUp0RHVGbDNNR1E5TjdIWldzcTdwbWo5YlVR?oc=5",
+      "tanggal": "2026-12-18T04:24:44.000Z",
+      "sumber": "NUSABALI.com - Media berita online Bali.",
+      "hot": false
+    },
+    {
+      "topik": "Hukum & kriminal",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "Tribratanews",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNSVV5TW56WDNBUVhyUW52dTJ0aFhfZ1ZyZFlNT0hKZGhPWERlRlBRS0VkZkN1ZHhMcVNqNHhsQ1VSTXVSbGtOWG45VjBoaUpuR0VnUmdXMjZ0REpEaUsyb0NUOEMtSkxNWUJtcHlwYWhXZndmMF9vdXV5M2hReUxFS1VlOWFDaHhHSThqMXlGSk1vbmlMTm5md2hDNEw0Z3dMN2hLYnhVcWs1Q1JyNmpSTDBLRHlaODFVemdiUDRUN1NONFE3YW9IR3hlaTV5Ty1f?oc=5"
+        },
+        {
+          "sumber": "Tribratanews Polres Malang",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNTVhLNVJobXdoUkZDVTBuRHdKdXJLVE5IUXl2QmVleDdEQmJZMHBkaVBySl9KUHhPV0xid3h5WXBPZG9IU2dZS05GdFFVYnM2RXZTMnRuTHRXR3M2UGNFYXhPb04yTWY5S3JwaTVlTnBVTE9XUWRDV2QwVy1fV0JPUjNZT2ZKVEZrdGVCWS1PQnh3amhnZmQ4b2s2cFhxSzFYLWRUUnZXTDczVURDTi1XbURxUC1xcHdReUpkel9LUDR0SE56cXZMblVEX0hJYU0?oc=5"
+        },
+        {
+          "sumber": "Antara News jatim",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRlBMOVdBZlpfdzZlOUtZaWl0MnlHb0xtNC1IcnRjMU1rYTgxaHlNNHY2aEV2bFM1Um1qZ25vem4wYjVsWEdtM2JlOHZHUkhhdGlaZ0MyajlWOFY5Q1NwMUtKQU1xc2RtZVRDNXVLRU5LWE1SS01MRndRWlZWN2JrbFlFbGo2OFFuOXdwM3o3UzQ2SlZJSzNRN0ZqZUtOR0RTU1h3M0dBZGcxZG9nSnlXZWNkc9IBuAFBVV95cUxNbGtrNVdrdTNLZzZjQ2gzVV9sd1l4Mlc5S3RuT2htOHlfdXZGV1dpbnJIbGZwdXlPN1pRVjZZQUZjTllrWHVFNlhoZ3pmd19MZnRLeTJRZkR3eEhZeG1jZHItNVBscy0wMEJmUkhURWtaOFBVbEM3bFJJcnFpUHFMdUMwcl9ZYWltbEE1TTZxS281TGFfWFozMmx6SkgxczZobDlaRmdjeXBFX3FxZnJvN29VbVJmZFI1?oc=5"
+        },
+        {
+          "sumber": "JTV Madiun",
+          "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE13RHllX2lOS1NOeWJMVUpxZXJ2WEVrWFlYR2tPb3Y5Rlg1Qzl4VVBzcVMtcGl3cUNDdW5nUmdHQWVVYXJP?oc=5"
+        }
+      ],
+      "dpc": [
+        "mlg-k",
+        "mlg"
+      ],
+      "judul": "Jelang Nataru, Polresta Malang Kota Periksa Kesehatan Sopir Bus",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPS0VwRUdSa2dRZHJGZ01sQW9KdWxqelZrT19mWWEyeUVBX2hicUpPTFRMNWVWSnhIQ0ZuVkotNFlRZEFfSVZjTnN2dm9qN3JoNU9lTmRvV0JCZGZoTW1Ec3hsaXZhU2QxN2lrMExOaVp5VTQ3NzNGTnE1RVFaRDJHV29GZ1p2QUxaTXZSNXdlWUZxSmdXMkpmak9iZkwyLVR5ejln?oc=5",
+      "tanggal": "2026-12-18T02:56:00.000Z",
+      "sumber": "Website Resmi Polri",
       "hot": false
     },
     {
@@ -3415,57 +3478,6 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
-      "topik": "Hukum & kriminal",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Suara Surabaya",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQalZrUFNkU3g5b1RDWmZJZE1OTWpkaGxSSDVpam9pdGJKSFFRS3pxVjhlSEl2d1ZleEJFUDZsYkFfbmpkZUVWbmFjU3N3Ukt5bUNCd1M2b0lTR1NYLVJ0NDhHcXFuT1gyajJpRzZCSUNUdUJMcGR4SW5Ea0ZRS21kaTM0MU50MlZkakF5S1VDWmRqdWlaWWhuZlNLbEdjd3NpT1ZGYXNqcWhXYTlkX3ByWXJLNkliTmtJTTFHY0x1NTdUOGNVaEZiX1ZvMUNmQ0JLTHc?oc=5"
-        },
-        {
-          "sumber": "MetroTVNews.com",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNWtXMHdsWlhJUDlfUlI2aVd5NzAxU1kxN2RsUGY0U29vN2U3V1ZXbEVXS3BxWnlVZGw3RHRDVTlIU2RmQjdzQndLcFoxU1JBX3JmZUR5bEJOczBaRnJXb0FiRFZ1UjcyNlBqLUhhdF9VS1BQb0J6cU1CM0R3QWtJUGhkdldtdmVibTk3YW44ZlRCLURLa2ZtSjNVSU10ZTRlQnZzMmIzS3ZrazB4ZTlEclVSdk1Ed3ZJbEpIVUF6dEM?oc=5"
-        },
-        {
-          "sumber": "Website Resmi Polri",
-          "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOSUdMcnNkWTRZSVBHb295cGp4VmlMeTR2cmdrWUEzY3g3ckVSemZOcGVhaEtVcDlHOWpLQk0xeWMtX3A0NGhGMXRHVkF2SHZ6cU9UckxjRWs0ZzRwLTh2LWdDR3BvSGxWY0FQcXlKT0lUV2M3QkdBbDFidlBwZ1NUbDNENHhZY09JaUFJbEVEYnRSOVZxNEUxZGt6TWJRak9TYlJ2S2JhZ1lVRml2dWg2dFl5Nm0tWC1lQ2lBdzhlVEY1dnk4MVMxVVFHWm8wR2N5WlhmMnBseXpkdWR4TzExZVQ5N0FmVUNtV01TUng4WE4?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "Polda Jatim Siapkan 13 Buffer Zone ke Ketapang",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSnFDaWVOOUdBeDFqM3puem9HWWF3cVVPdXlpazc3dHpUemExTklvUHNEQjJOd1FrRDBDcHFsZmNwYTBKTGlUVEVOeGwzYVRTR25UTjl6c0wzQ2QzM1hXYW9VZWxEbWE3bDA3TXBNOTRPS2lCRUp0RHVGbDNNR1E5TjdIWldzcTdwbWo5YlVR?oc=5",
-      "tanggal": "2026-12-18T04:24:44.000Z",
-      "sumber": "NUSABALI.com - Media berita online Bali.",
-      "hot": false
-    },
-    {
-      "topik": "Hukum & kriminal",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Tribratanews",
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNSVV5TW56WDNBUVhyUW52dTJ0aFhfZ1ZyZFlNT0hKZGhPWERlRlBRS0VkZkN1ZHhMcVNqNHhsQ1VSTXVSbGtOWG45VjBoaUpuR0VnUmdXMjZ0REpEaUsyb0NUOEMtSkxNWUJtcHlwYWhXZndmMF9vdXV5M2hReUxFS1VlOWFDaHhHSThqMXlGSk1vbmlMTm5md2hDNEw0Z3dMN2hLYnhVcWs1Q1JyNmpSTDBLRHlaODFVemdiUDRUN1NONFE3YW9IR3hlaTV5Ty1f?oc=5"
-        },
-        {
-          "sumber": "Tribratanews Polres Malang",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNTVhLNVJobXdoUkZDVTBuRHdKdXJLVE5IUXl2QmVleDdEQmJZMHBkaVBySl9KUHhPV0xid3h5WXBPZG9IU2dZS05GdFFVYnM2RXZTMnRuTHRXR3M2UGNFYXhPb04yTWY5S3JwaTVlTnBVTE9XUWRDV2QwVy1fV0JPUjNZT2ZKVEZrdGVCWS1PQnh3amhnZmQ4b2s2cFhxSzFYLWRUUnZXTDczVURDTi1XbURxUC1xcHdReUpkel9LUDR0SE56cXZMblVEX0hJYU0?oc=5"
-        },
-        {
-          "sumber": "Antara News jatim",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRlBMOVdBZlpfdzZlOUtZaWl0MnlHb0xtNC1IcnRjMU1rYTgxaHlNNHY2aEV2bFM1Um1qZ25vem4wYjVsWEdtM2JlOHZHUkhhdGlaZ0MyajlWOFY5Q1NwMUtKQU1xc2RtZVRDNXVLRU5LWE1SS01MRndRWlZWN2JrbFlFbGo2OFFuOXdwM3o3UzQ2SlZJSzNRN0ZqZUtOR0RTU1h3M0dBZGcxZG9nSnlXZWNkc9IBuAFBVV95cUxNbGtrNVdrdTNLZzZjQ2gzVV9sd1l4Mlc5S3RuT2htOHlfdXZGV1dpbnJIbGZwdXlPN1pRVjZZQUZjTllrWHVFNlhoZ3pmd19MZnRLeTJRZkR3eEhZeG1jZHItNVBscy0wMEJmUkhURWtaOFBVbEM3bFJJcnFpUHFMdUMwcl9ZYWltbEE1TTZxS281TGFfWFozMmx6SkgxczZobDlaRmdjeXBFX3FxZnJvN29VbVJmZFI1?oc=5"
-        }
-      ],
-      "dpc": [
-        "mlg-k",
-        "mlg"
-      ],
-      "judul": "Jelang Nataru, Polresta Malang Kota Periksa Kesehatan Sopir Bus",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPS0VwRUdSa2dRZHJGZ01sQW9KdWxqelZrT19mWWEyeUVBX2hicUpPTFRMNWVWSnhIQ0ZuVkotNFlRZEFfSVZjTnN2dm9qN3JoNU9lTmRvV0JCZGZoTW1Ec3hsaXZhU2QxN2lrMExOaVp5VTQ3NzNGTnE1RVFaRDJHV29GZ1p2QUxaTXZSNXdlWUZxSmdXMkpmak9iZkwyLVR5ejln?oc=5",
-      "tanggal": "2026-12-18T02:56:00.000Z",
-      "sumber": "Website Resmi Polri",
-      "hot": false
-    },
-    {
       "topik": "Ekonomi",
       "ringkasan": "",
       "lain": [
@@ -3591,6 +3603,32 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOVFpqbzRmelhKcUZWdHg2S3hHbmJ0NmRkYmJZVVJKNkt2ZGJjbHBfNTA2TDRjcTNQbWFUREVLVGxqNmNpWTdHMzhuRFA2N2NpLVFtZGVQaTZVM2xWejUyTi1XYWUya3JMWG1Bc05IODFSYUpfSXNqc3B2a2VDNFIwWGFNYW4yaEVnemlNR3VWOWRDTGJYYURlZGRBVlDSAaIBQVVfeXFMTXBwREU5c013c216NENMQzhQZ3Z4VVJlYS1Hck9hTWRjcWRaREU5YTc1c3NnNksyOG5Sc3RoMC1wc3VYc3dORDJTTlg5NTBILXhPQWFrUDNkVFlWdW9Da2VRUW1pNHA3SERVb2lQNk10YVNwMnBRSFRHMXFLV1YtSlJUeWhiVDBBWnZTOURrVHJQa2stRkFBcElldWZTQ2tESk9n?oc=5",
       "tanggal": "2026-12-16T09:08:05.000Z",
       "sumber": "Antara News jatim",
+      "hot": false
+    },
+    {
+      "topik": "Umum",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "Memontum",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNOWc5MGtDZTJwMUVDMzhNT3ljcmJpTXl2XzE0Rlo3UTVDaXp5czl5Q3VER2N2NmJrRmVxOTU3a3d4eXIzRmVVdWV2QkRwV3BoR3RRbGhGSWZMQ2psYk1pSXctNWVheDlQMDdERkloa3drbEZqaWRSSVY0eG1BMFliSENpTnJXeEJ5cG5V?oc=5"
+        },
+        {
+          "sumber": "Kabarpas",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbzFtN2lhcVl1OEZ4cm9qaWRvOUpuMkNQMHBzQTA3bWd3UUduenJyTjk4RU9ZZmNZWUtoMDk0RjRTSUt6YjVYOEZUd2VYcTlCNkt1bE5KX1NKRWN1RHNNYUwyRWlKM3B1T3hwelZGMGZ5d0lucWlGSG1lRlZSWFNoR1RxblUxMVp3SnNLMF9OcTlyNG5OS1ZXUE8wOTI2dFVqT2RLaTFXbmxMWHc?oc=5"
+        },
+        {
+          "sumber": "Pemkab Jember",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOV29XcW82ZDEtYmpWbWliOGhmaDFUR2tKd2k3bU5VcDR5UnFtbGtPMUFVMlJEN09hbU9WWDNtbnh2VlpkS2gzSjd5Y0RLQlVvc1YwM3d3dHpxOFRZR2pxT2hoVW8tdFBOdlUtQ244MVBRODhQbTJ0Vl9rMjdTeVBodzJzbzFMXzIydzloZlktYWJ2bks3WTBHZjM1NEVHbWh3MFFvbXl2bkV4emx6b3c?oc=5"
+        }
+      ],
+      "dpc": [
+        "jbr"
+      ],
+      "judul": "Jember Wakili Jawa Timur di SMESCO Festival 2026 Lewat Kolaborasi Batik dan Sentuhan JFC",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZ1h1Z2dVTy10Zk80bWlqbjZ5MHV4WUE1bno3SzZoMUFQS0htT182NUJhUWVwSi1QZmpjem12ZmpVUENzYUwtVU5Ydlk1ZmtFVWhZNjV3NkFLTTcza19OWlR2cHFybUN1S3lJdTJxaDJNanNGb3JyTjVTcllGUXM5ZFV5YlBRNzlFaC1ZOHdKLW1rU3JsblB3NjV6NHJxU0tWY0hIbF80Q3hoQ0gxTjBmRFljcw?oc=5",
+      "tanggal": "2026-12-16T09:04:00.000Z",
+      "sumber": "Nusantara News",
       "hot": false
     },
     {
@@ -4777,28 +4815,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPaWQ2cWdFVmJ1Tmt6eVE0a21oLVlSZ2l6TVNaNDVrS2txSzhRMnZKU3VlZFhXeDN5aUNyYkNCTXo0Y2tJdWJFaV9CRHlhWUJzLTFRY2lmUXQ1a2I3RWlnMHU1UUdKeWJyT0NMQTVCQmJvTm5mNFB2dXdmb1pKWEg0a2N2aUFnTkdyc0VObXNIM3U5eEpkX1FuSDZwYjlZcjAyRFliellpYU9OOU5wem1mRmhtXy00TXI0SjVPMWY5c2NTN25peXlhQ2V5aE8?oc=5",
       "tanggal": "2026-12-16T11:00:57.000Z",
       "sumber": "AFU.id",
-      "hot": false
-    },
-    {
-      "topik": "Umum",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Memontum",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNOWc5MGtDZTJwMUVDMzhNT3ljcmJpTXl2XzE0Rlo3UTVDaXp5czl5Q3VER2N2NmJrRmVxOTU3a3d4eXIzRmVVdWV2QkRwV3BoR3RRbGhGSWZMQ2psYk1pSXctNWVheDlQMDdERkloa3drbEZqaWRSSVY0eG1BMFliSENpTnJXeEJ5cG5V?oc=5"
-        },
-        {
-          "sumber": "Kabarpas",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbzFtN2lhcVl1OEZ4cm9qaWRvOUpuMkNQMHBzQTA3bWd3UUduenJyTjk4RU9ZZmNZWUtoMDk0RjRTSUt6YjVYOEZUd2VYcTlCNkt1bE5KX1NKRWN1RHNNYUwyRWlKM3B1T3hwelZGMGZ5d0lucWlGSG1lRlZSWFNoR1RxblUxMVp3SnNLMF9OcTlyNG5OS1ZXUE8wOTI2dFVqT2RLaTFXbmxMWHc?oc=5"
-        }
-      ],
-      "dpc": [
-        "jbr"
-      ],
-      "judul": "Jember Wakili Jawa Timur di SMESCO Festival 2026 Lewat Kolaborasi Batik dan Sentuhan JFC",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZ1h1Z2dVTy10Zk80bWlqbjZ5MHV4WUE1bno3SzZoMUFQS0htT182NUJhUWVwSi1QZmpjem12ZmpVUENzYUwtVU5Ydlk1ZmtFVWhZNjV3NkFLTTcza19OWlR2cHFybUN1S3lJdTJxaDJNanNGb3JyTjVTcllGUXM5ZFV5YlBRNzlFaC1ZOHdKLW1rU3JsblB3NjV6NHJxU0tWY0hIbF80Q3hoQ0gxTjBmRFljcw?oc=5",
-      "tanggal": "2026-12-16T09:04:00.000Z",
-      "sumber": "Nusantara News",
       "hot": false
     },
     {

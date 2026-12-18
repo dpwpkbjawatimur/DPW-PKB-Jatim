@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-18T05:34:42.197Z",
+  "diperbarui": "2026-12-18T06:43:15.583Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
@@ -3113,52 +3113,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPV1p2dEIxcWVHWEdPak1ITEVFQ1RoNGhJbzBXTU9ZWTlhZm05Y2RBdjVld19RejhCbDJDOUdxNnRmQlQ5NTNlck54R2RnMU5JTXpTaFVFUjFqMVJwV29iVzhSVlYyaUo3NEl1OXZqTTM1bmI4QUVRZlphSkQyc3hkbXlza3ZsSkpVMmNsbEhid2pHV0x1d00wTGd2SGxQOEpvT1lWWjVwM21rSURGeFNfam1OWjkwMEdRM3hXWEFQb3hPZlk4b3ZJOWhZSUM?oc=5",
       "tanggal": "2026-12-11T07:50:00.000Z",
       "sumber": "InvestorTrust"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "4 Partai Belum Ungkap Dukung Amran atau Sugiono: Ada PDI-P, PKB, PKS, dan Demokrat",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZVVDekF2dzNEcEc3NXhPcnZ5YU5OYl9fZmNRM1dTVmhHc0MxUmRFX1ZzWjdXR2tfQlc4c1drTlljby1rb1FsbG9kYW9aMlpYeUVMRW1jR3FtckxxNEpVd2JaOWJGV0xMTGFsb1hrdmc0akRzUkE3a1U3aW5YNzAxVUl4Zl9pZ2ZCeG1HdGFNdGxKWkc2d09UQ0pjbHpVel9FX0tnSDJCVXJ5OWltZnhYMnFhVUMtb19QS2FiUzRsTQ?oc=5",
-      "tanggal": "2026-12-11T06:33:00.000Z",
-      "sumber": "Kompas.com"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Ekonomi",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Legislator PKB Tenteng Poster 'Berani Hapus Pinjol' Jelang Pemilihan Wapres di MPR",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZ3FDR2pIUUVWczcxQ2txd3k1OTc4Y3dtb0kzZTJyNVYtR0FBaUhXQXZBYXQySE14U0tWTWNxM2diV3BVVFRzbmYySlVaNHMyYVJoLTZPNUpnM0FFaHVhUkZIU1VlY1BBeFRUQ3dpdkN4ZE9uTGxkR2lKb3k0TDVJS21Wd2owbTNzU29OZHltVnZCaEZzcnBDTHJRa2F6NG5VT2gyb25Eb1FLRUR3NWpGc2VKMUQyZjFia25hMVcwS2Q4QW_SAcMBQVVfeXFMUDhtejlVdmJkRS1UUGhXejdMR2pTNmtsOEFRdWJvYlhmUktheTY4UTF0a1N3d3gtQUJHdGhoaXFkR3dCNGtuNGphQVdLQW5ac1ZiN0xxR3VJYWtRTmo3NEpVTjNZNVZVd2R1LVEyWGxpbjFSbGhFYUtNSmJlSEJiNnZfSU5rcWgyNkpsV1lzWEZfaUxib0hqNDRIZUgxcTBNVkU1SmVrMlBzNGhfZDBTRjMxSzRkbUVGQUc3V3ZEeUJrT0Q0?oc=5",
-      "tanggal": "2026-12-11T06:21:43.000Z",
-      "sumber": "Suara.com"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Ekonomi",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Nasim Khan: UU Perkoperasian Harus Perkuat Ekonomi Kerakyatan",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPV200M3pGUV9KZmhZcnhlSkZXVlpwSkU3elFFNHRlVVZrUGZBYzZZckxianBBdmVNNzB3UGFDR0tWR1dLeHJCTVBpY2tOaEk0dEljaXZMNk5aZkxsZ0lmVGJQUGI4VDI5cmk1aE1oYnVRSU9JcURQMVVRRjlILW0yMnl1X2JiU1F5dnhLSVRtZ0VSdTRselVxZDd3ZENIemhk?oc=5",
-      "tanggal": "2026-12-11T06:02:00.000Z",
-      "sumber": "Radarbangsa.com"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [
-        "lmj"
-      ],
-      "judul": "Total Hadiah Rp 6,3 Juta, PKB Cup Lumajang Tembus 186 Pendaftar, Target 200 Peserta",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSnRybDRSQThjc1pIVElwUktEZk16TXFDY1dkLVUzT0xIMmU4UnJScjdoVlhYV21LSG1HQ29CR1h4ZjVOMFFjZWdUbHZ1VGg3SmdoWXpYakJFaC00Z0hDRWhYX3NYeGUyckdvQjBCdnNyU2F6SXZZRUdsOGhTN0haQmlPdko4RmdFX2xNZTJaQVkyUWxMU3BwVXVOLUh5MXg5Z2Z3aHhXQkk0d0xTaWNjeE5UaTFOWmxPV2JB?oc=5",
-      "tanggal": "2026-12-11T05:49:50.000Z",
-      "sumber": "Gempurnews.com"
     }
   ]
 };
