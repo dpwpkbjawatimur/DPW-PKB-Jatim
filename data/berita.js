@@ -1,8 +1,30 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-18T12:39:13.360Z",
+  "diperbarui": "2026-12-18T13:44:51.758Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Organisasi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Hujan Tak Halangi Konsolidasi PKB Banjar, 200 Pengurus Ranting Perkuat Barisan",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOSUlNRzdIX1ZmTUJhVTlkbFZlUjZqbTdDRnd3QWx3bzQxUXFfeEhRbERFc1F6dS1BbUpqdnFDbjBWbll6QkpxREJfaTlCanlFak1nVkRSYmx3SGh2MElEQzZmWTRQYTUzallkcTJpNzF5STkyNERVUzlQME1Xc0d5cVdBSWU3RmlqMVl4YUVDcTE4SU50R3kxSURSUHpianhidFRQUlJoNjE1RmgtVlVMaQ?oc=5",
+      "tanggal": "2026-12-18T12:57:02.000Z",
+      "sumber": "Fokus Jabar"
+    },
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Legislasi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Dari Drainase ke Pemberdayaan, Fraksi PKB Purwakarta Buktikan Politik Bisa Hadirkan Solusi Nyata",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZnJTcHVVZEFMcjNzZWk2LVFScUVGaFZ1Z1lXTXFXRVp2dVF6Qkxzdk5PaWI4SXZTYzFPS3ZiTzNSMXJqMGNCNzRFRXZCM1FvcTNmX0ZVQ3BiMjlJd0RhX1JzV0JqWDg5UHZfajVnY0xiNTlnUFpYZlBLUDgyN3E4UmZUNndYc01mT21rMFdEa0VVMTBOazlfdFhNNXFsNWdLaDRuOUNZSzJobjA4OHZoS01EbUZvXzlG?oc=5",
+      "tanggal": "2026-12-18T12:50:26.000Z",
+      "sumber": "Mattanews.co"
+    },
     {
       "cakupan": "Luar Jatim",
       "topik": "Politik",
@@ -35,6 +57,17 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMFhOakFpSW50Nkw5QzZJTkNfNlZMcjRkdkdpRzF3YVVkUnZuV3BPWS0xYjlxcG1NVENwTzd0RkszU0c0T2NzUk9VdVl0dUxoZnVUMnhPLUxoNVpxOUFMUzd1MXZpMXB0OGdMTUtULURpd0I0bkRlVHNHb3RDaHVwenFjRy1SNERLRUNmZXZCTlZoRWV0a2tZc0VjeENZTjNsTm5V?oc=5",
       "tanggal": "2026-12-18T10:45:00.000Z",
       "sumber": "Radarbangsa.com"
+    },
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Organisasi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Diguyur Hujan, 200 Lebih Kader PKB Kota Banjar Tetap Semangat Ikuti Musran, Supriana Targetkan Kader di Setiap RT - Insiden 24",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQWjd5QUVESDFqeDBrSklmN2puR1NHLXFZZGVWa3pYZEQ5QmpXTmIzbUVWaG5sUWNSdWpKTFZZSXJRUktiUDFuZzBVUVlrUS1zZF95T3E3dDJ2dVR6alNzdDBiajlzS2tnMTZuME1fVDhZWGZ5SFlkVG5ZVjhGaWJEd3J1Ql9zS0xQNFNFVEU1d2JYNC02dENyOEl2b0MxTW9CRTk0WkFTaDhLYWhGeXVuajByek1aWi1ST25DRXI0OFBUYWEwQThfeVBaaHhPVzhTQ2QtOFpQQmtWU1Izc2xwSXpqYkR0Vlp3Tk5yWlJ30gHzAUFVX3lxTFBxeEw0aWtsNFBvZ2toYUpJYVhzcVBtM184MGxsRFNqUWhYU1VrSm5FVmpiYzBNemw5aHBqcVBianRZT1JCUEJmMG0wa0prMUFZZFgyd0FYQjlwSDk2VndZSzU1a2dkX3Z4S21tZ2ViWGV4VHItVlI4QWlnWVZDYnU0LUNOZjRWY3Blc3VaTlhxZVBhemowdVRSekdPLUVocl9SVGhleS1RaHNwT2RnMkJQR3F1ZjFmb2tFYktyeC0zY1BjWG1hSWtkU1VFWE5Ya2tNa3RUX1N4M3MzTkJNQ1lKVXowcFFzblB5U01LaXhLTW5Xdw?oc=5",
+      "tanggal": "2026-12-18T10:44:55.000Z",
+      "sumber": "Insiden 24"
     },
     {
       "cakupan": "Luar Jatim",
@@ -526,6 +559,17 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPejFpUkVUYVYtSW9sbWwtNjVFWk9jdFo0S3NEY0VQcEd0Tk5xWXFBb1hTUFhJekxMeXNJa3ZQbWhVOVlycXBYMmhHTWM4TWE4UG05b2d1Rk5IclVvOHdJbFVnQlI0MUE1a29EMVRTX0hHVFRINERJbTZZUGNtOVV1TmpIRC13dDJwempFUGtvM1d3WGpLTEljX0tlSlpWVmtXTXgzSzdBMUh1dzhDZndCODEzVkExcUwySUF5d3pjOXM?oc=5",
       "tanggal": "2026-12-17T09:36:00.000Z",
       "sumber": "Beritalima.com"
+    },
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Bayar PKB Tanpa KTP Pemilik Lama Berlaku di Jawa Barat hingga Akhir 2026 - Indonesians.id",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQYk9XMlVFWU9yNzQzS1R4VWtwUkFMZHZPUmg4U1E5QmtzbERtaGdydktRR0pvR2ZzXzg3OEFwMTBVUGU4dFJ3WjRXampkUEVKenl0cmFMY1FaXzFYOVVqZXFkbDRqQXBWQ0VLcGtFNVgtOUpSREJlaFphdXlmVXBwSi1IWHh1eWRZeldCWC12ZmFhTDZHOUs5ZEgxcjNhSEZjLUNJYlNQVTY1ZWg1d0JmemZseHVELWxHblJ3ckxkOGzSAcYBQVVfeXFMTVNwZUROOGo0QkRqeWdYY3AyeExFUE1ram9Iakt4c2NJMjZRbkloWXROQ0JJSzZkaEoyTVI2U1c5NWxXTlR2SEFTc1BtVVVibThoTTVHRVRKd1dSeGN4eDZkbVdJb3hhYnhLYU94UjZVbXdpOVZhS2tZY2RvTzNaYVJCZHZYYzhCbWM0RE5JMC1pVzVDekFxSktQZFVVa1VocnpXTFg4dmxSRUZYc2VfQkZ1NlNjcTVWNXJ0V2hIYVltZHhZWGxR?oc=5",
+      "tanggal": "2026-12-17T08:49:22.000Z",
+      "sumber": "Indonesians.id"
     },
     {
       "cakupan": "Luar Jatim",
@@ -3013,99 +3057,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPeFBjY25iVjdtNU40V2FhNTBYTmxNaVlqQjVnTHlSWTNJdkp5eHFCcXA5SzlVUWpiNU53LW9WOWNJRDdUMWRmdDJLZ0VvbmNTbFFjMnNnQ1FfQ3dBZjRDbFh0THM2YWt5VldnYjg1Sl9SX2IzR1JYbzBUNXlqanVQQlprdzRXQXFHeHMtcHphazhDTTVPNlB1V2xJbDk0ZExWZHp4MVlzcngya0tteExITFBHeHUtY3J0U19DdXhLYlBmaFNWRUxxYnpfWUZ3d9IB0wFBVV95cUxPeDhiMDZ0cWhQc2gxaUJ5VzdjTk03eWNMajYtYW55VVFxc3ZLYVRxWUpvbjNGQUJkOU5Yand2MmdITFhGazFQMzkzRkFfS1JFTEZma1ZpcDNmMnAxV2RuRUhFdUNJNTRoRTJEalJqa0FncUEzUGtWdUZOWldTRFp2UnVWUFl1M0VnZUQ5MUh6Rkl3WDFSUEhGTGRralNOQkRscTh6VEhTY0k0N191bVJNY09qLU40MWdBT0pRR2VjNEIzdXYyenkzdTdQZ3FkMkZUNkNn?oc=5",
       "tanggal": "2026-12-11T13:53:00.000Z",
       "sumber": "Kompas.tv"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Sebelum Nyales Mobil, Dirut KBS Devi Pernah Nyaleg hingga Jadi Staf PKB Jatim",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSmg1N1M2YzlNdmFNSklya1ZiYXVOdVdlenhnYmFOTnZOYW9Qd1FFYXVnT0xXSWZxMnZzM0k0dGFmM2xHNlp4TEtyTnFGeUZTUkRYV3ExRjlTUkg0VHl1bkJxSWYtbmRqTEJrNHN2ZFJTMVhhaDdYZ00xaGRoMm15TzVMck5ORFpEb2dKY083OHI4R2ZsT3p2MTRrLWJiOFF6WnJKZkNpelbSAa4BQVVfeXFMTWVqcWh2WjFTamdIamVMcGJGbl9mN2gxVUgtN3JqS3ZxZlY0WXEzX29lVDZPajB6YU5kU1pHS0otaWcwdVdIclhZVW9Od0hFeWhSaXZuQnNHb2V0ay1uQ0stSUxPOGxhaW5lSmVlSk9DaWFKMHlLZnI5bUthS3RPSEZzejNOTlBYdUdzZFhvTGRhMmg5TWNGeC1IUUpxX252djV1RF9lUHJNSEw5d0Z3?oc=5",
-      "tanggal": "2026-12-11T13:40:00.000Z",
-      "sumber": "selalu.id"
-    },
-    {
-      "cakupan": "Nasional",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Cak Imin Puji Keikhlasan Sugiono Persilakan Amran Jadi Wapres",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNdzdqRk5HV2dwZXVkVFozSEswVE8xZHNpUi1CUGZJZFFHcFNCbUUzNUxFY0E0MEt3UGJSNUljZTQ2eWJPdVlXdXhObEVTTDBSbDF2UVZyc1FLZEEwNGl5V2ZhaTZyMHVQQWpZVDZOOWd2TTA3SWhlUUhPTEpCR2Y2RUE2b3UyQXc4SjhwLVY3MEN2S2k5RnFwZ2cwMzRVOVRlWXV4TXhR?oc=5",
-      "tanggal": "2026-12-11T13:38:09.000Z",
-      "sumber": "MetroTVNews.com"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Mustamin Bakri Hadiri Pengukuhan DPC PKB Natuna, Tekankan Pentingnya Sinergi Antarpartai",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQSkdKZE56YWd4T0NNNmFDMFlJNmNCc3lYNlluVEpHR3owNV9jZi1tVHZwM1YwTVNoT2FGcC1VMUt4WnVIejZmX3BQWDJHd2paeWpKUFB3bWZPZTd6M2k1eHNMWm44NHA0UVl5ZzBjRDFHSVFCdjE4VnVkMUhNbm0xdWxjcWNjNzZiZDA4cFJraXloTjJFX2xieGNxbjFHMW9jeW1PUmswczFrYWVJ0gGyAUFVX3lxTE0tN0luTkFzbll3S0NkVFJDWHk0cEVXT1h1OGVfSTRqbWdMM3h0SWtiXzJJT1RLU3RqbFYwNGVfY0cyMVpLaFZXaHJQc3EwMjd2bHVKbXpfVzFCZFYtbmlzRHVUMTQtZVJoRW1pVmpjVGNJNGZrRU82VXRFb1lmYTR2ZElJV3kwMUxlVGUydW1xYWwxcUdNUGluc29GbzRHMkl1M0NLWHNqX24zdExuR2d4WGc?oc=5",
-      "tanggal": "2026-12-11T13:26:34.000Z",
-      "sumber": "Lendoot.com"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Ekonomi",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "FPKB DPRD Jatim dorong bank daerah tangkal jeratan pinjol",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQelYtOFYtYzJvT3ZQb3p2X001Sm5RNnAwVGU1Ym04ZlhIQTJfTldoX1RpV2xjNWlrRUptMlI3Q05ObWYzYllMdUo2bjVFX000OFlZR2hpaTRydzBHTndpbmxWVFAtVWltQ2VWOFhsSWRQTHBuZ1JndWU4RnRrLVlfMHE5VTdFLWxqRDc2WFNBRTVPM0VNY25OQk9uSnhEb3JhWDdN0gGoAUFVX3lxTE9Mai02cDRPUFBIWW5ua0ZOYmsxZlhjTGFKV2RlcURaRDhyeGtWQWZ1T05wSk9ETVpvTnlNZmktWm8zMjY1eFhoMk83MkFnbHNZX2xzWXhkb0NoR3huMkoySVNYOURtd1A5NzRmSzV5czc0NlIteFJISlRob19XZ3RSNkxVZnV3SE5WYk5PV2F4TkVRRWpfVjNCUW1WZ3RfNXpweldkaFdWbQ?oc=5",
-      "tanggal": "2026-12-11T13:25:35.000Z",
-      "sumber": "Antara News jatim"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Pendidikan",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [
-        "tag"
-      ],
-      "judul": "Kasus Bullying Jadi Alarm, Fraksi PKB Tulungagung Perkuat Pencegahan dan Pendidikan Karakter",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxON2lONFprT2FxLUVkWXZlMjZ5QU9CV0RYbklDcXVITWdZSDNVVnNJU29lWFhzYmZSLU0xczhFUE5PVEVSQzRwcjVwSWdORzlteHd3eTRDS3kxelI2RDg1OGZvaXlxa1k4TU1SYmppWXhiU1dmNXFzSHczbnpaMUtBNmM5Z3I3R2x4c3VjRWIycS1ILWppR1lxTlpmNUYzVGxyNVBWaG5IaEhacVlhc3EwNHJzN0ZLQzdib1BpbmhneUZWY2dhNjd0anRBTUR4RTFmUVc5SGxRQm9fYm1pakIxeG1GakFPZ9IB6wFBVV95cUxOTVA2LVdZRF9halRqVGhXS3FjXzN1WW1KQWhDOUpLTnhxUzQ2TFhXd0d3ZFpOMThySkF4dDZ0MnQzeVNsaThKb1JxYW5IWWdzUF9Cc0RMa201Q0pQdDlDb2JFRDFlM3hBZkN3eHc0bUg0VW8zZmI2S01TZDdURVdRdTRFem1oMGlWM2Nickt6LW9PUGppLVAxbkI2ZG9vY2FNYTBJTjZSeWFBN1J6bEJSUjRLbU43c1VpVk9SMWRDaXQyZ3ZhX1EtUEs0M2pXZV94VkRKd3ZsZDY1MzZaZHRwMFdiXzN1UlpwS09z?oc=5",
-      "tanggal": "2026-12-11T13:13:40.000Z",
-      "sumber": "Radar Tulungagung"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "SINDOnews Nasional",
-          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQWV95OWRubUxvYnQ0LTdGMk0wOEF6OU8zdjV4Q0JQNmZYZjgwd3JfNFJYbFBna3YyWmRtQURKV1VkVWt5RWpnVGVqNG03ZDNzeVJPeDZubHhsMm16dVkxVlFSSV8zdEJ6a093THhmUnk2U25OWDNuaTYtY1czdWVRMVZrb0NxdnRBUzJFdkpUNkpQZEVkUXB2OVNPUWZKa1pTQ2JDQzVpMnVpSmY4NzV1d19JeUpVQ2RGSEdjUkVadXN6V2RlYUU5VzFvOTI3ckpNY0QzbWZfaDVyVWpseWlKcXVnY9IB6AFBVV95cUxQdnhQZTNHdXFfUm83TXBQcmtxTlRzNWFwRXNEbHFLWmpWUmJyQ3NEZHpqRklXZXQwUFpoSlpnVGxJUFlDU1QxTlNQMFMzWWhiekJmemR5aUlRM3l5UTZONXE3U3Y0SmVYVXNPRXBRazNDRUpwV2hYZmxrMEVmUThUakQxelpueWhSazlEV2w4T3pBd0xGcmo5UDhqN0FnMElNRFE0Wjd4THhWVkpyZ2tMcHN6d2VlSFVHeGtzZ0FIRkRkYl9EUmJPR1MxNG52X2Z4MFpUT3Z2aEZWY3pKYjZTNVBDUm1mVkVs?oc=5"
-        },
-        {
-          "sumber": "Tribunnews.com",
-          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPWWtJRkZTSkJfcWlEdk1YekM1YlZFV2s2RVpmd29pd3FPVWpGM0FXX0Nucmhmam82LVNYNU9lQkVfaE5STW1yMG9pNGMtZndsYkh5V01kYXJYVi0wLU5RODlBUlN4cGFvRWMxLTVWMzl1S3pFLTBEZTc3NWFnb0hYeHQtREtCLWFyRWYzTGxwcXRHUVZiUzB4bHpiWDQ0Mmphc2d2RVJ0X1JUMG55NS1uRjNfRVJucnRFVzU1aC1RSHVzSEx6T3ZveHdMeVJTZVNQRGFCNA?oc=5"
-        },
-        {
-          "sumber": "CNN Indonesia",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNcWNSUUJCcVZyMU5Na094TkQ0azRFYzZMdGVRVTdBT3R1OWFMN01xQk5heWItYVF1c0RaTENpb3JrMzRsd200UnJmNEJ2bmJDT2E2QzFyZExtVjR2czJ1Tm5UY3UxNTZwMkstREN6WlpEcmxvcy1TRGVvQjVDdmxiSlBjYVVvejBNVHlQNDM5eW05Yi1qMDBoaXJIQURSNDNzRGpBODQ0Q3YyUXc4ZmZteTZOdjBEbVZDME1RNFZVQklUNUtuUlhNTkFmVXpfblnSAdQBQVVfeXFMTU9qV1R2MG5McDZDRERPYUdIazlDZHZJYVlfdlMwZl9pTHJsSGZiT0hmOUtJSy0zVmFoNmkzQkYxRUZXSUFHQlJqQUVMYVZaSjlQSG1kQTNSaTdDekxPOWZETEZ5NlRUam42WmZmLVIxNmR3M042R2ZnS2dKZ21RY3NzbVNzT2V4YnhqYmRqSTU0WjU2LVMtSUlqc2Z6ZFozaTEyVHB6NEdmV1RxR1RKVURBNld2bWVmQkd6THBGS29TbkdIXzRwWXJUZVdGTzZGVGhkamQ?oc=5"
-        },
-        {
-          "sumber": "iNews.ID",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNWTM0OXBqUVpPRUs2Q0hWbVBVeEFZLVBlbkh5V092eGNaVlQ4YXRHOHM0MFJwTlBMU3RtZmNkZW42c2RUZlRPU2R1RHJpWUFfYnBkemh6Z2xoZkJOenBXYjhiTmpXS3NPbnI4UlhMWmppOW5OdTJ4NHRwZlRkMEhJdWp2TFp1MmhLcmhLQ1NJajFIWWY5d1V0SVAzNC1ncHNRd2plWXZubldrcFVuRkJsZDY4TkpKb0nSAbwBQVVfeXFMTVF5NlpjU3E1QklBSGhYeGdsOWtGRS1hcXZLRXB1MjAwcTlDZ3FoT2FXSUpNVkFjZ2NxSnlFLUp5RXV5RHlDOHhpVkVKLTlnX2JNSk52UmM2MFJaenhrOE5XR05pVWNwQjdVZW12ZjIxdjYzTUFxbjZqM0o5cGdLYUQxUmljQzJNQUozNU9SYjhSSTBYMGZxZG0xQ2w1Vkx2S2FlS0xUQVZjMXhBSUVZa2k1cVloYTZpTkVuOUM?oc=5"
-        },
-        {
-          "sumber": "RRI.co.id",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQc1FwMUVHTVpCMFE5c0ZzMjUtTjh2RUlKcFZ6STNvTUZ3ZVhJZTRLNWlZVGhLNGMyakE2NVNPMkdxRnJjVVc2cG8tS0xJcDFNbWNjaXNKTkdzY1diSUJPbG1LeXRPRmdVcmFOOUZVR3FIYzktSmtNRGNObFZzRlNBelY0OUJjb3haNUtQWk43T3doXzhLeGt3ZDh6YmQ1UXN6UkNpbGxOeTk?oc=5"
-        },
-        {
-          "sumber": "MediaKompeten",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE12alozQ05pTnY1VWgxS1N0d0xwNFZkMGRIcWZQZHpLRUZRcUswNkdobVBMSWdrMFNvMktZUWlfVmQ4UldRczctMTIzWE1ZZHNhZVRPSnpocWVya241QXdRM0R3TUVNSHoxa01nRGp0dHVKeDFsbTc2U1FhYw?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "Nihayatul Wafiroh Sebut Wapres Terpilih Harus Perkuat Percepatan Program Kesejahteraan Masyarakat - Suara Merdeka Jakarta",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPanJlcFlIMXdyU3R0R1piYlpNUzZnQXIybjJGdXFPMjFoUGlXa2l0VDFRRVl4T0kyT1luT0ZmZ3NlU1ZhdTl2ZXlocDNOcXZaQ2N4cnlLZ3doZDJQY0RUdTFBQlBkdFJYbjAyMWI5MzBDanRXNlp1bzhWb19haDBCU1J1bkwtOWRxZ3RCN1A3TmxMc0ZvRkoyNllsVUp1RU5HX0E5bjAzRDBJMW8yNHkxWXI1T0JpNkdweFpCSFdpbTc4XzJCQ0k1TUYwMk1sOE83eC1YYWhmUU0yV1VIQmxWYTcxRUZ2QdIB6wFBVV95cUxPVklyVTE5ckFKcUxTQV9VV3Ewa1BUUnNOa0k4emc4VTV6NmpDc3g2SHdKS1E1YTJ0TUZjZTVHYk5saElNamUwRVhIM183LVE0MlA0U25QQ1FQMEhHYXctMjlUSkFTNWU5ZGpUMlVsQXVwTHY1V0Z6ZG4yVlFGeGxXbHlaZ2hYQ2VBTWxwSHhmVjR0X3NEbW0yNDV0ZjRtWHN2U0prcTFQcTVvcEt2eGJxWjNoenhGeFVtdkJhaVoxZW1TaHdHdFZCOFFHWjZ0eEdJdHF1b0FybS03ZjU0YVFKTHVjU2ZRS3ZFUFZR?oc=5",
-      "tanggal": "2026-12-11T12:39:51.000Z",
-      "sumber": "Suara Merdeka Jakarta"
     }
   ]
 };
