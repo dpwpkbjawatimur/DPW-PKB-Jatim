@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-18T11:30:56.516Z",
+  "diperbarui": "2026-12-18T12:39:13.360Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
@@ -13,6 +13,17 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9pVjhvcHhhUFRfNHlFUWFxRnBnT2JFNmQ0aHdpTjVqVUFpblVBMDZHS3ZhczMydU5fc21ob3RtQTVsMTd4MzMxSDdCR1RwRVM2WXEzeVV1SXpvRHJCUGctU0lNSlZFVDdER3hxV2xaeGhlZw?oc=5",
       "tanggal": "2026-12-18T11:23:45.000Z",
       "sumber": "MEDIAACEH.CO.ID"
+    },
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Naik Gojek ke Forum PKB, Miftahul Akhyar Menangis Bahas Kesenjangan Sosial - memorandum.disway.id",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNWlRscUlvZlk5WkVacG9ESTVFaklOZ1Fidy1WLWxRUVBETG11RmJjZjJRclZtSE5ycG5HVmtiN29kM2I2ZjgzNHZJN2ZSMG9XaDdUb1QwOFc1QngtRnJDSHJBTUpZMDlRMHRjQ0wwQjZDSE82dk5iTS1Xc1pFNWZkaGVVc0NGR0hnMDN3MTFieTdjb2x1ZDl5WFR3MldaMGR4NGNNOHZfc0Z6NXYwX2JNMEpycjZtYWxBWjdnWTFYTlbSAbMBQVVfeXFMTm1jcWItWDM0WmN1bDQ5ZENLemxURmY0aUpLeTl4dzBYSV9nT2kxa0psbVBfWHlmbzAwWmQ2ZHI1OUZoZ2xlTXBHalZEajdCMG5WeUd2c3kxaHhmWlR0aFdwYy1lNVVUZlpGMF9VN2drMGJlMlRuNEhRd0UyODQ2V2V6WVV4VDB0NmNfR3poWVZKSGpqOHRJdjNGazVscDdmSzNkYjJOT0ZRTnBiaGFkUEd5T0k?oc=5",
+      "tanggal": "2026-12-18T10:46:55.000Z",
+      "sumber": "Memorandum.co.id"
     },
     {
       "cakupan": "Luar Jatim",
@@ -40,7 +51,12 @@ window.BERITA = {
       "cakupan": "Luar Jatim",
       "topik": "Kemanusiaan",
       "ringkasan": "",
-      "lain": [],
+      "lain": [
+        {
+          "sumber": "Fokus Jabar",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQN1poMnFxMWMycXh3UVYtVURjNHhoaDdGbFlyYnhkcjBocWRiUHpWUGpBdWhleEVUcVd5bEQzd010ak5Gbm9xa1lEU1ZQMEwydW9YVmNYdU9jVXBBS3hibkpsX2o5Q2cwdFlCcWQzMEc0NnEwbDBlNFRUdVJXSFlMZGhKZ1pRamhlREhpUmY4M2lTZElUbkdaYWtEdm14VS0xOVI0S21GU1gtOC1BVFE?oc=5"
+        }
+      ],
       "dpc": [],
       "judul": "PKB Kukar Bersihkan Drainase di Tenggarong, Ajak Warga Cegah Banjir saat Musim Hujan",
       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNQm1jRHBVNGYtX3BOd1BKSHpuWFhMbnI3WHljdG5XeDl3ak9OOGwyaGZsWDBhYTE0azdFR0ZmVGlaMUVnVjVzeUtCTlBiSDZPcl90SGdTeFdSRDlBYmZVV1RuaWR6S3NNWDNyX1FBTFV3QUktcTVNaGR3a2U2OXlERzBFNlgyTWxPVmdxMDhtRmxLR1U4cXdmYVU0eURXdHAwdnV5UDRWUFFTM3k5VTBvZ0FLOFZ6NDZMLWM0Z2JOWDRkazIwRFFkaTdxZWtLdw?oc=5",
@@ -3090,19 +3106,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPanJlcFlIMXdyU3R0R1piYlpNUzZnQXIybjJGdXFPMjFoUGlXa2l0VDFRRVl4T0kyT1luT0ZmZ3NlU1ZhdTl2ZXlocDNOcXZaQ2N4cnlLZ3doZDJQY0RUdTFBQlBkdFJYbjAyMWI5MzBDanRXNlp1bzhWb19haDBCU1J1bkwtOWRxZ3RCN1A3TmxMc0ZvRkoyNllsVUp1RU5HX0E5bjAzRDBJMW8yNHkxWXI1T0JpNkdweFpCSFdpbTc4XzJCQ0k1TUYwMk1sOE83eC1YYWhmUU0yV1VIQmxWYTcxRUZ2QdIB6wFBVV95cUxPVklyVTE5ckFKcUxTQV9VV3Ewa1BUUnNOa0k4emc4VTV6NmpDc3g2SHdKS1E1YTJ0TUZjZTVHYk5saElNamUwRVhIM183LVE0MlA0U25QQ1FQMEhHYXctMjlUSkFTNWU5ZGpUMlVsQXVwTHY1V0Z6ZG4yVlFGeGxXbHlaZ2hYQ2VBTWxwSHhmVjR0X3NEbW0yNDV0ZjRtWHN2U0prcTFQcTVvcEt2eGJxWjNoenhGeFVtdkJhaVoxZW1TaHdHdFZCOFFHWjZ0eEdJdHF1b0FybS03ZjU0YVFKTHVjU2ZRS3ZFUFZR?oc=5",
       "tanggal": "2026-12-11T12:39:51.000Z",
       "sumber": "Suara Merdeka Jakarta"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Ekonomi",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [
-        "tbn"
-      ],
-      "judul": "3 Pesan Bendahara PKB Tuban untuk Amran yang Terpilih Jadi Wapres, Soroti Nasib Para Petani dan Guru",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNXy1hZy1GRnFLRXg1N3pwbDQ1R2VyaTVIbVc2WkU4RnZwTHBqcWpNRXFGRUlzdWdmUTJzZDZNaUkxdF80azNualJxYWZrWDl6UnZJTTZ6Y3RSV2F3NXlQS3M4RUFkaDV4TTV1Wkw0U1F4V0dadE1ETkt2OWZrNzNvcTdfeE5NR09YTEFBZ2JITEppZ3lEZFNDY0d3T0pHQm1tZFFjS3BxeWltX0lnVzREaUJNZ3NaTUdFWjFNQW5QOEhISVhseHRaaFdoZW9RUEdTc2ZzU0k3eTU?oc=5",
-      "tanggal": "2026-12-11T12:13:20.000Z",
-      "sumber": "Tribunjatim.com"
     }
   ]
 };
