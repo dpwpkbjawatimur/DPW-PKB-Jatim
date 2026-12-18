@@ -1,8 +1,19 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-18T21:06:27.338Z",
+  "diperbarui": "2026-12-18T22:00:00.540Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "PKB Wanti-Wanti Oligarki Bersekutu dengan Kekuasaan, Cak Udin: Sulit Dikalahkan",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNY0tJbjYtSUYwNHJDak0xUU5EX2EwODJCazA3LWYyTUF3bkpaa0lELVF3QmV2VjM5Nk5iTWxydzNwOHZaUWxzZEh3b21IblE0OWU4RXA2SzhNa0lwVU84MnVHbm9FeDBnc2hDck9oZldySXplV0ZFZGtGc08tM3otZkRBVnJ5R2R0eV9jSmtadzZobllhaVl1S3AzN1VaZUl4YVBfVmpTRjFUWTloX0FHc0lpdTZrcHQ0WGx3eHdyNA?oc=5",
+      "tanggal": "2026-12-18T15:17:30.000Z",
+      "sumber": "Merdeka"
+    },
     {
       "cakupan": "Luar Jatim",
       "topik": "Politik",

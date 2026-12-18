@@ -1,55 +1,55 @@
 // Ditulis otomatis oleh scripts/update-berita-jatim.mjs.
 window.BERITA_JATIM = {
-  "diperbarui": "2026-12-18T21:06:39.943Z",
+  "diperbarui": "2026-12-18T22:00:11.937Z",
   "metode": "Google News RSS + Google Trends (Jawa Timur) otomatis",
   "tren": [
     {
       "kata": "lecce vs inter",
-      "volume": "1000+",
+      "volume": "2000+",
       "tanggal": "2026-12-18T19:00:00.000Z",
       "berita": [
-        {
-          "judul": "Chivu: Inter absolutely have to return to winning ways at Lecce",
-          "url": "https://www.beinsports.com/en-us/soccer/serie-a/articles/chivu-inter-absolutely-have-to-return-to-winning-ways-at-lecce-2026-12-17",
-          "sumber": "beIN SPORTS"
-        },
         {
           "judul": "Watch Lecce vs Inter live today: TV channel and streaming details",
           "url": "https://www.goal.com/en-ca/news/watch-lecce-vs-inter-live-today-tv-channel-and-streaming-details/blt7c4fa3106c752259",
           "sumber": "Goal.com"
         },
         {
-          "judul": "Di Francesco: Gaspar doubtful, Gandelman and Berisha out",
-          "url": "https://www.tufutbolero.com/en/news/di-francesco-gaspar-doubtful-gandelman-and-berisha-out-2991e1",
+          "judul": "Chivu demands Inter finds winning form immediately",
+          "url": "https://www.beinsports.com/en-nz/football/serie-a/articles/chivu-demands-inter-finds-winning-form-immediately-2026-12-17",
+          "sumber": "beIN SPORTS"
+        },
+        {
+          "judul": "Di Francesco recovers Gaspar for Inter clash: 24 called up",
+          "url": "https://www.tufutbolero.com/en/news/di-francesco-recovers-gaspar-for-inter-clash-24-called-up-c113d5",
           "sumber": "Tu Futbolero"
         }
       ]
     },
     {
       "kata": "bayern vs bremen",
-      "volume": "1000+",
+      "volume": "2000+",
       "tanggal": "2026-12-18T18:50:00.000Z",
       "berita": [
         {
-          "judul": "Licensable picture: Fumigation against the dengue outbreak in Lima",
-          "url": "https://www.reutersconnect.com/item/fumigation-against-the-dengue-outbreak-in-lima/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMktBUEFOSkpWSQ",
+          "judul": "Bundesliga - Bayern Munich v Werder Bremen",
+          "url": "https://www.reutersconnect.com/item/bundesliga-bayern-munich-v-werder-bremen/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQ0kxTVFOSTc",
           "sumber": "Reuters Connect"
         },
         {
-          "judul": "Licensable picture: Joint press conference of Raphael Glucksmann and Bernard Cazeneuve in Paris",
-          "url": "https://www.reutersconnect.com/item/joint-press-conference-of-raphael-glucksmann-and-bernard-cazeneuve-in-paris/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMkFBUEFHTTEyVg",
+          "judul": "Licensable picture: Bolivia passes investment law aimed at attracting private capital, in La Paz",
+          "url": "https://www.reutersconnect.com/item/bolivia-passes-investment-law-aimed-at-attracting-private-capital-in-la-paz/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMkpBUEFHWFBOTw",
           "sumber": "Reuters Connect"
         },
         {
           "judul": "Bundesliga - Bayern Munich v Werder Bremen",
-          "url": "https://www.reutersconnect.com/item/bundesliga-bayern-munich-v-werder-bremen/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQ0kxSEozRFU",
+          "url": "https://www.reutersconnect.com/item/bundesliga-bayern-munich-v-werder-bremen/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQ0kxTjFNSU4",
           "sumber": "Reuters Connect"
         }
       ]
     },
     {
       "kata": "frosinone vs lazio",
-      "volume": "1000+",
+      "volume": "2000+",
       "tanggal": "2026-12-18T16:50:00.000Z",
       "berita": [
         {
@@ -63,8 +63,8 @@ window.BERITA_JATIM = {
           "sumber": "Pandit Football"
         },
         {
-          "judul": "Bagaimana mantan penjual sepatu Massimiliano Alvini menjadikan Frosinone yang tak kenal takut tim paling menarik di Serie A",
-          "url": "https://www.goal.com/id/original/bagaimana-mantan-penjual-sepatu-massimiliano-alvini-menjadikan-frosinone-yang-tak-kenal-takut-tim-paling-menarik-di-serie-a/bltd356acec2606898c",
+          "judul": "Saksikan Frosinone vs Lazio secara langsung hari ini: siapa yang menyiarkan laga ini di TV dan streaming?",
+          "url": "https://www.goal.com/id/berita/saksikan-frosinone-vs-lazio-secara-langsung-hari-ini-siapa-yang-menyiarkan-laga-ini-di-tv-dan-streaming/bltca4ad3be8507fd59",
           "sumber": "Goal.com"
         }
       ]
@@ -75,74 +75,52 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-18T19:20:00.000Z",
       "berita": [
         {
+          "judul": "The official line-ups for Lecce vs. Inter",
+          "url": "https://www.inter.it/en/news/official-lineups-lecce-inter-serie-a-2026-27",
+          "sumber": "Inter.it"
+        },
+        {
+          "judul": "L'Inter risponde alla Lazio con un'altra goleada, i nerazzurri si impongono a Lecce 5-1",
+          "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/18/linter-risponde-alla-lazio-con-unaltra-goleada-i-nerazzurri-si-impongono-a-lecce_a8a6d264-51f3-4d9c-970f-aa702f477687.html",
+          "sumber": "ANSA"
+        },
+        {
+          "judul": "Lecce, Veiga a Dazn: \"Giochiamo contro una grande squadra ma vogliamo vincere\"",
+          "url": "https://www.fcinternews.it/l-avversario/lecce-veiga-dazn-giochiamo-squadra-vogliamo-vincere-1025809",
+          "sumber": "FC Inter News"
+        }
+      ]
+    },
+    {
+      "kata": "lazio",
+      "volume": "500+",
+      "tanggal": "2026-12-18T17:40:00.000Z",
+      "berita": [
+        {
+          "judul": "Gattuso: \"Salvezza raggiunta, mi tocca pagare la cena. Scudetto? Ora vediamo che succede\"",
+          "url": "https://www.gazzetta.it/Calcio/Serie-A/Lazio/18-12-2026/gattuso-dopo-frosinone-lazio-salvezza-raggiunta-scudetto-ora-vediamo-cosa-succede.shtml",
+          "sumber": "La Gazzetta dello Sport"
+        },
+        {
           "judul": "Serie A: in campo Frosinone-Lazio 0-0 DIRETTA",
           "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/18/serie-a-in-campo-frosinone-lazio-0-0-diretta_f8d1d2b7-6d61-447a-963e-7430dfc07e62.html",
           "sumber": "ANSA"
         },
         {
-          "judul": "Alvini: «Per un tempo siamo stati alla pari»",
-          "url": "https://www.ciociariaoggi.it/news/sport/320705/alvini-per-un-tempo-siamo-stati-alla-pari.html",
-          "sumber": "Ciociaria Oggi"
-        },
-        {
-          "judul": "I tifosi della Lazio chiamano Gattuso sotto la curva: le emozionanti foto dopo il trionfo con il Frosinone",
-          "url": "https://www.corrieredellosport.it/foto/calcio/serie-a/lazio/2026/12/18-153389389/i_tifosi_della_lazio_chiamano_gattuso_sotto_la_curva_le_emozionanti_foto_dopo_il_trionfo_con_il_frosinone",
-          "sumber": "Corriere dello Sport"
-        }
-      ]
-    },
-    {
-      "kata": "kasımpasa vs fenerbahçe",
-      "volume": "200+",
-      "tanggal": "2026-12-18T17:20:00.000Z",
-      "berita": [
-        {
-          "judul": "Lukaku, 90+1'de fırsatı değerlendiremedi: Kasımpaşa-Fenerbahçe rekabetinde bir ilk yaşandı!",
-          "url": "https://www.hurriyet.com.tr/sporarena/lukaku-90-1de-firsati-degerlendiremedi-kasimpasa-fenerbahce-rekabetinde-bir-ilk-yasandi-43419286",
-          "sumber": "Hürriyet"
-        },
-        {
-          "judul": "Nathan Ake: Daha istikrarlı olmamız gerekiyor - Fenerbahçe Haberleri - HT Spor",
-          "url": "https://www.haberturk.com/spor/nathan-ake-daha-istikrarli-olmamiz-gerekiyor-3936144",
-          "sumber": "Habertürk"
-        },
-        {
-          "judul": "Fenerbahçe taraftarı, Aziz Yıldırım ve yönetimini istifaya çağırdı",
-          "url": "https://t24.com.tr/spor/fenerbahce-taraftari-aziz-yildirim-ve-yonetimini-istifaya-cagirdi,1364973",
-          "sumber": "T24"
-        }
-      ]
-    },
-    {
-      "kata": "cpns",
-      "volume": "200+",
-      "tanggal": "2026-12-18T14:20:00.000Z",
-      "berita": [
-        {
-          "judul": "Anggota DPR minta Panselnas CPNS objektif nilai jejak digital pelamar",
-          "url": "https://www.antaranews.com/berita/5928263/anggota-dpr-minta-panselnas-cpns-objektif-nilai-jejak-digital-pelamar",
-          "sumber": "ANTARA News"
-        },
-        {
-          "judul": "Bersih-Bersih Jejak Digital",
-          "url": "https://malangposcomedia.id/bersih-bersih-jejak-digital/",
-          "sumber": "Malang Posco Media"
-        },
-        {
-          "judul": "Panselnas Diminta Objektif Menilai Jejak Digital Pelamar CPNS 2026",
-          "url": "https://www.jpnn.com/news/panselnas-diminta-objektif-menilai-jejak-digital-pelamar-cpns-2026",
-          "sumber": "JPNN.com"
+          "judul": "Classifica serie A: Lazio a +8 su Inter e Milan",
+          "url": "https://ildomaniditalia.eu/classifica-serie-a-lazio-a-8-su-inter-e-milan/",
+          "sumber": "Il Domani d'Italia"
         }
       ]
     },
     {
       "kata": "inter",
-      "volume": "100+",
+      "volume": "200+",
       "tanggal": "2026-12-18T20:40:00.000Z",
       "berita": [
         {
-          "judul": "Lecce-Inter LIVE, susunan pemain resmi: Provedel dan Stankovic sejak awal, Bisseck tampil",
-          "url": "https://www.goal.com/id/berita/lecce-inter-live-susunan-pemain-resmi-provedel-dan-stankovic-sejak-awal-bisseck-tampil/bltded8460e03e27cf4",
+          "judul": "Lecce-Inter LIVE pukul 20.45: kabar terbaru susunan pemain",
+          "url": "https://www.goal.com/id/berita/lecce-inter-live-pukul-20-45-kabar-terbaru-susunan-pemain/bltded8460e03e27cf4",
           "sumber": "Goal.com"
         },
         {
@@ -159,47 +137,53 @@ window.BERITA_JATIM = {
     },
     {
       "kata": "bayern",
-      "volume": "100+",
+      "volume": "200+",
       "tanggal": "2026-12-18T20:10:00.000Z",
       "berita": [
         {
-          "judul": "Mit Offensivzauber aus der Krise! Bayern-Star macht den Gegner nass",
-          "url": "https://onefootball.com/de/news/mit-offensivzauber-aus-der-krise-bayern-star-macht-den-gegner-nass-43987528",
-          "sumber": "OneFootball"
+          "judul": "Keine Punkte zum Jahresabschluss: Werder verliert in München",
+          "url": "https://www.werder.de/news/maenner/2026-2027/spielbericht-bayern-18122026",
+          "sumber": "Werder Bremen"
         },
         {
-          "judul": "«Was Mensch sein wirklich heißt»: Kompanys bewegtes Jahr",
-          "url": "https://www.radiowmw.de/dpa/was-mensch-sein-wirklich-heisst-kompanys-bewegtes-jahr-2835668",
-          "sumber": "radio wmw"
+          "judul": "Spielbericht FC Bayern - Werder Bremen | Bundesliga",
+          "url": "https://fcbayern.com/de/news/spielberichte/2026/12/spielbericht-bundesliga-fc-bayern-werder-bremen",
+          "sumber": "FC Bayern"
         },
         {
-          "judul": "FC Bayern München vs. Werder Bremen - Torsten Frings macht Werder Mut: \"Bayern kommt zur rechten Zeit\"",
-          "url": "https://ran.joyn.de/sports/fussball/bundesliga/fc-bayern-muenchen-vs-werder-bremen-torsten-frings-macht-werder-mut-bayern-kommt-zur-rechten-zeit-233658",
-          "sumber": "Joyn"
+          "judul": "Besonderes Tor von Luis Diaz gegen Werder: FC Bayern sorgt für ein Novum in der Bundesliga",
+          "url": "https://www.spox.com/fussball/news/besonderes-tor-von-luis-diaz-gegen-werder-fc-bayern-sorgt-fuer-ein-novum-in-der-bundesliga/bltbbcec6b33abd2c02",
+          "sumber": "SPOX"
         }
       ]
     },
     {
-      "kata": "bundesliga",
-      "volume": "100+",
-      "tanggal": "2026-12-18T20:10:00.000Z",
+      "kata": "kasımpasa vs fenerbahçe",
+      "volume": "200+",
+      "tanggal": "2026-12-18T17:20:00.000Z",
       "berita": [
         {
-          "judul": "2. Bundesliga im Überblick: Nächster Klose-Patzer im Aufstiegsrennen",
-          "url": "https://www.bild.de/sport/fussball/2-bundesliga-im-ueberblick-naechster-klose-patzer-im-aufstiegsrennen-6b2581ae9b79b6c7ac3e968a",
-          "sumber": "BILD"
+          "judul": "Lukaku, 90+1'de fırsatı değerlendiremedi: Kasımpaşa-Fenerbahçe rekabetinde bir ilk yaşandı!",
+          "url": "https://www.hurriyet.com.tr/sporarena/lukaku-90-1de-firsati-degerlendiremedi-kasimpasa-fenerbahce-rekabetinde-bir-ilk-yasandi-43419286",
+          "sumber": "Hürriyet"
         },
         {
-          "judul": "Club muss sich zum Jahresabschluss mit einem Punkt begnügen",
-          "url": "https://www.fcn.de/news/artikel/club-muss-sich-zum-jahresabschluss-mit-einem-punkt-begnuegen/",
-          "sumber": "fcn.de"
+          "judul": "Fenerbahçe Süper Lig’de Tat Vermiyor! Fenerbahçe 2026’yı Kayıpla Bitirdi! (Kasımpaşa 0-0 Fenerbahçe) - A Spor",
+          "url": "https://www.aspor.com.tr/video/program/aspor/fenerbahce-super-ligde-tat-vermiyor-fenerbahce-2026yi-kayipla-bitirdi-kasimpasa-0-0-fenerbahce",
+          "sumber": "A Spor"
         },
         {
-          "judul": "Störche-Serie reißt: Nürnberg stolpert über Osnabrück in die Winterpause",
-          "url": "https://www.n-tv.de/sport/fussball/Nuernberg-stolpert-ueber-Osnabrueck-in-die-Winterpause-id31662556.html",
-          "sumber": "n-tv.de"
+          "judul": "Nathan Ake: Daha istikrarlı olmamız gerekiyor - Fenerbahçe Haberleri - HT Spor",
+          "url": "https://www.haberturk.com/spor/nathan-ake-daha-istikrarli-olmamiz-gerekiyor-3936144",
+          "sumber": "Habertürk"
         }
       ]
+    },
+    {
+      "kata": "subuh surabaya",
+      "volume": "100+",
+      "tanggal": "2026-12-18T21:10:00.000Z",
+      "berita": []
     },
     {
       "kata": "kick",
@@ -207,19 +191,19 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-18T17:40:00.000Z",
       "berita": [
         {
-          "judul": "Onvis Matter over Thread smart plug with energy monitoring for Apple Home",
-          "url": "https://9to5mac.com/2026/12/18/onvis-matter-thread-smart-plug-apple-home/",
-          "sumber": "9to5Mac"
+          "judul": "Man accused of kicking ICE agent in the face in South LA talks to ABC7 after his arrest",
+          "url": "https://abc7.com/story/ignasio-luna-nava-arrested-allegedly-kicking-ice-agent-face-south-los-angeles/20173318/",
+          "sumber": "ABC7 Los Angeles"
         },
         {
-          "judul": "Republican leaders kick journalists out of their offices at Kansas Statehouse",
-          "url": "https://kansasreflector.com/2026/12/18/republican-leaders-kick-journalists-out-of-their-offices-at-kansas-statehouse/",
-          "sumber": "Kansas Reflector"
+          "judul": "South L.A. man arrested for allegedly kicking ICE officer in the face",
+          "url": "https://ktla.com/news/local-news/man-arrested-kicking-ice-officer-in-face/",
+          "sumber": "KTLA"
         },
         {
-          "judul": "Republican leaders kick journalists out of their offices at Kansas Statehouse",
-          "url": "https://www.kake.com/home/republican-leaders-kick-journalists-out-of-their-offices-at-kansas-statehouse/article_33d11541-e461-45b0-aafe-55b43bbeb122.html",
-          "sumber": "KAKE"
+          "judul": "Man arrested, accused of assaulting ICE agent in South LA",
+          "url": "https://www.foxla.com/news/south-la-ice-agent-assaulted",
+          "sumber": "FOX 11 Los Angeles"
         }
       ]
     }
@@ -4671,6 +4655,28 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
+      "topik": "Pemerintahan",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "Barometer Jatim",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNR1lEUDItQmFIX0J4Q0lMcDJtdGU5Z0Nmd2IwR2V2R05JZ21mbDhtMXlNa1ZHS0dyNk1hVW5mem1NbEJob3N0bWtGTVJ6RmxEVUFOVWhFRW1zb1NlUm8wOURkMUNQZEhyQm1rNlc5Q2dQckVMUGFxLThaczF0NVpqN29odVBoaVlJSGhzSGFiTkFaY19xcmZvV3ZXNm43eUdVYVhXSTE3cmpzR3RaN1h30gG0AUFVX3lxTE01cjNfYXM4SWxfVVVtamFPTW9VNzdSVmZKcDNmd21VYVFMbFdrakVvYjRfLTAyR0JsQUQ3TlVDQ2YtU25lZ0wtVUxvZzVBRFNaRXdya0NLLV9TVmlPVE5IZ2NvNEJTWktQVHY2UkNLOVRtcXViQ3p0VFU1c21rNlFBU0I5aXRZb3lFMVYtU3JFcXdNS09feGZRU1hCSHRyc1Q3SGZKWlEtalZROUZMaWtqaS15TA?oc=5"
+        },
+        {
+          "sumber": "detikcom",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNY1Q2R2JHcEZ1Z0p2blJNX0p5Q3ZmVEVhUjRoYWIzWTN2WENuMHhxaTVjd01sbjdUenV1cFJYb2ptTE1vMjhQWkw2ZDJiTWhUb1JPRFVtVEc1T3VFMHNNNDJzYzZYWHZqblFKa3RSenlwLTJ2eGVlc3ZENWN0R1JkVDV1M0tCR3VHYkkwQXJ1Ui1uN1FkcVE5anc5RUlwa0tzOGxoTEZXUUxSNS16QXfSAbMBQVVfeXFMUGdHYU1YSGZ2aEE4alVTclFPUHNFVDhwclJMazFUSnAzNURMcEo0eW03OXV1SG5qb192c1FQUlJuVmtkM0dnUjZrdkJBdS1VS2dBT2N3TVo0Y1JnSnpnWm5DLTFwbFZoZUhaR2ZOSy1vZFRkNHFXZkEzNlhUOXJic2VJREszbi0xMF9ROUZGRW1JeUF5bnk4alpuU3FzaHBUcXpEZFUxRU05X1JiVHRmcTJDWkE?oc=5"
+        }
+      ],
+      "dpc": [
+        "bwi"
+      ],
+      "judul": "Kenakan Busana Adat Madura di Upacara Harjaba ke-255, Bupati Ipuk: Keberagaman Jadi Kekuatan Banyuwangi",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOc3BmXy1tUDd6LXFNckNIOWtpTktBMjFVbDc5R1B1T1RfODJBLXE3THFBb3pJYVdiNVBBNVJCS21WcHpOdGxIb1FQeWZoT1FKX1JNZU5MUDk2bVNvbUR6U3ZZdXp1TmdoQ1VOWUhZb2lnUThXTllKdl9pTGJVNFJxTXhyYkRKVXhHSnJHZkR1N3dxX01KRHpBT093TnFybFZxb2tmQXBCTWFBUWJybklBZ3dFUkx2TU1GdkJYYkpPX2d1bExwQm4xd08yQUFrQ0l0S3c?oc=5",
+      "tanggal": "2026-12-18T06:45:07.000Z",
+      "sumber": "Portal Banyuwangi",
+      "hot": false
+    },
+    {
       "topik": "Olahraga",
       "ringkasan": "",
       "lain": [
@@ -5039,29 +5045,6 @@ window.BERITA_JATIM = {
       "judul": "Karyawan Startup Malang 2 Tahun Pasang Spycam di Toilet, Ada Ratusan Rekaman",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPajgxNjFXOHMxUk5QU3VEbW1kekNPQUhWOXZIRWhvNWliQ3dyand3aW4wakoyUlVxY183U3BIa25na2I1aEk0MXg4ZENHeE5KWlBmR2RieFRUMlBRcGtxN2RaN05MWVBtZFZhZThSWU85NXktdEdiRUdmNnM5WGFNNG9hMDRzWjdsc1hnOGNISzQ1Z1NJelNWWklQX1ZqRENRU3FjdlJrcEN3WDRRUmNjQTFWQzVaZ9IBuwFBVV95cUxOeHRDNTEtN3NmeXRYRW1jU3l5VDF1ZHJ3c05heXF2RGJrNERVTjZyanNLT051THAzSGU1YXZiVlBBc0FtdjAybHYyZWxhV0NvM0pYYVFsUDVFNEZpbjJXMHIzVTlRZTZCVkdHck1EcnpEMEdScjhmQ1FRNmVnUGVEY0ZZWHhZcVZrQkFZWDNZWWV4NmRaTW9VdWVpaGNyclcwOV9SQWRJejE4NjREdm1xekE4czZMX3M4Tkln?oc=5",
       "tanggal": "2026-12-17T01:52:25.000Z",
-      "sumber": "detikNews",
-      "hot": false
-    },
-    {
-      "topik": "Umum",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "TIMES Jatim",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdy01Mzh5MTZ3clNyYkRWYlA4NG9VeUVMMnNlRGVycm8yZ1d4MmRXR2RlcHc5SlZvVTJsbW8xSUtxS2FOQ193TU91MnhLYXgtaEZKQ3paQVpVVEs5djJYMzFUbU5xenhYY3V0RTh5VGJmMlBhdW00S25WNkxZUWFJd0ZRdFBSdUN2cGt1bUpHR1NOSUdpdGZpSzNVZmp5MEJ2dmlKdWo1cjZSV19OaDViMVdKckpKUXlsb0Rv?oc=5"
-        },
-        {
-          "sumber": "Kompas.com",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNS2RmaVhnUHZETnY2VkNnX0pENzZyeC1MNGpSc2cza2t5Qk9acHA4MzktWTBnNDFmOXhmZlAydEpMY21PaGw5ZFdpRk1DSEk4bjRmUnMyYkhYNkdHeV8wV0dEWkdrVW5nMEtLaS1BY25nbzJvR1FsdHpndWZXRkVYU1dldmZ6RTR4ZlNIZUlYaHFwa0kzQ2lIZkE0YW1JT2w5Y3REMUJxTWpvTXpTbjBQLUxiZW8zUkV4dzlnT1JXT2l0M1VjZktV?oc=5"
-        }
-      ],
-      "dpc": [
-        "mlg-k",
-        "mlg"
-      ],
-      "judul": "Heboh Karwayan Startup di Malang Pasang Spycam dalam Kamar Mandi Kantor",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPa2x4eGJRY0pLVmlQVGw1SEdxLVhqZHFVdDZ5elVTX0g5SG9ZV3hXNlNoRVZMUUVGQ3NxMzlWNlQ5VWlMeWlWRWIwd0pzSzJ5Ul8xb1R2VlhqeXZISTNXblVIenlRMW84dm1ZaG9aMi1XaXFIVHZzVjFZWkpLbHJVdFFmU2dfazdmWm9RN3NzTXRfdDZTMTkxUW1qZ1F5NEN3X0FuM19KcVFfQXRURlZ6bNIBtgFBVV95cUxOeENSSTRLaU9pWFRMZkNqaWQ1aHBvcEkzTkFIMlk3SUNtTm5mMzVfaWJEMUlEbzVDcXlmSy00RTZiRVZrbHF3UGJUX2V4dS01c2ZQcmZnZFRjend2NTgxcVBNa1NCVHgtN2xqZWd1NUo0VTgxd3ZvWFpYcTJNeDVZZ1VZS2hWR2JxX2V1U29fSTZEbjI5bmNIRmlEeUtjRlMyZ1M0UlJfTlN2SHZwZ2V4X1B2V1pZUQ?oc=5",
-      "tanggal": "2026-12-16T16:00:54.000Z",
       "sumber": "detikNews",
       "hot": false
     }
