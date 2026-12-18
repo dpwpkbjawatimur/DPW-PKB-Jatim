@@ -1,8 +1,30 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-17T23:58:16.477Z",
+  "diperbarui": "2026-12-18T00:49:50.295Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Legislasi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Fraksi PKB Usul Swasta Hanya Kuasai 30 Persen Komoditas Strategis",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxObXh3RzEyMGt4dllxc2lrVTk0UENDbEdDX3pWOXJZZ214bC1tVFRMaS1JeUtQbl9lMWYweWktTENIZ0c3c0pwMlBuTkJfcXJwMkMxWV9IenYwNnFBVWhqNTJwSFZSVWVRRU00QmYyUG5sOVVIX0RlaEFBS1o3ajc0ZmRmMngyd25IdDlVQWV4anloNmlKaTlHZjZqV21neUNETmFDUC1FWFhWcXRxMEE?oc=5",
+      "tanggal": "2026-12-18T00:45:00.000Z",
+      "sumber": "Timex Kupang"
+    },
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Ekonomi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Brief Update - Usulan Batas Bunga Pinjol oleh PKB| Listen",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOX0N6S2o5Z0pWd0QzTlZob1RueVBiVklpRlFuSlB4N2lyWEVScVpQNU1ueHloSVFEY0ZWNmxfc0llUXdpdENyQ2RDNUpmUjY5cEFPRlNUMXhVZl9ZZmNKS0xyQjk1Nk82eHVjekxvMFlMY0ZaMk5KS1BtZkpTV1JlYXZYVW96T0xYd0VBdE9WdW12eWdha2tka2JMM0Z6MkpwbDZrNHFydWRTUTRsN19NeUdSZHUtc2t5a1BaZUsycGQtclc4ZkJRRnd3SngtaUstNUg5dHNLVDYxUVk?oc=5",
+      "tanggal": "2026-12-18T00:14:16.000Z",
+      "sumber": "Kompas.com"
+    },
     {
       "cakupan": "Jatim",
       "topik": "Ekonomi",
