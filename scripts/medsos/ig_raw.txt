@@ -23,7 +23,7 @@
 /dpcpkbtuban/|728|772|DhCR9fBE8oQ,Dg_90pmPBvU,Dg-FKaoPJiH,Dg9iOjYEy2L,Dg7UpiNP4zz,Dg623lfGtvS,Dg4uDc0PC0o,Dg4QfIMmvIU,DgztTb4zrts,DgzkZnav2sC,DgzMhaQE0n-,DgycccIoOsF,DgxXIN5mkqc,Dgw47yTGr2F,DgwRAntPEKE,DgusmcMvX_0
 /dpc_pkb_lamongan/|1,986|1,915|DhEkmF6yjln,DhDhOIWSebB,DhCR8scBIC5,DhCNaXuApCW,Dg_U9HOEmcW,Dg86SnSEjBv,Dg7QynEklbh,Dg6T1QpEnLE,Dg2fuVHkrah,Dg2RKs_S4_E,DgzihNahMbS,DgzXbuTIMFd,DgyeD7SSFi_,DguSZPwTa7q,DgtsxHboBUu,DgovOtgzGAR,DgloQN1ErJa
 /mediapkbbojonegoro/|2,498|1,791|DhEqgtvTP14,DhDSBkUk2Ts,DhCJng5TCTI,DhA2VDVk_j6,DhAJ3srSlVF,Dg_bZRyk2fK,Dg_S983TN2Y,Dg9Q-2OzBLI,Dg9Jzoez_lv,Dg4T8ODzOat,Dg2hIquzAJx,Dg06cjaEzwF,DgzeKc_Rp7q,DgzVoV1zC2T,DgzTkmRE97E,DgzGtEIzbPB,DguUWvLhQlP,DYR52kZDYwQ,DNX0bFSTJyF
-/pkbpasuruan/|1,102|2,182|DhEyCq7B-_B,DhEdsM6hazI,DhCA_DDH9bz,DhAvApwn3GM,Dg9wjY6hNwD,Dg9AnBWn3UP,Dg8wBnPn-Nh,Dg7lU7phqfJ,Dg7R8pwn-p_,Dg32-IoBTyh,Dg2nZsXhz8B,Dg2MQ3zhWLA,DgzeX6Yhecs,DgzL-VtxbjU,DgkO5HppZ01,DTrquk0ktKN,DTpsjTOkhE-
+/pkbpasuruan/|1,103|2,182|DhFMXkrBZK_,DhEyCq7B-_B,DhEdsM6hazI,DhCA_DDH9bz,DhAvApwn3GM,Dg9wjY6hNwD,Dg9AnBWn3UP,Dg8wBnPn-Nh,Dg7lU7phqfJ,Dg7R8pwn-p_,Dg32-IoBTyh,Dg2nZsXhz8B,Dg2MQ3zhWLA,DgzeX6Yhecs,DgzL-VtxbjU,DgkO5HppZ01,DTrquk0ktKN,DTpsjTOkhE-
 /dpcpkbkotapasuruan/|388|2,330|DhCWh8Dzw_a,Dg06Xz4TZux,DgyrlXMz-J0,DgwVSpcT_mn,Dgt4hOyTaF2,Dgrps-MgCTr,DgmWpivzhQa,DgjvMq8n03g,DgiGkVJTeLi,DgZ0MmMTMPk,DgW4LK1TYXs,DgUDP08Hybl,DgRIUtsnzPc
 /dpcpkbkabprobolinggo/|344|1,047|DhDN3UOhJun,DhDKVwQBgjl,DhDIiifxzNF,Dg96Umrgoe7,Dg93kE8pbxH,Dg90FILBVf_,Dg5M6x6hJE2,Dg4MJ0PpAbY,Dg1ZAbYRTEI,Dg0q3_BTGTR,Dg0EjTLhxgU,Dgzo8-ZiYlx,DgzaabtuMOR,DgzYGvqtnZy,Dgw1WwXhWn9,DgvSENnvC5G,Dgu4vtcv6ed,Dgr77XZpC2k
 /pkb_kotaprobolinggo/|28|167|DfYUUr8vrVM,DeBNJ0wPsXT,Ddpzi6WPRG6,Dc2Nfpev7DW,DcgerYjydTk,Db4qsXoSmeh,DbyTIscPVnz,DblmGzdvwPk,DbEvHyuzl0w,DaS_8XekjR0,DaKCqbCvIOv,DX9gSGzvCcs
@@ -31,9 +31,9 @@
 /pkbjember/|2,903|5,192|DhEwXqFzNgr,DhAdaZZz3v3,Dg97O4gzDj4,Dg9myu8TCvg,Dg7AxzpzQFE,Dg69UR5BAYw,Dg6Q9lIzlVG,Dg4b421TFJo,Dg3z4bxTH-2,Dg16-aKTDwJ,Dg03pkST_uP,Dgz4Fv3z-ZE,DgzQ8pbk-Eu,DfbgnJtFOxF,DXlypZTjygb,DXX_qEgE3_6
 /pkb_bondowoso/|1,280|1,308|DhA7Q6xhTLz,DhAAXdsxbyk,Dg_fLaAxucd,Dg9MdZCx7Ba,Dg7XuBlhrtd,Dg3YE-VBPlo,Dg1XRB_RQwZ,Dg0FR6AxqmT,DgwoG0kxqv9,DgtKIybzVXj,DgpI0ASRXIb,Dgj-orfx6_T,DgSs-NLhNH5,Df9EcRQGnCr,DfjRQdFpu6x
 /pkbsitubondo/|351|1,569|DJf0-_rTsTR,DI8to_ITcLk,DH0R7lBzNaP,DH0RslhTrSC,DHQtcJ0zDp2,DHQtODhz667,DG8ag8hzPmc,DGnZYc5ztv8,DGQdEAzz-zo,DGQcya0TEvA,DGPiEGdTLR6,DGAug1LSveA
-/pkb.bwi/|663|1,149|DhEiBuumdAn,DhEQBNiuXtm,DhCaOf_u5t-,DhAce1zGlct,DhALrW2h-xF,Dg91kHVhvAV,Dg9JgxRBayX,Dg8szRmkoi_,Dg726eKMnbL,Dg7XI4EiWmI,Dg7Be93mlkB,Dg67SueGqEn,Dg4yE4Lu71T,Dg2yRKvNdwC,Dg13g1Dio5l,Dg111LXRpgM,DfexAO6GmRZ,DeW7DvUPAf8
-/dpcpkbbangkalan/|1,748|1,560|Dg7Y9xBz1nQ,Dg4vs6fTome,Dg09k8DzTL0,Dgz4tOKz4cu,DgwO70uziEP,Dgly5wdk0Vr,DglwHcFzkoi,DgebkTBAEYG,Dgbgi_7BHUf,DgJPTMsznZ7,Df3OHwez2S7,DfmZdnETnBD
+/pkb.bwi/|665|1,149|DhFI42ms-tl,DhFHCk9hWKo,DhEiBuumdAn,DhEQBNiuXtm,DhCaOf_u5t-,DhAce1zGlct,DhALrW2h-xF,Dg91kHVhvAV,Dg9JgxRBayX,Dg8szRmkoi_,Dg726eKMnbL,Dg7XI4EiWmI,Dg7Be93mlkB,Dg67SueGqEn,Dg4yE4Lu71T,Dg2yRKvNdwC,Dg13g1Dio5l,Dg111LXRpgM,DfexAO6GmRZ,DeW7DvUPAf8
+/dpcpkbbangkalan/|1,749|1,560|Dg7Y9xBz1nQ,Dg4vs6fTome,Dg09k8DzTL0,Dgz4tOKz4cu,DgwO70uziEP,Dgly5wdk0Vr,DglwHcFzkoi,DgebkTBAEYG,Dgbgi_7BHUf,DgJPTMsznZ7,Df3OHwez2S7,DfmZdnETnBD
 /dpcpkb_sampang/|403|810|DgxTtVFS-Ak,Dgrv8J5GkoB,DgpTqizhZHP,DgkV5cIBd4w,DgKZsiUSqSa,DgH7hIdyo99,Dfw0H2zo30P,DfqTn1njz_9,DflNTAJhj6m,Dfj4JGcS7Ps,DfVq3NiBMKN,De9S7EKI2rG
-/dpc_pkbpamekasan/|360|1,147|DhDCeaXyLCZ,DhCWtS0kia0,DhCLa0aDOYQ,DhAoWH1u8NS,Dg_lqVtjO9b,Dg23AJsyyYW,Dg1tKcwy5Y8,DgzjQAsyl0g,Dgzgu-dFJ8k,DgzVXxDypw6,DgzE1AJEoiA,DgywLNWklNy,DgvyEr5EpIz,DguxCuWMYaz,DguqUPyh2U3,Dgrv8J5GkoB,DgrmRR2PApg
-/pkbsumenep/|454|987|Dg2pcMGkWtS,Dg1VlVsvLQ0,DgzJVgsAMmm,DgwtRlJgH81,DgwbsVSgDm3,DgsOCKAg6dG,Dgrv8J5GkoB,Dgpjpqegkqk,DgmA9ilgbvw,DgZmcxwTUsa,DgXS62vTHfW,DgXCAzAkytN
+/dpc_pkbpamekasan/|361|1,147|DhFHgsYyOwr,DhDCeaXyLCZ,DhCWtS0kia0,DhCLa0aDOYQ,DhAoWH1u8NS,Dg_lqVtjO9b,Dg23AJsyyYW,Dg1tKcwy5Y8,DgzjQAsyl0g,Dgzgu-dFJ8k,DgzVXxDypw6,DgzE1AJEoiA,DgywLNWklNy,DgvyEr5EpIz,DguxCuWMYaz,DguqUPyh2U3,Dgrv8J5GkoB,DgrmRR2PApg
+/pkbsumenep/|455|987|DhFGgOsAe7l,Dg2pcMGkWtS,Dg1VlVsvLQ0,DgzJVgsAMmm,DgwtRlJgH81,DgwbsVSgDm3,DgsOCKAg6dG,Dgrv8J5GkoB,Dgpjpqegkqk,DgmA9ilgbvw,DgZmcxwTUsa,DgXS62vTHfW,DgXCAzAkytN
 /dpwpkbjatim/|7,219|18.8K|DhE62QPEboM,DhCzvCJETD_,DhCUSMPxYIA,DhCFj0uke81,Dg_zlT0pkSF,Dg97pbvkXvQ,Dg8o9isJmfS,Dg7VTThkcTL
