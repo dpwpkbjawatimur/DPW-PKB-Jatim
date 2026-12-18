@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-18T07:54:21.083Z",
+  "diperbarui": "2026-12-18T08:43:03.364Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
@@ -18,7 +18,12 @@ window.BERITA = {
       "cakupan": "Luar Jatim",
       "topik": "Ekonomi",
       "ringkasan": "",
-      "lain": [],
+      "lain": [
+        {
+          "sumber": "Kompas.com",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxON1RKZkRQZmlwWVltTi1UNEVGZ3g0czRHb3V6aktqeDdMdC1UQkVDZ1R2ZjFnWnVaX3BNT0pMUWxSRzdNNE1falJ5R2FUWnN1R01OWlMzWE9YdkZvS3h1bTMyb01wc1hjMnU3RU9taEs0SEUtVHVkc3VWdEZaTi0zLU9yM2xPazQwSGlXU1NELVZJU2lxNVZHOElhSDRDclpWMzdSNmFkdGhqRDQ3N05Zd1lxZmRQSzluR0RobVRB?oc=5"
+        }
+      ],
       "dpc": [],
       "judul": "Dinilai Lebih Tinggi dari Kartu Kredit, PKB Desak OJK Ubah Aturan Bunga Pinjol",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZklvOEJUY0hpdWMxNXVYSkY0UC1YS2hrU3ZKNkNtSjY4c1BoRy1HUVkxYnVVZlpwMGYyZlFRSFhCSlJHbXp5OUh0M3phMDNLQWM0UXp0cGQzX1pQeVFiZ3FEMlNQXzB6VlRaSUVrWlNxUkdHVVFWVDBNQ3hCNFdiSWFrZWlPSkpzZWhQM1FyM3pYVDRZdjU3enZFU25IcmNqMTNDcGcxTl9VOXhaVHc?oc=5",
@@ -2604,6 +2609,17 @@ window.BERITA = {
     },
     {
       "cakupan": "Jatim",
+      "topik": "Ekonomi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "FPKB DPRD Jatim Gelar Forum Kebijakan, Soroti 5.173 Aduan Pinjol Ilegal",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOWnZiZEp5OUVWQ25NcXlhTERkUm9uS21XUHlIQU5WWDljVW5tVHdiTHlfTGlfLXBtN29fV1pBdXVHQnpFTTVoM0NMUmZDTUl2TXRWTFdlODZmZ1dBdi1mbGRXSXp1eUVHOTZvemIwSWJKZkRpSTlONVp5TWRramktVVVnSVlHSC1aM21MY1pINUY5Y2x1VEJ6VXMyMVU0QWRmeUdJN2dEeE1wNExa?oc=5",
+      "tanggal": "2026-12-12T09:01:00.000Z",
+      "sumber": "Radarbangsa.com"
+    },
+    {
+      "cakupan": "Jatim",
       "topik": "Politik",
       "ringkasan": "",
       "lain": [
@@ -2945,6 +2961,22 @@ window.BERITA = {
         {
           "sumber": "Tribunnews.com",
           "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPWWtJRkZTSkJfcWlEdk1YekM1YlZFV2s2RVpmd29pd3FPVWpGM0FXX0Nucmhmam82LVNYNU9lQkVfaE5STW1yMG9pNGMtZndsYkh5V01kYXJYVi0wLU5RODlBUlN4cGFvRWMxLTVWMzl1S3pFLTBEZTc3NWFnb0hYeHQtREtCLWFyRWYzTGxwcXRHUVZiUzB4bHpiWDQ0Mmphc2d2RVJ0X1JUMG55NS1uRjNfRVJucnRFVzU1aC1RSHVzSEx6T3ZveHdMeVJTZVNQRGFCNA?oc=5"
+        },
+        {
+          "sumber": "CNN Indonesia",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNcWNSUUJCcVZyMU5Na094TkQ0azRFYzZMdGVRVTdBT3R1OWFMN01xQk5heWItYVF1c0RaTENpb3JrMzRsd200UnJmNEJ2bmJDT2E2QzFyZExtVjR2czJ1Tm5UY3UxNTZwMkstREN6WlpEcmxvcy1TRGVvQjVDdmxiSlBjYVVvejBNVHlQNDM5eW05Yi1qMDBoaXJIQURSNDNzRGpBODQ0Q3YyUXc4ZmZteTZOdjBEbVZDME1RNFZVQklUNUtuUlhNTkFmVXpfblnSAdQBQVVfeXFMTU9qV1R2MG5McDZDRERPYUdIazlDZHZJYVlfdlMwZl9pTHJsSGZiT0hmOUtJSy0zVmFoNmkzQkYxRUZXSUFHQlJqQUVMYVZaSjlQSG1kQTNSaTdDekxPOWZETEZ5NlRUam42WmZmLVIxNmR3M042R2ZnS2dKZ21RY3NzbVNzT2V4YnhqYmRqSTU0WjU2LVMtSUlqc2Z6ZFozaTEyVHB6NEdmV1RxR1RKVURBNld2bWVmQkd6THBGS29TbkdIXzRwWXJUZVdGTzZGVGhkamQ?oc=5"
+        },
+        {
+          "sumber": "iNews.ID",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNWTM0OXBqUVpPRUs2Q0hWbVBVeEFZLVBlbkh5V092eGNaVlQ4YXRHOHM0MFJwTlBMU3RtZmNkZW42c2RUZlRPU2R1RHJpWUFfYnBkemh6Z2xoZkJOenBXYjhiTmpXS3NPbnI4UlhMWmppOW5OdTJ4NHRwZlRkMEhJdWp2TFp1MmhLcmhLQ1NJajFIWWY5d1V0SVAzNC1ncHNRd2plWXZubldrcFVuRkJsZDY4TkpKb0nSAbwBQVVfeXFMTVF5NlpjU3E1QklBSGhYeGdsOWtGRS1hcXZLRXB1MjAwcTlDZ3FoT2FXSUpNVkFjZ2NxSnlFLUp5RXV5RHlDOHhpVkVKLTlnX2JNSk52UmM2MFJaenhrOE5XR05pVWNwQjdVZW12ZjIxdjYzTUFxbjZqM0o5cGdLYUQxUmljQzJNQUozNU9SYjhSSTBYMGZxZG0xQ2w1Vkx2S2FlS0xUQVZjMXhBSUVZa2k1cVloYTZpTkVuOUM?oc=5"
+        },
+        {
+          "sumber": "RRI.co.id",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQc1FwMUVHTVpCMFE5c0ZzMjUtTjh2RUlKcFZ6STNvTUZ3ZVhJZTRLNWlZVGhLNGMyakE2NVNPMkdxRnJjVVc2cG8tS0xJcDFNbWNjaXNKTkdzY1diSUJPbG1LeXRPRmdVcmFOOUZVR3FIYzktSmtNRGNObFZzRlNBelY0OUJjb3haNUtQWk43T3doXzhLeGt3ZDh6YmQ1UXN6UkNpbGxOeTk?oc=5"
+        },
+        {
+          "sumber": "MediaKompeten",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE12alozQ05pTnY1VWgxS1N0d0xwNFZkMGRIcWZQZHpLRUZRcUswNkdobVBMSWdrMFNvMktZUWlfVmQ4UldRczctMTIzWE1ZZHNhZVRPSnpocWVya241QXdRM0R3TUVNSHoxa01nRGp0dHVKeDFsbTc2U1FhYw?oc=5"
         }
       ],
       "dpc": [],
@@ -3091,65 +3123,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPYnJ4UVA0bDduVDdwTFRGaDE0MnJsZmlWZjlwUFpBc20wMVVCVUhWMUZIcHltMDc4WnItYzFUV0lxRjVmQWlMMnRPNEZnWkRaVlNJRDJ4Qk9xSW1EQjVNRmRnMDc1akdTTjF6ajgyVS1SbXZIMm9HNlRhRE13ZUhFMTR1V2FHZW0tLUh5TTg3U3VRSnBoWkR1SGlmeUhhajktandIQjI2aHRBU1U2ZDdkRm5NamlFd3ptbF9VRWJVZ3V1RGtPcWhiSG81d19kTF9LRjRZ?oc=5",
       "tanggal": "2026-12-11T09:13:09.000Z",
       "sumber": "Tribunjatim.com"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Ekonomi",
-      "ringkasan": "Forum kebijakan di Surabaya pada Jumat (11/12) menghadirkan Bank Jatim dan Bank UMKM, membahas akses kredit berbunga rendah untuk menekan pinjol ilegal.",
-      "lain": [
-        {
-          "sumber": "TIMES Indonesia AI",
-          "url": "https://times.co.id/fraksi-pkb-dprd-jatim-dorong-bank-jatim-dan-bank-umkm-perluas-akses-kredit-murah-untuk-tekan-pinjol-ilegal"
-        },
-        {
-          "sumber": "Radarbangsa.com",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOWnZiZEp5OUVWQ25NcXlhTERkUm9uS21XUHlIQU5WWDljVW5tVHdiTHlfTGlfLXBtN29fV1pBdXVHQnpFTTVoM0NMUmZDTUl2TXRWTFdlODZmZ1dBdi1mbGRXSXp1eUVHOTZvemIwSWJKZkRpSTlONVp5TWRramktVVVnSVlHSC1aM21MY1pINUY5Y2x1VEJ6VXMyMVU0QWRmeUdJN2dEeE1wNExa?oc=5"
-        },
-        {
-          "sumber": "Liputan Jatim",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNSy1fLTRwM1FSS051Z2s4R0tSMWZINTdTT3NGazVGSjZQQTRkckJhano5TlNoWEsxLXF1MkJ0WG9TYWpFa1JSQm5qU1JuWk1aTlF1cjZKS2hOZFNxU3VneWpoa3Zqb1dIdkJrNGxmVUdOT1hyMDJNRWhSeDNCSGNicHNiQUlLLXlZN1h1dEFYdzNGY0pTWWEycjFfT2VTZw?oc=5"
-        }
-      ],
-      "dpc": [
-        "sby"
-      ],
-      "judul": "Fraksi PKB gelar Jatim Policy Forum soal pinjol ilegal",
-      "sumber": "TIMES Indonesia",
-      "url": "https://timesindonesia.co.id/peristiwa-daerah/622012/fraksi-pkb-dprd-jatim-dorong-bank-jatim-dan-bank-umkm-perluas-akses-kredit-murah-untuk-tekan-pinjol-ilegal",
-      "tanggal": "2026-12-11T15:00:00+07:00"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Amran Terpilih Wapres, Musyafak Rouf Harap TKD Dikembalikan seperti Semula",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRGlFcWtSVzJ2cWZzbXRHYkFMLV9SaW9aczktSHByYlZYY1BGNjEyN1NzNHBUYU5iZFg1b282Z0lsMGZ5a090M0hHLW9qZHhKeFp5TkE4R2V1Z3lIX0lNVnVHNW9vd2k1Q25fMkNSR3pheFFRcm82amZYSjNEc0UxdzJNazMtWXlPblFyd0F3S3BWNVZGTWNHZg?oc=5",
-      "tanggal": "2026-12-11T08:00:00.000Z",
-      "sumber": "https://dprd.jatimprov.go.id"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "TKD Berkurang, Musyafak Rouf Minta Pemerintah Pusat Evaluasi Kebijakan",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNcjcxV0tudnAyVWYyQ2o3UzNyNTB2ZDhsU3QxQWFBYlItNFd2Q0NJRzlBMFJ6d2h5OEFZdUJsQzk3emVkU0JWR0FqQ0ZQZjJpOWQ3RFpNSXdheE9kOXdaM256VXhHTVh1SjMzVGxjVTFYTktrSkJFcGpld3dQbkxGZ04wcExLRHJqcGx6S3dESXQ3NUMxcmdnT0tCaXduYzhjdUxNNWN6REJ4dTFtem1DZw?oc=5",
-      "tanggal": "2026-12-11T08:00:00.000Z",
-      "sumber": "https://dprd.jatimprov.go.id"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Ekonomi",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Anggia Erma Rini Minta Amran Pastikan Petani hingga UMKM Nikmati Manfaat Hilirisasi Pangan",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRjgxNjhXdVFHTTkwWnVHODVscHlkS2VGRXJnUWdOeEt4Q2xjYmpqUEN5ZTcwUFB3NklDNmN6SGoya3oyTHUxU1JEOTFVTE5aX3dCWU8yWjhXbHNKUWR5ZEZwOVYwWHlZYm1LcGpldWtUQ19LbXpaT1R3djFWalFaQ1cyZmtZbVRrMVU2S0d0eDRpd0dqN3ZISl9UdGhDdE5hcUZiR0JMVE80dlEwLXdqa3Nfazg?oc=5",
-      "tanggal": "2026-12-11T08:00:00.000Z",
-      "sumber": "Bela Rakyat"
     }
   ]
 };
