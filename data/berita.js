@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-18T01:47:26.967Z",
+  "diperbarui": "2026-12-18T02:44:12.154Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
@@ -3171,50 +3171,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNU2Z0TmRDY3M1MWVwU2c1WVBfbEFBU2FIQjdvVkd0Y3JJM1l3UV9WMnpKWFJ0cEQzLWlNWGdOZUt3Z3BkYmdBQVA2dTVlQkFId3FmSThPUkdKT3hmNDhyOE9nRFZnN0I4X2NLay1GVXkyb3ZlV1p6ZWRGVExPWFlRX2g1bGxXOVgweG0wNy1Ic2hNamJ5NU9WSDFNNFlmWEZOUlJfNUdTMNIBrAFBVV95cUxPZHRiQldMb0RmTHhuX0htY2VLa3dLVmN6X1FjTUs3dGhYWURkdEpCUEI5Y2gwc0Rha1QwOWc4cW1EV3M5TVQ4STIyU0xEZ0NiRHliblVMUWJILTA1UFNEWTBFNEUxcWY3SE81QkQ5bUdlVDlwT1BrWVFJZ2R5bjhBTkxLV1kzb1NTR0VOOGxYT1RpWngyUUx0RHM1SWdqdkR1TUt4UV9LN1k4dkQ5?oc=5",
       "tanggal": "2026-12-11T02:43:59.000Z",
       "sumber": "Harian Terbit"
-    },
-    {
-      "cakupan": "Nasional",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Waketum PKB soal Pemilihan Wapres: Kriteria Utama Itu Orangnya Pak Prabowo",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPbnppNHNiQ0Iza1RsTUpCVG9TaVRINmRTU00zTXpZcTJsaTVFMUJIY1dnMzVubzQwU0VCRnlSdW8tbjAwLUMyc0QwcG9kcUhZUEUyZExNN1Z0dnc3c09aMzU5NWpNbHUtbnBKaTc2Mjg3TmstUWtsTWk3MXpOa3ByMHdleHJhNGwyUVM0ODdNdFRiZWVIcFZoQ3FyOUZqSjFzdnN0akRSaFVtNkxnbEVYb9IBtgFBVV95cUxNREJldV92NV9qRjBDdURUVVNudmFFb0FTQ2syalVqS0dkME1aWWgzZ1drUk14Vk9KV3I1bGZpN2lUZnBTQVlzOHN2NmVIZnlWMFZwM3pGcy0yczNnTWVZS3I0TE9JLXh3cUxjLUNtMnR0MnpvOHdEc1pXWjVNOVpIcjdXeldrRUtqUzNfMko5UTJJdTJFU1pPMFNYa3N4R0JGQUFrdjJlemY4bVNNblNvTXZRcmxxQQ?oc=5",
-      "tanggal": "2026-12-11T02:35:00.000Z",
-      "sumber": "Kompas.tv"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "DPC PKB Dumai Dukung KPU dan Bawaslu Perkuat Akurasi Data Pemilih",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQanlVb2RjaXpGVG1veVJBc255dzdXRzhiRkRkODNxdjYzS09lbG9hNE9kaEFJX1hGNE1vQi0taHhTM0JWVEl0eHktLVkxektHUTgxZjE0TUdEVnRyVmVQMHR5Q0FsakJYMnZZQTFXMGZBV0VMQTgtcGlRNktfdklNUmhzWDNyaFBnSERUdnFPblVpTm5NdnUtMk1oczBoTnlfSUVFZdIBqgFBVV95cUxPMHNhRTY2YkU4TExqemNUdGh4Q2hDVjh1WEhsUzNZY216WlBOZWZGQUcyUTVrdkNlTmh5ZEhzcmMxRU40NnlYc2JIRTZRTHBWaVlvZDRUMDVPOV9QUnV0am9ZSGExd0ZfYXB5RW02bzdrb2JUTUZBWjdyczVoX0E1eUlHaFBJV25UY0tfS1Buc2ZJT0U5eFRmUWcybjRUZEkyb2tZWWdudTJBZw?oc=5",
-      "tanggal": "2026-12-11T02:34:27.000Z",
-      "sumber": "Indragirione.com"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Anggia Erma Rini Dorong 72 Produk Indikasi Geografis Indonesia Perluas Pasar hingga Uni Eropa",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNaU05enNHR0l5dGhQM1BqQ19FeXJXVGxHSndNMXFJdElndlFXeHBvVlFSdENMZWVoLWdwd2RHQkFrQUxpMzgtNVdIcGFTdlRsZi1pU0R3V2lwVjlPM2J3QkR6d0xjekgyUVRKOHJsX014OHh0Tnk0X09keTVXVm9JM091M25Vd1MxSUczU3NWTkp2aHVjSmYtcWEtajRlUXo3dGsxR3NnZ0dmTDBQVExnQm5CTXM3ZWpocVBvb2xUR24wOExvMDZWaHdRbw?oc=5",
-      "tanggal": "2026-12-11T02:23:40.000Z",
-      "sumber": "FPKB DPR RI"
-    },
-    {
-      "cakupan": "Nasional",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Pilpres 2024, Cak Imin Ungkap Pesan Wapres Ma’ruf Amin: Saatnya Kamu Sekarang!",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQeGhwTFV6Sy1iMkxrVjJHbzJrUEN2QnBGaDczQ2FiTE10MnBvUE4zSnR1bjRvMTJhbkpON1M1NjNQUC1ZMnlra1NVcE85UExmbUlTNUh2ZDdGQkN5N1dCVkxZbTdxNnk5eE9RNHBGS1JEWWVubzNiZ3U0UXZTdzdfOGsyRlhwbHA0ZUNucEVEUlVOY2ZueWczcUFiNWFNczYtWTVkZDlJVGpzU0tnaDJ3?oc=5",
-      "tanggal": "2026-12-11T02:22:02.000Z",
-      "sumber": "Lingkar"
     }
   ]
 };

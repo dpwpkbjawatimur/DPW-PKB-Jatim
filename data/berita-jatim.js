@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita-jatim.mjs.
 window.BERITA_JATIM = {
-  "diperbarui": "2026-12-18T01:47:40.652Z",
+  "diperbarui": "2026-12-18T02:46:28.467Z",
   "metode": "Google News RSS + Google Trends (Jawa Timur) otomatis",
   "tren": [
     {
@@ -9,19 +9,19 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-17T21:50:00.000Z",
       "berita": [
         {
-          "judul": "Hasil Copa del Rey: Vinicius Jr. Cetak Gol, Real Madrid Menang",
-          "url": "https://www.cnnindonesia.com/olahraga/20261218045427-142-1440255/hasil-copa-del-rey-vinicius-jr-cetak-gol-real-madrid-menang",
-          "sumber": "CNN Indonesia"
-        },
-        {
-          "judul": "Mourinho: Performa Endrick Sangat Berarti bagi Saya, Vinicius Menjalankan Tugasnya dengan Sempurna",
-          "url": "https://www.goal.com/id/berita/mourinho-performa-endrick-sangat-berarti-bagi-saya-vinicius-menjalankan-tugasnya-dengan-sempurna/blt160e64b0887dad2b",
+          "judul": "Setelah 16 Tahun, Gol Pemain Belanda Kembali Hadir di Real Madrid",
+          "url": "https://www.goal.com/id/berita/setelah-16-tahun-gol-pemain-belanda-kembali-hadir-di-real-madrid/blt3e31ae9a16206a72",
           "sumber": "Goal.com"
         },
         {
           "judul": "Real Madrid pastikan tempat di 16 besar setelah kalah Real Avila 3-1",
           "url": "https://kalbar.antaranews.com/berita/728396/real-madrid-pastikan-tempat-di-16-besar-setelah-kalah-real-avila-3-1",
           "sumber": "ANTARA News kalbar"
+        },
+        {
+          "judul": "Saat Vinicius Rayakan Gol Bareng Pendukung Lawan yang Mengejeknya",
+          "url": "https://sport.detik.com/sepakbola/liga-spanyol/d-8803162/saat-vinicius-rayakan-gol-bareng-pendukung-lawan-yang-mengejeknya",
+          "sumber": "detikSport"
         }
       ]
     },
@@ -31,6 +31,11 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-18T01:20:00.000Z",
       "berita": [
         {
+          "judul": "Update BKN, Ini 10 Instansi CPNS 2026 Paling Sepi Peminat",
+          "url": "https://www.kompas.com/tren/read/2026/12/17/151641765/update-bkn-ini-10-instansi-cpns-2026-paling-sepi-peminat?page=all",
+          "sumber": "Kompas.com"
+        },
+        {
           "judul": "Pendaftar CPNS 2026 Capai 1,65 Juta, Ini 15 Instansi Ramai Peminat (15 Desember 2026)",
           "url": "https://databoks.katadata.co.id/ketenagakerjaan/statistik/6b21df5a3f2ca/pendaftar-cpns-2026-capai-165-juta-ini-15-instansi-ramai-peminat-15-desember-2026",
           "sumber": "Databoks"
@@ -39,11 +44,28 @@ window.BERITA_JATIM = {
           "judul": "Pelamar CPNS 2026 Tembus 1,4 Juta, Kemenhut Paling Diburu",
           "url": "https://babel.tribunnews.com/news/21616/pelamar-cpns-2026-tembus-14-juta-kemenhut-paling-diburu",
           "sumber": "Tribunnews.com"
+        }
+      ]
+    },
+    {
+      "kata": "korupsi",
+      "volume": "500+",
+      "tanggal": "2026-12-17T23:30:00.000Z",
+      "berita": [
+        {
+          "judul": "Tersangka soal Aliran Fee Proyek DJKA ke Anggota DPR: Sebagian Benar",
+          "url": "https://nasional.kompas.com/read/2026/12/18/05160751/tersangka-soal-aliran-fee-proyek-djka-ke-anggota-dpr-sebagian-benar",
+          "sumber": "Kompas.com"
         },
         {
-          "judul": "Pendaftaran CPNS 2026 Tutup 4 Hari Lagi, Cek 10 Instansi Sepi Peminat",
-          "url": "https://www.cnnindonesia.com/ekonomi/20261217184704-92-1440172/pendaftaran-cpns-2026-tutup-4-hari-lagi-cek-10-instansi-sepi-peminat",
-          "sumber": "CNN Indonesia"
+          "judul": "KPK Tahan Eks Pejabat Kemenhub Tersangka Kasus Korupsi Proyek Jalur KA",
+          "url": "https://news.detik.com/berita/d-8802912/kpk-tahan-eks-pejabat-kemenhub-tersangka-kasus-korupsi-proyek-jalur-ka",
+          "sumber": "detikNews"
+        },
+        {
+          "judul": "Tersangka Mantan Terpidana Harno Trimadi Janji Bongkar Keterlibatan Belasan Anggota Komisi V DPR",
+          "url": "https://www.inilah.com/tersangka-mantan-terpidana-harno-trimadi-janji-bongkar-keterlibatan-belasan-anggota-komisi-v-dpr",
+          "sumber": "Inilah.com"
         }
       ]
     },
@@ -53,107 +75,85 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-17T21:00:00.000Z",
       "berita": [
         {
-          "judul": "Will Conor McGregor Fight in the UFC Again? Dana White Isn't Sure",
-          "url": "https://sports.yahoo.com/mma/articles/conor-mcgregor-fight-ufc-again-202036236.html",
+          "judul": "Dana White not sold Conor McGregor actually comes back for another fight",
+          "url": "https://www.mmafighting.com/ufc/526750/dana-white-not-sold-conor-mcgregor-actually-comes-back-for-another-fight",
+          "sumber": "MMA Fighting"
+        },
+        {
+          "judul": "Dana White addresses Conor McGregor’s UFC return: ‘A lot harder the richer you get’",
+          "url": "https://sports.yahoo.com/mma/articles/dana-white-addresses-conor-mcgregor-141055480.html",
           "sumber": "Yahoo Sports"
         },
         {
           "judul": "Dana White unsure Conor McGregor can find 'that head space' for another UFC comeback",
           "url": "https://mmajunkie.usatoday.com/story/sports/ufc/2026/12/17/dana-white-has-reservations-about-another-conor-mcgregor-ufc-comeback/93275134007/",
           "sumber": "MMA Junkie"
-        },
-        {
-          "judul": "Doubting Dana Questions Mac Comeback: ‘Harder The Older You Get’",
-          "url": "https://www.mmamania.com/latest-news/492798/dana-white-doubts-conor-mcgregor-comeback-harder-the-older-you-get",
-          "sumber": "MMA Mania"
         }
       ]
     },
     {
-      "kata": "atalanta vs mjällby",
-      "volume": "500+",
-      "tanggal": "2026-12-17T21:00:00.000Z",
+      "kata": "cek pip",
+      "volume": "100+",
+      "tanggal": "2026-12-18T02:10:00.000Z",
       "berita": [
         {
-          "judul": "Saksikan Atalanta vs Mjällby hari ini: Siapa yang menyiarkan laga di TV dan live streaming?",
-          "url": "https://www.goal.com/id/berita/saksikan-atalanta-vs-mjaellby-hari-ini-siapa-yang-menyiarkan-laga-di-tv-dan-live-streaming/bltbf3d23602f734fea",
-          "sumber": "Goal.com"
+          "judul": "Dana PIP Desember 2026 Sudah Cair? Cara Cairkan di Bank dan Aktivasi SimPel Sebelum 31 Desember",
+          "url": "https://kabar24.bisnis.com/read/20261216/243/2030102/dana-pip-desember-2026-sudah-cair-cara-cairkan-di-bank-dan-aktivasi-simpel-sebelum-31-desember",
+          "sumber": "Kabar24"
         },
         {
-          "judul": "Prediksi Skor Atalanta vs Mjallby di Conference League: Sarri Hindari Jebakan Play-off",
-          "url": "https://pontianakpost.jawapos.com/sepak-bola/2612170008/prediksi-skor-atalanta-vs-mjallby-di-conference-league-sarri-hindari-jebakan-play-off",
-          "sumber": "Pontianak Post"
+          "judul": "Tiga Murid MTsN 9 Bantul Cairkan PIP Tahun 2026",
+          "url": "https://www.kompasiana.com/kabarmasemba/6b239341ed64152e6f35d60c/tiga-murid-mtsn-9-bantul-cairkan-pip-tahun-2026",
+          "sumber": "Kompasiana.com"
         },
         {
-          "judul": "Atalanta Bidik Delapan Besar Saat Hadapi Mjällby di Bergamo",
-          "url": "https://peradaban.id/atalanta-hadapi-mjallby-bergamo",
-          "sumber": "Peradaban.id"
+          "judul": "Cara Cek PIP Lewat HP, Cek Status Penerima (Update)",
+          "url": "https://www.nanovest.io/blog/tips-dan-tutorial/cara-cek-pip-lewat-hp-34340/",
+          "sumber": "Nanovest"
         }
       ]
     },
     {
-      "kata": "fleetwood vs everton",
-      "volume": "500+",
-      "tanggal": "2026-12-17T20:50:00.000Z",
+      "kata": "kepolisian daerah",
+      "volume": "100+",
+      "tanggal": "2026-12-18T02:00:00.000Z",
       "berita": [
         {
-          "judul": "Everton melaju ke semifinal setelah hajar Fleetwood Town 4-0",
-          "url": "https://www.antaranews.com/berita/5926583/everton-melaju-ke-semifinal-setelah-hajar-fleetwood-town-4-0",
-          "sumber": "ANTARA News"
+          "judul": "Wakapolda Babel dan Kapolres Belitung Dipatsus Propam Polri",
+          "url": "https://news.detik.com/berita/d-8802929/wakapolda-babel-dan-kapolres-belitung-dipatsus-propam-polri",
+          "sumber": "detikNews"
         },
         {
-          "judul": "Prediksi Skor Fleetwood Town vs Everton di Carabao Cup: Misi Kejutan The Cod Army Usai Gebuk Arsenal",
-          "url": "https://pontianakpost.jawapos.com/sepak-bola/2612170018/prediksi-skor-fleetwood-town-vs-everton-di-carabao-cup-misi-kejutan-the-cod-army-usai-gebuk-arsenal",
-          "sumber": "Pontianak Post"
+          "judul": "Polri Patsus Wakapolda Babel dan Kapolres Belitung",
+          "url": "https://nasional.kompas.com/read/2026/12/17/20553271/polri-patsus-wakapolda-babel-dan-kapolres-belitung",
+          "sumber": "Kompas.com"
         },
         {
-          "judul": "Lolos Semifinal Piala Liga Inggris, Everton Bakal Tantang Man City",
-          "url": "https://www.beritasatu.com/sport/3049239/lolos-semifinal-piala-liga-inggris-everton-bakal-tantang-man-city",
-          "sumber": "BeritaSatu.com"
+          "judul": "Wakapolda Babel Masuk Rutan Mako Brimob, Brigjen Murry Dipastus untuk Pemeriksaan",
+          "url": "https://babel.tribunnews.com/lokal/21636/wakapolda-babel-masuk-rutan-mako-brimob-brigjen-murry-dipastus-untuk-pemeriksaan",
+          "sumber": "Tribunnews.com"
         }
       ]
     },
     {
-      "kata": "granada vs bilbao",
-      "volume": "500+",
-      "tanggal": "2026-12-17T20:50:00.000Z",
+      "kata": "daya beli",
+      "volume": "100+",
+      "tanggal": "2026-12-18T01:30:00.000Z",
       "berita": [
         {
-          "judul": "Aprobados y suspensos del Athletic: Jauregizar se reivindica, Navarro, dos goles, y Nico Williams, imperial",
-          "url": "https://as.com/futbol/copa_del_rey/aprobados-y-suspensos-del-athletic-jauregizar-se-reivindica-navarro-dos-goles-y-nico-williams-imperial-f202612-n/",
-          "sumber": "Diario AS"
+          "judul": "Ekonomi Biaya Tinggi Membayangi Indonesia",
+          "url": "https://www.kompas.id/artikel/ekonomi-biaya-tinggi-membayangi-indonesia",
+          "sumber": "Kompas.id"
         },
         {
-          "judul": "Terzic: \"Damos muchísima importancia a la Copa\"",
-          "url": "https://www.marca.com/futbol/athletic/2026/12/17/terzic-damos-muchisima-importancia-copa.html",
-          "sumber": "MARCA"
+          "judul": "Pemerintah Perlu Siapkan Bantalan Sosial di Awal Tahun",
+          "url": "https://insight.kontan.co.id/news/pemerintah-perlu-siapkan-bantalan-sosial-di-awal-tahun",
+          "sumber": "KONTAN"
         },
         {
-          "judul": "Las cosas bien hechas",
-          "url": "https://www.elcorreo.com/athletic/jon-rivas-bien-hechas-20261217234113-nt.html",
-          "sumber": "El Correo"
-        }
-      ]
-    },
-    {
-      "kata": "korupsi",
-      "volume": "200+",
-      "tanggal": "2026-12-17T23:30:00.000Z",
-      "berita": [
-        {
-          "judul": "Sidang putusan perkara korupsi PT Asabri ditunda karena mutasi mendadak",
-          "url": "https://kupang.antaranews.com/berita/210029/sidang-putusan-perkara-korupsi-pt-asabri-ditunda-karena-mutasi-mendadak",
-          "sumber": "ANTARA News"
-        },
-        {
-          "judul": "Sidang Vonis 10 Korporasi Terdakwa Kasus Asabri Ditunda",
-          "url": "https://www.liputan6.com/news/read/8355847/sidang-vonis-10-korporasi-terdakwa-kasus-asabri-ditunda",
-          "sumber": "Liputan6.com"
-        },
-        {
-          "judul": "10 Manajer Investasi Hadapi Vonis Korupsi Asabri Rp7,87 Triliun, Ada Recapital hingga Maybank",
-          "url": "https://www.inilah.com/10-manajer-investasi-hadapi-vonis-korupsi-asabri-rp787-triliun-ada-recapital-hingga-maybank",
-          "sumber": "Inilah.com"
+          "judul": "Pentingnya Literasi Keuangan dalam Menghadapi Gejolak Nilai Tukar",
+          "url": "https://www.kompasiana.com/ruiibees7322/6b239b5c34777c39707603c2/pentingnya-literasi-keuangan-dalam-menghadapi-gejolak-nilai-tukar",
+          "sumber": "Kompasiana.com"
         }
       ]
     },
@@ -195,8 +195,8 @@ window.BERITA_JATIM = {
           "sumber": "A Bola"
         },
         {
-          "judul": "Marco Silva: \"Entrámos da pior forma possível, com um golo muito cedo\"",
-          "url": "https://maisfutebol.iol.pt/taca/taca-de-portugal/marco-silva-entramos-da-pior-forma-possivel-com-um-golo-muito-cedo",
+          "judul": "Ricardo Costa: \"O Benfica meteu a carne toda no assador...\"",
+          "url": "https://maisfutebol.iol.pt/taca/taca-de-portugal/ricardo-costa-benfica-meteu-a-carne-toda-no-assador",
           "sumber": "Maisfutebol"
         }
       ]
@@ -207,19 +207,19 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-17T21:50:00.000Z",
       "berita": [
         {
-          "judul": "Tanpa Salah, Trabzonspor Kehilangan Taji Serangan Saat Hadapi Red Star",
-          "url": "https://www.goal.com/id/berita/tanpa-salah-trabzonspor-kehilangan-taji-serangan-saat-hadapi-red-star/blt3cece18d32d720ff",
+          "judul": "Red Star Belgrade vs Trabzonspor live today: How to watch on TV and online",
+          "url": "https://www.goal.com/en-ca/news/red-star-belgrade-vs-trabzonspor-live-today-how-to-watch-on-tv-and-online/blt061e044a687b241e",
           "sumber": "Goal.com"
         },
         {
-          "judul": "Prediksi Skor Red Star Belgrade vs Trabzonspor di Conference League: Menolak Kalah Tanpa Salah",
-          "url": "https://pontianakpost.jawapos.com/sepak-bola/2612170009/prediksi-skor-red-star-belgrade-vs-trabzonspor-di-conference-league-menolak-kalah-tanpa-salah",
-          "sumber": "Pontianak Post"
+          "judul": "Licensable picture: Crvena zvezda v Trabzonspor - UEFA Conference League",
+          "url": "https://www.reutersconnect.com/item/crvena-zvezda-v-trabzonspor-uefa-conference-league/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMUFOQURMMDAwREYxU05P",
+          "sumber": "Reuters Connect"
         },
         {
-          "judul": "Trabzonspor vs Crvena Zvezda Conference League",
-          "url": "https://journalarta.com/news/2026/12/18/trabzonspor-vs-crvena-zvezda-conference-league/",
-          "sumber": "JournalArta"
+          "judul": "Trabzonspor Leads Red Star 1-0 in Conference League Away Match",
+          "url": "https://peradaban.id/en/trabzonspor-leads-red-star-belgrade",
+          "sumber": "Peradaban.id"
         }
       ]
     }
