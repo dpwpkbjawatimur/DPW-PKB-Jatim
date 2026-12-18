@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita-jatim.mjs.
 window.BERITA_JATIM = {
-  "diperbarui": "2026-12-18T17:08:23.376Z",
+  "diperbarui": "2026-12-18T17:58:20.554Z",
   "metode": "Google News RSS + Google Trends (Jawa Timur) otomatis",
   "tren": [
     {
@@ -9,25 +9,25 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-18T11:10:00.000Z",
       "berita": [
         {
-          "judul": "Persita Tangerang bungkam Persebaya Surabaya lewat gol tunggal Luquinhas",
-          "url": "https://banten.antaranews.com/berita/401039/persita-tangerang-bungkam-persebaya-surabaya-lewat-gol-tunggal-luquinhas",
-          "sumber": "ANTARA News Banten"
+          "judul": "Hasil Super League: Persita Tumpas Persebaya, Bali United Gebuk PSIM",
+          "url": "https://www.cnnindonesia.com/olahraga/20261218193040-142-1440661/hasil-super-league-persita-tumpas-persebaya-bali-united-gebuk-psim",
+          "sumber": "CNN Indonesia"
+        },
+        {
+          "judul": "Satu kartu merah warnai kekalahan Persebaya di kandang Persita 0-1",
+          "url": "https://megapolitan.antaranews.com/berita/570404/satu-kartu-merah-warnai-kekalahan-persebaya-di-kandang-persita-0-1",
+          "sumber": "ANTARA News Megapolitan"
         },
         {
           "judul": "Luquinhas Jadi Mimpi Buruk Bajul Ijo: Persita Selisih 2 Poin dari Puncak, Persebaya Zona Merah",
           "url": "https://www.suara.com/bola/2026/12/18/225532/luquinhas-jadi-mimpi-buruk-bajul-ijo-persita-selisih-2-poin-dari-puncak-persebaya-zona-merah",
           "sumber": "Suara.com"
-        },
-        {
-          "judul": "Hasil Persita Vs Persebaya: Koko Dikartu Merah, Bajul Ijo Keok 1-0",
-          "url": "https://www.detik.com/jatim/sepakbola/d-8804453/hasil-persita-vs-persebaya-koko-dikartu-merah-bajul-ijo-keok-1-0",
-          "sumber": "detikcom"
         }
       ]
     },
     {
       "kata": "bali united vs psim",
-      "volume": "10000+",
+      "volume": "5000+",
       "tanggal": "2026-12-18T11:20:00.000Z",
       "berita": [
         {
@@ -48,24 +48,24 @@ window.BERITA_JATIM = {
       ]
     },
     {
-      "kata": "enji baskoro",
-      "volume": "2000+",
-      "tanggal": "2026-12-18T09:00:00.000Z",
+      "kata": "frosinone vs lazio",
+      "volume": "200+",
+      "tanggal": "2026-12-18T16:50:00.000Z",
       "berita": [
         {
-          "judul": "Depok: Pengusaha showroom tewas ditembak di rumah anak mantan Kapolri, polisi klaim penyebabnya bunuh diri",
-          "url": "https://www.bbc.com/indonesia/articles/cmj6lll0rk07o",
-          "sumber": "BBC"
+          "judul": "Video: Bersama Gattuso, Mampukah Lazio Raih Scudetto?",
+          "url": "https://20.detik.com/detik-sore/20261218-261218068/video-bersama-gattuso-mampukah-lazio-raih-scudetto",
+          "sumber": "20detik"
         },
         {
-          "judul": "Sebelum Tewas di Rumah Enji Anak Eks Kapolri, Bos Showroom Disebut Hendak Tagih Utang",
-          "url": "https://megapolitan.kompas.com/read/2026/12/18/22111831/sebelum-tewas-di-rumah-enji-anak-eks-kapolri-bos-showroom-disebut-hendak",
-          "sumber": "Kompas.com"
+          "judul": "Lazio dan Ambisi 40 Poin Gattuso yang Terasa Janggal",
+          "url": "https://panditfootball.com/terbaru/215755/PFB/261217/lazio-dan-ambisi-40-poin-gattuso-yang-terasa-janggal-1",
+          "sumber": "Pandit Football"
         },
         {
-          "judul": "Polisi Pastikan HBH Masih Berstatus Pelapor dalam Kasus Penembakan di Depok",
-          "url": "https://tribratanews.polri.go.id/article/polisi-pastikan-hbh-masih-berstatus-pelapor-dalam-kasus-penembakan-di-depok",
-          "sumber": "Tribratanews"
+          "judul": "Bagaimana mantan penjual sepatu Massimiliano Alvini menjadikan Frosinone yang tak kenal takut tim paling menarik di Serie A",
+          "url": "https://www.goal.com/id/original/bagaimana-mantan-penjual-sepatu-massimiliano-alvini-menjadikan-frosinone-yang-tak-kenal-takut-tim-paling-menarik-di-serie-a/bltd356acec2606898c",
+          "sumber": "Goal.com"
         }
       ]
     },
@@ -107,9 +107,9 @@ window.BERITA_JATIM = {
           "sumber": "ANTARA News Kalimantan Timur - Berita Terkini Kalimantan Timur"
         },
         {
-          "judul": "Madura United Takluk dari Persija, Ze Gomes Ungkap Penyebab Tim Kebobolan di Menit Akhir",
-          "url": "https://bola.kompas.com/read/2026/12/17/13470608/madura-united-takluk-dari-persija-ze-gomes-ungkap-penyebab-tim-kebobolan-di",
-          "sumber": "Kompas.com"
+          "judul": "Putaran Pertama Super League: Persija Sempurna di Kandang",
+          "url": "https://sport.detik.com/sepakbola/liga-indonesia/d-8802179/putaran-pertama-super-league-persija-sempurna-di-kandang",
+          "sumber": "detikSport"
         }
       ]
     },
@@ -146,9 +146,9 @@ window.BERITA_JATIM = {
           "sumber": "VnExpress"
         },
         {
-          "judul": "Thể Công Viettel nối dài chuỗi 17 trận không thắng",
-          "url": "https://nhandan.vn/the-cong-viettel-noi-dai-chuoi-17-tran-khong-thang-post1011610.html",
-          "sumber": "Báo Nhân Dân điện tử"
+          "judul": "Trọng tài hủy 3 bàn thắng trong trận Thể Công - Viettel chia điểm",
+          "url": "https://www.qdnd.vn/the-thao/trong-nuoc/trong-tai-huy-3-ban-thang-trong-tran-the-cong-viettel-chia-diem-1069704",
+          "sumber": "Báo Quân đội nhân dân"
         },
         {
           "judul": "HLV Lê Quang Trãi lên tiếng về trọng tài sau trận hòa Viettel",
@@ -158,45 +158,45 @@ window.BERITA_JATIM = {
       ]
     },
     {
-      "kata": "bbca",
-      "volume": "200+",
-      "tanggal": "2026-12-18T10:00:00.000Z",
+      "kata": "lazio",
+      "volume": "100+",
+      "tanggal": "2026-12-18T17:40:00.000Z",
       "berita": [
         {
-          "judul": "Breaking! Jelang Akhir Pekan, IHSG Dibuka Melesat 1%, Ini Penyebabnya",
-          "url": "https://www.cnbcindonesia.com/market/20261218085830-17-795270/breaking-jelang-akhir-pekan-ihsg-dibuka-melesat-1-ini-penyebabnya",
-          "sumber": "CNBC Indonesia"
+          "judul": "Serie A: in campo Frosinone-Lazio 0-0 DIRETTA",
+          "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/18/serie-a-in-campo-frosinone-lazio-0-0-diretta_f8d1d2b7-6d61-447a-963e-7430dfc07e62.html",
+          "sumber": "ANSA"
         },
         {
-          "judul": "IHSG menguat di tengah bank sentral global yang naikkan suku bunga",
-          "url": "https://ambon.antaranews.com/berita/359684/ihsg-menguat-di-tengah-bank-sentral-global-yang-naikkan-suku-bunga",
-          "sumber": "ANTARA News"
+          "judul": "Alvini e la metafora del dentista di Gattuso: \"Spero di fargli un po' male davvero stasera\"",
+          "url": "https://www.tuttomercatoweb.com/serie-a/alvini-metafora-dentista-gattuso-spero-fargli-davvero-stasera-2305087",
+          "sumber": "TUTTOmercatoWEB"
         },
         {
-          "judul": "IHSG Melaju 2,57% Jelang Akhir Pekan, Saham BBCA hingga BBRI Jadi Penopang",
-          "url": "https://katadata.co.id/finansial/bursa/6b2500dc4ebf9/ihsg-melaju-2-57-jelang-akhir-pekan-saham-bbca-hingga-bbri-jadi-penopang",
-          "sumber": "Katadata.co.id"
+          "judul": "Perché Raimondo, Frattesi e Taylor non giocano titolari Frosinone-Lazio: infortunio, scelta tecnica o turnover? Sono in panchina?",
+          "url": "https://www.goal.com/it/notizie/perche-raimondo-frattesi-e-taylor-non-giocano-titolari-frosinone-lazio-infortunio-scelta-tecnica-o-turnover-sono-in-panchina/blt4b53bce023573521",
+          "sumber": "Goal.com"
         }
       ]
     },
     {
-      "kata": "frosinone vs lazio",
+      "kata": "kasımpasa vs fenerbahçe",
       "volume": "100+",
-      "tanggal": "2026-12-18T16:50:00.000Z",
+      "tanggal": "2026-12-18T17:20:00.000Z",
       "berita": [
         {
-          "judul": "Video: Bersama Gattuso, Mampukah Lazio Raih Scudetto?",
-          "url": "https://20.detik.com/detik-sore/20261218-261218068/video-bersama-gattuso-mampukah-lazio-raih-scudetto",
-          "sumber": "20detik"
+          "judul": "Preview: Kasimpasa vs Fenerbahce - prediction, team news, lineups",
+          "url": "https://www.sportsmole.co.uk/football/kasimpasa/preview/kasimpasa-vs-fenerbahce-prediction-team-news-lineups_611288.html",
+          "sumber": "Sports Mole"
         },
         {
-          "judul": "Lazio dan Ambisi 40 Poin Gattuso yang Terasa Janggal",
-          "url": "https://panditfootball.com/terbaru/215755/PFB/261217/lazio-dan-ambisi-40-poin-gattuso-yang-terasa-janggal-1",
-          "sumber": "Pandit Football"
+          "judul": "Fenerbahce Visit Kasimpasa in Week 16 Super Lig Match",
+          "url": "https://cwibc.co.id/en/fenerbahce-kasimpasa-week-16-preview",
+          "sumber": "cwibc.co.id"
         },
         {
-          "judul": "Bagaimana mantan penjual sepatu Massimiliano Alvini menjadikan Frosinone yang tak kenal takut tim paling menarik di Serie A",
-          "url": "https://www.goal.com/id/original/bagaimana-mantan-penjual-sepatu-massimiliano-alvini-menjadikan-frosinone-yang-tak-kenal-takut-tim-paling-menarik-di-serie-a/bltd356acec2606898c",
+          "judul": "Kasımpaşa vs Fenerbahçe live today: How to watch on TV and online",
+          "url": "https://www.goal.com/en-ca/news/kasimpasa-vs-fenerbahce-live-today-how-to-watch-on-tv-and-online/bltaff129eebb9433d1",
           "sumber": "Goal.com"
         }
       ]
@@ -3501,6 +3501,30 @@ window.BERITA_JATIM = {
       "ringkasan": "",
       "lain": [
         {
+          "sumber": "Suara Surabaya",
+          "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNcVB3b19ZUFlraE5rOVpkWXNodDdWNWlmNzVZWGRaUzh3VDBKZWF6OXBVbnVWcHRScmxBVWwya2M0LU4tWlNDMmZqb1ZPWlRWV090N2VTeUYwVzZmakJ4akRCb3Q5Z3B3c25Qc1ZnRlNEejBqMVBMaUowWV84R0ZRVTg1Wm94SnlRM0pnd2ZtMUtRZi1wLTRVSXB4eWxxSTNtVjAzWFByVDJtVE5ValBiV0twVDZsY0RLajNFcHBFRkVEcm4wdlFORXNMREVjMXUwQVhfY0Z4YmlWVk5IN2VzbENSM0dfQVlIQmZaLTlfejU?oc=5"
+        },
+        {
+          "sumber": "Sabdanews",
+          "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxPMk1xWE1LQnZyMUV2Wl9iS2FLaWxoU3RVMzlYekpnb09jV2hDeFRXRUptV1RLc3NfSnFFcWJwRDFjeHBPYkxGcGxmcEJSXzRYeG1qX1ZJMFRfQ0h4T0Fxa0VrY0h5T1NRTGNpcWRjY3NuUFZkc0k4VDV3MURpbmRFMnIwNW1xNHhWQ0NWXzRGdW80Q3FoZUhnZC1fUnltSENhcF9kOHBUU1F1M01jM1oyOHpCVEhDWnlvcGdYZmEzVnl1TEMzSm5wSGdZb25EcV9FREJ5VFU4bGFHVi1hQzZMY25ra3c1VDZPTXMtSG02RndkcTkwT0JsX3JCaFBkQnducHdqRE50RHFOaW45QlU1QWVlVWFXMENHZU1IYzJld29NSE5PLWRiQzNraHphNi12UXZudDFmOG5MdnNz?oc=5"
+        },
+        {
+          "sumber": "Radar Bangsa",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZkRlT1hfR0dOQ1NxaFZ6WDdLWDVIbWhCSUgwa1NHSG93U2FUNW44bldiSGU2U2NuV1FWUFRub1IxallQd0hRczk5MUVJMno5Y2E5NUE2b3dzMVF5R3QxMGNTQjJHTmVaQjROSm1rU0tzcFlqbTBsR0JQZlFBbWtNb05QU0EzbVZlaHQ1UXE1MFpDQ3dSSWJhTXlWb1pBc25WcTE3cWtuTHRLZTVGQ3dzZy10c3o?oc=5"
+        }
+      ],
+      "dpc": [],
+      "judul": "Pemprov-Bulog Jatim salurkan 1.089 ton jagung SPHP untuk peternak ayam",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOU2lBdEk0dmZpaGY3b1FvdHJ3M0lsdnFGRnR6NEw2RE85eDJUNmdlS1M2X1hFWGxCQXJJeDVvWjBkRllGLW9Cal9EZjZ6MGlPWXNvZVpOWjdkT052aDNlckFJTi1oMm5uWjh2ZGtNV0JJZVpRZjBmSzhzWmVaQkNOeVUtMGtKYk43QVpCZVQ0MVJqVlQ2NzF4ejQ4UmoxYnhtOTVia19NNHNiYVVyanNfMUZCNNIBuAFBVV95cUxOdk5aVDdPUnRSVzhFS3NVbVdvRkRYRFlpY0tnb0xtaFRvVWpPam1GOEZlWE83bm51UEd5bWpnYmd4RTJqcmNhMWdyaTRldHhCcGJ1dk5kZXc2N185dlIwMWRDSURnU1BZMFUzRGMyaWdKMS1pdVJtM0x2R1paY2F2TVNjcnFqR3c1QXhFaWktRFNmZldzbDJJT3VnZ1k1NEVrdEt6LWRQNF9VSzRuYTFGcFhfTkFiR0df?oc=5",
+      "tanggal": "2026-12-18T12:16:29.000Z",
+      "sumber": "Antara News jatim",
+      "hot": false
+    },
+    {
+      "topik": "Pemerintahan",
+      "ringkasan": "",
+      "lain": [
+        {
           "sumber": "HARIAN DISWAY",
           "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQN2Ryc09aTEZMZ1d5VVM2Z0JTSU9pdzV1WU9wMnBudlZncUhhUC1UejVZS2U5RFZOVUEzUjBZS3BiRGl3b0I4YUpyN0F2OXI3ZVJ0ZHhPN0ZsWVpRclZQYkFnaUFjLTE4LUM1SGREMnZibzhYR3pQTkRnT3hvSF9icTRTWVZ4Wm5GZ0FtNWRNa0d6R1NWSmRseXRHZXVsVmFtVWlHQmo0dE8wRVkxanNIN2F2Rl9FNzlLRkHSAbgBQVVfeXFMTzNoUzF4RVloVkNTdWVFVlRnVjJZc1pIdV9kczdJbzZLTWRfc3JOSk0yRC1ZWFJqSVpRcTFZeHFrRlBRQkxXWmpoNTJLcEQ1Q3VUMEx3bXhyVjFJTzFVQ2p4cjRBSkNhYjdQT1c1bGtkS0dsaTFQMGFub2tRM0JzWFNvRkVRUkRRQWJ3aGk5TFdPMTNHR0hkM3RKWlJMRElYTW0xQ09neV9PNENzclliMzltTkVmMlhvSA?oc=5"
         },
@@ -4594,26 +4618,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPbi1lQjZ0Z2trTHlXYjRIOFdxYWM4ZG1ZMnJ6TUt6SElobnZkTjlBcUdsQy0tdjU0OHE5WFZ3d0tlQ1RNT2RtVi1WeWpTbkwtQXFicjV3WFQtWERucnlOOW1TZkhtaEpQcV9rVHFVNHJ0OVd2LXE1dTFrM193cDhacFZwWEotVUJBYmJnNXlSeTcxaUFVU3B2OUVqMEJGS2ZXczBiUi1VdnZIQm1sZ2xyc3VaNTZmbGl6SGs2aVI5T3VXYktoemtaUHNTOHoxRHRhOWVQX0FtNERuUQ?oc=5",
       "tanggal": "2026-12-18T14:00:00.000Z",
       "sumber": "Tribratanews",
-      "hot": false
-    },
-    {
-      "topik": "Pemerintahan",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Suara Surabaya",
-          "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNcVB3b19ZUFlraE5rOVpkWXNodDdWNWlmNzVZWGRaUzh3VDBKZWF6OXBVbnVWcHRScmxBVWwya2M0LU4tWlNDMmZqb1ZPWlRWV090N2VTeUYwVzZmakJ4akRCb3Q5Z3B3c25Qc1ZnRlNEejBqMVBMaUowWV84R0ZRVTg1Wm94SnlRM0pnd2ZtMUtRZi1wLTRVSXB4eWxxSTNtVjAzWFByVDJtVE5ValBiV0twVDZsY0RLajNFcHBFRkVEcm4wdlFORXNMREVjMXUwQVhfY0Z4YmlWVk5IN2VzbENSM0dfQVlIQmZaLTlfejU?oc=5"
-        },
-        {
-          "sumber": "Sabdanews",
-          "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxPMk1xWE1LQnZyMUV2Wl9iS2FLaWxoU3RVMzlYekpnb09jV2hDeFRXRUptV1RLc3NfSnFFcWJwRDFjeHBPYkxGcGxmcEJSXzRYeG1qX1ZJMFRfQ0h4T0Fxa0VrY0h5T1NRTGNpcWRjY3NuUFZkc0k4VDV3MURpbmRFMnIwNW1xNHhWQ0NWXzRGdW80Q3FoZUhnZC1fUnltSENhcF9kOHBUU1F1M01jM1oyOHpCVEhDWnlvcGdYZmEzVnl1TEMzSm5wSGdZb25EcV9FREJ5VFU4bGFHVi1hQzZMY25ra3c1VDZPTXMtSG02RndkcTkwT0JsX3JCaFBkQnducHdqRE50RHFOaW45QlU1QWVlVWFXMENHZU1IYzJld29NSE5PLWRiQzNraHphNi12UXZudDFmOG5MdnNz?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "Pemprov-Bulog Jatim salurkan 1.089 ton jagung SPHP untuk peternak ayam",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOU2lBdEk0dmZpaGY3b1FvdHJ3M0lsdnFGRnR6NEw2RE85eDJUNmdlS1M2X1hFWGxCQXJJeDVvWjBkRllGLW9Cal9EZjZ6MGlPWXNvZVpOWjdkT052aDNlckFJTi1oMm5uWjh2ZGtNV0JJZVpRZjBmSzhzWmVaQkNOeVUtMGtKYk43QVpCZVQ0MVJqVlQ2NzF4ejQ4UmoxYnhtOTVia19NNHNiYVVyanNfMUZCNNIBuAFBVV95cUxOdk5aVDdPUnRSVzhFS3NVbVdvRkRYRFlpY0tnb0xtaFRvVWpPam1GOEZlWE83bm51UEd5bWpnYmd4RTJqcmNhMWdyaTRldHhCcGJ1dk5kZXc2N185dlIwMWRDSURnU1BZMFUzRGMyaWdKMS1pdVJtM0x2R1paY2F2TVNjcnFqR3c1QXhFaWktRFNmZldzbDJJT3VnZ1k1NEVrdEt6LWRQNF9VSzRuYTFGcFhfTkFiR0df?oc=5",
-      "tanggal": "2026-12-18T12:16:29.000Z",
-      "sumber": "Antara News jatim",
       "hot": false
     },
     {
