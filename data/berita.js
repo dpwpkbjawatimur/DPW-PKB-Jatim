@@ -1,8 +1,19 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-18T16:28:52.081Z",
+  "diperbarui": "2026-12-18T17:08:10.699Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "PKB tidak ingin demokrasi menjadi alat oligark melanggengkan kekayaan",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZ0JHcEV5VUh4Tk5oSVdBckNRZmYtS2E3anF6X2RHeDYtejZ3WlFEYXJuUlFfT1RQczdVUDV3aU1jejZQV3pWdkU0b3VsbEZDNG5TXzFWWGc1WHZzdFVONjl5TE5oajJxMWpnMU5vYVZTemdpaGlQUkd0S3JWOWZHQ1ZoQlNDMS0xRm50YkhYcTdZM2N6VTRhNWpBN2xaMHVhTVM4ZVIwQnVDSzBGTXJhV1hXWdIBswFBVV95cUxNZ0JHcEV5VUh4Tk5oSVdBckNRZmYtS2E3anF6X2RHeDYtejZ3WlFEYXJuUlFfT1RQczdVUDV3aU1jejZQV3pWdkU0b3VsbEZDNG5TXzFWWGc1WHZzdFVONjl5TE5oajJxMWpnMU5vYVZTemdpaGlQUkd0S3JWOWZHQ1ZoQlNDMS0xRm50YkhYcTdZM2N6VTRhNWpBN2xaMHVhTVM4ZVIwQnVDSzBGTXJhV1hXWQ?oc=5",
+      "tanggal": "2026-12-18T14:51:51.000Z",
+      "sumber": "ANTARA News"
+    },
     {
       "cakupan": "Luar Jatim",
       "topik": "Politik",
@@ -3003,6 +3014,17 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQRm1VS0dfRmcxZDVMX055bEpReEdyclFzSldXV3pYYlMwR3dxbXY4T1pYMzVvckhvU3Jibm1Da0ZobWFuNnhrYmxHWHJhQ2FvWUtaMWdsLWpXU3pHLXVCTndULTlib3Uyc1ZRREliRW50Uzd3OUszUHVYY3Y3NThwUjRWYzJhSm1oeXRkMi1MbXNFcWpVNGRraUJreERESUUtNmRZZHFnaGdKM0ZQUDJmRFo5TTRBR2tkN0FxRkRn?oc=5",
       "tanggal": "2026-12-12T02:32:01.000Z",
       "sumber": "FPKB DPR RI"
+    },
+    {
+      "cakupan": "Nasional",
+      "topik": "Organisasi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Ketua DPC PKB Simalungun Abdul Muin Pulungan Sampaikan Selamat atas Pelantikan Andi Amran Sulaiman sebagai Wakil Presiden",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNY1BiVFJNcmRtdkpGZDFPVk85bENLS3hGNU54WEQxbEdhdy1GelhvVVMyeUZiSTFlTkVUWVA4UXZ1S2Exd1VEYXJvODFEeGRPSFJpbVpxU0ZPb3NTRkItX01TUnB1cy1BYWl6WTRaYjNkWkk3WGEwSHEtMm1McURHRkNUOGViTXF3LW9OcmZVY3Fkc0N5MVBkWldPU3AzZEJNNU5NVWUtN09kX054d1NvVjVnVWRubDNwb0d2eHRWeGk2bXk5Y1REU29URHFIaU1KN1VDU0s4aThDeHI2Z29QSjg1R081d9IB6wFBVV95cUxNZk9uaTNuaThKSzNoOTloMHBZNVVjVFp1Q3ZCdVI3aDluemZVeW1fUnZuRC1ZQmUzY0QtNFJFaUxEb05DTnZjRnJxN1daSEgyckFMZTZ6N1BpTGFRQTl5MkZLejhZanl1N1JCM1BKZEhDOVFhRDJGbVQxUTZFN1EzVWpIdmpHQVV0RDdkQjRtUE5jby1TVHhXRTRsaGxKSmtKU2dUaHBBcWdHb3o3NzFIc2pFZlNHM2xNRV9KUW5hdjdvY2xQakZsdGpjekdRN3h5ZGhmcW1CclBvMmJLakFUMHFsNFluMEo5Wl9z?oc=5",
+      "tanggal": "2026-12-12T01:38:00.000Z",
+      "sumber": "Gemadika.com"
     },
     {
       "cakupan": "Jatim",
