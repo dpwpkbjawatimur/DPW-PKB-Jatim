@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-18T15:31:08.545Z",
+  "diperbarui": "2026-12-18T16:28:52.081Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
@@ -62,7 +62,12 @@ window.BERITA = {
       "cakupan": "Luar Jatim",
       "topik": "Politik",
       "ringkasan": "",
-      "lain": [],
+      "lain": [
+        {
+          "sumber": "Pos Aceh",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNDltOTdQaTY3ZlJNeGlhc3FTdkdXaWdoUk5lc25rUG5wVVo5azJTWnBUdThFbUtpU1hiT2w2UWFrVW9SWmZHZkRsbWZQaldsa1Bxci01cWdlU1Y0QVJSR3h6SDIxWTUtRlBRYi1IZkRMeDR3b1p0NWxrSkJTREZfQnNCRWJRbTcwMjhYd0Y5OTZEWUV0a3libWh4MXg0c3pLZjFESm1TTQ?oc=5"
+        }
+      ],
       "dpc": [],
       "judul": "PKB Gelar Pekan NADI KOTA di Aceh Utara",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9pVjhvcHhhUFRfNHlFUWFxRnBnT2JFNmQ0aHdpTjVqVUFpblVBMDZHS3ZhczMydU5fc21ob3RtQTVsMTd4MzMxSDdCR1RwRVM2WXEzeVV1SXpvRHJCUGctU0lNSlZFVDdER3hxV2xaeGhlZw?oc=5",
