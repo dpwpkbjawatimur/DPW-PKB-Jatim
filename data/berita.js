@@ -1,13 +1,41 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-18T00:49:50.295Z",
+  "diperbarui": "2026-12-18T01:47:26.967Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
       "cakupan": "Luar Jatim",
-      "topik": "Legislasi",
+      "topik": "Politik",
       "ringkasan": "",
       "lain": [],
+      "dpc": [],
+      "judul": "DPC PKB se-Kepri Ikuti Digital Media Academy, Asah Kemampuan Produksi Konten",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPeWhsMEs1R0tXSFJ3TzB1LXpmNDhSekNDZ2NIR1Q1YlJIbWZhY0tCWTI0dDNYWWhjQ3dVSkRXT19KR0ZjTWZqYkphaXRJUVNXalotT1M4R0l1ZFJ5Sk9STEJIb0xUREFZQmFmZDlVMm1rVTZVVkk4bjU3U0pxaE9ySzh3RzNCaEVfclpLMUN5MmthM1VRcUQzbWVqMXh5V3pVTzEwcFc4d3J0UnRQVWZEVXFPNGNWOGNfUlhnc0NnNEp4d2dqTXJv?oc=5",
+      "tanggal": "2026-12-18T01:04:07.000Z",
+      "sumber": "Kepri Post"
+    },
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Legislasi",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "RM.ID",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxONU8yX1dRZVRSWWg5SHB3S0tDalBlZllGbUNxOW9jNEIxRGZ4TGRQWFBqT3dlVzAxNkZqdGRnYkU5WWJLRzQyRUdWekZCOTZXUkhBRnhBMmlXMEVOTm85SU1kSmJJNjZJSm83cnJpdTJLaXJzYW1Ldm96SURPNEtnSHpsTFhHOGJqek83RUNIeVJ2QWxsNzF0cHR5S0dPZEVqMHNPR1RZVWJFS011TGJ5X1NoQl8?oc=5"
+        },
+        {
+          "sumber": "Demokratis.co.id",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE00Mm13Uk9GOVlGNVJuYWJNNmgtTGVLY0Vlb25nVTJ2TU5JX3Rab2U2MTJob2NjTjlROThHdEN5SmZUeGlJVTNtUDR4UzNUb1FxM0Y4c04tM3EzZDE1ZFh1WURaLTZwQm5WX2s1aw?oc=5"
+        },
+        {
+          "sumber": "gadget.qoo10.co.id",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZ2ZOT3RGMnEzQVlIbHI3dHlGWVJTV2FSUEpUazJtOXVLcUROTXhtYktNSGNMS0VxYWVFUjJzRGx2VUNvVmpuR3Y0MDluYXhUS1IyOU9ZWENaODNJVk5DTEZJbFpOcUVzNkt3OGVMUzhmVXZqRHo0cDVqeDV3U1ZKdUpEcy1aeXdMWlEtWE9OV09mUQ?oc=5"
+        },
+        {
+          "sumber": "MediaKompeten",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1xTExqaDZTNHVjeTRuMnJXdk54WEQ3dDVIQko4WWtBMkwxS0Z0QkpJbmhoOWpyalpXcjJldUZqT0tOeHk4am1qRnI2T09JbE9WVVdnOF8wZzhuOXFhcmpxRUZBVG9sZ0xqcmtnNkVqTQ?oc=5"
+        }
+      ],
       "dpc": [],
       "judul": "Fraksi PKB Usul Swasta Hanya Kuasai 30 Persen Komoditas Strategis",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxObXh3RzEyMGt4dllxc2lrVTk0UENDbEdDX3pWOXJZZ214bC1tVFRMaS1JeUtQbl9lMWYweWktTENIZ0c3c0pwMlBuTkJfcXJwMkMxWV9IenYwNnFBVWhqNTJwSFZSVWVRRU00QmYyUG5sOVVIX0RlaEFBS1o3ajc0ZmRmMngyd25IdDlVQWV4anloNmlKaTlHZjZqV21neUNETmFDUC1FWFhWcXRxMEE?oc=5",
