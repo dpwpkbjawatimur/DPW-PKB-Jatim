@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita-jatim.mjs.
 window.BERITA_JATIM = {
-  "diperbarui": "2026-12-18T17:58:20.554Z",
+  "diperbarui": "2026-12-18T18:40:42.419Z",
   "metode": "Google News RSS + Google Trends (Jawa Timur) otomatis",
   "tren": [
     {
@@ -31,41 +31,63 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-18T11:20:00.000Z",
       "berita": [
         {
+          "judul": "Bali United defeats PSIM Yogyakarta",
+          "url": "https://www.antarafoto.com/view/2932940/bali-united-defeats-psim-yogyakarta",
+          "sumber": "ANTARA Foto"
+        },
+        {
           "judul": "Hasil Super League: Bali United Atasi PSIM 3-2, Persita Bungkam Persebaya",
           "url": "https://sport.detik.com/sepakbola/liga-indonesia/d-8804470/hasil-super-league-bali-united-atasi-psim-3-2-persita-bungkam-persebaya",
           "sumber": "detikSport"
         },
         {
           "judul": "Jadwal Bali United vs PSIM, Johnny Jansen Soroti Kondisi Pemain",
-          "url": "https://bola.kompas.com/read/2026/12/18/09525438/jadwal-bali-united-vs-psim-johnny-jansen-soroti-kondisi-pemain",
+          "url": "https://bola.kompas.com/read/2026/12/18/09525438/jadwal-bali-united-vs-psim-johnny-jansen-soroti-kondisi-pemain?source=wp_terkini",
           "sumber": "Kompas.com"
-        },
-        {
-          "judul": "Bali United vs PSIM, Ujian Laskar Mataram Jaga Tren Positif",
-          "url": "https://www.kompas.tv/olahraga/708429/bali-united-vs-psim-ujian-laskar-mataram-jaga-tren-positif",
-          "sumber": "Kompas.tv"
         }
       ]
     },
     {
       "kata": "frosinone vs lazio",
-      "volume": "200+",
+      "volume": "500+",
       "tanggal": "2026-12-18T16:50:00.000Z",
       "berita": [
-        {
-          "judul": "Video: Bersama Gattuso, Mampukah Lazio Raih Scudetto?",
-          "url": "https://20.detik.com/detik-sore/20261218-261218068/video-bersama-gattuso-mampukah-lazio-raih-scudetto",
-          "sumber": "20detik"
-        },
         {
           "judul": "Lazio dan Ambisi 40 Poin Gattuso yang Terasa Janggal",
           "url": "https://panditfootball.com/terbaru/215755/PFB/261217/lazio-dan-ambisi-40-poin-gattuso-yang-terasa-janggal-1",
           "sumber": "Pandit Football"
         },
         {
+          "judul": "Video: Bersama Gattuso, Mampukah Lazio Raih Scudetto?",
+          "url": "https://20.detik.com/detik-sore/20261218-261218068/video-bersama-gattuso-mampukah-lazio-raih-scudetto",
+          "sumber": "20detik"
+        },
+        {
           "judul": "Bagaimana mantan penjual sepatu Massimiliano Alvini menjadikan Frosinone yang tak kenal takut tim paling menarik di Serie A",
           "url": "https://www.goal.com/id/original/bagaimana-mantan-penjual-sepatu-massimiliano-alvini-menjadikan-frosinone-yang-tak-kenal-takut-tim-paling-menarik-di-serie-a/bltd356acec2606898c",
           "sumber": "Goal.com"
+        }
+      ]
+    },
+    {
+      "kata": "kasımpasa vs fenerbahçe",
+      "volume": "200+",
+      "tanggal": "2026-12-18T17:20:00.000Z",
+      "berita": [
+        {
+          "judul": "CANLI | Kasımpaşa - Fenerbahçe maçı Canlı Anlatım - KAS - FB maçı kadrosu, skoru ve istatistikleri",
+          "url": "https://www.fanatik.com.tr/fenerbahce/live-kasimpasa-fenerbahce-maci-canli-anlatim-kas-fb-maci-kadrosu-skoru-ve-istatistikleri-2648542",
+          "sumber": "Fanatik"
+        },
+        {
+          "judul": "Son Dakika Spor Haberi | Fenerbahçe’de Kasımpaşa maçı öncesi Nelson Semedo şoku",
+          "url": "https://www.cnnturk.com/spor/futbol/fenerbahcede-kasimpasa-maci-oncesi-nelson-semedo-soku-3509032",
+          "sumber": "CNN Türk"
+        },
+        {
+          "judul": "Abdullah Kiğılı için saygı duruşu",
+          "url": "https://www.trtspor.com.tr/haber/futbol/abdullah-kigili-icin-saygi-durusu-34592725",
+          "sumber": "TRTSpor"
         }
       ]
     },
@@ -129,9 +151,9 @@ window.BERITA_JATIM = {
           "sumber": "Suara Merdeka"
         },
         {
-          "judul": "Susunan Pemain Semen Padang vs PSGC Ciamis: Stefano Cugurra Pasang Skuad Rasa Liga 1",
-          "url": "https://wow.tribunnews.com/superball/421265/susunan-pemain-semen-padang-vs-psgc-ciamis-stefano-cugurra-pasang-skuad-rasa-liga-1",
-          "sumber": "TribunWow.com"
+          "judul": "Tiket Gratis DPP IKM dan Starting XI Kejutan Warnai Laga Semen Padang FC vs PSGC",
+          "url": "https://www.inforiau.co/tiket-gratis-dpp-ikm-dan-starting-xi-kejutan-warnai-laga-semen-padang-fc-vs-psgc-36927",
+          "sumber": "Inforiau"
         }
       ]
     },
@@ -151,9 +173,9 @@ window.BERITA_JATIM = {
           "sumber": "Báo Quân đội nhân dân"
         },
         {
-          "judul": "HLV Lê Quang Trãi lên tiếng về trọng tài sau trận hòa Viettel",
-          "url": "https://bongda24h.vn/bong-da-viet-nam/hlv-le-quang-trai-len-tieng-ve-trong-tai-sau-khi-hagl-bi-tu-choi-2-ban-thang-168-467549.html",
-          "sumber": "Bongda24h"
+          "judul": "Video bóng đá Thể Công - HAGL: 2 bàn thắng & 3 lần VAR định đoạt (V-League)",
+          "url": "https://www.24h.com.vn/bong-da/video-bong-da-the-cong-hagl-2-ban-thang-3-lan-var-dinh-doat-v-league-c48a1820342.html",
+          "sumber": "Tin tức 24h"
         }
       ]
     },
@@ -168,35 +190,13 @@ window.BERITA_JATIM = {
           "sumber": "ANSA"
         },
         {
-          "judul": "Alvini e la metafora del dentista di Gattuso: \"Spero di fargli un po' male davvero stasera\"",
-          "url": "https://www.tuttomercatoweb.com/serie-a/alvini-metafora-dentista-gattuso-spero-fargli-davvero-stasera-2305087",
-          "sumber": "TUTTOmercatoWEB"
+          "judul": "Alvini su Gattuso: «Spero di fargli un po' di male»",
+          "url": "https://www.tufutbolero.com/it/notizie/alvini-su-gattuso-spero-di-fargli-un-po-di-male-08c8ca",
+          "sumber": "Tu Futbolero"
         },
         {
           "judul": "Perché Raimondo, Frattesi e Taylor non giocano titolari Frosinone-Lazio: infortunio, scelta tecnica o turnover? Sono in panchina?",
           "url": "https://www.goal.com/it/notizie/perche-raimondo-frattesi-e-taylor-non-giocano-titolari-frosinone-lazio-infortunio-scelta-tecnica-o-turnover-sono-in-panchina/blt4b53bce023573521",
-          "sumber": "Goal.com"
-        }
-      ]
-    },
-    {
-      "kata": "kasımpasa vs fenerbahçe",
-      "volume": "100+",
-      "tanggal": "2026-12-18T17:20:00.000Z",
-      "berita": [
-        {
-          "judul": "Preview: Kasimpasa vs Fenerbahce - prediction, team news, lineups",
-          "url": "https://www.sportsmole.co.uk/football/kasimpasa/preview/kasimpasa-vs-fenerbahce-prediction-team-news-lineups_611288.html",
-          "sumber": "Sports Mole"
-        },
-        {
-          "judul": "Fenerbahce Visit Kasimpasa in Week 16 Super Lig Match",
-          "url": "https://cwibc.co.id/en/fenerbahce-kasimpasa-week-16-preview",
-          "sumber": "cwibc.co.id"
-        },
-        {
-          "judul": "Kasımpaşa vs Fenerbahçe live today: How to watch on TV and online",
-          "url": "https://www.goal.com/en-ca/news/kasimpasa-vs-fenerbahce-live-today-how-to-watch-on-tv-and-online/bltaff129eebb9433d1",
           "sumber": "Goal.com"
         }
       ]
@@ -217,9 +217,9 @@ window.BERITA_JATIM = {
           "sumber": "Kompas.com"
         },
         {
-          "judul": "DPR desak kesiapan logistik dan personel hadapi bencana saat Nataru",
-          "url": "https://sultra.antaranews.com/berita/550481/dpr-desak-kesiapan-logistik-dan-personel-hadapi-bencana-saat-nataru",
-          "sumber": "ANTARA News Sultra"
+          "judul": "Waspada Cuaca Ekstrem Nataru, Jatim Tetapkan Siaga Darurat Bencana",
+          "url": "https://www.cnnindonesia.com/nasional/20261217194228-20-1440195/waspada-cuaca-ekstrem-nataru-jatim-tetapkan-siaga-darurat-bencana",
+          "sumber": "CNN Indonesia"
         }
       ]
     }
@@ -3525,6 +3525,33 @@ window.BERITA_JATIM = {
       "ringkasan": "",
       "lain": [
         {
+          "sumber": "Ngopibareng.id",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQU1gzM0t4cXNYaWdhT3RGVDRnSk80cWdJX01oWnItS1V2V3NQN1JNX2FWUy1QZUs0N1ZyZk15MjMyYVNURjJndEV1djVWYnF0OC13azZxUmtkVjBOM2szTmJOdjcySHBld29rTXpucDZsOVNici1mVmtTNFdkOHZoaVo4V3JsZTh5Z2ZpaFpPSVNndFk4YXJtZUFFTE5tYlE5SlcyOG5lS3N5RVlaVGQ1Nm5uWW15Y3ZwZmZySGU1ajdqWExXQUE?oc=5"
+        },
+        {
+          "sumber": "arahJATIM.com",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxORFJfRGJqazZ1bTkwSnVTNXZPY2EtSVBYbTlGVWR2VXE0RHRUQ3dNbkl6Q1dfRk5YVFpNalh6MWFDZzBqZ1dIZFlpazIteVRmTGVpaUVBMWJlQU1jYUR0VmY5WmRiR1d3UUdESUl4WWk2UDRVa0FsckFSNXJKUkVnOHFLM3Bwd3FiMEltYVRhdS1OTndGTUs2akVZVUVmamVsN2JSUHMydUFxSWxfd05DVXdqQXdfUVpUY2l3Wk9CZ3hTdw?oc=5"
+        },
+        {
+          "sumber": "Harian Bhirawa",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNM2h5aUl3X0oyV1R4RkxKV3JPNThfQk1TSFFFMkdZblJWdzd0clA0NmVnWVRLRVM2R2tvdTZsMmViVUZLbENrSTJfc2luSHNkdVZ4cmMtaEtsWjZ0Q3BQZTJBbTJJQ3hzMm5VWElpUkRpZUYwRzViUGh0TDFnOWVKOGplU3E0LWZiOWV1dWYxUHJ3cy1LWFIxWHc1UlhIbU1wRUhrUmdVSWJBZw?oc=5"
+        }
+      ],
+      "dpc": [
+        "kdr-k",
+        "kdr"
+      ],
+      "judul": "Salurkan Rp1,6 Miliar Bantuan Pendidikan di Kediri, Khofifah Wanti-wanti Tak Dipakai untuk Liburan",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOb04tYlJtd2RFY1ZMcVZzNUo3dkpIRzMtUWg5ek1IVHpreGgtV3ROX21SbXk4RGlHeGE1bnpwU2lYUlZZVW5oMHNhRUhmdl9QVF9iNE9za2hsTHRZRldmNUFNYUMzNzJ6dkI0WDlnVEJzVU9aUDVqVmFJdWVxWlY2cTlhRlVPczdKVVlYSVpqbzQ3S28zVmNYTWV5M0I0bHNzLVhPa2NwYmpDa28tMDkwanVqbHFBUVpsSFpGX3J0VHNvNDljRkFNVnQ4N1g0VFVaYUxpd1pIdw?oc=5",
+      "tanggal": "2026-12-18T11:50:00.000Z",
+      "sumber": "FaktualNews.co",
+      "hot": false
+    },
+    {
+      "topik": "Pemerintahan",
+      "ringkasan": "",
+      "lain": [
+        {
           "sumber": "HARIAN DISWAY",
           "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQN2Ryc09aTEZMZ1d5VVM2Z0JTSU9pdzV1WU9wMnBudlZncUhhUC1UejVZS2U5RFZOVUEzUjBZS3BiRGl3b0I4YUpyN0F2OXI3ZVJ0ZHhPN0ZsWVpRclZQYkFnaUFjLTE4LUM1SGREMnZibzhYR3pQTkRnT3hvSF9icTRTWVZ4Wm5GZ0FtNWRNa0d6R1NWSmRseXRHZXVsVmFtVWlHQmo0dE8wRVkxanNIN2F2Rl9FNzlLRkHSAbgBQVVfeXFMTzNoUzF4RVloVkNTdWVFVlRnVjJZc1pIdV9kczdJbzZLTWRfc3JOSk0yRC1ZWFJqSVpRcTFZeHFrRlBRQkxXWmpoNTJLcEQ1Q3VUMEx3bXhyVjFJTzFVQ2p4cjRBSkNhYjdQT1c1bGtkS0dsaTFQMGFub2tRM0JzWFNvRkVRUkRRQWJ3aGk5TFdPMTNHR0hkM3RKWlJMRElYTW0xQ09neV9PNENzclliMzltTkVmMlhvSA?oc=5"
         },
@@ -4618,29 +4645,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPbi1lQjZ0Z2trTHlXYjRIOFdxYWM4ZG1ZMnJ6TUt6SElobnZkTjlBcUdsQy0tdjU0OHE5WFZ3d0tlQ1RNT2RtVi1WeWpTbkwtQXFicjV3WFQtWERucnlOOW1TZkhtaEpQcV9rVHFVNHJ0OVd2LXE1dTFrM193cDhacFZwWEotVUJBYmJnNXlSeTcxaUFVU3B2OUVqMEJGS2ZXczBiUi1VdnZIQm1sZ2xyc3VaNTZmbGl6SGs2aVI5T3VXYktoemtaUHNTOHoxRHRhOWVQX0FtNERuUQ?oc=5",
       "tanggal": "2026-12-18T14:00:00.000Z",
       "sumber": "Tribratanews",
-      "hot": false
-    },
-    {
-      "topik": "Pemerintahan",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Ngopibareng.id",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQU1gzM0t4cXNYaWdhT3RGVDRnSk80cWdJX01oWnItS1V2V3NQN1JNX2FWUy1QZUs0N1ZyZk15MjMyYVNURjJndEV1djVWYnF0OC13azZxUmtkVjBOM2szTmJOdjcySHBld29rTXpucDZsOVNici1mVmtTNFdkOHZoaVo4V3JsZTh5Z2ZpaFpPSVNndFk4YXJtZUFFTE5tYlE5SlcyOG5lS3N5RVlaVGQ1Nm5uWW15Y3ZwZmZySGU1ajdqWExXQUE?oc=5"
-        },
-        {
-          "sumber": "arahJATIM.com",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxORFJfRGJqazZ1bTkwSnVTNXZPY2EtSVBYbTlGVWR2VXE0RHRUQ3dNbkl6Q1dfRk5YVFpNalh6MWFDZzBqZ1dIZFlpazIteVRmTGVpaUVBMWJlQU1jYUR0VmY5WmRiR1d3UUdESUl4WWk2UDRVa0FsckFSNXJKUkVnOHFLM3Bwd3FiMEltYVRhdS1OTndGTUs2akVZVUVmamVsN2JSUHMydUFxSWxfd05DVXdqQXdfUVpUY2l3Wk9CZ3hTdw?oc=5"
-        }
-      ],
-      "dpc": [
-        "kdr-k",
-        "kdr"
-      ],
-      "judul": "Salurkan Rp1,6 Miliar Bantuan Pendidikan di Kediri, Khofifah Wanti-wanti Tak Dipakai untuk Liburan",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOb04tYlJtd2RFY1ZMcVZzNUo3dkpIRzMtUWg5ek1IVHpreGgtV3ROX21SbXk4RGlHeGE1bnpwU2lYUlZZVW5oMHNhRUhmdl9QVF9iNE9za2hsTHRZRldmNUFNYUMzNzJ6dkI0WDlnVEJzVU9aUDVqVmFJdWVxWlY2cTlhRlVPczdKVVlYSVpqbzQ3S28zVmNYTWV5M0I0bHNzLVhPa2NwYmpDa28tMDkwanVqbHFBUVpsSFpGX3J0VHNvNDljRkFNVnQ4N1g0VFVaYUxpd1pIdw?oc=5",
-      "tanggal": "2026-12-18T11:50:00.000Z",
-      "sumber": "FaktualNews.co",
       "hot": false
     },
     {
