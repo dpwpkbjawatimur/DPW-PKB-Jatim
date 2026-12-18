@@ -1,8 +1,19 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-18T08:43:03.364Z",
+  "diperbarui": "2026-12-18T09:39:11.681Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Organisasi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Acep Dimyati Perkuat Konsolidasi PKB Lebak, Perempuan Bangsa Matangkan Kepengurusan PAC",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQdUJiSThkbDZCd0lQdzhJNVVOYVpKZzM4Qi1MOHpKUVN0TXIzb241c1l4Mk9VS2g3NXRKOGxDMFpIc0JnMVZqOXlielFNNUtXWU1HdVRMYUxpSl9vcWdRWEhjSThZRVF5Y2JtZGFWYW55RmZlT1hLS29aaTlIVTdCbGEwM0dxemxxNURmVm8xQUJxSkhLUGgzcXZRYUlFcVY5TVFxcW45N0o5ZXJUOExIQ0JKN1R1NlptdE5CcUQzRjY?oc=5",
+      "tanggal": "2026-12-18T08:46:41.000Z",
+      "sumber": "Teras Media"
+    },
     {
       "cakupan": "Luar Jatim",
       "topik": "Politik",
@@ -29,6 +40,28 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZklvOEJUY0hpdWMxNXVYSkY0UC1YS2hrU3ZKNkNtSjY4c1BoRy1HUVkxYnVVZlpwMGYyZlFRSFhCSlJHbXp5OUh0M3phMDNLQWM0UXp0cGQzX1pQeVFiZ3FEMlNQXzB6VlRaSUVrWlNxUkdHVVFWVDBNQ3hCNFdiSWFrZWlPSkpzZWhQM1FyM3pYVDRZdjU3enZFU25IcmNqMTNDcGcxTl9VOXhaVHc?oc=5",
       "tanggal": "2026-12-18T07:05:00.000Z",
       "sumber": "Liputan Jatim"
+    },
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Aksi Pengerukan Drainase di Mamajang, PKB Makassar Eksekusi...",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNXzNiQm5pWWpYSFc2bkNPQjBrUlZFZ2doNUpLVW9LaThjZ3RpTC1oSzRMakpueC1FMXZWYzMwTjNZRGNJdTVQMmw3N2dUOXRPSjlucEpFZTVPXzQtVzg5WGpLQ3lFMWl1WHJXdk44RU9jNUwtWEczZ1NIR3RJTURRRTlFSTc0RjZYVUpWdm5NY3VHNFpVUmRGWlFtVW1qME9RYTItTDRfSm1Gc1ItWnJrOHF3YnVIaXVoaEJfQzFuekdzbllJekFZYktkX01yelo0THB6QWNGSUZnWFg0VzVtNURTaVp1cGpBRWxv0gHyAUFVX3lxTE1wTXE2NXFNSmpxd3p3bHlyTDQ0bWtXTHU0QzFoZ2pCSzdPaXQ3UkczR0todE9XM1BXSnc0Rk95U3JqZlkyc3BsMzZWUXgxbDI1TldnQzFYSlNxcVhZWDd4YVBwbHZMeTBMWDhyRENWeElyUjRNQVVmcHJLRnFrbkE4dHplWXotTlR4MGtZS1Z2RGlLaVZoRXBaNUlxUkdGZFpvT2ZXajdnaXZNQmQ3Wk5TNy1FZFJ5ZlkzS255Nm9SdHcxVlhrVXdSR09EQUN1VkxGOGo3T2tiRHlOVjQxbHZBNmR2aW01Q2lxRXVRdDAzZ19n?oc=5",
+      "tanggal": "2026-12-18T05:51:47.000Z",
+      "sumber": "SINDOmakassar"
+    },
+    {
+      "cakupan": "Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Nasim Khan Minta Pesta Diskon Akhir Tahun Harus Produk Lokal dan Lindungi Konsumen",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOV3NpYmhMcDNVMFJjbFRJcXNMcGhDNVVrTmxXOTZnZi1kZGp1MGtLY2RvLUNnclJOeFdwN2lYU1dycEJIczBPVW1GY3F1V2NoRjJsd1ZmTGFMaXBpREpRWncxX05zMGdPemhBMGZ5ZjZsWWhvZDRabXl1ZVJITmw4V2VybTRHUTlISWVaN3hpR1hiU3o5MmpzS1NqQU1nWm5mS1ZrZTN1Z2ZVRFQ4LUtsbw?oc=5",
+      "tanggal": "2026-12-18T04:54:16.000Z",
+      "sumber": "Harian Bhirawa"
     },
     {
       "cakupan": "Jatim",
@@ -2820,6 +2853,22 @@ window.BERITA = {
       "cakupan": "Jatim",
       "topik": "Politik",
       "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "Nusantaraterkini.co",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNURRMEFNTXhxRkNIcWFmcjVrWm5UdVdmYTk2UmR4al9HTHpkS2pVMS01Nm9kdUlaTEZDc2VhYzQ0TEU2WjRrTG9WaE9YVEE3Vi1qQVBTUnZTLXBoeVliRXM2eDZzNXBkZ183TV94ZFlkMzk3aC1FR3I3R0F5cU9IWDZzQ284aFFaOHpHeW9xazVSTWtubUV1SEhJTXdELTBlaXFXNTg1NGFZU211NHY5aTZnbnFUZnkz?oc=5"
+        }
+      ],
+      "dpc": [],
+      "judul": "Anggia Erma Rini: Wapres Amran Momentum Perkuat Sinergi Pangan hingga Industri",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOblZHVmF2aTFzUkxfWFpwekZZY2w0MnRrNmRJa1JqU2IxUElYcVJtczBRYTJpY01kNTBPT0R4dXBzZnVlMjZVb1M4YUw3aFB3RmhJelRINE1VRmpVanBMdkt5Zkl1X0tWVXVDVFhROVpidEhKT0d2UjdEZ3NLdHdGTGFsVk1MekZzd1N3SmFFZkZSeGEwYl9fLTN4aFpKUDlOYTF3?oc=5",
+      "tanggal": "2026-12-11T15:26:04.000Z",
+      "sumber": "beritajatim.com"
+    },
+    {
+      "cakupan": "Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
       "lain": [],
       "dpc": [
         "blt-k",
@@ -3081,48 +3130,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQQVRvZE1qYnVXWjVQQi1pcEd3U0JJRTFJQmQ5N1dIcW9wcFMtM2VhWVVDR0Q5U1huU2lWNDkxcjM5YnR5UzdBVTdfT3BXUm5zUG5WRW5kLW93RnU0cThFcHlJOG43UHE5MUl2dzJvTS0tTmRRa1RkdENwUlV3R1h0UG1SUG9TSDlHRHJiYm9TRXV1Y29WQktYQU9ra1VEcTNQdXA0WV9fVGpPSWZXeEJaUVZRWWhURnJtYkw3MFJuRQ?oc=5",
       "tanggal": "2026-12-11T09:55:49.000Z",
       "sumber": "TINTAHIJAU.com"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Anggia Erma Rini Dorong Wapres Terpilih Lanjutkan Perampingan BUMN dan Perkuat Tata Kelola Perusahaan Negara",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPYmMwMnNqaWd6M01ZdUtCZV9Jb1BsMkd5Tk9welVhU01ZSm80WkJQRUpJM0VLRkxHSHVMc0tkQ3c0Q21xVUdVZ0pZdG9PZDg2Zm51ZDZseHVQT210U1BfclhtSnhFajl6bUFpRnVzWmhySUdIOVkzUkhGN0xQWG5mYll5aTdjeFlHR3VVYUtfWVltNEYzckNHaDhWWkhGYmVINFNkZW9BbGI4aTRVT09oOURrMzNKYnB5STNtU3pHS3dlcGF0TXdrR2NjNkJoV05KVjltYlppRUM4dzNuNzJCZw?oc=5",
-      "tanggal": "2026-12-11T09:37:00.000Z",
-      "sumber": "pantau.com"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Legislasi",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "beritajatim.com",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOblZHVmF2aTFzUkxfWFpwekZZY2w0MnRrNmRJa1JqU2IxUElYcVJtczBRYTJpY01kNTBPT0R4dXBzZnVlMjZVb1M4YUw3aFB3RmhJelRINE1VRmpVanBMdkt5Zkl1X0tWVXVDVFhROVpidEhKT0d2UjdEZ3NLdHdGTGFsVk1MekZzd1N3SmFFZkZSeGEwYl9fLTN4aFpKUDlOYTF3?oc=5"
-        },
-        {
-          "sumber": "Nusantaraterkini.co",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNURRMEFNTXhxRkNIcWFmcjVrWm5UdVdmYTk2UmR4al9HTHpkS2pVMS01Nm9kdUlaTEZDc2VhYzQ0TEU2WjRrTG9WaE9YVEE3Vi1qQVBTUnZTLXBoeVliRXM2eDZzNXBkZ183TV94ZFlkMzk3aC1FR3I3R0F5cU9IWDZzQ284aFFaOHpHeW9xazVSTWtubUV1SEhJTXdELTBlaXFXNTg1NGFZU211NHY5aTZnbnFUZnkz?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "Anggia Erma Rini: Terpilihnya Amran Sulaiman Jadi Momentum Perkuat Sinergi Pangan, Perdagangan dan Industri",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPeVo5RGV0WFRlcTNqUFVzT2sxZ3ZZc05IeHVWM3EwZXRRMVkzcnF5aDBVbTRQekh5bDhNcW10MmVHZmEyM200cGJUREFMZG1TN1lwcWNIU2FBLVpDRmpTQXJoVy1ad1N4WXFuaGNZOWlBbWg4YkJPTlY0aHZCc00yQ0J0YzE0MF9LeU9yUGQ0QUZOZU90eGNmU3VRRWF2MVh4TlN0Rnhpa2JPQ2ZJQWtka3d3QzFGZUE5eW1OQkRYcV9lM01fTy1DMVBUVTIyckdSeHRCT0xPZzE3Rzg?oc=5",
-      "tanggal": "2026-12-11T09:15:51.000Z",
-      "sumber": "FPKB DPR RI"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Ekonomi",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Amran Terpilih Jadi Wapres Lewat Musyawarah Mufakat, PKB Suarakan Isu Pinjol dan Reforma Agraria",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPYnJ4UVA0bDduVDdwTFRGaDE0MnJsZmlWZjlwUFpBc20wMVVCVUhWMUZIcHltMDc4WnItYzFUV0lxRjVmQWlMMnRPNEZnWkRaVlNJRDJ4Qk9xSW1EQjVNRmRnMDc1akdTTjF6ajgyVS1SbXZIMm9HNlRhRE13ZUhFMTR1V2FHZW0tLUh5TTg3U3VRSnBoWkR1SGlmeUhhajktandIQjI2aHRBU1U2ZDdkRm5NamlFd3ptbF9VRWJVZ3V1RGtPcWhiSG81d19kTF9LRjRZ?oc=5",
-      "tanggal": "2026-12-11T09:13:09.000Z",
-      "sumber": "Tribunjatim.com"
     }
   ]
 };
