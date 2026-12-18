@@ -1,8 +1,30 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-18T14:39:09.901Z",
+  "diperbarui": "2026-12-18T15:31:08.545Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Hidupkan Nadi Kota dari Jangka Buya: PKB Pidie Jaya Sulap Gotong Royong Jadi Gerakan Lingkungan Berkelanjutan",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQUGQ5bElKTkpPZk1CZjJXYTJPWGp6X3psTWJuM0M3NGtVQ3loblRtY3J1LU1Qb2kxVXE2d2FVWUhaYUhXNWIxOTBLUmhuazdlSktsNHJrNUFPVVFndzAwZHlHSjM1TmEyNXVVWlUyaThLLS1jdFZLQWt0VnJsWEtzQlVFOA?oc=5",
+      "tanggal": "2026-12-18T14:48:00.000Z",
+      "sumber": "Radar Aceh"
+    },
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Safari Jum’at PKB Pidie Jaya di Masjid Jamik Baiturrahman: Satukan Khutbah, Silaturahmi, dan Gerakan Berbagi Nasi Bungkus",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOdmdidFhEQ1pxVjBwRWxWeUlMdFV6UFppeFhDeWR4eGxtSm9SdkFZemMwUHQ0ZGJvYkEyVm5FdXJiWTV5SEpSTFRqcktvRVE2N2xkQ2NsVEpaLTZyeVB5V0FpQUtpdnd4ZzhkRkpTTzBkSjh1dm5kYVlVejBQdjhLYw?oc=5",
+      "tanggal": "2026-12-18T14:41:00.000Z",
+      "sumber": "Radar Aceh"
+    },
     {
       "cakupan": "Luar Jatim",
       "topik": "Ekonomi",
@@ -46,6 +68,28 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9pVjhvcHhhUFRfNHlFUWFxRnBnT2JFNmQ0aHdpTjVqVUFpblVBMDZHS3ZhczMydU5fc21ob3RtQTVsMTd4MzMxSDdCR1RwRVM2WXEzeVV1SXpvRHJCUGctU0lNSlZFVDdER3hxV2xaeGhlZw?oc=5",
       "tanggal": "2026-12-18T11:23:45.000Z",
       "sumber": "MEDIAACEH.CO.ID"
+    },
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Pemilu",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "‘SIMBAR’ Perkuat Silaturahmi Bawaslu Badung dan PKB Menuju Pemilu 2029",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxONVZEd0JpUGUzQjJ5OFUyblpRekNTZHhIaWJjcTFabHpOUVNzcVBkcDhQQTU2WFlKcmdCbEV3Q1hPVGNETVh3RWtMQ2Y2d0NvY3J2Y1BicDh2bDhrbEpzclI0MTczSXBiUU8xWDBpN3dMbzV3cXoxR1ZVcDF3bkc4c3BfWE9qQjVNall1cWtRMUpaYmFEZ0ZsT3p0bDFLRnJTS3VDZHpFV2JUdw?oc=5",
+      "tanggal": "2026-12-18T10:55:32.000Z",
+      "sumber": "KabarBaliHits"
+    },
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "DPC PKB Aceh Tamiang Gelar Jumat Berkah di Seruway, Santuni Anak Yatim dan Jalin Silaturahmi dengan Masyarakat",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQMEt2TnRBTno5S0lQNEI3UlBBMHZOMGMzTGxYQjQ4QnZRRWJ3d2Z3Z2oyelg2Q3hTdlpzc0NJRHlyRkpVQVJZUGhOTFpxUzFjSVNNenB3LW1Nc1l5VElzeDhPRWVxajUtREZkYmEyWGlVMjRrWjBrSmdZd0dkbHRGbHptd3hDbjlhRUZZQlMzR1kybzdENVZiM2JBTUlSbW9YRUJDQnRTT0tscU9EUk5ScGEwcWhaancyQWRUQ2tYRkQ4NHFMZVRMeG91bEMtcFJ6ZGlxWGRDVEtPY1lZU1hURUZUalLSAeIBQVVfeXFMTmNncTBpTW1PMDFrNm9MX2VOZ1QtSnUtbFRtR2pmWW5hWTN4NTNOclNPcFVHMlpjMXlGUy1SU010anlYQjRmSEZMc283dGFoUmoyZkxEX2hVNlQ5djh3WFVrX085SnhjMS1Xdkk4S0R6Zjk2c1prVW9RQmtwWE5JQlpSM1NhZ3QyaXY3VUFIZHBIRDlNVUxnOVJiZ0xQX2QzVDQzaEd6aU8xNUIxX0g3R2xCZHg3Ny1Xb3ZaMlhxZVRJc2pXLUhwWWlPVl8zdW9HMDNqRWpSMmxiR1M5bUJLb2Nrdw?oc=5",
+      "tanggal": "2026-12-18T10:50:16.000Z",
+      "sumber": "Kabar Tamiang"
     },
     {
       "cakupan": "Luar Jatim",
@@ -2985,76 +3029,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPcDV4dTZZbWJKWk4wZTg0VlRoNGRmWXoxaTBQaVAwOWxUUVVzWng4T3M1aHhLT3FGNzVyRERWUkhkSEVObzZCWjc4aXdrYnl4anE0X1B0MzhkZVltQ1VCYzlQNU1zaHFrcUZ0OGpyZ25vODRSZ1Fnb3B0d3k5N0dMaG5Bc0MzWnhQbkh0WTFMaFhhWHJNVlJ0cldxMVAzN2p0WGZFNmFNZUE0aElRTmNlZkx5TQ?oc=5",
       "tanggal": "2026-12-12T00:02:09.000Z",
       "sumber": "Lentera.co"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Nusantaraterkini.co",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNURRMEFNTXhxRkNIcWFmcjVrWm5UdVdmYTk2UmR4al9HTHpkS2pVMS01Nm9kdUlaTEZDc2VhYzQ0TEU2WjRrTG9WaE9YVEE3Vi1qQVBTUnZTLXBoeVliRXM2eDZzNXBkZ183TV94ZFlkMzk3aC1FR3I3R0F5cU9IWDZzQ284aFFaOHpHeW9xazVSTWtubUV1SEhJTXdELTBlaXFXNTg1NGFZU211NHY5aTZnbnFUZnkz?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "Anggia Erma Rini: Wapres Amran Momentum Perkuat Sinergi Pangan hingga Industri",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOblZHVmF2aTFzUkxfWFpwekZZY2w0MnRrNmRJa1JqU2IxUElYcVJtczBRYTJpY01kNTBPT0R4dXBzZnVlMjZVb1M4YUw3aFB3RmhJelRINE1VRmpVanBMdkt5Zkl1X0tWVXVDVFhROVpidEhKT0d2UjdEZ3NLdHdGTGFsVk1MekZzd1N3SmFFZkZSeGEwYl9fLTN4aFpKUDlOYTF3?oc=5",
-      "tanggal": "2026-12-11T15:26:04.000Z",
-      "sumber": "beritajatim.com"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [
-        "blt-k",
-        "blt"
-      ],
-      "judul": "Masjid Rp15 Miliar Jadi Prioritas 2027, PKB Ingatkan Jalan Rusak di Blitar",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5wcVBrcG9RTEdHdl9OQWJVWjAwU2dZdUE4dEtreURqS2tzOTk5MWdjQzhfQVl4Qnd3NkJnNzJ5U0xKSkhSUlRFMzA0RzZsV0ljaXh5WUZuMzUwUlBndF85eXhya3VjdmtsUlg5bFk3a3pMdw?oc=5",
-      "tanggal": "2026-12-11T14:58:00.000Z",
-      "sumber": "Bacaini.id"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "DPC PKB Aceh Tamiang Gelar Jumat Berkah dan Santuni Anak Yatim di Tiga Desa Manyak Payed",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPMkNmT2NEdUszQUI3ZmNNWndqMnBxaW1uSU5XeHJBQktFWmFiaGxUQ3hWM3BFa2FTa2E4blJpUkFwaGNrOUQtOTY3bzNfMzJFR0ltbUdaUXhOalJ3SDBlRmRRWEQ2SUljRjFBQTMycE9mbHpURndsVUNnZGpXR2ZpOXFiVGNfZk00UV9TQ2tsR2JkWXpsRlFDY2c2S1p0YkV2Y05UV2hCSk90dERhMm5pekJVVHRnMHp1TUxVVlhkekpmd3pfUXF4MtIBxgFBVV95cUxQa1lNblp0UkpXZW1FQlYyT1dZa09ZMURqMWZ6WG1yckZ6SnlxVjlzMFlRSXJaTExDRTFDWTZFdG9ROUppQ29JVTJEbjROSnVnQ1FoZW1GbWFYNExwb3VudmJRQXNvOXRlVHEyTW1hb3FiTWx2SXdfZFU4TlltQlBDRHY0YW9kY3ItT0RaQndnUlk1Nl9xeTNLOEJKTDZiaTlNZncwajduTkptcmp1YWZMUjhWZm5NSVJ5TnJNb2E2UUdRd0Y3S0E?oc=5",
-      "tanggal": "2026-12-11T14:57:36.000Z",
-      "sumber": "Kabar Tamiang"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Tribunjatim.com",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUGwtY2g3SVNOR3RfME1pbVVLeTdOUy1qakk1NXRUakFUd1luWFRFNlRESGQ1a0EyYVNGZFJRczdYYWpqU3gwZnNfZmZSV1ZrcER0eUMwc2Y5Vk1LdHVLVWQ4V2RheXNvWkRDRG1WWVRoV2ZkTVdieTVpYk5HLTBsYlBLVkd0VXM0bjg5cDRoN0F5TjV6LVZEaTJVTVlHWndJNElZZUstZ25tRFVrVERkUHl3RE8yc0Y5bUxuX2ZqU0t1dw?oc=5"
-        }
-      ],
-      "dpc": [
-        "lmj"
-      ],
-      "judul": "Amran Jadi Wapres, PKB Lumajang Berharap Terwujudnya Otonomi Daerah",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQRlJZdkVzWjdyd1NiY2VxdWRZREIyTWgya0FnTy1CM1RDWDNfQTVDWURNQ1pTWXE3bjByYUdDbmotTW9lcjlvRE8wM2w4MjNZU2V3emd1N2JPZXhGSUhQd2JUNGhlMHBqUi1HajIxSFVvRnVvM09JOV9mTmFWTERPLVJ0aDUtVC1mT2M2V29DdkdqcHVyZzA1eFpqUGhPcEJ6M0ViQzlLTDU1NnlMa3htLUsyTmN3V0pWUHBiZm1DUFh6emlI?oc=5",
-      "tanggal": "2026-12-11T14:52:29.000Z",
-      "sumber": "tribunjatim-timur.com"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Ketua DPC PKB Aceh Timur Ucapkan Selamat Kepada Wapres Baru Andi Amran Sulaiman",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE4tT2JvZk5oY0JWcG1FTjJoUUFDZG5CaWFjdFhBaVlqWE1vcDBxT2tHR2NYd0xDWlFzVjVWRDBCSkRyaDdpOE9fb2MyUHlLM3VUei04Q052Y0JmUHN3RU9KcUZCM1l1Z0lYNHZOMVlpMFZsQ1lGcUVVQzllZw?oc=5",
-      "tanggal": "2026-12-11T14:50:00.000Z",
-      "sumber": "Gemarnews"
     }
   ]
 };

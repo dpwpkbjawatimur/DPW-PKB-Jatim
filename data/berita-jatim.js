@@ -1,11 +1,11 @@
 // Ditulis otomatis oleh scripts/update-berita-jatim.mjs.
 window.BERITA_JATIM = {
-  "diperbarui": "2026-12-18T14:39:21.843Z",
+  "diperbarui": "2026-12-18T15:31:18.384Z",
   "metode": "Google News RSS + Google Trends (Jawa Timur) otomatis",
   "tren": [
     {
       "kata": "persita vs persebaya",
-      "volume": "20000+",
+      "volume": "50000+",
       "tanggal": "2026-12-18T11:10:00.000Z",
       "berita": [
         {
@@ -14,9 +14,9 @@ window.BERITA_JATIM = {
           "sumber": "CNN Indonesia"
         },
         {
-          "judul": "Susunan Pemain Persita Vs Persebaya: Alex Martins-Saddil Ramdani Starter",
-          "url": "https://www.detik.com/jatim/sepakbola/d-8804193/susunan-pemain-persita-vs-persebaya-alex-martins-saddil-ramdani-starter",
-          "sumber": "detikcom"
+          "judul": "Satu kartu merah warnai kekalahan Persebaya di kandang Persita 0-1",
+          "url": "https://megapolitan.antaranews.com/berita/570404/satu-kartu-merah-warnai-kekalahan-persebaya-di-kandang-persita-0-1",
+          "sumber": "ANTARA News Megapolitan"
         },
         {
           "judul": "Lagoa Larang Saling Menyalahkan Demi Netralkan Bola Mati Persita Tangerang",
@@ -31,6 +31,11 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-18T08:10:00.000Z",
       "berita": [
         {
+          "judul": "Hasil Persik Vs Java United 2-1: Sergio Castel Bawa Macan Putih Berjaya",
+          "url": "https://bola.kompas.com/read/2026/12/18/17312028/hasil-persik-vs-java-united-2-1-sergio-castel-bawa-macan-putih-berjaya",
+          "sumber": "Kompas.com"
+        },
+        {
           "judul": "Persik Vs Java United: Jam Berapa dan Tayang di Mana?",
           "url": "https://www.detik.com/jatim/sepakbola/d-8803641/persik-vs-java-united-jam-berapa-dan-tayang-di-mana",
           "sumber": "detikcom"
@@ -39,11 +44,6 @@ window.BERITA_JATIM = {
           "judul": "Persik dan PSS Sleman Sama-sama Menang, Persijap Makin Terpuruk Usai Kalah Tujuh Kali Beruntun",
           "url": "https://www.viva.co.id/bola/1951451-persik-dan-pss-sleman-sama-sama-menang-persijap-makin-terpuruk-usai-kalah-tujuh-kali-beruntun",
           "sumber": "VIVA.co.id"
-        },
-        {
-          "judul": "Java United Bidik Kebangkitan di Markas Persik Kediri - Suara Merdeka",
-          "url": "https://www.suaramerdeka.com/bola/0418054195/java-united-bidik-kebangkitan-di-markas-persik-kediri?page=2",
-          "sumber": "Suara Merdeka"
         }
       ]
     },
@@ -53,6 +53,11 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-18T11:20:00.000Z",
       "berita": [
         {
+          "judul": "Bali United menang tipis lawan PSIM Yogyakarta",
+          "url": "https://bali.antaranews.com/foto/422027/bali-united-menang-tipis-lawan-psim-yogyakarta",
+          "sumber": "ANTARA News Bali"
+        },
+        {
           "judul": "Hasil Super League: Bali United Atasi PSIM 3-2, Persita Bungkam Persebaya",
           "url": "https://sport.detik.com/sepakbola/liga-indonesia/d-8804470/hasil-super-league-bali-united-atasi-psim-3-2-persita-bungkam-persebaya",
           "sumber": "detikSport"
@@ -61,11 +66,6 @@ window.BERITA_JATIM = {
           "judul": "Bali United vs PSIM, Ujian Laskar Mataram Jaga Tren Positif",
           "url": "https://www.kompas.tv/olahraga/708429/bali-united-vs-psim-ujian-laskar-mataram-jaga-tren-positif",
           "sumber": "Kompas.tv"
-        },
-        {
-          "judul": "Prediksi Skor Bali United Vs PSIM Yogyakarta Jam 19.00 WIB di Super League: Statistik, Pemain, H2H",
-          "url": "https://bangka.tribunnews.com/superball/1706389/prediksi-skor-bali-united-vs-psim-yogyakarta-jam-1900-wib-di-super-league-statistik-pemain-h2h",
-          "sumber": "Bangkapos.com"
         }
       ]
     },
@@ -75,19 +75,41 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-18T09:00:00.000Z",
       "berita": [
         {
-          "judul": "Kuasa Hukum Bos Showroom yang Tewas: Enggak Mungkin Jauh-jauh dari PIK Hanya untuk Bunuh Diri ke Depok",
-          "url": "https://megapolitan.kompas.com/read/2026/12/18/19402801/kuasa-hukum-bos-showroom-yang-tewas-enggak-mungkin-jauh-jauh-dari-pik",
-          "sumber": "Kompas.com"
+          "judul": "Polisi Ungkap Enji dan Bos Showroom yang Tewas Berteman",
+          "url": "https://news.detik.com/berita/d-8804521/polisi-ungkap-enji-dan-bos-showroom-yang-tewas-berteman",
+          "sumber": "detikNews"
+        },
+        {
+          "judul": "Kronologi Bos Showroom Tewas di Rumah Enji: Enam Saksi Diperiksa",
+          "url": "https://www.detik.com/pop/trending/d-8804282/kronologi-bos-showroom-tewas-di-rumah-enji-enam-saksi-diperiksa",
+          "sumber": "detikcom"
         },
         {
           "judul": "Depok: Pengusaha showroom tewas ditembak di rumah anak mantan Kapolri, polisi klaim penyebabnya bunuh diri",
           "url": "https://www.bbc.com/indonesia/articles/cmj6lll0rk07o",
           "sumber": "BBC"
+        }
+      ]
+    },
+    {
+      "kata": "cpns",
+      "volume": "200+",
+      "tanggal": "2026-12-18T14:20:00.000Z",
+      "berita": [
+        {
+          "judul": "Solusi Perbedaan Nama Program Studi dalam Seleksi CPNS 2026",
+          "url": "https://www.tempo.co/politik/solusi-kampus-perbedaan-nama-program-studi-serumpun-dalam-seleksi-cpns-2026-2310773",
+          "sumber": "Tempo.co"
         },
         {
-          "judul": "Terungkap Ada Tawar-menawar Senpi Sebelum Bos Showroom Tewas di Rumah Enji",
-          "url": "https://news.detik.com/berita/d-8804252/terungkap-ada-tawar-menawar-senpi-sebelum-bos-showroom-tewas-di-rumah-enji",
-          "sumber": "detikNews"
+          "judul": "CPNS 2026: Cara Lulusan PTKN Hadapi Perbedaan Nama Program Studi",
+          "url": "https://mozaik.inilah.com/news/cpns-2026-cara-lulusan-ptkn-hadapi-perbedaan-nama-program-studi",
+          "sumber": "Mozaik Islam"
+        },
+        {
+          "judul": "BKN Terbitkan Pedoman Kualifikasi Pendidikan untuk Atasi Polemik Prodi PTKN di CPNS 2026",
+          "url": "https://cahaya.kompas.com/aktual/26L18215650490/bkn-terbitkan-pedoman-kualifikasi-pendidikan-untuk-atasi-polemik-prodi-ptkn-di",
+          "sumber": "Kompas.com"
         }
       ]
     },
@@ -97,14 +119,14 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-18T14:00:00.000Z",
       "berita": [
         {
-          "judul": "Victor Dethan bersyukur cetak gol kemenangan untuk Persija",
-          "url": "https://kaltim.antaranews.com/berita/273530/victor-dethan-bersyukur-cetak-gol-kemenangan-untuk-persija",
-          "sumber": "ANTARA News Kalimantan Timur - Berita Terkini Kalimantan Timur"
-        },
-        {
           "judul": "Gol Calonego Dianulir, Persija Tuntut PSSI Sanksi Wasit VAR",
           "url": "https://www.cnnindonesia.com/olahraga/20261217170125-142-1440125/gol-calonego-dianulir-persija-tuntut-pssi-sanksi-wasit-var",
           "sumber": "CNN Indonesia"
+        },
+        {
+          "judul": "Victor Dethan bersyukur cetak gol kemenangan untuk Persija",
+          "url": "https://kaltim.antaranews.com/berita/273530/victor-dethan-bersyukur-cetak-gol-kemenangan-untuk-persija",
+          "sumber": "ANTARA News Kalimantan Timur - Berita Terkini Kalimantan Timur"
         },
         {
           "judul": "Madura United Takluk dari Persija, Ze Gomes Ungkap Penyebab Tim Kebobolan di Menit Akhir",
@@ -114,79 +136,13 @@ window.BERITA_JATIM = {
       ]
     },
     {
-      "kata": "viettel fc vs hoang anh gia lai",
-      "volume": "200+",
-      "tanggal": "2026-12-18T12:40:00.000Z",
-      "berita": [
-        {
-          "judul": "Bảng xếp hạng V-League mới nhất: Thể Công Viettel 'vững' tốp 2... từ dưới lên, HAGL chưa hết nguy nan",
-          "url": "https://thanhnien.vn/bang-xep-hang-v-league-moi-nhat-the-cong-viettel-vung-top-2-tu-duoi-len-hagl-chua-het-nguy-nan-185261218210727659.htm",
-          "sumber": "Báo Thanh Niên"
-        },
-        {
-          "judul": "Lịch thi đấu bóng đá hôm nay 18/12/2026, trực tiếp rạng sáng 19/12",
-          "url": "https://doanhnghiepkinhtexanh.vn/lich-thi-dau-bong-da-hom-nay-18122026-va-rang-sang-19122026-a57710.html",
-          "sumber": "Tạp chí Doanh nghiệp & Kinh tế xanh"
-        },
-        {
-          "judul": "Thể Công đối đầu Hoàng Anh Gia Lai trong trận “chung kết ngược”",
-          "url": "https://baophapluat.vn/the-cong-doi-dau-hoang-anh-gia-lai-trong-tran-chung-ket-nguoc.html",
-          "sumber": "Báo Pháp Luật Việt Nam"
-        }
-      ]
-    },
-    {
-      "kata": "bbca",
-      "volume": "200+",
-      "tanggal": "2026-12-18T10:00:00.000Z",
-      "berita": [
-        {
-          "judul": "Breaking! Jelang Akhir Pekan, IHSG Dibuka Melesat 1%, Ini Penyebabnya",
-          "url": "https://www.cnbcindonesia.com/market/20261218085830-17-795270/breaking-jelang-akhir-pekan-ihsg-dibuka-melesat-1-ini-penyebabnya",
-          "sumber": "CNBC Indonesia"
-        },
-        {
-          "judul": "IHSG Rebound 2,57% di Akhir Pekan, Ini Sentimen dan Rekomendasi Saham Pekan Depan",
-          "url": "https://investasi.kontan.co.id/news/ihsg-rebound-257-di-akhir-pekan-ini-sentimen-dan-rekomendasi-saham-pekan-depan",
-          "sumber": "kontan.co.id"
-        },
-        {
-          "judul": "IHSG menguat di tengah bank sentral global yang naikkan suku bunga",
-          "url": "https://ambon.antaranews.com/berita/359684/ihsg-menguat-di-tengah-bank-sentral-global-yang-naikkan-suku-bunga",
-          "sumber": "ANTARA News"
-        }
-      ]
-    },
-    {
-      "kata": "liga 2",
-      "volume": "100+",
-      "tanggal": "2026-12-18T14:20:00.000Z",
-      "berita": [
-        {
-          "judul": "Prediksi Susunan Pemain RANS Vs Persis Solo, Vico dan Henry Absen",
-          "url": "https://www.detik.com/jateng/sepakbola/d-8803197/prediksi-susunan-pemain-rans-vs-persis-solo-vico-dan-henry-absen",
-          "sumber": "detikcom"
-        },
-        {
-          "judul": "Persis Kehilangan Dua Pilar Lawan RANS, Danang Khawatir Permainan Tim Terganggu - Suara Merdeka Wawasan",
-          "url": "https://wawasan.suaramerdeka.com/bola/0818054580/persis-kehilangan-dua-pilar-lawan-rans-danang-khawatir-permainan-tim-terganggu",
-          "sumber": "Suara Merdeka"
-        },
-        {
-          "judul": "Jadwal Pekan ke-14 Liga 2 2026/2027: Persiraja, Persis Solo, Semen Padang, dan Persipura Dapat Lawan Berat",
-          "url": "https://radarsolo.jawapos.com/sepak-bola/2612160003/jadwal-pekan-ke-14-liga-2-20262027-persiraja-persis-solo-semen-padang-dan-persipura-dapat-lawan-berat",
-          "sumber": "Radar Solo"
-        }
-      ]
-    },
-    {
       "kata": "semen padang",
-      "volume": "100+",
+      "volume": "200+",
       "tanggal": "2026-12-18T13:20:00.000Z",
       "berita": [
         {
-          "judul": "Tanpa Ezechiel, PSGC Ciamis Siap Ladeni Semen Padang",
-          "url": "https://www.detik.com/jabar/sepakbola/d-8801869/tanpa-ezechiel-psgc-ciamis-siap-ladeni-semen-padang",
+          "judul": "PSGC Ciamis Tumbang di Markas Semen Padang",
+          "url": "https://www.detik.com/jabar/sepakbola/d-8804485/psgc-ciamis-tumbang-di-markas-semen-padang",
           "sumber": "detikcom"
         },
         {
@@ -196,8 +152,52 @@ window.BERITA_JATIM = {
         },
         {
           "judul": "Jadwal Liga 2 Pekan 14 Semen Padang vs PSGC Ciamis, Ditayangkan Siaran Langsung Sin Po TV? - Suara Merdeka",
-          "url": "https://www.suaramerdeka.com/bola/0418051957/jadwal-liga-2-pekan-14-semen-padang-vs-psgc-ciamis-ditayangkan-siaran-langsung-sin-po-tv?page=2",
+          "url": "https://www.suaramerdeka.com/bola/0418051957/jadwal-liga-2-pekan-14-semen-padang-vs-psgc-ciamis-ditayangkan-siaran-langsung-sin-po-tv",
           "sumber": "Suara Merdeka"
+        }
+      ]
+    },
+    {
+      "kata": "viettel fc vs hoang anh gia lai",
+      "volume": "200+",
+      "tanggal": "2026-12-18T12:40:00.000Z",
+      "berita": [
+        {
+          "judul": "Thể Công Viettel hòa HA Gia Lai trong trận đấu có 3 bàn thắng bị từ chối",
+          "url": "https://dantri.com.vn/the-thao/the-cong-viettel-hoa-ha-gia-lai-trong-tran-dau-co-3-ban-thang-bi-tu-choi-20261218215726452.htm",
+          "sumber": "Báo Dân trí"
+        },
+        {
+          "judul": "Nghịch lý V-League 2026/27 khi các cựu vương đua trụ hạng",
+          "url": "https://bongda.com.vn/nghich-ly-v-league-202627-khi-cac-cuu-vuong-dua-tru-hang-d859328.html",
+          "sumber": "bongda.com.vn"
+        },
+        {
+          "judul": "TRỰC TIẾP Thể Công Viettel - HAGL: Chia điểm kịch tính, hai đội hòa 1-1",
+          "url": "https://baolaocai.vn/truc-tiep-the-cong-viettel-hagl-chia-diem-kich-tinh-hai-doi-hoa-1-1-post917674.html",
+          "sumber": "Báo Lào Cai điện tử"
+        }
+      ]
+    },
+    {
+      "kata": "bbca",
+      "volume": "200+",
+      "tanggal": "2026-12-18T10:00:00.000Z",
+      "berita": [
+        {
+          "judul": "IHSG Melonjak 2,57% Jadi 5.191 pada Jumat (18/12) Meski Masih Ada Net Sell Asing",
+          "url": "https://pusatdata.kontan.co.id/news/ihsg-melonjak-257-jadi-5191-pada-jumat-1812-meski-masih-ada-net-sell-asing",
+          "sumber": "Pusat Data Kontan"
+        },
+        {
+          "judul": "IHSG menguat di tengah bank sentral global yang naikkan suku bunga",
+          "url": "https://ambon.antaranews.com/berita/359684/ihsg-menguat-di-tengah-bank-sentral-global-yang-naikkan-suku-bunga",
+          "sumber": "ANTARA News"
+        },
+        {
+          "judul": "IHSG Hari Ini Melonjak 2,5% ke 5.191, Sektor Saham Energi Pimpin Kenaikan",
+          "url": "https://www.liputan6.com/bisnis/read/8356725/ihsg-hari-ini-melonjak-25-ke-5191-sektor-saham-energi-pimpin-kenaikan",
+          "sumber": "Liputan6.com"
         }
       ]
     },
@@ -2600,6 +2600,37 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
+      "topik": "Olahraga",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "Gowapos",
+          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOR1BsTEt3WFNjUUFSZUQyREd5RHhPcWZlaGs5c3oxaGlaSjVFcEdnU1FMTjNZNUxxa2xoUFJCNjVjYVNMQWdiRE9kVmJhOEZhLTkxam1hWG0yMlNvRUVubW00V1lIaGFoMTRGa3J5X2dGdzM5Q053X3lxV0hGeFVJTzdaLU92RTFDQkJ2dnJlekFuQWZIQUI0cTBBbjNITmIwM3hHc1pZdFNhOEl6MmJ0UG1Kd1BwYnd4aERNUWdQMk1PM1NJODYzWEowMTh1R1cwYVpuVUQ3NE5OSTNYd3RlWV9kVGc0bExsRDJYaQ?oc=5"
+        },
+        {
+          "sumber": "ANTARA Foto",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVWNIOEdlcFF6MGdsRjItRHIwb1JsbUVHdlNoUmRRa1V3UVlYZUgtY0hDOGhuY2FGWlc5Q1hZaFZyeFowUURpZWxicnN2MmI0U3ZVcmZzX1Z1NjNkaUN0MnVZUU5yZGYyMndOcGNpbFBwNFpGZTkwWjRNdkZSdlZ6OGcybDlGaVR0eVc40gGQAUFVX3lxTE5GTzdaX05sQlVOZm5NSGhQQ0FsVTJtTnBOdWhDNmhNRVE4M2sxZFlEaWdGVGVUTDh2YWNtU1FIUGxxNVFETXNKYmZCdkh5bFBaTkxlM3k3b3B1cDg3X1B2TmtiMHJEVWQxX3NzSURpeldaRFJzWk0zT3dsWUVDR1RackJnMXUzeTNLM3liVExfUA?oc=5"
+        },
+        {
+          "sumber": "ANTARA News",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMnlPcmtJakFnSmU4ZXl2YmU0RHpnWGwyLTdmb3dqQ1EyZm00NTV6eWJhcDQxZmIyU2NoMS1CZTRQY2lmcmZRdWVTa1daY2h3c3FnS2lEMmxkdG9NRERtbUY2cFFwY3R6UTd2NktoUDF0OGRMNHRCLUptQXRZSy1PbXRoeUdMOTlr0gGLAUFVX3lxTFBCZk5ZNXBTQXQ5U2NGa2NYM1VqWEEtYVlWRHNJWTZJbmNySmdvWjFjdUkxY2lMSnhfbDFRZnMyanBfalVlcjkxWjdVaUN0amJPamVLeFBUYWF0N3FuWVpqVXAzUWlCOUJ6alJ5QXFodHd0S1RKQlhqbEZDcFlSN0w1Q1JEQkVPaWg1ZEE?oc=5"
+        },
+        {
+          "sumber": "Antara News jatim",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQNW96M1VSYmgzTWVJMXpXaUZuV3FmcTk4S3pyTGdFc1BLeVZIMGYzcFlQNVhHeU1xRHZUbGtEX0hZbmFVODg4UnZMdTQza1d5SkpmZHZpNnpmMTdCcHZTYlVJemR4VUE2blIydTh1eEx3MDEyNTV4N0tuc1Y2My1fNl8yVXlWWWo3UEE?oc=5"
+        }
+      ],
+      "dpc": [
+        "kdr-k",
+        "kdr"
+      ],
+      "judul": "Prediksi Susunan Pemain Persik Kediri Vs Java United Sore Nanti",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQb0ZtN01iaVBiaXI5TDRseER3XzJ5bnBqUlJfb21ZaENwakpzanc5UE15ZFRkV2M4Y2puWHhPV1FXeE5hVEpRUEhCYVhocVZOSFY0YUx4MWJ4R3JqSzE1VjJKVVd1RjZwU2ZSRWVROGdKSmloNW51c3Ftck1JaDFsQXJXU3Y0eGVLS0podTY0MHhDZUlvRlB2OEhzSF9MMzFRQlRwc1NrZ1BLa2p3bnI3ME1n0gG3AUFVX3lxTE9aaDh3MEgxX2MyQ3N0NERQV3NjQ2RXMFltTlM2My1ITmNTM2lGRHBEWWl3UEZhT21BOFRPaVlnUTl2M1ltNGFTYmVrcHIxbG9yREp6V1RaRWVWa0NrSEI3Zm1GYU9qS3plQVVxcV9TbGFGSDgwVzBzcG9sWGVNQzZPdzNoWmhMZTg1Rmh4WVdBQXFXZ1hNQzJMcVhNbHkzcVhWN1ppNGl0dFJLLS1JV2cyQlhBbmVjQQ?oc=5",
+      "tanggal": "2026-12-18T04:37:22.000Z",
+      "sumber": "detikcom",
+      "hot": false
+    },
+    {
       "topik": "Hukum & kriminal",
       "ringkasan": "",
       "lain": [
@@ -3421,38 +3452,6 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
-      "topik": "Ekonomi",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Afederasi",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZ1I5Qzk3NC1PejFLaDBOcVlYLWQ5SjhMM2MzUldfSHlIZUFuNXdKQWpYVTZkd0EwaDFWYTl1VG5PU01mYzhvYWI3dUp1andJZWRZT0gycjZnS0xFYWl0NHAwcGVFTnp6S0hiamJLN2FwVjMxbTRKVDZsM1AtUTZLR1NnSUNmU1paeVdzeFVmSS1VN2M0WFJObmh0elktSUlxVGRCUzUzMm9xTTNlRndEeF9TRzV3ajc1eHpQTQ?oc=5"
-        },
-        {
-          "sumber": "republika.co.id",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNRFhBX2dqWDc2akx5SGM2X0l3Z0RWVEYxVXNxQURhM3V4MjBUVmIxZXp6ZThiWFRGSXIwMVd5YzUxd3ZYMjFaaThrMkM3XzROZXV1cUJMWS1EcDJmbmVia25VdUFCY3VPeDNkVkFETmVWc3BhNzlzQVZYY18xUzB1T3RyTUZlWmJzdkR6ZTk1d3kySFBuTUpCc1dZY3JqVlV5NjF5RUowdDlPbkxfV1EtT2FnRnRWTmRhd0NveFV3VQ?oc=5"
-        },
-        {
-          "sumber": "Koran Jakarta",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZzBCWDZWX2RfN1NVMnhHVjNqdTc3NkZ3M3d1N01fbTJ1UHB6T2ktZ0RvVmRIWk5rWFZCb0ZYOW15a1JOUGkyUHp1S245YnZnS1lna0dGdHRaRktOR29LZlRrUm0xLWFGUDFYdVRXT0RlVVo4TDYyUko4d2QzUU9WeXcxVTYwbVdFYW5YYVRPOW53WVdzc2FhSlViUmk2N1Q1a25sb0o2UUY3ZG0wSlBDRm9CelJibmpkQVl5cDIxNNIBxAFBVV95cUxQREtXajFYUXZVRE1jMlFBU2NnSmNyZmtYaWpVRHo0Tk5UVGlQOHBfTGNlTEFnc096d0FqUmpTSVFwZEhtZGtiUklTeHVXZmdBd2pXdV80c0xHWnNURWRWV21kUWRXQ3g1aFFpNTB2YUpRX0tScnZJLTg4eS1LaGNHR2FpQXQ3R2pYc1NveEtDOUppbUVQUkdRUl9UVkI5SGVhZmkyaVg2RHpWb2U3eVFXQkZlMFM3QWNYQVVjQ1RDakwzNkJY?oc=5"
-        },
-        {
-          "sumber": "beritajatim.com",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPRUNNWXROMS0zSUQ4blN6dTh6X1lMMlNleUJ3aFJGLTBtMHEzUld2QmRSeTZCVFFONGEyejdOQUNBQnVqenQyT3EtUnE1ekZHSk9VNmVUOW5xRURHb1hJRFlvMWVWVzdNdFFqN1AyNUNJeHBMcjZvUGhKc1JVa0FtN3FHMEFPTVZZcmtkZVFYYWNvR2RFZUJhbEQyejhRQTRQUzUyVmotOA?oc=5"
-        }
-      ],
-      "dpc": [
-        "tbn",
-        "lmg",
-        "bjn"
-      ],
-      "judul": "Stok Beras untuk Bojonegoro, Lamongan, dan Tuban Cukup hingga 1 Tahun",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNUTVFcTA1bmg0Z1ctT3lKWEU3cmVuQXBYZlJEblVTTUxOR0M5Snd4R01rUThTNUl3bkE0YWVUSDhZdjd3UzhMZER1NC10TmVTWVFFVnd4M0xncVdGZDRTcURVemhDZzZ1c2RFck1fR2JCRk9OMkMweWx2OVBuamdXRmRfZzlDMUNCUkFyMDVTa0wxTXZzNGk3bW5XbnFQZVZI0gGoAUFVX3lxTFBVdWNwcmhLWnZ1Vm5wWnZwZzNVclRuTWtRMXNmdHBjWWpSY0dydm1DaWZMOWt3dkV2dkJxWGk2bXA2aWtBTDhoenBGeWhKckt5VXMxUWxaT3lVR1NTTk9ZUTl0bTZFaWR1ZUwtZ0p0RWFHT1VJVHR5VVBvcERZQmgxX0FiRW9zempjWUNLTFZscWhDbXhKWnNUMlhFTUtCbUgwMEZvQmRUNg?oc=5",
-      "tanggal": "2026-12-11T15:15:00.000Z",
-      "sumber": "jatimnow.com",
-      "hot": false
-    },
-    {
       "topik": "Transportasi & infrastruktur",
       "ringkasan": "",
       "lain": [
@@ -3476,33 +3475,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNRXZBVUNmc2h4Ry16SXRzQVpJTzNJU0c3b2ZtSjZlNElNcVNRSzNJSXZOVDg3UldXcXJHaTllWmJuUGZ1NmxuTmNPVDVLOThMQ0hfREFENFJjS2ZQcFplYXlPcHRNVUM4Ykd5S0lSd1E4M0d1b2tRM2s5dm1IdFJweWVlTVpUQVFoQXBObVo2ZkdCZzhFaHNfUzh4WklobzAySnJqTzE3UQ?oc=5",
       "tanggal": "2026-12-18T09:14:02.000Z",
       "sumber": "MetroTVNews.com",
-      "hot": false
-    },
-    {
-      "topik": "Olahraga",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Gowapos",
-          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOR1BsTEt3WFNjUUFSZUQyREd5RHhPcWZlaGs5c3oxaGlaSjVFcEdnU1FMTjNZNUxxa2xoUFJCNjVjYVNMQWdiRE9kVmJhOEZhLTkxam1hWG0yMlNvRUVubW00V1lIaGFoMTRGa3J5X2dGdzM5Q053X3lxV0hGeFVJTzdaLU92RTFDQkJ2dnJlekFuQWZIQUI0cTBBbjNITmIwM3hHc1pZdFNhOEl6MmJ0UG1Kd1BwYnd4aERNUWdQMk1PM1NJODYzWEowMTh1R1cwYVpuVUQ3NE5OSTNYd3RlWV9kVGc0bExsRDJYaQ?oc=5"
-        },
-        {
-          "sumber": "ANTARA Foto",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVWNIOEdlcFF6MGdsRjItRHIwb1JsbUVHdlNoUmRRa1V3UVlYZUgtY0hDOGhuY2FGWlc5Q1hZaFZyeFowUURpZWxicnN2MmI0U3ZVcmZzX1Z1NjNkaUN0MnVZUU5yZGYyMndOcGNpbFBwNFpGZTkwWjRNdkZSdlZ6OGcybDlGaVR0eVc40gGQAUFVX3lxTE5GTzdaX05sQlVOZm5NSGhQQ0FsVTJtTnBOdWhDNmhNRVE4M2sxZFlEaWdGVGVUTDh2YWNtU1FIUGxxNVFETXNKYmZCdkh5bFBaTkxlM3k3b3B1cDg3X1B2TmtiMHJEVWQxX3NzSURpeldaRFJzWk0zT3dsWUVDR1RackJnMXUzeTNLM3liVExfUA?oc=5"
-        },
-        {
-          "sumber": "ANTARA News",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMnlPcmtJakFnSmU4ZXl2YmU0RHpnWGwyLTdmb3dqQ1EyZm00NTV6eWJhcDQxZmIyU2NoMS1CZTRQY2lmcmZRdWVTa1daY2h3c3FnS2lEMmxkdG9NRERtbUY2cFFwY3R6UTd2NktoUDF0OGRMNHRCLUptQXRZSy1PbXRoeUdMOTlr0gGLAUFVX3lxTFBCZk5ZNXBTQXQ5U2NGa2NYM1VqWEEtYVlWRHNJWTZJbmNySmdvWjFjdUkxY2lMSnhfbDFRZnMyanBfalVlcjkxWjdVaUN0amJPamVLeFBUYWF0N3FuWVpqVXAzUWlCOUJ6alJ5QXFodHd0S1RKQlhqbEZDcFlSN0w1Q1JEQkVPaWg1ZEE?oc=5"
-        }
-      ],
-      "dpc": [
-        "kdr-k",
-        "kdr"
-      ],
-      "judul": "Prediksi Susunan Pemain Persik Kediri Vs Java United Sore Nanti",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQb0ZtN01iaVBiaXI5TDRseER3XzJ5bnBqUlJfb21ZaENwakpzanc5UE15ZFRkV2M4Y2puWHhPV1FXeE5hVEpRUEhCYVhocVZOSFY0YUx4MWJ4R3JqSzE1VjJKVVd1RjZwU2ZSRWVROGdKSmloNW51c3Ftck1JaDFsQXJXU3Y0eGVLS0podTY0MHhDZUlvRlB2OEhzSF9MMzFRQlRwc1NrZ1BLa2p3bnI3ME1n0gG3AUFVX3lxTE9aaDh3MEgxX2MyQ3N0NERQV3NjQ2RXMFltTlM2My1ITmNTM2lGRHBEWWl3UEZhT21BOFRPaVlnUTl2M1ltNGFTYmVrcHIxbG9yREp6V1RaRWVWa0NrSEI3Zm1GYU9qS3plQVVxcV9TbGFGSDgwVzBzcG9sWGVNQzZPdzNoWmhMZTg1Rmh4WVdBQXFXZ1hNQzJMcVhNbHkzcVhWN1ppNGl0dFJLLS1JV2cyQlhBbmVjQQ?oc=5",
-      "tanggal": "2026-12-18T04:37:22.000Z",
-      "sumber": "detikcom",
       "hot": false
     },
     {
@@ -3940,7 +3912,7 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNRURGT2oyT1lRTE95UnQ5TzZPdWFMSThIUnZKU3J4NW9USVRqRThJbWo3QkFLOE5WTWRtR2lhdUhoWTdqQkVYTGUwSXVFY2tUZFhaeGs5UHI3VmcyOE9WaUJvUGtFM0lJMW8zd0lXRHVZcGFtVzlPUUFGTnp1QW8zdk5BTVNsLVhtZHdMSUJDRldwaHBRYzQ0LU52N3FCMjcyVjh0RWhKN09Ibmp0OTh2WlFvM1FVT2hIVTdKbVNmZEQ3TWtkbzJlNDJJanZsRHp5Y1Jnd1NDS2duLWxGQUdld9IB5gFBVV95cUxQWUMxTm5kR3lCd3hic1h5VjFKSzBHZ3RZWVIzSVNFdmM2d1o1SUdVdXM1NWY3ZWJvMl9IdFF6VVFNNE5adTZ0TVBMS3piWWtianFwdjNZQlJadE4zUERQVmNzSUlKbVd6WF96bjRHbG1FZnJUVURsT1plZW01RDhZSi0yQWhnSHR1SjBxaEJVeDZmRC1IMDZlRFQyWjcwU0FCazR4UVVnWEJzV3FoMkNwSkRySUVJQm5nQ1FVcnQyWEN5RFg0UkttNWdXSE00YVZtQnF0WFJZeGdzYXJQdFd1cXhLbUFwUQ?oc=5",
       "tanggal": "2026-12-15T13:49:54.000Z",
       "sumber": "Indonesiaraya.co.id",
-      "hot": true
+      "hot": false
     },
     {
       "topik": "Hukum & kriminal",
@@ -4586,6 +4558,26 @@ window.BERITA_JATIM = {
       "ringkasan": "",
       "lain": [
         {
+          "sumber": "Suara Surabaya",
+          "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNcVB3b19ZUFlraE5rOVpkWXNodDdWNWlmNzVZWGRaUzh3VDBKZWF6OXBVbnVWcHRScmxBVWwya2M0LU4tWlNDMmZqb1ZPWlRWV090N2VTeUYwVzZmakJ4akRCb3Q5Z3B3c25Qc1ZnRlNEejBqMVBMaUowWV84R0ZRVTg1Wm94SnlRM0pnd2ZtMUtRZi1wLTRVSXB4eWxxSTNtVjAzWFByVDJtVE5ValBiV0twVDZsY0RLajNFcHBFRkVEcm4wdlFORXNMREVjMXUwQVhfY0Z4YmlWVk5IN2VzbENSM0dfQVlIQmZaLTlfejU?oc=5"
+        },
+        {
+          "sumber": "Sabdanews",
+          "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxPMk1xWE1LQnZyMUV2Wl9iS2FLaWxoU3RVMzlYekpnb09jV2hDeFRXRUptV1RLc3NfSnFFcWJwRDFjeHBPYkxGcGxmcEJSXzRYeG1qX1ZJMFRfQ0h4T0Fxa0VrY0h5T1NRTGNpcWRjY3NuUFZkc0k4VDV3MURpbmRFMnIwNW1xNHhWQ0NWXzRGdW80Q3FoZUhnZC1fUnltSENhcF9kOHBUU1F1M01jM1oyOHpCVEhDWnlvcGdYZmEzVnl1TEMzSm5wSGdZb25EcV9FREJ5VFU4bGFHVi1hQzZMY25ra3c1VDZPTXMtSG02RndkcTkwT0JsX3JCaFBkQnducHdqRE50RHFOaW45QlU1QWVlVWFXMENHZU1IYzJld29NSE5PLWRiQzNraHphNi12UXZudDFmOG5MdnNz?oc=5"
+        }
+      ],
+      "dpc": [],
+      "judul": "Pemprov-Bulog Jatim salurkan 1.089 ton jagung SPHP untuk peternak ayam",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOU2lBdEk0dmZpaGY3b1FvdHJ3M0lsdnFGRnR6NEw2RE85eDJUNmdlS1M2X1hFWGxCQXJJeDVvWjBkRllGLW9Cal9EZjZ6MGlPWXNvZVpOWjdkT052aDNlckFJTi1oMm5uWjh2ZGtNV0JJZVpRZjBmSzhzWmVaQkNOeVUtMGtKYk43QVpCZVQ0MVJqVlQ2NzF4ejQ4UmoxYnhtOTVia19NNHNiYVVyanNfMUZCNNIBuAFBVV95cUxOdk5aVDdPUnRSVzhFS3NVbVdvRkRYRFlpY0tnb0xtaFRvVWpPam1GOEZlWE83bm51UEd5bWpnYmd4RTJqcmNhMWdyaTRldHhCcGJ1dk5kZXc2N185dlIwMWRDSURnU1BZMFUzRGMyaWdKMS1pdVJtM0x2R1paY2F2TVNjcnFqR3c1QXhFaWktRFNmZldzbDJJT3VnZ1k1NEVrdEt6LWRQNF9VSzRuYTFGcFhfTkFiR0df?oc=5",
+      "tanggal": "2026-12-18T12:16:29.000Z",
+      "sumber": "Antara News jatim",
+      "hot": false
+    },
+    {
+      "topik": "Pemerintahan",
+      "ringkasan": "",
+      "lain": [
+        {
           "sumber": "lensaindonesia",
           "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOVDhWY2hwUGlUQW51Wl9kQWh3TGJFSzZXVFAxVDdPVVhhd1h2TU5pNm5RNlhMNzNPNGU0cUNNaFAweFFjXzhwdjBxZkZHb1ZsRlI1X1AwakxlbHFDRTVuYUFiNFVBQlFCTmIxam5XLWdBWXV2UmM5cm1CRmt4Z2RJVHR2dURkai1rdEtjRXlFYkltU2ZmMkotWURtTTRac0xCSTR2NXA4QVRuOElMY05VZHVKbGZNSVpNc2tKbDg4YXFIYzJUQk51MVJtNklINVl0b1hNR2NwVWFfYXM?oc=5"
         },
@@ -4661,6 +4653,52 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQ2s1ZTI1Y3hURG9MQUh3eGVoYW1JeHpZejRDZElTdnViWHJxb0pHTVhsSjZlaGJfVDFhTG9lTGtzZm92elAtNGgwdXpPQXNiZXNLV0JYc09nMlpFcmJSdm13VkFGaGFrZW1PWlBtdGdDanFZMW00T2tCSkZOamRHajFEd3hBdWJtbzdsdmNKQkxJWTFGQjEzWnRkakRkTVZ3?oc=5",
       "tanggal": "2026-12-18T03:42:00.000Z",
       "sumber": "FaktualNews.co",
+      "hot": false
+    },
+    {
+      "topik": "Hukum & kriminal",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "Kompas.com",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPdFgtOV9renpMNkRwekluVzlfcnAwWV9FajhwQWhaSXl0YUIyYzVUX2h5MjIyNTdqVXo1RnpvRUJaNWh5VkhmOHpaaUVzUjdnOEcxa2pDLUo0bG1jamN4ODQwYVZ3MFRLYW5TVHBSQjFyajl4RHM2em9UQmVuWDE2RF83cHc1cTk1U1kwazFtaWVVYjJTd1dPWF9ETEVRS1RzTGU5RWliUk82bVpBcjVFTjQxQTFTRlQ5YjBkQVJ2NGRlUUhRaHRN?oc=5"
+        },
+        {
+          "sumber": "Kompas.tv",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRHZKaXVwVTVlSmQ1OGlGcFFFR2hOZGJPUVkzdlVCU180WkNwZUIxbFhuMEY1MWtIdmpHTHplRENFTTV5TUFUVnZUdF9reE13T1VITUd6a2xHOXJUX2wzLUxxQU81NDR6LXpaY205dWVaS2h2UEZRalVtWVVWTDhWMkVYYTBKa0JOdXRsUmRYNTA4ejBRN0FCZUd4YnNtZHk4NlE3T1k2ZDFuZ9IBrwFBVV95cUxPekZOWVpvNjdmUzgwNnhtbTBkMWFrcnBkYmtueTZnWEFCNGJtRmtIQ1hXdDd4LTBPRER5Um84ZWdicE54UklhdllUMkFwb2E0dzZkM3dkX21vM3l6Y2ZjS0ZEd0RlTnZZZE9qbloza0NocGlaeGRaMnMyWERxMXN1bnY3WENoLUdHUjFobHJhSVVOQkRVUEIyTlhhb1lyLVVlQlI3QUtpbTF2cV9La0NZ?oc=5"
+        }
+      ],
+      "dpc": [
+        "mlg-k",
+        "mlg"
+      ],
+      "judul": "Eks Kapolresta Malang Kombes Danang Disidang Etik Buntut Pernyataan Kasus Silva",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSDM1bzRZRlJRNDEwdDVzVGVEUDYwdHRSLURkY3ZUS1VvQTlKLUVyV01kaTFNdDFjRjdvVmxndUF2ZF80UnZ2Q2gwWDN2NVZXVFM5Njh0WVpEMlBfYXRNbHBzX1B0RWpXUENqRXpqYkVZSEROeXZMcDhQN2tRTlZkUHFodTB5YUJ6ZEQ4U1pvYm5pWTBsU2F3UnJzQkhpT1BTLXdhbXdCVTFVdUlnVWZxSXVQVVUzS216blpz?oc=5",
+      "tanggal": "2026-12-18T03:35:00.000Z",
+      "sumber": "detikNews",
+      "hot": false
+    },
+    {
+      "topik": "Olahraga",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "detikcom",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNSnhHakN0c3JIdUR1ZFc2VkhHZmNVcWtyaVVNYW03aWhTclZaU21TVnVhVTZQWEpJbElPRnVOOTBTUTFhdnplLWN2TW9JWXUtaEhNeUlpaDFmWWJ6NEJDQ3hnbG8yNVIzMzhXMExneG5MaXJaZWt0X2d5U2pyQ1ZHc3BaTlo5N0NkRjZwU2JIc2N3eHFQMFNCeTNzOENSVTh0OXktcXlMT1ZhemlNWmtZeXdsT0RBUdIBuwFBVV95cUxOWFBsc0NKNTRtSXhSanRWbHltNmhZSW1zWmhKaF9ONnpQUVloY0pzSGJ0d19TZ2R5T2dEczdFUkJrSVhyQ0w0WkVSQ0kydDdVZ05GRXBfd29TOUpQenFOclZyWDN2Y05RZ1RHcE1DUnZYaUFBMHFtaGVpc1FacUI2dV81blJzbndzamt3Y0tkemQ2X1UyRDRURjhiaTlrUGtSVGFGZHY0WGdGV0FIdEJ0QnNqcWxhWGdmQU9j?oc=5"
+        },
+        {
+          "sumber": "Koran Jakarta",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNbjg0NlNyTGxpS09uSTlUQ1B5YXFnT2gxaVY1RXl4TFNQeHo1NmdEZHVZMzhVRlpPLU1nZGNkNFpSVGpkcDBwdkcwZ1hWVHFxVEl6Rjh1X21wSDV6bzRVdFZtUzR0ZUsxT2lIU1lpZWJGaVl4NndiMFJ4aWd1dTI3b19acEY5cC1ZRUg1RmZGTUlyWklTR2Z0YVFfb9IBoAFBVV95cUxNdTdVWWEzaTA4M2RYNGRTSV9LMV9tZ3hfRGp2d2d5MUp5ZmQ0ZXI2QjBkZkJQUms1azdRNFB5YmhZODdBaW5vRjJsQnM1Qzd0RFl2S1U3R3duMGR3VEQ0ejNodEtiWl9zWHZxdXVDXzIyRk02NTQ1bk5weEdkaHVlNldvNGltMWozV1Jwb09FaWxpTkE2a1REN2tsLXlaNjFn?oc=5"
+        }
+      ],
+      "dpc": [
+        "kdr-k",
+        "kdr"
+      ],
+      "judul": "Prediksi Persik Kediri Vs Java United di BRI Super League: Menguji Konsistensi Mental Macan Putih",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNcUd2NnhqZUlROVU0M25YZkFfRmllWVlCLXh4U1M2MUItZmRkV2x1Wk5nWVh0cHpUdmR5TGNDdklMLVFTbkI5QmNjUTlSQVY1N0hBWVJKbERQdWgxUzV0clp4STdPeTZYNTJ5Qjc0YWZXdGZKczluVzE0Yk9iUVpoQnBnREhxdlNydlJtZEtUdFZ5UmhaejlIWHYzZHBiQ2kwZjM5eWxPRmlOdmpHOXUwN2J1b3R1dFg4bVl0UkxKMVdUQ1FXTEpDaElwMjhRbmQ3NWdJOEtFRdIByAFBVV95cUxPaFFwaXRUOG0zNjBzUGxPbFJ4cDVsdGU4SWxtSlBHV3VTaExlUkxrWVhDMVpsaW5GVmg2SmJwVURWRnExdU9FNlUtM2RwZnhJZjYtTS16OFRnX0RyWmZMaW10cWlXdXZhNWE3LTVTMGVUZDVfRnNqeXpDWGVTWHRZZVZvTDZvbEZYZnkzVnJidVJRd0ZfS0RQVVI1eFZaczFMQTRNQmIzb3RzOXZDWWpXd3k3UF9nQ3FoWWtGeU90aG4wRnI4N1MyRA?oc=5",
+      "tanggal": "2026-12-17T22:30:00.000Z",
+      "sumber": "Bola.com",
       "hot": false
     },
     {
@@ -4904,6 +4942,29 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
+      "topik": "Pemerintahan",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "Pemerintah Kabupaten Ponorogo",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNek5sczRKUFVrSGV6d3V1Sm9xNHV3MlFsYy1oaUxHMkFvRlVXdGtQMDU4anpiSFREano4S1Z6djNLT09NVHByNkJ5V3h5ZVFJQmJiNm1sWW5fQXZDeG5Mc3FQRkVKd1drcEY1eFNzNTQwR0VaMU43XzRMSmd2QWNzQXpncGVxc2lJVS1SWV9lMU1ONUJ3SzRzQXN6dDBpRVA2QW8xdTJsVXY3aF9keXpnbVFxUmN6ak5IdFZR?oc=5"
+        },
+        {
+          "sumber": "Pemkab Bojonegoro",
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQdnIyU3h3ajlqUlMwOUptVmVFeVdjcEpQU1BjWl8ySDAwUHlYTVM3amtEY2ppUWxzNWVFS0FlclkwX0VHNVAtdlVhYlFkVENGNjVjSVBLSG9TS2JkMWpvUURaUi0zZWYyMDVIci1UVkgyUVVLRzVXM3l5eE83eUZKbC1LckJDZlV2b3hVbmU2N1JtamRINnV5U3FmMlM4eFRPVXJJbDY2OFJlc3lvRDJUR0VfbnpMSi1ZVEhycEhqa1J5Nkl2NXdobGxsbzMyazJocXd6aFdKUS1SeW1KSV9YNXNPOA?oc=5"
+        }
+      ],
+      "dpc": [
+        "prb-k",
+        "prb"
+      ],
+      "judul": "Apel Akbar Satlinmas Jatim, Bupati Haris Pimpin Defile Satlinmas Kabupaten Probolinggo",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNay0tLWdfRnRjc1JjQnhwMXk0Zm9HMWZmYW1uU3dHZllnODR6M2xoVW4tUnVkaVJtR1YzQjF4OUNtUjBNWE03R0NuazJEMVRjOHhOYXFyOC1GMkwyaTVSRUx4eEV1a3RVUmM1WVA2bmF4anl6N3pIYkhJaUFOYjI0cVFYeWtlSERGaVBDc2Z4RzJ6VHBEZV8tajQycV9mYjdPUHVrcVJSNGQ?oc=5",
+      "tanggal": "2026-12-16T23:26:51.000Z",
+      "sumber": "Pemerintah Kabupaten Probolinggo",
+      "hot": false
+    },
+    {
       "topik": "Umum",
       "ringkasan": "",
       "lain": [
@@ -4989,71 +5050,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNdkd0VXBVNmpRTVlTY0liU3NZVnd6SldaOFJfRnN3WTRmMzBfalVZVmEzUWJ1SlVHWENsa19OSFlvOENYSDdvOG9BUXVqZGJaVl9qby1Cd0VXY0JrUDA5S09URTJIaGQzQ1JRUVROYXF1UkUyZGdTTFZHcGE0eW0zRmRQUUgwdl84emdlTFVzVmMwQ2JRSVJWOWJzNEJKaUdK0gGmAUFVX3lxTE95QTVpbzkxRWd0YUtwSURBbm55VHdhSlR3WUZaRWMzc3d2Rm14SVpQaEgwbmRPMHhqYXlwMjk5QWo4eWhYcHEzYWFyWHB4SVhLTUxrNHI2NHg2N1lvcTBoMEpFUE9wWXBGaXA0ZmhRcGZlcHdSZjAySUIwUGtzOTc5X3dFbXJYWlQ2WDFOMFhaWldhV2x1dmlRcF9IeFNfRmlrT1hueGc?oc=5",
       "tanggal": "2026-12-16T03:53:54.000Z",
       "sumber": "detikcom",
-      "hot": false
-    },
-    {
-      "topik": "Pemerintahan",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "KlikJatim",
-          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNaDBFMURnU1RhMFpxeUVuTGpHZFFvZTFES1FaNTJrNDBxUWtXZjVTbExwaGhYVmJFcHpycW1mdmRoclplcThJdkEyVVVXTlBYQnZzZkRnZERWTTI5RzNLVHJIQ0VQTmpaR2FtLXB6bVBPeHpKdkxnVXB1aUFWME55TVR6V050SDREM1BMTTJUeWVRLURzMjFESFdxMnBkZV9KR1VXVm1TNUJRNDM1aEZaNjNfMFRGMkFFanIyMTZYclRFamRJR2tJNU1JX0tWUzhURE8wNXpwUDJyakw2QXI4SkpR0gHnAUFVX3lxTE9VNWFNWU1qdTViTmxOQjNzNXZrMzhNMHRVVHFjc185cGIteFlzX1E0VTA4ZnJJZjd4cU1WSm53N3FTU2V2NF81VktFaWFsMkdIdFhWRVJhWVVzNDhOQmJQQ1A0dEQ0QnlWNS0tb2lsX1M2ZXR3ZU5nbUU0ZTd3SUJpMl96a3dqNTE1R3VfRDN6Wl9jX01VZW8tMTctSDBKYzFUd1R3SjRmYXd2U0cySWtuMVE2VjUyWUhjMXFob2c2RFdIT2RJVmo4VHhOMUdBSTVPbkdDLVhrZ0R3RXlsZDNPOE0zdmZDRQ?oc=5"
-        },
-        {
-          "sumber": "jatimupdate.id",
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNN1QwUFdzODJHaEVGLUtIWVBHT1BUQUdkVENjWEFpTGFFY2gweUZiUE1sRHdHc0tHX3JBVmtRSkF6LWNra1hpOFRLblR6eXdZblRRVmNKN0xOQy1meEZaU2ZhUXZ1YmlTaVVCYnFaSDdIN09STkVfbGR3d0RlRmZLa3pVSUl6VkRQdDZ1Mm85MGpfZmFiMGJhU3NWa1ZzcDlka0RSNXBiOVdPaEgyZWtRNUZnRXFvTFVkR3JrV0RuTnZ3Z2xZZm1nclA5Yl9fUWpK?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "Gubernur Khofifah Bidik Kerja Sama Inggris untuk Transportasi Publik dan Pendidikan Internasional",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOaDVhbl9fU0FVSFBrUWt1QXFZNmNrY3ppQ0hxXzBKbTVpbFZDSkNXZTVYZTNST3VpY2ZuRnhjeWtBcURZT3JDRHNnNFkyUVU2WHlmMGFMWmtMUzQzQlZtcG1rb2ZZY0Y2QV9RQVRqQTk3NTg5Z2tRaXlaY1lLaVJDUWl3LVlHdkRkT0RUeUlfSi14QkFOaXNpMXNndVVvWE1yNTBzdlAyb242YXpuN3gxN1J6akZxTTFISkRQTU9GejkzQUo5U3M3WThTYUR3ZmRaMnfSAdcBQVVfeXFMTkpIMEZUZmhRTFR5d2hDM0tHaVFnSVF2UUtKNW1OVEpLbUU0ek1ITTB0WG40UUxIZWVRLUQ3aUM1YUxqUExIN0VUS1M1YjJqamhhU0REbjdnTGdQVXp0a1VkTEVjVG9qeHZCeml5NTZqMUdkeWJ6Q09DNHotaEdmdFVNWnp1dHZScnQyRUkwcG9yUF9teE5sZmY3V1B3amNkNTg1aDNQZFhxdU14M0k0czc4bjVNcWxtNW02WDR1MGZMcXkxVzMwWlFaXzB3blNQUG04U1BteFk?oc=5",
-      "tanggal": "2026-12-16T03:33:00.000Z",
-      "sumber": "Harian Merah Putih",
-      "hot": false
-    },
-    {
-      "topik": "Bencana & cuaca",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Antara News jatim",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZHVBTnpqYVV5UDU3Uk1NS1hteVlMS2JqS0U3QVh0ZFRQU1ZRbkJGb0hGVjN4emdnNkFfckNOUlpIemlYQnU3RjQtUnFHQU9Hb1VJdmcwMGtSdlJfLVRHMTROQVB4S1J5bXZQVUFyN2ppQ1VXcWVWSmo2dkM3ZXFLX2cwUnB4RkowN25VeXl4UkRIdVpXQWfSAZsBQVVfeXFMUFR5QkFPTUtablUzelo3c2ROOGc0VGpGMHY5UFh3YVJDc1I3TTdPbU9EWU4wU2RPb2k3SDVlWXU3SUJHM3JOcHl1ZVJGTkNFdElkaGVZMkJMSXFrVVk3RW9HUFFpVWFmbUxkeEZQeFhKNjRoQTRSNGx3Zkx0TmRNdWttVUdCTkgxTnJCaFpSeVZKQmhRSzdtNmp3OWc?oc=5"
-        },
-        {
-          "sumber": "شبكة تواصل الإخبارية",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9JRnR4WmhuYnp0ZVh6OFkzM1JwZW8tSHp1N1lLN0VybmlEa2QzZ1Nka3l5RVVwUEFWSkFWakpHdnFKaW4xRVliT01ab1ZuenZOanJZ?oc=5"
-        }
-      ],
-      "dpc": [
-        "sby"
-      ],
-      "judul": "BMKG Prakirakan Hujan Guyur Sebagian Besar Wilayah Indonesia, Surabaya Hujan Ringan",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNb01URXF3bjZQbGk1RXI1OFQtZTJibThUT3A3ZlRGTWk5dlFNdzZTY3h2TFNWYjh6bVJILUlqWWNzNTN6YlR5NEJwVG8zWTBqOEJhdmlwSXFsTEVwc3Q3Z01hOHJxd2F4VGxLd09JdDhVVFpBdUp3YnpmSjZKR3FUck9zai1iRG9uZGw4cVozTnRmUmtKRVM1aHR2MnZnanFzdVVCd2k4MVBWNG5xbF9vUlJsN1dHNlNTeHRUeFFuVjBfa3l4Wm9yZg?oc=5",
-      "tanggal": "2026-12-16T02:40:00.000Z",
-      "sumber": "Suara Surabaya",
-      "hot": false
-    },
-    {
-      "topik": "Pemerintahan",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Elshinta",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPN21hUll3Qy1iQV9veVctNXpqRGxkZDY3M1Y5MGxfY0ljTGxXbm80WkRvYWhNVTZaSFd0a0lTZ0ZHMnF6NnF1N2Z5WHppbXpSZzVSQTEyQy1PaHZHSUpKUmpaLXpETk5CSE9FS184emVQOVhicF82bk1ER2FydEpsRE5kLU9IampINzctZExNN0NLS09jNHRyZkM5U09qczB0R1hKNjRxak1DVmZ3djRSWnpLSQ?oc=5"
-        },
-        {
-          "sumber": "Harian Bhirawa",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOc1ZDODlFSy1iWjRmX1NkaFVWbHg3clZHeFBoNkN6NXZWbW5wbmFHRGxEQjFCbTZ4MVk0RG8yeUVTSEhhVV9kb2ZmYXpXOE1WcFpzQmRmaGJqMUtYX2VzWXJMMlJtNXRfelRzZUFqQ1VGQXF2c1NBWjFxWGV4X1BsWXhOcC1UNHRi?oc=5"
-        }
-      ],
-      "dpc": [
-        "kdr-k",
-        "kdr"
-      ],
-      "judul": "Jelang Nataru, Simpang Tiga Mengkreng Kediri Jadi Sorotan, DPRD Jatim Dorong Mitigasi Kemacetan",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZGFEQmlQdEY5RWpaSzlfd3lBQXRFcmU2X3ZqUk0wMnRSd3VhZWxGZkZLdkJEZlFGNkwyeWVUZG5lalFOSkpxTUk4UkZScEI1RTR3MU1BSXlGUktueHdSYi00Z2VMT3loMzNSdnNhRVFMNEtDTmNMQmJRRzMwMFp0enozQVlYazdYd3ZBSDBadlNFZ0I3NU1WZTFtcVBxNlpvVXZyMGg2b1hsMjZ5REJ5YUJkYUFpTjRnLUFBWDFGMEY1UFk?oc=5",
-      "tanggal": "2026-12-16T01:59:00.000Z",
-      "sumber": "Ngopibareng.id",
       "hot": false
     }
   ]
