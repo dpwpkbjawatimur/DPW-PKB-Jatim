@@ -1,66 +1,22 @@
 // Ditulis otomatis oleh scripts/update-berita-jatim.mjs.
 window.BERITA_JATIM = {
-  "diperbarui": "2026-12-18T18:40:42.419Z",
+  "diperbarui": "2026-12-18T19:38:06.728Z",
   "metode": "Google News RSS + Google Trends (Jawa Timur) otomatis",
   "tren": [
     {
-      "kata": "persita vs persebaya",
-      "volume": "50000+",
-      "tanggal": "2026-12-18T11:10:00.000Z",
-      "berita": [
-        {
-          "judul": "Hasil Super League: Persita Tumpas Persebaya, Bali United Gebuk PSIM",
-          "url": "https://www.cnnindonesia.com/olahraga/20261218193040-142-1440661/hasil-super-league-persita-tumpas-persebaya-bali-united-gebuk-psim",
-          "sumber": "CNN Indonesia"
-        },
-        {
-          "judul": "Satu kartu merah warnai kekalahan Persebaya di kandang Persita 0-1",
-          "url": "https://megapolitan.antaranews.com/berita/570404/satu-kartu-merah-warnai-kekalahan-persebaya-di-kandang-persita-0-1",
-          "sumber": "ANTARA News Megapolitan"
-        },
-        {
-          "judul": "Luquinhas Jadi Mimpi Buruk Bajul Ijo: Persita Selisih 2 Poin dari Puncak, Persebaya Zona Merah",
-          "url": "https://www.suara.com/bola/2026/12/18/225532/luquinhas-jadi-mimpi-buruk-bajul-ijo-persita-selisih-2-poin-dari-puncak-persebaya-zona-merah",
-          "sumber": "Suara.com"
-        }
-      ]
-    },
-    {
-      "kata": "bali united vs psim",
-      "volume": "5000+",
-      "tanggal": "2026-12-18T11:20:00.000Z",
-      "berita": [
-        {
-          "judul": "Bali United defeats PSIM Yogyakarta",
-          "url": "https://www.antarafoto.com/view/2932940/bali-united-defeats-psim-yogyakarta",
-          "sumber": "ANTARA Foto"
-        },
-        {
-          "judul": "Hasil Super League: Bali United Atasi PSIM 3-2, Persita Bungkam Persebaya",
-          "url": "https://sport.detik.com/sepakbola/liga-indonesia/d-8804470/hasil-super-league-bali-united-atasi-psim-3-2-persita-bungkam-persebaya",
-          "sumber": "detikSport"
-        },
-        {
-          "judul": "Jadwal Bali United vs PSIM, Johnny Jansen Soroti Kondisi Pemain",
-          "url": "https://bola.kompas.com/read/2026/12/18/09525438/jadwal-bali-united-vs-psim-johnny-jansen-soroti-kondisi-pemain?source=wp_terkini",
-          "sumber": "Kompas.com"
-        }
-      ]
-    },
-    {
       "kata": "frosinone vs lazio",
-      "volume": "500+",
+      "volume": "1000+",
       "tanggal": "2026-12-18T16:50:00.000Z",
       "berita": [
-        {
-          "judul": "Lazio dan Ambisi 40 Poin Gattuso yang Terasa Janggal",
-          "url": "https://panditfootball.com/terbaru/215755/PFB/261217/lazio-dan-ambisi-40-poin-gattuso-yang-terasa-janggal-1",
-          "sumber": "Pandit Football"
-        },
         {
           "judul": "Video: Bersama Gattuso, Mampukah Lazio Raih Scudetto?",
           "url": "https://20.detik.com/detik-sore/20261218-261218068/video-bersama-gattuso-mampukah-lazio-raih-scudetto",
           "sumber": "20detik"
+        },
+        {
+          "judul": "Lazio dan Ambisi 40 Poin Gattuso yang Terasa Janggal",
+          "url": "https://panditfootball.com/terbaru/215755/PFB/261217/lazio-dan-ambisi-40-poin-gattuso-yang-terasa-janggal-1",
+          "sumber": "Pandit Football"
         },
         {
           "judul": "Bagaimana mantan penjual sepatu Massimiliano Alvini menjadikan Frosinone yang tak kenal takut tim paling menarik di Serie A",
@@ -70,46 +26,112 @@ window.BERITA_JATIM = {
       ]
     },
     {
-      "kata": "kasımpasa vs fenerbahçe",
-      "volume": "200+",
-      "tanggal": "2026-12-18T17:20:00.000Z",
+      "kata": "bayern vs bremen",
+      "volume": "500+",
+      "tanggal": "2026-12-18T18:50:00.000Z",
       "berita": [
         {
-          "judul": "CANLI | Kasımpaşa - Fenerbahçe maçı Canlı Anlatım - KAS - FB maçı kadrosu, skoru ve istatistikleri",
-          "url": "https://www.fanatik.com.tr/fenerbahce/live-kasimpasa-fenerbahce-maci-canli-anlatim-kas-fb-maci-kadrosu-skoru-ve-istatistikleri-2648542",
-          "sumber": "Fanatik"
+          "judul": "Bundesliga - Bayern Munich v Werder Bremen",
+          "url": "https://www.reutersconnect.com/item/bundesliga-bayern-munich-v-werder-bremen/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQ0kxSExORFY",
+          "sumber": "Reuters Connect"
         },
         {
-          "judul": "Son Dakika Spor Haberi | Fenerbahçe’de Kasımpaşa maçı öncesi Nelson Semedo şoku",
-          "url": "https://www.cnnturk.com/spor/futbol/fenerbahcede-kasimpasa-maci-oncesi-nelson-semedo-soku-3509032",
-          "sumber": "CNN Türk"
+          "judul": "Licensable picture: Joint press conference of Raphael Glucksmann and Bernard Cazeneuve in Paris",
+          "url": "https://www.reutersconnect.com/item/joint-press-conference-of-raphael-glucksmann-and-bernard-cazeneuve-in-paris/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMkFBUEFHTTEyVg%3D%3D?utm_medium=rcom-article-media&utm_campaign=rcom-rcp-lead",
+          "sumber": "Reuters Connect"
         },
         {
-          "judul": "Abdullah Kiğılı için saygı duruşu",
-          "url": "https://www.trtspor.com.tr/haber/futbol/abdullah-kigili-icin-saygi-durusu-34592725",
-          "sumber": "TRTSpor"
+          "judul": "Licensable picture: A sign reading \"Welcome to Kafar Chouba\" at the entrance of Kfarchouba",
+          "url": "https://www.reutersconnect.com/item/a-sign-reading-welcome-to-kafar-chouba-at-the-entrance-of-kfarchouba/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMjFaT0E4RUxOMA",
+          "sumber": "Reuters Connect"
         }
       ]
     },
     {
       "kata": "cpns",
-      "volume": "200+",
+      "volume": "500+",
       "tanggal": "2026-12-18T14:20:00.000Z",
       "berita": [
         {
-          "judul": "Anggota DPR minta Panselnas CPNS objektif nilai jejak digital pelamar",
-          "url": "https://www.antaranews.com/berita/5928263/anggota-dpr-minta-panselnas-cpns-objektif-nilai-jejak-digital-pelamar",
-          "sumber": "ANTARA News"
+          "judul": "Jelang Penutupan, Ini 10 Instansi CPNS 2026 Paling Sepi Peminat",
+          "url": "https://www.kompas.com/tren/read/2026/12/18/193000765/jelang-penutupan-ini-10-instansi-cpns-2026-paling-sepi-peminat",
+          "sumber": "Kompas.com"
         },
         {
-          "judul": "Bersih-Bersih Jejak Digital",
-          "url": "https://malangposcomedia.id/bersih-bersih-jejak-digital/",
-          "sumber": "Malang Posco Media"
+          "judul": "Pelamar CPNS 2026 Tembus 1,9 Juta Orang, Ini 10 Instansi Paling Diminati",
+          "url": "https://www.detik.com/sumut/berita/d-8803086/pelamar-cpns-2026-tembus-1-9-juta-orang-ini-10-instansi-paling-diminati",
+          "sumber": "detikcom"
         },
         {
-          "judul": "Panselnas Diminta Objektif Menilai Jejak Digital Pelamar CPNS 2026",
-          "url": "https://www.jpnn.com/news/panselnas-diminta-objektif-menilai-jejak-digital-pelamar-cpns-2026",
-          "sumber": "JPNN.com"
+          "judul": "Jelang Penutupan Pendaftaran Seleksi CPNS 2026, Ini 10 Instansi yang Sepi Peminat",
+          "url": "https://nasional.kontan.co.id/news/jelang-penutupan-pendaftaran-seleksi-cpns-2026-ini-10-instansi-yang-sepi-peminat",
+          "sumber": "kontan.co.id"
+        }
+      ]
+    },
+    {
+      "kata": "lecce vs inter",
+      "volume": "200+",
+      "tanggal": "2026-12-18T19:00:00.000Z",
+      "berita": [
+        {
+          "judul": "Lecce-Inter LIVE pukul 20.45: kabar terbaru susunan pemain",
+          "url": "https://www.goal.com/id/berita/lecce-inter-live-pukul-20-45-kabar-terbaru-susunan-pemain/bltded8460e03e27cf4",
+          "sumber": "Goal.com"
+        },
+        {
+          "judul": "Prediksi Skor Lecce vs Inter Milan di Serie A: Ramuan Chivu Berburu Kemenangan",
+          "url": "https://pontianakpost.jawapos.com/sepak-bola/2612180013/prediksi-skor-lecce-vs-inter-milan-di-serie-a-ramuan-chivu-berburu-kemenangan",
+          "sumber": "Pontianak Post"
+        },
+        {
+          "judul": "Jadwal Serie A 19 Desember: Hadirkan Tiga Pertandingan Pekan Ke-16 Termasuk Lecce vs Inter Milan",
+          "url": "https://bewara.co.id/jadwal-serie-a-19-desember-hadirkan-tiga-pertandingan-pekan-ke-16-termasuk-lecce-vs-inter-milan",
+          "sumber": "Bewara"
+        }
+      ]
+    },
+    {
+      "kata": "fenerbahce",
+      "volume": "200+",
+      "tanggal": "2026-12-18T18:20:00.000Z",
+      "berita": [
+        {
+          "judul": "Fenerbahçe efsanesinden maç sonu sert eleştiri: ‘Ligin bittiği tarih bu tarihtir’",
+          "url": "https://www.yenisafak.com/spor/fenerbahce-efsanesinden-mac-sonu-sert-elestiri-ligin-bittigi-tarih-bu-tarihtir-4884017",
+          "sumber": "Yeni Şafak"
+        },
+        {
+          "judul": "Ederson: Daha fazlasını vermeliydik!",
+          "url": "https://www.sabah.com.tr/spor/futbol/2026/12/18/ederson-daha-fazlasini-vermeliydik",
+          "sumber": "Sabah"
+        },
+        {
+          "judul": "Fenerbahçe deplasmanda ışık vermiyor. Dışarda Kasımpaşa’ya da takıldı",
+          "url": "https://www.ntv.com.tr/sporskor/galeri-fenerbahce-deplasmanda-isik-vermiyor-disarda-kasimpasaya-da-takildi-1756176",
+          "sumber": "NTV Haber"
+        }
+      ]
+    },
+    {
+      "kata": "lazio",
+      "volume": "200+",
+      "tanggal": "2026-12-18T17:40:00.000Z",
+      "berita": [
+        {
+          "judul": "Serie A: in campo Frosinone-Lazio 0-0 DIRETTA",
+          "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/18/serie-a-in-campo-frosinone-lazio-0-0-diretta_f8d1d2b7-6d61-447a-963e-7430dfc07e62.html",
+          "sumber": "ANSA"
+        },
+        {
+          "judul": "Alvini su Gattuso: «Spero di fargli un po' di male»",
+          "url": "https://www.tufutbolero.com/it/notizie/alvini-su-gattuso-spero-di-fargli-un-po-di-male-08c8ca",
+          "sumber": "Tu Futbolero"
+        },
+        {
+          "judul": "Gattuso: \"Vi spiego perché Frattesi e Taylor in panchina! Il nuovo ruolo di Rovella...\"",
+          "url": "https://www.sosfanta.com/news/gattuso-lazio-frosinone-taylor-frattesi/",
+          "sumber": "SOS Fanta"
         }
       ]
     },
@@ -146,14 +168,14 @@ window.BERITA_JATIM = {
           "sumber": "detikcom"
         },
         {
+          "judul": "DPP IKM Bagikan Tiket Gratis Semen Padang vs PSGC",
+          "url": "https://www.limapagi.id/dpp-ikm-tiket-gratis-semen-padang",
+          "sumber": "Limapagi"
+        },
+        {
           "judul": "Jadwal Liga 2 Pekan 14 Semen Padang vs PSGC Ciamis, Ditayangkan Siaran Langsung Sin Po TV? - Suara Merdeka",
           "url": "https://www.suaramerdeka.com/bola/0418051957/jadwal-liga-2-pekan-14-semen-padang-vs-psgc-ciamis-ditayangkan-siaran-langsung-sin-po-tv?page=2",
           "sumber": "Suara Merdeka"
-        },
-        {
-          "judul": "Tiket Gratis DPP IKM dan Starting XI Kejutan Warnai Laga Semen Padang FC vs PSGC",
-          "url": "https://www.inforiau.co/tiket-gratis-dpp-ikm-dan-starting-xi-kejutan-warnai-laga-semen-padang-fc-vs-psgc-36927",
-          "sumber": "Inforiau"
         }
       ]
     },
@@ -163,63 +185,41 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-18T12:40:00.000Z",
       "berita": [
         {
+          "judul": "TRỰC TIẾP Thể Công Viettel - HAGL: Thế trận giằng co, hai đội chưa thể ghi thêm bàn thắng",
+          "url": "https://baolaocai.vn/truc-tiep-the-cong-viettel-hagl-the-tran-giang-co-hai-doi-chua-the-ghi-them-ban-thang-post917674.html",
+          "sumber": "Báo Lào Cai điện tử"
+        },
+        {
           "judul": "Thể Công không thắng 11 trận liên tiếp ở V-League",
           "url": "https://vnexpress.net/the-cong-khong-thang-11-tran-lien-tiep-o-v-league-5157785.html",
           "sumber": "VnExpress"
         },
         {
-          "judul": "Trọng tài hủy 3 bàn thắng trong trận Thể Công - Viettel chia điểm",
-          "url": "https://www.qdnd.vn/the-thao/trong-nuoc/trong-tai-huy-3-ban-thang-trong-tran-the-cong-viettel-chia-diem-1069704",
-          "sumber": "Báo Quân đội nhân dân"
-        },
-        {
-          "judul": "Video bóng đá Thể Công - HAGL: 2 bàn thắng & 3 lần VAR định đoạt (V-League)",
-          "url": "https://www.24h.com.vn/bong-da/video-bong-da-the-cong-hagl-2-ban-thang-3-lan-var-dinh-doat-v-league-c48a1820342.html",
-          "sumber": "Tin tức 24h"
+          "judul": "HLV Lê Quang Trãi lên tiếng về trọng tài sau trận hòa Viettel",
+          "url": "https://bongda24h.vn/bong-da-viet-nam/hlv-le-quang-trai-len-tieng-ve-trong-tai-sau-khi-hagl-bi-tu-choi-2-ban-thang-168-467549.html",
+          "sumber": "Bongda24h"
         }
       ]
     },
     {
-      "kata": "lazio",
+      "kata": "serie a",
       "volume": "100+",
-      "tanggal": "2026-12-18T17:40:00.000Z",
+      "tanggal": "2026-12-18T19:20:00.000Z",
       "berita": [
         {
-          "judul": "Serie A: in campo Frosinone-Lazio 0-0 DIRETTA",
-          "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/18/serie-a-in-campo-frosinone-lazio-0-0-diretta_f8d1d2b7-6d61-447a-963e-7430dfc07e62.html",
-          "sumber": "ANSA"
+          "judul": "The official line-ups for Lecce vs. Inter",
+          "url": "https://www.inter.it/en/news/official-lineups-lecce-inter-serie-a-2026-27",
+          "sumber": "Inter.it"
         },
         {
-          "judul": "Alvini su Gattuso: «Spero di fargli un po' di male»",
-          "url": "https://www.tufutbolero.com/it/notizie/alvini-su-gattuso-spero-di-fargli-un-po-di-male-08c8ca",
-          "sumber": "Tu Futbolero"
+          "judul": "Lecce, Veiga a Dazn: \"Giochiamo contro una grande squadra ma vogliamo vincere\"",
+          "url": "https://www.fcinternews.it/l-avversario/lecce-veiga-dazn-giochiamo-squadra-vogliamo-vincere-1025809",
+          "sumber": "FC Inter News"
         },
         {
-          "judul": "Perché Raimondo, Frattesi e Taylor non giocano titolari Frosinone-Lazio: infortunio, scelta tecnica o turnover? Sono in panchina?",
-          "url": "https://www.goal.com/it/notizie/perche-raimondo-frattesi-e-taylor-non-giocano-titolari-frosinone-lazio-infortunio-scelta-tecnica-o-turnover-sono-in-panchina/blt4b53bce023573521",
-          "sumber": "Goal.com"
-        }
-      ]
-    },
-    {
-      "kata": "cuaca ekstrem",
-      "volume": "100+",
-      "tanggal": "2026-12-18T11:00:00.000Z",
-      "berita": [
-        {
-          "judul": "BMKG Tetapkan 16 Provinsi Siaga Ekstrem Jelang Nataru, Ini Daftarnya",
-          "url": "https://health.detik.com/berita-detikhealth/d-8803477/bmkg-tetapkan-16-provinsi-siaga-ekstrem-jelang-nataru-ini-daftarnya",
-          "sumber": "detikHealth"
-        },
-        {
-          "judul": "Pemerintah Diminta Tingkatkan Mitigasi Bencana pada Periode Natal dan Tahun Baru",
-          "url": "https://nasional.kompas.com/read/2026/12/18/15481571/pemerintah-diminta-tingkatkan-mitigasi-bencana-pada-periode-natal-dan-tahun",
-          "sumber": "Kompas.com"
-        },
-        {
-          "judul": "Waspada Cuaca Ekstrem Nataru, Jatim Tetapkan Siaga Darurat Bencana",
-          "url": "https://www.cnnindonesia.com/nasional/20261217194228-20-1440195/waspada-cuaca-ekstrem-nataru-jatim-tetapkan-siaga-darurat-bencana",
-          "sumber": "CNN Indonesia"
+          "judul": "Lecce-Inter diretta: DiFra contro Chivu per l'impresa. Le formazioni",
+          "url": "https://www.quotidianodipuglia.it/sport/news/lecce_inter_diretta_live_calcio_formazioni_ufficiali-9959818.html",
+          "sumber": "Quotidiano Di Puglia"
         }
       ]
     }
@@ -1524,49 +1524,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObDlyeHBCcTRHNTR6bkt4UlhGMV9EY2hDNkZuVTFsVGVzMWhkUTBQQkJ1NjV3YkpSN3ZHYnljdVhtQ3NlOHZUNUFrdWFtWHA1LUNKRTNkbTlnREF6Yk56cG9neVk1RmJUaVlaUTBaZ1AyZUlIem9tUGd3RmRBRnBtRmZ4WDhFYWlqVzAteHZYNUhubnJEdEpUa3N1VVJwOWRyNUplY2dR?oc=5",
       "tanggal": "2026-12-14T06:41:26.000Z",
       "sumber": "PWMU.CO",
-      "hot": false
-    },
-    {
-      "topik": "Hukum & kriminal",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Demokratis.co.id",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9mSmR1V2FhSnA0YUdYVEx0MGxlMlBwU3hHeUNHbWhYTlFHaU83OGdublBJNGtEcXFfbGxEMklnclo5VEFtbGNTTHQ1ck9SSFV4NFdicWFyRHh2eUJ0WDNSaExkeG1nZzBwOFpuNVdn?oc=5"
-        },
-        {
-          "sumber": "Limapagi",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9VLXR5MEVhS2xqZUREOXJGZ0hiOWlfNE9rS0ljVzBqZ3JBeDJlbktqN1VhT3JNc3dUaHpPMDZwczh0UDVYQlFxX08zU0RYWUYtNlc2ZE9GOFRfelFHS2ZxNU8xR2YwOU9LaExMSA?oc=5"
-        },
-        {
-          "sumber": "Polri",
-          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPZHpsVElzdGpGdC1qVWdtWUgwMHNKN3BmaDlQajJiX2Z0UjNaQzdMNjlaWTZiSm1FSDhrWFRCM2QxU2xHaGRXY0tEVm5tdWVfYkV5Ry0tcXJVVDE2eTVta0JSa1o1Z2Z6RW45SG1vT20yTjBPaTBNVGJKamtHNWZsREdGT1pPUkFhMTFsY3YtTkZSYjdkc255aDZYdEFQWWM1VFItUzVsUHY3UXVqMmJoRGVxSHZyZEc4Z2VEaUNONlpSTzF5RGxHTGdFUDRtcmFUaG9MTDFPQkFFcFVHbTZjTDhKa0lHUVRnNmc?oc=5"
-        },
-        {
-          "sumber": "Kompas.tv",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNYUlPeEJTbXByMXhMeGlRVTViT2Q3WVIzRXQ4cTlhVFpwSHhVU2lHclRUWjRyWUN6RU9zNkdfTEowX1VmTTh1VDJoekV2VTM4ZlBJYm5QTFFXTlg1SGN2blBDTm55ajFqb0NDZ2pGYTdJTXg3MlQtVENVOFJoaVQ1aWlzYXpMUXlwNTA2WWlKUFhlMnJPMlZ4X0JjYkxUY0hEeHFkYlRlRjg3NHVi0gGyAUFVX3lxTE9iaGZaZ2NWSU1xRnhfNlhaU3plNlRHT0ZvbGJFRDllQWJ1bENXQUxTS2c1RW9zenI1UUNjVlpENEhfekZ3SjJlU1RkQ1c0YU9Xa0MyNjlHaHJuRzBLSGZTejVsV0hFX2E0UW42Tm1VTGloV2kyNmFLTnlXaHpEMUViS3VpNXJ6NHVXTkt2NDVjREtaMzY2MXVWbk5jTFBVemZjcHRxVTRGRXkzcjM3TDJFQXc?oc=5"
-        },
-        {
-          "sumber": "detikNews",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPUWFXOF9uYy1qdGZCX0JhWW5FYzJjb3BEVmN2YjBUcl9RTXZVOXh5M2RtaFR1YlQzaDNaWFZXU1VFYUxlWTgtVWJnZTZGQWNJLXVJWnVJYzFHWHlfWEpIR3daWERwaENFNzk4NWhRdklNSFRpd2ZXaFFQZFhJWmdnTXdSUThqSmxxY0NDMXRmbUh3VFY2bGktNDZSbEIyRTQ0ZE9XQjNvRURvN1UtSUFSVTJWMmzSAbQBQVVfeXFMT1FhVzhfbmMtanRmQl9CYVluRWMyY29wRFZjdmIwVHJfUU12VTl4eTNkbWhUdWJUM2gzWlhWV1NVRWFMZVk4LVViZ2U2RkFjSS11SVp1SWMxR1h5X1hKSEd3WlhEcGhDRTc5ODVoUXZJTUhUaXdmV2hRUGRYSVpnZ013UlE4akpscWNDQzF0Zm1Id1RWNmxpLTQ2UmxCMkU0NGRPV0Izb0VEbzdVLUlBUlUyVjJs?oc=5"
-        },
-        {
-          "sumber": "HARIAN DISWAY",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOcmFMdlliaGF1dVBucHFvanhGVWRXQXpRT0pKT2UzTzlDSWdCU3lmR3VGZGZScnBtbTh6enJtSEd0R1U5X0pnay16bVNCd2xaZDd2U2F1cHpnSnpURFo5aV9jVzZYTGUyREdFTW9mSm9LSGR1VkRZUjJ1U1N3NjRvSlNmYlFWQ1Rfb3FhbGdpTzJnam9rLThmQUJzUXNhMHZYYjdlUlNzdlRmdE5pWEVv0gGvAUFVX3lxTE5yYUx2WWJoYXV1UG5wcW9qeEZVZFdBelFPSkpPZTNPOUNJZ0JTeWZHdUZkZlJycG1tOHp6cm1IR3RHVTlfSmdrLXptU0J3bFpkN3ZTYXVwemdKelREWjlpX2NXNlhMZTJER0VNb2ZKb0tIZHVWRFlSMnVTU3c2NG9KU2ZiUVZDVF9vcWFsZ2lPMmdqb2stOGZBQnNRc2EwdlhiN2VSU3N2VGZ0TmlYRW8?oc=5"
-        },
-        {
-          "sumber": "Antara News jatim",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOb3MzUEVhbERzemRocWdEYVN6WktvcC1MQ19SUjJEVnM1bzFkeEpVTEtUS1NIVXQzeVZlenoyS1cxOXJ3bi1JOXpVVTNVTC1iVnIyV1RNdk9qVE04bEJSY1Y1dkJwbllxRFg5NUdpTG1sbnhTaEtmMEo4NnhUb3BSYng3THQ5eUljUU1ZaWdqU2JmZEVwMkNkaGo4cUFhQ1RfV3FJTzFSNVNkZ0RO0gGyAUFVX3lxTE53QVhqdGhyb0lwbmFlbVpxTmJEajdscjRTUzNPNVgyUnV5NjNIY3VDdWdlWjhKc2dkMzF6aXlJMFdyclhDcmlVY3czTlliQU1JSTV5czNuX2F0T1lDMHA4Y1B3dUZ2LUEwNkItaEVTRXpmLWdhQlBqUGxUVWd2bVZLaE01Y3BGckFaVWhQc09kYkw1NGplaEp2ekhHVTl0OElESEdQcUdObjJxd1lYcm1RbWc?oc=5"
-        }
-      ],
-      "dpc": [
-        "mlg-k",
-        "mlg"
-      ],
-      "judul": "Polda Jatim Serahkan Empat ABH Kasus Bully Maut di Malang ke Kejaksaan - kumparan.com",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOSndVTllsc25GV1BTYVowU2tTdlFIRDVZVXAzcmpkYlExOGRKcUt3aE8yaUNVREx4dmYyaWlreGcwbDhERzVxSVZxS0RfeGtpdWMtSndVcmxfOE82eWNzVFdZY21KYnZxV1lnX2pEampwZm5CRm90bzg2YTlCd1dtUGI0NVdtTmVPUnVESDFnUEN1ODRBTmpNN2JDd2RBZUlmSnBVT0VhVUhFNldlUWI2WGlCaVk4UzjSAb8BQVVfeXFMUEViRTI4c2dwS0RsT2MydlhRQWJHcHlWSTBrUHlWbGJQRE5Md1NNTUc1SDZzMU9ISjk5eXlyOExnSGNvTWdJZG1MUjlPa2hwZjRjdjlJTU5odGUxcDZPbW5ZanVpY0tFdThBNnhwaG9FaXpSdWNtSlN3U2pVQkhOWlZUYldaRHF3aHhjSWN6T1dGMmdqbHFJc0xpTmJnMGFXMFdoSTM1VUxuNk5abkhuMDNhQmdPal9wWFByZk85QmM?oc=5",
-      "tanggal": "2026-12-11T18:48:00.000Z",
-      "sumber": "Kumparan.com",
       "hot": false
     },
     {
@@ -5080,6 +5037,28 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPa2x4eGJRY0pLVmlQVGw1SEdxLVhqZHFVdDZ5elVTX0g5SG9ZV3hXNlNoRVZMUUVGQ3NxMzlWNlQ5VWlMeWlWRWIwd0pzSzJ5Ul8xb1R2VlhqeXZISTNXblVIenlRMW84dm1ZaG9aMi1XaXFIVHZzVjFZWkpLbHJVdFFmU2dfazdmWm9RN3NzTXRfdDZTMTkxUW1qZ1F5NEN3X0FuM19KcVFfQXRURlZ6bNIBtgFBVV95cUxOeENSSTRLaU9pWFRMZkNqaWQ1aHBvcEkzTkFIMlk3SUNtTm5mMzVfaWJEMUlEbzVDcXlmSy00RTZiRVZrbHF3UGJUX2V4dS01c2ZQcmZnZFRjend2NTgxcVBNa1NCVHgtN2xqZWd1NUo0VTgxd3ZvWFpYcTJNeDVZZ1VZS2hWR2JxX2V1U29fSTZEbjI5bmNIRmlEeUtjRlMyZ1M0UlJfTlN2SHZwZ2V4X1B2V1pZUQ?oc=5",
       "tanggal": "2026-12-16T16:00:54.000Z",
       "sumber": "detikNews",
+      "hot": false
+    },
+    {
+      "topik": "Pemerintahan",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "Suara Surabaya",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQSnVHaUp1MDN2c3R3SzdfUFV1TnRmWWhDZmFVSkdRaUd5TXluUjJ4V0xCTExlV2VUdTg4dzlSN3lwcEhNaE4tN3NfM2xsQ0RqMlRQVm95MW91OUhiODJzV2tDRk5TbU42WVpET2VVU1NncEE4QXBzLTBvNGwwbzVRc0lFV2VzblJEWGVwQ1RkSy1fb094b2NwTGVNT0Q2dmpjVkZydk0xMG1yV3pVMDdmTGRDa3VFQk1CNXMwNm9tZFpweTBkVF9vNlRMWUY0Rmc?oc=5"
+        },
+        {
+          "sumber": "KlikJatim",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNaDBFMURnU1RhMFpxeUVuTGpHZFFvZTFES1FaNTJrNDBxUWtXZjVTbExwaGhYVmJFcHpycW1mdmRoclplcThJdkEyVVVXTlBYQnZzZkRnZERWTTI5RzNLVHJIQ0VQTmpaR2FtLXB6bVBPeHpKdkxnVXB1aUFWME55TVR6V050SDREM1BMTTJUeWVRLURzMjFESFdxMnBkZV9KR1VXVm1TNUJRNDM1aEZaNjNfMFRGMkFFanIyMTZYclRFamRJR2tJNU1JX0tWUzhURE8wNXpwUDJyakw2QXI4SkpR0gHnAUFVX3lxTE9VNWFNWU1qdTViTmxOQjNzNXZrMzhNMHRVVHFjc185cGIteFlzX1E0VTA4ZnJJZjd4cU1WSm53N3FTU2V2NF81VktFaWFsMkdIdFhWRVJhWVVzNDhOQmJQQ1A0dEQ0QnlWNS0tb2lsX1M2ZXR3ZU5nbUU0ZTd3SUJpMl96a3dqNTE1R3VfRDN6Wl9jX01VZW8tMTctSDBKYzFUd1R3SjRmYXd2U0cySWtuMVE2VjUyWUhjMXFob2c2RFdIT2RJVmo4VHhOMUdBSTVPbkdDLVhrZ0R3RXlsZDNPOE0zdmZDRQ?oc=5"
+        }
+      ],
+      "dpc": [
+        "sby"
+      ],
+      "judul": "Wali Kota Surabaya dan Wakil Dubes Inggris bahas transportasi publik",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPWUstUGZ5NVNZZm84NzVfSHBuaGpVb0Q1eXdCWnI4aXhCeXZ4eGhqOU5sTGwwYTJtOS1hdndWcGE2N28yWEFqMXdaMWpDRTNaejRPZ1g0RXdzcDFaTXBxRWFzZTlIaG9KY21XU0lNZWVMb1JaZzZyejdhVDlIX3BpVll2Z0V5bm14c29kNWJtc19qNGd3c1RRVGg1WUZqMGgyWjU3alAtMlRSVDVENVRF0gGyAUFVX3lxTFAzRUExRmdSRVR2X0h6d2xnUWFabE9iVnlTdko5SjZmQmowYzhrWmM2V192bjlwbFotbDBXQVZld0pNMUVIbWNMNzdpaDNzbFpJR0dnMXlJcGhGUVVSMWZ1ZUdjMWFvZEFhUE9zcnJPUVJISzd3blZwTndNMUlScFhvZjhDQ1BYSkJ6aXR1cUlSalRxaUppRzhWTXJBMzNQd1dDT2VGUGhqTlo4YWN6bWVzNnc?oc=5",
+      "tanggal": "2026-12-16T13:44:15.000Z",
+      "sumber": "ANTARA News",
       "hot": false
     }
   ]
