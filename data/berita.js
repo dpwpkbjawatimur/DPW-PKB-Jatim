@@ -1,8 +1,19 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-18T23:22:45.294Z",
+  "diperbarui": "2026-12-18T23:56:40.660Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Kemanusiaan",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Cegah Banjir Saat Musim Hujan, PKB Majalengka Gulirkan Gerakan Nadi Kota",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOSnhGSDB5TkdKd1lKQUJKcGRDNUFoODZsY0pzcC1la1RfeW1NQ2NXTE9Bc25XR3lleHJmZmtnc3dEWEViYzIxY3pwM2FkZ3VWcGpfY3U5bVk3N1FJYkhGQ3BKc2xWb2djMHpSdE5CNi1jdHdWajRpMFQ5YXpMaTZzNzd4TFVzeEpYXzRTdHdKNEJIVnE4WHJ0Z21QdGN6MXdhSktyN3FKTDJGdFF1R2ZXQzQya0hqWlVoV3VYNHlhMGJjM3lydGk4V1YzZGhTXy1HSEl2eDQtM0ozaWRCVVgteQ?oc=5",
+      "tanggal": "2026-12-18T23:31:43.000Z",
+      "sumber": "Kabar Majalengka"
+    },
     {
       "cakupan": "Luar Jatim",
       "topik": "Politik",

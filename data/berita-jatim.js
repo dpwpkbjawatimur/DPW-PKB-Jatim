@@ -1,8 +1,30 @@
 // Ditulis otomatis oleh scripts/update-berita-jatim.mjs.
 window.BERITA_JATIM = {
-  "diperbarui": "2026-12-18T23:22:57.283Z",
+  "diperbarui": "2026-12-18T23:56:51.608Z",
   "metode": "Google News RSS + Google Trends (Jawa Timur) otomatis",
   "tren": [
+    {
+      "kata": "serie a",
+      "volume": "2000+",
+      "tanggal": "2026-12-18T19:20:00.000Z",
+      "berita": [
+        {
+          "judul": "The official line-ups for Lecce vs. Inter",
+          "url": "https://www.inter.it/en/news/official-lineups-lecce-inter-serie-a-2026-27",
+          "sumber": "Inter.it"
+        },
+        {
+          "judul": "Chivu: \"Lazio favorita, per noi era importante ritrovare la vittoria\"",
+          "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/18/chivu-lazio-favorita-per-noi-era-importante-ritrovare-la-vittoria_fbc4f0ad-36e6-44cf-8d1f-d36a99e516cc.html",
+          "sumber": "ANSA"
+        },
+        {
+          "judul": "Highlights Lecce-Inter 1-5: rivedi gol, risultato e tabellino della partita su DAZN | DAZN News Italia",
+          "url": "https://www.dazn.com/it-IT/news/calcio/lecce-inter-highlights-gol-risultato-tabellino-2026/1xfwe66ya12q11ejhuvtw428pf",
+          "sumber": "DAZN"
+        }
+      ]
+    },
     {
       "kata": "lecce vs inter",
       "volume": "2000+",
@@ -70,46 +92,24 @@ window.BERITA_JATIM = {
       ]
     },
     {
-      "kata": "serie a",
-      "volume": "1000+",
-      "tanggal": "2026-12-18T19:20:00.000Z",
-      "berita": [
-        {
-          "judul": "Inter run riot in Lecce with 5-1 win",
-          "url": "https://www.inter.it/en/news/lecce-inter-serie-a-2026-27",
-          "sumber": "Inter.it"
-        },
-        {
-          "judul": "Chivu: \"La Lazio è la favorita, giocano una volta a settimana e hanno energia. Noi dobbiamo trovare equilibrio\"",
-          "url": "https://www.eurosport.it/calcio/serie-a/2026-2027/chivu-la-lazio-e-la-favorita-giocano-una-volta-a-settimana-e-hanno-energia.-noi-dobbiamo-trovare-equilibrio_sto23366071/story.shtml",
-          "sumber": "Eurosport.it"
-        },
-        {
-          "judul": "Lecce-Inter, Pio Esposito e l'assist col doppio tacco",
-          "url": "https://sport.sky.it/calcio/serie-a/video/2026/12/19/lecce-inter-pio-esposito-assist-tacco-1148411",
-          "sumber": "Sky Sport"
-        }
-      ]
-    },
-    {
       "kata": "bundesliga",
       "volume": "500+",
       "tanggal": "2026-12-18T20:10:00.000Z",
       "berita": [
         {
-          "judul": "Alle Infos und Aufstellungen zum 14. Spieltag: Jetzt fällt dieser Bundesliga-Star aus!",
-          "url": "https://www.bild.de/sport/fussball/alle-infos-und-aufstellungen-zum-14-spieltag-jetzt-faellt-dieser-bundesliga-star-aus-6b24f4a26c464769a4e83831",
+          "judul": "FC Bayern: Trotz Sieg gegen Werder Bremen: 3 Mal Note 5 für die Kompany-Stars",
+          "url": "https://www.bild.de/sport/fussball/fc-bayern-trotz-sieg-gegen-werder-bremen-3-mal-note-5-fuer-die-kompany-stars-6b25861627544939c2f0ecdf",
           "sumber": "BILD"
         },
         {
-          "judul": "Werder Bremen verliert unglücklich mit 0:2 beim FC Bayern München",
-          "url": "https://www.ndr.de/sport/fussball/Bundesliga-Werder-Bremen,werder-782.html",
-          "sumber": "NDR.de"
+          "judul": "Die Trainerstimmen zum 14. Spieltag",
+          "url": "https://www.bundesliga.com/de/bundesliga/news/trainer-stimmen-spieltag-ubersicht-40478",
+          "sumber": "Bundesliga | official website"
         },
         {
-          "judul": "Nach Auswärtsniederlage: Bremens Lynen - \"Die Qualität war nicht da\"",
-          "url": "https://www.sportschau.de/fussball/bundesliga/spieltag/bremens-lynen-die-qualitaet-war-nicht-da,interview-bayern-bremen-106.html",
-          "sumber": "sportschau.de"
+          "judul": "„Im neuen Jahr müssen wir kämpfen und kämpfen und kämpfen“, sagt Bayerns Kapitän",
+          "url": "https://www.welt.de/sport/fussball/bundesliga/fc-bayern-muenchen/article6b25a78263ef82e47dfeb568/dayot-upamecano-im-neuen-jahr-muessen-wir-kaempfen-und-kaempfen-und-kaempfen-sagt-bayerns-kapitaen.html",
+          "sumber": "WELT"
         }
       ]
     },
@@ -124,36 +124,36 @@ window.BERITA_JATIM = {
           "sumber": "Notbir"
         },
         {
-          "judul": "Fenerbahçe Süper Lig’de Tat Vermiyor! Fenerbahçe 2026’yı Kayıpla Bitirdi! (Kasımpaşa 0-0 Fenerbahçe) - A Spor",
-          "url": "https://www.aspor.com.tr/video/program/aspor/fenerbahce-super-ligde-tat-vermiyor-fenerbahce-2026yi-kayipla-bitirdi-kasimpasa-0-0-fenerbahce",
-          "sumber": "A Spor"
+          "judul": "Fenerbahçe'de taraftarın sabrı taştı! Yönetim istifa sesleri, yıldız isim yuhalandı!",
+          "url": "https://www.medyatava.com.tr/spor/fenerbahcede-taraftarin-sabri-tasti-yonetim-istifa-sesleri-yildiz-isim-yuhalandi-456982",
+          "sumber": "Medyatava"
         },
         {
-          "judul": "Fenerbahçe'de Nathan Ake: '3-4 maç arka arkaya kazanmalıyız' - Fenerbahçe - Spor Haberleri",
-          "url": "https://www.milliyet.com.tr/skorer/fenerbahcede-nathan-ake-3-4-mac-arka-arkaya-kazanmaliyiz-7724710",
+          "judul": "Milan Skriniar'dan öz eleştiri! 'Bu oyun yeterli değil' - Fenerbahçe - Spor Haberleri",
+          "url": "https://www.milliyet.com.tr/skorer/milan-skriniardan-oz-elestiri-bu-oyun-yeterli-degil-7724714",
           "sumber": "Milliyet"
         }
       ]
     },
     {
       "kata": "cpns",
-      "volume": "200+",
+      "volume": "500+",
       "tanggal": "2026-12-18T14:20:00.000Z",
       "berita": [
         {
-          "judul": "Anggota DPR minta Panselnas CPNS objektif nilai jejak digital pelamar",
-          "url": "https://www.antaranews.com/berita/5928263/anggota-dpr-minta-panselnas-cpns-objektif-nilai-jejak-digital-pelamar",
-          "sumber": "ANTARA News"
+          "judul": "Pelamar CPNS 2026 Tembus 1,9 Juta Orang, Ini 10 Instansi Paling Diminati",
+          "url": "https://www.detik.com/sumut/berita/d-8803086/pelamar-cpns-2026-tembus-1-9-juta-orang-ini-10-instansi-paling-diminati",
+          "sumber": "detikcom"
         },
         {
-          "judul": "Ramai Calon Pelamar CPNS Hapus Jejak Digital, Panselnas Diminta Lebih Selektif dan Objektif",
-          "url": "https://akurat.co/nasional/916136/ramai-calon-pelamar-cpns-hapus-jejak-digital-panselnas-diminta-lebih-selektif-dan-objektif",
-          "sumber": "Akurat.co"
+          "judul": "Jelang Penutupan Pendaftaran Seleksi CPNS 2026, Ini 10 Instansi yang Sepi Peminat",
+          "url": "https://nasional.kontan.co.id/news/jelang-penutupan-pendaftaran-seleksi-cpns-2026-ini-10-instansi-yang-sepi-peminat",
+          "sumber": "kontan.co.id"
         },
         {
-          "judul": "Panselnas Diminta Objektif Menilai Jejak Digital Pelamar CPNS 2026",
-          "url": "https://www.jpnn.com/news/panselnas-diminta-objektif-menilai-jejak-digital-pelamar-cpns-2026",
-          "sumber": "JPNN.com"
+          "judul": "Cara Cek Formasi CPNS 2026 yang Sepi Peminat dan Daftar Instansi yang Buka Penempatan di Kaltim",
+          "url": "https://kaltim.tribunnews.com/news/1178356/cara-cek-formasi-cpns-2026-yang-sepi-peminat-dan-daftar-instansi-yang-buka-penempatan-di-kaltim",
+          "sumber": "Tribunkaltim.co"
         }
       ]
     },
@@ -173,9 +173,9 @@ window.BERITA_JATIM = {
           "sumber": "detikFinance"
         },
         {
-          "judul": "Ini Gaji Maksimal Penerima Bantuan Subsidi Upah 2026",
-          "url": "https://www.cnbcindonesia.com/market/20261216064423-17-794565/ini-gaji-maksimal-penerima-bantuan-subsidi-upah-2026",
-          "sumber": "CNBC Indonesia"
+          "judul": "Cara Mencairkan BSU Rp600 Ribu di Kantor Pos, Siapkan KTP dan QR Code",
+          "url": "https://www.suara.com/lifestyle/2026/12/17/225341/cara-mencairkan-bsu-rp600-ribu-di-kantor-pos-siapkan-ktp-dan-qr-code",
+          "sumber": "Suara.com"
         }
       ]
     },
@@ -3565,6 +3565,33 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
+      "topik": "Hukum & kriminal",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "Kompas.com",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPdFgtOV9renpMNkRwekluVzlfcnAwWV9FajhwQWhaSXl0YUIyYzVUX2h5MjIyNTdqVXo1RnpvRUJaNWh5VkhmOHpaaUVzUjdnOEcxa2pDLUo0bG1jamN4ODQwYVZ3MFRLYW5TVHBSQjFyajl4RHM2em9UQmVuWDE2RF83cHc1cTk1U1kwazFtaWVVYjJTd1dPWF9ETEVRS1RzTGU5RWliUk82bVpBcjVFTjQxQTFTRlQ5YjBkQVJ2NGRlUUhRaHRN?oc=5"
+        },
+        {
+          "sumber": "Kompas.tv",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRHZKaXVwVTVlSmQ1OGlGcFFFR2hOZGJPUVkzdlVCU180WkNwZUIxbFhuMEY1MWtIdmpHTHplRENFTTV5TUFUVnZUdF9reE13T1VITUd6a2xHOXJUX2wzLUxxQU81NDR6LXpaY205dWVaS2h2UEZRalVtWVVWTDhWMkVYYTBKa0JOdXRsUmRYNTA4ejBRN0FCZUd4YnNtZHk4NlE3T1k2ZDFuZ9IBrwFBVV95cUxPekZOWVpvNjdmUzgwNnhtbTBkMWFrcnBkYmtueTZnWEFCNGJtRmtIQ1hXdDd4LTBPRER5Um84ZWdicE54UklhdllUMkFwb2E0dzZkM3dkX21vM3l6Y2ZjS0ZEd0RlTnZZZE9qbloza0NocGlaeGRaMnMyWERxMXN1bnY3WENoLUdHUjFobHJhSVVOQkRVUEIyTlhhb1lyLVVlQlI3QUtpbTF2cV9La0NZ?oc=5"
+        },
+        {
+          "sumber": "CNN Indonesia",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQWmRqYlV0RmE5Z0QwZi02T01ONk1FeXhTQlJuNDVKWjBDZl9PTGNXRDZQNHl6R1FMUG03WXozVjhiME04UG51cG56ajNoZE5KWTlZcHk4NVVrOElXaV84WmpDdVZTR0ZEc280UUNOLTVyb0lZNEI4VzJaMGMzc29wODZ3eElIV0IwbWIybTVPVFVDckVKSW1nMExISC10OFRyVUdmUzI1NGN5MUhXRjgzd0E1WUpQUzdYNXVFR2h6bDFjWjN3YzFkU0dlcTVFUdIB0wFBVV95cUxOZDJVR2NfR0xVb3pvWWNZV2puSHM0OGJZQ09xS1ByTGlxTnFXWHRhWXRPUUpXZlV0cVlXQjJvQmNhSUpFV2FENEZ1Q2hhRVhMTHFxMnJmSUtuNzNMV0ZPV096b3YxaVFocjhXM2JodWUyUEdIbmpYU1pmRGdoWW51Zm8wNWt6aTFNMnJVS2tBNzE3akE3UEFSRkFraHRMMUU2Ym1vRDQ3U2lWcHAwcmZONUxvVFZJRmZYVVZCRFJXRXdueFRLMnNxN3IwbV9HUVMxWFdB?oc=5"
+        }
+      ],
+      "dpc": [
+        "mlg-k",
+        "mlg"
+      ],
+      "judul": "Eks Kapolresta Malang Kombes Danang Disidang Etik Buntut Pernyataan Kasus Silva",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSDM1bzRZRlJRNDEwdDVzVGVEUDYwdHRSLURkY3ZUS1VvQTlKLUVyV01kaTFNdDFjRjdvVmxndUF2ZF80UnZ2Q2gwWDN2NVZXVFM5Njh0WVpEMlBfYXRNbHBzX1B0RWpXUENqRXpqYkVZSEROeXZMcDhQN2tRTlZkUHFodTB5YUJ6ZEQ4U1pvYm5pWTBsU2F3UnJzQkhpT1BTLXdhbXdCVTFVdUlnVWZxSXVQVVUzS216blpz?oc=5",
+      "tanggal": "2026-12-18T03:35:00.000Z",
+      "sumber": "detikNews",
+      "hot": false
+    },
+    {
       "topik": "Ekonomi",
       "ringkasan": "",
       "lain": [
@@ -4696,29 +4723,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQ2s1ZTI1Y3hURG9MQUh3eGVoYW1JeHpZejRDZElTdnViWHJxb0pHTVhsSjZlaGJfVDFhTG9lTGtzZm92elAtNGgwdXpPQXNiZXNLV0JYc09nMlpFcmJSdm13VkFGaGFrZW1PWlBtdGdDanFZMW00T2tCSkZOamRHajFEd3hBdWJtbzdsdmNKQkxJWTFGQjEzWnRkakRkTVZ3?oc=5",
       "tanggal": "2026-12-18T03:42:00.000Z",
       "sumber": "FaktualNews.co",
-      "hot": false
-    },
-    {
-      "topik": "Hukum & kriminal",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Kompas.com",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPdFgtOV9renpMNkRwekluVzlfcnAwWV9FajhwQWhaSXl0YUIyYzVUX2h5MjIyNTdqVXo1RnpvRUJaNWh5VkhmOHpaaUVzUjdnOEcxa2pDLUo0bG1jamN4ODQwYVZ3MFRLYW5TVHBSQjFyajl4RHM2em9UQmVuWDE2RF83cHc1cTk1U1kwazFtaWVVYjJTd1dPWF9ETEVRS1RzTGU5RWliUk82bVpBcjVFTjQxQTFTRlQ5YjBkQVJ2NGRlUUhRaHRN?oc=5"
-        },
-        {
-          "sumber": "Kompas.tv",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRHZKaXVwVTVlSmQ1OGlGcFFFR2hOZGJPUVkzdlVCU180WkNwZUIxbFhuMEY1MWtIdmpHTHplRENFTTV5TUFUVnZUdF9reE13T1VITUd6a2xHOXJUX2wzLUxxQU81NDR6LXpaY205dWVaS2h2UEZRalVtWVVWTDhWMkVYYTBKa0JOdXRsUmRYNTA4ejBRN0FCZUd4YnNtZHk4NlE3T1k2ZDFuZ9IBrwFBVV95cUxPekZOWVpvNjdmUzgwNnhtbTBkMWFrcnBkYmtueTZnWEFCNGJtRmtIQ1hXdDd4LTBPRER5Um84ZWdicE54UklhdllUMkFwb2E0dzZkM3dkX21vM3l6Y2ZjS0ZEd0RlTnZZZE9qbloza0NocGlaeGRaMnMyWERxMXN1bnY3WENoLUdHUjFobHJhSVVOQkRVUEIyTlhhb1lyLVVlQlI3QUtpbTF2cV9La0NZ?oc=5"
-        }
-      ],
-      "dpc": [
-        "mlg-k",
-        "mlg"
-      ],
-      "judul": "Eks Kapolresta Malang Kombes Danang Disidang Etik Buntut Pernyataan Kasus Silva",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSDM1bzRZRlJRNDEwdDVzVGVEUDYwdHRSLURkY3ZUS1VvQTlKLUVyV01kaTFNdDFjRjdvVmxndUF2ZF80UnZ2Q2gwWDN2NVZXVFM5Njh0WVpEMlBfYXRNbHBzX1B0RWpXUENqRXpqYkVZSEROeXZMcDhQN2tRTlZkUHFodTB5YUJ6ZEQ4U1pvYm5pWTBsU2F3UnJzQkhpT1BTLXdhbXdCVTFVdUlnVWZxSXVQVVUzS216blpz?oc=5",
-      "tanggal": "2026-12-18T03:35:00.000Z",
-      "sumber": "detikNews",
       "hot": false
     },
     {
