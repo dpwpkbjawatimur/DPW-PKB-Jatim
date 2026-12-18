@@ -1,8 +1,30 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-18T06:43:15.583Z",
+  "diperbarui": "2026-12-18T07:54:21.083Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Ramai Hapus Jejak Digital Jelang CPNS 2026, Khozin PKB Minta Panselnas Selektif dan Objektif",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNMExRQ3AtWnh5eFBQNV9wR3lEZFk0Q1BqTVR0MmJHMGtPR0p5VUdJLVU4VkVJYlVWcmdLREVIMTRybnFwZVNNM1B6TnJmZjN6N2ZGVmVkbmdGSXpNbnhIUGV1Y0hSeHhyTEp0c013YXpzbzVWbThPcldoSWZ3R0pNNlNhd2xLZ2RQVDI1WUlHLW1yc09XSmhXb1FnZlRySnlTVXZwT1E3X3Z5aU9aN3FMMDdpWHFpdkFmWnBTTk5PTGV3ZENPYmFDOHlR?oc=5",
+      "tanggal": "2026-12-18T07:35:00.000Z",
+      "sumber": "Radarbangsa.com"
+    },
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Ekonomi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Dinilai Lebih Tinggi dari Kartu Kredit, PKB Desak OJK Ubah Aturan Bunga Pinjol",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZklvOEJUY0hpdWMxNXVYSkY0UC1YS2hrU3ZKNkNtSjY4c1BoRy1HUVkxYnVVZlpwMGYyZlFRSFhCSlJHbXp5OUh0M3phMDNLQWM0UXp0cGQzX1pQeVFiZ3FEMlNQXzB6VlRaSUVrWlNxUkdHVVFWVDBNQ3hCNFdiSWFrZWlPSkpzZWhQM1FyM3pYVDRZdjU3enZFU25IcmNqMTNDcGcxTl9VOXhaVHc?oc=5",
+      "tanggal": "2026-12-18T07:05:00.000Z",
+      "sumber": "Liputan Jatim"
+    },
     {
       "cakupan": "Jatim",
       "topik": "Politik",
@@ -861,6 +883,17 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOTkM2OExKRHEtUkhOallmNS04bElqRlN1dWVkRExOaFMyUklfUEVYTmpCU001bjQyaERaeGFaMEJrbjJycF9nSmI2N3huS2x0cXRHQWhaTHRlTjdvUG1MZ2d3R0dJYllGczBUT0wwNU8tMmpZQUstaFFXQ2xjT29KWTNQa2FCQUlDTDhnYWRGWWFoM1U3NjVYeEtkOWhORllpbjd2VnJkWUJweEw4dFEzc2pPRV9aNzNGY2NJUTBJbjlWY0lTeGhILQ?oc=5",
       "tanggal": "2026-12-16T05:17:00.000Z",
       "sumber": "Liputan Jatim"
+    },
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "BPOM Temukan 33 Produk Obat Bahan Alam Mengandung BKO, Arzeti PKB Minta Pengawasan Diperketat - Pojok Baca",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOc2lLSHBKRDEwdFBQbjBFT0lITTYyM3Y3WmJ6OGdOV2Q1OTdocFBQNzF0d2FiZVhRelZWMDNXZUU5M3pwc1hub3BBcXhhcWFWVWFsSy1FS3AwbldWMWNsczh2M2RNX2hPRDZobWZSQzUydmctOXhESWlPVTc4U3laN2k3T3dZMTR5Z3ZBS3JETVRBYjR0S0ZWWGJOY3JzSE1rVEVtYURUaFVZUkQzVk5iRVdBT0xocTJlT1pFTlV3Tl9KUXJkVXRGM1RpalpDZUnSAdQBQVVfeXFMT09UMWdUU3I2cktFNXQwUjJ1NVFBTkRKQVlkcE54bTV5bm42Z3BpZk52VWxZeXpqUHR2TkQ5dk52X2VleGpjbUFocVNpVE1VM0xZVzdJRGFWNVY2cENqM0d2UXBDeS1ZTkROaVJOS19TcTZRYzRxRGpBSllTdE9CcGtDY2l4Yk4zMXVWdzdzTHVfQzJ4VzFJU05vVU1yNGxXSWhkUkdJTF8zVHRBTHAxdDN6bG5tek5raXJQbV96MFA4U0IyUkJiMUN6S3EzNzdKWnBFWlo?oc=5",
+      "tanggal": "2026-12-16T04:33:37.000Z",
+      "sumber": "Pojok Baca"
     },
     {
       "cakupan": "Jatim",
@@ -2902,6 +2935,26 @@ window.BERITA = {
     },
     {
       "cakupan": "Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "SINDOnews Nasional",
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQWV95OWRubUxvYnQ0LTdGMk0wOEF6OU8zdjV4Q0JQNmZYZjgwd3JfNFJYbFBna3YyWmRtQURKV1VkVWt5RWpnVGVqNG03ZDNzeVJPeDZubHhsMm16dVkxVlFSSV8zdEJ6a093THhmUnk2U25OWDNuaTYtY1czdWVRMVZrb0NxdnRBUzJFdkpUNkpQZEVkUXB2OVNPUWZKa1pTQ2JDQzVpMnVpSmY4NzV1d19JeUpVQ2RGSEdjUkVadXN6V2RlYUU5VzFvOTI3ckpNY0QzbWZfaDVyVWpseWlKcXVnY9IB6AFBVV95cUxQdnhQZTNHdXFfUm83TXBQcmtxTlRzNWFwRXNEbHFLWmpWUmJyQ3NEZHpqRklXZXQwUFpoSlpnVGxJUFlDU1QxTlNQMFMzWWhiekJmemR5aUlRM3l5UTZONXE3U3Y0SmVYVXNPRXBRazNDRUpwV2hYZmxrMEVmUThUakQxelpueWhSazlEV2w4T3pBd0xGcmo5UDhqN0FnMElNRFE0Wjd4THhWVkpyZ2tMcHN6d2VlSFVHeGtzZ0FIRkRkYl9EUmJPR1MxNG52X2Z4MFpUT3Z2aEZWY3pKYjZTNVBDUm1mVkVs?oc=5"
+        },
+        {
+          "sumber": "Tribunnews.com",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPWWtJRkZTSkJfcWlEdk1YekM1YlZFV2s2RVpmd29pd3FPVWpGM0FXX0Nucmhmam82LVNYNU9lQkVfaE5STW1yMG9pNGMtZndsYkh5V01kYXJYVi0wLU5RODlBUlN4cGFvRWMxLTVWMzl1S3pFLTBEZTc3NWFnb0hYeHQtREtCLWFyRWYzTGxwcXRHUVZiUzB4bHpiWDQ0Mmphc2d2RVJ0X1JUMG55NS1uRjNfRVJucnRFVzU1aC1RSHVzSEx6T3ZveHdMeVJTZVNQRGFCNA?oc=5"
+        }
+      ],
+      "dpc": [],
+      "judul": "Nihayatul Wafiroh Sebut Wapres Terpilih Harus Perkuat Percepatan Program Kesejahteraan Masyarakat - Suara Merdeka Jakarta",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPanJlcFlIMXdyU3R0R1piYlpNUzZnQXIybjJGdXFPMjFoUGlXa2l0VDFRRVl4T0kyT1luT0ZmZ3NlU1ZhdTl2ZXlocDNOcXZaQ2N4cnlLZ3doZDJQY0RUdTFBQlBkdFJYbjAyMWI5MzBDanRXNlp1bzhWb19haDBCU1J1bkwtOWRxZ3RCN1A3TmxMc0ZvRkoyNllsVUp1RU5HX0E5bjAzRDBJMW8yNHkxWXI1T0JpNkdweFpCSFdpbTc4XzJCQ0k1TUYwMk1sOE83eC1YYWhmUU0yV1VIQmxWYTcxRUZ2QdIB6wFBVV95cUxPVklyVTE5ckFKcUxTQV9VV3Ewa1BUUnNOa0k4emc4VTV6NmpDc3g2SHdKS1E1YTJ0TUZjZTVHYk5saElNamUwRVhIM183LVE0MlA0U25QQ1FQMEhHYXctMjlUSkFTNWU5ZGpUMlVsQXVwTHY1V0Z6ZG4yVlFGeGxXbHlaZ2hYQ2VBTWxwSHhmVjR0X3NEbW0yNDV0ZjRtWHN2U0prcTFQcTVvcEt2eGJxWjNoenhGeFVtdkJhaVoxZW1TaHdHdFZCOFFHWjZ0eEdJdHF1b0FybS03ZjU0YVFKTHVjU2ZRS3ZFUFZR?oc=5",
+      "tanggal": "2026-12-11T12:39:51.000Z",
+      "sumber": "Suara Merdeka Jakarta"
+    },
+    {
+      "cakupan": "Jatim",
       "topik": "Ekonomi",
       "ringkasan": "",
       "lain": [],
@@ -2941,6 +2994,10 @@ window.BERITA = {
         {
           "sumber": "pantau.com",
           "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQblY0YW01d2JmWjQwaWR5dlkzeEduMG84T2VrZlBhaHdGdlFZZU9zQWFoX3hnUkR3Tjdjd2RmdXRJMHFscGxQckZRWm5HcHNOTjBwQ0dCODdLQlctd3hMenhqOHNBTHlIb194LTZ5Wmw3ejRSX1hKeWdqZkRldTNLdFFISjZMcm5EcDIxWWs1MXFRTkNpWnd6bmtJbUFXVTd1ZEhIbDhCbVkyQXFfNTRoZ3ZPY2JETzJzS2JuOWluVVVEc09wZ3BlNG9vY0R2SkxYbnl6NjhrcTBoZG4zaHNhWVB3VW5HYVE?oc=5"
+        },
+        {
+          "sumber": "iNews.ID",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNWTM0OXBqUVpPRUs2Q0hWbVBVeEFZLVBlbkh5V092eGNaVlQ4YXRHOHM0MFJwTlBMU3RtZmNkZW42c2RUZlRPU2R1RHJpWUFfYnBkemh6Z2xoZkJOenBXYjhiTmpXS3NPbnI4UlhMWmppOW5OdTJ4NHRwZlRkMEhJdWp2TFp1MmhLcmhLQ1NJajFIWWY5d1V0SVAzNC1ncHNRd2plWXZubldrcFVuRkJsZDY4TkpKb0nSAbwBQVVfeXFMTVF5NlpjU3E1QklBSGhYeGdsOWtGRS1hcXZLRXB1MjAwcTlDZ3FoT2FXSUpNVkFjZ2NxSnlFLUp5RXV5RHlDOHhpVkVKLTlnX2JNSk52UmM2MFJaenhrOE5XR05pVWNwQjdVZW12ZjIxdjYzTUFxbjZqM0o5cGdLYUQxUmljQzJNQUozNU9SYjhSSTBYMGZxZG0xQ2w1Vkx2S2FlS0xUQVZjMXhBSUVZa2k1cVloYTZpTkVuOUM?oc=5"
         }
       ],
       "dpc": [],
@@ -3093,26 +3150,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRjgxNjhXdVFHTTkwWnVHODVscHlkS2VGRXJnUWdOeEt4Q2xjYmpqUEN5ZTcwUFB3NklDNmN6SGoya3oyTHUxU1JEOTFVTE5aX3dCWU8yWjhXbHNKUWR5ZEZwOVYwWHlZYm1LcGpldWtUQ19LbXpaT1R3djFWalFaQ1cyZmtZbVRrMVU2S0d0eDRpd0dqN3ZISl9UdGhDdE5hcUZiR0JMVE80dlEwLXdqa3Nfazg?oc=5",
       "tanggal": "2026-12-11T08:00:00.000Z",
       "sumber": "Bela Rakyat"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Tribunnews.com",
-          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPWWtJRkZTSkJfcWlEdk1YekM1YlZFV2s2RVpmd29pd3FPVWpGM0FXX0Nucmhmam82LVNYNU9lQkVfaE5STW1yMG9pNGMtZndsYkh5V01kYXJYVi0wLU5RODlBUlN4cGFvRWMxLTVWMzl1S3pFLTBEZTc3NWFnb0hYeHQtREtCLWFyRWYzTGxwcXRHUVZiUzB4bHpiWDQ0Mmphc2d2RVJ0X1JUMG55NS1uRjNfRVJucnRFVzU1aC1RSHVzSEx6T3ZveHdMeVJTZVNQRGFCNA?oc=5"
-        },
-        {
-          "sumber": "republika.co.id",
-          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNV1ZsSXR5LTdaTFFybENxWW1JVTQxeHJWczgzdU5ZZUpFTVlCU2JvdXFLMXE3cWhuX3Zsb2ZBSmlxdWFYczlmcTRBcHpPREhjNkF4cVhOcm5vUkc2anJfQnlzZzZyMU1tNnB6NGkxS3daV3ZfZ2lwZ1dldHk4MGNyWkQ0X2JFalB4V2J1WjVqd3U1MGZ5aWxHdFRfa1U0OHVMbS1yUVQ2Q1dyM1pNYkxBWWpRa0huMVE3cTVZcFE4eER1MHVMZ21kVmtRTmJSTlI2T2JF?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "Nihayatul Wafiroh: Wapres Terpilih Harus Perkuat Percepatan Program Kesejahteraan Masyarakat",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPV1p2dEIxcWVHWEdPak1ITEVFQ1RoNGhJbzBXTU9ZWTlhZm05Y2RBdjVld19RejhCbDJDOUdxNnRmQlQ5NTNlck54R2RnMU5JTXpTaFVFUjFqMVJwV29iVzhSVlYyaUo3NEl1OXZqTTM1bmI4QUVRZlphSkQyc3hkbXlza3ZsSkpVMmNsbEhid2pHV0x1d00wTGd2SGxQOEpvT1lWWjVwM21rSURGeFNfam1OWjkwMEdRM3hXWEFQb3hPZlk4b3ZJOWhZSUM?oc=5",
-      "tanggal": "2026-12-11T07:50:00.000Z",
-      "sumber": "InvestorTrust"
     }
   ]
 };
