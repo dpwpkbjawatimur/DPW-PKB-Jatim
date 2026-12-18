@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-18T22:00:00.540Z",
+  "diperbarui": "2026-12-18T22:33:22.626Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
@@ -88,6 +88,10 @@ window.BERITA = {
         {
           "sumber": "Pos Aceh",
           "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNDltOTdQaTY3ZlJNeGlhc3FTdkdXaWdoUk5lc25rUG5wVVo5azJTWnBUdThFbUtpU1hiT2w2UWFrVW9SWmZHZkRsbWZQaldsa1Bxci01cWdlU1Y0QVJSR3h6SDIxWTUtRlBRYi1IZkRMeDR3b1p0NWxrSkJTREZfQnNCRWJRbTcwMjhYd0Y5OTZEWUV0a3libWh4MXg0c3pLZjFESm1TTQ?oc=5"
+        },
+        {
+          "sumber": "Indonesia Investigasi",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPRFhhTExwY2dfWEpvVUlEbzZNVUlGMEFwckhnRTR6MlFKVl9kQnp5OWZ5MHlFRGR2NmM0ay1kOFkyRTJlU2xiU2JQYVNKb3hfRFV6ZE5FX3ZZajR6NFhCZE9Nd1hkYnZWcG95d3U1WUxtU3J1MEVSS19ZQWpnV29TblF6c2JkdEF1ZDZCSGhqcXpTNzI3dlhtVjZsSGNGeDZwTk9nLTJhUlYtSWhYQ2lYTkM2TS1GTWNrTHZOWEFWUFBUWUVud1laTXlSZ0ZiY2pKaElvUnJJMEExaERt0gHkAUFVX3lxTE9iTDI2UXcycWpXdXNrdHhWOFZxUGthMlMtZ3Zzamc0dnBqTXFWVG10c1luNE9VY2xsaVVYTndnQ3EwTkVVTTcwVHZRbzlGaXI3RWhLS2RQTlIwRk1VdlVmM2hJUXVRYUpmVm9rcnYwTDNhYVJGWXA0ZFp2Z3lSWUtEM3pSeHR5cUtocFVtNThNM3UzZnpyaUlzVUZHR2x5OHp2aGtlb2liYXE5VHFXeFJTVmtmU0haTG1VQzJZaDZNSGMtdkVCX3YtWXk2Z05KQjJvbXR3aE1Ba3BVOXhRZUpfZ19RSw?oc=5"
         }
       ],
       "dpc": [],

@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita-jatim.mjs.
 window.BERITA_JATIM = {
-  "diperbarui": "2026-12-18T22:00:11.937Z",
+  "diperbarui": "2026-12-18T22:33:35.375Z",
   "metode": "Google News RSS + Google Trends (Jawa Timur) otomatis",
   "tren": [
     {
@@ -9,19 +9,19 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-18T19:00:00.000Z",
       "berita": [
         {
-          "judul": "Watch Lecce vs Inter live today: TV channel and streaming details",
-          "url": "https://www.goal.com/en-ca/news/watch-lecce-vs-inter-live-today-tv-channel-and-streaming-details/blt7c4fa3106c752259",
+          "judul": "Lecce Vs Inter: Nerazzuri Pesta Gol 5-1",
+          "url": "https://sport.detik.com/sepakbola/liga-italia/d-8804620/lecce-vs-inter-nerazzuri-pesta-gol-5-1",
+          "sumber": "detikSport"
+        },
+        {
+          "judul": "Lecce-Inter LIVE, susunan pemain resmi: Provedel dan Stankovic sejak awal, Bisseck tampil",
+          "url": "https://www.goal.com/id/berita/lecce-inter-live-susunan-pemain-resmi-provedel-dan-stankovic-sejak-awal-bisseck-tampil/bltded8460e03e27cf4",
           "sumber": "Goal.com"
         },
         {
-          "judul": "Chivu demands Inter finds winning form immediately",
-          "url": "https://www.beinsports.com/en-nz/football/serie-a/articles/chivu-demands-inter-finds-winning-form-immediately-2026-12-17",
-          "sumber": "beIN SPORTS"
-        },
-        {
-          "judul": "Di Francesco recovers Gaspar for Inter clash: 24 called up",
-          "url": "https://www.tufutbolero.com/en/news/di-francesco-recovers-gaspar-for-inter-clash-24-called-up-c113d5",
-          "sumber": "Tu Futbolero"
+          "judul": "Hasil Liga Italia: Inter Menang 5-1, Lazio Pesta 6-2",
+          "url": "https://www.cnnindonesia.com/olahraga/20261219043315-142-1440720/hasil-liga-italia-inter-menang-5-1-lazio-pesta-6-2",
+          "sumber": "CNN Indonesia"
         }
       ]
     },
@@ -31,19 +31,19 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-18T18:50:00.000Z",
       "berita": [
         {
-          "judul": "Bundesliga - Bayern Munich v Werder Bremen",
-          "url": "https://www.reutersconnect.com/item/bundesliga-bayern-munich-v-werder-bremen/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQ0kxTVFOSTc",
-          "sumber": "Reuters Connect"
+          "judul": "Bayern Vs Bremen: Die Roten Tutup 2026 dengan 3 Poin",
+          "url": "https://sport.detik.com/sepakbola/liga-jerman/d-8804621/bayern-vs-bremen-die-roten-tutup-2026-dengan-3-poin",
+          "sumber": "detikSport"
         },
         {
-          "judul": "Licensable picture: Bolivia passes investment law aimed at attracting private capital, in La Paz",
-          "url": "https://www.reutersconnect.com/item/bolivia-passes-investment-law-aimed-at-attracting-private-capital-in-la-paz/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMkpBUEFHWFBOTw",
-          "sumber": "Reuters Connect"
+          "judul": "Bayern Munich kabarnya harus bermain tanpa Aleksandar Pavlovic melawan Werder Bremen | Goal.com Indonesia",
+          "url": "https://www.goal.com/id/berita/kabar-buruk-lagi-bayern-munich-kabarnya-terancam-kehilangan-pemain-penting-lainnya/blt4659a21df2c83c25",
+          "sumber": "Goal.com"
         },
         {
-          "judul": "Bundesliga - Bayern Munich v Werder Bremen",
-          "url": "https://www.reutersconnect.com/item/bundesliga-bayern-munich-v-werder-bremen/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQ0kxTjFNSU4",
-          "sumber": "Reuters Connect"
+          "judul": "Hasil Bayern Vs Bremen 2-0: Puncak Memanas, Die Roten Bayangi Dortmund",
+          "url": "https://bola.kompas.com/read/2026/12/19/05243728/hasil-bayern-vs-bremen-2-0-puncak-memanas-die-roten-bayangi-dortmund",
+          "sumber": "Kompas.com"
         }
       ]
     },
@@ -63,15 +63,15 @@ window.BERITA_JATIM = {
           "sumber": "Pandit Football"
         },
         {
-          "judul": "Saksikan Frosinone vs Lazio secara langsung hari ini: siapa yang menyiarkan laga ini di TV dan streaming?",
-          "url": "https://www.goal.com/id/berita/saksikan-frosinone-vs-lazio-secara-langsung-hari-ini-siapa-yang-menyiarkan-laga-ini-di-tv-dan-streaming/bltca4ad3be8507fd59",
+          "judul": "‘Itu cuma obrolan di bar’: Gennaro Gattuso tepis pembicaraan gelar Serie A usai Lazio bantai Frosinone 6-2 dan ingatkan bahaya lengah",
+          "url": "https://www.goal.com/id/berita/itu-cuma-obrolan-di-bar-gennaro-gattuso-tepis-pembicaraan-gelar-serie-a-usai-lazio-bantai-frosinone-6-2-dan-ingatkan-bahaya-lengah/blt13441dabc7a90b59",
           "sumber": "Goal.com"
         }
       ]
     },
     {
       "kata": "serie a",
-      "volume": "500+",
+      "volume": "1000+",
       "tanggal": "2026-12-18T19:20:00.000Z",
       "berita": [
         {
@@ -80,102 +80,80 @@ window.BERITA_JATIM = {
           "sumber": "Inter.it"
         },
         {
-          "judul": "L'Inter risponde alla Lazio con un'altra goleada, i nerazzurri si impongono a Lecce 5-1",
-          "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/18/linter-risponde-alla-lazio-con-unaltra-goleada-i-nerazzurri-si-impongono-a-lecce_a8a6d264-51f3-4d9c-970f-aa702f477687.html",
-          "sumber": "ANSA"
+          "judul": "Gaspar: \"Momento difficile. Dispiace per i tifosi. Conta la testa\"",
+          "url": "https://trnews.it/2026/12/18/gaspar-momento-difficile-dispiace-per-i-tifosi-conta-la-testa",
+          "sumber": "Telerama News"
         },
         {
-          "judul": "Lecce, Veiga a Dazn: \"Giochiamo contro una grande squadra ma vogliamo vincere\"",
-          "url": "https://www.fcinternews.it/l-avversario/lecce-veiga-dazn-giochiamo-squadra-vogliamo-vincere-1025809",
-          "sumber": "FC Inter News"
+          "judul": "Pio Esposito apre le danze, Bonny le chiude: l'Inter schiaffeggia il Lecce con una manita",
+          "url": "https://www.tuttosport.com/foto/calcio/serie-a/2026/12/18-153393647/pio_esposito_apre_le_danze_bonny_le_chiude_l_inter_schiaffeggia_il_lecce_con_una_manita",
+          "sumber": "Tuttosport"
         }
       ]
     },
     {
-      "kata": "lazio",
+      "kata": "bundesliga",
       "volume": "500+",
-      "tanggal": "2026-12-18T17:40:00.000Z",
-      "berita": [
-        {
-          "judul": "Gattuso: \"Salvezza raggiunta, mi tocca pagare la cena. Scudetto? Ora vediamo che succede\"",
-          "url": "https://www.gazzetta.it/Calcio/Serie-A/Lazio/18-12-2026/gattuso-dopo-frosinone-lazio-salvezza-raggiunta-scudetto-ora-vediamo-cosa-succede.shtml",
-          "sumber": "La Gazzetta dello Sport"
-        },
-        {
-          "judul": "Serie A: in campo Frosinone-Lazio 0-0 DIRETTA",
-          "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/18/serie-a-in-campo-frosinone-lazio-0-0-diretta_f8d1d2b7-6d61-447a-963e-7430dfc07e62.html",
-          "sumber": "ANSA"
-        },
-        {
-          "judul": "Classifica serie A: Lazio a +8 su Inter e Milan",
-          "url": "https://ildomaniditalia.eu/classifica-serie-a-lazio-a-8-su-inter-e-milan/",
-          "sumber": "Il Domani d'Italia"
-        }
-      ]
-    },
-    {
-      "kata": "inter",
-      "volume": "200+",
-      "tanggal": "2026-12-18T20:40:00.000Z",
-      "berita": [
-        {
-          "judul": "Lecce-Inter LIVE pukul 20.45: kabar terbaru susunan pemain",
-          "url": "https://www.goal.com/id/berita/lecce-inter-live-pukul-20-45-kabar-terbaru-susunan-pemain/bltded8460e03e27cf4",
-          "sumber": "Goal.com"
-        },
-        {
-          "judul": "Prediksi Skor Lecce vs Inter Milan di Serie A: Ramuan Chivu Berburu Kemenangan",
-          "url": "https://pontianakpost.jawapos.com/sepak-bola/2612180013/prediksi-skor-lecce-vs-inter-milan-di-serie-a-ramuan-chivu-berburu-kemenangan",
-          "sumber": "Pontianak Post"
-        },
-        {
-          "judul": "Link Live Streaming Lecce vs Inter di Serie A, Main Jam 02.45 WIB",
-          "url": "https://www.kompas.tv/olahraga/708579/link-live-streaming-lecce-vs-inter-di-serie-a-main-jam-02-45-wib",
-          "sumber": "Kompas.tv"
-        }
-      ]
-    },
-    {
-      "kata": "bayern",
-      "volume": "200+",
       "tanggal": "2026-12-18T20:10:00.000Z",
       "berita": [
         {
-          "judul": "Keine Punkte zum Jahresabschluss: Werder verliert in München",
-          "url": "https://www.werder.de/news/maenner/2026-2027/spielbericht-bayern-18122026",
-          "sumber": "Werder Bremen"
+          "judul": "FC Bayern: Trotz Sieg gegen Werder Bremen: 3 Mal Note 5 für die Kompany-Stars",
+          "url": "https://www.bild.de/sport/fussball/fc-bayern-trotz-sieg-gegen-werder-bremen-3-mal-note-5-fuer-die-kompany-stars-6b25861627544939c2f0ecdf",
+          "sumber": "BILD"
+        },
+        {
+          "judul": "Nach Auswärtsniederlage: Bremens Lynen - \"Die Qualität war nicht da\"",
+          "url": "https://www.sportschau.de/fussball/bundesliga/spieltag/bremens-lynen-die-qualitaet-war-nicht-da,interview-bayern-bremen-106.html",
+          "sumber": "sportschau.de"
         },
         {
           "judul": "Spielbericht FC Bayern - Werder Bremen | Bundesliga",
           "url": "https://fcbayern.com/de/news/spielberichte/2026/12/spielbericht-bundesliga-fc-bayern-werder-bremen",
           "sumber": "FC Bayern"
-        },
-        {
-          "judul": "Besonderes Tor von Luis Diaz gegen Werder: FC Bayern sorgt für ein Novum in der Bundesliga",
-          "url": "https://www.spox.com/fussball/news/besonderes-tor-von-luis-diaz-gegen-werder-fc-bayern-sorgt-fuer-ein-novum-in-der-bundesliga/bltbbcec6b33abd2c02",
-          "sumber": "SPOX"
         }
       ]
     },
     {
       "kata": "kasımpasa vs fenerbahçe",
-      "volume": "200+",
+      "volume": "500+",
       "tanggal": "2026-12-18T17:20:00.000Z",
       "berita": [
-        {
-          "judul": "Lukaku, 90+1'de fırsatı değerlendiremedi: Kasımpaşa-Fenerbahçe rekabetinde bir ilk yaşandı!",
-          "url": "https://www.hurriyet.com.tr/sporarena/lukaku-90-1de-firsati-degerlendiremedi-kasimpasa-fenerbahce-rekabetinde-bir-ilk-yasandi-43419286",
-          "sumber": "Hürriyet"
-        },
-        {
-          "judul": "Fenerbahçe Süper Lig’de Tat Vermiyor! Fenerbahçe 2026’yı Kayıpla Bitirdi! (Kasımpaşa 0-0 Fenerbahçe) - A Spor",
-          "url": "https://www.aspor.com.tr/video/program/aspor/fenerbahce-super-ligde-tat-vermiyor-fenerbahce-2026yi-kayipla-bitirdi-kasimpasa-0-0-fenerbahce",
-          "sumber": "A Spor"
-        },
         {
           "judul": "Nathan Ake: Daha istikrarlı olmamız gerekiyor - Fenerbahçe Haberleri - HT Spor",
           "url": "https://www.haberturk.com/spor/nathan-ake-daha-istikrarli-olmamiz-gerekiyor-3936144",
           "sumber": "Habertürk"
+        },
+        {
+          "judul": "İlginç takım - Gökhan Aktürk",
+          "url": "https://www.karar.com/yazarlar/gokhan-akturk/ilginc-takim-1610264",
+          "sumber": "KARAR"
+        },
+        {
+          "judul": "O sene bu sene (de) değil!",
+          "url": "https://gazeteoksijen.com/spor/o-sene-bu-sene-de-degil-300070",
+          "sumber": "Gazete Oksijen"
+        }
+      ]
+    },
+    {
+      "kata": "cpns",
+      "volume": "500+",
+      "tanggal": "2026-12-18T14:20:00.000Z",
+      "berita": [
+        {
+          "judul": "Pelamar CPNS 2026 Tembus 1,9 Juta Orang, Ini 10 Instansi Paling Diminati",
+          "url": "https://www.detik.com/sumut/berita/d-8803086/pelamar-cpns-2026-tembus-1-9-juta-orang-ini-10-instansi-paling-diminati",
+          "sumber": "detikcom"
+        },
+        {
+          "judul": "Jelang Penutupan Pendaftaran Seleksi CPNS 2026, Ini 10 Instansi yang Sepi Peminat",
+          "url": "https://nasional.kontan.co.id/news/jelang-penutupan-pendaftaran-seleksi-cpns-2026-ini-10-instansi-yang-sepi-peminat",
+          "sumber": "kontan.co.id"
+        },
+        {
+          "judul": "Batas Akhir Pendaftaran CPNS 2026 dan Update Jumlah Pelamar",
+          "url": "https://tirto.id/batas-akhir-pendaftaran-cpns-2026-update-jumlah-pelamar-ieUJ",
+          "sumber": "Tirto.id"
         }
       ]
     },
@@ -204,6 +182,28 @@ window.BERITA_JATIM = {
           "judul": "Man arrested, accused of assaulting ICE agent in South LA",
           "url": "https://www.foxla.com/news/south-la-ice-agent-assaulted",
           "sumber": "FOX 11 Los Angeles"
+        }
+      ]
+    },
+    {
+      "kata": "liga 2",
+      "volume": "100+",
+      "tanggal": "2026-12-18T14:20:00.000Z",
+      "berita": [
+        {
+          "judul": "Pelatih PSMS Medan Bawa 23 Pemain ke Markas Persiraja, Incar Hasil Terbaik",
+          "url": "https://www.detik.com/sumut/sepakbola/d-8803791/pelatih-psms-medan-bawa-23-pemain-ke-markas-persiraja-incar-hasil-terbaik",
+          "sumber": "detikcom"
+        },
+        {
+          "judul": "Duel Klasik Sumatera! PSMS Medan Waspadai Kebangkitan Persiraja di Lampineung",
+          "url": "https://medan.inews.id/read/738203/duel-klasik-sumatera-psms-medan-waspadai-kebangkitan-persiraja-di-lampineung",
+          "sumber": "iNews.ID"
+        },
+        {
+          "judul": "Jadwal Pekan Ke-14 Grup B Championship 2026/2027, Persela dan Deltras Main Kapan?",
+          "url": "https://beritajatim.com/jadwal-pekan-ke-14-grup-b-championship-2026-2027-persela-dan-deltras-main-kapan",
+          "sumber": "beritajatim.com"
         }
       ]
     }
@@ -2377,7 +2377,7 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOeS1Yd0JHdkYwLTJaRS15d0s3YnpoR2piTXVBUFViOUNQQVh4Vl9QUi05enNkSl9sSTY4ZXpLRFBXRVNCS0ZLWFFCMy13aFZTMHNFX3E4bWMwWEt6Vm04aG13OG93a19vQ3hIdlJ1dHFreHJfQ3JEUmJpQTlTblNiWk1VMkw5bVdQdVlaUDBBWUJlSUFBWmw2Y3I2RFFnX0tjT0VlN0dCR0RrdjZxMGRCTEtSZ3pNRDA4OUZMSjB3?oc=5",
       "tanggal": "2026-12-13T22:09:49.000Z",
       "sumber": "Bisnis.com - Ekonomi",
-      "hot": true
+      "hot": false
     },
     {
       "topik": "Hukum & kriminal",
@@ -2937,7 +2937,7 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOVG44U2dRRnQxb1huSGs0Y2hNdkU0NUJGb2tZUGNNbDFzSHFnUU1aelZoNzRWUFVUaTBjN2IwZTNQaDJhTFBIdkdUUjhqVTVRd2JlU3VMdnlob09Qcnp2c3VVY1BKX1RvdTkyOUtXcTBQTzVsalZQTU1lT0l0VFhUZnBrLW1xVTMySnZwVTlLRTZNN2dPYndpYU9iOXVmb2hHQngxcDl3clJWZzl1WnVKbGUxbGNtbUhkN1VYYWpoSVN5MThFQkHSAcsBQVVfeXFMUE9NNE1UUVk1LTE1cEdQUG9TcGZEOUZ3ZzhVMFQwd1RRUncyNTIzUEZVZ1dfVWFRS1ZOSjZRY1l0X0JjMDR5NGJualVyVFlfejdqWnhtbWxJNmVuM2ZNN0xqX2xtVmtYOVpoRXJnem0tZ3lITFBzTUlvekx4alpzLUNqTG1wSnphUFZiYjJISFBZWDRkQ3gyY19IUFRUMkpOcG9Ha1hJdG5Ub1AzNzFiNW1JSjV6NGJoU2RDWFNSWmpzSGdMVUFPWUNuRjQ?oc=5",
       "tanggal": "2026-12-16T09:17:00.000Z",
       "sumber": "Koran Jakarta",
-      "hot": true
+      "hot": false
     },
     {
       "topik": "Transportasi & infrastruktur",
@@ -3973,7 +3973,7 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNRURGT2oyT1lRTE95UnQ5TzZPdWFMSThIUnZKU3J4NW9USVRqRThJbWo3QkFLOE5WTWRtR2lhdUhoWTdqQkVYTGUwSXVFY2tUZFhaeGs5UHI3VmcyOE9WaUJvUGtFM0lJMW8zd0lXRHVZcGFtVzlPUUFGTnp1QW8zdk5BTVNsLVhtZHdMSUJDRldwaHBRYzQ0LU52N3FCMjcyVjh0RWhKN09Ibmp0OTh2WlFvM1FVT2hIVTdKbVNmZEQ3TWtkbzJlNDJJanZsRHp5Y1Jnd1NDS2duLWxGQUdld9IB5gFBVV95cUxQWUMxTm5kR3lCd3hic1h5VjFKSzBHZ3RZWVIzSVNFdmM2d1o1SUdVdXM1NWY3ZWJvMl9IdFF6VVFNNE5adTZ0TVBMS3piWWtianFwdjNZQlJadE4zUERQVmNzSUlKbVd6WF96bjRHbG1FZnJUVURsT1plZW01RDhZSi0yQWhnSHR1SjBxaEJVeDZmRC1IMDZlRFQyWjcwU0FCazR4UVVnWEJzV3FoMkNwSkRySUVJQm5nQ1FVcnQyWEN5RFg0UkttNWdXSE00YVZtQnF0WFJZeGdzYXJQdFd1cXhLbUFwUQ?oc=5",
       "tanggal": "2026-12-15T13:49:54.000Z",
       "sumber": "Indonesiaraya.co.id",
-      "hot": false
+      "hot": true
     },
     {
       "topik": "Hukum & kriminal",
@@ -4983,7 +4983,7 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMm0xYmxUZzR6OW45MUVYT2FlaVo0LXJSeDV4YUtJRHc2MWhWeFM3UHRvdS1IbWJVclRnX0pJTTNNc2NmMzZUaTlSWmpncl9GY2Npc2pDMUJTNXVZNGMya2FIU1pCRlhYeXBmSExRdTNpUVBnWEQ4bTlOMTJibkFiM2tIdHE2RWRaRFR3WlQ2NVVMOFc4WEVzRXZEakpGUkFlYTN1ZUVZTFdoMWhXX2ZDLWhueHbSAboBQVVfeXFMT3V2dVJPeU14eERINUhQSG9sYVlHWmdFd0U3V3FKMXZubm9Od3JOWm9jWTg3TkVyMDdNaGp2YUpmakRRd0hlZnF0UGFrLXFtdzRLMjBCenQzWGVwMzJvMWpoNFhSTUVqcElNS0NJcFpRc044b3ROcEdUbWY0MnZzc1k5dTVld1pWSFRkVEtBamlueUFRbndEQzN0c0NvYW5pdlhydkxSZVprcHpadEZ1WjB0U3JBNjhTRFpR?oc=5",
       "tanggal": "2026-12-17T04:51:30.000Z",
       "sumber": "ANTARA News Megapolitan",
-      "hot": true
+      "hot": false
     },
     {
       "topik": "Pemerintahan",
