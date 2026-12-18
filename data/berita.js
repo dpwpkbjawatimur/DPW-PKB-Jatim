@@ -1,8 +1,19 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-18T13:44:51.758Z",
+  "diperbarui": "2026-12-18T14:39:09.901Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Ekonomi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "PKB Soroti Oligarki dan Ketimpangan Kekayaan, Dorong Pemerataan Ekonomi",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZFZLeS03c0ZHVWxFanIxbGhOWUczM29DWU1vaHdHSU11WDc2Z0tDVWsydF94cXA1UjlyX3VOaHVlb1lKRXg1Z0VZdkZrQlJHZWpod2xVTkk5am1IMUlaOW5CY0pFdGVMZWxlLUl3OUlrTkg0LVU1OUdvU0NhN0FtTk5wN3BLRGhuUl9ick5aNFZrcTVFLUNSUEtyZk5Ed0FMSEdoTUJoakRtSDU4cEhRbnpRdmdfZWs0bE4w?oc=5",
+      "tanggal": "2026-12-18T14:10:44.000Z",
+      "sumber": "Wartakotalive.com"
+    },
     {
       "cakupan": "Luar Jatim",
       "topik": "Organisasi",
@@ -88,6 +99,10 @@ window.BERITA = {
         {
           "sumber": "Fokus Jabar",
           "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQN1poMnFxMWMycXh3UVYtVURjNHhoaDdGbFlyYnhkcjBocWRiUHpWUGpBdWhleEVUcVd5bEQzd010ak5Gbm9xa1lEU1ZQMEwydW9YVmNYdU9jVXBBS3hibkpsX2o5Q2cwdFlCcWQzMEc0NnEwbDBlNFRUdVJXSFlMZGhKZ1pRamhlREhpUmY4M2lTZElUbkdaYWtEdm14VS0xOVI0S21GU1gtOC1BVFE?oc=5"
+        },
+        {
+          "sumber": "Warta Indonesia News",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNS25OaENrbGNDbk81U2tNUUFfWVhMTjExTGZtV0Ixdms4MWNhYUstem8xT0tRc2ZmTEhnbHVGY1BpbzljNTNyM21lMWNWN1JXT21Ed05pTy1nemkxVmpqdnZncjh1Wk84eG5Cb2tQdnJSQ2lLbmF4ZG1ZTmotTzM1X3pJOGI?oc=5"
         }
       ],
       "dpc": [],
@@ -564,7 +579,12 @@ window.BERITA = {
       "cakupan": "Luar Jatim",
       "topik": "Politik",
       "ringkasan": "",
-      "lain": [],
+      "lain": [
+        {
+          "sumber": "jatimnow.com",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9LSm9FTDRFU3N4TEs3MkZzclNyaTdKMEw3YzU5WkNTSWlVUzFIYld5cnVZcDh1YWNmRU1qUTd2U0pFOTltRWZqMFpfenV2azdE?oc=5"
+        }
+      ],
       "dpc": [],
       "judul": "Bayar PKB Tanpa KTP Pemilik Lama Berlaku di Jawa Barat hingga Akhir 2026 - Indonesians.id",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQYk9XMlVFWU9yNzQzS1R4VWtwUkFMZHZPUmg4U1E5QmtzbERtaGdydktRR0pvR2ZzXzg3OEFwMTBVUGU4dFJ3WjRXampkUEVKenl0cmFMY1FaXzFYOVVqZXFkbDRqQXBWQ0VLcGtFNVgtOUpSREJlaFphdXlmVXBwSi1IWHh1eWRZeldCWC12ZmFhTDZHOUs5ZEgxcjNhSEZjLUNJYlNQVTY1ZWg1d0JmemZseHVELWxHblJ3ckxkOGzSAcYBQVVfeXFMTVNwZUROOGo0QkRqeWdYY3AyeExFUE1ram9Iakt4c2NJMjZRbkloWXROQ0JJSzZkaEoyTVI2U1c5NWxXTlR2SEFTc1BtVVVibThoTTVHRVRKd1dSeGN4eDZkbVdJb3hhYnhLYU94UjZVbXdpOVZhS2tZY2RvTzNaYVJCZHZYYzhCbWM0RE5JMC1pVzVDekFxSktQZFVVa1VocnpXTFg4dmxSRUZYc2VfQkZ1NlNjcTVWNXJ0V2hIYVltZHhZWGxR?oc=5",
@@ -3035,28 +3055,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE4tT2JvZk5oY0JWcG1FTjJoUUFDZG5CaWFjdFhBaVlqWE1vcDBxT2tHR2NYd0xDWlFzVjVWRDBCSkRyaDdpOE9fb2MyUHlLM3VUei04Q052Y0JmUHN3RU9KcUZCM1l1Z0lYNHZOMVlpMFZsQ1lGcUVVQzllZw?oc=5",
       "tanggal": "2026-12-11T14:50:00.000Z",
       "sumber": "Gemarnews"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Mustamin Bakri Hadiri Pengukuhan PKB Natuna, Ajak Partai Politik Bersatu Bangun Daerah",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPaHlLUGNaSGxadkpTQjB1TDJjZ1l0MS1fc0w5aUlmc1E0UDBkUUdjTXN2UnF3bDQxRDlfZE9WQVlFaE1OOURGLWhDUi1CVVVtUmpmdDZGcmxpU2psQkdBZzk4VEFpREJ6emJvUDg5NDIwcTJoVFhBTTFFOHVabG5CR1l5Z3l6NjFwcjUtS1hBb092My1LclRsUWx2bUlLVXQyNlp1bzdmeU9wUUZzOUV4QkQtRDA?oc=5",
-      "tanggal": "2026-12-11T14:13:00.000Z",
-      "sumber": "Bursa Kota"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Pemilu",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Muhammad Khozin Ungkap Pertemuan Presiden dengan PKB dan Partai Koalisi Jelang Penetapan Wapres",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPeFBjY25iVjdtNU40V2FhNTBYTmxNaVlqQjVnTHlSWTNJdkp5eHFCcXA5SzlVUWpiNU53LW9WOWNJRDdUMWRmdDJLZ0VvbmNTbFFjMnNnQ1FfQ3dBZjRDbFh0THM2YWt5VldnYjg1Sl9SX2IzR1JYbzBUNXlqanVQQlprdzRXQXFHeHMtcHphazhDTTVPNlB1V2xJbDk0ZExWZHp4MVlzcngya0tteExITFBHeHUtY3J0U19DdXhLYlBmaFNWRUxxYnpfWUZ3d9IB0wFBVV95cUxPeDhiMDZ0cWhQc2gxaUJ5VzdjTk03eWNMajYtYW55VVFxc3ZLYVRxWUpvbjNGQUJkOU5Yand2MmdITFhGazFQMzkzRkFfS1JFTEZma1ZpcDNmMnAxV2RuRUhFdUNJNTRoRTJEalJqa0FncUEzUGtWdUZOWldTRFp2UnVWUFl1M0VnZUQ5MUh6Rkl3WDFSUEhGTGRralNOQkRscTh6VEhTY0k0N191bVJNY09qLU40MWdBT0pRR2VjNEIzdXYyenkzdTdQZ3FkMkZUNkNn?oc=5",
-      "tanggal": "2026-12-11T13:53:00.000Z",
-      "sumber": "Kompas.tv"
     }
   ]
 };
