@@ -1,8 +1,30 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-18T10:36:37.234Z",
+  "diperbarui": "2026-12-18T11:30:56.516Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "PKB Gelar Pekan NADI KOTA di Aceh Utara",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9pVjhvcHhhUFRfNHlFUWFxRnBnT2JFNmQ0aHdpTjVqVUFpblVBMDZHS3ZhczMydU5fc21ob3RtQTVsMTd4MzMxSDdCR1RwRVM2WXEzeVV1SXpvRHJCUGctU0lNSlZFVDdER3hxV2xaeGhlZw?oc=5",
+      "tanggal": "2026-12-18T11:23:45.000Z",
+      "sumber": "MEDIAACEH.CO.ID"
+    },
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Cak Udin: Oligarki Mengancam Demokrasi, PKB Harus Berani Melawan!",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMFhOakFpSW50Nkw5QzZJTkNfNlZMcjRkdkdpRzF3YVVkUnZuV3BPWS0xYjlxcG1NVENwTzd0RkszU0c0T2NzUk9VdVl0dUxoZnVUMnhPLUxoNVpxOUFMUzd1MXZpMXB0OGdMTUtULURpd0I0bkRlVHNHb3RDaHVwenFjRy1SNERLRUNmZXZCTlZoRWV0a2tZc0VjeENZTjNsTm5V?oc=5",
+      "tanggal": "2026-12-18T10:45:00.000Z",
+      "sumber": "Radarbangsa.com"
+    },
     {
       "cakupan": "Luar Jatim",
       "topik": "Legislasi",
@@ -24,6 +46,19 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNQm1jRHBVNGYtX3BOd1BKSHpuWFhMbnI3WHljdG5XeDl3ak9OOGwyaGZsWDBhYTE0azdFR0ZmVGlaMUVnVjVzeUtCTlBiSDZPcl90SGdTeFdSRDlBYmZVV1RuaWR6S3NNWDNyX1FBTFV3QUktcTVNaGR3a2U2OXlERzBFNlgyTWxPVmdxMDhtRmxLR1U4cXdmYVU0eURXdHAwdnV5UDRWUFFTM3k5VTBvZ0FLOFZ6NDZMLWM0Z2JOWDRkazIwRFFkaTdxZWtLdw?oc=5",
       "tanggal": "2026-12-18T09:39:29.000Z",
       "sumber": "Tribunkaltim.co"
+    },
+    {
+      "cakupan": "Jatim",
+      "topik": "Ekonomi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [
+        "mgt"
+      ],
+      "judul": "Pupuk Telat di Musim Tanam, PKB Magetan: Jangan Paksa Petani Beli Pupuk Mahal!",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMkVzNmJoc2txeTFITDBscW15M2pUU3E1ZWlUOVlaamdTejFudjNsbFdTZDhCbXJ3UWZrZGNhYXlrOFVucWJIam5UZmVkZ2U5d3NYLURUUGtjNmdtUDlwQnhQaXh1TDZPdUs5RFNCNXpBWkFKcy1YckVaUS1oUHJjX2lKY09ZTHoydVdxTGxELUI3Y2VBaUJ5UGhEb2xidw?oc=5",
+      "tanggal": "2026-12-18T09:12:00.000Z",
+      "sumber": "Nusa Daily"
     },
     {
       "cakupan": "Luar Jatim",
@@ -3068,79 +3103,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNXy1hZy1GRnFLRXg1N3pwbDQ1R2VyaTVIbVc2WkU4RnZwTHBqcWpNRXFGRUlzdWdmUTJzZDZNaUkxdF80azNualJxYWZrWDl6UnZJTTZ6Y3RSV2F3NXlQS3M4RUFkaDV4TTV1Wkw0U1F4V0dadE1ETkt2OWZrNzNvcTdfeE5NR09YTEFBZ2JITEppZ3lEZFNDY0d3T0pHQm1tZFFjS3BxeWltX0lnVzREaUJNZ3NaTUdFWjFNQW5QOEhISVhseHRaaFdoZW9RUEdTc2ZzU0k3eTU?oc=5",
       "tanggal": "2026-12-11T12:13:20.000Z",
       "sumber": "Tribunjatim.com"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "CNN Indonesia",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNcWNSUUJCcVZyMU5Na094TkQ0azRFYzZMdGVRVTdBT3R1OWFMN01xQk5heWItYVF1c0RaTENpb3JrMzRsd200UnJmNEJ2bmJDT2E2QzFyZExtVjR2czJ1Tm5UY3UxNTZwMkstREN6WlpEcmxvcy1TRGVvQjVDdmxiSlBjYVVvejBNVHlQNDM5eW05Yi1qMDBoaXJIQURSNDNzRGpBODQ0Q3YyUXc4ZmZteTZOdjBEbVZDME1RNFZVQklUNUtuUlhNTkFmVXpfblnSAdQBQVVfeXFMTU9qV1R2MG5McDZDRERPYUdIazlDZHZJYVlfdlMwZl9pTHJsSGZiT0hmOUtJSy0zVmFoNmkzQkYxRUZXSUFHQlJqQUVMYVZaSjlQSG1kQTNSaTdDekxPOWZETEZ5NlRUam42WmZmLVIxNmR3M042R2ZnS2dKZ21RY3NzbVNzT2V4YnhqYmRqSTU0WjU2LVMtSUlqc2Z6ZFozaTEyVHB6NEdmV1RxR1RKVURBNld2bWVmQkd6THBGS29TbkdIXzRwWXJUZVdGTzZGVGhkamQ?oc=5"
-        },
-        {
-          "sumber": "RRI.co.id",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQc1FwMUVHTVpCMFE5c0ZzMjUtTjh2RUlKcFZ6STNvTUZ3ZVhJZTRLNWlZVGhLNGMyakE2NVNPMkdxRnJjVVc2cG8tS0xJcDFNbWNjaXNKTkdzY1diSUJPbG1LeXRPRmdVcmFOOUZVR3FIYzktSmtNRGNObFZzRlNBelY0OUJjb3haNUtQWk43T3doXzhLeGt3ZDh6YmQ1UXN6UkNpbGxOeTk?oc=5"
-        },
-        {
-          "sumber": "IDN Times",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZlpJd05sSDZadmJXTGZPTk9neUJVXzJ0MS1la1U2UXVwZzhDNjZ0blpGY1VFdjEzcmlFMmNVMXNWU05wQ2NnR2hGeVR6TE04eUZsVmk2VW43VDQwSHJDRUR3MkRDT19zd29GV0czeTlKOHpQMnVpX3VRd0xackd3R2ktd1pzSm5fdjV2dTd2NGRidENsQkMtYkE1cE9sajIxTlpYWVRSV251eHNKYUdRUVg5NTJpaDNjWEHSAb8BQVVfeXFMUDdWRlpOZzZxMnk5cklIcWltSlNRZGhjV3ZPby1QTnNjYkFHRW1oX0pLd2FoM09ldHBSejZnZVpYUVpOVnVCNlExSFNSeV9maDV2aXFUQktJWk9VTl9vMmZEWk5xWmtmcm15cDZ2Ulp3NEEwLXNfbmxaWTRqQ05pVlBFNnZfUDRzcmlPOEVZMlJaaVVMVTBkcmppOFZ0MzJSdWdfSXY2UFZ2bHBocFR4VGZzSkl0bGdIUjU1eldMa2M?oc=5"
-        },
-        {
-          "sumber": "Kr Jogja",
-          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQWHlRcHVPRFg2SkRjLXJ3d29yWkdrYl9kLWVhS2k4N1VJcl9rUFRoaDM0Z0VFWk5ic2t6Z3dIZDBaRGJWa2NNbGV5QVU0R2FaamRjYnZiRFl3UkxTMi1USlNNR2hyOVRaQ3ljNUhUTFUyTlZqRG55MEhIMDdOVHJRZEEzUVdrbklDek1CUVg4ZWpJdVZwN21jR1B2OVVxLW9seE4yVUEwVzNkUF9yYjBMMTRuTWpOQ1dzVkI4Ul9LVDJmWi1aeDJrakFpQ3ZVSTdYVHpz0gHYAUFVX3lxTE14a3VYYzVvOHF0MFFLTk5jNHl5ZEFSa2NqcE5zZ2RKT2MxNlQzNkRGVTlReE03WnFpdHRhZE1QQ25ibW9ZX2Q5Mk9ER1JjWjRndWNkMWZxdUNCa1pfR2RaMEc1SnlpSDBHWEhpSHlEWjAxMjd2b1pDbWdlMERJbHFVOS1OQ2NuZnVDbW53M2VaQXRkenpIXzhrekYtOVRLQTFNSzJVUnJ4Y3R2ZVpKb3hZQi0wS2V2RmVlb1RnRDliOHFhV1lQVnhwTTVBYlRPcFZ2Z1VyeGVVdg?oc=5"
-        },
-        {
-          "sumber": "MediaKompeten",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE12alozQ05pTnY1VWgxS1N0d0xwNFZkMGRIcWZQZHpLRUZRcUswNkdobVBMSWdrMFNvMktZUWlfVmQ4UldRczctMTIzWE1ZZHNhZVRPSnpocWVya241QXdRM0R3TUVNSHoxa01nRGp0dHVKeDFsbTc2U1FhYw?oc=5"
-        },
-        {
-          "sumber": "pantau.com",
-          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQblY0YW01d2JmWjQwaWR5dlkzeEduMG84T2VrZlBhaHdGdlFZZU9zQWFoX3hnUkR3Tjdjd2RmdXRJMHFscGxQckZRWm5HcHNOTjBwQ0dCODdLQlctd3hMenhqOHNBTHlIb194LTZ5Wmw3ejRSX1hKeWdqZkRldTNLdFFISjZMcm5EcDIxWWs1MXFRTkNpWnd6bmtJbUFXVTd1ZEhIbDhCbVkyQXFfNTRoZ3ZPY2JETzJzS2JuOWluVVVEc09wZ3BlNG9vY0R2SkxYbnl6NjhrcTBoZG4zaHNhWVB3VW5HYVE?oc=5"
-        },
-        {
-          "sumber": "iNews.ID",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNWTM0OXBqUVpPRUs2Q0hWbVBVeEFZLVBlbkh5V092eGNaVlQ4YXRHOHM0MFJwTlBMU3RtZmNkZW42c2RUZlRPU2R1RHJpWUFfYnBkemh6Z2xoZkJOenBXYjhiTmpXS3NPbnI4UlhMWmppOW5OdTJ4NHRwZlRkMEhJdWp2TFp1MmhLcmhLQ1NJajFIWWY5d1V0SVAzNC1ncHNRd2plWXZubldrcFVuRkJsZDY4TkpKb0nSAbwBQVVfeXFMTVF5NlpjU3E1QklBSGhYeGdsOWtGRS1hcXZLRXB1MjAwcTlDZ3FoT2FXSUpNVkFjZ2NxSnlFLUp5RXV5RHlDOHhpVkVKLTlnX2JNSk52UmM2MFJaenhrOE5XR05pVWNwQjdVZW12ZjIxdjYzTUFxbjZqM0o5cGdLYUQxUmljQzJNQUozNU9SYjhSSTBYMGZxZG0xQ2w1Vkx2S2FlS0xUQVZjMXhBSUVZa2k1cVloYTZpTkVuOUM?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "Nihayatul Wafiroh Berharap Wapres Baru Percepat Program Kesejahteraan Rakyat",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQUnZwaHJkcUw3UTV3Zmtqb1dBbkRBVDBiRThROGlCLXNNel9lNnlGRmE0SGZUazIySGlJZF9JQ1h2RVo5RDBqbjZBbERKS21BRlViR3FKU0FKUWVITHNhRXJYTTVnczBKZml4TFBYMnlaLWdSQzh3TVpsYnJLaV91U2EzdU8tOEg1dWNWRW4tY1dWcDU3ZWF0dmJ1MG5uWklzODBn?oc=5",
-      "tanggal": "2026-12-11T11:07:16.000Z",
-      "sumber": "Sudutpandang.id"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Ekonomi",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "PKB Harap Wapres Amran Bawa Perubahan bagi Petani hingga Nelayan",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOYkhRMkoxNlNrMGl4Z1hnTmdBQV95SnZmR2czbTJHUzBETTgweTk2SVRyMW81T3dMbGlrNHNhVmh5TVBoek9rYVdDS05vOVJDWExZV1ZiZXhSTi05WDNzei1KNGx2c05yalB4ckdGOWZxbXRuZ29EQzR1MW0wazVQN0hMajNQaXJ5Qk5VVTI1Y1g?oc=5",
-      "tanggal": "2026-12-11T11:06:00.000Z",
-      "sumber": "Inilah.com"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "PKB Ungkap Peran Sugiono di Balik Terpilihnya Wapres Amran",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOWHBnV1l3dVVVcjlwa0FtUmM2RHdCcHlSUDNaMjhGS2R1YzZZZkx5alJod1phMjZkaUxta3kzWXlYWjZkOWYwUm40TlhIT1NWdTh0MjBORnhtZEtkZDVHWEpiZllGUEhSV1VicV9RY0Rfam1PelU3eG9XekZHN1VVVXdSR2FYQklFbjd2eHVXNmhULW9PU21jZNIBngFBVV95cUxNM0htRHZXWG15R0FBaXI0UXNyTU03ZHdRSVZTSTl0SGhST0tIYnpDekpObGd6cXZobWhZSTVXRW5obmxFbm92bWMzWWpzWS1lQnliaWhhUGtjNFk4QkxZQjJDSDdpLVhLRzBGVDE3OVNPMjltNWptUS1yYldBNkhXZTB3TnNzTW85bkRNMDJ1d3RHMTFSNjYtcXNodnM5dw?oc=5",
-      "tanggal": "2026-12-11T11:02:00.000Z",
-      "sumber": "iNews.ID"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Legislasi",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Fraksi PKB Optimis Terhadap Kebijakan Pangan di Bawah Wapres Baru Andi Amran",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNUHIwa3BtaG9pNlY5UkZBUWRyZlZSVVR2SEVQckhIMGFsM1ZtZkhZeTU3VEItUzA2RTlMUWJoUkdmY2g2cnhfWjktWUwxaGV1b0ZESWZDYzl1MEk1T1BGWnZpMXV1Tm1kblpFQkRMdk5zU3JjNktCczltVVhOTFItRkU4SzJ5TmhjLWRLZVZfckwwWmp0ek84Zi1pNnB3c1RjWXBvcXN1Q0d2Z28xOWI3WGRyUFhCa3k0Z0wweXZzb2JpVTVCcHlN?oc=5",
-      "tanggal": "2026-12-11T10:41:38.000Z",
-      "sumber": "Jawa Pos"
     }
   ]
 };

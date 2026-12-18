@@ -1,11 +1,11 @@
 // Ditulis otomatis oleh scripts/update-berita-jatim.mjs.
 window.BERITA_JATIM = {
-  "diperbarui": "2026-12-18T10:36:47.862Z",
+  "diperbarui": "2026-12-18T11:31:07.132Z",
   "metode": "Google News RSS + Google Trends (Jawa Timur) otomatis",
   "tren": [
     {
       "kata": "persik vs malut united",
-      "volume": "5000+",
+      "volume": "10000+",
       "tanggal": "2026-12-18T08:10:00.000Z",
       "berita": [
         {
@@ -14,14 +14,36 @@ window.BERITA_JATIM = {
           "sumber": "detikcom"
         },
         {
+          "judul": "Persik Tekuk Java United, PSS Perpanjang Derita Persijap",
+          "url": "https://www.idntimes.com/sport/soccer/persik-tekuk-java-united-pss-perpanjang-derita-persijap-00-nwm7r-p70pvr",
+          "sumber": "IDN Times"
+        },
+        {
           "judul": "Pelatih Java United Waspadai Persik Kediri: Sulit Dikalahkan di Kandang",
           "url": "https://jateng.tribunnews.com/superball/1276104/pelatih-java-united-waspadai-persik-kediri-sulit-dikalahkan-di-kandang",
           "sumber": "Tribunjateng.com"
+        }
+      ]
+    },
+    {
+      "kata": "persita vs persebaya",
+      "volume": "2000+",
+      "tanggal": "2026-12-18T11:10:00.000Z",
+      "berita": [
+        {
+          "judul": "Jaga Kebersamaan, Jefferson Ajak Tim Tetap Solid",
+          "url": "https://www.persebaya.id/r/4350/jaga-kebersamaan-jefferson-ajak-tim-tetap-solid",
+          "sumber": "Persebaya.id"
         },
         {
-          "judul": "Prediksi Persik vs Java United BRI Super League 2026/27 & Skor",
-          "url": "https://www.merahputih.com/post/read/prediksi-persik-vs-java-united-bri-super-league-2026-2027",
-          "sumber": "MerahPutih"
+          "judul": "Matheus Lagoa Minta Persebaya Berbenah Jelang Laga Lawan Persita",
+          "url": "https://www.detik.com/jatim/sepakbola/d-8803116/matheus-lagoa-minta-persebaya-berbenah-jelang-laga-lawan-persita",
+          "sumber": "detikcom"
+        },
+        {
+          "judul": "Klasemen Super League - Dewa United Rebut Puncak Lagi dari Persija, Garudayaksa Kirim Persebaya ke Zona Degradasi",
+          "url": "https://www.bolasport.com/read/314441178/klasemen-super-league-dewa-united-rebut-puncak-lagi-dari-persija-garudayaksa-kirim-persebaya-ke-zona-degradasi",
+          "sumber": "Bolasport.com"
         }
       ]
     },
@@ -31,9 +53,9 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-18T08:00:00.000Z",
       "berita": [
         {
-          "judul": "Prediksi Skor PSS Sleman vs Persijap di Super League: Laskar Kalinyamat Terancam Tamat",
-          "url": "https://pontianakpost.jawapos.com/sepak-bola/2612180008/prediksi-skor-pss-sleman-vs-persijap-di-super-league-laskar-kalinyamat-terancam-tamat",
-          "sumber": "Pontianak Post"
+          "judul": "Hasil Super League: Persijap Jepara Ditaklukkan PSS Sleman 2-1",
+          "url": "https://www.detik.com/jateng/sepakbola/d-8804123/hasil-super-league-persijap-jepara-ditaklukkan-pss-sleman-2-1",
+          "sumber": "detikcom"
         },
         {
           "judul": "Jadwal BRI Super League Hari ini: Sajikan Duel Persita vs Persebaya",
@@ -41,15 +63,15 @@ window.BERITA_JATIM = {
           "sumber": "Kompas.tv"
         },
         {
-          "judul": "Susunan pemain PSS vs Persijap Jepara",
-          "url": "https://jabar.antaranews.com/berita/725780/susunan-pemain-pss-vs-persijap-jepara",
-          "sumber": "ANTARA News Jawa Barat"
+          "judul": "Prediksi Skor PSS Sleman vs Persijap di Super League: Laskar Kalinyamat Terancam Tamat",
+          "url": "https://pontianakpost.jawapos.com/sepak-bola/2612180008/prediksi-skor-pss-sleman-vs-persijap-di-super-league-laskar-kalinyamat-terancam-tamat",
+          "sumber": "Pontianak Post"
         }
       ]
     },
     {
       "kata": "enji baskoro",
-      "volume": "500+",
+      "volume": "1000+",
       "tanggal": "2026-12-18T09:00:00.000Z",
       "berita": [
         {
@@ -58,14 +80,36 @@ window.BERITA_JATIM = {
           "sumber": "detikNews"
         },
         {
+          "judul": "Misteri Kematian Pengusaha Showroom di Rumah Anak Mantan Kapolri",
+          "url": "https://www.kompas.id/artikel/misteri-kematian-pengusaha-showroom-di-rumah-anak-mantan-kapolri?open_from=undefined_Page",
+          "sumber": "Kompas.id"
+        },
+        {
           "judul": "Polisi Ungkap Kronologi Kematian Bos Showroom di Rumah Enji Baskoro",
           "url": "https://www.cnnindonesia.com/nasional/20261218155113-12-1440544/polisi-ungkap-kronologi-kematian-bos-showroom-di-rumah-enji-baskoro",
           "sumber": "CNN Indonesia"
+        }
+      ]
+    },
+    {
+      "kata": "bali united vs psim",
+      "volume": "500+",
+      "tanggal": "2026-12-18T11:20:00.000Z",
+      "berita": [
+        {
+          "judul": "Head to Head hingga Prediksi Bali United Vs PSIM Yogyakarta di Stadion Dipta",
+          "url": "https://www.detik.com/bali/sepakbola/d-8803173/head-to-head-hingga-prediksi-bali-united-vs-psim-yogyakarta-di-stadion-dipta",
+          "sumber": "detikcom"
         },
         {
-          "judul": "Kronologi Bos Showroom Tewas di Rumah Enji Anak Eks Kapolri Bambang Hendarso",
-          "url": "https://megapolitan.kompas.com/read/2026/12/18/17131291/kronologi-bos-showroom-tewas-di-rumah-enji-anak-eks-kapolri-bambang",
-          "sumber": "Kompas.com"
+          "judul": "Prediksi Skor Bali United Vs PSIM Jogja di Super League: Serdadu Tridatu Dihantui Badai Cedera",
+          "url": "https://pontianakpost.jawapos.com/sepak-bola/2612180005/prediksi-skor-bali-united-vs-psim-jogja-di-super-league-serdadu-tridatu-dihantui-badai-cedera",
+          "sumber": "Pontianak Post"
+        },
+        {
+          "judul": "Bali United vs PSIM: Johnny Jansen Punya Masalah Serius Menjelang Pertandingan",
+          "url": "https://www.jpnn.com/news/bali-united-vs-psim-johnny-jansen-punya-masalah-serius-menjelang-pertandingan",
+          "sumber": "JPNN.com"
         }
       ]
     },
@@ -73,7 +117,23 @@ window.BERITA_JATIM = {
       "kata": "kementerian sosial republik indonesia",
       "volume": "500+",
       "tanggal": "2026-12-18T05:00:00.000Z",
-      "berita": []
+      "berita": [
+        {
+          "judul": "[HOAKS] Tautan Penyaluran Bansos Digital PKH 2026",
+          "url": "https://www.kompas.com/cekfakta/read/2026/12/16/132600882/-hoaks-tautan-penyaluran-bansos-digital-pkh-2026",
+          "sumber": "Kompas.com"
+        },
+        {
+          "judul": "[HOAKS] Link Daftar BLT Akhir Tahun Sebesar Rp900 Ribu dari Kemensos",
+          "url": "https://tribratanews.polri.go.id/article/hoaks-link-daftar-blt-akhir-tahun-sebesar-rp900-ribu-dari-kemensos",
+          "sumber": "Tribratanews"
+        },
+        {
+          "judul": "[HOAKS] - PENDAFTARAN BANTUAN SOSIAL DIGITAL DILUNCURKAN PEMERINTAH INDONESIA",
+          "url": "https://jalahoaks.jakarta.go.id/detail/Hoaks-Tautan-Pendaftaran-Bantuan-Sosial-Digital",
+          "sumber": "Jala Hoaks"
+        }
+      ]
     },
     {
       "kata": "dividen",
@@ -91,31 +151,31 @@ window.BERITA_JATIM = {
           "sumber": "CNBC Indonesia"
         },
         {
-          "judul": "BRI Bagikan Dividen Interim Rp 140 per Saham, Pembayaran Mulai 15 Januari 2027",
-          "url": "https://keuangan.kontan.co.id/news/bri-bagikan-dividen-interim-rp-140-per-saham-pembayaran-mulai-15-januari-2027",
-          "sumber": "kontan.co.id"
+          "judul": "BBRI Guyur Dividen Rp21,09 Triliun, Cum Date 30 Desember",
+          "url": "https://www.emitennews.com/news/bbri-buyur-dividen-rp2109-triliun-cum-date-30-desember",
+          "sumber": "Emitennews.com"
         }
       ]
     },
     {
-      "kata": "pertandingan liga 1",
+      "kata": "bbca",
       "volume": "200+",
-      "tanggal": "2026-12-18T09:40:00.000Z",
+      "tanggal": "2026-12-18T10:00:00.000Z",
       "berita": [
         {
-          "judul": "Malang Police Deploy 1,554 Officers for Arema vs Persib Match",
-          "url": "https://inp.polri.go.id/artikel/malang-police-deploy-1554-officers-for-arema-vs-persib-match",
-          "sumber": "Website Resmi Polri"
+          "judul": "Breaking! Jelang Akhir Pekan, IHSG Dibuka Melesat 1%, Ini Penyebabnya",
+          "url": "https://www.cnbcindonesia.com/market/20261218085830-17-795270/breaking-jelang-akhir-pekan-ihsg-dibuka-melesat-1-ini-penyebabnya",
+          "sumber": "CNBC Indonesia"
         },
         {
-          "judul": "Jelang Arema vs Persib, Polres Malang Matangkan Pengamanan di Kanjuruhan",
-          "url": "https://tribratanews.resmalang.jatim.polri.go.id/jelang-arema-vs-persib-polres-malang-matangkan-pengamanan-di-kanjuruhan-1031",
-          "sumber": "Tribratanews Polres Malang"
+          "judul": "IHSG menguat di tengah bank sentral global yang naikkan suku bunga",
+          "url": "https://ambon.antaranews.com/berita/359684/ihsg-menguat-di-tengah-bank-sentral-global-yang-naikkan-suku-bunga",
+          "sumber": "ANTARA News"
         },
         {
-          "judul": "Arema Vs Persib di Kanjuruhan: 4.000 Bobotoh Dapat Kuota, Pintu 13 Tetap Kosong",
-          "url": "https://bola.kompas.com/read/2026/12/18/09075468/arema-vs-persib-di-kanjuruhan-4000-bobotoh-dapat-kuota-pintu-13-tetap-kosong",
-          "sumber": "Kompas.com"
+          "judul": "IHSG Hari Ini Melonjak 2,5% ke 5.191, Sektor Saham Energi Pimpin Kenaikan",
+          "url": "https://www.liputan6.com/bisnis/read/8356725/ihsg-hari-ini-melonjak-25-ke-5191-sektor-saham-energi-pimpin-kenaikan",
+          "sumber": "Liputan6.com"
         }
       ]
     },
@@ -142,68 +202,24 @@ window.BERITA_JATIM = {
       ]
     },
     {
-      "kata": "promo jsm alfamart",
-      "volume": "200+",
-      "tanggal": "2026-12-18T03:10:00.000Z",
-      "berita": [
-        {
-          "judul": "Promo Minyak Goreng Hemat Alfamart hingga 24 Desember 2026, Tropical Rp32.900",
-          "url": "https://kupang.tribunnews.com/bisnis/990782/promo-minyak-goreng-hemat-alfamart-hingga-24-desember-2026-tropical-rp32900",
-          "sumber": "Pos-kupang.com"
-        },
-        {
-          "judul": "Alfamart Tawarkan Diskon PSM untuk Berbagai Kebutuhan",
-          "url": "https://www.suaralandak.co.id/promo-psm-alfamart-diskon-produk",
-          "sumber": "www.suaralandak.co.id"
-        },
-        {
-          "judul": "Alfamart Tawarkan Promo PSM Susu SGM Mulai Rp80.900",
-          "url": "https://www.mediakompeten.co.id/promo-psm-alfamart-susu-sgm",
-          "sumber": "MediaKompeten"
-        }
-      ]
-    },
-    {
-      "kata": "bbca",
-      "volume": "100+",
-      "tanggal": "2026-12-18T10:00:00.000Z",
-      "berita": [
-        {
-          "judul": "Breaking! Jelang Akhir Pekan, IHSG Dibuka Melesat 1%, Ini Penyebabnya",
-          "url": "https://www.cnbcindonesia.com/market/20261218085830-17-795270/breaking-jelang-akhir-pekan-ihsg-dibuka-melesat-1-ini-penyebabnya",
-          "sumber": "CNBC Indonesia"
-        },
-        {
-          "judul": "IHSG menguat di tengah bank sentral global yang naikkan suku bunga",
-          "url": "https://ambon.antaranews.com/berita/359684/ihsg-menguat-di-tengah-bank-sentral-global-yang-naikkan-suku-bunga",
-          "sumber": "ANTARA News"
-        },
-        {
-          "judul": "IHSG Ditutup Naik 130 Poin ke Level 5.191 Hari Ini",
-          "url": "https://www.metrotvnews.com/read/kELCy1Mz-ihsg-ditutup-naik-130-poin-ke-level-5-191-hari-ini",
-          "sumber": "MetroTVNews.com"
-        }
-      ]
-    },
-    {
       "kata": "hari ibu kapan",
       "volume": "100+",
       "tanggal": "2026-12-18T04:20:00.000Z",
       "berita": [
         {
-          "judul": "Sejarah Peringatan Hari Ibu 22 Desember, Lengkap dengan 50 Ucapan Penuh Makna",
-          "url": "https://www.kompas.com/tren/read/2026/12/17/213000065/sejarah-peringatan-hari-ibu-22-desember-lengkap-dengan-50-ucapan-penuh",
+          "judul": "20 Prompt AI buat Bikin Ucapan Selamat Hari Ibu 2026 yang Penuh Kasih",
+          "url": "https://tekno.kompas.com/read/2026/12/18/17350047/20-prompt-ai-buat-bikin-ucapan-selamat-hari-ibu-2026-yang-penuh-kasih",
           "sumber": "Kompas.com"
         },
         {
-          "judul": "15 Prompt AI untuk Bikin Kartu Ucapan Hari Ibu",
-          "url": "https://www.detik.com/kalimantan/berita/d-8801150/15-prompt-ai-untuk-bikin-kartu-ucapan-hari-ibu",
-          "sumber": "detikcom"
+          "judul": "10 Lagu untuk Hari Ibu 2026 dan Liriknya, Bikin Haru!",
+          "url": "https://www.idntimes.com/hype/entertainment/lagu-untuk-hari-ibu-2026-dan-liriknya-q9t04-q9t01-00-v8jyb-20b1fz",
+          "sumber": "IDN Times"
         },
         {
-          "judul": "Mother's Day vs Hari Ibu, Sama-sama untuk Ibu, Beda Kisah di Baliknya",
-          "url": "https://cimahi.pikiran-rakyat.com/ragam/pr-5110619995/mothers-day-vs-hari-ibu-sama-sama-untuk-ibu-beda-kisah-di-baliknya",
-          "sumber": "Kilas Cimahi"
+          "judul": "Hari Ibu 22 Desember, Ini Sejarah dan Makna di Balik Peringatannya",
+          "url": "https://www.detik.com/bali/berita/d-8800944/hari-ibu-22-desember-ini-sejarah-dan-makna-di-balik-peringatannya",
+          "sumber": "detikcom"
         }
       ]
     }
@@ -1600,6 +1616,42 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
+      "topik": "Hukum & kriminal",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "Suara Surabaya",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQalZrUFNkU3g5b1RDWmZJZE1OTWpkaGxSSDVpam9pdGJKSFFRS3pxVjhlSEl2d1ZleEJFUDZsYkFfbmpkZUVWbmFjU3N3Ukt5bUNCd1M2b0lTR1NYLVJ0NDhHcXFuT1gyajJpRzZCSUNUdUJMcGR4SW5Ea0ZRS21kaTM0MU50MlZkakF5S1VDWmRqdWlaWWhuZlNLbEdjd3NpT1ZGYXNqcWhXYTlkX3ByWXJLNkliTmtJTTFHY0x1NTdUOGNVaEZiX1ZvMUNmQ0JLTHc?oc=5"
+        },
+        {
+          "sumber": "MetroTVNews.com",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNWtXMHdsWlhJUDlfUlI2aVd5NzAxU1kxN2RsUGY0U29vN2U3V1ZXbEVXS3BxWnlVZGw3RHRDVTlIU2RmQjdzQndLcFoxU1JBX3JmZUR5bEJOczBaRnJXb0FiRFZ1UjcyNlBqLUhhdF9VS1BQb0J6cU1CM0R3QWtJUGhkdldtdmVibTk3YW44ZlRCLURLa2ZtSjNVSU10ZTRlQnZzMmIzS3ZrazB4ZTlEclVSdk1Ed3ZJbEpIVUF6dEM?oc=5"
+        },
+        {
+          "sumber": "Website Resmi Polri",
+          "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOSUdMcnNkWTRZSVBHb295cGp4VmlMeTR2cmdrWUEzY3g3ckVSemZOcGVhaEtVcDlHOWpLQk0xeWMtX3A0NGhGMXRHVkF2SHZ6cU9UckxjRWs0ZzRwLTh2LWdDR3BvSGxWY0FQcXlKT0lUV2M3QkdBbDFidlBwZ1NUbDNENHhZY09JaUFJbEVEYnRSOVZxNEUxZGt6TWJRak9TYlJ2S2JhZ1lVRml2dWg2dFl5Nm0tWC1lQ2lBdzhlVEY1dnk4MVMxVVFHWm8wR2N5WlhmMnBseXpkdWR4TzExZVQ5N0FmVUNtV01TUng4WE4?oc=5"
+        },
+        {
+          "sumber": "Kompas.com",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQemVYR0FlSnpxR3MzTkk1elVJNlFFZHhXMGVJaG16WmxhM1AwREdObjJqdXFCRHEyMVM1Rm13ajRxcTRjOGY4QnBNbTZJOUZYaGVxdXpxYUVMLTIxQ2FnaTAwX2wtOXNMQ184MmhmczZKWE91UV85UUVDclctY2JfZFRZQ3o3a1pGSjlZTExKYnA3WnlsMF9hWHZKN3RNZHBMY3FvU0NCeHBLVTN1XzhiNjlZZFRzMzFQRzZoTGhwTzhFQWhVQmJv?oc=5"
+        },
+        {
+          "sumber": "news.schoolmedia.id",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPVGxTM212TTh1WHVmZzlna3k5RlAzc281SzVtck5PbGVsWXJUbGpraFV0SUhoaURqeHRJcl9sT0paRWtlSWZQbmtmVFhPaWdJNmF0UDZqd0Z4TkJNWjM2RG5GcHVnWEUzbDRoM0ltOUxUVERTMUw4TEZoczV2RUI3d3FLQnBFRmxCNERGcHpzUVJXNzdEWUxQOFVBUWs1bUxsSFJzdUdlMUdSYTNkZ1dCQzdQWW81cWZCSTM1OElOSThfbjlqdDI2Y1hNdmlCVVRlRk9GTw?oc=5"
+        },
+        {
+          "sumber": "detikNews",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPa1VpMTByaGxtYUc5T2VvMEtySDVIZFUzWkMtSXN5VmQycGthVE9HSjFnZjJtQU1mZzF0ckZkY0hmOVBvSWVEdlZuYXdNQzNZdV9sbk1VRkg1LW1TQjRNdW5OT29sU1dRR0NRcW1Gc2h1ZEp3a2RmVXNGaHRWMWVmUE5FdHhoOU1pX0JralFCb0dXek9CcnJUQ2V4YzR6YkhoUEswU2luWDRGd2RhUWNad0N6bUNYcDV3WEHSAb8BQVVfeXFMTk56bUdoY191QzdzMHBCcTA1dmZnVFhkamVUcVBxMmpQenZlc3pGa3pIYzNYeGV2VnZ3SnV3X3hXQm1WWUdNbEdYRHdad09ONkptUDF5cWhPOU1rclhGTHNuZzh3UGJNQUg2T0ZZM2N4MTl4dmxnQjJSZjViVGRtQVFFdDdhNEQ5UmNyVzJKX0JLWXZnYUFTU1lPdWljckx6NndvUHQ3UDQxZ3NvaHJMTG83U0RZc0NYbWpQa0R2NE0?oc=5"
+        }
+      ],
+      "dpc": [],
+      "judul": "Polda Jatim Siapkan 13 Buffer Zone ke Ketapang",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSnFDaWVOOUdBeDFqM3puem9HWWF3cVVPdXlpazc3dHpUemExTklvUHNEQjJOd1FrRDBDcHFsZmNwYTBKTGlUVEVOeGwzYVRTR25UTjl6c0wzQ2QzM1hXYW9VZWxEbWE3bDA3TXBNOTRPS2lCRUp0RHVGbDNNR1E5TjdIWldzcTdwbWo5YlVR?oc=5",
+      "tanggal": "2026-12-18T04:24:44.000Z",
+      "sumber": "NUSABALI.com - Media berita online Bali.",
+      "hot": false
+    },
+    {
       "topik": "Olahraga",
       "ringkasan": "",
       "lain": [
@@ -2087,38 +2139,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOMWcyQU0tQTVjcjlLUmZMYWd5cTN4ZWxZU3F2UmMtVm1fS0RXOS1WYk1ISFFkdFYwb0IyNXVaSktXWVpXM19MRElxRnN4UTBWQWREajhBTVMtSzJzMHhtd2FkeXB3WVYzeXF0TmxhYUdvUmIwME9LTFgxMlBRckJBTURDT0NRMUcxZlhmYmp6UU5QQ1RnSmU2QVZCX3hLTnR5Nk5kdGtCYmhnWUZaNlFwVzAxb3BnVHpqd3c?oc=5",
       "tanggal": "2026-12-13T12:58:09.000Z",
       "sumber": "KilasJatim.com",
-      "hot": false
-    },
-    {
-      "topik": "Hukum & kriminal",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Suara Surabaya",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQalZrUFNkU3g5b1RDWmZJZE1OTWpkaGxSSDVpam9pdGJKSFFRS3pxVjhlSEl2d1ZleEJFUDZsYkFfbmpkZUVWbmFjU3N3Ukt5bUNCd1M2b0lTR1NYLVJ0NDhHcXFuT1gyajJpRzZCSUNUdUJMcGR4SW5Ea0ZRS21kaTM0MU50MlZkakF5S1VDWmRqdWlaWWhuZlNLbEdjd3NpT1ZGYXNqcWhXYTlkX3ByWXJLNkliTmtJTTFHY0x1NTdUOGNVaEZiX1ZvMUNmQ0JLTHc?oc=5"
-        },
-        {
-          "sumber": "MetroTVNews.com",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNWtXMHdsWlhJUDlfUlI2aVd5NzAxU1kxN2RsUGY0U29vN2U3V1ZXbEVXS3BxWnlVZGw3RHRDVTlIU2RmQjdzQndLcFoxU1JBX3JmZUR5bEJOczBaRnJXb0FiRFZ1UjcyNlBqLUhhdF9VS1BQb0J6cU1CM0R3QWtJUGhkdldtdmVibTk3YW44ZlRCLURLa2ZtSjNVSU10ZTRlQnZzMmIzS3ZrazB4ZTlEclVSdk1Ed3ZJbEpIVUF6dEM?oc=5"
-        },
-        {
-          "sumber": "Website Resmi Polri",
-          "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOSUdMcnNkWTRZSVBHb295cGp4VmlMeTR2cmdrWUEzY3g3ckVSemZOcGVhaEtVcDlHOWpLQk0xeWMtX3A0NGhGMXRHVkF2SHZ6cU9UckxjRWs0ZzRwLTh2LWdDR3BvSGxWY0FQcXlKT0lUV2M3QkdBbDFidlBwZ1NUbDNENHhZY09JaUFJbEVEYnRSOVZxNEUxZGt6TWJRak9TYlJ2S2JhZ1lVRml2dWg2dFl5Nm0tWC1lQ2lBdzhlVEY1dnk4MVMxVVFHWm8wR2N5WlhmMnBseXpkdWR4TzExZVQ5N0FmVUNtV01TUng4WE4?oc=5"
-        },
-        {
-          "sumber": "Kompas.com",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQemVYR0FlSnpxR3MzTkk1elVJNlFFZHhXMGVJaG16WmxhM1AwREdObjJqdXFCRHEyMVM1Rm13ajRxcTRjOGY4QnBNbTZJOUZYaGVxdXpxYUVMLTIxQ2FnaTAwX2wtOXNMQ184MmhmczZKWE91UV85UUVDclctY2JfZFRZQ3o3a1pGSjlZTExKYnA3WnlsMF9hWHZKN3RNZHBMY3FvU0NCeHBLVTN1XzhiNjlZZFRzMzFQRzZoTGhwTzhFQWhVQmJv?oc=5"
-        },
-        {
-          "sumber": "news.schoolmedia.id",
-          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPVGxTM212TTh1WHVmZzlna3k5RlAzc281SzVtck5PbGVsWXJUbGpraFV0SUhoaURqeHRJcl9sT0paRWtlSWZQbmtmVFhPaWdJNmF0UDZqd0Z4TkJNWjM2RG5GcHVnWEUzbDRoM0ltOUxUVERTMUw4TEZoczV2RUI3d3FLQnBFRmxCNERGcHpzUVJXNzdEWUxQOFVBUWs1bUxsSFJzdUdlMUdSYTNkZ1dCQzdQWW81cWZCSTM1OElOSThfbjlqdDI2Y1hNdmlCVVRlRk9GTw?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "Polda Jatim Siapkan 13 Buffer Zone ke Ketapang",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSnFDaWVOOUdBeDFqM3puem9HWWF3cVVPdXlpazc3dHpUemExTklvUHNEQjJOd1FrRDBDcHFsZmNwYTBKTGlUVEVOeGwzYVRTR25UTjl6c0wzQ2QzM1hXYW9VZWxEbWE3bDA3TXBNOTRPS2lCRUp0RHVGbDNNR1E5TjdIWldzcTdwbWo5YlVR?oc=5",
-      "tanggal": "2026-12-18T04:24:44.000Z",
-      "sumber": "NUSABALI.com - Media berita online Bali.",
       "hot": false
     },
     {
@@ -4641,32 +4661,6 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
-      "topik": "Umum",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Bintang Tenggara",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQb2piN2VGd0p3V2ZnekdKLTZRYXhrLXZ0ZjBwTlFzamdQT2c1NTQ1YWs1SG5KOVNNX0U3Qzh6VXlrMnJaS2htb0lRa0V1OFBkNHJkUHRTZjRFZDY4QXNIRDNKRTZaYTNFcjBWUWZSemk4Q21rVlZOSnVyVHdEb0t3aVBtdXNpY2NQYXVRZGxGTlVhaXpMekxwVWtfUHExOFhQeXItRk1PSVFWTk1wVVN6RUJtMWo2OVloSU8wanVlYmlXR0dSRDFHRFAtOGFId9IB0wFBVV95cUxPUGxMMlpBOE8wTDEwSTFrNEx6TGJBa3BSM3hhQm80a2NFWXQxc0R2Vm1FVjJYV3BLZ1IwcGl5dnpBUG10VUVBUThZaG8zaTBwNUVSTE9OeHJqMDA4VU5JMEpacGwzeEtva1Bwdk42eDI1V3N6LW1SeUkzbkdMQlYwdTVRdmw4UzVvX3NVOTZWc0I5S2tVaFhkZnF0ZnE5TG93MjdJYVpsMHN5a0M4N3I3Q0VJaG90NmRpWkVpV212eFRELXVzMDdnYktiWTlQSDZEVHJR?oc=5"
-        },
-        {
-          "sumber": "Banyuwangi Hits",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTUlGSkFuQjFaNklIdEx0XzgyOF9vck5Cb1VuOE1fQ1lDUmVXaXFWb1JSaHhxekhUdk1sWlNmbTVrV19DTkJQc1l3YXBiNGJ0OFBPbkt1OFhRN045dF9kaHhUZ2RTOUVTZkc2SVJheHZIR0RVUjlaZHpzZXRVN0gwazIyM2xtRnVfRkp6VEpZMFI5VW5aZUE?oc=5"
-        },
-        {
-          "sumber": "harianbangsa.net",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE40ZkM0R1lxZGw0RkpjZ3k2MFVOM1hYaVU4NXNkeFNDWGxJcWg4UlJoc1J3VXNsRjZlUmZNMVZTeVdHU3BzRDc4Ny10eDRqaGZNLVQ5UHJSRlBoU19sUi1mMzVhdF9oQzRNUlNoekdhSXE1SjhPVGhaUFJ3?oc=5"
-        }
-      ],
-      "dpc": [
-        "bwi"
-      ],
-      "judul": "Tindak Lanjut Aspirasi Rembug Disabilitas, Banyuwangi Sinkronkan Program Inklusi 2027",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdDZmZHlRTVZtUEp6dEFyUjBfZ3hORlJGbTh4anFrZXZhNHNOengtbDRfdXViSUZWQW1OR051TFo1RXdfdVAyVWNadHF0REFvVzA4VW01Vk5TaHBLMWlfQ2RnUXBURVdlUG9nZl9fdXZGUlhpdHc2Sk5xcGMyZXZXSVJQQ0cyUU1yRWU0V0tTeWdTZnVlV3JkV1ZBSFNqbXRacDg4Y1VGXzRfYjVZZ2p1MFlQcGc4TjJKSGxB?oc=5",
-      "tanggal": "2026-12-11T10:43:35.000Z",
-      "sumber": "Portal Banyuwangi",
-      "hot": false
-    },
-    {
       "topik": "Olahraga",
       "ringkasan": "",
       "lain": [
@@ -5100,6 +5094,26 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdHkzOVlrT0FGNDFnR3RRQm5pWmdGTWpRM0ZQdWo5MWZwUHhhYW5wam8wSmNsczRMd3ZwR2c5T1I4WmR6VE9ac3kzSkVYNmY0Z0ZHVVFFVEN4ZEdIRDZyeWpMTnlPWnVyQnZXNU43YzAwZVRyN2NqMmw0TTdtbnctSWVpME13d2ZSOHY0V0NNeEVQRFp2S3p3cUNweFNVb2tp?oc=5",
       "tanggal": "2026-12-15T13:42:32.000Z",
       "sumber": "sinarharapan.net",
+      "hot": false
+    },
+    {
+      "topik": "Pemerintahan",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "ANTARA News Makassar",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQb0RHWE94Tk9OZExvQ291MTc3bzgwY2lfWDNhQTZCOG5hNzZfMlV5STgxWjVlTWN1WGlxc2dBYV83RjU3c09YLUtvbklTdFdlS19fTy1zV0U2R293dGFQOEpZbjExaFdMcVB2SkRVNjVJR3ZHODRzd0pNQUVuVjZ0d3VfdDRYTDlEZzZZQWF3ZG1RVmhkcXRzMm1VZEViZkZHQjBBSXZDUHNURUJFakVjNy1lX3pYdw?oc=5"
+        },
+        {
+          "sumber": "detikcom",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQU0MtRFNjNlM0NFZ3V1BBcm1hZE81amFWbnB3SU1vUFBVb2hoNWVJMTNGRV9WckxWYmVvRDh5N3ZYWjFZVi1vaGNycmFBSXpFbHFxaERQQW9jV09aMlgzUlhCanVxbW9MUnQwMmZLb0p4dGlTc2NwNlVtTE8zTWFQWE4tRFdyQ0tMamhLMi1yNW1GaWY5bWpOWFZZVTdYVzNJN1NrUU9XY9IBrAFBVV95cUxOdTJIV3doemZaY0dUc2pTWjVtcWFEMGtXVTBkSllHUkVBVjZlQXhtM2tFTzZ0aDlLai1yR0RsRWY2Rm9zVmRxR2lORm53b1dkMzdWbzliblZrdHJXelJmRlFaUFZpSmNVZXJWWU1sb2xPQV9LYkEyWlZzNDgzbUFGNTl0aC1NUldFeV9MUllPa28xb0xKcEgtOGw0RGFVcU1fZDNtcFBEMlNSblZQ?oc=5"
+        }
+      ],
+      "dpc": [],
+      "judul": "Unhas dan Pemprov Jawa Timur Perkuat Kolaborasi Riset dan Pengembangan SDM",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQc09UUEVwYzN5U3dHVGl2TjFqNmU4aVFwT2NEM3RDOGwzWWhOOGRBZnpqUlUzWUVoNXhob2gzajBBeUs1dnlmZXF2QWR0S0lJYkRSaE1yaloxRjRoM3pPU0NnMHFucEhWRFo2ZVNEcFZRc0hSaDBPQnBYc2FkeFdXbnR3Yzh1bHR5VksyWVlDWkhlNmFSbnFGRnFEU3hEQkcxc1NYcUxtMFNOT2c?oc=5",
+      "tanggal": "2026-12-12T02:53:31.000Z",
+      "sumber": "Hasanuddin University",
       "hot": false
     }
   ]
