@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-18T04:39:38.294Z",
+  "diperbarui": "2026-12-18T05:34:42.197Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
@@ -15,6 +15,20 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOckQyTTdCZXdxZWxfdVNmd2IzZ1ZzWEp4S0licEF6MXdDRmtlVDNBdV9PVFFpRERBeVE2cnZ0elltRXNhVGtVTlF5dTNJWXNnRVpkZHM0ZzBsRVNnd1o3TVdNcmRUQ2czQlhFLV9zYVoxY1ZNVFpwSFBiQWRoYVI0N3dhZnpkZExmU24wMVUzVlBQU0NGOFZscjRBQQ?oc=5",
       "tanggal": "2026-12-18T03:17:46.000Z",
       "sumber": "Liputan Jatim"
+    },
+    {
+      "cakupan": "Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [
+        "mjk-k",
+        "mjk"
+      ],
+      "judul": "Antisipasi Nataru di Mojokerto: Salim Azhar Dorong Mapping Titik Rawan dan Pengamanan Ekstra",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPaUViQkJWUnRyZXhlblpSa1VQSU9Zbk5VZVRHbmlRbnUtVGZlSkx6WF9SVW9BNHNtNjdSa0c4RUhiWXhWNzRhRk1YY3NXaTFUWnZReTRiLU5nOVowNlJkS2ZEd2c2X01fX0V3TWVkRkF5WkMwT0liSVl0VlZPN1lyMG1DZ2Nhcld4aTk1eG43ZGhkM3dSTnJMUTJnbDdadkVWb0FZNjhwZVJ4XzdJU0JvWWIzMFNYeDQ?oc=5",
+      "tanggal": "2026-12-18T03:09:58.000Z",
+      "sumber": "rmoljatim.id"
     },
     {
       "cakupan": "Jatim",
