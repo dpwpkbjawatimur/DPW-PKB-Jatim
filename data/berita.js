@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-18T03:39:20.013Z",
+  "diperbarui": "2026-12-18T04:39:38.294Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
@@ -3145,28 +3145,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSnRybDRSQThjc1pIVElwUktEZk16TXFDY1dkLVUzT0xIMmU4UnJScjdoVlhYV21LSG1HQ29CR1h4ZjVOMFFjZWdUbHZ1VGg3SmdoWXpYakJFaC00Z0hDRWhYX3NYeGUyckdvQjBCdnNyU2F6SXZZRUdsOGhTN0haQmlPdko4RmdFX2xNZTJaQVkyUWxMU3BwVXVOLUh5MXg5Z2Z3aHhXQkk0d0xTaWNjeE5UaTFOWmxPV2JB?oc=5",
       "tanggal": "2026-12-11T05:49:50.000Z",
       "sumber": "Gempurnews.com"
-    },
-    {
-      "cakupan": "Nasional",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "PKB Telah Kantongi Nama Dukungan Cawapres: Orangnya Prabowo!",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZEJEdFlmSlRBLThCekp5eGNYYmt0Qm5UMm9COGJuQnN2aEw1bzZlSnhmTEFSYks1b09CbGR0eXl1MFktLU1yU1ZZNnlGbEVPd2ZQLWd4a0dqWFZ6TjBOMUtyWHFFTXRXQ0FUcmRJVWNwNEV6cTlKQ19qZmJlSGJYZmctNmZ2NU1IQmtOREJB?oc=5",
-      "tanggal": "2026-12-11T04:15:19.000Z",
-      "sumber": "Kedai Pena"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "KPU Dumai Tetapkan 258.475 Pemilih Berkelanjutan Triwulan IV 2026, PKB Tegaskan Komitmen Demokrasi Konstitusional",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPWnREU0tMcDRwWkUxeHVMNS1uWWFEVlVHUElMYk1IdmF2ZmxaQ2hDb2gwNmEyVHlkMTJmS1JQUDRTSTg3U3pLQUZQNk5VbHJoX1AxQWdXMGxFMVNVdXNEQjJXSjJLYncxaW42ZEJLbTd1TXZPdHg4YXRYNzhUSjllZUdGbzE5T01vTkdoem04aGFtM3NUdGpLSndEc2hJcVVDT0xDR041SHV3ZzczWFdJdUw1ZXA5MVJrYW9MT1Z3Z09xcFVfNlBYZHhpdmIyWjFhSWE5N1dyX0hWV1A1UkxaaEVR0gHnAUFVX3lxTFA4V3JlTFpYUmJ0Nm5wOE93cFVKOTRZeDNQdFE4SFhIZlZVQVhUWVZzWEh0cUpvMnVHMzhZanFjcThSYTV3eFJTa3lXQXFwRThNWW4td1dlNUhwX0c1Y3VnTGEzWEptSTB6bGYwQVcxU21Ha0QtWnl1QjdJSWxPTnB3OS14Y1FVWmdEdFFmQWxyX3pjZkhlanZFNmpWT21qY3RYOEpEN0lnMWV4eFdtRDAwOGRkcUp4dkhFcm1ySV95Z09TWWp3Nlo4TmZ6QmFLa09RaE01VjZjMzlhb1EtOHZ2cUlTN0ozdw?oc=5",
-      "tanggal": "2026-12-11T03:43:00.000Z",
-      "sumber": "Indragirione.com"
     }
   ]
 };
