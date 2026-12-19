@@ -1,27 +1,71 @@
 // Ditulis otomatis oleh scripts/update-berita-jatim.mjs.
 window.BERITA_JATIM = {
-  "diperbarui": "2026-12-19T20:58:48.480Z",
+  "diperbarui": "2026-12-19T21:27:37.318Z",
   "metode": "Google News RSS + Google Trends (Jawa Timur) otomatis",
   "tren": [
     {
       "kata": "barcelona vs real sociedad",
-      "volume": "5000+",
+      "volume": "10000+",
       "tanggal": "2026-12-19T19:10:00.000Z",
       "berita": [
         {
-          "judul": "FC Barcelona - Real Sociedad en directo, el partido de LaLiga en vivo | Flick saca su once de gala para despedir el año",
-          "url": "https://elpais.com/deportes/futbol/2026-12-19/fc-barcelona-real-sociedad-en-directo-el-partido-de-laliga-en-vivo.html",
-          "sumber": "EL PAÍS"
+          "judul": "Alineaciones de Barcelona y Real Sociedad por la LaLiga: formaciones confirmadas",
+          "url": "https://bolavip.com/laliga/alineaciones-de-barcelona-y-real-sociedad-por-la-laliga-formaciones-probables",
+          "sumber": "Bolavip"
         },
         {
-          "judul": "Flick repite la misma alineación que en Málaga; Matarazzo introduce cinco cambios",
-          "url": "https://www.infobae.com/espana/agencias/2026/12/19/flick-repite-la-misma-alineacion-que-en-malaga-matarazzo-introduce-cinco-cambios/",
-          "sumber": "Infobae"
+          "judul": "Flick persigue su mejor racha: 12 victorias seguidas",
+          "url": "https://es-us.noticias.yahoo.com/deportes/flick-persigue-racha-12-victorias-111000586.html",
+          "sumber": "Yahoo"
         },
         {
-          "judul": "Barcelona-Real Sociedad cierra un sábado con Liverpool-Tottenham y Roma-Juventus: los partidos imperdibles",
-          "url": "https://onefootball.com/es/noticias/barcelona-real-sociedad-cierra-un-sabado-con-liverpool-tottenham-y-roma-juventus-los-partidos-imperdibles-43989925",
-          "sumber": "OneFootball"
+          "judul": "Directo | Cancelo marca el tercero de un Barça con diez",
+          "url": "https://www.eldiariomontanes.es/deportes/futbol/liga-primera/directo-barcelona-real-sociedad-20261219204240-dirc.html",
+          "sumber": "El Diario Montañés"
+        }
+      ]
+    },
+    {
+      "kata": "roma vs juventus",
+      "volume": "2000+",
+      "tanggal": "2026-12-19T19:00:00.000Z",
+      "berita": [
+        {
+          "judul": "Tempat Nonton Serie A 2026/27 Matchweek 16: 3 Laga Besar Warnai Pekan Terakhir Sebelum Natal",
+          "url": "https://www.vidio.com/blog/serie-a-2026-27-matchweek-16/",
+          "sumber": "Vidio"
+        },
+        {
+          "judul": "Serie A, Roma-Juventus",
+          "url": "https://www.goal.com/id/berita/serie-a-roma-juventus/blt6f5087434355b2d0",
+          "sumber": "Goal.com"
+        },
+        {
+          "judul": "Preview Roma vs Juventus: Gasperini Tak Mau Panik, Spalletti Pede",
+          "url": "https://www.beritasatu.com/sport/3049729/preview-roma-vs-juventus-gasperini-tak-mau-panik-spalletti-pede",
+          "sumber": "BeritaSatu.com"
+        }
+      ]
+    },
+    {
+      "kata": "liga jerman",
+      "volume": "2000+",
+      "tanggal": "2026-12-19T19:00:00.000Z",
+      "berita": [
+        {
+          "judul": "Bungkam Bremen 2-0, Bayern tempel ketat Dortmund di puncak",
+          "url": "https://sulteng.antaranews.com/berita/405077/bungkam-bremen-2-0-bayern-tempel-ketat-dortmund-di-puncak",
+          "sumber": "ANTARA News Sulteng"
+        },
+        {
+          "judul": "\"Sedikit terlalu dihebohkan\": Pernyataan tajam memunculkan pertanyaan, apakah Lennart Karl pemain yang tepat untuk Bayern Munich?",
+          "url": "https://www.goal.com/id/berita/sedikit-terlalu-dihebohkan-pernyataan-tajam-memunculkan-pertanyaan-apakah-lennart-karl-pemain-yang-tepat-untuk-bayern-munich/blt753513265a20836f",
+          "sumber": "Goal.com"
+        },
+        {
+          "judul": "Bayern Munich Menang Atas Werder Bremen di Bundesliga Jerman 2026/2027",
+          "url": "https://www.tagar.id/bayern-munich-menang-atas-werder-bremen-di-bundesliga-jerman-2026-2027",
+          "sumber": "Tagar News"
         }
       ]
     },
@@ -48,50 +92,6 @@ window.BERITA_JATIM = {
       ]
     },
     {
-      "kata": "roma vs juventus",
-      "volume": "1000+",
-      "tanggal": "2026-12-19T19:00:00.000Z",
-      "berita": [
-        {
-          "judul": "Tempat Nonton Serie A 2026/27 Matchweek 16: 3 Laga Besar Warnai Pekan Terakhir Sebelum Natal",
-          "url": "https://www.vidio.com/blog/serie-a-2026-27-matchweek-16/",
-          "sumber": "Vidio"
-        },
-        {
-          "judul": "Serie A, Roma-Juventus",
-          "url": "https://www.goal.com/id/berita/serie-a-roma-juventus/blt6f5087434355b2d0",
-          "sumber": "Goal.com"
-        },
-        {
-          "judul": "Preview Roma vs Juventus: Gasperini Tak Mau Panik, Spalletti Pede",
-          "url": "https://www.beritasatu.com/sport/3049729/preview-roma-vs-juventus-gasperini-tak-mau-panik-spalletti-pede",
-          "sumber": "BeritaSatu.com"
-        }
-      ]
-    },
-    {
-      "kata": "liverpool",
-      "volume": "1000+",
-      "tanggal": "2026-12-19T17:50:00.000Z",
-      "berita": [
-        {
-          "judul": "Liverpool 2-1 Tottenham: Premier League – as it happened",
-          "url": "https://www.theguardian.com/football/live/2026/dec/19/liverpool-v-tottenham-premier-league-live",
-          "sumber": "The Guardian"
-        },
-        {
-          "judul": "De Zerbi defends ‘unlucky’ Solanke and criticises decision not to award Spurs penalty in defeat to Liverpool",
-          "url": "https://onefootball.com/en/news/de-zerbi-defends-unlucky-solanke-and-criticises-decision-not-to-award-spurs-penalty-in-defeat-to-liverpool-43993561",
-          "sumber": "OneFootball"
-        },
-        {
-          "judul": "Roberto De Zerbi demands answers over Spurs penalty decision: 'We will wait for the excuse'",
-          "url": "https://www.skysports.com/football/news/13625933/roberto-de-zerbi-demands-answers-over-spurs-penalty-decision-we-will-wait-for-the-excuse",
-          "sumber": "Sky Sports"
-        }
-      ]
-    },
-    {
       "kata": "leipzig vs dortmund",
       "volume": "1000+",
       "tanggal": "2026-12-19T17:40:00.000Z",
@@ -102,14 +102,14 @@ window.BERITA_JATIM = {
           "sumber": "BILD"
         },
         {
+          "judul": "„Allein wegen Dummheit muss Anton die Rote Karte sehen“",
+          "url": "https://www.focus.de/sport/fussball/allein-wegen-dummheit-muss-anton-die-rote-karte-sehen_86182339-0645-43ce-8679-d3273c916588.html",
+          "sumber": "FOCUS online"
+        },
+        {
           "judul": "Ansage im Meisterkampf - ''Attackieren im neuen Jahr''",
           "url": "https://sport.sky.de/fussball/artikel/ansage-im-meisterkampf-attackieren-im-neuen-jahr/13625939/34373",
           "sumber": "Sky.de"
-        },
-        {
-          "judul": "Fußball-Bundesliga: Der Nikolaus ist kein Osterhase. Und der BVB wohl doch kein ernsthafter Titelanwärter",
-          "url": "https://www.spiegel.de/sport/fussball/fussball-bundesliga-borussia-dortmund-verpasst-weihnachtsmeisterschaft-in-leipzig-a-75662019-1a55-4ef4-aa59-dd325817205d",
-          "sumber": "Spiegel"
         }
       ]
     },
@@ -136,8 +136,30 @@ window.BERITA_JATIM = {
       ]
     },
     {
-      "kata": "klasemen liga italia",
+      "kata": "as roma",
       "volume": "500+",
+      "tanggal": "2026-12-19T19:30:00.000Z",
+      "berita": [
+        {
+          "judul": "Roma-Juventus, le formazioni ufficiali: Hermoso c'è, Yildiz no",
+          "url": "https://www.365scores.com/it/news/serie-a/roma-juventus-le-formazioni-ufficiali-hermoso-c-e-yildiz-no/",
+          "sumber": "365Scores"
+        },
+        {
+          "judul": "Roma: Rensch convocato per la Juve, tifosi contro Figc e Aia",
+          "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/19/roma-rensch-convocato-per-la-juve-tifosi-contro-figc-e-aia_2bf38e1f-78fb-4498-a45c-53a617643c69.html",
+          "sumber": "ANSA"
+        },
+        {
+          "judul": "Calciomercato Roma, prima dei rinforzi Gasperini chiede più gol a Dybala",
+          "url": "https://diariodelweb.it/sport/calcio/calciomercato/calciomercato-roma-gasperini-dybala-gol-gennaio/",
+          "sumber": "DiariodelWeb.it"
+        }
+      ]
+    },
+    {
+      "kata": "klasemen liga italia",
+      "volume": "200+",
       "tanggal": "2026-12-19T19:50:00.000Z",
       "berita": [
         {
@@ -154,28 +176,6 @@ window.BERITA_JATIM = {
           "judul": "Fabregas Melihat Adanya Kemiripan Lazio dengan Leicester City",
           "url": "https://bola.kompas.com/read/2026/12/19/13024678/fabregas-melihat-adanya-kemiripan-lazio-dengan-leicester-city?page=all",
           "sumber": "Kompas.com"
-        }
-      ]
-    },
-    {
-      "kata": "as roma",
-      "volume": "200+",
-      "tanggal": "2026-12-19T19:30:00.000Z",
-      "berita": [
-        {
-          "judul": "LIVE Al 45' Roma-Juve 0-2: reti di Kolo Muani e Woltemade (su rigore). Fischi per i giallorossi",
-          "url": "https://www.gazzetta.it/Calcio/Serie-A/Juventus/19-12-2026/roma-juventus-live-risultato-e-gol-in-diretta-serie-a.shtml",
-          "sumber": "La Gazzetta dello Sport"
-        },
-        {
-          "judul": "Roma-Juve, De Roon vince il ballottaggio con Koné",
-          "url": "https://sport.sky.it/calcio/serie-a/video/2026/12/19/roma-juventus-formazione-de-roon-news-1148532",
-          "sumber": "Sky Sport"
-        },
-        {
-          "judul": "Calciomercato Roma, prima dei rinforzi Gasperini chiede più gol a Dybala",
-          "url": "https://diariodelweb.it/sport/calcio/calciomercato/calciomercato-roma-gasperini-dybala-gol-gennaio/",
-          "sumber": "DiariodelWeb.it"
         }
       ]
     },
@@ -212,14 +212,14 @@ window.BERITA_JATIM = {
           "sumber": "Goal.com"
         },
         {
-          "judul": "Prediksi Skor Excelsior vs AZ Alkmaar: Rekor Pertemuan Jadi Modal Tamu",
-          "url": "https://www.jawapos.com/sepak-bola-dunia/2612190306/prediksi-skor-excelsior-vs-az-alkmaar-rekor-pertemuan-jadi-modal-tamu",
-          "sumber": "Jawa Pos"
+          "judul": "Prediksi Excelsior vs AZ Alkmaar: Persaingan Sengit di Puncak Klasemen",
+          "url": "https://www.vietnam.vn/id/nhan-dinh-excelsior-vs-az-alkmaar-diem-nong-cuoc-dua-top-dau",
+          "sumber": "Vietnam.vn"
         },
         {
-          "judul": "Excelsior vs AZ: AZ Alkmaar Menang 3-1, Tuan Rumah Masih Tanpa Kemenangan atas AZ",
-          "url": "https://www.inforiau.co/excelsior-vs-az-az-alkmaar-menang-3-1-tuan-rumah-masih-tanpa-kemenangan-atas-az-37891",
-          "sumber": "Inforiau"
+          "judul": "Excelsior Rotterdam Hadapi AZ dengan Modal Tiga Kemenangan",
+          "url": "https://www.limapagi.id/excelsior-hadapi-az-eredivisie",
+          "sumber": "Limapagi"
         }
       ]
     }
@@ -1691,6 +1691,44 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
+      "topik": "Umum",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "Kabar Banyuwangi",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQa21NbmFJM0lOMFg3QkhTeHlFVlp4S3FVRHEyWS05QkUwU1Q5N1AxenNubjZUSlk4TWxCNko3bmhKNHp1WS13T3B5Z1ZTeTZWNm81M3dIMEpOaDJUZVp3WUhmaHlRYWFwb29YUW9FaEZDbElEd2lJNkp1Y3BqQWRWMXNaZmlsenhNcW5zdlpUeGRqMllnOC1sY25ncGpyQQ?oc=5"
+        },
+        {
+          "sumber": "Pelopor Wiratama",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOTnFqVTVydndhY2xKbnlRZm1OeWtvQWpjYTBBdlhaZ1F0dV80Zkduekxnb1Ytb1A0SmlrSlgySVBhSGx2T3d1aGlWV2dSSVg0d3ByUXhaek9NejlKVlZBWG1sbUdyOS1CRzZJM3dTVEkwQkxTYzJYSTR5d3d0MF83dndFTWR6engyZDVwSjd2NzZ0QXB4Y3h3czZxU3p6YTUwY3RxS1NiOWJfNy1QbTlyNWZnbi1pNEd4TEpXN2NXUllQTVRPVmpndGxGVm5QX1ZwY19BV01OdGM?oc=5"
+        },
+        {
+          "sumber": "detikcom",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQ1NIT1c4bGg1YVR6Yll1d2gtOGZFcnJnay1SaTl4ODJVYTBoZ01LVlNMcEZLWGYzTW5zUG5sZDNLUmktM1pYWjVnenNqemowY2lsNzNTUWoycDh1ZTdxWGZTVE9IdVZmSzN1eHpJbEZoTnlsMnlkdTNmRUZvTTM5VXMzUFgyajFpdmY4cWRfMUxTU0FJeDVGY283WUtqY1BYQ0pXNW15X2NMYTNTcVdv0gG0AUFVX3lxTFByZU1oTXpUcmdFSTZ3QlR1RWtXOFE0d2l6RzBnQzlscUpxTHVhR2RqRHRvdWlnaFRzcXZuaG41REpGYnpzY0NuazlBQ3FiOFpFa2JDNkdRMlpYOEZhUjYzUUU1a0NEbVlXWF9sM1lLMm5fLWwwZ01NOFBHWHdPQ2FSUUZ0ZXp5cGFRbWdQVGg2YWMta04xRE5vNFVtUDRNQkRqLTI0QjZUM3Y0eEZpY21kODRLcQ?oc=5"
+        },
+        {
+          "sumber": "Memontum",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNeHUzaVFtN1BXWWV5N2d5R211bEVGVHBETlRfdEJpNHFzclhOZ3E5bG9LRXZNd19GTVJiZTBpV3JubmVUd2NwWTdGMFlzVXd4WnFLV09XMlV3Wk1Yd1hIVzJGX3QzeGFHVEM5bGp1RnpUZGp0cFJSZ1UzTjl1NXZtclZNUnlqblU0SHNoaGlpdF93NjNSZlluRVlURHBRRW53dGJyREltMzhxRUdCTlY2Tw?oc=5"
+        },
+        {
+          "sumber": "KilasJatim.com",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOS0VNMVpJTF9LOW1CVEpZYWN6ZnVmaUNrQ0Q0TFl5TzJSVzVRUHhVdmIyQ2ZJNDNKc0VvbFBUSlJKZ0NjOVVTMlo5Z2hFdF95aGhtSkZGUmRsNTBYYnRiSk1wWDJCcVF4X0M3bVdwUG8tQnhqVVdhZjZUYk9Fc3lzZ2VjWlpZd0tlWWZ4UnQ1VmdzcFVGWlY3Tzg2NTRCZjAwLVRKRUxNWlZQaXRLOFVGRjBRQmtJVkdEaElYeEhibWJGMFN5UWg1X3Q0WGxPZks3eVE?oc=5"
+        },
+        {
+          "sumber": "suara indonesia banyuwangi",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOTEFXOUk2MDl2dUl0NUNUaEpZRUFSYmE2bXBMT0FQVTdtbnRaRWJ6dldlMXJGbkVaTUlRcDhodzMtZ0o5WGhnMXI1MVBpMmo4YjBKWkdmUXRaVHR3WHNoWUFMZHRLNHZudERyQVNaT1lRNkJxdjVldGJaMXQxM0xhVzRwc0xUWjBkd1ZMVE1qQWZ3S0sybm9wTHJNNDB2SjlkZjRxaUxkT1UtMGNHT0NzSEE0NS1NYThBQm9WYWhibGRQME9MV1pZNVBGaEQ4UFkw?oc=5"
+        }
+      ],
+      "dpc": [
+        "bwi"
+      ],
+      "judul": "Peringatan Hari Jadi Banyuwangi ke-255",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBJN2tKQzBtZUpGeFNuQkx6NnlpLUNiaThkTmFFN0liSW1lR2xTZkZ1TVpHNW1aRWJ3RE8yNndWNlNxdHBvZHNDYVZVelJsWWtCcFJZM2RvNA?oc=5",
+      "tanggal": "2026-12-18T10:34:05.000Z",
+      "sumber": "Jurnal News",
+      "hot": false
+    },
+    {
       "topik": "Pemerintahan",
       "ringkasan": "",
       "lain": [
@@ -2214,40 +2252,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOMWcyQU0tQTVjcjlLUmZMYWd5cTN4ZWxZU3F2UmMtVm1fS0RXOS1WYk1ISFFkdFYwb0IyNXVaSktXWVpXM19MRElxRnN4UTBWQWREajhBTVMtSzJzMHhtd2FkeXB3WVYzeXF0TmxhYUdvUmIwME9LTFgxMlBRckJBTURDT0NRMUcxZlhmYmp6UU5QQ1RnSmU2QVZCX3hLTnR5Nk5kdGtCYmhnWUZaNlFwVzAxb3BnVHpqd3c?oc=5",
       "tanggal": "2026-12-13T12:58:09.000Z",
       "sumber": "KilasJatim.com",
-      "hot": false
-    },
-    {
-      "topik": "Umum",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Kabar Banyuwangi",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQa21NbmFJM0lOMFg3QkhTeHlFVlp4S3FVRHEyWS05QkUwU1Q5N1AxenNubjZUSlk4TWxCNko3bmhKNHp1WS13T3B5Z1ZTeTZWNm81M3dIMEpOaDJUZVp3WUhmaHlRYWFwb29YUW9FaEZDbElEd2lJNkp1Y3BqQWRWMXNaZmlsenhNcW5zdlpUeGRqMllnOC1sY25ncGpyQQ?oc=5"
-        },
-        {
-          "sumber": "Pelopor Wiratama",
-          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOTnFqVTVydndhY2xKbnlRZm1OeWtvQWpjYTBBdlhaZ1F0dV80Zkduekxnb1Ytb1A0SmlrSlgySVBhSGx2T3d1aGlWV2dSSVg0d3ByUXhaek9NejlKVlZBWG1sbUdyOS1CRzZJM3dTVEkwQkxTYzJYSTR5d3d0MF83dndFTWR6engyZDVwSjd2NzZ0QXB4Y3h3czZxU3p6YTUwY3RxS1NiOWJfNy1QbTlyNWZnbi1pNEd4TEpXN2NXUllQTVRPVmpndGxGVm5QX1ZwY19BV01OdGM?oc=5"
-        },
-        {
-          "sumber": "detikcom",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQ1NIT1c4bGg1YVR6Yll1d2gtOGZFcnJnay1SaTl4ODJVYTBoZ01LVlNMcEZLWGYzTW5zUG5sZDNLUmktM1pYWjVnenNqemowY2lsNzNTUWoycDh1ZTdxWGZTVE9IdVZmSzN1eHpJbEZoTnlsMnlkdTNmRUZvTTM5VXMzUFgyajFpdmY4cWRfMUxTU0FJeDVGY283WUtqY1BYQ0pXNW15X2NMYTNTcVdv0gG0AUFVX3lxTFByZU1oTXpUcmdFSTZ3QlR1RWtXOFE0d2l6RzBnQzlscUpxTHVhR2RqRHRvdWlnaFRzcXZuaG41REpGYnpzY0NuazlBQ3FiOFpFa2JDNkdRMlpYOEZhUjYzUUU1a0NEbVlXWF9sM1lLMm5fLWwwZ01NOFBHWHdPQ2FSUUZ0ZXp5cGFRbWdQVGg2YWMta04xRE5vNFVtUDRNQkRqLTI0QjZUM3Y0eEZpY21kODRLcQ?oc=5"
-        },
-        {
-          "sumber": "Memontum",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNeHUzaVFtN1BXWWV5N2d5R211bEVGVHBETlRfdEJpNHFzclhOZ3E5bG9LRXZNd19GTVJiZTBpV3JubmVUd2NwWTdGMFlzVXd4WnFLV09XMlV3Wk1Yd1hIVzJGX3QzeGFHVEM5bGp1RnpUZGp0cFJSZ1UzTjl1NXZtclZNUnlqblU0SHNoaGlpdF93NjNSZlluRVlURHBRRW53dGJyREltMzhxRUdCTlY2Tw?oc=5"
-        },
-        {
-          "sumber": "KilasJatim.com",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOS0VNMVpJTF9LOW1CVEpZYWN6ZnVmaUNrQ0Q0TFl5TzJSVzVRUHhVdmIyQ2ZJNDNKc0VvbFBUSlJKZ0NjOVVTMlo5Z2hFdF95aGhtSkZGUmRsNTBYYnRiSk1wWDJCcVF4X0M3bVdwUG8tQnhqVVdhZjZUYk9Fc3lzZ2VjWlpZd0tlWWZ4UnQ1VmdzcFVGWlY3Tzg2NTRCZjAwLVRKRUxNWlZQaXRLOFVGRjBRQmtJVkdEaElYeEhibWJGMFN5UWg1X3Q0WGxPZks3eVE?oc=5"
-        }
-      ],
-      "dpc": [
-        "bwi"
-      ],
-      "judul": "Peringatan Hari Jadi Banyuwangi ke-255",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBJN2tKQzBtZUpGeFNuQkx6NnlpLUNiaThkTmFFN0liSW1lR2xTZkZ1TVpHNW1aRWJ3RE8yNndWNlNxdHBvZHNDYVZVelJsWWtCcFJZM2RvNA?oc=5",
-      "tanggal": "2026-12-18T10:34:05.000Z",
-      "sumber": "Jurnal News",
       "hot": false
     },
     {
