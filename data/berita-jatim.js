@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita-jatim.mjs.
 window.BERITA_JATIM = {
-  "diperbarui": "2026-12-19T22:56:39.153Z",
+  "diperbarui": "2026-12-19T23:22:40.109Z",
   "metode": "Google News RSS + Google Trends (Jawa Timur) otomatis",
   "tren": [
     {
@@ -9,9 +9,9 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-19T19:10:00.000Z",
       "berita": [
         {
-          "judul": "Raphinha, a un gol de Neymar con el Barça tras un golazo de falta",
-          "url": "https://onefootball.com/es/noticias/raphinha-a-un-gol-de-neymar-con-el-barca-tras-un-golazo-de-falta-43993888",
-          "sumber": "OneFootball"
+          "judul": "¡Raphinha hace historia con el Barcelona en apenas 33 segundos!",
+          "url": "https://www.beinsports.com/es-us/football/la-liga/articles/-raphinha-hace-historia-con-el-barcelona-en-apenas-33-segundos-2026-12-19",
+          "sumber": "beIN SPORTS"
         },
         {
           "judul": "Vídeo: un cierre de año a la altura de los magos. El Barcelona interpreta la sinfonía de la revancha y la historia",
@@ -19,9 +19,9 @@ window.BERITA_JATIM = {
           "sumber": "Yahoo"
         },
         {
-          "judul": "EN VIVO: Victoria parcial deBarcelona sobre Real Sociedad en el estadio Camp Nou",
-          "url": "https://www.directvsports.com/futbol/en-vivo-victoria-parcial-debarcelona-sobre-real-sociedad-en-el-estadio-camp-nou-20261216-0013.html",
-          "sumber": "DSports"
+          "judul": "Flick ya tiene su gran racha de victorias seguidas",
+          "url": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261219/1004265081/flick-gran-racha-victorias-seguidas.html",
+          "sumber": "Mundo Deportivo"
         }
       ]
     },
@@ -41,9 +41,9 @@ window.BERITA_JATIM = {
           "sumber": "detikSport"
         },
         {
-          "judul": "Preview Roma vs Juventus: Gasperini Tak Mau Panik, Spalletti Pede",
-          "url": "https://www.beritasatu.com/sport/3049729/preview-roma-vs-juventus-gasperini-tak-mau-panik-spalletti-pede",
-          "sumber": "BeritaSatu.com"
+          "judul": "Hasil Liga Italia: Juventus Hancurkan Roma 3-0",
+          "url": "https://www.cnnindonesia.com/olahraga/20261220044557-142-1440984/hasil-liga-italia-juventus-hancurkan-roma-3-0",
+          "sumber": "CNN Indonesia"
         }
       ]
     },
@@ -51,21 +51,27 @@ window.BERITA_JATIM = {
       "kata": "klasemen fc barcelona vs real sociedad",
       "volume": "2000+",
       "tanggal": "2026-12-19T22:20:00.000Z",
+      "berita": []
+    },
+    {
+      "kata": "serie a",
+      "volume": "2000+",
+      "tanggal": "2026-12-19T21:10:00.000Z",
       "berita": [
         {
-          "judul": "Barcelona Vs Sociedad: Raphinha Bersinar, Blaugrana Menang 3-0",
-          "url": "https://sport.detik.com/sepakbola/liga-spanyol/d-8805647/barcelona-vs-sociedad-raphinha-bersinar-blaugrana-menang-3-0",
-          "sumber": "detikSport"
+          "judul": "Roma-Juve, le pagelle: Ndicka travolto, 4. Kolo Muani esterno di nobiltà, 8",
+          "url": "https://www.gazzetta.it/Calcio/Serie-A/Juventus/19-12-2026/roma-juve-0-3-le-pagelle-i-voti-gazzetta.shtml",
+          "sumber": "La Gazzetta dello Sport"
         },
         {
-          "judul": "Pratinjau Barcelona vs Real Sociedad di LaLiga: Barcelona pertaruhkan rekor sempurna di kandang",
-          "url": "https://www.goal.com/id/berita/pratinjau-barcelona-vs-real-sociedad-di-laliga-barcelona-pertaruhkan-rekor-sempurna-di-kandang/blt5929385ddecfb96f",
-          "sumber": "Goal.com"
+          "judul": "Spalletti: \"Reagiamo quando siamo presi per la gola, poi…\"",
+          "url": "https://sport.sky.it/calcio/serie-a/video/2026/12/19/roma-juventus-spalletti-intervista-video-1148640",
+          "sumber": "Sky Sport"
         },
         {
-          "judul": "Barcelona Raih 2 Gelar pada 2026, Hansi Flick Beri Nilai Nyaris Sempurna",
-          "url": "https://bola.kompas.com/read/2026/12/19/13523528/barcelona-raih-2-gelar-pada-2026-hansi-flick-beri-nilai-nyaris-sempurna",
-          "sumber": "Kompas.com"
+          "judul": "Serie A | Roma-Juventus | Le interviste",
+          "url": "https://www.juventus.com/it/news/articoli/serie-a-roma-juventus-le-interviste",
+          "sumber": "Juventus.com"
         }
       ]
     },
@@ -114,24 +120,24 @@ window.BERITA_JATIM = {
       ]
     },
     {
-      "kata": "serie a",
-      "volume": "1000+",
-      "tanggal": "2026-12-19T21:10:00.000Z",
+      "kata": "raphinha",
+      "volume": "200+",
+      "tanggal": "2026-12-19T22:00:00.000Z",
       "berita": [
         {
-          "judul": "Roma-Juve, le pagelle: Ndicka travolto, 4. Kolo Muani esterno di nobiltà, 8",
-          "url": "https://www.gazzetta.it/Calcio/Serie-A/Juventus/19-12-2026/roma-juve-0-3-le-pagelle-i-voti-gazzetta.shtml",
-          "sumber": "La Gazzetta dello Sport"
+          "judul": "Barcelona vs Real Sociedad: Spanish La Liga live text and stats",
+          "url": "https://www.bbc.com/sport/football/live/cjx2rzrz326et",
+          "sumber": "BBC"
         },
         {
-          "judul": "Spalletti: \"Reagiamo quando siamo presi per la gola, poi…\"",
-          "url": "https://sport.sky.it/calcio/serie-a/video/2026/12/19/roma-juventus-spalletti-intervista-video-1148640",
-          "sumber": "Sky Sport"
+          "judul": "Raphinha Makes Barcelona History in Just 33 Seconds!",
+          "url": "https://www.beinsports.com/en-us/soccer/la-liga/articles/raphinha-makes-barcelona-history-in-just-33-seconds-2026-12-19",
+          "sumber": "beIN SPORTS"
         },
         {
-          "judul": "Serie A | Roma-Juventus | Le interviste",
-          "url": "https://www.juventus.com/it/news/articoli/serie-a-roma-juventus-le-interviste",
-          "sumber": "Juventus.com"
+          "judul": "Video: A year-end finale fit only for magicians as Barcelona perform a symphony of revenge and history",
+          "url": "https://www.goal.com/en/news/video-a-year-end-finale-fit-only-for-magicians-as-barcelona-perform-a-symphony-of-revenge-and-history/blt4622188ec5faa253",
+          "sumber": "Goal.com"
         }
       ]
     },
@@ -163,63 +169,41 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-19T21:10:00.000Z",
       "berita": [
         {
-          "judul": "Prediksi Utrecht vs Heerenveen: Berpeluang mengejar posisi teratas",
-          "url": "https://www.vietnam.vn/id/nhan-dinh-utrecht-vs-heerenveen-co-hoi-bam-duoi-ngoi-dau",
-          "sumber": "Vietnam.vn"
+          "judul": "Hasil Eredivisie: Hilgers Solid, Fortuna Tak Berdaya Tanpa Hubner",
+          "url": "https://www.cnnindonesia.com/olahraga/20261220052745-142-1440986/hasil-eredivisie-hilgers-solid-fortuna-tak-berdaya-tanpa-hubner",
+          "sumber": "CNN Indonesia"
         },
         {
-          "judul": "Heerenveen Tantang Utrecht di Eredivisie pada 19 Desember",
-          "url": "https://beritajejaring.co.id/heerenveen-tantang-utrecht-eredivisie",
-          "sumber": "BeritaJejaring.co.id"
+          "judul": "Prediksi Skor FC Utrecht vs SC Heerenveen: Pertahanan Rapuh Jadi Celah Tamu",
+          "url": "https://www.jawapos.com/sepak-bola-dunia/2612190327/prediksi-skor-fc-utrecht-vs-sc-heerenveen-pertahanan-rapuh-jadi-celah-tamu?page=all",
+          "sumber": "Jawa Pos"
         },
         {
-          "judul": "Heerenveen Bidik Kemenangan Kesembilan Saat Hadapi Utrecht",
-          "url": "https://www.limapagi.id/heerenveen-utrecht-eredivisie-desember-2026",
-          "sumber": "Limapagi"
+          "judul": "Vasilis Barkas Gagalkan Peluang Heerenveen, Rangkaian Delapan Kemenangan Terhenti di Utrecht",
+          "url": "https://gadget.qoo10.co.id/berita-utama/vasilis-barkas-gagalkan-peluang-heerenveen-rangkaian-delapan-kemenangan-terhenti-di-utrecht/",
+          "sumber": "gadget.qoo10.co.id"
         }
       ]
     },
     {
-      "kata": "liga jerman",
-      "volume": "200+",
-      "tanggal": "2026-12-19T19:00:00.000Z",
-      "berita": [
-        {
-          "judul": "Di Tengah Kemerosotan Bayern dan Kegagalan Dortmund, Leverkusen Juara Musim Dingin di Jerman",
-          "url": "https://www.goal.com/id/berita/di-tengah-kemerosotan-bayern-dan-kegagalan-dortmund-leverkusen-juara-musim-dingin-di-jerman/blt363e4e7adab5671c",
-          "sumber": "Goal.com"
-        },
-        {
-          "judul": "Leverkusen ke puncak klasemen, Dortmund takluk kepada Leipzig",
-          "url": "https://sumbar.antaranews.com/berita/796448/leverkusen-ke-puncak-klasemen-dortmund-takluk-kepada-leipzig",
-          "sumber": "ANTARA News Sumbar"
-        },
-        {
-          "judul": "Hasil Leverkusen vs Frankfurt: Menang 4-1, Die Werkself Rebut Puncak Klasemen",
-          "url": "https://www.medcom.id/olahraga/liga-jerman/nbw5EvJK-hasil-leverkusen-vs-frankfurt-menang-4-1-die-werkself-rebut-puncak-klasemen",
-          "sumber": "Medcom.id"
-        }
-      ]
-    },
-    {
-      "kata": "klasemen serie a",
+      "kata": "klasemen leeds vs fulham",
       "volume": "100+",
-      "tanggal": "2026-12-19T21:20:00.000Z",
+      "tanggal": "2026-12-19T22:10:00.000Z",
       "berita": [
         {
-          "judul": "Liburan Natal Penuh Senyum bagi Lazio dan Inter Milan",
-          "url": "https://www.kompas.id/artikel/liburan-nyaman-skuad-lazio-dan-inter-milan",
-          "sumber": "Kompas.id"
-        },
-        {
-          "judul": "‘Itu cuma obrolan di bar’: Gennaro Gattuso tepis pembicaraan gelar Serie A usai Lazio bantai Frosinone 6-2 dan ingatkan bahaya lengah",
-          "url": "https://www.goal.com/id/berita/itu-cuma-obrolan-di-bar-gennaro-gattuso-tepis-pembicaraan-gelar-serie-a-usai-lazio-bantai-frosinone-6-2-dan-ingatkan-bahaya-lengah/blt13441dabc7a90b59",
+          "judul": "Tonton Leeds United vs Fulham langsung hari ini: Siapa yang menyiarkan laga di TV dan melalui streaming?",
+          "url": "https://www.goal.com/id/berita/tonton-leeds-united-vs-fulham-langsung-hari-ini-siapa-yang-menyiarkan-laga-di-tv-dan-melalui-streaming/blt917df69c1cbd166c",
           "sumber": "Goal.com"
         },
         {
-          "judul": "Fabregas Melihat Adanya Kemiripan Lazio dengan Leicester City",
-          "url": "https://bola.kompas.com/read/2026/12/19/13024678/fabregas-melihat-adanya-kemiripan-lazio-dengan-leicester-city?page=all",
-          "sumber": "Kompas.com"
+          "judul": "Hasil Leeds vs Fulham 3-0: Calvert-Lewin Cetak Brace, The Whites Tembus Empat Besar",
+          "url": "https://www.medcom.id/olahraga/liga-inggris/yNLZrpqk-hasil-leeds-vs-fulham-3-0-calvert-lewin-cetak-brace-the-whites-tembus-empat-besar",
+          "sumber": "Medcom.id"
+        },
+        {
+          "judul": "Prediksi Skor Leeds United vs Fulham di Liga Inggris: The Cottagers Tak Mau Masuk Kotak",
+          "url": "https://pontianakpost.jawapos.com/sepak-bola/2612190011/prediksi-skor-leeds-united-vs-fulham-di-liga-inggris-the-cottagers-tak-mau-masuk-kotak",
+          "sumber": "Pontianak Post"
         }
       ]
     }
@@ -1280,6 +1264,48 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
+      "topik": "Hukum & kriminal",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "TIMES Indonesia",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNMzB6Y3R5MzhENEhOWkMyQXZFWUxjX3JGTWhLcXVjbl9RNnZ1T2YyZndFVFQzT3BxTGNOdHFaS092WWxLM1RQaURfX3FVRHUxeTlBV3FoWVR6enp3bVlxRTIxcWJfcDdlcDRSSkhjOHpTOENfVEJPNVB6aGdXUnF5V3VzU1oyeTh2bVdTUFpVcmZxdVVfeHYtRW9xYTRFYk43elEtS2sxS0ZHYjRTQUJ3anNrYUNwY3RyUDN0R2VmYWJOWG9rTUkw?oc=5"
+        },
+        {
+          "sumber": "Kompas.com",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPWTNSMUs0dU44RHY1UDFUcjJGcjVKYm92ZklEVGJBdXFKLTUxRnJJMkhTMWJiVW1Ea1pQd2tTNUYwN2FrTllnOTNnNWhLNW9kbXNOMUYyMnpDTXo3VjVfYUlEZVlzOVB5dnB6X1NuYkhKUkMxTWNZaEtYSEtpQVhwdEo2clJLSjdYelMzc3A5ajRuRFRJQWFKZFIyXzA1ZUdNVGhKX3V2QTNydTI5V2dFakhBU1BjcjdvX1ZqRG52MjNkZVE?oc=5"
+        },
+        {
+          "sumber": "Suara Surabaya",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOc2tqNVpEeTNDbk42UTl6ZnF3aHRCYkxFN0ZpUzVPRDBFSkc3dkxSUXpEaGZKUHJvc1J4cVlYLVhBdWZqSUJmYjk3WlRpdVpYXzhRZXlmcU85bHJGc1M2UGgtZFV1ZnJMYlNuc1dXYzVVQVpaR2s0UFQ4R3h2UTVRdUl6a3QzRHp5R3BZbFRXc1pmc2pMYVpLMGlJRHU2cWtyZjl3YTIyZWNMa1VSUG9OMmVOQk9RSmV4djRhMHlvMEgtV0puLXRXYUFJcw?oc=5"
+        },
+        {
+          "sumber": "CNN Indonesia",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPNm8ydHdsc2NLSzFxWkJJbHBYYzJCX3RVYk9HRTJYWVlPdHZHUlUxMGZMVF9pOFZuZFZpSFVEb1lVbmVfalU0eG5HRUZZT2NhZG9pYjBxWGZ3bnQzMnJ6UHdDLVJ1VHduQjhrS0R2d1ZxSDQyQjRNNXc5dUd4eGF6ME54YXdveFAyYzMyOWxCQVBmTl9wOXJSUmdJMlJTRVB3blB3aVpwdHdHWHZ1Z3Nyc180ODdTQmtWV29FclhPQkxGczZFRVNBMi1PT3LSAdIBQVVfeXFMUGZhalZoREZGTVdfT0g3Wi1FZWJJZjlDOG5Campmby1JenpVcUlBbVUydGMtUFZxb05mVlI4NllPWGJDdjZSeThBUGx2bUdfbmgzMUdCQjlUTmlQazhzX1JJbU93bExzZlNCNllzMHJYQlk4bGF6djVlTUVKYzNjRkFac3RUSHhmV0NaZno2dXlraFBYN1VUTl9oWWptVmJTMnNjWUxrd1lvYjZyQnhSRGtYUWtjVVNBVUItMy0wY0NqbzdrTTJPVFBSSTZha2VFZkp3?oc=5"
+        },
+        {
+          "sumber": "suara indonesia banyuwangi",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNODZhbklwVldsdkl3RlZXd1pTWTctYUF5UTRENElHX3k3NUJfbnZfcEdvNW5tajVCZnp6aHRhUGpEdndoZ3M2M2pha0pwazhuNldid1hkaUlRekhIX3ZBdWNJWkVLRzdpMTJRYVFSTnpweFpzc1dnNzVOcnVvc195R0s3WktvQ0JKOUJMS2lBOG9PWHZzemJJcTJERWN3alBKUE1vZlJKLWt6WnpMTjVVZi1fZW9XVU1IbjBydWVpamJwd3FBSUV1dHNPZVBNOG1kQnJiMElGMDg?oc=5"
+        },
+        {
+          "sumber": "Penasultra",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQM1ZYSm1iTEs4aVdIS2RGWWxKcGJRZmdwQlpEaFhXNmVDM2ljSlZqcVNoZ2pEVjZSWkxidnppeEVYeUo5OEt4RXVPdGQtdmprREdhU1hNeXdPbHo3MlFrOXd2dl9qZnNndmFaU3Y3U1M3X05iUjF2a1lGUmk4amItZGJzRmtpaEpU?oc=5"
+        },
+        {
+          "sumber": "FaktualNews.co",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQYktLMWxiTDNtRThHUG9FY2hfTFJpUWlST1Qxcmxqd0lVZEtFWlFmQ2JyQVl2aGZlRGtxOE9YYnBSQld5bFVybG51SFlRcHU4Y241N2J6Y1kzRTRiUHpDQms1OFFWSEZkbExHUjJzbFVRTUpPOHpPZU5UZU1ZMFN0d0lvb01WUzJPTkh1NmM5cXpITjJvSERVVEZIQ0wyeWZ5?oc=5"
+        }
+      ],
+      "dpc": [
+        "bwi"
+      ],
+      "judul": "Siswa Sekolah Rakyat di Banyuwangi Tewas Tenggelam Saat Kabur",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNR2pXRXdqVVpSOVoyVnV5SmNFZUtXSzg5bGFNMkphMjlVRWVUbEVRSVR3XzlVWEt1ajNnc3dNU2RSMFF6Z3lJY3pEbXJWQWF6b0RmSHo1c2tiT3E3VG9oUGJwckthX29QUTVRWXdPU2xZbzk1ME5UYTBUOFcwTDNvc0ZpekJDdXpwU3lZZmJYX2tLMHBQeWdLZWZWR0t4dUkzUHJ2Z1RQYnV6Z9IBrwFBVV95cUxPNnA0OWJrcFdHRlY5MnpMS3Nnb21UOF9YZ2pVUS1MbmdmMFhXY093UHNSc240bjBfZ1RoRTBiTWFIMWJ1eTlBOWFxclRjbWVoWUtyNmhnTi1TWU5PNTVDeUVHazRBb0dRcEQ0TFpHQndBalJ5bjhXZ0xobmhMdVRKdkJ2Slp5c1VGeE1sdlJjeUIyV1BjUXlmRndLRFpuTnJrb3pHSkdtd1h6bnduVUtR?oc=5",
+      "tanggal": "2026-12-18T13:50:13.000Z",
+      "sumber": "detikcom",
+      "hot": false
+    },
+    {
       "topik": "Pemerintahan",
       "ringkasan": "",
       "lain": [
@@ -1614,44 +1640,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObDlyeHBCcTRHNTR6bkt4UlhGMV9EY2hDNkZuVTFsVGVzMWhkUTBQQkJ1NjV3YkpSN3ZHYnljdVhtQ3NlOHZUNUFrdWFtWHA1LUNKRTNkbTlnREF6Yk56cG9neVk1RmJUaVlaUTBaZ1AyZUlIem9tUGd3RmRBRnBtRmZ4WDhFYWlqVzAteHZYNUhubnJEdEpUa3N1VVJwOWRyNUplY2dR?oc=5",
       "tanggal": "2026-12-14T06:41:26.000Z",
       "sumber": "PWMU.CO",
-      "hot": false
-    },
-    {
-      "topik": "Hukum & kriminal",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "TIMES Indonesia",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNMzB6Y3R5MzhENEhOWkMyQXZFWUxjX3JGTWhLcXVjbl9RNnZ1T2YyZndFVFQzT3BxTGNOdHFaS092WWxLM1RQaURfX3FVRHUxeTlBV3FoWVR6enp3bVlxRTIxcWJfcDdlcDRSSkhjOHpTOENfVEJPNVB6aGdXUnF5V3VzU1oyeTh2bVdTUFpVcmZxdVVfeHYtRW9xYTRFYk43elEtS2sxS0ZHYjRTQUJ3anNrYUNwY3RyUDN0R2VmYWJOWG9rTUkw?oc=5"
-        },
-        {
-          "sumber": "Kompas.com",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPWTNSMUs0dU44RHY1UDFUcjJGcjVKYm92ZklEVGJBdXFKLTUxRnJJMkhTMWJiVW1Ea1pQd2tTNUYwN2FrTllnOTNnNWhLNW9kbXNOMUYyMnpDTXo3VjVfYUlEZVlzOVB5dnB6X1NuYkhKUkMxTWNZaEtYSEtpQVhwdEo2clJLSjdYelMzc3A5ajRuRFRJQWFKZFIyXzA1ZUdNVGhKX3V2QTNydTI5V2dFakhBU1BjcjdvX1ZqRG52MjNkZVE?oc=5"
-        },
-        {
-          "sumber": "Suara Surabaya",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOc2tqNVpEeTNDbk42UTl6ZnF3aHRCYkxFN0ZpUzVPRDBFSkc3dkxSUXpEaGZKUHJvc1J4cVlYLVhBdWZqSUJmYjk3WlRpdVpYXzhRZXlmcU85bHJGc1M2UGgtZFV1ZnJMYlNuc1dXYzVVQVpaR2s0UFQ4R3h2UTVRdUl6a3QzRHp5R3BZbFRXc1pmc2pMYVpLMGlJRHU2cWtyZjl3YTIyZWNMa1VSUG9OMmVOQk9RSmV4djRhMHlvMEgtV0puLXRXYUFJcw?oc=5"
-        },
-        {
-          "sumber": "CNN Indonesia",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPNm8ydHdsc2NLSzFxWkJJbHBYYzJCX3RVYk9HRTJYWVlPdHZHUlUxMGZMVF9pOFZuZFZpSFVEb1lVbmVfalU0eG5HRUZZT2NhZG9pYjBxWGZ3bnQzMnJ6UHdDLVJ1VHduQjhrS0R2d1ZxSDQyQjRNNXc5dUd4eGF6ME54YXdveFAyYzMyOWxCQVBmTl9wOXJSUmdJMlJTRVB3blB3aVpwdHdHWHZ1Z3Nyc180ODdTQmtWV29FclhPQkxGczZFRVNBMi1PT3LSAdIBQVVfeXFMUGZhalZoREZGTVdfT0g3Wi1FZWJJZjlDOG5Campmby1JenpVcUlBbVUydGMtUFZxb05mVlI4NllPWGJDdjZSeThBUGx2bUdfbmgzMUdCQjlUTmlQazhzX1JJbU93bExzZlNCNllzMHJYQlk4bGF6djVlTUVKYzNjRkFac3RUSHhmV0NaZno2dXlraFBYN1VUTl9oWWptVmJTMnNjWUxrd1lvYjZyQnhSRGtYUWtjVVNBVUItMy0wY0NqbzdrTTJPVFBSSTZha2VFZkp3?oc=5"
-        },
-        {
-          "sumber": "suara indonesia banyuwangi",
-          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNODZhbklwVldsdkl3RlZXd1pTWTctYUF5UTRENElHX3k3NUJfbnZfcEdvNW5tajVCZnp6aHRhUGpEdndoZ3M2M2pha0pwazhuNldid1hkaUlRekhIX3ZBdWNJWkVLRzdpMTJRYVFSTnpweFpzc1dnNzVOcnVvc195R0s3WktvQ0JKOUJMS2lBOG9PWHZzemJJcTJERWN3alBKUE1vZlJKLWt6WnpMTjVVZi1fZW9XVU1IbjBydWVpamJwd3FBSUV1dHNPZVBNOG1kQnJiMElGMDg?oc=5"
-        },
-        {
-          "sumber": "Penasultra",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQM1ZYSm1iTEs4aVdIS2RGWWxKcGJRZmdwQlpEaFhXNmVDM2ljSlZqcVNoZ2pEVjZSWkxidnppeEVYeUo5OEt4RXVPdGQtdmprREdhU1hNeXdPbHo3MlFrOXd2dl9qZnNndmFaU3Y3U1M3X05iUjF2a1lGUmk4amItZGJzRmtpaEpU?oc=5"
-        }
-      ],
-      "dpc": [
-        "bwi"
-      ],
-      "judul": "Siswa Sekolah Rakyat di Banyuwangi Tewas Tenggelam Saat Kabur",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNR2pXRXdqVVpSOVoyVnV5SmNFZUtXSzg5bGFNMkphMjlVRWVUbEVRSVR3XzlVWEt1ajNnc3dNU2RSMFF6Z3lJY3pEbXJWQWF6b0RmSHo1c2tiT3E3VG9oUGJwckthX29QUTVRWXdPU2xZbzk1ME5UYTBUOFcwTDNvc0ZpekJDdXpwU3lZZmJYX2tLMHBQeWdLZWZWR0t4dUkzUHJ2Z1RQYnV6Z9IBrwFBVV95cUxPNnA0OWJrcFdHRlY5MnpMS3Nnb21UOF9YZ2pVUS1MbmdmMFhXY093UHNSc240bjBfZ1RoRTBiTWFIMWJ1eTlBOWFxclRjbWVoWUtyNmhnTi1TWU5PNTVDeUVHazRBb0dRcEQ0TFpHQndBalJ5bjhXZ0xobmhMdVRKdkJ2Slp5c1VGeE1sdlJjeUIyV1BjUXlmRndLRFpuTnJrb3pHSkdtd1h6bnduVUtR?oc=5",
-      "tanggal": "2026-12-18T13:50:13.000Z",
-      "sumber": "detikcom",
       "hot": false
     },
     {

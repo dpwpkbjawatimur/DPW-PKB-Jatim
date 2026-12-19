@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-19T22:56:27.604Z",
+  "diperbarui": "2026-12-19T23:22:29.223Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
@@ -1215,6 +1215,10 @@ window.BERITA = {
         {
           "sumber": "BANGSAONLINE.com",
           "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOcXV0V0VJNWxMRXMyOFJGQndjc1htc0tmNTVxSWoyakpLS3pHR1l1bzMtbF9KSklBRFhaU2h0LW1CTXhLRDMzbzZnU2xzM2VpQXluZ19OWHh1clJoMUZRUy0tSElrZ2xMWjI2anpObHVwU3EtekhncHRpZC0yUVhsd3V3MDVVLUlvVnRmWHg4RnAtVkJJSlZBVGk0ZTI2RDlyR0FJcXBSYWp4WFpMTC1meXE5dGlqakhDb3I1Yko3N2hTQVVNdnc?oc=5"
+        },
+        {
+          "sumber": "rmoljatim.id",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZE1hemhtWEJJT05BM3AySTcwRm9vVmRjS3lkNjRrQ2Ffa3BjLWlzbVJPYXRLcFJzdFloN1N0dmhIUDQtTzhNVFNVbmFFbEtRYUd2azlxam9XQnUwLXlrMEdkai1yc0VxeXVRbVVhM2FDbFRiWmhUVTVWNlVPSmRhZVk4b2JBaEtDakl0b0lxcVJqX2NBUkdYQ25EQ1VOaHFJdXIzelllRTZtZXItc2x4NVpDWQ?oc=5"
         }
       ],
       "dpc": [],
