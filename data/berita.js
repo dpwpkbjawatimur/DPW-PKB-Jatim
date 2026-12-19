@@ -1,8 +1,30 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-19T03:31:24.812Z",
+  "diperbarui": "2026-12-19T04:30:48.778Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Ahmad Iman Sukri: Demokrasi Berjalan Jika Partisipasi Publik Diutamakan",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNcnMwWXo2MTdTRGw4aDVZWVVTc3BmYmhvZG1UTm1kY05pN1BjbkxwUElMTllOZDJCdkNqRHNhd0RxUnhtdERDeWpDMjVUVUk0S243ZEZ5NjZISDUwaTVhOG81Slc4TUwtMmZKRVRTRFRuZ0ZNTUxNelBJMUh3VUtSZWI3aERwSzR0Q3hJMndodmlVSVNRc1ViTS0yN1rSAZ8BQVVfeXFMTk1Fb3k5RlpwVXNFNTB0UVhQX0w1OEg3RmZhNEVYS2JUUUx0REZpYk44bzMwVDBNQUoyenY2aUN2ZXdkbnIwUWdSSksxR1JPbWpBMHhiclN5WjFzcHZfRTFDQmtYLW1nanJuaDJTcjhYQXdaS0VUWEUwTmNpSTlBVmxDVUlxSjkxUG91V1Z0b1JpSGtzOFlPbGEwTXYyTFNr?oc=5",
+      "tanggal": "2026-12-19T04:08:28.000Z",
+      "sumber": "JPNN.com"
+    },
+    {
+      "cakupan": "Jatim",
+      "topik": "Legislasi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Diskusi CENTRIS, Waka Baleg DPR Iman Sukri Bicara Demokrasi",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTm0yNjk3MUU0ejI1ZUc5LVA4TmtJc08wSnE2MGM5RG1HWE5MOWNYbkJTVDNDSDFZV0ZLdXItaEtXVDdmUkJRaTdxM0IxbTE3dFVmV1hXTVdRSVM5UUpscklyeGRzaFI4elMzSDdPSUZCMVNTQTRkZVN0eDQ0LTJrTVJLR0VzbUhyaElXNHdFWk5hV3pmdTJoVHp2MVdUc3BJdmc?oc=5",
+      "tanggal": "2026-12-19T03:55:00.000Z",
+      "sumber": "RM.ID"
+    },
     {
       "cakupan": "Nasional",
       "topik": "Politik",
@@ -747,6 +769,17 @@ window.BERITA = {
     },
     {
       "cakupan": "Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Anggia Erma Rini Ingatkan BUMN Jangan Gagap Hadapi Nataru",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOc2lScDRqdzk2a1UzVi1yM2pjeWhQVlZLazNqVGptVDAydXEtVGVpRFJPeXI2MGhQU2ZGOWQwWVlqcTdzU2tza1o3VnJLNUR1a09waEFiRnh3bGdWUnM3QWJtQlZFRGVWVi1mNW5odnB4V011cHF2c3RDUDd1bVFfaDNsamplZw?oc=5",
+      "tanggal": "2026-12-17T08:00:00.000Z",
+      "sumber": "sudut kota"
+    },
+    {
+      "cakupan": "Jatim",
       "topik": "Kemanusiaan",
       "ringkasan": "",
       "lain": [],
@@ -883,6 +916,10 @@ window.BERITA = {
         {
           "sumber": "Kabarpolitik.com",
           "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOYjBwZV9HcTJhaGFVN2xkV0ZXYmFKS05LcWc5R3lWV2pCU3hCbU1TQ0czLXZfQW4tT29qSkk2VDVBZGFQN2RTXzZGaUQ4MU5ySldadTYzV1NvTFRJRWxZN0hBWE5lS0ZvOXBNZVZ4OUpBanVGejhRWmRVeVNUY3R3WHlEREVzRkRCYXRIUmx1Qnp0Uzc2dkFzd0p4YjFXdDZ6ZjVlVXppbEdpT1FVNU1IYjZUNUF2TmpfRVhtWWtsWVZRSmFDUU1ncndGakx1UHhHUUNfUGhuM3FrbEk?oc=5"
+        },
+        {
+          "sumber": "tvOneNews",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZVlHM1M3emRLT3U3TUVvZXRBdFRYNWVVWlpRRllDLXdzVWJmQ09taVl6T29GZmZWSi1laTZiUG9QcFhyOUE1dlhxR1hwbEZObmk4R3d0MlZyMVRVTlBVMm4wZWtLYUlzZkFQLXZpbm9zeGY0VjJZQVhLMnRESWUxT3ktWlo5cFBhOVNOMkNLekpRWElMeDEwaWxUX2FObFMyU0NmVUFqcGzSAa4BQVVfeXFMT0djSTF3MjFYT3VFaHhMWkZrbjNaSUttYzQtUVQ0dEtGTncxdm45cEQ1WFlZa0tSRHNkY2hMTVM5UWVwdFVVdEt2Q05jcV9KZkhzU1NqQWhoNFVfNmVCZk12X3RuRG43UUNVWlVnQUlVTVdGZGV6blZDeXFxQ3FxUUZRcGs5dV81RGc4OFlEeDJSN2RzWnRTdzROMmE5Q0ltVnVja3JWT3R5QU5sUHF3?oc=5"
         }
       ],
       "dpc": [],
@@ -1560,6 +1597,10 @@ window.BERITA = {
         {
           "sumber": "BeritaNasional.ID",
           "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPcTFVYm5sRVhaekRmU2F4VGRuNUs1Zk5Wc2dST0ljZkdXSmJ4OWpGWHF3U1pZeWdkcEx5ZW5wdzRPNzF4Uk90OTFWeDVPekV1Xzc2WDZvYW90eXo2VXRVZE1nV3p0eG1RSnp6WHRyeEU3X0puSzBwRFpSYmJQNWtIbTFUZlczeGh4d1FIZk0wdmstZ0FyMjQ5Sm1QSHRMaktHY2NsclZKX0s0QlRsZ0ZnMmVsQ3JQRGZIbFRXc2JkYXlyNVM3WHNN?oc=5"
+        },
+        {
+          "sumber": "TIMES Bondowoso",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQWVZTa2tROTl5Tjh5dFo3c0JGLUFwc2FFeWI3dnVmWk5GRzJ4MW1KU3RfOEU5QWNvLUkwWDBSenM0UEZHY0kwQTlGTTNoeXdDckZkZk5HLVZzemZQUWl3dVdPZEpZdHNKSlBVUDFLWGxlQkpjRFdTUkhSQ3U0ZzNSZGJCMlBaSHE2YVNmTzVNb2V5ZXVZRnozVHlRTF9FbnZiUnQtb0o3dDloNWtoNURNS0xOUUxsSHlMSktBeGlPSk9ZY3c?oc=5"
         }
       ],
       "dpc": [],
@@ -1777,7 +1818,12 @@ window.BERITA = {
       "cakupan": "Jatim",
       "topik": "Legislasi",
       "ringkasan": "",
-      "lain": [],
+      "lain": [
+        {
+          "sumber": "Radarbangsa.com",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQWThoYzBBUmN4aldGWnNhVkN4UFZmbUo2T2NlOENHZ3lLSjMxMkc0MGgzODNDR1loNkpCeS1TbzNZcGZ3UldBNTVwbUR5T0JvRDRJLWJWU2hpVU1tR1ZJbkJCYXBoRS1EMUZwN19sazYwVmo0Z3AyYjhIdmZqSk5qTmQ3WC1RYVdZU2ZKZ2lIUjZXdXpEdk9MOHdNNHkzUGc1VG4tNVJiQjlNWXJLcHAxbDRycjhSSE55VzFHb3lfVEhFM0lScWc?oc=5"
+        }
+      ],
       "dpc": [],
       "judul": "Nasim Khan: Satgas Pangan Harus Aktif Awasi Distribusi Minyakita, Tindak Tegas Pelanggaran",
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxORDJ2emlBbThLaWliN2VldXpMX0ZVX2MwNmFLTF9lb3B5bFhwNi03cUdQWUlaRExuejhmempKdTJ6clNGajdjTmxQY3d5c2FTaU40LUEzWXdFbTFuUU9xdXkwZWJhN09vRFFSX2h6VlY5TFdoeUoyWWF2R2VGUmMtaVRVZ1F3OEVPOTZoc21HRTVNUnNXQzl6dEZDZjdEQmxieVhobmN1SGFqOEFhS3lBOHBUc3lhSjZFc3gxMVFpSnBvcl85?oc=5",
@@ -2169,7 +2215,12 @@ window.BERITA = {
       "cakupan": "Luar Jatim",
       "topik": "Legislasi",
       "ringkasan": "",
-      "lain": [],
+      "lain": [
+        {
+          "sumber": "detikNews",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMFhMRGUyeWN5NGExN0hOT3ZRTEVGbGx1OHNWMkFTWk5rQ2V0Ul9pLVM0Ql9ILXFPbFlqWFlEMlYyUm9xQlRwUWJYSkxuSlFfd1J4R1lMS2M4ZkRlcWZsalUyVC1oRXhUdEttSFBjbkpoQlFIbkR3SlRvTkpNNUFJT2wzOU9sSHg1ZEh4MWlQVjFYZjZlQzk3bXRYaERucmY1aUVRS3ZvVlNUcFJIZHZPbjJkVdIBuAFBVV95cUxQTHk5ekJjQTdkZDN0S3I3S2tJVmVyQ2hwbHlsMGVMc0dQS09WZ3pRbVZ2dGxfaDBPUVNqTkhyOFVvVVNLajJFZ0xDZXdtTzZtSlZpNmgyUGhlSDVrVzlwMGVVUE1fRmpvUEJTLXE2MlFMMFh3NWtWNVdzaXlVaEFSLU5DaC1vN1RSdkptNUFGdmlQaW5sT1J1d1U5eVNQelk5NU00WGxwUTRCendoVkUtSHdidFdTN2ll?oc=5"
+        }
+      ],
       "dpc": [],
       "judul": "Ketua Fraksi PKB MPR RI Desak Pemerintah Tutup Pinjaman Online",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTzRsUGVUYU5HUVJKbmNtWVNHanBxT25sQ090NDdLSmtKX1oxZ3F4REtkOWVyU2NaVzRHYTg5bzNrTmRrVmtpd01KaUozSkkyR0NzZU5lYlNtUTJubFg2TzJIWFlTbVFudnE2TlduaEhMRjlMX21XcG9aWnNGbGQ3endGakZpSVpBUWViMlgtcFVwQUR5YkE?oc=5",
@@ -3061,28 +3112,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONC1KWHVtM2JaZ3E1dGhoU18xZ2UwZktnanpoOFZSaWtEeFNDMFRKZy1GNWJJa0hBU1JZS09XM29qUU1VVTZxNzA3UGpNekdBMGNwbEYwRHZQa1FkaFJRT0xkaFNkN0xfdnZUNjhHbFZTWTlVMUFVMUk5eGM2RGhmc0M1V0k1dFJyUjVEbVc5Y19YRDJtNS1JT3BxaUk0NklSeWc?oc=5",
       "tanggal": "2026-12-12T05:00:18.000Z",
       "sumber": "LiraNews.com"
-    },
-    {
-      "cakupan": "Nasional",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "PKB Yakini Prabowo-Amran Klop Soal Komitmen Penuntasan Agenda Reforma Agraria",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSGh1ckRyWHFZbGNHQ01zU3RSdk41ZFFqbnExSk9BR0p0U1RJcWxZdDBtZWFBZHpyWVJtWVlrZGZyYnY0N3J2b1Y3NE1uWk1PTjRqNHg2VzZDOWM3cnVCeEZad2pWMXhkM25pSWJpOUplV2FZX1YwSWs2aUpvcUJNV3BJLXJfd0haOTJRbUpJVnJUOXRfMGZHNmYwTVBxNEJlZ24xTUxqZjRMY0dtemVLWFlxVUVvdw?oc=5",
-      "tanggal": "2026-12-12T04:27:31.000Z",
-      "sumber": "FPKB DPR RI"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Legislasi",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Harapan Fraksi PDIP, PKS dan PKB Usai Amran Terpilih Jadi Wapres",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQWUtQQXNjU3hselB4Umd6QUFBOEhKUjBDZzZDX0U3ajlaVDFWTFhwWTQxSXRESWlZVlJYTTIwaklOM0RaZVlvcHJsSGprQ2pGend1eERPVU5BVkUtUzdnTzdiTWFfcnNjNE1rMzJoTlQ5QXdiY1FBN3I2aHVRY3Y3UXp0MzVCX1VFZDZ5akhn?oc=5",
-      "tanggal": "2026-12-12T03:46:00.000Z",
-      "sumber": "Tirto.id"
     }
   ]
 };
