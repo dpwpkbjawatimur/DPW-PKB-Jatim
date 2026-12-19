@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-19T19:14:31.486Z",
+  "diperbarui": "2026-12-19T19:56:18.368Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
@@ -16,6 +16,17 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNOWM5b0hod2g1TjltRmNzOTl1U3B3MEdwUGVBZDV0QXJBbDc4NW9yUkpfWHFtX19Ca0J6MXliZF9yWkdORGczcHNMYzRfeGc5WkhzZmpYWk5iMkhVZ1ZCRmNTQzRhNDhiQlBRUmo5MUl5UWxoTWFxY0JTT0FqaE1ZY2F3dG9OblNHR2ZYdUZkY08wOHVpTnNvYVczV0JsVldkUWdIUGpHeXY1N3JFYkpycDZ4V2RlN2FOYkF5Tg?oc=5",
       "tanggal": "2026-12-19T16:39:00.000Z",
       "sumber": "Liputan Jatim"
+    },
+    {
+      "cakupan": "Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Beras Oplosan Merek Ternama Beredar di Toko Online, Anik Maslachah Desak Pengawasan Rantai Pasok Diperketat",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPRkJHXzBnazVpQ0l4aTBJcW5CMkRHamgya2VmUV9hTlo5alFsN2NEVHZmU3pUQi1ieXRnei0yVXdUbWFIUlNvb1dlcDIxX3lVTUNVajhxckhWLTlQT2ctVGR6ZFFsTUVTaHlHVEw0YzlNdFNRS2dmaFp1ZXotWTRzMnpvNk9SWnBLT0dfd0tTX1VHYnhGVGtWamlTMEI2Ums2T1JXSmZXR01aNGZBOXotTVVPTG5YTmN5aDg2ZlN5Z0VyN0FMYXYtMw?oc=5",
+      "tanggal": "2026-12-19T13:50:55.000Z",
+      "sumber": "Sabdanews"
     },
     {
       "cakupan": "Luar Jatim",
@@ -76,7 +87,12 @@ window.BERITA = {
       "cakupan": "Luar Jatim",
       "topik": "Legislasi",
       "ringkasan": "",
-      "lain": [],
+      "lain": [
+        {
+          "sumber": "Harian Bhirawa",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPV1B2SF94c1pYMGJ0OEJrTm5kck14ZXVUTGJrX3hxekxxMmdjc05aclpjU3VTUi1RUVRuQmxlcElMVEY1NGZwQ2lNdDlyWG95a25fLTVwclBRdUxfNjhwWTUzQW1NMEZyTDVNQWZpWVd3aUtZTmhCMVdWaVRTTFRldFVsRUt2UzFmRVB3UjVlZjlnRFUzeFVqamtvYUVzNTMyeEZr?oc=5"
+        }
+      ],
       "dpc": [],
       "judul": "Ketua Fraksi PKB MPR Neng Eem: Persatuan Kunci Kekuatan Utama Membangun Bangsa",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPd1YzR0pfeHpzaUJWcVJCa3B1S1VZSGpRS3BhcXZNWE9wQV9IQjdaMDV6MjhqaXNodEpwbnlzd1dSaHlKejVjeWwwMlgyNDZMQmZibWZmazdwQU9CU1NKendVclVGaF9DR0R2ZnA3ajZwY2FhcmN1S3U0aFZEdm5yRGQ4bFdVa1l5MnZxYTV6b1RnV3E0MlZtakdQZ3pNX2VsaFAxanNMSWdKNFBs?oc=5",

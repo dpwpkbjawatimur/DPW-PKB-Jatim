@@ -1,100 +1,56 @@
 // Ditulis otomatis oleh scripts/update-berita-jatim.mjs.
 window.BERITA_JATIM = {
-  "diperbarui": "2026-12-19T19:14:43.010Z",
+  "diperbarui": "2026-12-19T19:56:31.514Z",
   "metode": "Google News RSS + Google Trends (Jawa Timur) otomatis",
   "tren": [
     {
-      "kata": "liverpool vs tottenham",
-      "volume": "5000+",
-      "tanggal": "2026-12-19T16:40:00.000Z",
-      "berita": [
-        {
-          "judul": "Resep Iraola Kembalikan Ketajaman Alexander Isak",
-          "url": "https://www.kompas.id/artikel/resep-iraola-kembalikan-ketajaman-alexander-isak",
-          "sumber": "Kompas.id"
-        },
-        {
-          "judul": "Saksikan Liverpool vs Tottenham Hotspur secara langsung hari ini: Tayang di TV dan platform streaming mana?",
-          "url": "https://www.goal.com/id/berita/saksikan-liverpool-vs-tottenham-hotspur-secara-langsung-hari-ini-tayang-di-tv-dan-platform-streaming-mana/blt1b1446bc4035c456",
-          "sumber": "Goal.com"
-        },
-        {
-          "judul": "Gakpo Bawa Liverpool Ungguli Spurs di Babak Pertama",
-          "url": "https://sport.detik.com/sepakbola/liga-inggris/d-8805634/gakpo-bawa-liverpool-ungguli-spurs-di-babak-pertama",
-          "sumber": "detikSport"
-        }
-      ]
-    },
-    {
-      "kata": "milan vs como",
+      "kata": "barcelona vs real sociedad",
       "volume": "2000+",
-      "tanggal": "2026-12-19T16:30:00.000Z",
+      "tanggal": "2026-12-19T19:10:00.000Z",
       "berita": [
         {
-          "judul": "Live Blog: Milan vs Como | Serie A",
-          "url": "https://www.beinsports.com/es-us/football/serie-a/articles/live-blog-milan-vs-como-serie-a-2026-12-19",
-          "sumber": "beIN SPORTS"
+          "judul": "Barcelona va por la victoria ante Real Sociedad: alineación confirmada para despedir el 2026",
+          "url": "https://www.365scores.com/es/news/barcelona-ante-real-sociedad-alineacion/",
+          "sumber": "365Scores"
         },
         {
-          "judul": "🚨XIs confirmados: Duelo lombardo clave por la cima en San Siro",
-          "url": "https://es-us.noticias.yahoo.com/deportes/xis-confirmados-duelo-lombardo-clave-161500458.html",
+          "judul": "Flick persigue su mejor racha: 12 victorias seguidas",
+          "url": "https://es-us.noticias.yahoo.com/deportes/flick-persigue-racha-12-victorias-111000586.html",
           "sumber": "Yahoo"
         },
         {
-          "judul": "Cesc Fabregas cita a 24 jugadores para el Milan-Como del sábado",
-          "url": "https://www.tufutbolero.com/novedades/cesc-fabregas-cita-a-24-jugadores-para-el-milan-como-del-sab-5e4b1e",
-          "sumber": "Tu Futbolero"
+          "judul": "Alineaciones de Barcelona y Real Sociedad por la LaLiga: formaciones probables",
+          "url": "https://bolavip.com/laliga/alineaciones-de-barcelona-y-real-sociedad-por-la-laliga-formaciones-probables",
+          "sumber": "Bolavip"
         }
       ]
     },
     {
-      "kata": "roma vs juventus",
-      "volume": "500+",
+      "kata": "liga jerman",
+      "volume": "2000+",
       "tanggal": "2026-12-19T19:00:00.000Z",
       "berita": [
         {
-          "judul": "Tempat Nonton Serie A 2026/27 Matchweek 16: 3 Laga Besar Warnai Pekan Terakhir Sebelum Natal",
-          "url": "https://www.vidio.com/blog/serie-a-2026-27-matchweek-16/",
-          "sumber": "Vidio"
+          "judul": "Bungkam Bremen 2-0, Bayern tempel ketat Dortmund di puncak",
+          "url": "https://sulteng.antaranews.com/berita/405077/bungkam-bremen-2-0-bayern-tempel-ketat-dortmund-di-puncak",
+          "sumber": "ANTARA News Sulteng"
         },
         {
-          "judul": "Serie A, Roma-Juventus",
-          "url": "https://www.goal.com/id/berita/serie-a-roma-juventus/blt6f5087434355b2d0",
+          "judul": "\"Sedikit terlalu dihebohkan\": Pernyataan tajam memunculkan pertanyaan, apakah Lennart Karl pemain yang tepat untuk Bayern Munich?",
+          "url": "https://www.goal.com/id/berita/sedikit-terlalu-dihebohkan-pernyataan-tajam-memunculkan-pertanyaan-apakah-lennart-karl-pemain-yang-tepat-untuk-bayern-munich/blt753513265a20836f",
           "sumber": "Goal.com"
         },
         {
-          "judul": "Preview Roma vs Juventus: Gasperini Tak Mau Panik, Spalletti Pede",
-          "url": "https://www.beritasatu.com/sport/3049729/preview-roma-vs-juventus-gasperini-tak-mau-panik-spalletti-pede",
-          "sumber": "BeritaSatu.com"
+          "judul": "Bayern Munich Menang Atas Werder Bremen di Bundesliga Jerman 2026/2027",
+          "url": "https://www.tagar.id/bayern-munich-menang-atas-werder-bremen-di-bundesliga-jerman-2026-2027",
+          "sumber": "Tagar News"
         }
       ]
     },
     {
-      "kata": "leipzig vs dortmund",
-      "volume": "500+",
-      "tanggal": "2026-12-19T17:40:00.000Z",
-      "berita": [
-        {
-          "judul": "RB Leipzig - BVB im Liveticker: 1:0 durch Nkunku, Rot für Anton",
-          "url": "https://www.focus.de/sport/fussball/bundesliga-im-liveticker_502ed287-8a9a-4268-86aa-0fda7c63c747.html",
-          "sumber": "FOCUS online"
-        },
-        {
-          "judul": "Live im Ticker: RBL empfängt zum Jahresabschluss den BVB",
-          "url": "https://rbleipzig.com/de/match-news/live-im-ticker-spielbericht-rbl-empfaengt-zum-jahresabschluss-den-bvb",
-          "sumber": "RB Leipzig"
-        },
-        {
-          "judul": "BVB-Aufstellung gegen Leipzig: Wie ersetzt Kovac Nmecha?",
-          "url": "https://www.fussballdaten.de/news/bvb-aufstellung-gegen-leipzig-wie-ersetzt-kovac-nmecha/",
-          "sumber": "fussballdaten.de"
-        }
-      ]
-    },
-    {
-      "kata": "ac milan",
-      "volume": "500+",
-      "tanggal": "2026-12-19T17:40:00.000Z",
+      "kata": "klasemen ac milan vs como",
+      "volume": "1000+",
+      "tanggal": "2026-12-19T19:20:00.000Z",
       "berita": [
         {
           "judul": "Tempat Nonton AC Milan vs Como – Serie A 2026/27: Duel Papan Atas di San Siro pada Pekan ke-16",
@@ -110,6 +66,50 @@ window.BERITA_JATIM = {
           "judul": "Link Live Streaming AC Milan vs Como di Serie A, Kick-off Pukul 00.00 WIB",
           "url": "https://www.kompas.tv/olahraga/708712/link-live-streaming-ac-milan-vs-como-di-serie-a-kick-off-pukul-00-00-wib",
           "sumber": "Kompas.tv"
+        }
+      ]
+    },
+    {
+      "kata": "roma vs juventus",
+      "volume": "1000+",
+      "tanggal": "2026-12-19T19:00:00.000Z",
+      "berita": [
+        {
+          "judul": "Tempat Nonton Serie A 2026/27 Matchweek 16: 3 Laga Besar Warnai Pekan Terakhir Sebelum Natal",
+          "url": "https://www.vidio.com/blog/serie-a-2026-27-matchweek-16/",
+          "sumber": "Vidio"
+        },
+        {
+          "judul": "Serie A, Roma-Juventus",
+          "url": "https://www.goal.com/id/berita/serie-a-roma-juventus/blt6f5087434355b2d0",
+          "sumber": "Goal.com"
+        },
+        {
+          "judul": "Link Live Streaming AS Roma Vs Juventus di Liga Italia 2026-2027",
+          "url": "https://bola.kompas.com/read/2026/12/20/02450038/link-live-streaming-as-roma-vs-juventus-di-liga-italia-2026-2027?source=wp_terkini",
+          "sumber": "Kompas.com"
+        }
+      ]
+    },
+    {
+      "kata": "leipzig vs dortmund",
+      "volume": "1000+",
+      "tanggal": "2026-12-19T17:40:00.000Z",
+      "berita": [
+        {
+          "judul": "BVB: Anton verliert die Nerven, Dortmund das Bundesliga-Spiel in Leipzig",
+          "url": "https://www.bild.de/sport/fussball/bvb-anton-verliert-die-nerven-dortmund-das-bundesliga-spiel-in-leipzig-6b2693028046f03a1d38d87f",
+          "sumber": "BILD"
+        },
+        {
+          "judul": "Ellenbogenschlag! Glatt Rot für Anton",
+          "url": "https://sport.sky.de/fussball/artikel/ellenbogenschlag-glatt-rot-fuer-anton/13625892/35311",
+          "sumber": "Sky.de"
+        },
+        {
+          "judul": "Ryerson fliegt mit Gelb-Rot – BVB nur noch zu neunt",
+          "url": "https://www.ligainsider.de/julian-ryerson_18478/ryerson-fliegt-mit-gelb-rot-ndash-bvb-nur-noch-zu-neunt-422403/",
+          "sumber": "LigaInsider"
         }
       ]
     },
@@ -151,31 +151,31 @@ window.BERITA_JATIM = {
           "sumber": "Peradaban.id"
         },
         {
-          "judul": "Prediksi Fortuna Sittard vs Sparta Rotterdam, Siapa yang Mampu Bangkit?",
-          "url": "https://bewara.co.id/prediksi-fortuna-sittard-vs-sparta-rotterdam-siapa-yang-mampu-bangkit",
-          "sumber": "Bewara"
+          "judul": "Empat Model AI Prediksi Fortuna Sittard Kalahkan Sparta Rotterdam",
+          "url": "https://bsinews.id/prediksi-fortuna-sittard-sparta-rotterdam",
+          "sumber": "bsinews.id"
         }
       ]
     },
     {
-      "kata": "leverkusen",
-      "volume": "500+",
-      "tanggal": "2026-12-19T16:30:00.000Z",
+      "kata": "villarreal",
+      "volume": "100+",
+      "tanggal": "2026-12-19T18:30:00.000Z",
       "berita": [
         {
-          "judul": "Eintracht Frankfurt: Deshalb geht der Leverkusen-Fluch weiter",
-          "url": "https://www.bild.de/sport/fussball/eintracht-frankfurt-deshalb-geht-der-leverkusen-fluch-weiter-6b26958a8046f03a1d38d8b6",
-          "sumber": "BILD"
+          "judul": "Osasuna y Villarreal salen con todo",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/19/osasuna-y-villarreal-salen-con-todo/",
+          "sumber": "Infobae"
         },
         {
-          "judul": "Fußball-Bundesliga: Siebert zu Elfmeter-Szene: «Würde ich nicht noch mal geben»",
-          "url": "https://www.zeit.de/news/2026-12/19/siebert-zu-elfmeter-szene-wuerde-ich-nicht-noch-mal-geben",
-          "sumber": "DIE ZEIT"
+          "judul": "El Submarino endereza el rumbo y avista Europa",
+          "url": "https://www.marca.com/futbol/primera-division/cronica/2026/12/19/submarino-endereza-rumbo-avista-europa.html",
+          "sumber": "MARCA"
         },
         {
-          "judul": "Berlin | Leverkusen springt an die Tabellenspitze - Köln zeigt Moral",
-          "url": "https://www.radiobielefeld.de/sport/sportnachrichten/berlin-leverkusen-springt-an-die-tabellenspitze-koeln-zeigt-moral.html",
-          "sumber": "Radio Bielefeld"
+          "judul": "El sábado que el Villarreal quiere repetir en El Sadar y que une a Iñigo y Gerard",
+          "url": "https://www.elperiodicomediterraneo.com/villarreal-cf/2026/12/19/sabado-villarreal-quiere-repetir-sadar-osasuna-laliga-137619713.html",
+          "sumber": "El Periódico Mediterráneo"
         }
       ]
     },
@@ -190,14 +190,14 @@ window.BERITA_JATIM = {
           "sumber": "Goal.com"
         },
         {
-          "judul": "Prediksi Excelsior vs AZ Alkmaar: Persaingan Sengit di Puncak Klasemen",
-          "url": "https://www.vietnam.vn/id/nhan-dinh-excelsior-vs-az-alkmaar-diem-nong-cuoc-dua-top-dau",
-          "sumber": "Vietnam.vn"
+          "judul": "Prediksi Skor Excelsior vs AZ Alkmaar: Rekor Pertemuan Jadi Modal Tamu",
+          "url": "https://www.jawapos.com/sepak-bola-dunia/2612190306/prediksi-skor-excelsior-vs-az-alkmaar-rekor-pertemuan-jadi-modal-tamu",
+          "sumber": "Jawa Pos"
         },
         {
-          "judul": "Excelsior Rotterdam Hadapi AZ dengan Modal Tiga Kemenangan",
-          "url": "https://www.limapagi.id/excelsior-hadapi-az-eredivisie",
-          "sumber": "Limapagi"
+          "judul": "Excelsior vs AZ: AZ Alkmaar Menang 3-1, Tuan Rumah Masih Tanpa Kemenangan atas AZ",
+          "url": "https://www.inforiau.co/excelsior-vs-az-az-alkmaar-menang-3-1-tuan-rumah-masih-tanpa-kemenangan-atas-az-37891",
+          "sumber": "Inforiau"
         }
       ]
     },
@@ -207,19 +207,19 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-19T17:30:00.000Z",
       "berita": [
         {
-          "judul": "Galatasaray'da Lucas Torreira gollerine devam ediyor",
-          "url": "https://www.sporx.com/galatasaray-da-lucas-torreira-gollerine-devam-ediyor-SXHBQ1187295SXQ",
-          "sumber": "Sporx.com"
+          "judul": "Galatasaray'a evinde Corendon Alanyaspor şoku!",
+          "url": "https://www.fotomac.com.tr/galatasaray/2026/12/19/galatasaray-corendon-alanyaspor-ile-berabere-kaldi",
+          "sumber": "Fotomaç"
         },
         {
-          "judul": "Uğurcan Çakır: Hedefimiz şampiyonluk",
-          "url": "https://www.fotospor.com.tr/galatasaray/ugurcan-cakir-hedefimiz-sampiyonluk-719651",
-          "sumber": "Fotospor"
+          "judul": "Ismail Jakobs’tan olay sözler! ‘Şanssızlık ve aptallık’",
+          "url": "https://www.sabah.com.tr/spor/futbol/2026/12/19/ismail-jakobstan-olay-sozler-sanssizlik-ve-aptallik",
+          "sumber": "Sabah"
         },
         {
-          "judul": "Uğur Uçar, bu sezon ikinci kez RAMS Park'a geldi",
-          "url": "https://www.star.com.tr/spor/ugur-ucar-bu-sezon-ikinci-kez-rams-parka-geldi-haber-2061069/",
-          "sumber": "STAR - Haberler"
+          "judul": "Galatasaray - Alanyaspor maçı canlı yayın kanalı ve muhtemel 11'ler: Galatasaray - Alanyaspor maçı ne zaman, saat kaçta, hangi kanalda?",
+          "url": "https://www.haberturk.com/bilgi/foto/galatasaray-alanyaspor-maci-canli-yayin-kanali-ve-muhtemel-11-ler-galatasaray-alanyaspor-maci-ne-zaman-saat-kacta-hangi-kanalda-3936180",
+          "sumber": "Habertürk"
         }
       ]
     }
@@ -2488,6 +2488,40 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
+      "topik": "Ekonomi",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "RRI.co.id",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPcXU1VVg5bWxidzFOdzdNV0dqeFNFYWFjVHhIQlRSaWF4ZnJkbjRRdWQzejdKQk1vQ25UOGF3YU9LWVdiNTBDd29mVGFib1FKckpVSFY3RDNQQ3lKb043V1hVdWI2V0EzaENrYVVJRFRGUmNRTXdaQUJ6Yzd3ZFZqZVUzOUZsVmdLQUhyMGlCWmxQaE9nanp5TXo3a1hueW15Ync?oc=5"
+        },
+        {
+          "sumber": "Sinergia Mediatama",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNUHBFRTJkckdRREFYSUdhV0lUbGNSTFJySXFQRjlVSXdhWDc4QmwyNUh1cHVCNlhSUDZ2a1J1R0UxS2VTSWt4WHhlMkl3QWFLbG1YZk9RRWlpWFk4QlptaHIwWm04Y2FhRS1RY29ZU29HY25YSTRkVFhRQU1qd2VQX09qSWQ1VnByd3FiN21UQk9FbTFYY2sxTDRHSjNJMnNtVVhMOHNTZw?oc=5"
+        },
+        {
+          "sumber": "Kompas.com",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPRE5hMHh0QUpFcGNDcEJOM3FDaUd2ZmpVZTNOMzhPR21paVp1am9pY0tWTXhzRlB3cENOcDF0MnU2TldXY3gxQnBKOWxQaDRYaUxmOHA3SERHTmxwek5DbjB5Y3ZjMGJGX1dybHFqXzR4WGxEZzhGTkdTR2tTblR3SjNtNW1oWkVaNVFPeE5NTzVENGg2T2ZRZC1rTmQ3WG0zTGRuRVVaNS15OWpmQm41NUFzdU5CcTlOOEt6YmFSYjlTUS16UjdZ?oc=5"
+        },
+        {
+          "sumber": "beritajatim.com",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPRUNNWXROMS0zSUQ4blN6dTh6X1lMMlNleUJ3aFJGLTBtMHEzUld2QmRSeTZCVFFONGEyejdOQUNBQnVqenQyT3EtUnE1ekZHSk9VNmVUOW5xRURHb1hJRFlvMWVWVzdNdFFqN1AyNUNJeHBMcjZvUGhKc1JVa0FtN3FHMEFPTVZZcmtkZVFYYWNvR2RFZUJhbEQyejhRQTRQUzUyVmotOA?oc=5"
+        },
+        {
+          "sumber": "Memontum",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQY1ZaUDhCYXhKNDUxRENiTk53Tm14SmZ1Zzc5eUJzTDhSR0ZmM0d5UWZ2dHY5SHVWRzFraVBadG5YcFk3c2FpWC1zNGFZUUJ4VEN4ZnZWckg4MmFqX0I0WEw1RWxLSUxBQzBLcG9yMDA5a0FaVFpPMkFNQWM0V3R1MVpHN1A4NFdBOFhXVFVhMDZmQjhoWGpVVnNXTnU3TXM5VWcyaGFKeVNIYkJyRGxUVGhFQW9DcHpVLWc?oc=5"
+        }
+      ],
+      "dpc": [
+        "bwi"
+      ],
+      "judul": "Bulog Banyuwangi Pastikan Stok Beras Aman Jelang Nataru hingga Lebaran",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSlZiZmdQcW9JMWNvX0x3aHQ2UElvcE1QQzhFQ004UkNpRFdvRXVGZE9Jb3RRcEYxLUtDS3hMVzV5aFJvcmFZRldIc0lCd3Iza19YVlZmdXVTNERLa2JhalNTbWIwMjRMeTliaDhMdEZGRHVKNWlyWXkyalVwckltLWxnNkYybGpZMEo5WW51REw2a3dtZTFKeUlTRzhrLTNSc2c?oc=5",
+      "tanggal": "2026-12-16T05:01:54.000Z",
+      "sumber": "Kabar Banyuwangi",
+      "hot": false
+    },
+    {
       "topik": "Hukum & kriminal",
       "ringkasan": "",
       "lain": [
@@ -2721,6 +2755,36 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQcUk0LVRtMU1FWWFiaF9zM1ljeG5kTWVWRzlSLUc1bGxxcE1LQ0JScHlsVDdlUFFBbHZBZlpXS0xIdGQ3UHVvSWNQeWowc1M1SjJiRzQyVjhUVGFDOFhiTmdOTXR2THFJRWl6VVhEQ005OGtJck4zTGhjazBOOGszdTU5bw?oc=5",
       "tanggal": "2026-12-13T04:17:24.000Z",
       "sumber": "Akurat Jatim",
+      "hot": false
+    },
+    {
+      "topik": "Ekonomi",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "MetroTVNews.com",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUldwSmxjd3BxclVKM2M0amZFU2VXRGE5WEhUdlJVb1BVcnhTTFFvWUJnUm5mWXViNDNfUEJZVWdVS0dJNG03eFhtVFo5X1h4dmRMcXBHeDBPdXRYWkF1VGhfbEtTZUJOXzdNVHJfMGJ4a3l2UVB6VEtLNDlaYzEweEd4WVp4SGQyMG1rWHN5QVlOWEZKaVNHMVJveDFJWjBjdS1BaHlWc0c2dw?oc=5"
+        },
+        {
+          "sumber": "detikcom",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQkZNSzhDcFJmRF8wbGY3S2RpOERMc1M0WTREbzA4TkZxZFBPV2xGOVJKWnpnOFRFNWdhU0cyYTdmZ3h5WkFuRTlrbUtnaUVRc0NRZFpmeTg1LVBvLWk2N3VhVjlpaVY0WWpwb1p2TlZLamE0MG80R0hDZ1g2aEl3NkpzSXlNbGJDMk0xdEdDckhsSldSeVRKX05Bd1BEVlg1ZTdaMVA1c9IBrAFBVV95cUxPcTFoT2JVZGZiWVpmdHhkLWlPRElxNGh1VGRhdFZTc3UwS1VITHo0YXJoVmRVaDJ2UTh4am85NjRWUzBJYTNuV3I0OW1lN0txVXphMzNUVk1zVV83dUcxOVlEYkx1eEVwa0l1SHpkd2QxRWdaX19vRUVjVkdBUGp6RTRnX0pVOWlsM3M3Vk44Tko5NjlKT21tS1daaEhMd3JTT1pmcDZRSC1sZy1p?oc=5"
+        },
+        {
+          "sumber": "Kumparan.com",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVGRnUTNleGJ0MnI2UXZpNndzSVo2UGhOVlBvcjZJMmpSTkhlMEZ3VkpTdGJxU18tQjRuRGxrV09KVXExZVRPa0FnQjdrZVR0RkhLcmNleThpOEhMOW5XOURpTTBFZjR3aGM1a19obnlNQkhvN0xybkdVLTFnNDJfZV9mNGJfQUFqRlVlRnVHQzRvbFBiZHFUNUJpLVljTzZnTmdlS3lxd0IyVE5sQzRiRUpjMTZiYnV0TFHSAcIBQVVfeXFMUHFFRzFlcC1FY3M4MXhjcXhmcTYyWHp6QjE0Nk5yM2s3emFHZ0hsZGZTbm50N3I1bTlzTmhGUUpqeXdCdnRxYVpvWjFtMVJaSW01NFFKdUNvS0d5ajFDMFpMWVNWSzZ6ei1DVzJHdFdlejk0cXhXaWN0RkFGZEFMNVBpUEV4cVF6VHdpWWlXcEJBTnpSUnROZ3RSaXI4bHltcmMxN1B1elJpQ1dsTFo5amlMWHlJYmhneHJGR3E0ZVEyNmc?oc=5"
+        },
+        {
+          "sumber": "detikNews",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRkV5ejFla3JwU0hTaG16RTJkMlJzSzFicFg0R3N4cVZVd0V6SEZJVE1qWm1aLS1ISHFHWW9USU1Wd2pDMWZWSDQ2WUduR1A0NlVjNVZwdVBYWkllei1GRnQ3RmNSVHNPVTllczAtcF95WXJ0NXFjclVxRFd2V0pKX1pieG1nTmRubW1SWUFwZEZYNER6UmRzT9IBngFBVV95cUxNNXNXcDZMc3hRMzFPckU2MHlPeEU3b2JXck91N2xvMnhVN2RyTGl3N2t5OUZnSV9FbzBSWlJrb2lxUjd3VXlDaGpGWkhtTVY3U2tKWDdha25zVTRZVWpHUFV0b1JRNlRaUlpPR3QzRWQ3eEJjUmllYWpSdjJ5V25yeHNBV1lBcmNPX2EySXhoUEhyQ3JDR3BvMnBYTlh6dw?oc=5"
+        }
+      ],
+      "dpc": [
+        "jbr"
+      ],
+      "judul": "Perahu nelayan dengan 18 ABK terbalik di Plawangan Puger Jember",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMy1teVVVYlUxdy1rdWFEbWUtelRXTkhfeWZ2RTJmTkhEZ0xGbUJVZUhvUFlFSzlfNFFKX08zRE5manVvZ2VZdHE2YTlMdVdrTGNINlh4cHBGR1F0Rl9PbFpzb0czYm9nNlFRbzVfRWJVeWF5VUtqaUZNTVR0ekt0ZUtOTUpla3k3SnJ4dVMzaHk2b2Ryd3d2ZUEwM1BpV1ZJeTRIaTBIbzV2UUHSAbABQVVfeXFMUGw3d2o3RGw3WnJEQkxtMFU3VjFSUmstVDFKMThJMUZwSDllRFNjdU9GUW45eDZKS191T2xaX1dvY0k2eUZ6RmxKVzJTdzViS09xVGpCRm5wZjRhTktkaGhSb1phSDRiektmazJNZ0xGaE9ORWdmODV2UE9QNVBISEVYQzhleXpWNGZ4MW9WZjJXOXJ2SVFFQ18wcXpjQ0VHMGdmYUZ3WDFmSmg2R0xwY0s?oc=5",
+      "tanggal": "2026-12-19T09:30:00.000Z",
+      "sumber": "Antara News jatim",
       "hot": false
     },
     {
@@ -3197,36 +3261,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQTlhaVIxN2hyLWhqeHFRQld2QTBpb0hfWTJJOFhaX2pUM1huck5qcVJKU2oyUVdfd1h2TFVYalJKbmJuOXV5Qzd0ZHd0RnJYZURBU292akJaQXNMN2tTTDhPNEliUG5pWVphbTVwcTBaSFZMR3pMc0szM1JXc1EwYnlvSXB2WGM4SEJrVXFOaktLc3JJeTJDenVGX2UxX183TkhCUl93bXdNeHB1QnU3MHdUVExQM0hLZmZjRlp3?oc=5",
       "tanggal": "2026-12-16T08:38:37.000Z",
       "sumber": "Suara Surabaya",
-      "hot": false
-    },
-    {
-      "topik": "Ekonomi",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "RRI.co.id",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPcXU1VVg5bWxidzFOdzdNV0dqeFNFYWFjVHhIQlRSaWF4ZnJkbjRRdWQzejdKQk1vQ25UOGF3YU9LWVdiNTBDd29mVGFib1FKckpVSFY3RDNQQ3lKb043V1hVdWI2V0EzaENrYVVJRFRGUmNRTXdaQUJ6Yzd3ZFZqZVUzOUZsVmdLQUhyMGlCWmxQaE9nanp5TXo3a1hueW15Ync?oc=5"
-        },
-        {
-          "sumber": "Sinergia Mediatama",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNUHBFRTJkckdRREFYSUdhV0lUbGNSTFJySXFQRjlVSXdhWDc4QmwyNUh1cHVCNlhSUDZ2a1J1R0UxS2VTSWt4WHhlMkl3QWFLbG1YZk9RRWlpWFk4QlptaHIwWm04Y2FhRS1RY29ZU29HY25YSTRkVFhRQU1qd2VQX09qSWQ1VnByd3FiN21UQk9FbTFYY2sxTDRHSjNJMnNtVVhMOHNTZw?oc=5"
-        },
-        {
-          "sumber": "Kompas.com",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPRE5hMHh0QUpFcGNDcEJOM3FDaUd2ZmpVZTNOMzhPR21paVp1am9pY0tWTXhzRlB3cENOcDF0MnU2TldXY3gxQnBKOWxQaDRYaUxmOHA3SERHTmxwek5DbjB5Y3ZjMGJGX1dybHFqXzR4WGxEZzhGTkdTR2tTblR3SjNtNW1oWkVaNVFPeE5NTzVENGg2T2ZRZC1rTmQ3WG0zTGRuRVVaNS15OWpmQm41NUFzdU5CcTlOOEt6YmFSYjlTUS16UjdZ?oc=5"
-        },
-        {
-          "sumber": "beritajatim.com",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPRUNNWXROMS0zSUQ4blN6dTh6X1lMMlNleUJ3aFJGLTBtMHEzUld2QmRSeTZCVFFONGEyejdOQUNBQnVqenQyT3EtUnE1ekZHSk9VNmVUOW5xRURHb1hJRFlvMWVWVzdNdFFqN1AyNUNJeHBMcjZvUGhKc1JVa0FtN3FHMEFPTVZZcmtkZVFYYWNvR2RFZUJhbEQyejhRQTRQUzUyVmotOA?oc=5"
-        }
-      ],
-      "dpc": [
-        "bwi"
-      ],
-      "judul": "Bulog Banyuwangi Pastikan Stok Beras Aman Jelang Nataru hingga Lebaran",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSlZiZmdQcW9JMWNvX0x3aHQ2UElvcE1QQzhFQ004UkNpRFdvRXVGZE9Jb3RRcEYxLUtDS3hMVzV5aFJvcmFZRldIc0lCd3Iza19YVlZmdXVTNERLa2JhalNTbWIwMjRMeTliaDhMdEZGRHVKNWlyWXkyalVwckltLWxnNkYybGpZMEo5WW51REw2a3dtZTFKeUlTRzhrLTNSc2c?oc=5",
-      "tanggal": "2026-12-16T05:01:54.000Z",
-      "sumber": "Kabar Banyuwangi",
       "hot": false
     },
     {
@@ -3756,32 +3790,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOcVN5N1B1aEx1YWR3eWJ0TFpyVnlRRXhaWEVSRUJOdUx6UFNLV3ItZVZZRGhTUXpIa09ndXNXaV9lTDNOQXk0b2NlbEZFaUllUVRyR0w2RG9aWkhqTEFFemtTOG9SR3IxUk8zQnEtTEppUW10S1VXSlg2VTFWNlBiOHE4eXpiWEl1Y1JZUkNBSmRjajJfZnlZc3FhUno1c3E3bTJMNQ?oc=5",
       "tanggal": "2026-12-13T10:30:31.000Z",
       "sumber": "Lentera.co",
-      "hot": false
-    },
-    {
-      "topik": "Ekonomi",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "MetroTVNews.com",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUldwSmxjd3BxclVKM2M0amZFU2VXRGE5WEhUdlJVb1BVcnhTTFFvWUJnUm5mWXViNDNfUEJZVWdVS0dJNG03eFhtVFo5X1h4dmRMcXBHeDBPdXRYWkF1VGhfbEtTZUJOXzdNVHJfMGJ4a3l2UVB6VEtLNDlaYzEweEd4WVp4SGQyMG1rWHN5QVlOWEZKaVNHMVJveDFJWjBjdS1BaHlWc0c2dw?oc=5"
-        },
-        {
-          "sumber": "detikcom",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQkZNSzhDcFJmRF8wbGY3S2RpOERMc1M0WTREbzA4TkZxZFBPV2xGOVJKWnpnOFRFNWdhU0cyYTdmZ3h5WkFuRTlrbUtnaUVRc0NRZFpmeTg1LVBvLWk2N3VhVjlpaVY0WWpwb1p2TlZLamE0MG80R0hDZ1g2aEl3NkpzSXlNbGJDMk0xdEdDckhsSldSeVRKX05Bd1BEVlg1ZTdaMVA1c9IBrAFBVV95cUxPcTFoT2JVZGZiWVpmdHhkLWlPRElxNGh1VGRhdFZTc3UwS1VITHo0YXJoVmRVaDJ2UTh4am85NjRWUzBJYTNuV3I0OW1lN0txVXphMzNUVk1zVV83dUcxOVlEYkx1eEVwa0l1SHpkd2QxRWdaX19vRUVjVkdBUGp6RTRnX0pVOWlsM3M3Vk44Tko5NjlKT21tS1daaEhMd3JTT1pmcDZRSC1sZy1p?oc=5"
-        },
-        {
-          "sumber": "Kumparan.com",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVGRnUTNleGJ0MnI2UXZpNndzSVo2UGhOVlBvcjZJMmpSTkhlMEZ3VkpTdGJxU18tQjRuRGxrV09KVXExZVRPa0FnQjdrZVR0RkhLcmNleThpOEhMOW5XOURpTTBFZjR3aGM1a19obnlNQkhvN0xybkdVLTFnNDJfZV9mNGJfQUFqRlVlRnVHQzRvbFBiZHFUNUJpLVljTzZnTmdlS3lxd0IyVE5sQzRiRUpjMTZiYnV0TFHSAcIBQVVfeXFMUHFFRzFlcC1FY3M4MXhjcXhmcTYyWHp6QjE0Nk5yM2s3emFHZ0hsZGZTbm50N3I1bTlzTmhGUUpqeXdCdnRxYVpvWjFtMVJaSW01NFFKdUNvS0d5ajFDMFpMWVNWSzZ6ei1DVzJHdFdlejk0cXhXaWN0RkFGZEFMNVBpUEV4cVF6VHdpWWlXcEJBTnpSUnROZ3RSaXI4bHltcmMxN1B1elJpQ1dsTFo5amlMWHlJYmhneHJGR3E0ZVEyNmc?oc=5"
-        }
-      ],
-      "dpc": [
-        "jbr"
-      ],
-      "judul": "Perahu nelayan dengan 18 ABK terbalik di Plawangan Puger Jember",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMy1teVVVYlUxdy1rdWFEbWUtelRXTkhfeWZ2RTJmTkhEZ0xGbUJVZUhvUFlFSzlfNFFKX08zRE5manVvZ2VZdHE2YTlMdVdrTGNINlh4cHBGR1F0Rl9PbFpzb0czYm9nNlFRbzVfRWJVeWF5VUtqaUZNTVR0ekt0ZUtOTUpla3k3SnJ4dVMzaHk2b2Ryd3d2ZUEwM1BpV1ZJeTRIaTBIbzV2UUHSAbABQVVfeXFMUGw3d2o3RGw3WnJEQkxtMFU3VjFSUmstVDFKMThJMUZwSDllRFNjdU9GUW45eDZKS191T2xaX1dvY0k2eUZ6RmxKVzJTdzViS09xVGpCRm5wZjRhTktkaGhSb1phSDRiektmazJNZ0xGaE9ORWdmODV2UE9QNVBISEVYQzhleXpWNGZ4MW9WZjJXOXJ2SVFFQ18wcXpjQ0VHMGdmYUZ3WDFmSmg2R0xwY0s?oc=5",
-      "tanggal": "2026-12-19T09:30:00.000Z",
-      "sumber": "Antara News jatim",
       "hot": false
     },
     {
