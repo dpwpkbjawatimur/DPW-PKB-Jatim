@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-19T07:23:37.115Z",
+  "diperbarui": "2026-12-19T08:07:47.684Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
@@ -13,6 +13,17 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPemZhMnFxVFNXa19ZM2M2WXJLVm80YWt1NHlGSDdyNjdzN21vZzFOZUYwSnl0MEhNM2VVeEhuZTV5VmFSUDB0SmNnNEEzUERRZFFoV0FnRmdhM3lvYjc0MXNmT1AtaExzWXNoSEg5aTBWSlhpdDdGQ1RQVTJxT0NJcXk0UEt4amJwWVo3dkJ5cFo5cVkyS3ZGNlZ4WnlLLVJlaUpQTEJRbw?oc=5",
       "tanggal": "2026-12-19T06:26:53.000Z",
       "sumber": "FPKB DPR RI"
+    },
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "PKB Sentil Gagasan Jimly soal Pilpres: Politik Uang Tak Hilang, Biaya Malah Bertambah",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWG1NWDNhdS1vNldiTmNRejhQTXg2dVJxWllrTGNvSmdPTHlrenhZSjdGSFZ5MXhmTmtTc2hVUTBRelBYcjBxRGdNSDkwWlNmODZGUmxIaF9nZjRQaTA3Z0tYenIxN2N1bXJ2N1Fna0JMT3M0RXlEUWNSS2dPU1ZEQWRZRGdVb0x5MkZlall6Yk1ZMGNyQVJSZVNEMTZDOGNlaGFHalRPWXVlUk0xMzlFaA?oc=5",
+      "tanggal": "2026-12-19T05:49:26.000Z",
+      "sumber": "Nusantaraterkini.co"
     },
     {
       "cakupan": "Jatim",
@@ -1657,7 +1668,12 @@ window.BERITA = {
       "cakupan": "Luar Jatim",
       "topik": "Legislasi",
       "ringkasan": "",
-      "lain": [],
+      "lain": [
+        {
+          "sumber": "AFU.id",
+          "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQU0tCZjN6a0Y0c3VqZzlFYlN3M1VBdUVBcFNSdmN6bGtITWVxNnRBNS1rLXNqa0FtVTVtaXFSNUhkcHBSNkZVUDJVV0F5eFQxT3BZZ0pYQWFYOUZsZ0dwLWwtVVhQbWEtSnFQWEJjMUM2X19WaVFPTXZyVW16TnJ4UUdTb21wd2xGcXZFM3hkX1cxOVItUkpMNkliT3BqTTBZampadkVfQnJrTldyUncyelhPMlBlSEpnQXBOak9tZlE1SHRfakFCM0V3MnVGUGtEd0xsV0RGWFZOdWc4b2NDUmI2SzVOT2dBQTd0d1EyaGdTT0JM?oc=5"
+        }
+      ],
       "dpc": [],
       "judul": "Korupsi Klaten: KPK Panggil Ketua DPRD hingga Ketua Fraksi PDIP, Gerindra, PKB, PKS, dan Golkar",
       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNZkhYUVlaSnVRZzJhT0dELXNhWUdkajFHLWJSMWJHM1Bvam9IZkVjcUVPVUdqUVRzdmNJcHJYWUdYSzA5a3RaSk5na1hDR1FyVXYwUG1vUldRdE85bFlmUDNpOTJGbjJ2ZDZfa2p2YjVIT0Vrd1VabUd3LU1DQTFjTl85aEhNX21FSU1VR3lKOEpzSTB0RUcxYTZ0dThJWmIwZGRKMXRPWUk0N3FXOGJvYUprbzFQVC13b0pUVHFEbkFrY1dDLVIyOXpRTzMwWGc?oc=5",
@@ -2967,6 +2983,24 @@ window.BERITA = {
     },
     {
       "cakupan": "Jatim",
+      "topik": "Organisasi",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "Tribunjatim.com",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNRG5tcDN6TUl3dkFCZnpMcUJQVW1FTFBmX1JkYzJjejlfZ2RIRUFCcEhtV1h0OGpUZVdwQ214TUx3YnpyUnl3YWVjdGtlMlI0dFppcWxpSVlrSE1qakc4cDZPMXdqM1p5M09fdmpmakktRVVGbzgtR09pMFdKQldKYU82bXpGUUxHZGkxek5fdFpOV2padkxZZU9wWVVESGM3T1lLTVQ5ZzBGaUh4RVB1R1c4VnNzYjlma2VGekFpVkN1YWs?oc=5"
+        }
+      ],
+      "dpc": [
+        "sby"
+      ],
+      "judul": "Solidkan Pengurus DPAC dan DPRT, Ketua PKB Surabaya Tegaskan Ijo Royo-Royo Bukan Sekadar Slogan",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOSWdwX2ZyOFcxdkhZeExXYlVJeWpyNk14ODBGQ0V4X2UxWFo1R21PVU5sMkVsN2lJaF8zR0FLN0dRZU9Yd2plNmp4dW1JWHY4NWlTWkcxdHptNG5QSmp6TXZKV1pVYW5qT0p1UUFobDliUUczak1yN2ctR3FScWZpRUVPMG4tWGJkeUVPUkp2ZnBuRHV6TllfRm9IQUFmQ1UzS1FMUE82eGVEcEdCaGZHVjNDd1lDdHlVLWoyQ09hQUVFeGfSAcgBQVVfeXFMTTlkTzVaZUg3ZV9Obnc1NTNoZ3VKaVpHcjZUMDBtczJRbEFlVHBydVJYbG9maFZKWUlDNHRlYXFULWxyV2l6aWg0bWJzVTY1dE4yNzhydEZNaWdwNG9GNXhlX1VEbVdnMVhOaGNuUE9yWUI4a1RfY3djazFrTlBMY0tCRlpzRWxGQXg0VW45XzZ3eXRUNkZRbElTMkFqZHhnYXpYeldpMHNIWWZhbWdidXVzRFNuaGl6bFpWT0U2NkpHeXJfa3VaUWk?oc=5",
+      "tanggal": "2026-12-12T11:04:00.000Z",
+      "sumber": "Bacasaja.id"
+    },
+    {
+      "cakupan": "Jatim",
       "topik": "Ekonomi",
       "ringkasan": "Fraksi PKB mendorong Bank Jatim dan Bank UMKM Jatim memperluas kredit murah. Jatim mencatat 3.244 laporan pinjol ilegal pada Januari–Agustus 2026, terbanyak kedua setelah Jawa Barat.",
       "lain": [
@@ -3055,63 +3089,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQV3FhSkVTSURpSmM5ZGp5SGUtRnFLSWhIbG1FNURaMW5vTlNTTWRMeFZDRUwzSFhKNmFraEJJdndpVUZ2Q1lldDNwQzEzSlVBUXZyemJjLVp3LTFWTU5fT3EybnBKUWRsUjNuVFhmMGpNcVZFS0ZqWU0zVHhOZDExUkNZdWg2SU1pcjVuWDJ0bw?oc=5",
       "tanggal": "2026-12-12T08:53:01.000Z",
       "sumber": "beritajatim.com"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [
-        "gsk"
-      ],
-      "judul": "Abdul Qodir Inisiasi Forum Sinergitas Ma’arif NU Gresik",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOWjFHbjZUeUt3ZmJ3TTBHUVpFMTlTYWVvOEY3VXFQdVRQSnNXTUREMHhjb3Y2dE5aX2xDam9LS2xLVk5aQVppckdhWEgzVEJ4NFlNNTNHcFc4OXFCaGtaYmlzSHVydDdZQUFGV0JTYjRtME5BcDRlRnFrMktiTFNEaFNjc1ZQOW1oMWJFRENqUlpPQUFHQjlCN1dNSWJSYS01VTBV?oc=5",
-      "tanggal": "2026-12-12T08:00:00.000Z",
-      "sumber": "https://dprd.jatimprov.go.id"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Syafiuddin Minta Wapres Amran Pastikan Madura Masuk Proyek Strategis Nasional Lewat Perpres",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQbVRmYmlwLWZqeTlsNGNOaGR5MVhNZWxURXdKSVVYNHZMVjVQOV9vazFPYlNSMEpteXB6ZUlmREE5eHRoeWRESkJJWV90eUs5Um5TVzk2YURkQml4NWJMeldsTHJmTlRQWURUM3lJQlZtMWQ1UmRDOTNEX0pIb0c1T19iQ29vVmIzczQzOHpjY0lVTHkxWkJkdmgyaDdUdnBqWUp2MGMxaXNOakZPX3ltZDZVS2piMlVyVXlZRFN4RnF5OWRH?oc=5",
-      "tanggal": "2026-12-12T07:51:03.000Z",
-      "sumber": "Media Jatim"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Legislasi",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Amran Jadi Wapres, Anggia Erma Rini: Momentum Perkuat Sinergi Pangan, Perdagangan, dan Industri",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQUzhGd0E5UVJFcnhiSVlMRF8wS2ZZbEtTb2E5bXptMDNVV2xScFVqUU9QNTNOaEQxWWRzZDFjNUs4SnlaZ3ZXYk5ISXg1SnZxdUJGUENTc2J1QzgySHFibDFqcGc0cjc0ZmItcExBQ0w2V196amxEQkNpa2YzNHBCWWJhcmV4ZjUyOHd2WlBJWFdNVVpvcGZHMVpzakhYM1hHVjBDVGY0alZFYV9GMURyUmU4MGNrQWN3T3FTTEVJYi11c3preS1FT1hn0gHKAUFVX3lxTFBTOEZ3QTlRUkVyeGJJWUxEXzBLZllsS1NvYTltem0wM1VXbFJwVWpRT1A1M05oRDFZZHNkMWM1SzhKeVpndldiTkhJeDVKdnF1QkZQQ1NzYnVDODJIcWJsMWpwZzRyNzRmYi1wTEFDTDZXX3pqbERCQ2lrZjM0cEJZYmFyZXhmNTI4d3ZaUElYV01VWm9wZkcxWnNqSFgzWEdWMENUZjRqVkVhX0YxRHJSZTgwY2tBY3dPcVNMRUliLXVzemt5LUVPWGc?oc=5",
-      "tanggal": "2026-12-12T07:49:05.000Z",
-      "sumber": "Jakartanews.id"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Legislasi",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Bacasaja.id",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOSWdwX2ZyOFcxdkhZeExXYlVJeWpyNk14ODBGQ0V4X2UxWFo1R21PVU5sMkVsN2lJaF8zR0FLN0dRZU9Yd2plNmp4dW1JWHY4NWlTWkcxdHptNG5QSmp6TXZKV1pVYW5qT0p1UUFobDliUUczak1yN2ctR3FScWZpRUVPMG4tWGJkeUVPUkp2ZnBuRHV6TllfRm9IQUFmQ1UzS1FMUE82eGVEcEdCaGZHVjNDd1lDdHlVLWoyQ09hQUVFeGfSAcgBQVVfeXFMTTlkTzVaZUg3ZV9Obnc1NTNoZ3VKaVpHcjZUMDBtczJRbEFlVHBydVJYbG9maFZKWUlDNHRlYXFULWxyV2l6aWg0bWJzVTY1dE4yNzhydEZNaWdwNG9GNXhlX1VEbVdnMVhOaGNuUE9yWUI4a1RfY3djazFrTlBMY0tCRlpzRWxGQXg0VW45XzZ3eXRUNkZRbElTMkFqZHhnYXpYeldpMHNIWWZhbWdidXVzRFNuaGl6bFpWT0U2NkpHeXJfa3VaUWk?oc=5"
-        },
-        {
-          "sumber": "Tribunjatim.com",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNRG5tcDN6TUl3dkFCZnpMcUJQVW1FTFBmX1JkYzJjejlfZ2RIRUFCcEhtV1h0OGpUZVdwQ214TUx3YnpyUnl3YWVjdGtlMlI0dFppcWxpSVlrSE1qakc4cDZPMXdqM1p5M09fdmpmakktRVVGbzgtR09pMFdKQldKYU82bXpGUUxHZGkxek5fdFpOV2padkxZZU9wWVVESGM3T1lLTVQ5ZzBGaUh4RVB1R1c4VnNzYjlma2VGekFpVkN1YWs?oc=5"
-        }
-      ],
-      "dpc": [
-        "sby"
-      ],
-      "judul": "Afif Gaungkan Surabaya Ijo Royo-Royo, PKB Kukuhkan 31 DPAC dan 153 DPRt",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQYS1xb3pDeFBnaWR2NF9pNXoyekZIUDdfdVpBMmhDMmNZNGNnUk9PcjZ0cDBXVjNTUlhkMjJKYnA4cDJXeWJYNTczbER6UFpJUGFTMVoxQl9GMkxYT2VTb0dSVUp6UjNRS0dDSjRzbV83NDduZjRrM1JCaUN4MEJuNzJjT0U2NjhucnJhdkdQYWtrNngxQzZVeFJESGtXbGNoWm9DUFlQRDhEUQ?oc=5",
-      "tanggal": "2026-12-12T07:37:06.000Z",
-      "sumber": "Kabar Jawa Timur"
     }
   ]
 };
