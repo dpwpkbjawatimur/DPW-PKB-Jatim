@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita-jatim.mjs.
 window.BERITA_JATIM = {
-  "diperbarui": "2026-12-19T21:27:37.318Z",
+  "diperbarui": "2026-12-19T21:57:48.569Z",
   "metode": "Google News RSS + Google Trends (Jawa Timur) otomatis",
   "tren": [
     {
@@ -9,19 +9,63 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-19T19:10:00.000Z",
       "berita": [
         {
-          "judul": "Alineaciones de Barcelona y Real Sociedad por la LaLiga: formaciones confirmadas",
-          "url": "https://bolavip.com/laliga/alineaciones-de-barcelona-y-real-sociedad-por-la-laliga-formaciones-probables",
-          "sumber": "Bolavip"
+          "judul": "FC Barcelona - Real Sociedad en directo, el partido de LaLiga en vivo | Los azulgrana controlan sin sobresaltos el partido",
+          "url": "https://elpais.com/deportes/futbol/2026-12-19/fc-barcelona-real-sociedad-en-directo-el-partido-de-laliga-en-vivo.html",
+          "sumber": "EL PAÍS"
         },
         {
-          "judul": "Flick persigue su mejor racha: 12 victorias seguidas",
-          "url": "https://es-us.noticias.yahoo.com/deportes/flick-persigue-racha-12-victorias-111000586.html",
-          "sumber": "Yahoo"
+          "judul": "Flick repite la misma alineación que en Málaga; Matarazzo introduce cinco cambios",
+          "url": "https://holanews.com/flick-repite-la-misma-alineacion-que-en-malaga-matarazzo-introduce-cinco-cambios/",
+          "sumber": "HolaNews"
         },
         {
-          "judul": "Directo | Cancelo marca el tercero de un Barça con diez",
-          "url": "https://www.eldiariomontanes.es/deportes/futbol/liga-primera/directo-barcelona-real-sociedad-20261219204240-dirc.html",
-          "sumber": "El Diario Montañés"
+          "judul": "20:30 | 19 DIC | TIEMPO DE JUEGO",
+          "url": "https://www.cope.es/programas/tiempo-de-juego/horas-completas/20-30-19-dic-juego-20261219_3497312.html",
+          "sumber": "COPE"
+        }
+      ]
+    },
+    {
+      "kata": "hasil liga italia",
+      "volume": "2000+",
+      "tanggal": "2026-12-19T21:20:00.000Z",
+      "berita": [
+        {
+          "judul": "Hajar Lecce 5-1, Inter Milan terus bayangi Lazio di puncak",
+          "url": "https://sulteng.antaranews.com/berita/405080/hajar-lecce-5-1-inter-milan-terus-bayangi-lazio-di-puncak",
+          "sumber": "ANTARA News Sulteng"
+        },
+        {
+          "judul": "Inter, trio pencetak 30 gol yang layak dipuji menutupi statistik mengkhawatirkan: Chivu memberi contoh lewat kemarahannya",
+          "url": "https://www.goal.com/id/berita/inter-trio-pencetak-30-gol-yang-layak-dipuji-menutupi-statistik-mengkhawatirkan-chivu-memberi-contoh-lewat-kemarahannya/blt121b9733d8fa7af0",
+          "sumber": "Goal.com"
+        },
+        {
+          "judul": "Chivu-Barella Satu Suara: Kalahkan Lazio!",
+          "url": "https://bola.kompas.com/read/2026/12/19/11462098/chivu-barella-satu-suara-kalahkan-lazio",
+          "sumber": "Kompas.com"
+        }
+      ]
+    },
+    {
+      "kata": "klasemen ac milan vs como",
+      "volume": "2000+",
+      "tanggal": "2026-12-19T19:20:00.000Z",
+      "berita": [
+        {
+          "judul": "AC Milan Vs Como Sama Kuat 1-1",
+          "url": "https://sport.detik.com/sepakbola/liga-italia/d-8805639/ac-milan-vs-como-sama-kuat-1-1",
+          "sumber": "detikSport"
+        },
+        {
+          "judul": "“Orang bilang Leicester akan tersisih” - Cesc Fabregas bicara peluang Lazio meraih Scudetto dan puji AC Milan asuhan Ruben Amorim jelang duel Serie A",
+          "url": "https://www.goal.com/id/berita/orang-bilang-leicester-akan-tersisih-cesc-fabregas-bicara-peluang-lazio-meraih-scudetto-dan-puji-ac-milan-asuhan-ruben-amorim-jelang-duel-serie-a/bltcd5915e9fadfb76a",
+          "sumber": "Goal.com"
+        },
+        {
+          "judul": "AC Milan Vs Como: Saat Ruben Amorim dan Cesc Fabregas Saling Segan",
+          "url": "https://bola.kompas.com/read/2026/12/19/14200318/ac-milan-vs-como-saat-ruben-amorim-dan-cesc-fabregas-saling-segan?page=all",
+          "sumber": "Kompas.com"
         }
       ]
     },
@@ -31,91 +75,25 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-19T19:00:00.000Z",
       "berita": [
         {
+          "judul": "Roma vs Juventus: Laga klasik, keajaiban tujuh menit Juventus di Kota Abadi",
+          "url": "https://www.goal.com/id/berita/roma-vs-juventus-laga-klasik-keajaiban-tujuh-menit-juventus-di-kota-abadi/blt7158735e5440abce",
+          "sumber": "Goal.com"
+        },
+        {
           "judul": "Tempat Nonton Serie A 2026/27 Matchweek 16: 3 Laga Besar Warnai Pekan Terakhir Sebelum Natal",
           "url": "https://www.vidio.com/blog/serie-a-2026-27-matchweek-16/",
           "sumber": "Vidio"
         },
         {
-          "judul": "Serie A, Roma-Juventus",
-          "url": "https://www.goal.com/id/berita/serie-a-roma-juventus/blt6f5087434355b2d0",
-          "sumber": "Goal.com"
-        },
-        {
-          "judul": "Preview Roma vs Juventus: Gasperini Tak Mau Panik, Spalletti Pede",
-          "url": "https://www.beritasatu.com/sport/3049729/preview-roma-vs-juventus-gasperini-tak-mau-panik-spalletti-pede",
-          "sumber": "BeritaSatu.com"
-        }
-      ]
-    },
-    {
-      "kata": "liga jerman",
-      "volume": "2000+",
-      "tanggal": "2026-12-19T19:00:00.000Z",
-      "berita": [
-        {
-          "judul": "Bungkam Bremen 2-0, Bayern tempel ketat Dortmund di puncak",
-          "url": "https://sulteng.antaranews.com/berita/405077/bungkam-bremen-2-0-bayern-tempel-ketat-dortmund-di-puncak",
-          "sumber": "ANTARA News Sulteng"
-        },
-        {
-          "judul": "\"Sedikit terlalu dihebohkan\": Pernyataan tajam memunculkan pertanyaan, apakah Lennart Karl pemain yang tepat untuk Bayern Munich?",
-          "url": "https://www.goal.com/id/berita/sedikit-terlalu-dihebohkan-pernyataan-tajam-memunculkan-pertanyaan-apakah-lennart-karl-pemain-yang-tepat-untuk-bayern-munich/blt753513265a20836f",
-          "sumber": "Goal.com"
-        },
-        {
-          "judul": "Bayern Munich Menang Atas Werder Bremen di Bundesliga Jerman 2026/2027",
-          "url": "https://www.tagar.id/bayern-munich-menang-atas-werder-bremen-di-bundesliga-jerman-2026-2027",
-          "sumber": "Tagar News"
-        }
-      ]
-    },
-    {
-      "kata": "klasemen ac milan vs como",
-      "volume": "1000+",
-      "tanggal": "2026-12-19T19:20:00.000Z",
-      "berita": [
-        {
-          "judul": "Tempat Nonton AC Milan vs Como – Serie A 2026/27: Duel Papan Atas di San Siro pada Pekan ke-16",
-          "url": "https://www.vidio.com/blog/ac-milan-vs-como-serie-a-2026-27/",
-          "sumber": "Vidio"
-        },
-        {
-          "judul": "“Orang bilang Leicester akan tersisih” - Cesc Fabregas bicara peluang Lazio meraih Scudetto dan puji AC Milan asuhan Ruben Amorim jelang duel Serie A",
-          "url": "https://www.goal.com/id/berita/orang-bilang-leicester-akan-tersisih-cesc-fabregas-bicara-peluang-lazio-meraih-scudetto-dan-puji-ac-milan-asuhan-ruben-amorim-jelang-duel-serie-a/bltcd5915e9fadfb76a",
-          "sumber": "Goal.com"
-        },
-        {
-          "judul": "Link Live Streaming AC Milan vs Como di Serie A, Kick-off Pukul 00.00 WIB",
-          "url": "https://www.kompas.tv/olahraga/708712/link-live-streaming-ac-milan-vs-como-di-serie-a-kick-off-pukul-00-00-wib",
-          "sumber": "Kompas.tv"
-        }
-      ]
-    },
-    {
-      "kata": "leipzig vs dortmund",
-      "volume": "1000+",
-      "tanggal": "2026-12-19T17:40:00.000Z",
-      "berita": [
-        {
-          "judul": "BVB: Anton verliert die Nerven, Dortmund das Bundesliga-Spiel in Leipzig",
-          "url": "https://www.bild.de/sport/fussball/bvb-anton-verliert-die-nerven-dortmund-das-bundesliga-spiel-in-leipzig-6b2693028046f03a1d38d87f",
-          "sumber": "BILD"
-        },
-        {
-          "judul": "„Allein wegen Dummheit muss Anton die Rote Karte sehen“",
-          "url": "https://www.focus.de/sport/fussball/allein-wegen-dummheit-muss-anton-die-rote-karte-sehen_86182339-0645-43ce-8679-d3273c916588.html",
-          "sumber": "FOCUS online"
-        },
-        {
-          "judul": "Ansage im Meisterkampf - ''Attackieren im neuen Jahr''",
-          "url": "https://sport.sky.de/fussball/artikel/ansage-im-meisterkampf-attackieren-im-neuen-jahr/13625939/34373",
-          "sumber": "Sky.de"
+          "judul": "Hasil Roma Vs Juventus 0-3, Nyonya Tua Sukses Jegal Serigala Ibu Kota",
+          "url": "https://bola.kompas.com/read/2026/12/20/04452828/hasil-roma-vs-juventus-0-3-nyonya-tua-sukses-jegal-serigala-ibu-kota",
+          "sumber": "Kompas.com"
         }
       ]
     },
     {
       "kata": "saint-pierre milizac vs psg",
-      "volume": "500+",
+      "volume": "1000+",
       "tanggal": "2026-12-19T20:10:00.000Z",
       "berita": [
         {
@@ -136,19 +114,19 @@ window.BERITA_JATIM = {
       ]
     },
     {
-      "kata": "as roma",
+      "kata": "serie a",
       "volume": "500+",
-      "tanggal": "2026-12-19T19:30:00.000Z",
+      "tanggal": "2026-12-19T21:10:00.000Z",
       "berita": [
         {
-          "judul": "Roma-Juventus, le formazioni ufficiali: Hermoso c'è, Yildiz no",
-          "url": "https://www.365scores.com/it/news/serie-a/roma-juventus-le-formazioni-ufficiali-hermoso-c-e-yildiz-no/",
-          "sumber": "365Scores"
+          "judul": "Calcio, in serie A colpo della Juventus a Roma. Poker del Sassuolo di D’Aversa",
+          "url": "https://www.abruzzopopolare.com/2026/12/19/calcio-in-serie-a-colpo-della-juve-a-roma-poker-del-sassuolo/",
+          "sumber": "Abruzzo Popolare"
         },
         {
-          "judul": "Roma: Rensch convocato per la Juve, tifosi contro Figc e Aia",
-          "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/19/roma-rensch-convocato-per-la-juve-tifosi-contro-figc-e-aia_2bf38e1f-78fb-4498-a45c-53a617643c69.html",
-          "sumber": "ANSA"
+          "judul": "Juventus: colpo da Signora!",
+          "url": "https://iltorinese.it/2026/12/19/juventus-colpo-da-signora/",
+          "sumber": "Il Torinese"
         },
         {
           "judul": "Calciomercato Roma, prima dei rinforzi Gasperini chiede più gol a Dybala",
@@ -158,9 +136,53 @@ window.BERITA_JATIM = {
       ]
     },
     {
-      "kata": "klasemen liga italia",
+      "kata": "as roma",
       "volume": "200+",
-      "tanggal": "2026-12-19T19:50:00.000Z",
+      "tanggal": "2026-12-19T19:30:00.000Z",
+      "berita": [
+        {
+          "judul": "Gasperini, attento ai \"soffi\" in Roma-Juve: Inzaghi fu beccato in vivavoce, lui rischia un'altra giornata",
+          "url": "https://www.fanpage.it/sport/calcio/gasperini-attento-ai-soffi-in-roma-juve-inzaghi-fu-beccato-in-vivavoce-lui-rischia-unaltra-giornata/",
+          "sumber": "Fanpage"
+        },
+        {
+          "judul": "Gasp contro tutti, anche la società si aspetta arbitraggi migliori -",
+          "url": "https://www.corrieregiallorosso.com/ultime-notizie/gasp-contro-tutti-anche-la-societa-si-aspetta-arbitraggi-migliori/",
+          "sumber": "Corriere Giallorosso"
+        },
+        {
+          "judul": "Arbitri, premiata ditta",
+          "url": "https://www.ilromanista.eu/news/as-roma/175091/arbitri-premiata-ditta",
+          "sumber": "IlRomanista.eu"
+        }
+      ]
+    },
+    {
+      "kata": "klasemen rb leipzig vs dortmund",
+      "volume": "100+",
+      "tanggal": "2026-12-19T21:40:00.000Z",
+      "berita": [
+        {
+          "judul": "Leipzig Vs Dortmund: 9 Pemain Die Borussen Disikat 0-2",
+          "url": "https://sport.detik.com/sepakbola/liga-jerman/d-8805642/leipzig-vs-dortmund-9-pemain-die-borussen-disikat-0-2",
+          "sumber": "detikSport"
+        },
+        {
+          "judul": "Milan, Nkunku cetak gol ke gawang Dortmund berkat umpan Nusa: masuk radar Arsenal",
+          "url": "https://www.goal.com/id/berita/milan-nkunku-cetak-gol-ke-gawang-dortmund-berkat-umpan-nusa-masuk-radar-arsenal/bltbf389463e73f8bb8",
+          "sumber": "Goal.com"
+        },
+        {
+          "judul": "3 Pertandingan Menarik pada Pekan Ke-14 Bundesliga 2026/2027",
+          "url": "https://www.idntimes.com/sport/soccer/pertandingan-menarik-pada-pekan-ke-14-bundesliga-2026-2027-c1c2-01-hd2y1-mbb8r2",
+          "sumber": "IDN Times"
+        }
+      ]
+    },
+    {
+      "kata": "klasemen serie a",
+      "volume": "100+",
+      "tanggal": "2026-12-19T21:20:00.000Z",
       "berita": [
         {
           "judul": "Liburan Natal Penuh Senyum bagi Lazio dan Inter Milan",
@@ -180,45 +202,23 @@ window.BERITA_JATIM = {
       ]
     },
     {
-      "kata": "villarreal",
+      "kata": "utrecht vs heerenveen",
       "volume": "100+",
-      "tanggal": "2026-12-19T18:30:00.000Z",
+      "tanggal": "2026-12-19T21:10:00.000Z",
       "berita": [
         {
-          "judul": "Íñigo Pérez: \"El equipo viene demostrando una solidez importante\"",
-          "url": "https://www.infobae.com/espana/agencias/2026/12/19/inigo-perez-el-equipo-viene-demostrando-una-solidez-importante/",
-          "sumber": "Infobae"
+          "judul": "Heerenveen Tantang Utrecht pada 19 Desember di Eredivisie",
+          "url": "https://peradaban.id/heerenveen-tantang-utrecht-eredivisie",
+          "sumber": "Peradaban.id"
         },
         {
-          "judul": "Aprobados y suspensos de Osasuna: Amargo fin de año",
-          "url": "https://as.com/futbol/aprobados-y-suspensos-de-osasuna-amargo-fin-de-ano-f202612-n/",
-          "sumber": "Diario AS"
+          "judul": "Prediksi Skor FC Utrecht vs SC Heerenveen: Pertahanan Rapuh Jadi Celah Tamu",
+          "url": "https://www.jawapos.com/sepak-bola-dunia/2612190327/prediksi-skor-fc-utrecht-vs-sc-heerenveen-pertahanan-rapuh-jadi-celah-tamu?page=all",
+          "sumber": "Jawa Pos"
         },
         {
-          "judul": "La Champions ya no es imposible",
-          "url": "https://www.marca.com/futbol/villarreal/2026/12/19/champions-imposible.html",
-          "sumber": "MARCA"
-        }
-      ]
-    },
-    {
-      "kata": "liga belanda",
-      "volume": "100+",
-      "tanggal": "2026-12-19T17:40:00.000Z",
-      "berita": [
-        {
-          "judul": "AZ Bangkit dari Ketertinggalan dan Akhirnya Kembali Menang di Eredivisie",
-          "url": "https://www.goal.com/id/berita/az-bangkit-dari-ketertinggalan-dan-akhirnya-kembali-menang-di-eredivisie/bltcc57661342979e66",
-          "sumber": "Goal.com"
-        },
-        {
-          "judul": "Prediksi Excelsior vs AZ Alkmaar: Persaingan Sengit di Puncak Klasemen",
-          "url": "https://www.vietnam.vn/id/nhan-dinh-excelsior-vs-az-alkmaar-diem-nong-cuoc-dua-top-dau",
-          "sumber": "Vietnam.vn"
-        },
-        {
-          "judul": "Excelsior Rotterdam Hadapi AZ dengan Modal Tiga Kemenangan",
-          "url": "https://www.limapagi.id/excelsior-hadapi-az-eredivisie",
+          "judul": "Heerenveen Bidik Kemenangan Kesembilan Saat Hadapi Utrecht",
+          "url": "https://www.limapagi.id/heerenveen-utrecht-eredivisie-desember-2026",
           "sumber": "Limapagi"
         }
       ]
@@ -4705,33 +4705,6 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
-      "topik": "Umum",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Limapagi",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA2MGw3VFFUcjlQdHZudjdWckVQVU4wNTJnYW02UEdMNWRmTEFOM0swbVBuLW5WejdGMEZGZ0RVRENONXg0N0F3V2dJSFRZdWFwc1BQNnJibnJfRm1QM19RMFN3enV4aVU4RnBMWVBkeFYyN0E?oc=5"
-        },
-        {
-          "sumber": "iNews.ID",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNakpqbU1GRjdqaUd1aktIQVRLYVRNX29LSTJFX3g0REI0YnpidkZ5aWtldEZlblJlS3FBNFF5UF9OanNvZkJRNUg0aHhBZ2VoeU9yVFlzUGl1SEY2SFVRbFVVUFRrNDM1TW5oLUVoVTBvNkV1Qk9oUHpFbVl6U2lOSDVSdXREcHZCd20yZzB5TjFwMUdGMDFnV0VXV1RwUlduS0V1cHFjMU5MYm9R0gGrAUFVX3lxTFBURW13YkxteENvN2RKaXNGV2FJeXVCdnAzcmVId3JDLUgxUi1IWlhveXJXdDBRV2NiZmV4M241b2JaLVRZN0VRdWxhVDZPcDdqT0liZXFMTkFTUTM4RFNCWVZnZld3RVVULWVhOGFnVFA4cjZfbnV0TlkxX1JtS1BUQUdqQzFwMGJvVHpqRDBld0M3NzYwRElMWElkUm9idGd5ZmVaTkpTazVEbw?oc=5"
-        },
-        {
-          "sumber": "شبكة تواصل الإخبارية",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE54OGxaa3NLQ2I0dmxRZWgtT2NETHJiYllqb3NoWDF5eWo2YW9IMC0tMEtmVjJXNHFKMjhjSmMyZXh3RjhnUVEtb2U4d3VUc25NRzNV?oc=5"
-        }
-      ],
-      "dpc": [
-        "kdr-k",
-        "kdr"
-      ],
-      "judul": "Persipura Jayapura Hancurkan Persela 3-1 di Kediri",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSTdNcmgwU0l4T0hxRU1CRFNvZlFfUUxmUFBGSkQxazd4OEFyN2IzZmRzdlVOS1NYc2NTMTFKQ1l4cjNqU1NzRW9tWThXR0Q1Mk9XSU5qay1XVlRiSEJGeTZXaGozTXFjYkQ2TnFESGNQV3lwbGQ3X2hwQ0FhTXlqZksyM3duZ3NTeVM3bXRQUVhpdEJuZkU5ZUhQaGx0ZTNu0gGmAUFVX3lxTE1rTFlHQ1hHajdFbmZvTE5fQlJCdHBDU01HMk54VnRfLWZnanZRdkNNczFocjhiSG04Q2VQdldQMTZsWWozaHBnakFFWjVBa1lydkpTTkljM3hUOHRNS2VtUGtFQnJfT19OVWd0TTdOTlh4LVAzYW51NDlfWXpHd1k1NDQyMUNMc0NOOThLSDdCZ2RoREZQdG0tWmdTMWtvSmszb1VFLXc?oc=5",
-      "tanggal": "2026-12-12T21:38:04.000Z",
-      "sumber": "Cepos Online",
-      "hot": false
-    },
-    {
       "topik": "Pemerintahan",
       "ringkasan": "",
       "lain": [
@@ -5187,6 +5160,29 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQN2xMWHZyYlhzVmhjNW9SekY2cUZoVVB4UGdmNWxFYmMxRERnVXdPR2ZLeDU4NlJrSnl0UVh4S3hUOXlYZGJqUG5hZzk2LWlOWV9LbWJwMDVHd20tVXRPWTVRV1kzRFNmYTVEYk9vTEFiTzlKY2dFaGxyR21MUlBwMjdMVVBVUGt3NHViN1BFNW5ldTIyb2VGWkNaaVhuRkRDUFN2ejhNNkZteXUyWlFTVnEwY2hYazh5X0E?oc=5",
       "tanggal": "2026-12-16T14:40:37.000Z",
       "sumber": "Suara Surabaya",
+      "hot": false
+    },
+    {
+      "topik": "Pemerintahan",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "Harian Bhirawa",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOc1ZDODlFSy1iWjRmX1NkaFVWbHg3clZHeFBoNkN6NXZWbW5wbmFHRGxEQjFCbTZ4MVk0RG8yeUVTSEhhVV9kb2ZmYXpXOE1WcFpzQmRmaGJqMUtYX2VzWXJMMlJtNXRfelRzZUFqQ1VGQXF2c1NBWjFxWGV4X1BsWXhOcC1UNHRi?oc=5"
+        },
+        {
+          "sumber": "Elshinta",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPN21hUll3Qy1iQV9veVctNXpqRGxkZDY3M1Y5MGxfY0ljTGxXbm80WkRvYWhNVTZaSFd0a0lTZ0ZHMnF6NnF1N2Z5WHppbXpSZzVSQTEyQy1PaHZHSUpKUmpaLXpETk5CSE9FS184emVQOVhicF82bk1ER2FydEpsRE5kLU9IampINzctZExNN0NLS09jNHRyZkM5U09qczB0R1hKNjRxak1DVmZ3djRSWnpLSQ?oc=5"
+        }
+      ],
+      "dpc": [
+        "kdr-k",
+        "kdr"
+      ],
+      "judul": "Jelang Nataru, Simpang Tiga Mengkreng Kediri Jadi Sorotan, DPRD Jatim Dorong Mitigasi Kemacetan",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZGFEQmlQdEY5RWpaSzlfd3lBQXRFcmU2X3ZqUk0wMnRSd3VhZWxGZkZLdkJEZlFGNkwyeWVUZG5lalFOSkpxTUk4UkZScEI1RTR3MU1BSXlGUktueHdSYi00Z2VMT3loMzNSdnNhRVFMNEtDTmNMQmJRRzMwMFp0enozQVlYazdYd3ZBSDBadlNFZ0I3NU1WZTFtcVBxNlpvVXZyMGg2b1hsMjZ5REJ5YUJkYUFpTjRnLUFBWDFGMEY1UFk?oc=5",
+      "tanggal": "2026-12-16T01:59:00.000Z",
+      "sumber": "Ngopibareng.id",
       "hot": false
     }
   ]
