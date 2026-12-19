@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-19T15:29:22.001Z",
+  "diperbarui": "2026-12-19T16:00:42.543Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
@@ -3098,17 +3098,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQVmxkQVlieFZGT3M2MGxmNUlmcVNqMXdjbDBpdjRLSGZQZVFBa2xBY2FqbWlTRjUxWG0tZFVRaWRKMUlFWUpHQmVoQmc2MkJjbWZYYmJUU0ZmWVB4eFVFa3FvMTRqeXpDNkprZkVDbjdkUVRfMnlFWlBEUzhOem9Mc0c4aUFpc0Y0bVBzZXUyWEVPMUJzSjBkVzRiVm4wd01tSnNPNFU0Q0ZRYkRnRkwyMEozdnBUWmJLUjQwWklkRmduZGpfenFzdmtiRWFnNTI00gHWAUFVX3lxTFB1b1k2RGNnSFc2cWtMdjdrQWdlZ3RaTC1veXBHRXdrRHBuN1FDMGt6aTdrTU1mVU5ORVNmNHIwRTBuWEs5bHp3blhmYXhGd1VhTmpGYmt3aUlHalF2Z1RKTklBd3VLci1NZnpBNEVuVDFRMHV0RmxQX05QRkh0V3JnSGZxNTc5RHE1UHZYbXlUNndFYTVyLWxFdFVZY3hKQWduNlRBdWp2bGV6ZE9wTjdtRWpoemp4THpPbUFPYUdJY3g2NXBzRUM5RDdxeS15X3N6amRMQmc?oc=5",
       "tanggal": "2026-12-12T17:57:42.000Z",
       "sumber": "Bicara Berita"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Legislasi",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Musran DPRt PKB Depok jadi Langkah Strategis Perkuat Kehadiran Partai di Masyarakat",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQYkgwNW52LUphZFhuUmlVN3RtSldMQmtBUWp1U04xM2xtVWVHQTYzNy15RU5SRDNwQlpNUUY2ekFTOWp2XzFhY3RGTi1MQ21XQm0yclhITUs0ZkdTVmRhR2pzRDFSaHpmZVI5NTQydG1jRzN2UjhLTWRiZHcycU5UdF9kN3U1Z1RFdmlodVphY2hLMHJJb0JSS3ZmZC1mdjY4TU1xSDVFMHp1Zk1BaDAxaVQwQ3BFZDh3dHItY2tCS3dGTXl2OXNnMjdoZGpzSlhPeUdjVDFhdlJaWFgzdWpCZlBoSVk?oc=5",
-      "tanggal": "2026-12-12T15:31:57.000Z",
-      "sumber": "Arah Kata"
     }
   ]
 };
