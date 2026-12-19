@@ -1,8 +1,30 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-19T08:07:47.684Z",
+  "diperbarui": "2026-12-19T09:02:49.779Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "PKB Ingatkan Bahaya Jika Demokrasi Prosedural Dijadikan Alat bagi Oligarki",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcEYwenZ5OWZ6ano3UjVaVlhLbGVCVWNHTlhGQ2tjN1czZ0dWMTRXY3hwa05GVHZ1LUxRNUxRamc5VE1fSmpGZTVHS3RkdUs4dWs2Y3ZMZ0NyVFd3YmtUcXJDYlUxZEViamQ1TE14aEhwdHZHczd1THRaWlRXWTBKUUtlbjdIZnRwbmdiaFZ4OHp1SjBIR3dhZVE2UjhQZw?oc=5",
+      "tanggal": "2026-12-19T08:48:00.000Z",
+      "sumber": "Inilah.com"
+    },
+    {
+      "cakupan": "Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Respons Usul Jimly Soal Wapres Dipilih MPR, Jazilul Fawaid: Biaya Bisa Naik",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPR2Z4MThacFR6b2l0V1RiS2xlSzhSNFZlMXVTQUJXdVpJWTRzZ1FNb245ZGNIWFFMQlBnc0NzaDR2SnE0bEx3bXVPS2RBU05hcUx0QWJoOEZRTnZuaWpxRU9TXzFnUGZxdV9WVm5vYnJhbzBfQ1puTkx5N19hcjlLTmVqVzI5d1hFa280U0lwOFBET0dCeFhBVENINThJWjJtRmd4azZCNHlYVHlMN19xWNIBtgFBVV95cUxOb2FJdkZuT2czRXhFMDBHclQzTVRZUjBRRDBfTFpqbUNfSTBIbEVUYzNRbXczNXVGYTc4WnZxaEVXQ2h1RlNSamtLV255Umxkd2xQbkNaZXFiZU5pT2RlOGx2bnR2SkJxWWlUR2w2TC1iRWFtMDhxQVEzVkN6YjNJRm5MYjZwLUF6NmlfT0pla0hMYkJSa05jdVFtdDF1WXpFVHA2NWVpUUJpNE5LMTRGWXg2VzBsdw?oc=5",
+      "tanggal": "2026-12-19T08:30:00.000Z",
+      "sumber": "Warta Ekonomi"
+    },
     {
       "cakupan": "Luar Jatim",
       "topik": "Pendidikan",
@@ -369,6 +391,10 @@ window.BERITA = {
         {
           "sumber": "VISI.NEWS",
           "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMlQ4VFlVcHk4cHc4c3kxSHBzcEdTSVo4VkoxZ0x6TE1QZ0IxOEN3bVp0c0VaVzUyOWJBNnJDVHQ0eThtMVZRMzcyaTgwTkZPMTZrY2Z1QndvX0RueUNYeG5NLVFTdjlHZGJNZ0FfaWNjSW0zbjVSc1pWa2xYdUU5aEtaSEZyNFFLOXpuTmxHeGFUcXhDdjkwTkxn?oc=5"
+        },
+        {
+          "sumber": "Askara.co",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQLTA2cmlPYzE2ZjFZRXNXSnhLS09QNzFnWVh6SFUxUi1lZURibzM0ZkFmNFBScjdNcjY2d1dQdUZ0RndCUTk4UUptSlhzVTdoRzAwcFNQb2taWHJkM29zUlg2TDZmZ2NTR1N2VTlKb3dubzRGZ0F4Z2xIOHZpbWxfMEwwX21XZlFpY0xmSUJsdTFsS3J6NGdPdUJDWk9KaFowdVZjY1Jic2hyVmFxcTRr?oc=5"
         }
       ],
       "dpc": [],
@@ -1090,6 +1116,17 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQYjhRa1o2bkNQcFA3ZE1UbExxZnZuLWRkZHJrZ3FjYlFiaGdGeERZUHZlLUZmX2t0aXdpLXpIWTZZYzFDNHNScFB5d2tyejdqaTIxZGU0SjZYVGtTbEEtVEZNa3ZOV19hTUhodjdoY2EwYlR1RmFjcVBib3VXQS11UVNwSFhnbTdzaWFQa2FKT21vQ3JOV0NzeE5ZaEVjY0xaQ0M3U0JDcl93TVZQU1Y5bjBwREtOOHZqWW9DYmxHU2xJRFpHYVF6bE42Zw?oc=5",
       "tanggal": "2026-12-16T14:05:57.000Z",
       "sumber": "DETIK PERISTIWA -"
+    },
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Ekskalasi Konflik Agraria Meningkat, PKB Desak Pemerintah Tarik Polri-TNI dari Wilayah Konflik",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNOXVMTmJfbkZsdXlZT21nMlpBNlFDT1hodEtmNGFUcTJvNXhEbjhNMm8wMV9kNHNwUV9VRWNlcnNmSXhyOEdVaUo0Z0Q4MmNRZms4OTZESXVRallsTDJ5dVUyY2lvc3paYVpNVk8zdy1FZkFUSnQ5MkRpQ3Qyenc0RGM4UzZGQ1R5c1F3YWRlMlpLS0pKdG9HQ2dIQ0I2N1p2WGdFVjJieThISXlKTnRaVFV3YXZpTWpxQjBJekNUSGVOQ2k0T3E1cXZVWk1YTk5PdDVz?oc=5",
+      "tanggal": "2026-12-16T12:35:00.000Z",
+      "sumber": "Tribunnews.com"
     },
     {
       "cakupan": "Jatim",
@@ -3048,47 +3085,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNLWNkLXJjMUFWdDlZR0pnLXB1b2hWcnQzWXlGSVVkVW1QaWQ5UFprRWNBbXhkYzlMRnVuM3l0ZzdoS2RtUklKQ2ZGUnRiVGJnUmFOQmotM2UzZlVKNENkXzlxSHkwMWtqdWRVLUZfMHkyTUVHN0luM2dQMnE1d1ZPenhkZXpwMWpZVXNFdWFsNjRmQ0JiX0VFeGNTOEp4eXRJVWJBdDZyNklvTXpz?oc=5",
       "tanggal": "2026-12-12T09:35:46.000Z",
       "sumber": "Kedai Pena"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Organisasi",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "MUSRAN PKB Tapos-Cilodong Himpun 700 Kader, M. Faizin Tegaskan Target Penguatan Struktur hingga Tingkat RT",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNeTBzSWhLcHZxRTRMWkREQ3BWVlB0aldmN3hvN2JUZTF0UkVsY1g5bHpwYk85ODVqdzdibGZtMTBvMkE5TDlQSFlULU5fTzh6eS1KZWNDX3ViblJBeE5CZTlGZjFGLWZkQkVOSlY3dHNRUTJrdG5BUTZXLTVCSHBTWWR2ajIwT0JvMXBkNTJOYm1pRXBXWml6bEk3VlY4b1Z2OUFYSjRfbjJEb1JUWDdGOWw2cWliaGdIcGJmeVBLaTZQaG0tTXBj?oc=5",
-      "tanggal": "2026-12-12T09:01:00.000Z",
-      "sumber": "Beritalima.com"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Ekonomi",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "FPKB DPRD Jatim Gelar Forum Kebijakan, Soroti 5.173 Aduan Pinjol Ilegal",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOWnZiZEp5OUVWQ25NcXlhTERkUm9uS21XUHlIQU5WWDljVW5tVHdiTHlfTGlfLXBtN29fV1pBdXVHQnpFTTVoM0NMUmZDTUl2TXRWTFdlODZmZ1dBdi1mbGRXSXp1eUVHOTZvemIwSWJKZkRpSTlONVp5TWRramktVVVnSVlHSC1aM21MY1pINUY5Y2x1VEJ6VXMyMVU0QWRmeUdJN2dEeE1wNExa?oc=5",
-      "tanggal": "2026-12-12T09:01:00.000Z",
-      "sumber": "Radarbangsa.com"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Bacaini.id",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5wcVBrcG9RTEdHdl9OQWJVWjAwU2dZdUE4dEtreURqS2tzOTk5MWdjQzhfQVl4Qnd3NkJnNzJ5U0xKSkhSUlRFMzA0RzZsV0ljaXh5WUZuMzUwUlBndF85eXhya3VjdmtsUlg5bFk3a3pMdw?oc=5"
-        }
-      ],
-      "dpc": [
-        "blt-k",
-        "blt"
-      ],
-      "judul": "PKB Minta Proyek Masjid Pemkab Blitar Rp15 Miliar Dikaji Ulang",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQV3FhSkVTSURpSmM5ZGp5SGUtRnFLSWhIbG1FNURaMW5vTlNTTWRMeFZDRUwzSFhKNmFraEJJdndpVUZ2Q1lldDNwQzEzSlVBUXZyemJjLVp3LTFWTU5fT3EybnBKUWRsUjNuVFhmMGpNcVZFS0ZqWU0zVHhOZDExUkNZdWg2SU1pcjVuWDJ0bw?oc=5",
-      "tanggal": "2026-12-12T08:53:01.000Z",
-      "sumber": "beritajatim.com"
     }
   ]
 };

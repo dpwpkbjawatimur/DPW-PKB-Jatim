@@ -1,49 +1,71 @@
 // Ditulis otomatis oleh scripts/update-berita-jatim.mjs.
 window.BERITA_JATIM = {
-  "diperbarui": "2026-12-19T08:07:58.048Z",
+  "diperbarui": "2026-12-19T09:03:01.663Z",
   "metode": "Google News RSS + Google Trends (Jawa Timur) otomatis",
   "tren": [
     {
-      "kata": "cristiano ronaldo",
-      "volume": "2000+",
-      "tanggal": "2026-12-19T00:40:00.000Z",
+      "kata": "melbourne city vs melbourne victory",
+      "volume": "500+",
+      "tanggal": "2026-12-19T08:00:00.000Z",
       "berita": [
         {
-          "judul": "Raphinha di Jalur Pecahkan Rekor Gol Messi dan Cristiano Ronaldo, tapi...",
-          "url": "https://sport.detik.com/sepakbola/liga-spanyol/d-8804997/raphinha-di-jalur-pecahkan-rekor-gol-messi-dan-cristiano-ronaldo-tapi",
-          "sumber": "detikSport"
+          "judul": "Ins and Outs MW 8: City ace sidelined for blockbuster Christmas Derby",
+          "url": "https://aleagues.com.au/news/ins-and-outs-matchweek-8-ninja-aleague/",
+          "sumber": "A-Leagues"
         },
         {
-          "judul": "Raphinha Bidik Rekor Gol Messi dan Ronaldo di LaLiga",
-          "url": "https://peradaban.id/raphinha-bidik-rekor-gol-laliga",
-          "sumber": "Peradaban.id"
+          "judul": "Melbourne City v Melbourne Victory: Live stream, TV channel, kick-off time and head-to-head stats",
+          "url": "https://news.bet365.com/en-gb/article/melbourne-city-v-melbourne-victory-live-stream-tv-channel-kick-off-time-and-head-to-head-stats/2026121716065539618",
+          "sumber": "news.bet365.com"
         },
         {
-          "judul": "Joan Laporta Bongkar Kisah Gagalnya Transfer Lautaro Martinez hingga Sebut Como Mirip Barcelona",
-          "url": "https://jakrev.com/olahraga/joan-laporta-bongkar-kisah-gagalnya-transfer-lautaro-martinez-hingga-sebut-como-mirip-barcelona/",
-          "sumber": "Jakarta Review"
+          "judul": "Hopkins chasing special three points, Victory’s Flannery derby drive",
+          "url": "https://melbournevictory.com.au/news/hopkins-chasing-special-three-points-flannery/",
+          "sumber": "Melbourne Victory Football Club"
         }
       ]
     },
     {
-      "kata": "cek bansos pkh",
-      "volume": "1000+",
-      "tanggal": "2026-12-19T00:00:00.000Z",
+      "kata": "arema vs persib",
+      "volume": "500+",
+      "tanggal": "2026-12-19T08:00:00.000Z",
       "berita": [
         {
-          "judul": "Cara Cek Penerima PKH BPNT Desember 2026, Cukup Pakai NIK KTP",
-          "url": "https://money.kompas.com/read/2026/12/18/132803726/cara-cek-penerima-pkh-bpnt-desember-2026-cukup-pakai-nik-ktp",
-          "sumber": "Kompas.com"
+          "judul": "Malang Police Deploy 1,554 Officers for Arema vs Persib Match",
+          "url": "https://inp.polri.go.id/artikel/malang-police-deploy-1554-officers-for-arema-vs-persib-match",
+          "sumber": "Polri"
         },
         {
-          "judul": "Bansos PKH Cair! Cek Syarat & Cara Dapatnya di Sini",
-          "url": "https://finance.detik.com/berita-ekonomi-bisnis/d-8804988/bansos-pkh-cair-cek-syarat-cara-dapatnya-di-sini",
+          "judul": "18 Ribu Tiket Laga Arema FC Vs Persib Bandung Ludes",
+          "url": "https://www.detik.com/jatim/sepakbola/d-8804478/18-ribu-tiket-laga-arema-fc-vs-persib-bandung-ludes",
+          "sumber": "detikcom"
+        },
+        {
+          "judul": "Persib",
+          "url": "https://persib.co.id/article-details/10-titik-balad-nobar-biru-di-luar-graha-persib-summaba-dan-cgv",
+          "sumber": "Persib.co.id"
+        }
+      ]
+    },
+    {
+      "kata": "sekuritas",
+      "volume": "200+",
+      "tanggal": "2026-12-19T05:20:00.000Z",
+      "berita": [
+        {
+          "judul": "OJK Bekukan Izin Usaha Supra Sekuritas 2 Tahun",
+          "url": "https://finance.detik.com/bursa-dan-valas/d-8804433/ojk-bekukan-izin-usaha-supra-sekuritas-2-tahun",
           "sumber": "detikFinance"
         },
         {
-          "judul": "Cara Cek Update Pencairan Bansos PKH dan BPNT Desember 2026 Lewat HP Pakai NIK KTP",
-          "url": "https://www.kompas.tv/info-publik/708595/cara-cek-update-pencairan-bansos-pkh-dan-bpnt-desember-2026-lewat-hp-pakai-nik-ktp",
-          "sumber": "Kompas.tv"
+          "judul": "OJK Bekukan Supra Sekuritas, Apa yang Harus Dilakukan Investor?",
+          "url": "https://www.kompas.id/artikel/ojk-bekukan-supra-sekuritas-apa-yang-harus-dilakukan-investor",
+          "sumber": "Kompas.id"
+        },
+        {
+          "judul": "Kena Sanksi Berat, BEI Hentikan Perdagangan Supra Sekuritas",
+          "url": "https://www.cnbcindonesia.com/market/20261218150159-17-795421/kena-sanksi-berat-bei-hentikan-perdagangan-supra-sekuritas",
+          "sumber": "CNBC Indonesia"
         }
       ]
     },
@@ -80,14 +102,14 @@ window.BERITA_JATIM = {
           "sumber": "ESPN"
         },
         {
-          "judul": "Luka Doncic Magic on full display in historic night: ‘I saw the rim [get] pretty wide’",
-          "url": "https://nypost.com/2026/12/17/sports/luka-doncic-magic-historic-night-lakers-timberwolves/",
-          "sumber": "New York Post"
+          "judul": "‘He owns them’ - NBA fans show love to Luka Doncic after highlight play in latest Lakers win",
+          "url": "https://uk.sports.yahoo.com/news/owns-them-nba-fans-show-052926797.html",
+          "sumber": "Yahoo"
         },
         {
-          "judul": "NBA Roundup: Doncic, Giannis headline wins despite several European injuries",
-          "url": "https://www.eurohoops.net/en/nba-news/2052237/luka-doncic-giannis-antetokounmpo-victor-wembanyama-nba-european-full-recap/",
-          "sumber": "Eurohoops"
+          "judul": "Lakers vs. Wolves Player Grades: A statement sweep in Minnesota",
+          "url": "https://www.silverscreenandroll.com/lakers-analysis/130375/player-grades-lakers-wolves-stats-box-score-recap-luka-doncic-austin-reaves",
+          "sumber": "Silver Screen and Roll"
         }
       ]
     },
@@ -107,9 +129,9 @@ window.BERITA_JATIM = {
           "sumber": "Raptors Rapture"
         },
         {
-          "judul": "The Raptors beating Stephen Curry doesn’t excuse their lineups",
-          "url": "https://sports.yahoo.com/nba/articles/raptors-beating-stephen-curry-doesn-043227573.html",
-          "sumber": "Yahoo Sports"
+          "judul": "Stephen Curry News: Ties season high in loss",
+          "url": "https://www.rotowire.com/basketball/headlines/stephen-curry-news-ties-season-high-in-loss-544378",
+          "sumber": "RotoWire"
         }
       ]
     },
@@ -146,8 +168,8 @@ window.BERITA_JATIM = {
           "sumber": "Tribratanews"
         },
         {
-          "judul": "Bareskrim Tetapkan Kombes Ferli Hidayat Tersangka Baru Kasus Makar",
-          "url": "https://news.detik.com/berita/d-8804450/bareskrim-tetapkan-kombes-ferli-hidayat-tersangka-baru-kasus-makar",
+          "judul": "Daftar 10 Tersangka Makar, Terbaru Eks Sespri Listyo Sigit",
+          "url": "https://news.detik.com/berita/d-8804632/daftar-10-tersangka-makar-terbaru-eks-sespri-listyo-sigit",
           "sumber": "detikNews"
         },
         {
@@ -198,28 +220,6 @@ window.BERITA_JATIM = {
           "judul": "4 Shio Alami Perubahan Besar pada 19 Desember 2026, Lebih Bahagia dan Tenang",
           "url": "https://www.suara.com/lifestyle/2026/12/18/190851/4-shio-alami-perubahan-besar-pada-19-desember-2026-lebih-bahagia-dan-tenang",
           "sumber": "Suara.com"
-        }
-      ]
-    },
-    {
-      "kata": "sekuritas",
-      "volume": "100+",
-      "tanggal": "2026-12-19T05:20:00.000Z",
-      "berita": [
-        {
-          "judul": "OJK Bekukan Izin Usaha Supra Sekuritas 2 Tahun",
-          "url": "https://finance.detik.com/bursa-dan-valas/d-8804433/ojk-bekukan-izin-usaha-supra-sekuritas-2-tahun",
-          "sumber": "detikFinance"
-        },
-        {
-          "judul": "OJK Bekukan Supra Sekuritas, Apa yang Harus Dilakukan Investor?",
-          "url": "https://www.kompas.id/artikel/ojk-bekukan-supra-sekuritas-apa-yang-harus-dilakukan-investor",
-          "sumber": "Kompas.id"
-        },
-        {
-          "judul": "Ajaib Sekuritas Kena Sanksi BEI Terkait Pengendalian Transaksi Nasabah",
-          "url": "https://investasi.kontan.co.id/news/ajaib-sekuritas-kena-sanksi-bei-terkait-pengendalian-transaksi-nasabah",
-          "sumber": "kontan.co.id"
         }
       ]
     }
@@ -2233,6 +2233,40 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
+      "topik": "Hukum & kriminal",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "Website Resmi Polri",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNcE8tQktyMThKUS16Tkt1c1BwYXc1ZkpmQ3ZCUzNTSmZQb0gtaC0yWVkwVjJsWkFsd2dmVUVyaUpidFN0ZVZNS0pRaEEyOUljY0w0UXZGdkpjUjUySGJUM2J5TUZSX1EwVDVvRUVMR3NMZlhWUVAybkpYWVdQRjVEWVlKWFAxc1VVeDdWUTF3bzBhT1dLNndrZ2NBOVJ4OWhaNFhRM0NGQ1IxbDVtR0wycVFlTFVXdnVqYXFhWjM1aEt1a01QMUxTY2hTOEE?oc=5"
+        },
+        {
+          "sumber": "iNews.ID",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMHFzWE4zQTNCOG4wUE4xaGZxcmtKTk90X2thUDVTY2prMnd1LXJLNldXX1g1Yld1Z2dVS3M3aGNmWURhSVRoQl8wWUZMbDZwYUEtVHROVnhiTEc5R2RNV2J5Nm55YUZ3MnBOa28zY3REaHk3U2doTXZxZTlJVWxkM1BDU2IyQjhtRllXb1d4d1gzaHd6YlRlbEJFSGIwUWFfTWxId0xQbVZXQXg1bHN6WEg2SdIBsgFBVV95cUxQdzBLUm9yQlZSNFlaWHBvSFhYeHhCX3NWc0tsRkkzQi1jMmE4eWdKUE9QX0IxM2ZsNS1QNllHZzJhbkFGN1QwXzFOR1AyV1EzOG1QeU4xSHlXYTFkeEMtVTZfdjdVS2RnWUsyUnlUNVhxMVl0VDNSZ1I2YXBIQnFmVXUwOU5RQ2JUR1dCQTQwMzJINzRJZmtBRG5PdEpxY3VzazVFOTAzVVJQSVNfX0hSb0tR?oc=5"
+        },
+        {
+          "sumber": "Suara Surabaya",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQcDEyN3VRclZnbFlqczVGSzBvZnV1bGxjc2NZS01RMW9vY1R1MEpMallob1REOGU5RUxKZ0pSbmFPODRzYWE1cm85bEI5NmNBSlRMc2l3ZHFUOE5XQ2poUF9BdU9Xb1pYeVo4Y21Ucks5OHdQNHBFU2poX2FKMWczS0pjRlFvNWRob185ZTdTSzVDNE9YSkRGZmQ0cFB4QWk0Q0FuQlI5SHRUd0ZVZE41aFBRVzFLLU5uUWd6bDA1MVNDSWNuY1ZsRg?oc=5"
+        },
+        {
+          "sumber": "KilasJatim.com",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPa2JOaHZKY3gtd1pEWlJfNWtqTF9Cazd4cnctdE5paGxtQlVxeWRrdTZjRDdDQmNsMFZkQ1pWLUYwUzlWbkhseXIwbWtQbTlzZ2pOLV8tTWc0eFlFaVFlR3phdkVFR1h3RHgzVkZrVzNsNWV5QlpOdzJoSFRsSW1nREtzbGtXOFZKdkVlcmN0VnJYS2tmMVhaYUZ3SlBYWUw4NFlBemtFMm5kOEFIaW4w?oc=5"
+        },
+        {
+          "sumber": "Polri",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNcE8tQktyMThKUS16Tkt1c1BwYXc1ZkpmQ3ZCUzNTSmZQb0gtaC0yWVkwVjJsWkFsd2dmVUVyaUpidFN0ZVZNS0pRaEEyOUljY0w0UXZGdkpjUjUySGJUM2J5TUZSX1EwVDVvRUVMR3NMZlhWUVAybkpYWVdQRjVEWVlKWFAxc1VVeDdWUTF3bzBhT1dLNndrZ2NBOVJ4OWhaNFhRM0NGQ1IxbDVtR0wycVFlTFVXdnVqYXFhWjM1aEt1a01QMUxTY2hTOEE?oc=5"
+        }
+      ],
+      "dpc": [
+        "jbg"
+      ],
+      "judul": "Polda Jatim Ungkap 297 Ribu Pil Double L di Jombang, 3 Orang Jadi Tersangka",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxONWlPTmRSb1hWejRkR1U2OS16X01pZlBfVUE0aDFPLV9WNGZUYTJWakJYc2FlX05TMnZvRjkzWU41S1lYa2hBbExYbGlkQjUtWmtibXZHYnppbUJOMDZQVzdGR1pndzNmXzNuTVROMDUzaVNScF9BNzc3LTVhaFRpc2tfU0dVNFl5YW93bnVreE5uWnFCZnowUG5FazR4SFYwNHhPN1J3NDNtRUNTM3pmZmRlM3XSAboBQVVfeXFMTnEyLWNTNlNsc0ViR285MFkwNlJ5cTQ1VmMya2xmRVR4bXI5VTM5SGRiWlJUc3BBQ2hHRkdCVGZKdWZIOVY0aTlHSlFEbWhBODFaYU9kdWJJQXJYbjB4UmhabFBSaEhOaGdlUkNxc2doSFZBYUhYbEhJM3k2YTVTdmRlN1FuV0RLWjZuYkNDQ01BWV9MM2d0cDhfVDgxSmpjVURRekliT0RWaTE3TzBCd0NaMm9TdlBSZmdn?oc=5",
+      "tanggal": "2026-12-17T07:39:08.000Z",
+      "sumber": "detikNews",
+      "hot": false
+    },
+    {
       "topik": "Umum",
       "ringkasan": "",
       "lain": [
@@ -2964,36 +2998,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZ19hUF9YZmRVcklZZW1sNUZpN012cWFjck9ZdlRlUmwtekcwUGZmMThOeUlGSjQybjdrRXpYX2hyWU5obTR3NjE0LW4xRElxUXVRMFl3RldpQ1NUcGRlMXhYWFF5aDJzb0lKYnZ1R3QxMlhtbHhtRnZFNTBmc0hCTloyRE43MTYwYmUtdXhZQzVlYjZQYW1SZTlmallscllaMHpxSDdLZHYzVXEx?oc=5",
       "tanggal": "2026-12-17T08:00:17.000Z",
       "sumber": "Dinas Komunikasi dan Informatika Provinsi Jawa Timur",
-      "hot": false
-    },
-    {
-      "topik": "Hukum & kriminal",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Website Resmi Polri",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNcE8tQktyMThKUS16Tkt1c1BwYXc1ZkpmQ3ZCUzNTSmZQb0gtaC0yWVkwVjJsWkFsd2dmVUVyaUpidFN0ZVZNS0pRaEEyOUljY0w0UXZGdkpjUjUySGJUM2J5TUZSX1EwVDVvRUVMR3NMZlhWUVAybkpYWVdQRjVEWVlKWFAxc1VVeDdWUTF3bzBhT1dLNndrZ2NBOVJ4OWhaNFhRM0NGQ1IxbDVtR0wycVFlTFVXdnVqYXFhWjM1aEt1a01QMUxTY2hTOEE?oc=5"
-        },
-        {
-          "sumber": "iNews.ID",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMHFzWE4zQTNCOG4wUE4xaGZxcmtKTk90X2thUDVTY2prMnd1LXJLNldXX1g1Yld1Z2dVS3M3aGNmWURhSVRoQl8wWUZMbDZwYUEtVHROVnhiTEc5R2RNV2J5Nm55YUZ3MnBOa28zY3REaHk3U2doTXZxZTlJVWxkM1BDU2IyQjhtRllXb1d4d1gzaHd6YlRlbEJFSGIwUWFfTWxId0xQbVZXQXg1bHN6WEg2SdIBsgFBVV95cUxQdzBLUm9yQlZSNFlaWHBvSFhYeHhCX3NWc0tsRkkzQi1jMmE4eWdKUE9QX0IxM2ZsNS1QNllHZzJhbkFGN1QwXzFOR1AyV1EzOG1QeU4xSHlXYTFkeEMtVTZfdjdVS2RnWUsyUnlUNVhxMVl0VDNSZ1I2YXBIQnFmVXUwOU5RQ2JUR1dCQTQwMzJINzRJZmtBRG5PdEpxY3VzazVFOTAzVVJQSVNfX0hSb0tR?oc=5"
-        },
-        {
-          "sumber": "Suara Surabaya",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQcDEyN3VRclZnbFlqczVGSzBvZnV1bGxjc2NZS01RMW9vY1R1MEpMallob1REOGU5RUxKZ0pSbmFPODRzYWE1cm85bEI5NmNBSlRMc2l3ZHFUOE5XQ2poUF9BdU9Xb1pYeVo4Y21Ucks5OHdQNHBFU2poX2FKMWczS0pjRlFvNWRob185ZTdTSzVDNE9YSkRGZmQ0cFB4QWk0Q0FuQlI5SHRUd0ZVZE41aFBRVzFLLU5uUWd6bDA1MVNDSWNuY1ZsRg?oc=5"
-        },
-        {
-          "sumber": "KilasJatim.com",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPa2JOaHZKY3gtd1pEWlJfNWtqTF9Cazd4cnctdE5paGxtQlVxeWRrdTZjRDdDQmNsMFZkQ1pWLUYwUzlWbkhseXIwbWtQbTlzZ2pOLV8tTWc0eFlFaVFlR3phdkVFR1h3RHgzVkZrVzNsNWV5QlpOdzJoSFRsSW1nREtzbGtXOFZKdkVlcmN0VnJYS2tmMVhaYUZ3SlBYWUw4NFlBemtFMm5kOEFIaW4w?oc=5"
-        }
-      ],
-      "dpc": [
-        "jbg"
-      ],
-      "judul": "Polda Jatim Ungkap 297 Ribu Pil Double L di Jombang, 3 Orang Jadi Tersangka",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxONWlPTmRSb1hWejRkR1U2OS16X01pZlBfVUE0aDFPLV9WNGZUYTJWakJYc2FlX05TMnZvRjkzWU41S1lYa2hBbExYbGlkQjUtWmtibXZHYnppbUJOMDZQVzdGR1pndzNmXzNuTVROMDUzaVNScF9BNzc3LTVhaFRpc2tfU0dVNFl5YW93bnVreE5uWnFCZnowUG5FazR4SFYwNHhPN1J3NDNtRUNTM3pmZmRlM3XSAboBQVVfeXFMTnEyLWNTNlNsc0ViR285MFkwNlJ5cTQ1VmMya2xmRVR4bXI5VTM5SGRiWlJUc3BBQ2hHRkdCVGZKdWZIOVY0aTlHSlFEbWhBODFaYU9kdWJJQXJYbjB4UmhabFBSaEhOaGdlUkNxc2doSFZBYUhYbEhJM3k2YTVTdmRlN1FuV0RLWjZuYkNDQ01BWV9MM2d0cDhfVDgxSmpjVURRekliT0RWaTE3TzBCd0NaMm9TdlBSZmdn?oc=5",
-      "tanggal": "2026-12-17T07:39:08.000Z",
-      "sumber": "detikNews",
       "hot": false
     },
     {
@@ -5100,6 +5104,28 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
+      "topik": "Hukum & kriminal",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "VIVA Jatim",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNYnFjMmdkNXVvRGZEQ290b1ZzdVUwbWRUeHllRFBOeG1jYm9SazRpdE51Q2cwcFlRbTc1RUtnanRRc1lRYndrb1ZsS05ZaVMwS3d4dGwxQy1RU2NDZWNDU0ZLSml0NEJ0ZzZSUXFnUXJxZWFlNGxLaXp1RzJpRGVmZnVLSGpGNWQ4T3dZb0dwbzNmaG9wNFR5ZtIBngFBVV95cUxPU3p4U3J2TG5vYk5NWV9pV1R4UEFDbHVmb2JZVUJTeTk4SFVWbE5PMXpBdTU5Mi0zU1hPbmZmUWZtZ01TYjZnbElMZDhQSFVQZVRWaHBKNmIxUlpmUVFfeE5uZ3dQODZONUpFNVFudHNzZVNHVjhHeHE2SURfcm9mLVdPUU1FR0hpNVF2cFpwc1dzRGZFbTJlVDhOTU1LQQ?oc=5"
+        },
+        {
+          "sumber": "detikcom",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMmMxcEtJc08wZ2NqMnNBZ0VOT284d3BTUkFhbW1jSDJPZjJ6aHhsQWZaeVh6MTdJRGtmaUlReVItclRGdmZlbWFFQTJGVDQxbWRSSnN4R21PbzFVTFZJbldOSHNwbkN1Q3pDT1luVDBfRldHWXlwdlZTTkVWYXR2aGtwQkwwVFpoa0t6ZGQ5cmFSWlREdTZMY2ZXaEc1VE1BeTdTVUV6cVFrZnp2VXhYRHo0N0FKbWliX1HSAb8BQVVfeXFMUFl1VkhnVU8taUhld29jMGtEd0RnYmFNd1ZBS1JuZTNSYjVkTkVlMHhMWDF5akRrbUtQT0psYXVBUHdtUks1Z0xFLTh0bE9PekNwaHBCVGNSbFpJWGVMSGxGYXY2N2RLcXhSOXV2WlNaS1RCLWFRQ3hNWTktbnlKODg5eU5sc1NjNkRDN1I0UHI4VkZQbVppZWpuV0pSNWhsV1lNck8wMExySEpiNTJrUk9fU2FrTXVSQW5mNkpydHc?oc=5"
+        }
+      ],
+      "dpc": [
+        "sda"
+      ],
+      "judul": "Satresnarkoba Polresta Sidoarjo Ringkus Terduga Pengedar Sabu di Porong",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQN2xMWHZyYlhzVmhjNW9SekY2cUZoVVB4UGdmNWxFYmMxRERnVXdPR2ZLeDU4NlJrSnl0UVh4S3hUOXlYZGJqUG5hZzk2LWlOWV9LbWJwMDVHd20tVXRPWTVRV1kzRFNmYTVEYk9vTEFiTzlKY2dFaGxyR21MUlBwMjdMVVBVUGt3NHViN1BFNW5ldTIyb2VGWkNaaVhuRkRDUFN2ejhNNkZteXUyWlFTVnEwY2hYazh5X0E?oc=5",
+      "tanggal": "2026-12-16T14:40:37.000Z",
+      "sumber": "Suara Surabaya",
+      "hot": false
+    },
+    {
       "topik": "Pemerintahan",
       "ringkasan": "",
       "lain": [
@@ -5120,25 +5146,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZGFEQmlQdEY5RWpaSzlfd3lBQXRFcmU2X3ZqUk0wMnRSd3VhZWxGZkZLdkJEZlFGNkwyeWVUZG5lalFOSkpxTUk4UkZScEI1RTR3MU1BSXlGUktueHdSYi00Z2VMT3loMzNSdnNhRVFMNEtDTmNMQmJRRzMwMFp0enozQVlYazdYd3ZBSDBadlNFZ0I3NU1WZTFtcVBxNlpvVXZyMGg2b1hsMjZ5REJ5YUJkYUFpTjRnLUFBWDFGMEY1UFk?oc=5",
       "tanggal": "2026-12-16T01:59:00.000Z",
       "sumber": "Ngopibareng.id",
-      "hot": false
-    },
-    {
-      "topik": "Umum",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "malang-post.com",
-          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNRXZFaUNWZnZOcUlZUl9KSnZHbnpFdmtzbmlOS3kyeEc3THk3ckFtNWNIU1lmT3pzUVFVd3B3cDJnYWZkb2NCNUVxZU9OV1Fya0ktXzJoZ0F1WlF4SkN5TDF6enVFZXlpR29rbGFHamI4UDJWRVR5UGZ2NWlucC04Y3NXZ2VGZGhMOU15Z2FiX3hPT3JsRG1UbW5HbXBpbVktNjlFdUNLZHVJVWllQ2JCVHJPZmVPQ0pVVmRoeC11ZVA2Z2xwdlBsZGJnRjZwdzJndlpUaEdxamx4by14?oc=5"
-        }
-      ],
-      "dpc": [
-        "mlg-k",
-        "mlg"
-      ],
-      "judul": "Maruarar Matangkan Persiapan Akad Massal 71.000 Rumah Subsidi di Malang",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQQ2luQzlLOXkxOEpKTHRFVlZ6WFlzUjB4Y2JseDRlck9KemhHY1k0WGVoSFBrZzFqOUpNZ3ZzeUhyTnViMUxIRjBwRUtIYTJ3OTVKeUtMTFZkclRMNEVuaUJpSnRVeUhqVW1zZ2hwU25YenVreXhTN1k4Qnh5SHlLelVaRFllWm1GMDNlXzlXR3FzS3JyWkg5MDZfc3lMMkJmQzl3NE8zalBheWctZGVLREtiQWVXUQ?oc=5",
-      "tanggal": "2026-12-19T07:02:40.000Z",
-      "sumber": "TVRI News",
       "hot": false
     }
   ]
