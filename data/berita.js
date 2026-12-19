@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-19T14:58:17.962Z",
+  "diperbarui": "2026-12-19T15:29:22.001Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
@@ -156,6 +156,17 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOSjVKTWNOV0ZuYkFlamlGVTVod082eE13eE5RdUZudnhTdjVfNFpZMUNONFJvdllEeGtIU09hUENfY185SzExbXhSaE9LeWFuckhRR2EyY00ybERjd05RT3ZPR0RPY244SjlIajZiY0drNjE2c2c0Qmk5X1E5bjVHWVU4d2R3Y1duV0N3UFEyb1JGZ3J2QUtUOUVKZGR3dDFmLVFSUXAxeW1vOTU0T01aU2hYX1F2Sy1s0gG-AUFVX3lxTE9VYWlCOHhvU1R1cVVSTTd1b01LbVR0cC1fNV9MQmlqbGp2LWNKMUw4TC1Cbmk2Ynh3dUN5UzQ3NHpQS2lEQm9IZ3I0RnZnRHk4ZVI1ZzRrUU1KUmd5Z01oNnI0c2dMX21DT0RCYXBJdnZ6UGREV1dNc0JhREdUcXpISDJ0b2Z3cWJpcGx4ajUtS1kwZVU5Z0xxNWhtTnNWUUNRYjBSZ2pJUENlMFFlbkdvZkxkRjZ2MWRuNzJ6Qnc?oc=5",
       "tanggal": "2026-12-19T01:59:42.000Z",
       "sumber": "detikNews"
+    },
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Legislasi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Anggota DPRD Indramayu Kiki Arindi dan PAC PKB Jatibarang Kawal Kasus KDRT di Widasari",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNS2Fla3lWOWUwZXpyN2pjNUtxc1VXaDI1d0NpcjlXQjNuNkQ2Ull3SXhNME5KQURnS0xNdGxudmhBT0JVZHE4NFBkWTFoOS1sZGVubmxfM1F6blpkXzVpeEgwLU5Pb3ZBT1AxTDF6c0kxcTMyYUduRWNGX1VaVVA0RXAwLTlXSGV3enNjMEt4YUJ6U0RkWEFGUm4zWm1LcWQtYVpzRi1NaEEtYUtwTkRMbURWeFNYSm8?oc=5",
+      "tanggal": "2026-12-19T00:55:55.000Z",
+      "sumber": "medianasional.id"
     },
     {
       "cakupan": "Luar Jatim",
@@ -3098,17 +3109,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQYkgwNW52LUphZFhuUmlVN3RtSldMQmtBUWp1U04xM2xtVWVHQTYzNy15RU5SRDNwQlpNUUY2ekFTOWp2XzFhY3RGTi1MQ21XQm0yclhITUs0ZkdTVmRhR2pzRDFSaHpmZVI5NTQydG1jRzN2UjhLTWRiZHcycU5UdF9kN3U1Z1RFdmlodVphY2hLMHJJb0JSS3ZmZC1mdjY4TU1xSDVFMHp1Zk1BaDAxaVQwQ3BFZDh3dHItY2tCS3dGTXl2OXNnMjdoZGpzSlhPeUdjVDFhdlJaWFgzdWpCZlBoSVk?oc=5",
       "tanggal": "2026-12-12T15:31:57.000Z",
       "sumber": "Arah Kata"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Organisasi",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Melalui Kader Kelurahan hingga RT, PKB Kota Depok Siap Dongkrak IPM Tapos - Info Mase",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMXN0emRYTEhVYTJ6X09jYmNmTkFFNVphYWp1OS0zQ0dNVmNVWXdYVnhqenNKeklfQ24wYklMdE0yZHFxdVFONElVTW5hNkdWYW1oeG5nbzVtTnNyOV9CLW9jZHpSY3IyVlVrS1BOR3FoRHNaWnlQQl9fYXd4RGhOZ2Q1ekVnWlhSeHREYndsaElfYURjcnNxMlAtWEx1Wl9ONlhLcHZMNzROcDdJUEVqNUZleTPSAboBQVVfeXFMTUNxX1dVOU0ya18wOFlIRUdKNGkxMUxWakEtWk5SRzd1UUt6bUV3M29WSFBxVXBBZEN2U2NObFVuZkhKNVAzMFRDUUpqOWpXQlI3QVRYMVh4R2VwOE9mc0F1RnZNeHQ0SDc5dzZPLWpWX0JOYXc5S0FENkZ1MDRQUWlpWVo4dWNuLV9yc0Z5RU1xQ05TTFJCOVJUQWc5YW9vNVhCRV9VQ3l3NDBpUjRLd0hvcFVCNjlnbjdB?oc=5",
-      "tanggal": "2026-12-12T15:25:40.000Z",
-      "sumber": "Info Mase"
     }
   ]
 };
