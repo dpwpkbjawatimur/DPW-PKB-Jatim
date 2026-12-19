@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita-jatim.mjs.
 window.BERITA_JATIM = {
-  "diperbarui": "2026-12-19T17:55:19.232Z",
+  "diperbarui": "2026-12-19T18:28:44.618Z",
   "metode": "Google News RSS + Google Trends (Jawa Timur) otomatis",
   "tren": [
     {
@@ -48,30 +48,8 @@ window.BERITA_JATIM = {
       ]
     },
     {
-      "kata": "leverkusen",
-      "volume": "500+",
-      "tanggal": "2026-12-19T16:30:00.000Z",
-      "berita": [
-        {
-          "judul": "4:1 gegen Frankfurt – Werkself beschenkt sich mit sechstem BL-Sieg in Serie",
-          "url": "https://www.bayer04.de/en-us/news/bundesliga/werkself-stretch-winning-run-with-4-1-victory-over-frankfurt",
-          "sumber": "Bayer 04 Leverkusen Fußball GmbH"
-        },
-        {
-          "judul": "Leverkusen übernimmt die Bundesliga-Spitze, Rieders Augsburg dreht Rückstand gegen Paderborn",
-          "url": "https://www.20min.ch/sport/football/bundesliga/bayer-04-leverkusen-vs-eintracht-frankfurt-6396myvl96222o097oanmoowk/analysis",
-          "sumber": "20 Minuten"
-        },
-        {
-          "judul": "Leverkusen – SGE: 2. Halbzeit",
-          "url": "https://tv.eintracht.de/video/leverkusen-sge-2-halbzeit-181067/",
-          "sumber": "Eintracht Frankfurt"
-        }
-      ]
-    },
-    {
       "kata": "leipzig vs dortmund",
-      "volume": "200+",
+      "volume": "500+",
       "tanggal": "2026-12-19T17:40:00.000Z",
       "berita": [
         {
@@ -80,14 +58,58 @@ window.BERITA_JATIM = {
           "sumber": "ZDFheute"
         },
         {
-          "judul": "Die besten Leipzig – BVB Quoten bei Tipico heute",
-          "url": "https://www.wettbasis.com/sportwetten-news/leipzig-bvb-quoten-tipico-heute",
-          "sumber": "Wettbasis"
+          "judul": "Zwei kranke Spieler, zwei Überraschungen gegen den BVB",
+          "url": "https://rblive.de/news/rb-aufstellung-gegen-den-bvb-zwei-kranke-spieler-zwei-uberraschungen-gegen-den-bvb-4377037",
+          "sumber": "RBLive"
         },
         {
-          "judul": "BVB-Aufstellung gegen Leipzig: Wie ersetzt Kovac Nmecha?",
-          "url": "https://www.fussballdaten.de/news/bvb-aufstellung-gegen-leipzig-wie-ersetzt-kovac-nmecha/",
-          "sumber": "fussballdaten.de"
+          "judul": "Borussia Dortmund trifft auf Leipzig: Demichelis wartet seit 13 Jahren auf seine Rache am BVB",
+          "url": "https://www.derwesten.de/sport/fussball/bvb/borussia-dortmund-bvb-martin-demichelis-rb-leipzig-malaga-id302217448.html",
+          "sumber": "DerWesten"
+        }
+      ]
+    },
+    {
+      "kata": "fortuna sittard vs sparta rotterdam",
+      "volume": "500+",
+      "tanggal": "2026-12-19T17:20:00.000Z",
+      "berita": [
+        {
+          "judul": "Prediksi Fortuna Sittard vs Sparta Rotterdam: Tim tuan rumah dianggap sebagai favorit.",
+          "url": "https://www.vietnam.vn/id/nhan-dinh-fortuna-sittard-vs-sparta-rotterdam-chu-nha-duoc-danh-gia-cao-hon",
+          "sumber": "Vietnam.vn"
+        },
+        {
+          "judul": "Fortuna Sittard Hadapi Sparta Rotterdam dengan Empat Pemain Absen",
+          "url": "https://peradaban.id/fortuna-sittard-hadapi-sparta-rotterdam",
+          "sumber": "Peradaban.id"
+        },
+        {
+          "judul": "Prediksi Fortuna Sittard vs Sparta Rotterdam, Siapa yang Mampu Bangkit?",
+          "url": "https://bewara.co.id/prediksi-fortuna-sittard-vs-sparta-rotterdam-siapa-yang-mampu-bangkit",
+          "sumber": "Bewara"
+        }
+      ]
+    },
+    {
+      "kata": "leverkusen",
+      "volume": "500+",
+      "tanggal": "2026-12-19T16:30:00.000Z",
+      "berita": [
+        {
+          "judul": "Leverkusen übernimmt die Bundesliga-Spitze, Rieders Augsburg dreht Rückstand gegen Paderborn",
+          "url": "https://www.20min.ch/sport/football/bundesliga/bayer-04-leverkusen-vs-eintracht-frankfurt-6396myvl96222o097oanmoowk/analysis",
+          "sumber": "20 Minuten"
+        },
+        {
+          "judul": "Die Pressekonferenz nach dem 4:1-Erfolg gegen Eintracht Frankfurt",
+          "url": "https://www.bayer04.de/de-de/news/werkself-tv/die-pressekonferenz-nach-dem-4-1-erfolg-gegen-eintracht-frankfurt",
+          "sumber": "Bayer 04 Leverkusen Fußball GmbH"
+        },
+        {
+          "judul": "Bayer und Bayern enteilen, Augsburg drängelt: RB gegen den BVB noch mehr unter Druck",
+          "url": "https://rblive.de/news/bayer-und-bayern-enteilen-augsburg-draengelt-rb-gegen-den-bvb-noch-mehr-unter-druck-4377038",
+          "sumber": "RBLive"
         }
       ]
     },
@@ -107,9 +129,9 @@ window.BERITA_JATIM = {
           "sumber": "Goal.com"
         },
         {
-          "judul": "Link Live Streaming AC Milan vs Como di Serie A, Kick-off Pukul 00.00 WIB",
-          "url": "https://www.kompas.tv/olahraga/708712/link-live-streaming-ac-milan-vs-como-di-serie-a-kick-off-pukul-00-00-wib",
-          "sumber": "Kompas.tv"
+          "judul": "Link Live Streaming Liga Italia: AC Milan Vs Como",
+          "url": "https://www.bola.com/dunia/read/8357147/link-live-streaming-liga-italia-ac-milan-vs-como",
+          "sumber": "Bola.com"
         }
       ]
     },
@@ -158,50 +180,6 @@ window.BERITA_JATIM = {
       ]
     },
     {
-      "kata": "fortuna sittard vs sparta rotterdam",
-      "volume": "200+",
-      "tanggal": "2026-12-19T17:20:00.000Z",
-      "berita": [
-        {
-          "judul": "Preview: Fortuna Sittard vs. Sparta Rotterdam - prediction, team news, lineups",
-          "url": "https://www.sportsmole.co.uk/football/fortuna-sittard/preview/sittard-vs-sparta-prediction-team-news-lineups_611423.html",
-          "sumber": "Sports Mole"
-        },
-        {
-          "judul": "Fortuna Sittard-Sparta: Fortuna arrive with four absentees",
-          "url": "https://www.tufutbolero.com/en/news/fortuna-sittard-sparta-fortuna-arrive-with-four-absentees-545996",
-          "sumber": "Tu Futbolero"
-        },
-        {
-          "judul": "Fortuna Sittard vs Sparta Rotterdam Prediction, Correct Score & Betting Tips | Eredivisie",
-          "url": "https://m.dongqiudi.com/en/prediction/54475723",
-          "sumber": "懂球帝"
-        }
-      ]
-    },
-    {
-      "kata": "man city",
-      "volume": "200+",
-      "tanggal": "2026-12-19T17:00:00.000Z",
-      "berita": [
-        {
-          "judul": "Manchester City vs Hull City: Premier League preview, team news, stats & head-to-head",
-          "url": "https://www.bbc.com/sport/football/live/crjeq8q85j5jt",
-          "sumber": "BBC"
-        },
-        {
-          "judul": "Man City vs Hull City LIVE! Premier League match updates, news and score",
-          "url": "https://www.skysports.com/football/live-blog/13610633/man-city-vs-hull-city-live-premier-league-match-updates-news-and-score",
-          "sumber": "Sky Sports"
-        },
-        {
-          "judul": "City make nine changes from midweek win over Bradford",
-          "url": "https://www.mancity.com/news/mens/manchester-city-v-hull-city-team-news-and-tactics-63933283",
-          "sumber": "Manchester City FC"
-        }
-      ]
-    },
-    {
       "kata": "galatasaray vs alanyaspor",
       "volume": "200+",
       "tanggal": "2026-12-19T16:10:00.000Z",
@@ -212,9 +190,36 @@ window.BERITA_JATIM = {
           "sumber": "Goal.com"
         },
         {
-          "judul": "Prediksi Skor Galatasaray vs Alanyaspor: Cimbom Berpeluang Lanjutkan Dominasi",
-          "url": "https://www.jawapos.com/sepak-bola-dunia/2612190356/prediksi-skor-galatasaray-vs-alanyaspor-cimbom-berpeluang-lanjutkan-dominasi",
-          "sumber": "Jawa Pos"
+          "judul": "Tamer Sivrikaya Kritik Keputusan VAR Jelang Laga Galatasaray",
+          "url": "https://beritajejaring.co.id/sivrikaya-kritik-keputusan-var",
+          "sumber": "BeritaJejaring.co.id"
+        },
+        {
+          "judul": "Alanyaspor Kritik Keputusan VAR Jelang Hadapi Galatasaray",
+          "url": "https://peradaban.id/alanyaspor-kritik-keputusan-var",
+          "sumber": "Peradaban.id"
+        }
+      ]
+    },
+    {
+      "kata": "galatasaray",
+      "volume": "100+",
+      "tanggal": "2026-12-19T17:30:00.000Z",
+      "berita": [
+        {
+          "judul": "Uğur Uçar tarihe geçti! Süper Lig’de bir ilki başardı",
+          "url": "https://www.alanyapostasi.com.tr/ugur-ucar-tarihe-gecti-super-ligde-bir-ilki-basardi",
+          "sumber": "Alanya Postası"
+        },
+        {
+          "judul": "Galatasaray'da Lucas Torreira sakatlandı",
+          "url": "https://www.ntvspor.net/futbol/galeri-galatasarayda-lucas-torreira-sakatlandi-435091",
+          "sumber": "NTVSpor"
+        },
+        {
+          "judul": "Uğur Uçar, bu sezon ikinci kez RAMS Park'ta",
+          "url": "https://www.sporx.com/ugur-ucar-bu-sezon-ikinci-kez-rams-park-ta-SXHBQ1187278SXQ",
+          "sumber": "Sporx.com"
         }
       ]
     }

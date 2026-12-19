@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-19T17:55:08.562Z",
+  "diperbarui": "2026-12-19T18:28:32.984Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
@@ -2442,6 +2442,17 @@ window.BERITA = {
     },
     {
       "cakupan": "Luar Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "PKB Semarang, Ma’ruf Naikkan Target Jadi 10 Kursi",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTWJmVWpRN3M2eXV6U1E1UG1HSjk2V3NHd29IY3JtWHo5UFRvVFBvRVhhSDB4ZDNPNVkyZWdDT1Yza0E3Sk5rS0JWdmRucFZ6dVdQOFJPUzBBWUVmTExVem9rX2dBYmx3TTNySFlnRE83VWlYRkpmQWRkTkswSHpSQzlRRmJVdU9WVXp3?oc=5",
+      "tanggal": "2026-12-14T04:07:57.000Z",
+      "sumber": "Lingkar"
+    },
+    {
+      "cakupan": "Luar Jatim",
       "topik": "Legislasi",
       "ringkasan": "",
       "lain": [
@@ -3101,17 +3112,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxObXMwMERBUnh5ME9lWlNQMVJNUTlHQWNkWjQ4SUxYV09lS2ZuNEt6MVF4a1FKdzVkR1VmdlhGMnlUUldIWVg0SFBfbEpNTFlNM0dNR1BBa1JsOXNvZnpTYTZua09HVk9GcjYzSVYxMlBEYU5WTGd0c2FYd1hwdng1dE5tSlQza1kwSldOQmJPYWlZOTByWEI0MF84RklsX19tbjZ6WUhRWlFyUHV4b0ozZ2xxZ1FQYzZQR0tLSmI4YmVuTGMyQUNCag?oc=5",
       "tanggal": "2026-12-12T23:28:00.000Z",
       "sumber": "Tribunnews.com"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Organisasi",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "PKB Tapos–Cilodong Perkuat Struktur hingga RT/RW dan Siapkan Kader Hadapi AI Menuju 2029 - Bicara Berita",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQVmxkQVlieFZGT3M2MGxmNUlmcVNqMXdjbDBpdjRLSGZQZVFBa2xBY2FqbWlTRjUxWG0tZFVRaWRKMUlFWUpHQmVoQmc2MkJjbWZYYmJUU0ZmWVB4eFVFa3FvMTRqeXpDNkprZkVDbjdkUVRfMnlFWlBEUzhOem9Mc0c4aUFpc0Y0bVBzZXUyWEVPMUJzSjBkVzRiVm4wd01tSnNPNFU0Q0ZRYkRnRkwyMEozdnBUWmJLUjQwWklkRmduZGpfenFzdmtiRWFnNTI00gHWAUFVX3lxTFB1b1k2RGNnSFc2cWtMdjdrQWdlZ3RaTC1veXBHRXdrRHBuN1FDMGt6aTdrTU1mVU5ORVNmNHIwRTBuWEs5bHp3blhmYXhGd1VhTmpGYmt3aUlHalF2Z1RKTklBd3VLci1NZnpBNEVuVDFRMHV0RmxQX05QRkh0V3JnSGZxNTc5RHE1UHZYbXlUNndFYTVyLWxFdFVZY3hKQWduNlRBdWp2bGV6ZE9wTjdtRWpoemp4THpPbUFPYUdJY3g2NXBzRUM5RDdxeS15X3N6amRMQmc?oc=5",
-      "tanggal": "2026-12-12T17:57:42.000Z",
-      "sumber": "Bicara Berita"
     }
   ]
 };
