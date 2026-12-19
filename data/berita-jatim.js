@@ -1,11 +1,11 @@
 // Ditulis otomatis oleh scripts/update-berita-jatim.mjs.
 window.BERITA_JATIM = {
-  "diperbarui": "2026-12-19T22:25:47.186Z",
+  "diperbarui": "2026-12-19T22:56:39.153Z",
   "metode": "Google News RSS + Google Trends (Jawa Timur) otomatis",
   "tren": [
     {
       "kata": "barcelona vs real sociedad",
-      "volume": "10000+",
+      "volume": "20000+",
       "tanggal": "2026-12-19T19:10:00.000Z",
       "berita": [
         {
@@ -14,14 +14,14 @@ window.BERITA_JATIM = {
           "sumber": "OneFootball"
         },
         {
-          "judul": "Barcelona vs Real Sociedad: transmisión en vivo por La Liga",
-          "url": "https://www.365scores.com/es/news/barcelona-real-sociedad-transmision/",
-          "sumber": "365Scores"
+          "judul": "Vídeo: un cierre de año a la altura de los magos. El Barcelona interpreta la sinfonía de la revancha y la historia",
+          "url": "https://es-us.noticias.yahoo.com/deportes/v%C3%ADdeo-cierre-a%C3%B1o-altura-magos-221355118.html",
+          "sumber": "Yahoo"
         },
         {
-          "judul": "Flick repite la misma alineación que en Málaga; Matarazzo introduce cinco cambios",
-          "url": "https://holanews.com/flick-repite-la-misma-alineacion-que-en-malaga-matarazzo-introduce-cinco-cambios/",
-          "sumber": "HolaNews"
+          "judul": "EN VIVO: Victoria parcial deBarcelona sobre Real Sociedad en el estadio Camp Nou",
+          "url": "https://www.directvsports.com/futbol/en-vivo-victoria-parcial-debarcelona-sobre-real-sociedad-en-el-estadio-camp-nou-20261216-0013.html",
+          "sumber": "DSports"
         }
       ]
     },
@@ -31,19 +31,41 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-19T19:00:00.000Z",
       "berita": [
         {
-          "judul": "Roma Vs Juventus: Bianconeri Permalukan I Lupi 3-0",
-          "url": "https://sport.detik.com/sepakbola/liga-italia/d-8805645/roma-vs-juventus-bianconeri-permalukan-i-lupi-3-0",
-          "sumber": "detikSport"
-        },
-        {
           "judul": "Tempat Nonton Serie A 2026/27 Matchweek 16: 3 Laga Besar Warnai Pekan Terakhir Sebelum Natal",
           "url": "https://www.vidio.com/blog/serie-a-2026-27-matchweek-16/",
           "sumber": "Vidio"
         },
         {
+          "judul": "Roma Vs Juventus: Bianconeri Permalukan I Lupi 3-0",
+          "url": "https://sport.detik.com/sepakbola/liga-italia/d-8805645/roma-vs-juventus-bianconeri-permalukan-i-lupi-3-0",
+          "sumber": "detikSport"
+        },
+        {
           "judul": "Preview Roma vs Juventus: Gasperini Tak Mau Panik, Spalletti Pede",
           "url": "https://www.beritasatu.com/sport/3049729/preview-roma-vs-juventus-gasperini-tak-mau-panik-spalletti-pede",
           "sumber": "BeritaSatu.com"
+        }
+      ]
+    },
+    {
+      "kata": "klasemen fc barcelona vs real sociedad",
+      "volume": "2000+",
+      "tanggal": "2026-12-19T22:20:00.000Z",
+      "berita": [
+        {
+          "judul": "Barcelona Vs Sociedad: Raphinha Bersinar, Blaugrana Menang 3-0",
+          "url": "https://sport.detik.com/sepakbola/liga-spanyol/d-8805647/barcelona-vs-sociedad-raphinha-bersinar-blaugrana-menang-3-0",
+          "sumber": "detikSport"
+        },
+        {
+          "judul": "Pratinjau Barcelona vs Real Sociedad di LaLiga: Barcelona pertaruhkan rekor sempurna di kandang",
+          "url": "https://www.goal.com/id/berita/pratinjau-barcelona-vs-real-sociedad-di-laliga-barcelona-pertaruhkan-rekor-sempurna-di-kandang/blt5929385ddecfb96f",
+          "sumber": "Goal.com"
+        },
+        {
+          "judul": "Barcelona Raih 2 Gelar pada 2026, Hansi Flick Beri Nilai Nyaris Sempurna",
+          "url": "https://bola.kompas.com/read/2026/12/19/13523528/barcelona-raih-2-gelar-pada-2026-hansi-flick-beri-nilai-nyaris-sempurna",
+          "sumber": "Kompas.com"
         }
       ]
     },
@@ -58,9 +80,9 @@ window.BERITA_JATIM = {
           "sumber": "BBC"
         },
         {
-          "judul": "Saint-Pierre Milizac vs. PSG Lineups, Live Stream, How & Where to Watch Coupe de France on TV",
-          "url": "https://athlonsports.com/soccer/saint-pierre-milizac-vs-psg-lineups-live-stream-how-where-to-watch-coupe-de-france-on-tv",
-          "sumber": "Athlon Sports"
+          "judul": "SP Milizac 0-6 PSG (Dec 19, 2026) Game Analysis",
+          "url": "https://www.espn.com/soccer/report/_/gameId/401937577",
+          "sumber": "ESPN"
         },
         {
           "judul": "Hakimi leads PSG absentees for Coupe de France tie",
@@ -75,19 +97,19 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-19T19:20:00.000Z",
       "berita": [
         {
-          "judul": "Tempat Nonton AC Milan vs Como – Serie A 2026/27: Duel Papan Atas di San Siro pada Pekan ke-16",
-          "url": "https://www.vidio.com/blog/ac-milan-vs-como-serie-a-2026-27/",
-          "sumber": "Vidio"
+          "judul": "Cedera Horor Mario Gila, Lututnya 'Pecah'",
+          "url": "https://sport.detik.com/sepakbola/liga-italia/d-8805650/cedera-horor-mario-gila-lututnya-pecah",
+          "sumber": "detikSport"
         },
         {
-          "judul": "Milan, cedera Mario Gila bisa mengubah rencana transfer: Tiago Gabriel, Ganiou dan Simakan masuk daftar, bagaimana nasib Tomori?",
-          "url": "https://www.goal.com/id/berita/milan-cedera-mario-gila-bisa-mengubah-rencana-transfer-tiago-gabriel-ganiou-dan-simakan-masuk-daftar-bagaimana-nasib-tomori/bltbc1ac7a09267357a",
-          "sumber": "Goal.com"
-        },
-        {
-          "judul": "Link Live Streaming AC Milan Vs Como 1907 di Liga Italia 2026-2027",
-          "url": "https://bola.kompas.com/read/2026/12/19/22000048/link-live-streaming-ac-milan-vs-como-1907-di-liga-italia-2026-2027",
+          "judul": "Hasil AC Milan Vs Como 1-1: Rossoneri Seri Lagi gara-gara Nico Paz",
+          "url": "https://bola.kompas.com/read/2026/12/20/01575078/hasil-ac-milan-vs-como-1-1-rossoneri-seri-lagi-gara-gara-nico-paz",
           "sumber": "Kompas.com"
+        },
+        {
+          "judul": "Pratinjau AC Milan vs Como di Serie A: Milan tak terkalahkan dalam tujuh laga, Como datang dengan modal kebangkitan",
+          "url": "https://www.goal.com/id/berita/pratinjau-ac-milan-vs-como-di-serie-a-milan-tak-terkalahkan-dalam-tujuh-laga-como-datang-dengan-modal-kebangkitan/blta9e3a03e38fe0f7e",
+          "sumber": "Goal.com"
         }
       ]
     },
@@ -97,19 +119,41 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-19T21:10:00.000Z",
       "berita": [
         {
-          "judul": "La Roma perde 3-0 con la Juventus e si allontana dalla vetta",
-          "url": "https://insideroma.com/news/breaking-news/la-roma-perde-3-0-con-la-juventus-e-si-allontana-dalla-vetta/",
-          "sumber": "Insideroma"
+          "judul": "Roma-Juve, le pagelle: Ndicka travolto, 4. Kolo Muani esterno di nobiltà, 8",
+          "url": "https://www.gazzetta.it/Calcio/Serie-A/Juventus/19-12-2026/roma-juve-0-3-le-pagelle-i-voti-gazzetta.shtml",
+          "sumber": "La Gazzetta dello Sport"
         },
         {
-          "judul": "Spalletti abbraccia il panettone, Totti con la maglia della Juve, Woltemade è il gigante di Brema: social scatenati dopo Roma-Juve",
-          "url": "https://www.corrieredellosport.it/foto/calcio/serie-a/2026/12/19-153420784/spalletti_abbraccia_il_panettone_totti_con_la_maglia_della_juve_woltemade_il_gigante_di_brema_social_scatenati_dopo_roma",
-          "sumber": "Corriere dello Sport"
+          "judul": "Spalletti: \"Reagiamo quando siamo presi per la gola, poi…\"",
+          "url": "https://sport.sky.it/calcio/serie-a/video/2026/12/19/roma-juventus-spalletti-intervista-video-1148640",
+          "sumber": "Sky Sport"
         },
         {
-          "judul": "Roma: Rensch convocato per la Juve, tifosi contro Figc e Aia",
-          "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/19/roma-rensch-convocato-per-la-juve-tifosi-contro-figc-e-aia_2bf38e1f-78fb-4498-a45c-53a617643c69.html",
-          "sumber": "ANSA"
+          "judul": "Serie A | Roma-Juventus | Le interviste",
+          "url": "https://www.juventus.com/it/news/articoli/serie-a-roma-juventus-le-interviste",
+          "sumber": "Juventus.com"
+        }
+      ]
+    },
+    {
+      "kata": "klasemen rb leipzig vs dortmund",
+      "volume": "200+",
+      "tanggal": "2026-12-19T21:40:00.000Z",
+      "berita": [
+        {
+          "judul": "Leipzig Vs Dortmund: 9 Pemain Die Borussen Disikat 0-2",
+          "url": "https://sport.detik.com/sepakbola/liga-jerman/d-8805642/leipzig-vs-dortmund-9-pemain-die-borussen-disikat-0-2",
+          "sumber": "detikSport"
+        },
+        {
+          "judul": "Milan, Nkunku cetak gol ke gawang Dortmund berkat umpan Nusa: masuk radar Arsenal",
+          "url": "https://www.goal.com/id/berita/milan-nkunku-cetak-gol-ke-gawang-dortmund-berkat-umpan-nusa-masuk-radar-arsenal/bltbf389463e73f8bb8",
+          "sumber": "Goal.com"
+        },
+        {
+          "judul": "Bundesliga Gelar Sembilan Laga 19 Desember 2026",
+          "url": "https://www.suaralandak.co.id/jadwal-bundesliga-19-desember-2026",
+          "sumber": "www.suaralandak.co.id"
         }
       ]
     },
@@ -154,50 +198,6 @@ window.BERITA_JATIM = {
           "judul": "Hasil Leverkusen vs Frankfurt: Menang 4-1, Die Werkself Rebut Puncak Klasemen",
           "url": "https://www.medcom.id/olahraga/liga-jerman/nbw5EvJK-hasil-leverkusen-vs-frankfurt-menang-4-1-die-werkself-rebut-puncak-klasemen",
           "sumber": "Medcom.id"
-        }
-      ]
-    },
-    {
-      "kata": "raphinha",
-      "volume": "100+",
-      "tanggal": "2026-12-19T22:00:00.000Z",
-      "berita": [
-        {
-          "judul": "Jadwal Lengkap Liga Spanyol 2026/2027",
-          "url": "https://www.liputan6.com/bola/read/8356847/jadwal-lengkap-liga-spanyol-20262027",
-          "sumber": "Liputan6.com"
-        },
-        {
-          "judul": "Barcelona vs Real Sociedad Live di TV Mana? Ini Link Streamingnya",
-          "url": "https://www.idntimes.com/sport/soccer/barcelona-vs-real-sociedad-live-di-tv-mana-ini-link-streamingnya-q9t01-00-g9v5v-91c28d",
-          "sumber": "IDN Times"
-        },
-        {
-          "judul": "Preview Barcelona vs Real Sociedad: Bidik Kemenangan Ke-12 Beruntun, Head to Head dan Prediksi Line Up",
-          "url": "https://bola.bisnis.com/read/20261219/394/2030927/preview-barcelona-vs-real-sociedad-bidik-kemenangan-ke-12-beruntun-head-to-head-dan-prediksi-line-up",
-          "sumber": "Bisnis.com"
-        }
-      ]
-    },
-    {
-      "kata": "klasemen rb leipzig vs dortmund",
-      "volume": "100+",
-      "tanggal": "2026-12-19T21:40:00.000Z",
-      "berita": [
-        {
-          "judul": "Leipzig Vs Dortmund: 9 Pemain Die Borussen Disikat 0-2",
-          "url": "https://sport.detik.com/sepakbola/liga-jerman/d-8805642/leipzig-vs-dortmund-9-pemain-die-borussen-disikat-0-2",
-          "sumber": "detikSport"
-        },
-        {
-          "judul": "Milan, Nkunku cetak gol ke gawang Dortmund berkat umpan Nusa: masuk radar Arsenal",
-          "url": "https://www.goal.com/id/berita/milan-nkunku-cetak-gol-ke-gawang-dortmund-berkat-umpan-nusa-masuk-radar-arsenal/bltbf389463e73f8bb8",
-          "sumber": "Goal.com"
-        },
-        {
-          "judul": "Bundesliga Gelar Sembilan Laga 19 Desember 2026",
-          "url": "https://www.suaralandak.co.id/jadwal-bundesliga-19-desember-2026",
-          "sumber": "www.suaralandak.co.id"
         }
       ]
     },
