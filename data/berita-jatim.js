@@ -1,55 +1,11 @@
 // Ditulis otomatis oleh scripts/update-berita-jatim.mjs.
 window.BERITA_JATIM = {
-  "diperbarui": "2026-12-19T17:22:35.332Z",
+  "diperbarui": "2026-12-19T17:55:19.232Z",
   "metode": "Google News RSS + Google Trends (Jawa Timur) otomatis",
   "tren": [
     {
-      "kata": "klasemen sassuolo vs parma",
-      "volume": "5000+",
-      "tanggal": "2026-12-19T16:10:00.000Z",
-      "berita": [
-        {
-          "judul": "Idzes Cetak Assist, Sassuolo Hajar Parma 4-1 di Serie A",
-          "url": "https://sport.detik.com/sepakbola/liga-italia/d-8805585/idzes-cetak-assist-sassuolo-hajar-parma-4-1-di-serie-a",
-          "sumber": "detikSport"
-        },
-        {
-          "judul": "Saksikan Sassuolo-Parma Calcio 1913 langsung hari ini: tayang di TV dan streaming mana?",
-          "url": "https://www.goal.com/id/berita/saksikan-sassuolo-parma-calcio-1913-langsung-hari-ini-tayang-di-tv-dan-streaming-mana/blt19600ddddf69947b",
-          "sumber": "Goal.com"
-        },
-        {
-          "judul": "Hasil Liga Italia: Idzes Cetak Assist, Sassuolo Gilas Parma 4-1",
-          "url": "https://www.cnnindonesia.com/olahraga/20261219224429-142-1440976/hasil-liga-italia-idzes-cetak-assist-sassuolo-gilas-parma-4-1",
-          "sumber": "CNN Indonesia"
-        }
-      ]
-    },
-    {
-      "kata": "milan vs como",
-      "volume": "2000+",
-      "tanggal": "2026-12-19T16:30:00.000Z",
-      "berita": [
-        {
-          "judul": "Live Blog: Milan vs Como | Serie A",
-          "url": "https://www.beinsports.com/es-us/football/serie-a/articles/live-blog-milan-vs-como-serie-a-2026-12-19",
-          "sumber": "beIN SPORTS"
-        },
-        {
-          "judul": "🚨XIs confirmados: Duelo lombardo clave por la cima en San Siro",
-          "url": "https://es-us.noticias.yahoo.com/deportes/xis-confirmados-duelo-lombardo-clave-161500458.html",
-          "sumber": "Yahoo"
-        },
-        {
-          "judul": "Fàbregas revela su plan para frenar a Luka Modrić",
-          "url": "https://karlobag.eu/es/deportes/fabregas-prepara-un-plan-especial-para-frenar-a-modric-y-buscar-una-victoria-his-7xfh2/",
-          "sumber": "KarloBag.eu"
-        }
-      ]
-    },
-    {
       "kata": "liverpool vs tottenham",
-      "volume": "1000+",
+      "volume": "2000+",
       "tanggal": "2026-12-19T16:40:00.000Z",
       "berita": [
         {
@@ -70,75 +26,163 @@ window.BERITA_JATIM = {
       ]
     },
     {
-      "kata": "klasemen brentford vs newcastle",
-      "volume": "1000+",
-      "tanggal": "2026-12-19T14:40:00.000Z",
+      "kata": "milan vs como",
+      "volume": "2000+",
+      "tanggal": "2026-12-19T16:30:00.000Z",
       "berita": [
         {
-          "judul": "\"Kartu merah itu menguntungkan kami!\" Matthias Jaissle akui Newcastle diuntungkan oleh pengusiran pemain Brentford saat Harvey Barnes menginspirasi kemenangan penting",
-          "url": "https://www.goal.com/id/berita/kartu-merah-itu-menguntungkan-kami-matthias-jaissle-akui-newcastle-diuntungkan-oleh-pengusiran-pemain-brentford-saat-harvey-barnes-menginspirasi-kemenangan-penting/bltf1d5810b7aacaeea",
-          "sumber": "Goal.com"
+          "judul": "Live Blog: Milan vs Como | Serie A",
+          "url": "https://www.beinsports.com/es-us/football/serie-a/articles/live-blog-milan-vs-como-serie-a-2026-12-19",
+          "sumber": "beIN SPORTS"
         },
         {
-          "judul": "Prediksi Skor Brentford vs Newcastle United di Liga Inggris: Bahaya Sengatan The Bees di Kandang",
-          "url": "https://pontianakpost.jawapos.com/sepak-bola/2612190009/prediksi-skor-brentford-vs-newcastle-united-di-liga-inggris-bahaya-sengatan-the-bees-di-kandang",
-          "sumber": "Pontianak Post"
+          "judul": "🚨XIs confirmados: Duelo lombardo clave por la cima en San Siro",
+          "url": "https://es-us.noticias.yahoo.com/deportes/xis-confirmados-duelo-lombardo-clave-161500458.html",
+          "sumber": "Yahoo"
         },
         {
-          "judul": "Nonton Brentford vs Newcastle United: Mampukah Pasukan Keith Andrews Pertahankan Rekor Tak Terkalahkan Kontra The Magpies? - Jatim Network",
-          "url": "https://www.jatimnetwork.com/trending/4318058776/nonton-brentford-vs-newcastle-united-mampukah-pasukan-keith-andrews-pertahankan-rekor-tak-terkalahkan-kontra-the-magpies",
-          "sumber": "Jatim Network"
+          "judul": "Cesc Fabregas cita a 24 jugadores para el Milan-Como del sábado",
+          "url": "https://www.tufutbolero.com/novedades/cesc-fabregas-cita-a-24-jugadores-para-el-milan-como-del-sab-5e4b1e",
+          "sumber": "Tu Futbolero"
         }
       ]
     },
     {
-      "kata": "leverkusen vs eintracht frankfurt",
-      "volume": "1000+",
-      "tanggal": "2026-12-19T14:40:00.000Z",
-      "berita": [
-        {
-          "judul": "Bayer Leverkusen: Elferpunkt-Zoff und Rot beim 4:1 gegen Frankfurt",
-          "url": "https://www.bild.de/sport/fussball/bayer-leverkusen-elferpunkt-zoff-und-rot-beim-4-1-gegen-frankfurt-6b2693008046f03a1d38d879",
-          "sumber": "BILD"
-        },
-        {
-          "judul": "Uzun: \"Die Schiedsrichterentscheidungen waren ein bisschen fragwürdig\"",
-          "url": "https://www.sge4ever.de/uzun-die-schiedsrichterentscheidungen-waren-ein-bisschen-fragwuerdig/",
-          "sumber": "SGE4EVER.de"
-        },
-        {
-          "judul": "Bayer und Bayern enteilen, Augsburg drängelt: RB gegen den BVB noch mehr unter Druck",
-          "url": "https://rblive.de/news/bayer-und-bayern-enteilen-augsburg-draengelt-rb-gegen-den-bvb-noch-mehr-unter-druck-4377038",
-          "sumber": "RBLive"
-        }
-      ]
-    },
-    {
-      "kata": "al-qadisiyah vs al-ahli saudi",
+      "kata": "leverkusen",
       "volume": "500+",
-      "tanggal": "2026-12-19T15:50:00.000Z",
+      "tanggal": "2026-12-19T16:30:00.000Z",
       "berita": [
         {
-          "judul": "Lewat Nyanyian Khusus, Suporter Al-Ahli Hapus Dosa Pengganti Mendy Jelang Piala Super",
-          "url": "https://www.goal.com/id/berita/lewat-nyanyian-khusus-suporter-al-ahli-hapus-dosa-pengganti-mendy-jelang-piala-super/blt3bbfbe283cb10992",
-          "sumber": "Goal.com"
+          "judul": "4:1 gegen Frankfurt – Werkself beschenkt sich mit sechstem BL-Sieg in Serie",
+          "url": "https://www.bayer04.de/en-us/news/bundesliga/werkself-stretch-winning-run-with-4-1-victory-over-frankfurt",
+          "sumber": "Bayer 04 Leverkusen Fußball GmbH"
         },
         {
-          "judul": "Brendan Rogers Pastikan Al Qadisiyah Siap Hadapi Al Ahli",
-          "url": "https://beritajejaring.co.id/rogers-al-qadisiyah-siap-semifinal",
-          "sumber": "BeritaJejaring.co.id"
+          "judul": "Leverkusen übernimmt die Bundesliga-Spitze, Rieders Augsburg dreht Rückstand gegen Paderborn",
+          "url": "https://www.20min.ch/sport/football/bundesliga/bayer-04-leverkusen-vs-eintracht-frankfurt-6396myvl96222o097oanmoowk/analysis",
+          "sumber": "20 Minuten"
         },
         {
-          "judul": "Al-Ahli Raih 13 Penalti dalam 16 Laga Liga Arab Saudi",
-          "url": "https://centralbatam.co.id/al-ahli-13-penalti-liga-arab-saudi",
-          "sumber": "CentralBatam"
+          "judul": "Leverkusen – SGE: 2. Halbzeit",
+          "url": "https://tv.eintracht.de/video/leverkusen-sge-2-halbzeit-181067/",
+          "sumber": "Eintracht Frankfurt"
         }
       ]
     },
     {
-      "kata": "city",
+      "kata": "leipzig vs dortmund",
       "volume": "200+",
-      "tanggal": "2026-12-19T16:20:00.000Z",
+      "tanggal": "2026-12-19T17:40:00.000Z",
+      "berita": [
+        {
+          "judul": "Bundesliga-Liveticker: RB Leipzig trifft auf Borussia Dortmund - Alle Highlights!",
+          "url": "https://www.zdfheute.de/sport/fussball-bundesliga/rb-leipzig-borussia-dortmund-liveticker-bundesliga-highlights-saison-2026-27-102.html",
+          "sumber": "ZDFheute"
+        },
+        {
+          "judul": "Die besten Leipzig – BVB Quoten bei Tipico heute",
+          "url": "https://www.wettbasis.com/sportwetten-news/leipzig-bvb-quoten-tipico-heute",
+          "sumber": "Wettbasis"
+        },
+        {
+          "judul": "BVB-Aufstellung gegen Leipzig: Wie ersetzt Kovac Nmecha?",
+          "url": "https://www.fussballdaten.de/news/bvb-aufstellung-gegen-leipzig-wie-ersetzt-kovac-nmecha/",
+          "sumber": "fussballdaten.de"
+        }
+      ]
+    },
+    {
+      "kata": "ac milan",
+      "volume": "200+",
+      "tanggal": "2026-12-19T17:40:00.000Z",
+      "berita": [
+        {
+          "judul": "Tempat Nonton AC Milan vs Como – Serie A 2026/27: Duel Papan Atas di San Siro pada Pekan ke-16",
+          "url": "https://www.vidio.com/blog/ac-milan-vs-como-serie-a-2026-27/",
+          "sumber": "Vidio"
+        },
+        {
+          "judul": "“Orang bilang Leicester akan tersisih” - Cesc Fabregas bicara peluang Lazio meraih Scudetto dan puji AC Milan asuhan Ruben Amorim jelang duel Serie A",
+          "url": "https://www.goal.com/id/berita/orang-bilang-leicester-akan-tersisih-cesc-fabregas-bicara-peluang-lazio-meraih-scudetto-dan-puji-ac-milan-asuhan-ruben-amorim-jelang-duel-serie-a/bltcd5915e9fadfb76a",
+          "sumber": "Goal.com"
+        },
+        {
+          "judul": "Link Live Streaming AC Milan vs Como di Serie A, Kick-off Pukul 00.00 WIB",
+          "url": "https://www.kompas.tv/olahraga/708712/link-live-streaming-ac-milan-vs-como-di-serie-a-kick-off-pukul-00-00-wib",
+          "sumber": "Kompas.tv"
+        }
+      ]
+    },
+    {
+      "kata": "liga belanda",
+      "volume": "200+",
+      "tanggal": "2026-12-19T17:40:00.000Z",
+      "berita": [
+        {
+          "judul": "Nathan tampil penuh, Willem II kian terbenam usai kalah dari Telstar",
+          "url": "https://sulteng.antaranews.com/berita/405074/nathan-tampil-penuh-willem-ii-kian-terbenam-usai-kalah-dari-telstar",
+          "sumber": "ANTARA News Sulteng"
+        },
+        {
+          "judul": "Rating Nathan Tjoe-A-On Usai Willem II Digasak Telstar 2-0, Masih Betah Juru Kunci",
+          "url": "https://bola.kompas.com/read/2026/12/19/09394148/rating-nathan-tjoe-a-on-usai-willem-ii-digasak-telstar-2-0-masih-betah-juru",
+          "sumber": "Kompas.com"
+        },
+        {
+          "judul": "Nathan Tjoe-A-On Diprediksi Starter, Bek Timnas Indonesia Kembali Diandalkan Willem II",
+          "url": "https://www.suara.com/bola/2026/12/18/163340/nathan-tjoe-a-on-diprediksi-starter-bek-timnas-indonesia-kembali-diandalkan-willem-ii",
+          "sumber": "Suara.com"
+        }
+      ]
+    },
+    {
+      "kata": "osasuna vs villarreal",
+      "volume": "200+",
+      "tanggal": "2026-12-19T17:30:00.000Z",
+      "berita": [
+        {
+          "judul": "Preview: Osasuna vs Villarreal - prediction, team news, lineups",
+          "url": "https://www.sportsmole.co.uk/football/osasuna/preview/osasuna-vs-villarreal-prediction-team-news-lineups_611384.html",
+          "sumber": "Sports Mole"
+        },
+        {
+          "judul": "Watch Osasuna vs Villarreal live today: Who is broadcasting the match on TV and via live stream?",
+          "url": "https://www.goal.com/en-ca/news/live-stream-online-tv-where-to-watch-osasuna-v-villarreal/bltcb26e0efe9adc876",
+          "sumber": "Goal.com"
+        },
+        {
+          "judul": "Osasuna-Villarreal, Saturday: Villarreal arrive with four absences",
+          "url": "https://www.tufutbolero.com/en/news/osasuna-villarreal-saturday-villarreal-arrive-with-four-43d292",
+          "sumber": "Tu Futbolero"
+        }
+      ]
+    },
+    {
+      "kata": "fortuna sittard vs sparta rotterdam",
+      "volume": "200+",
+      "tanggal": "2026-12-19T17:20:00.000Z",
+      "berita": [
+        {
+          "judul": "Preview: Fortuna Sittard vs. Sparta Rotterdam - prediction, team news, lineups",
+          "url": "https://www.sportsmole.co.uk/football/fortuna-sittard/preview/sittard-vs-sparta-prediction-team-news-lineups_611423.html",
+          "sumber": "Sports Mole"
+        },
+        {
+          "judul": "Fortuna Sittard-Sparta: Fortuna arrive with four absentees",
+          "url": "https://www.tufutbolero.com/en/news/fortuna-sittard-sparta-fortuna-arrive-with-four-absentees-545996",
+          "sumber": "Tu Futbolero"
+        },
+        {
+          "judul": "Fortuna Sittard vs Sparta Rotterdam Prediction, Correct Score & Betting Tips | Eredivisie",
+          "url": "https://m.dongqiudi.com/en/prediction/54475723",
+          "sumber": "懂球帝"
+        }
+      ]
+    },
+    {
+      "kata": "man city",
+      "volume": "200+",
+      "tanggal": "2026-12-19T17:00:00.000Z",
       "berita": [
         {
           "judul": "Manchester City vs Hull City: Premier League preview, team news, stats & head-to-head",
@@ -171,50 +215,6 @@ window.BERITA_JATIM = {
           "judul": "Prediksi Skor Galatasaray vs Alanyaspor: Cimbom Berpeluang Lanjutkan Dominasi",
           "url": "https://www.jawapos.com/sepak-bola-dunia/2612190356/prediksi-skor-galatasaray-vs-alanyaspor-cimbom-berpeluang-lanjutkan-dominasi",
           "sumber": "Jawa Pos"
-        }
-      ]
-    },
-    {
-      "kata": "valencia vs espanyol",
-      "volume": "200+",
-      "tanggal": "2026-12-19T15:30:00.000Z",
-      "berita": [
-        {
-          "judul": "Saksikan Valencia vs Espanyol hari ini: Siapa yang menyiarkan laga ini di TV dan streaming langsung?",
-          "url": "https://www.goal.com/id/berita/saksikan-valencia-vs-espanyol-hari-ini-siapa-yang-menyiarkan-laga-ini-di-tv-dan-streaming-langsung/blt00baeca940b61ab6",
-          "sumber": "Goal.com"
-        },
-        {
-          "judul": "Prediksi Valencia vs Espanyol: Head To Head, Susunan Pemain, Tebak Skor",
-          "url": "https://www.indosport.com/sepakbola/20261219/prediksi-valencia-vs-espanyol-head-to-head-susunan-pemain-tebak-skor",
-          "sumber": "Indosport.com"
-        },
-        {
-          "judul": "Prediksi Valencia Vs Espanyol: Sama-Sama Belum Terkalahkan, Mestalla Jadi Ujian Los Che",
-          "url": "https://radarpati.jawapos.com/sepakbola/2612190047/prediksi-valencia-vs-espanyol-sama-sama-belum-terkalahkan-mestalla-jadi-ujian-los-che",
-          "sumber": "Radar Pati"
-        }
-      ]
-    },
-    {
-      "kata": "banjir jakarta",
-      "volume": "100+",
-      "tanggal": "2026-12-19T15:50:00.000Z",
-      "berita": [
-        {
-          "judul": "Banjir di Blok M Jaksel Sudah Surut Malam Ini",
-          "url": "https://news.detik.com/berita/d-8805540/banjir-di-blok-m-jaksel-sudah-surut-malam-ini",
-          "sumber": "detikNews"
-        },
-        {
-          "judul": "Genangan di Pasar Raya Blok M Surut, Pengunjung Kembali Beraktivitas meski Lantai Licin",
-          "url": "https://megapolitan.kompas.com/read/2026/12/19/18333541/genangan-di-pasar-raya-blok-m-surut-pengunjung-kembali-beraktivitas-meski",
-          "sumber": "Kompas.com"
-        },
-        {
-          "judul": "Floods briefly surround Jakarta, disrupting public mobility.",
-          "url": "https://www.kompas.id/artikel/floods-temporarily-surround-jakarta-residents-mobility-impeded",
-          "sumber": "Kompas.id"
         }
       ]
     }
