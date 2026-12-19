@@ -1,13 +1,40 @@
 // Ditulis otomatis oleh scripts/update-berita-jatim.mjs.
 window.BERITA_JATIM = {
-  "diperbarui": "2026-12-19T00:43:57.164Z",
+  "diperbarui": "2026-12-19T01:46:40.925Z",
   "metode": "Google News RSS + Google Trends (Jawa Timur) otomatis",
   "tren": [
     {
+      "kata": "serie a",
+      "volume": "2000+",
+      "tanggal": "2026-12-18T19:20:00.000Z",
+      "berita": [
+        {
+          "judul": "Lecce-Inter, Chivu: \"Lazio favorita, non può più nascondersi\"",
+          "url": "https://sport.sky.it/calcio/serie-a/2026/12/18/lecce-inter-chivu-intervista-video",
+          "sumber": "Sky Sport"
+        },
+        {
+          "judul": "Pavard a DAZN : \"Lecce squadra dura, dobbiamo imporre il gioco\"",
+          "url": "https://www.fcinternews.it/focus/pavard-i-dazn-i-lecce-squadra-dura-dobbiamo-imporre-gioco-1025810",
+          "sumber": "FC Inter News"
+        },
+        {
+          "judul": "Lecce 1-5 Inter: Barella segna due volte e l’Inter sfrutta otto tiri al massimo",
+          "url": "https://www.sofascore.com/it/news/lecce-1-5-inter-barella-segna-due-volte-e-linter-sfrutta-otto-tiri-al-massimo",
+          "sumber": "Sofascore"
+        }
+      ]
+    },
+    {
       "kata": "lecce vs inter",
-      "volume": "5000+",
+      "volume": "2000+",
       "tanggal": "2026-12-18T19:00:00.000Z",
       "berita": [
+        {
+          "judul": "Liga Italia - Inter Milan terus bayangi Lazio usai kalahkan Lecce",
+          "url": "https://kupang.antaranews.com/berita/210095/liga-italia-inter-milan-terus-bayangi-lazio-usai-kalahkan-lecce",
+          "sumber": "ANTARA News"
+        },
         {
           "judul": "Rating pemain Inter vs Lecce: Nicolo Barella bersinar saat Inter meraih kemenangan dengan mencetak lima gol",
           "url": "https://www.goal.com/id/berita/rating-pemain-inter-vs-lecce-nicolo-barella-bersinar-saat-inter-meraih-kemenangan-dengan-mencetak-lima-gol/blt5fd7f3bb7f2427a6",
@@ -17,33 +44,6 @@ window.BERITA_JATIM = {
           "judul": "Lecce Vs Inter: Nerazzuri Pesta Gol 5-1",
           "url": "https://sport.detik.com/sepakbola/liga-italia/d-8804620/lecce-vs-inter-nerazzuri-pesta-gol-5-1",
           "sumber": "detikSport"
-        },
-        {
-          "judul": "Hasil Liga Italia: Inter Menang 5-1, Lazio Pesta 6-2",
-          "url": "https://www.cnnindonesia.com/olahraga/20261219043315-142-1440720/hasil-liga-italia-inter-menang-5-1-lazio-pesta-6-2",
-          "sumber": "CNN Indonesia"
-        }
-      ]
-    },
-    {
-      "kata": "serie a",
-      "volume": "2000+",
-      "tanggal": "2026-12-18T19:20:00.000Z",
-      "berita": [
-        {
-          "judul": "Lecce-Inter 1-5, reazioni social: Pio Esposito, il tacco fa impazzire i tifosi",
-          "url": "https://video.gazzetta.it/calcio/serie-a/video-lecce-inter-1-5-reazioni-social-pio-esposito-il-tacco-fa-impazzire-i-tifosi/21693966-032c-45f5-bd7a-15adfe5d1xlk",
-          "sumber": "La Gazzetta dello Sport"
-        },
-        {
-          "judul": "Chivu: \"La Lazio è la favorita, giocano una volta a settimana e hanno energia. Noi dobbiamo trovare equilibrio\"",
-          "url": "https://www.eurosport.it/calcio/serie-a/2026-2027/chivu-la-lazio-e-la-favorita-giocano-una-volta-a-settimana-e-hanno-energia.-noi-dobbiamo-trovare-equilibrio_sto23366071/story.shtml",
-          "sumber": "Eurosport.it"
-        },
-        {
-          "judul": "Chivu: \"Si vede l'amore dei giocatori per questa squadra\"",
-          "url": "https://www.inter.it/it/notizie/intervista-chivu-lecce-inter-serie-a-2026-27",
-          "sumber": "Inter.it"
         }
       ]
     },
@@ -53,41 +53,41 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-18T18:50:00.000Z",
       "berita": [
         {
-          "judul": "Bayern Vs Bremen: Die Roten Tutup 2026 dengan 3 Poin",
-          "url": "https://sport.detik.com/sepakbola/liga-jerman/d-8804621/bayern-vs-bremen-die-roten-tutup-2026-dengan-3-poin",
-          "sumber": "detikSport"
+          "judul": "Liga Jerman - Bayern Muenchen dekati Dortmund di puncak usai kalahkan Werder Bremen",
+          "url": "https://kupang.antaranews.com/berita/210092/liga-jerman-bayern-muenchen-dekati-dortmund-di-puncak-usai-kalahkan-werder-bremen",
+          "sumber": "ANTARA News"
+        },
+        {
+          "judul": "\"Sayangnya Tidak Berhasil\": Tom Bischof Gagal Capai Target Rekan Setim di Bayern Munich",
+          "url": "https://www.goal.com/id/berita/sayangnya-tidak-berhasil-tom-bischof-gagal-capai-target-rekan-setim-di-bayern-munich/bltbbe344581085991e",
+          "sumber": "Goal.com"
         },
         {
           "judul": "Bayern Munich Menang Atas Werder Bremen di Bundesliga Jerman 2026/2027",
           "url": "https://www.tagar.id/bayern-munich-menang-atas-werder-bremen-di-bundesliga-jerman-2026-2027",
           "sumber": "Tagar News"
-        },
-        {
-          "judul": "Bayern Muenchen dekati Dortmund usai kalahkan Werder Bremen 2-0",
-          "url": "https://ambon.antaranews.com/berita/359810/bayern-muenchen-dekati-dortmund-usai-kalahkan-werder-bremen-2-0",
-          "sumber": "ANTARA News"
         }
       ]
     },
     {
-      "kata": "frosinone vs lazio",
-      "volume": "2000+",
-      "tanggal": "2026-12-18T16:50:00.000Z",
+      "kata": "cristiano ronaldo",
+      "volume": "500+",
+      "tanggal": "2026-12-19T00:40:00.000Z",
       "berita": [
         {
-          "judul": "Video: Bersama Gattuso, Mampukah Lazio Raih Scudetto?",
-          "url": "https://20.detik.com/detik-sore/20261218-261218068/video-bersama-gattuso-mampukah-lazio-raih-scudetto",
-          "sumber": "20detik"
+          "judul": "Ronaldo Samai Rekor Gol Sundulan Terbanyak yang Bertahan 89 Tahun",
+          "url": "https://www.cnnindonesia.com/olahraga/20261218194949-142-1440666/ronaldo-samai-rekor-gol-sundulan-terbanyak-yang-bertahan-89-tahun",
+          "sumber": "CNN Indonesia"
         },
         {
-          "judul": "Lazio dan Ambisi 40 Poin Gattuso yang Terasa Janggal",
-          "url": "https://panditfootball.com/terbaru/215755/PFB/261217/lazio-dan-ambisi-40-poin-gattuso-yang-terasa-janggal-1",
-          "sumber": "Pandit Football"
+          "judul": "Cristiano Ronaldo Cetak Brace Tembus 991 Gol Selama Berkarier",
+          "url": "https://tribratanews.polri.go.id/article/cristiano-ronaldo-cetak-brace-tembus-991-gol-selama-berkarier",
+          "sumber": "Tribratanews"
         },
         {
-          "judul": "‘Itu cuma obrolan di bar’: Gennaro Gattuso tepis pembicaraan gelar Serie A usai Lazio bantai Frosinone 6-2 dan ingatkan bahaya lengah",
-          "url": "https://www.goal.com/id/berita/itu-cuma-obrolan-di-bar-gennaro-gattuso-tepis-pembicaraan-gelar-serie-a-usai-lazio-bantai-frosinone-6-2-dan-ingatkan-bahaya-lengah/blt13441dabc7a90b59",
-          "sumber": "Goal.com"
+          "judul": "Ronaldo Butuh 9 Gol Lagi Menuju Rekor 1.000 Gol",
+          "url": "https://www.detik.com/sumut/sepakbola/d-8802411/ronaldo-butuh-9-gol-lagi-menuju-rekor-1-000-gol",
+          "sumber": "detikcom"
         }
       ]
     },
@@ -97,14 +97,14 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-18T20:10:00.000Z",
       "berita": [
         {
-          "judul": "Nach erstmaligem Einsatz als Sechser: Brown spricht über seine Allrounder-Rolle",
-          "url": "https://www.kicker.de/nach-erstmaligem-einsatz-als-sechser-brown-spricht-ueber-seine-allrounder-rolle-1282454/artikel",
-          "sumber": "Kicker"
+          "judul": "Sechsmal die Note 2: Die FC-Bayern-Stars in der Einzelkritik",
+          "url": "https://www.absolutfussball.com/deutschland/fc-bayern-muenchen/sechsmal-die-note-die-fc-bayern-stars-in-der-einzelkritik-zr-94646798.html",
+          "sumber": "Absolut Fussball"
         },
         {
-          "judul": "\"Viele Höhen und wenige Tiefen!\" Kompany korrigiert die Reporterfrage",
-          "url": "https://www.spox.com/fussball/news/viele-hoehen-und-wenige-tiefen-kompany-korrigiert-die-reporterfrage/bltca657d26a576e000",
-          "sumber": "SPOX"
+          "judul": "\"Ich mache alles für die Leute, die uns unterstützen!\" Kompany nach dem 2:0",
+          "url": "https://www.goal.com/de/meldungen/ich-mache-alles-fuer-die-leute-die-uns-unterstuetzen-kompany-nach-dem-2-0/bltde46ace2429665e8",
+          "sumber": "Goal.com"
         },
         {
           "judul": "Heimsieg zum Jahresabschluss!",
@@ -114,24 +114,24 @@ window.BERITA_JATIM = {
       ]
     },
     {
-      "kata": "kasımpasa vs fenerbahçe",
-      "volume": "500+",
-      "tanggal": "2026-12-18T17:20:00.000Z",
+      "kata": "cek bansos pkh",
+      "volume": "200+",
+      "tanggal": "2026-12-19T00:00:00.000Z",
       "berita": [
         {
-          "judul": "Fenerbahçe bir iyi bir kötü: Kasımpaşa ile berabere kaldı",
-          "url": "https://notbir.com.tr/spor/fenerbahce-bir-iyi-bir-kotu-kasimpasa-ile-berabere-kaldi",
-          "sumber": "Notbir"
+          "judul": "Cara Cek Bansos Desember 2026 Lewat HP, Cukup Pakai NIK KTP",
+          "url": "https://money.kompas.com/read/2026/12/16/113255326/cara-cek-bansos-desember-2026-lewat-hp-cukup-pakai-nik-ktp",
+          "sumber": "Kompas.com"
         },
         {
-          "judul": "Fenerbahçe'de transfer planlaması! Emre Belözoğlu tarih verdi",
-          "url": "https://www.ntvspor.net/futbol/galeri-fenerbahcede-transfer-planlamasi-emre-belozoglu-tarih-verdi-435025",
-          "sumber": "NTVSpor"
+          "judul": "BPNT Tahap 4 2026 Kapan Cair? Simak Info Penyaluran di Bank Himbara dan Pos",
+          "url": "https://www.detik.com/sulsel/berita/d-8804147/bpnt-tahap-4-2026-kapan-cair-simak-info-penyaluran-di-bank-himbara-dan-pos",
+          "sumber": "detikcom"
         },
         {
-          "judul": "İşte Süper Lig’de güncel puan durumu!",
-          "url": "https://www.fotomac.com.tr/galeri/anasayfa/fenerbahce-kasimpasaya-takildi-iste-super-ligde-guncel-puan-durumu",
-          "sumber": "Fotomaç"
+          "judul": "Bagaimana Cara Mengetahui Alasan Tidak Terdaftar sebagai Penerima Bansos?",
+          "url": "https://www.suara.com/lifestyle/2026/12/18/142000/bagaimana-cara-mengetahui-alasan-tidak-terdaftar-sebagai-penerima-bansos",
+          "sumber": "Suara.com"
         }
       ]
     },
@@ -158,24 +158,24 @@ window.BERITA_JATIM = {
       ]
     },
     {
-      "kata": "cek bansos pkh",
+      "kata": "petir",
       "volume": "100+",
-      "tanggal": "2026-12-19T00:00:00.000Z",
+      "tanggal": "2026-12-19T01:10:00.000Z",
       "berita": [
         {
-          "judul": "Cara Cek Bansos Desember 2026 Lewat HP, Cukup Pakai NIK KTP",
-          "url": "https://money.kompas.com/read/2026/12/16/113255326/cara-cek-bansos-desember-2026-lewat-hp-cukup-pakai-nik-ktp",
+          "judul": "Daftar Wilayah Indonesia Berpotensi Hujan Hari Ini",
+          "url": "https://www.cnnindonesia.com/teknologi/20261218190614-641-1440652/bmkg-ungkap-17-daerah-berstatus-siaga-hujan-lebat-hari-ini",
+          "sumber": "CNN Indonesia"
+        },
+        {
+          "judul": "BMKG: Hujan Petir Berpotensi Terjadi di 5 Wilayah Jakarta Besok Sabtu 19 Desember",
+          "url": "https://megapolitan.kompas.com/read/2026/12/18/20361751/bmkg-hujan-petir-berpotensi-terjadi-di-5-wilayah-jakarta-besok-sabtu-19",
           "sumber": "Kompas.com"
         },
         {
-          "judul": "BPNT Tahap 4 2026 Kapan Cair? Simak Info Penyaluran di Bank Himbara dan Pos",
-          "url": "https://www.detik.com/sulsel/berita/d-8804147/bpnt-tahap-4-2026-kapan-cair-simak-info-penyaluran-di-bank-himbara-dan-pos",
-          "sumber": "detikcom"
-        },
-        {
-          "judul": "Bagaimana Cara Mengetahui Alasan Tidak Terdaftar sebagai Penerima Bansos?",
-          "url": "https://www.suara.com/lifestyle/2026/12/18/142000/bagaimana-cara-mengetahui-alasan-tidak-terdaftar-sebagai-penerima-bansos",
-          "sumber": "Suara.com"
+          "judul": "Peringatan Dini Cuaca Jabodetabek 18-19 Desember 2026: Bogor hingga Jaksel Siaga Hujan Lebat",
+          "url": "https://www.kompas.tv/info-publik/708321/peringatan-dini-cuaca-jabodetabek-18-19-desember-2026-bogor-hingga-jaksel-siaga-hujan-lebat",
+          "sumber": "Kompas.tv"
         }
       ]
     },
@@ -191,19 +191,19 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-18T17:40:00.000Z",
       "berita": [
         {
-          "judul": "Man accused of kicking ICE agent in the face in South LA talks to ABC7 after his arrest",
-          "url": "https://abc7.com/story/ignasio-luna-nava-arrested-allegedly-kicking-ice-agent-face-south-los-angeles/20173318/",
-          "sumber": "ABC7 Los Angeles"
+          "judul": "Ravens cutting Riley Patterson, Tyler Loop will kick Sunday vs. Steelers",
+          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/ravens-cutting-riley-patterson-tyler-loop-will-kick-sunday-vs-steelers",
+          "sumber": "NBC Sports"
         },
         {
-          "judul": "South L.A. man arrested for allegedly kicking ICE officer in the face",
-          "url": "https://ktla.com/news/local-news/man-arrested-kicking-ice-officer-in-face/",
-          "sumber": "KTLA"
+          "judul": "Tyler Loop Set to Kick in Pittsburgh | News & Notes",
+          "url": "https://www.baltimoreravens.com/news/tyler-loop-ravens-back-to-pittsburgh-kicker-bilhal-kone-ethan-burke-news-notes-2026",
+          "sumber": "Baltimore Ravens"
         },
         {
-          "judul": "Man arrested, accused of assaulting ICE agent in South LA",
-          "url": "https://www.foxla.com/news/south-la-ice-agent-assaulted",
-          "sumber": "FOX 11 Los Angeles"
+          "judul": "Ravens' Riley Patterson: Set to be released by Baltimore",
+          "url": "https://www.cbssports.com/fantasy/football/news/ravens-riley-patterson-set-to-be-released-by-baltimore/",
+          "sumber": "CBS Sports"
         }
       ]
     }
@@ -586,6 +586,64 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
+      "topik": "Ekonomi",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "Radar Sidoarjo",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNLVdkMUhaSjE4RVF3cVdpc1Q1X2wwam16OE4tM25JUGNWdnpiZDE5OUVDTnVnelFmb3VWT3hRUGVrc2RmUHd6bWpqdnZYejdmQ2JnZVN5MlpPQTlwZ3lRTS1ScVp2YU05T2hlY3FRdXcyV2ZqTEUzRENlbnBOeE5GdERTNDFpM0pfMzVySTFnc0hPcC1Hd1ZfR01QNEVRRVdLSTdPS0RFSkNlRHRZVDNCMjVfdFfSAboBQVVfeXFMUFZ1S0xLVWJ2ajNXblV0ellNOWtqNDdOcUNEYjdzcndNRzdkc2FTUUJYUGJJM3JkallfT3RVNWNUMktXMEl4Ql9qTDc2NGkxX1ZXQkNrbVVrbC00Z0pjNm1tWHZlT2tINFRnZjVETEJ0NXpqQkY3RTNsMW9icmJGNzhjT3ZKbTh1VndiZjVyc2w4OXY5cllvNmVMUjYzZzZnZjJlUlY2MklpQkJEUjNUUTZlanV6NmRmRktR?oc=5"
+        },
+        {
+          "sumber": "HARIAN DISWAY",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPa00wX3hpOGhiajN4Zk1WbVN3WXZRcmoxNFZBN1FDYnZnSnlnTXY3Q1VxNjJydXhJLWw2VkloTjZaWVNQMGVncmtndEZuU2Q5cmItZXlWb2NIR2RIU0RGUFpzWDVreGZUeHcwZDFzY00wUVBNc3lxYmRXMFkwNVJndVZVdnNrWkN6cDJWd2N1MXRkY0xFMW5rU01ubkgxYkU3eV8ybG5UX2RuSEpENWfSAawBQVVfeXFMTlNiZ3VFV2xSWXV5eDZvQzBnZURNQ1FWUHVUSjlDZzhMal9vN3U2NmhyTVNsZF9pUXo0VFl2NEVFTTctaTVzVjJfUWtrdnpWRjZ1eUZwc2d5d1VtMU9ZSXlUblEzVkEwVnhwOEJKbUdYekFheGI1ZnFiV2hYdENSMkpZVmI5bldPWm02WF9iQUFLMVBrOUVRcDBwT2hIWGZCS1k0cnpKQzZEa2dKaw?oc=5"
+        },
+        {
+          "sumber": "ANTARA Foto",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5OUVNTSlhUeDF4WXpYVnpsQ1hLVHZjaTJuWXR0OXBhYWYxa0FYbXRZci1rUHFqT0dmSTc3ODk1b3dpT1NGd3NydlpTbVBMSWhoVlUxamphREJRWEdfNHExUjduTF9FcUVkOTBkMTBaRWU4OFJGeVNQZkVQMC0zcHPSAYQBQVVfeXFMUHdiRjA0NWJMakF6azZvcmRuWlJucW5MQnNla3cxd21hQzJ4aEFFYWxaZDBMWDlhZ0ZEMTJsVVdhc2FvR3VUUmQtN0NLVTBSQTVRZzNPeUZ0VnZkcXJfVTdqSjZnc25ma2ttTWtPX2R3empDekxZM3JYbnFjNmd1Ry03ZGJa?oc=5"
+        },
+        {
+          "sumber": "TIMES Indonesia",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZi1ISG8zb2xwdWNJYTVaV1E1UFEzMU92eGctZnVnTjNkVnJXNDlyNHVvSUZaNnZVRWluNzYzeEY3UUR2enpCX0Zzc1ZhTXp0QjdBNmFveGpUdW9MaFhqTjF3Z3JzVlNJQ3F5SXppSTllZ1lGcmFZR2YwS1N3bEpQZHk1NFl4WkZRQWsxVGJQM0pjQlg3c0NLYlBpOUpTSEVlZUVwRHdUY2JGWkwzOVE?oc=5"
+        },
+        {
+          "sumber": "Akurat Jatim",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQSlM2NU9xNndreTA1UEJUUkRHVjZqLWVVVDY3Z1VyWnFvd2hXTTJDV2xvaTVSbTFHM3ozREFSY2RaNU1nWFNGN043SzNEcGtxaHo3blNibzNEeEVMc1dFNnhPX3B6QVBuZWIzNENVNDVGYTdBY1NwaUFPUEdwblNaMU55dWpYaHVDd2k4SHBBYWV1dXg1RXc?oc=5"
+        },
+        {
+          "sumber": "Kompas.com",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOMjBQYk9neEdWZm1FcFdjWU5RNWJtZ1RiWW9CeTYzMXZoR3JWSDNiRXRGUllWaVYtQjI0ZVRPR1FVMWNnbHJGV0tKa1dOTzhiY3VkeVU2T3B6aVJKVUdHSXU2RlVqX2c3c1l4ZHJrZEZheDZKeE1uSVBKdTdsUVdVSGJFcjZFLXFxUlE4dGgzbHc4eVV6eHU4ZFR6ek40TXJNYWlnOHRULVNqbzBrc2FlUEVITWlLVUZyZm01OWpGMEt1Rzg?oc=5"
+        },
+        {
+          "sumber": "20detik",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQdzV0WWU1WUtESXE5eE9GOHpDcVAyR2RqTVhweFBIeE56Wk5lcVU0X3pRZUJtX3NlTWZ1S1ZFYXpDNFkwV25wNDA2T2gyeEdmN2hsZkppUGtrTlpuaUZzVzVTQ0JEQllmdS1oMHVGSldpamkxam8tcDBQM3V4SmlocnhOcm9WUDhmbnhYMWZ4LWZiaEdHenlrWEF2b2ItRUpsYmkwTjVMNTRnQkU0Y1ExdWNydzNlY3Frb0E?oc=5"
+        },
+        {
+          "sumber": "Antara News jatim",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQcmlNOVY1aDFDalkwTW50ZHZDaFpmcjBzWnc3Tk1ocWNmRHlndU9zYUoxMjRUS19xamprQ1RTakZlQlU5TE5fN2ZwejZWQjJKX1ZpeGdpVGVEUy1KNnhFNjFxNFFXdy14S2ZHem0xRWFNZmdfM21Za0duQ2U1SUk3bVFzUTM?oc=5"
+        },
+        {
+          "sumber": "CNN Indonesia",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPbTVac2JfbFpodFJhSWFtanNtb3A2YWRaN3hoNVJSWS1KV21vdENXQVd3RkJZZVJJUEp6WWIzWU1jRzlDb3Fqai02QWkyZFZSTmE4NW4tZnJzTlNUakhaeWVnT3FDSXl5YUJSWGxuWnphVkdKeHZGd2FTTmNpODZjNWppMHJEdFVqM2JxS2xQVkkzY21sVmxHSG4zRWFjWjZvdHfSAacBQVVfeXFMTjBVRTJueC1IX042WWUtbDBVY0JFbkdVRzRKeVh2MnpUZ3VucXZCT0x5ank1d1dQTDBrbjRzdFBqbnVzV2daS05taUJsRFNtcThiRjR5b0NKMEFtSGs5Um94OExtWTh5NThOdXQ3LUtkRFJLdXZucHZYZ3FRTFpkUHcwTzYtYW10VTNwQkJNYjNWcGF2SXJCbEU1cS1NeWROcmpscERNZUk?oc=5"
+        },
+        {
+          "sumber": "iNews.ID",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPU3lDQmtFZ1YtQjZCZVBZOGpvQ3FBbUdZRTluejVwVmdwd1RqdERWSmlKaHQ5NXF0SUhzV1dlTC1KS1RZQW5YTzRmT0x3OGVjempqcGJrSDU5akpOaUNhbFI2Y2ZPdWU0Y2VBU3Z4UmVCWTExRnA1NVZoWEQwMUhZT3VELS1QaTVvamR5NENXUTFwakNXa0Vyc052TFdRdDc5REkwVjVSMHNNT0ZMQWJ4TDdYSXF1LUnSAbYBQVVfeXFMTjVVQXBxcDNIQ3p3UU05cW9QUzlJM2VHczlsT0JHSmxRZEVLdlc3SEVQVkphdm5pZ2thQ2JEQldwb1FLVXN3WXZaWDlOQkhvSS1jRmk2Yk1EamdCaHlQTjRnajE1emNUZ243a1hZZGN4ZDZUR0VCM1BKeE12bGlzaEd4d1FSdUlVbTNoOEtkLWxaVS1LWWlhc251ZXRlQzM3NHMwN3NmeUZsWWVEeHdfcVJGR3loQ2c?oc=5"
+        },
+        {
+          "sumber": "realita.co",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPb0U5ZjZNY0RnT0FxaDJJbllnUXU0V2M4RmJQWEItbno5WXBfVk13Vkt0ckpocGhIZ0hnZE5EdTRRSlVRUWF6UDVUaGNvMnE1NGV6cUJNdzdtR1VsZHhXbzdkZnF5VHo0em0wcktVeGdZbEFHUzgwWnhJajJoZElkaWV6R2VzTEJJc3R4VlhYLWE2alFqbzRsaDEwZTd6Tnc5UEpCUVc1WdIBrAFBVV95cUxOYUZnLUdQZm0zV0Zjb2hZeVlYN2NEOVNsNDR3ZmIzSG5QUXAxNlpNdmI2NnhDNHhza1UtS1pGRWxhUkFQVU5sSEtWNFB2LTlVb1dxSmFNTVFKM2dvWENTMHA1V3lES1Z5UFhtUHZqQmI1N3RLLVBpeWVwemlSRndMcmFDa2w1UUdWOGwtRkNIS3h0dnExd09vbDBmcXE1YlRULWFuLUc1N1VPeFN0?oc=5"
+        }
+      ],
+      "dpc": [
+        "sda"
+      ],
+      "judul": "Pasar Porong Sidoarjo Terbakar Hebat!",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNU9HYXRYaVdkWThmTWYwZ19kSFV3eWtVbS05TDhjdFU5Q195eHN2Y1Z3c0xHWDJTdHVCb21PaW83QWwxZ3NJdlltcGFacUZ3b1VYc3lVcm9vUUx3UERaeGFPODJEUmgzMHExMkxGcUdpMHBHZkNIT1NuSkpvb2JSS3ZaMHpiVXAy0gGOAUFVX3lxTE1HZVFwWXZHbm52aVI4VXIwdGpLVzRsdDU1NVBNN2JrNFJVX1JIcjlQbXdoRlFFQkRxM2JINDZXZ1FiMGRZWXhEMVRUZ1lnUkwzMzd0VnhvQnhpUU1SMjVLTjdCWDR4ajFYZWxpWkF2QURDdVZSeldkbzBXdWJleGRHOHNUbmRKdnFNdm56WHc?oc=5",
+      "tanggal": "2026-12-17T13:36:00.000Z",
+      "sumber": "detikcom",
+      "hot": false
+    },
+    {
       "topik": "Hukum & kriminal",
       "ringkasan": "",
       "lain": [
@@ -642,60 +700,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPcjRLQUM2S0NuZ2ZzOUQzSzBVNFZlNkhBWnlwbFVydlE5cFZ2MF8yUGFhZ3NkVlBwQ0dXcmRjUnFiYmU1VVgzZmtiUk5MQ3FvMWQzaGthdk5QZkxQc0ZjTkVraEpDSDFlZFI2MHdidV94VmxnbXUtTnNJZHllVG9seEZ0SHRBd1k?oc=5",
       "tanggal": "2026-12-17T12:59:26.000Z",
       "sumber": "Kompas.id",
-      "hot": false
-    },
-    {
-      "topik": "Ekonomi",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Radar Sidoarjo",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNLVdkMUhaSjE4RVF3cVdpc1Q1X2wwam16OE4tM25JUGNWdnpiZDE5OUVDTnVnelFmb3VWT3hRUGVrc2RmUHd6bWpqdnZYejdmQ2JnZVN5MlpPQTlwZ3lRTS1ScVp2YU05T2hlY3FRdXcyV2ZqTEUzRENlbnBOeE5GdERTNDFpM0pfMzVySTFnc0hPcC1Hd1ZfR01QNEVRRVdLSTdPS0RFSkNlRHRZVDNCMjVfdFfSAboBQVVfeXFMUFZ1S0xLVWJ2ajNXblV0ellNOWtqNDdOcUNEYjdzcndNRzdkc2FTUUJYUGJJM3JkallfT3RVNWNUMktXMEl4Ql9qTDc2NGkxX1ZXQkNrbVVrbC00Z0pjNm1tWHZlT2tINFRnZjVETEJ0NXpqQkY3RTNsMW9icmJGNzhjT3ZKbTh1VndiZjVyc2w4OXY5cllvNmVMUjYzZzZnZjJlUlY2MklpQkJEUjNUUTZlanV6NmRmRktR?oc=5"
-        },
-        {
-          "sumber": "HARIAN DISWAY",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPa00wX3hpOGhiajN4Zk1WbVN3WXZRcmoxNFZBN1FDYnZnSnlnTXY3Q1VxNjJydXhJLWw2VkloTjZaWVNQMGVncmtndEZuU2Q5cmItZXlWb2NIR2RIU0RGUFpzWDVreGZUeHcwZDFzY00wUVBNc3lxYmRXMFkwNVJndVZVdnNrWkN6cDJWd2N1MXRkY0xFMW5rU01ubkgxYkU3eV8ybG5UX2RuSEpENWfSAawBQVVfeXFMTlNiZ3VFV2xSWXV5eDZvQzBnZURNQ1FWUHVUSjlDZzhMal9vN3U2NmhyTVNsZF9pUXo0VFl2NEVFTTctaTVzVjJfUWtrdnpWRjZ1eUZwc2d5d1VtMU9ZSXlUblEzVkEwVnhwOEJKbUdYekFheGI1ZnFiV2hYdENSMkpZVmI5bldPWm02WF9iQUFLMVBrOUVRcDBwT2hIWGZCS1k0cnpKQzZEa2dKaw?oc=5"
-        },
-        {
-          "sumber": "ANTARA Foto",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5OUVNTSlhUeDF4WXpYVnpsQ1hLVHZjaTJuWXR0OXBhYWYxa0FYbXRZci1rUHFqT0dmSTc3ODk1b3dpT1NGd3NydlpTbVBMSWhoVlUxamphREJRWEdfNHExUjduTF9FcUVkOTBkMTBaRWU4OFJGeVNQZkVQMC0zcHPSAYQBQVVfeXFMUHdiRjA0NWJMakF6azZvcmRuWlJucW5MQnNla3cxd21hQzJ4aEFFYWxaZDBMWDlhZ0ZEMTJsVVdhc2FvR3VUUmQtN0NLVTBSQTVRZzNPeUZ0VnZkcXJfVTdqSjZnc25ma2ttTWtPX2R3empDekxZM3JYbnFjNmd1Ry03ZGJa?oc=5"
-        },
-        {
-          "sumber": "TIMES Indonesia",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZi1ISG8zb2xwdWNJYTVaV1E1UFEzMU92eGctZnVnTjNkVnJXNDlyNHVvSUZaNnZVRWluNzYzeEY3UUR2enpCX0Zzc1ZhTXp0QjdBNmFveGpUdW9MaFhqTjF3Z3JzVlNJQ3F5SXppSTllZ1lGcmFZR2YwS1N3bEpQZHk1NFl4WkZRQWsxVGJQM0pjQlg3c0NLYlBpOUpTSEVlZUVwRHdUY2JGWkwzOVE?oc=5"
-        },
-        {
-          "sumber": "Akurat Jatim",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQSlM2NU9xNndreTA1UEJUUkRHVjZqLWVVVDY3Z1VyWnFvd2hXTTJDV2xvaTVSbTFHM3ozREFSY2RaNU1nWFNGN043SzNEcGtxaHo3blNibzNEeEVMc1dFNnhPX3B6QVBuZWIzNENVNDVGYTdBY1NwaUFPUEdwblNaMU55dWpYaHVDd2k4SHBBYWV1dXg1RXc?oc=5"
-        },
-        {
-          "sumber": "Kompas.com",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOMjBQYk9neEdWZm1FcFdjWU5RNWJtZ1RiWW9CeTYzMXZoR3JWSDNiRXRGUllWaVYtQjI0ZVRPR1FVMWNnbHJGV0tKa1dOTzhiY3VkeVU2T3B6aVJKVUdHSXU2RlVqX2c3c1l4ZHJrZEZheDZKeE1uSVBKdTdsUVdVSGJFcjZFLXFxUlE4dGgzbHc4eVV6eHU4ZFR6ek40TXJNYWlnOHRULVNqbzBrc2FlUEVITWlLVUZyZm01OWpGMEt1Rzg?oc=5"
-        },
-        {
-          "sumber": "20detik",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQdzV0WWU1WUtESXE5eE9GOHpDcVAyR2RqTVhweFBIeE56Wk5lcVU0X3pRZUJtX3NlTWZ1S1ZFYXpDNFkwV25wNDA2T2gyeEdmN2hsZkppUGtrTlpuaUZzVzVTQ0JEQllmdS1oMHVGSldpamkxam8tcDBQM3V4SmlocnhOcm9WUDhmbnhYMWZ4LWZiaEdHenlrWEF2b2ItRUpsYmkwTjVMNTRnQkU0Y1ExdWNydzNlY3Frb0E?oc=5"
-        },
-        {
-          "sumber": "Antara News jatim",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQcmlNOVY1aDFDalkwTW50ZHZDaFpmcjBzWnc3Tk1ocWNmRHlndU9zYUoxMjRUS19xamprQ1RTakZlQlU5TE5fN2ZwejZWQjJKX1ZpeGdpVGVEUy1KNnhFNjFxNFFXdy14S2ZHem0xRWFNZmdfM21Za0duQ2U1SUk3bVFzUTM?oc=5"
-        },
-        {
-          "sumber": "CNN Indonesia",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPbTVac2JfbFpodFJhSWFtanNtb3A2YWRaN3hoNVJSWS1KV21vdENXQVd3RkJZZVJJUEp6WWIzWU1jRzlDb3Fqai02QWkyZFZSTmE4NW4tZnJzTlNUakhaeWVnT3FDSXl5YUJSWGxuWnphVkdKeHZGd2FTTmNpODZjNWppMHJEdFVqM2JxS2xQVkkzY21sVmxHSG4zRWFjWjZvdHfSAacBQVVfeXFMTjBVRTJueC1IX042WWUtbDBVY0JFbkdVRzRKeVh2MnpUZ3VucXZCT0x5ank1d1dQTDBrbjRzdFBqbnVzV2daS05taUJsRFNtcThiRjR5b0NKMEFtSGs5Um94OExtWTh5NThOdXQ3LUtkRFJLdXZucHZYZ3FRTFpkUHcwTzYtYW10VTNwQkJNYjNWcGF2SXJCbEU1cS1NeWROcmpscERNZUk?oc=5"
-        },
-        {
-          "sumber": "iNews.ID",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPU3lDQmtFZ1YtQjZCZVBZOGpvQ3FBbUdZRTluejVwVmdwd1RqdERWSmlKaHQ5NXF0SUhzV1dlTC1KS1RZQW5YTzRmT0x3OGVjempqcGJrSDU5akpOaUNhbFI2Y2ZPdWU0Y2VBU3Z4UmVCWTExRnA1NVZoWEQwMUhZT3VELS1QaTVvamR5NENXUTFwakNXa0Vyc052TFdRdDc5REkwVjVSMHNNT0ZMQWJ4TDdYSXF1LUnSAbYBQVVfeXFMTjVVQXBxcDNIQ3p3UU05cW9QUzlJM2VHczlsT0JHSmxRZEVLdlc3SEVQVkphdm5pZ2thQ2JEQldwb1FLVXN3WXZaWDlOQkhvSS1jRmk2Yk1EamdCaHlQTjRnajE1emNUZ243a1hZZGN4ZDZUR0VCM1BKeE12bGlzaEd4d1FSdUlVbTNoOEtkLWxaVS1LWWlhc251ZXRlQzM3NHMwN3NmeUZsWWVEeHdfcVJGR3loQ2c?oc=5"
-        }
-      ],
-      "dpc": [
-        "sda"
-      ],
-      "judul": "Pasar Porong Sidoarjo Terbakar Hebat!",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNU9HYXRYaVdkWThmTWYwZ19kSFV3eWtVbS05TDhjdFU5Q195eHN2Y1Z3c0xHWDJTdHVCb21PaW83QWwxZ3NJdlltcGFacUZ3b1VYc3lVcm9vUUx3UERaeGFPODJEUmgzMHExMkxGcUdpMHBHZkNIT1NuSkpvb2JSS3ZaMHpiVXAy0gGOAUFVX3lxTE1HZVFwWXZHbm52aVI4VXIwdGpLVzRsdDU1NVBNN2JrNFJVX1JIcjlQbXdoRlFFQkRxM2JINDZXZ1FiMGRZWXhEMVRUZ1lnUkwzMzd0VnhvQnhpUU1SMjVLTjdCWDR4ajFYZWxpWkF2QURDdVZSeldkbzBXdWJleGRHOHNUbmRKdnFNdm56WHc?oc=5",
-      "tanggal": "2026-12-17T13:36:00.000Z",
-      "sumber": "detikcom",
       "hot": false
     },
     {

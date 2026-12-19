@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-19T00:43:46.284Z",
+  "diperbarui": "2026-12-19T01:46:29.433Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
@@ -95,7 +95,16 @@ window.BERITA = {
       "cakupan": "Nasional",
       "topik": "Legislasi",
       "ringkasan": "",
-      "lain": [],
+      "lain": [
+        {
+          "sumber": "Pos Aceh",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNDltOTdQaTY3ZlJNeGlhc3FTdkdXaWdoUk5lc25rUG5wVVo5azJTWnBUdThFbUtpU1hiT2w2UWFrVW9SWmZHZkRsbWZQaldsa1Bxci01cWdlU1Y0QVJSR3h6SDIxWTUtRlBRYi1IZkRMeDR3b1p0NWxrSkJTREZfQnNCRWJRbTcwMjhYd0Y5OTZEWUV0a3libWh4MXg0c3pLZjFESm1TTQ?oc=5"
+        },
+        {
+          "sumber": "Indonesia Investigasi",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPRFhhTExwY2dfWEpvVUlEbzZNVUlGMEFwckhnRTR6MlFKVl9kQnp5OWZ5MHlFRGR2NmM0ay1kOFkyRTJlU2xiU2JQYVNKb3hfRFV6ZE5FX3ZZajR6NFhCZE9Nd1hkYnZWcG95d3U1WUxtU3J1MEVSS19ZQWpnV29TblF6c2JkdEF1ZDZCSGhqcXpTNzI3dlhtVjZsSGNGeDZwTk9nLTJhUlYtSWhYQ2lYTkM2TS1GTWNrTHZOWEFWUFBUWUVud1laTXlSZ0ZiY2pKaElvUnJJMEExaERt0gHkAUFVX3lxTE9iTDI2UXcycWpXdXNrdHhWOFZxUGthMlMtZ3Zzamc0dnBqTXFWVG10c1luNE9VY2xsaVVYTndnQ3EwTkVVTTcwVHZRbzlGaXI3RWhLS2RQTlIwRk1VdlVmM2hJUXVRYUpmVm9rcnYwTDNhYVJGWXA0ZFp2Z3lSWUtEM3pSeHR5cUtocFVtNThNM3UzZnpyaUlzVUZHR2x5OHp2aGtlb2liYXE5VHFXeFJTVmtmU0haTG1VQzJZaDZNSGMtdkVCX3YtWXk2Z05KQjJvbXR3aE1Ba3BVOXhRZUpfZ19RSw?oc=5"
+        }
+      ],
       "dpc": [],
       "judul": "Fraksi PKB DPRD Bantaeng Gelar Aksi Nadi Kota",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPU29tSk4xR0hQRTBFZ1d5SnlZZTVmSk9mVUY3NFFBZzVlYnlYNDlHNzRoTDQyeW02TnpOTFFaREZqN2UtUzJPNE9BS1ZKUzNhRFB5T016bzFuRWxWeUloVXJSU2hFOXdBVTdTSlE5VFZPRFlndG5MelpwRFFVRXF6R0FwM2NyTGtXODlwYzNKRUpZcExa?oc=5",
@@ -279,7 +288,12 @@ window.BERITA = {
       "cakupan": "Jatim",
       "topik": "Politik",
       "ringkasan": "",
-      "lain": [],
+      "lain": [
+        {
+          "sumber": "VISI.NEWS",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMlQ4VFlVcHk4cHc4c3kxSHBzcEdTSVo4VkoxZ0x6TE1QZ0IxOEN3bVp0c0VaVzUyOWJBNnJDVHQ0eThtMVZRMzcyaTgwTkZPMTZrY2Z1QndvX0RueUNYeG5NLVFTdjlHZGJNZ0FfaWNjSW0zbjVSc1pWa2xYdUU5aEtaSEZyNFFLOXpuTmxHeGFUcXhDdjkwTkxn?oc=5"
+        }
+      ],
       "dpc": [],
       "judul": "Nasim Khan Minta Pesta Diskon Akhir Tahun Harus Produk Lokal dan Lindungi Konsumen",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOV3NpYmhMcDNVMFJjbFRJcXNMcGhDNVVrTmxXOTZnZi1kZGp1MGtLY2RvLUNnclJOeFdwN2lYU1dycEJIczBPVW1GY3F1V2NoRjJsd1ZmTGFMaXBpREpRWncxX05zMGdPemhBMGZ5ZjZsWWhvZDRabXl1ZVJITmw4V2VybTRHUTlISWVaN3hpR1hiU3o5MmpzS1NqQU1nWm5mS1ZrZTN1Z2ZVRFQ4LUtsbw?oc=5",
@@ -3064,17 +3078,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQRm1VS0dfRmcxZDVMX055bEpReEdyclFzSldXV3pYYlMwR3dxbXY4T1pYMzVvckhvU3Jibm1Da0ZobWFuNnhrYmxHWHJhQ2FvWUtaMWdsLWpXU3pHLXVCTndULTlib3Uyc1ZRREliRW50Uzd3OUszUHVYY3Y3NThwUjRWYzJhSm1oeXRkMi1MbXNFcWpVNGRraUJreERESUUtNmRZZHFnaGdKM0ZQUDJmRFo5TTRBR2tkN0FxRkRn?oc=5",
       "tanggal": "2026-12-12T02:32:01.000Z",
       "sumber": "FPKB DPR RI"
-    },
-    {
-      "cakupan": "Nasional",
-      "topik": "Organisasi",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Ketua DPC PKB Simalungun Abdul Muin Pulungan Sampaikan Selamat atas Pelantikan Andi Amran Sulaiman sebagai Wakil Presiden",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNY1BiVFJNcmRtdkpGZDFPVk85bENLS3hGNU54WEQxbEdhdy1GelhvVVMyeUZiSTFlTkVUWVA4UXZ1S2Exd1VEYXJvODFEeGRPSFJpbVpxU0ZPb3NTRkItX01TUnB1cy1BYWl6WTRaYjNkWkk3WGEwSHEtMm1McURHRkNUOGViTXF3LW9OcmZVY3Fkc0N5MVBkWldPU3AzZEJNNU5NVWUtN09kX054d1NvVjVnVWRubDNwb0d2eHRWeGk2bXk5Y1REU29URHFIaU1KN1VDU0s4aThDeHI2Z29QSjg1R081d9IB6wFBVV95cUxNZk9uaTNuaThKSzNoOTloMHBZNVVjVFp1Q3ZCdVI3aDluemZVeW1fUnZuRC1ZQmUzY0QtNFJFaUxEb05DTnZjRnJxN1daSEgyckFMZTZ6N1BpTGFRQTl5MkZLejhZanl1N1JCM1BKZEhDOVFhRDJGbVQxUTZFN1EzVWpIdmpHQVV0RDdkQjRtUE5jby1TVHhXRTRsaGxKSmtKU2dUaHBBcWdHb3o3NzFIc2pFZlNHM2xNRV9KUW5hdjdvY2xQakZsdGpjekdRN3h5ZGhmcW1CclBvMmJLakFUMHFsNFluMEo5Wl9z?oc=5",
-      "tanggal": "2026-12-12T01:38:00.000Z",
-      "sumber": "Gemadika.com"
     }
   ]
 };
