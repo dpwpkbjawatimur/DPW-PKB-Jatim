@@ -1,8 +1,19 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-19T13:33:22.033Z",
+  "diperbarui": "2026-12-19T14:24:36.873Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Amplified Nation Vol. II, Cara PKB Jabar Mendengar Aspirasi Masyarakat Lewat Musik - Ayo Bandung",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPdzVVZUNHT3FWa0V5ajZyWENQTXI1bUY3NlBDODgwM3I3VkJ1djBPUHJ1UUlzZGdoM21JZ1pxc3hzVHB3b3lsYVpwQWV0YVNUZjl5UXRkQUpvM1I5RDFEZTAxNG01YkNUWmpXNGVseEZ1NC1JRnl3YzJnbWlxMXVIdVlYeURmMF9LN04zM1lBM2JKS1k3V2hvcnFYbHJkWVBTLVlQUW5DZHdTNWRyd3FOQ2lyWEtNTWpKRGFYbXBuZ0nSAcYBQVVfeXFMT0xxQlp4b1VPdG5fX3QyakdvZUFxMlozM0s3OUJhUDJlRWQ0M0EteURyOGlWOXV3ZHBMUWZHZ1YyZGVyZ0pTNVRuR2dGRVRWSzYybWFPWjZYSDhTaTM0aThtdkFPSjRCYzROd1U0aHlzSVNKUW1jdEJfemNaUUZTUjhETmlaaThJMHdVWHRMR0FDZUU4RWxuOG0ybjBnQm9SZXlTVGpEaFQ0NGpoQmZPS21HbU5nX0hnTnVINnpkQmU4LW9PN1RB?oc=5",
+      "tanggal": "2026-12-19T13:40:03.000Z",
+      "sumber": "Ayo Bandung"
+    },
     {
       "cakupan": "Luar Jatim",
       "topik": "Politik",
@@ -13,6 +24,17 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxON1NpcHd6TnNJS2FhVGIySWdLRzRlRHRTeG03dFBNNGNNUTVIb291ZFF2RW41N0EzT0ZnYS1KNG1fN1ptUlR3aEMtbDJLU0Rpc0tyRElObEI5WDNwZWlHV1RaUUU2eThSb3p1T1lTOGtwQWZPczFpSDh6SGIxUkVxVGZ5VGdlczV6eG5Sb05XQzByR2thT2tkMldZT2lpWnJadGlBN3pVejVpUzJaUy1iLWxQcks?oc=5",
       "tanggal": "2026-12-19T13:06:00.000Z",
       "sumber": "Suara Kalbar"
+    },
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Jelang Pengukuhan dan Muskercab 2026, Bendera PKB Mulai Berkibar di Bantaeng",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQbVFraWNab0Z0WlFzTWZtMUVBOUtFNmxpblNzcGpPeHQyTjVuWGU0LU41YnhUUjdPNEJNVXpxdEdwVnpGUlpsXzNMMjV6UTYtQXBrek9RWjFJVU4ydWtTTkxXNUZTamxvNVlnTXQyakR1WnFsWnFEVFFrTUMtc1luaEh2RjBKM05rLTJaRWl0N1ZZMmhmOHZ2RFpvZUFSSEEwRDNBbXYwNE5hVnkyS3EyXzlSd0xhU2pWcVR0LQ?oc=5",
+      "tanggal": "2026-12-19T12:52:29.000Z",
+      "sumber": "Rakyat Sulsel"
     },
     {
       "cakupan": "Luar Jatim",
@@ -1150,6 +1172,17 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPckQtVGIyYlhKbkNaZ2ZnMDNXNkM3a1F2Skt1cHQydUlXbnhXeVZ5alk1ODA3YkdtdVpMYVVEQThma3dzOHhHREd0LXV5ZVZUNVFGdk9YXzhVME0zNUZUM24yZDE5aFFuZUd1THN0TVVzdTBiZXNBRllZYXoxQjAtV0RtUnRUNXZIUkJHQ2k4UThEaGpmekVQblRrZE51cWU4QUVZRU9B?oc=5",
       "tanggal": "2026-12-16T16:19:09.000Z",
       "sumber": "SuaraData.com"
+    },
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Legislasi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Taufik Nurrohim Tegaskan Komitmen Fraksi PKB Dorong Perda Reforma Agraria di Jabar",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPYmVybkNiRFdSLVhScERhdGxqMVpOaG1nZDBjZ2xGMGZLR002clhlTFdNb09oaUFqMVNMSWxPbThoelRrZUNUN3lORnpSWmx2YUJwdXlVd2RyRGJYNVpBcFJBSFlTMU0zblNXZGEzazloanI1TTVEeFlKTnI2alJjSVpNS0tfam5pQ05iQnlKNVdoQ1BiWDhZbWtxTDJfalU1Mm05QzR5WTlQR09uc2RFRnBmZTFPY0ZVTnhQUlhLcVRWR0g4OXpZaHJVd2h1ME1maG13?oc=5",
+      "tanggal": "2026-12-16T14:55:31.000Z",
+      "sumber": "Tribunjabar.id"
     },
     {
       "cakupan": "Jatim",

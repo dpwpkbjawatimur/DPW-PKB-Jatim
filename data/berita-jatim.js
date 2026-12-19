@@ -1,27 +1,93 @@
 // Ditulis otomatis oleh scripts/update-berita-jatim.mjs.
 window.BERITA_JATIM = {
-  "diperbarui": "2026-12-19T13:33:34.332Z",
+  "diperbarui": "2026-12-19T14:24:49.757Z",
   "metode": "Google News RSS + Google Trends (Jawa Timur) otomatis",
   "tren": [
     {
       "kata": "brentford vs newcastle",
-      "volume": "2000+",
+      "volume": "5000+",
       "tanggal": "2026-12-19T11:40:00.000Z",
       "berita": [
+        {
+          "judul": "Match Summary",
+          "url": "https://www.bbc.com/sport/football/live/cqz0k1zdl9v7t",
+          "sumber": "BBC"
+        },
         {
           "judul": "Brentford v Newcastle United: Premier League – live",
           "url": "https://www.theguardian.com/football/live/2026/dec/19/brentford-v-newcastle-united-premier-league-live",
           "sumber": "The Guardian"
         },
         {
-          "judul": "Preview: Brentford vs Newcastle United - prediction, team news, lineups",
-          "url": "https://www.sportsmole.co.uk/football/brentford/preview/brentford-vs-newcastle-prediction-team-news-lineups_611338.html",
-          "sumber": "Sports Mole"
+          "judul": "Brentford vs Newcastle LIVE! Premier League match updates, news and score",
+          "url": "https://www.skysports.com/football/live-blog/13610623/brentford-vs-newcastle-live-premier-league-match-updates-news-and-score",
+          "sumber": "Sky Sports"
+        }
+      ]
+    },
+    {
+      "kata": "sassuolo vs parma",
+      "volume": "1000+",
+      "tanggal": "2026-12-19T13:20:00.000Z",
+      "berita": [
+        {
+          "judul": "Saksikan Sassuolo-Parma Calcio 1913 langsung hari ini: tayang di TV dan streaming mana?",
+          "url": "https://www.goal.com/id/berita/saksikan-sassuolo-parma-calcio-1913-langsung-hari-ini-tayang-di-tv-dan-streaming-mana/blt19600ddddf69947b",
+          "sumber": "Goal.com"
         },
         {
-          "judul": "Premier League live: score, updates and analysis",
-          "url": "https://www.thetimes.com/sport/football/article/premier-league-live-score-analysis-commentary-manchester-city-leeds-united-liverpool-tottenham-spurs-latest-news-qdnglc7nx",
-          "sumber": "The Times"
+          "judul": "Pasaran Bola Liga Italia Malam Ini – Voor, Over/Under & Peluang 1X2",
+          "url": "https://m.dongqiudi.com/id/odds/pasaran-bola-liga-italia",
+          "sumber": "懂球帝"
+        },
+        {
+          "judul": "Prediksi Skor Sassuolo vs Parma, Head to Head Statistik Serie A Italia",
+          "url": "https://jambi.tribunnews.com/superball/1213584/prediksi-skor-sassuolo-vs-parma-head-to-head-statistik-serie-a-italia",
+          "sumber": "Tribunjambi.com"
+        }
+      ]
+    },
+    {
+      "kata": "man city vs hull city",
+      "volume": "500+",
+      "tanggal": "2026-12-19T14:10:00.000Z",
+      "berita": [
+        {
+          "judul": "Siaran Langsung Liga Inggris Manchester City vs Hull City Malam Ini di TV Mana? Apa Tayang Live SCTV? - Suara Merdeka",
+          "url": "https://www.suaramerdeka.com/bola/0418061216/siaran-langsung-liga-inggris-manchester-city-vs-hull-city-malam-ini-di-tv-mana-apa-tayang-live-sctv?page=2",
+          "sumber": "Suara Merdeka"
+        },
+        {
+          "judul": "Man City Vs Hull City: Rekor Bagus Jadi Modal The Citizens",
+          "url": "https://www.beritasatu.com/sport/3049728/man-city-vs-hull-city-rekor-bagus-jadi-modal-the-citizens",
+          "sumber": "BeritaSatu.com"
+        },
+        {
+          "judul": "Poll Selebrasi Jimmy Bullard atau Aksi Phil Brown",
+          "url": "https://www.idntimes.com/polls/selebrasi-jimmy-bullard-atau-aksi-phil-brown-poll-00-nwm7r-lnmk6x",
+          "sumber": "IDN Times"
+        }
+      ]
+    },
+    {
+      "kata": "sevilla vs racing santander",
+      "volume": "500+",
+      "tanggal": "2026-12-19T12:30:00.000Z",
+      "berita": [
+        {
+          "judul": "🚨 ONCES del Sevilla-Racing: ¡Oportunidad para Robbie Ure; Prati suplente!",
+          "url": "https://es-us.noticias.yahoo.com/deportes/onces-sevilla-racing-oportunidad-robbie-115100762.html",
+          "sumber": "Yahoo"
+        },
+        {
+          "judul": "Fútbol: Sigue las noticias de última hora en directo",
+          "url": "https://www.flashscore.es/noticias/futbol-laliga-ea-sports-futbol-en-directo-l-robbie-ure-y-ruben-vargas-encarrilan-el-partido-para-el-sevilla-2-0/GzDSvkAT/",
+          "sumber": "Flashscore.es"
+        },
+        {
+          "judul": "EN DIRECTO EL SEVILLA FC VS RACING DE LALIGA 2026-2027",
+          "url": "https://sevillafc.es/actualidad/noticias/partido-directo-sevilla-racing-laliga-2026-2027",
+          "sumber": "Sevilla FC"
         }
       ]
     },
@@ -41,9 +107,9 @@ window.BERITA_JATIM = {
           "sumber": "Tribratanews"
         },
         {
-          "judul": "Kapolri Copot Kalung Perwira Remaja Akpol, Ini Penjelasan Gubernur Akpol",
-          "url": "https://www.liputan6.com/news/read/8357132/kapolri-copot-kalung-perwira-remaja-akpol-ini-penjelasan-gubernur-akpol",
-          "sumber": "Liputan6.com"
+          "judul": "Viral Kapolri Copot Kalung Siswa Akpol, Ini Penjelasan Gubernur Akpol",
+          "url": "https://indobalinews.pikiran-rakyat.com/news/pr-8810621968/viral-kapolri-copot-kalung-siswa-akpol-ini-penjelasan-gubernur-akpol",
+          "sumber": "Indo Bali News"
         }
       ]
     },
@@ -92,41 +158,19 @@ window.BERITA_JATIM = {
       ]
     },
     {
-      "kata": "sassuolo vs parma",
-      "volume": "200+",
-      "tanggal": "2026-12-19T13:20:00.000Z",
-      "berita": [
-        {
-          "judul": "Saksikan Sassuolo-Parma Calcio 1913 langsung hari ini: tayang di TV dan streaming mana?",
-          "url": "https://www.goal.com/id/berita/saksikan-sassuolo-parma-calcio-1913-langsung-hari-ini-tayang-di-tv-dan-streaming-mana/blt19600ddddf69947b",
-          "sumber": "Goal.com"
-        },
-        {
-          "judul": "Pasaran Bola Liga Italia Malam Ini – Voor, Over/Under & Peluang 1X2",
-          "url": "https://m.dongqiudi.com/id/odds/pasaran-bola-liga-italia",
-          "sumber": "懂球帝"
-        },
-        {
-          "judul": "Prediksi Skor Sassuolo vs Parma, Head to Head Statistik Serie A Italia",
-          "url": "https://jambi.tribunnews.com/superball/1213584/prediksi-skor-sassuolo-vs-parma-head-to-head-statistik-serie-a-italia",
-          "sumber": "Tribunjambi.com"
-        }
-      ]
-    },
-    {
       "kata": "brighton & hove albion w.f.c. vs chelsea fc wanita",
       "volume": "200+",
       "tanggal": "2026-12-19T13:00:00.000Z",
       "berita": [
         {
-          "judul": "WSL: Earps starts for London City v Villa, Brighton host Chelsea",
+          "judul": "WSL: Brighton level against Chelsea, Earps saves penalty for London City v Villa",
           "url": "https://www.bbc.com/sport/football/live/cq39gjm9nv01t",
           "sumber": "BBC"
         },
         {
-          "judul": "Brighton vs. Chelsea, Women’s Super League: Confirmed lineups; how to watch",
-          "url": "https://sports.yahoo.com/womens-college-basketball/articles/brighton-vs-chelsea-women-super-120404248.html",
-          "sumber": "Yahoo Sports"
+          "judul": "Brighton Women vs Chelsea Women! WSL score updates, news, lineups and how to watch or stream",
+          "url": "https://www.skysports.com/football/live-blog/13625354/brighton-women-vs-chelsea-women-wsl-score-updates-news-lineups-and-how-to-watch-or-stream",
+          "sumber": "Sky Sports"
         },
         {
           "judul": "Bjorn feeling 'confident and clear' ahead of tough Brighton clash | News | Official Site",
@@ -141,9 +185,9 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-19T12:50:00.000Z",
       "berita": [
         {
-          "judul": "Preview: Millwall vs Charlton Athletic - prediction, team news, lineups",
-          "url": "https://www.sportsmole.co.uk/football/millwall/preview/millwall-vs-charlton-prediction-team-news-lineups_611355.html",
-          "sumber": "Sports Mole"
+          "judul": "TEAM NEWS | Addicks unchanged for Millwall clash",
+          "url": "https://www.cafc.co.uk/news/team-news-addicks-unchanged-millwall-clash",
+          "sumber": "Charlton Athletic Football Club"
         },
         {
           "judul": "Supporter information ahead of Millwall v Charlton Athletic",
@@ -158,28 +202,6 @@ window.BERITA_JATIM = {
       ]
     },
     {
-      "kata": "sevilla vs racing santander",
-      "volume": "200+",
-      "tanggal": "2026-12-19T12:30:00.000Z",
-      "berita": [
-        {
-          "judul": "🚨 ONCES del Sevilla-Racing: ¡Oportunidad para Robbie Ure; Prati suplente!",
-          "url": "https://es-us.noticias.yahoo.com/deportes/onces-sevilla-racing-oportunidad-robbie-115100762.html",
-          "sumber": "Yahoo"
-        },
-        {
-          "judul": "Fútbol: Sigue las noticias de última hora en directo",
-          "url": "https://www.flashscore.es/noticias/futbol-laliga-ea-sports-futbol-en-directo-l-onces-confirmados-en-el-sevilla-racing/GzDSvkAT/",
-          "sumber": "Flashscore.es"
-        },
-        {
-          "judul": "Objetivo, aferrarse a la quinta plaza",
-          "url": "https://www.diariodesevilla.es/opinion/analisis/objetivo-aferrarse-quinta-plaza_0_2008775612.html",
-          "sumber": "Diario de Sevilla"
-        }
-      ]
-    },
-    {
       "kata": "de red fc vs persela lamongan",
       "volume": "200+",
       "tanggal": "2026-12-19T11:20:00.000Z",
@@ -190,36 +212,14 @@ window.BERITA_JATIM = {
           "sumber": "detikcom"
         },
         {
-          "judul": "Polres Lamongan Kawal 1.218 Suporter Persela Menuju Surabaya",
-          "url": "https://surabaya.tribunnews.com/superball/1957349/polres-lamongan-kawal-1218-suporter-persela-menuju-surabaya",
+          "judul": "Aji Santoso Soroti Keputusan VAR yang Dianulir di Pertandingan de Red FC",
+          "url": "https://surabaya.tribunnews.com/superball/1957355/aji-santoso-soroti-keputusan-var-yang-dianulir-di-pertandingan-de-red-fc",
           "sumber": "Surya.co.id"
         },
         {
           "judul": "Live Skor Hasil Akhir Liga 2 De Red FC vs Persela Lamongan dan Susunan Pemain Kedua Tim - Suara Merdeka",
           "url": "https://www.suaramerdeka.com/bola/0418061097/live-skor-hasil-akhir-liga-2-de-red-fc-vs-persela-lamongan-dan-susunan-pemain-kedua-tim?page=2",
           "sumber": "Suara Merdeka"
-        }
-      ]
-    },
-    {
-      "kata": "arema vs persib",
-      "volume": "200+",
-      "tanggal": "2026-12-19T08:00:00.000Z",
-      "berita": [
-        {
-          "judul": "Tempat Nonton Arema FC vs Persib - BRI Super League 2026/27",
-          "url": "https://www.vidio.com/blog/arema-fc-vs-persib-bri-super-league-2026-27/",
-          "sumber": "Vidio"
-        },
-        {
-          "judul": "Preview Arema FC vs PERSIB: Ada Energi Tambahan Bobotoh",
-          "url": "https://persib.co.id/article-details/preview-arema-fc-vs-persib-ada-energi-tambahan-bobotoh",
-          "sumber": "Persib.co.id"
-        },
-        {
-          "judul": "Prediksi Susunan Pemain Persib Vs Arema FC: Peralta Dimainkan?",
-          "url": "https://www.detik.com/jabar/sepakbola/d-8804816/prediksi-susunan-pemain-persib-vs-arema-fc-peralta-dimainkan",
-          "sumber": "detikcom"
         }
       ]
     }
@@ -4727,6 +4727,29 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
+      "topik": "Pemerintahan",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "ANTARA News",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUE54WVpuQmgta0owcHlnUTVWb2YydWVWV1ZPOFBlU2Y4dllhTERYNC03aFFrQ1VBbWV0WDdDazZkck8ybElyeVFSelV5dGJITDUwZ3R0Unp3THJ3YVBVRmsybFpFM05PTzBOdzFmaG15OEJVUGFyUWc1UVBNTVFsYnlDTVg4ZUdPX2YxcGthd3FZY3BVN00yalAtUHZxdExWbEHSAaIBQVVfeXFMT1BOeFlabkJoLWtKMHB5Z1E1Vm9mMnVlVldWTzhQZVNmOHZZYUxEWDQtN2hRa0NVQW1ldFg3Q2s2ZHJPMmxJcnlRUnpVeXRiSEw1MGd0dFJ6d0xyd2FQVUZrMmxaRTNOT08wTncxZmhteThCVVBhclFnNVFQTU1RbGJ5Q01YOGVHT19mMXBrYXdxWWNwVTdNMmpQLVB2cXRMVmxB?oc=5"
+        },
+        {
+          "sumber": "Antara News jatim",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVXFzV08wYlVGczZzWG5nVzFuREV5SEY2cFVFNmxIMW11c3Y2S1pveGgtazU5WU45QnJOYnNiSmt5UHhoX2c4UThlcERRdlJBODdLQ3lsQ3JlY3hBN050ZU8yYk5TN0hXaVVmUXBjemNhNk1tcmNQNlZRbDktZ09TeXVNSHZPbjVVbDJTSHl0UW8teWhiejJWTVJ1ajFIcldmcFZaaGxDX20?oc=5"
+        }
+      ],
+      "dpc": [
+        "mlg-k",
+        "mlg"
+      ],
+      "judul": "Jelang Nataru, Wali Kota Malang Wahyu Hidayat Pastikan Stok Kebutuhan Pokok dan BBM di Kota Malang Aman",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNVFlYS0N6QWhRR25aSU01YXh6RTJTWmJSOHY0X2ZWUDkySExwWkdiSFRRU0h4djgzWC1KeVNZUFdfTFlsdm50NXZ4ZVFiZV93dzdWZ2ptQzR3aVhTNlU5RzZyUlRUclVQZDZXV2RjSnRaSEFfRE8zUTQzUDNOSUFEazRfSDRJQTBhX0YtbzVBYi1QMzNaa3YycTR5b2JNUlV2VlpTb3pXWlZDd0tXbExsUzhyekp6ZzBPOWl1SUphR2xLQmI1M2VSNEZNMjJSdTNQT3NZ?oc=5",
+      "tanggal": "2026-12-18T14:23:39.000Z",
+      "sumber": "SURYAKABAR.com",
+      "hot": false
+    },
+    {
       "topik": "Hukum & kriminal",
       "ringkasan": "",
       "lain": [
@@ -5116,26 +5139,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQN2xMWHZyYlhzVmhjNW9SekY2cUZoVVB4UGdmNWxFYmMxRERnVXdPR2ZLeDU4NlJrSnl0UVh4S3hUOXlYZGJqUG5hZzk2LWlOWV9LbWJwMDVHd20tVXRPWTVRV1kzRFNmYTVEYk9vTEFiTzlKY2dFaGxyR21MUlBwMjdMVVBVUGt3NHViN1BFNW5ldTIyb2VGWkNaaVhuRkRDUFN2ejhNNkZteXUyWlFTVnEwY2hYazh5X0E?oc=5",
       "tanggal": "2026-12-16T14:40:37.000Z",
       "sumber": "Suara Surabaya",
-      "hot": false
-    },
-    {
-      "topik": "Olahraga",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Portal JTV",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdGJDVWRXZDBmSEdnQ2JEc2ozR2F0NHVhRmkxVlFyWEhZSDhueHprMDJUY09kY0p0LS04RUlRMGRkb2MzWEREOHdVcVJDajhiX0ZLRjhDRWV6MUczamZHNUtvS1ZvN0VfN2xsd3dhY3N5T3piN0dyYmFWQ0JuMHZWOFNSY3lPTk1rQmxFaTVkdmNjd3ZRM1hB?oc=5"
-        },
-        {
-          "sumber": "Bola.com",
-          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOR2NqOENWSTBtcXlLc1RHVXAtNTg2R3h4X1VUU25TNWZmUDU4YTZ4NkFrR3Z4WjVOeng5WUJEemx1cGVGQThoN29MMlpZVWRFMUdRdlZBSDBlT18tLVVIZ1FETklMdHJERFFXWi1pbnRZSElVcHlaSWZLRnlXVUtkQW9FUFc3UlFXSGQ1aWVTREJOMk8zNFlVczk1QzlhelppOW5FdjFVaTdOYXpXdzNYLWM5RjdZc1hhV0ZJMHowVzl5TFY2S2x6S1lnTFJtM1BYbXE3d05kLU8xZ1pHeU9LcmFMNNIB1AFBVV95cUxPOGhlQk1ZOFo4WmY3MWFVeUIwOTRJM1ZUZ09ZZVc4Q2NBYWk4dlVNaWN0Wm11YXdUSGVQNTZYWXY0aXJMbVR0ai1ZbDdTU0E4dkdvNWlfS1RWS0F2VmJyZU5vZXpYWDl4YmJUY2x2bThIZzlhblJydHA0bUVzN2didVotMFRkeVNZLXdSS3U2ZEpYajRhdTdxcFlqcEJOZWlhYnVEZ0QzakFualh3dHB5aUlZWXFRWWhMZkhzZFdXZVZ6T0xSM1RrUEZzMDh5WkF3aGlCeg?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "Hasil Super League: 2 Gol Dianulir, Persija Tekuk Madura United 1-0",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPXzBvZXAyTFpqaXZnQ21kWlBIRF9ubFhKdTVQam5adElCTTNJVUk5YUphcHVuU2drQm1jUy0zblFla1FHaGo2bjFoQnczQ0VEOWtESTU3d0FhY0V1c19rdXpmVFRYVG0xNkpITHB2NDZuTDk2a1lUdkpqYXFtRUlUZHhVaTUzOUVQTFc1ZWV4b1JnaGpvaXlYVFM2NHAwSUFxSW9aWTFEdjBQTXRhVnpTeWtnLVlyMnM4VWh2OGhVV0hNajhaeFE0YTJB0gHPAUFVX3lxTFBRSFFteTdleHpOS1pWRE5BR1dYVnlVbVNkMjJUUmNHVHRvbkRoLW9OMWR3MUpOX21mUV9JYVFIQ0dsblNfT0dYRTBETWhOX2JJUDlkMWVuYTV1TFY4VEtDX0JibmVRVzJlSldST24wT0ltNVJGdnlPdzBmRUZTWEF5MHd6QkQtbzhsamY4bkpGeC1VLWVHVUVHZnlhM1BvbHp2TWVKRGdYRzhfZVlEZzIxaUFLVDZIT3EwRkx3RHFaMjdtM21lQkpWVGg3ZWRfcw?oc=5",
-      "tanggal": "2026-12-16T10:24:22.000Z",
-      "sumber": "CNN Indonesia",
       "hot": false
     }
   ]
