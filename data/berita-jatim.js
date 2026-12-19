@@ -1,66 +1,22 @@
 // Ditulis otomatis oleh scripts/update-berita-jatim.mjs.
 window.BERITA_JATIM = {
-  "diperbarui": "2026-12-19T16:00:54.658Z",
+  "diperbarui": "2026-12-19T16:45:21.441Z",
   "metode": "Google News RSS + Google Trends (Jawa Timur) otomatis",
   "tren": [
-    {
-      "kata": "man city vs hull city",
-      "volume": "5000+",
-      "tanggal": "2026-12-19T14:10:00.000Z",
-      "berita": [
-        {
-          "judul": "Saksikan Manchester City vs Hull City hari ini: Tayang di TV dan live streaming mana?",
-          "url": "https://www.goal.com/id/berita/saksikan-manchester-city-vs-hull-city-hari-ini-tayang-di-tv-dan-live-streaming-mana/bltace83067e709a7f8",
-          "sumber": "Goal.com"
-        },
-        {
-          "judul": "Prediksi Supercomputer Man City vs Hull: Peluang Pangkas Jarak dari Arsenal",
-          "url": "https://sport.detik.com/sepakbola/liga-inggris/d-8804164/prediksi-supercomputer-man-city-vs-hull-peluang-pangkas-jarak-dari-arsenal",
-          "sumber": "detikSport"
-        },
-        {
-          "judul": "Man City Vs Hull City: Rekor Bagus Jadi Modal The Citizens",
-          "url": "https://www.beritasatu.com/sport/3049728/man-city-vs-hull-city-rekor-bagus-jadi-modal-the-citizens",
-          "sumber": "BeritaSatu.com"
-        }
-      ]
-    },
-    {
-      "kata": "sassuolo vs parma",
-      "volume": "2000+",
-      "tanggal": "2026-12-19T13:20:00.000Z",
-      "berita": [
-        {
-          "judul": "Saksikan Sassuolo-Parma Calcio 1913 langsung hari ini: tayang di TV dan streaming mana?",
-          "url": "https://www.goal.com/id/berita/saksikan-sassuolo-parma-calcio-1913-langsung-hari-ini-tayang-di-tv-dan-streaming-mana/blt19600ddddf69947b",
-          "sumber": "Goal.com"
-        },
-        {
-          "judul": "Pasaran Bola Liga Italia Malam Ini – Voor, Over/Under & Peluang 1X2",
-          "url": "https://m.dongqiudi.com/id/odds/pasaran-bola-liga-italia",
-          "sumber": "懂球帝"
-        },
-        {
-          "judul": "Parma Calcio Matangkan Persiapan Hadapi Sassuolo di Serie A, Bidik Poin Penting",
-          "url": "https://radarbogor.jawapos.com/olahraga/2612190008/parma-calcio-matangkan-persiapan-hadapi-sassuolo-di-serie-a-bidik-poin-penting",
-          "sumber": "Radar Bogor"
-        }
-      ]
-    },
     {
       "kata": "klasemen brentford vs newcastle",
       "volume": "1000+",
       "tanggal": "2026-12-19T14:40:00.000Z",
       "berita": [
         {
+          "judul": "Rating pemain Newcastle United vs Brentford: Dua gol Harvey Barnes dan sundulan Joelinton antar kemenangan comeback 4-1 atas tuan rumah yang bermain dengan 10 orang",
+          "url": "https://www.goal.com/id/berita/rating-pemain-newcastle-united-vs-brentford-dua-gol-harvey-barnes-dan-sundulan-joelinton-antar-kemenangan-comeback-4-1-atas-tuan-rumah-yang-bermain-dengan-10-orang/blt1a395f101c107946",
+          "sumber": "Goal.com"
+        },
+        {
           "judul": "Prediksi Skor Brentford vs Newcastle United di Liga Inggris: Bahaya Sengatan The Bees di Kandang",
           "url": "https://pontianakpost.jawapos.com/sepak-bola/2612190009/prediksi-skor-brentford-vs-newcastle-united-di-liga-inggris-bahaya-sengatan-the-bees-di-kandang",
           "sumber": "Pontianak Post"
-        },
-        {
-          "judul": "Newcastle Hajar Brentford 4-1",
-          "url": "https://mediaindonesia.com/sepak-bola/969356/newcastle-hajar-brentford-4-1",
-          "sumber": "Media Indonesia"
         },
         {
           "judul": "Nonton Brentford vs Newcastle United: Mampukah Pasukan Keith Andrews Pertahankan Rekor Tak Terkalahkan Kontra The Magpies? - Jatim Network",
@@ -71,23 +27,67 @@ window.BERITA_JATIM = {
     },
     {
       "kata": "leverkusen vs eintracht frankfurt",
-      "volume": "500+",
+      "volume": "1000+",
       "tanggal": "2026-12-19T14:40:00.000Z",
       "berita": [
         {
-          "judul": "Bundesliga-Liveticker: Bayer Leverkusen trifft auf Eintracht Frankfurt - Alle Highlights!",
-          "url": "https://www.zdfheute.de/sport/fussball-bundesliga/bayer-leverkusen-eintracht-frankfurt-liveticker-bundesliga-highlights-saison-2026-27-102.html",
-          "sumber": "ZDFheute"
+          "judul": "Leverkusen setzt BVB unter Druck – HSV und Köln punkten, Augsburg-Dreier gegen Paderborn",
+          "url": "https://www.transfermarkt.at/leverkusen-setzt-bvb-unter-druck-hsv-und-koln-punkten-augsburg-dreier-gegen-paderborn/view/news/492702",
+          "sumber": "Transfermarkt"
         },
         {
-          "judul": "Startelf: Santos ersetzt Atubolu im Tor!",
-          "url": "https://www.sge4ever.de/startelf-santos-ersetzt-atubolu-im-tor/",
-          "sumber": "SGE4EVER.de"
+          "judul": "Hütter erklärt Bankplatz von Ebnoutalib",
+          "url": "https://www.ligainsider.de/younes-ebnoutalib_38489/huetter-erklaert-bankplatz-von-ebnoutalib-422374/",
+          "sumber": "LigaInsider"
         },
         {
-          "judul": "Kurzpässe: Vor der Winterpause den nächsten Rekord einstellen",
-          "url": "https://www.bayer04.de/de-de/news/bundesliga/kurzpaesse-vor-der-winterpause-den-naechsten-rekord-einstellen",
-          "sumber": "Bayer04.de"
+          "judul": "Tor für Leverkusen: 2:0 | Leverkusen - Frankfurt im Liveticker",
+          "url": "https://www.t-online.de/sport/live-ticker/fussball/bundesliga/sdc_fm-59403/tor-fuer-leverkusen-2-0-leverkusen-frankfurt-im-liveticker.html",
+          "sumber": "T-Online"
+        }
+      ]
+    },
+    {
+      "kata": "leeds vs fulham",
+      "volume": "1000+",
+      "tanggal": "2026-12-19T14:20:00.000Z",
+      "berita": [
+        {
+          "judul": "Daniel Farke issues Anton Stach update and team news after 'tricky' week for key trio",
+          "url": "https://www.leedsunited.com/en/news/daniel-farkes-team-news-after-tricky-week-at-thorp-arch-as-harry-wilson-eyes-another-reunion",
+          "sumber": "Leeds United | Official Website"
+        },
+        {
+          "judul": "Is Dominic Calvert-Lewin injured this weekend? Premier League injury update",
+          "url": "https://www.fourfourtwo.com/person/player/is-dominic-calvert-lewin-injured-this-weekend-premier-league-injury-update",
+          "sumber": "FourFourTwo"
+        },
+        {
+          "judul": "Matchday Preview: Leeds",
+          "url": "https://www.fulhamfc.com/news/2026/december/18/matchday-preview-leeds/",
+          "sumber": "Fulham FC"
+        }
+      ]
+    },
+    {
+      "kata": "milan vs como",
+      "volume": "500+",
+      "tanggal": "2026-12-19T16:30:00.000Z",
+      "berita": [
+        {
+          "judul": "Pronóstico Ac Milán - Como 1907 - Serie A",
+          "url": "https://www.sportytrader.es/pronosticos/ac-milan-como-calcio-394372/",
+          "sumber": "SportyTrader"
+        },
+        {
+          "judul": "AC Milan vs Como: pronóstico y cuotas Serie A 19 dic 2026",
+          "url": "https://theplayoffs.news/cl/ac-milan-vs-como-pronostico-serie-a-19-12-2026/",
+          "sumber": "The Playoffs"
+        },
+        {
+          "judul": "🚨XIs confirmados: Duelo lombardo clave por la cima en San Siro",
+          "url": "https://es-us.noticias.yahoo.com/deportes/xis-confirmados-duelo-lombardo-clave-161500458.html",
+          "sumber": "Yahoo"
         }
       ]
     },
@@ -107,31 +107,9 @@ window.BERITA_JATIM = {
           "sumber": "BeritaJejaring.co.id"
         },
         {
-          "judul": "Prediksi Skor Bournemouth vs Coventry City, Head to Head Statistik Liga Inggris",
-          "url": "https://jambi.tribunnews.com/superball/1213578/prediksi-skor-bournemouth-vs-coventry-city-head-to-head-statistik-liga-inggris",
-          "sumber": "Tribunjambi.com"
-        }
-      ]
-    },
-    {
-      "kata": "leeds vs fulham",
-      "volume": "500+",
-      "tanggal": "2026-12-19T14:20:00.000Z",
-      "berita": [
-        {
-          "judul": "Daniel Farke names starting XI for final home clash of 2026",
-          "url": "https://www.leedsunited.com/en/news/daniel-farke-names-starting-xi-for-final-home-clash-of-2026",
-          "sumber": "Leeds United | Official Website"
-        },
-        {
-          "judul": "Is Dominic Calvert-Lewin injured this weekend? Premier League injury update",
-          "url": "https://www.fourfourtwo.com/person/player/is-dominic-calvert-lewin-injured-this-weekend-premier-league-injury-update",
-          "sumber": "FourFourTwo"
-        },
-        {
-          "judul": "Preview: Leeds United vs Fulham - prediction, team news, lineups",
-          "url": "https://www.sportsmole.co.uk/football/leeds-united/preview/leeds-vs-fulham-prediction-team-news-lineups_611335.html",
-          "sumber": "Sports Mole"
+          "judul": "Pratinjau pertandingan: Bournemouth vs Coventry City, pukul 22:00 pada 19 Desember: Sebuah kesempatan yang tak bisa dilewatkan.",
+          "url": "https://www.vietnam.vn/id/nhan-dinh-tran-dau-bournemouth-vs-coventry-city-22h00-ngay-19-12-moi-ngon-kho-choi-tu",
+          "sumber": "Vietnam.vn"
         }
       ]
     },
@@ -141,19 +119,19 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-19T15:50:00.000Z",
       "berita": [
         {
-          "judul": "Kuwait braces for Saudi Super Cup spectacle",
-          "url": "https://www.arabtimesonline.com/news/kuwait-braces-for-saudi-super-cup-spectacle/",
-          "sumber": "Arab Times Kuwait News"
-        },
-        {
-          "judul": "Where to Watch Al Qadsiah vs Al Ahli SC Live Streaming, Kick-Off Timings, TV Channels- Saudi Super Cup",
-          "url": "https://www.sportsdunia.com/football-news/where-to-watch-al-qadsiah-vs-al-ahli-sc-live-stream-info-saudi-super-cup-2026",
-          "sumber": "Sportsdunia"
-        },
-        {
-          "judul": "A sacrifice that cost him the Super Cup: injury rules Edouard Mendy out of Al-Ahli's clash with Al-Qadsiah",
-          "url": "https://www.goal.com/en-in/news/a-sacrifice-that-cost-him-the-super-cup-injury-rules-edouard-mendy-out-of-al-ahli-s-clash-with-al-qadsiah/blte3414e3d52dba737",
+          "judul": "Pengorbanan Berujung Absen di Piala Super: Cedera Jauhkan Edouard Mendy dari Gawang Al-Ahli Lawan Al-Qadsiah",
+          "url": "https://www.goal.com/id/berita/pengorbanan-berujung-absen-di-piala-super-cedera-jauhkan-edouard-mendy-dari-gawang-al-ahli-lawan-al-qadsiah/blte3414e3d52dba737",
           "sumber": "Goal.com"
+        },
+        {
+          "judul": "Al-Ahli Raih 13 Penalti dalam 16 Laga Liga Arab Saudi",
+          "url": "https://centralbatam.co.id/al-ahli-13-penalti-liga-arab-saudi",
+          "sumber": "CentralBatam"
+        },
+        {
+          "judul": "Al Ahli Kehilangan Edouard Mendy Jelang Hadapi Al Qadsiah",
+          "url": "https://www.limapagi.id/al-ahli-kehilangan-edouard-mendy",
+          "sumber": "Limapagi"
         }
       ]
     },
@@ -173,9 +151,9 @@ window.BERITA_JATIM = {
           "sumber": "Indosport.com"
         },
         {
-          "judul": "Preview Valencia vs Espanyol: Misi Bangkit Los Che di Mestalla",
-          "url": "https://mediaindonesia.com/sepak-bola/969185/preview-valencia-vs-espanyol-misi-bangkit-los-che-di-mestalla",
-          "sumber": "Media Indonesia"
+          "judul": "Prediksi Valencia Vs Espanyol: Sama-Sama Belum Terkalahkan, Mestalla Jadi Ujian Los Che",
+          "url": "https://radarpati.jawapos.com/sepakbola/2612190047/prediksi-valencia-vs-espanyol-sama-sama-belum-terkalahkan-mestalla-jadi-ujian-los-che",
+          "sumber": "Radar Pati"
         }
       ]
     },
@@ -185,41 +163,58 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-19T14:20:00.000Z",
       "berita": [
         {
-          "judul": "Valeri illude il Parma poi nella ripresa il Sassuolo dilaga e ne fa 4",
-          "url": "https://www.gazzetta.it/Calcio/Serie-A/Sassuolo/19-12-2026/sassuolo-parma-live-risultato-e-gol-in-diretta-serie-a.shtml",
-          "sumber": "La Gazzetta dello Sport"
+          "judul": "Sassuolo, tra poco la conferenza stampa di D'Aversa",
+          "url": "https://www.tuttomercatoweb.com/serie-a/sassuolo-conferenza-stampa-aversa-2305285",
+          "sumber": "TUTTOmercatoWEB"
         },
         {
-          "judul": "Serie A e tennis: le ultimissime",
-          "url": "https://www.corrieredellosport.it/news/on-air/2026/12/19-153400499/serie_a_e_tennis_le_ultimissime",
-          "sumber": "Corriere dello Sport"
+          "judul": "Serie A, Sassuolo-Parma 4-1. Alle 18 Milan-Como, stasera Roma-Juventus",
+          "url": "https://tg24.sky.it/sport/2026/12/19/serie-a-partite-oggi-risultati-gol-highlights-video",
+          "sumber": "Sky TG24"
         },
         {
-          "judul": "NEWS - Hermoso, Neres, De Bruyne, Orsolini, Baturina, Cisse, Dybala, Conceicao, Valdepenas e cosa filtra su Njie",
-          "url": "https://www.sosfanta.com/probabili-formazioni/news-hermoso-neres-de-bruyne-orsolini-baturina-cisse-dybala-conceicao-valdepenas-cosa-filtra-njie/",
-          "sumber": "SOS Fanta"
+          "judul": "Calcio Serie A. Il Sassuolo ribalta il Parma nella sfida salvezza del Mapei",
+          "url": "https://www.gazzettadimodena.it/sport/2026/12/19/news/il-sassuolo-ribalta-il-parma-nella-sfida-salvezza-del-mapei-1.100956725",
+          "sumber": "Gazzetta di Modena"
         }
       ]
     },
     {
-      "kata": "mu vs arsenal",
-      "volume": "200+",
-      "tanggal": "2026-12-19T14:10:00.000Z",
+      "kata": "galatasaray vs alanyaspor",
+      "volume": "100+",
+      "tanggal": "2026-12-19T16:10:00.000Z",
       "berita": [
         {
-          "judul": "Head-to-Head Arsenal vs Manchester United 2026/27",
-          "url": "https://www.vidio.com/blog/head-to-head-arsenal-vs-manchester-united/",
-          "sumber": "Vidio"
+          "judul": "Galatasaray vs. Alanyaspor hari ini: Siapa yang menyiarkan langsung di TV dan live streaming?",
+          "url": "https://www.goal.com/id/berita/galatasaray-vs-alanyaspor-hari-ini-siapa-yang-menyiarkan-langsung-di-tv-dan-live-streaming/blt29d6dfc1652692ca",
+          "sumber": "Goal.com"
         },
         {
-          "judul": "Peluang Besar Arteta Perpanjang Nestapa MU",
-          "url": "https://www.kompas.id/artikel/peluang-besar-arteta-perpanjang-nestapa-pochettino?open_from=Olahraga_Page",
-          "sumber": "Kompas.id"
+          "judul": "Prediksi Skor Galatasaray vs Alanyaspor: Cimbom Berpeluang Lanjutkan Dominasi",
+          "url": "https://www.jawapos.com/sepak-bola-dunia/2612190356/prediksi-skor-galatasaray-vs-alanyaspor-cimbom-berpeluang-lanjutkan-dominasi",
+          "sumber": "Jawa Pos"
+        }
+      ]
+    },
+    {
+      "kata": "bournemouth",
+      "volume": "100+",
+      "tanggal": "2026-12-19T15:40:00.000Z",
+      "berita": [
+        {
+          "judul": "Premier League: Haaland doubles Man City lead against against Hull and Bournemouth ahead",
+          "url": "https://www.bbc.com/sport/football/live/cqz0k1zdl9v7t",
+          "sumber": "BBC"
         },
         {
-          "judul": "Jadwal Liga Inggris: Man City Vs Hull, Liverpool Vs Tottenham Dini Hari",
-          "url": "https://sport.detik.com/sepakbola/liga-inggris/d-8804774/jadwal-liga-inggris-man-city-vs-hull-liverpool-vs-tottenham-dini-hari",
-          "sumber": "detikSport"
+          "judul": "City make nine changes from midweek win over Bradford",
+          "url": "https://www.mancity.com/news/mens/manchester-city-v-hull-city-team-news-and-tactics-63933283",
+          "sumber": "Manchester City FC"
+        },
+        {
+          "judul": "Manchester City v Hull, Leeds v Fulham: Premier League, EFL and more – live",
+          "url": "https://www.theguardian.com/football/live/2026/dec/19/manchester-city-hull-leeds-fulham-bournemouth-coventry-premier-league-updates",
+          "sumber": "The Guardian"
         }
       ]
     }
