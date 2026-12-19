@@ -1,8 +1,30 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-19T12:37:03.040Z",
+  "diperbarui": "2026-12-19T13:33:22.033Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Nyalakan Aksi Rawat Kota Kita, PKB Mempawah Gotong Royong Bersihkan Drainase",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxON1NpcHd6TnNJS2FhVGIySWdLRzRlRHRTeG03dFBNNGNNUTVIb291ZFF2RW41N0EzT0ZnYS1KNG1fN1ptUlR3aEMtbDJLU0Rpc0tyRElObEI5WDNwZWlHV1RaUUU2eThSb3p1T1lTOGtwQWZPczFpSDh6SGIxUkVxVGZ5VGdlczV6eG5Sb05XQzByR2thT2tkMldZT2lpWnJadGlBN3pVejVpUzJaUy1iLWxQcks?oc=5",
+      "tanggal": "2026-12-19T13:06:00.000Z",
+      "sumber": "Suara Kalbar"
+    },
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Organisasi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Hadiri Pengukuhan Pengurus DPC PKB Gowa Periode 2026–2031",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNN05rMU5tMy1kTmd2dUVKdHNQcnh1SkVpTU8weFhFSnZ3ZEF6S2w3c1l6NUtEZGY4VGpMT2ZXUGRwYkR2Z2NaYU1CZGV0TkdQaGdWODZhT2czbDNrOGFpNHRUN3BLdXZMUnN1TWVrUERndkQzcmZXY1BzTy05bFc2c1htdDFja3dP?oc=5",
+      "tanggal": "2026-12-19T11:04:34.000Z",
+      "sumber": "PedomanRakyat.co.id"
+    },
     {
       "cakupan": "Luar Jatim",
       "topik": "Pemilu",
@@ -3054,28 +3076,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMXN0emRYTEhVYTJ6X09jYmNmTkFFNVphYWp1OS0zQ0dNVmNVWXdYVnhqenNKeklfQ24wYklMdE0yZHFxdVFONElVTW5hNkdWYW1oeG5nbzVtTnNyOV9CLW9jZHpSY3IyVlVrS1BOR3FoRHNaWnlQQl9fYXd4RGhOZ2Q1ekVnWlhSeHREYndsaElfYURjcnNxMlAtWEx1Wl9ONlhLcHZMNzROcDdJUEVqNUZleTPSAboBQVVfeXFMTUNxX1dVOU0ya18wOFlIRUdKNGkxMUxWakEtWk5SRzd1UUt6bUV3M29WSFBxVXBBZEN2U2NObFVuZkhKNVAzMFRDUUpqOWpXQlI3QVRYMVh4R2VwOE9mc0F1RnZNeHQ0SDc5dzZPLWpWX0JOYXc5S0FENkZ1MDRQUWlpWVo4dWNuLV9yc0Z5RU1xQ05TTFJCOVJUQWc5YW9vNVhCRV9VQ3l3NDBpUjRLd0hvcFVCNjlnbjdB?oc=5",
       "tanggal": "2026-12-12T15:25:40.000Z",
       "sumber": "Info Mase"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Ekonomi",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Jazilul Fawaid Harap Kepemimpinan Prabowo–Andi Amran Bawa Harapan Baru bagi Ekonomi Rakyat",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPdTJvSXdOSUotWmFYUFNvbkE0dkt1Nk5Lb29SNHUxNHhiWldYUG1HSmlyM0dIWUppNmFNOUNTN0V6UTIySmRpdkNDM1NsYU96dkEwYXRjWHh6cWhOSHFsazlCLWVyQmZTU2VpOF9uc2lMNndiNWJtWjB1bXV3YkVybFYySQ?oc=5",
-      "tanggal": "2026-12-12T13:25:00.000Z",
-      "sumber": "mpr.go.id"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Organisasi",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "PKB Depok Perkuat Mesin Organisasi dengan Gelar Musran DPRt, Pendidikan dan Kaderisasi",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNQ3M4YmNNYmpUZ0pFNW10VFRMeUFqTHBQOFBlejdMT2ZiMUE2R0Z6cEFRdHBZSV9rRUxxOE9hcjBsQmI3RDFybERkTDk3TUU4Q2RsVEZCMThoLTZwbWJyVG1odno2NHBmVTVOeUNiUG1WTEt4TGl4NldhRXRsMV9Ra0RzSmFobEtuc2xhQjhBVnNzekV3LXFvVlpEcHB0YmlYa1l0VXZvVFpES0JMa3Vub2p3?oc=5",
-      "tanggal": "2026-12-12T13:16:05.000Z",
-      "sumber": "Ruzka Indonesia"
     }
   ]
 };
