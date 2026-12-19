@@ -1,8 +1,19 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-19T06:02:32.238Z",
+  "diperbarui": "2026-12-19T07:23:37.115Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Pendidikan",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Serahkan Beasiswa PIP, Gus Hilman PKB: Jangan Ada Anak Putus Sekolah",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPemZhMnFxVFNXa19ZM2M2WXJLVm80YWt1NHlGSDdyNjdzN21vZzFOZUYwSnl0MEhNM2VVeEhuZTV5VmFSUDB0SmNnNEEzUERRZFFoV0FnRmdhM3lvYjc0MXNmT1AtaExzWXNoSEg5aTBWSlhpdDdGQ1RQVTJxT0NJcXk0UEt4amJwWVo3dkJ5cFo5cVkyS3ZGNlZ4WnlLLVJlaUpQTEJRbw?oc=5",
+      "tanggal": "2026-12-19T06:26:53.000Z",
+      "sumber": "FPKB DPR RI"
+    },
     {
       "cakupan": "Jatim",
       "topik": "Politik",
@@ -2055,6 +2066,17 @@ window.BERITA = {
       "sumber": "Ketik"
     },
     {
+      "cakupan": "Luar Jatim",
+      "topik": "Ekonomi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "PKB Desak Pemerintah Hapus Pinjol yang Menjerat Masyarakat",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUHFCYW9IZUpmRXZBejlVZVFrcEVSa2I1RlZvZ2R5VUwtRk1UNjRLQlM4RlpqOWhTTlRMLWNlVnNyMkx2MnI1SGZOMnhPd1B6SVNGX0pjejlKNlltUml0UDBZT3FqT1Z4WW4zRE5PTm1QYWsyLVVjVGF2ZWQxaERaRnpQcXQ1VmJ2VjBnWUFOLUl3MWJHUDVCZ0gxV002c2d2N2c?oc=5",
+      "tanggal": "2026-12-14T09:54:10.000Z",
+      "sumber": "jurnas.com"
+    },
+    {
       "cakupan": "Jatim",
       "topik": "Politik",
       "ringkasan": "",
@@ -3090,39 +3112,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQYS1xb3pDeFBnaWR2NF9pNXoyekZIUDdfdVpBMmhDMmNZNGNnUk9PcjZ0cDBXVjNTUlhkMjJKYnA4cDJXeWJYNTczbER6UFpJUGFTMVoxQl9GMkxYT2VTb0dSVUp6UjNRS0dDSjRzbV83NDduZjRrM1JCaUN4MEJuNzJjT0U2NjhucnJhdkdQYWtrNngxQzZVeFJESGtXbGNoWm9DUFlQRDhEUQ?oc=5",
       "tanggal": "2026-12-12T07:37:06.000Z",
       "sumber": "Kabar Jawa Timur"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Ekonomi",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Anggia Erma Rini Titip Agenda Ekonomi kepada Wakil Presiden Amran",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdzBTcE1iTlRUZDd3QldIZ05sWWNxMTRmU1FPOVY0bE9iMVJSWjhlLUpSWjc4bGtFanYxN1FvVkpaRHZzdkRfOEVNd3RkS2tsaUhTY0QwaTA2YTBzS0l3X0tZU3Z2Q2pvZ3dzWWZaU285UXVvQmdPNDkzMWFxa3BuNjNnc2ZYZjNCa2NyaHA1dXc?oc=5",
-      "tanggal": "2026-12-12T07:22:01.000Z",
-      "sumber": "sudut kota"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Organisasi",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Kukuhkan Ratusan Pengurus DPRT di Banjar dan Purwaharja, DPC PKB Kota Banjar Siapkan Kantor Baru",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOeEhiWk40UDg2RW5wc25VTGtraXp0OFBVYXhxV080dWU4TDNfSERNR3FyUl9wb1RqbFRYZ0VUTXJ2Z00wMmVBeENqdjBZYlZ1VEk0Qk52ZXFHUDI0VTdXLVB1ZFVscTNuZTZTVDVYTlRPaGlteERBYzJQbkhyX1JTamhFQjlZMG1UdHl3RGI1SDBQZzlZQWUzZ1JEanpEN1c0TWRMcnVrUEl6VjdJZ2xjc2NITnhiUDNuSUc0bHlaLXI4SmY5dTNZSjEteU9GT2RnVXREdkJxcUJ5bVd1?oc=5",
-      "tanggal": "2026-12-12T07:09:00.000Z",
-      "sumber": "TIMES Banjar"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Legislator PKB Dukung Imbauan Kapolri Jaga Jempol: Hoaks Musuh Bersama",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOX293U05vNmlpZFkxTWpEVHlSdllYM2l6bTZ2OE9aS1FBWlN2UHAxX1lHaThmaWRIREYySkVwMjhqZmkwOXgydGt1QlVzQzlFaGhpZUpEZjQ0SHQzV1VBdUpfeDBXcTg2TjlVVE5XQTBYbzVVajlHWGxkMFJfU00tSUVjT3lBRkRNVzVzQXlfNmhUR2Z1YjhmRDYtT29nN3NYLXY3TDRvRjhYLVVLbVHSAbMBQVVfeXFMUDJEMzJUREota0dOUjRWd0FPTW9RYTBVS21oUGZ5dndhaFJjZEh5YkgwbGtxUklzdkxTd1drNXRWNDg4LTB0dWNVTTlhMHctM3RQRFRERzJSRFBHNDl0cWlUa05Bb253V3lZeTFWYW54ZHYzeDV3YzdPLUh2QjBaME5XVE5ZeDB3RVZQTlZYZkRxSGlacHBaN2VrT2EwYUpsdjRicThDRW5UOU15dURIRXg1ODg?oc=5",
-      "tanggal": "2026-12-12T06:50:27.000Z",
-      "sumber": "detikNews"
     }
   ]
 };
