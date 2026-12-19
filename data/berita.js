@@ -1,13 +1,18 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-19T21:57:36.913Z",
+  "diperbarui": "2026-12-19T22:25:35.074Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
       "cakupan": "Jatim",
       "topik": "Legislasi",
       "ringkasan": "",
-      "lain": [],
+      "lain": [
+        {
+          "sumber": "Maklumat ID",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNVRMaFd0bUZTbjQ0SXlDN0NEWkRxTTNzaWtxRzE3dGhXZHp1TWMtMnFwVU5uNDN4aG1MZWNiRzJWMFNoekl5WDYwMWFUeDRpSzRWMW5rZUc4d1FHRUdzR3AzY1Z6TnJIVklhaUFqV1lGS0Y2Nk9CeXFuUlN3dkZJdkYtcEdVZHZFVUhYSmVhWjFlTUpqSnhXUGQ1RDdnWGRPejNUWjM1bWJvRnoxQlFlUm5R?oc=5"
+        }
+      ],
       "dpc": [
         "psr-k",
         "psr"

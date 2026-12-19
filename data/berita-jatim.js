@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita-jatim.mjs.
 window.BERITA_JATIM = {
-  "diperbarui": "2026-12-19T21:57:48.569Z",
+  "diperbarui": "2026-12-19T22:25:47.186Z",
   "metode": "Google News RSS + Google Trends (Jawa Timur) otomatis",
   "tren": [
     {
@@ -9,75 +9,31 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-19T19:10:00.000Z",
       "berita": [
         {
-          "judul": "FC Barcelona - Real Sociedad en directo, el partido de LaLiga en vivo | Los azulgrana controlan sin sobresaltos el partido",
-          "url": "https://elpais.com/deportes/futbol/2026-12-19/fc-barcelona-real-sociedad-en-directo-el-partido-de-laliga-en-vivo.html",
-          "sumber": "EL PAÍS"
+          "judul": "Raphinha, a un gol de Neymar con el Barça tras un golazo de falta",
+          "url": "https://onefootball.com/es/noticias/raphinha-a-un-gol-de-neymar-con-el-barca-tras-un-golazo-de-falta-43993888",
+          "sumber": "OneFootball"
+        },
+        {
+          "judul": "Barcelona vs Real Sociedad: transmisión en vivo por La Liga",
+          "url": "https://www.365scores.com/es/news/barcelona-real-sociedad-transmision/",
+          "sumber": "365Scores"
         },
         {
           "judul": "Flick repite la misma alineación que en Málaga; Matarazzo introduce cinco cambios",
           "url": "https://holanews.com/flick-repite-la-misma-alineacion-que-en-malaga-matarazzo-introduce-cinco-cambios/",
           "sumber": "HolaNews"
-        },
-        {
-          "judul": "20:30 | 19 DIC | TIEMPO DE JUEGO",
-          "url": "https://www.cope.es/programas/tiempo-de-juego/horas-completas/20-30-19-dic-juego-20261219_3497312.html",
-          "sumber": "COPE"
-        }
-      ]
-    },
-    {
-      "kata": "hasil liga italia",
-      "volume": "2000+",
-      "tanggal": "2026-12-19T21:20:00.000Z",
-      "berita": [
-        {
-          "judul": "Hajar Lecce 5-1, Inter Milan terus bayangi Lazio di puncak",
-          "url": "https://sulteng.antaranews.com/berita/405080/hajar-lecce-5-1-inter-milan-terus-bayangi-lazio-di-puncak",
-          "sumber": "ANTARA News Sulteng"
-        },
-        {
-          "judul": "Inter, trio pencetak 30 gol yang layak dipuji menutupi statistik mengkhawatirkan: Chivu memberi contoh lewat kemarahannya",
-          "url": "https://www.goal.com/id/berita/inter-trio-pencetak-30-gol-yang-layak-dipuji-menutupi-statistik-mengkhawatirkan-chivu-memberi-contoh-lewat-kemarahannya/blt121b9733d8fa7af0",
-          "sumber": "Goal.com"
-        },
-        {
-          "judul": "Chivu-Barella Satu Suara: Kalahkan Lazio!",
-          "url": "https://bola.kompas.com/read/2026/12/19/11462098/chivu-barella-satu-suara-kalahkan-lazio",
-          "sumber": "Kompas.com"
-        }
-      ]
-    },
-    {
-      "kata": "klasemen ac milan vs como",
-      "volume": "2000+",
-      "tanggal": "2026-12-19T19:20:00.000Z",
-      "berita": [
-        {
-          "judul": "AC Milan Vs Como Sama Kuat 1-1",
-          "url": "https://sport.detik.com/sepakbola/liga-italia/d-8805639/ac-milan-vs-como-sama-kuat-1-1",
-          "sumber": "detikSport"
-        },
-        {
-          "judul": "“Orang bilang Leicester akan tersisih” - Cesc Fabregas bicara peluang Lazio meraih Scudetto dan puji AC Milan asuhan Ruben Amorim jelang duel Serie A",
-          "url": "https://www.goal.com/id/berita/orang-bilang-leicester-akan-tersisih-cesc-fabregas-bicara-peluang-lazio-meraih-scudetto-dan-puji-ac-milan-asuhan-ruben-amorim-jelang-duel-serie-a/bltcd5915e9fadfb76a",
-          "sumber": "Goal.com"
-        },
-        {
-          "judul": "AC Milan Vs Como: Saat Ruben Amorim dan Cesc Fabregas Saling Segan",
-          "url": "https://bola.kompas.com/read/2026/12/19/14200318/ac-milan-vs-como-saat-ruben-amorim-dan-cesc-fabregas-saling-segan?page=all",
-          "sumber": "Kompas.com"
         }
       ]
     },
     {
       "kata": "roma vs juventus",
-      "volume": "2000+",
+      "volume": "5000+",
       "tanggal": "2026-12-19T19:00:00.000Z",
       "berita": [
         {
-          "judul": "Roma vs Juventus: Laga klasik, keajaiban tujuh menit Juventus di Kota Abadi",
-          "url": "https://www.goal.com/id/berita/roma-vs-juventus-laga-klasik-keajaiban-tujuh-menit-juventus-di-kota-abadi/blt7158735e5440abce",
-          "sumber": "Goal.com"
+          "judul": "Roma Vs Juventus: Bianconeri Permalukan I Lupi 3-0",
+          "url": "https://sport.detik.com/sepakbola/liga-italia/d-8805645/roma-vs-juventus-bianconeri-permalukan-i-lupi-3-0",
+          "sumber": "detikSport"
         },
         {
           "judul": "Tempat Nonton Serie A 2026/27 Matchweek 16: 3 Laga Besar Warnai Pekan Terakhir Sebelum Natal",
@@ -85,15 +41,15 @@ window.BERITA_JATIM = {
           "sumber": "Vidio"
         },
         {
-          "judul": "Hasil Roma Vs Juventus 0-3, Nyonya Tua Sukses Jegal Serigala Ibu Kota",
-          "url": "https://bola.kompas.com/read/2026/12/20/04452828/hasil-roma-vs-juventus-0-3-nyonya-tua-sukses-jegal-serigala-ibu-kota",
-          "sumber": "Kompas.com"
+          "judul": "Preview Roma vs Juventus: Gasperini Tak Mau Panik, Spalletti Pede",
+          "url": "https://www.beritasatu.com/sport/3049729/preview-roma-vs-juventus-gasperini-tak-mau-panik-spalletti-pede",
+          "sumber": "BeritaSatu.com"
         }
       ]
     },
     {
       "kata": "saint-pierre milizac vs psg",
-      "volume": "1000+",
+      "volume": "2000+",
       "tanggal": "2026-12-19T20:10:00.000Z",
       "berita": [
         {
@@ -114,46 +70,112 @@ window.BERITA_JATIM = {
       ]
     },
     {
-      "kata": "serie a",
-      "volume": "500+",
-      "tanggal": "2026-12-19T21:10:00.000Z",
+      "kata": "klasemen ac milan vs como",
+      "volume": "2000+",
+      "tanggal": "2026-12-19T19:20:00.000Z",
       "berita": [
         {
-          "judul": "Calcio, in serie A colpo della Juventus a Roma. Poker del Sassuolo di D’Aversa",
-          "url": "https://www.abruzzopopolare.com/2026/12/19/calcio-in-serie-a-colpo-della-juve-a-roma-poker-del-sassuolo/",
-          "sumber": "Abruzzo Popolare"
+          "judul": "Tempat Nonton AC Milan vs Como – Serie A 2026/27: Duel Papan Atas di San Siro pada Pekan ke-16",
+          "url": "https://www.vidio.com/blog/ac-milan-vs-como-serie-a-2026-27/",
+          "sumber": "Vidio"
         },
         {
-          "judul": "Juventus: colpo da Signora!",
-          "url": "https://iltorinese.it/2026/12/19/juventus-colpo-da-signora/",
-          "sumber": "Il Torinese"
+          "judul": "Milan, cedera Mario Gila bisa mengubah rencana transfer: Tiago Gabriel, Ganiou dan Simakan masuk daftar, bagaimana nasib Tomori?",
+          "url": "https://www.goal.com/id/berita/milan-cedera-mario-gila-bisa-mengubah-rencana-transfer-tiago-gabriel-ganiou-dan-simakan-masuk-daftar-bagaimana-nasib-tomori/bltbc1ac7a09267357a",
+          "sumber": "Goal.com"
         },
         {
-          "judul": "Calciomercato Roma, prima dei rinforzi Gasperini chiede più gol a Dybala",
-          "url": "https://diariodelweb.it/sport/calcio/calciomercato/calciomercato-roma-gasperini-dybala-gol-gennaio/",
-          "sumber": "DiariodelWeb.it"
+          "judul": "Link Live Streaming AC Milan Vs Como 1907 di Liga Italia 2026-2027",
+          "url": "https://bola.kompas.com/read/2026/12/19/22000048/link-live-streaming-ac-milan-vs-como-1907-di-liga-italia-2026-2027",
+          "sumber": "Kompas.com"
         }
       ]
     },
     {
-      "kata": "as roma",
-      "volume": "200+",
-      "tanggal": "2026-12-19T19:30:00.000Z",
+      "kata": "serie a",
+      "volume": "1000+",
+      "tanggal": "2026-12-19T21:10:00.000Z",
       "berita": [
         {
-          "judul": "Gasperini, attento ai \"soffi\" in Roma-Juve: Inzaghi fu beccato in vivavoce, lui rischia un'altra giornata",
-          "url": "https://www.fanpage.it/sport/calcio/gasperini-attento-ai-soffi-in-roma-juve-inzaghi-fu-beccato-in-vivavoce-lui-rischia-unaltra-giornata/",
-          "sumber": "Fanpage"
+          "judul": "La Roma perde 3-0 con la Juventus e si allontana dalla vetta",
+          "url": "https://insideroma.com/news/breaking-news/la-roma-perde-3-0-con-la-juventus-e-si-allontana-dalla-vetta/",
+          "sumber": "Insideroma"
         },
         {
-          "judul": "Gasp contro tutti, anche la società si aspetta arbitraggi migliori -",
-          "url": "https://www.corrieregiallorosso.com/ultime-notizie/gasp-contro-tutti-anche-la-societa-si-aspetta-arbitraggi-migliori/",
-          "sumber": "Corriere Giallorosso"
+          "judul": "Spalletti abbraccia il panettone, Totti con la maglia della Juve, Woltemade è il gigante di Brema: social scatenati dopo Roma-Juve",
+          "url": "https://www.corrieredellosport.it/foto/calcio/serie-a/2026/12/19-153420784/spalletti_abbraccia_il_panettone_totti_con_la_maglia_della_juve_woltemade_il_gigante_di_brema_social_scatenati_dopo_roma",
+          "sumber": "Corriere dello Sport"
         },
         {
-          "judul": "Arbitri, premiata ditta",
-          "url": "https://www.ilromanista.eu/news/as-roma/175091/arbitri-premiata-ditta",
-          "sumber": "IlRomanista.eu"
+          "judul": "Roma: Rensch convocato per la Juve, tifosi contro Figc e Aia",
+          "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/19/roma-rensch-convocato-per-la-juve-tifosi-contro-figc-e-aia_2bf38e1f-78fb-4498-a45c-53a617643c69.html",
+          "sumber": "ANSA"
+        }
+      ]
+    },
+    {
+      "kata": "utrecht vs heerenveen",
+      "volume": "200+",
+      "tanggal": "2026-12-19T21:10:00.000Z",
+      "berita": [
+        {
+          "judul": "Prediksi Utrecht vs Heerenveen: Berpeluang mengejar posisi teratas",
+          "url": "https://www.vietnam.vn/id/nhan-dinh-utrecht-vs-heerenveen-co-hoi-bam-duoi-ngoi-dau",
+          "sumber": "Vietnam.vn"
+        },
+        {
+          "judul": "Heerenveen Tantang Utrecht di Eredivisie pada 19 Desember",
+          "url": "https://beritajejaring.co.id/heerenveen-tantang-utrecht-eredivisie",
+          "sumber": "BeritaJejaring.co.id"
+        },
+        {
+          "judul": "Heerenveen Bidik Kemenangan Kesembilan Saat Hadapi Utrecht",
+          "url": "https://www.limapagi.id/heerenveen-utrecht-eredivisie-desember-2026",
+          "sumber": "Limapagi"
+        }
+      ]
+    },
+    {
+      "kata": "liga jerman",
+      "volume": "200+",
+      "tanggal": "2026-12-19T19:00:00.000Z",
+      "berita": [
+        {
+          "judul": "Di Tengah Kemerosotan Bayern dan Kegagalan Dortmund, Leverkusen Juara Musim Dingin di Jerman",
+          "url": "https://www.goal.com/id/berita/di-tengah-kemerosotan-bayern-dan-kegagalan-dortmund-leverkusen-juara-musim-dingin-di-jerman/blt363e4e7adab5671c",
+          "sumber": "Goal.com"
+        },
+        {
+          "judul": "Leverkusen ke puncak klasemen, Dortmund takluk kepada Leipzig",
+          "url": "https://sumbar.antaranews.com/berita/796448/leverkusen-ke-puncak-klasemen-dortmund-takluk-kepada-leipzig",
+          "sumber": "ANTARA News Sumbar"
+        },
+        {
+          "judul": "Hasil Leverkusen vs Frankfurt: Menang 4-1, Die Werkself Rebut Puncak Klasemen",
+          "url": "https://www.medcom.id/olahraga/liga-jerman/nbw5EvJK-hasil-leverkusen-vs-frankfurt-menang-4-1-die-werkself-rebut-puncak-klasemen",
+          "sumber": "Medcom.id"
+        }
+      ]
+    },
+    {
+      "kata": "raphinha",
+      "volume": "100+",
+      "tanggal": "2026-12-19T22:00:00.000Z",
+      "berita": [
+        {
+          "judul": "Jadwal Lengkap Liga Spanyol 2026/2027",
+          "url": "https://www.liputan6.com/bola/read/8356847/jadwal-lengkap-liga-spanyol-20262027",
+          "sumber": "Liputan6.com"
+        },
+        {
+          "judul": "Barcelona vs Real Sociedad Live di TV Mana? Ini Link Streamingnya",
+          "url": "https://www.idntimes.com/sport/soccer/barcelona-vs-real-sociedad-live-di-tv-mana-ini-link-streamingnya-q9t01-00-g9v5v-91c28d",
+          "sumber": "IDN Times"
+        },
+        {
+          "judul": "Preview Barcelona vs Real Sociedad: Bidik Kemenangan Ke-12 Beruntun, Head to Head dan Prediksi Line Up",
+          "url": "https://bola.bisnis.com/read/20261219/394/2030927/preview-barcelona-vs-real-sociedad-bidik-kemenangan-ke-12-beruntun-head-to-head-dan-prediksi-line-up",
+          "sumber": "Bisnis.com"
         }
       ]
     },
@@ -173,9 +195,9 @@ window.BERITA_JATIM = {
           "sumber": "Goal.com"
         },
         {
-          "judul": "3 Pertandingan Menarik pada Pekan Ke-14 Bundesliga 2026/2027",
-          "url": "https://www.idntimes.com/sport/soccer/pertandingan-menarik-pada-pekan-ke-14-bundesliga-2026-2027-c1c2-01-hd2y1-mbb8r2",
-          "sumber": "IDN Times"
+          "judul": "Bundesliga Gelar Sembilan Laga 19 Desember 2026",
+          "url": "https://www.suaralandak.co.id/jadwal-bundesliga-19-desember-2026",
+          "sumber": "www.suaralandak.co.id"
         }
       ]
     },
@@ -198,28 +220,6 @@ window.BERITA_JATIM = {
           "judul": "Fabregas Melihat Adanya Kemiripan Lazio dengan Leicester City",
           "url": "https://bola.kompas.com/read/2026/12/19/13024678/fabregas-melihat-adanya-kemiripan-lazio-dengan-leicester-city?page=all",
           "sumber": "Kompas.com"
-        }
-      ]
-    },
-    {
-      "kata": "utrecht vs heerenveen",
-      "volume": "100+",
-      "tanggal": "2026-12-19T21:10:00.000Z",
-      "berita": [
-        {
-          "judul": "Heerenveen Tantang Utrecht pada 19 Desember di Eredivisie",
-          "url": "https://peradaban.id/heerenveen-tantang-utrecht-eredivisie",
-          "sumber": "Peradaban.id"
-        },
-        {
-          "judul": "Prediksi Skor FC Utrecht vs SC Heerenveen: Pertahanan Rapuh Jadi Celah Tamu",
-          "url": "https://www.jawapos.com/sepak-bola-dunia/2612190327/prediksi-skor-fc-utrecht-vs-sc-heerenveen-pertahanan-rapuh-jadi-celah-tamu?page=all",
-          "sumber": "Jawa Pos"
-        },
-        {
-          "judul": "Heerenveen Bidik Kemenangan Kesembilan Saat Hadapi Utrecht",
-          "url": "https://www.limapagi.id/heerenveen-utrecht-eredivisie-desember-2026",
-          "sumber": "Limapagi"
         }
       ]
     }
@@ -2830,6 +2830,34 @@ window.BERITA_JATIM = {
       "ringkasan": "",
       "lain": [
         {
+          "sumber": "Antara News jatim",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWjhSQ3RmbXk3bjRyZjVlbFNLeWVtZEZUTGRETU1qbElZRmdUcmE1OXVqSldHMUltNlBZWld6Z2tPMUtPUzJEaFRraFlkUGRVLVVCUkFSdnFJc0xFTFFrRU5VN3k5LWpZZS1EakxYLUZoSDk2NWt5cUJXNzFPN21jSzVsVkUzanNpbjlFNmZsT2ZfM25EY0tESDhYa29HM0U1ZV81T3VtZlkwMkZQUkHSAbMBQVVfeXFMT3dRN0htNGJ6bGhBaUVUZVVSYmRUWHVMdmNiUTlZaU9qRnR2SFU0NmJ0MVMweFNVSVpMSTZpMDVsckFNQjhlRUlKZnB0WUVHM242NmQzaWRISFdJZHl3RUktSkl0QjlydzdUVTNPNklidUNGVlNHcEw2dEY2eHN5eXBKN190Y1lOWWtpcUxiNzZva3ZXem5SNW1DRllGV05qdmpBUHZVckc5Zm5UZkpuUEFlMVE?oc=5"
+        },
+        {
+          "sumber": "Radar Bangsa",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQMFRRNWF6SHJPVWFlYmRVYmlyaElkZTZySk81a3FOWnhMaEFRSmRqb1ZnUUtMNHhZd1VKNF9pREw4TG1tRjl6cjFCVktjQ3l5X1NTMVhtclFtaTRWemJ6R3dKV0JBaFBSM2ZzMnVEQlRKY0hZMHowbEwxV3BObTVMaTk0Nkg3UEVfR3JjczRGcHVuNWl6Ni16Tk1tNDRwb08wOUh3TzBlN29qRUdob1I0LW9tOVBlU0kzVlFvOXUyVS12blZX?oc=5"
+        },
+        {
+          "sumber": "Radar Surabaya",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxON2lpSy00UW9QMG5NSFlGcVNnRlc0UWVjdXNpVGZ6T1BUdHZTbEx2OW5JQ09QYklINzNEVFlubUpSX3RmQk5ENm9oUTZuVUJTcTUzbkExOXFzXzFPSzBrR0o5anI0SWo5ZW5RaE1xekNCYlItTzctOGZNWkpoNUpNbk81MUJVVGIwYXF1eW1lNFhHM190bjNBT2hYTTRiYnJFTFBwUXk3c2dwZGNDQ09FZnVnRlpKNmRFWHJoWkxKcG5KaGhpRTNlMHJNTXnSAdIBQVVfeXFMTUIzb0R5c1hQd3pBdkZqaEd0Q2NyUWl4Zkk2ZF81WlExWldfMFVBazNtSi1lSWhqeTg3YlpXUXRsR1lGQnRCTElSWW83bEtnZ0VjaGd3eGQxS0plTE9qV3VmSTVBenU2c3pFWnZGRTBVVTBXeFUtTkRHMThaam1yalhSb04wWHYtdFRvTWtNXzhqS3VpVC16eV9ubHg3b2N1Rkl6NV85NFBHZlZ0THNYaC1TaEE5ZGNiZ1BCNjd4cXR5VVM2UEhtMDB5SFY4NXByc1hB?oc=5"
+        },
+        {
+          "sumber": "Harian Bhirawa",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdjR2SkRZakNxT1o2YzNjNzBnOWxWcXpOZ1FDcWtsNE9kY2NuTnhrRHhFUG1tY2ZsTGNYc2k2dlFLZExpdFo5LTFhbVpGYXFJdUxrcllYZXdMWS1ZckdmYUNCTk1kb3kxQVptVjFUcDVUVTdycVFBV0c3Mm1rWnZDTW9BWE9BSVpJMUxHX0ZlakItVGZVaE5QaU42dEpJaFJtdGVrYlJUWlZDamRfV2NB?oc=5"
+        }
+      ],
+      "dpc": [],
+      "judul": "Gubernur Khofifah Serahkan Bonus Rp 3,5 Miliar untuk 434 Atlet dan Pelatih Berprestasi",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNcWNId1JRT0swLVVnaExxcXpHdFQzeVQ2eHJfTzdwLWtkS3dxX0tmSjVvZ1dIaG1meXV3R2xrdlJWZndnbVEycXplRldpMFc1N2lHZHlZM2c1eVBUTjRHakR6aWVlSkItNUo5SUgyU1lyNzh2QkR0bllGUXRsVnRhenJrX3hFVFhZR3JMdEY5UzgyTmhDS2xfLTlWRXlJU2VJMXZZOHRmRGNva0JzZWE4V3JFQ2R2RWlKck91U0Nrc190Zk1qTTNObDF3?oc=5",
+      "tanggal": "2026-12-19T05:02:00.000Z",
+      "sumber": "TIMES Indonesia",
+      "hot": false
+    },
+    {
+      "topik": "Pemerintahan",
+      "ringkasan": "",
+      "lain": [
+        {
           "sumber": "HARIAN DISWAY",
           "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQN2Ryc09aTEZMZ1d5VVM2Z0JTSU9pdzV1WU9wMnBudlZncUhhUC1UejVZS2U5RFZOVUEzUjBZS3BiRGl3b0I4YUpyN0F2OXI3ZVJ0ZHhPN0ZsWVpRclZQYkFnaUFjLTE4LUM1SGREMnZibzhYR3pQTkRnT3hvSF9icTRTWVZ4Wm5GZ0FtNWRNa0d6R1NWSmRseXRHZXVsVmFtVWlHQmo0dE8wRVkxanNIN2F2Rl9FNzlLRkHSAbgBQVVfeXFMTzNoUzF4RVloVkNTdWVFVlRnVjJZc1pIdV9kczdJbzZLTWRfc3JOSk0yRC1ZWFJqSVpRcTFZeHFrRlBRQkxXWmpoNTJLcEQ1Q3VUMEx3bXhyVjFJTzFVQ2p4cjRBSkNhYjdQT1c1bGtkS0dsaTFQMGFub2tRM0JzWFNvRkVRUkRRQWJ3aGk5TFdPMTNHR0hkM3RKWlJMRElYTW0xQ09neV9PNENzclliMzltTkVmMlhvSA?oc=5"
         },
@@ -3835,30 +3863,6 @@ window.BERITA_JATIM = {
       "ringkasan": "",
       "lain": [
         {
-          "sumber": "Antara News jatim",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWjhSQ3RmbXk3bjRyZjVlbFNLeWVtZEZUTGRETU1qbElZRmdUcmE1OXVqSldHMUltNlBZWld6Z2tPMUtPUzJEaFRraFlkUGRVLVVCUkFSdnFJc0xFTFFrRU5VN3k5LWpZZS1EakxYLUZoSDk2NWt5cUJXNzFPN21jSzVsVkUzanNpbjlFNmZsT2ZfM25EY0tESDhYa29HM0U1ZV81T3VtZlkwMkZQUkHSAbMBQVVfeXFMT3dRN0htNGJ6bGhBaUVUZVVSYmRUWHVMdmNiUTlZaU9qRnR2SFU0NmJ0MVMweFNVSVpMSTZpMDVsckFNQjhlRUlKZnB0WUVHM242NmQzaWRISFdJZHl3RUktSkl0QjlydzdUVTNPNklidUNGVlNHcEw2dEY2eHN5eXBKN190Y1lOWWtpcUxiNzZva3ZXem5SNW1DRllGV05qdmpBUHZVckc5Zm5UZkpuUEFlMVE?oc=5"
-        },
-        {
-          "sumber": "Radar Bangsa",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQMFRRNWF6SHJPVWFlYmRVYmlyaElkZTZySk81a3FOWnhMaEFRSmRqb1ZnUUtMNHhZd1VKNF9pREw4TG1tRjl6cjFCVktjQ3l5X1NTMVhtclFtaTRWemJ6R3dKV0JBaFBSM2ZzMnVEQlRKY0hZMHowbEwxV3BObTVMaTk0Nkg3UEVfR3JjczRGcHVuNWl6Ni16Tk1tNDRwb08wOUh3TzBlN29qRUdob1I0LW9tOVBlU0kzVlFvOXUyVS12blZX?oc=5"
-        },
-        {
-          "sumber": "Radar Surabaya",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxON2lpSy00UW9QMG5NSFlGcVNnRlc0UWVjdXNpVGZ6T1BUdHZTbEx2OW5JQ09QYklINzNEVFlubUpSX3RmQk5ENm9oUTZuVUJTcTUzbkExOXFzXzFPSzBrR0o5anI0SWo5ZW5RaE1xekNCYlItTzctOGZNWkpoNUpNbk81MUJVVGIwYXF1eW1lNFhHM190bjNBT2hYTTRiYnJFTFBwUXk3c2dwZGNDQ09FZnVnRlpKNmRFWHJoWkxKcG5KaGhpRTNlMHJNTXnSAdIBQVVfeXFMTUIzb0R5c1hQd3pBdkZqaEd0Q2NyUWl4Zkk2ZF81WlExWldfMFVBazNtSi1lSWhqeTg3YlpXUXRsR1lGQnRCTElSWW83bEtnZ0VjaGd3eGQxS0plTE9qV3VmSTVBenU2c3pFWnZGRTBVVTBXeFUtTkRHMThaam1yalhSb04wWHYtdFRvTWtNXzhqS3VpVC16eV9ubHg3b2N1Rkl6NV85NFBHZlZ0THNYaC1TaEE5ZGNiZ1BCNjd4cXR5VVM2UEhtMDB5SFY4NXByc1hB?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "Gubernur Khofifah Serahkan Bonus Rp 3,5 Miliar untuk 434 Atlet dan Pelatih Berprestasi",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNcWNId1JRT0swLVVnaExxcXpHdFQzeVQ2eHJfTzdwLWtkS3dxX0tmSjVvZ1dIaG1meXV3R2xrdlJWZndnbVEycXplRldpMFc1N2lHZHlZM2c1eVBUTjRHakR6aWVlSkItNUo5SUgyU1lyNzh2QkR0bllGUXRsVnRhenJrX3hFVFhZR3JMdEY5UzgyTmhDS2xfLTlWRXlJU2VJMXZZOHRmRGNva0JzZWE4V3JFQ2R2RWlKck91U0Nrc190Zk1qTTNObDF3?oc=5",
-      "tanggal": "2026-12-19T05:02:00.000Z",
-      "sumber": "TIMES Indonesia",
-      "hot": false
-    },
-    {
-      "topik": "Pemerintahan",
-      "ringkasan": "",
-      "lain": [
-        {
           "sumber": "Ngopibareng.id",
           "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQU1gzM0t4cXNYaWdhT3RGVDRnSk80cWdJX01oWnItS1V2V3NQN1JNX2FWUy1QZUs0N1ZyZk15MjMyYVNURjJndEV1djVWYnF0OC13azZxUmtkVjBOM2szTmJOdjcySHBld29rTXpucDZsOVNici1mVmtTNFdkOHZoaVo4V3JsZTh5Z2ZpaFpPSVNndFk4YXJtZUFFTE5tYlE5SlcyOG5lS3N5RVlaVGQ1Nm5uWW15Y3ZwZmZySGU1ajdqWExXQUE?oc=5"
         },
@@ -4683,32 +4687,6 @@ window.BERITA_JATIM = {
       "ringkasan": "",
       "lain": [
         {
-          "sumber": "FaktualNews.co",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPVTNZQ0VrNE93OHpUWmxwYWxob3hrSjZuNDBVbkxRNmpLRWNvS2VzRkRRSTEzTi1hdWxtWHpROWZaOVRtbEZsNnNUUWFwMm5RUElTcHRPV3U1S0F1bGx2WEtFUGw2UDFzeG5uTlBuN0JWd3UwSjhmNDBfcmZ0UGVGQy1LTExNVmZOVmRHTzZfdGlmWVR0WWpqdUxaR3lpclg2enA0dXhnbTRzTHFOQzFYdUxwUUpheXNieUh4ZWxYSGE1enduS21tZw?oc=5"
-        },
-        {
-          "sumber": "شبكة تواصل الإخبارية",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA2TGk4eEZxZXgzdFFFcFIydUZMWGVVQkItaUdUVXYzdnVXWE5QcjVOUTVsYUxnSEZCMVJyZ0Z1MExaQjJUWUYzYWt1bExWanNqaVVZ?oc=5"
-        },
-        {
-          "sumber": "Kompas.com",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOUkYwN0c2QW94alc3bHFUemdaVGlFOHBnai13UVo0RF9uVW5PdGlIVS13Uk5uS2c2Zzh2YXAyVzdiY1QtLVJJM1hlc0d3YzlOZVV6UGo4VW1sUzRydE1YZ0c2VzAzOXppQlhpdnlkUG5kc2ZManZ3UEd3b0E2Ukt0LWdzd1Z3SURGcGltang0eWE4WEpIZXhkdmhqYlBuc3l6cld4X0RuNXRWM1FpZUpsVVFIWjVXNG9qR0Z3S0hpMHdLb3Bj?oc=5"
-        }
-      ],
-      "dpc": [
-        "bwi"
-      ],
-      "judul": "Bupati Tanggung Pengobatan Pemuda Banyuwangi yang Terkena Panah di Papua",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNSkFMbFlORXB5eTlQUl8wRkx6OHNlMmRzVjV1T0ltQjNBRjRCRFdpZkhmbVNKR3NvR2ZHS21EODVvOC1PbVNDSXNnekdQVkF0cTQ5LUdVSTVETERWMkpwQ0F2bGRWYWFsXzlESkNGYTR5UkdnTVpqMWltdTBvQm5WZnRhTjctYmp5a2owSk5IR2IxMjlyZGd4T3htbF9aZXk4aEtlejgza3dXY3N2d0p6REFmV3BzN0t6U0VmZlpB?oc=5",
-      "tanggal": "2026-12-12T22:21:00.000Z",
-      "sumber": "InfoPublik",
-      "hot": false
-    },
-    {
-      "topik": "Pemerintahan",
-      "ringkasan": "",
-      "lain": [
-        {
           "sumber": "ANTARA News",
           "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxORkxLTmRoQmctNlFJWk1jMkFKRGNPb1hrNkNzQTF4MWw1NUd4SEhJdEg2dGF3YjlBRDF1QjBMT2FTMXJYOUFHZGc3N0wxVnYxMWZsNm91T1Z4U25yWUt0Zjl1X0tWaTlBUjFfa2J1U2o5dmlnSUhOblZnMHFtY3NwdWVuR1JNYkNHLVJud3hNaUVBeldUTXczWm5NR29UR0h3OHVzTDZNcE9hLVlMdzdOSmdpeldOamxm0gG0AUFVX3lxTE1CZ0ZhUFFSdVFzTUNpeENCWTQzakJlSWp0SFYtcV9VUjVfOE1aY0NfUjJkZVZrbVlfeHN2ZWVEcm1vQWhOaWFDems5dU1KN0NnWnlaUHBMYXJOcTIxWnZndXotakRZYlpRS1BGSjYxdG5EUm0yQlI3TTAzUnNrYXpDYjI4QUFRSEUtY0hJbEpod0N3SlViaW8tS1ZfRU1NZ0xhNkZuRHM4Sl9OQ3B0OWJoTnE3dQ?oc=5"
         },
@@ -5183,6 +5161,24 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZGFEQmlQdEY5RWpaSzlfd3lBQXRFcmU2X3ZqUk0wMnRSd3VhZWxGZkZLdkJEZlFGNkwyeWVUZG5lalFOSkpxTUk4UkZScEI1RTR3MU1BSXlGUktueHdSYi00Z2VMT3loMzNSdnNhRVFMNEtDTmNMQmJRRzMwMFp0enozQVlYazdYd3ZBSDBadlNFZ0I3NU1WZTFtcVBxNlpvVXZyMGg2b1hsMjZ5REJ5YUJkYUFpTjRnLUFBWDFGMEY1UFk?oc=5",
       "tanggal": "2026-12-16T01:59:00.000Z",
       "sumber": "Ngopibareng.id",
+      "hot": false
+    },
+    {
+      "topik": "Olahraga",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "Sinergia Mediatama",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxONUcyWFdjcXp2Y0JRdEtzdk9PU3Y4MGRSeFhUSVF0ZjdJUzd2bHZ2eWUzbFFPRk1DS0k4ckoyLXc2ZXlxMlZfRnVqaHNDTm1ZeXBmVlBTRmE0a29NVHpXbko4T2N2Sk1mUWc0Tmgtd3VDWW1TMWw4dTcyTXRqYlRkZFBLZUN4aG1iMDdVNmtzVU5JUlhldndTUHI3VmtJUGxEckhCcmcxb3MxMlBpbUxxbkJNanFYWkRKdVZnSzg4TWctRHJDRTdyRFRhdw?oc=5"
+        }
+      ],
+      "dpc": [
+        "pon"
+      ],
+      "judul": "Jembatan Garuda Merah Putih Ponorogo Hanyut, Perbaikan Pakai BTT 2027",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQaUxuVXF0ZzROU0YxMU9Oa3BSaWZsTW5pRkQ1NGxKWlBBM0lyeHp0MTdVcEYxazQ1M3dPRk9EMGt0ZnRlT0dqMmtfYTlOZlM3bzdiWm81aTRIei1meEFwSTVxS0NRS3VwSXExU0ZBV0x2ZFliYTBIdGQ5X3pmOXhZSmpGMTZWcHFPTkNhWTBYcmRidmpNRm1LR09mU2FhSFd0ZGJfS9IBqgFBVV95cUxOUHFRaUoyaW9xbERBa242YmY1Q0NhbEY0Zno0dGNxd0I4VzBwckxuMFhKbFRDcDE4dElFMFVINmhaSVlpZkd1ZzY0d0hSTFRicTB1WEF6Yks1dUVHZGNuUlAzWWlSRGItVjBmLWlJTzM3QnMwUG9vd0t1SjJjSTJOQ0dPSG56Szl2a0piZ2FTUVU0VjJwZ2lJcFcwSThZRzNKZ0ZJWTJTWjByUQ?oc=5",
+      "tanggal": "2026-12-19T19:30:00.000Z",
+      "sumber": "Espos.id",
       "hot": false
     }
   ]
