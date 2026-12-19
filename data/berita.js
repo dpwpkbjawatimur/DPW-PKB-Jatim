@@ -1,8 +1,19 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-19T01:46:29.433Z",
+  "diperbarui": "2026-12-19T02:35:22.932Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Nasional",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "PKB Nilai Usulan Pilpres Hanya Pilih Presiden Masuk Akal, tapi Perlu Amandemen",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOSjVKTWNOV0ZuYkFlamlGVTVod082eE13eE5RdUZudnhTdjVfNFpZMUNONFJvdllEeGtIU09hUENfY185SzExbXhSaE9LeWFuckhRR2EyY00ybERjd05RT3ZPR0RPY244SjlIajZiY0drNjE2c2c0Qmk5X1E5bjVHWVU4d2R3Y1duV0N3UFEyb1JGZ3J2QUtUOUVKZGR3dDFmLVFSUXAxeW1vOTU0T01aU2hYX1F2Sy1s0gG-AUFVX3lxTE9VYWlCOHhvU1R1cVVSTTd1b01LbVR0cC1fNV9MQmlqbGp2LWNKMUw4TC1Cbmk2Ynh3dUN5UzQ3NHpQS2lEQm9IZ3I0RnZnRHk4ZVI1ZzRrUU1KUmd5Z01oNnI0c2dMX21DT0RCYXBJdnZ6UGREV1dNc0JhREdUcXpISDJ0b2Z3cWJpcGx4ajUtS1kwZVU5Z0xxNWhtTnNWUUNRYjBSZ2pJUENlMFFlbkdvZkxkRjZ2MWRuNzJ6Qnc?oc=5",
+      "tanggal": "2026-12-19T01:59:42.000Z",
+      "sumber": "detikNews"
+    },
     {
       "cakupan": "Luar Jatim",
       "topik": "Kemanusiaan",
@@ -3022,6 +3033,17 @@ window.BERITA = {
       "sumber": "Pilihan Indonesia"
     },
     {
+      "cakupan": "Jatim",
+      "topik": "Ekonomi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Syafiuddin Minta Wapres Amran Kawal Percepatan Perpres dan Penetapan PSN Ekonomi Madura",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPY191eHEwamtib2x0OEN3YTBCNnp1TExTTndqeHdsWk9FcVYtekw0eHlKWkZoQkNyQzRJWVpKQ0RuTGFtN0dfYnBOZ1ZFNG9SNTRReWt6TGdTMzVxbkUwNTRUeGJ6NzBHWEthVHgyaU9ENXVGNkJ1ZWdJRVJzRVhhbHZEMUJ3RnV3UGtMdV9IdE5hblVlLTlCajRIS0dOM09waUZ5LVVzQ2RpQlRPV0NfM3VhVEU1R1ZJbUh5b2JoNDVMVjZXSWNJekVR?oc=5",
+      "tanggal": "2026-12-12T05:07:00.000Z",
+      "sumber": "BANGSAONLINE.com"
+    },
+    {
       "cakupan": "Nasional",
       "topik": "Politik",
       "ringkasan": "",
@@ -3058,26 +3080,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOdTU5NHNuS3ZzRlRtSG5OOEJaN3pNbnZLTmx5SzVuRy1YLVZ2UlJscFlJNFZ6MWl6c1V6TXVHTWV4RHhaNmVxX0lHWW1HdXdPWHB1MWJzS1prSE5oc09fekZ1Tm96TGoxX0ZQOE5ibURJN0dONEprT3BRZ2NDbmFfSkhhNUg5emJwRkhiNW9lc0kzVEMwLTdNRkJZTkZpdmN5bmo1c2g5YmJNNEFPNmM4eG5WcjZZb1JOTVE?oc=5",
       "tanggal": "2026-12-12T02:51:00.000Z",
       "sumber": "TVRI News"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Ekonomi",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Kabar Madura",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQaWxvTXYzQjlUUXM4Wm1NdDRyb3hnMjlaV1BQYUdoSTVsOGVBQUVpbmo1ZVZpZmNQQW9FS1RCanJsakI3aDZIVnBYMlh0OTliRF9DR1V5elZrb200MGJBbU5vRWItSzJzcDJoZjBpd1FtclZBS1RhWE5zOUNxMmJDYmZIUDhESV96UFZ4YTNfUGVKb3BwRXpGdXRFSjUzeV9rSW4xemFR?oc=5"
-        },
-        {
-          "sumber": "BANGSAONLINE.com",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPY191eHEwamtib2x0OEN3YTBCNnp1TExTTndqeHdsWk9FcVYtekw0eHlKWkZoQkNyQzRJWVpKQ0RuTGFtN0dfYnBOZ1ZFNG9SNTRReWt6TGdTMzVxbkUwNTRUeGJ6NzBHWEthVHgyaU9ENXVGNkJ1ZWdJRVJzRVhhbHZEMUJ3RnV3UGtMdV9IdE5hblVlLTlCajRIS0dOM09waUZ5LVVzQ2RpQlRPV0NfM3VhVEU1R1ZJbUh5b2JoNDVMVjZXSWNJekVR?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "Syafiuddin PKB Minta Wapres Amran Kawal Perpres dan PSN Pengembangan Ekonomi Madura",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQRm1VS0dfRmcxZDVMX055bEpReEdyclFzSldXV3pYYlMwR3dxbXY4T1pYMzVvckhvU3Jibm1Da0ZobWFuNnhrYmxHWHJhQ2FvWUtaMWdsLWpXU3pHLXVCTndULTlib3Uyc1ZRREliRW50Uzd3OUszUHVYY3Y3NThwUjRWYzJhSm1oeXRkMi1MbXNFcWpVNGRraUJreERESUUtNmRZZHFnaGdKM0ZQUDJmRFo5TTRBR2tkN0FxRkRn?oc=5",
-      "tanggal": "2026-12-12T02:32:01.000Z",
-      "sumber": "FPKB DPR RI"
     }
   ]
 };

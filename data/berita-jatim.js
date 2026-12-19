@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita-jatim.mjs.
 window.BERITA_JATIM = {
-  "diperbarui": "2026-12-19T01:46:40.925Z",
+  "diperbarui": "2026-12-19T02:35:35.505Z",
   "metode": "Google News RSS + Google Trends (Jawa Timur) otomatis",
   "tren": [
     {
@@ -9,19 +9,19 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-18T19:20:00.000Z",
       "berita": [
         {
-          "judul": "Lecce-Inter, Chivu: \"Lazio favorita, non può più nascondersi\"",
-          "url": "https://sport.sky.it/calcio/serie-a/2026/12/18/lecce-inter-chivu-intervista-video",
+          "judul": "Chivu: \"Lazio è squadra da battere, non può più nascondersi\"",
+          "url": "https://sport.sky.it/calcio/serie-a/video/2026/12/18/lecce-inter-chivu-conferenza-video-1148413",
           "sumber": "Sky Sport"
         },
         {
-          "judul": "Pavard a DAZN : \"Lecce squadra dura, dobbiamo imporre il gioco\"",
-          "url": "https://www.fcinternews.it/focus/pavard-i-dazn-i-lecce-squadra-dura-dobbiamo-imporre-gioco-1025810",
-          "sumber": "FC Inter News"
+          "judul": "Lecce, altra sbandata: l'Inter ne fa cinque. Riflessioni aperte",
+          "url": "https://trnews.it/2026/12/19/lecce-altra-sbandata-linter-ne-fa-cinque-riflessioni-aperte",
+          "sumber": "Telerama News"
         },
         {
-          "judul": "Lecce 1-5 Inter: Barella segna due volte e l’Inter sfrutta otto tiri al massimo",
-          "url": "https://www.sofascore.com/it/news/lecce-1-5-inter-barella-segna-due-volte-e-linter-sfrutta-otto-tiri-al-massimo",
-          "sumber": "Sofascore"
+          "judul": "Chivu svela il patto di Charlotte: «Nello spogliatoio ci diciamo tutto»",
+          "url": "https://notizie-inter.it/chivu-svela-il-patto-di-charlotte-nello-spogliatoio-ci-diciamo-tutto",
+          "sumber": "notizie-inter.it"
         }
       ]
     },
@@ -31,9 +31,9 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-18T19:00:00.000Z",
       "berita": [
         {
-          "judul": "Liga Italia - Inter Milan terus bayangi Lazio usai kalahkan Lecce",
-          "url": "https://kupang.antaranews.com/berita/210095/liga-italia-inter-milan-terus-bayangi-lazio-usai-kalahkan-lecce",
-          "sumber": "ANTARA News"
+          "judul": "Hajar Lecce 5-1, Inter Milan terus bayangi Lazio di puncak",
+          "url": "https://sulteng.antaranews.com/berita/405080/hajar-lecce-5-1-inter-milan-terus-bayangi-lazio-di-puncak",
+          "sumber": "ANTARA News Sulteng"
         },
         {
           "judul": "Rating pemain Inter vs Lecce: Nicolo Barella bersinar saat Inter meraih kemenangan dengan mencetak lima gol",
@@ -48,30 +48,8 @@ window.BERITA_JATIM = {
       ]
     },
     {
-      "kata": "bayern vs bremen",
-      "volume": "2000+",
-      "tanggal": "2026-12-18T18:50:00.000Z",
-      "berita": [
-        {
-          "judul": "Liga Jerman - Bayern Muenchen dekati Dortmund di puncak usai kalahkan Werder Bremen",
-          "url": "https://kupang.antaranews.com/berita/210092/liga-jerman-bayern-muenchen-dekati-dortmund-di-puncak-usai-kalahkan-werder-bremen",
-          "sumber": "ANTARA News"
-        },
-        {
-          "judul": "\"Sayangnya Tidak Berhasil\": Tom Bischof Gagal Capai Target Rekan Setim di Bayern Munich",
-          "url": "https://www.goal.com/id/berita/sayangnya-tidak-berhasil-tom-bischof-gagal-capai-target-rekan-setim-di-bayern-munich/bltbbe344581085991e",
-          "sumber": "Goal.com"
-        },
-        {
-          "judul": "Bayern Munich Menang Atas Werder Bremen di Bundesliga Jerman 2026/2027",
-          "url": "https://www.tagar.id/bayern-munich-menang-atas-werder-bremen-di-bundesliga-jerman-2026-2027",
-          "sumber": "Tagar News"
-        }
-      ]
-    },
-    {
       "kata": "cristiano ronaldo",
-      "volume": "500+",
+      "volume": "1000+",
       "tanggal": "2026-12-19T00:40:00.000Z",
       "berita": [
         {
@@ -92,52 +70,8 @@ window.BERITA_JATIM = {
       ]
     },
     {
-      "kata": "bundesliga",
-      "volume": "500+",
-      "tanggal": "2026-12-18T20:10:00.000Z",
-      "berita": [
-        {
-          "judul": "Sechsmal die Note 2: Die FC-Bayern-Stars in der Einzelkritik",
-          "url": "https://www.absolutfussball.com/deutschland/fc-bayern-muenchen/sechsmal-die-note-die-fc-bayern-stars-in-der-einzelkritik-zr-94646798.html",
-          "sumber": "Absolut Fussball"
-        },
-        {
-          "judul": "\"Ich mache alles für die Leute, die uns unterstützen!\" Kompany nach dem 2:0",
-          "url": "https://www.goal.com/de/meldungen/ich-mache-alles-fuer-die-leute-die-uns-unterstuetzen-kompany-nach-dem-2-0/bltde46ace2429665e8",
-          "sumber": "Goal.com"
-        },
-        {
-          "judul": "Heimsieg zum Jahresabschluss!",
-          "url": "https://fcbayern.com/kidsclub/de/news/2026/12/spielbericht-14.-bundesliga-spieltag-fc-bayern---sv-werder-bremen",
-          "sumber": "FC Bayern"
-        }
-      ]
-    },
-    {
-      "kata": "cek bansos pkh",
-      "volume": "200+",
-      "tanggal": "2026-12-19T00:00:00.000Z",
-      "berita": [
-        {
-          "judul": "Cara Cek Bansos Desember 2026 Lewat HP, Cukup Pakai NIK KTP",
-          "url": "https://money.kompas.com/read/2026/12/16/113255326/cara-cek-bansos-desember-2026-lewat-hp-cukup-pakai-nik-ktp",
-          "sumber": "Kompas.com"
-        },
-        {
-          "judul": "BPNT Tahap 4 2026 Kapan Cair? Simak Info Penyaluran di Bank Himbara dan Pos",
-          "url": "https://www.detik.com/sulsel/berita/d-8804147/bpnt-tahap-4-2026-kapan-cair-simak-info-penyaluran-di-bank-himbara-dan-pos",
-          "sumber": "detikcom"
-        },
-        {
-          "judul": "Bagaimana Cara Mengetahui Alasan Tidak Terdaftar sebagai Penerima Bansos?",
-          "url": "https://www.suara.com/lifestyle/2026/12/18/142000/bagaimana-cara-mengetahui-alasan-tidak-terdaftar-sebagai-penerima-bansos",
-          "sumber": "Suara.com"
-        }
-      ]
-    },
-    {
       "kata": "pospay bsu 2026",
-      "volume": "200+",
+      "volume": "500+",
       "tanggal": "2026-12-18T21:50:00.000Z",
       "berita": [
         {
@@ -158,10 +92,59 @@ window.BERITA_JATIM = {
       ]
     },
     {
+      "kata": "bundesliga",
+      "volume": "500+",
+      "tanggal": "2026-12-18T20:10:00.000Z",
+      "berita": [
+        {
+          "judul": "Sechsmal die Note 2: Die FC-Bayern-Stars in der Einzelkritik",
+          "url": "https://www.absolutfussball.com/deutschland/fc-bayern-muenchen/sechsmal-die-note-die-fc-bayern-stars-in-der-einzelkritik-zr-94646798.html",
+          "sumber": "Absolut Fussball"
+        },
+        {
+          "judul": "\"Die Zeit wird uns die Antwort geben!\" Kompany über Bayerns Talente",
+          "url": "https://www.goal.com/de/meldungen/die-zeit-wird-uns-die-antwort-geben-kompany-ueber-bayerns-talente/bltebc002eae179593f",
+          "sumber": "Goal.com"
+        },
+        {
+          "judul": "Heimsieg zum Jahresabschluss!",
+          "url": "https://fcbayern.com/kidsclub/de/news/2026/12/spielbericht-14.-bundesliga-spieltag-fc-bayern---sv-werder-bremen",
+          "sumber": "FC Bayern"
+        }
+      ]
+    },
+    {
+      "kata": "raptors vs warriors",
+      "volume": "100+",
+      "tanggal": "2026-12-19T01:30:00.000Z",
+      "berita": [
+        {
+          "judul": "Jakob Poeltl (oblique) will not return Friday",
+          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-18/jakob-poeltl-oblique-will-not-return-friday",
+          "sumber": "NBC Sports"
+        },
+        {
+          "judul": "What happened to Jakob Poeltl? Live injury updates for Raptors vs. Warriors on Friday 12/18/26",
+          "url": "https://dknetwork.draftkings.com/2026/12/18/what-happened-to-jakob-poeltl-live-injury-updates-for-raptors-vs-warriors-on-friday-12-18-26-2/",
+          "sumber": "DraftKings Network"
+        },
+        {
+          "judul": "Jakob Poeltl Injury: Won't return Friday",
+          "url": "https://www.rotowire.com/basketball/headlines/jakob-poeltl-injury-wont-return-friday-544358",
+          "sumber": "RotoWire"
+        }
+      ]
+    },
+    {
       "kata": "petir",
       "volume": "100+",
       "tanggal": "2026-12-19T01:10:00.000Z",
       "berita": [
+        {
+          "judul": "BMKG prakirakan cuaca sebagian besar Indonesia hujan ringan Sabtu",
+          "url": "https://sulteng.antaranews.com/berita/405098/bmkg-prakirakan-cuaca-sebagian-besar-indonesia-hujan-ringan-sabtu",
+          "sumber": "ANTARA News Sulteng"
+        },
         {
           "judul": "Daftar Wilayah Indonesia Berpotensi Hujan Hari Ini",
           "url": "https://www.cnnindonesia.com/teknologi/20261218190614-641-1440652/bmkg-ungkap-17-daerah-berstatus-siaga-hujan-lebat-hari-ini",
@@ -171,11 +154,50 @@ window.BERITA_JATIM = {
           "judul": "BMKG: Hujan Petir Berpotensi Terjadi di 5 Wilayah Jakarta Besok Sabtu 19 Desember",
           "url": "https://megapolitan.kompas.com/read/2026/12/18/20361751/bmkg-hujan-petir-berpotensi-terjadi-di-5-wilayah-jakarta-besok-sabtu-19",
           "sumber": "Kompas.com"
+        }
+      ]
+    },
+    {
+      "kata": "tersangka",
+      "volume": "100+",
+      "tanggal": "2026-12-19T00:20:00.000Z",
+      "berita": [
+        {
+          "judul": "Babak Baru Kasus Makar Listyo Cs: Kombes Ferli Hidayat Jadi Tersangka Ke-10",
+          "url": "https://nasional.kompas.com/read/2026/12/19/06435001/babak-baru-kasus-makar-listyo-cs-kombes-ferli-hidayat-jadi-tersangka-ke-10",
+          "sumber": "Kompas.com"
         },
         {
-          "judul": "Peringatan Dini Cuaca Jabodetabek 18-19 Desember 2026: Bogor hingga Jaksel Siaga Hujan Lebat",
-          "url": "https://www.kompas.tv/info-publik/708321/peringatan-dini-cuaca-jabodetabek-18-19-desember-2026-bogor-hingga-jaksel-siaga-hujan-lebat",
-          "sumber": "Kompas.tv"
+          "judul": "Mensesneg Serahkan Pemeriksaan Lima Saksi Kasus Penyadapan kepada Polri",
+          "url": "https://tribratanews.polri.go.id/article/mensesneg-serahkan-pemeriksaan-lima-saksi-kasus-penyadapan-kepada-polri",
+          "sumber": "Tribratanews"
+        },
+        {
+          "judul": "Pekerja di Rumah Prabowo Tak Tahu Info Dipakai Tersangka untuk Upaya Makar",
+          "url": "https://news.detik.com/berita/d-8804553/pekerja-di-rumah-prabowo-tak-tahu-info-dipakai-tersangka-untuk-upaya-makar",
+          "sumber": "detikNews"
+        }
+      ]
+    },
+    {
+      "kata": "cek bansos pkh",
+      "volume": "100+",
+      "tanggal": "2026-12-19T00:00:00.000Z",
+      "berita": [
+        {
+          "judul": "Cara Cek Penerima PKH BPNT Desember 2026, Cukup Pakai NIK KTP",
+          "url": "https://money.kompas.com/read/2026/12/18/132803726/cara-cek-penerima-pkh-bpnt-desember-2026-cukup-pakai-nik-ktp",
+          "sumber": "Kompas.com"
+        },
+        {
+          "judul": "Bagaimana Cara Mengetahui Alasan Tidak Terdaftar sebagai Penerima Bansos?",
+          "url": "https://www.suara.com/lifestyle/2026/12/18/142000/bagaimana-cara-mengetahui-alasan-tidak-terdaftar-sebagai-penerima-bansos",
+          "sumber": "Suara.com"
+        },
+        {
+          "judul": "BPNT Tahap 4 2026 Kapan Cair? Simak Info Penyaluran di Bank Himbara dan Pos",
+          "url": "https://www.detik.com/sulsel/berita/d-8804147/bpnt-tahap-4-2026-kapan-cair-simak-info-penyaluran-di-bank-himbara-dan-pos",
+          "sumber": "detikcom"
         }
       ]
     },
@@ -184,28 +206,6 @@ window.BERITA_JATIM = {
       "volume": "100+",
       "tanggal": "2026-12-18T21:10:00.000Z",
       "berita": []
-    },
-    {
-      "kata": "kick",
-      "volume": "100+",
-      "tanggal": "2026-12-18T17:40:00.000Z",
-      "berita": [
-        {
-          "judul": "Ravens cutting Riley Patterson, Tyler Loop will kick Sunday vs. Steelers",
-          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/ravens-cutting-riley-patterson-tyler-loop-will-kick-sunday-vs-steelers",
-          "sumber": "NBC Sports"
-        },
-        {
-          "judul": "Tyler Loop Set to Kick in Pittsburgh | News & Notes",
-          "url": "https://www.baltimoreravens.com/news/tyler-loop-ravens-back-to-pittsburgh-kicker-bilhal-kone-ethan-burke-news-notes-2026",
-          "sumber": "Baltimore Ravens"
-        },
-        {
-          "judul": "Ravens' Riley Patterson: Set to be released by Baltimore",
-          "url": "https://www.cbssports.com/fantasy/football/news/ravens-riley-patterson-set-to-be-released-by-baltimore/",
-          "sumber": "CBS Sports"
-        }
-      ]
     }
   ],
   "items": [
@@ -949,7 +949,7 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNcVJFdXZfQzZ1VEJ0TlJ1M1AyRGVjX2hhbGlUQzVIOEdhYlhjQ1VpSk0xaHU0Q0Vod2k1YklmVV92cGJKaUxVTGxES3c0a3ZYUzE2UW9FREZlOUNUR0JQeDFvd2VuLW1DQmdHY3kzSHNkZnUxRjFQT0EzYXk3eUtEY0xkcTg2NUxKN3FYX3JMWlB6a2VPSGs2WEktckhYSGdQQ3NKSEF4Umt0ZHpIVzRvUm80Mkt0M0pROHRUOVphSjlDX21TNUV5YW5Tc05yYnlLUjVwNEFLVERnVk5sd0dPczRGeXI0Vm5LNFU1UjQtcVhNeTc2dGhTU2hCMl9MTERFZW9iaWI5a1RaeTBTemVGdnE4NVE?oc=5",
       "tanggal": "2026-12-13T17:00:00.000Z",
       "sumber": "Media Hub | POLRI",
-      "hot": false
+      "hot": true
     },
     {
       "topik": "Hukum & kriminal",
@@ -2822,7 +2822,7 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxONWlPTmRSb1hWejRkR1U2OS16X01pZlBfVUE0aDFPLV9WNGZUYTJWakJYc2FlX05TMnZvRjkzWU41S1lYa2hBbExYbGlkQjUtWmtibXZHYnppbUJOMDZQVzdGR1pndzNmXzNuTVROMDUzaVNScF9BNzc3LTVhaFRpc2tfU0dVNFl5YW93bnVreE5uWnFCZnowUG5FazR4SFYwNHhPN1J3NDNtRUNTM3pmZmRlM3XSAboBQVVfeXFMTnEyLWNTNlNsc0ViR285MFkwNlJ5cTQ1VmMya2xmRVR4bXI5VTM5SGRiWlJUc3BBQ2hHRkdCVGZKdWZIOVY0aTlHSlFEbWhBODFaYU9kdWJJQXJYbjB4UmhabFBSaEhOaGdlUkNxc2doSFZBYUhYbEhJM3k2YTVTdmRlN1FuV0RLWjZuYkNDQ01BWV9MM2d0cDhfVDgxSmpjVURRekliT0RWaTE3TzBCd0NaMm9TdlBSZmdn?oc=5",
       "tanggal": "2026-12-17T07:39:08.000Z",
       "sumber": "detikNews",
-      "hot": false
+      "hot": true
     },
     {
       "topik": "Umum",
@@ -3776,7 +3776,7 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOVFpqbzRmelhKcUZWdHg2S3hHbmJ0NmRkYmJZVVJKNkt2ZGJjbHBfNTA2TDRjcTNQbWFUREVLVGxqNmNpWTdHMzhuRFA2N2NpLVFtZGVQaTZVM2xWejUyTi1XYWUya3JMWG1Bc05IODFSYUpfSXNqc3B2a2VDNFIwWGFNYW4yaEVnemlNR3VWOWRDTGJYYURlZGRBVlDSAaIBQVVfeXFMTXBwREU5c013c216NENMQzhQZ3Z4VVJlYS1Hck9hTWRjcWRaREU5YTc1c3NnNksyOG5Sc3RoMC1wc3VYc3dORDJTTlg5NTBILXhPQWFrUDNkVFlWdW9Da2VRUW1pNHA3SERVb2lQNk10YVNwMnBRSFRHMXFLV1YtSlJUeWhiVDBBWnZTOURrVHJQa2stRkFBcElldWZTQ2tESk9n?oc=5",
       "tanggal": "2026-12-16T09:08:05.000Z",
       "sumber": "Antara News jatim",
-      "hot": false
+      "hot": true
     },
     {
       "topik": "Umum",
@@ -4266,7 +4266,7 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNbWsybUNGYUJjMjFiLUF1Qm1QRGZhNWRzbURXS3FXT09JaXNJYVBaSXQ0SU51azB5ci1sWG9PTGxTNjVScnFHVTk4cG5FWWV5U3NFc2ctb25rd2NTUmN5LVJDR3lJTUE1bFN3NWRFampDMVhJM3liekozcGpLb01uTjBNTFIzN1RUUHFFWFRFR2h3UEdncTlydFlXclhSVXdiMXFRcTlKWkZrTWQ2MmfSAbMBQVVfeXFMT3E0eEVOR2ZxZXdvTVhvQXVQR0hUdUJZVWczalA5U3Y3VWxlelhkUmkzM0FfWVcxZXl3ZGJvbEhxblMtNGRzT1lrQjN0aGR4UllrbHpSNGsxUFpVYlZ2SFZjaUFtWHBnZXRxOW9ZZnk3UnZRN2dNYjE5d0YtMVBaVTBON2VfaVVOOTRZbFVrREpWSW1WaGpTb1ZfNkdKdVZGS2tQcWE5SU5tQ0xQQ1ZROE4zOWs?oc=5",
       "tanggal": "2026-12-15T05:11:23.000Z",
       "sumber": "detikNews",
-      "hot": false
+      "hot": true
     },
     {
       "topik": "Pemerintahan",
