@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-19T05:28:00.709Z",
+  "diperbarui": "2026-12-19T06:02:32.238Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
@@ -3123,17 +3123,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOX293U05vNmlpZFkxTWpEVHlSdllYM2l6bTZ2OE9aS1FBWlN2UHAxX1lHaThmaWRIREYySkVwMjhqZmkwOXgydGt1QlVzQzlFaGhpZUpEZjQ0SHQzV1VBdUpfeDBXcTg2TjlVVE5XQTBYbzVVajlHWGxkMFJfU00tSUVjT3lBRkRNVzVzQXlfNmhUR2Z1YjhmRDYtT29nN3NYLXY3TDRvRjhYLVVLbVHSAbMBQVVfeXFMUDJEMzJUREota0dOUjRWd0FPTW9RYTBVS21oUGZ5dndhaFJjZEh5YkgwbGtxUklzdkxTd1drNXRWNDg4LTB0dWNVTTlhMHctM3RQRFRERzJSRFBHNDl0cWlUa05Bb253V3lZeTFWYW54ZHYzeDV3YzdPLUh2QjBaME5XVE5ZeDB3RVZQTlZYZkRxSGlacHBaN2VrT2EwYUpsdjRicThDRW5UOU15dURIRXg1ODg?oc=5",
       "tanggal": "2026-12-12T06:50:27.000Z",
       "sumber": "detikNews"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Ekonomi",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Jazilul Fawaid Dukung Prabowo dan Andi Amran, PKB Soroti Nasib Petani hingga Korban Pinjol - Pilihan indonesia",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOTU03OGpxVE9UMWE0bk5WT2Y3bnYtM0RHcThLcXNPakJiUW5fOFBmdk9RektTci1iZktGVWdYTzByNnlhRWZxa2R5OWhGMk1PNUFjMkxZbFByVVFycDl0bVVHU21SV0FwZFpkcDcyNF9mYVNmUUxGOVpxbnhMMWJNYTc1aVNIelBiTTBjMlJ1czVZdGRwaXVmaGg2YktzWGVrLWZ0aTlxT3dQdjl3LVZxamhYbzNULWgtZW1rSVFxVXRBVUNmMk5mcmpOdjVudHJXaFFtWVQzOHJQaXfSAeABQVVfeXFMTU10WHJjQU1XMFY5VGZ5a01sSFA1MWZmdERmV05VRHVCdnpqWE8tcHBXUGNTZ3ZaMWU3YkpheER0a1dHaXhvQ0FxLXFXUWp0Y2lJMTJ3Sk5mWk93bWhPRUVyMERfR0hzME5wTzhPbzE2NHkwaDk0Y05PNkNGRXVfVUpGakV2dnlSUWZnOHJhdktFWWJEUVFhZFF1a1E5MWpiVXRiNm85VnZVMjBiNDBiZXAzeTJDOTRVcmpvcm5nc3Y3bkQzVEZiWk94NVZnUmJIQmVsRm5aVGF4eVd5ZkJDa1E?oc=5",
-      "tanggal": "2026-12-12T05:51:26.000Z",
-      "sumber": "Pilihan Indonesia"
     }
   ]
 };
