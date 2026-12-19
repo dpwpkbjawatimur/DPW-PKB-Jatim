@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-19T10:00:26.295Z",
+  "diperbarui": "2026-12-19T10:32:39.326Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
@@ -235,6 +235,10 @@ window.BERITA = {
         {
           "sumber": "Indonesia Investigasi",
           "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPRFhhTExwY2dfWEpvVUlEbzZNVUlGMEFwckhnRTR6MlFKVl9kQnp5OWZ5MHlFRGR2NmM0ay1kOFkyRTJlU2xiU2JQYVNKb3hfRFV6ZE5FX3ZZajR6NFhCZE9Nd1hkYnZWcG95d3U1WUxtU3J1MEVSS19ZQWpnV29TblF6c2JkdEF1ZDZCSGhqcXpTNzI3dlhtVjZsSGNGeDZwTk9nLTJhUlYtSWhYQ2lYTkM2TS1GTWNrTHZOWEFWUFBUWUVud1laTXlSZ0ZiY2pKaElvUnJJMEExaERt0gHkAUFVX3lxTE9iTDI2UXcycWpXdXNrdHhWOFZxUGthMlMtZ3Zzamc0dnBqTXFWVG10c1luNE9VY2xsaVVYTndnQ3EwTkVVTTcwVHZRbzlGaXI3RWhLS2RQTlIwRk1VdlVmM2hJUXVRYUpmVm9rcnYwTDNhYVJGWXA0ZFp2Z3lSWUtEM3pSeHR5cUtocFVtNThNM3UzZnpyaUlzVUZHR2x5OHp2aGtlb2liYXE5VHFXeFJTVmtmU0haTG1VQzJZaDZNSGMtdkVCX3YtWXk2Z05KQjJvbXR3aE1Ba3BVOXhRZUpfZ19RSw?oc=5"
+        },
+        {
+          "sumber": "Realitas TTU",
+          "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPNkdGWW0wSW5QYlo2R3d2eC02OFlGaEZ2Q1B0SEUzSWJlNGg5MHBRUWRGdlFKaTI5U3VPTlRBaWpTZ19RNGE3WFg1T2MxSmd3VFJnbUV5THZtSHB5WVhxZjNmLTgtSUpNczFhRTFpQW4xcS02LTRBajAzbFhKeDN0ZS1BYlJzMkpnVl9BazNwRWItUTdLSUVSYXNhc3JJa0t3NzQ2djNJeWRyd0N4SHBEVnVHcWtoODM4Q0x0eU9XcTRfaFQ5UlU5R1FaTVd0VUl0UTJtX3VTeVhOWmVRUEk5WFMzS2ZJVkFpSjNlTEpfemtST2dkaTE3VDlmQQ?oc=5"
         }
       ],
       "dpc": [],
@@ -381,6 +385,10 @@ window.BERITA = {
         {
           "sumber": "Head Topics",
           "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxObWpEaUtPOElwTDFtamVOck5yOGlFNWJwUG9QQTltMVJRQldzOHh3QklqQWpMNG9Iai1oX2xYWXZZOVJGWU5KRVF3SHp2OGJpVHFiUGRnLThoU0JUcm5UR1otMmdGcmlwYTVpWDZoMmNzSTZ1VVRDRllzT0EwU0dtaGlwLW1KdlQxZDNfN0QtdV9YWmEyNlQ4dnN3?oc=5"
+        },
+        {
+          "sumber": "PKB.ID",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNMlJKcUVTSEZtMExHM1UzX053VEdhVGU5d3lDbWNCcTNuT1p0eHlMSEMwbmdzYm9udzg2OExJVUxSZFJxSVMyVHEtSjdTU1NkS1phWHZuS3NrTlJXTkNIb05kZkJjdzFsVnlIcDBvQWVqN3pRQVd3MXlHbHZQZFBkRVY2Ny1sUlVFZTN5Z2J3WTFEeTUxc2l1ZWZjSTdHWG5iWlgwR2F0VzRoTWlDNkxQYjdqdzhmWlh2bmc?oc=5"
         }
       ],
       "dpc": [],
@@ -2737,6 +2745,19 @@ window.BERITA = {
       "sumber": "inijabar.com"
     },
     {
+      "cakupan": "Jatim",
+      "topik": "Ekonomi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [
+        "sit"
+      ],
+      "judul": "Nasim Khan Gandeng BRI Edukasi 510 Warga Situbondo, Siap Kawal Korban Pinjol dan Kejahatan Digital",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNVXRNVUZHNktCZ09FZlgwSXRQMmdERERwelB4MU4tODJZZ0sybEpMM0tFNDAybnAxcDljbmkwdUZPX2pPaWY3T0V6S2Z3ZV9zdDZfcmpjaldiWVFfOWZRSkFncElfNTItbFh1NzhrTWltSzhlN1NOWmdwZDhub0ZVa2xvMUsxNkRPY1ZObkQyV3pfUlBDSndxUnVjYzFuWi03ckVvaDhtQ1NXdHlVemJVdEx0QXpWdkdnVFdRTTVvdy04UQ?oc=5",
+      "tanggal": "2026-12-13T09:00:30.000Z",
+      "sumber": "BeritaNasional.ID"
+    },
+    {
       "cakupan": "Luar Jatim",
       "topik": "Organisasi",
       "ringkasan": "",
@@ -3084,40 +3105,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOSWdwX2ZyOFcxdkhZeExXYlVJeWpyNk14ODBGQ0V4X2UxWFo1R21PVU5sMkVsN2lJaF8zR0FLN0dRZU9Yd2plNmp4dW1JWHY4NWlTWkcxdHptNG5QSmp6TXZKV1pVYW5qT0p1UUFobDliUUczak1yN2ctR3FScWZpRUVPMG4tWGJkeUVPUkp2ZnBuRHV6TllfRm9IQUFmQ1UzS1FMUE82eGVEcEdCaGZHVjNDd1lDdHlVLWoyQ09hQUVFeGfSAcgBQVVfeXFMTTlkTzVaZUg3ZV9Obnc1NTNoZ3VKaVpHcjZUMDBtczJRbEFlVHBydVJYbG9maFZKWUlDNHRlYXFULWxyV2l6aWg0bWJzVTY1dE4yNzhydEZNaWdwNG9GNXhlX1VEbVdnMVhOaGNuUE9yWUI4a1RfY3djazFrTlBMY0tCRlpzRWxGQXg0VW45XzZ3eXRUNkZRbElTMkFqZHhnYXpYeldpMHNIWWZhbWdidXVzRFNuaGl6bFpWT0U2NkpHeXJfa3VaUWk?oc=5",
       "tanggal": "2026-12-12T11:04:00.000Z",
       "sumber": "Bacasaja.id"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Ekonomi",
-      "ringkasan": "Fraksi PKB mendorong Bank Jatim dan Bank UMKM Jatim memperluas kredit murah. Jatim mencatat 3.244 laporan pinjol ilegal pada Januari–Agustus 2026, terbanyak kedua setelah Jawa Barat.",
-      "lain": [
-        {
-          "sumber": "TIMES Indonesia",
-          "url": "https://timesindonesia.co.id/peristiwa-daerah/622012/fraksi-pkb-dprd-jatim-dorong-bank-jatim-dan-bank-umkm-perluas-akses-kredit-murah-untuk-tekan-pinjol-ilegal"
-        },
-        {
-          "sumber": "rmoljatim.id",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOem8xNnJzLXdnN1plX0c5dWp5N1VmQkp3ZHU2eG1GUFR2eENZRzZabFpoWkpjQzZKUFU5MHNEYUlLMi1Zc2p5VXZtam1yTHlTZTk4aC1OT19YZC1IcXdzTmRublFUd2dZQUdjM1VybE8wd1F5QUpBVENGVmZLMEpKT0MtdzNUS3dUckFtNk1LVDEzLXlNR3FKZlVLeXNzQQ?oc=5"
-        },
-        {
-          "sumber": "Head Topics",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNVmxJS09zYTJ4eGF1OENXUlBVOVk0MW93WG1scHF4ZThjU3kyRU1UaXdJdWQtTWZZVVp4YTB0TTNSdVllWTlkdVJYb09HdGVEMlRnMGZnQjVqWUp4TVdNTlZ0Q3NocjNIaG1oQ3NHazY5RE9VdElvei16QnJCLUhYYnA5c1ZlZGVOTFFOTno0TWZmdmpRZzFqdDZUOA?oc=5"
-        },
-        {
-          "sumber": "TIMES Network AI",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQSVRxeUlBTEdYVzRZMTVJcnlMYzdVakJmTjZnVHRwaGN4bGhTazBJcDJSNjhPcFhISGtaR1hhZUswdWUxaTJONm9vZ1BXU3BJel9nRHJvNmlORDJPQ2lpUzczYXF3al9SdzVPVlRZMHJHd2RDODVQUGlVb3M2WTI2VGdiVGdFTVFVdi1oNTNKakpUTlgwcHNyRkZ6VFA0czVLcUlwTzZIMENWVEI2VXFFeFdnRXRJdGdibHBVV3VDSDM4d2NG?oc=5"
-        },
-        {
-          "sumber": "times.co.id",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQSVRxeUlBTEdYVzRZMTVJcnlMYzdVakJmTjZnVHRwaGN4bGhTazBJcDJSNjhPcFhISGtaR1hhZUswdWUxaTJONm9vZ1BXU3BJel9nRHJvNmlORDJPQ2lpUzczYXF3al9SdzVPVlRZMHJHd2RDODVQUGlVb3M2WTI2VGdiVGdFTVFVdi1oNTNKakpUTlgwcHNyRkZ6VFA0czVLcUlwTzZIMENWVEI2VXFFeFdnRXRJdGdibHBVV3VDSDM4d2NG?oc=5"
-        }
-      ],
-      "dpc": [
-        "sby"
-      ],
-      "judul": "Fraksi PKB DPRD Jatim minta bank daerah permudah kredit UMKM, cegah warga terjerat pinjol",
-      "sumber": "Jawa Pos",
-      "url": "https://www.jawapos.com/surabaya-raya/2612120190/fraksi-pkb-dprd-jatim-minta-bank-daerah-permudah-kredit-umkm-cegah-warga-terjerat-pinjol?page=all",
-      "tanggal": "2026-12-12T17:30:00+07:00"
     }
   ]
 };
