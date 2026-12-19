@@ -2,7 +2,7 @@
 import json, re, math, datetime as dt, sys
 import os
 S=os.path.dirname(os.path.abspath(__file__))+'/'; OUT=sys.argv[1] if len(sys.argv)>1 else S+'../../data/medsos.js'
-SNAP=dt.datetime(2026,12,18,13,30,tzinfo=dt.timezone.utc)  # waktu pengambilan
+SNAP=dt.datetime(2026,12,19,4,34,tzinfo=dt.timezone.utc)  # waktu pengambilan
 A='ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789-_'
 def ig_ts(c):
     n=0
