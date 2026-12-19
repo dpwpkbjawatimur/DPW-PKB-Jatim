@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita-jatim.mjs.
 window.BERITA_JATIM = {
-  "diperbarui": "2026-12-19T09:03:01.663Z",
+  "diperbarui": "2026-12-19T10:00:38.634Z",
   "metode": "Google News RSS + Google Trends (Jawa Timur) otomatis",
   "tren": [
     {
@@ -9,41 +9,19 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-19T08:00:00.000Z",
       "berita": [
         {
-          "judul": "Ins and Outs MW 8: City ace sidelined for blockbuster Christmas Derby",
-          "url": "https://aleagues.com.au/news/ins-and-outs-matchweek-8-ninja-aleague/",
-          "sumber": "A-Leagues"
+          "judul": "A-League | Round 9: Melbourne City V Melbourne Victory Ep. 22",
+          "url": "https://10.com.au/sport/a-league/video/tpv261219hbypx",
+          "sumber": "10.com.au"
         },
         {
-          "judul": "Melbourne City v Melbourne Victory: Live stream, TV channel, kick-off time and head-to-head stats",
-          "url": "https://news.bet365.com/en-gb/article/melbourne-city-v-melbourne-victory-live-stream-tv-channel-kick-off-time-and-head-to-head-stats/2026121716065539618",
-          "sumber": "news.bet365.com"
+          "judul": "ALW PREVIEW: Christmas Derby",
+          "url": "https://melbournecityfc.com.au/news/20261218-alw-preview/",
+          "sumber": "Melbourne City"
         },
         {
-          "judul": "Hopkins chasing special three points, Victory’s Flannery derby drive",
-          "url": "https://melbournevictory.com.au/news/hopkins-chasing-special-three-points-flannery/",
+          "judul": "Saveska stunner gives Victory derby delight",
+          "url": "https://melbournevictory.com.au/news/saveska-stunner-gives-victory-derby-delight/",
           "sumber": "Melbourne Victory Football Club"
-        }
-      ]
-    },
-    {
-      "kata": "arema vs persib",
-      "volume": "500+",
-      "tanggal": "2026-12-19T08:00:00.000Z",
-      "berita": [
-        {
-          "judul": "Malang Police Deploy 1,554 Officers for Arema vs Persib Match",
-          "url": "https://inp.polri.go.id/artikel/malang-police-deploy-1554-officers-for-arema-vs-persib-match",
-          "sumber": "Polri"
-        },
-        {
-          "judul": "18 Ribu Tiket Laga Arema FC Vs Persib Bandung Ludes",
-          "url": "https://www.detik.com/jatim/sepakbola/d-8804478/18-ribu-tiket-laga-arema-fc-vs-persib-bandung-ludes",
-          "sumber": "detikcom"
-        },
-        {
-          "judul": "Persib",
-          "url": "https://persib.co.id/article-details/10-titik-balad-nobar-biru-di-luar-graha-persib-summaba-dan-cgv",
-          "sumber": "Persib.co.id"
         }
       ]
     },
@@ -107,9 +85,9 @@ window.BERITA_JATIM = {
           "sumber": "Yahoo"
         },
         {
-          "judul": "Lakers vs. Wolves Player Grades: A statement sweep in Minnesota",
-          "url": "https://www.silverscreenandroll.com/lakers-analysis/130375/player-grades-lakers-wolves-stats-box-score-recap-luka-doncic-austin-reaves",
-          "sumber": "Silver Screen and Roll"
+          "judul": "Chris Finch: ‘We lost our discipline and composure on defense’",
+          "url": "https://www.talkbasket.net/235143-chris-finch-we-lost-our-discipline-and-composure-on-defense",
+          "sumber": "TalkBasket.net"
         }
       ]
     },
@@ -129,53 +107,75 @@ window.BERITA_JATIM = {
           "sumber": "Raptors Rapture"
         },
         {
-          "judul": "Stephen Curry News: Ties season high in loss",
-          "url": "https://www.rotowire.com/basketball/headlines/stephen-curry-news-ties-season-high-in-loss-544378",
-          "sumber": "RotoWire"
+          "judul": "The Raptors beating Stephen Curry doesn’t excuse their lineups",
+          "url": "https://sports.yahoo.com/nba/articles/raptors-beating-stephen-curry-doesn-043227573.html",
+          "sumber": "Yahoo Sports"
         }
       ]
     },
     {
-      "kata": "petir",
-      "volume": "200+",
-      "tanggal": "2026-12-19T01:10:00.000Z",
+      "kata": "suyudi ario seto",
+      "volume": "100+",
+      "tanggal": "2026-12-19T09:00:00.000Z",
       "berita": [
         {
-          "judul": "Hujan Berpotensi Guyur Hampir Seluruh Riau, BMKG Keluarkan Peringatan Dini",
-          "url": "https://mediacenter.riau.go.id/read/hujan-berpotensi-guyur-hampir-seluruh-riau-bmkg-keluarkan-peringatan-dini",
-          "sumber": "Media Center Riau"
+          "judul": "Kapolda Kaltara Naik Pangkat Jadi Irjen, Wakapolda Sandang Brigjen",
+          "url": "https://radartarakan.jawapos.com/kaltara/2612180019/kapolda-kaltara-naik-pangkat-jadi-irjen-wakapolda-sandang-brigjen",
+          "sumber": "Radar Tarakan"
         },
         {
-          "judul": "Cuaca Kepri Jumat ini, potensi hujan merata sepanjang hari",
-          "url": "https://kepri.antaranews.com/berita/277793/cuaca-kepri-jumat-ini-potensi-hujan-merata-sepanjang-hari",
-          "sumber": "ANTARA News Kepri"
-        },
-        {
-          "judul": "Hadapi Nataru, Polres Kuansing Buat Empat Pos Pemantauan",
-          "url": "https://riaupos.jawapos.com/kuansing/2612170015/hadapi-nataru-polres-kuansing-buat-empat-pos-pemantauan",
-          "sumber": "Riau Pos"
-        }
-      ]
-    },
-    {
-      "kata": "kombes ferli hidayat",
-      "volume": "200+",
-      "tanggal": "2026-12-19T00:50:00.000Z",
-      "berita": [
-        {
-          "judul": "Bareskrim Sita Lima Senjata Api dari Rumah Kombes FH dalam Kasus Dugaan Makar",
-          "url": "https://tribratanews.polri.go.id/article/bareskrim-sita-lima-senjata-api-dari-rumah-kombes-fh-dalam-kasus-dugaan-makar",
-          "sumber": "Tribratanews"
-        },
-        {
-          "judul": "Daftar 10 Tersangka Makar, Terbaru Eks Sespri Listyo Sigit",
-          "url": "https://news.detik.com/berita/d-8804632/daftar-10-tersangka-makar-terbaru-eks-sespri-listyo-sigit",
+          "judul": "Kapolri Naikkan Pangkat 86 Pati: 26 Jadi Irjen, 60 Sandang Brigjen",
+          "url": "https://news.detik.com/berita/d-8804264/kapolri-naikkan-pangkat-86-pati-26-jadi-irjen-60-sandang-brigjen",
           "sumber": "detikNews"
         },
         {
-          "judul": "Apa Peran Grup WA Garda Melati dalam Kasus Dugaan Makar?",
-          "url": "https://www.kompas.id/artikel/apa-peran-grup-wa-garda-melati-dalam-kasus-dugaan-makar",
-          "sumber": "Kompas.id"
+          "judul": "Profil Yuliar Kus Nugroho Jenderal Baru Akpol 1994, Eks Kapolres Bone dan Toraja",
+          "url": "https://makassar.tribunnews.com/news/1861497/profil-yuliar-kus-nugroho-jenderal-baru-akpol-1994-eks-kapolres-bone-dan-toraja",
+          "sumber": "Tribun-timur.com"
+        }
+      ]
+    },
+    {
+      "kata": "arema vs persib",
+      "volume": "100+",
+      "tanggal": "2026-12-19T08:00:00.000Z",
+      "berita": [
+        {
+          "judul": "Malang Police Deploy 1,554 Officers for Arema vs Persib Match",
+          "url": "https://inp.polri.go.id/artikel/malang-police-deploy-1554-officers-for-arema-vs-persib-match",
+          "sumber": "Polri"
+        },
+        {
+          "judul": "Di Kandang Arema FC, Klok Berharap Tiga Poin Jadi Milik PERSIB",
+          "url": "https://persib.co.id/article-details/di-kandang-arema-fc-klok-berharap-tiga-poin-jadi-milik-persib",
+          "sumber": "Persib.co.id"
+        },
+        {
+          "judul": "18 Ribu Tiket Laga Arema FC Vs Persib Bandung Ludes",
+          "url": "https://www.detik.com/jatim/sepakbola/d-8804478/18-ribu-tiket-laga-arema-fc-vs-persib-bandung-ludes",
+          "sumber": "detikcom"
+        }
+      ]
+    },
+    {
+      "kata": "roblox com spotlight roblox replay",
+      "volume": "100+",
+      "tanggal": "2026-12-19T08:00:00.000Z",
+      "berita": [
+        {
+          "judul": "The 2026 Roblox Replay: What Players Searched, Wore, and Watched, and What Comes Next",
+          "url": "https://about.roblox.com/newsroom/2026/12/the-2026-roblox-replay-what-players-searched-wore-and-watched-and-what-comes-next",
+          "sumber": "Roblox"
+        },
+        {
+          "judul": "‘Steal An Egg’ tops most-played Roblox games in PH in 2026",
+          "url": "https://newsbytes.ph/2026/12/17/steal-an-egg-tops-most-played-roblox-games-in-ph-in-2026/",
+          "sumber": "Newsbytes.PH"
+        },
+        {
+          "judul": "Roblox Launches 2026 Replay With Personalized Gaming Statistics",
+          "url": "https://www.suaralandak.co.id/en/roblox-2026-replay-gaming-statistics",
+          "sumber": "www.suaralandak.co.id"
         }
       ]
     },
@@ -3710,34 +3710,6 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
-      "topik": "Ekonomi",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Antara News jatim",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPTndvVDZfM29rR2VXeEVaMlk5SkpicFgxUk5NMXZaQUMzSWxaQ1dDQTVqQkR3czdURXI4OGlEU252cFFJbF9ySE55b21TaFFtQlRXUnM2aUp6TEs1T3JaVENWOEo1bWJXTlY2YTc1ek9KNjdXMVRDUXRIUVM2TUF2TS11X3hlcWJRTUpXUVNlMW9IVDhDQmZUYWREUELSAaIBQVVfeXFMT0RSdDlQQzBfWVZXa0RvZjBwOFZyT3lQVVo0QWN3c2lPSUtXZ2drOUQyRzJpWkliSlpKZExDRWtlNDV1enRpQklvNjlYVHUzZm1CM080aHFBdzhTaWRTRkF4RUZPOEZabnprNzQxc2tvU1hISkVTczNUTEI3TzhiMHAwbUI1Mm9IMVlDVl9KWnpOUVZpQkdScWwxM1ZwcWdYYWRR?oc=5"
-        },
-        {
-          "sumber": "Lentera Today",
-          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxONTd5TXBaeWhHYmRHcFN0di1RdEhVc2lCZmNHUUg4WnNUNmJicDh6R054REtVY1ZYT2x4YkloOUowVWtsUzRHZmNGZ0MwY05mWUZxUURQREZsMmhJSlIxNDZfWDMtdE5oV29SVWJvS0VtdlBwbW1FbEFZeW5DSlhzMlJycHlIUnBFQXFENDBoeWN4VXVaVUx4WmdYRnBkQl9lekhuNG1qQVBnT0VXTTdQV1JUZlR5a19seU53N1RXS2ZRNW9FdkhkdTZZSy1vZXNSSmtTUl9LMHNqSHc4TS1YenBWaw?oc=5"
-        },
-        {
-          "sumber": "cakrawalanews.co",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPal9aT1J6TkM2UGxVcXhVWDJCTGY5Yks4Zjl2MjZFY1A1RzAxLWFuRXJqQS1PUUoyV0hpUW90bjQ0MXFQN1ZVOE00eFFJSl9XQjd3cU0tM1JSZmlqSEI0TmFqWVNLbWYwYTFYaUFUT0dlbDhYMURCRzBZWTRWOXk5bWdZZlZIY1lfU24wM3paU2xYUFV6QUd1bks5elpqdW9p?oc=5"
-        },
-        {
-          "sumber": "Lentera.co",
-          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOT0xoM3JfblNUeHZ4MFFiUW1xbDdpR3hMeUtFcUFabE1yVXZwb3BXZ0xUT3J3Q21xeFR5SnFiYks5bnNpcWRraElSajZ6WXIwZ1NSa09OQVBtQlFUbnQ4NDBUcmo4NnpRNjl2TjBUMDA3cERGb0RMa0pTOEE2UWpPTGVUb000TU0tVERNY3JHUkp4NUE3cnpveXRuT18yaFFlY2dxUE9hbEFRbnlYR3VEQ0NISnhlNndITkRnRkF4Vk1rMEpIR3NEbDBJeE05bEhPa3JYWkllVFc4UFU?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "DPRD Jatim Harap Wapres Amran Perkuat Kebijakan yang Berpihak ke Petani",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZG81WjFMNjNVZzVVYXMxTTdadWJCcDlSQWF6dVRGZTRaVmZ4RFhZQWRjNHdQUE13VzFOLUNyZExwSUc0TFktRkRLMWVKS0FjWVhQNm50aTRMZllDcG5DN1I3bndsOXBwQjJVOVFndHFCWDhacGF4UjExS2stT3VkdHJIUXI4S3pQV0JkS1lvUXUxZlJMbHNpUlQ0UDJieENFeGNkY1lKNml3ekRMWlpn?oc=5",
-      "tanggal": "2026-12-12T09:15:33.000Z",
-      "sumber": "Dinas Komunikasi dan Informatika Provinsi Jawa Timur",
-      "hot": false
-    },
-    {
       "topik": "Pemerintahan",
       "ringkasan": "",
       "lain": [
@@ -4731,6 +4703,29 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBtWHgtT2prLXRzSFBlUER4OWxodnVCTnRaYUlna2tkQXVIaXZYRnFRRFF6TzN2RmxVZzV0aHNON2s1enM4?oc=5",
       "tanggal": "2026-12-19T06:31:44.000Z",
       "sumber": "JTV Madiun",
+      "hot": false
+    },
+    {
+      "topik": "Hukum & kriminal",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "Tempo.co",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcjl0MkxoSk1MV2xiOEJyQ2g0QTBnODFmNElTeGRpcVF1cl9GSlFPMDk0Wlk4UWd3b0VWeEJkMUFxVEpmSDhWZENENHJuRDBtbDVIQlVMTDJzeWc2TEZYY1RQOGJweEppQXFJVFNpYUktNzU3QWxZVDhFZUFfX0N2QUlrSG9xYWduZFpqN0wtcS05WmQxVUZJ?oc=5"
+        },
+        {
+          "sumber": "Kompas.tv",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPYUJsa0x0MS10dWVjaThZSVlGb3RVVDZOcHQtYzdaQ3NQTTBCYnNPaWZyaTdZcnlRWk5aNXdlWjlMd0hQQUNMSG5fMjV6cXpLZHl2LU5OYXphNWlQemJUSFBQNHZPQ01wVFNFRzdEX0J0WnZSUzF3Sm4ycXBEelBfNkNaTFZEVWsweGhiMWZCN0hSSFRxSmRabF9DRmpLY3Q2UDZUUENDYmZPUHRxNGc4T3VVY0kxbHQtN1kwZ1lXVDR1VXc0UkpN0gHMAUFVX3lxTE9xcUlaYTByaElFTEtpT1FtWk41Z0Y3Mk5OeHNNTENUN0IybEtEMmotaEwydTlXUWtyYVF4WVl1a3dPZDJONGctZ0lLRmpYZUIyZHlwcTlpZmd1VDRYWUxTRGQ5b00zOTI0dHJWM3ZnckNrVVFFZERXb2JBRzlBWGNHcVBBbW1taGhGdkZMV0xnYVVuZl9TXzlTSWE2U21HSmd2NV9CaDByX2lDSHpmOGFseW1VVndYdGNfYWFBZHNYa0FZeWttN3VjQzB0dQ?oc=5"
+        }
+      ],
+      "dpc": [
+        "mlg-k",
+        "mlg"
+      ],
+      "judul": "Ferli Hidayat, Kapolres Malang Saat Tragedi Kanjuruhan, Jadi Tersangka Baru Kasus Makar",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNYWJjWkgwSlhjWmhEU0E3aXZaQWQ3c1VQZU1yd2dad2NadnBubTRySVpHQXBhYmdrNmJsV2RwSjI4S1p2M0tjWmt5cDQ2V1dWTGpyS0d3WHJIeXNrT2dGLUwwaHJjWS1Cd2pocGg2RjhoN0J6czdVUXlYNlpDei1xd2lteVBaVFpPQnFmNF9KYjVGY0hrNkVZWjc2QVRvR2R4c09HbDJWelAwMU1tanNhaXhaeXEtdw?oc=5",
+      "tanggal": "2026-12-18T16:30:21.000Z",
+      "sumber": "Kompas.id",
       "hot": false
     },
     {

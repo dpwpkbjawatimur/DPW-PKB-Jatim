@@ -1,8 +1,30 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-19T09:02:49.779Z",
+  "diperbarui": "2026-12-19T10:00:26.295Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Pemilu",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "DPC PKB Gowa Pasang Target Tujuh Kursi Legislatif di Pemilu Mendatang",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxON2lvWDVEUjQ2OXdOSzZMRjBHTG8tdXdrNXBhR3hqSTdubTRnQUVfbmppV2RZNGY1SWVsTWFabVp6WF9pSnE4TjhGNkUtSGo0cU9PXzBBbTB3Q1pNZGxPa3pzRW9SRGRvazZKaExFSmpvaHVSUmJxckJTR0dTQmZQZUNhMUp0RnJrSXp3QXUzUEpLbDdXMHhrTURYNi1PQ3prQ2VIcFQzVHMxS1prYnQ4dU9BRQ?oc=5",
+      "tanggal": "2026-12-19T09:49:05.000Z",
+      "sumber": "Simpul Rakyat"
+    },
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Legislasi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Ketua Fraksi PKB MPR Neng Eem: Persatuan Kunci Kekuatan Utama Membangun Bangsa",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPd1YzR0pfeHpzaUJWcVJCa3B1S1VZSGpRS3BhcXZNWE9wQV9IQjdaMDV6MjhqaXNodEpwbnlzd1dSaHlKejVjeWwwMlgyNDZMQmZibWZmazdwQU9CU1NKendVclVGaF9DR0R2ZnA3ajZwY2FhcmN1S3U0aFZEdm5yRGQ4bFdVa1l5MnZxYTV6b1RnV3E0MlZtakdQZ3pNX2VsaFAxanNMSWdKNFBs?oc=5",
+      "tanggal": "2026-12-19T09:40:28.000Z",
+      "sumber": "Suara Investor"
+    },
     {
       "cakupan": "Luar Jatim",
       "topik": "Politik",
@@ -35,6 +57,17 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPemZhMnFxVFNXa19ZM2M2WXJLVm80YWt1NHlGSDdyNjdzN21vZzFOZUYwSnl0MEhNM2VVeEhuZTV5VmFSUDB0SmNnNEEzUERRZFFoV0FnRmdhM3lvYjc0MXNmT1AtaExzWXNoSEg5aTBWSlhpdDdGQ1RQVTJxT0NJcXk0UEt4amJwWVo3dkJ5cFo5cVkyS3ZGNlZ4WnlLLVJlaUpQTEJRbw?oc=5",
       "tanggal": "2026-12-19T06:26:53.000Z",
       "sumber": "FPKB DPR RI"
+    },
+    {
+      "cakupan": "Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "PKB Kritik Usulan Jimly soal Wapres Dipilih MPR, Jazilul Fawaid Singgung Amandemen UUD - Pilihan indonesia",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOOGUxRUQ1dTJuaUl2YWZyVTFLVEtBRktoWC1OaVRpd0hzcG92UFg0b19iNzV0SVEyNXRMUTZWMFJDcVlxMzBZdS1lc0M1RXU5WTM1c2RFTm9HeHo4TDI0WXVJRTJ0UWZSWUJJdVFsVURFa0twX2l0V3kwQ0pCYl9uVlFtcE9BMWxyZFptVG9iekJOTDlTak5hdjVwVDBpdTU0dUZoTjJlbHlEdHdyUXFhZ0lGOWE4dE1UWWN6d25lNlBfbFN2SGlBS01oc0M1d2tmU25mOTBB0gHbAUFVX3lxTE9HZWhOQWhLQVNKV29tMmM1NGw4M29icDh6TzlQRnBRZm55WXgwMnRuSzR0RTlEeDRydU1ud1ZyYUtPVFhUSzVvZFEwQ1RJTHFhQ0ZkdGNDUWFSVDFDUXU0UVNkZ04zRm5LUlV4Z1ZIWW02X2t3LUljYkhfWkVsZmdaWjB5SXlaYXB2ekhPTndqRHZJR3h2ZkY0YkF5YVY4aWFFNU8zUDZQWlNqV2ZvQlA4OThZZ0o5VkFDT0k2Ukl6cWRKVk5DNlJkNWlkNjZyUDFzbDkyT2dpeEZGaw?oc=5",
+      "tanggal": "2026-12-19T06:05:00.000Z",
+      "sumber": "Pilihan Indonesia"
     },
     {
       "cakupan": "Luar Jatim",
@@ -2707,7 +2740,12 @@ window.BERITA = {
       "cakupan": "Luar Jatim",
       "topik": "Organisasi",
       "ringkasan": "",
-      "lain": [],
+      "lain": [
+        {
+          "sumber": "Koran Makassar",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWEVrczM4eXdfM0Q2OUJEOXQ5eHJ2ZGVyZEw5Z09KOWRfM25XaFM2TFBiYzBfajZ5R0k5d3RLaEppaS1nZUg5enVfOHZxb2pKRVNmY2h4aXNUeW03Qjc5ZGxyd0p5LVkzZllNTkxsdGNpbC1zYll6ZUdPbURiaFNRa1RYSGFzdnh4OFZ4ak9vdTVUX3A1cmFZYWtOdG1TZzhQRVRR?oc=5"
+        }
+      ],
       "dpc": [],
       "judul": "Panaskan Mesin Politik di Cilodong - Tapos, PKB Depok Andalkan Kader Muda dan Struktur RT untuk Bidik Target Kursi Legislatif - Wanodia",
       "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPbFBlalpsMV9uNHZxNHk1RXRpMDJrWEhDeUx6b0p4R253OVlZQXdyYktnc3NGbTdCNmtCVEdqZkpjd2x0aVNmUUhIUXRmMVFISWU5cF84aURqNkZBdWEyVDB1RUFEaDZ5STVValBZQU0tejZSV2J1VWlEdXhuLUx4RTZ2eTFkakhXMWlqNll3LVZiTDRma1BnRDFXVm4yQ1FZSGdJVjVlSUJnMVB6RTJMMGhraWtvWXJXNVQ5VTdBZmVkMktya0d0SFd3aGtvR3lHekQ2SkhTajI3MkNFRFN1VVA5MzVGSW12R29UdTEzVDVhdXRTZ1hiX0ZCZ0stSHNXVGfSAYcCQVVfeXFMTk1ZWGhPMTczdkRoWXp3U0sxVHVVMWNvYzNpTzhXaGhWWFMtQTVjeW1KM3d5OHhIYnJES01iUDk0S0JKWDJidC1WQm1BR0RNRV9ReEtzTURQSms1cjFoaDlrWEFJZWMzQUtUOV9ScUZLcFp6amFQWGc0S3daVXZ4SnpsWTFGTFA0Ymg3VnZoU0dVci1wLW8yMjhsOGZtRUo5Rm05UXlvMEZacFVtNE5jRFN1dTNmbHpmVFd6T3U2SFZJN3RNemNfYkhtdmJOSVNlNzhjaUFJNy1sdEVNVnNtYUoySmlsM0xxQkdSYkY3bzVSYjlZVVhpOEhOMGFSWmxrUlU3RVg1bWM?oc=5",
@@ -2808,6 +2846,17 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPT29yLXV2MEZtVmR6MzZqQjVUVzRMc29hM3R3LUp6YVVhdnBTY0NkTmtIWURyYnBQbm9lbnVRUjRHd3AtU0J6SFJYMFJSckhwU3lXS3Rmd3hZbmk5WlRLWmJhTk1QUFdCdjZrOS1aeUVPYWpkdjNhc3RPakp4YW1YTXp2VWtHYmFLSVFRMFZ1em9WM0U2WkpYYkkzXzU3Z3g3?oc=5",
       "tanggal": "2026-12-13T07:14:08.000Z",
       "sumber": "beritajatim.com"
+    },
+    {
+      "cakupan": "Nasional",
+      "topik": "Legislasi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Amran Resmi Jadi Wapres, Fraksi PKB DPR Optimistis Percepatan Swasembada Pangan",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONC1KWHVtM2JaZ3E1dGhoU18xZ2UwZktnanpoOFZSaWtEeFNDMFRKZy1GNWJJa0hBU1JZS09XM29qUU1VVTZxNzA3UGpNekdBMGNwbEYwRHZQa1FkaFJRT0xkaFNkN0xfdnZUNjhHbFZTWTlVMUFVMUk5eGM2RGhmc0M1V0k1dFJyUjVEbVc5Y19YRDJtNS1JT3BxaUk0NklSeWc?oc=5",
+      "tanggal": "2026-12-13T05:00:00.000Z",
+      "sumber": "LiraNews.com"
     },
     {
       "cakupan": "Luar Jatim",
@@ -3069,22 +3118,6 @@ window.BERITA = {
       "sumber": "Jawa Pos",
       "url": "https://www.jawapos.com/surabaya-raya/2612120190/fraksi-pkb-dprd-jatim-minta-bank-daerah-permudah-kredit-umkm-cegah-warga-terjerat-pinjol?page=all",
       "tanggal": "2026-12-12T17:30:00+07:00"
-    },
-    {
-      "cakupan": "Nasional",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Kompas.com",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPV1AxcWpuLUtOZGJqQjItNEpFT01OaS1OclVKNlZZbTdOQ0FIdmJEZUc1di1NUlo1TU54R1R4UE8xY2VXbXFHejBKVTBCcWFBek5yVGM0cFNSbmZmX2txbElMSzJMa3k0cHNzQ2p5LURLcFR1WEk2ckN6Z3FTMzRVcUxrZktEcERtTEI4Y3dyVDFmWDAtYmkzSkVVTXIzdVEtYlJHYUs5cTBtYmFSdHJCS21yLU92TWtrUGsxeTRFazJLZw?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "Legislator PKB Yakin Kolaborasi Prabowo dan Andi Amran Perkuat Pertanian Nasional",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNLWNkLXJjMUFWdDlZR0pnLXB1b2hWcnQzWXlGSVVkVW1QaWQ5UFprRWNBbXhkYzlMRnVuM3l0ZzdoS2RtUklKQ2ZGUnRiVGJnUmFOQmotM2UzZlVKNENkXzlxSHkwMWtqdWRVLUZfMHkyTUVHN0luM2dQMnE1d1ZPenhkZXpwMWpZVXNFdWFsNjRmQ0JiX0VFeGNTOEp4eXRJVWJBdDZyNklvTXpz?oc=5",
-      "tanggal": "2026-12-12T09:35:46.000Z",
-      "sumber": "Kedai Pena"
     }
   ]
 };
