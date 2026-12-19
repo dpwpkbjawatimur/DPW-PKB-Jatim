@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-18T23:56:40.660Z",
+  "diperbarui": "2026-12-19T00:43:46.284Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
@@ -90,6 +90,17 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZnJTcHVVZEFMcjNzZWk2LVFScUVGaFZ1Z1lXTXFXRVp2dVF6Qkxzdk5PaWI4SXZTYzFPS3ZiTzNSMXJqMGNCNzRFRXZCM1FvcTNmX0ZVQ3BiMjlJd0RhX1JzV0JqWDg5UHZfajVnY0xiNTlnUFpYZlBLUDgyN3E4UmZUNndYc01mT21rMFdEa0VVMTBOazlfdFhNNXFsNWdLaDRuOUNZSzJobjA4OHZoS01EbUZvXzlG?oc=5",
       "tanggal": "2026-12-18T12:50:26.000Z",
       "sumber": "Mattanews.co"
+    },
+    {
+      "cakupan": "Nasional",
+      "topik": "Legislasi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Fraksi PKB DPRD Bantaeng Gelar Aksi Nadi Kota",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPU29tSk4xR0hQRTBFZ1d5SnlZZTVmSk9mVUY3NFFBZzVlYnlYNDlHNzRoTDQyeW02TnpOTFFaREZqN2UtUzJPNE9BS1ZKUzNhRFB5T016bzFuRWxWeUloVXJSU2hFOXdBVTdTSlE5VFZPRFlndG5MelpwRFFVRXF6R0FwM2NyTGtXODlwYzNKRUpZcExa?oc=5",
+      "tanggal": "2026-12-18T12:13:04.000Z",
+      "sumber": "Rakyat Sulsel"
     },
     {
       "cakupan": "Luar Jatim",
@@ -359,6 +370,10 @@ window.BERITA = {
         {
           "sumber": "Warta Ekonomi",
           "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNd29KcC1RWDcyZmlaVFllZWExLWl1cHFENGxGZnAzM2pBMW1XNldudkJ1WV9QUUZ2eHliYWpOTXlTTXlrTXBMVndZdXdfMUNFUUxBaHhGSDh4OVFneVNXVHlBWXFfM1p5eWJwb3RjSXRnV0ZBcGFVbno5VjFDcmNLOS1MLWI4Nl9KTWgtZGdGbFhKNjFxN1VPU0tvT05TTlNlUmJydTBpZXhWRjdCR2N4UXJGbEtOc1nSAbwBQVVfeXFMTmZmeVpEcWFHU3A0VmFlXzMwVzRkM1VyYTVna2Q0OHljZnFpZXAtVG1zbGRvSGlJckxUYnc2Tk9XOTRXM0tCSGpQZ2xVTHduUk9jUU9GUnlfT3htb2FOa2NvY2ZCVE9RckRieHpQZ0N0N3BoLVV3UGxWMEhyVFRMdzhWUkxTcndYeW43ZXdnLXBFVGpETEp5dHNtQ2p5MXU1M0JFWUh6WDJ1TmtrQ2FCTE5ZMHFZRFVmTi1nbDU?oc=5"
+        },
+        {
+          "sumber": "BeritaJejaring.co.id",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBTSFM1Sm1JdFJBOUZNRkZ6OTBRV1pMZmkwcTZKSzI2dXJzRGdwd3I4VTVxdGd6aUp5ZnVnWmFEeVRsV3hCNF9tdXhaV0RDakpndENRbDJwQm9YQ1pnRVBlRERFRjJiOHVsczAwRFVaaFo4dUp1?oc=5"
         }
       ],
       "dpc": [],
@@ -3060,37 +3075,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNY1BiVFJNcmRtdkpGZDFPVk85bENLS3hGNU54WEQxbEdhdy1GelhvVVMyeUZiSTFlTkVUWVA4UXZ1S2Exd1VEYXJvODFEeGRPSFJpbVpxU0ZPb3NTRkItX01TUnB1cy1BYWl6WTRaYjNkWkk3WGEwSHEtMm1McURHRkNUOGViTXF3LW9OcmZVY3Fkc0N5MVBkWldPU3AzZEJNNU5NVWUtN09kX054d1NvVjVnVWRubDNwb0d2eHRWeGk2bXk5Y1REU29URHFIaU1KN1VDU0s4aThDeHI2Z29QSjg1R081d9IB6wFBVV95cUxNZk9uaTNuaThKSzNoOTloMHBZNVVjVFp1Q3ZCdVI3aDluemZVeW1fUnZuRC1ZQmUzY0QtNFJFaUxEb05DTnZjRnJxN1daSEgyckFMZTZ6N1BpTGFRQTl5MkZLejhZanl1N1JCM1BKZEhDOVFhRDJGbVQxUTZFN1EzVWpIdmpHQVV0RDdkQjRtUE5jby1TVHhXRTRsaGxKSmtKU2dUaHBBcWdHb3o3NzFIc2pFZlNHM2xNRV9KUW5hdjdvY2xQakZsdGpjekdRN3h5ZGhmcW1CclBvMmJLakFUMHFsNFluMEo5Wl9z?oc=5",
       "tanggal": "2026-12-12T01:38:00.000Z",
       "sumber": "Gemadika.com"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Ekonomi",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Bank Daerah Dituntut Hadirkan Kredit Murah, PKB Jatim Soroti Jeratan Pinjol di Jatim - harian.disway.id",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOc3hQLTFFNU1ZRnBMUUNMY292UEFjdVVsZEd4OWtkWDRHMlRUMHZzTXdiYnRPdVVtZ3ZvTjNnMmtHX3pSY0tSbW5ENHN5eHlkaGxhQVN2QWIyNjRIR1NrcUxaQ2x4ZEd1QlMyX1NXVHZOczF2b0VRa2lOenR2c3dacy1ScmxqRnZoNU1fOWRqVUJaeGkyTFF1ajVYdTByZ1p0aE9JTGZvOVRYbkl1NlNlYjZBc2g1X091YWRZ0gG7AUFVX3lxTE5zeFAtMUU1TVlGcExRQ0xjb3ZQQWN1VWxkR3g5a2RYNEcyVFQwdnNNd2JidE91VW1ndm9OM2cya0dfelJjS1JtbkQ0c3l4eWRobGFBU3ZBYjI2NEhHU2txTFpDbHhkR3VCUzJfU1dUdk5zMXZvRVFraU56dHZzd1pzLVJybGpGdmg1TV85ZGpVQlp4aTJMUXVqNVh1MHJnWnRoT0lMZm85VFhuSXU2U2ViNkFzaDVfT3VhZFk?oc=5",
-      "tanggal": "2026-12-12T00:17:00.000Z",
-      "sumber": "HARIAN DISWAY"
-    },
-    {
-      "cakupan": "Nasional",
-      "topik": "Legislasi",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Lentera Today",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQUVSMzNPVHRoWHpsNDFrODVxX1ZWdWd5eExXOVNfVG9tQ0VHNXRaNmtXb3c0X21lNnhoakZ5M1ZvclhHazBlS1paS3V3cEdmMzMwMVlRN1AxVlM5QUZ1VGFVNG1DVHUyMFlEUFBLTlJvT2tjX1F5ZUhEdi1Na0xPM0I5eldtamhnUi1qN05aZ1JQR0VDVVN6ZThTQ0xQcGYtYjd2dG9obFZBX09NMTV1Ny1n?oc=5"
-        },
-        {
-          "sumber": "LiraNews.com",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONC1KWHVtM2JaZ3E1dGhoU18xZ2UwZktnanpoOFZSaWtEeFNDMFRKZy1GNWJJa0hBU1JZS09XM29qUU1VVTZxNzA3UGpNekdBMGNwbEYwRHZQa1FkaFJRT0xkaFNkN0xfdnZUNjhHbFZTWTlVMUFVMUk5eGM2RGhmc0M1V0k1dFJyUjVEbVc5Y19YRDJtNS1JT3BxaUk0NklSeWc?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "Fraksi PKB DPR RI Optimistis Wapres Amran Mampu Mempercepat Swasembada Pangan",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPcDV4dTZZbWJKWk4wZTg0VlRoNGRmWXoxaTBQaVAwOWxUUVVzWng4T3M1aHhLT3FGNzVyRERWUkhkSEVObzZCWjc4aXdrYnl4anE0X1B0MzhkZVltQ1VCYzlQNU1zaHFrcUZ0OGpyZ25vODRSZ1Fnb3B0d3k5N0dMaG5Bc0MzWnhQbkh0WTFMaFhhWHJNVlJ0cldxMVAzN2p0WGZFNmFNZUE0aElRTmNlZkx5TQ?oc=5",
-      "tanggal": "2026-12-12T00:02:09.000Z",
-      "sumber": "Lentera.co"
     }
   ]
 };
