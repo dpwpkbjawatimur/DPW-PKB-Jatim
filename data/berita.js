@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-19T11:57:12.231Z",
+  "diperbarui": "2026-12-19T12:37:03.040Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
@@ -222,6 +222,17 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZnJTcHVVZEFMcjNzZWk2LVFScUVGaFZ1Z1lXTXFXRVp2dVF6Qkxzdk5PaWI4SXZTYzFPS3ZiTzNSMXJqMGNCNzRFRXZCM1FvcTNmX0ZVQ3BiMjlJd0RhX1JzV0JqWDg5UHZfajVnY0xiNTlnUFpYZlBLUDgyN3E4UmZUNndYc01mT21rMFdEa0VVMTBOazlfdFhNNXFsNWdLaDRuOUNZSzJobjA4OHZoS01EbUZvXzlG?oc=5",
       "tanggal": "2026-12-18T12:50:26.000Z",
       "sumber": "Mattanews.co"
+    },
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Terima Tokoh Gaza Marwan Ayesh, PKB Dukung Palestina Merdeka",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMW5CbTFaUjRyemtnR055Y2EzeHk3NG1vbmp1Z1VvQnVwaERUUVYxZjExLWpGeWVWVjROS25ONnl6NUZxYUtQTnBkamxzZ0VuamNfSkVNbnNqUTZBOVlyWk9meklZbnRrbTJHUng0b0RNXzFXVFhNaWtVRVhMNnp0WVZ2NEM2ZGo5c0R2Y1lBbzhWRFRkaU9hTWQ2dW1WUWRsSzdfOG9ncW0?oc=5",
+      "tanggal": "2026-12-18T12:21:53.000Z",
+      "sumber": "Lentera Today"
     },
     {
       "cakupan": "Nasional",
@@ -3065,30 +3076,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNQ3M4YmNNYmpUZ0pFNW10VFRMeUFqTHBQOFBlejdMT2ZiMUE2R0Z6cEFRdHBZSV9rRUxxOE9hcjBsQmI3RDFybERkTDk3TUU4Q2RsVEZCMThoLTZwbWJyVG1odno2NHBmVTVOeUNiUG1WTEt4TGl4NldhRXRsMV9Ra0RzSmFobEtuc2xhQjhBVnNzekV3LXFvVlpEcHB0YmlYa1l0VXZvVFpES0JMa3Vub2p3?oc=5",
       "tanggal": "2026-12-12T13:16:05.000Z",
       "sumber": "Ruzka Indonesia"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Organisasi",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Hadiri Musran PKB Bantar Gebang, Wildan Fathurrahman Dorong Kader Aktif Mengawal Aspirasi Warga",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQVEdYZHRyUUFuX19xTGcwQVRDRlhSTnlHLVlEOThxTkhwUkpNME53b3h0UmlSYjVmZDBwMDY2LUk5a1F3elM2NmVRcXg5V1hucGdyTHFsVVFpWDRLQVA5YmxtSjNud0FYR21zQXE3c3dDM3JabTlMUVRvcS0zNU56TzAzLVZuM2djRVRmYzhjT2xIS1NBR1NmdVRxOGF6MXVTRGJVa2l5UWwzQjlLTlRLT09KMzJxblZUVk93aVNyOWRBZ2VUdDVKb2MxdE1YVFd4N0RwTzhZWld0dXNWSVBxN0l3R3BlNEwz?oc=5",
-      "tanggal": "2026-12-12T12:30:19.000Z",
-      "sumber": "Monitor Indonesia"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Organisasi",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [
-        "sby"
-      ],
-      "judul": "PKB Surabaya Kukuhkan 184 Pengurus DPAC dan DPRT, Gaungkan Semangat Ijo Royo-Royo",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNRG5tcDN6TUl3dkFCZnpMcUJQVW1FTFBmX1JkYzJjejlfZ2RIRUFCcEhtV1h0OGpUZVdwQ214TUx3YnpyUnl3YWVjdGtlMlI0dFppcWxpSVlrSE1qakc4cDZPMXdqM1p5M09fdmpmakktRVVGbzgtR09pMFdKQldKYU82bXpGUUxHZGkxek5fdFpOV2padkxZZU9wWVVESGM3T1lLTVQ5ZzBGaUh4RVB1R1c4VnNzYjlma2VGekFpVkN1YWs?oc=5",
-      "tanggal": "2026-12-12T12:21:35.000Z",
-      "sumber": "Tribunjatim.com"
     }
   ]
 };

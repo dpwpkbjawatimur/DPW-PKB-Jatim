@@ -1,8 +1,30 @@
 // Ditulis otomatis oleh scripts/update-berita-jatim.mjs.
 window.BERITA_JATIM = {
-  "diperbarui": "2026-12-19T11:57:22.630Z",
+  "diperbarui": "2026-12-19T12:37:13.808Z",
   "metode": "Google News RSS + Google Trends (Jawa Timur) otomatis",
   "tren": [
+    {
+      "kata": "brentford vs newcastle",
+      "volume": "1000+",
+      "tanggal": "2026-12-19T11:40:00.000Z",
+      "berita": [
+        {
+          "judul": "Brentford vs Newcastle United: Premier League preview, team news, stats & head-to-head",
+          "url": "https://www.bbc.com/sport/football/live/c6174j4jk12jt",
+          "sumber": "BBC"
+        },
+        {
+          "judul": "Preview: Brentford vs Newcastle United - prediction, team news, lineups",
+          "url": "https://www.sportsmole.co.uk/football/brentford/preview/brentford-vs-newcastle-prediction-team-news-lineups_611338.html",
+          "sumber": "Sports Mole"
+        },
+        {
+          "judul": "Brentford v Newcastle team news: Schuster, Ajer, Yarmoliuk and Wilson latest",
+          "url": "https://www.brentfordfc.com/en/news/first-team-brentford-v-newcastle-united-team-news-injury-update",
+          "sumber": "Brentford FC"
+        }
+      ]
+    },
     {
       "kata": "bayern vs werder bremen",
       "volume": "1000+",
@@ -31,19 +53,63 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-19T08:00:00.000Z",
       "berita": [
         {
-          "judul": "Licensable picture: Football 2026: Melbourne City Vs Melbourne Victory - Isuzu UTE A-League",
-          "url": "https://www.reutersconnect.com/item/football-2026-melbourne-city-vs-melbourne-victory-isuzu-ute-a-league/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVpVTUEwMDBROVNMRU4",
-          "sumber": "Reuters Connect"
+          "judul": "Christmas Derby LIVE: Leckie makes strong return from injury as City, Victory draw 0-0",
+          "url": "https://www.smh.com.au/sport/soccer/christmas-derby-live-melbourne-victory-and-melbourne-city-face-off-at-aami-park-after-rough-start-to-a-league-season-20261219-p61nq7.html",
+          "sumber": "SMH.com.au"
         },
         {
-          "judul": "Goal: Sienna Saveska 48′",
-          "url": "https://aleagues.com.au/videos/id/goal-sienna-saveska-48/6409928139112/",
-          "sumber": "A-Leagues"
+          "judul": "City, Victory scrap out A-League Men derby draw",
+          "url": "https://www.canberratimes.com.au/story/9412272/city-victory-scrap-out-a-league-men-derby-draw/",
+          "sumber": "The Canberra Times"
         },
         {
-          "judul": "ALW PREVIEW: Christmas Derby",
-          "url": "https://melbournecityfc.com.au/news/20261218-alw-preview/",
-          "sumber": "Melbourne City"
+          "judul": "Saveska scores lone goal as Victory defeat City in first A-League Women's Melbourne Derby of the season",
+          "url": "https://www.6newsau.com/post/saveska-scores-lone-goal-as-victory-defeat-city-in-first-a-league-women-s-melbourne-derby-of-the-sea",
+          "sumber": "6 News Australia"
+        }
+      ]
+    },
+    {
+      "kata": "2027",
+      "volume": "1000+",
+      "tanggal": "2026-12-19T06:30:00.000Z",
+      "berita": [
+        {
+          "judul": "Is Starbucks Stock a Buy Before 2027?",
+          "url": "https://www.fool.com/investing/2026/12/19/is-starbucks-stock-a-buy-before-2027/",
+          "sumber": "The Motley Fool"
+        },
+        {
+          "judul": "Starbucks CEO says the coffee giant's turnaround is gaining steam",
+          "url": "https://www.cnbc.com/2026/12/15/starbucks-ceo-says-the-coffee-giants-turnaround-is-gaining-steam.html",
+          "sumber": "CNBC"
+        },
+        {
+          "judul": "Will Store Overhaul Change Starbucks (SBUX) Narrative",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/store-overhaul-change-starbucks-sbux-111119834.html",
+          "sumber": "Yahoo Finance"
+        }
+      ]
+    },
+    {
+      "kata": "kapolri copot kalung",
+      "volume": "500+",
+      "tanggal": "2026-12-19T10:30:00.000Z",
+      "berita": [
+        {
+          "judul": "Kapolri Tegur Taruna yang Pakai Kalung, Gubernur Akpol: Pembinaan",
+          "url": "https://news.detik.com/berita/d-8805197/kapolri-tegur-taruna-yang-pakai-kalung-gubernur-akpol-pembinaan",
+          "sumber": "detikNews"
+        },
+        {
+          "judul": "Kapolri Tekankan Pentingnya Disiplin dan Kesiapan Perwira Remaja Akpol dalam Melayani Masyarakat",
+          "url": "https://tribratanews.polri.go.id/article/kapolri-tekankan-pentingnya-disiplin-dan-kesiapan-perwira-remaja-akpol-dalam-melayani-masyarakat",
+          "sumber": "Tribratanews"
+        },
+        {
+          "judul": "Viral Kapolri Copot Kalung Siswa Akpol, Ini Penjelasan Gubernur Akpol",
+          "url": "https://indobalinews.pikiran-rakyat.com/news/pr-8810621968/viral-kapolri-copot-kalung-siswa-akpol-ini-penjelasan-gubernur-akpol",
+          "sumber": "Indo Bali News"
         }
       ]
     },
@@ -70,28 +136,6 @@ window.BERITA_JATIM = {
       ]
     },
     {
-      "kata": "brentford vs newcastle",
-      "volume": "200+",
-      "tanggal": "2026-12-19T11:40:00.000Z",
-      "berita": [
-        {
-          "judul": "Brentford v Newcastle team news: Schuster, Ajer, Yarmoliuk and Wilson latest",
-          "url": "https://www.brentfordfc.com/en/news/first-team-brentford-v-newcastle-united-team-news-injury-update",
-          "sumber": "Brentford FC"
-        },
-        {
-          "judul": "Preview: Brentford vs Newcastle United - prediction, team news, lineups",
-          "url": "https://www.sportsmole.co.uk/football/brentford/preview/brentford-vs-newcastle-prediction-team-news-lineups_611338.html",
-          "sumber": "Sports Mole"
-        },
-        {
-          "judul": "Premier League Free Bets & Betting Offers for Gameweek 16 - Brentford vs Newcastle",
-          "url": "https://bookies.com/uk/news/premier-league-free-bets-betting-offers-2026-27-brentford-v-newcastle",
-          "sumber": "Bookies.com"
-        }
-      ]
-    },
-    {
       "kata": "de red fc vs persela lamongan",
       "volume": "200+",
       "tanggal": "2026-12-19T11:20:00.000Z",
@@ -107,53 +151,9 @@ window.BERITA_JATIM = {
           "sumber": "Surya.co.id"
         },
         {
-          "judul": "De Red FC Lawan Persela di Lanjutan Liga 2, Buru Menang Back to Back",
-          "url": "https://ketik.com/surabaya/olahraga/de-red-fc-lawan-persela-di-lanjutan-liga-2-buru-menang-back-to-back",
-          "sumber": "Ketik"
-        }
-      ]
-    },
-    {
-      "kata": "bintang bhayangkara",
-      "volume": "200+",
-      "tanggal": "2026-12-19T11:20:00.000Z",
-      "berita": [
-        {
-          "judul": "Kapolri Jenderal Suyudi Terima Tanda Kehormatan Bintang Bhayangkara Utama",
-          "url": "https://news.detik.com/berita/d-8805005/kapolri-jenderal-suyudi-terima-tanda-kehormatan-bintang-bhayangkara-utama",
-          "sumber": "detikNews"
-        },
-        {
-          "judul": "Dasco hingga Sejumlah Tokoh Terima Bintang Bhayangkara dari Polri",
-          "url": "https://www.metrotvnews.com/read/K5nC14n7-dasco-hingga-sejumlah-tokoh-terima-bintang-bhayangkara-dari-polri",
-          "sumber": "MetroTVNews.com"
-        },
-        {
-          "judul": "Prabowo Beri Bintang Bhayangkara Utama kepada Kapolri Suyudi hingga Titiek Soeharto dan Dasco",
-          "url": "https://wow.tribunnews.com/news/421427/prabowo-beri-bintang-bhayangkara-utama-kepada-kapolri-suyudi-hingga-titiek-soeharto-dan-dasco",
-          "sumber": "TribunWow.com"
-        }
-      ]
-    },
-    {
-      "kata": "kapolri copot kalung",
-      "volume": "200+",
-      "tanggal": "2026-12-19T10:30:00.000Z",
-      "berita": [
-        {
-          "judul": "Saat Kapolri Suyudi Copot Paksa Kalung Aksesoris dari Leher Perwira Remaja Akpol",
-          "url": "https://nasional.kompas.com/read/2026/12/19/13345851/saat-kapolri-suyudi-copot-paksa-kalung-aksesoris-dari-leher-perwira-remaja?page=all",
-          "sumber": "Kompas.com"
-        },
-        {
-          "judul": "Kapolri Tegur Taruna yang Pakai Kalung, Gubernur Akpol: Pembinaan",
-          "url": "https://news.detik.com/berita/d-8805197/kapolri-tegur-taruna-yang-pakai-kalung-gubernur-akpol-pembinaan",
-          "sumber": "detikNews"
-        },
-        {
-          "judul": "Kapolri Tekankan Pentingnya Disiplin dan Kesiapan Perwira Remaja Akpol dalam Melayani Masyarakat",
-          "url": "https://tribratanews.polri.go.id/article/kapolri-tekankan-pentingnya-disiplin-dan-kesiapan-perwira-remaja-akpol-dalam-melayani-masyarakat",
-          "sumber": "Tribratanews"
+          "judul": "Persela Raih Satu Poin Usai Imbang Lawan De Red FC di Surabaya",
+          "url": "https://peradaban.id/persela-imbang-de-red-19-desember-2026",
+          "sumber": "Peradaban.id"
         }
       ]
     },
@@ -163,9 +163,9 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-19T08:00:00.000Z",
       "berita": [
         {
-          "judul": "Malang Police Deploy 1,554 Officers for Arema vs Persib Match",
-          "url": "https://inp.polri.go.id/artikel/malang-police-deploy-1554-officers-for-arema-vs-persib-match",
-          "sumber": "Polri"
+          "judul": "Tempat Nonton Arema FC vs Persib - BRI Super League 2026/27",
+          "url": "https://www.vidio.com/blog/arema-fc-vs-persib-bri-super-league-2026-27/",
+          "sumber": "Vidio"
         },
         {
           "judul": "Di Kandang Arema FC, Klok Berharap Tiga Poin Jadi Milik PERSIB",
@@ -173,9 +173,9 @@ window.BERITA_JATIM = {
           "sumber": "Persib.co.id"
         },
         {
-          "judul": "Tiket Arema vs Persib Ludes, Panpel Serukan Laga Aman di Kanjuruhan",
-          "url": "https://www.cnnindonesia.com/olahraga/20261218151346-142-1440514/tiket-arema-vs-persib-ludes-panpel-serukan-laga-aman-di-kanjuruhan",
-          "sumber": "CNN Indonesia"
+          "judul": "Prediksi Susunan Pemain Persib Vs Arema FC: Peralta Dimainkan?",
+          "url": "https://www.detik.com/jabar/sepakbola/d-8804816/prediksi-susunan-pemain-persib-vs-arema-fc-peralta-dimainkan",
+          "sumber": "detikcom"
         }
       ]
     },
@@ -2346,7 +2346,7 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOcW1kVGxBM0VlRk9iU1l6Zmw2VFhlaUNYSGFFVFRTb1lFNVo3a0FsclhXUlRITEpYWWlHRzV1N1R4V0JtaFdiMDFrWnR6QlRrWEdOLU1wSFZhOFpaTEc5Vkw3alh2MDRzaGo5SFdjbjZqVnFPYWRLX0RYTldXMkFXaEpwTzVqeEMwZ1Q5cC15dnRqY2RHc2pXODB1Zy1lYURCNzAzc21QWGJid0RiclU0RTU0SldaUEN2QWFuLUo1STk1MUhEWkNpZjByLWR0TDlVdjFweXlOLTdqWjZTWVlhZGNn?oc=5",
       "tanggal": "2026-12-17T00:55:37.000Z",
       "sumber": "Dinas Komunikasi dan Informatika Provinsi Jawa Timur",
-      "hot": false
+      "hot": true
     },
     {
       "topik": "Bencana & cuaca",
@@ -3090,7 +3090,7 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQTlhaVIxN2hyLWhqeHFRQld2QTBpb0hfWTJJOFhaX2pUM1huck5qcVJKU2oyUVdfd1h2TFVYalJKbmJuOXV5Qzd0ZHd0RnJYZURBU292akJaQXNMN2tTTDhPNEliUG5pWVphbTVwcTBaSFZMR3pMc0szM1JXc1EwYnlvSXB2WGM4SEJrVXFOaktLc3JJeTJDenVGX2UxX183TkhCUl93bXdNeHB1QnU3MHdUVExQM0hLZmZjRlp3?oc=5",
       "tanggal": "2026-12-16T08:38:37.000Z",
       "sumber": "Suara Surabaya",
-      "hot": false
+      "hot": true
     },
     {
       "topik": "Ekonomi",
@@ -4672,6 +4672,26 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
+      "topik": "Pemerintahan",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "Antara News jatim",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWjhSQ3RmbXk3bjRyZjVlbFNLeWVtZEZUTGRETU1qbElZRmdUcmE1OXVqSldHMUltNlBZWld6Z2tPMUtPUzJEaFRraFlkUGRVLVVCUkFSdnFJc0xFTFFrRU5VN3k5LWpZZS1EakxYLUZoSDk2NWt5cUJXNzFPN21jSzVsVkUzanNpbjlFNmZsT2ZfM25EY0tESDhYa29HM0U1ZV81T3VtZlkwMkZQUkHSAbMBQVVfeXFMT3dRN0htNGJ6bGhBaUVUZVVSYmRUWHVMdmNiUTlZaU9qRnR2SFU0NmJ0MVMweFNVSVpMSTZpMDVsckFNQjhlRUlKZnB0WUVHM242NmQzaWRISFdJZHl3RUktSkl0QjlydzdUVTNPNklidUNGVlNHcEw2dEY2eHN5eXBKN190Y1lOWWtpcUxiNzZva3ZXem5SNW1DRllGV05qdmpBUHZVckc5Zm5UZkpuUEFlMVE?oc=5"
+        },
+        {
+          "sumber": "Radar Bangsa",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQMFRRNWF6SHJPVWFlYmRVYmlyaElkZTZySk81a3FOWnhMaEFRSmRqb1ZnUUtMNHhZd1VKNF9pREw4TG1tRjl6cjFCVktjQ3l5X1NTMVhtclFtaTRWemJ6R3dKV0JBaFBSM2ZzMnVEQlRKY0hZMHowbEwxV3BObTVMaTk0Nkg3UEVfR3JjczRGcHVuNWl6Ni16Tk1tNDRwb08wOUh3TzBlN29qRUdob1I0LW9tOVBlU0kzVlFvOXUyVS12blZX?oc=5"
+        }
+      ],
+      "dpc": [],
+      "judul": "Gubernur Khofifah Serahkan Bonus Rp 3,5 Miliar untuk 434 Atlet dan Pelatih Berprestasi",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNcWNId1JRT0swLVVnaExxcXpHdFQzeVQ2eHJfTzdwLWtkS3dxX0tmSjVvZ1dIaG1meXV3R2xrdlJWZndnbVEycXplRldpMFc1N2lHZHlZM2c1eVBUTjRHakR6aWVlSkItNUo5SUgyU1lyNzh2QkR0bllGUXRsVnRhenJrX3hFVFhZR3JMdEY5UzgyTmhDS2xfLTlWRXlJU2VJMXZZOHRmRGNva0JzZWE4V3JFQ2R2RWlKck91U0Nrc190Zk1qTTNObDF3?oc=5",
+      "tanggal": "2026-12-19T05:02:00.000Z",
+      "sumber": "TIMES Indonesia",
+      "hot": false
+    },
+    {
       "topik": "Hukum & kriminal",
       "ringkasan": "",
       "lain": [
@@ -5104,29 +5124,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPXzBvZXAyTFpqaXZnQ21kWlBIRF9ubFhKdTVQam5adElCTTNJVUk5YUphcHVuU2drQm1jUy0zblFla1FHaGo2bjFoQnczQ0VEOWtESTU3d0FhY0V1c19rdXpmVFRYVG0xNkpITHB2NDZuTDk2a1lUdkpqYXFtRUlUZHhVaTUzOUVQTFc1ZWV4b1JnaGpvaXlYVFM2NHAwSUFxSW9aWTFEdjBQTXRhVnpTeWtnLVlyMnM4VWh2OGhVV0hNajhaeFE0YTJB0gHPAUFVX3lxTFBRSFFteTdleHpOS1pWRE5BR1dYVnlVbVNkMjJUUmNHVHRvbkRoLW9OMWR3MUpOX21mUV9JYVFIQ0dsblNfT0dYRTBETWhOX2JJUDlkMWVuYTV1TFY4VEtDX0JibmVRVzJlSldST24wT0ltNVJGdnlPdzBmRUZTWEF5MHd6QkQtbzhsamY4bkpGeC1VLWVHVUVHZnlhM1BvbHp2TWVKRGdYRzhfZVlEZzIxaUFLVDZIT3EwRkx3RHFaMjdtM21lQkpWVGg3ZWRfcw?oc=5",
       "tanggal": "2026-12-16T10:24:22.000Z",
       "sumber": "CNN Indonesia",
-      "hot": false
-    },
-    {
-      "topik": "Pemerintahan",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Harian Bhirawa",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOc1ZDODlFSy1iWjRmX1NkaFVWbHg3clZHeFBoNkN6NXZWbW5wbmFHRGxEQjFCbTZ4MVk0RG8yeUVTSEhhVV9kb2ZmYXpXOE1WcFpzQmRmaGJqMUtYX2VzWXJMMlJtNXRfelRzZUFqQ1VGQXF2c1NBWjFxWGV4X1BsWXhOcC1UNHRi?oc=5"
-        },
-        {
-          "sumber": "Elshinta",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPN21hUll3Qy1iQV9veVctNXpqRGxkZDY3M1Y5MGxfY0ljTGxXbm80WkRvYWhNVTZaSFd0a0lTZ0ZHMnF6NnF1N2Z5WHppbXpSZzVSQTEyQy1PaHZHSUpKUmpaLXpETk5CSE9FS184emVQOVhicF82bk1ER2FydEpsRE5kLU9IampINzctZExNN0NLS09jNHRyZkM5U09qczB0R1hKNjRxak1DVmZ3djRSWnpLSQ?oc=5"
-        }
-      ],
-      "dpc": [
-        "kdr-k",
-        "kdr"
-      ],
-      "judul": "Jelang Nataru, Simpang Tiga Mengkreng Kediri Jadi Sorotan, DPRD Jatim Dorong Mitigasi Kemacetan",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZGFEQmlQdEY5RWpaSzlfd3lBQXRFcmU2X3ZqUk0wMnRSd3VhZWxGZkZLdkJEZlFGNkwyeWVUZG5lalFOSkpxTUk4UkZScEI1RTR3MU1BSXlGUktueHdSYi00Z2VMT3loMzNSdnNhRVFMNEtDTmNMQmJRRzMwMFp0enozQVlYazdYd3ZBSDBadlNFZ0I3NU1WZTFtcVBxNlpvVXZyMGg2b1hsMjZ5REJ5YUJkYUFpTjRnLUFBWDFGMEY1UFk?oc=5",
-      "tanggal": "2026-12-16T01:59:00.000Z",
-      "sumber": "Ngopibareng.id",
       "hot": false
     }
   ]
