@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-19T10:32:39.326Z",
+  "diperbarui": "2026-12-19T11:24:32.541Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
@@ -3078,6 +3078,19 @@ window.BERITA = {
       "sumber": "Monitor Indonesia"
     },
     {
+      "cakupan": "Jatim",
+      "topik": "Organisasi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [
+        "sby"
+      ],
+      "judul": "PKB Surabaya Kukuhkan 184 Pengurus DPAC dan DPRT, Gaungkan Semangat Ijo Royo-Royo",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNRG5tcDN6TUl3dkFCZnpMcUJQVW1FTFBmX1JkYzJjejlfZ2RIRUFCcEhtV1h0OGpUZVdwQ214TUx3YnpyUnl3YWVjdGtlMlI0dFppcWxpSVlrSE1qakc4cDZPMXdqM1p5M09fdmpmakktRVVGbzgtR09pMFdKQldKYU82bXpGUUxHZGkxek5fdFpOV2padkxZZU9wWVVESGM3T1lLTVQ5ZzBGaUh4RVB1R1c4VnNzYjlma2VGekFpVkN1YWs?oc=5",
+      "tanggal": "2026-12-12T12:21:35.000Z",
+      "sumber": "Tribunjatim.com"
+    },
+    {
       "cakupan": "Luar Jatim",
       "topik": "Pemilu",
       "ringkasan": "",
@@ -3087,24 +3100,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNWEFHdEVON2Q2cFJMX04tMDlNTi15QXVHaVNKUTdyVERMcVdVRnItQUg0LXgyNmtreUFVUERlSXJFOHVHd0J1ZXRGSHJXY291RVBvNnFiNXp3QjRNWFRtUXctdkRSdEdKckg4bm90VHB1SzNlZEtTUTA1NXVoRzExcW5TUmhaNFZldEVRb21KaS1PNHg4cE5nSnVsLVJXWlpqalhWYk1WUUtVMlpiWUNaYlVJRWUzTndIcHpsaQ?oc=5",
       "tanggal": "2026-12-12T11:41:00.000Z",
       "sumber": "Bogor-Kita.com"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Organisasi",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Tribunjatim.com",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNRG5tcDN6TUl3dkFCZnpMcUJQVW1FTFBmX1JkYzJjejlfZ2RIRUFCcEhtV1h0OGpUZVdwQ214TUx3YnpyUnl3YWVjdGtlMlI0dFppcWxpSVlrSE1qakc4cDZPMXdqM1p5M09fdmpmakktRVVGbzgtR09pMFdKQldKYU82bXpGUUxHZGkxek5fdFpOV2padkxZZU9wWVVESGM3T1lLTVQ5ZzBGaUh4RVB1R1c4VnNzYjlma2VGekFpVkN1YWs?oc=5"
-        }
-      ],
-      "dpc": [
-        "sby"
-      ],
-      "judul": "Solidkan Pengurus DPAC dan DPRT, Ketua PKB Surabaya Tegaskan Ijo Royo-Royo Bukan Sekadar Slogan",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOSWdwX2ZyOFcxdkhZeExXYlVJeWpyNk14ODBGQ0V4X2UxWFo1R21PVU5sMkVsN2lJaF8zR0FLN0dRZU9Yd2plNmp4dW1JWHY4NWlTWkcxdHptNG5QSmp6TXZKV1pVYW5qT0p1UUFobDliUUczak1yN2ctR3FScWZpRUVPMG4tWGJkeUVPUkp2ZnBuRHV6TllfRm9IQUFmQ1UzS1FMUE82eGVEcEdCaGZHVjNDd1lDdHlVLWoyQ09hQUVFeGfSAcgBQVVfeXFMTTlkTzVaZUg3ZV9Obnc1NTNoZ3VKaVpHcjZUMDBtczJRbEFlVHBydVJYbG9maFZKWUlDNHRlYXFULWxyV2l6aWg0bWJzVTY1dE4yNzhydEZNaWdwNG9GNXhlX1VEbVdnMVhOaGNuUE9yWUI4a1RfY3djazFrTlBMY0tCRlpzRWxGQXg0VW45XzZ3eXRUNkZRbElTMkFqZHhnYXpYeldpMHNIWWZhbWdidXVzRFNuaGl6bFpWT0U2NkpHeXJfa3VaUWk?oc=5",
-      "tanggal": "2026-12-12T11:04:00.000Z",
-      "sumber": "Bacasaja.id"
     }
   ]
 };
