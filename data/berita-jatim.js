@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita-jatim.mjs.
 window.BERITA_JATIM = {
-  "diperbarui": "2026-12-19T11:24:44.719Z",
+  "diperbarui": "2026-12-19T11:57:22.630Z",
   "metode": "Google News RSS + Google Trends (Jawa Timur) otomatis",
   "tren": [
     {
@@ -31,14 +31,14 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-19T08:00:00.000Z",
       "berita": [
         {
-          "judul": "Christmas Derby LIVE: Leckie makes first start since World Cup as City, Victory scoreless at half-time",
-          "url": "https://www.smh.com.au/sport/soccer/christmas-derby-live-melbourne-victory-and-melbourne-city-face-off-at-aami-park-after-rough-start-to-a-league-season-20261219-p61nq7.html",
-          "sumber": "SMH.com.au"
+          "judul": "Licensable picture: Football 2026: Melbourne City Vs Melbourne Victory - Isuzu UTE A-League",
+          "url": "https://www.reutersconnect.com/item/football-2026-melbourne-city-vs-melbourne-victory-isuzu-ute-a-league/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVpVTUEwMDBROVNMRU4",
+          "sumber": "Reuters Connect"
         },
         {
-          "judul": "‘Super-sub’: Why Socceroos star remains on bench",
-          "url": "https://www.theaustralian.com.au/breaking-news/mathew-leckie-nears-melbourne-city-start-as-awer-mabil-returns-for-derby-clash/news-story/8a84446ea1b6a2d0d0899a55a2f427a8",
-          "sumber": "The Australian"
+          "judul": "Goal: Sienna Saveska 48′",
+          "url": "https://aleagues.com.au/videos/id/goal-sienna-saveska-48/6409928139112/",
+          "sumber": "A-Leagues"
         },
         {
           "judul": "ALW PREVIEW: Christmas Derby",
@@ -66,6 +66,72 @@ window.BERITA_JATIM = {
           "judul": "DPR Ingatkan Panselnas CPNS Tak Diskriminasi Pelamar karena Kritik",
           "url": "https://www.ajnn.net/news/dpr-ingatkan-panselnas-cpns-tak-diskriminasi-pelamar-karena-kritik/index.html",
           "sumber": "AJNN.net"
+        }
+      ]
+    },
+    {
+      "kata": "brentford vs newcastle",
+      "volume": "200+",
+      "tanggal": "2026-12-19T11:40:00.000Z",
+      "berita": [
+        {
+          "judul": "Brentford v Newcastle team news: Schuster, Ajer, Yarmoliuk and Wilson latest",
+          "url": "https://www.brentfordfc.com/en/news/first-team-brentford-v-newcastle-united-team-news-injury-update",
+          "sumber": "Brentford FC"
+        },
+        {
+          "judul": "Preview: Brentford vs Newcastle United - prediction, team news, lineups",
+          "url": "https://www.sportsmole.co.uk/football/brentford/preview/brentford-vs-newcastle-prediction-team-news-lineups_611338.html",
+          "sumber": "Sports Mole"
+        },
+        {
+          "judul": "Premier League Free Bets & Betting Offers for Gameweek 16 - Brentford vs Newcastle",
+          "url": "https://bookies.com/uk/news/premier-league-free-bets-betting-offers-2026-27-brentford-v-newcastle",
+          "sumber": "Bookies.com"
+        }
+      ]
+    },
+    {
+      "kata": "de red fc vs persela lamongan",
+      "volume": "200+",
+      "tanggal": "2026-12-19T11:20:00.000Z",
+      "berita": [
+        {
+          "judul": "De Red Vs Persela: Duel 2 Striker Produktif di Championsip",
+          "url": "https://www.detik.com/jatim/sepakbola/d-8802480/de-red-vs-persela-duel-2-striker-produktif-di-championsip",
+          "sumber": "detikcom"
+        },
+        {
+          "judul": "Polres Lamongan Kawal 1.218 Suporter Persela Menuju Surabaya",
+          "url": "https://surabaya.tribunnews.com/superball/1957349/polres-lamongan-kawal-1218-suporter-persela-menuju-surabaya",
+          "sumber": "Surya.co.id"
+        },
+        {
+          "judul": "De Red FC Lawan Persela di Lanjutan Liga 2, Buru Menang Back to Back",
+          "url": "https://ketik.com/surabaya/olahraga/de-red-fc-lawan-persela-di-lanjutan-liga-2-buru-menang-back-to-back",
+          "sumber": "Ketik"
+        }
+      ]
+    },
+    {
+      "kata": "bintang bhayangkara",
+      "volume": "200+",
+      "tanggal": "2026-12-19T11:20:00.000Z",
+      "berita": [
+        {
+          "judul": "Kapolri Jenderal Suyudi Terima Tanda Kehormatan Bintang Bhayangkara Utama",
+          "url": "https://news.detik.com/berita/d-8805005/kapolri-jenderal-suyudi-terima-tanda-kehormatan-bintang-bhayangkara-utama",
+          "sumber": "detikNews"
+        },
+        {
+          "judul": "Dasco hingga Sejumlah Tokoh Terima Bintang Bhayangkara dari Polri",
+          "url": "https://www.metrotvnews.com/read/K5nC14n7-dasco-hingga-sejumlah-tokoh-terima-bintang-bhayangkara-dari-polri",
+          "sumber": "MetroTVNews.com"
+        },
+        {
+          "judul": "Prabowo Beri Bintang Bhayangkara Utama kepada Kapolri Suyudi hingga Titiek Soeharto dan Dasco",
+          "url": "https://wow.tribunnews.com/news/421427/prabowo-beri-bintang-bhayangkara-utama-kepada-kapolri-suyudi-hingga-titiek-soeharto-dan-dasco",
+          "sumber": "TribunWow.com"
         }
       ]
     },
@@ -107,75 +173,9 @@ window.BERITA_JATIM = {
           "sumber": "Persib.co.id"
         },
         {
-          "judul": "Prediksi Susunan Pemain Persib Vs Arema FC: Peralta Dimainkan?",
-          "url": "https://www.detik.com/jabar/sepakbola/d-8804816/prediksi-susunan-pemain-persib-vs-arema-fc-peralta-dimainkan",
-          "sumber": "detikcom"
-        }
-      ]
-    },
-    {
-      "kata": "shio",
-      "volume": "200+",
-      "tanggal": "2026-12-19T06:10:00.000Z",
-      "berita": [
-        {
-          "judul": "4 Shio yang Hidupnya Mulai Bergerak Maju pada 18 Desember 2026",
-          "url": "https://lifestyle.kompas.com/read/2026/12/18/103000920/4-shio-yang-hidupnya-mulai-bergerak-maju-pada-18-desember-2026?page=all",
-          "sumber": "Kompas.com"
-        },
-        {
-          "judul": "Ramalan Shio 19 Desember, Simak Prediksi Karier hingga Asmara Hari Ini",
-          "url": "https://www.detik.com/jatim/budaya/d-8804033/ramalan-shio-19-desember-simak-prediksi-karier-hingga-asmara-hari-ini",
-          "sumber": "detikcom"
-        },
-        {
-          "judul": "4 Shio Alami Perubahan Besar pada 19 Desember 2026, Lebih Bahagia dan Tenang",
-          "url": "https://www.suara.com/lifestyle/2026/12/18/190851/4-shio-alami-perubahan-besar-pada-19-desember-2026-lebih-bahagia-dan-tenang",
-          "sumber": "Suara.com"
-        }
-      ]
-    },
-    {
-      "kata": "sekuritas",
-      "volume": "200+",
-      "tanggal": "2026-12-19T05:20:00.000Z",
-      "berita": [
-        {
-          "judul": "OJK Bekukan Supra Sekuritas, Apa yang Harus Dilakukan Investor?",
-          "url": "https://www.kompas.id/artikel/ojk-bekukan-supra-sekuritas-apa-yang-harus-dilakukan-investor",
-          "sumber": "Kompas.id"
-        },
-        {
-          "judul": "OJK Bekukan Izin Usaha Supra Sekuritas 2 Tahun",
-          "url": "https://finance.detik.com/bursa-dan-valas/d-8804433/ojk-bekukan-izin-usaha-supra-sekuritas-2-tahun",
-          "sumber": "detikFinance"
-        },
-        {
-          "judul": "Kena Sanksi Berat, BEI Hentikan Perdagangan Supra Sekuritas",
-          "url": "https://www.cnbcindonesia.com/market/20261218150159-17-795421/kena-sanksi-berat-bei-hentikan-perdagangan-supra-sekuritas",
-          "sumber": "CNBC Indonesia"
-        }
-      ]
-    },
-    {
-      "kata": "dario baccin",
-      "volume": "200+",
-      "tanggal": "2026-12-19T04:50:00.000Z",
-      "berita": [
-        {
-          "judul": "Crepe in casa Inter, Chivu non rischia: il duro messaggio di Lautaro allo spogliatoio",
-          "url": "https://www.virgilio.it/sport/inter-in-difficolta-ma-chivu-resta-saldo-l-atto-d-accusa-di-lautaro-alla-squadra-984789",
-          "sumber": "Virgilio"
-        },
-        {
-          "judul": "TRIBUNA.COM * SERIE A: «BACCIN: \"CONDIVIDIAMO IL RICHIAMO DI LAUTARO\". POI IL DS DELL'INTER FA CHIAREZZA SU BISSECK E MERCATO",
-          "url": "https://www.agenziagiornalisticaopinione.it/opinionmix/tribuna-com-serie-a-baccin-condividiamo-il-richiamo-di-lautaro-poi-il-ds-dellinter-fa-chiarezza-su-bisseck-e-mercato/",
-          "sumber": "agenzia giornalistica opinione"
-        },
-        {
-          "judul": "SportMediaset: Inter, senti qua: quando Lautaro alza la voce Video",
-          "url": "https://mediasetinfinity.mediaset.it/video/sportmediaset/inter-senti-qua-quando-lautaro-alza-la-voce_F314686001136C05",
-          "sumber": "Mediaset Infinity"
+          "judul": "Tiket Arema vs Persib Ludes, Panpel Serukan Laga Aman di Kanjuruhan",
+          "url": "https://www.cnnindonesia.com/olahraga/20261218151346-142-1440514/tiket-arema-vs-persib-ludes-panpel-serukan-laga-aman-di-kanjuruhan",
+          "sumber": "CNN Indonesia"
         }
       ]
     },
@@ -4527,6 +4527,30 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
+      "topik": "Ekonomi",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "Portal Probolinggo Kota",
+          "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNRk01SjhRY3gyMzFZc3BDSG1JWHZoZW1GVXdudkRfX2ExSFA5N09CUm11Vk1YaVhuLS12R1kzQkhKXzBGSjVnb2tyN01wbmJ6RkJFSHFvcm4zcUxyUTV1dWZWQmhfWjJ0NFdtWXlpaERHM19QaXAyeVlfbVRPdkZ1eHFYTGNHOTRQYUtBSkFlaHpqclQ0cjZkbjE4dXFpdnl2UlEydl9sUXVLVUhCUDVzR2c0Y1JyVGpyTHJ6TkFsSFlzeTN0U1RiSDZWMjBUckUybFluVE9lbWd0TXN6Q0VOamFCdU5aMU5Ucm1wSVVjNUJlY2lV?oc=5"
+        },
+        {
+          "sumber": "InfoPublik",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMTZqaFU0TnFLTDBvSUtORGRmbEJsN280UTVWdGFmU1ZNUUo1WUJoNld0S2xmQkpmcWNfQVVOVzVFemRuSXpqci1LZ25Id0NJTmk0dlZ0enNFb19fUGZUMUtJR3BQd1cxOXo2WW5xem9NTlg2OWFRZUR2Rm50SVN2aGZ1UHpGWWNiXzBiOTJ3ck54aGtSVWJKTXBkbmMyVEhVSU42aWxB?oc=5"
+        },
+        {
+          "sumber": "Lentera Today",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQX0l5NGF6QTU0TXFhS2Q4VnpkdURrTjRIQVJyaWx6SE9zalBEZ0lPYU1BdE9RcEpabnd2eXBNWXRDajNLUk9xOVFTSElyUzc3M1lKRHF6bUE0TlZ4aUlQbXhRN2VDeWpJUDNvcXgwMGFLQUtiejRTNzBRUEVObHlOMVdkblc3bTk5eXlMUVlTb0toeGtYMWZlZkh5Rm16TS1QMlIzczBaNW15TU5p?oc=5"
+        }
+      ],
+      "dpc": [],
+      "judul": "Pemprov Jatim Raih Dua Penghargaan Learning Excellence Awards 2026",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOcVN5N1B1aEx1YWR3eWJ0TFpyVnlRRXhaWEVSRUJOdUx6UFNLV3ItZVZZRGhTUXpIa09ndXNXaV9lTDNOQXk0b2NlbEZFaUllUVRyR0w2RG9aWkhqTEFFemtTOG9SR3IxUk8zQnEtTEppUW10S1VXSlg2VTFWNlBiOHE4eXpiWEl1Y1JZUkNBSmRjajJfZnlZc3FhUno1c3E3bTJMNQ?oc=5",
+      "tanggal": "2026-12-13T10:30:31.000Z",
+      "sumber": "Lentera.co",
+      "hot": false
+    },
+    {
       "topik": "Pemerintahan",
       "ringkasan": "",
       "lain": [
@@ -4600,6 +4624,28 @@ window.BERITA_JATIM = {
       "judul": "FPK Jatim dukung Khofifah pulangkan warga dari Wamena",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNYjl4SHdSdHlmbmluTkQ1aUFfQnFHa091TmVwdzZNRktSRzdJQUE3bnVHc2JzbnItY1RPSE1vN2wxN3FfajBvbkVRMUpsVjZIdC1LUmkwRGxOYUdEQmpZcVlXbjF3U213R2RsY0k0enBXeGVIbVZDaGtjVnhvUmcxbTIzcFJYbGJVOVJBNW9hMkhJYjBuRVQ2bFFWN3I3Z9IBowFBVV95cUxQaTJmcTRDMWo2blZIVVZpbGliYkU0bTUxOFo3cWlfekZzaWhCcEJMSjVkWlRSTmFpU0Z3LVg5ZU42ck5MUmY0QVFhVTBEczEtUkJzSk9KYnlUcWlRdkNuYkhVbHNQRml2WTVMeS16NE1uUkhibThzUUlsdHJWb2lzNlhhbVhhTU9XdC1BY3FDWWIxSUstUEJrSjYzWS16VFNPQzRv?oc=5",
       "tanggal": "2026-12-12T15:18:15.000Z",
+      "sumber": "Antara News jatim",
+      "hot": false
+    },
+    {
+      "topik": "Ekonomi",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "MetroTVNews.com",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUldwSmxjd3BxclVKM2M0amZFU2VXRGE5WEhUdlJVb1BVcnhTTFFvWUJnUm5mWXViNDNfUEJZVWdVS0dJNG03eFhtVFo5X1h4dmRMcXBHeDBPdXRYWkF1VGhfbEtTZUJOXzdNVHJfMGJ4a3l2UVB6VEtLNDlaYzEweEd4WVp4SGQyMG1rWHN5QVlOWEZKaVNHMVJveDFJWjBjdS1BaHlWc0c2dw?oc=5"
+        },
+        {
+          "sumber": "detikcom",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQkZNSzhDcFJmRF8wbGY3S2RpOERMc1M0WTREbzA4TkZxZFBPV2xGOVJKWnpnOFRFNWdhU0cyYTdmZ3h5WkFuRTlrbUtnaUVRc0NRZFpmeTg1LVBvLWk2N3VhVjlpaVY0WWpwb1p2TlZLamE0MG80R0hDZ1g2aEl3NkpzSXlNbGJDMk0xdEdDckhsSldSeVRKX05Bd1BEVlg1ZTdaMVA1c9IBrAFBVV95cUxPcTFoT2JVZGZiWVpmdHhkLWlPRElxNGh1VGRhdFZTc3UwS1VITHo0YXJoVmRVaDJ2UTh4am85NjRWUzBJYTNuV3I0OW1lN0txVXphMzNUVk1zVV83dUcxOVlEYkx1eEVwa0l1SHpkd2QxRWdaX19vRUVjVkdBUGp6RTRnX0pVOWlsM3M3Vk44Tko5NjlKT21tS1daaEhMd3JTT1pmcDZRSC1sZy1p?oc=5"
+        }
+      ],
+      "dpc": [
+        "jbr"
+      ],
+      "judul": "Perahu nelayan dengan 18 ABK terbalik di Plawangan Puger Jember",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMy1teVVVYlUxdy1rdWFEbWUtelRXTkhfeWZ2RTJmTkhEZ0xGbUJVZUhvUFlFSzlfNFFKX08zRE5manVvZ2VZdHE2YTlMdVdrTGNINlh4cHBGR1F0Rl9PbFpzb0czYm9nNlFRbzVfRWJVeWF5VUtqaUZNTVR0ekt0ZUtOTUpla3k3SnJ4dVMzaHk2b2Ryd3d2ZUEwM1BpV1ZJeTRIaTBIbzV2UUHSAbABQVVfeXFMUGw3d2o3RGw3WnJEQkxtMFU3VjFSUmstVDFKMThJMUZwSDllRFNjdU9GUW45eDZKS191T2xaX1dvY0k2eUZ6RmxKVzJTdzViS09xVGpCRm5wZjRhTktkaGhSb1phSDRiektmazJNZ0xGaE9ORWdmODV2UE9QNVBISEVYQzhleXpWNGZ4MW9WZjJXOXJ2SVFFQ18wcXpjQ0VHMGdmYUZ3WDFmSmg2R0xwY0s?oc=5",
+      "tanggal": "2026-12-19T09:30:00.000Z",
       "sumber": "Antara News jatim",
       "hot": false
     },
@@ -5081,44 +5127,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZGFEQmlQdEY5RWpaSzlfd3lBQXRFcmU2X3ZqUk0wMnRSd3VhZWxGZkZLdkJEZlFGNkwyeWVUZG5lalFOSkpxTUk4UkZScEI1RTR3MU1BSXlGUktueHdSYi00Z2VMT3loMzNSdnNhRVFMNEtDTmNMQmJRRzMwMFp0enozQVlYazdYd3ZBSDBadlNFZ0I3NU1WZTFtcVBxNlpvVXZyMGg2b1hsMjZ5REJ5YUJkYUFpTjRnLUFBWDFGMEY1UFk?oc=5",
       "tanggal": "2026-12-16T01:59:00.000Z",
       "sumber": "Ngopibareng.id",
-      "hot": false
-    },
-    {
-      "topik": "Ekonomi",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Portal Probolinggo Kota",
-          "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNRk01SjhRY3gyMzFZc3BDSG1JWHZoZW1GVXdudkRfX2ExSFA5N09CUm11Vk1YaVhuLS12R1kzQkhKXzBGSjVnb2tyN01wbmJ6RkJFSHFvcm4zcUxyUTV1dWZWQmhfWjJ0NFdtWXlpaERHM19QaXAyeVlfbVRPdkZ1eHFYTGNHOTRQYUtBSkFlaHpqclQ0cjZkbjE4dXFpdnl2UlEydl9sUXVLVUhCUDVzR2c0Y1JyVGpyTHJ6TkFsSFlzeTN0U1RiSDZWMjBUckUybFluVE9lbWd0TXN6Q0VOamFCdU5aMU5Ucm1wSVVjNUJlY2lV?oc=5"
-        },
-        {
-          "sumber": "InfoPublik",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMTZqaFU0TnFLTDBvSUtORGRmbEJsN280UTVWdGFmU1ZNUUo1WUJoNld0S2xmQkpmcWNfQVVOVzVFemRuSXpqci1LZ25Id0NJTmk0dlZ0enNFb19fUGZUMUtJR3BQd1cxOXo2WW5xem9NTlg2OWFRZUR2Rm50SVN2aGZ1UHpGWWNiXzBiOTJ3ck54aGtSVWJKTXBkbmMyVEhVSU42aWxB?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "Pemprov Jatim Raih Dua Penghargaan Learning Excellence Awards 2026",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOcVN5N1B1aEx1YWR3eWJ0TFpyVnlRRXhaWEVSRUJOdUx6UFNLV3ItZVZZRGhTUXpIa09ndXNXaV9lTDNOQXk0b2NlbEZFaUllUVRyR0w2RG9aWkhqTEFFemtTOG9SR3IxUk8zQnEtTEppUW10S1VXSlg2VTFWNlBiOHE4eXpiWEl1Y1JZUkNBSmRjajJfZnlZc3FhUno1c3E3bTJMNQ?oc=5",
-      "tanggal": "2026-12-13T10:30:31.000Z",
-      "sumber": "Lentera.co",
-      "hot": false
-    },
-    {
-      "topik": "Ekonomi",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "MetroTVNews.com",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUldwSmxjd3BxclVKM2M0amZFU2VXRGE5WEhUdlJVb1BVcnhTTFFvWUJnUm5mWXViNDNfUEJZVWdVS0dJNG03eFhtVFo5X1h4dmRMcXBHeDBPdXRYWkF1VGhfbEtTZUJOXzdNVHJfMGJ4a3l2UVB6VEtLNDlaYzEweEd4WVp4SGQyMG1rWHN5QVlOWEZKaVNHMVJveDFJWjBjdS1BaHlWc0c2dw?oc=5"
-        }
-      ],
-      "dpc": [
-        "jbr"
-      ],
-      "judul": "Perahu nelayan dengan 18 ABK terbalik di Plawangan Puger Jember",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMy1teVVVYlUxdy1rdWFEbWUtelRXTkhfeWZ2RTJmTkhEZ0xGbUJVZUhvUFlFSzlfNFFKX08zRE5manVvZ2VZdHE2YTlMdVdrTGNINlh4cHBGR1F0Rl9PbFpzb0czYm9nNlFRbzVfRWJVeWF5VUtqaUZNTVR0ekt0ZUtOTUpla3k3SnJ4dVMzaHk2b2Ryd3d2ZUEwM1BpV1ZJeTRIaTBIbzV2UUHSAbABQVVfeXFMUGw3d2o3RGw3WnJEQkxtMFU3VjFSUmstVDFKMThJMUZwSDllRFNjdU9GUW45eDZKS191T2xaX1dvY0k2eUZ6RmxKVzJTdzViS09xVGpCRm5wZjRhTktkaGhSb1phSDRiektmazJNZ0xGaE9ORWdmODV2UE9QNVBISEVYQzhleXpWNGZ4MW9WZjJXOXJ2SVFFQ18wcXpjQ0VHMGdmYUZ3WDFmSmg2R0xwY0s?oc=5",
-      "tanggal": "2026-12-19T09:30:00.000Z",
-      "sumber": "Antara News jatim",
       "hot": false
     }
   ]

@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-19T11:24:32.541Z",
+  "diperbarui": "2026-12-19T11:57:12.231Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
@@ -3089,17 +3089,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNRG5tcDN6TUl3dkFCZnpMcUJQVW1FTFBmX1JkYzJjejlfZ2RIRUFCcEhtV1h0OGpUZVdwQ214TUx3YnpyUnl3YWVjdGtlMlI0dFppcWxpSVlrSE1qakc4cDZPMXdqM1p5M09fdmpmakktRVVGbzgtR09pMFdKQldKYU82bXpGUUxHZGkxek5fdFpOV2padkxZZU9wWVVESGM3T1lLTVQ5ZzBGaUh4RVB1R1c4VnNzYjlma2VGekFpVkN1YWs?oc=5",
       "tanggal": "2026-12-12T12:21:35.000Z",
       "sumber": "Tribunjatim.com"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Pemilu",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "PKB Tanah Sareal Gelar Sekolah Kader Perubahan dan Musran, Perkuat Konsolidasi Menuju Pemilu 2029",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNWEFHdEVON2Q2cFJMX04tMDlNTi15QXVHaVNKUTdyVERMcVdVRnItQUg0LXgyNmtreUFVUERlSXJFOHVHd0J1ZXRGSHJXY291RVBvNnFiNXp3QjRNWFRtUXctdkRSdEdKckg4bm90VHB1SzNlZEtTUTA1NXVoRzExcW5TUmhaNFZldEVRb21KaS1PNHg4cE5nSnVsLVJXWlpqalhWYk1WUUtVMlpiWUNaYlVJRWUzTndIcHpsaQ?oc=5",
-      "tanggal": "2026-12-12T11:41:00.000Z",
-      "sumber": "Bogor-Kita.com"
     }
   ]
 };
