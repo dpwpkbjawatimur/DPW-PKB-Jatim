@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-19T02:35:22.932Z",
+  "diperbarui": "2026-12-19T03:31:24.812Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
@@ -399,6 +399,10 @@ window.BERITA = {
         {
           "sumber": "BeritaJejaring.co.id",
           "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBTSFM1Sm1JdFJBOUZNRkZ6OTBRV1pMZmkwcTZKSzI2dXJzRGdwd3I4VTVxdGd6aUp5ZnVnWmFEeVRsV3hCNF9tdXhaV0RDakpndENRbDJwQm9YQ1pnRVBlRERFRjJiOHVsczAwRFVaaFo4dUp1?oc=5"
+        },
+        {
+          "sumber": "Peradaban.id",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9sT1RMdHRGUmVuOFZFMWEyRFZPVkpod3ZwUHdUeG5tYmVHVmR4a08yZVZxWjgwdUJsZWllTmpGSDFXQ0ZfQXllakhYMGtNSnVWNjI3OE5hSEVGZ1BFVW0zY2VkOWg?oc=5"
         }
       ],
       "dpc": [],
@@ -617,6 +621,10 @@ window.BERITA = {
         {
           "sumber": "SINDOnews Nasional",
           "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNMjZ4NGdiV080LU56dDh5TUJvRWs4ZWxfeEs3MWx4c3Q3MncyNTFzS0o5UVM3NG15WDJFRlVwa3I1dVJISDhqLU01eFlfYlRTRF9PQld3ZDRyTG56azJPSkVuRUd2NkJZTXlFS0xXU2tSRGJ6NlJOTVlOQWRKdHBrRVJTZE5sQS1KVjNUajZYdnhUWW9zSE9vTXRCQ0IzWE9MOUJRUjhZdW5NdTZuaHlCVzE5b2RkODZyZXfSAb8BQVVfeXFMTkhYYWhfU1pvMFF6U0Z5em9ScXdfMW9vZkJZdy1vSnNnZlUwbGRDUVBpQnR0TWpHbTU5T2lqWHVqZ0hWMTl0cE1Vd0JHYWp0dlZ0aU5kT1p0LUNBN1pLRU94eHk4T2I4bkdIT0ozV0J1VlVNLThyV2hoOGJya2V2RXZTX1prQ1VveEFwQXhia0ZKZlZlQTFTUWVKU1FpZXpUNlZwdkJVU1RsdlZxZXdINHdvbGxDMkEyakhWakF1NGs?oc=5"
+        },
+        {
+          "sumber": "RCTI+",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUkNvTmNBb1pWQlNtOXpPaWtETy1feXJMUGF2LVRNQ2dnWGNLRHFxamdyRnloRTZrb1QzTjVQcS1rS29HNTZCdmotekttSGNpdjJoci15XzlJQUFTcV80dkRBcmlUbGJTeGw1NE1hVEhCZk53SkU5V1Jac3c0VENENEdaMmliSFFkdmFaTnVPbGF5M2JHWVEtZFNaS3h3Q1RrTnlPY2MxaVY3YkdBY2pNZmRtcm8?oc=5"
         }
       ],
       "dpc": [],
@@ -3045,6 +3053,17 @@ window.BERITA = {
     },
     {
       "cakupan": "Nasional",
+      "topik": "Legislasi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Amran Resmi Jadi Wapres, Fraksi PKB DPR Optimistis Percepatan Swasembada Pangan",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONC1KWHVtM2JaZ3E1dGhoU18xZ2UwZktnanpoOFZSaWtEeFNDMFRKZy1GNWJJa0hBU1JZS09XM29qUU1VVTZxNzA3UGpNekdBMGNwbEYwRHZQa1FkaFJRT0xkaFNkN0xfdnZUNjhHbFZTWTlVMUFVMUk5eGM2RGhmc0M1V0k1dFJyUjVEbVc5Y19YRDJtNS1JT3BxaUk0NklSeWc?oc=5",
+      "tanggal": "2026-12-12T05:00:18.000Z",
+      "sumber": "LiraNews.com"
+    },
+    {
+      "cakupan": "Nasional",
       "topik": "Politik",
       "ringkasan": "",
       "lain": [],
@@ -3064,22 +3083,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQWUtQQXNjU3hselB4Umd6QUFBOEhKUjBDZzZDX0U3ajlaVDFWTFhwWTQxSXRESWlZVlJYTTIwaklOM0RaZVlvcHJsSGprQ2pGend1eERPVU5BVkUtUzdnTzdiTWFfcnNjNE1rMzJoTlQ5QXdiY1FBN3I2aHVRY3Y3UXp0MzVCX1VFZDZ5akhn?oc=5",
       "tanggal": "2026-12-12T03:46:00.000Z",
       "sumber": "Tirto.id"
-    },
-    {
-      "cakupan": "Nasional",
-      "topik": "Ekonomi",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Pikiran-Rakyat.com",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPWE9Xb3lmZFAxTVR2MXlmSmVkTTRaNXhHRmNUUEN3TklxNFlDdnhUTWZQOUtPLVYyQW84ODAwVUtfNEVaNFBIRXo3YzFYX3RoVG03dldmTmVTblY2eFZOc040WXViX2MtNFcxbkVOQmgxN0xXSG1tMVJUZXFwOGR0MTFHcTNiakNTdzB6N0NHaHctTEZuaTEzV0xLcWdwM09Ib3BGUG5VN1RORWZKM0pHYUFocUtGbGp5Sk5ZeUdLRWRBSjlvUFE?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "PKB Dukung Duet Presiden Prabowo-Amran, Harapan Baru bagi Ekonomi Indonesia",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOdTU5NHNuS3ZzRlRtSG5OOEJaN3pNbnZLTmx5SzVuRy1YLVZ2UlJscFlJNFZ6MWl6c1V6TXVHTWV4RHhaNmVxX0lHWW1HdXdPWHB1MWJzS1prSE5oc09fekZ1Tm96TGoxX0ZQOE5ibURJN0dONEprT3BRZ2NDbmFfSkhhNUg5emJwRkhiNW9lc0kzVEMwLTdNRkJZTkZpdmN5bmo1c2g5YmJNNEFPNmM4eG5WcjZZb1JOTVE?oc=5",
-      "tanggal": "2026-12-12T02:51:00.000Z",
-      "sumber": "TVRI News"
     }
   ]
 };
