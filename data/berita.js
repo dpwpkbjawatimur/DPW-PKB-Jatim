@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-19T23:22:29.223Z",
+  "diperbarui": "2026-12-19T23:51:59.086Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
@@ -3130,17 +3130,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQNk8wZEFRNndiT2lsT2lENkpQX3h2WUs2MTVHdzBSZVRWeFNfX194STlFQS1DZ3EwSzFpN1U2a05qTW1aWUJCQWVOTmtJV0dUemtld1VET21mOHpfeWs2czNYRThFVzYxaHlxYmNUVVgyLUtqUnA2T2FnNFc4M1c0ejluaDRkdmhRTHdaeGNBcExUSU5VemIzeU9wU0FqZEZxSzF0Q2MtNnkyM2xUVzhMa2lQRExxN3V0UGlROWN1MGVYWVEtQWlIVk1B?oc=5",
       "tanggal": "2026-12-13T00:23:16.000Z",
       "sumber": "TemaNews"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Legislasi",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Pesan Ketua Fraksi PKB MPR untuk Amran: Pastikan Kekayaan Alam untuk Kemakmuran Rakyat",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxObXMwMERBUnh5ME9lWlNQMVJNUTlHQWNkWjQ4SUxYV09lS2ZuNEt6MVF4a1FKdzVkR1VmdlhGMnlUUldIWVg0SFBfbEpNTFlNM0dNR1BBa1JsOXNvZnpTYTZua09HVk9GcjYzSVYxMlBEYU5WTGd0c2FYd1hwdng1dE5tSlQza1kwSldOQmJPYWlZOTByWEI0MF84RklsX19tbjZ6WUhRWlFyUHV4b0ozZ2xxZ1FQYzZQR0tLSmI4YmVuTGMyQUNCag?oc=5",
-      "tanggal": "2026-12-12T23:28:00.000Z",
-      "sumber": "Tribunnews.com"
     }
   ]
 };

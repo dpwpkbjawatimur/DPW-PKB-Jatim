@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita-jatim.mjs.
 window.BERITA_JATIM = {
-  "diperbarui": "2026-12-19T23:22:40.109Z",
+  "diperbarui": "2026-12-19T23:52:10.109Z",
   "metode": "Google News RSS + Google Trends (Jawa Timur) otomatis",
   "tren": [
     {
@@ -14,36 +14,14 @@ window.BERITA_JATIM = {
           "sumber": "beIN SPORTS"
         },
         {
-          "judul": "Vídeo: un cierre de año a la altura de los magos. El Barcelona interpreta la sinfonía de la revancha y la historia",
-          "url": "https://es-us.noticias.yahoo.com/deportes/v%C3%ADdeo-cierre-a%C3%B1o-altura-magos-221355118.html",
+          "judul": "Cinco minutos fatales castigan a la Real y dan la victoria al Barcelona (3-0)",
+          "url": "https://kirolakeitb.eus/es/futbol/equipos/real-sociedad/2026/12/19/cinco-minutos-fatales-castigan-real-dan-victoria-barcelona-3-0/",
+          "sumber": "kirolakeitb.eus"
+        },
+        {
+          "judul": "Doblete de Raphinha ayuda a un Barça con 10 jugadores a vencer a la Real Sociedad",
+          "url": "https://es-us.noticias.yahoo.com/deportes/doblete-raphinha-ayuda-bar%C3%A7a-10-225542341.html",
           "sumber": "Yahoo"
-        },
-        {
-          "judul": "Flick ya tiene su gran racha de victorias seguidas",
-          "url": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261219/1004265081/flick-gran-racha-victorias-seguidas.html",
-          "sumber": "Mundo Deportivo"
-        }
-      ]
-    },
-    {
-      "kata": "roma vs juventus",
-      "volume": "5000+",
-      "tanggal": "2026-12-19T19:00:00.000Z",
-      "berita": [
-        {
-          "judul": "Tempat Nonton Serie A 2026/27 Matchweek 16: 3 Laga Besar Warnai Pekan Terakhir Sebelum Natal",
-          "url": "https://www.vidio.com/blog/serie-a-2026-27-matchweek-16/",
-          "sumber": "Vidio"
-        },
-        {
-          "judul": "Roma Vs Juventus: Bianconeri Permalukan I Lupi 3-0",
-          "url": "https://sport.detik.com/sepakbola/liga-italia/d-8805645/roma-vs-juventus-bianconeri-permalukan-i-lupi-3-0",
-          "sumber": "detikSport"
-        },
-        {
-          "judul": "Hasil Liga Italia: Juventus Hancurkan Roma 3-0",
-          "url": "https://www.cnnindonesia.com/olahraga/20261220044557-142-1440984/hasil-liga-italia-juventus-hancurkan-roma-3-0",
-          "sumber": "CNN Indonesia"
         }
       ]
     },
@@ -51,7 +29,23 @@ window.BERITA_JATIM = {
       "kata": "klasemen fc barcelona vs real sociedad",
       "volume": "2000+",
       "tanggal": "2026-12-19T22:20:00.000Z",
-      "berita": []
+      "berita": [
+        {
+          "judul": "Barcelona Vs Sociedad: Raphinha Bersinar, Blaugrana Menang 3-0",
+          "url": "https://sport.detik.com/sepakbola/liga-spanyol/d-8805647/barcelona-vs-sociedad-raphinha-bersinar-blaugrana-menang-3-0",
+          "sumber": "detikSport"
+        },
+        {
+          "judul": "Pratinjau Barcelona vs Real Sociedad di LaLiga: Barcelona pertaruhkan rekor sempurna di kandang",
+          "url": "https://www.goal.com/id/berita/pratinjau-barcelona-vs-real-sociedad-di-laliga-barcelona-pertaruhkan-rekor-sempurna-di-kandang/blt5929385ddecfb96f",
+          "sumber": "Goal.com"
+        },
+        {
+          "judul": "Barcelona vs Real Sociedad Live di TV Mana? Ini Link Streamingnya",
+          "url": "https://www.idntimes.com/sport/soccer/barcelona-vs-real-sociedad-live-di-tv-mana-ini-link-streamingnya-q9t01-00-g9v5v-91c28d",
+          "sumber": "IDN Times"
+        }
+      ]
     },
     {
       "kata": "serie a",
@@ -59,19 +53,19 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-19T21:10:00.000Z",
       "berita": [
         {
-          "judul": "Roma-Juve, le pagelle: Ndicka travolto, 4. Kolo Muani esterno di nobiltà, 8",
-          "url": "https://www.gazzetta.it/Calcio/Serie-A/Juventus/19-12-2026/roma-juve-0-3-le-pagelle-i-voti-gazzetta.shtml",
+          "judul": "Roma-Juve: \"Kolo e Woltemade sempre insieme\". E su Svilar e Malen... Le reazioni social",
+          "url": "https://video.gazzetta.it/video-roma-juve-kolo-e-woltemade-sempre-insieme-e-su-svilar-e-malen-le-reazioni/7e04afde-807c-4fc5-aa45-2d7af1cf7xlk",
           "sumber": "La Gazzetta dello Sport"
+        },
+        {
+          "judul": "Le pagelle: tris Conceiçao, Bremer domina, super Cambiaso. Disastro Dybala, Malen scompare",
+          "url": "https://www.lastampa.it/sport/2026/12/20/news/le_pagelle_tris_conceicao_bremer_domina_super_cambiaso_disastro_dybala_malen_scompare-15832859/",
+          "sumber": "La Stampa"
         },
         {
           "judul": "Spalletti: \"Reagiamo quando siamo presi per la gola, poi…\"",
           "url": "https://sport.sky.it/calcio/serie-a/video/2026/12/19/roma-juventus-spalletti-intervista-video-1148640",
           "sumber": "Sky Sport"
-        },
-        {
-          "judul": "Serie A | Roma-Juventus | Le interviste",
-          "url": "https://www.juventus.com/it/news/articoli/serie-a-roma-juventus-le-interviste",
-          "sumber": "Juventus.com"
         }
       ]
     },
@@ -103,19 +97,19 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-19T19:20:00.000Z",
       "berita": [
         {
+          "judul": "Milan vs Como: Amorim dan Cesc beradu taktik dalam hasil imbang di San Siro",
+          "url": "https://www.goal.com/id/berita/milan-vs-como-amorim-dan-cesc-beradu-taktik-dalam-hasil-imbang-di-san-siro/bltcb88d29036b2c21a",
+          "sumber": "Goal.com"
+        },
+        {
           "judul": "Cedera Horor Mario Gila, Lututnya 'Pecah'",
           "url": "https://sport.detik.com/sepakbola/liga-italia/d-8805650/cedera-horor-mario-gila-lututnya-pecah",
           "sumber": "detikSport"
         },
         {
-          "judul": "Hasil AC Milan Vs Como 1-1: Rossoneri Seri Lagi gara-gara Nico Paz",
-          "url": "https://bola.kompas.com/read/2026/12/20/01575078/hasil-ac-milan-vs-como-1-1-rossoneri-seri-lagi-gara-gara-nico-paz",
+          "judul": "AC Milan Vs Como: Saat Ruben Amorim dan Cesc Fabregas Saling Segan",
+          "url": "https://bola.kompas.com/read/2026/12/19/14200318/ac-milan-vs-como-saat-ruben-amorim-dan-cesc-fabregas-saling-segan?page=all",
           "sumber": "Kompas.com"
-        },
-        {
-          "judul": "Pratinjau AC Milan vs Como di Serie A: Milan tak terkalahkan dalam tujuh laga, Como datang dengan modal kebangkitan",
-          "url": "https://www.goal.com/id/berita/pratinjau-ac-milan-vs-como-di-serie-a-milan-tak-terkalahkan-dalam-tujuh-laga-como-datang-dengan-modal-kebangkitan/blta9e3a03e38fe0f7e",
-          "sumber": "Goal.com"
         }
       ]
     },
@@ -157,9 +151,9 @@ window.BERITA_JATIM = {
           "sumber": "Goal.com"
         },
         {
-          "judul": "Bundesliga Gelar Sembilan Laga 19 Desember 2026",
-          "url": "https://www.suaralandak.co.id/jadwal-bundesliga-19-desember-2026",
-          "sumber": "www.suaralandak.co.id"
+          "judul": "3 Pertandingan Menarik pada Pekan Ke-14 Bundesliga 2026/2027",
+          "url": "https://www.idntimes.com/sport/soccer/pertandingan-menarik-pada-pekan-ke-14-bundesliga-2026-2027-c1c2-01-hd2y1-mbb8r2",
+          "sumber": "IDN Times"
         }
       ]
     },
@@ -182,6 +176,28 @@ window.BERITA_JATIM = {
           "judul": "Vasilis Barkas Gagalkan Peluang Heerenveen, Rangkaian Delapan Kemenangan Terhenti di Utrecht",
           "url": "https://gadget.qoo10.co.id/berita-utama/vasilis-barkas-gagalkan-peluang-heerenveen-rangkaian-delapan-kemenangan-terhenti-di-utrecht/",
           "sumber": "gadget.qoo10.co.id"
+        }
+      ]
+    },
+    {
+      "kata": "kalender desember 2026",
+      "volume": "100+",
+      "tanggal": "2026-12-19T23:00:00.000Z",
+      "berita": [
+        {
+          "judul": "Kalender Jawa 20 Desember 2026, Ini Ciri Weton Minggu Legi yang Tenang",
+          "url": "https://www.detik.com/jatim/berita/d-8804023/kalender-jawa-20-desember-2026-ini-ciri-weton-minggu-legi-yang-tenang",
+          "sumber": "detikcom"
+        },
+        {
+          "judul": "Kalender Jawa Desember 2026 Pekan Keempat: Rincian Weton, Rejeb 1960, dan Rajab 1448 H",
+          "url": "https://www.kompas.tv/info-publik/708544/kalender-jawa-desember-2026-pekan-keempat-rincian-weton-rejeb-1960-dan-rajab-1448-h",
+          "sumber": "Kompas.tv"
+        },
+        {
+          "judul": "Malam Jumat Hari Ini 18 Desember 2026, Rincian Neptu dan Panduan Kalender Jawa",
+          "url": "https://dataindonesia.id/berita/detail/malam-jumat-hari-ini-18-desember-2026-rincian-neptu-dan-panduan-kalender-jawa",
+          "sumber": "Data Indonesia.id"
         }
       ]
     },
@@ -2243,6 +2259,40 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
+      "topik": "Ekonomi",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "MetroTVNews.com",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUldwSmxjd3BxclVKM2M0amZFU2VXRGE5WEhUdlJVb1BVcnhTTFFvWUJnUm5mWXViNDNfUEJZVWdVS0dJNG03eFhtVFo5X1h4dmRMcXBHeDBPdXRYWkF1VGhfbEtTZUJOXzdNVHJfMGJ4a3l2UVB6VEtLNDlaYzEweEd4WVp4SGQyMG1rWHN5QVlOWEZKaVNHMVJveDFJWjBjdS1BaHlWc0c2dw?oc=5"
+        },
+        {
+          "sumber": "detikcom",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQkZNSzhDcFJmRF8wbGY3S2RpOERMc1M0WTREbzA4TkZxZFBPV2xGOVJKWnpnOFRFNWdhU0cyYTdmZ3h5WkFuRTlrbUtnaUVRc0NRZFpmeTg1LVBvLWk2N3VhVjlpaVY0WWpwb1p2TlZLamE0MG80R0hDZ1g2aEl3NkpzSXlNbGJDMk0xdEdDckhsSldSeVRKX05Bd1BEVlg1ZTdaMVA1c9IBrAFBVV95cUxPcTFoT2JVZGZiWVpmdHhkLWlPRElxNGh1VGRhdFZTc3UwS1VITHo0YXJoVmRVaDJ2UTh4am85NjRWUzBJYTNuV3I0OW1lN0txVXphMzNUVk1zVV83dUcxOVlEYkx1eEVwa0l1SHpkd2QxRWdaX19vRUVjVkdBUGp6RTRnX0pVOWlsM3M3Vk44Tko5NjlKT21tS1daaEhMd3JTT1pmcDZRSC1sZy1p?oc=5"
+        },
+        {
+          "sumber": "Kumparan.com",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVGRnUTNleGJ0MnI2UXZpNndzSVo2UGhOVlBvcjZJMmpSTkhlMEZ3VkpTdGJxU18tQjRuRGxrV09KVXExZVRPa0FnQjdrZVR0RkhLcmNleThpOEhMOW5XOURpTTBFZjR3aGM1a19obnlNQkhvN0xybkdVLTFnNDJfZV9mNGJfQUFqRlVlRnVHQzRvbFBiZHFUNUJpLVljTzZnTmdlS3lxd0IyVE5sQzRiRUpjMTZiYnV0TFHSAcIBQVVfeXFMUHFFRzFlcC1FY3M4MXhjcXhmcTYyWHp6QjE0Nk5yM2s3emFHZ0hsZGZTbm50N3I1bTlzTmhGUUpqeXdCdnRxYVpvWjFtMVJaSW01NFFKdUNvS0d5ajFDMFpMWVNWSzZ6ei1DVzJHdFdlejk0cXhXaWN0RkFGZEFMNVBpUEV4cVF6VHdpWWlXcEJBTnpSUnROZ3RSaXI4bHltcmMxN1B1elJpQ1dsTFo5amlMWHlJYmhneHJGR3E0ZVEyNmc?oc=5"
+        },
+        {
+          "sumber": "detikNews",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRkV5ejFla3JwU0hTaG16RTJkMlJzSzFicFg0R3N4cVZVd0V6SEZJVE1qWm1aLS1ISHFHWW9USU1Wd2pDMWZWSDQ2WUduR1A0NlVjNVZwdVBYWkllei1GRnQ3RmNSVHNPVTllczAtcF95WXJ0NXFjclVxRFd2V0pKX1pieG1nTmRubW1SWUFwZEZYNER6UmRzT9IBngFBVV95cUxNNXNXcDZMc3hRMzFPckU2MHlPeEU3b2JXck91N2xvMnhVN2RyTGl3N2t5OUZnSV9FbzBSWlJrb2lxUjd3VXlDaGpGWkhtTVY3U2tKWDdha25zVTRZVWpHUFV0b1JRNlRaUlpPR3QzRWQ3eEJjUmllYWpSdjJ5V25yeHNBV1lBcmNPX2EySXhoUEhyQ3JDR3BvMnBYTlh6dw?oc=5"
+        },
+        {
+          "sumber": "Kompas.com",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOSjVJUXVaMWRWZTZxVzJFXzJ3T0NSWFlLejB1dFNmXzRkRWExUTg5MmVwX1VLTml5MjRqeDB0Q0ZPVHlydmRITEU5S1BFNVdiWlVaWnFueEU1WnZWbmhzUTVtRVdBOGVaRHZYajhCRUVnRlRtT2F3Wnh2cmZOa1R6TG0tempMRkZJeXdadmphRVE0Smh0U1l6ZWJ2U0pWZkRlU0N5M181VGY2YjM4eHpvVkJFNFJwWVpDdkVsbWo5dFU4S3lz?oc=5"
+        }
+      ],
+      "dpc": [
+        "jbr"
+      ],
+      "judul": "Perahu nelayan dengan 18 ABK terbalik di Plawangan Puger Jember",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMy1teVVVYlUxdy1rdWFEbWUtelRXTkhfeWZ2RTJmTkhEZ0xGbUJVZUhvUFlFSzlfNFFKX08zRE5manVvZ2VZdHE2YTlMdVdrTGNINlh4cHBGR1F0Rl9PbFpzb0czYm9nNlFRbzVfRWJVeWF5VUtqaUZNTVR0ekt0ZUtOTUpla3k3SnJ4dVMzaHk2b2Ryd3d2ZUEwM1BpV1ZJeTRIaTBIbzV2UUHSAbABQVVfeXFMUGw3d2o3RGw3WnJEQkxtMFU3VjFSUmstVDFKMThJMUZwSDllRFNjdU9GUW45eDZKS191T2xaX1dvY0k2eUZ6RmxKVzJTdzViS09xVGpCRm5wZjRhTktkaGhSb1phSDRiektmazJNZ0xGaE9ORWdmODV2UE9QNVBISEVYQzhleXpWNGZ4MW9WZjJXOXJ2SVFFQ18wcXpjQ0VHMGdmYUZ3WDFmSmg2R0xwY0s?oc=5",
+      "tanggal": "2026-12-19T09:30:00.000Z",
+      "sumber": "Antara News jatim",
+      "hot": false
+    },
+    {
       "topik": "Olahraga",
       "ringkasan": "",
       "lain": [
@@ -2781,36 +2831,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQcUk0LVRtMU1FWWFiaF9zM1ljeG5kTWVWRzlSLUc1bGxxcE1LQ0JScHlsVDdlUFFBbHZBZlpXS0xIdGQ3UHVvSWNQeWowc1M1SjJiRzQyVjhUVGFDOFhiTmdOTXR2THFJRWl6VVhEQ005OGtJck4zTGhjazBOOGszdTU5bw?oc=5",
       "tanggal": "2026-12-13T04:17:24.000Z",
       "sumber": "Akurat Jatim",
-      "hot": false
-    },
-    {
-      "topik": "Ekonomi",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "MetroTVNews.com",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUldwSmxjd3BxclVKM2M0amZFU2VXRGE5WEhUdlJVb1BVcnhTTFFvWUJnUm5mWXViNDNfUEJZVWdVS0dJNG03eFhtVFo5X1h4dmRMcXBHeDBPdXRYWkF1VGhfbEtTZUJOXzdNVHJfMGJ4a3l2UVB6VEtLNDlaYzEweEd4WVp4SGQyMG1rWHN5QVlOWEZKaVNHMVJveDFJWjBjdS1BaHlWc0c2dw?oc=5"
-        },
-        {
-          "sumber": "detikcom",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQkZNSzhDcFJmRF8wbGY3S2RpOERMc1M0WTREbzA4TkZxZFBPV2xGOVJKWnpnOFRFNWdhU0cyYTdmZ3h5WkFuRTlrbUtnaUVRc0NRZFpmeTg1LVBvLWk2N3VhVjlpaVY0WWpwb1p2TlZLamE0MG80R0hDZ1g2aEl3NkpzSXlNbGJDMk0xdEdDckhsSldSeVRKX05Bd1BEVlg1ZTdaMVA1c9IBrAFBVV95cUxPcTFoT2JVZGZiWVpmdHhkLWlPRElxNGh1VGRhdFZTc3UwS1VITHo0YXJoVmRVaDJ2UTh4am85NjRWUzBJYTNuV3I0OW1lN0txVXphMzNUVk1zVV83dUcxOVlEYkx1eEVwa0l1SHpkd2QxRWdaX19vRUVjVkdBUGp6RTRnX0pVOWlsM3M3Vk44Tko5NjlKT21tS1daaEhMd3JTT1pmcDZRSC1sZy1p?oc=5"
-        },
-        {
-          "sumber": "Kumparan.com",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVGRnUTNleGJ0MnI2UXZpNndzSVo2UGhOVlBvcjZJMmpSTkhlMEZ3VkpTdGJxU18tQjRuRGxrV09KVXExZVRPa0FnQjdrZVR0RkhLcmNleThpOEhMOW5XOURpTTBFZjR3aGM1a19obnlNQkhvN0xybkdVLTFnNDJfZV9mNGJfQUFqRlVlRnVHQzRvbFBiZHFUNUJpLVljTzZnTmdlS3lxd0IyVE5sQzRiRUpjMTZiYnV0TFHSAcIBQVVfeXFMUHFFRzFlcC1FY3M4MXhjcXhmcTYyWHp6QjE0Nk5yM2s3emFHZ0hsZGZTbm50N3I1bTlzTmhGUUpqeXdCdnRxYVpvWjFtMVJaSW01NFFKdUNvS0d5ajFDMFpMWVNWSzZ6ei1DVzJHdFdlejk0cXhXaWN0RkFGZEFMNVBpUEV4cVF6VHdpWWlXcEJBTnpSUnROZ3RSaXI4bHltcmMxN1B1elJpQ1dsTFo5amlMWHlJYmhneHJGR3E0ZVEyNmc?oc=5"
-        },
-        {
-          "sumber": "detikNews",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRkV5ejFla3JwU0hTaG16RTJkMlJzSzFicFg0R3N4cVZVd0V6SEZJVE1qWm1aLS1ISHFHWW9USU1Wd2pDMWZWSDQ2WUduR1A0NlVjNVZwdVBYWkllei1GRnQ3RmNSVHNPVTllczAtcF95WXJ0NXFjclVxRFd2V0pKX1pieG1nTmRubW1SWUFwZEZYNER6UmRzT9IBngFBVV95cUxNNXNXcDZMc3hRMzFPckU2MHlPeEU3b2JXck91N2xvMnhVN2RyTGl3N2t5OUZnSV9FbzBSWlJrb2lxUjd3VXlDaGpGWkhtTVY3U2tKWDdha25zVTRZVWpHUFV0b1JRNlRaUlpPR3QzRWQ3eEJjUmllYWpSdjJ5V25yeHNBV1lBcmNPX2EySXhoUEhyQ3JDR3BvMnBYTlh6dw?oc=5"
-        }
-      ],
-      "dpc": [
-        "jbr"
-      ],
-      "judul": "Perahu nelayan dengan 18 ABK terbalik di Plawangan Puger Jember",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMy1teVVVYlUxdy1rdWFEbWUtelRXTkhfeWZ2RTJmTkhEZ0xGbUJVZUhvUFlFSzlfNFFKX08zRE5manVvZ2VZdHE2YTlMdVdrTGNINlh4cHBGR1F0Rl9PbFpzb0czYm9nNlFRbzVfRWJVeWF5VUtqaUZNTVR0ekt0ZUtOTUpla3k3SnJ4dVMzaHk2b2Ryd3d2ZUEwM1BpV1ZJeTRIaTBIbzV2UUHSAbABQVVfeXFMUGw3d2o3RGw3WnJEQkxtMFU3VjFSUmstVDFKMThJMUZwSDllRFNjdU9GUW45eDZKS191T2xaX1dvY0k2eUZ6RmxKVzJTdzViS09xVGpCRm5wZjRhTktkaGhSb1phSDRiektmazJNZ0xGaE9ORWdmODV2UE9QNVBISEVYQzhleXpWNGZ4MW9WZjJXOXJ2SVFFQ18wcXpjQ0VHMGdmYUZ3WDFmSmg2R0xwY0s?oc=5",
-      "tanggal": "2026-12-19T09:30:00.000Z",
-      "sumber": "Antara News jatim",
       "hot": false
     },
     {
