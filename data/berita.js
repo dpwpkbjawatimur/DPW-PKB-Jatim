@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-19T04:30:48.778Z",
+  "diperbarui": "2026-12-19T05:28:00.709Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
@@ -46,6 +46,17 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOSnhGSDB5TkdKd1lKQUJKcGRDNUFoODZsY0pzcC1la1RfeW1NQ2NXTE9Bc25XR3lleHJmZmtnc3dEWEViYzIxY3pwM2FkZ3VWcGpfY3U5bVk3N1FJYkhGQ3BKc2xWb2djMHpSdE5CNi1jdHdWajRpMFQ5YXpMaTZzNzd4TFVzeEpYXzRTdHdKNEJIVnE4WHJ0Z21QdGN6MXdhSktyN3FKTDJGdFF1R2ZXQzQya0hqWlVoV3VYNHlhMGJjM3lydGk4V1YzZGhTXy1HSEl2eDQtM0ozaWRCVVgteQ?oc=5",
       "tanggal": "2026-12-18T23:31:43.000Z",
       "sumber": "Kabar Majalengka"
+    },
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Sentuhan Kecil PKB, Manfaat Besar bagi Masyarakat",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1iVDRXS1Y0b0tWV2xhV2hHMl9vSFp4a0RyTk9MX2ZJbDI4dmpZb205UlpkeDN2Mnh4Y0dQWjlmMGlQd2M1d0Q0eVlOeGdDZ3VuZHZCak95X3o5U1RqRGxGR0o5VEViWElhVUJFMnVBX3o5QlMxeXAwaUVJRzVfZm8?oc=5",
+      "tanggal": "2026-12-18T21:52:00.000Z",
+      "sumber": "Media Literasi"
     },
     {
       "cakupan": "Luar Jatim",
@@ -112,6 +123,17 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOSUlNRzdIX1ZmTUJhVTlkbFZlUjZqbTdDRnd3QWx3bzQxUXFfeEhRbERFc1F6dS1BbUpqdnFDbjBWbll6QkpxREJfaTlCanlFak1nVkRSYmx3SGh2MElEQzZmWTRQYTUzallkcTJpNzF5STkyNERVUzlQME1Xc0d5cVdBSWU3RmlqMVl4YUVDcTE4SU50R3kxSURSUHpianhidFRQUlJoNjE1RmgtVlVMaQ?oc=5",
       "tanggal": "2026-12-18T12:57:02.000Z",
       "sumber": "Fokus Jabar"
+    },
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Legislasi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "PERKUAT STRUKTUR HINGGA DESA, PKB LANGKAT MULAI PEMBENTUKAN DPRt DI DAPIL SATU, LIMA DAPIL LAINNYA DITARGETKAN JANUARI 2027",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNUGdwbjBsQlpuYi1yalJMOHlrSTZKaExIODFNemNreWk2UFhPSEpHalZpR3FuZjJPSDBVNWtwNUxmalV4Nm5qaHdyUG9nMy1qZmFmU0lHNDJncjBpMVdjWnFxTTd2ZXpCclBldFVOemdrX25iRnUwR0daMUtON3VFNUZHOG9xQjZCZkNlaEg1OUhwbTNnVFpKVFZhMVFKX0YxeW9CbE5pNzJwbVZCVXRrQlU0TXdzd1ljRG1BM3ZiU3NwMEVRdjh3Sk0weG5jR1J3ckVFQUpUbXdQMTN6b1VWdVpCNnhRQ214NWplLTN30gHuAUFVX3lxTE10UndyQU1IdnNEeDlFdGhmUzVfaWI4MW03emt3X21CcjllSWxaNnp2S3lMMnNWb1V2cXotRUdJdHpNX1M1cThZSmI0WDhVYlJKb29KdU1IZjBOWXpsRHU0M1d3TmRydHVKRldCbEoyZG9hWmJWUUlQekZldFd1N0o1S3VEQ3BrNVh0blpYMmNselpYM2VncUVoaHJ2cFZERmFTcmtZSEt4SWdrX2NoZ0hRQVNwS1g2NDhMazJNb1JIOEczeVhBREVJQlNUTXZDRjNZRXdSSlZLXzd4Z0ZVTk5hM0ZIeUtxZ0FQV09SRHc?oc=5",
+      "tanggal": "2026-12-18T12:54:00.000Z",
+      "sumber": "Sumut24"
     },
     {
       "cakupan": "Luar Jatim",
@@ -2857,6 +2879,17 @@ window.BERITA = {
     },
     {
       "cakupan": "Luar Jatim",
+      "topik": "Legislasi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Musran DPRt PKB Depok jadi Langkah Strategis Perkuat Kehadiran Partai di Masyarakat",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQYkgwNW52LUphZFhuUmlVN3RtSldMQmtBUWp1U04xM2xtVWVHQTYzNy15RU5SRDNwQlpNUUY2ekFTOWp2XzFhY3RGTi1MQ21XQm0yclhITUs0ZkdTVmRhR2pzRDFSaHpmZVI5NTQydG1jRzN2UjhLTWRiZHcycU5UdF9kN3U1Z1RFdmlodVphY2hLMHJJb0JSS3ZmZC1mdjY4TU1xSDVFMHp1Zk1BaDAxaVQwQ3BFZDh3dHItY2tCS3dGTXl2OXNnMjdoZGpzSlhPeUdjVDFhdlJaWFgzdWpCZlBoSVk?oc=5",
+      "tanggal": "2026-12-12T15:31:57.000Z",
+      "sumber": "Arah Kata"
+    },
+    {
+      "cakupan": "Luar Jatim",
       "topik": "Organisasi",
       "ringkasan": "",
       "lain": [],
@@ -3029,6 +3062,17 @@ window.BERITA = {
       "cakupan": "Jatim",
       "topik": "Legislasi",
       "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Amran Jadi Wapres, Anggia Erma Rini: Momentum Perkuat Sinergi Pangan, Perdagangan, dan Industri",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQUzhGd0E5UVJFcnhiSVlMRF8wS2ZZbEtTb2E5bXptMDNVV2xScFVqUU9QNTNOaEQxWWRzZDFjNUs4SnlaZ3ZXYk5ISXg1SnZxdUJGUENTc2J1QzgySHFibDFqcGc0cjc0ZmItcExBQ0w2V196amxEQkNpa2YzNHBCWWJhcmV4ZjUyOHd2WlBJWFdNVVpvcGZHMVpzakhYM1hHVjBDVGY0alZFYV9GMURyUmU4MGNrQWN3T3FTTEVJYi11c3preS1FT1hn0gHKAUFVX3lxTFBTOEZ3QTlRUkVyeGJJWUxEXzBLZllsS1NvYTltem0wM1VXbFJwVWpRT1A1M05oRDFZZHNkMWM1SzhKeVpndldiTkhJeDVKdnF1QkZQQ1NzYnVDODJIcWJsMWpwZzRyNzRmYi1wTEFDTDZXX3pqbERCQ2lrZjM0cEJZYmFyZXhmNTI4d3ZaUElYV01VWm9wZkcxWnNqSFgzWEdWMENUZjRqVkVhX0YxRHJSZTgwY2tBY3dPcVNMRUliLXVzemt5LUVPWGc?oc=5",
+      "tanggal": "2026-12-12T07:49:05.000Z",
+      "sumber": "Jakartanews.id"
+    },
+    {
+      "cakupan": "Jatim",
+      "topik": "Legislasi",
+      "ringkasan": "",
       "lain": [
         {
           "sumber": "Bacasaja.id",
@@ -3090,28 +3134,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOTU03OGpxVE9UMWE0bk5WT2Y3bnYtM0RHcThLcXNPakJiUW5fOFBmdk9RektTci1iZktGVWdYTzByNnlhRWZxa2R5OWhGMk1PNUFjMkxZbFByVVFycDl0bVVHU21SV0FwZFpkcDcyNF9mYVNmUUxGOVpxbnhMMWJNYTc1aVNIelBiTTBjMlJ1czVZdGRwaXVmaGg2YktzWGVrLWZ0aTlxT3dQdjl3LVZxamhYbzNULWgtZW1rSVFxVXRBVUNmMk5mcmpOdjVudHJXaFFtWVQzOHJQaXfSAeABQVVfeXFMTU10WHJjQU1XMFY5VGZ5a01sSFA1MWZmdERmV05VRHVCdnpqWE8tcHBXUGNTZ3ZaMWU3YkpheER0a1dHaXhvQ0FxLXFXUWp0Y2lJMTJ3Sk5mWk93bWhPRUVyMERfR0hzME5wTzhPbzE2NHkwaDk0Y05PNkNGRXVfVUpGakV2dnlSUWZnOHJhdktFWWJEUVFhZFF1a1E5MWpiVXRiNm85VnZVMjBiNDBiZXAzeTJDOTRVcmpvcm5nc3Y3bkQzVEZiWk94NVZnUmJIQmVsRm5aVGF4eVd5ZkJDa1E?oc=5",
       "tanggal": "2026-12-12T05:51:26.000Z",
       "sumber": "Pilihan Indonesia"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Ekonomi",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Syafiuddin Minta Wapres Amran Kawal Percepatan Perpres dan Penetapan PSN Ekonomi Madura",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPY191eHEwamtib2x0OEN3YTBCNnp1TExTTndqeHdsWk9FcVYtekw0eHlKWkZoQkNyQzRJWVpKQ0RuTGFtN0dfYnBOZ1ZFNG9SNTRReWt6TGdTMzVxbkUwNTRUeGJ6NzBHWEthVHgyaU9ENXVGNkJ1ZWdJRVJzRVhhbHZEMUJ3RnV3UGtMdV9IdE5hblVlLTlCajRIS0dOM09waUZ5LVVzQ2RpQlRPV0NfM3VhVEU1R1ZJbUh5b2JoNDVMVjZXSWNJekVR?oc=5",
-      "tanggal": "2026-12-12T05:07:00.000Z",
-      "sumber": "BANGSAONLINE.com"
-    },
-    {
-      "cakupan": "Nasional",
-      "topik": "Legislasi",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Amran Resmi Jadi Wapres, Fraksi PKB DPR Optimistis Percepatan Swasembada Pangan",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONC1KWHVtM2JaZ3E1dGhoU18xZ2UwZktnanpoOFZSaWtEeFNDMFRKZy1GNWJJa0hBU1JZS09XM29qUU1VVTZxNzA3UGpNekdBMGNwbEYwRHZQa1FkaFJRT0xkaFNkN0xfdnZUNjhHbFZTWTlVMUFVMUk5eGM2RGhmc0M1V0k1dFJyUjVEbVc5Y19YRDJtNS1JT3BxaUk0NklSeWc?oc=5",
-      "tanggal": "2026-12-12T05:00:18.000Z",
-      "sumber": "LiraNews.com"
     }
   ]
 };
