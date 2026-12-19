@@ -1,8 +1,22 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-19T16:43:05.939Z",
+  "diperbarui": "2026-12-19T17:22:24.172Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Jatim",
+      "topik": "Legislasi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [
+        "psr-k",
+        "psr"
+      ],
+      "judul": "UU Reforma Agraria Jadi Harapan Warga Pasuruan, Fraksi PKB Jatim Dorong Pembentukan Perda",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNOWM5b0hod2g1TjltRmNzOTl1U3B3MEdwUGVBZDV0QXJBbDc4NW9yUkpfWHFtX19Ca0J6MXliZF9yWkdORGczcHNMYzRfeGc5WkhzZmpYWk5iMkhVZ1ZCRmNTQzRhNDhiQlBRUmo5MUl5UWxoTWFxY0JTT0FqaE1ZY2F3dG9OblNHR2ZYdUZkY08wOHVpTnNvYVczV0JsVldkUWdIUGpHeXY1N3JFYkpycDZ4V2RlN2FOYkF5Tg?oc=5",
+      "tanggal": "2026-12-19T16:39:00.000Z",
+      "sumber": "Liputan Jatim"
+    },
     {
       "cakupan": "Luar Jatim",
       "topik": "Politik",
