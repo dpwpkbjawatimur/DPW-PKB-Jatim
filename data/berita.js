@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-19T18:28:32.984Z",
+  "diperbarui": "2026-12-19T19:14:31.486Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
@@ -319,6 +319,10 @@ window.BERITA = {
         {
           "sumber": "Realitas TTU",
           "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPNkdGWW0wSW5QYlo2R3d2eC02OFlGaEZ2Q1B0SEUzSWJlNGg5MHBRUWRGdlFKaTI5U3VPTlRBaWpTZ19RNGE3WFg1T2MxSmd3VFJnbUV5THZtSHB5WVhxZjNmLTgtSUpNczFhRTFpQW4xcS02LTRBajAzbFhKeDN0ZS1BYlJzMkpnVl9BazNwRWItUTdLSUVSYXNhc3JJa0t3NzQ2djNJeWRyd0N4SHBEVnVHcWtoODM4Q0x0eU9XcTRfaFQ5UlU5R1FaTVd0VUl0UTJtX3VTeVhOWmVRUEk5WFMzS2ZJVkFpSjNlTEpfemtST2dkaTE3VDlmQQ?oc=5"
+        },
+        {
+          "sumber": "Nusra Inside",
+          "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNMDdxbVl1ZktKLXIxREdmcElJMk1LejhKbG9wclB5dlJDUlBlZXE1T0p3anVsSDJBVUhNcWNiQUQzR19BX2JpX2VmTDFWbGFDSmRXand5eHRhQ0VfaGFYY2F3S09KMC1laXMzZE1xdUdFS2FHcUxXSE5vSy0wb2pJMlVnT292VDh0bG0yYkFTOW1hZkxydmNjZFFGYjFMX2ozakdPdHNMeDIzZER4RDJUZi1CN3NGV3FrUEhpcEdqRXZuaHRJMnR5YVg2eWs1SGRCT2VPR0NwcXdDN0NrdzNfSjdobjNpaDFwU3MybjdKTDFhdEdtNmfSAfsBQVVfeXFMUG1jYWVFVjJOT3BCb0VTS1Q0aGJHeFhRTUMzZTNsSWUtLXk5MTNiTXJ6cU1RVnRiLVgySWI1Mmt0WFZYOU9MQkdMQlM0QUx3bzYzZ0ctaDFSdE9CWjlMQ2tyRWtNQnZmdkU2aHZmcXhrYjNpVWI4MTFBYUoyV0kzbXprWmRXUWlnOWVScXJadDhBQ0VaanQyTFI2NXJ0NHVRekd6dkJTdlpVeEpncVJZQlBGMEZVRWZnUGRfOHlrbnU1cHJKYjdtZDFnV1NEQ0daSlNKWThaT3dERkpHanI0Z1NObjZoMmc3RHdSaW5XTTE4WTd5T0F0b1hOOU0?oc=5"
         }
       ],
       "dpc": [],
