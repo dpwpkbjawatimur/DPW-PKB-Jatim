@@ -1,8 +1,19 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-20T12:45:32.997Z",
+  "diperbarui": "2026-12-20T13:45:29.971Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Organisasi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "PKB Murung Raya Gelar Muskercab, Konsolidasi Internal Jadi Modal Hadapi Kontestasi Politik 2029",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQTm5GdW1VeUhoU0x1OEZVNXZmc0JscWxfemV6Wm1YMDY3X0xMWUZTY2xVbzl0NXZ5dDNEclBrcW5DenphcF83X19iZjhpQkJsQk1keU1GX0U5Y0tQYmFrcHpSWDVVTmdCYUs3YVE4MTI0MHl1a0xGMEZFYV9oNW95QlIyQ0R2SEZkWkJ3S08tTl92enhjV19HMjZsMWVVa3ZJRkI2Y1czeDE5RWRLY3RSSk4zdzBpNm5BWDN4LWtJR2k0MWkwTC1xVEdENTYzUVk?oc=5",
+      "tanggal": "2026-12-20T12:47:22.000Z",
+      "sumber": "Media Purna Polri"
+    },
     {
       "cakupan": "Luar Jatim",
       "topik": "Organisasi",
@@ -24,6 +35,17 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOYld0d2hTTXNBaW9USFZudnI1dUdwd2hzdGNZZXZORVppaVdCSXVxYk50T1FhUnI0ekRXM0QyVUp1Uy1jT2s5WTZLTW1jTldYVlptbTd4M0FKYXVGNGdaVVhyLXZCcEdQQUlKOWhfT3Y5a2JHblFJTENNbTdhZ2RfSHZ4dDhFTGMtODNCdTRtUW4zR2l1eWxHcGk3MEZOdkZUWFg1aWl4Z21oY1U?oc=5",
       "tanggal": "2026-12-20T11:09:11.000Z",
       "sumber": "ANTARA News Kalteng"
+    },
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "PKB Tabalong Turun Tangan, Drainase Kota Dibersihkan!",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTy05aGF0QU1GVV8yNHVaNE9GbEN2WVhjR3A0bTRzazJlWks0d1haVHJCcmtOQVhSQlpHeFVGcm1kVjZQLUhjSlF4NE5SSlNaeHJTODdQMm1PblBFVVBfemdaMmRwNmxhWDlSMG80Q0pyLTl1X05qMlFEQmJycFhiOW5wUV92QWNwdDFFZUNyZkZ0Qkljb3YwTmFkQXFEbjVwamZnQUtWd9IBrAFBVV95cUxPMEQxb3dia0lWd1ZTZ1l1NTMzaEtUb24zVUVfWmVvY3FKVEJiLUJKN3RHNXdCakpxTFNJR25DMi11MlJhQmRZY0lFbXVZTDdOTVRIYnJFV0tuWTUwdldna1M2Nnh3TER5X0pFd3hnUDRkTXFkOUNwcEt0OF9lSmRVdUZHNGtjRXk3eUVjTzFrcFVsM042bFdiLUJnTG9MaldtbGpHcnRiRHF5ZlJN?oc=5",
+      "tanggal": "2026-12-20T10:39:54.000Z",
+      "sumber": "Metro7.co.id"
     },
     {
       "cakupan": "Luar Jatim",
@@ -152,6 +174,10 @@ window.BERITA = {
         {
           "sumber": "jatimupdate.id",
           "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOLWI5R2NzR2s4SURuN09tak5yOG9DVkFOVllfQmF3ODF1MXNxRzhESXNacnl5Yk9tamRTSmlBRmtTa2FFSGE4cFozTHZKenl5Z3U3S1dNRXJBdDF3RHFFb25SMVlWbXpzZ2pxQnd2ZmRhQjJxMV9ZbkQ3dUlzVy1qOWRhZHpUeEIwMjBjbmNvVUhuZmFEdU5KdGFuMHpLSWRVSGtSUUIwcjQwYy0zUjk0al9ZYW1nZVB6S25YQnNQNVk?oc=5"
+        },
+        {
+          "sumber": "Tribunjatim.com",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQVkxOcFJuOEFENVBUdjd6ZmVWUnJrVnprdVdpZV90ekZHVHEwMVVrUmhBZHdDUXlBdXpaeUJ2cHRRcDFoZ05JT2NKZVY3WTlscEJJeFlZYW9pUTN3bUlzZGtMX2syZWhUS0FrZHhQSEtxRGFBTm1wR3ZFcHMteFp0c1FIVVBBU2VMNUNTRU45NzBMUUZOMWRtUlRBZVo5TTVtcFlPOGFXZWZHV0JJU1NvTGxtNUVwZ24xcjlJU0hPdTdYN1ZsUTJQMGtjTzdja3Jma0hEQQ?oc=5"
         }
       ],
       "dpc": [
@@ -2895,17 +2921,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQdVhqVUNnRldzUUI2dlVVZmJYMVBRMTBmS1FHMlZHUlhEOUcwQUVTSnN1U1k3VHNhU1plOFJ6eXdpWmNWYlV5WVZveWFwTjA0ZktYb3ZlZFV3Y3kwVHhzbXN6ZE1uM2E5eENQNGlzUDJUbXktYWlHNDYwRkFISmdlamJjN0JNdGNpYnZkUnFaV0hoc0gwdVAtR2xfbksxQXBfcEZHQlQ5bktyVmI1M21KdDdCeGgyS1UyRzRBTnFQS0szb3hYT3NWUUJXOTNzUC1tRWRyQVhiZDJPQQ?oc=5",
       "tanggal": "2026-12-13T14:02:39.000Z",
       "sumber": "kabarjagad"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "SUKSES! PKB CUP RESMI DIBUKA ARIS FIRMANSYAH DAN HOSPITA EKA SARI, LAHIRKAN BIBIT-BIBIT BARU PECATUR MUDA JATIM",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQYVNKa3ppMmNhMzBSdjh2ZmZBN3duVXQzSGh6YUFfT3BqangzOEVZWk0yaEZCZVhzZ0pYYm5FYUp2UkNrWkNqdWd4NU43UzJYREJRVlVQVTVwNFVWTDQtTzZEVmNSQkpKSUdPeTVabElxbnZHYzlSaHJsb0xhT2J2TUh0bW5GQ1FNdkxQYTZRSWwzWmVXd3M1RGxoajdfOE9QYTJQN2p3Zi1xRi1UVWZ6WmpBaDViOEVzWlA1ZGc2XzV5T2RPTUdPX2QtSUh2MkhIM0pEanZsNWg3NTRwNDV3RzV3?oc=5",
-      "tanggal": "2026-12-13T13:00:41.000Z",
-      "sumber": "Gempurnews.com"
     }
   ]
 };
