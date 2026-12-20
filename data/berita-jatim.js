@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita-jatim.mjs.
 window.BERITA_JATIM = {
-  "diperbarui": "2026-12-20T10:58:41.438Z",
+  "diperbarui": "2026-12-20T11:28:58.704Z",
   "metode": "Google News RSS + Google Trends (Jawa Timur) otomatis",
   "tren": [
     {
@@ -14,36 +14,14 @@ window.BERITA_JATIM = {
           "sumber": "detikSport"
         },
         {
-          "judul": "Susunan Pemain Arema FC Vs Persib: Mariano Peralta Kembali di Line Up Maung",
-          "url": "https://bola.kompas.com/read/2026/12/20/14421928/susunan-pemain-arema-fc-vs-persib-mariano-peralta-kembali-di-line-up-maung",
-          "sumber": "Kompas.com"
+          "judul": "Link Live Streaming Arema vs Persib di Super League",
+          "url": "https://www.cnnindonesia.com/olahraga/20261220135439-142-1441081/link-live-streaming-arema-vs-persib-di-super-league",
+          "sumber": "CNN Indonesia"
         },
         {
-          "judul": "2.198 Personel Amankan Duel Arema FC vs Persib Bandung di Kanjuruhan",
-          "url": "https://www.metrotvnews.com/read/kj2CmA9B-2-198-personel-amankan-duel-arema-fc-vs-persib-bandung-di-kanjuruhan",
-          "sumber": "MetroTVNews.com"
-        }
-      ]
-    },
-    {
-      "kata": "klasemen liga 1",
-      "volume": "2000+",
-      "tanggal": "2026-12-20T10:20:00.000Z",
-      "berita": [
-        {
-          "judul": "Kalah dari Persita, Coach Uston Soroti Penyelesaian Akhir",
-          "url": "https://www.persebaya.id/r/4356/kalah-dari-persita-coach-uston-soroti-penyelesaian-akhir",
-          "sumber": "Persebaya.id"
-        },
-        {
-          "judul": "Luquinhas Jadi Mimpi Buruk Bajul Ijo: Persita Selisih 2 Poin dari Puncak, Persebaya Zona Merah",
-          "url": "https://www.suara.com/bola/2026/12/18/225532/luquinhas-jadi-mimpi-buruk-bajul-ijo-persita-selisih-2-poin-dari-puncak-persebaya-zona-merah",
-          "sumber": "Suara.com"
-        },
-        {
-          "judul": "Rachmat Irianto Minta Maaf Bonek Bonita Usai Persebaya Kalah 0-1",
-          "url": "https://surabaya.tribunnews.com/superball/1957373/rachmat-irianto-minta-maaf-bonek-bonita-usai-persebaya-kalah-0-1",
-          "sumber": "Surya.co.id"
+          "judul": "Prediksi Susunan Pemain Arema FC Vs Persib: Rekor Head to Head Mentereng, Maung Bandung Bidik Kemenangan di Kanjuruhan",
+          "url": "https://www.viva.co.id/bola/1951752-prediksi-susunan-pemain-arema-fc-vs-persib-rekor-head-to-head-mentereng-maung-bandung-bidik-kemenangan-di-kanjuruhan?page=2",
+          "sumber": "VIVA.co.id"
         }
       ]
     },
@@ -58,14 +36,14 @@ window.BERITA_JATIM = {
           "sumber": "Kompas.com"
         },
         {
-          "judul": "Bhayangkara FC vs Borneo FC Masih Imbang Tanpa Gol di Babak Pertama",
-          "url": "https://www.detik.com/kalimantan/sepakbola/d-8806255/bhayangkara-fc-vs-borneo-fc-masih-imbang-tanpa-gol-di-babak-pertama",
-          "sumber": "detikcom"
-        },
-        {
           "judul": "BRI Super League: Bhayangkara FC Justru Panen Hasil Positif saat Terusir dari Lampung, Kini Kembali tanpa Penonton",
           "url": "https://www.bola.com/indonesia/read/8357142/bri-super-league-bhayangkara-fc-justru-panen-hasil-positif-saat-terusir-dari-lampung-kini-kembali-tanpa-penonton",
           "sumber": "Bola.com"
+        },
+        {
+          "judul": "Bhayangkara Lampung FC Bidik Kemenangan Atas Borneo",
+          "url": "https://www.detik.com/sumbagsel/sepakbola/d-8805011/bhayangkara-lampung-fc-bidik-kemenangan-atas-borneo",
+          "sumber": "detikcom"
         }
       ]
     },
@@ -75,41 +53,19 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-20T07:20:00.000Z",
       "berita": [
         {
-          "judul": "Persaingan Ketat CPNS 2026: 155 Orang Berebut 1 Kursi di Instansi Ini",
-          "url": "https://www.cnbcindonesia.com/news/20261218192036-4-795534/persaingan-ketat-cpns-2026-155-orang-berebut-1-kursi-di-instansi-ini",
-          "sumber": "CNBC Indonesia"
-        },
-        {
-          "judul": "Rela Merantau hingga ke Luar Pulau demi Menjadi PNS",
-          "url": "https://tirto.id/rela-merantau-hingga-ke-luar-pulau-demi-menjadi-pns-ieTg",
-          "sumber": "Tirto.id"
-        },
-        {
-          "judul": "Pendaftaran CPNS 2026 Ditutup Besok! 10 Instansi Ini Paling Sepi Peminat",
-          "url": "https://www.detik.com/sumut/berita/d-8805984/pendaftaran-cpns-2026-ditutup-besok-10-instansi-ini-paling-sepi-peminat",
-          "sumber": "detikcom"
-        }
-      ]
-    },
-    {
-      "kata": "hari ibu kapan",
-      "volume": "200+",
-      "tanggal": "2026-12-20T08:50:00.000Z",
-      "berita": [
-        {
-          "judul": "Kumpulan Ucapan dan Twibbon Hari Ibu 2026",
-          "url": "https://www.kompas.com/tren/read/2026/12/20/104000665/kumpulan-ucapan-dan-twibbon-hari-ibu-2026",
+          "judul": "Update Pendaftaran CPNS 2026, Ini 10 Instansi Paling Sepi dan Ramai Peminat",
+          "url": "https://www.kompas.com/tren/read/2026/12/19/153000665/update-pendaftaran-cpns-2026-ini-10-instansi-paling-sepi-dan-ramai-peminat",
           "sumber": "Kompas.com"
         },
         {
-          "judul": "Matangkan Persiapan Hari Ibu ke-98 Tahun 2026, LPKA Kelas I Palembang Gelar",
-          "url": "https://www.kompasiana.com/lpkapalembang9158/6b26347c34777c55594469b3/matangkan-persiapan-hari-ibu-ke-98-tahun-2026-lpka-kelas-i-palembang-gelar",
-          "sumber": "Kompasiana.com"
+          "judul": "Data Terbaru BKN, Inilah Instansi CPNS 2026 Paling Sepi Peminat yang Sering Terlewatkan",
+          "url": "https://piradio.jabarprov.go.id/detail_artikel/data-terbaru-bkn-inilah-instansi-cpns-2026-paling-sepi-peminat-yang-sering-terlewatkan",
+          "sumber": "Jabarprov"
         },
         {
-          "judul": "5 Tokoh Perempuan yang Berperan dalam Lahirnya Hari Ibu",
-          "url": "https://www.detik.com/jatim/berita/d-8805892/5-tokoh-perempuan-yang-berperan-dalam-lahirnya-hari-ibu",
-          "sumber": "detikcom"
+          "judul": "Pelamar CPNS 2026 Sudah Tembus 2,52 Juta Orang, Masih Bisa Daftar sampai Besok - kumparan.com",
+          "url": "https://kumparan.com/kumparanbisnis/pelamar-cpns-2026-sudah-tembus-2-52-juta-orang-masih-bisa-daftar-sampai-besok-28nenIlvKzL",
+          "sumber": "Kumparan.com"
         }
       ]
     },
@@ -158,6 +114,50 @@ window.BERITA_JATIM = {
       ]
     },
     {
+      "kata": "bank",
+      "volume": "200+",
+      "tanggal": "2026-12-20T04:50:00.000Z",
+      "berita": [
+        {
+          "judul": "Best savings account bonuses for December 2026: Up to $1,500",
+          "url": "https://www.cbsnews.com/moneywatch/banking/best-savings-account-bonuses/",
+          "sumber": "CBS News"
+        },
+        {
+          "judul": "Earn $50 or $400 for Switching Banks: Best Bank Account Bonuses This Week, Dec. 20, 2026",
+          "url": "https://www.fool.com/money/banks/articles/best-bank-account-bonuses-this-week-dec-20-2026/",
+          "sumber": "The Motley Fool"
+        },
+        {
+          "judul": "Americans can unlock up to $1,500 from banks like Capital One and Chase by moving their savings this holiday season",
+          "url": "https://www.the-sun.com/money/17443905/us-banking-saving-accounts-bonus/",
+          "sumber": "The Sun"
+        }
+      ]
+    },
+    {
+      "kata": "kapan hari ibu",
+      "volume": "200+",
+      "tanggal": "2026-12-20T03:50:00.000Z",
+      "berita": [
+        {
+          "judul": "Kumpulan Ucapan dan Twibbon Hari Ibu 2026",
+          "url": "https://www.kompas.com/tren/read/2026/12/20/104000665/kumpulan-ucapan-dan-twibbon-hari-ibu-2026",
+          "sumber": "Kompas.com"
+        },
+        {
+          "judul": "Matangkan Persiapan Hari Ibu ke-98 Tahun 2026, LPKA Kelas I Palembang Gelar",
+          "url": "https://www.kompasiana.com/lpkapalembang9158/6b26347c34777c55594469b3/matangkan-persiapan-hari-ibu-ke-98-tahun-2026-lpka-kelas-i-palembang-gelar",
+          "sumber": "Kompasiana.com"
+        },
+        {
+          "judul": "5 Tokoh Perempuan yang Berperan dalam Lahirnya Hari Ibu",
+          "url": "https://www.detik.com/jatim/berita/d-8805892/5-tokoh-perempuan-yang-berperan-dalam-lahirnya-hari-ibu",
+          "sumber": "detikcom"
+        }
+      ]
+    },
+    {
       "kata": "video",
       "volume": "100+",
       "tanggal": "2026-12-20T09:20:00.000Z",
@@ -173,9 +173,9 @@ window.BERITA_JATIM = {
           "sumber": "detikcom"
         },
         {
-          "judul": "Bullying dan Kekerasan oleh Karyawan Senior Cafe di Sukabumi, Bukti Rekaman CCTV Beredar - Kilat",
-          "url": "https://www.kilat.com/nasional/84418064035/bullying-dan-kekerasan-oleh-karyawan-senior-cafe-di-sukabumi-bukti-rekaman-cctv-beredar",
-          "sumber": "Kilat"
+          "judul": "Jenguk Karyawan Kafe Korban Dugaan Kekerasan, Wali Kota Sukabumi Ingatkan Para Pengusaha - Sukabumi Update",
+          "url": "https://www.sukabumiupdate.com/sukabumi/185339/jenguk-karyawan-kafe-korban-dugaan-kekerasan-wali-kota-sukabumi-ingatkan-para-pengusaha",
+          "sumber": "Sukabumi Update"
         }
       ]
     },
@@ -185,19 +185,19 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-20T08:30:00.000Z",
       "berita": [
         {
-          "judul": "4 Shio yang Memasuki Era Kebahagiaan dan Kedamaian di 19 Desember 2026",
-          "url": "https://lifestyle.kompas.com/read/2026/12/19/110636720/4-shio-yang-memasuki-era-kebahagiaan-dan-kedamaian-di-19-desember-2026?page=all",
-          "sumber": "Kompas.com"
+          "judul": "Ramalan Shio Ular Mingguan 21 - 27 Desember 2026: Jaga Pola Makan dan Rutin Berolahraga",
+          "url": "https://www.jawapos.com/zodiak/2612200309/ramalan-shio-ular-mingguan-21-27-desember-2026-jaga-pola-makan-dan-rutin-berolahraga?page=all",
+          "sumber": "Jawa Pos"
         },
         {
-          "judul": "Ramalan Shio Hari Ini, Siapa Paling Beruntung?",
-          "url": "https://www.detik.com/jatim/budaya/d-8805228/ramalan-shio-hari-ini-siapa-paling-beruntung",
-          "sumber": "detikcom"
+          "judul": "Ramalan Shio Ular Besok Senin 21 Desember 2026: Keuangan, Kesehatan, Karier dan Cinta",
+          "url": "https://www.jawapos.com/zodiak/2612200231/ramalan-shio-ular-besok-senin-21-desember-2026-keuangan-kesehatan-karier-dan-cinta",
+          "sumber": "Jawa Pos"
         },
         {
-          "judul": "Ramalan Shio Sabtu 19 Desember: 5 Shio yang Butuh Me Time, Bukan Drama",
-          "url": "https://www.medcom.id/gaya/community/4KZQlBrk-ramalan-shio-sabtu-19-desember-5-shio-yang-butuh-me-time-bukan-drama",
-          "sumber": "Medcom.id"
+          "judul": "Ramalan Shio Ular Besok Sabtu 19 Desember 2026: Intuisi Temukan Peluang, Jangan Abaikan Pertimbangan",
+          "url": "https://www.jawapos.com/zodiak/2612180161/ramalan-shio-ular-besok-sabtu-19-desember-2026-intuisi-temukan-peluang-jangan-abaikan-pertimbangan?page=all",
+          "sumber": "Jawa Pos"
         }
       ]
     },
@@ -3156,7 +3156,7 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZ19hUF9YZmRVcklZZW1sNUZpN012cWFjck9ZdlRlUmwtekcwUGZmMThOeUlGSjQybjdrRXpYX2hyWU5obTR3NjE0LW4xRElxUXVRMFl3RldpQ1NUcGRlMXhYWFF5aDJzb0lKYnZ1R3QxMlhtbHhtRnZFNTBmc0hCTloyRE43MTYwYmUtdXhZQzVlYjZQYW1SZTlmallscllaMHpxSDdLZHYzVXEx?oc=5",
       "tanggal": "2026-12-17T08:00:17.000Z",
       "sumber": "Dinas Komunikasi dan Informatika Provinsi Jawa Timur",
-      "hot": false
+      "hot": true
     },
     {
       "topik": "Umum",
@@ -4642,6 +4642,28 @@ window.BERITA_JATIM = {
       "ringkasan": "",
       "lain": [
         {
+          "sumber": "Deliknews.com",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUVJzWGdCMlc4NkhqSmVoeHVBb19xZDZqdi1vdmJ2S1FBMDdBOHp2YTUtNUo4RTEzMXpYS1ltUkNZRmNnRFVRWXNaM0dyYkpVNXBVeFZyd3NNSW1hb0ZkVEhsRE5vVEJvblNINjBEVUVpS1ctYXExaUZNMVJnZjM1TEI2VDhYSzRFWUtxOUM0U2s0MGVfZUtZbzBOY3ZhalhQOFQya1YxekJXQVhiTF82TU5WR2M?oc=5"
+        },
+        {
+          "sumber": "HARIAN DISWAY",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOdERiWTVTTE9EN0YxOGt2clRuQnFqbXFCMEs5aTRYYlNyWUZ4ZHdabnFnNWRNeERWTHJKdHdCbFd1cWFvMnBTMkt3bGozZ3VTaHRweEZpcDBBLWgxVEZBdGN3S0JDSVZrS1lIU2VJdUhFcXY2MmZtVU8yVlJTa2s2ZVRVLVg3MkJCN2Q4YlYxeVJnay1Tek1kTlJnMmRRTUcxVThsZ3I5OG9UcExNU2tBaDBRX284NDBPdGdpdTFoTlVjR2daV1HSAcQBQVVfeXFMT1hPaEdBM1NjOUNReUhiN25qT1JpbWlWRVhERnlkVnpCNW93WkMydTAxcEExREhfYjB2Mk90czdOdWFrRlFOc3A5NDRYV2RmcjdGdF90YmtkNmtJMkowMUJCd0VHWW4wa0lIc0lJdjR0dElLR01HOFVCTmd3YXF6MG1mdUJYcF9iTXNPNTNGOXd1WkNadVhIdHVkOWtmMlBUQzRXY19JdENrTGw1S2l5WHpMWlN1T0lnTUUtTERBLXJhR2h2WA?oc=5"
+        }
+      ],
+      "dpc": [
+        "bkl"
+      ],
+      "judul": "Semburan Api Sumur Bor di Bangkalan Hampir 5 Meter, Khofifah Pastikan Penanganan Dipercepat",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPQUxqdC11M3hpVjEzYWJWM2hxal81Rkw4Q3BoZnU3N0kwX2JaTWxQZ2tBNHNnemctSFI2eHdHS3JnZzR0eHlJMElYS0hBRVFMaU1jT0ZDel9ZbUxEMW5vU2ZjXzZTQVZxNXV3VTlBZVBlclpuMVMwQmlOb1Eta21EU0w1Y1Z2OWNzYzhvcThuRF9MMFFMQ3FESkoybWNNVXVybmlMLUY1c3lOS3JtbHpKa2NFME9hU0hzcHNHSEVpQm1pSmVwa2VwaVVjczAyU01kcms0?oc=5",
+      "tanggal": "2026-12-20T09:00:10.000Z",
+      "sumber": "Suara Surabaya",
+      "hot": false
+    },
+    {
+      "topik": "Pemerintahan",
+      "ringkasan": "",
+      "lain": [
+        {
           "sumber": "ANTARA News",
           "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxORkxLTmRoQmctNlFJWk1jMkFKRGNPb1hrNkNzQTF4MWw1NUd4SEhJdEg2dGF3YjlBRDF1QjBMT2FTMXJYOUFHZGc3N0wxVnYxMWZsNm91T1Z4U25yWUt0Zjl1X0tWaTlBUjFfa2J1U2o5dmlnSUhOblZnMHFtY3NwdWVuR1JNYkNHLVJud3hNaUVBeldUTXczWm5NR29UR0h3OHVzTDZNcE9hLVlMdzdOSmdpeldOamxm0gG0AUFVX3lxTE1CZ0ZhUFFSdVFzTUNpeENCWTQzakJlSWp0SFYtcV9VUjVfOE1aY0NfUjJkZVZrbVlfeHN2ZWVEcm1vQWhOaWFDems5dU1KN0NnWnlaUHBMYXJOcTIxWnZndXotakRZYlpRS1BGSjYxdG5EUm0yQlI3TTAzUnNrYXpDYjI4QUFRSEUtY0hJbEpod0N3SlViaW8tS1ZfRU1NZ0xhNkZuRHM4Sl9OQ3B0OWJoTnE3dQ?oc=5"
         },
@@ -5176,24 +5198,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNN0tIdlhTV2pfRDJ0NkpVWTdlNS03WUlpeVVrU3FzcklfYzlrRnZIMEUyZVZZU3ZEZmg0U3k0bUw3ckEzbFBLMlI3WUdld0dsczZNUzlRZVFaeW1tVVFCVjMycVZ4X0VRb3N5OGxSUUh1TVI0M1VtdG4xcGNZUjJTT0xsM3d2b1BpX21OZDBJXzRycU14a2ZDaVI0OGx0TkZWUWFTMWxvQlF4U1hzcFBrYy10OU5jWFFlTGlackVn?oc=5",
       "tanggal": "2026-12-20T09:06:00.000Z",
       "sumber": "Polri",
-      "hot": false
-    },
-    {
-      "topik": "Pemerintahan",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Deliknews.com",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUVJzWGdCMlc4NkhqSmVoeHVBb19xZDZqdi1vdmJ2S1FBMDdBOHp2YTUtNUo4RTEzMXpYS1ltUkNZRmNnRFVRWXNaM0dyYkpVNXBVeFZyd3NNSW1hb0ZkVEhsRE5vVEJvblNINjBEVUVpS1ctYXExaUZNMVJnZjM1TEI2VDhYSzRFWUtxOUM0U2s0MGVfZUtZbzBOY3ZhalhQOFQya1YxekJXQVhiTF82TU5WR2M?oc=5"
-        }
-      ],
-      "dpc": [
-        "bkl"
-      ],
-      "judul": "Semburan Api Sumur Bor di Bangkalan Hampir 5 Meter, Khofifah Pastikan Penanganan Dipercepat",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPQUxqdC11M3hpVjEzYWJWM2hxal81Rkw4Q3BoZnU3N0kwX2JaTWxQZ2tBNHNnemctSFI2eHdHS3JnZzR0eHlJMElYS0hBRVFMaU1jT0ZDel9ZbUxEMW5vU2ZjXzZTQVZxNXV3VTlBZVBlclpuMVMwQmlOb1Eta21EU0w1Y1Z2OWNzYzhvcThuRF9MMFFMQ3FESkoybWNNVXVybmlMLUY1c3lOS3JtbHpKa2NFME9hU0hzcHNHSEVpQm1pSmVwa2VwaVVjczAyU01kcms0?oc=5",
-      "tanggal": "2026-12-20T09:00:10.000Z",
-      "sumber": "Suara Surabaya",
       "hot": false
     }
   ]

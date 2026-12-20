@@ -1,8 +1,30 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-20T10:58:29.074Z",
+  "diperbarui": "2026-12-20T11:28:46.120Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Organisasi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Ini Pesan Ketua DPW PKB Kalteng saat Kukuhkan Pengurus DPC PKB Mura",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOU05ITXlscUU5Q094dk5sOXU1UGdWby1TN0pTdkEwdE1LVkU4OGhvSlVXcXk3LWZxNEV1bFY2MjBNNThEX0ppdjhBVGJqQTExSVJHQjdOZGtON1dublp6dG1jc3k2RjJpUFRzdS12dHJoN0l2dDdBaF9iTjN3blV3S19maGdxWldDSEhGZDdXSWpKd2R0VzlJQ08zTWNjTFE?oc=5",
+      "tanggal": "2026-12-20T11:25:41.000Z",
+      "sumber": "Rakyat Kalteng"
+    },
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Organisasi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "PKB Murung Raya fokus tiga agenda perkuat konsolidasi internal",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOYld0d2hTTXNBaW9USFZudnI1dUdwd2hzdGNZZXZORVppaVdCSXVxYk50T1FhUnI0ekRXM0QyVUp1Uy1jT2s5WTZLTW1jTldYVlptbTd4M0FKYXVGNGdaVVhyLXZCcEdQQUlKOWhfT3Y5a2JHblFJTENNbTdhZ2RfSHZ4dDhFTGMtODNCdTRtUW4zR2l1eWxHcGk3MEZOdkZUWFg1aWl4Z21oY1U?oc=5",
+      "tanggal": "2026-12-20T11:09:11.000Z",
+      "sumber": "ANTARA News Kalteng"
+    },
     {
       "cakupan": "Luar Jatim",
       "topik": "Organisasi",
@@ -100,6 +122,10 @@ window.BERITA = {
         {
           "sumber": "Antara News jatim",
           "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQVU5MkhhUy16WHRMd2R3YzVBWnpkUlhmZzFKQ2plVGx0cTF4OU5tUFlQYWZoYnpXOHU2bzl5Vk1WRF83cGIzMzdtcThBMGc1bG9Dd2k4WlhfZjZLR2laSHRDNHg2UGMzcF9tdzJaTDNPUWdob0dya2dsQVprTUhReUU0QUdLaUg4akFTLXNMeEE2NXBCQ2p1MnZHRmE3RTVFT0xTTU9hbmtpZ9IBrwFBVV95cUxOVlRpWlYwOWpLSWt2ZlpaTkl5WHBPQzZGRW93andIRUVoeUNBTmNSWXpnc2tFcXgtNTUxbjVjTF9SazFEb2F5YXFyTzhDZk9qaXFBMThIN0VhR2lmaDA1MWNGQkJnbDBxVjhZeG9vVVRKVkp3N3padlBvRXMtWUlhemR1bHJ0UUZ4eEQ4d2dzclpSUk9yQUhzWEpqMlhlVGkweC04eVhPcHN4VDlaV3hR?oc=5"
+        },
+        {
+          "sumber": "BANGSAONLINE.com",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQSzc5UXNEMGVTV0hkWlZ4czFUUEFTbXJldnVJeEtEakk5ZUxpUDNOM3NBOHc1dGxhNEZISEs1ZDBSNWQwa1ZkSkUzZVRwdkVlQkxXUjhVQkVkOU5PanM5SVNjWXdDZzNlTWJKUWg1bDBXZC0wbG1RWktuTTVQb2NDQkRKRnE0THVCZlk4WFRGXzEwTEI4TG13dnhFUjJuTlA2bzNtMm9ndGFJRHVWOUNzVHp2bVAzZ1VfZHNHNVlLdXJadFNQNXVVRlprVQ?oc=5"
         }
       ],
       "dpc": [
@@ -2888,17 +2914,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPMm9aWHNFS0xJVW12S2s2c3JzSTg3SFczblYzeEFZbjZweG9IX0M0TzVBYnlPdFFZLThpc1hjOFc1c0NzVHNjcFVIVmg1Sm5NaUttekV2NUZvQUEyU1lVYl9rYTZuMU5BSjdhM1VyclZIVTd6Y0M1dVlPVFU2dUJCQWNGZ3FzSDR0Tld6UHFVTGgtOUNTempSZ1pXWXo?oc=5",
       "tanggal": "2026-12-13T11:58:29.000Z",
       "sumber": "TemaNews"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Organisasi",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Kukuhkan DKW dan DKC se-Jatim, Garda Bangsa Siapkan Empat Navigasi Konsolidasi",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZ0pXcFRkdmlEbWtMaU9Na05JWmlRRlZmQnlPZDlKMXZVT280alh6YkRWdEZzRzFobzBrcUNWRWJybTAwUm8ya1g5bGk3b2ZLZHUzeHhWSjBsM3ppcHZCZmpTV3lRLVZhdWthVzZBNERZX3Bvb3I3cnU5T2RPME5STTZGb2x6LVZQUHR0OW1pSXRBeEVSTVczc0VsVE5PRWpydVRxRVBTSDVBTkJvbXVBRWZwalpZNUE?oc=5",
-      "tanggal": "2026-12-13T10:59:12.000Z",
-      "sumber": "Kanalindonesia.com"
     }
   ]
 };
