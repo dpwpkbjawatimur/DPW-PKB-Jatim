@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-20T10:04:57.219Z",
+  "diperbarui": "2026-12-20T10:58:29.074Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
@@ -175,7 +175,12 @@ window.BERITA = {
       "cakupan": "Luar Jatim",
       "topik": "Pemilu",
       "ringkasan": "",
-      "lain": [],
+      "lain": [
+        {
+          "sumber": "Enewsindonesia.com",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8xclg2TERoNDBHQW9aXzI0WDJxY1ZxSDljSXEtMGlyM3RpRWRsM0RFN3piSlp3VXlZQzRaWURLR3l3MVl4VzZvckt0Qk80bFQtZVFiYmxCZThNWmhSVWRZSTFNZUNkdw?oc=5"
+        }
+      ],
       "dpc": [],
       "judul": "DPC PKB Gowa Pasang Target Tujuh Kursi Legislatif di Pemilu Mendatang",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxON2lvWDVEUjQ2OXdOSzZMRjBHTG8tdXdrNXBhR3hqSTdubTRnQUVfbmppV2RZNGY1SWVsTWFabVp6WF9pSnE4TjhGNkUtSGo0cU9PXzBBbTB3Q1pNZGxPa3pzRW9SRGRvazZKaExFSmpvaHVSUmJxckJTR0dTQmZQZUNhMUp0RnJrSXp3QXUzUEpLbDdXMHhrTURYNi1PQ3prQ2VIcFQzVHMxS1prYnQ4dU9BRQ?oc=5",
@@ -2894,80 +2899,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZ0pXcFRkdmlEbWtMaU9Na05JWmlRRlZmQnlPZDlKMXZVT280alh6YkRWdEZzRzFobzBrcUNWRWJybTAwUm8ya1g5bGk3b2ZLZHUzeHhWSjBsM3ppcHZCZmpTV3lRLVZhdWthVzZBNERZX3Bvb3I3cnU5T2RPME5STTZGb2x6LVZQUHR0OW1pSXRBeEVSTVczc0VsVE5PRWpydVRxRVBTSDVBTkJvbXVBRWZwalpZNUE?oc=5",
       "tanggal": "2026-12-13T10:59:12.000Z",
       "sumber": "Kanalindonesia.com"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Pemilu",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "PKB Majalengka Mulai Panaskan Mesin Politik, 886 Kader Disiapkan Hadapi Pemilu",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQV1BmRFVOdDNkMUxNTXVkUncxaEpxY2FoTG03OFk5azNoTThuV3hCX1FNZUxDT0kxMnJaMHVzZmVBQW5YemNtaGx3bzBkYmg0NjdzcHhaZFFQSmtoYnM3aVJ3c1ROTEhrdnVQZlQtcnZacjlUdm15WHZFSlV6aWk1NDdnSzdlNVJza2tXYzczQ0RZNXc1XzREMUt6WURNSXlxY09iX3dnQ2ZJVGFDaHhiUg?oc=5",
-      "tanggal": "2026-12-13T10:57:15.000Z",
-      "sumber": "TINTAHIJAU.com"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Organisasi",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Penguatan Akar Rumput, PKB Kuningan Konsolidasi Kader Partai",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQl9TbHZfTHFfSTlDMy1NOWs0aW8xSlJZczBod3lLa19obzZtRVh0R1J2bFBWR0taM0NtbEFUVVVubVJ6eGdIM0RQSDNybU95Rzh4TDFfZU4xTzVFZFdIakdUckdBMG9kSDBPZ2NjMVJyblkwdEZaOWVqaThrZEhmYlk2THZfTkVmLUVQQVNzaUZHVlI1TUctYw?oc=5",
-      "tanggal": "2026-12-13T10:38:25.000Z",
-      "sumber": "Ciremai Today"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Pemilu",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [
-        "blt-k",
-        "blt"
-      ],
-      "judul": "PKB Kota Blitar Gelar Musyawarah 21 Ranting, Siapkan Regenerasi Menuju Pemilu 2029",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNTjVTeTZabDJkelBhM2NjdHMwRTFJOGtjQ3BrWVlJc3U0YWRKSVBVU29XbFV4cWJOSm1zeHBqMl9zeHhXTnFXazN3Z0hSQlpBOVlzZHd2ci1lS3RsZGxUcXFVVkFTNE1iaE1WR2RDVzNMRGVNOE42MWRfSmQ3RUhNdXJJRGdXZm5JcmtYcGhibTF0eHBqRTdHdWNtNzNtbXVSZzMwY3VsV0lYbkZPR3gydFV2dzFhbWZkYkFXU0o2WF81N2lBU2MtQWlxblBkZTdlSkE?oc=5",
-      "tanggal": "2026-12-13T10:26:00.000Z",
-      "sumber": "Jatim TIMES"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Ekonomi",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Head Topics",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOSmo1S3RUcmRSMHNhSFppdXROOGdzOTJJZFE0MlY2T0lsUWk1STlwaGxFSTJMVW1ZYm5VYVMxdUI2dlJ0LUZneFAxSzNiT1JUNmNEa1VDbUIxTVoxV3VWRTFucExGeHBVdlZMb2hsTFdPMmVCU2NPbFFMWUlPZXd1UjJVdzZWZnkydUx3Z0I2bmNOdUtpdDlR?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "PKB Beberkan PR Amran Usai Jadi Wapres: Pinjol hingga Kesejahteraan Guru dan Petani",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQUDV5MGViSWwwM3FBTEpaNTM5dkNqMVlPdUVybDQ5dE1YU20xNGJJeFJfclRtZno2NXFpcWJLOUllM3hHOGdZa05rajdNNXNDSVh3RkU0aXlmT0R3aVZQQWdTa2tHcGJlNy01UDYwcllRVXRYUjVHOFNWUmZ6d0k0T2cwM3hucm0zT2VHLTVfUTRDZUttTVhjRWhvUnQwUEpOR19jS1NIcTZCSXNGOEpRbFoxYnN0bThub3dTV9IBwgFBVV95cUxQOXM2Um9lREhnYUNpV3VMMWhvMXZycWgxaldoQ3RmaFdyLTJBY0NkUWR1bXRnUjE2M2VXNkRqZjlzNjNuazhVYUNmcVFGbHYwb1RfVXhZUjVnWEh2ZWZuaVpkWjlKYjBXX2w1WC1vV1FxVnJpSE5HZDdZVGJzVGVoc1RGQ3h5YlhaVU1hb1dTR1RxbDhlbW5USE9oWHNCZERaNndxZFh3TFFHOEF1N0pockw5blYwZGF3bkE3N243VUwwZw?oc=5",
-      "tanggal": "2026-12-13T10:24:00.000Z",
-      "sumber": "Kompas.tv"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Organisasi",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "DPC PKB Depok Bekali Kader Baru di Tingkat Ranting Soal Ideologi dan Sejarah Partai",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5jWmsxYl95RmdiZjY1UmRHOWlYcjV3Y2RuZU5lSTJUTDF2WEJVZ1VYT2NkUkhyU1dXS1cyb19ieUtvNDk3cFVsNkJPMEt4ckpYYXRkcndLTDNqTHJCVklYQXd5bGExMUt5a2pNQXVDTnBiWGQ1VHA1Sk81VWc?oc=5",
-      "tanggal": "2026-12-13T10:09:00.000Z",
-      "sumber": "inijabar.com"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Organisasi",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "PKB Depok Perkuat Kaderisasi, 700 Peserta Militan Guncang Musran Tapos dan Cilodong - Radar Depok",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOelg0R3A0VXhPWlRsZ0NrYm5icldVcHV4WHc4djBfbm05eGNJX2tZVkpfREZEdlZVZzdwX2Y0SnRZd1hpcWZmTVJfMkJlek1nMXd6SjdSVlhSaUlfS1J6bmVLcDk0TXRKc1FHd1BwRmw0S0JqMXJtdUhwSVJlOWNSWHk1bnpjbVRqZGhTNzNmRGNfOHo5M195cUpSQkxfU3VtXzB5V2hBMmVrRVA3RDdVTV8yaG9FbkV0dE56YkJhM25LdDJoekVSTtIBzgFBVV95cUxQUmpncFBlcE9nYTlxM0dGdVhBcTZuSzNSWW1VQVN3VURrREtlamhNV0o2WEhHMUdyXzZuZTgtS255dlRMMlZqbG0yZWlqcUFlNkNSRjBNN2EybDhBdW50S0w1alprYlNrVVY0RjVZWVlZcEEzUWVUVVhmZ1JvT0NYN3BVWlJEQlRXMXotOXNpYUNzSWR4WnFaNHFPRERpQ3FBRi1YNlhJa25BUVpfdklqX0dadHp3Ym92WjdIR1c1NHBPaFhjVjJ3YzlOcjFFZw?oc=5",
-      "tanggal": "2026-12-13T10:08:04.000Z",
-      "sumber": "Radar Depok"
     }
   ]
 };

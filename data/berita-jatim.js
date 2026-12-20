@@ -1,35 +1,62 @@
 // Ditulis otomatis oleh scripts/update-berita-jatim.mjs.
 window.BERITA_JATIM = {
-  "diperbarui": "2026-12-20T10:05:09.413Z",
+  "diperbarui": "2026-12-20T10:58:41.438Z",
   "metode": "Google News RSS + Google Trends (Jawa Timur) otomatis",
   "tren": [
     {
       "kata": "arema fc vs persib bandung",
-      "volume": "20000+",
+      "volume": "50000+",
       "tanggal": "2026-12-20T07:20:00.000Z",
       "berita": [
         {
-          "judul": "Link Live Streaming Arema FC Vs Persib Bandung, Kick Off 15.30 WIB",
-          "url": "https://www.detik.com/jabar/sepakbola/d-8805859/link-live-streaming-arema-fc-vs-persib-bandung-kick-off-15-30-wib",
-          "sumber": "detikcom"
+          "judul": "Hasil Super League: Hujan Gol Persib Kalahkan Arema 6-3",
+          "url": "https://sport.detik.com/sepakbola/liga-indonesia/d-8806344/hasil-super-league-hujan-gol-persib-kalahkan-arema-6-3",
+          "sumber": "detikSport"
         },
         {
-          "judul": "Pelatih Persib: Pemain kerja keras demi kemenangan lawan Arema",
-          "url": "https://sumsel.antaranews.com/berita/830519/pelatihpersib-pemain-kerja-keras-demi-kemenangan-lawan-arema",
-          "sumber": "ANTARA News Sumsel"
+          "judul": "Susunan Pemain Arema FC Vs Persib: Mariano Peralta Kembali di Line Up Maung",
+          "url": "https://bola.kompas.com/read/2026/12/20/14421928/susunan-pemain-arema-fc-vs-persib-mariano-peralta-kembali-di-line-up-maung",
+          "sumber": "Kompas.com"
         },
         {
-          "judul": "Head to Head Arema FC vs Persib: Singo Edan Dihantui Rekor Buruk",
-          "url": "https://www.cnnindonesia.com/olahraga/20261220114329-142-1441062/head-to-head-arema-fc-vs-persib-singo-edan-dihantui-rekor-buruk",
-          "sumber": "CNN Indonesia"
+          "judul": "2.198 Personel Amankan Duel Arema FC vs Persib Bandung di Kanjuruhan",
+          "url": "https://www.metrotvnews.com/read/kj2CmA9B-2-198-personel-amankan-duel-arema-fc-vs-persib-bandung-di-kanjuruhan",
+          "sumber": "MetroTVNews.com"
+        }
+      ]
+    },
+    {
+      "kata": "klasemen liga 1",
+      "volume": "2000+",
+      "tanggal": "2026-12-20T10:20:00.000Z",
+      "berita": [
+        {
+          "judul": "Kalah dari Persita, Coach Uston Soroti Penyelesaian Akhir",
+          "url": "https://www.persebaya.id/r/4356/kalah-dari-persita-coach-uston-soroti-penyelesaian-akhir",
+          "sumber": "Persebaya.id"
+        },
+        {
+          "judul": "Luquinhas Jadi Mimpi Buruk Bajul Ijo: Persita Selisih 2 Poin dari Puncak, Persebaya Zona Merah",
+          "url": "https://www.suara.com/bola/2026/12/18/225532/luquinhas-jadi-mimpi-buruk-bajul-ijo-persita-selisih-2-poin-dari-puncak-persebaya-zona-merah",
+          "sumber": "Suara.com"
+        },
+        {
+          "judul": "Rachmat Irianto Minta Maaf Bonek Bonita Usai Persebaya Kalah 0-1",
+          "url": "https://surabaya.tribunnews.com/superball/1957373/rachmat-irianto-minta-maaf-bonek-bonita-usai-persebaya-kalah-0-1",
+          "sumber": "Surya.co.id"
         }
       ]
     },
     {
       "kata": "bhayangkara fc vs borneo fc",
-      "volume": "1000+",
+      "volume": "2000+",
       "tanggal": "2026-12-20T08:10:00.000Z",
       "berita": [
+        {
+          "judul": "Hasil Bhayangkara FC Vs Borneo FC 1-0: Moussa Sidibe Pahlawan The Guardians",
+          "url": "https://bola.kompas.com/read/2026/12/20/17352558/hasil-bhayangkara-fc-vs-borneo-fc-1-0-moussa-sidibe-pahlawan-the-guardians",
+          "sumber": "Kompas.com"
+        },
         {
           "judul": "Bhayangkara FC vs Borneo FC Masih Imbang Tanpa Gol di Babak Pertama",
           "url": "https://www.detik.com/kalimantan/sepakbola/d-8806255/bhayangkara-fc-vs-borneo-fc-masih-imbang-tanpa-gol-di-babak-pertama",
@@ -39,11 +66,28 @@ window.BERITA_JATIM = {
           "judul": "BRI Super League: Bhayangkara FC Justru Panen Hasil Positif saat Terusir dari Lampung, Kini Kembali tanpa Penonton",
           "url": "https://www.bola.com/indonesia/read/8357142/bri-super-league-bhayangkara-fc-justru-panen-hasil-positif-saat-terusir-dari-lampung-kini-kembali-tanpa-penonton",
           "sumber": "Bola.com"
+        }
+      ]
+    },
+    {
+      "kata": "cpns",
+      "volume": "500+",
+      "tanggal": "2026-12-20T07:20:00.000Z",
+      "berita": [
+        {
+          "judul": "Persaingan Ketat CPNS 2026: 155 Orang Berebut 1 Kursi di Instansi Ini",
+          "url": "https://www.cnbcindonesia.com/news/20261218192036-4-795534/persaingan-ketat-cpns-2026-155-orang-berebut-1-kursi-di-instansi-ini",
+          "sumber": "CNBC Indonesia"
         },
         {
-          "judul": "Ladeni Borneo FC Tanpa Suporter, Pemain Bhayangkara Kecewa",
-          "url": "https://www.beritasatu.com/sport/3049765/ladeni-borneo-fc-tanpa-suporter-pemain-bhayangkara-kecewa",
-          "sumber": "BeritaSatu.com"
+          "judul": "Rela Merantau hingga ke Luar Pulau demi Menjadi PNS",
+          "url": "https://tirto.id/rela-merantau-hingga-ke-luar-pulau-demi-menjadi-pns-ieTg",
+          "sumber": "Tirto.id"
+        },
+        {
+          "judul": "Pendaftaran CPNS 2026 Ditutup Besok! 10 Instansi Ini Paling Sepi Peminat",
+          "url": "https://www.detik.com/sumut/berita/d-8805984/pendaftaran-cpns-2026-ditutup-besok-10-instansi-ini-paling-sepi-peminat",
+          "sumber": "detikcom"
         }
       ]
     },
@@ -75,14 +119,14 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-20T07:00:00.000Z",
       "berita": [
         {
-          "judul": "OTT di Kaltim, Kejagung Tangkap Adik Gubernur Rudy Mas'ud",
-          "url": "https://nasional.kompas.com/read/2026/12/20/13010101/ott-di-kaltim-kejagung-tangkap-adik-gubernur-rudy-masud",
-          "sumber": "Kompas.com"
-        },
-        {
           "judul": "Kejagung OTT Kasus Pengadaan Alkes, Adik Gubernur Kaltim Jadi Tersangka",
           "url": "https://news.detik.com/berita/d-8806007/kejagung-ott-kasus-pengadaan-alkes-adik-gubernur-kaltim-jadi-tersangka",
           "sumber": "detikNews"
+        },
+        {
+          "judul": "Korupsi Alkes di Kaltim Jerat Adik Gubernur Rudy Mas'ud: Ada Permintaan Fee hingga 30% - kumparan.com",
+          "url": "https://kumparan.com/kumparannews/korupsi-alkes-di-kaltim-jerat-adik-gubernur-rudy-masud-ada-permintaan-fee-hingga-30-28nkTxdHZyB",
+          "sumber": "Kumparan.com"
         },
         {
           "judul": "Terungkap Kasus Korupsi Alat Kesehatan di Kaltim, Uang Rp4 M Disita",
@@ -114,68 +158,24 @@ window.BERITA_JATIM = {
       ]
     },
     {
-      "kata": "bank",
-      "volume": "200+",
-      "tanggal": "2026-12-20T04:50:00.000Z",
-      "berita": [
-        {
-          "judul": "Even central bankers are urging people to hold cash as the financial sector faces more cyberattacks",
-          "url": "https://fortune.com/2026/12/19/central-banks-cash-financial-sector-ai-cyberattacks-payments-disruption/",
-          "sumber": "Fortune"
-        },
-        {
-          "judul": "Exclusive | Banks Facing AI-Fueled Cyberattacks Suspected From China, State Actors",
-          "url": "https://www.wsj.com/finance/banking/banks-facing-ai-fueled-cyberattacks-suspected-from-china-state-actors-043d9930",
-          "sumber": "WSJ"
-        },
-        {
-          "judul": "Bank Bonds: Cracking the code on unpriced cyber risk",
-          "url": "https://bondvigilantes.com/blog/2026/12/bank-bonds-cracking-the-code-on-unpriced-cyber-risk/",
-          "sumber": "https://bondvigilantes.com/"
-        }
-      ]
-    },
-    {
-      "kata": "megaspeed",
-      "volume": "200+",
-      "tanggal": "2026-12-20T03:50:00.000Z",
-      "berita": [
-        {
-          "judul": "Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing",
-          "url": "https://www.cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html",
-          "sumber": "CNBC"
-        },
-        {
-          "judul": "US Export Blacklist Expansion Adds Indonesian Parties Among 47 Targets",
-          "url": "https://en.tempo.co/read/2125987/us-export-blacklist-expansion-adds-indonesian-parties-among-47-targets",
-          "sumber": "Tempo.co English"
-        },
-        {
-          "judul": "US blacklists Megaspeed Indonesia, a cloud provider at center of Nvidia scandal",
-          "url": "https://www.thejakartapost.com/business/2026/12/19/us-blacklists-megaspeed-indonesia-a-cloud-provider-at-center-of-nvidia-scandal",
-          "sumber": "The Jakarta Post"
-        }
-      ]
-    },
-    {
       "kata": "video",
       "volume": "100+",
       "tanggal": "2026-12-20T09:20:00.000Z",
       "berita": [
         {
-          "judul": "Awal Mula Adly Fairuz Kenal Kartel Narkoba Maboy Lewat Video Call",
-          "url": "https://news.detik.com/berita/d-8806258/awal-mula-adly-fairuz-kenal-kartel-narkoba-maboy-lewat-video-call",
-          "sumber": "detikNews"
+          "judul": "Viral Video Dugaan Penganiayaan Karyawan Kafe di Sukabumi, Polres Sukabumi Kota Langsung Gerak Cepat Lakukan Penyelidikan",
+          "url": "https://tribratanews.jabar.polri.go.id/viral-video-dugaan-penganiayaan-karyawan-kafe-di-sukabumi-polres-sukabumi-kota-langsung-gerak-cepat-lakukan-penyelidikan/",
+          "sumber": "Tribratanews Polda Jabar"
         },
         {
-          "judul": "BNN Tetapkan 2 Rekan Adly Fairuz Jadi Tersangka Baru Kasus DPO Gembong Narkoba 'Bad Boy' - kumparan.com",
-          "url": "https://kumparan.com/kumparannews/bnn-tetapkan-2-rekan-adly-fairuz-jadi-tersangka-baru-kasus-dpo-gembong-narkoba-bad-boy-28njOLG2KJZ",
-          "sumber": "Kumparan.com"
+          "judul": "Viral Karyawan Kafe Sukabumi Ditampar Rekan Kerja, Polisi Turun Tangan",
+          "url": "https://www.detik.com/jabar/berita/d-8805729/viral-karyawan-kafe-sukabumi-ditampar-rekan-kerja-polisi-turun-tangan",
+          "sumber": "detikcom"
         },
         {
-          "judul": "Adly Fairuz Diduga Tertipu Janji Akses ke Pejabat BNN",
-          "url": "https://www.liputan6.com/news/read/8357319/adly-fairuz-diduga-tertipu-janji-akses-ke-pejabat-bnn",
-          "sumber": "Liputan6.com"
+          "judul": "Bullying dan Kekerasan oleh Karyawan Senior Cafe di Sukabumi, Bukti Rekaman CCTV Beredar - Kilat",
+          "url": "https://www.kilat.com/nasional/84418064035/bullying-dan-kekerasan-oleh-karyawan-senior-cafe-di-sukabumi-bukti-rekaman-cctv-beredar",
+          "sumber": "Kilat"
         }
       ]
     },
@@ -185,19 +185,19 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-20T08:30:00.000Z",
       "berita": [
         {
-          "judul": "Ramalan Shio Kelinci Mingguan 21 - 27 Desember 2026: Bergerak Aktif Sambil Menjaga Sikap",
-          "url": "https://www.jawapos.com/zodiak/2612200294/ramalan-shio-kelinci-mingguan-21-27-desember-2026-bergerak-aktif-sambil-menjaga-sikap",
-          "sumber": "Jawa Pos"
+          "judul": "4 Shio yang Memasuki Era Kebahagiaan dan Kedamaian di 19 Desember 2026",
+          "url": "https://lifestyle.kompas.com/read/2026/12/19/110636720/4-shio-yang-memasuki-era-kebahagiaan-dan-kedamaian-di-19-desember-2026?page=all",
+          "sumber": "Kompas.com"
         },
         {
-          "judul": "Ramalan Shio Ular Mingguan 21 - 27 Desember 2026: Jaga Pola Makan dan Rutin Berolahraga",
-          "url": "https://www.jawapos.com/zodiak/2612200309/ramalan-shio-ular-mingguan-21-27-desember-2026-jaga-pola-makan-dan-rutin-berolahraga",
-          "sumber": "Jawa Pos"
+          "judul": "Ramalan Shio Hari Ini, Siapa Paling Beruntung?",
+          "url": "https://www.detik.com/jatim/budaya/d-8805228/ramalan-shio-hari-ini-siapa-paling-beruntung",
+          "sumber": "detikcom"
         },
         {
-          "judul": "Ramalan Shio Macan Mingguan 21 - 27 Desember 2026: Peluang Terbuka Lebar dan Situasi Stabil",
-          "url": "https://www.jawapos.com/zodiak/2612200292/ramalan-shio-macan-mingguan-21-27-desember-2026-peluang-terbuka-lebar-dan-situasi-stabil",
-          "sumber": "Jawa Pos"
+          "judul": "Ramalan Shio Sabtu 19 Desember: 5 Shio yang Butuh Me Time, Bukan Drama",
+          "url": "https://www.medcom.id/gaya/community/4KZQlBrk-ramalan-shio-sabtu-19-desember-5-shio-yang-butuh-me-time-bukan-drama",
+          "sumber": "Medcom.id"
         }
       ]
     },
@@ -3156,7 +3156,7 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZ19hUF9YZmRVcklZZW1sNUZpN012cWFjck9ZdlRlUmwtekcwUGZmMThOeUlGSjQybjdrRXpYX2hyWU5obTR3NjE0LW4xRElxUXVRMFl3RldpQ1NUcGRlMXhYWFF5aDJzb0lKYnZ1R3QxMlhtbHhtRnZFNTBmc0hCTloyRE43MTYwYmUtdXhZQzVlYjZQYW1SZTlmallscllaMHpxSDdLZHYzVXEx?oc=5",
       "tanggal": "2026-12-17T08:00:17.000Z",
       "sumber": "Dinas Komunikasi dan Informatika Provinsi Jawa Timur",
-      "hot": true
+      "hot": false
     },
     {
       "topik": "Umum",
@@ -3865,34 +3865,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZXd2Vi1pN2x2SU1aLUE0dS1HQzhFOC1vYnlBUGZlTThCcTVnQ2ZNUURMQ1lPUVM4bDd0OEtWM0xRdi16aG12SEloeVRBQXdUeWxzVjQ0QkJVd2xrUVRhVUgyMUdORGVkRkFxRGtYNGFsbThfLWlWdjNscW42QzJrWXdJZzZORnV6NEVyX3JIU2JZTU05TFBpX3pjSmpZU1lTX2c?oc=5",
       "tanggal": "2026-12-14T04:05:19.000Z",
       "sumber": "BeritaSatu.com",
-      "hot": false
-    },
-    {
-      "topik": "Ekonomi",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Portal Probolinggo Kota",
-          "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNRk01SjhRY3gyMzFZc3BDSG1JWHZoZW1GVXdudkRfX2ExSFA5N09CUm11Vk1YaVhuLS12R1kzQkhKXzBGSjVnb2tyN01wbmJ6RkJFSHFvcm4zcUxyUTV1dWZWQmhfWjJ0NFdtWXlpaERHM19QaXAyeVlfbVRPdkZ1eHFYTGNHOTRQYUtBSkFlaHpqclQ0cjZkbjE4dXFpdnl2UlEydl9sUXVLVUhCUDVzR2c0Y1JyVGpyTHJ6TkFsSFlzeTN0U1RiSDZWMjBUckUybFluVE9lbWd0TXN6Q0VOamFCdU5aMU5Ucm1wSVVjNUJlY2lV?oc=5"
-        },
-        {
-          "sumber": "InfoPublik",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMTZqaFU0TnFLTDBvSUtORGRmbEJsN280UTVWdGFmU1ZNUUo1WUJoNld0S2xmQkpmcWNfQVVOVzVFemRuSXpqci1LZ25Id0NJTmk0dlZ0enNFb19fUGZUMUtJR3BQd1cxOXo2WW5xem9NTlg2OWFRZUR2Rm50SVN2aGZ1UHpGWWNiXzBiOTJ3ck54aGtSVWJKTXBkbmMyVEhVSU42aWxB?oc=5"
-        },
-        {
-          "sumber": "Lentera Today",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQX0l5NGF6QTU0TXFhS2Q4VnpkdURrTjRIQVJyaWx6SE9zalBEZ0lPYU1BdE9RcEpabnd2eXBNWXRDajNLUk9xOVFTSElyUzc3M1lKRHF6bUE0TlZ4aUlQbXhRN2VDeWpJUDNvcXgwMGFLQUtiejRTNzBRUEVObHlOMVdkblc3bTk5eXlMUVlTb0toeGtYMWZlZkh5Rm16TS1QMlIzczBaNW15TU5p?oc=5"
-        },
-        {
-          "sumber": "Kabar Nusantara",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxONUtURWxIZ1ZVZm5oZGhYd25KMmdUUDE5Y215aHdoLWxsVVJkWTVLd0s2SnhDVUVGT0NUMVlnUUhPTXpXMGpWTlF3bE9YOUJwXzBrNkJDaDNFdEtXZHA3ejhjZHZfbi1KSUxTSnhyQTVXZ1JkOTd5aDFKdHdiU29tVnZZdzl1RFFWLTE5VDlXX3pMZDlrYkxZ?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "Pemprov Jatim Raih Dua Penghargaan Learning Excellence Awards 2026",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOcVN5N1B1aEx1YWR3eWJ0TFpyVnlRRXhaWEVSRUJOdUx6UFNLV3ItZVZZRGhTUXpIa09ndXNXaV9lTDNOQXk0b2NlbEZFaUllUVRyR0w2RG9aWkhqTEFFemtTOG9SR3IxUk8zQnEtTEppUW10S1VXSlg2VTFWNlBiOHE4eXpiWEl1Y1JZUkNBSmRjajJfZnlZc3FhUno1c3E3bTJMNQ?oc=5",
-      "tanggal": "2026-12-13T10:30:31.000Z",
-      "sumber": "Lentera.co",
       "hot": false
     },
     {
@@ -5204,6 +5176,24 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNN0tIdlhTV2pfRDJ0NkpVWTdlNS03WUlpeVVrU3FzcklfYzlrRnZIMEUyZVZZU3ZEZmg0U3k0bUw3ckEzbFBLMlI3WUdld0dsczZNUzlRZVFaeW1tVVFCVjMycVZ4X0VRb3N5OGxSUUh1TVI0M1VtdG4xcGNZUjJTT0xsM3d2b1BpX21OZDBJXzRycU14a2ZDaVI0OGx0TkZWUWFTMWxvQlF4U1hzcFBrYy10OU5jWFFlTGlackVn?oc=5",
       "tanggal": "2026-12-20T09:06:00.000Z",
       "sumber": "Polri",
+      "hot": false
+    },
+    {
+      "topik": "Pemerintahan",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "Deliknews.com",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUVJzWGdCMlc4NkhqSmVoeHVBb19xZDZqdi1vdmJ2S1FBMDdBOHp2YTUtNUo4RTEzMXpYS1ltUkNZRmNnRFVRWXNaM0dyYkpVNXBVeFZyd3NNSW1hb0ZkVEhsRE5vVEJvblNINjBEVUVpS1ctYXExaUZNMVJnZjM1TEI2VDhYSzRFWUtxOUM0U2s0MGVfZUtZbzBOY3ZhalhQOFQya1YxekJXQVhiTF82TU5WR2M?oc=5"
+        }
+      ],
+      "dpc": [
+        "bkl"
+      ],
+      "judul": "Semburan Api Sumur Bor di Bangkalan Hampir 5 Meter, Khofifah Pastikan Penanganan Dipercepat",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPQUxqdC11M3hpVjEzYWJWM2hxal81Rkw4Q3BoZnU3N0kwX2JaTWxQZ2tBNHNnemctSFI2eHdHS3JnZzR0eHlJMElYS0hBRVFMaU1jT0ZDel9ZbUxEMW5vU2ZjXzZTQVZxNXV3VTlBZVBlclpuMVMwQmlOb1Eta21EU0w1Y1Z2OWNzYzhvcThuRF9MMFFMQ3FESkoybWNNVXVybmlMLUY1c3lOS3JtbHpKa2NFME9hU0hzcHNHSEVpQm1pSmVwa2VwaVVjczAyU01kcms0?oc=5",
+      "tanggal": "2026-12-20T09:00:10.000Z",
+      "sumber": "Suara Surabaya",
       "hot": false
     }
   ]
