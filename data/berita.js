@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-20T17:25:47.571Z",
+  "diperbarui": "2026-12-20T18:07:52.044Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
@@ -73,7 +73,12 @@ window.BERITA = {
       "cakupan": "Luar Jatim",
       "topik": "Pemilu",
       "ringkasan": "",
-      "lain": [],
+      "lain": [
+        {
+          "sumber": "Koran Bernas",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSFdUTW4yS2NMU2U0UHhVejItWEtzZW95UnJwVEQtLVBncFBwaHJZcEhMTGlOSlpxMks5TVk1LUxGcXVmV00ydHBLSVRWNzQ3cFVXZVNGR3FYZlRrWEVXNEhNY3JiV01ZQWpPbWI0cFBzUnhLYlktMUQ2ZFFuS290ZjlOMldSakdK?oc=5"
+        }
+      ],
       "dpc": [],
       "judul": "PKB Sleman Bidik Generasi Muda, Lebih dari 200 Kader Disiapkan Menuju Pemilu 2029 - Krjogja",
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOYm1HaDdRcFlaQmlBcDNuMUJYSjAtZnl2MERtQ2ZTcjh4eFZYalB0ZUp5MkZOU3I5ZE80Nnp4cXpEQ3RGclh1RFB6bU9TSzZoRDlHeDU2bG1BRXczekY3TThoLWU3eFZQSmduVl9VT3gxbWJXdG1sOGYxZTUtaFpKT25GemczT0IzRnpaRVpCMnJ3OTA1N1lIUlRJa3k2dWNPT2ZZOGRGNllUSXRwZ2dXOXRnUjdLSldkaGpzaTh0QdIBxAFBVV95cUxObWJBUGxHU2dMV1BfdXFSMlBuSnBNU3BkVVFLNGc2LW9QVGNfVkRoVWtRbE4yd1F2ZlJ5T0xQZjRqY0QtYWtrdTVYNFlhOXJMdjhQT0dQbUpEczZtdXgzS2pvbkhST25JYzhjZEk2Q2t0cjRUd0t5OEsta0lvaS1reTZEYkJLNXNJcnZQV2M4LS1OT2NpekZEeWphMzhXWnRqdWZnaHNLb1VKbVUzS0drLUhueTZxWjVKcWdsVzRQcGZESFNU?oc=5",
@@ -2879,33 +2884,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPYnhrbTd0UDhnbVBoYjBaaHBNcmdDSWJUQ2lnbl9rZ0NIazYyNkp4TS1heGJNNkQ5SVpRbHpOM1FoMVVEeENneVFYWGRYNkt4cFowbExHVmdyVzhQVGZPSS0zZlFYZjV4eHlZcDJzY2poeTJaUXlpeFpjLXZzMTZOSjdYMUhYTFhkeGNhbXc2NXFsVmdmN3hkUVNteEZZck4wYXc?oc=5",
       "tanggal": "2026-12-13T23:10:14.000Z",
       "sumber": "BWI24JAM"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Alumni PTKN Ditolak CPNS Gegara Beda Nama Prodi, An’im Falachuddin Desak Percepatan Sinkronisasi Nomenklatur",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOcXFRUlBuTXlwTFU5ZEM1dUVueWcxdktEWmZoQnowU3d6NmpMME43NjlPbnEzVmlyRVg3WHRQN2Znb25CbDhGZWF5NHdiOG5BbTlkaHNNcG1iVlZKdDljZG9nd3VoNXllYnpKU29hNld6TFJkN252VF90OVZyQkJ5NUVrcUtsTU9BdjBjcl9CSHNzdlk0dkYyNE1TaFBrdVozOVBLWTV4cUhRT3BoTThnNTBPNFcyLTNLWG9JdGh1YWtpUEQ5QzR6bEZMdEo?oc=5",
-      "tanggal": "2026-12-13T18:06:46.000Z",
-      "sumber": "Kabarpolitik.com"
-    },
-    {
-      "cakupan": "Nasional",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Beritaind",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNWGdIOWtEZkg4X3ZSdlNSYVBSRGIxcDhEOUE3VWJjMkZTZDY0ZHZuNm45VVJjVTh5b3pGdllaYjd5NW5ZZkROZlJxQVJIVnp1NEh4ZzZoRzJZLUIzak5mLVJNVGdITTJ3NTdwVHlGUzBnMkwwWDVkd3BMNU9SdW90SGFxbUZYSVpySFloS0dVUjJNQWVYM1UyRV82Y3J6QVFHZ3puM2stSDh6anJ30gGyAUFVX3lxTE9kdFhXTWpYTGdfRHN5aG5iUzdOdjViUjAwR19ZVnFLUkpBSHVldEw0elcxeGJ3clRjZHBjanB3Mmd4UVdzbnBKcHZ4c3Rrd3pKR0lSNjRLb2xPSmVSa0NWb1dTNnZVaFJLaHhFMENYY0ZBdW5WLXZGdU41Tl91T2tZMW13UzFaNmdFeUgyT3RHM3pDVUJURm1pVTFQVEwzNGpKNTZVbjVsMnRTTW11czJnOHc?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "Rektor UAW Apresiasi Gagasan Sosialisme Islam Cak Imin",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQZm5zaE5NcUUwcUNuQ0pWSDBXUlFUSmRJenY2SG5TNzlzTVd5MmVTdFV2dVlwbmNWVXdfNGtNaGxfMDYwUHZ1NngtTkxJZlcwWkFFTUdDbjlpNHMyemFuMndrcW1RbDZBLXdqWkwzV2R2SHZNaGxOMnJUVW5NYWtnWFV3UE5NX1XSAYoBQVVfeXFMUEVNSk51TlBKVTNYSllVbmxfaGpGZ3kwVlRfS2J0Z2ktTVZlUGRYTDY5OXNWRDdDd2toSkxReWIzZ3dYdDU5TVJXeS1OdjBEZ2xBWk1OUHpqUldOdEdJUHZLajBEMmsycllsbjdJanl3YktpU0FwU1d4SHB4bGdRU3EtcDJmdGJ4amR3?oc=5",
-      "tanggal": "2026-12-13T17:53:53.000Z",
-      "sumber": "JPNN.com"
     }
   ]
 };

@@ -1,144 +1,12 @@
 // Ditulis otomatis oleh scripts/update-berita-jatim.mjs.
 window.BERITA_JATIM = {
-  "diperbarui": "2026-12-20T17:26:00.406Z",
+  "diperbarui": "2026-12-20T18:08:03.678Z",
   "metode": "Google News RSS + Google Trends (Jawa Timur) otomatis",
   "tren": [
     {
-      "kata": "arsenal vs man utd",
-      "volume": "20000+",
-      "tanggal": "2026-12-20T15:40:00.000Z",
-      "berita": [
-        {
-          "judul": "Arsenal vs Manchester United: Premier League preview, team news, stats & head-to-head",
-          "url": "https://www.bbc.com/sport/football/live/c5j9mkye87kkt",
-          "sumber": "BBC"
-        },
-        {
-          "judul": "Team news: Konsa and Hincapie come into defence",
-          "url": "https://www.arsenal.com/news/team-news-konsa-and-hincapie-come-into-defence-amjaq6t9ymZu",
-          "sumber": "Arsenal.com"
-        },
-        {
-          "judul": "Arsenal vs Manchester United LIVE! Premier League match updates, news, score and how to watch and stream",
-          "url": "https://www.skysports.com/football/live-blog/13610661/arsenal-vs-manchester-united-live-premier-league-match-updates-news-score-and-how-to-watch-and-stream",
-          "sumber": "Sky Sports"
-        }
-      ]
-    },
-    {
-      "kata": "al-nassr vs al-kholood club",
-      "volume": "5000+",
-      "tanggal": "2026-12-20T15:30:00.000Z",
-      "berita": [
-        {
-          "judul": "Al-Nassr vs Al-Kholood LIVE, Score, Goals and Saudi Super Cup Updates (2-0)",
-          "url": "https://www.vavel.com/en-us/soccer/2026/12/20/1284594-al-nassr-vs-al-kholood-live-score-saudi-pro-league.html",
-          "sumber": "VAVEL.com"
-        },
-        {
-          "judul": "Video: historic welcome as Ronaldo sends Kuwaiti fans wild before the Super Cup",
-          "url": "https://www.goal.com/en/news/video-historic-welcome-as-ronaldo-sends-kuwaiti-fans-wild-before-the-super-cup/blt4def1f0876916767",
-          "sumber": "Goal.com"
-        },
-        {
-          "judul": "Bento: Super Cup title just two wins away",
-          "url": "https://www.ysscores.com/en/news/14127894/bento-super-cup-title-just-two-wins-away",
-          "sumber": "YSscores"
-        }
-      ]
-    },
-    {
-      "kata": "harga bbm hari ini",
-      "volume": "1000+",
-      "tanggal": "2026-12-20T15:50:00.000Z",
-      "berita": [
-        {
-          "judul": "Harga BBM Terbaru di Seluruh SPBU RI, Berlaku 20 Desember 2026",
-          "url": "https://www.cnbcindonesia.com/news/20261220065914-4-795696/harga-bbm-terbaru-di-seluruh-spbu-ri-berlaku-20-desember-2026",
-          "sumber": "CNBC Indonesia"
-        },
-        {
-          "judul": "Harga BBM Pertamina, Shell, dan BP-AKR Stabil per 20 Desember 2026, Cek Daftar Lengkapnya",
-          "url": "https://www.suara.com/bisnis/2026/12/20/111252/harga-bbm-pertamina-shell-dan-bp-akr-stabil-per-20-desember-2026-cek-daftar-lengkapnya",
-          "sumber": "Suara.com"
-        },
-        {
-          "judul": "Harga BBM Pertamina 20 Desember 2026 jelang Libur Nataru, Cek Sebelum Bepergian!",
-          "url": "https://www.inews.id/news/nasional/harga-bbm-pertamina-20-desember-2026-jelang-libur-nataru-cek-sebelum-bepergian",
-          "sumber": "iNews.ID"
-        }
-      ]
-    },
-    {
-      "kata": "klasemen sunderland vs crystal palace",
-      "volume": "500+",
-      "tanggal": "2026-12-20T16:10:00.000Z",
-      "berita": [
-        {
-          "judul": "MU Pesta Natal Sederhana, Ada Ancaman Degradasi di Depan Mata",
-          "url": "https://sport.detik.com/sepakbola/liga-inggris/d-8806502/mu-pesta-natal-sederhana-ada-ancaman-degradasi-di-depan-mata",
-          "sumber": "detikSport"
-        },
-        {
-          "judul": "Remontada Dramatis Ukir Sejarah: Manchester United Terbenam di Posisi Juru Kunci Jelang Hadapi Arsenal",
-          "url": "https://www.goal.com/id/berita/remontada-dramatis-ukir-sejarah-manchester-united-terbenam-di-posisi-juru-kunci-jelang-hadapi-arsenal/blt0501e1138c2a393c",
-          "sumber": "Goal.com"
-        },
-        {
-          "judul": "Manchester United di Ambang Aib, Posisi Juru Kunci Mengintai saat Natal",
-          "url": "https://www.bola.com/inggris/read/8356482/manchester-united-di-ambang-aib-posisi-juru-kunci-mengintai-saat-natal",
-          "sumber": "Bola.com"
-        }
-      ]
-    },
-    {
-      "kata": "atletico",
-      "volume": "200+",
-      "tanggal": "2026-12-20T16:50:00.000Z",
-      "berita": [
-        {
-          "judul": "Preview: Celta Vigo vs Atletico Madrid - prediction, team news, lineups",
-          "url": "https://www.sportsmole.co.uk/football/atletico-madrid/preview/celta-vigo-vs-atletico-prediction-team-news-lineups_611495.html",
-          "sumber": "Sports Mole"
-        },
-        {
-          "judul": "Simeone urges Atletico Madrid not to focus on LaLiga pace-setters Barcelona",
-          "url": "https://www.beinsports.com/en-us/soccer/la-liga/articles/simeone-urges-atletico-madrid-not-to-focus-on-laliga-pace-setters-barcelona-2026-12-19",
-          "sumber": "beIN SPORTS"
-        },
-        {
-          "judul": "Atlético: Arnau Ortiz to start v Celta after Copa del Rey four-goal haul",
-          "url": "https://onefootball.com/en/news/atletico-arnau-ortiz-to-start-v-celta-after-copa-del-rey-four-goal-haul-43995030",
-          "sumber": "OneFootball"
-        }
-      ]
-    },
-    {
-      "kata": "ajax",
-      "volume": "200+",
-      "tanggal": "2026-12-20T16:30:00.000Z",
-      "berita": [
-        {
-          "judul": "LIVE | Kan Go Ahead Eagles het Ajax opnieuw lastig maken? Volg het hier",
-          "url": "https://www.destentor.nl/ga-eagles/live-kan-go-ahead-eagles-het-ajax-opnieuw-lastig-maken-volg-het-hier~ab08a48a/",
-          "sumber": "de Stentor"
-        },
-        {
-          "judul": "Maduro geniet van Ter Stegen: 'Hij pakt ballen die andere keepers niet hebben'",
-          "url": "https://www.voetbalprimeur.nl/nieuws/2172389/maduro-geniet-van-ter-stegen.html",
-          "sumber": "VoetbalPrimeur"
-        },
-        {
-          "judul": "Live: Go Ahead Eagles-Ajax | Inzet Tolu vlak voor doellijn gestopt, Ajax dringt aan",
-          "url": "https://www.parool.nl/sport/live-go-ahead-eagles-ajax-inzet-tolu-vlak-voor-doellijn-gestopt-ajax-dringt-aan~bbb3e6e0/",
-          "sumber": "Het Parool"
-        }
-      ]
-    },
-    {
-      "kata": "arsenal vs manchester united",
-      "volume": "200+",
-      "tanggal": "2026-12-20T16:10:00.000Z",
+      "kata": "mu",
+      "volume": "2000+",
+      "tanggal": "2026-12-20T17:20:00.000Z",
       "berita": [
         {
           "judul": "Video: Duel Panas Malam Ini! Prediksi Starting XI Arsenal vs Man United",
@@ -151,31 +19,125 @@ window.BERITA_JATIM = {
           "sumber": "CNN Indonesia"
         },
         {
-          "judul": "Arsenal Menanti, Pochettino Minta Manchester United Tak Kehilangan Nyali",
-          "url": "https://www.liputan6.com/bola/read/8357277/arsenal-menanti-pochettino-minta-manchester-united-tak-kehilangan-nyali",
-          "sumber": "Liputan6.com"
+          "judul": "Jadwal Bola Malam Ini: Arsenal vs Man United, Deportivo Jamu Real Madrid",
+          "url": "https://www.medcom.id/olahraga/liga-dunia/MkM521vk-jadwal-bola-malam-ini-arsenal-vs-man-united-deportivo-jamu-real-madrid",
+          "sumber": "Medcom.id"
         }
       ]
     },
     {
-      "kata": "al-nassr vs al kholood",
-      "volume": "100+",
-      "tanggal": "2026-12-20T17:10:00.000Z",
+      "kata": "ajax",
+      "volume": "500+",
+      "tanggal": "2026-12-20T16:30:00.000Z",
       "berita": [
         {
-          "judul": "Licensable picture: Bundesliga - 1. FC Union Berlin v TSG 1899 Hoffenheim",
-          "url": "https://www.reutersconnect.com/item/bundesliga-1-fc-union-berlin-v-tsg-1899-hoffenheim/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQ0sxQVA0MDE",
-          "sumber": "Reuters Connect"
+          "judul": "Eredivisie | Ajax zoekt na rust naar openingsgoal tegen Go Ahead",
+          "url": "https://www.nu.nl/voetbal/6420508/eredivisie-ajax-zoekt-na-rust-naar-openingsgoal-tegen-go-ahead.html",
+          "sumber": "NU"
         },
         {
-          "judul": "Licensable picture: Santa SUP event in Thessaloniki",
-          "url": "https://www.reutersconnect.com/item/santa-sup-event-in-thessaloniki/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMkxCUEFQSE1GNQ",
-          "sumber": "Reuters Connect"
+          "judul": "Maduro geniet van Ter Stegen: 'Hij pakt ballen die andere keepers niet hebben'",
+          "url": "https://www.voetbalprimeur.nl/nieuws/2172389/maduro-geniet-van-ter-stegen.html",
+          "sumber": "VoetbalPrimeur"
         },
         {
-          "judul": "Licensable picture: LaLiga - Celta Vigo v Atletico Madrid",
-          "url": "https://www.reutersconnect.com/item/laliga-celta-vigo-v-atletico-madrid/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQ0sxNzhQVVI",
-          "sumber": "Reuters Connect"
+          "judul": "Míchel verklaart afwezigheid Baas: ‘De laatste vier wedstrijden gespeeld met hamstringklachten’",
+          "url": "https://www.ajaxshowtime.com/hoofdnieuws/michel-verklaart-afwezigheid-baas-de-laatste-vier-wedstrijden-gespeeld-met-hamstringklachten",
+          "sumber": "Ajax Showtime"
+        }
+      ]
+    },
+    {
+      "kata": "klasemen sunderland vs crystal palace",
+      "volume": "500+",
+      "tanggal": "2026-12-20T16:10:00.000Z",
+      "berita": [
+        {
+          "judul": "Remontada Dramatis Ukir Sejarah: Manchester United Terbenam di Posisi Juru Kunci Jelang Hadapi Arsenal",
+          "url": "https://www.goal.com/id/berita/remontada-dramatis-ukir-sejarah-manchester-united-terbenam-di-posisi-juru-kunci-jelang-hadapi-arsenal/blt0501e1138c2a393c",
+          "sumber": "Goal.com"
+        },
+        {
+          "judul": "MU Pesta Natal Sederhana, Ada Ancaman Degradasi di Depan Mata",
+          "url": "https://sport.detik.com/sepakbola/liga-inggris/d-8806502/mu-pesta-natal-sederhana-ada-ancaman-degradasi-di-depan-mata",
+          "sumber": "detikSport"
+        },
+        {
+          "judul": "Manchester United di Ambang Aib, Posisi Juru Kunci Mengintai saat Natal",
+          "url": "https://www.bola.com/inggris/read/8356482/manchester-united-di-ambang-aib-posisi-juru-kunci-mengintai-saat-natal",
+          "sumber": "Bola.com"
+        }
+      ]
+    },
+    {
+      "kata": "klasemen celta vigo vs atlético madrid",
+      "volume": "200+",
+      "tanggal": "2026-12-20T17:30:00.000Z",
+      "berita": []
+    },
+    {
+      "kata": "atlético madrid",
+      "volume": "200+",
+      "tanggal": "2026-12-20T16:30:00.000Z",
+      "berita": [
+        {
+          "judul": "Simeone urges Atletico Madrid not to focus on LaLiga pace-setters Barcelona",
+          "url": "https://www.beinsports.com/en-us/soccer/la-liga/articles/simeone-urges-atletico-madrid-not-to-focus-on-laliga-pace-setters-barcelona-2026-12-19",
+          "sumber": "beIN SPORTS"
+        },
+        {
+          "judul": "Preview: Celta Vigo vs Atletico Madrid - prediction, team news, lineups",
+          "url": "https://www.sportsmole.co.uk/football/atletico-madrid/preview/celta-vigo-vs-atletico-prediction-team-news-lineups_611495.html",
+          "sumber": "Sports Mole"
+        },
+        {
+          "judul": "Llorente and Hancko rescue Atlético at Balaídos: how LaLiga stands",
+          "url": "https://onefootball.com/en/news/llorente-and-hancko-rescue-atletico-at-balaidos-how-laliga-stands-43997931",
+          "sumber": "OneFootball"
+        }
+      ]
+    },
+    {
+      "kata": "genoa vs udinese",
+      "volume": "100+",
+      "tanggal": "2026-12-20T17:40:00.000Z",
+      "berita": [
+        {
+          "judul": "Preview: Genoa vs Udinese - prediction, team news, lineups",
+          "url": "https://www.sportsmole.co.uk/football/genoa/preview/genoa-vs-udinese-prediction-team-news-lineups_611432.html",
+          "sumber": "Sports Mole"
+        },
+        {
+          "judul": "Watch Genoa vs Udinese live today: who is showing the match on TV and streaming?",
+          "url": "https://www.goal.com/en-ca/news/watch-genoa-vs-udinese-live-today-who-is-showing-the-match-on-tv-and-streaming/bltde635aaa2ed7b052",
+          "sumber": "Goal.com"
+        },
+        {
+          "judul": "✅ Genoa-Udinese teams confirmed: calls on Alaba, El Shaarawy and Solet 👀",
+          "url": "https://onefootball.com/en/news/genoa-udinese-teams-confirmed-calls-on-alaba-el-shaarawy-and-solet-43997458",
+          "sumber": "OneFootball"
+        }
+      ]
+    },
+    {
+      "kata": "genoa",
+      "volume": "100+",
+      "tanggal": "2026-12-20T17:20:00.000Z",
+      "berita": [
+        {
+          "judul": "Serie A: Genoa-Udinese DIRETTA e FOTO",
+          "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/20/serie-a-genoa-udinese-diretta-e-foto_ee8fcf89-e337-4c2a-896b-da8943442550.html",
+          "sumber": "ANSA"
+        },
+        {
+          "judul": "La coreografia speciale della Gradinata Nord per l'ultima partita del 2026: in mostra tutte le maglie del Genoa",
+          "url": "https://www.corrieredellosport.it/foto/calcio/serie-a/genoa/2026/12/20-153444998/la_coreografia_speciale_della_gradinata_nord_per_l_ultima_partita_del_2026_in_mostra_tutte_le_maglie_del_genoa",
+          "sumber": "Corriere dello Sport"
+        },
+        {
+          "judul": "L'Udinese cerca l'impresa a Genova, la diretta",
+          "url": "https://www.rainews.it/tgr/fvg/articoli/2026/12/ludinese-cerca-limpresa-a-genova-la-diretta-2c13e70d-de01-40fc-a839-1f97c1cbbe05.html",
+          "sumber": "RaiNews"
         }
       ]
     },
@@ -185,18 +147,18 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-20T16:40:00.000Z",
       "berita": [
         {
-          "judul": "Beşiktaş-Çaykur Rizespor maçında VAR’da Gustavo Fernandes Correia ve Bersan Duran",
-          "url": "https://etvturkiye.com/besiktascaykur-rizespor-macinda-varda-gustavo-fernandes-correia-ve-bersan-duran/13886",
-          "sumber": "etvturkiye.com"
+          "judul": "Beşiktaş'ın füzecisi Junior Olaitan'dan kariyer sezonu! Rize'ye de attı",
+          "url": "https://www.fanatik.com.tr/besiktas/besiktasin-fuzecisi-junior-olaitandan-kariyer-sezonu-rizeye-de-atti-2648899",
+          "sumber": "Fanatik"
         },
         {
-          "judul": "Cerny’nin golü Beşiktaş’ı devreye önde taşıdı",
-          "url": "https://www.aksiyon.com.tr/cerny-nin-golu-besiktas-i-devreye-onde-tasidi-417348",
-          "sumber": "Aksiyon.com.TR"
+          "judul": "Beşiktaş İstanbul'da Çaykur Rizespor ile Maçta Tek Değişiklik Yaptı",
+          "url": "https://www.mersinhaber.com/haber-besiktas-istanbulda-caykur-rizespor-ile-macta-tek-degisiklik-yapti/878716",
+          "sumber": "Mersin Haber"
         },
         {
-          "judul": "KARTAL’IN ŞAMPİYONLUK YOLUNDA SON VİRAJI!",
-          "url": "https://www.fotospor.com.tr/kose-yazilari/kartalin-sampiyonluk-yolunda-son-viraji-719710",
+          "judul": "Serdal Adalı'dan futbolculara maç öncesi mesaj",
+          "url": "https://www.fotospor.com.tr/besiktas/serdal-adalidan-futbolculara-mac-oncesi-mesaj-719719",
           "sumber": "Fotospor"
         }
       ]
@@ -207,9 +169,9 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-20T16:20:00.000Z",
       "berita": [
         {
-          "judul": "Freiburg – Stuttgart HIER im Live-Ticker: Freiburg führt! Suzuki-Tor kommt aus dem Nichts",
-          "url": "https://sportbild.bild.de/fussball/1-bundesliga/freiburg-stuttgart-hier-im-live-ticker-freiburg-fuehrt-suzuki-tor-kommt-aus-dem-nichts-6b27e226b95cbfb855acd6cb",
-          "sumber": "Sport Bild"
+          "judul": "Fußball-Bundesliga - Freiburg gewinnt gegen Stuttgart - Leverkusen übernimmt Tabellenführung",
+          "url": "https://www.deutschlandfunk.de/freiburg-gewinnt-gegen-stuttgart-leverkusen-uebernimmt-tabellenfuehrung-100.html",
+          "sumber": "Deutschlandfunk"
         },
         {
           "judul": "VfB Stuttgart gibt Aufstellung für Jahresabschluss bekannt",
@@ -217,9 +179,31 @@ window.BERITA_JATIM = {
           "sumber": "Wochenblatt Reporter"
         },
         {
-          "judul": "Bundesliga Highlights: Freiburg ist Vize-Herbstmeister - die Audio-Highlights",
-          "url": "https://www.sportschau.de/fussball/bundesliga/freiburg-ist-vize-herbstmeister-die-audio-highlights,audio-freiburg-ist-vize-herbstmeister-die-audio-highlights-100.html",
-          "sumber": "sportschau.de"
+          "judul": "Ndoye trifft für Nottingham +++ Freiburg siegt spät und überwintert als Zweiter",
+          "url": "https://www.watson.ch/sport/bundesliga/856996877-last-minute-sieg-fuer-freiburg-ndoye-trifft-gegen-everton",
+          "sumber": "Watson"
+        }
+      ]
+    },
+    {
+      "kata": "crystal palace",
+      "volume": "100+",
+      "tanggal": "2026-12-20T15:50:00.000Z",
+      "berita": [
+        {
+          "judul": "5 notes-inspired press conference manager rants as Thomas Frank joins the list",
+          "url": "https://www.planetfootball.com/lists-and-rankings/notes-press-conference-manager-rants-thomas-frank",
+          "sumber": "Planet Football"
+        },
+        {
+          "judul": "Crystal Palace Challenges Fixture Schedule After Advancing in Cup",
+          "url": "https://cwibc.co.id/en/crystal-palace-fixture-schedule",
+          "sumber": "cwibc.co.id"
+        },
+        {
+          "judul": "Frank rages at ‘14 matches in 45 days’; Endrick seeks Madrid exit; WCL draw: football – as it happened",
+          "url": "https://www.theguardian.com/football/live/2026/dec/18/weekend-football-countdown-premier-league-latest-and-more-football-news-live",
+          "sumber": "The Guardian"
         }
       ]
     }
@@ -2170,44 +2154,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPbUFlTDdYQnZfOGZxTGh3SGYxRTVtdW55cDRaOUVwcDBhWUlRM2VXWFF1dENiczZUWGVvb3dhYjk5R2FnNHAtZUVIb25rNzNTTlJITzBSUzE3WFNjV0FxeUZ2dkw2M01Wd0RQQzlYZjRwTVVqSHpmTzhYb1czYXNfLV9hWk5XaW9Eb1FRNEo3SzVpcEVEczRMUDFfbm1MU09vbW5ud2RmUEpPQ0dwOENZbVNpT2hBVzZfLVVndzZOLXdEOFk?oc=5",
       "tanggal": "2026-12-14T08:07:26.000Z",
       "sumber": "Lentera.co",
-      "hot": false
-    },
-    {
-      "topik": "Pemerintahan",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Jatimnet.com",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZXZrZTd3UzBhNW5wc1pleTNuN045UlBHQU5YZDRrekVkbFR5V1ZXVjRBNTVvVElYb0xIVmJtZS1uWE5xcWlXaUpZVmZOdEd6ZmFmaGlIQ2NWS0d4M1dzODZ0cUcydDhtRlg1Z041Si15akwxOURjVFZJTkg4RXRobTc1RERyTWpvc3Fmc3Ixd2lyRHc?oc=5"
-        },
-        {
-          "sumber": "Sekilas Media -",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQMVlJcnU1bDM5VDhmQTZnOENKU29iU1RERXZ5SGpUR2pHeXc3dEd4QkQ2WTZTalloUWNxczN0QzJtNDVueXVidFlySVBDYmd1X05fZzZKWWFoN3lSakpPbXQ5aDctVXl0YlJrWjdESng5MThYc01MVWhBQTlnOGFLZk8xVEhWZ3hnc05Sb2c3c1dSUkM5YVdqZU4xM09RT3lRS1lVczhOOA?oc=5"
-        },
-        {
-          "sumber": "Lingkar TV",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPOGg3dTZ6dVYwQjJDTU1wZXJQUkNnSXRrc1Q0Qjl2VE5ILU9abmhXOVdWa0ZqVTRyejhyLVRLb3dfc0h0WVN2WW5WSm5WdHpWVm5iWUc0UGdoZFJ0ZzFaUmI1X1ZtNDh3YldmTUJzaUU3UGRmVVVoOVJPSzFtWGJQOU9XMGNIQVpVTFctdktubVJjandKSjMwTm82cjF4UkpyempSR3E2WQ?oc=5"
-        },
-        {
-          "sumber": "Radar Gresik",
-          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQdE9ocjktTkc2SXNuVF90LWxMVVVzQVBOUVZnM3pYYmFLLVZVUEt6MmZoc19BZ2VWZVJvNkFDSDhWemo3YXNyWVpTQml4Mm5oX1JHdEZ1VHlTSU9vQzY2VXcwenE5QjlRZkI2UVZTNkMzeWhHVTh6cVFJMHc2cFJlWVgwYVNMMWNJbnZYNEZXX0VTRm5pcExGZ0V2bkJlWGNneGZyRmhuUE9yMGdGZ2E4TU5IUjM3Vl80anBJczZkUDBja1UwZUtBamJoNVdERjJuOHBXTEhXVzJjdHR2WmRvWNIB5gFBVV95cUxOX0Q0dkM1Y3dGSmFhTEg4ZmE5SHp6X0MwbXlMZG56cWZDV3NtX3VNWWR0X29hTVFGRWNsOVl2UVNySVJWWTBXVDVRcTNXYmZJQkVkdWNEa1pNSGxfZmtMd00xSlVfYWlMQVJETEZraDJBZHl5bEg5a1pkYWdLd3ZiRGgtWFZTQ0FEWHNDWklCZHQzZG55TkktQ3pmbHBhQ3RXbjVUQ2o3OGlvbGZMSmU4SG5mQkE4V0FkbTVkTXphV0huMFRwNjM2T1U4eFVMelcxeTBnN2d4djJFMlVGTlBSYzFXa0h0Zw?oc=5"
-        },
-        {
-          "sumber": "Radar Jatim",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOSEZseU50ZHNlUlJpSjh6RW9HSWFkcHVnbWpvSWJtcnBKLTR6RTd4UWxPTjJRaXB3UDVaV3ZwQ1NaSkJNd3dzX3lha2d2VFBheFBzcjlwZHg5Ni1MVmYyejd6bi05Q0JHUV9QeDNrREcxd0Y2Z2p5VDNCWUltSmRfU1d2UGQ1dG9aSkk3VDZ1V1QyQ09KajhCYXpiQVZqdjB6djRtSXMzeHk3eTBwdF9nLWMxcmFxSEF4bWNocDFTQlFOWTZZTXV2X2NR0gHPAUFVX3lxTE9UMnRHbHRDemhUZndjckZ4UjlKaldkLUJhZ1NrLW9EdmpkX0M5cVllZHE5YW5uTmFGeVR6WXRWekJXZ29WWU9EbDBTcjdxTW5YM2llLWpVWmZoRG9mSklMQmlDcGVqc1FOYTVsR0lINnA0dEtJQktYQ1ROSkNOSnJIc2Y2bmktUnh1SFBBandjNFFSV1BpWGdQMTJzRUt3STVJQmh0WFQxQmR1b0pVQTdUb1Znb1hqTFlNOFpOQmk1STVqUkhYU1YwYmR3dVZpNA?oc=5"
-        },
-        {
-          "sumber": "Suara Gresik",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPajRobnJYd3VFbmtUVEFDdnVTcmhRbXo4ZVNXZUZWbTJqc2huSVhldzd4cDQzT3h1N3JGaTZQVlN0SkZQVnVvTUxCSDByMjhRUmFSZ0NlbXpfbUN5UEJ5SE85M2s0RXZGWlhkVTdueVBYeGE2ZTVrb21Ja1NFWXptalhtcUo0RHdOMzZmSlY4cFpnMjhqZHJMUTNVbmc3ei1VQXdvUmdNTUNwVFRJdXJYbTZUZkswTXFE?oc=5"
-        }
-      ],
-      "dpc": [
-        "gsk"
-      ],
-      "judul": "Konfercab XXI PCNU Gresik, Pemkab Tegaskan Komitmen Sinergi dengan Nahdlatul Ulama",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTVBjc19Pal9wajV4ZVRhY1Z3THo1QUd0aWVFbWRraExGWmJ0UzRQSTBpSGlhQjRDeVlyMWJMRWh5b0c2S3NOTVVQVUZoa0lSTWQ1SVpvYlhSVVhpSDdIbTRKclFhU0xJODF3bkFUalNMRkUycWRVUkl2bDJuaUZyeUNWWjV1QkQ5QWFfT1ktTlRKb1B3a3RmT0paNS1nVWFkRGdJWUIyeGs5QWtaUU9xdmRvRHhkT01zMmI0?oc=5",
-      "tanggal": "2026-12-13T17:54:08.000Z",
-      "sumber": "Gresikkab.go.id",
       "hot": false
     },
     {
@@ -5145,6 +5091,25 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPeWJxR0poOVFzV0JmTV83VFd3SG9JYkowLTBWUVRpUnNvNnVDNHFfNWp1a20zZnc4VGJGQ3lTbVBNZl82WS02dHlRYTFpcVRQUUFlN0wtLS1adUV5Q2c4SGdLeFF5XzROMlozVUNGTnZSV0hmZ2IwLWgxd2E5ZlFVc042YWlHcFpSSkNyQjFZSTYwLVpqNVNHa0w4dzlKMWFhWXJrQ1phLWtXcGswTC1uTzhR?oc=5",
       "tanggal": "2026-12-20T09:21:55.000Z",
       "sumber": "Korlantas Polri",
+      "hot": false
+    },
+    {
+      "topik": "Hukum & kriminal",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "Tribratanews",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOT1pOalNodE9yZl9IcHhyVkNBcFZBOHV3LVFVM29PZGRVOVplbGh5MlEyaGU4SnZVVkRtSFk4NUtqcVRlcHR6TWNHa3NYa09FUWlDc0dJbUNibC1FQkJNNFZfMkJKYmNhT3dvZk83eU5pOUN4UURxelpHQ2VMaDlFRnMweXJ4dTNUajZyRk1LOXZGSGRXRE5BSGJLbmIxRnFtSlVTT0s5YzBzMERRLTJfQW56YVNCUXhCTG5PeVljWm0?oc=5"
+        }
+      ],
+      "dpc": [
+        "mlg-k",
+        "mlg"
+      ],
+      "judul": "Silaturahmi Kebangsaan Bersama Ulama, Kapolresta Malang Kota Ajak Warga Lawan Hoaks",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNN0tIdlhTV2pfRDJ0NkpVWTdlNS03WUlpeVVrU3FzcklfYzlrRnZIMEUyZVZZU3ZEZmg0U3k0bUw3ckEzbFBLMlI3WUdld0dsczZNUzlRZVFaeW1tVVFCVjMycVZ4X0VRb3N5OGxSUUh1TVI0M1VtdG4xcGNZUjJTT0xsM3d2b1BpX21OZDBJXzRycU14a2ZDaVI0OGx0TkZWUWFTMWxvQlF4U1hzcFBrYy10OU5jWFFlTGlackVn?oc=5",
+      "tanggal": "2026-12-20T09:06:00.000Z",
+      "sumber": "Polri",
       "hot": false
     }
   ]
