@@ -1,33 +1,27 @@
 // Ditulis otomatis oleh scripts/update-berita-jatim.mjs.
 window.BERITA_JATIM = {
-  "diperbarui": "2026-12-20T00:31:35.088Z",
+  "diperbarui": "2026-12-20T01:40:56.655Z",
   "metode": "Google News RSS + Google Trends (Jawa Timur) otomatis",
   "tren": [
     {
       "kata": "klasemen fc barcelona vs real sociedad",
       "volume": "5000+",
       "tanggal": "2026-12-19T22:20:00.000Z",
-      "berita": []
-    },
-    {
-      "kata": "klasemen ac milan vs como",
-      "volume": "5000+",
-      "tanggal": "2026-12-19T19:20:00.000Z",
       "berita": [
         {
-          "judul": "Cedera Horor Mario Gila, Lututnya 'Pecah'",
-          "url": "https://sport.detik.com/sepakbola/liga-italia/d-8805650/cedera-horor-mario-gila-lututnya-pecah",
+          "judul": "Barcelona Vs Sociedad: Raphinha Bersinar, Blaugrana Menang 3-0",
+          "url": "https://sport.detik.com/sepakbola/liga-spanyol/d-8805647/barcelona-vs-sociedad-raphinha-bersinar-blaugrana-menang-3-0",
           "sumber": "detikSport"
         },
         {
-          "judul": "Pratinjau AC Milan vs Como di Serie A: Milan tak terkalahkan dalam tujuh laga, Como datang dengan modal kebangkitan",
-          "url": "https://www.goal.com/id/berita/pratinjau-ac-milan-vs-como-di-serie-a-milan-tak-terkalahkan-dalam-tujuh-laga-como-datang-dengan-modal-kebangkitan/blta9e3a03e38fe0f7e",
-          "sumber": "Goal.com"
+          "judul": "Kronologi Gerard Martin Kena Kartu Merah karena Tendang Kepala Lawan",
+          "url": "https://www.cnnindonesia.com/olahraga/20261220071832-142-1440994/kronologi-gerard-martin-kena-kartu-merah-karena-tendang-kepala-lawan",
+          "sumber": "CNN Indonesia"
         },
         {
-          "judul": "AC Milan Vs Como: Saat Ruben Amorim dan Cesc Fabregas Saling Segan",
-          "url": "https://bola.kompas.com/read/2026/12/19/14200318/ac-milan-vs-como-saat-ruben-amorim-dan-cesc-fabregas-saling-segan?page=all",
-          "sumber": "Kompas.com"
+          "judul": "Pratinjau Barcelona vs Real Sociedad di LaLiga: Barcelona pertaruhkan rekor sempurna di kandang",
+          "url": "https://www.goal.com/id/berita/pratinjau-barcelona-vs-real-sociedad-di-laliga-barcelona-pertaruhkan-rekor-sempurna-di-kandang/blt5929385ddecfb96f",
+          "sumber": "Goal.com"
         }
       ]
     },
@@ -37,19 +31,19 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-19T21:10:00.000Z",
       "berita": [
         {
-          "judul": "Roma-Juve, le pagelle: Ndicka travolto, 4. Kolo Muani esterno di nobiltà, 8",
-          "url": "https://www.gazzetta.it/Calcio/Serie-A/Juventus/19-12-2026/roma-juve-0-3-le-pagelle-i-voti-gazzetta.shtml",
-          "sumber": "La Gazzetta dello Sport"
+          "judul": "Roma, fischi a Dybala e squadra a rapporto dalla Sud: blackout Gasperini, notte surreale all’Olimpico",
+          "url": "https://www.virgilio.it/sport/roma-fischi-dybala-squadra-a-rapporto-dalla-curva-sud-blackout-gasperini-notte-surreale-all-olimpico-985058",
+          "sumber": "Virgilio"
         },
         {
-          "judul": "Spalletti: \"Reagiamo quando siamo presi per la gola, poi…\"",
-          "url": "https://sport.sky.it/calcio/serie-a/video/2026/12/19/roma-juventus-spalletti-intervista-video-1148640",
-          "sumber": "Sky Sport"
+          "judul": "Juventus: Spalletti, 'a volte abbassiamo livello, non deve mai bastarci quanto fatto'",
+          "url": "https://www.mattinopadova.it/italia/juventus-spalletti-a-volte-abbassiamo-livello-non-deve-mai-bastarci-quanto-fatto-i4qh40x1",
+          "sumber": "Il Mattino di Padova"
         },
         {
-          "judul": "Roma-Juventus 0-3, rilancio bianconero",
-          "url": "https://www.legaseriea.it/serie-a/news/roma-juventus-2026-2027-0-3-cronaca-risultato-gol",
-          "sumber": "Lega Serie A"
+          "judul": "Calcio: Roma fischiata all'Olimpico dopo la terza sconfitta consecutiva",
+          "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/19/calcio-roma-fischiata-allolimpico-dopo-la-terza-sconfitta-consecutiva_b88fcf22-3c50-436d-87fd-ddaee5ac2ea6.html",
+          "sumber": "ANSA"
         }
       ]
     },
@@ -69,53 +63,31 @@ window.BERITA_JATIM = {
           "sumber": "ESPN"
         },
         {
-          "judul": "Hakimi leads PSG absentees for Coupe de France tie",
-          "url": "https://www.goal.com/en/news/hakimi-leads-psg-absentees-for-coupe-de-france-tie/bltd99158393f16a601",
-          "sumber": "Goal.com"
-        }
-      ]
-    },
-    {
-      "kata": "raphinha",
-      "volume": "200+",
-      "tanggal": "2026-12-19T22:00:00.000Z",
-      "berita": [
-        {
-          "judul": "Barcelona vs Real Sociedad: Spanish La Liga live text and stats",
-          "url": "https://www.bbc.com/sport/football/live/cjx2rzrz326et",
-          "sumber": "BBC"
-        },
-        {
-          "judul": "Raphinha Makes Barcelona History in Just 33 Seconds!",
-          "url": "https://www.beinsports.com/en-us/soccer/la-liga/articles/raphinha-makes-barcelona-history-in-just-33-seconds-2026-12-19",
-          "sumber": "beIN SPORTS"
-        },
-        {
-          "judul": "Matarazzo, after Barça: Real Sociedad conceding too many goals",
-          "url": "https://www.tufutbolero.com/en/news/matarazzo-after-barca-real-sociedad-conceding-too-many-goals-379549",
-          "sumber": "Tu Futbolero"
+          "judul": "Luis Enrique: “Rest and think about next year”",
+          "url": "https://www.psg.fr/en/content/luis-enrique-rest-and-think-about-next-year-reactions-st-pierre-de-milizac-paris-saint-germain-2026-2027/",
+          "sumber": "Paris Saint-Germain"
         }
       ]
     },
     {
       "kata": "klasemen rb leipzig vs dortmund",
-      "volume": "200+",
+      "volume": "500+",
       "tanggal": "2026-12-19T21:40:00.000Z",
       "berita": [
         {
-          "judul": "Leipzig Vs Dortmund: 9 Pemain Die Borussen Disikat 0-2",
-          "url": "https://sport.detik.com/sepakbola/liga-jerman/d-8805642/leipzig-vs-dortmund-9-pemain-die-borussen-disikat-0-2",
-          "sumber": "detikSport"
+          "judul": "RB Leipzig 2-0 Borussia Dortmund: Leverkusen top Bundesliga going into 2027",
+          "url": "https://www.bbc.com/sport/football/live/c3j4rjrj7qqxt",
+          "sumber": "BBC"
         },
         {
-          "judul": "Milan, Nkunku cetak gol ke gawang Dortmund berkat umpan Nusa: masuk radar Arsenal",
-          "url": "https://www.goal.com/id/berita/milan-nkunku-cetak-gol-ke-gawang-dortmund-berkat-umpan-nusa-masuk-radar-arsenal/bltbf389463e73f8bb8",
-          "sumber": "Goal.com"
+          "judul": "Match Preview: Borussia Dortmund travel to RB Leipzig",
+          "url": "https://www.fearthewall.com/bvb-league/25643/match-preview-borussia-dortmund-travel-to-rb-leipzig",
+          "sumber": "Fear The Wall"
         },
         {
-          "judul": "3 Pertandingan Menarik pada Pekan Ke-14 Bundesliga 2026/2027",
-          "url": "https://www.idntimes.com/sport/soccer/pertandingan-menarik-pada-pekan-ke-14-bundesliga-2026-2027-c1c2-01-hd2y1-mbb8r2",
-          "sumber": "IDN Times"
+          "judul": "RB Leipzig End Dortmund's Unbeaten Away Run As Nkunku Double Relieves Pressure On Demichelis",
+          "url": "https://sports.yahoo.com/soccer/articles/rb-leipzig-end-dortmunds-unbeaten-222747095.html",
+          "sumber": "Yahoo Sports"
         }
       ]
     },
@@ -152,14 +124,36 @@ window.BERITA_JATIM = {
           "sumber": "CNN Indonesia"
         },
         {
-          "judul": "Prediksi Skor FC Utrecht vs SC Heerenveen: Pertahanan Rapuh Jadi Celah Tamu",
-          "url": "https://www.jawapos.com/sepak-bola-dunia/2612190327/prediksi-skor-fc-utrecht-vs-sc-heerenveen-pertahanan-rapuh-jadi-celah-tamu?page=all",
-          "sumber": "Jawa Pos"
+          "judul": "Mees Hilgers Apik, Heerenveen Curi Poin di Markas Utrecht",
+          "url": "https://sport.detik.com/sepakbola/bola-dunia/d-8805742/mees-hilgers-apik-heerenveen-curi-poin-di-markas-utrecht",
+          "sumber": "detikSport"
         },
         {
-          "judul": "Vasilis Barkas Gagalkan Peluang Heerenveen, Rangkaian Delapan Kemenangan Terhenti di Utrecht",
-          "url": "https://gadget.qoo10.co.id/berita-utama/vasilis-barkas-gagalkan-peluang-heerenveen-rangkaian-delapan-kemenangan-terhenti-di-utrecht/",
-          "sumber": "gadget.qoo10.co.id"
+          "judul": "Pemain Timnas Indonesia dengan Rapor Mengesankan di Eropa: Catatan Kemenangan 100 Persen Mees Hilgers",
+          "url": "https://www.bola.com/indonesia/read/8355204/pemain-timnas-indonesia-dengan-rapor-mengesankan-di-eropa-catatan-kemenangan-100-persen-mees-hilgers",
+          "sumber": "Bola.com"
+        }
+      ]
+    },
+    {
+      "kata": "fc barcelona vs real sociedad standings",
+      "volume": "100+",
+      "tanggal": "2026-12-19T23:40:00.000Z",
+      "berita": [
+        {
+          "judul": "Barcelona vs Real Sociedad: Spanish La Liga live text and stats",
+          "url": "https://www.bbc.com/sport/football/live/cjx2rzrz326et",
+          "sumber": "BBC"
+        },
+        {
+          "judul": "Barcelona player ratings vs Real Sociedad: Raphinha delivers five-star masterclass with early brace before red card tests Flick's side",
+          "url": "https://www.goal.com/en-ca/news/barcelona-player-ratings-real-sociedad-raphinha-five-star-masterclass-flick-/bltf0a9db08bb5e9171",
+          "sumber": "Goal.com"
+        },
+        {
+          "judul": "Raphinha Makes Barcelona History in Just 33 Seconds!",
+          "url": "https://www.beinsports.com/en-us/soccer/la-liga/articles/raphinha-makes-barcelona-history-in-just-33-seconds-2026-12-19",
+          "sumber": "beIN SPORTS"
         }
       ]
     },
@@ -169,8 +163,8 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-19T23:00:00.000Z",
       "berita": [
         {
-          "judul": "Kalender Jawa 20 Desember 2026, Ini Ciri Weton Minggu Legi yang Tenang",
-          "url": "https://www.detik.com/jatim/berita/d-8804023/kalender-jawa-20-desember-2026-ini-ciri-weton-minggu-legi-yang-tenang",
+          "judul": "Kalender Jawa Minggu Legi 20 Desember 2026: Awas Fitnah Saudara",
+          "url": "https://www.detik.com/jateng/budaya/d-8805761/kalender-jawa-minggu-legi-20-desember-2026-awas-fitnah-saudara",
           "sumber": "detikcom"
         },
         {
@@ -196,14 +190,36 @@ window.BERITA_JATIM = {
           "sumber": "Goal.com"
         },
         {
-          "judul": "Hasil Leeds vs Fulham 3-0: Calvert-Lewin Cetak Brace, The Whites Tembus Empat Besar",
-          "url": "https://www.medcom.id/olahraga/liga-inggris/yNLZrpqk-hasil-leeds-vs-fulham-3-0-calvert-lewin-cetak-brace-the-whites-tembus-empat-besar",
-          "sumber": "Medcom.id"
-        },
-        {
           "judul": "Prediksi Skor Leeds United vs Fulham di Liga Inggris: The Cottagers Tak Mau Masuk Kotak",
           "url": "https://pontianakpost.jawapos.com/sepak-bola/2612190011/prediksi-skor-leeds-united-vs-fulham-di-liga-inggris-the-cottagers-tak-mau-masuk-kotak",
           "sumber": "Pontianak Post"
+        },
+        {
+          "judul": "Hasil Leeds vs Fulham 3-0: Calvert-Lewin Cetak Brace, The Whites Tembus Empat Besar",
+          "url": "https://www.medcom.id/olahraga/liga-inggris/yNLZrpqk-hasil-leeds-vs-fulham-3-0-calvert-lewin-cetak-brace-the-whites-tembus-empat-besar",
+          "sumber": "Medcom.id"
+        }
+      ]
+    },
+    {
+      "kata": "babysitter",
+      "volume": "100+",
+      "tanggal": "2026-12-19T20:30:00.000Z",
+      "berita": [
+        {
+          "judul": "Babysitter Accused of Abusing 18mo Toddler in Kalavryta (Vid)",
+          "url": "https://www.tovima.com/society/babysitter-accused-of-abusing-18mo-toddler-in-kalavryta-vid/",
+          "sumber": "tovima.com"
+        },
+        {
+          "judul": "Kalavryta: Woman babysitting 18-month-old infant allegedly abused it",
+          "url": "https://ink.com/en/articles/692678/kalavryta-woman-babysitting-18-month-old-infant-allegedly-abused-it",
+          "sumber": "Ink.com"
+        },
+        {
+          "judul": "Babysitter Viral, Diduga Beri Tempra Diam-diam",
+          "url": "https://journalarta.com/news/2026/12/20/babysitter-viral-diduga-beri-obat-diam-diam/",
+          "sumber": "JournalArta"
         }
       ]
     }

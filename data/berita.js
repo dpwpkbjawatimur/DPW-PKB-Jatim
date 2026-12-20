@@ -1,8 +1,19 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-20T00:31:24.659Z",
+  "diperbarui": "2026-12-20T01:40:44.566Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "4. Punya Pengalaman Daerah hingga Pusat, Gus Halim Dinilai Layak Diperhitungkan di Bursa Cagub Jatim",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZFkxTm9PaXZJaVFQel9JVlBiM0xUNWlwc2FFdVUwV0ZlUVk5anhZQ3U5dGRkc1Z6WExCYjc5SVl5WmlwT3hZR1lWd0xZYUY0ZHpMS3hPWl9FelRSNHZJMUR0R0p6N2tIZmNGRXEyb3VaWUlLQ1lDZTltRldKX2MyMjFVeGdtVV9BeUhzN0ZFeEQtQWgteVJpREMwaXN1R0dvSkVCeGE3SXlqNWV1dFJyZGs0NTlLSWZYYXVkdEFySXM?oc=5",
+      "tanggal": "2026-12-19T21:01:57.000Z",
+      "sumber": "rmoljatim.id"
+    },
     {
       "cakupan": "Jatim",
       "topik": "Legislasi",
@@ -48,7 +59,12 @@ window.BERITA = {
       "cakupan": "Luar Jatim",
       "topik": "Politik",
       "ringkasan": "",
-      "lain": [],
+      "lain": [
+        {
+          "sumber": "prudensi",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQSWhaak54blVsV2tzSHFGQWlKaUNxRjVBVUlNbjhUQWxaaGNIODhNUnpjdTV4Uy11SW80NUplX3FwMGhhSHhQT0IzU1AzRDlpOTNoeTBsQUhjbXEwbU5jTGtnOUVYSTY5YWRlYmF2a09FWjJfaFdrb0RtV2pYVk05YTVtY19PbkFFWHc?oc=5"
+        }
+      ],
       "dpc": [],
       "judul": "Nyalakan Aksi Rawat Kota Kita, PKB Mempawah Gotong Royong Bersihkan Drainase",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxON1NpcHd6TnNJS2FhVGIySWdLRzRlRHRTeG03dFBNNGNNUTVIb291ZFF2RW41N0EzT0ZnYS1KNG1fN1ptUlR3aEMtbDJLU0Rpc0tyRElObEI5WDNwZWlHV1RaUUU2eThSb3p1T1lTOGtwQWZPczFpSDh6SGIxUkVxVGZ5VGdlczV6eG5Sb05XQzByR2thT2tkMldZT2lpWnJadGlBN3pVejVpUzJaUy1iLWxQcks?oc=5",
@@ -3064,50 +3080,6 @@ window.BERITA = {
       "sumber": "Duta.co",
       "url": "https://duta.co/pkb-siapkan-gus-halim-menuju-grahadi",
       "tanggal": "2026-12-13T10:00:00+07:00"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Organisasi",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Kukuhkan Pengurus se-Jatim, Garda Bangsa Gaspol Bentuk Struktur di 666 Kecamatan",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOOEkzSnhUSWU5Zk1fOFRnX0FwTzFDOVpGOGxZWVZUaTFFcFRwSXpsVXpWUUxKR3pmbUpQOGlxZ3Z1Y1pxRzFLMW5ob1FFM1I4VkhfbWpnMlUyNjdhVlRJS1RxNU00c3dYUmFYY1F6cXpBTWVqSDNNNHgtT1BGejJVcFFjNG95LTROUVZpTTdMVzNKVzJ6ZEpzVXk1NG9uRFMybzI4SWtBRTJ0a2tpd3dFRDU1dDfSAboBQVVfeXFMTXp5VUdOMWFCaHg2MFJ4R1hXZy1Gb1hOaW4xb0tWZnBiN0JFOGd1aG9HSFNPczN6TjVNZm45OE84YzYyeDN5X2lGREJkcmg4eTh4dUtsdkxzcjBJSVFwX1QtTzB0OHB4ZE5QaVJKbTdJbjUyLUkyWTNWcGh5Y1gzOUs4OXhqNjJOdnBJM1JWeEtKWi04YmNoYi1HYUNkREhGbXBMNF9nM2l2VXEtZkhUSDZiWk0zcWJhbnJ3?oc=5",
-      "tanggal": "2026-12-13T01:27:00.000Z",
-      "sumber": "Lingkaran.net"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Pemilu",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Garda Bangsa Jatim Sasar Pemilih Milenial Siap Menangkan PKB di Pemilu 2029",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQRTNXdy1IclRKR2tob21LZjk5MHg4anc5RGFzRUV2elhJdjMtR2tPRHBLZ09uLWFCV3RiUmpVU0hHSGVJZWc4OUJ6dzEzakdKbDZHOURBa3ZDTzVHWEFCSlNkLUs2RmdHVGVKLTJMU0cwRlhxd2dGLVhFbjFMQURTWi0zR3lMblBQMDJTQmRhc3lqM29wSlp4LVNjb1gxRGZJbmQ2Uw?oc=5",
-      "tanggal": "2026-12-13T01:00:00.000Z",
-      "sumber": "Portal JTV"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Musran PKB di Cilodong Tapos Membludak, Targetkan 2029 Menang di Kota Depok - Metropolitan",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxON285SFZ3NDVlWE5Xbm9ORnpSVjVWQV9BY1RvMWQyWklWcG5acEZSb2dmSWlXSnVkY3JyYU9uZlVtSW5LZ1ZQVXJ3bEVfNlNycGRSaUpnSXZnQ1lGcXp6LTJjd2cydm1LTVpRYm91bE1OOVZpN0xjbWY1WnBqNHRBdXZQUGRCYXR5MTk2WFFNRmhGX3lrbjhLQnJsbFAyZXFBRFRwTUpFNkZDNUtvQ3VwQW1uSkdEaEtmeUU3QkhpNNIBxAFBVV95cUxOaVZDUVpfa1dqZ3NtdWVzV1lzNmpKTVZkR0pPdWVsbnpDZWVnQVEtWFA2X2Z3N0ZVUDVjUmRYbXRQd0dJX1E0X2dYdDNaSUVsS2ZPMkJGSXM5U3JKRWNmZmMwbTRIVHk2eXVsV3c5Y0E1V0ducXdjNVF0RXVSYlpjX2t3S3JHdk5jWFNWVUJkWElWd1RPOFFUSzhJX2MwdFZLNkt0RDhVOExSTWpMRHhHNkZxbDBCd19nMExlV19SekdJdEw0?oc=5",
-      "tanggal": "2026-12-13T00:50:29.000Z",
-      "sumber": "Metropolitan"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Pendidikan",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Perkuat Sinergi & Pendidikan Politik, DPC PKB Kapuas Kunjungi Badan Kesbangpol",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNM0N6STd5dWtOZllWTFhyQXpQMlVYU2dudEZEZUUxTU8xbTEtQ2liTTJaWDBocmhyc3FXOGlnN0o4M185RHlIbWxNc3A2UE9vbnRFNk8xT0pqUkdSb3J3WVJoTXVZTzVDV3JMYjFYYS1ta2dyZ2o5QTV3THZYSzQxNGpFaWNrUXRrMWNvU1MzQjJxMXAtOWptZzZkNFZaUQ?oc=5",
-      "tanggal": "2026-12-13T00:35:26.000Z",
-      "sumber": "Baca kabar"
     }
   ]
 };
