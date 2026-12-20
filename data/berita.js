@@ -1,8 +1,30 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-20T01:40:44.566Z",
+  "diperbarui": "2026-12-20T02:30:23.980Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "DPC PKB Mempawah Gelar Aksi Bersih-bersih Drainase 300 Meter",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQVWNqa2xvTU1YLVYtSVZZTU1YdGpiM1BZQnJxak1SOGlmb0JmLXcxY2I4VUNxc3RYUm56SnhGeXFRTEt0YlhPS1lsWVlPeUtxQ09jQUVJLTRXZ004cElTcmF0UG5vOEdXUkt2ZmpWcVJGWS1ZVWx4X05OMmNXZThISVdGMW9tYWoyZFJlZXJrM1l5ZVFQdF9TeWdwRVctV25FMnZKM3pkdWdaRl8y?oc=5",
+      "tanggal": "2026-12-20T02:19:34.000Z",
+      "sumber": "Tribunpontianak.co.id"
+    },
+    {
+      "cakupan": "Jatim",
+      "topik": "Legislasi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Ketua DPRD Sebut Komisi III Awasi Proyek Bukir, Aris Ubaidillah Akui Belum Turun Lapangan",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQb09faE5MNzRybS1qUlh2V0JYWWk5eHlRMHlyUkNDLXNJbXNqLVhDWnVUdEJDRmR4WV8wMFJMcTlERlptbk5QX3JOQXhKWlBUdFo3aGstZmtvMEdpa2RyVUJIMEtGX0JxSDVSNFBsSVlBOGl5R1c0RER6enZlZ1BvMEI4ZFdlaDlpZ0cyTklHQUxXRFJCRloySjF5YU9ZYlFGUUhuN3BRekhib19WazQwcEotRlY0Z0lFV1Q4?oc=5",
+      "tanggal": "2026-12-20T00:32:50.000Z",
+      "sumber": "BeritaTKP.Com"
+    },
     {
       "cakupan": "Jatim",
       "topik": "Politik",
@@ -22,6 +44,10 @@ window.BERITA = {
         {
           "sumber": "Maklumat ID",
           "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNVRMaFd0bUZTbjQ0SXlDN0NEWkRxTTNzaWtxRzE3dGhXZHp1TWMtMnFwVU5uNDN4aG1MZWNiRzJWMFNoekl5WDYwMWFUeDRpSzRWMW5rZUc4d1FHRUdzR3AzY1Z6TnJIVklhaUFqV1lGS0Y2Nk9CeXFuUlN3dkZJdkYtcEdVZHZFVUhYSmVhWjFlTUpqSnhXUGQ1RDdnWGRPejNUWjM1bWJvRnoxQlFlUm5R?oc=5"
+        },
+        {
+          "sumber": "rmoljatim.id",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTjJxS1dHS0djR05NaHQweDNwVDlWdkxfemNwTXBSMHFOR19nZnB2Ynd3QXdmNEVrZUQ5Y2F3LVR0aXlGcDN2OHhxSGMwS2poaUtmMkxrdTNScmlEVmNwd0t4dnFoaWZ2MkEzb0J4M3E3RVl0a0JNNXJaVTVMaVpMLW1oR0JfemlCRUlTN09qWE1OUkFONHdBODU4UjNwY3BCVHpqODV0ZVI0MExBTTVEWktLZ0ZFbGs?oc=5"
         }
       ],
       "dpc": [

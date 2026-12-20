@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita-jatim.mjs.
 window.BERITA_JATIM = {
-  "diperbarui": "2026-12-20T01:40:56.655Z",
+  "diperbarui": "2026-12-20T02:30:35.322Z",
   "metode": "Google News RSS + Google Trends (Jawa Timur) otomatis",
   "tren": [
     {
@@ -9,69 +9,91 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-19T22:20:00.000Z",
       "berita": [
         {
-          "judul": "Barcelona Vs Sociedad: Raphinha Bersinar, Blaugrana Menang 3-0",
-          "url": "https://sport.detik.com/sepakbola/liga-spanyol/d-8805647/barcelona-vs-sociedad-raphinha-bersinar-blaugrana-menang-3-0",
+          "judul": "\"Ini Belum Pernah Terjadi pada Saya Sebelumnya\": Pengakuan Mengejutkan Flick tentang Barcelona!",
+          "url": "https://www.goal.com/id/berita/ini-belum-pernah-terjadi-pada-saya-sebelumnya-pengakuan-mengejutkan-flick-tentang-barcelona/blt7c2bf20ba1623662",
+          "sumber": "Goal.com"
+        },
+        {
+          "judul": "Hanya 34 Detik, Raphinha Bikin Gol Kilat Bersejarah",
+          "url": "https://sport.detik.com/sepakbola/liga-spanyol/d-8805716/hanya-34-detik-raphinha-bikin-gol-kilat-bersejarah",
           "sumber": "detikSport"
         },
         {
-          "judul": "Kronologi Gerard Martin Kena Kartu Merah karena Tendang Kepala Lawan",
-          "url": "https://www.cnnindonesia.com/olahraga/20261220071832-142-1440994/kronologi-gerard-martin-kena-kartu-merah-karena-tendang-kepala-lawan",
-          "sumber": "CNN Indonesia"
-        },
-        {
-          "judul": "Pratinjau Barcelona vs Real Sociedad di LaLiga: Barcelona pertaruhkan rekor sempurna di kandang",
-          "url": "https://www.goal.com/id/berita/pratinjau-barcelona-vs-real-sociedad-di-laliga-barcelona-pertaruhkan-rekor-sempurna-di-kandang/blt5929385ddecfb96f",
-          "sumber": "Goal.com"
+          "judul": "Hasil Barcelona Vs Sociedad 3-0: Blaugrana Tutup 2026 dengan Sempurna",
+          "url": "https://bola.kompas.com/read/2026/12/20/05032508/hasil-barcelona-vs-sociedad-3-0-blaugrana-tutup-2026-dengan-sempurna?page=all",
+          "sumber": "Kompas.com"
         }
       ]
     },
     {
-      "kata": "serie a",
-      "volume": "2000+",
-      "tanggal": "2026-12-19T21:10:00.000Z",
+      "kata": "klasemen as roma vs juventus",
+      "volume": "5000+",
+      "tanggal": "2026-12-19T22:00:00.000Z",
       "berita": [
         {
-          "judul": "Roma, fischi a Dybala e squadra a rapporto dalla Sud: blackout Gasperini, notte surreale all’Olimpico",
-          "url": "https://www.virgilio.it/sport/roma-fischi-dybala-squadra-a-rapporto-dalla-curva-sud-blackout-gasperini-notte-surreale-all-olimpico-985058",
-          "sumber": "Virgilio"
+          "judul": "Liga Italia - Juventus tutup 2026 dengan bungkam Roma di Stadion Olimpico",
+          "url": "https://kupang.antaranews.com/berita/210131/liga-italia-juventus-tutup-2026-dengan-bungkam-roma-di-stadion-olimpico",
+          "sumber": "ANTARA News"
         },
         {
-          "judul": "Juventus: Spalletti, 'a volte abbassiamo livello, non deve mai bastarci quanto fatto'",
-          "url": "https://www.mattinopadova.it/italia/juventus-spalletti-a-volte-abbassiamo-livello-non-deve-mai-bastarci-quanto-fatto-i4qh40x1",
-          "sumber": "Il Mattino di Padova"
+          "judul": "Roma Vs Juventus: Bianconeri Permalukan I Lupi 3-0",
+          "url": "https://sport.detik.com/sepakbola/liga-italia/d-8805645/roma-vs-juventus-bianconeri-permalukan-i-lupi-3-0",
+          "sumber": "detikSport"
         },
         {
-          "judul": "Calcio: Roma fischiata all'Olimpico dopo la terza sconfitta consecutiva",
-          "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/19/calcio-roma-fischiata-allolimpico-dopo-la-terza-sconfitta-consecutiva_b88fcf22-3c50-436d-87fd-ddaee5ac2ea6.html",
-          "sumber": "ANSA"
+          "judul": "Preview Roma vs Juventus: Gasperini Tak Mau Panik, Spalletti Pede",
+          "url": "https://www.beritasatu.com/sport/3049729/preview-roma-vs-juventus-gasperini-tak-mau-panik-spalletti-pede",
+          "sumber": "BeritaSatu.com"
         }
       ]
     },
     {
-      "kata": "saint-pierre milizac vs psg",
-      "volume": "2000+",
-      "tanggal": "2026-12-19T20:10:00.000Z",
+      "kata": "katon bagaskara",
+      "volume": "200+",
+      "tanggal": "2026-12-20T00:50:00.000Z",
       "berita": [
         {
-          "judul": "Saint-Pierre Milizac vs Paris Saint-Germain: Coupe de France stats & head-to-head",
-          "url": "https://www.bbc.com/sport/football/live/c933gkgkxmpnt",
+          "judul": "Rumahnya Kebanjiran Lagi, Katon Bagaskara Sampai Curhat ke Gubernur DKI!",
+          "url": "https://www.detik.com/properti/berita/d-8805637/rumahnya-kebanjiran-lagi-katon-bagaskara-sampai-curhat-ke-gubernur-dki",
+          "sumber": "detikcom"
+        },
+        {
+          "judul": "Rumahnya Kebanjiran Lagi, Katon Bagaskara Minta Tolong ke Pramono Anung",
+          "url": "https://entertainment.kompas.com/read/2026/12/20/074718866/rumahnya-kebanjiran-lagi-katon-bagaskara-minta-tolong-ke-pramono-anung",
+          "sumber": "Kompas.com"
+        },
+        {
+          "judul": "Banjir Kembali Rendam Rumah Katon Bagaskara di Kebayoran Baru",
+          "url": "https://peradaban.id/banjir-rendam-rumah-katon-bagaskara",
+          "sumber": "Peradaban.id"
+        }
+      ]
+    },
+    {
+      "kata": "fc barcelona vs real sociedad standings",
+      "volume": "200+",
+      "tanggal": "2026-12-19T23:40:00.000Z",
+      "berita": [
+        {
+          "judul": "Barcelona vs Real Sociedad: Spanish La Liga live text and stats",
+          "url": "https://www.bbc.com/sport/football/live/cjx2rzrz326et",
           "sumber": "BBC"
         },
         {
-          "judul": "SP Milizac 0-6 PSG (Dec 19, 2026) Game Analysis",
-          "url": "https://www.espn.com/soccer/report/_/gameId/401937577",
-          "sumber": "ESPN"
+          "judul": "Raphinha Makes Barcelona History in Just 33 Seconds!",
+          "url": "https://www.beinsports.com/en-us/soccer/la-liga/articles/raphinha-makes-barcelona-history-in-just-33-seconds-2026-12-19",
+          "sumber": "beIN SPORTS"
         },
         {
-          "judul": "Luis Enrique: “Rest and think about next year”",
-          "url": "https://www.psg.fr/en/content/luis-enrique-rest-and-think-about-next-year-reactions-st-pierre-de-milizac-paris-saint-germain-2026-2027/",
-          "sumber": "Paris Saint-Germain"
+          "judul": "Matarazzo, after Barça: Real Sociedad conceding too many goals",
+          "url": "https://www.tufutbolero.com/en/news/matarazzo-after-barca-real-sociedad-conceding-too-many-goals-379549",
+          "sumber": "Tu Futbolero"
         }
       ]
     },
     {
       "kata": "klasemen rb leipzig vs dortmund",
-      "volume": "500+",
+      "volume": "200+",
       "tanggal": "2026-12-19T21:40:00.000Z",
       "berita": [
         {
@@ -114,46 +136,46 @@ window.BERITA_JATIM = {
       ]
     },
     {
-      "kata": "utrecht vs heerenveen",
-      "volume": "200+",
-      "tanggal": "2026-12-19T21:10:00.000Z",
+      "kata": "liburan",
+      "volume": "100+",
+      "tanggal": "2026-12-20T01:00:00.000Z",
       "berita": [
         {
-          "judul": "Hasil Eredivisie: Hilgers Solid, Fortuna Tak Berdaya Tanpa Hubner",
-          "url": "https://www.cnnindonesia.com/olahraga/20261220052745-142-1440986/hasil-eredivisie-hilgers-solid-fortuna-tak-berdaya-tanpa-hubner",
-          "sumber": "CNN Indonesia"
+          "judul": "Tak Perlu Banyak Agenda, Ini Cara Menikmati Liburan Akhir Tahun Tanpa Terburu-buru",
+          "url": "https://www.suara.com/lifestyle/2026/12/20/074518/tak-perlu-banyak-agenda-ini-cara-menikmati-liburan-akhir-tahun-tanpa-terburu-buru",
+          "sumber": "Suara.com"
         },
         {
-          "judul": "Mees Hilgers Apik, Heerenveen Curi Poin di Markas Utrecht",
-          "url": "https://sport.detik.com/sepakbola/bola-dunia/d-8805742/mees-hilgers-apik-heerenveen-curi-poin-di-markas-utrecht",
-          "sumber": "detikSport"
+          "judul": "Rekomendasi Destinasi Kuliner Akhir Tahun di Semarang, Ada Suasana Berbeda",
+          "url": "https://jateng.tribunnews.com/semarang/1276279/rekomendasi-destinasi-kuliner-akhir-tahun-di-semarang-ada-suasana-berbeda",
+          "sumber": "Tribunjateng.com"
         },
         {
-          "judul": "Pemain Timnas Indonesia dengan Rapor Mengesankan di Eropa: Catatan Kemenangan 100 Persen Mees Hilgers",
-          "url": "https://www.bola.com/indonesia/read/8355204/pemain-timnas-indonesia-dengan-rapor-mengesankan-di-eropa-catatan-kemenangan-100-persen-mees-hilgers",
-          "sumber": "Bola.com"
+          "judul": "KoenoKoeni Hotel Semarang Siap Sambut Tamu pada Januari 2027",
+          "url": "https://destinasian.co.id/news/hotels/koenokoeni-hotel-semarang-siap-sambut-tamu-pada-januari-2027/",
+          "sumber": "DestinAsian Indonesia"
         }
       ]
     },
     {
-      "kata": "fc barcelona vs real sociedad standings",
+      "kata": "cek pkh",
       "volume": "100+",
-      "tanggal": "2026-12-19T23:40:00.000Z",
+      "tanggal": "2026-12-20T00:40:00.000Z",
       "berita": [
         {
-          "judul": "Barcelona vs Real Sociedad: Spanish La Liga live text and stats",
-          "url": "https://www.bbc.com/sport/football/live/cjx2rzrz326et",
-          "sumber": "BBC"
+          "judul": "Bansos PKH Cair! Cek Syarat & Cara Dapatnya di Sini",
+          "url": "https://finance.detik.com/berita-ekonomi-bisnis/d-8804988/bansos-pkh-cair-cek-syarat-cara-dapatnya-di-sini",
+          "sumber": "detikFinance"
         },
         {
-          "judul": "Barcelona player ratings vs Real Sociedad: Raphinha delivers five-star masterclass with early brace before red card tests Flick's side",
-          "url": "https://www.goal.com/en-ca/news/barcelona-player-ratings-real-sociedad-raphinha-five-star-masterclass-flick-/bltf0a9db08bb5e9171",
-          "sumber": "Goal.com"
+          "judul": "Cara Cek Penerima PKH BPNT Desember 2026, Cukup Pakai NIK KTP",
+          "url": "https://money.kompas.com/read/2026/12/18/132803726/cara-cek-penerima-pkh-bpnt-desember-2026-cukup-pakai-nik-ktp",
+          "sumber": "Kompas.com"
         },
         {
-          "judul": "Raphinha Makes Barcelona History in Just 33 Seconds!",
-          "url": "https://www.beinsports.com/en-us/soccer/la-liga/articles/raphinha-makes-barcelona-history-in-just-33-seconds-2026-12-19",
-          "sumber": "beIN SPORTS"
+          "judul": "Cara Cek Penerima Bansos Kemensos Lewat Website dan Aplikasi, Cukup Pakai NIK Saja!",
+          "url": "https://www.suara.com/lifestyle/2026/12/19/170210/cara-cek-penerima-bansos-kemensos-lewat-website-dan-aplikasi-cukup-pakai-nik-saja",
+          "sumber": "Suara.com"
         }
       ]
     },
@@ -198,28 +220,6 @@ window.BERITA_JATIM = {
           "judul": "Hasil Leeds vs Fulham 3-0: Calvert-Lewin Cetak Brace, The Whites Tembus Empat Besar",
           "url": "https://www.medcom.id/olahraga/liga-inggris/yNLZrpqk-hasil-leeds-vs-fulham-3-0-calvert-lewin-cetak-brace-the-whites-tembus-empat-besar",
           "sumber": "Medcom.id"
-        }
-      ]
-    },
-    {
-      "kata": "babysitter",
-      "volume": "100+",
-      "tanggal": "2026-12-19T20:30:00.000Z",
-      "berita": [
-        {
-          "judul": "Babysitter Accused of Abusing 18mo Toddler in Kalavryta (Vid)",
-          "url": "https://www.tovima.com/society/babysitter-accused-of-abusing-18mo-toddler-in-kalavryta-vid/",
-          "sumber": "tovima.com"
-        },
-        {
-          "judul": "Kalavryta: Woman babysitting 18-month-old infant allegedly abused it",
-          "url": "https://ink.com/en/articles/692678/kalavryta-woman-babysitting-18-month-old-infant-allegedly-abused-it",
-          "sumber": "Ink.com"
-        },
-        {
-          "judul": "Babysitter Viral, Diduga Beri Tempra Diam-diam",
-          "url": "https://journalarta.com/news/2026/12/20/babysitter-viral-diduga-beri-obat-diam-diam/",
-          "sumber": "JournalArta"
         }
       ]
     }
@@ -3891,7 +3891,7 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOb04tYlJtd2RFY1ZMcVZzNUo3dkpIRzMtUWg5ek1IVHpreGgtV3ROX21SbXk4RGlHeGE1bnpwU2lYUlZZVW5oMHNhRUhmdl9QVF9iNE9za2hsTHRZRldmNUFNYUMzNzJ6dkI0WDlnVEJzVU9aUDVqVmFJdWVxWlY2cTlhRlVPczdKVVlYSVpqbzQ3S28zVmNYTWV5M0I0bHNzLVhPa2NwYmpDa28tMDkwanVqbHFBUVpsSFpGX3J0VHNvNDljRkFNVnQ4N1g0VFVaYUxpd1pIdw?oc=5",
       "tanggal": "2026-12-18T11:50:00.000Z",
       "sumber": "FaktualNews.co",
-      "hot": false
+      "hot": true
     },
     {
       "topik": "Transportasi & infrastruktur",
