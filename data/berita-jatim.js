@@ -1,49 +1,33 @@
 // Ditulis otomatis oleh scripts/update-berita-jatim.mjs.
 window.BERITA_JATIM = {
-  "diperbarui": "2026-12-19T23:52:10.109Z",
+  "diperbarui": "2026-12-20T00:31:35.088Z",
   "metode": "Google News RSS + Google Trends (Jawa Timur) otomatis",
   "tren": [
     {
-      "kata": "barcelona vs real sociedad",
-      "volume": "20000+",
-      "tanggal": "2026-12-19T19:10:00.000Z",
-      "berita": [
-        {
-          "judul": "¡Raphinha hace historia con el Barcelona en apenas 33 segundos!",
-          "url": "https://www.beinsports.com/es-us/football/la-liga/articles/-raphinha-hace-historia-con-el-barcelona-en-apenas-33-segundos-2026-12-19",
-          "sumber": "beIN SPORTS"
-        },
-        {
-          "judul": "Cinco minutos fatales castigan a la Real y dan la victoria al Barcelona (3-0)",
-          "url": "https://kirolakeitb.eus/es/futbol/equipos/real-sociedad/2026/12/19/cinco-minutos-fatales-castigan-real-dan-victoria-barcelona-3-0/",
-          "sumber": "kirolakeitb.eus"
-        },
-        {
-          "judul": "Doblete de Raphinha ayuda a un Barça con 10 jugadores a vencer a la Real Sociedad",
-          "url": "https://es-us.noticias.yahoo.com/deportes/doblete-raphinha-ayuda-bar%C3%A7a-10-225542341.html",
-          "sumber": "Yahoo"
-        }
-      ]
+      "kata": "klasemen fc barcelona vs real sociedad",
+      "volume": "5000+",
+      "tanggal": "2026-12-19T22:20:00.000Z",
+      "berita": []
     },
     {
-      "kata": "klasemen fc barcelona vs real sociedad",
-      "volume": "2000+",
-      "tanggal": "2026-12-19T22:20:00.000Z",
+      "kata": "klasemen ac milan vs como",
+      "volume": "5000+",
+      "tanggal": "2026-12-19T19:20:00.000Z",
       "berita": [
         {
-          "judul": "Barcelona Vs Sociedad: Raphinha Bersinar, Blaugrana Menang 3-0",
-          "url": "https://sport.detik.com/sepakbola/liga-spanyol/d-8805647/barcelona-vs-sociedad-raphinha-bersinar-blaugrana-menang-3-0",
+          "judul": "Cedera Horor Mario Gila, Lututnya 'Pecah'",
+          "url": "https://sport.detik.com/sepakbola/liga-italia/d-8805650/cedera-horor-mario-gila-lututnya-pecah",
           "sumber": "detikSport"
         },
         {
-          "judul": "Pratinjau Barcelona vs Real Sociedad di LaLiga: Barcelona pertaruhkan rekor sempurna di kandang",
-          "url": "https://www.goal.com/id/berita/pratinjau-barcelona-vs-real-sociedad-di-laliga-barcelona-pertaruhkan-rekor-sempurna-di-kandang/blt5929385ddecfb96f",
+          "judul": "Pratinjau AC Milan vs Como di Serie A: Milan tak terkalahkan dalam tujuh laga, Como datang dengan modal kebangkitan",
+          "url": "https://www.goal.com/id/berita/pratinjau-ac-milan-vs-como-di-serie-a-milan-tak-terkalahkan-dalam-tujuh-laga-como-datang-dengan-modal-kebangkitan/blta9e3a03e38fe0f7e",
           "sumber": "Goal.com"
         },
         {
-          "judul": "Barcelona vs Real Sociedad Live di TV Mana? Ini Link Streamingnya",
-          "url": "https://www.idntimes.com/sport/soccer/barcelona-vs-real-sociedad-live-di-tv-mana-ini-link-streamingnya-q9t01-00-g9v5v-91c28d",
-          "sumber": "IDN Times"
+          "judul": "AC Milan Vs Como: Saat Ruben Amorim dan Cesc Fabregas Saling Segan",
+          "url": "https://bola.kompas.com/read/2026/12/19/14200318/ac-milan-vs-como-saat-ruben-amorim-dan-cesc-fabregas-saling-segan?page=all",
+          "sumber": "Kompas.com"
         }
       ]
     },
@@ -53,19 +37,19 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-19T21:10:00.000Z",
       "berita": [
         {
-          "judul": "Roma-Juve: \"Kolo e Woltemade sempre insieme\". E su Svilar e Malen... Le reazioni social",
-          "url": "https://video.gazzetta.it/video-roma-juve-kolo-e-woltemade-sempre-insieme-e-su-svilar-e-malen-le-reazioni/7e04afde-807c-4fc5-aa45-2d7af1cf7xlk",
+          "judul": "Roma-Juve, le pagelle: Ndicka travolto, 4. Kolo Muani esterno di nobiltà, 8",
+          "url": "https://www.gazzetta.it/Calcio/Serie-A/Juventus/19-12-2026/roma-juve-0-3-le-pagelle-i-voti-gazzetta.shtml",
           "sumber": "La Gazzetta dello Sport"
-        },
-        {
-          "judul": "Le pagelle: tris Conceiçao, Bremer domina, super Cambiaso. Disastro Dybala, Malen scompare",
-          "url": "https://www.lastampa.it/sport/2026/12/20/news/le_pagelle_tris_conceicao_bremer_domina_super_cambiaso_disastro_dybala_malen_scompare-15832859/",
-          "sumber": "La Stampa"
         },
         {
           "judul": "Spalletti: \"Reagiamo quando siamo presi per la gola, poi…\"",
           "url": "https://sport.sky.it/calcio/serie-a/video/2026/12/19/roma-juventus-spalletti-intervista-video-1148640",
           "sumber": "Sky Sport"
+        },
+        {
+          "judul": "Roma-Juventus 0-3, rilancio bianconero",
+          "url": "https://www.legaseriea.it/serie-a/news/roma-juventus-2026-2027-0-3-cronaca-risultato-gol",
+          "sumber": "Lega Serie A"
         }
       ]
     },
@@ -92,28 +76,6 @@ window.BERITA_JATIM = {
       ]
     },
     {
-      "kata": "klasemen ac milan vs como",
-      "volume": "2000+",
-      "tanggal": "2026-12-19T19:20:00.000Z",
-      "berita": [
-        {
-          "judul": "Milan vs Como: Amorim dan Cesc beradu taktik dalam hasil imbang di San Siro",
-          "url": "https://www.goal.com/id/berita/milan-vs-como-amorim-dan-cesc-beradu-taktik-dalam-hasil-imbang-di-san-siro/bltcb88d29036b2c21a",
-          "sumber": "Goal.com"
-        },
-        {
-          "judul": "Cedera Horor Mario Gila, Lututnya 'Pecah'",
-          "url": "https://sport.detik.com/sepakbola/liga-italia/d-8805650/cedera-horor-mario-gila-lututnya-pecah",
-          "sumber": "detikSport"
-        },
-        {
-          "judul": "AC Milan Vs Como: Saat Ruben Amorim dan Cesc Fabregas Saling Segan",
-          "url": "https://bola.kompas.com/read/2026/12/19/14200318/ac-milan-vs-como-saat-ruben-amorim-dan-cesc-fabregas-saling-segan?page=all",
-          "sumber": "Kompas.com"
-        }
-      ]
-    },
-    {
       "kata": "raphinha",
       "volume": "200+",
       "tanggal": "2026-12-19T22:00:00.000Z",
@@ -129,9 +91,9 @@ window.BERITA_JATIM = {
           "sumber": "beIN SPORTS"
         },
         {
-          "judul": "Video: A year-end finale fit only for magicians as Barcelona perform a symphony of revenge and history",
-          "url": "https://www.goal.com/en/news/video-a-year-end-finale-fit-only-for-magicians-as-barcelona-perform-a-symphony-of-revenge-and-history/blt4622188ec5faa253",
-          "sumber": "Goal.com"
+          "judul": "Matarazzo, after Barça: Real Sociedad conceding too many goals",
+          "url": "https://www.tufutbolero.com/en/news/matarazzo-after-barca-real-sociedad-conceding-too-many-goals-379549",
+          "sumber": "Tu Futbolero"
         }
       ]
     },
@@ -154,6 +116,28 @@ window.BERITA_JATIM = {
           "judul": "3 Pertandingan Menarik pada Pekan Ke-14 Bundesliga 2026/2027",
           "url": "https://www.idntimes.com/sport/soccer/pertandingan-menarik-pada-pekan-ke-14-bundesliga-2026-2027-c1c2-01-hd2y1-mbb8r2",
           "sumber": "IDN Times"
+        }
+      ]
+    },
+    {
+      "kata": "klasemen serie a",
+      "volume": "200+",
+      "tanggal": "2026-12-19T21:20:00.000Z",
+      "berita": [
+        {
+          "judul": "Liburan Natal Penuh Senyum bagi Lazio dan Inter Milan",
+          "url": "https://www.kompas.id/artikel/liburan-nyaman-skuad-lazio-dan-inter-milan",
+          "sumber": "Kompas.id"
+        },
+        {
+          "judul": "‘Itu cuma obrolan di bar’: Gennaro Gattuso tepis pembicaraan gelar Serie A usai Lazio bantai Frosinone 6-2 dan ingatkan bahaya lengah",
+          "url": "https://www.goal.com/id/berita/itu-cuma-obrolan-di-bar-gennaro-gattuso-tepis-pembicaraan-gelar-serie-a-usai-lazio-bantai-frosinone-6-2-dan-ingatkan-bahaya-lengah/blt13441dabc7a90b59",
+          "sumber": "Goal.com"
+        },
+        {
+          "judul": "Lazio Satu-satunya yang Belum Kalah di Eropa, Tanda-tanda Scudetto?",
+          "url": "https://sport.detik.com/sepakbola/liga-italia/d-8805648/lazio-satu-satunya-yang-belum-kalah-di-eropa-tanda-tanda-scudetto",
+          "sumber": "detikSport"
         }
       ]
     },
@@ -195,9 +179,9 @@ window.BERITA_JATIM = {
           "sumber": "Kompas.tv"
         },
         {
-          "judul": "Malam Jumat Hari Ini 18 Desember 2026, Rincian Neptu dan Panduan Kalender Jawa",
-          "url": "https://dataindonesia.id/berita/detail/malam-jumat-hari-ini-18-desember-2026-rincian-neptu-dan-panduan-kalender-jawa",
-          "sumber": "Data Indonesia.id"
+          "judul": "Orang Yang Lahir Hari ini, Karakternya Mirip Lakuning Bumi. Suka Memberi Tanpa Minta Imbalan. Sehingga Begini Garis Kariernya ! - Berita Jogja",
+          "url": "https://www.beritajogja.com/budaya/187717935/orang-yang-lahir-hari-ini-karakternya-mirip-lakuning-bumi-suka-memberi-tanpa-minta-imbalan-sehingga-begini-garis-kariernya",
+          "sumber": "Berita Jogja"
         }
       ]
     },

@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-19T23:51:59.086Z",
+  "diperbarui": "2026-12-20T00:31:24.659Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
@@ -3108,28 +3108,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNM0N6STd5dWtOZllWTFhyQXpQMlVYU2dudEZEZUUxTU8xbTEtQ2liTTJaWDBocmhyc3FXOGlnN0o4M185RHlIbWxNc3A2UE9vbnRFNk8xT0pqUkdSb3J3WVJoTXVZTzVDV3JMYjFYYS1ta2dyZ2o5QTV3THZYSzQxNGpFaWNrUXRrMWNvU1MzQjJxMXAtOWptZzZkNFZaUQ?oc=5",
       "tanggal": "2026-12-13T00:35:26.000Z",
       "sumber": "Baca kabar"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Perkuat Sinergi Demokrasi Berintegritas, DPC PKB Kabupaten Kapuas Silaturahmi ke Bawaslu",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQOHVvOEM1MDYydlBzNmhoc28xdlVvRjdFb3Y3SkpkR0p4ZWNLWU5OeWVjc2lxUmlDNUotNUtXRkpEZGNvbEw4OUQ3clItMUxTM3ZGUVVpYWc1Y3hZZmc1TGUxNmFkemRKUWtidGFzMElOTjBVc1NxZmpCUWh3UnJGVVlVdFpoNjEwOVZDOTlMX0RneVotRXJNY0RGakN3enB1Ukw1RGppQ2xHMEUteUE?oc=5",
-      "tanggal": "2026-12-13T00:30:21.000Z",
-      "sumber": "Baca kabar"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Organisasi",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Perkuat Soliditas dan Peran Perempuan: Selamat dan Sukses Muscab III DPC Perempuan Bangsa Kabupaten Bandung",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQNk8wZEFRNndiT2lsT2lENkpQX3h2WUs2MTVHdzBSZVRWeFNfX194STlFQS1DZ3EwSzFpN1U2a05qTW1aWUJCQWVOTmtJV0dUemtld1VET21mOHpfeWs2czNYRThFVzYxaHlxYmNUVVgyLUtqUnA2T2FnNFc4M1c0ejluaDRkdmhRTHdaeGNBcExUSU5VemIzeU9wU0FqZEZxSzF0Q2MtNnkyM2xUVzhMa2lQRExxN3V0UGlROWN1MGVYWVEtQWlIVk1B?oc=5",
-      "tanggal": "2026-12-13T00:23:16.000Z",
-      "sumber": "TemaNews"
     }
   ]
 };
