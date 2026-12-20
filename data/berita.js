@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-20T09:28:57.975Z",
+  "diperbarui": "2026-12-20T10:04:57.219Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
@@ -2968,17 +2968,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOelg0R3A0VXhPWlRsZ0NrYm5icldVcHV4WHc4djBfbm05eGNJX2tZVkpfREZEdlZVZzdwX2Y0SnRZd1hpcWZmTVJfMkJlek1nMXd6SjdSVlhSaUlfS1J6bmVLcDk0TXRKc1FHd1BwRmw0S0JqMXJtdUhwSVJlOWNSWHk1bnpjbVRqZGhTNzNmRGNfOHo5M195cUpSQkxfU3VtXzB5V2hBMmVrRVA3RDdVTV8yaG9FbkV0dE56YkJhM25LdDJoekVSTtIBzgFBVV95cUxQUmpncFBlcE9nYTlxM0dGdVhBcTZuSzNSWW1VQVN3VURrREtlamhNV0o2WEhHMUdyXzZuZTgtS255dlRMMlZqbG0yZWlqcUFlNkNSRjBNN2EybDhBdW50S0w1alprYlNrVVY0RjVZWVlZcEEzUWVUVVhmZ1JvT0NYN3BVWlJEQlRXMXotOXNpYUNzSWR4WnFaNHFPRERpQ3FBRi1YNlhJa25BUVpfdklqX0dadHp3Ym92WjdIR1c1NHBPaFhjVjJ3YzlOcjFFZw?oc=5",
       "tanggal": "2026-12-13T10:08:04.000Z",
       "sumber": "Radar Depok"
-    },
-    {
-      "cakupan": "Nasional",
-      "topik": "Legislasi",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Ketua Fraksi PKB DPRD Sulteng Desak Polisi Tindak Tegas Dugaan Bullying di Bahodopi Morowali",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPUE5IV1RCd2hRT0JHdmtYLXFtLXc4YkpDZ2FNcGxXcjczUm1tbzhpSmJIRmxnR1M5MmtwSTVvQ0puejM4SDRsT2FYTjIydmJZbmFaUElZYTYtQXpxVm1LdUFtZkpHeVFndXBMcmJ2OEVWSF9VZUJuQXlSVmdKcnk3bWJCRjVMOXgzdllIZE44VWl4alFla0ZydXRMb0J3T0dBNGkxWHdBOE1fTy1HTmloeEtEaW9WdDFULVBOS2x2VXBCTHpaVE8yQkRTYWptbmpT?oc=5",
-      "tanggal": "2026-12-13T09:29:03.000Z",
-      "sumber": "Tribunpalu.com"
     }
   ]
 };
