@@ -1,8 +1,19 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-20T06:00:19.579Z",
+  "diperbarui": "2026-12-20T06:50:16.391Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Organisasi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Menuju 2029, PKB Sleman Gembleng Ratusan Kader Muda Loyalis - | Jujur - Kontruktif - Beretika",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSFdUTW4yS2NMU2U0UHhVejItWEtzZW95UnJwVEQtLVBncFBwaHJZcEhMTGlOSlpxMks5TVk1LUxGcXVmV00ydHBLSVRWNzQ3cFVXZVNGR3FYZlRrWEVXNEhNY3JiV01ZQWpPbWI0cFBzUnhLYlktMUQ2ZFFuS290ZjlOMldSakdK?oc=5",
+      "tanggal": "2026-12-20T05:27:00.000Z",
+      "sumber": "Koran Bernas"
+    },
     {
       "cakupan": "Luar Jatim",
       "topik": "Organisasi",
@@ -365,6 +376,17 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZnJTcHVVZEFMcjNzZWk2LVFScUVGaFZ1Z1lXTXFXRVp2dVF6Qkxzdk5PaWI4SXZTYzFPS3ZiTzNSMXJqMGNCNzRFRXZCM1FvcTNmX0ZVQ3BiMjlJd0RhX1JzV0JqWDg5UHZfajVnY0xiNTlnUFpYZlBLUDgyN3E4UmZUNndYc01mT21rMFdEa0VVMTBOazlfdFhNNXFsNWdLaDRuOUNZSzJobjA4OHZoS01EbUZvXzlG?oc=5",
       "tanggal": "2026-12-18T12:50:26.000Z",
       "sumber": "Mattanews.co"
+    },
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Nadi di Kota Abdya, Tim KiBee Project PKB Gotong Royong dalam Dua Gampong Kecamatan Susoh",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNVnFEQjRYMi1yZ3dEVm11NnNVWXBKOHJRYUFwanF3XzltbVl1VTNBb1Vta3J5NG8tR2xVQmd6WTl1a0xxMlBHRHpXN2pRTjYzVUt2cE1jQ3l2NHVYSWk1TFNNLW0xNTV3UHIyYTAzVHZlWVVGcGVNMlR0N2xBMUtHNTJ4MnNFeldlYUZkbmdoVVhzblVwcjBWbHVIc2tyODhjNENrTGtoRmRMOWNfU2xSdWkwdGdMN2pDb2QzN08zNEtUenhxMkE?oc=5",
+      "tanggal": "2026-12-18T12:23:07.000Z",
+      "sumber": "ANTEROACEH.com"
     },
     {
       "cakupan": "Luar Jatim",

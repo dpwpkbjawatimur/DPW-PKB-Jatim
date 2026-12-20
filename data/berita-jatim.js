@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita-jatim.mjs.
 window.BERITA_JATIM = {
-  "diperbarui": "2026-12-20T06:00:29.884Z",
+  "diperbarui": "2026-12-20T06:50:27.070Z",
   "metode": "Google News RSS + Google Trends (Jawa Timur) otomatis",
   "tren": [
     {
@@ -70,6 +70,28 @@ window.BERITA_JATIM = {
       ]
     },
     {
+      "kata": "penipuan",
+      "volume": "200+",
+      "tanggal": "2026-12-20T05:10:00.000Z",
+      "berita": [
+        {
+          "judul": "OTP dan PIN Rawan Jadi Celah Penipuan, Komdigi Didesak Perketat Aturan Transaksi Digital",
+          "url": "https://inet.detik.com/law-and-policy/d-8805099/otp-dan-pin-rawan-jadi-celah-penipuan-komdigi-didesak-perketat-aturan-transaksi-digital",
+          "sumber": "detikInet"
+        },
+        {
+          "judul": "Penipuan Digital Tembus 780 Ribu Laporan, Ini 5 Transaksi yang Diusulkan Wajib TTE",
+          "url": "https://www.suara.com/tekno/2026/12/19/102208/penipuan-digital-tembus-780-ribu-laporan-ini-5-transaksi-yang-diusulkan-wajib-tte",
+          "sumber": "Suara.com"
+        },
+        {
+          "judul": "Jagalah Warga: Penerapan Tanda Tangan Elektronik Tersertifikasi Harus Masuk RPP PSTE",
+          "url": "https://www.liputan6.com/tekno/read/8352057/jagalah-warga-penerapan-tanda-tangan-elektronik-tersertifikasi-harus-masuk-rpp-pste",
+          "sumber": "Liputan6.com"
+        }
+      ]
+    },
+    {
       "kata": "bank",
       "volume": "200+",
       "tanggal": "2026-12-20T04:50:00.000Z",
@@ -102,14 +124,14 @@ window.BERITA_JATIM = {
           "sumber": "ESPN"
         },
         {
-          "judul": "Austin Reaves leaves no doubt on star status after another win without Luka Doncic",
-          "url": "https://lakeshowlife.com/los-angeles-lakers-austin-reaves-leaves-no-doubt-star-status-after-win-without-luka-doncic-nuggets",
-          "sumber": "Lake Show Life"
+          "judul": "Austin Reaves And Quentin Grimes Expose Nuggets' Problems As Jamal Murray's Big Night Ends In Defeat",
+          "url": "https://sports.ndtv.com/us/nba/austin-reaves-and-quentin-grimes-expose-nuggets-problems-as-jamal-murrays-big-night-ends-in-defeat-12489426",
+          "sumber": "NDTV Sports"
         },
         {
-          "judul": "Lakers Nuggets Basketball",
-          "url": "https://www.idahostatejournal.com/sports/national/lakers-nuggets-basketball/image_1945aa7e-a5a7-5806-9213-336fabaf2263.html",
-          "sumber": "Idaho State Journal"
+          "judul": "Game Recap: Lakers 114, Nuggets 106 (Dec. 19)",
+          "url": "https://www.nba.com/watch/video/game-recap-lakers-114-nuggets-106-dec-19?plsrc=nba&collection=2026-27-game-recaps",
+          "sumber": "NBA.com"
         }
       ]
     },
@@ -119,19 +141,19 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-20T02:50:00.000Z",
       "berita": [
         {
-          "judul": "Josh Allen fires 4 TD passes, Bills edge Bears, win AFC East",
-          "url": "https://www.espn.com/nfl/story/_/id/50832416/bears-bills-josh-allen-caleb-williams",
+          "judul": "Buffalo Bills outlast Chicago Bears, improve to 4-0 against juggernaut NFC North",
+          "url": "https://www.espn.com/nfl/story/_/id/50835505/buffalo-bills-hold-outlast-chicago-bears-get-12-2",
           "sumber": "ESPN"
         },
         {
-          "judul": "Buffalo Bills clinch 2026 AFC East title",
-          "url": "https://www.buffalobills.com/news/buffalo-bills-clinch-2026-afc-east-title",
-          "sumber": "Buffalo Bills"
+          "judul": "Josh Allen rallies Bills past Bears to clinch AFC East",
+          "url": "https://www.cbssports.com/nfl/news/josh-allen-rallies-bills-past-bears-to-clinch-afc-east/",
+          "sumber": "CBS Sports"
         },
         {
-          "judul": "Buffalo Bills rally past Chicago Bears 34-28, ending their 8-game winning streak",
-          "url": "https://www.cbsnews.com/chicago/news/buffalo-bills-rally-past-chicago-bears-34-28/",
-          "sumber": "CBS News"
+          "judul": "NFL Saturday Week 15 preview: NFL got a massive win when it scheduled Bears vs. Bills for primetime",
+          "url": "https://sports.yahoo.com/nfl/article/nfl-saturday-week-15-preview-nfl-got-a-massive-win-when-it-scheduled-bears-vs-bills-for-primetime-191653092.html",
+          "sumber": "Yahoo Sports"
         }
       ]
     },
@@ -151,31 +173,9 @@ window.BERITA_JATIM = {
           "sumber": "detikcom"
         },
         {
-          "judul": "Festival Ancak Agung di Banyuwangi momentum merawat kebersamaan",
-          "url": "https://jatim.antaranews.com/berita/1131992/festival-ancak-agung-di-banyuwangi-momentum-merawat-kebersamaan",
-          "sumber": "Antara News jatim"
-        }
-      ]
-    },
-    {
-      "kata": "penipuan",
-      "volume": "100+",
-      "tanggal": "2026-12-20T05:10:00.000Z",
-      "berita": [
-        {
-          "judul": "OTP dan PIN Rawan Jadi Celah Penipuan, Komdigi Didesak Perketat Aturan Transaksi Digital",
-          "url": "https://inet.detik.com/law-and-policy/d-8805099/otp-dan-pin-rawan-jadi-celah-penipuan-komdigi-didesak-perketat-aturan-transaksi-digital",
-          "sumber": "detikInet"
-        },
-        {
-          "judul": "Penipuan Digital Tembus 780 Ribu Laporan, Ini 5 Transaksi yang Diusulkan Wajib TTE",
-          "url": "https://www.suara.com/tekno/2026/12/19/102208/penipuan-digital-tembus-780-ribu-laporan-ini-5-transaksi-yang-diusulkan-wajib-tte",
+          "judul": "Ancak Agung Meriahkan Hari Jadi ke-255 Kabupaten Banyuwangi",
+          "url": "https://www.suara.com/foto/2026/12/18/100000/ancak-agung-meriahkan-hari-jadi-ke-255-kabupaten-banyuwangi",
           "sumber": "Suara.com"
-        },
-        {
-          "judul": "Jagalah Warga: Penerapan Tanda Tangan Elektronik Tersertifikasi Harus Masuk RPP PSTE",
-          "url": "https://www.liputan6.com/tekno/read/8352057/jagalah-warga-penerapan-tanda-tangan-elektronik-tersertifikasi-harus-masuk-rpp-pste",
-          "sumber": "Liputan6.com"
         }
       ]
     },
@@ -202,24 +202,24 @@ window.BERITA_JATIM = {
       ]
     },
     {
-      "kata": "liburan",
+      "kata": "presiden",
       "volume": "100+",
-      "tanggal": "2026-12-20T01:00:00.000Z",
+      "tanggal": "2026-12-20T02:00:00.000Z",
       "berita": [
         {
-          "judul": "Destinasi Liburan Edukatif Saat Long Weekend agar Anak Belajar Tanpa Bosan",
-          "url": "https://www.fimela.com/lifestyle/read/6329276/destinasi-liburan-edukatif-saat-long-weekend-agar-anak-belajar-tanpa-bosan",
-          "sumber": "Fimela.com"
+          "judul": "Terancam Digulingkan Trump, Presiden Kuba Siapkan \"Neraka Dunia\" bagi AS",
+          "url": "https://internasional.kompas.com/read/2026/12/20/111436470/terancam-digulingkan-trump-presiden-kuba-siapkan-neraka-dunia-bagi-as",
+          "sumber": "Kompas.com"
         },
         {
-          "judul": "6 Destinasi Kids Friendly di Bogor, dari Taman Safari hingga The Jungle Waterpark",
-          "url": "https://www.pikiran-rakyat.com/gaya-hidup/pr-0110616319/6-destinasi-kids-friendly-di-bogor-dari-taman-safari-hingga-the-jungle-waterpark",
-          "sumber": "Pikiran-Rakyat.com"
+          "judul": "Trump Isyaratkan 'Sesuatu' Akan Terjadi di Kuba, Apakah Invasi AS?",
+          "url": "https://news.detik.com/bbc-world/d-8803318/trump-isyaratkan-sesuatu-akan-terjadi-di-kuba-apakah-invasi-as",
+          "sumber": "detikNews"
         },
         {
-          "judul": "10 Destinasi Wisata Keluarga di Indonesia untuk Libur Akhir Tahun Bersama Anak",
-          "url": "https://www.ntvnews.id/hiburan/01130697/10-destinasi-wisata-keluarga-di-indonesia-untuk-libur-akhir-tahun-bersama-anak",
-          "sumber": "NTVNews.id"
+          "judul": "Mencekam! Ekonomi Kuba Ambruk 12% Dihajar AS, Turis & Tambang Kolaps",
+          "url": "https://www.cnbcindonesia.com/news/20261219203400-4-795669/mencekam-ekonomi-kuba-ambruk-12-dihajar-as-turis-tambang-kolaps",
+          "sumber": "CNBC Indonesia"
         }
       ]
     }
@@ -3907,7 +3907,7 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOb04tYlJtd2RFY1ZMcVZzNUo3dkpIRzMtUWg5ek1IVHpreGgtV3ROX21SbXk4RGlHeGE1bnpwU2lYUlZZVW5oMHNhRUhmdl9QVF9iNE9za2hsTHRZRldmNUFNYUMzNzJ6dkI0WDlnVEJzVU9aUDVqVmFJdWVxWlY2cTlhRlVPczdKVVlYSVpqbzQ3S28zVmNYTWV5M0I0bHNzLVhPa2NwYmpDa28tMDkwanVqbHFBUVpsSFpGX3J0VHNvNDljRkFNVnQ4N1g0VFVaYUxpd1pIdw?oc=5",
       "tanggal": "2026-12-18T11:50:00.000Z",
       "sumber": "FaktualNews.co",
-      "hot": true
+      "hot": false
     },
     {
       "topik": "Transportasi & infrastruktur",
