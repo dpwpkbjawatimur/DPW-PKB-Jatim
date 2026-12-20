@@ -1,12 +1,12 @@
 // Ditulis otomatis oleh scripts/update-berita-jatim.mjs.
 window.BERITA_JATIM = {
-  "diperbarui": "2026-12-20T18:08:03.678Z",
+  "diperbarui": "2026-12-20T19:15:43.744Z",
   "metode": "Google News RSS + Google Trends (Jawa Timur) otomatis",
   "tren": [
     {
-      "kata": "mu",
-      "volume": "2000+",
-      "tanggal": "2026-12-20T17:20:00.000Z",
+      "kata": "klasemen arsenal vs manchester united f.c.",
+      "volume": "5000+",
+      "tanggal": "2026-12-20T18:10:00.000Z",
       "berita": [
         {
           "judul": "Video: Duel Panas Malam Ini! Prediksi Starting XI Arsenal vs Man United",
@@ -14,75 +14,135 @@ window.BERITA_JATIM = {
           "sumber": "20detik"
         },
         {
-          "judul": "MU Juru Kunci Liga Inggris usai Crystal Palace Petik Hasil Imbang",
-          "url": "https://www.cnnindonesia.com/olahraga/20261220231453-142-1441183/mu-juru-kunci-liga-inggris-usai-crystal-palace-petik-hasil-imbang",
-          "sumber": "CNN Indonesia"
-        },
-        {
-          "judul": "Jadwal Bola Malam Ini: Arsenal vs Man United, Deportivo Jamu Real Madrid",
-          "url": "https://www.medcom.id/olahraga/liga-dunia/MkM521vk-jadwal-bola-malam-ini-arsenal-vs-man-united-deportivo-jamu-real-madrid",
-          "sumber": "Medcom.id"
-        }
-      ]
-    },
-    {
-      "kata": "ajax",
-      "volume": "500+",
-      "tanggal": "2026-12-20T16:30:00.000Z",
-      "berita": [
-        {
-          "judul": "Eredivisie | Ajax zoekt na rust naar openingsgoal tegen Go Ahead",
-          "url": "https://www.nu.nl/voetbal/6420508/eredivisie-ajax-zoekt-na-rust-naar-openingsgoal-tegen-go-ahead.html",
-          "sumber": "NU"
-        },
-        {
-          "judul": "Maduro geniet van Ter Stegen: 'Hij pakt ballen die andere keepers niet hebben'",
-          "url": "https://www.voetbalprimeur.nl/nieuws/2172389/maduro-geniet-van-ter-stegen.html",
-          "sumber": "VoetbalPrimeur"
-        },
-        {
-          "judul": "Míchel verklaart afwezigheid Baas: ‘De laatste vier wedstrijden gespeeld met hamstringklachten’",
-          "url": "https://www.ajaxshowtime.com/hoofdnieuws/michel-verklaart-afwezigheid-baas-de-laatste-vier-wedstrijden-gespeeld-met-hamstringklachten",
-          "sumber": "Ajax Showtime"
-        }
-      ]
-    },
-    {
-      "kata": "klasemen sunderland vs crystal palace",
-      "volume": "500+",
-      "tanggal": "2026-12-20T16:10:00.000Z",
-      "berita": [
-        {
-          "judul": "Remontada Dramatis Ukir Sejarah: Manchester United Terbenam di Posisi Juru Kunci Jelang Hadapi Arsenal",
-          "url": "https://www.goal.com/id/berita/remontada-dramatis-ukir-sejarah-manchester-united-terbenam-di-posisi-juru-kunci-jelang-hadapi-arsenal/blt0501e1138c2a393c",
+          "judul": "Video: Diwarnai Kontroversi Wasit, Kemenangan Dramatis Kukuhkan Arsenal di Puncak dan Benamkan Manchester United ke Dasar Liga Primer Inggris",
+          "url": "https://www.goal.com/id/berita/video-diwarnai-kontroversi-wasit-kemenangan-dramatis-kukuhkan-arsenal-di-puncak-dan-benamkan-manchester-united-ke-dasar-liga-primer-inggris/blt5310c2d775772b51",
           "sumber": "Goal.com"
         },
         {
-          "judul": "MU Pesta Natal Sederhana, Ada Ancaman Degradasi di Depan Mata",
-          "url": "https://sport.detik.com/sepakbola/liga-inggris/d-8806502/mu-pesta-natal-sederhana-ada-ancaman-degradasi-di-depan-mata",
-          "sumber": "detikSport"
+          "judul": "MU Juru Kunci Liga Inggris usai Crystal Palace Petik Hasil Imbang",
+          "url": "https://www.cnnindonesia.com/olahraga/20261220231453-142-1441183/mu-juru-kunci-liga-inggris-usai-crystal-palace-petik-hasil-imbang",
+          "sumber": "CNN Indonesia"
+        }
+      ]
+    },
+    {
+      "kata": "genoa vs udinese",
+      "volume": "500+",
+      "tanggal": "2026-12-20T17:40:00.000Z",
+      "berita": [
+        {
+          "judul": "Saksikan Genoa vs Udinese hari ini: siapa yang menyiarkan pertandingan di TV dan live streaming?",
+          "url": "https://www.goal.com/id/berita/saksikan-genoa-vs-udinese-hari-ini-siapa-yang-menyiarkan-pertandingan-di-tv-dan-live-streaming/bltde635aaa2ed7b052",
+          "sumber": "Goal.com"
         },
         {
-          "judul": "Manchester United di Ambang Aib, Posisi Juru Kunci Mengintai saat Natal",
-          "url": "https://www.bola.com/inggris/read/8356482/manchester-united-di-ambang-aib-posisi-juru-kunci-mengintai-saat-natal",
-          "sumber": "Bola.com"
+          "judul": "Prediksi Skor Genoa vs Udinese: Statistik dan Head-to-head di Serie A Italia",
+          "url": "https://jambi.tribunnews.com/superball/1213681/prediksi-skor-genoa-vs-udinese-statistik-dan-head-to-head-di-serie-a-italia",
+          "sumber": "Tribunjambi.com"
+        },
+        {
+          "judul": "Genoa Masukkan Ostigard dalam Skuad Hadapi Udinese",
+          "url": "https://peradaban.id/genoa-ostigard-hadapi-udinese",
+          "sumber": "Peradaban.id"
         }
       ]
     },
     {
       "kata": "klasemen celta vigo vs atlético madrid",
-      "volume": "200+",
+      "volume": "500+",
       "tanggal": "2026-12-20T17:30:00.000Z",
-      "berita": []
-    },
-    {
-      "kata": "atlético madrid",
-      "volume": "200+",
-      "tanggal": "2026-12-20T16:30:00.000Z",
       "berita": [
         {
-          "judul": "Simeone urges Atletico Madrid not to focus on LaLiga pace-setters Barcelona",
-          "url": "https://www.beinsports.com/en-us/soccer/la-liga/articles/simeone-urges-atletico-madrid-not-to-focus-on-laliga-pace-setters-barcelona-2026-12-19",
+          "judul": "Celta Vs Atletico Madrid: Los Colchoneros Menang 2-0",
+          "url": "https://sport.detik.com/sepakbola/liga-spanyol/d-8806684/celta-vs-atletico-madrid-los-colchoneros-menang-2-0",
+          "sumber": "detikSport"
+        },
+        {
+          "judul": "Saksikan Celta Vigo vs Atletico Madrid hari ini: Siapa yang menyiarkan laga ini di TV dan melalui streaming?",
+          "url": "https://www.goal.com/id/berita/saksikan-celta-vigo-vs-atletico-madrid-hari-ini-siapa-yang-menyiarkan-laga-ini-di-tv-dan-melalui-streaming/bltdf35954b3479e9ee",
+          "sumber": "Goal.com"
+        },
+        {
+          "judul": "Prediksi Skor Celta Vigo vs Atletico Madrid: Statistik dan Head-to-head di La Liga Spanyol",
+          "url": "https://jambi.tribunnews.com/superball/1213660/prediksi-skor-celta-vigo-vs-atletico-madrid-statistik-dan-head-to-head-di-la-liga-spanyol",
+          "sumber": "Tribunjambi.com"
+        }
+      ]
+    },
+    {
+      "kata": "al nassr",
+      "volume": "500+",
+      "tanggal": "2026-12-20T17:10:00.000Z",
+      "berita": [
+        {
+          "judul": "Al Nassr Vs Al Kholood: Menang 2-0, Ronaldo Cs ke Final Saudi Super Cup",
+          "url": "https://sport.detik.com/sepakbola/bola-dunia/d-8806718/al-nassr-vs-al-kholood-menang-2-0-ronaldo-cs-ke-final-saudi-super-cup",
+          "sumber": "detikSport"
+        },
+        {
+          "judul": "Cara membeli tiket Piala Super Saudi: Jadwal, harga tiket, dan informasi lainnya",
+          "url": "https://www.goal.com/id/tiket-perjalanan/lomba/cara-membeli-tiket-piala-super-saudi-jadwal-harga-tiket-dan-informasi-lainnya/A~blt3156e17ee6dee49f",
+          "sumber": "Goal.com"
+        },
+        {
+          "judul": "Prediksi Al Nassr vs Al Kholood: Head To Head, Susunan Pemain, Tebak Skor",
+          "url": "https://www.indosport.com/sepakbola/20261219/prediksi-al-nassr-vs-al-kholood-head-to-head-susunan-pemain-tebak-skor",
+          "sumber": "Indosport.com"
+        }
+      ]
+    },
+    {
+      "kata": "schalke 04 vs mönchengladbach",
+      "volume": "200+",
+      "tanggal": "2026-12-20T18:30:00.000Z",
+      "berita": [
+        {
+          "judul": "FC Schalke 04 - Gladbach im Liveticker: Kellerduell in Bundesliga",
+          "url": "https://www.focus.de/sport/fussball/fc-schalke-04-gladbach-im-liveticker-kellerduell-in-bundesliga_06de771a-9201-4a40-b441-68b81585e26a.html",
+          "sumber": "FOCUS online"
+        },
+        {
+          "judul": "Kleindienst in der Startelf",
+          "url": "https://www.borussia.de/news/kleindienst-in-der-startelf",
+          "sumber": "Borussia Mönchengladbach"
+        },
+        {
+          "judul": "Schalke 04 muss gegen Mönchengladbach auf Vitalie Becker und Robin Gosens verzichten",
+          "url": "https://sport.sky.de/fussball/artikel/schalke-04-muss-gegen-moenchengladbach-wohl-auf-vitalie-becker-und-robin-gosens-verzichten/13626103/34942",
+          "sumber": "Sky.de"
+        }
+      ]
+    },
+    {
+      "kata": "genoa",
+      "volume": "200+",
+      "tanggal": "2026-12-20T17:20:00.000Z",
+      "berita": [
+        {
+          "judul": "Zarraga segna: l'Udinese va avanti a Marassi sul Genoa",
+          "url": "https://www.tufutbolero.com/it/notizie/zarraga-segna-l-udinese-va-avanti-a-marassi-sul-genoa-5e3a23",
+          "sumber": "Tu Futbolero"
+        },
+        {
+          "judul": "La coreografia speciale della Gradinata Nord per l'ultima partita del 2026: in mostra tutte le maglie del Genoa",
+          "url": "https://www.corrieredellosport.it/foto/calcio/serie-a/genoa/2026/12/20-153444998/la_coreografia_speciale_della_gradinata_nord_per_l_ultima_partita_del_2026_in_mostra_tutte_le_maglie_del_genoa",
+          "sumber": "Corriere dello Sport"
+        },
+        {
+          "judul": "Genoa-Udinese 0-2",
+          "url": "https://www.udinese.it/Apps/WebObjects/Udinese.woa/wa/viewSection?id=94322&lang=ita",
+          "sumber": "Udinese"
+        }
+      ]
+    },
+    {
+      "kata": "atletico",
+      "volume": "200+",
+      "tanggal": "2026-12-20T16:50:00.000Z",
+      "berita": [
+        {
+          "judul": "Celta Vigo 0-2 Atletico Madrid: Llorente and Hancko strike as Simeone's men earn gritty away victory",
+          "url": "https://www.beinsports.com/en-au/football/laliga/articles/celta-vigo-0-2-atletico-madrid-llorente-and-hancko-strike-as-simeones-men-earn-gritty-away-victory-2026-12-20",
           "sumber": "beIN SPORTS"
         },
         {
@@ -91,53 +151,53 @@ window.BERITA_JATIM = {
           "sumber": "Sports Mole"
         },
         {
-          "judul": "Llorente and Hancko rescue Atlético at Balaídos: how LaLiga stands",
-          "url": "https://onefootball.com/en/news/llorente-and-hancko-rescue-atletico-at-balaidos-how-laliga-stands-43997931",
-          "sumber": "OneFootball"
+          "judul": "Simeone talks opportunities, defending, injuries before Celta visit",
+          "url": "https://sports.yahoo.com/soccer/articles/simeone-talks-opportunities-defending-injuries-141857964.html",
+          "sumber": "Yahoo Sports"
         }
       ]
     },
     {
-      "kata": "genoa vs udinese",
+      "kata": "alaves",
       "volume": "100+",
-      "tanggal": "2026-12-20T17:40:00.000Z",
+      "tanggal": "2026-12-20T18:40:00.000Z",
       "berita": [
         {
-          "judul": "Preview: Genoa vs Udinese - prediction, team news, lineups",
-          "url": "https://www.sportsmole.co.uk/football/genoa/preview/genoa-vs-udinese-prediction-team-news-lineups_611432.html",
+          "judul": "Preview: Alaves vs Elche - prediction, team news, lineups",
+          "url": "https://www.sportsmole.co.uk/football/elche/preview/alaves-vs-elche-prediction-team-news-lineups_611474.html",
           "sumber": "Sports Mole"
         },
         {
-          "judul": "Watch Genoa vs Udinese live today: who is showing the match on TV and streaming?",
-          "url": "https://www.goal.com/en-ca/news/watch-genoa-vs-udinese-live-today-who-is-showing-the-match-on-tv-and-streaming/bltde635aaa2ed7b052",
+          "judul": "Watch Deportivo Alaves vs Elche live today: Who is broadcasting the match on TV and via live stream?",
+          "url": "https://www.goal.com/en-ca/news/live-stream-online-tv-where-to-watch-deportivo-alaves-v-elche/blt5c11aa5de55cd999",
           "sumber": "Goal.com"
         },
         {
-          "judul": "✅ Genoa-Udinese teams confirmed: calls on Alaba, El Shaarawy and Solet 👀",
-          "url": "https://onefootball.com/en/news/genoa-udinese-teams-confirmed-calls-on-alaba-el-shaarawy-and-solet-43997458",
-          "sumber": "OneFootball"
+          "judul": "Alaves Face Elche at Mendizorroza After Strong December Run",
+          "url": "https://demokratis.co.id/en/alaves-face-elche-mendizorroza-december",
+          "sumber": "Demokratis.co.id"
         }
       ]
     },
     {
-      "kata": "genoa",
+      "kata": "alavés vs elche",
       "volume": "100+",
-      "tanggal": "2026-12-20T17:20:00.000Z",
+      "tanggal": "2026-12-20T18:20:00.000Z",
       "berita": [
         {
-          "judul": "Serie A: Genoa-Udinese DIRETTA e FOTO",
-          "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/20/serie-a-genoa-udinese-diretta-e-foto_ee8fcf89-e337-4c2a-896b-da8943442550.html",
-          "sumber": "ANSA"
+          "judul": "El Elche CF quiere atragantarse con el turrón y no con el descenso",
+          "url": "https://alicanteplaza.es/alicanteplaza/deportesalicante/el-elche-cf-quiere-atragantarse-con-el-turron-y-no-con-el-descenso",
+          "sumber": "Alicante Plaza"
         },
         {
-          "judul": "La coreografia speciale della Gradinata Nord per l'ultima partita del 2026: in mostra tutte le maglie del Genoa",
-          "url": "https://www.corrieredellosport.it/foto/calcio/serie-a/genoa/2026/12/20-153444998/la_coreografia_speciale_della_gradinata_nord_per_l_ultima_partita_del_2026_in_mostra_tutte_le_maglie_del_genoa",
-          "sumber": "Corriere dello Sport"
+          "judul": "EN DIRECTO - Toni amplía su racha para poner el primero en el marcador (1-0)",
+          "url": "https://www.gasteizhoy.com/alaves-elche-laliga-2026/",
+          "sumber": "Gasteiz Hoy"
         },
         {
-          "judul": "L'Udinese cerca l'impresa a Genova, la diretta",
-          "url": "https://www.rainews.it/tgr/fvg/articoli/2026/12/ludinese-cerca-limpresa-a-genova-la-diretta-2c13e70d-de01-40fc-a839-1f97c1cbbe05.html",
-          "sumber": "RaiNews"
+          "judul": "El Alavés persigue corroborar su racha ante el Elche",
+          "url": "https://www.noticiasdealava.eus/alaves/2026/12/20/alaves-elche-laliga-previa-11874168.html",
+          "sumber": "Diario de Noticias de Álava"
         }
       ]
     },
@@ -147,63 +207,19 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-20T16:40:00.000Z",
       "berita": [
         {
-          "judul": "Beşiktaş'ın füzecisi Junior Olaitan'dan kariyer sezonu! Rize'ye de attı",
-          "url": "https://www.fanatik.com.tr/besiktas/besiktasin-fuzecisi-junior-olaitandan-kariyer-sezonu-rizeye-de-atti-2648899",
-          "sumber": "Fanatik"
+          "judul": "Beşiktaş, ÇRS Karşısında Devre Arasına 1-0 Önde Girdi",
+          "url": "https://www.beyazbelgehaber.com/haber/besiktas-crs-karsisinda-devre-arasina-1-0-onde-girdi",
+          "sumber": "www.beyazbelgehaber.com"
         },
         {
-          "judul": "Beşiktaş İstanbul'da Çaykur Rizespor ile Maçta Tek Değişiklik Yaptı",
-          "url": "https://www.mersinhaber.com/haber-besiktas-istanbulda-caykur-rizespor-ile-macta-tek-degisiklik-yapti/878716",
-          "sumber": "Mersin Haber"
+          "judul": "Junior Olaitan: Şampiyonluk için savaşacağız",
+          "url": "https://www.sabah.com.tr/spor/futbol/2026/12/20/junior-olaitan-sampiyonluk-icin-savasacagiz",
+          "sumber": "Sabah"
         },
         {
-          "judul": "Serdal Adalı'dan futbolculara maç öncesi mesaj",
-          "url": "https://www.fotospor.com.tr/besiktas/serdal-adalidan-futbolculara-mac-oncesi-mesaj-719719",
-          "sumber": "Fotospor"
-        }
-      ]
-    },
-    {
-      "kata": "freiburg vs vfb",
-      "volume": "100+",
-      "tanggal": "2026-12-20T16:20:00.000Z",
-      "berita": [
-        {
-          "judul": "Fußball-Bundesliga - Freiburg gewinnt gegen Stuttgart - Leverkusen übernimmt Tabellenführung",
-          "url": "https://www.deutschlandfunk.de/freiburg-gewinnt-gegen-stuttgart-leverkusen-uebernimmt-tabellenfuehrung-100.html",
-          "sumber": "Deutschlandfunk"
-        },
-        {
-          "judul": "VfB Stuttgart gibt Aufstellung für Jahresabschluss bekannt",
-          "url": "https://www.wochenblatt-reporter.de/c-sport/vfb-stuttgart-gibt-aufstellung-fuer-jahresabschluss-bekannt_a977725",
-          "sumber": "Wochenblatt Reporter"
-        },
-        {
-          "judul": "Ndoye trifft für Nottingham +++ Freiburg siegt spät und überwintert als Zweiter",
-          "url": "https://www.watson.ch/sport/bundesliga/856996877-last-minute-sieg-fuer-freiburg-ndoye-trifft-gegen-everton",
-          "sumber": "Watson"
-        }
-      ]
-    },
-    {
-      "kata": "crystal palace",
-      "volume": "100+",
-      "tanggal": "2026-12-20T15:50:00.000Z",
-      "berita": [
-        {
-          "judul": "5 notes-inspired press conference manager rants as Thomas Frank joins the list",
-          "url": "https://www.planetfootball.com/lists-and-rankings/notes-press-conference-manager-rants-thomas-frank",
-          "sumber": "Planet Football"
-        },
-        {
-          "judul": "Crystal Palace Challenges Fixture Schedule After Advancing in Cup",
-          "url": "https://cwibc.co.id/en/crystal-palace-fixture-schedule",
-          "sumber": "cwibc.co.id"
-        },
-        {
-          "judul": "Frank rages at ‘14 matches in 45 days’; Endrick seeks Madrid exit; WCL draw: football – as it happened",
-          "url": "https://www.theguardian.com/football/live/2026/dec/18/weekend-football-countdown-premier-league-latest-and-more-football-news-live",
-          "sumber": "The Guardian"
+          "judul": "Recep Uçar Beşiktaş kazanmayı bizden çok hak etti",
+          "url": "https://beinsports.com.tr/haber/recep-ucar-besiktas-kazanmayi-bizden-cok-hak-etti",
+          "sumber": "beinsports.com.tr"
         }
       ]
     }
