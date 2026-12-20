@@ -1,8 +1,19 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-20T05:07:06.393Z",
+  "diperbarui": "2026-12-20T06:00:19.579Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Organisasi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "DPC PKB Murung Raya Dikukuhkan, Rahmanto Muhidin Ingatkan Pentingnya Konsolidasi dan Kerja Nyata",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQYkJxRzZoN0l3NE01cjJJRjFaMUxteF9rSk92dkhFYUpMSlNoaC1QZDROcGdPQlhlVlZNYkZkVzQ4WVhmMThIMGplNG14Zm9FU1QxZ3BUTzNsRWk0d0YwM05oOXdyWklVeGUtZ0RWTUZPV19sQ2kyd2lUTjdJMUtsY3ZjVG5qVmQzcWpSaUlkNTFsXzZORVc4REQ0WktJcXVrNXo3c0NtQTJ5azFDOG1RM0RIdVBWMTROZW1rS05hQWZkWlcy?oc=5",
+      "tanggal": "2026-12-20T05:24:51.000Z",
+      "sumber": "Lentera Kalimantan"
+    },
     {
       "cakupan": "Luar Jatim",
       "topik": "Politik",
@@ -3040,26 +3051,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPT29yLXV2MEZtVmR6MzZqQjVUVzRMc29hM3R3LUp6YVVhdnBTY0NkTmtIWURyYnBQbm9lbnVRUjRHd3AtU0J6SFJYMFJSckhwU3lXS3Rmd3hZbmk5WlRLWmJhTk1QUFdCdjZrOS1aeUVPYWpkdjNhc3RPakp4YW1YTXp2VWtHYmFLSVFRMFZ1em9WM0U2WkpYYkkzXzU3Z3g3?oc=5",
       "tanggal": "2026-12-13T07:14:08.000Z",
       "sumber": "beritajatim.com"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Organisasi",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "beritajatim.com",
-          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1nSkhMNkZWa0N3VU53aEdDXzJ2SDFFMmVyRVlfQmpma2VMVHRBYktDUjF6Rk9CTU9FOXZfMk9nbW5EWWhMb0NZQg?oc=5"
-        },
-        {
-          "sumber": "pusaran.net",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQOUxsdFJnODJLS0EyRGxFSG9YTUozNldiRlp2YjZDSy1mMTZ2ODRpV1I3bjUyMlJjdW9Odll0MWpMZ01wc2Zuak1jWk9tU0JpUXp5VjhhNDVQTHJncnJZTXJPNGFwSTNGVVRFOXZjY3h1SnB2LWp3ZWtqWXlEb3R4WEN6RWVrVkRoanlWNHJ4Tkc1ZTJUVHBYcFZkWi0xUlRzOUllb1BR0gGrAUFVX3lxTE9iSTFiRnNZdVdLUkQxanZZaVJBa29mYVNWYm1xVV9CTndrUnhHSnJ3RzFtb0FSelNsSEJsaG5UWVFmbk4tc19HcGdWLW1razNCaGVySHN4bUY1eUk1VWZmSTVobEE3YkJvc3hDcFVJZEJhYmNNMWROWW8tQnJ4RzZyYTZ5Y3hCdFJ4a05kMms5anhlbE5ZRTJ0am1lRlZyanpDUHhmZTNROGRFcw?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "Garda Bangsa se-Jatim Siap Kerja Keras Antar Gus Halim ke Grahadi",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZ291ajBaVGdfUUctRUNlekdvRHI0MmtFVGNHMFVTTXZkNHNIVlFncnVZT2dFNGFFNGFlaHh4bUpqWEg3S0xyaGV2MS13MFBydEtQUkJadE9jUkF5VFhnWUZwUzVIRTc3NmtRMExnRUxCTFNMNDlmUE9ZVExkSE9rSzhQTmM4TGRqODN4SzZBLTgyeE9LSGMtWlJ1bHPSAaIBQVVfeXFMTW5MREZENWNqR3F4cHZ1Z2xaRFZZUnBEMkN0dXloUDJqUmRxczBwOENlcWs1a2l3a09yeE9wN0I0azRRdVJCS3k4eUllWm9mSE13RnRpMVdHNXgtS0RlSXFSd0VUNENEU3RMWDVGSmlLR3N5aTNXLWc4TWZsd2VKV0pUTURpY2FrUnI3NGVRcXJQXzRPTU9TdXhUcENvQUtaWkt3?oc=5",
-      "tanggal": "2026-12-13T05:09:00.000Z",
-      "sumber": "jatimnow.com"
     }
   ]
 };

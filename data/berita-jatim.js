@@ -1,27 +1,49 @@
 // Ditulis otomatis oleh scripts/update-berita-jatim.mjs.
 window.BERITA_JATIM = {
-  "diperbarui": "2026-12-20T05:07:17.242Z",
+  "diperbarui": "2026-12-20T06:00:29.884Z",
   "metode": "Google News RSS + Google Trends (Jawa Timur) otomatis",
   "tren": [
     {
-      "kata": "klasemen fc barcelona vs real sociedad",
-      "volume": "5000+",
-      "tanggal": "2026-12-19T22:20:00.000Z",
+      "kata": "harga bahan bakar minyak di indonesia",
+      "volume": "500+",
+      "tanggal": "2026-12-20T03:30:00.000Z",
       "berita": [
         {
-          "judul": "Flick Lampaui Enrique dan Guardiola, Terus Melangkah Menuju Takhta Bersejarah Rijkaard",
-          "url": "https://www.goal.com/id/berita/flick-lampaui-enrique-dan-guardiola-terus-melangkah-menuju-takhta-bersejarah-rijkaard/blt825c7c81dfe5c295",
-          "sumber": "Goal.com"
+          "judul": "Harga BBM Terbaru di Seluruh SPBU RI, Berlaku 20 Desember 2026",
+          "url": "https://www.cnbcindonesia.com/news/20261220065914-4-795696/harga-bbm-terbaru-di-seluruh-spbu-ri-berlaku-20-desember-2026",
+          "sumber": "CNBC Indonesia"
         },
         {
-          "judul": "Hanya 34 Detik, Raphinha Bikin Gol Kilat Bersejarah",
-          "url": "https://sport.detik.com/sepakbola/liga-spanyol/d-8805716/hanya-34-detik-raphinha-bikin-gol-kilat-bersejarah",
-          "sumber": "detikSport"
+          "judul": "Harga BBM Pertamina, Shell, dan BP-AKR Stabil per 20 Desember 2026, Cek Daftar Lengkapnya",
+          "url": "https://www.suara.com/bisnis/2026/12/20/111252/harga-bbm-pertamina-shell-dan-bp-akr-stabil-per-20-desember-2026-cek-daftar-lengkapnya",
+          "sumber": "Suara.com"
         },
         {
-          "judul": "Hasil Barcelona Vs Sociedad 3-0: Blaugrana Tutup 2026 dengan Sempurna",
-          "url": "https://bola.kompas.com/read/2026/12/20/05032508/hasil-barcelona-vs-sociedad-3-0-blaugrana-tutup-2026-dengan-sempurna?page=all",
-          "sumber": "Kompas.com"
+          "judul": "Harga BBM Pertamina 20 Desember 2026 jelang Libur Nataru, Cek Sebelum Bepergian!",
+          "url": "https://www.inews.id/news/nasional/harga-bbm-pertamina-20-desember-2026-jelang-libur-nataru-cek-sebelum-bepergian",
+          "sumber": "iNews.ID"
+        }
+      ]
+    },
+    {
+      "kata": "katon bagaskara",
+      "volume": "500+",
+      "tanggal": "2026-12-20T00:50:00.000Z",
+      "berita": [
+        {
+          "judul": "Foto-foto Rumah Katon Bagaskara Kebanjiran, Kini Air Sudah Surut",
+          "url": "https://www.detik.com/properti/foto-berita/d-8805871/foto-foto-rumah-katon-bagaskara-kebanjiran-kini-air-sudah-surut",
+          "sumber": "detikcom"
+        },
+        {
+          "judul": "Rumah Kebanjiran, Katon Bagaskara Minta Tolong ke Pramono Anung",
+          "url": "https://www.cnnindonesia.com/hiburan/20261219180820-234-1440931/rumah-kebanjiran-katon-bagaskara-minta-tolong-ke-pramono-anung",
+          "sumber": "CNN Indonesia"
+        },
+        {
+          "judul": "Banjir Kembali Rendam Rumah Katon Bagaskara di Kebayoran Baru",
+          "url": "https://peradaban.id/banjir-rendam-rumah-katon-bagaskara",
+          "sumber": "Peradaban.id"
         }
       ]
     },
@@ -48,24 +70,24 @@ window.BERITA_JATIM = {
       ]
     },
     {
-      "kata": "harga bahan bakar minyak di indonesia",
+      "kata": "bank",
       "volume": "200+",
-      "tanggal": "2026-12-20T03:30:00.000Z",
+      "tanggal": "2026-12-20T04:50:00.000Z",
       "berita": [
         {
-          "judul": "Harga BBM Terbaru di Seluruh SPBU RI, Berlaku 20 Desember 2026",
-          "url": "https://www.cnbcindonesia.com/news/20261220065914-4-795696/harga-bbm-terbaru-di-seluruh-spbu-ri-berlaku-20-desember-2026",
-          "sumber": "CNBC Indonesia"
+          "judul": "Wells Fargo's blunt Micron call didn't take long to land",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/wells-fargos-blunt-micron-call-231700850.html",
+          "sumber": "Yahoo Finance"
         },
         {
-          "judul": "Harga BBM Pertamina, Shell, dan BP-AKR Stabil per 20 Desember 2026, Cek Daftar Lengkapnya",
-          "url": "https://www.suara.com/bisnis/2026/12/20/111252/harga-bbm-pertamina-shell-dan-bp-akr-stabil-per-20-desember-2026-cek-daftar-lengkapnya",
-          "sumber": "Suara.com"
+          "judul": "Bank of America resets Micron stock price target after earnings",
+          "url": "https://www.thestreet.com/investing/stocks/bank-of-america-resets-micron-stock-price-target-after-earnings",
+          "sumber": "TheStreet"
         },
         {
-          "judul": "Harga BBM Pertamina 20 Desember 2026 jelang Libur Nataru, Cek Sebelum Bepergian!",
-          "url": "https://www.inews.id/news/nasional/harga-bbm-pertamina-20-desember-2026-jelang-libur-nataru-cek-sebelum-bepergian",
-          "sumber": "iNews.ID"
+          "judul": "If Micron’s Margin Is “Not Going to Decline Below 70 Percent,” One Analyst’s Target Holds. Can Micron Prove It?",
+          "url": "https://www.tikr.com/blog/if-microns-margin-is-not-going-to-decline-below-70-percent-one-analysts-target-holds-can-micron-prove-it",
+          "sumber": "TIKR.com"
         }
       ]
     },
@@ -80,9 +102,9 @@ window.BERITA_JATIM = {
           "sumber": "ESPN"
         },
         {
-          "judul": "Rui Hachimura will start in Denver debut",
-          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-19/rui-hachimura-will-start-in-denver-debut",
-          "sumber": "NBC Sports"
+          "judul": "Austin Reaves leaves no doubt on star status after another win without Luka Doncic",
+          "url": "https://lakeshowlife.com/los-angeles-lakers-austin-reaves-leaves-no-doubt-star-status-after-win-without-luka-doncic-nuggets",
+          "sumber": "Lake Show Life"
         },
         {
           "judul": "Lakers Nuggets Basketball",
@@ -97,41 +119,63 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-20T02:50:00.000Z",
       "berita": [
         {
-          "judul": "Seahawks find 'ways to win,' take 1.5-game lead over Rams in NFC wild-card chase",
-          "url": "https://www.espn.com/soccer/nfl/story/_/id/50834582/seahawks-bypass-fancy-points-do-enough-outlast-eagles",
+          "judul": "Josh Allen fires 4 TD passes, Bills edge Bears, win AFC East",
+          "url": "https://www.espn.com/nfl/story/_/id/50832416/bears-bills-josh-allen-caleb-williams",
           "sumber": "ESPN"
         },
         {
-          "judul": "Grey Zabel Makes ‘Game-Changing Play’ In Seahawks’ Win Over Eagles",
-          "url": "https://www.seahawks.com/news/grey-zabel-makes-game-changing-play-in-seahawks-win-over-eagles",
-          "sumber": "Seattle Seahawks"
+          "judul": "Buffalo Bills clinch 2026 AFC East title",
+          "url": "https://www.buffalobills.com/news/buffalo-bills-clinch-2026-afc-east-title",
+          "sumber": "Buffalo Bills"
         },
         {
-          "judul": "NFL Saturday Week 15 preview: Jaxon Smith-Njigba tries to keep up record pace as Seahawks face Eagles",
-          "url": "https://sports.yahoo.com/nfl/article/nfl-saturday-week-15-preview-jaxon-smith-njigba-tries-to-keep-up-record-pace-as-seahawks-face-eagles-161012254.html",
-          "sumber": "Yahoo Sports"
+          "judul": "Buffalo Bills rally past Chicago Bears 34-28, ending their 8-game winning streak",
+          "url": "https://www.cbsnews.com/chicago/news/buffalo-bills-rally-past-chicago-bears-34-28/",
+          "sumber": "CBS News"
         }
       ]
     },
     {
-      "kata": "katon bagaskara",
+      "kata": "gus iqdam banyuwangi",
       "volume": "200+",
-      "tanggal": "2026-12-20T00:50:00.000Z",
+      "tanggal": "2026-12-20T02:30:00.000Z",
       "berita": [
         {
-          "judul": "Foto-foto Rumah Katon Bagaskara Kebanjiran, Kini Air Sudah Surut",
-          "url": "https://www.detik.com/properti/foto-berita/d-8805871/foto-foto-rumah-katon-bagaskara-kebanjiran-kini-air-sudah-surut",
+          "judul": "Peringati Harjaba ke-255, Bupati Ipuk Berikan Penghargaan kepada Warga Berprestasi dan Mitra Pembangunan",
+          "url": "https://banyuwangikab.go.id/berita/peringati-harjaba-ke-255-bupati-ipuk-berikan-penghargaan-kepada-warga-berprestasi-dan-mitra-pembangunan",
+          "sumber": "Portal Banyuwangi"
+        },
+        {
+          "judul": "HUT ke-255 Banyuwangi, Relawan Angkut 6,8 Ton Sampah dari Sungai",
+          "url": "https://www.detik.com/jatim/berita/d-8804008/hut-ke-255-banyuwangi-relawan-angkut-6-8-ton-sampah-dari-sungai",
           "sumber": "detikcom"
         },
         {
-          "judul": "Rumahnya Kebanjiran Lagi, Katon Bagaskara Minta Tolong ke Pramono Anung",
-          "url": "https://entertainment.kompas.com/read/2026/12/20/074718866/rumahnya-kebanjiran-lagi-katon-bagaskara-minta-tolong-ke-pramono-anung",
-          "sumber": "Kompas.com"
+          "judul": "Festival Ancak Agung di Banyuwangi momentum merawat kebersamaan",
+          "url": "https://jatim.antaranews.com/berita/1131992/festival-ancak-agung-di-banyuwangi-momentum-merawat-kebersamaan",
+          "sumber": "Antara News jatim"
+        }
+      ]
+    },
+    {
+      "kata": "penipuan",
+      "volume": "100+",
+      "tanggal": "2026-12-20T05:10:00.000Z",
+      "berita": [
+        {
+          "judul": "OTP dan PIN Rawan Jadi Celah Penipuan, Komdigi Didesak Perketat Aturan Transaksi Digital",
+          "url": "https://inet.detik.com/law-and-policy/d-8805099/otp-dan-pin-rawan-jadi-celah-penipuan-komdigi-didesak-perketat-aturan-transaksi-digital",
+          "sumber": "detikInet"
         },
         {
-          "judul": "Banjir Kembali Rendam Rumah Katon Bagaskara di Kebayoran Baru",
-          "url": "https://peradaban.id/banjir-rendam-rumah-katon-bagaskara",
-          "sumber": "Peradaban.id"
+          "judul": "Penipuan Digital Tembus 780 Ribu Laporan, Ini 5 Transaksi yang Diusulkan Wajib TTE",
+          "url": "https://www.suara.com/tekno/2026/12/19/102208/penipuan-digital-tembus-780-ribu-laporan-ini-5-transaksi-yang-diusulkan-wajib-tte",
+          "sumber": "Suara.com"
+        },
+        {
+          "judul": "Jagalah Warga: Penerapan Tanda Tangan Elektronik Tersertifikasi Harus Masuk RPP PSTE",
+          "url": "https://www.liputan6.com/tekno/read/8352057/jagalah-warga-penerapan-tanda-tangan-elektronik-tersertifikasi-harus-masuk-rpp-pste",
+          "sumber": "Liputan6.com"
         }
       ]
     },
@@ -158,28 +202,6 @@ window.BERITA_JATIM = {
       ]
     },
     {
-      "kata": "gus iqdam banyuwangi",
-      "volume": "100+",
-      "tanggal": "2026-12-20T02:30:00.000Z",
-      "berita": [
-        {
-          "judul": "Bertepatan Harjaba ke-255, Bupati Ipuk Resmikan Masjid Baabussalam Kantor Bupati Banyuwangi",
-          "url": "https://banyuwangikab.go.id/berita/bertepatan-harjaba-ke-255-bupati-ipuk-resmikan-masjid-baabussalam-kantor-bupati-banyuwangi",
-          "sumber": "Portal Banyuwangi"
-        },
-        {
-          "judul": "HUT ke-255 Banyuwangi, Relawan Angkut 6,8 Ton Sampah dari Sungai",
-          "url": "https://www.detik.com/jatim/berita/d-8804008/hut-ke-255-banyuwangi-relawan-angkut-6-8-ton-sampah-dari-sungai",
-          "sumber": "detikcom"
-        },
-        {
-          "judul": "Ancak Agung Meriahkan Hari Jadi ke-255 Kabupaten Banyuwangi",
-          "url": "https://www.suara.com/foto/2026/12/18/100000/ancak-agung-meriahkan-hari-jadi-ke-255-kabupaten-banyuwangi",
-          "sumber": "Suara.com"
-        }
-      ]
-    },
-    {
       "kata": "liburan",
       "volume": "100+",
       "tanggal": "2026-12-20T01:00:00.000Z",
@@ -198,28 +220,6 @@ window.BERITA_JATIM = {
           "judul": "10 Destinasi Wisata Keluarga di Indonesia untuk Libur Akhir Tahun Bersama Anak",
           "url": "https://www.ntvnews.id/hiburan/01130697/10-destinasi-wisata-keluarga-di-indonesia-untuk-libur-akhir-tahun-bersama-anak",
           "sumber": "NTVNews.id"
-        }
-      ]
-    },
-    {
-      "kata": "kalender desember 2026",
-      "volume": "100+",
-      "tanggal": "2026-12-19T23:00:00.000Z",
-      "berita": [
-        {
-          "judul": "Kalender Jawa Minggu Legi 20 Desember 2026: Awas Fitnah Saudara",
-          "url": "https://www.detik.com/jateng/budaya/d-8805761/kalender-jawa-minggu-legi-20-desember-2026-awas-fitnah-saudara",
-          "sumber": "detikcom"
-        },
-        {
-          "judul": "Kalender Jawa Desember 2026 Pekan Keempat: Rincian Weton, Rejeb 1960, dan Rajab 1448 H",
-          "url": "https://www.kompas.tv/info-publik/708544/kalender-jawa-desember-2026-pekan-keempat-rincian-weton-rejeb-1960-dan-rajab-1448-h",
-          "sumber": "Kompas.tv"
-        },
-        {
-          "judul": "Orang Yang Lahir Hari ini, Karakternya Mirip Lakuning Bumi. Suka Memberi Tanpa Minta Imbalan. Sehingga Begini Garis Kariernya ! - Berita Jogja",
-          "url": "https://www.beritajogja.com/budaya/187717935/orang-yang-lahir-hari-ini-karakternya-mirip-lakuning-bumi-suka-memberi-tanpa-minta-imbalan-sehingga-begini-garis-kariernya",
-          "sumber": "Berita Jogja"
         }
       ]
     }
@@ -3115,7 +3115,7 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZ19hUF9YZmRVcklZZW1sNUZpN012cWFjck9ZdlRlUmwtekcwUGZmMThOeUlGSjQybjdrRXpYX2hyWU5obTR3NjE0LW4xRElxUXVRMFl3RldpQ1NUcGRlMXhYWFF5aDJzb0lKYnZ1R3QxMlhtbHhtRnZFNTBmc0hCTloyRE43MTYwYmUtdXhZQzVlYjZQYW1SZTlmallscllaMHpxSDdLZHYzVXEx?oc=5",
       "tanggal": "2026-12-17T08:00:17.000Z",
       "sumber": "Dinas Komunikasi dan Informatika Provinsi Jawa Timur",
-      "hot": false
+      "hot": true
     },
     {
       "topik": "Umum",
