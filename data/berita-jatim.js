@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita-jatim.mjs.
 window.BERITA_JATIM = {
-  "diperbarui": "2026-12-20T14:41:38.434Z",
+  "diperbarui": "2026-12-20T15:29:44.925Z",
   "metode": "Google News RSS + Google Trends (Jawa Timur) otomatis",
   "tren": [
     {
@@ -9,130 +9,58 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-20T13:30:00.000Z",
       "berita": [
         {
-          "judul": "Coupe de France : Valenciennes – LOSC, les compos officielles",
-          "url": "https://www.sport.fr/football/coupe-de-france-valenciennes-losc-les-compos-probables-1513172.shtm",
-          "sumber": "Sport.fr"
+          "judul": "DIRECT. 32e de finale de Coupe de France : à la mi-temps, le LOSC mène 1-0 contre Valenciennes",
+          "url": "https://france3-regions.franceinfo.fr/hauts-de-france/nord-0/valenciennes/direct-32e-de-finale-de-coupe-de-france-suivez-en-direct-le-match-entre-valenciennes-fc-et-le-losc-a-partir-de-14h40-3467150.html",
+          "sumber": "France 3 Régions"
         },
         {
-          "judul": "Orlando Gill titulaire dans les buts de Lille pour le match de Coupe de France à Valenciennes",
-          "url": "https://www.lequipe.fr/Football/Actualites/Orlando-gill-titulaire-dans-les-buts-de-lille-pour-le-match-de-coupe-de-france-a-valenciennes/1752147",
-          "sumber": "L'Équipe"
+          "judul": "Valenciennes – Lille : à quelle heure et sur quelle chaîne suivre le derby de Coupe de France",
+          "url": "https://www.lavoixdunord.fr/1765528/article/2026-12-20/valenciennes-lille-quelle-heure-et-sur-quelle-chaine-suivre-le-derby-de-coupe-de",
+          "sumber": "La Voix du Nord"
         },
         {
-          "judul": "Avant le derby, retour sur les liens parfois surprenants entre le LOSC et Valenciennes",
-          "url": "https://lepetitlillois.com/2026/12/20/vafc-losc-derby-rivalite-haine/",
-          "sumber": "Le Petit Lillois"
+          "judul": "La Totale : Giroud buteur en CDF pour la première fois depuis 15 ans",
+          "url": "https://onefootball.com/fr/news/la-totale-giroud-buteur-en-cdf-pour-la-premiere-fois-depuis-15-ans-43996547",
+          "sumber": "OneFootball"
         }
       ]
     },
     {
-      "kata": "rayo vs málaga",
-      "volume": "2000+",
-      "tanggal": "2026-12-20T12:20:00.000Z",
+      "kata": "go ahead eagles vs ajax",
+      "volume": "500+",
+      "tanggal": "2026-12-20T15:00:00.000Z",
       "berita": [
         {
-          "judul": "Fútbol: Sigue las noticias de última hora en directo",
-          "url": "https://www.flashscore.es/noticias/futbol-laliga-ea-sports-futbol-en-directo-l-el-rayo-iguala-el-gol-de-adrian-nino-tras-un-fallo-de-alfonso-herrero/GzDSvkAT/",
-          "sumber": "Flashscore.es"
-        },
-        {
-          "judul": "Regalo anticipado de Navidad al Rayo: el portero del Málaga protagoniza la cantada del año cuando iban ganando",
-          "url": "https://okdiario.com/deportes/regalo-anticipado-navidad-rayo-portero-del-malaga-protagoniza-cantada-del-ano-cuando-iban-ganando-21438374",
-          "sumber": "OkDiario"
-        },
-        {
-          "judul": "DIRECTO | Tablas al descanso en Vallecas (1-1)",
-          "url": "https://www.merchanendirecto.es/directo-rayo-vallecano-malaga-jornada-4/",
-          "sumber": "Radio Marca Málaga"
-        }
-      ]
-    },
-    {
-      "kata": "sunderland vs crystal palace",
-      "volume": "1000+",
-      "tanggal": "2026-12-20T13:10:00.000Z",
-      "berita": [
-        {
-          "judul": "Preview: Sunderland vs Crystal Palace - prediction, team news, lineups",
-          "url": "https://www.sportsmole.co.uk/football/sunderland/preview/sunderland-vs-crystal-palace-prediction-team-news-lineups_611492.html",
+          "judul": "Preview: Go Ahead Eagles vs. Ajax - prediction, team news, lineups",
+          "url": "https://www.sportsmole.co.uk/football/go-ahead-eagles/preview/go-ahead-eagles-vs-ajax-prediction-team-news-lineups_611449.html",
           "sumber": "Sports Mole"
         },
         {
-          "judul": "Licensable picture: Premier League - Sunderland v Crystal Palace",
-          "url": "https://www.reutersconnect.com/item/premier-league-sunderland-v-crystal-palace/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQ0sxM1c2UTM",
-          "sumber": "Reuters Connect"
+          "judul": "Go Ahead Eagles vs Ajax prediction, preview & betting tips – 20/12/2026",
+          "url": "https://footballwhispers.com/blog/go-ahead-eagles-vs-ajax-prediction-20-12-2026/",
+          "sumber": "Football Whispers"
         },
         {
-          "judul": "Sunderland Face Crystal Palace as Former Strikers Recall Club Careers",
-          "url": "https://cwibc.co.id/en/sunderland-crystal-palace-striker-history",
-          "sumber": "cwibc.co.id"
+          "judul": "Ajax line-up: Míchel keeps faith in Tolu as defender misses out",
+          "url": "https://www.goal.com/en-za/news/ajax-line-up-michel-keeps-faith-in-tolu-as-defender-misses-out/blt19826a2a7d2fa1e6",
+          "sumber": "Goal.com"
         }
       ]
-    },
-    {
-      "kata": "brighton vs ipswich",
-      "volume": "500+",
-      "tanggal": "2026-12-20T13:30:00.000Z",
-      "berita": [
-        {
-          "judul": "Brighton & Hove Albion vs Ipswich Town: Premier League preview, team news, stats & head-to-head",
-          "url": "https://www.bbc.com/sport/football/live/c6m2ld1481k7t",
-          "sumber": "BBC"
-        },
-        {
-          "judul": "Preview: Brighton & Hove Albion vs. Ipswich Town - prediction, team news, lineups",
-          "url": "https://www.sportsmole.co.uk/football/brighton-and-hove-albion/top-four-race/preview/brighton-vs-ipswich-prediction-team-news-lineups_611498.html",
-          "sumber": "Sports Mole"
-        },
-        {
-          "judul": "Football Bet of the Day: Henry Hardwicke has a 4-5 Premier League pick",
-          "url": "https://www.racingpost.com/sport/football-tips/premier-league/football-bet-of-the-day-for-sunday-december-20-a1CYL4r7931j/",
-          "sumber": "Racing Post"
-        }
-      ]
-    },
-    {
-      "kata": "nottingham forest vs everton",
-      "volume": "500+",
-      "tanggal": "2026-12-20T13:30:00.000Z",
-      "berita": [
-        {
-          "judul": "Preview: Nottingham Forest vs Everton - prediction, team news, lineups",
-          "url": "https://www.sportsmole.co.uk/football/nottingham-forest/preview/nottm-forest-vs-everton-prediction-team-news-lineups_611466.html",
-          "sumber": "Sports Mole"
-        },
-        {
-          "judul": "EARLY TEAM NEWS: UPDATE FROM THE BOSS",
-          "url": "https://www.nottinghamforest.co.uk/news/2026/december/18/early-team-news--update-from-the-boss/",
-          "sumber": "Nottingham Forest FC"
-        },
-        {
-          "judul": "Paddy Power boosts: 2 Up and Super Sub for Nott’m Forest vs Everton",
-          "url": "https://talksport.com/betting/4771413/nottingham-forest-vs-everton-paddy-power-boost/",
-          "sumber": "talkSPORT"
-        }
-      ]
-    },
-    {
-      "kata": "sscasn bkn",
-      "volume": "500+",
-      "tanggal": "2026-12-20T12:30:00.000Z",
-      "berita": []
     },
     {
       "kata": "celta vs atlético madrid",
-      "volume": "200+",
+      "volume": "500+",
       "tanggal": "2026-12-20T14:30:00.000Z",
       "berita": [
         {
-          "judul": "Una final antes de Navidad para el Atlético de Simeone",
-          "url": "https://www.mundodeportivo.com/futbol/atletico-madrid/20261220/1004265086/final-navidad-atletico-simeone.html",
+          "judul": "Balaídos sonríe a Simeone: a un paso de un récord histórico",
+          "url": "https://www.mundodeportivo.com/futbol/atletico-madrid/20261220/1004265031/balaidos-sonrie-simeone-paso-record-historico.html",
           "sumber": "Mundo Deportivo"
         },
         {
-          "judul": "El Celta afila la espada contra un escudo mellado",
-          "url": "https://www.farodevigo.es/celta-de-vigo/2026/12/20/celta-afila-espada-escudo-mellado-137673344.html",
-          "sumber": "Faro de Vigo"
+          "judul": "¡EN VIVO! Atlético de Madrid visita a Celta, en busca de cortar la racha en LaLiga",
+          "url": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17651496/celta-vs-atletico-de-madrid-en-vivo-laliga",
+          "sumber": "ESPN Deportes"
         },
         {
           "judul": "Arnau, la luz en Vigo",
@@ -142,24 +70,112 @@ window.BERITA_JATIM = {
       ]
     },
     {
+      "kata": "nottingham forest vs everton",
+      "volume": "500+",
+      "tanggal": "2026-12-20T13:30:00.000Z",
+      "berita": [
+        {
+          "judul": "Premier League: Sunderland pull one back against Palace, Brighton and Forest lead",
+          "url": "https://www.bbc.com/sport/football/live/cvy0exr9wpj7t",
+          "sumber": "BBC"
+        },
+        {
+          "judul": "Sunderland v Crystal Palace, Brighton v Ipswich, Nottingham Forest v Everton: Premier League – live",
+          "url": "https://www.theguardian.com/football/live/2026/dec/20/brighton-ipswich-nottingham-forest-everton-sunderland-crystal-palace-premier-league-live-updates",
+          "sumber": "The Guardian"
+        },
+        {
+          "judul": "Heaven and Man Utd teammate condemned with Omar Berrada in four and six-word questions vs Crystal Palace",
+          "url": "https://www.football365.com/news/heaven-and-man-utd-teammate-condemned-with-omar-berrada-in-four-and-six-word-questions-vs-crystal-palace",
+          "sumber": "Football365"
+        }
+      ]
+    },
+    {
+      "kata": "brighton vs ipswich",
+      "volume": "500+",
+      "tanggal": "2026-12-20T13:30:00.000Z",
+      "berita": [
+        {
+          "judul": "Sunderland vs Crystal Palace: Premier League preview, team news, stats & head-to-head",
+          "url": "https://www.bbc.com/sport/football/live/cqe85lng2znxt",
+          "sumber": "BBC"
+        },
+        {
+          "judul": "Fabian Hurzeler’s two-word reminder ahead of Brighton’s Ipswich test",
+          "url": "https://www.theargus.co.uk/sport/26832902.hurzeler-stresses-premier-league-challenge-ipswich/",
+          "sumber": "The Argus"
+        },
+        {
+          "judul": "Licensable picture: Premier League - Brighton & Hove Albion v Ipswich Town",
+          "url": "https://www.reutersconnect.com/item/premier-league-brighton-hove-albion-v-ipswich-town/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQ0sxM1U3UFk",
+          "sumber": "Reuters Connect"
+        }
+      ]
+    },
+    {
+      "kata": "manchester united w.f.c. vs tottenham hotspur ladies",
+      "volume": "200+",
+      "tanggal": "2026-12-20T15:10:00.000Z",
+      "berita": [
+        {
+          "judul": "WSL: Spurs ahead against Man Utd, Birmingham lead West Ham",
+          "url": "https://www.bbc.com/sport/football/live/c81dvrw04gyzt",
+          "sumber": "BBC"
+        },
+        {
+          "judul": "Jusu Bah available to face Spurs",
+          "url": "https://www.manutd.com/en/news/team-news-united-women-v-spurs-20-dec-2026",
+          "sumber": "Manchester United"
+        },
+        {
+          "judul": "Manchester United vs Tottenham Hotspur: Women's Super League stats & head-to-head",
+          "url": "https://www.bbc.com/sport/football/live/cxr5gyzdlz4vt",
+          "sumber": "BBC"
+        }
+      ]
+    },
+    {
       "kata": "feyenoord vs twente",
       "volume": "200+",
       "tanggal": "2026-12-20T13:40:00.000Z",
       "berita": [
         {
-          "judul": "Kan FC Twente na de rust nog iets uitrichten in De Kuip? • Tweede helft begonnen • Feyenoord leidt met 1-0",
-          "url": "https://www.tubantia.nl/fc-twente/kan-fc-twente-na-de-rust-nog-iets-uitrichten-in-de-kuip-tweede-helft-begonnen-feyenoord-leidt-met-1-0~abc6e797/",
-          "sumber": "Tubantia"
-        },
-        {
-          "judul": "LIVE | FC Twente wil achterstand wegwerken in tweede helft tegen Feyenoord (1-0)",
-          "url": "https://twenteinsite.nl/fc-twente-nieuws/live-fc-twente-wil-achterstand-wegwerken-in-tweede-helft-tegen-feyenoord-1-0?comment=343461",
+          "judul": "LIVE | Hlynsson zet FC Twente op 1-4 bij Feyenoord",
+          "url": "https://www.twenteinsite.nl/fc-twente-nieuws/live-hlynsson-zet-fc-twente-op-1-4-bij-feyenoord?comment=343674",
           "sumber": "Twente Insite"
         },
         {
-          "judul": "Fout van Pröpper komt FC Twente duur te staan • Tukkers al vroeg op achterstand in De Kuip",
-          "url": "https://www.ad.nl/enschede/fout-van-propper-komt-fc-twente-duur-te-staan-tukkers-al-vroeg-op-achterstand-in-de-kuip~abc6e797/",
+          "judul": "FC Twente in de achtervolging met man meer • Van Persie moet eraf met tweede gele kaart",
+          "url": "https://www.ad.nl/enschede/fc-twente-in-de-achtervolging-met-man-meer-van-persie-moet-eraf-met-tweede-gele-kaart~abc6e797/",
           "sumber": "AD.nl"
+        },
+        {
+          "judul": "Zien: Feyenoord en FC Twente arriveren in De Kuip, politiehelikopter kijkt toe",
+          "url": "https://www.voetbalprimeur.nl/videos/2172296/feyenoord-en-fc-twente-gearriveerd-in-de-kuip.html",
+          "sumber": "VoetbalPrimeur"
+        }
+      ]
+    },
+    {
+      "kata": "torino vs cagliari",
+      "volume": "100+",
+      "tanggal": "2026-12-20T14:40:00.000Z",
+      "berita": [
+        {
+          "judul": "LIVE Torino-Cagliari 1-0: rigore di Mandragora, annullato il gol di Simeone. Fuori Patterson e Oristanio",
+          "url": "https://www.gazzetta.it/Calcio/Serie-A/Torino/20-12-2026/torino-cagliari-live-risultato-e-gol-in-diretta-serie-a.shtml",
+          "sumber": "La Gazzetta dello Sport"
+        },
+        {
+          "judul": "Torino-Cagliari, le formazioni ufficiali",
+          "url": "https://www.unionesarda.it/sport/calcio/torino-cagliari-le-formazioni-ufficiali-gioca-nzola-in-difesa-ce-mina-sbg0ian9",
+          "sumber": "L'Unione Sarda"
+        },
+        {
+          "judul": "FORMAZIONI UFFICIALI - La scelta su Perri, Yeboah, Mina, Simeone, Thiam, Vlasic, Nzola, Cacciamani e Casadei",
+          "url": "https://www.sosfanta.com/news/formazioni-ufficiali-perri-yeboah-mina-simeone-thiam-vlasic-nzola-cacciamani-e-casadei-torino-cagliari-venezia-monza/",
+          "sumber": "SOS Fanta"
         }
       ]
     },
@@ -169,41 +185,41 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-20T14:30:00.000Z",
       "berita": [
         {
-          "judul": "Saksikan Venezia vs Monza hari ini: siaran langsung di TV dan streaming tersedia di mana?",
-          "url": "https://www.goal.com/id/berita/saksikan-venezia-vs-monza-hari-ini-siaran-langsung-di-tv-dan-streaming-tersedia-di-mana/blt735081a1fd562365",
-          "sumber": "Goal.com"
+          "judul": "Preview: Venezia vs. Monza - prediction, team news, lineups",
+          "url": "https://www.sportsmole.co.uk/football/venezia/preview/venezia-vs-monza-prediction-team-news-lineups_611481.html",
+          "sumber": "Sports Mole"
         },
         {
-          "judul": "Prediksi Venezia vs Monza: Duel Tim Promosi Berujung Skor 1-1",
-          "url": "https://www.inforiau.co/prediksi-venezia-vs-monza-duel-tim-promosi-berujung-skor-1-1-38385",
-          "sumber": "Inforiau"
+          "judul": "Akor Adams, Akinsanmiro set for Serie A relegation battle",
+          "url": "https://ng.headtopics.com/news/akor-adams-akinsanmiro-set-for-serie-a-relegation-battle-90899270",
+          "sumber": "Head Topics"
         },
         {
-          "judul": "Preview Venezia vs Monza: Misi Keluar dari Zona Merah di Penzo",
-          "url": "https://mediaindonesia.com/sepak-bola/969426/preview-venezia-vs-monza-misi-keluar-dari-zona-merah-di-penzo",
-          "sumber": "Media Indonesia"
+          "judul": "Venezia without Kike Pérez, Yeboah and Sohm against Monza",
+          "url": "https://www.tufutbolero.com/en/news/venezia-without-kike-perez-yeboah-and-sohm-against-monza-4368d0",
+          "sumber": "Tu Futbolero"
         }
       ]
     },
     {
-      "kata": "barito putera vs psbs biak",
+      "kata": "charlton vs arsenal w.f.c.",
       "volume": "100+",
-      "tanggal": "2026-12-20T12:00:00.000Z",
+      "tanggal": "2026-12-20T13:20:00.000Z",
       "berita": [
         {
-          "judul": "Championship - Trigol Bagus bawa Barito hajar PSBS Biak 6-0",
-          "url": "https://kalsel.antaranews.com/berita/551096/championship-trigol-bagus-bawa-barito-hajar-psbs-biak-6-0",
-          "sumber": "ANTARA News Kalsel"
+          "judul": "Charlton Athletic 0-3 Arsenal: Charlton score two own goals in WSL defeat",
+          "url": "https://www.bbc.com/sport/football/live/cj20qvgxlz34t",
+          "sumber": "BBC"
         },
         {
-          "judul": "Barito Putera dalam Tekanan ! Djanur Ubah Lini Tengah Jelang Duel Kontra PSBS Biak",
-          "url": "https://radarbanjarmasin.jawapos.com/bola/2612200004/barito-putera-dalam-tekanan-djanur-ubah-lini-tengah-jelang-duel-kontra-psbs-biak",
-          "sumber": "Radar Banjarmasin"
+          "judul": "Team news: Two changes at The Valley",
+          "url": "https://www.arsenal.com/news/team-news-two-changes-at-the-valley-aHQiG2W3abif",
+          "sumber": "Arsenal.com"
         },
         {
-          "judul": "Profil Bagus Kahfi, Mantan Bomber Timnas Usia Muda yang Kini Menggedor Gawang PSBS Biak",
-          "url": "https://banjarmasin.tribunnews.com/superball/1388324/profil-bagus-kahfi-mantan-bomber-timnas-usia-muda-yang-kini-menggedor-gawang-psbs-biak",
-          "sumber": "Tribunnews.com"
+          "judul": "Charlton v Arsenal, Manchester City v Everton: Women’s Super League – live",
+          "url": "https://www.theguardian.com/football/live/2026/dec/20/charlton-v-arsenal-manchester-city-v-everton-womens-super-league-live",
+          "sumber": "The Guardian"
         }
       ]
     }
@@ -4629,6 +4645,28 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
+      "topik": "Umum",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "Radar Gresik",
+          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQa3FxUlhKaVBfT2lsdmJ2ZFZsQ1V2eTBRRzF1VHRhem9xQ1FUTnFsbVNxdVloeUkyeVNpazhkQkw2YllaTEpMS3lPZTF2b1FXSTh6X0VRVHZhOE5hMnp2Ny1JRFlUSUpOTUNiaFA1UFl5YWhaY3Aya1REem5ZVGY4cWp4VE1NbDFRY3pyaVpKZ0xTYi1mOVp2Yl9nT3ZNM0tpMmkwczloTjRseDQ3SWVUTjl1RWpmRXowUElpX1E5V2JwMGhhSW9lWEJnSlAtM2dQNEtsUHV0R25kVExhZnBUeTZ2a2lZdmhN0gHuAUFVX3lxTE5HWlVpOWZzd3hMenZKdTZCdHl4YUxrYUhuY2x5Umc5Z3FNc3BNempGcXNIcG03N2VrckxJYXhIeXNFcDU3QVQ0NzJMVzJ2YWJpd2cxWVE3cnNTb2d2MEhpU1huLXlnWFlzMEJpZ1NyV05oYy1idU54YzgyeUplR0d2VUFKbzdWWFVMZlZXNFpnQmRNNk1uVGIxRjdPZHZiVnducjRYdElzejE0dnp2S0RCdTZtTUk4UDBEak1jRVZlZ29wLU5ZUTEybzhLUy12ZUpkWkRJclhXaDBuSVV1Z0w2NW93MXFxclN2U1BtSmc?oc=5"
+        },
+        {
+          "sumber": "KlikJatim",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNbWpueFFfZHZ1eENsQjJ1SnpkVllmQTdlM093LU5kbTMtckhMOENGZWh6ZDdQSjFlZXM5N3lTeWhHSmtXYUcweTR4NjNXekVXWDFkMndVUWlyR2hzZV9SYXhnQWlOZ0xMMEdseGtPUXNvZklnUTNhQndyMWhIcHNBSXdNUWl3ZThRbFhGTlhPa0hiSE1oM0lEam9fYlNoeWl4QjgyZEVHTnptbktjR0FCUXlFbVNvTGZnWmpremJ5WlJFM3fSAcgBQVVfeXFMTXF6WWstVmRvWEc4ZzdJRXNuWHl5bmh2TW9yY0paQnNXU21acEtGYjhGRC1CajhGNnlSMzZNbUxuM0V3cV80QlRNRU55N09BTlFtRURVazEyWTRuWVhSR1RZejhLajVCTC1wOFlyMWw4RU5LSFc1SE9Qa1ZlVkNwU2JCT2puNS0ya1o1NklQMnluS3VZeF93ejRCbzFSZnh1eGhmTzA4M0ZmMDBBTXVkMDh6TzdBN3pvRXJPZ0FpSFlOZjNJcXJ6UGQ?oc=5"
+        }
+      ],
+      "dpc": [
+        "gsk"
+      ],
+      "judul": "Wabup Gresik Minta Nasyiatul Aisyiyah Jadi Motor Perempuan Muda Berkemajuan",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUjVFc3ZpQUxlR2dzZjAybTRGcjFQaDRSbk1ZeXh2VjM2NUduTFVzV2dZWVI0RGh4VVFwaEF4VFhMMDA1c2MyZXItS2FsazdFbkJXZ1Q0aXFyVkFqNHIwTU5ROWFoNXNHLUlPQzlXSkpFVTBwVzlabXFJRTktT1dZOVVZTlpseVdLc19iRm5YOTk5eDh4Wk5QaWUzQS1SRjUwSHZ1QkhvbWluZk5ZeURZ?oc=5",
+      "tanggal": "2026-12-20T13:20:51.000Z",
+      "sumber": "1minute.id",
+      "hot": false
+    },
+    {
       "topik": "Pemerintahan",
       "ringkasan": "",
       "lain": [
@@ -5173,24 +5211,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZGFEQmlQdEY5RWpaSzlfd3lBQXRFcmU2X3ZqUk0wMnRSd3VhZWxGZkZLdkJEZlFGNkwyeWVUZG5lalFOSkpxTUk4UkZScEI1RTR3MU1BSXlGUktueHdSYi00Z2VMT3loMzNSdnNhRVFMNEtDTmNMQmJRRzMwMFp0enozQVlYazdYd3ZBSDBadlNFZ0I3NU1WZTFtcVBxNlpvVXZyMGg2b1hsMjZ5REJ5YUJkYUFpTjRnLUFBWDFGMEY1UFk?oc=5",
       "tanggal": "2026-12-16T01:59:00.000Z",
       "sumber": "Ngopibareng.id",
-      "hot": false
-    },
-    {
-      "topik": "Umum",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Radar Gresik",
-          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQa3FxUlhKaVBfT2lsdmJ2ZFZsQ1V2eTBRRzF1VHRhem9xQ1FUTnFsbVNxdVloeUkyeVNpazhkQkw2YllaTEpMS3lPZTF2b1FXSTh6X0VRVHZhOE5hMnp2Ny1JRFlUSUpOTUNiaFA1UFl5YWhaY3Aya1REem5ZVGY4cWp4VE1NbDFRY3pyaVpKZ0xTYi1mOVp2Yl9nT3ZNM0tpMmkwczloTjRseDQ3SWVUTjl1RWpmRXowUElpX1E5V2JwMGhhSW9lWEJnSlAtM2dQNEtsUHV0R25kVExhZnBUeTZ2a2lZdmhN0gHuAUFVX3lxTE5HWlVpOWZzd3hMenZKdTZCdHl4YUxrYUhuY2x5Umc5Z3FNc3BNempGcXNIcG03N2VrckxJYXhIeXNFcDU3QVQ0NzJMVzJ2YWJpd2cxWVE3cnNTb2d2MEhpU1huLXlnWFlzMEJpZ1NyV05oYy1idU54YzgyeUplR0d2VUFKbzdWWFVMZlZXNFpnQmRNNk1uVGIxRjdPZHZiVnducjRYdElzejE0dnp2S0RCdTZtTUk4UDBEak1jRVZlZ29wLU5ZUTEybzhLUy12ZUpkWkRJclhXaDBuSVV1Z0w2NW93MXFxclN2U1BtSmc?oc=5"
-        }
-      ],
-      "dpc": [
-        "gsk"
-      ],
-      "judul": "Wabup Gresik Minta Nasyiatul Aisyiyah Jadi Motor Perempuan Muda Berkemajuan",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUjVFc3ZpQUxlR2dzZjAybTRGcjFQaDRSbk1ZeXh2VjM2NUduTFVzV2dZWVI0RGh4VVFwaEF4VFhMMDA1c2MyZXItS2FsazdFbkJXZ1Q0aXFyVkFqNHIwTU5ROWFoNXNHLUlPQzlXSkpFVTBwVzlabXFJRTktT1dZOVVZTlpseVdLc19iRm5YOTk5eDh4Wk5QaWUzQS1SRjUwSHZ1QkhvbWluZk5ZeURZ?oc=5",
-      "tanggal": "2026-12-20T13:20:51.000Z",
-      "sumber": "1minute.id",
       "hot": false
     }
   ]

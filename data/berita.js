@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-20T14:41:27.452Z",
+  "diperbarui": "2026-12-20T15:29:31.007Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
@@ -117,6 +117,17 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPcWVBUy1KN1BhUXJZc1I4MG5xenR5QjRBRjhGWEQzc0VIdE9WWDdKRVNXTDZQS2VmbHo5YTJEQkNJcnFfOEZuaXdnejdLZlIwSHlrSFUxVm1BM3hBRnZxeVk1bkYtaU80RkZuNmwtSGItT1VGNXoxMjN2SEFEanZoYkhXVHcwaTZzSEZmM3RtZncwWnVCT3FJYkZweDB4MW5zZXpvelViVWFvU05BeFIwQVR5bDlJTmxqd3JERERpTmxxSFRkbDFKTk9ST18zVDM5LWVISjJpMXA4MUJrSDQ2TG9B0gHnAUFVX3lxTE04VEdNeXZKUy1sZ0k5MGNncGJoVEFlVHNHNWp2SXc3MXVNOVFETWU4VGJ4ZUdGZndsQ2dCX0tmcTNCU3pGNlRTZnFWTTdUbXRxb01VTE56X1htTkI2eWZ1TnlyU29iWnRVRTc3RGRuaTZ3YlViLWNiUjA4bEFhVDBMOXktT045cFVhLU53T2stSUxtaUdNaThpOElMWHhzcGpyZ0c5eGU1QkdsNXkxT0toNllzUkRYUElWQTR5WVRpM2hRRXVqTDN2dFJRTGlQUkNnY3FzTGdpWDd4eFFjNXZna0pHdkhuSQ?oc=5",
       "tanggal": "2026-12-20T05:01:24.000Z",
       "sumber": "Liputan7.id"
+    },
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Legislasi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Enam Anggota DPRD Tanggamus Fraksi PKB Bersihkan Drainase Kotaagung - radartanggamus.disway.id",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUzZEMVloOTlSbHdRNlpxSlhWVGM5Z3pTODJfdGFPM3NDQkhvOWpxbGZTN1N3RG54d0NtSEpmYU1xWTFVU2NnX2F3VWRjOGlWVzV5d0ZFR1JISEJGa2g3cm1KQUJNc3lrQmNhOHJZMGZxZmtZcHAzOFdqaUpMSDA1N1JxS1RkY1BFbEVUOXY4d3h0YXpIckd0VmcyNDZ5V0dsWlZ6cGlNV2EyQXZCLURJ0gGvAUFVX3lxTE5TNkQxWWg5OVJsd1E2WnFKWFZUYzlnelM4Ml90YU8zc0NCSG85anFsZlM3U3dEbnh3Q21ISmZhTXFZMVVTY2dfYXdVZGM4aVZXNXl3RkVHUkhIQkZraDdybUpBQk1zeWtCY2E4clkwZnFma1lwcDM4V2ppSkxIMDU3UnFLVGRjUEVsRVQ5djh3eHRhekhyR3RWZzI0NnlXR2xaVnpwaU1XYTJBdkItREk?oc=5",
+      "tanggal": "2026-12-20T03:31:00.000Z",
+      "sumber": "Radar Tanggamus"
     },
     {
       "cakupan": "Luar Jatim",
@@ -2895,28 +2906,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZ1N1Ul9ORzhidDh4Z1ZQZlhyUFc2VkxNdDJ4UXJIbGJScnBtQU5LZ1E1NExHcWtRZHNtSDVQcEJEcll5V01Ob01tVjEzSS1tQ05nX3ZwOVZZWmRfenF2b2t3Vzd4UDBYS2E5X0FZUWJlcjA1V3hYNEFsUjVwZW5zbU8xajAwQ3ZwMnRSVHVaMDVwWDVoZG5iUW52VFdoTnA3QnJWNHVnajNHLVN0UHV1T2FpV1I1TkM3bi10Y0U0N3R3WEpUYjJLdQ?oc=5",
       "tanggal": "2026-12-13T15:48:01.000Z",
       "sumber": "TemaNews"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Kemanusiaan",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "TIMES Indonesia",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNSkhNMHRSQURsRzhJSThXWVBxeTBzSjROWVRmT05keXBVS0JuR2JYMlNfdXUzRTRHcnFvS1h0bk5QVkEtY19FYzgtLVBZSnlTeXhkYmE1TU1jMDVRY0UyQ0JoZVlhdlNYM2h2VHhLZ0pTV19uOTdjMDgyODRXV2gtMWVsV3F5a3R2c0Q0SW1DUzFOUmVtVFdHOUJNSEVjMjRYSU1jYWRFS00xM3pCM19PTDI1eXN3dV9BRW9odHR2OFJDbmVWTXM4bTBUV1M1TzhfSmk3ZzJ3?oc=5"
-        },
-        {
-          "sumber": "TIMES Network AI",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxONl9IZFRxVEtobnVZeWRKUG1PTEhlU0V2REZnOXhuQlhRZ2Q5aUVFbTJYTEkyTy04ZjRHbzZJTHVMS2sybzdqZWxyX1NlV0tTcWZvSVdCajFleEtoSWFhbWNoZ1BVWWFZQkU3ZlIzWE1Bc2RkZnlOY2dMSUdTc2YyQUZZLVFqMUtFOGVxZHVYdnMzbWZRTE92NEROMTdQUnRXLV9iY2huYTcyUQ?oc=5"
-        }
-      ],
-      "dpc": [
-        "bws"
-      ],
-      "judul": "PKB Bondowoso Data 25 Penyintas Kerusuhan Papua, 4 Orang Pulang dan 21 Tunggu Proses",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNOVJtOGs2WTZnNC04QkVkbzdPOVUtSEwzWEJhZkNJYXdjT014RjVIaE5NRHRMRW1TNmtJblZtQmN0TEpjX0ptSVRSVEtVQnh1NDlPcEo4NFpBbDNiRlVQYk9WdlhTUW51Y1RzRnhhUDlsd2ZnT3VzWFBqczdFYkJKVmc1Wk1KRDVsWDJKUnRhMzNCd01QNzhMZEJSWHlfVjJTNmZvN1VONkZuaEgw?oc=5",
-      "tanggal": "2026-12-13T14:46:01.000Z",
-      "sumber": "rmoljatim.id"
     }
   ]
 };
