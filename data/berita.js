@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-20T07:44:06.402Z",
+  "diperbarui": "2026-12-20T08:42:05.568Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
@@ -3015,72 +3015,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPbFBlalpsMV9uNHZxNHk1RXRpMDJrWEhDeUx6b0p4R253OVlZQXdyYktnc3NGbTdCNmtCVEdqZkpjd2x0aVNmUUhIUXRmMVFISWU5cF84aURqNkZBdWEyVDB1RUFEaDZ5STVValBZQU0tejZSV2J1VWlEdXhuLUx4RTZ2eTFkakhXMWlqNll3LVZiTDRma1BnRDFXVm4yQ1FZSGdJVjVlSUJnMVB6RTJMMGhraWtvWXJXNVQ5VTdBZmVkMktya0d0SFd3aGtvR3lHekQ2SkhTajI3MkNFRFN1VVA5MzVGSW12R29UdTEzVDVhdXRTZ1hiX0ZCZ0stSHNXVGfSAYcCQVVfeXFMTk1ZWGhPMTczdkRoWXp3U0sxVHVVMWNvYzNpTzhXaGhWWFMtQTVjeW1KM3d5OHhIYnJES01iUDk0S0JKWDJidC1WQm1BR0RNRV9ReEtzTURQSms1cjFoaDlrWEFJZWMzQUtUOV9ScUZLcFp6amFQWGc0S3daVXZ4SnpsWTFGTFA0Ymg3VnZoU0dVci1wLW8yMjhsOGZtRUo5Rm05UXlvMEZacFVtNE5jRFN1dTNmbHpmVFd6T3U2SFZJN3RNemNfYkhtdmJOSVNlNzhjaUFJNy1sdEVNVnNtYUoySmlsM0xxQkdSYkY3bzVSYjlZVVhpOEhOMGFSWmxrUlU3RVg1bWM?oc=5",
       "tanggal": "2026-12-13T08:54:56.000Z",
       "sumber": "Bicara Berita"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Kemanusiaan",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "suara indonesia",
-          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNS2Y2RDdqOHJmb1Q2Y0RhMU5mR3NVbU1EVFk5ZDM5WEYxeDVLNGFRQlNaa2V6WFhYSnFKX19Oc0VGSXpDaVJqMDVfQVZwQlBwVGt0a3l0bFlLNl84aUpTWmhOLXA4dHhzZmpKYkZhUU5DQ05TSkVfbEhzb0J4MDVPZzhkN256bmcyUDdJZl9Yem9nNEt4cXRfdDlaNVVxWjNyWE03WVFRYlBnZTJoUkFRTEJiaElyMGZwNkwtQ01DNDN2ZU9fV0s5QlRzSUhONy1FeHU3ZnlYNUpXLUhHVl84?oc=5"
-        },
-        {
-          "sumber": "KABAR RAKYAT",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNS2I3QzIwX1J3TUI1TU1hdXhWM2JjcWlDMGVIMVJKanpFeldvN1hiTzZjRlIySDRBMnJqbWd4ZXd4LUZlNDZXeEtjWUdHWFZ1bEc5TkZhRmV1NEUyYVFGSWxGdWJsdjR3SGtoSEhNSmp0Ym1fdkZUVEN3YWxBSHNudVhIb2FQOEJZekdYY3dzSWtTcnpKMHRnLVZFcw?oc=5"
-        }
-      ],
-      "dpc": [
-        "bws"
-      ],
-      "judul": "Empat Warga Sudah Pulang, PKB Bondowoso Siapkan Pemulangan 21 Penyintas Papua",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNV0xLMS1ESWJhOVBwdkxHZ0dzRi1uOFdjSXZnZ2dSMXpxTnpfMlhmMEhzT1praHdGNW1BcmQ4VUtyTXlBYUlFLXByWFZLWkdIV0QybFJPaWtsR21EMlJ4bXh2OEhDUHdNampsMXBQeEVZWTVWVVp6anFVX2tlNDNkUjhuMjRPbW1FTVpFYnhFWjJ2UVRDbEM0TnhrZzl4eEtfNG03QmcyeFlWLWZEV1pJUEYyUmRFNEdKNTRWYw?oc=5",
-      "tanggal": "2026-12-13T08:33:02.000Z",
-      "sumber": "JATIM POS online"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Organisasi",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Rafi Wibisono dan Ujian Regenerasi Garda Bangsa: Dari Barisan Politik Menuju Kepemimpinan Nyata",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOdHE2OWRFeW40eWd1bXJMU3lHUG5MT0hVWGU0REVielJGUzlZcWFDQVdIZncwX2RQUjY3ei1TUVpQUlo0ZjA5cDJYYjNiengwZHc1cXNuYlZJUVlMRTY1MmNRdzBuZmtlNEh0U2hYV1dvWTdwbm5sampxakJUU05iaGNwN3FKRWZqR2tsaURsOEZKbnZ6dnhiblQwZ2FZMDlDbmhZV0g0NUhqSDg4MjVkSmdCVVBmSHAyZUZScHd4Y1g3NWlhRmc?oc=5",
-      "tanggal": "2026-12-13T08:24:46.000Z",
-      "sumber": "Kempalan.com"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Organisasi",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Kukuhkan Garda Bangsa Se-Jatim, Gus Hilman Dorong Penguatan Akar Rumput hingga Adaptasi Kecerdasan Buatan",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOd2JiRHhsYXk0SzFFOG5NdVl5OUdaUU9wYlBxRFNJWC1XWW1YMVRjOUMzeEdDN01KNlhLOEZ6TGlaSW4yRXNyOHB2MHZDSWZrbkQ1WmdRaW9YanZUT0FqcXJyc1J5VENNWnlKNTdNUTFCTXdmeHdxZTYxcngxWVJxRVJHZ01Mbm1qWktEdDk3SGFsalZPaDY5LTFUVGE0TThlNHd3bFlBN2ZjVkFEQ09mZ2FyUEVIb1FiNmlwTkZzOEtReHhsNmdQa0VHS2V1MlpVUHh4R1hmMUw?oc=5",
-      "tanggal": "2026-12-13T08:13:49.000Z",
-      "sumber": "PANTURA7.com"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Pemilu",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Perkuat Barisan, Garda Bangsa Bidik Gubernur Jatim pada Pilgub 2030",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNXzhGRHZTRzdyUUtnRUdOSFdVTnF5RWJQVE1aekh1RUVHVmVLczR2WWRRQUJvU25OalhKY2JCQk55eExUZ2VvZG1meDVOcFBuYy1xVWVMWHZPUDZyUGE5OHdweXRkaGpwVTMtWlUtUjJNQlNKLXI5NVBiU3BnbFhFTEppd2lFYlB1M3o3QzlfMkxLSUhnRDlVUEI5d0h0dVN0eVNFSlJDd0pwWk1jUnNr?oc=5",
-      "tanggal": "2026-12-13T08:10:00.000Z",
-      "sumber": "RRI.co.id"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Pemilu",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Siapkan Pemilu 2029, PKB Bogor Barat Rekrut 360 Kader dan Bentuk Pengurus Ranting",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZ3JsQWZmeXUwYWtBVmppZmd4ckdGNnA0eFp3SG9pVEo2d04wY1d4cGRjV2kxMnc1RUd0UVFXQy0zUl9jTUZWOU1QeENWZnN3YmtmaWRxSXZ5NEZWZ1R6T3E3NEo2MHdiNjU3RlFBQ29hcUI5RTlhbUVpbjY0RFNxVTFLS0ltWGx2YTRfZ1Y2ZXJBQWNDTkRQV1RhakpzVFVPTDBuVC1yWQ?oc=5",
-      "tanggal": "2026-12-13T08:00:56.000Z",
-      "sumber": "Bogor-Kita.com"
     }
   ]
 };

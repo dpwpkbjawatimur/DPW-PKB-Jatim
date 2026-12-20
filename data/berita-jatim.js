@@ -1,49 +1,93 @@
 // Ditulis otomatis oleh scripts/update-berita-jatim.mjs.
 window.BERITA_JATIM = {
-  "diperbarui": "2026-12-20T07:44:17.572Z",
+  "diperbarui": "2026-12-20T08:44:27.257Z",
   "metode": "Google News RSS + Google Trends (Jawa Timur) otomatis",
   "tren": [
     {
-      "kata": "cpns",
-      "volume": "500+",
+      "kata": "arema fc vs persib bandung",
+      "volume": "10000+",
       "tanggal": "2026-12-20T07:20:00.000Z",
       "berita": [
         {
-          "judul": "Pelamar CPNS Ramai Hapus Jejak Digital, BKN Ungkap Kriteria Pemeriksaan",
-          "url": "https://nasional.kontan.co.id/news/pelamar-cpns-ramai-hapus-jejak-digital-bkn-ungkap-kriteria-pemeriksaan",
-          "sumber": "kontan.co.id"
+          "judul": "Arema FC Vs Persib Diprediksi Imbang, Jadwal Padat Jadi Alasannya",
+          "url": "https://bola.kompas.com/read/2026/12/20/14050178/arema-fc-vs-persib-diprediksi-imbang-jadwal-padat-jadi-alasannya",
+          "sumber": "Kompas.com"
         },
         {
-          "judul": "Pelamar CPNS 2026 Hapus Jejak Digital, DPR Ingatkan Panselnas soal Kritik dan Hoaks",
-          "url": "https://www.merdeka.com/politik/read/8356931/pelamar-cpns-2026-hapus-jejak-digital-dpr-ingatkan-panselnas-soal-kritik-dan-hoaks",
-          "sumber": "Merdeka"
+          "judul": "Pelatih Persib: Pemain kerja keras demi kemenangan lawan Arema",
+          "url": "https://sumsel.antaranews.com/berita/830519/pelatihpersib-pemain-kerja-keras-demi-kemenangan-lawan-arema",
+          "sumber": "ANTARA News Sumsel"
         },
         {
-          "judul": "DPR Ingatkan Panselnas CPNS Tak Diskriminasi Pelamar karena Kritik",
-          "url": "https://www.ajnn.net/news/dpr-ingatkan-panselnas-cpns-tak-diskriminasi-pelamar-karena-kritik/index.html",
-          "sumber": "AJNN.net"
+          "judul": "Head to Head Arema FC vs Persib: Singo Edan Dihantui Rekor Buruk",
+          "url": "https://www.cnnindonesia.com/olahraga/20261220114329-142-1441062/head-to-head-arema-fc-vs-persib-singo-edan-dihantui-rekor-buruk",
+          "sumber": "CNN Indonesia"
         }
       ]
     },
     {
-      "kata": "harga bahan bakar minyak di indonesia",
-      "volume": "500+",
-      "tanggal": "2026-12-20T03:30:00.000Z",
+      "kata": "rb leipzig vs dortmund",
+      "volume": "2000+",
+      "tanggal": "2026-12-20T04:30:00.000Z",
       "berita": [
         {
-          "judul": "Harga BBM Terbaru di Seluruh SPBU RI, Berlaku 20 Desember 2026",
-          "url": "https://www.cnbcindonesia.com/news/20261220065914-4-795696/harga-bbm-terbaru-di-seluruh-spbu-ri-berlaku-20-desember-2026",
+          "judul": "Der BVB hat für den Kollaps bei RB Leipzig kein Alibi: Eine Statistik schockt besonders!",
+          "url": "https://www.spox.com/fussball/news/eine-statistik-schockt-ganz-besonders-der-bvb-hat-kein-alibi-fuer-den-kollaps-in-leipzig/blt75e821cd80e1b1b1",
+          "sumber": "SPOX"
+        },
+        {
+          "judul": "Borussia Dortmund: Team-Statistik nach 14. Spieltag in der Bundesliga",
+          "url": "https://www.news.de/sport/860285923/borussia-dortmund-ergebnis-aktuell-2-0-gegen-rb-leipzig-tabelle-und-statistik/1/",
+          "sumber": "News.de"
+        },
+        {
+          "judul": "BVB - Niko Kovac enthüllt Schiri-Zoff: \"Die Sonne scheint\"",
+          "url": "https://www.joyn.de/play/compilation/ran-fussball-bundesliga/bvb-niko-kovac-enthuellt-schiri-zoff-die-sonne-scheint?utm_source=ran&utm_medium=clip-teaser",
+          "sumber": "Joyn"
+        }
+      ]
+    },
+    {
+      "kata": "sscasn",
+      "volume": "1000+",
+      "tanggal": "2026-12-20T07:40:00.000Z",
+      "berita": [
+        {
+          "judul": "Persaingan Ketat CPNS 2026: 155 Orang Berebut 1 Kursi di Instansi Ini",
+          "url": "https://www.cnbcindonesia.com/news/20261218192036-4-795534/persaingan-ketat-cpns-2026-155-orang-berebut-1-kursi-di-instansi-ini",
           "sumber": "CNBC Indonesia"
         },
         {
-          "judul": "Harga BBM Pertamina, Shell, dan BP-AKR Stabil per 20 Desember 2026, Cek Daftar Lengkapnya",
-          "url": "https://www.suara.com/bisnis/2026/12/20/111252/harga-bbm-pertamina-shell-dan-bp-akr-stabil-per-20-desember-2026-cek-daftar-lengkapnya",
-          "sumber": "Suara.com"
+          "judul": "Rela Merantau hingga ke Luar Pulau demi Menjadi PNS",
+          "url": "https://tirto.id/rela-merantau-hingga-ke-luar-pulau-demi-menjadi-pns-ieTg",
+          "sumber": "Tirto.id"
         },
         {
-          "judul": "Harga BBM Pertamina 20 Desember 2026 jelang Libur Nataru, Cek Sebelum Bepergian!",
-          "url": "https://www.inews.id/news/nasional/harga-bbm-pertamina-20-desember-2026-jelang-libur-nataru-cek-sebelum-bepergian",
-          "sumber": "iNews.ID"
+          "judul": "Pendaftaran CPNS 2026 Ditutup Besok! 10 Instansi Ini Paling Sepi Peminat",
+          "url": "https://www.detik.com/sumut/berita/d-8805984/pendaftaran-cpns-2026-ditutup-besok-10-instansi-ini-paling-sepi-peminat",
+          "sumber": "detikcom"
+        }
+      ]
+    },
+    {
+      "kata": "bhayangkara fc vs borneo fc",
+      "volume": "500+",
+      "tanggal": "2026-12-20T08:10:00.000Z",
+      "berita": [
+        {
+          "judul": "Susunan Pemain Bhayangkara FC Vs Borneo FC",
+          "url": "https://www.detik.com/kalimantan/sepakbola/d-8806170/susunan-pemain-bhayangkara-fc-vs-borneo-fc",
+          "sumber": "detikcom"
+        },
+        {
+          "judul": "BRI Super League: Bhayangkara FC Justru Panen Hasil Positif saat Terusir dari Lampung, Kini Kembali tanpa Penonton",
+          "url": "https://www.bola.com/indonesia/read/8357142/bri-super-league-bhayangkara-fc-justru-panen-hasil-positif-saat-terusir-dari-lampung-kini-kembali-tanpa-penonton",
+          "sumber": "Bola.com"
+        },
+        {
+          "judul": "Ladeni Borneo FC Tanpa Suporter, Pemain Bhayangkara Kecewa",
+          "url": "https://www.beritasatu.com/sport/3049765/ladeni-borneo-fc-tanpa-suporter-pemain-bhayangkara-kecewa",
+          "sumber": "BeritaSatu.com"
         }
       ]
     },
@@ -92,46 +136,24 @@ window.BERITA_JATIM = {
       ]
     },
     {
-      "kata": "nuggets vs lakers",
-      "volume": "200+",
-      "tanggal": "2026-12-20T03:10:00.000Z",
+      "kata": "tersangka",
+      "volume": "100+",
+      "tanggal": "2026-12-20T07:00:00.000Z",
       "berita": [
         {
-          "judul": "Nuggets' newcomers to debut vs. Lakers; Doncic ruled out",
-          "url": "https://www.espn.com/nba/story/_/id/50829165/hachimura-jones-dunn-make-nuggets-debut-vs-lakers",
-          "sumber": "ESPN"
+          "judul": "OTT di Kaltim, Kejagung Tangkap Adik Gubernur Rudy Mas'ud",
+          "url": "https://nasional.kompas.com/read/2026/12/20/13010101/ott-di-kaltim-kejagung-tangkap-adik-gubernur-rudy-masud",
+          "sumber": "Kompas.com"
         },
         {
-          "judul": "Austin Reaves: “The character of these guys is second to none”",
-          "url": "https://www.talkbasket.net/235259-austin-reaves-the-character-of-these-guys-is-second-to-none",
-          "sumber": "TalkBasket.net"
+          "judul": "Kejagung OTT Kasus Pengadaan Alkes, Adik Gubernur Kaltim Jadi Tersangka",
+          "url": "https://news.detik.com/berita/d-8806007/kejagung-ott-kasus-pengadaan-alkes-adik-gubernur-kaltim-jadi-tersangka",
+          "sumber": "detikNews"
         },
         {
-          "judul": "Game Recap: Lakers 114, Nuggets 106 (Dec. 19)",
-          "url": "https://www.nba.com/watch/video/game-recap-lakers-114-nuggets-106-dec-19?plsrc=nba&collection=2026-27-game-recaps",
-          "sumber": "NBA.com"
-        }
-      ]
-    },
-    {
-      "kata": "game",
-      "volume": "200+",
-      "tanggal": "2026-12-20T02:50:00.000Z",
-      "berita": [
-        {
-          "judul": "Buffalo Bills outlast Chicago Bears, improve to 4-0 against juggernaut NFC North",
-          "url": "https://www.espn.com/nfl/story/_/id/50835505/buffalo-bills-hold-outlast-chicago-bears-get-12-2",
-          "sumber": "ESPN"
-        },
-        {
-          "judul": "Bears come up short as onside kickoff gamble fails in 34-28 loss to the Bills",
-          "url": "https://sports.yahoo.com/nfl/articles/bears-come-short-onside-kickoff-071111434.html",
-          "sumber": "Yahoo Sports"
-        },
-        {
-          "judul": "Buffalo Bills clinch AFC East, shop 2027 Bills NFL playoff tickets",
-          "url": "https://www.usatoday.com/story/shopping/sports/tickets/2026/12/19/buffalo-bills-2027-nfl-playoff-tickets/93294676007/",
-          "sumber": "USA Today"
+          "judul": "Adik Gubernur Kaltim Diduga Atur Tender Alkes dan Minta Fee 30 Persen",
+          "url": "https://www.liputan6.com/news/read/8357396/adik-gubernur-kaltim-diduga-atur-tender-alkes-dan-minta-fee-30-persen",
+          "sumber": "Liputan6.com"
         }
       ]
     },
@@ -158,46 +180,24 @@ window.BERITA_JATIM = {
       ]
     },
     {
-      "kata": "tersangka",
-      "volume": "100+",
-      "tanggal": "2026-12-20T07:00:00.000Z",
-      "berita": [
-        {
-          "judul": "Kejagung OTT Kasus Pengadaan Alkes, Adik Gubernur Kaltim Jadi Tersangka",
-          "url": "https://news.detik.com/berita/d-8806007/kejagung-ott-kasus-pengadaan-alkes-adik-gubernur-kaltim-jadi-tersangka",
-          "sumber": "detikNews"
-        },
-        {
-          "judul": "Adik Gubernur Kaltim Diduga Atur Tender Alkes dan Minta Fee 30 Persen",
-          "url": "https://www.liputan6.com/news/read/8357396/adik-gubernur-kaltim-diduga-atur-tender-alkes-dan-minta-fee-30-persen",
-          "sumber": "Liputan6.com"
-        },
-        {
-          "judul": "Kasus Korupsi Alkes Kaltim, Kejagung Sita Rp4 M, Valas & 4 Mobil",
-          "url": "https://tirto.id/kasus-korupsi-alkes-kaltim-kejagung-sita-rp4-m-valas-4-mobil-ie2e",
-          "sumber": "Tirto.id"
-        }
-      ]
-    },
-    {
       "kata": "megaspeed",
       "volume": "100+",
       "tanggal": "2026-12-20T03:50:00.000Z",
       "berita": [
         {
-          "judul": "U.S. Adds Dozens of Companies to Trade Blacklist",
-          "url": "https://www.nytimes.com/2026/12/18/business/economy/commerce-entity-list.html",
-          "sumber": "The New York Times"
+          "judul": "AS Blacklist 47 Perusahaan: Megaspeed, Novagate Indonesia Masuk Daftar",
+          "url": "https://www.cnbcindonesia.com/research/20261219043729-128-795570/as-blacklist-47-perusahaan-megaspeed-novagate-indonesia-masuk-daftar",
+          "sumber": "CNBC Indonesia"
         },
         {
-          "judul": "Taiwan to Probe Firms Sanctioned by US Over Chip Diversion",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-19/taiwan-to-investigate-firms-sanctioned-by-us-over-chip-diversion",
-          "sumber": "Bloomberg.com"
+          "judul": "AS Menambah 47 Entitas dan Individu Masuk Daftar Hitam Ekspor",
+          "url": "https://www.liputan6.com/bisnis/read/8357216/as-menambah-47-entitas-dan-individu-masuk-daftar-hitam-ekspor",
+          "sumber": "Liputan6.com"
         },
         {
-          "judul": "Commerce Department blacklists dozens of foreign firms, including Megaspeed unit",
-          "url": "https://thehill.com/policy/technology/6292331-commerce-department-megaspeed-indonesia-blacklist-lutnick/",
-          "sumber": "The Hill"
+          "judul": "AS Masukkan 10 Perusahaan Taiwan ke Daftar Hitam, Pemerintah Gelar Investigasi",
+          "url": "https://internasional.kontan.co.id/news/as-masukkan-10-perusahaan-taiwan-ke-daftar-hitam-pemerintah-gelar-investigasi",
+          "sumber": "kontan.co.id"
         }
       ]
     },
