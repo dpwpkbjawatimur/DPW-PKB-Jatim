@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-20T13:45:29.971Z",
+  "diperbarui": "2026-12-20T14:41:27.452Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
@@ -95,7 +95,12 @@ window.BERITA = {
       "cakupan": "Luar Jatim",
       "topik": "Organisasi",
       "ringkasan": "",
-      "lain": [],
+      "lain": [
+        {
+          "sumber": "Sudut Kalteng",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZ0llLXNma3pNTjBRM1pUZmhscXV2emxybG90SlFUenhKMXZiWHRxVUJtTEdHTk14S2pJNUdaa2dYTl9HWnFiTlFTMlVwRUZPUEpCVmgtMENUQjBqVUtDRWJqaWxPcEhDOFBjcUhnRXNoQk94NE8ydXBIR2kwMmtOaENBS282YldSaUE0czdPWXZpb3BwVXBvQ1FZT3p2RXJr?oc=5"
+        }
+      ],
       "dpc": [],
       "judul": "DPC PKB Murung Raya Dikukuhkan, Rahmanto Muhidin Ingatkan Pentingnya Konsolidasi dan Kerja Nyata",
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQYkJxRzZoN0l3NE01cjJJRjFaMUxteF9rSk92dkhFYUpMSlNoaC1QZDROcGdPQlhlVlZNYkZkVzQ4WVhmMThIMGplNG14Zm9FU1QxZ3BUTzNsRWk0d0YwM05oOXdyWklVeGUtZ0RWTUZPV19sQ2kyd2lUTjdJMUtsY3ZjVG5qVmQzcWpSaUlkNTFsXzZORVc4REQ0WktJcXVrNXo3c0NtQTJ5azFDOG1RM0RIdVBWMTROZW1rS05hQWZkWlcy?oc=5",
@@ -562,6 +567,10 @@ window.BERITA = {
         {
           "sumber": "Kontras X",
           "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOaTNZQ0xlRjdiTDAxVU55ay0wWUN2dGozUFJvVlh6YmhlRHBYSWY3UEFyZXVkZWZ1X1I3ZkpvV0htVTk1dWhjNWk5RGw5RkhBUS1URk9YWnl1dUxKMjZWdnpiQjZQeDlwY2ptX3RUalZId0pTTDlPdENnWWdpdFhrZEFCemQ2dmZheUNGaUREZnpFSmk3dXYxXw?oc=5"
+        },
+        {
+          "sumber": "Padang Media",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNcnpzeG1NWjlKRjZjbzhoZTE1YjFNcmMyUVRHOVRXRVlXNjJZTVNLTjhmTFZJUWlCNGoySlpPTHpKNWE1T0pKZDBQWXJHRFVybHo5UHlFOHh5VzBmTHNVLWlrSzlIRkdNeEJ4XzFrbFRONEVEV0dhVmVFZUQ3Smp2cW8zNzY3WHBwZldwNEdCVWo1aURWQ1RSdGp0U3VLNXNVVVE?oc=5"
         }
       ],
       "dpc": [],
@@ -2908,19 +2917,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNOVJtOGs2WTZnNC04QkVkbzdPOVUtSEwzWEJhZkNJYXdjT014RjVIaE5NRHRMRW1TNmtJblZtQmN0TEpjX0ptSVRSVEtVQnh1NDlPcEo4NFpBbDNiRlVQYk9WdlhTUW51Y1RzRnhhUDlsd2ZnT3VzWFBqczdFYkJKVmc1Wk1KRDVsWDJKUnRhMzNCd01QNzhMZEJSWHlfVjJTNmZvN1VONkZuaEgw?oc=5",
       "tanggal": "2026-12-13T14:46:01.000Z",
       "sumber": "rmoljatim.id"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Organisasi",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [
-        "btu"
-      ],
-      "judul": "Perkuat Akar Rumput, PKB Kota Batu Segarkan Pengurus Ranting dan Target Pertahankan Kemenangan di Pileg 2029",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQdVhqVUNnRldzUUI2dlVVZmJYMVBRMTBmS1FHMlZHUlhEOUcwQUVTSnN1U1k3VHNhU1plOFJ6eXdpWmNWYlV5WVZveWFwTjA0ZktYb3ZlZFV3Y3kwVHhzbXN6ZE1uM2E5eENQNGlzUDJUbXktYWlHNDYwRkFISmdlamJjN0JNdGNpYnZkUnFaV0hoc0gwdVAtR2xfbksxQXBfcEZHQlQ5bktyVmI1M21KdDdCeGgyS1UyRzRBTnFQS0szb3hYT3NWUUJXOTNzUC1tRWRyQVhiZDJPQQ?oc=5",
-      "tanggal": "2026-12-13T14:02:39.000Z",
-      "sumber": "kabarjagad"
     }
   ]
 };

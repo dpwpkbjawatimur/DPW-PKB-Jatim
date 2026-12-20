@@ -1,123 +1,84 @@
 // Ditulis otomatis oleh scripts/update-berita-jatim.mjs.
 window.BERITA_JATIM = {
-  "diperbarui": "2026-12-20T13:45:41.903Z",
+  "diperbarui": "2026-12-20T14:41:38.434Z",
   "metode": "Google News RSS + Google Trends (Jawa Timur) otomatis",
   "tren": [
     {
-      "kata": "klasemen liga 1",
-      "volume": "2000+",
-      "tanggal": "2026-12-20T10:20:00.000Z",
-      "berita": [
-        {
-          "judul": "Kalah dari Persita, Coach Uston Soroti Penyelesaian Akhir",
-          "url": "https://www.persebaya.id/r/4356/kalah-dari-persita-coach-uston-soroti-penyelesaian-akhir",
-          "sumber": "Persebaya.id"
-        },
-        {
-          "judul": "Luquinhas Jadi Mimpi Buruk Bajul Ijo: Persita Selisih 2 Poin dari Puncak, Persebaya Zona Merah",
-          "url": "https://www.suara.com/bola/2026/12/18/225532/luquinhas-jadi-mimpi-buruk-bajul-ijo-persita-selisih-2-poin-dari-puncak-persebaya-zona-merah",
-          "sumber": "Suara.com"
-        },
-        {
-          "judul": "Nasibmu Persebaya, Kini di Zona Merah Usai Kalah Lima Kali Beruntun",
-          "url": "https://sport.detik.com/sepakbola/liga-indonesia/d-8806379/nasibmu-persebaya-kini-di-zona-merah-usai-kalah-lima-kali-beruntun",
-          "sumber": "detikSport"
-        }
-      ]
-    },
-    {
-      "kata": "rayo vs málaga",
-      "volume": "1000+",
-      "tanggal": "2026-12-20T12:20:00.000Z",
-      "berita": [
-        {
-          "judul": "Rayo y Málaga, dos aficiones sacudidas por el desencanto institucional",
-          "url": "https://as.com/futbol/rayo-y-malaga-dos-aficiones-sacudidas-por-el-desencanto-institucional-f202612-n/",
-          "sumber": "Diario AS"
-        },
-        {
-          "judul": "Fútbol: Sigue las noticias de última hora en directo",
-          "url": "https://www.flashscore.es/noticias/futbol-laliga-ea-sports-futbol-en-directo-l-onces-confirmados-en-el-rayo-malaga/GzDSvkAT/",
-          "sumber": "Flashscore.es"
-        },
-        {
-          "judul": "DIRECTO | Min 3. ¡GOOOL DEL MÁLAGAAA, MARCA ADRIÁN NIÑO! (0-1)",
-          "url": "https://www.merchanendirecto.es/directo-rayo-vallecano-malaga-jornada-2/",
-          "sumber": "Radio Marca Málaga"
-        }
-      ]
-    },
-    {
-      "kata": "fiorentina vs bologna",
-      "volume": "1000+",
-      "tanggal": "2026-12-20T11:20:00.000Z",
-      "berita": [
-        {
-          "judul": "Saksikan Fiorentina vs Bologna hari ini: Siapa yang menyiarkan pertandingan di TV dan live streaming?",
-          "url": "https://www.goal.com/id/berita/saksikan-fiorentina-vs-bologna-hari-ini-siapa-yang-menyiarkan-pertandingan-di-tv-dan-live-streaming/bltcacf8381915cf865",
-          "sumber": "Goal.com"
-        },
-        {
-          "judul": "5 Duel Terakhir Fiorentina dan Bologna di Serie A per 18 Desember 2026",
-          "url": "https://www.idntimes.com/sport/soccer/duel-terakhir-fiorentina-dan-bologna-di-serie-a-per-18-desember-2026-c1c2-01-hd2y1-vppldc",
-          "sumber": "IDN Times"
-        },
-        {
-          "judul": "Prediksi Skor Fiorentina vs Bologna di Serie A Liga Italia: Head to Head, Susunan Pemain dan Daftar Cedera",
-          "url": "https://www.pikiran-rakyat.com/bola/pr-0110622518/prediksi-skor-fiorentina-vs-bologna-di-serie-a-liga-italia-head-to-head-susunan-pemain-dan-daftar-cedera?page=all",
-          "sumber": "Pikiran-Rakyat.com"
-        }
-      ]
-    },
-    {
-      "kata": "cpns 2026",
-      "volume": "500+",
-      "tanggal": "2026-12-20T12:20:00.000Z",
-      "berita": [
-        {
-          "judul": "Pendaftaran CPNS 2026 Ditutup Besok! 10 Instansi Ini Paling Sepi Peminat",
-          "url": "https://www.detik.com/sumut/berita/d-8805984/pendaftaran-cpns-2026-ditutup-besok-10-instansi-ini-paling-sepi-peminat",
-          "sumber": "detikcom"
-        },
-        {
-          "judul": "Rela Merantau hingga ke Luar Pulau demi Menjadi PNS",
-          "url": "https://tirto.id/rela-merantau-hingga-ke-luar-pulau-demi-menjadi-pns-ieTg",
-          "sumber": "Tirto.id"
-        },
-        {
-          "judul": "Persaingan Ketat CPNS 2026: 155 Orang Berebut 1 Kursi di Instansi Ini",
-          "url": "https://www.cnbcindonesia.com/news/20261218192036-4-795534/persaingan-ketat-cpns-2026-155-orang-berebut-1-kursi-di-instansi-ini",
-          "sumber": "CNBC Indonesia"
-        }
-      ]
-    },
-    {
       "kata": "valenciennes vs losc",
-      "volume": "200+",
+      "volume": "2000+",
       "tanggal": "2026-12-20T13:30:00.000Z",
       "berita": [
         {
-          "judul": "David Le Frapper, à coeur ouvert pour son retour sur le banc de Valenciennes face à Lille en Coupe de France",
-          "url": "https://www.lequipe.fr/Football/Actualites/David-le-frapper-a-coeur-ouvert-pour-son-retour-sur-le-banc-de-valenciennes-face-a-lille-en-coupe-de-france/1752155",
+          "judul": "Coupe de France : Valenciennes – LOSC, les compos officielles",
+          "url": "https://www.sport.fr/football/coupe-de-france-valenciennes-losc-les-compos-probables-1513172.shtm",
+          "sumber": "Sport.fr"
+        },
+        {
+          "judul": "Orlando Gill titulaire dans les buts de Lille pour le match de Coupe de France à Valenciennes",
+          "url": "https://www.lequipe.fr/Football/Actualites/Orlando-gill-titulaire-dans-les-buts-de-lille-pour-le-match-de-coupe-de-france-a-valenciennes/1752147",
           "sumber": "L'Équipe"
         },
         {
-          "judul": "À quelle chaîne & à quelle heure voir Valenciennes-Lille en Coupe de France",
-          "url": "https://www.20minutes.fr/sport/football/4271127-20261220-valenciennes-lille-chaine-tv-heure-voir-32e-finale-coupe-france",
-          "sumber": "20 Minutes"
-        },
-        {
-          "judul": "Édito : Avec la Coupe de France, le LOSC fait face à ses regrets",
-          "url": "https://lepetitlillois.com/2026/12/19/edito-coupe-france-losc-face-regrets/",
+          "judul": "Avant le derby, retour sur les liens parfois surprenants entre le LOSC et Valenciennes",
+          "url": "https://lepetitlillois.com/2026/12/20/vafc-losc-derby-rivalite-haine/",
           "sumber": "Le Petit Lillois"
         }
       ]
     },
     {
+      "kata": "rayo vs málaga",
+      "volume": "2000+",
+      "tanggal": "2026-12-20T12:20:00.000Z",
+      "berita": [
+        {
+          "judul": "Fútbol: Sigue las noticias de última hora en directo",
+          "url": "https://www.flashscore.es/noticias/futbol-laliga-ea-sports-futbol-en-directo-l-el-rayo-iguala-el-gol-de-adrian-nino-tras-un-fallo-de-alfonso-herrero/GzDSvkAT/",
+          "sumber": "Flashscore.es"
+        },
+        {
+          "judul": "Regalo anticipado de Navidad al Rayo: el portero del Málaga protagoniza la cantada del año cuando iban ganando",
+          "url": "https://okdiario.com/deportes/regalo-anticipado-navidad-rayo-portero-del-malaga-protagoniza-cantada-del-ano-cuando-iban-ganando-21438374",
+          "sumber": "OkDiario"
+        },
+        {
+          "judul": "DIRECTO | Tablas al descanso en Vallecas (1-1)",
+          "url": "https://www.merchanendirecto.es/directo-rayo-vallecano-malaga-jornada-4/",
+          "sumber": "Radio Marca Málaga"
+        }
+      ]
+    },
+    {
+      "kata": "sunderland vs crystal palace",
+      "volume": "1000+",
+      "tanggal": "2026-12-20T13:10:00.000Z",
+      "berita": [
+        {
+          "judul": "Preview: Sunderland vs Crystal Palace - prediction, team news, lineups",
+          "url": "https://www.sportsmole.co.uk/football/sunderland/preview/sunderland-vs-crystal-palace-prediction-team-news-lineups_611492.html",
+          "sumber": "Sports Mole"
+        },
+        {
+          "judul": "Licensable picture: Premier League - Sunderland v Crystal Palace",
+          "url": "https://www.reutersconnect.com/item/premier-league-sunderland-v-crystal-palace/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQ0sxM1c2UTM",
+          "sumber": "Reuters Connect"
+        },
+        {
+          "judul": "Sunderland Face Crystal Palace as Former Strikers Recall Club Careers",
+          "url": "https://cwibc.co.id/en/sunderland-crystal-palace-striker-history",
+          "sumber": "cwibc.co.id"
+        }
+      ]
+    },
+    {
       "kata": "brighton vs ipswich",
-      "volume": "200+",
+      "volume": "500+",
       "tanggal": "2026-12-20T13:30:00.000Z",
       "berita": [
+        {
+          "judul": "Brighton & Hove Albion vs Ipswich Town: Premier League preview, team news, stats & head-to-head",
+          "url": "https://www.bbc.com/sport/football/live/c6m2ld1481k7t",
+          "sumber": "BBC"
+        },
         {
           "judul": "Preview: Brighton & Hove Albion vs. Ipswich Town - prediction, team news, lineups",
           "url": "https://www.sportsmole.co.uk/football/brighton-and-hove-albion/top-four-race/preview/brighton-vs-ipswich-prediction-team-news-lineups_611498.html",
@@ -127,17 +88,12 @@ window.BERITA_JATIM = {
           "judul": "Football Bet of the Day: Henry Hardwicke has a 4-5 Premier League pick",
           "url": "https://www.racingpost.com/sport/football-tips/premier-league/football-bet-of-the-day-for-sunday-december-20-a1CYL4r7931j/",
           "sumber": "Racing Post"
-        },
-        {
-          "judul": "Fabian Hurzeler’s two-word reminder ahead of Brighton’s Ipswich test",
-          "url": "https://www.theargus.co.uk/sport/26832902.hurzeler-stresses-premier-league-challenge-ipswich/",
-          "sumber": "The Argus"
         }
       ]
     },
     {
       "kata": "nottingham forest vs everton",
-      "volume": "200+",
+      "volume": "500+",
       "tanggal": "2026-12-20T13:30:00.000Z",
       "berita": [
         {
@@ -146,36 +102,86 @@ window.BERITA_JATIM = {
           "sumber": "Sports Mole"
         },
         {
+          "judul": "EARLY TEAM NEWS: UPDATE FROM THE BOSS",
+          "url": "https://www.nottinghamforest.co.uk/news/2026/december/18/early-team-news--update-from-the-boss/",
+          "sumber": "Nottingham Forest FC"
+        },
+        {
           "judul": "Paddy Power boosts: 2 Up and Super Sub for Nott’m Forest vs Everton",
           "url": "https://talksport.com/betting/4771413/nottingham-forest-vs-everton-paddy-power-boost/",
           "sumber": "talkSPORT"
-        },
-        {
-          "judul": "Forest v Everton tips: Our 9/1 PL Bet Builder",
-          "url": "https://news.paddypower.com/football/premier-league/2026/12/19/nottingham-forest-v-everton-tips-andy-robson-bet-builder-sun-20-dec/",
-          "sumber": "Paddy Power News"
         }
       ]
     },
     {
-      "kata": "sunderland vs crystal palace",
+      "kata": "sscasn bkn",
+      "volume": "500+",
+      "tanggal": "2026-12-20T12:30:00.000Z",
+      "berita": []
+    },
+    {
+      "kata": "celta vs atlético madrid",
       "volume": "200+",
-      "tanggal": "2026-12-20T13:10:00.000Z",
+      "tanggal": "2026-12-20T14:30:00.000Z",
       "berita": [
         {
-          "judul": "Premier League: Three matches as Palace bid to climb off bottom of table at Sunderland",
-          "url": "https://www.bbc.com/sport/football/live/cvy0exr9wpj7t",
-          "sumber": "BBC"
+          "judul": "Una final antes de Navidad para el Atlético de Simeone",
+          "url": "https://www.mundodeportivo.com/futbol/atletico-madrid/20261220/1004265086/final-navidad-atletico-simeone.html",
+          "sumber": "Mundo Deportivo"
         },
         {
-          "judul": "Preview: Sunderland vs Crystal Palace - prediction, team news, lineups",
-          "url": "https://www.sportsmole.co.uk/football/sunderland/preview/sunderland-vs-crystal-palace-prediction-team-news-lineups_611492.html",
-          "sumber": "Sports Mole"
+          "judul": "El Celta afila la espada contra un escudo mellado",
+          "url": "https://www.farodevigo.es/celta-de-vigo/2026/12/20/celta-afila-espada-escudo-mellado-137673344.html",
+          "sumber": "Faro de Vigo"
         },
         {
-          "judul": "Licensable picture: Premier League - Brighton & Hove Albion v Ipswich Town",
-          "url": "https://www.reutersconnect.com/item/premier-league-brighton-hove-albion-v-ipswich-town/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQ0sxMUY3TTk",
-          "sumber": "Reuters Connect"
+          "judul": "Arnau, la luz en Vigo",
+          "url": "https://as.com/futbol/primera/arnau-la-luz-en-vigo-f202612-n/",
+          "sumber": "Diario AS"
+        }
+      ]
+    },
+    {
+      "kata": "feyenoord vs twente",
+      "volume": "200+",
+      "tanggal": "2026-12-20T13:40:00.000Z",
+      "berita": [
+        {
+          "judul": "Kan FC Twente na de rust nog iets uitrichten in De Kuip? • Tweede helft begonnen • Feyenoord leidt met 1-0",
+          "url": "https://www.tubantia.nl/fc-twente/kan-fc-twente-na-de-rust-nog-iets-uitrichten-in-de-kuip-tweede-helft-begonnen-feyenoord-leidt-met-1-0~abc6e797/",
+          "sumber": "Tubantia"
+        },
+        {
+          "judul": "LIVE | FC Twente wil achterstand wegwerken in tweede helft tegen Feyenoord (1-0)",
+          "url": "https://twenteinsite.nl/fc-twente-nieuws/live-fc-twente-wil-achterstand-wegwerken-in-tweede-helft-tegen-feyenoord-1-0?comment=343461",
+          "sumber": "Twente Insite"
+        },
+        {
+          "judul": "Fout van Pröpper komt FC Twente duur te staan • Tukkers al vroeg op achterstand in De Kuip",
+          "url": "https://www.ad.nl/enschede/fout-van-propper-komt-fc-twente-duur-te-staan-tukkers-al-vroeg-op-achterstand-in-de-kuip~abc6e797/",
+          "sumber": "AD.nl"
+        }
+      ]
+    },
+    {
+      "kata": "venezia vs monza",
+      "volume": "100+",
+      "tanggal": "2026-12-20T14:30:00.000Z",
+      "berita": [
+        {
+          "judul": "Saksikan Venezia vs Monza hari ini: siaran langsung di TV dan streaming tersedia di mana?",
+          "url": "https://www.goal.com/id/berita/saksikan-venezia-vs-monza-hari-ini-siaran-langsung-di-tv-dan-streaming-tersedia-di-mana/blt735081a1fd562365",
+          "sumber": "Goal.com"
+        },
+        {
+          "judul": "Prediksi Venezia vs Monza: Duel Tim Promosi Berujung Skor 1-1",
+          "url": "https://www.inforiau.co/prediksi-venezia-vs-monza-duel-tim-promosi-berujung-skor-1-1-38385",
+          "sumber": "Inforiau"
+        },
+        {
+          "judul": "Preview Venezia vs Monza: Misi Keluar dari Zona Merah di Penzo",
+          "url": "https://mediaindonesia.com/sepak-bola/969426/preview-venezia-vs-monza-misi-keluar-dari-zona-merah-di-penzo",
+          "sumber": "Media Indonesia"
         }
       ]
     },
@@ -185,9 +191,9 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-20T12:00:00.000Z",
       "berita": [
         {
-          "judul": "Trigol Bagus Kahfi warnai pesta enam gol Barito atas PSBS Biak",
-          "url": "https://www.antaranews.com/berita/5929826/trigol-bagus-kahfi-warnai-pesta-enam-gol-barito-atas-psbs-biak",
-          "sumber": "ANTARA News"
+          "judul": "Championship - Trigol Bagus bawa Barito hajar PSBS Biak 6-0",
+          "url": "https://kalsel.antaranews.com/berita/551096/championship-trigol-bagus-bawa-barito-hajar-psbs-biak-6-0",
+          "sumber": "ANTARA News Kalsel"
         },
         {
           "judul": "Barito Putera dalam Tekanan ! Djanur Ubah Lini Tengah Jelang Duel Kontra PSBS Biak",
@@ -198,28 +204,6 @@ window.BERITA_JATIM = {
           "judul": "Profil Bagus Kahfi, Mantan Bomber Timnas Usia Muda yang Kini Menggedor Gawang PSBS Biak",
           "url": "https://banjarmasin.tribunnews.com/superball/1388324/profil-bagus-kahfi-mantan-bomber-timnas-usia-muda-yang-kini-menggedor-gawang-psbs-biak",
           "sumber": "Tribunnews.com"
-        }
-      ]
-    },
-    {
-      "kata": "matheus",
-      "volume": "100+",
-      "tanggal": "2026-12-20T10:00:00.000Z",
-      "berita": [
-        {
-          "judul": "Arsenal vs Manchester United: Premier League preview, team news, stats & head-to-head",
-          "url": "https://www.bbc.com/sport/football/live/c5j9mkye87kkt",
-          "sumber": "BBC"
-        },
-        {
-          "judul": "Arsenal vs Manchester United LIVE: Premier League",
-          "url": "https://www.aljazeera.com/sports/liveblog/2026/12/20/arsenal-vs-manchester-united-live-english-premier-league",
-          "sumber": "Al Jazeera"
-        },
-        {
-          "judul": "Arsenal vs. Man Utd Predictions: Why Pochettino’s Record Suggests Only One Outcome",
-          "url": "https://www.si.com/soccer/arsenal-vs-man-utd-predictions-12-20-26",
-          "sumber": "Sports Illustrated"
         }
       ]
     }
@@ -1113,6 +1097,52 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
+      "topik": "Umum",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "Kabar Banyuwangi",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQa21NbmFJM0lOMFg3QkhTeHlFVlp4S3FVRHEyWS05QkUwU1Q5N1AxenNubjZUSlk4TWxCNko3bmhKNHp1WS13T3B5Z1ZTeTZWNm81M3dIMEpOaDJUZVp3WUhmaHlRYWFwb29YUW9FaEZDbElEd2lJNkp1Y3BqQWRWMXNaZmlsenhNcW5zdlpUeGRqMllnOC1sY25ncGpyQQ?oc=5"
+        },
+        {
+          "sumber": "Pelopor Wiratama",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOTnFqVTVydndhY2xKbnlRZm1OeWtvQWpjYTBBdlhaZ1F0dV80Zkduekxnb1Ytb1A0SmlrSlgySVBhSGx2T3d1aGlWV2dSSVg0d3ByUXhaek9NejlKVlZBWG1sbUdyOS1CRzZJM3dTVEkwQkxTYzJYSTR5d3d0MF83dndFTWR6engyZDVwSjd2NzZ0QXB4Y3h3czZxU3p6YTUwY3RxS1NiOWJfNy1QbTlyNWZnbi1pNEd4TEpXN2NXUllQTVRPVmpndGxGVm5QX1ZwY19BV01OdGM?oc=5"
+        },
+        {
+          "sumber": "detikcom",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQ1NIT1c4bGg1YVR6Yll1d2gtOGZFcnJnay1SaTl4ODJVYTBoZ01LVlNMcEZLWGYzTW5zUG5sZDNLUmktM1pYWjVnenNqemowY2lsNzNTUWoycDh1ZTdxWGZTVE9IdVZmSzN1eHpJbEZoTnlsMnlkdTNmRUZvTTM5VXMzUFgyajFpdmY4cWRfMUxTU0FJeDVGY283WUtqY1BYQ0pXNW15X2NMYTNTcVdv0gG0AUFVX3lxTFByZU1oTXpUcmdFSTZ3QlR1RWtXOFE0d2l6RzBnQzlscUpxTHVhR2RqRHRvdWlnaFRzcXZuaG41REpGYnpzY0NuazlBQ3FiOFpFa2JDNkdRMlpYOEZhUjYzUUU1a0NEbVlXWF9sM1lLMm5fLWwwZ01NOFBHWHdPQ2FSUUZ0ZXp5cGFRbWdQVGg2YWMta04xRE5vNFVtUDRNQkRqLTI0QjZUM3Y0eEZpY21kODRLcQ?oc=5"
+        },
+        {
+          "sumber": "Memontum",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNeHUzaVFtN1BXWWV5N2d5R211bEVGVHBETlRfdEJpNHFzclhOZ3E5bG9LRXZNd19GTVJiZTBpV3JubmVUd2NwWTdGMFlzVXd4WnFLV09XMlV3Wk1Yd1hIVzJGX3QzeGFHVEM5bGp1RnpUZGp0cFJSZ1UzTjl1NXZtclZNUnlqblU0SHNoaGlpdF93NjNSZlluRVlURHBRRW53dGJyREltMzhxRUdCTlY2Tw?oc=5"
+        },
+        {
+          "sumber": "KilasJatim.com",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOS0VNMVpJTF9LOW1CVEpZYWN6ZnVmaUNrQ0Q0TFl5TzJSVzVRUHhVdmIyQ2ZJNDNKc0VvbFBUSlJKZ0NjOVVTMlo5Z2hFdF95aGhtSkZGUmRsNTBYYnRiSk1wWDJCcVF4X0M3bVdwUG8tQnhqVVdhZjZUYk9Fc3lzZ2VjWlpZd0tlWWZ4UnQ1VmdzcFVGWlY3Tzg2NTRCZjAwLVRKRUxNWlZQaXRLOFVGRjBRQmtJVkdEaElYeEhibWJGMFN5UWg1X3Q0WGxPZks3eVE?oc=5"
+        },
+        {
+          "sumber": "suara indonesia banyuwangi",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOTEFXOUk2MDl2dUl0NUNUaEpZRUFSYmE2bXBMT0FQVTdtbnRaRWJ6dldlMXJGbkVaTUlRcDhodzMtZ0o5WGhnMXI1MVBpMmo4YjBKWkdmUXRaVHR3WHNoWUFMZHRLNHZudERyQVNaT1lRNkJxdjVldGJaMXQxM0xhVzRwc0xUWjBkd1ZMVE1qQWZ3S0sybm9wTHJNNDB2SjlkZjRxaUxkT1UtMGNHT0NzSEE0NS1NYThBQm9WYWhibGRQME9MV1pZNVBGaEQ4UFkw?oc=5"
+        },
+        {
+          "sumber": "Lingkar",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPU2h1aGFGd2FqX3owS3MwM0pqekZFWkc3aVFpbkxfNDQzdWdDcjJjU1ZaWDZsNDJ3Qm5veEVzbEJsWDMzS1pmWWJteWNNcExseTJUcXFYaE5pTXhhMUh1VXZCVVZnQnE5cE5CdXM3YkRqbWM2bGJkSy01YUlRWlhhYzRZT1huQnNCVnR3?oc=5"
+        },
+        {
+          "sumber": "reportasepapua.co.id",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNWGcxMDdrems4aElpXzdscTZ4WkxtTHV5TzNTMmxnZThNNm1PRXFkUnpiR0VLR2VUNkFPeTFrOHFpYm9oa3RKRW12M3Rna2JCTWNzaEtmQ3NMT2FaR2lpZFRHeHBTeGVuMXFidDV3UFQ5STVPR3daa1E3UlBLempDV0gyS3RyTnY0WGRRVUZDMkZQeGE5T21KLVFkbkdremVJZTFndTN2dkd3UjNHYm9XZTlJTmREOWZDbHBJRjdQQVVCQ1pQUVhoVHFFM2toMDcxZ2c?oc=5"
+        }
+      ],
+      "dpc": [
+        "bwi"
+      ],
+      "judul": "Peringatan Hari Jadi Banyuwangi ke-255",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBJN2tKQzBtZUpGeFNuQkx6NnlpLUNiaThkTmFFN0liSW1lR2xTZkZ1TVpHNW1aRWJ3RE8yNndWNlNxdHBvZHNDYVZVelJsWWtCcFJZM2RvNA?oc=5",
+      "tanggal": "2026-12-18T10:34:05.000Z",
+      "sumber": "Jurnal News",
+      "hot": false
+    },
+    {
       "topik": "Hukum & kriminal",
       "ringkasan": "",
       "lain": [
@@ -1339,48 +1369,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNU3o0ZjBnenIwWE12N3ZJV1pvbndOd2ZKVnBiRFJxY0Rha09IOWxjVXBZdzRoWlNEUGJlb2dxcWpNVDU1LUh6UTF3d28tR3JBdmZzc0Y5RXJ1TTg1MGl0TGp0OFFJUFI2SHdZd0duN2ZsRnRicVI2RFNzbE1mdUg2dE9zQjNGak9LbjJuNlFiTS1fcFVoTV9xYzBMUmI5dGhTSVRoLXdGemFycFRBcjlJMUgwbw?oc=5",
       "tanggal": "2026-12-14T05:20:22.000Z",
       "sumber": "Validnews",
-      "hot": false
-    },
-    {
-      "topik": "Umum",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Kabar Banyuwangi",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQa21NbmFJM0lOMFg3QkhTeHlFVlp4S3FVRHEyWS05QkUwU1Q5N1AxenNubjZUSlk4TWxCNko3bmhKNHp1WS13T3B5Z1ZTeTZWNm81M3dIMEpOaDJUZVp3WUhmaHlRYWFwb29YUW9FaEZDbElEd2lJNkp1Y3BqQWRWMXNaZmlsenhNcW5zdlpUeGRqMllnOC1sY25ncGpyQQ?oc=5"
-        },
-        {
-          "sumber": "Pelopor Wiratama",
-          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOTnFqVTVydndhY2xKbnlRZm1OeWtvQWpjYTBBdlhaZ1F0dV80Zkduekxnb1Ytb1A0SmlrSlgySVBhSGx2T3d1aGlWV2dSSVg0d3ByUXhaek9NejlKVlZBWG1sbUdyOS1CRzZJM3dTVEkwQkxTYzJYSTR5d3d0MF83dndFTWR6engyZDVwSjd2NzZ0QXB4Y3h3czZxU3p6YTUwY3RxS1NiOWJfNy1QbTlyNWZnbi1pNEd4TEpXN2NXUllQTVRPVmpndGxGVm5QX1ZwY19BV01OdGM?oc=5"
-        },
-        {
-          "sumber": "detikcom",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQ1NIT1c4bGg1YVR6Yll1d2gtOGZFcnJnay1SaTl4ODJVYTBoZ01LVlNMcEZLWGYzTW5zUG5sZDNLUmktM1pYWjVnenNqemowY2lsNzNTUWoycDh1ZTdxWGZTVE9IdVZmSzN1eHpJbEZoTnlsMnlkdTNmRUZvTTM5VXMzUFgyajFpdmY4cWRfMUxTU0FJeDVGY283WUtqY1BYQ0pXNW15X2NMYTNTcVdv0gG0AUFVX3lxTFByZU1oTXpUcmdFSTZ3QlR1RWtXOFE0d2l6RzBnQzlscUpxTHVhR2RqRHRvdWlnaFRzcXZuaG41REpGYnpzY0NuazlBQ3FiOFpFa2JDNkdRMlpYOEZhUjYzUUU1a0NEbVlXWF9sM1lLMm5fLWwwZ01NOFBHWHdPQ2FSUUZ0ZXp5cGFRbWdQVGg2YWMta04xRE5vNFVtUDRNQkRqLTI0QjZUM3Y0eEZpY21kODRLcQ?oc=5"
-        },
-        {
-          "sumber": "Memontum",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNeHUzaVFtN1BXWWV5N2d5R211bEVGVHBETlRfdEJpNHFzclhOZ3E5bG9LRXZNd19GTVJiZTBpV3JubmVUd2NwWTdGMFlzVXd4WnFLV09XMlV3Wk1Yd1hIVzJGX3QzeGFHVEM5bGp1RnpUZGp0cFJSZ1UzTjl1NXZtclZNUnlqblU0SHNoaGlpdF93NjNSZlluRVlURHBRRW53dGJyREltMzhxRUdCTlY2Tw?oc=5"
-        },
-        {
-          "sumber": "KilasJatim.com",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOS0VNMVpJTF9LOW1CVEpZYWN6ZnVmaUNrQ0Q0TFl5TzJSVzVRUHhVdmIyQ2ZJNDNKc0VvbFBUSlJKZ0NjOVVTMlo5Z2hFdF95aGhtSkZGUmRsNTBYYnRiSk1wWDJCcVF4X0M3bVdwUG8tQnhqVVdhZjZUYk9Fc3lzZ2VjWlpZd0tlWWZ4UnQ1VmdzcFVGWlY3Tzg2NTRCZjAwLVRKRUxNWlZQaXRLOFVGRjBRQmtJVkdEaElYeEhibWJGMFN5UWg1X3Q0WGxPZks3eVE?oc=5"
-        },
-        {
-          "sumber": "suara indonesia banyuwangi",
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOTEFXOUk2MDl2dUl0NUNUaEpZRUFSYmE2bXBMT0FQVTdtbnRaRWJ6dldlMXJGbkVaTUlRcDhodzMtZ0o5WGhnMXI1MVBpMmo4YjBKWkdmUXRaVHR3WHNoWUFMZHRLNHZudERyQVNaT1lRNkJxdjVldGJaMXQxM0xhVzRwc0xUWjBkd1ZMVE1qQWZ3S0sybm9wTHJNNDB2SjlkZjRxaUxkT1UtMGNHT0NzSEE0NS1NYThBQm9WYWhibGRQME9MV1pZNVBGaEQ4UFkw?oc=5"
-        },
-        {
-          "sumber": "Lingkar",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPU2h1aGFGd2FqX3owS3MwM0pqekZFWkc3aVFpbkxfNDQzdWdDcjJjU1ZaWDZsNDJ3Qm5veEVzbEJsWDMzS1pmWWJteWNNcExseTJUcXFYaE5pTXhhMUh1VXZCVVZnQnE5cE5CdXM3YkRqbWM2bGJkSy01YUlRWlhhYzRZT1huQnNCVnR3?oc=5"
-        }
-      ],
-      "dpc": [
-        "bwi"
-      ],
-      "judul": "Peringatan Hari Jadi Banyuwangi ke-255",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBJN2tKQzBtZUpGeFNuQkx6NnlpLUNiaThkTmFFN0liSW1lR2xTZkZ1TVpHNW1aRWJ3RE8yNndWNlNxdHBvZHNDYVZVelJsWWtCcFJZM2RvNA?oc=5",
-      "tanggal": "2026-12-18T10:34:05.000Z",
-      "sumber": "Jurnal News",
       "hot": false
     },
     {
@@ -5188,22 +5176,21 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
-      "topik": "Hukum & kriminal",
+      "topik": "Umum",
       "ringkasan": "",
       "lain": [
         {
-          "sumber": "Website Resmi Polri",
-          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPTGpIcnFUZjhxYjNZSkdDLXZEVDVHbEUwalRmRnFIeEpVRS0zT2w2Y3RFbTBaNW9KZkVYczFzNXc5M1ZSeUZTalV5eDFzc0xuR0xkMlNaeXhxNXdwMkp5cFVjbVJsYWh4T0YxNVFwOHVtZUs3UkFPUTBzal9FVHJacURLNUlHY25mdFlJR3hVMVpXbFA2eWZseTRYNXlIMm9wX252SlFFd2hPdFlyaTZNQmJqV3ZER0I5WWFXY1A3bzR3MHlIMWY4cHdvZm9FWlMyaHJpSHRTLXk1ekFOWURadlVqUWsyVDJqX2YzeHlzdENRdw?oc=5"
+          "sumber": "Radar Gresik",
+          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQa3FxUlhKaVBfT2lsdmJ2ZFZsQ1V2eTBRRzF1VHRhem9xQ1FUTnFsbVNxdVloeUkyeVNpazhkQkw2YllaTEpMS3lPZTF2b1FXSTh6X0VRVHZhOE5hMnp2Ny1JRFlUSUpOTUNiaFA1UFl5YWhaY3Aya1REem5ZVGY4cWp4VE1NbDFRY3pyaVpKZ0xTYi1mOVp2Yl9nT3ZNM0tpMmkwczloTjRseDQ3SWVUTjl1RWpmRXowUElpX1E5V2JwMGhhSW9lWEJnSlAtM2dQNEtsUHV0R25kVExhZnBUeTZ2a2lZdmhN0gHuAUFVX3lxTE5HWlVpOWZzd3hMenZKdTZCdHl4YUxrYUhuY2x5Umc5Z3FNc3BNempGcXNIcG03N2VrckxJYXhIeXNFcDU3QVQ0NzJMVzJ2YWJpd2cxWVE3cnNTb2d2MEhpU1huLXlnWFlzMEJpZ1NyV05oYy1idU54YzgyeUplR0d2VUFKbzdWWFVMZlZXNFpnQmRNNk1uVGIxRjdPZHZiVnducjRYdElzejE0dnp2S0RCdTZtTUk4UDBEak1jRVZlZ29wLU5ZUTEybzhLUy12ZUpkWkRJclhXaDBuSVV1Z0w2NW93MXFxclN2U1BtSmc?oc=5"
         }
       ],
       "dpc": [
-        "kdr-k",
-        "kdr"
+        "gsk"
       ],
-      "judul": "Jelang Nataru, Polisi Beri Teguran Simpatik kepada Sopir Truk di Kediri",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPeWJxR0poOVFzV0JmTV83VFd3SG9JYkowLTBWUVRpUnNvNnVDNHFfNWp1a20zZnc4VGJGQ3lTbVBNZl82WS02dHlRYTFpcVRQUUFlN0wtLS1adUV5Q2c4SGdLeFF5XzROMlozVUNGTnZSV0hmZ2IwLWgxd2E5ZlFVc042YWlHcFpSSkNyQjFZSTYwLVpqNVNHa0w4dzlKMWFhWXJrQ1phLWtXcGswTC1uTzhR?oc=5",
-      "tanggal": "2026-12-20T09:21:55.000Z",
-      "sumber": "Korlantas Polri",
+      "judul": "Wabup Gresik Minta Nasyiatul Aisyiyah Jadi Motor Perempuan Muda Berkemajuan",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUjVFc3ZpQUxlR2dzZjAybTRGcjFQaDRSbk1ZeXh2VjM2NUduTFVzV2dZWVI0RGh4VVFwaEF4VFhMMDA1c2MyZXItS2FsazdFbkJXZ1Q0aXFyVkFqNHIwTU5ROWFoNXNHLUlPQzlXSkpFVTBwVzlabXFJRTktT1dZOVVZTlpseVdLc19iRm5YOTk5eDh4Wk5QaWUzQS1SRjUwSHZ1QkhvbWluZk5ZeURZ?oc=5",
+      "tanggal": "2026-12-20T13:20:51.000Z",
+      "sumber": "1minute.id",
       "hot": false
     }
   ]
