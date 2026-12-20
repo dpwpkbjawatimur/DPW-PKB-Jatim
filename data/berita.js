@@ -1,8 +1,19 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-20T08:42:05.568Z",
+  "diperbarui": "2026-12-20T09:28:57.975Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Organisasi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "DPC PKB Bantaeng Gelar Orientasi Politik Ciptakan Kader Solid dan Responsif",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNN01rQmVaNkxXQXNKNVFhVE9HUjZ5dEhDSjR4Q0sxdlFjNWNzejZaa3VMa01aVDFqSko2RWlKcEFMRVZlVkhiWHF2UGRqdjhLeHFUbkx2ZzY5VVM5Q1IzVHBsZWpXYThkVllSQ296bFgxWHVPOVJKZ3pveDdEazh3cVUyandjSGxrMV8tbDJkSTVYaERPendoZHJxTzBMVHo0Y3ZkWFdUWHV0ZXBlb3Q4TkJuMDdnRzFLRU5TTw?oc=5",
+      "tanggal": "2026-12-20T06:13:31.000Z",
+      "sumber": "Rakyat Sulsel"
+    },
     {
       "cakupan": "Luar Jatim",
       "topik": "Pemilu",
@@ -85,6 +96,10 @@ window.BERITA = {
         {
           "sumber": "Memorandum.co.id",
           "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTHdnMEV2U1daclpoTS1XSm16VUM0UEo0cG91ZXlsUGs1TWlQeklvN19BcldiazB6NkVNcTU3ZU43TDUxSi1IVUo4d2Nma0psRVZVZkV5OGM4QzlNTUtLTndudkF6UC1GWjFZTDJCUEttWUdtUjlLTkpUTVJYTTJsY3FOcTVjQjNJelVXNDFEandsMTYxYjMxbDFYRWM5eGxZVTg3WjdZQk1rWllsTGdBLWNyRTZVZDFaS3hv?oc=5"
+        },
+        {
+          "sumber": "Antara News jatim",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQVU5MkhhUy16WHRMd2R3YzVBWnpkUlhmZzFKQ2plVGx0cTF4OU5tUFlQYWZoYnpXOHU2bzl5Vk1WRF83cGIzMzdtcThBMGc1bG9Dd2k4WlhfZjZLR2laSHRDNHg2UGMzcF9tdzJaTDNPUWdob0dya2dsQVprTUhReUU0QUdLaUg4akFTLXNMeEE2NXBCQ2p1MnZHRmE3RTVFT0xTTU9hbmtpZ9IBrwFBVV95cUxOVlRpWlYwOWpLSWt2ZlpaTkl5WHBPQzZGRW93andIRUVoeUNBTmNSWXpnc2tFcXgtNTUxbjVjTF9SazFEb2F5YXFyTzhDZk9qaXFBMThIN0VhR2lmaDA1MWNGQkJnbDBxVjhZeG9vVVRKVkp3N3padlBvRXMtWUlhemR1bHJ0UUZ4eEQ4d2dzclpSUk9yQUhzWEpqMlhlVGkweC04eVhPcHN4VDlaV3hR?oc=5"
         }
       ],
       "dpc": [
@@ -166,6 +181,17 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxON2lvWDVEUjQ2OXdOSzZMRjBHTG8tdXdrNXBhR3hqSTdubTRnQUVfbmppV2RZNGY1SWVsTWFabVp6WF9pSnE4TjhGNkUtSGo0cU9PXzBBbTB3Q1pNZGxPa3pzRW9SRGRvazZKaExFSmpvaHVSUmJxckJTR0dTQmZQZUNhMUp0RnJrSXp3QXUzUEpLbDdXMHhrTURYNi1PQ3prQ2VIcFQzVHMxS1prYnQ4dU9BRQ?oc=5",
       "tanggal": "2026-12-19T09:49:05.000Z",
       "sumber": "Simpul Rakyat"
+    },
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Organisasi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "PKB Gowa Bidik 7 Kursi Legislatif, Datariansyah Siapkan Kekuatan Kader Muda",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWEVrczM4eXdfM0Q2OUJEOXQ5eHJ2ZGVyZEw5Z09KOWRfM25XaFM2TFBiYzBfajZ5R0k5d3RLaEppaS1nZUg5enVfOHZxb2pKRVNmY2h4aXNUeW03Qjc5ZGxyd0p5LVkzZllNTkxsdGNpbC1zYll6ZUdPbURiaFNRa1RYSGFzdnh4OFZ4ak9vdTVUX3A1cmFZYWtOdG1TZzhQRVRR?oc=5",
+      "tanggal": "2026-12-19T09:43:28.000Z",
+      "sumber": "Koran Makassar"
     },
     {
       "cakupan": "Luar Jatim",
@@ -2953,68 +2979,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPUE5IV1RCd2hRT0JHdmtYLXFtLXc4YkpDZ2FNcGxXcjczUm1tbzhpSmJIRmxnR1M5MmtwSTVvQ0puejM4SDRsT2FYTjIydmJZbmFaUElZYTYtQXpxVm1LdUFtZkpHeVFndXBMcmJ2OEVWSF9VZUJuQXlSVmdKcnk3bWJCRjVMOXgzdllIZE44VWl4alFla0ZydXRMb0J3T0dBNGkxWHdBOE1fTy1HTmloeEtEaW9WdDFULVBOS2x2VXBCTHpaVE8yQkRTYWptbmpT?oc=5",
       "tanggal": "2026-12-13T09:29:03.000Z",
       "sumber": "Tribunpalu.com"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Pemilu",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Rocky M Bawole saat mendaftarkan diri ke DPC PKB sebagai bakal calon Bupati Karimun di Pilkada 2024 mendatang. (ft aman)",
-      "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxOSWt0M1JzOUdhSUg2VmtEVDlSTHk0M1VBZGM4eFQxQkJmdVgzSU9GclQ4cDBDQVNfNzVnWjlueWI3Mk8wWlFlTzN0S2ZsU3NXTXA1ZWxuMGNBbkE2TU9TYjhUYWtLbW04TVowTTlJLUIxQThHVk1ZblJFb1EwQlJsenBZeW5TNHJqRDhUVXItZGVoOFc1NUItaWhhRzJ6RGhrb2tzQ0RyS3NfQm9pUmp0MVZnVmpPdmt2MVoySnlGTFNfZVlVZlMyTWNTNUV0Mm1rZVp2MkN3MEtVSXQwa2dUOXdWdExTRDlWYlFFcGNvekVZQlQtTkRuX21GVnF1ZGZ1LXdIYl9NUWpZR2d2cmxhdUQ0RXVsT3RCaTZhRGlBN2N6OHRaYlp5UFF1MkVuNGM1aHpJOTJkajEyN2JoMFVF?oc=5",
-      "tanggal": "2026-12-13T09:15:11.000Z",
-      "sumber": "Lendoot.com"
-    },
-    {
-      "cakupan": "Nasional",
-      "topik": "Organisasi",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Mengenal Imtiyaz Zay Balqis, Wakil Ketua DPP PKB yang Terpilih Jadi Pengurus RMI PBNU",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQQU9PSUZrNUQ3ckQ1NV90N3RVbkhzNzg2ZG5KdDBIVWI2Qk9vT3hUVzZDdHhtOUVJdW9KV1RnSEI1ekQwaE1GMzFKSHdkdXdReEdnQzljdW1KZXR1dDVZWDFtUkV5eWpVY3lsd2RZcWZ2RUt2THNLOE15dG9vakY2cHh6NUlRTEhXa2NOUFVKMmRPc1FtM1FpSmlNcmlDc3U1OWhKb3AwRlVzY1hVc3ozV0kzU0wyQ3JSWm0zTnhBVU5rRkxF0gHKAUFVX3lxTE1wOGczNVBveVJ5Uzh3MnlzX2d4TU9IWWZCRGZNUDN3NG5IZ2JyeHJZRFNGTUhZUHdQS1E0S0g3VFVIWGNDRzZXVUVSM0pSOVRKdVFlRWhLNDhlQ1ZvT2JLQ3ZhT2Y4MXYzMEVmTkt4SDBLbnlxbTNuTXM1QURxVlQyY2t3MTE4XzNpTUhVUDl2LWpjVllnWmxpd1RGN21WYUw5alR6a1BQOG9ZVTdqSXFsV3hFNlZEQktpTE9PMkZHaFNIaDBvc0ItNFE?oc=5",
-      "tanggal": "2026-12-13T09:11:00.000Z",
-      "sumber": "VIVA Jatim"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Organisasi",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "2.500 Pengurus Berbasis RT Diklaim Hampir Tercapai di Musran PKB Depok",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE54NnVRc2RYWmZpb3g0VDVEdnRVdEo5X0wwSl9ETTAtSkRkTHZhcE5HbW10c3J4Ti0tRlNiWW5VSWtaSDZSbTF1WXFZTXdveVQ2WFBRc2NhVUxiTVNvMFhxMlZWM3NEMHpUbDFWUlRoNG9hOGZhd0J4U24yRQ?oc=5",
-      "tanggal": "2026-12-13T09:07:00.000Z",
-      "sumber": "inijabar.com"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Ekonomi",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [
-        "sit"
-      ],
-      "judul": "Nasim Khan Gandeng BRI Edukasi 510 Warga Situbondo, Siap Kawal Korban Pinjol dan Kejahatan Digital",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNVXRNVUZHNktCZ09FZlgwSXRQMmdERERwelB4MU4tODJZZ0sybEpMM0tFNDAybnAxcDljbmkwdUZPX2pPaWY3T0V6S2Z3ZV9zdDZfcmpjaldiWVFfOWZRSkFncElfNTItbFh1NzhrTWltSzhlN1NOWmdwZDhub0ZVa2xvMUsxNkRPY1ZObkQyV3pfUlBDSndxUnVjYzFuWi03ckVvaDhtQ1NXdHlVemJVdEx0QXpWdkdnVFdRTTVvdy04UQ?oc=5",
-      "tanggal": "2026-12-13T09:00:30.000Z",
-      "sumber": "BeritaNasional.ID"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Organisasi",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Koran Makassar",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWEVrczM4eXdfM0Q2OUJEOXQ5eHJ2ZGVyZEw5Z09KOWRfM25XaFM2TFBiYzBfajZ5R0k5d3RLaEppaS1nZUg5enVfOHZxb2pKRVNmY2h4aXNUeW03Qjc5ZGxyd0p5LVkzZllNTkxsdGNpbC1zYll6ZUdPbURiaFNRa1RYSGFzdnh4OFZ4ak9vdTVUX3A1cmFZYWtOdG1TZzhQRVRR?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "Panaskan Mesin Politik di Cilodong - Tapos, PKB Depok Andalkan Kader Muda dan Struktur RT untuk Bidik Target Kursi Legislatif - Wanodia",
-      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPbFBlalpsMV9uNHZxNHk1RXRpMDJrWEhDeUx6b0p4R253OVlZQXdyYktnc3NGbTdCNmtCVEdqZkpjd2x0aVNmUUhIUXRmMVFISWU5cF84aURqNkZBdWEyVDB1RUFEaDZ5STVValBZQU0tejZSV2J1VWlEdXhuLUx4RTZ2eTFkakhXMWlqNll3LVZiTDRma1BnRDFXVm4yQ1FZSGdJVjVlSUJnMVB6RTJMMGhraWtvWXJXNVQ5VTdBZmVkMktya0d0SFd3aGtvR3lHekQ2SkhTajI3MkNFRFN1VVA5MzVGSW12R29UdTEzVDVhdXRTZ1hiX0ZCZ0stSHNXVGfSAYcCQVVfeXFMTk1ZWGhPMTczdkRoWXp3U0sxVHVVMWNvYzNpTzhXaGhWWFMtQTVjeW1KM3d5OHhIYnJES01iUDk0S0JKWDJidC1WQm1BR0RNRV9ReEtzTURQSms1cjFoaDlrWEFJZWMzQUtUOV9ScUZLcFp6amFQWGc0S3daVXZ4SnpsWTFGTFA0Ymg3VnZoU0dVci1wLW8yMjhsOGZtRUo5Rm05UXlvMEZacFVtNE5jRFN1dTNmbHpmVFd6T3U2SFZJN3RNemNfYkhtdmJOSVNlNzhjaUFJNy1sdEVNVnNtYUoySmlsM0xxQkdSYkY3bzVSYjlZVVhpOEhOMGFSWmxrUlU3RVg1bWM?oc=5",
-      "tanggal": "2026-12-13T08:54:56.000Z",
-      "sumber": "Bicara Berita"
     }
   ]
 };
