@@ -1,33 +1,11 @@
 // Ditulis otomatis oleh scripts/update-berita-jatim.mjs.
 window.BERITA_JATIM = {
-  "diperbarui": "2026-12-20T02:30:35.322Z",
+  "diperbarui": "2026-12-20T03:12:46.172Z",
   "metode": "Google News RSS + Google Trends (Jawa Timur) otomatis",
   "tren": [
     {
-      "kata": "klasemen fc barcelona vs real sociedad",
-      "volume": "5000+",
-      "tanggal": "2026-12-19T22:20:00.000Z",
-      "berita": [
-        {
-          "judul": "\"Ini Belum Pernah Terjadi pada Saya Sebelumnya\": Pengakuan Mengejutkan Flick tentang Barcelona!",
-          "url": "https://www.goal.com/id/berita/ini-belum-pernah-terjadi-pada-saya-sebelumnya-pengakuan-mengejutkan-flick-tentang-barcelona/blt7c2bf20ba1623662",
-          "sumber": "Goal.com"
-        },
-        {
-          "judul": "Hanya 34 Detik, Raphinha Bikin Gol Kilat Bersejarah",
-          "url": "https://sport.detik.com/sepakbola/liga-spanyol/d-8805716/hanya-34-detik-raphinha-bikin-gol-kilat-bersejarah",
-          "sumber": "detikSport"
-        },
-        {
-          "judul": "Hasil Barcelona Vs Sociedad 3-0: Blaugrana Tutup 2026 dengan Sempurna",
-          "url": "https://bola.kompas.com/read/2026/12/20/05032508/hasil-barcelona-vs-sociedad-3-0-blaugrana-tutup-2026-dengan-sempurna?page=all",
-          "sumber": "Kompas.com"
-        }
-      ]
-    },
-    {
       "kata": "klasemen as roma vs juventus",
-      "volume": "5000+",
+      "volume": "10000+",
       "tanggal": "2026-12-19T22:00:00.000Z",
       "berita": [
         {
@@ -48,52 +26,30 @@ window.BERITA_JATIM = {
       ]
     },
     {
-      "kata": "katon bagaskara",
-      "volume": "200+",
-      "tanggal": "2026-12-20T00:50:00.000Z",
+      "kata": "klasemen fc barcelona vs real sociedad",
+      "volume": "5000+",
+      "tanggal": "2026-12-19T22:20:00.000Z",
       "berita": [
         {
-          "judul": "Rumahnya Kebanjiran Lagi, Katon Bagaskara Sampai Curhat ke Gubernur DKI!",
-          "url": "https://www.detik.com/properti/berita/d-8805637/rumahnya-kebanjiran-lagi-katon-bagaskara-sampai-curhat-ke-gubernur-dki",
-          "sumber": "detikcom"
+          "judul": "Hanya 34 Detik, Raphinha Bikin Gol Kilat Bersejarah",
+          "url": "https://sport.detik.com/sepakbola/liga-spanyol/d-8805716/hanya-34-detik-raphinha-bikin-gol-kilat-bersejarah",
+          "sumber": "detikSport"
         },
         {
-          "judul": "Rumahnya Kebanjiran Lagi, Katon Bagaskara Minta Tolong ke Pramono Anung",
-          "url": "https://entertainment.kompas.com/read/2026/12/20/074718866/rumahnya-kebanjiran-lagi-katon-bagaskara-minta-tolong-ke-pramono-anung",
+          "judul": "Hasil Barcelona Vs Sociedad 3-0: Blaugrana Tutup 2026 dengan Sempurna",
+          "url": "https://bola.kompas.com/read/2026/12/20/05032508/hasil-barcelona-vs-sociedad-3-0-blaugrana-tutup-2026-dengan-sempurna?page=all",
           "sumber": "Kompas.com"
         },
         {
-          "judul": "Banjir Kembali Rendam Rumah Katon Bagaskara di Kebayoran Baru",
-          "url": "https://peradaban.id/banjir-rendam-rumah-katon-bagaskara",
-          "sumber": "Peradaban.id"
-        }
-      ]
-    },
-    {
-      "kata": "fc barcelona vs real sociedad standings",
-      "volume": "200+",
-      "tanggal": "2026-12-19T23:40:00.000Z",
-      "berita": [
-        {
-          "judul": "Barcelona vs Real Sociedad: Spanish La Liga live text and stats",
-          "url": "https://www.bbc.com/sport/football/live/cjx2rzrz326et",
-          "sumber": "BBC"
-        },
-        {
-          "judul": "Raphinha Makes Barcelona History in Just 33 Seconds!",
-          "url": "https://www.beinsports.com/en-us/soccer/la-liga/articles/raphinha-makes-barcelona-history-in-just-33-seconds-2026-12-19",
-          "sumber": "beIN SPORTS"
-        },
-        {
-          "judul": "Matarazzo, after Barça: Real Sociedad conceding too many goals",
-          "url": "https://www.tufutbolero.com/en/news/matarazzo-after-barca-real-sociedad-conceding-too-many-goals-379549",
-          "sumber": "Tu Futbolero"
+          "judul": "Saksikan Barcelona vs Real Sociedad hari ini: Siapa yang menyiarkan laga ini di TV dan melalui streaming langsung?",
+          "url": "https://www.goal.com/id/berita/saksikan-barcelona-vs-real-sociedad-hari-ini-siapa-yang-menyiarkan-laga-ini-di-tv-dan-melalui-streaming-langsung/bltfb6b78cf0f4abfd6",
+          "sumber": "Goal.com"
         }
       ]
     },
     {
       "kata": "klasemen rb leipzig vs dortmund",
-      "volume": "200+",
+      "volume": "500+",
       "tanggal": "2026-12-19T21:40:00.000Z",
       "berita": [
         {
@@ -114,24 +70,90 @@ window.BERITA_JATIM = {
       ]
     },
     {
-      "kata": "klasemen serie a",
+      "kata": "game",
       "volume": "200+",
-      "tanggal": "2026-12-19T21:20:00.000Z",
+      "tanggal": "2026-12-20T02:50:00.000Z",
       "berita": [
         {
-          "judul": "Liburan Natal Penuh Senyum bagi Lazio dan Inter Milan",
-          "url": "https://www.kompas.id/artikel/liburan-nyaman-skuad-lazio-dan-inter-milan",
-          "sumber": "Kompas.id"
+          "judul": "Week 15 NFL highlights: Best plays, moments, touchdowns, more",
+          "url": "https://www.espn.com/nfl/story/_/id/50830268/week-15-sunday-highlights-best-plays-touchdowns-2026",
+          "sumber": "ESPN"
         },
         {
-          "judul": "‘Itu cuma obrolan di bar’: Gennaro Gattuso tepis pembicaraan gelar Serie A usai Lazio bantai Frosinone 6-2 dan ingatkan bahaya lengah",
-          "url": "https://www.goal.com/id/berita/itu-cuma-obrolan-di-bar-gennaro-gattuso-tepis-pembicaraan-gelar-serie-a-usai-lazio-bantai-frosinone-6-2-dan-ingatkan-bahaya-lengah/blt13441dabc7a90b59",
-          "sumber": "Goal.com"
+          "judul": "Instant impressions as Seahawks scratch out win over Eagles",
+          "url": "https://www.seattletimes.com/sports/seahawks/seahawks-rally-to-road-win-against-eagles-instant-impressions/",
+          "sumber": "The Seattle Times"
         },
         {
-          "judul": "Lazio Satu-satunya yang Belum Kalah di Eropa, Tanda-tanda Scudetto?",
-          "url": "https://sport.detik.com/sepakbola/liga-italia/d-8805648/lazio-satu-satunya-yang-belum-kalah-di-eropa-tanda-tanda-scudetto",
-          "sumber": "detikSport"
+          "judul": "Live updates: Eagles lose to Seahawks, officially eliminated from playoffs",
+          "url": "https://www.nbcsportsphiladelphia.com/nfl/philadelphia-eagles/live-updates-eagles-host-seahawks-in-week-15-matchup/775088/",
+          "sumber": "NBC Sports Philadelphia"
+        }
+      ]
+    },
+    {
+      "kata": "katon bagaskara",
+      "volume": "200+",
+      "tanggal": "2026-12-20T00:50:00.000Z",
+      "berita": [
+        {
+          "judul": "Rumahnya Kebanjiran Lagi, Katon Bagaskara Sampai Curhat ke Gubernur DKI!",
+          "url": "https://www.detik.com/properti/berita/d-8805637/rumahnya-kebanjiran-lagi-katon-bagaskara-sampai-curhat-ke-gubernur-dki",
+          "sumber": "detikcom"
+        },
+        {
+          "judul": "Rumah Kebanjiran, Katon Bagaskara Minta Tolong ke Pramono Anung",
+          "url": "https://www.cnnindonesia.com/hiburan/20261219180820-234-1440931/rumah-kebanjiran-katon-bagaskara-minta-tolong-ke-pramono-anung",
+          "sumber": "CNN Indonesia"
+        },
+        {
+          "judul": "Banjir Kembali Rendam Rumah Katon Bagaskara di Kebayoran Baru",
+          "url": "https://peradaban.id/banjir-rendam-rumah-katon-bagaskara",
+          "sumber": "Peradaban.id"
+        }
+      ]
+    },
+    {
+      "kata": "cek pkh",
+      "volume": "200+",
+      "tanggal": "2026-12-20T00:40:00.000Z",
+      "berita": [
+        {
+          "judul": "Bansos PKH Cair! Cek Syarat & Cara Dapatnya di Sini",
+          "url": "https://finance.detik.com/berita-ekonomi-bisnis/d-8804988/bansos-pkh-cair-cek-syarat-cara-dapatnya-di-sini",
+          "sumber": "detikFinance"
+        },
+        {
+          "judul": "Cara Cek Penerima PKH BPNT Desember 2026, Cukup Pakai NIK KTP",
+          "url": "https://money.kompas.com/read/2026/12/18/132803726/cara-cek-penerima-pkh-bpnt-desember-2026-cukup-pakai-nik-ktp",
+          "sumber": "Kompas.com"
+        },
+        {
+          "judul": "Cara Cek Penerima Bansos Kemensos Lewat Website dan Aplikasi, Cukup Pakai NIK Saja!",
+          "url": "https://www.suara.com/lifestyle/2026/12/19/170210/cara-cek-penerima-bansos-kemensos-lewat-website-dan-aplikasi-cukup-pakai-nik-saja",
+          "sumber": "Suara.com"
+        }
+      ]
+    },
+    {
+      "kata": "presiden",
+      "volume": "100+",
+      "tanggal": "2026-12-20T02:00:00.000Z",
+      "berita": [
+        {
+          "judul": "Prabowo tekankan keselamatan rakyat hadapi cuaca ekstrem jelang Nataru",
+          "url": "https://sulteng.antaranews.com/berita/405113/prabowo-tekankan-keselamatan-rakyat-hadapi-cuaca-ekstrem-jelang-nataru",
+          "sumber": "ANTARA News Sulteng"
+        },
+        {
+          "judul": "Prabowo Gelar Rapat di Hambalang, Bahas Kesiapan Nataru dan Keamanan Daerah",
+          "url": "https://news.detik.com/berita/d-8805486/prabowo-gelar-rapat-di-hambalang-bahas-kesiapan-nataru-dan-keamanan-daerah",
+          "sumber": "detikNews"
+        },
+        {
+          "judul": "Waspada! 16 Provinsi Siaga Cuaca Ekstrem Jelang Libur Nataru 2026/2027",
+          "url": "https://www.cnbcindonesia.com/lifestyle/20261219074448-33-795590/waspada-16-provinsi-siaga-cuaca-ekstrem-jelang-libur-nataru-2026-2027",
+          "sumber": "CNBC Indonesia"
         }
       ]
     },
@@ -154,28 +176,6 @@ window.BERITA_JATIM = {
           "judul": "KoenoKoeni Hotel Semarang Siap Sambut Tamu pada Januari 2027",
           "url": "https://destinasian.co.id/news/hotels/koenokoeni-hotel-semarang-siap-sambut-tamu-pada-januari-2027/",
           "sumber": "DestinAsian Indonesia"
-        }
-      ]
-    },
-    {
-      "kata": "cek pkh",
-      "volume": "100+",
-      "tanggal": "2026-12-20T00:40:00.000Z",
-      "berita": [
-        {
-          "judul": "Bansos PKH Cair! Cek Syarat & Cara Dapatnya di Sini",
-          "url": "https://finance.detik.com/berita-ekonomi-bisnis/d-8804988/bansos-pkh-cair-cek-syarat-cara-dapatnya-di-sini",
-          "sumber": "detikFinance"
-        },
-        {
-          "judul": "Cara Cek Penerima PKH BPNT Desember 2026, Cukup Pakai NIK KTP",
-          "url": "https://money.kompas.com/read/2026/12/18/132803726/cara-cek-penerima-pkh-bpnt-desember-2026-cukup-pakai-nik-ktp",
-          "sumber": "Kompas.com"
-        },
-        {
-          "judul": "Cara Cek Penerima Bansos Kemensos Lewat Website dan Aplikasi, Cukup Pakai NIK Saja!",
-          "url": "https://www.suara.com/lifestyle/2026/12/19/170210/cara-cek-penerima-bansos-kemensos-lewat-website-dan-aplikasi-cukup-pakai-nik-saja",
-          "sumber": "Suara.com"
         }
       ]
     },
@@ -1659,6 +1659,44 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
+      "topik": "Ekonomi",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "MetroTVNews.com",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUldwSmxjd3BxclVKM2M0amZFU2VXRGE5WEhUdlJVb1BVcnhTTFFvWUJnUm5mWXViNDNfUEJZVWdVS0dJNG03eFhtVFo5X1h4dmRMcXBHeDBPdXRYWkF1VGhfbEtTZUJOXzdNVHJfMGJ4a3l2UVB6VEtLNDlaYzEweEd4WVp4SGQyMG1rWHN5QVlOWEZKaVNHMVJveDFJWjBjdS1BaHlWc0c2dw?oc=5"
+        },
+        {
+          "sumber": "detikcom",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQkZNSzhDcFJmRF8wbGY3S2RpOERMc1M0WTREbzA4TkZxZFBPV2xGOVJKWnpnOFRFNWdhU0cyYTdmZ3h5WkFuRTlrbUtnaUVRc0NRZFpmeTg1LVBvLWk2N3VhVjlpaVY0WWpwb1p2TlZLamE0MG80R0hDZ1g2aEl3NkpzSXlNbGJDMk0xdEdDckhsSldSeVRKX05Bd1BEVlg1ZTdaMVA1c9IBrAFBVV95cUxPcTFoT2JVZGZiWVpmdHhkLWlPRElxNGh1VGRhdFZTc3UwS1VITHo0YXJoVmRVaDJ2UTh4am85NjRWUzBJYTNuV3I0OW1lN0txVXphMzNUVk1zVV83dUcxOVlEYkx1eEVwa0l1SHpkd2QxRWdaX19vRUVjVkdBUGp6RTRnX0pVOWlsM3M3Vk44Tko5NjlKT21tS1daaEhMd3JTT1pmcDZRSC1sZy1p?oc=5"
+        },
+        {
+          "sumber": "Kumparan.com",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVGRnUTNleGJ0MnI2UXZpNndzSVo2UGhOVlBvcjZJMmpSTkhlMEZ3VkpTdGJxU18tQjRuRGxrV09KVXExZVRPa0FnQjdrZVR0RkhLcmNleThpOEhMOW5XOURpTTBFZjR3aGM1a19obnlNQkhvN0xybkdVLTFnNDJfZV9mNGJfQUFqRlVlRnVHQzRvbFBiZHFUNUJpLVljTzZnTmdlS3lxd0IyVE5sQzRiRUpjMTZiYnV0TFHSAcIBQVVfeXFMUHFFRzFlcC1FY3M4MXhjcXhmcTYyWHp6QjE0Nk5yM2s3emFHZ0hsZGZTbm50N3I1bTlzTmhGUUpqeXdCdnRxYVpvWjFtMVJaSW01NFFKdUNvS0d5ajFDMFpMWVNWSzZ6ei1DVzJHdFdlejk0cXhXaWN0RkFGZEFMNVBpUEV4cVF6VHdpWWlXcEJBTnpSUnROZ3RSaXI4bHltcmMxN1B1elJpQ1dsTFo5amlMWHlJYmhneHJGR3E0ZVEyNmc?oc=5"
+        },
+        {
+          "sumber": "detikNews",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRkV5ejFla3JwU0hTaG16RTJkMlJzSzFicFg0R3N4cVZVd0V6SEZJVE1qWm1aLS1ISHFHWW9USU1Wd2pDMWZWSDQ2WUduR1A0NlVjNVZwdVBYWkllei1GRnQ3RmNSVHNPVTllczAtcF95WXJ0NXFjclVxRFd2V0pKX1pieG1nTmRubW1SWUFwZEZYNER6UmRzT9IBngFBVV95cUxNNXNXcDZMc3hRMzFPckU2MHlPeEU3b2JXck91N2xvMnhVN2RyTGl3N2t5OUZnSV9FbzBSWlJrb2lxUjd3VXlDaGpGWkhtTVY3U2tKWDdha25zVTRZVWpHUFV0b1JRNlRaUlpPR3QzRWQ3eEJjUmllYWpSdjJ5V25yeHNBV1lBcmNPX2EySXhoUEhyQ3JDR3BvMnBYTlh6dw?oc=5"
+        },
+        {
+          "sumber": "Kompas.com",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOSjVJUXVaMWRWZTZxVzJFXzJ3T0NSWFlLejB1dFNmXzRkRWExUTg5MmVwX1VLTml5MjRqeDB0Q0ZPVHlydmRITEU5S1BFNVdiWlVaWnFueEU1WnZWbmhzUTVtRVdBOGVaRHZYajhCRUVnRlRtT2F3Wnh2cmZOa1R6TG0tempMRkZJeXdadmphRVE0Smh0U1l6ZWJ2U0pWZkRlU0N5M181VGY2YjM4eHpvVkJFNFJwWVpDdkVsbWo5dFU4S3lz?oc=5"
+        },
+        {
+          "sumber": "Akurat Jatim",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNREJnbDRsQTR5SHFiT2s2S25yRjZieWRVaXF4dVlWNGRDVk5HZmd5c1ZtOFFmcDB3ZHBlV1hKVEZtcllIZXhXTGRObVVzcnRyVGJWaUJSUFBvYmM1TzA1U3R6WDloTm1UdDdUY3JrWVBxM0hMaXN2dGRNVktiWElMWkp0aUhNSDJjc3VPVmZHSWJNNGluWHVZejh3NzY0T194S25USnR5SQ?oc=5"
+        }
+      ],
+      "dpc": [
+        "jbr"
+      ],
+      "judul": "Perahu nelayan dengan 18 ABK terbalik di Plawangan Puger Jember",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMy1teVVVYlUxdy1rdWFEbWUtelRXTkhfeWZ2RTJmTkhEZ0xGbUJVZUhvUFlFSzlfNFFKX08zRE5manVvZ2VZdHE2YTlMdVdrTGNINlh4cHBGR1F0Rl9PbFpzb0czYm9nNlFRbzVfRWJVeWF5VUtqaUZNTVR0ekt0ZUtOTUpla3k3SnJ4dVMzaHk2b2Ryd3d2ZUEwM1BpV1ZJeTRIaTBIbzV2UUHSAbABQVVfeXFMUGw3d2o3RGw3WnJEQkxtMFU3VjFSUmstVDFKMThJMUZwSDllRFNjdU9GUW45eDZKS191T2xaX1dvY0k2eUZ6RmxKVzJTdzViS09xVGpCRm5wZjRhTktkaGhSb1phSDRiektmazJNZ0xGaE9ORWdmODV2UE9QNVBISEVYQzhleXpWNGZ4MW9WZjJXOXJ2SVFFQ18wcXpjQ0VHMGdmYUZ3WDFmSmg2R0xwY0s?oc=5",
+      "tanggal": "2026-12-19T09:30:00.000Z",
+      "sumber": "Antara News jatim",
+      "hot": false
+    },
+    {
       "topik": "Pemerintahan",
       "ringkasan": "",
       "lain": [
@@ -2256,40 +2294,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOMWcyQU0tQTVjcjlLUmZMYWd5cTN4ZWxZU3F2UmMtVm1fS0RXOS1WYk1ISFFkdFYwb0IyNXVaSktXWVpXM19MRElxRnN4UTBWQWREajhBTVMtSzJzMHhtd2FkeXB3WVYzeXF0TmxhYUdvUmIwME9LTFgxMlBRckJBTURDT0NRMUcxZlhmYmp6UU5QQ1RnSmU2QVZCX3hLTnR5Nk5kdGtCYmhnWUZaNlFwVzAxb3BnVHpqd3c?oc=5",
       "tanggal": "2026-12-13T12:58:09.000Z",
       "sumber": "KilasJatim.com",
-      "hot": false
-    },
-    {
-      "topik": "Ekonomi",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "MetroTVNews.com",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUldwSmxjd3BxclVKM2M0amZFU2VXRGE5WEhUdlJVb1BVcnhTTFFvWUJnUm5mWXViNDNfUEJZVWdVS0dJNG03eFhtVFo5X1h4dmRMcXBHeDBPdXRYWkF1VGhfbEtTZUJOXzdNVHJfMGJ4a3l2UVB6VEtLNDlaYzEweEd4WVp4SGQyMG1rWHN5QVlOWEZKaVNHMVJveDFJWjBjdS1BaHlWc0c2dw?oc=5"
-        },
-        {
-          "sumber": "detikcom",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQkZNSzhDcFJmRF8wbGY3S2RpOERMc1M0WTREbzA4TkZxZFBPV2xGOVJKWnpnOFRFNWdhU0cyYTdmZ3h5WkFuRTlrbUtnaUVRc0NRZFpmeTg1LVBvLWk2N3VhVjlpaVY0WWpwb1p2TlZLamE0MG80R0hDZ1g2aEl3NkpzSXlNbGJDMk0xdEdDckhsSldSeVRKX05Bd1BEVlg1ZTdaMVA1c9IBrAFBVV95cUxPcTFoT2JVZGZiWVpmdHhkLWlPRElxNGh1VGRhdFZTc3UwS1VITHo0YXJoVmRVaDJ2UTh4am85NjRWUzBJYTNuV3I0OW1lN0txVXphMzNUVk1zVV83dUcxOVlEYkx1eEVwa0l1SHpkd2QxRWdaX19vRUVjVkdBUGp6RTRnX0pVOWlsM3M3Vk44Tko5NjlKT21tS1daaEhMd3JTT1pmcDZRSC1sZy1p?oc=5"
-        },
-        {
-          "sumber": "Kumparan.com",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVGRnUTNleGJ0MnI2UXZpNndzSVo2UGhOVlBvcjZJMmpSTkhlMEZ3VkpTdGJxU18tQjRuRGxrV09KVXExZVRPa0FnQjdrZVR0RkhLcmNleThpOEhMOW5XOURpTTBFZjR3aGM1a19obnlNQkhvN0xybkdVLTFnNDJfZV9mNGJfQUFqRlVlRnVHQzRvbFBiZHFUNUJpLVljTzZnTmdlS3lxd0IyVE5sQzRiRUpjMTZiYnV0TFHSAcIBQVVfeXFMUHFFRzFlcC1FY3M4MXhjcXhmcTYyWHp6QjE0Nk5yM2s3emFHZ0hsZGZTbm50N3I1bTlzTmhGUUpqeXdCdnRxYVpvWjFtMVJaSW01NFFKdUNvS0d5ajFDMFpMWVNWSzZ6ei1DVzJHdFdlejk0cXhXaWN0RkFGZEFMNVBpUEV4cVF6VHdpWWlXcEJBTnpSUnROZ3RSaXI4bHltcmMxN1B1elJpQ1dsTFo5amlMWHlJYmhneHJGR3E0ZVEyNmc?oc=5"
-        },
-        {
-          "sumber": "detikNews",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRkV5ejFla3JwU0hTaG16RTJkMlJzSzFicFg0R3N4cVZVd0V6SEZJVE1qWm1aLS1ISHFHWW9USU1Wd2pDMWZWSDQ2WUduR1A0NlVjNVZwdVBYWkllei1GRnQ3RmNSVHNPVTllczAtcF95WXJ0NXFjclVxRFd2V0pKX1pieG1nTmRubW1SWUFwZEZYNER6UmRzT9IBngFBVV95cUxNNXNXcDZMc3hRMzFPckU2MHlPeEU3b2JXck91N2xvMnhVN2RyTGl3N2t5OUZnSV9FbzBSWlJrb2lxUjd3VXlDaGpGWkhtTVY3U2tKWDdha25zVTRZVWpHUFV0b1JRNlRaUlpPR3QzRWQ3eEJjUmllYWpSdjJ5V25yeHNBV1lBcmNPX2EySXhoUEhyQ3JDR3BvMnBYTlh6dw?oc=5"
-        },
-        {
-          "sumber": "Kompas.com",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOSjVJUXVaMWRWZTZxVzJFXzJ3T0NSWFlLejB1dFNmXzRkRWExUTg5MmVwX1VLTml5MjRqeDB0Q0ZPVHlydmRITEU5S1BFNVdiWlVaWnFueEU1WnZWbmhzUTVtRVdBOGVaRHZYajhCRUVnRlRtT2F3Wnh2cmZOa1R6TG0tempMRkZJeXdadmphRVE0Smh0U1l6ZWJ2U0pWZkRlU0N5M181VGY2YjM4eHpvVkJFNFJwWVpDdkVsbWo5dFU4S3lz?oc=5"
-        }
-      ],
-      "dpc": [
-        "jbr"
-      ],
-      "judul": "Perahu nelayan dengan 18 ABK terbalik di Plawangan Puger Jember",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMy1teVVVYlUxdy1rdWFEbWUtelRXTkhfeWZ2RTJmTkhEZ0xGbUJVZUhvUFlFSzlfNFFKX08zRE5manVvZ2VZdHE2YTlMdVdrTGNINlh4cHBGR1F0Rl9PbFpzb0czYm9nNlFRbzVfRWJVeWF5VUtqaUZNTVR0ekt0ZUtOTUpla3k3SnJ4dVMzaHk2b2Ryd3d2ZUEwM1BpV1ZJeTRIaTBIbzV2UUHSAbABQVVfeXFMUGw3d2o3RGw3WnJEQkxtMFU3VjFSUmstVDFKMThJMUZwSDllRFNjdU9GUW45eDZKS191T2xaX1dvY0k2eUZ6RmxKVzJTdzViS09xVGpCRm5wZjRhTktkaGhSb1phSDRiektmazJNZ0xGaE9ORWdmODV2UE9QNVBISEVYQzhleXpWNGZ4MW9WZjJXOXJ2SVFFQ18wcXpjQ0VHMGdmYUZ3WDFmSmg2R0xwY0s?oc=5",
-      "tanggal": "2026-12-19T09:30:00.000Z",
-      "sumber": "Antara News jatim",
       "hot": false
     },
     {
@@ -4733,6 +4737,28 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
+      "topik": "Transportasi & infrastruktur",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "Antara News jatim",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTUN2U2piVmlnZm50eGlLQW9vYlZHWHJyQXZ4aWRtM05heGh5SjJ4WDlESnVPQ3RqaHhyNUhGVW9ETW9qcjZCOER4NDZNTDJKTU52RFpnWjZxZzZQS0loaWRkUUhDVVVYb3RITlhWN0JYdTVqc0VpZ3dyOWx3Q2x4bTNIWVRocDd0R2RsZWZ6bkVuWTVDbDBZQ0lveEdnTThsWnloQVpCWnRDdFdqaW44adIBtgFBVV95cUxOcC1GTVlMaTl0X0ZaVVR6NTR5enhDQzlBRXdpQmYzckwweW1xaTVBLUxmNzNaZ0h4aVZfUXNTUzFveW5xUVJNbGZQcmhNWHV2VzFnX0tfX0s2RzNieU1yb1AxcGtfc0E4TXhTaG81TUpyc3ZFaUJpdUoyNElYN0p1cE5Qb0hfZGJxVUE4TjlPMTJxMExLRWp5b1lMc2g5MU13S0JIUnV0RkpscVdOdzNuWWhVZUpFQQ?oc=5"
+        },
+        {
+          "sumber": "Kabar Banyuwangi",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPUGNsWF93cXpKZGEtNndwSlN5WVpoZTJOWnB4a3RVTkd2dXN5cFhzbl9IVFRXbkdlZk1wUEVpbDhCZF90VEdLWGItYjNIMmdKdkc3d3BQQ2N3Y1dEY1pLRVltZUZnVmt2NGh5TlBNelNBYzZHODFPeE1LS0wyaWtGV0tUN2RsOWRnX0hZZ1NHbTZCenFzMUhxUmc5ZWdEdi1acndrUUFfSWZmcUFoTEow?oc=5"
+        }
+      ],
+      "dpc": [
+        "bwi"
+      ],
+      "judul": "Banyuwangi Matangkan Pengamanan dan Pelayanan Libur Nataru, Siap Sambut Wisatawan",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMGNidW0tWjY2S0lpajlTQUtscEc0MHFqeDJ0TlFrM3BlY1ZhQUpwNExCb3cwS0xvamtfM21tTEFRQkxkMnVZZUhBSFJ0el9Da0txQUN4VDJIc3ZTN1dCam43dUJIZFVRTi12R3Q5ZHBuUUpqRXlXcllxMXpNQ3FhbVhsVG9ac3JMQU53RWVQVnFsWFlhVV9WZXdtMkpteFVvdFVnQWNoY2hTY0RjTVdzYzF4Zw?oc=5",
+      "tanggal": "2026-12-19T01:14:00.000Z",
+      "sumber": "DPD PDI Perjuangan Jawa Timur",
+      "hot": false
+    },
+    {
       "topik": "Hukum & kriminal",
       "ringkasan": "",
       "lain": [
@@ -5169,24 +5195,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZGFEQmlQdEY5RWpaSzlfd3lBQXRFcmU2X3ZqUk0wMnRSd3VhZWxGZkZLdkJEZlFGNkwyeWVUZG5lalFOSkpxTUk4UkZScEI1RTR3MU1BSXlGUktueHdSYi00Z2VMT3loMzNSdnNhRVFMNEtDTmNMQmJRRzMwMFp0enozQVlYazdYd3ZBSDBadlNFZ0I3NU1WZTFtcVBxNlpvVXZyMGg2b1hsMjZ5REJ5YUJkYUFpTjRnLUFBWDFGMEY1UFk?oc=5",
       "tanggal": "2026-12-16T01:59:00.000Z",
       "sumber": "Ngopibareng.id",
-      "hot": false
-    },
-    {
-      "topik": "Olahraga",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Sinergia Mediatama",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxONUcyWFdjcXp2Y0JRdEtzdk9PU3Y4MGRSeFhUSVF0ZjdJUzd2bHZ2eWUzbFFPRk1DS0k4ckoyLXc2ZXlxMlZfRnVqaHNDTm1ZeXBmVlBTRmE0a29NVHpXbko4T2N2Sk1mUWc0Tmgtd3VDWW1TMWw4dTcyTXRqYlRkZFBLZUN4aG1iMDdVNmtzVU5JUlhldndTUHI3VmtJUGxEckhCcmcxb3MxMlBpbUxxbkJNanFYWkRKdVZnSzg4TWctRHJDRTdyRFRhdw?oc=5"
-        }
-      ],
-      "dpc": [
-        "pon"
-      ],
-      "judul": "Jembatan Garuda Merah Putih Ponorogo Hanyut, Perbaikan Pakai BTT 2027",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQaUxuVXF0ZzROU0YxMU9Oa3BSaWZsTW5pRkQ1NGxKWlBBM0lyeHp0MTdVcEYxazQ1M3dPRk9EMGt0ZnRlT0dqMmtfYTlOZlM3bzdiWm81aTRIei1meEFwSTVxS0NRS3VwSXExU0ZBV0x2ZFliYTBIdGQ5X3pmOXhZSmpGMTZWcHFPTkNhWTBYcmRidmpNRm1LR09mU2FhSFd0ZGJfS9IBqgFBVV95cUxOUHFRaUoyaW9xbERBa242YmY1Q0NhbEY0Zno0dGNxd0I4VzBwckxuMFhKbFRDcDE4dElFMFVINmhaSVlpZkd1ZzY0d0hSTFRicTB1WEF6Yks1dUVHZGNuUlAzWWlSRGItVjBmLWlJTzM3QnMwUG9vd0t1SjJjSTJOQ0dPSG56Szl2a0piZ2FTUVU0VjJwZ2lJcFcwSThZRzNKZ0ZJWTJTWjByUQ?oc=5",
-      "tanggal": "2026-12-19T19:30:00.000Z",
-      "sumber": "Espos.id",
       "hot": false
     }
   ]

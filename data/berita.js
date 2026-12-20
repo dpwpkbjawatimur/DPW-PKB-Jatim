@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-20T02:30:23.980Z",
+  "diperbarui": "2026-12-20T03:12:34.060Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
@@ -3042,6 +3042,22 @@ window.BERITA = {
       "sumber": "beritajatim.com"
     },
     {
+      "cakupan": "Jatim",
+      "topik": "Organisasi",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "beritajatim.com",
+          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1nSkhMNkZWa0N3VU53aEdDXzJ2SDFFMmVyRVlfQmpma2VMVHRBYktDUjF6Rk9CTU9FOXZfMk9nbW5EWWhMb0NZQg?oc=5"
+        }
+      ],
+      "dpc": [],
+      "judul": "Garda Bangsa se-Jatim Siap Kerja Keras Antar Gus Halim ke Grahadi",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZ291ajBaVGdfUUctRUNlekdvRHI0MmtFVGNHMFVTTXZkNHNIVlFncnVZT2dFNGFFNGFlaHh4bUpqWEg3S0xyaGV2MS13MFBydEtQUkJadE9jUkF5VFhnWUZwUzVIRTc3NmtRMExnRUxCTFNMNDlmUE9ZVExkSE9rSzhQTmM4TGRqODN4SzZBLTgyeE9LSGMtWlJ1bHPSAaIBQVVfeXFMTW5MREZENWNqR3F4cHZ1Z2xaRFZZUnBEMkN0dXloUDJqUmRxczBwOENlcWs1a2l3a09yeE9wN0I0azRRdVJCS3k4eUllWm9mSE13RnRpMVdHNXgtS0RlSXFSd0VUNENEU3RMWDVGSmlLR3N5aTNXLWc4TWZsd2VKV0pUTURpY2FrUnI3NGVRcXJQXzRPTU9TdXhUcENvQUtaWkt3?oc=5",
+      "tanggal": "2026-12-13T05:09:00.000Z",
+      "sumber": "jatimnow.com"
+    },
+    {
       "cakupan": "Nasional",
       "topik": "Legislasi",
       "ringkasan": "",
@@ -3062,50 +3078,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQU2k2b0l1UUd4OW1BbmVOeVJ2UFRXbWg3QW5aR1RPSE9sSnk2V0hKWXdnVDRIMVMybmVGSVdSRG5Xcm5zckdvWkFVd1JJX1RlOHZqZ1BGQnNwZVVsS09GV3gxakpETGtSYUNQYXJoU1NiZVpITzY0c1VIWTgzR2EtdHFyLVE2ZGZWRG12Vm1TYkQ1X2tvYlZkM29acEszT2cta0YzYXFiUUg4ZkRLMEZsd9IBtgFBVV95cUxNM2p4OG1KQU9WVXF6WkZjQ0ltZzZIeTdLZ2VRWDczMm9TcmdOTi1OZXBFczZRQWd6MzR6aHBPcXNwVHBzQU1FUFBQclo4dUVwM0RKdzBUQ2lOWUFnbVFPS2dsN2dpZURkNlc5cjFad0E1SjNXSmtWdmstU0c5cWh0bzkzai1Oalh1QVB0YndJSVZKMExkTlRPM2dFU0tfaks2TDRrWUY3UTBwUGduVFJkQk9YSmk2dw?oc=5",
       "tanggal": "2026-12-13T03:54:00.000Z",
       "sumber": "Kompas.tv"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Politik",
-      "ringkasan": "Saat pelantikan pengurus Garda Bangsa Jatim (12/12), ketuanya Salim Azhar menyatakan kader siap memenangkan Ketua DPW PKB Jatim Abdul Halim Iskandar di Pilgub Jatim.",
-      "lain": [
-        {
-          "sumber": "VIVA Jatim",
-          "url": "https://jatim.viva.co.id/kabar/29560-garda-bangsa-jatim-siapkan-empat-navigasi-konsolidasi"
-        },
-        {
-          "sumber": "Barometer Jatim",
-          "url": "https://barometerjatim.com/news-12561-garda-bangsa-mulai-panasi-pilgub-jatim-siap-antar-gus-halim-jadi-gubernur"
-        },
-        {
-          "sumber": "jatimnow.com",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZ291ajBaVGdfUUctRUNlekdvRHI0MmtFVGNHMFVTTXZkNHNIVlFncnVZT2dFNGFFNGFlaHh4bUpqWEg3S0xyaGV2MS13MFBydEtQUkJadE9jUkF5VFhnWUZwUzVIRTc3NmtRMExnRUxCTFNMNDlmUE9ZVExkSE9rSzhQTmM4TGRqODN4SzZBLTgyeE9LSGMtWlJ1bHPSAaIBQVVfeXFMTW5MREZENWNqR3F4cHZ1Z2xaRFZZUnBEMkN0dXloUDJqUmRxczBwOENlcWs1a2l3a09yeE9wN0I0azRRdVJCS3k4eUllWm9mSE13RnRpMVdHNXgtS0RlSXFSd0VUNENEU3RMWDVGSmlLR3N5aTNXLWc4TWZsd2VKV0pUTURpY2FrUnI3NGVRcXJQXzRPTU9TdXhUcENvQUtaWkt3?oc=5"
-        },
-        {
-          "sumber": "jurnal9.tv",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPZGVQbnVWc1VLTThDODdpb1pYSEFPMzktdHh5QWNxaFhTVW5xV1hLcWNINWg2aTVDTHM1eXJXMmtFSVpsR3U1ZFdpWFFIaGhRTWRJVEhyVF9QMGFHOTVWZEF6bDd5ZzVlRFRjc0otc0Jmc2RiS1hZc2Z6MzRCV2N4UUw1a1pId3pnanNzOEhvSWFjazBlTndPUDkyeHFQQ2dzZjVYV19zckxZTFFJY0tQQWkwMW41X0N6cDZ3QWRBNE1TdmpldXVCVVBCSnI?oc=5"
-        },
-        {
-          "sumber": "Ketik",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOR0g2STI4ckEyaU5VY1l6VUdEWEN4c3U5Nzhaa2dwZXhaUU9ycUhPaUNpU3ZhUG9XRURkXzJEUXFNVjBGY2p1WDZoSVJ2MS1yajRMdHFTSlkzZjF4VG9UVDdiRV9MRUx2d3JnWG5CNnpJOTVKVGlSLUVldDZ4SVE3Rjd4c2xXVVowdXNGR1VxRzZTMnlYN3pmWUJkRk9OVi1aaXF5R0ROM0Y4OXFHVzRxSWRnR1hpYm8wX2Rtb0tBR3ptM21lOUR0YtIBpgFBVV95cUxNSTYzeDRJNDRVQ3J5MnFId1RwcHRrcEhYS0xZalRGTkU0WFRkdDBxR3FoZ3Z1NDZZOW9ydi12MTB2cnZnWGZZa3gycTdDTUNQNDJyUXBYMlREdW9KSkhYVGhpdm9GN2lFeEY5WkJtTTM2S2dhZi02NGs4TXpVWjJsUFU4QVlrNkdKUkVtR3F0VWFseGhNV1lFVkF1SmlnZ0JyMjlOZ2N3?oc=5"
-        },
-        {
-          "sumber": "beritajatim.com",
-          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1nSkhMNkZWa0N3VU53aEdDXzJ2SDFFMmVyRVlfQmpma2VMVHRBYktDUjF6Rk9CTU9FOXZfMk9nbW5EWWhMb0NZQg?oc=5"
-        },
-        {
-          "sumber": "Lensajatim.id",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZnhVakJWSllDeFJxakREZmdLRjZFUGJ1UElES1Jhc0hCZGFkVHpObjM5bnJIN3N1THFvbncyd0htNVFWR0taUElKQ1lQTkdwXzBlREFobF96cGhsOFdWUDRzUWZ0YjRZRTdQOEZxODNlS1dKUFFCS2FXUUFtNVBMS19LQzM3bnVQSGliNW9vek9FUGdBYmcyLWl5MjlDUUg3X3M4QTNpMHdTVTVCcjN3eWx3d3pOaWc?oc=5"
-        },
-        {
-          "sumber": "pusaran.net",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQOUxsdFJnODJLS0EyRGxFSG9YTUozNldiRlp2YjZDSy1mMTZ2ODRpV1I3bjUyMlJjdW9Odll0MWpMZ01wc2Zuak1jWk9tU0JpUXp5VjhhNDVQTHJncnJZTXJPNGFwSTNGVVRFOXZjY3h1SnB2LWp3ZWtqWXlEb3R4WEN6RWVrVkRoanlWNHJ4Tkc1ZTJUVHBYcFZkWi0xUlRzOUllb1BR0gGrAUFVX3lxTE9iSTFiRnNZdVdLUkQxanZZaVJBa29mYVNWYm1xVV9CTndrUnhHSnJ3RzFtb0FSelNsSEJsaG5UWVFmbk4tc19HcGdWLW1razNCaGVySHN4bUY1eUk1VWZmSTVobEE3YkJvc3hDcFVJZEJhYmNNMWROWW8tQnJ4RzZyYTZ5Y3hCdFJ4a05kMms5anhlbE5ZRTJ0am1lRlZyanpDUHhmZTNROGRFcw?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "Garda Bangsa Jatim siap antar Gus Halim menuju Grahadi",
-      "sumber": "Duta.co",
-      "url": "https://duta.co/pkb-siapkan-gus-halim-menuju-grahadi",
-      "tanggal": "2026-12-13T10:00:00+07:00"
     }
   ]
 };
