@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita-jatim.mjs.
 window.BERITA_JATIM = {
-  "diperbarui": "2026-12-20T11:28:58.704Z",
+  "diperbarui": "2026-12-20T11:59:50.395Z",
   "metode": "Google News RSS + Google Trends (Jawa Timur) otomatis",
   "tren": [
     {
@@ -9,19 +9,19 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-20T07:20:00.000Z",
       "berita": [
         {
-          "judul": "Hasil Super League: Hujan Gol Persib Kalahkan Arema 6-3",
-          "url": "https://sport.detik.com/sepakbola/liga-indonesia/d-8806344/hasil-super-league-hujan-gol-persib-kalahkan-arema-6-3",
-          "sumber": "detikSport"
-        },
-        {
-          "judul": "Link Live Streaming Arema vs Persib di Super League",
-          "url": "https://www.cnnindonesia.com/olahraga/20261220135439-142-1441081/link-live-streaming-arema-vs-persib-di-super-league",
+          "judul": "Klasemen Super League usai Persib Hajar Arema 6-3 di Kanjuruhan",
+          "url": "https://www.cnnindonesia.com/olahraga/20261220175214-142-1441140/klasemen-super-league-usai-persib-hajar-arema-6-3-di-kanjuruhan",
           "sumber": "CNN Indonesia"
         },
         {
-          "judul": "Prediksi Susunan Pemain Arema FC Vs Persib: Rekor Head to Head Mentereng, Maung Bandung Bidik Kemenangan di Kanjuruhan",
-          "url": "https://www.viva.co.id/bola/1951752-prediksi-susunan-pemain-arema-fc-vs-persib-rekor-head-to-head-mentereng-maung-bandung-bidik-kemenangan-di-kanjuruhan?page=2",
-          "sumber": "VIVA.co.id"
+          "judul": "Susunan Pemain Arema FC Vs Persib: Mariano Peralta Kembali!",
+          "url": "https://www.detik.com/jabar/sepakbola/d-8806089/susunan-pemain-arema-fc-vs-persib-mariano-peralta-kembali",
+          "sumber": "detikcom"
+        },
+        {
+          "judul": "Klasemen Persib Bandung usai libas Arema FC 6-3 kokoh di empat besar",
+          "url": "https://jabar.antaranews.com/berita/726044/klasemen-persib-bandung-usai-libas-arema-fc-6-3-kokoh-di-empat-besar",
+          "sumber": "ANTARA News Jawa Barat"
         }
       ]
     },
@@ -53,19 +53,41 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-20T07:20:00.000Z",
       "berita": [
         {
-          "judul": "Update Pendaftaran CPNS 2026, Ini 10 Instansi Paling Sepi dan Ramai Peminat",
-          "url": "https://www.kompas.com/tren/read/2026/12/19/153000665/update-pendaftaran-cpns-2026-ini-10-instansi-paling-sepi-dan-ramai-peminat",
-          "sumber": "Kompas.com"
+          "judul": "Solusi Perbedaan Nama Program Studi dalam Seleksi CPNS 2026",
+          "url": "https://www.tempo.co/politik/solusi-kampus-perbedaan-nama-program-studi-serumpun-dalam-seleksi-cpns-2026-2310773",
+          "sumber": "Tempo.co"
         },
         {
-          "judul": "Data Terbaru BKN, Inilah Instansi CPNS 2026 Paling Sepi Peminat yang Sering Terlewatkan",
-          "url": "https://piradio.jabarprov.go.id/detail_artikel/data-terbaru-bkn-inilah-instansi-cpns-2026-paling-sepi-peminat-yang-sering-terlewatkan",
-          "sumber": "Jabarprov"
+          "judul": "Soal Beda Nomenklatur Prodi PTKN di Seleksi CPNS 2026, Ini Solusi Kemenag",
+          "url": "https://www.detik.com/edu/detikpedia/d-8806211/soal-beda-nomenklatur-prodi-ptkn-di-seleksi-cpns-2026-ini-solusi-kemenag",
+          "sumber": "detikcom"
         },
         {
-          "judul": "Pelamar CPNS 2026 Sudah Tembus 2,52 Juta Orang, Masih Bisa Daftar sampai Besok - kumparan.com",
-          "url": "https://kumparan.com/kumparanbisnis/pelamar-cpns-2026-sudah-tembus-2-52-juta-orang-masih-bisa-daftar-sampai-besok-28nenIlvKzL",
-          "sumber": "Kumparan.com"
+          "judul": "Perbedaan Penulisan Prodi CPNS 2026 Bisa Dipertimbangkan, Ini Syarat dan Acuannya",
+          "url": "https://www.kompas.tv/info-publik/708663/perbedaan-penulisan-prodi-cpns-2026-bisa-dipertimbangkan-ini-syarat-dan-acuannya",
+          "sumber": "Kompas.tv"
+        }
+      ]
+    },
+    {
+      "kata": "fiorentina vs bologna",
+      "volume": "200+",
+      "tanggal": "2026-12-20T11:20:00.000Z",
+      "berita": [
+        {
+          "judul": "Saksikan Fiorentina vs Bologna hari ini: tayang di TV dan streaming mana?",
+          "url": "https://www.goal.com/id/berita/saksikan-fiorentina-vs-bologna-hari-ini-tayang-di-tv-dan-streaming-mana/bltcacf8381915cf865",
+          "sumber": "Goal.com"
+        },
+        {
+          "judul": "5 Duel Terakhir Fiorentina dan Bologna di Serie A per 18 Desember 2026",
+          "url": "https://www.idntimes.com/sport/soccer/duel-terakhir-fiorentina-dan-bologna-di-serie-a-per-18-desember-2026-c1c2-01-hd2y1-vppldc",
+          "sumber": "IDN Times"
+        },
+        {
+          "judul": "Preview Fiorentina vs Bologna: Derby dell'Appennino Panas di Artemio Franchi",
+          "url": "https://mediaindonesia.com/sepak-bola/969427/preview-fiorentina-vs-bologna-derby-dellappennino-panas-di-artemio-franchi",
+          "sumber": "Media Indonesia"
         }
       ]
     },
@@ -75,6 +97,11 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-20T07:00:00.000Z",
       "berita": [
         {
+          "judul": "OTT di Kaltim, Kejagung Tangkap Adik Gubernur Rudy Mas'ud",
+          "url": "https://nasional.kompas.com/read/2026/12/20/13010101/ott-di-kaltim-kejagung-tangkap-adik-gubernur-rudy-masud",
+          "sumber": "Kompas.com"
+        },
+        {
           "judul": "Kejagung OTT Kasus Pengadaan Alkes, Adik Gubernur Kaltim Jadi Tersangka",
           "url": "https://news.detik.com/berita/d-8806007/kejagung-ott-kasus-pengadaan-alkes-adik-gubernur-kaltim-jadi-tersangka",
           "sumber": "detikNews"
@@ -83,11 +110,6 @@ window.BERITA_JATIM = {
           "judul": "Korupsi Alkes di Kaltim Jerat Adik Gubernur Rudy Mas'ud: Ada Permintaan Fee hingga 30% - kumparan.com",
           "url": "https://kumparan.com/kumparannews/korupsi-alkes-di-kaltim-jerat-adik-gubernur-rudy-masud-ada-permintaan-fee-hingga-30-28nkTxdHZyB",
           "sumber": "Kumparan.com"
-        },
-        {
-          "judul": "Terungkap Kasus Korupsi Alat Kesehatan di Kaltim, Uang Rp4 M Disita",
-          "url": "https://www.cnbcindonesia.com/news/20261220151021-4-795755/terungkap-kasus-korupsi-alat-kesehatan-di-kaltim-uang-rp4-m-disita",
-          "sumber": "CNBC Indonesia"
         }
       ]
     },
@@ -97,19 +119,19 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-20T05:10:00.000Z",
       "berita": [
         {
-          "judul": "OTP dan PIN Rawan Jadi Celah Penipuan, Komdigi Didesak Perketat Aturan Transaksi Digital",
-          "url": "https://inet.detik.com/law-and-policy/d-8805099/otp-dan-pin-rawan-jadi-celah-penipuan-komdigi-didesak-perketat-aturan-transaksi-digital",
-          "sumber": "detikInet"
+          "judul": "KNPI Sumut Klarifikasi Event Lari Danau Toba Ricuh hingga Batal Digelar",
+          "url": "https://www.detik.com/sumut/berita/d-8806096/knpi-sumut-klarifikasi-event-lari-danau-toba-ricuh-hingga-batal-digelar",
+          "sumber": "detikcom"
         },
         {
-          "judul": "Penipuan Digital Tembus 780 Ribu Laporan, Ini 5 Transaksi yang Diusulkan Wajib TTE",
-          "url": "https://www.suara.com/tekno/2026/12/19/102208/penipuan-digital-tembus-780-ribu-laporan-ini-5-transaksi-yang-diusulkan-wajib-tte",
-          "sumber": "Suara.com"
+          "judul": "Ajang Lari di Danau Toba Batal, Peserta Lapor Dugaan Penipuan, Pemkab Tegaskan Bukan Panitia - kumparan.com",
+          "url": "https://kumparan.com/kumparannews/ajang-lari-di-danau-toba-batal-peserta-lapor-dugaan-penipuan-pemkab-tegaskan-bukan-panitia-28ng1jSj8xj",
+          "sumber": "Kumparan.com"
         },
         {
-          "judul": "Jagalah Warga: Penerapan Tanda Tangan Elektronik Tersertifikasi Harus Masuk RPP PSTE",
-          "url": "https://www.liputan6.com/tekno/read/8352057/jagalah-warga-penerapan-tanda-tangan-elektronik-tersertifikasi-harus-masuk-rpp-pste",
-          "sumber": "Liputan6.com"
+          "judul": "Lake Toba Cross Island Run 2026 Gagal Digelar, Ribuan Peserta Kecewa, Sponsor Ancam Lapor Polisi",
+          "url": "https://www.waspada.id/berita/lake-toba-cross-island-run-2026-gagal-digelar-ribuan-peserta-kecewa-sponsor-ancam-lapor-polisi",
+          "sumber": "Waspada.id"
         }
       ]
     },
@@ -119,41 +141,19 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-20T04:50:00.000Z",
       "berita": [
         {
-          "judul": "Best savings account bonuses for December 2026: Up to $1,500",
-          "url": "https://www.cbsnews.com/moneywatch/banking/best-savings-account-bonuses/",
-          "sumber": "CBS News"
+          "judul": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+          "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053",
+          "sumber": "MarketWatch"
         },
         {
-          "judul": "Earn $50 or $400 for Switching Banks: Best Bank Account Bonuses This Week, Dec. 20, 2026",
-          "url": "https://www.fool.com/money/banks/articles/best-bank-account-bonuses-this-week-dec-20-2026/",
-          "sumber": "The Motley Fool"
+          "judul": "How To Stop AI-Enabled Hackers From Stealing Your Money",
+          "url": "https://www.forbes.com/sites/baldwin/2026/12/18/how-to-stop-ai-enabled-hackers-from-stealing-your-money/",
+          "sumber": "Forbes"
         },
         {
-          "judul": "Americans can unlock up to $1,500 from banks like Capital One and Chase by moving their savings this holiday season",
-          "url": "https://www.the-sun.com/money/17443905/us-banking-saving-accounts-bonus/",
-          "sumber": "The Sun"
-        }
-      ]
-    },
-    {
-      "kata": "kapan hari ibu",
-      "volume": "200+",
-      "tanggal": "2026-12-20T03:50:00.000Z",
-      "berita": [
-        {
-          "judul": "Kumpulan Ucapan dan Twibbon Hari Ibu 2026",
-          "url": "https://www.kompas.com/tren/read/2026/12/20/104000665/kumpulan-ucapan-dan-twibbon-hari-ibu-2026",
-          "sumber": "Kompas.com"
-        },
-        {
-          "judul": "Matangkan Persiapan Hari Ibu ke-98 Tahun 2026, LPKA Kelas I Palembang Gelar",
-          "url": "https://www.kompasiana.com/lpkapalembang9158/6b26347c34777c55594469b3/matangkan-persiapan-hari-ibu-ke-98-tahun-2026-lpka-kelas-i-palembang-gelar",
-          "sumber": "Kompasiana.com"
-        },
-        {
-          "judul": "5 Tokoh Perempuan yang Berperan dalam Lahirnya Hari Ibu",
-          "url": "https://www.detik.com/jatim/berita/d-8805892/5-tokoh-perempuan-yang-berperan-dalam-lahirnya-hari-ibu",
-          "sumber": "detikcom"
+          "judul": "Get ready for banks to be 'taken down', says Godfather of AI",
+          "url": "https://www.thisismoney.co.uk/money/markets/article-16370433/Banks-taken-cyber-attacks-warns-Godfather-AI-Geoffrey-Hinton.html",
+          "sumber": "This is Money"
         }
       ]
     },
@@ -163,19 +163,19 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-20T09:20:00.000Z",
       "berita": [
         {
-          "judul": "Viral Video Dugaan Penganiayaan Karyawan Kafe di Sukabumi, Polres Sukabumi Kota Langsung Gerak Cepat Lakukan Penyelidikan",
-          "url": "https://tribratanews.jabar.polri.go.id/viral-video-dugaan-penganiayaan-karyawan-kafe-di-sukabumi-polres-sukabumi-kota-langsung-gerak-cepat-lakukan-penyelidikan/",
-          "sumber": "Tribratanews Polda Jabar"
+          "judul": "Awal Mula Adly Fairuz Kenal Kartel Narkoba Maboy Lewat Video Call",
+          "url": "https://news.detik.com/berita/d-8806258/awal-mula-adly-fairuz-kenal-kartel-narkoba-maboy-lewat-video-call",
+          "sumber": "detikNews"
         },
         {
-          "judul": "Viral Karyawan Kafe Sukabumi Ditampar Rekan Kerja, Polisi Turun Tangan",
-          "url": "https://www.detik.com/jabar/berita/d-8805729/viral-karyawan-kafe-sukabumi-ditampar-rekan-kerja-polisi-turun-tangan",
-          "sumber": "detikcom"
+          "judul": "BNN Tetapkan 2 Rekan Adly Fairuz Jadi Tersangka Baru Kasus DPO Gembong Narkoba 'Bad Boy' - kumparan.com",
+          "url": "https://kumparan.com/kumparannews/bnn-tetapkan-2-rekan-adly-fairuz-jadi-tersangka-baru-kasus-dpo-gembong-narkoba-bad-boy-28njOLG2KJZ",
+          "sumber": "Kumparan.com"
         },
         {
-          "judul": "Jenguk Karyawan Kafe Korban Dugaan Kekerasan, Wali Kota Sukabumi Ingatkan Para Pengusaha - Sukabumi Update",
-          "url": "https://www.sukabumiupdate.com/sukabumi/185339/jenguk-karyawan-kafe-korban-dugaan-kekerasan-wali-kota-sukabumi-ingatkan-para-pengusaha",
-          "sumber": "Sukabumi Update"
+          "judul": "Profil Angbeen Rishi, Aktris Berdarah India Mantan Istri Adly Fairuz",
+          "url": "https://www.medcom.id/hiburan/showbiz-news/9K5yl9aK-profil-angbeen-rishi-aktris-berdarah-india-mantan-istri-adly-fairuz",
+          "sumber": "Medcom.id"
         }
       ]
     },
@@ -185,19 +185,19 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-20T08:30:00.000Z",
       "berita": [
         {
-          "judul": "Ramalan Shio Ular Mingguan 21 - 27 Desember 2026: Jaga Pola Makan dan Rutin Berolahraga",
-          "url": "https://www.jawapos.com/zodiak/2612200309/ramalan-shio-ular-mingguan-21-27-desember-2026-jaga-pola-makan-dan-rutin-berolahraga?page=all",
-          "sumber": "Jawa Pos"
+          "judul": "4 Shio yang Memasuki Era Kebahagiaan dan Kedamaian di 19 Desember 2026",
+          "url": "https://lifestyle.kompas.com/read/2026/12/19/110636720/4-shio-yang-memasuki-era-kebahagiaan-dan-kedamaian-di-19-desember-2026?page=all",
+          "sumber": "Kompas.com"
         },
         {
-          "judul": "Ramalan Shio Ular Besok Senin 21 Desember 2026: Keuangan, Kesehatan, Karier dan Cinta",
-          "url": "https://www.jawapos.com/zodiak/2612200231/ramalan-shio-ular-besok-senin-21-desember-2026-keuangan-kesehatan-karier-dan-cinta",
-          "sumber": "Jawa Pos"
+          "judul": "Ramalan Shio Hari Ini, Siapa Paling Beruntung?",
+          "url": "https://www.detik.com/jatim/budaya/d-8805228/ramalan-shio-hari-ini-siapa-paling-beruntung",
+          "sumber": "detikcom"
         },
         {
-          "judul": "Ramalan Shio Ular Besok Sabtu 19 Desember 2026: Intuisi Temukan Peluang, Jangan Abaikan Pertimbangan",
-          "url": "https://www.jawapos.com/zodiak/2612180161/ramalan-shio-ular-besok-sabtu-19-desember-2026-intuisi-temukan-peluang-jangan-abaikan-pertimbangan?page=all",
-          "sumber": "Jawa Pos"
+          "judul": "Ramalan Shio Sabtu 19 Desember: 5 Shio yang Butuh Me Time, Bukan Drama",
+          "url": "https://www.medcom.id/gaya/community/4KZQlBrk-ramalan-shio-sabtu-19-desember-5-shio-yang-butuh-me-time-bukan-drama",
+          "sumber": "Medcom.id"
         }
       ]
     },

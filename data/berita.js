@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-20T11:28:46.120Z",
+  "diperbarui": "2026-12-20T11:59:39.356Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
@@ -71,6 +71,17 @@ window.BERITA = {
     },
     {
       "cakupan": "Luar Jatim",
+      "topik": "Kemanusiaan",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Fraksi PKB Padang Pariaman Gerak Cepat Keruk Saluran Banda, Warga Manggopoh Berharap Banjir Tak Lagi Datang - Liputan7.id",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPcWVBUy1KN1BhUXJZc1I4MG5xenR5QjRBRjhGWEQzc0VIdE9WWDdKRVNXTDZQS2VmbHo5YTJEQkNJcnFfOEZuaXdnejdLZlIwSHlrSFUxVm1BM3hBRnZxeVk1bkYtaU80RkZuNmwtSGItT1VGNXoxMjN2SEFEanZoYkhXVHcwaTZzSEZmM3RtZncwWnVCT3FJYkZweDB4MW5zZXpvelViVWFvU05BeFIwQVR5bDlJTmxqd3JERERpTmxxSFRkbDFKTk9ST18zVDM5LWVISjJpMXA4MUJrSDQ2TG9B0gHnAUFVX3lxTE04VEdNeXZKUy1sZ0k5MGNncGJoVEFlVHNHNWp2SXc3MXVNOVFETWU4VGJ4ZUdGZndsQ2dCX0tmcTNCU3pGNlRTZnFWTTdUbXRxb01VTE56X1htTkI2eWZ1TnlyU29iWnRVRTc3RGRuaTZ3YlViLWNiUjA4bEFhVDBMOXktT045cFVhLU53T2stSUxtaUdNaThpOElMWHhzcGpyZ0c5eGU1QkdsNXkxT0toNllzUkRYUElWQTR5WVRpM2hRRXVqTDN2dFJRTGlQUkNnY3FzTGdpWDd4eFFjNXZna0pHdkhuSQ?oc=5",
+      "tanggal": "2026-12-20T05:01:24.000Z",
+      "sumber": "Liputan7.id"
+    },
+    {
+      "cakupan": "Luar Jatim",
       "topik": "Politik",
       "ringkasan": "",
       "lain": [],
@@ -126,6 +137,10 @@ window.BERITA = {
         {
           "sumber": "BANGSAONLINE.com",
           "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQSzc5UXNEMGVTV0hkWlZ4czFUUEFTbXJldnVJeEtEakk5ZUxpUDNOM3NBOHc1dGxhNEZISEs1ZDBSNWQwa1ZkSkUzZVRwdkVlQkxXUjhVQkVkOU5PanM5SVNjWXdDZzNlTWJKUWg1bDBXZC0wbG1RWktuTTVQb2NDQkRKRnE0THVCZlk4WFRGXzEwTEI4TG13dnhFUjJuTlA2bzNtMm9ndGFJRHVWOUNzVHp2bVAzZ1VfZHNHNVlLdXJadFNQNXVVRlprVQ?oc=5"
+        },
+        {
+          "sumber": "jatimupdate.id",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOLWI5R2NzR2s4SURuN09tak5yOG9DVkFOVllfQmF3ODF1MXNxRzhESXNacnl5Yk9tamRTSmlBRmtTa2FFSGE4cFozTHZKenl5Z3U3S1dNRXJBdDF3RHFFb25SMVlWbXpzZ2pxQnd2ZmRhQjJxMV9ZbkQ3dUlzVy1qOWRhZHpUeEIwMjBjbmNvVUhuZmFEdU5KdGFuMHpLSWRVSGtSUUIwcjQwYy0zUjk0al9ZYW1nZVB6S25YQnNQNVk?oc=5"
         }
       ],
       "dpc": [
@@ -502,6 +517,10 @@ window.BERITA = {
         {
           "sumber": "Nusra Inside",
           "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNMDdxbVl1ZktKLXIxREdmcElJMk1LejhKbG9wclB5dlJDUlBlZXE1T0p3anVsSDJBVUhNcWNiQUQzR19BX2JpX2VmTDFWbGFDSmRXand5eHRhQ0VfaGFYY2F3S09KMC1laXMzZE1xdUdFS2FHcUxXSE5vSy0wb2pJMlVnT292VDh0bG0yYkFTOW1hZkxydmNjZFFGYjFMX2ozakdPdHNMeDIzZER4RDJUZi1CN3NGV3FrUEhpcEdqRXZuaHRJMnR5YVg2eWs1SGRCT2VPR0NwcXdDN0NrdzNfSjdobjNpaDFwU3MybjdKTDFhdEdtNmfSAfsBQVVfeXFMUG1jYWVFVjJOT3BCb0VTS1Q0aGJHeFhRTUMzZTNsSWUtLXk5MTNiTXJ6cU1RVnRiLVgySWI1Mmt0WFZYOU9MQkdMQlM0QUx3bzYzZ0ctaDFSdE9CWjlMQ2tyRWtNQnZmdkU2aHZmcXhrYjNpVWI4MTFBYUoyV0kzbXprWmRXUWlnOWVScXJadDhBQ0VaanQyTFI2NXJ0NHVRekd6dkJTdlpVeEpncVJZQlBGMEZVRWZnUGRfOHlrbnU1cHJKYjdtZDFnV1NEQ0daSlNKWThaT3dERkpHanI0Z1NObjZoMmc3RHdSaW5XTTE4WTd5T0F0b1hOOU0?oc=5"
+        },
+        {
+          "sumber": "Khazminang.id",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOWW5yY0h2M1I3RkcxU3hHZUFCaWk3VHZFWjBvelNxeHRLa3M1eVJCQkk1N05JS25MYUxaeEJOZ0ozZzJQNTZXRVZDaWlxY1I3QWFobW42QWRuT0pUVk5mVHZEa1kyTl9ib2hnTUJHYlN3cUlGNjFWM3RHWktRVERsZ2k1Rl9CbDhlc0tFYXNaRmtMWUMyVFdLY1l2RXgySGx1MmZRVEppMU96UnFpeHpaOFRwRUM4NUJaLXFOS1p3dmNKODlWTGRzUzFRY3RGWTEt?oc=5"
         }
       ],
       "dpc": [],
@@ -2903,17 +2922,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZEZ0bVk3RlVIZERpc00zdFpzMllkdHhhbnFWeFpQYU80dERQeDFvUm93MVdTLWRfY0NoeFRMSXFCcjA3eW5xWGdVZ2s0SlFGQXlkRUktSnRxU0F0cUxUeWVJTl8wekpTdUFLVHpnUW9CN0JTb0VPSWRDMjZDcmEzZ0lNczB5cnlUaHB1Q2laT0pTOFFnd194c2xURTdpcGJYYU9ucUFyOW9lRVJub1pVYmFKZGVOZkU?oc=5",
       "tanggal": "2026-12-13T12:00:00.000Z",
       "sumber": "OWRITE"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Hj. Reni Rahayu: Perempuan Berdaya, PKB Berjaya, Kabupaten Bandung Sejahtera",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPMm9aWHNFS0xJVW12S2s2c3JzSTg3SFczblYzeEFZbjZweG9IX0M0TzVBYnlPdFFZLThpc1hjOFc1c0NzVHNjcFVIVmg1Sm5NaUttekV2NUZvQUEyU1lVYl9rYTZuMU5BSjdhM1VyclZIVTd6Y0M1dVlPVFU2dUJCQWNGZ3FzSDR0Tld6UHFVTGgtOUNTempSZ1pXWXo?oc=5",
-      "tanggal": "2026-12-13T11:58:29.000Z",
-      "sumber": "TemaNews"
     }
   ]
 };
