@@ -1,13 +1,18 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-20T22:34:56.276Z",
+  "diperbarui": "2026-12-20T23:31:36.698Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
       "cakupan": "Nasional",
       "topik": "Organisasi",
       "ringkasan": "",
-      "lain": [],
+      "lain": [
+        {
+          "sumber": "Sudut Kalteng",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZ0llLXNma3pNTjBRM1pUZmhscXV2emxybG90SlFUenhKMXZiWHRxVUJtTEdHTk14S2pJNUdaa2dYTl9HWnFiTlFTMlVwRUZPUEpCVmgtMENUQjBqVUtDRWJqaWxPcEhDOFBjcUhnRXNoQk94NE8ydXBIR2kwMmtOaENBS282YldSaUE0czdPWXZpb3BwVXBvQ1FZT3p2RXJr?oc=5"
+        }
+      ],
       "dpc": [],
       "judul": "Rahmanto Kukuhkan Pengurus DPC Partai Kebangkitan Bangsa Murung Raya Periode Baru",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBnRzFlM3c1U2hqQjBQZzVaODVTTHh6c1BKbTBLRkJmQ3U5enY2dkU5WU8waUwweEdyeVh5cmFnVDBZUzNvcGpoLWdBVHFFWS11N0JWYWFEcElJblAyYnNjRDN2YllZc0g5?oc=5",
@@ -790,6 +795,17 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZklvOEJUY0hpdWMxNXVYSkY0UC1YS2hrU3ZKNkNtSjY4c1BoRy1HUVkxYnVVZlpwMGYyZlFRSFhCSlJHbXp5OUh0M3phMDNLQWM0UXp0cGQzX1pQeVFiZ3FEMlNQXzB6VlRaSUVrWlNxUkdHVVFWVDBNQ3hCNFdiSWFrZWlPSkpzZWhQM1FyM3pYVDRZdjU3enZFU25IcmNqMTNDcGcxTl9VOXhaVHc?oc=5",
       "tanggal": "2026-12-18T07:05:00.000Z",
       "sumber": "Liputan Jatim"
+    },
+    {
+      "cakupan": "Nasional",
+      "topik": "Pemilu",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Cak Imin Dukung Koalisi Besar Dibentuk: Tambah Kekuatan Lebih Baik, Semakin Bagus",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQcXpwWFRnbTQwT0x6RTJvYWNBQUNrOHNod3hZRHExSXNUSTNTQVFOUFNzODNIZVcwV0hnX3BNVHJqalRkSHZnU0gtQU44bGJGNHJmcV9RdF9QY2NWYVl4Nnp4OE9LdGtDWTJEZ2RGOE1tVE1aSG9EN1B6WjZ5d1hoeHJFdU12OGItNEszaGFlV2FhNU1zZERYSkZtMlctOThOQk11YUgyOFFJMnNWVndmLTBKa1RuQQ?oc=5",
+      "tanggal": "2026-12-18T06:35:09.000Z",
+      "sumber": "Lingkar"
     },
     {
       "cakupan": "Luar Jatim",
@@ -2903,19 +2919,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxONl9Zc3hvWmUyWVFpZVotTmpwTzYtTFRpVy16SHZWUW82c29nTTFJb0htbjdYVGJpd2UwQzR3M3NuQjlMbTZ5RVB1VnNGaEtwZU4tTVJSaFFkaVp1dUFvVjFaeEdFTlpwbWRWdHJPYXluQTB0WG5yTXpNdXVrOHlHZnJjbzVUeHJNemtjOGNQUEdjV0JrX1J1UjhZQy1rVnVhc1Atc29XYXNZWWs5VjFXcVVHWXNESnpPMy1CMmhHZl84OGVENk1md0lNaEM?oc=5",
       "tanggal": "2026-12-14T00:21:31.000Z",
       "sumber": "Surya.co.id"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [
-        "bwi"
-      ],
-      "judul": "PKB Banyuwangi Kukuhkan 25 DPAC, Siapkan Kekuatan Partai untuk Kontestasi 2029",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPYnhrbTd0UDhnbVBoYjBaaHBNcmdDSWJUQ2lnbl9rZ0NIazYyNkp4TS1heGJNNkQ5SVpRbHpOM1FoMVVEeENneVFYWGRYNkt4cFowbExHVmdyVzhQVGZPSS0zZlFYZjV4eHlZcDJzY2poeTJaUXlpeFpjLXZzMTZOSjdYMUhYTFhkeGNhbXc2NXFsVmdmN3hkUVNteEZZck4wYXc?oc=5",
-      "tanggal": "2026-12-13T23:10:14.000Z",
-      "sumber": "BWI24JAM"
     }
   ]
 };

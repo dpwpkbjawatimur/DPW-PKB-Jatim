@@ -1,33 +1,33 @@
 // Ditulis otomatis oleh scripts/update-berita-jatim.mjs.
 window.BERITA_JATIM = {
-  "diperbarui": "2026-12-20T22:35:08.631Z",
+  "diperbarui": "2026-12-20T23:31:46.567Z",
   "metode": "Google News RSS + Google Trends (Jawa Timur) otomatis",
   "tren": [
     {
       "kata": "deportivo vs madrid",
-      "volume": "10000+",
+      "volume": "20000+",
       "tanggal": "2026-12-20T19:10:00.000Z",
       "berita": [
         {
-          "judul": "¿A qué hora es el partido Deportivo vs Real Madrid y cómo verlo en TV y streaming online?",
-          "url": "https://www.si.com/es-us/a-que-hora-es-el-partido-deportivo-vs-real-madrid-y-como-verlo-en-tv-y-streaming-online-20-12-2026",
-          "sumber": "Sports Illustrated"
+          "judul": "Deportivo - Real Madrid: resumen, resultado y goles | Última hora de LALIGA EA Sports en vivo",
+          "url": "https://www.marca.com/futbol/laliga-ea-sports/deportivo-r-madrid/2026/12/20/01_0101_20261220_180_186-directo.html",
+          "sumber": "MARCA"
         },
         {
-          "judul": "Liga | El Real Madrid impone su ley con claridad en Riazor",
-          "url": "https://www.fichajes.com/a3007901366947877200-liga-el-real-madrid-impone-su-ley-con-claridad-en-riazor",
-          "sumber": "Fichajes.com"
+          "judul": "Un doblete de Mbappé y un gol de Bellingham certificaron la victoria del club blanco en Riazor",
+          "url": "https://www.facebook.com/InfobaeEspana/posts/un-doblete-de-mbapp%C3%A9-y-un-gol-de-bellingham-certificaron-la-victoria-del-club-bl/1157976667210866/",
+          "sumber": "Facebook"
         },
         {
-          "judul": "Mbappé marcó su gol 110 en 127 partidos con Real Madrid",
-          "url": "https://es-us.noticias.yahoo.com/deportes/mbapp%C3%A9-marc%C3%B3-gol-110-127-202500050.html",
-          "sumber": "Yahoo"
+          "judul": "Kylian Mbappé resuelve un duelo gris del Real Madrid en su visita a Riazor",
+          "url": "https://www.mundiario.com/deportes/diomande-courtois-sostienen-real-madrid-frente-deportivo-riazor/20261220231247459640.html",
+          "sumber": "MUNDIARIO"
         }
       ]
     },
     {
       "kata": "klasemen deportivo vs real madrid",
-      "volume": "5000+",
+      "volume": "10000+",
       "tanggal": "2026-12-20T22:10:00.000Z",
       "berita": [
         {
@@ -41,9 +41,9 @@ window.BERITA_JATIM = {
           "sumber": "Goal.com"
         },
         {
-          "judul": "Hasil Liga Spanyol: Real Madrid Hajar Deportivo 3-0, Mbappe 2 Gol",
-          "url": "https://www.cnnindonesia.com/olahraga/20261221045757-142-1441193/hasil-liga-spanyol-real-madrid-hajar-deportivo-3-0-mbappe-2-gol",
-          "sumber": "CNN Indonesia"
+          "judul": "Kylian Mbappe cetak dua gol bawa Real Madrid kalahkan Deportivo A Coruna",
+          "url": "https://bali.antaranews.com/berita/422159/kylian-mbappe-cetak-dua-gol-bawa-real-madrid-kalahkan-deportivo-a-coruna",
+          "sumber": "ANTARA News Bali"
         }
       ]
     },
@@ -53,25 +53,47 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-20T19:30:00.000Z",
       "berita": [
         {
-          "judul": "La moviola di Atalanta-Napoli: Mariani aiutato dal VAR",
-          "url": "https://pianetanapoli.it/la-moviola-di-atalanta-napoli-mariani-aiutato-dal-var/",
-          "sumber": "Pianeta Napoli"
+          "judul": "Finalmente il vero Napoli di Allegri, dopo le prime epurazioni (assurdo non vincere una partita dominata)\n\n2-2 in casa dell'Atalanta. Partita dominata ma due gol regalati. Si è vista un'altra squadra. e si è visto finalmente Allegri. Aggressiva, coraggiosa, dominante. La bonifica dello spogliatoio deve continuare. Di Massimiliano Gallo",
+          "url": "https://www.facebook.com/ilnapolista/photos/finalmente-il-vero-napoli-di-allegri-dopo-le-prime-epurazioni-assurdo-non-vincer/1744330241038957/",
+          "sumber": "Facebook"
         },
         {
-          "judul": "Atalanta-Napoli, perché solo Sportiello indossa la tradizionale maglia nerazzurra?",
-          "url": "https://www.dazn.com/it-IT/news/calcio/atalanta-napoli-perche-solo-sportiello-indossa-la-tradizionale-maglia-nerazzurra/hnylqdoacawh15ff9719csat0",
+          "judul": "Serie A: Atalanta-Napoli DIRETTA e FOTO",
+          "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/20/serie-a-atalanta-napoli-diretta-e-foto_1160cd80-ce72-40e5-bcdd-6fa9430b726a.html",
+          "sumber": "ANSA"
+        },
+        {
+          "judul": "Atalanta-Napoli, piccolo giallo sul gol di McTominay: controllo VAR lunghissimo, moviola inappuntabile",
+          "url": "https://www.dazn.com/it-IT/news/calcio/atalanta-napoli-piccolo-giallo-sul-gol-di-mctominay-controllo-var-lunghissimo-moviola-inappuntabile/68u8jsso33pt10msrph6y5rub",
           "sumber": "DAZN"
+        }
+      ]
+    },
+    {
+      "kata": "deportivo de la coruna vs real madrid standings",
+      "volume": "500+",
+      "tanggal": "2026-12-20T22:30:00.000Z",
+      "berita": [
+        {
+          "judul": "Deportivo vs Real Madrid: Jose Mourinho's side aim to close gap to La Liga leaders Barcelona",
+          "url": "https://www.bbc.com/sport/football/live/crx2035y84l2t",
+          "sumber": "BBC"
         },
         {
-          "judul": "I voti di Atalanta-Napoli al fanta: la scelta su Scamacca! McTominay da urlo, male CDK e Krstovic più di Hojlund",
-          "url": "https://www.sosfanta.com/voti-fantacalcio/voti-atalanta-napoli-fantacalcio-tutte-decisioni-ufficiali/",
-          "sumber": "SOS Fanta"
+          "judul": "Real Madrid player ratings vs Deportivo La Coruna: Kylian Mbappe double and brilliant Arda Guler sink the hosts",
+          "url": "https://www.goal.com/en-ca/news/real-madrid-player-ratings-vs-deportivo-la-coruna-kylian-mbappe-double-and-brilliant-arda-guler-sink-the-hosts/blt310af51c4a717ac4",
+          "sumber": "Goal.com"
+        },
+        {
+          "judul": "Deportivo de A Coruna vs. Real Madrid Predictions: Why History Is on Mourinho’s Side",
+          "url": "https://www.si.com/soccer/deportivo-de-a-coruna-vs-real-madrid-predictions-la-liga-12-20-26",
+          "sumber": "Sports Illustrated"
         }
       ]
     },
     {
       "kata": "klasemen atalanta vs napoli",
-      "volume": "200+",
+      "volume": "500+",
       "tanggal": "2026-12-20T22:20:00.000Z",
       "berita": [
         {
@@ -85,9 +107,31 @@ window.BERITA_JATIM = {
           "sumber": "IDN Times"
         },
         {
-          "judul": "Prediksi susunan pemain Atalanta vs Napoli di Liga Italia",
-          "url": "https://jabar.antaranews.com/berita/726089/prediksi-susunan-pemain-atalanta-vs-napoli-di-liga-italia",
-          "sumber": "ANTARA News Jawa Barat"
+          "judul": "Jadwal Serie A 21 Desember: Hadirkan Dua Laga Penutup Pekan Ke-16 Termasuk Atalanta vs Napoli",
+          "url": "https://bewara.co.id/jadwal-serie-a-21-desember-hadirkan-dua-laga-penutup-pekan-ke-16-termasuk-atalanta-vs-napoli",
+          "sumber": "Bewara"
+        }
+      ]
+    },
+    {
+      "kata": "cuaca hari ini",
+      "volume": "200+",
+      "tanggal": "2026-12-20T22:40:00.000Z",
+      "berita": [
+        {
+          "judul": "Peringatan BMKG: Cirebon, Kabupaten Cirebon, Kabupaten Karawang, dan Sekitarnya Berpotensi Diguyur Hujan Lebat Disertai Petir Malam Tadi, Mulai Pukul 20.53 WIB",
+          "url": "https://databoks.katadata.co.id/lingkungan/statistik/9bc7f72c46d79d0/peringatan-bmkg-cirebon-kabupaten-cirebon-kabupaten-karawang-dan-sekitarnya-berpotensi-diguyur-hujan-lebat-disertai-petir-malam-tadi-mulai-pukul-20-53-wib",
+          "sumber": "Databoks"
+        },
+        {
+          "judul": "Prakiraan Cuaca Cirebon Hari Ini, Senin 21 Desember 2026",
+          "url": "https://www.detik.com/jabar/cirebon-raya/d-8805788/prakiraan-cuaca-cirebon-hari-ini-senin-21-desember-2026",
+          "sumber": "detikcom"
+        },
+        {
+          "judul": "Cuaca 21 Desember: Cirebon Berpotensi Hujan Petir, Lembursitu Lebih Basah dari Sukabumi Umumnya",
+          "url": "https://gadget.qoo10.co.id/berita-utama/cuaca-21-desember-cirebon-berpotensi-hujan-petir-lembursitu-lebih-basah-dari-sukabumi-umumnya/",
+          "sumber": "gadget.qoo10.co.id"
         }
       ]
     },
@@ -136,90 +180,46 @@ window.BERITA_JATIM = {
       ]
     },
     {
-      "kata": "madrid",
-      "volume": "200+",
-      "tanggal": "2026-12-20T21:00:00.000Z",
-      "berita": [
-        {
-          "judul": "Deportivo-Real Madrid: aiming to close the year with a victory",
-          "url": "https://www.realmadrid.com/en-US/news/football/first-team/fixtures/deportivo-real-madrid-a-por-la-victoria-en-el-ultimo-partido-del-ano-20-12-2026",
-          "sumber": "Real Madrid CF | Web Oficial"
-        },
-        {
-          "judul": "CONFIRMED lineups: Deportivo vs Real Madrid, 2026 La Liga",
-          "url": "https://www.managingmadrid.com/116916/deportivo-vs-real-madrid-2026-la-liga-live-online-stream",
-          "sumber": "Managing Madrid"
-        },
-        {
-          "judul": "Deportivo de A Coruna vs. Real Madrid Predictions: Why History Is on Mourinho’s Side",
-          "url": "https://www.si.com/soccer/deportivo-de-a-coruna-vs-real-madrid-predictions-la-liga-12-20-26",
-          "sumber": "Sports Illustrated"
-        }
-      ]
-    },
-    {
       "kata": "psv",
       "volume": "200+",
       "tanggal": "2026-12-20T19:30:00.000Z",
       "berita": [
         {
-          "judul": "PSV vergroot op valreep voorsprong op achtervolgers dankzij neusje voor de goal van Ricardo Pepi",
-          "url": "https://www.telegraaf.nl/sport/voetbal/psv-vergroot-op-valreep-voorsprong-op-achtervolgers-dankzij-neusje-voor-de-goal-van-ricardo-pepi/166528046.html",
-          "sumber": "De Telegraaf"
+          "judul": "Unicum: PSV voor de vierde keer op rij winterkampioen van Nederland",
+          "url": "https://www.vi.nl/nieuws/unicum-psv-voor-de-vierde-keer-op-rij-winterkampioen-van-nederland",
+          "sumber": "Voetbal International"
+        },
+        {
+          "judul": "Nipt verlies PEC Zwolle in Eindhoven",
+          "url": "https://peczwolle.nl/nieuws/nipt-verlies-pec-zwolle-in-eindhoven",
+          "sumber": "PEC Zwolle"
         },
         {
           "judul": "Bosz: 'Kleine zege, vooral omdat we de kansen niet afmaakten'",
           "url": "https://nos.nl/video/2644840-bosz-kleine-zege-vooral-omdat-we-de-kansen-niet-afmaakten",
           "sumber": "NOS"
-        },
-        {
-          "judul": "Uitslagen Eredivisie | PSV profiteert tegen PEC optimaal van misstap concurrentie; Ajax verspeelt dure punten",
-          "url": "https://sportnieuws.nl/eredivisie-voetbal/nieuws/uitslagen-eredivisie-psv-profiteert-tegen-pec-optimaal-van-misstap-concurrentie-ajax-verspeelt-dure-punten-2026122007321342163/",
-          "sumber": "Sportnieuws.nl"
         }
       ]
     },
     {
-      "kata": "klasemen liga spanyol",
+      "kata": "celta vigo vs atlético madrid",
       "volume": "100+",
-      "tanggal": "2026-12-20T22:10:00.000Z",
+      "tanggal": "2026-12-20T20:50:00.000Z",
       "berita": [
         {
-          "judul": "Rekap Hasil dan Klasemen Liga Spanyol Hari Ini: Barcelona, Real Madrid, serta Atletico Perkasa - GenPI.co",
-          "url": "https://www.genpi.co/sport/295948/rekap-hasil-dan-klasemen-liga-spanyol-hari-ini-barcelona-real-madrid-serta-atletico-perkasa",
-          "sumber": "GenPI.co"
+          "judul": "Celta de Vigo vs Atlético de Madrid Match Highlights | La Liga – Matchday 17",
+          "url": "https://www.beinsports.com/en-mena/football/la-liga/articles-video/celta-de-vigo-vs-atl%C3%A9tico-de-madrid-match-highlights-2026-12-20",
+          "sumber": "beIN SPORTS"
         },
         {
-          "judul": "Hasil La Liga Pekan ke-17, Sabtu Malam dan Minggu Dini Hari: Empat Tim Raih Kemenangan",
-          "url": "https://rri.co.id/bengkulu/sepak-bola/2994769/hasil-la-liga-pekan-ke-17-sabtu-malam-dan-minggu-dini-hari-empat-tim-raih-kemenangan",
-          "sumber": "RRI.co.id"
+          "judul": "🚨 Atlético Madrid end 2026 on a high with hard-fought win over Celta",
+          "url": "https://sports.yahoo.com/soccer/articles/atl-tico-madrid-end-2026-171400442.html",
+          "sumber": "Yahoo Sports"
         },
         {
-          "judul": "Real Madrid Geser Atlético, Barcelona Masih Kokoh di Puncak",
-          "url": "https://rri.co.id/yogyakarta/sepak-bola/2965157/real-madrid-geser-atletico-barcelona-masih-kokoh-di-puncak",
-          "sumber": "RRI.co.id"
-        }
-      ]
-    },
-    {
-      "kata": "klasemen nottingham forest vs everton",
-      "volume": "100+",
-      "tanggal": "2026-12-20T22:00:00.000Z",
-      "berita": [
-        {
-          "judul": "Nottingham Forest 2-1 Everton: Oliver Glasner's side hang on for thoroughly-deserved win",
-          "url": "https://www.bbc.com/sport/football/live/cmkg5k9r31grt",
-          "sumber": "BBC"
-        },
-        {
-          "judul": "Ndoye and Delap on target as Nottingham Forest hold on to defeat Everton",
-          "url": "https://www.theguardian.com/football/2026/dec/20/nottingham-forest-everton-premier-league-match-report",
-          "sumber": "The Guardian"
-        },
-        {
-          "judul": "Nottm Forest 2-1 Everton (Dec 20, 2026) Game Analysis",
-          "url": "https://www.espn.com/soccer/report/_/gameId/401879198",
-          "sumber": "ESPN"
+          "judul": "Atletico Madrid Chase Historic Balaidos Record Against Celta",
+          "url": "https://cwibc.co.id/en/atletico-chase-balaidos-record",
+          "sumber": "cwibc.co.id"
         }
       ]
     }
@@ -3871,7 +3871,7 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQm1OLWRTMTdOLURaR0VnY0tYV1RpQTVWd2o1UENwZG5xcWxON2VyZ05hWHVVX3JOWVZqc1hvd2paUDh2UmFrUG1DeXYtSHMxSHI5U1lLYlhyTWUtN0JHb2ljRnRmV0ZGTWQ5NjZDbmI5dWhLU3BSZjBlUTlOa1ZuYmIwcXFZU01UMkp3bXJzUURGT1pHLWFNVjBDMmxaeUMxbkxJaWJXYw?oc=5",
       "tanggal": "2026-12-17T00:38:00.000Z",
       "sumber": "Bicara Surabaya",
-      "hot": false
+      "hot": true
     },
     {
       "topik": "Ekonomi",
