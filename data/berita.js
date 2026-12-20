@@ -1,8 +1,19 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-20T21:37:01.819Z",
+  "diperbarui": "2026-12-20T22:34:56.276Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Nasional",
+      "topik": "Organisasi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Rahmanto Kukuhkan Pengurus DPC Partai Kebangkitan Bangsa Murung Raya Periode Baru",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBnRzFlM3c1U2hqQjBQZzVaODVTTHh6c1BKbTBLRkJmQ3U5enY2dkU5WU8waUwweEdyeVh5cmFnVDBZUzNvcGpoLWdBVHFFWS11N0JWYWFEcElJblAyYnNjRDN2YllZc0g5?oc=5",
+      "tanggal": "2026-12-20T22:15:12.000Z",
+      "sumber": "NOBARTV.CO.ID"
+    },
     {
       "cakupan": "Luar Jatim",
       "topik": "Organisasi",
