@@ -1,8 +1,19 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-20T15:29:31.007Z",
+  "diperbarui": "2026-12-20T16:21:21.625Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Organisasi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "“Jangan Tutup Pintu Kepada Siapa Pun!” Pesan Mendalam Rahmanto Untuk Pengurus Baru PKB Murung Raya",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQMWVqbXhtT2tUcnlDbUMwSmZNdFlNTHVaWWR1T3ljREJIZ25CWlVpbno5eERTOWdXX0k4Y05KZklDS0pvMUFlR2NCcEkxN1VZQ09GYVNocVJ1OXB4M3BHdzhnOWd0V3NROWEwdkZqUFRkeXBySEpMRXJGdlZnV195NGZvWVIwUU9mcXV4ODNwUEZNU0s0QjFXMHgxSjFhcUhFNEpwRjlidEtRRU44VGlSRzJsQkhLNTJJLXNTbXM5ZHp6emtTWGxxXy1jSC1VamRW?oc=5",
+      "tanggal": "2026-12-20T15:55:57.000Z",
+      "sumber": "Media Purna Polri"
+    },
     {
       "cakupan": "Luar Jatim",
       "topik": "Organisasi",
@@ -2895,17 +2906,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQZm5zaE5NcUUwcUNuQ0pWSDBXUlFUSmRJenY2SG5TNzlzTVd5MmVTdFV2dVlwbmNWVXdfNGtNaGxfMDYwUHZ1NngtTkxJZlcwWkFFTUdDbjlpNHMyemFuMndrcW1RbDZBLXdqWkwzV2R2SHZNaGxOMnJUVW5NYWtnWFV3UE5NX1XSAYoBQVVfeXFMUEVNSk51TlBKVTNYSllVbmxfaGpGZ3kwVlRfS2J0Z2ktTVZlUGRYTDY5OXNWRDdDd2toSkxReWIzZ3dYdDU5TVJXeS1OdjBEZ2xBWk1OUHpqUldOdEdJUHZLajBEMmsycllsbjdJanl3YktpU0FwU1d4SHB4bGdRU3EtcDJmdGJ4amR3?oc=5",
       "tanggal": "2026-12-13T17:53:53.000Z",
       "sumber": "JPNN.com"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Selamat dan Sukses! Hj. Renie Rahayu Fauzi, S.H Terpilih Sebagai Ketua DPC Perempuan Bangsa Kabupaten Bandung",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZ1N1Ul9ORzhidDh4Z1ZQZlhyUFc2VkxNdDJ4UXJIbGJScnBtQU5LZ1E1NExHcWtRZHNtSDVQcEJEcll5V01Ob01tVjEzSS1tQ05nX3ZwOVZZWmRfenF2b2t3Vzd4UDBYS2E5X0FZUWJlcjA1V3hYNEFsUjVwZW5zbU8xajAwQ3ZwMnRSVHVaMDVwWDVoZG5iUW52VFdoTnA3QnJWNHVnajNHLVN0UHV1T2FpV1I1TkM3bi10Y0U0N3R3WEpUYjJLdQ?oc=5",
-      "tanggal": "2026-12-13T15:48:01.000Z",
-      "sumber": "TemaNews"
     }
   ]
 };

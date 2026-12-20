@@ -1,33 +1,55 @@
 // Ditulis otomatis oleh scripts/update-berita-jatim.mjs.
 window.BERITA_JATIM = {
-  "diperbarui": "2026-12-20T15:29:44.925Z",
+  "diperbarui": "2026-12-20T16:21:35.317Z",
   "metode": "Google News RSS + Google Trends (Jawa Timur) otomatis",
   "tren": [
     {
-      "kata": "valenciennes vs losc",
-      "volume": "2000+",
-      "tanggal": "2026-12-20T13:30:00.000Z",
+      "kata": "arsenal vs man utd",
+      "volume": "10000+",
+      "tanggal": "2026-12-20T15:40:00.000Z",
       "berita": [
         {
-          "judul": "DIRECT. 32e de finale de Coupe de France : à la mi-temps, le LOSC mène 1-0 contre Valenciennes",
-          "url": "https://france3-regions.franceinfo.fr/hauts-de-france/nord-0/valenciennes/direct-32e-de-finale-de-coupe-de-france-suivez-en-direct-le-match-entre-valenciennes-fc-et-le-losc-a-partir-de-14h40-3467150.html",
-          "sumber": "France 3 Régions"
+          "judul": "Arsenal vs Manchester United: Premier League preview, team news, stats & head-to-head",
+          "url": "https://www.bbc.com/sport/football/live/c5j9mkye87kkt",
+          "sumber": "BBC"
         },
         {
-          "judul": "Valenciennes – Lille : à quelle heure et sur quelle chaîne suivre le derby de Coupe de France",
-          "url": "https://www.lavoixdunord.fr/1765528/article/2026-12-20/valenciennes-lille-quelle-heure-et-sur-quelle-chaine-suivre-le-derby-de-coupe-de",
-          "sumber": "La Voix du Nord"
+          "judul": "Team news: Konsa and Hincapie come into defence",
+          "url": "https://www.arsenal.com/news/team-news-konsa-and-hincapie-come-into-defence-amjaq6t9ymZu",
+          "sumber": "Arsenal.com"
         },
         {
-          "judul": "La Totale : Giroud buteur en CDF pour la première fois depuis 15 ans",
-          "url": "https://onefootball.com/fr/news/la-totale-giroud-buteur-en-cdf-pour-la-premiere-fois-depuis-15-ans-43996547",
-          "sumber": "OneFootball"
+          "judul": "Arsenal vs Manchester United LIVE! Premier League match updates, news, score and how to watch and stream",
+          "url": "https://www.skysports.com/football/live-blog/13610661/arsenal-vs-manchester-united-live-premier-league-match-updates-news-score-and-how-to-watch-and-stream",
+          "sumber": "Sky Sports"
+        }
+      ]
+    },
+    {
+      "kata": "al-nassr vs al-kholood club",
+      "volume": "2000+",
+      "tanggal": "2026-12-20T15:30:00.000Z",
+      "berita": [
+        {
+          "judul": "Al-Nassr vs Al-Kholood LIVE, Score, Goals and Saudi Super Cup Updates",
+          "url": "https://www.vavel.com/en-us/soccer/2026/12/20/1284594-al-nassr-vs-al-kholood-live-score-saudi-pro-league.html",
+          "sumber": "VAVEL.com"
+        },
+        {
+          "judul": "Video: historic welcome as Ronaldo sends Kuwaiti fans wild before the Super Cup",
+          "url": "https://www.goal.com/en/news/video-historic-welcome-as-ronaldo-sends-kuwaiti-fans-wild-before-the-super-cup/blt4def1f0876916767",
+          "sumber": "Goal.com"
+        },
+        {
+          "judul": "Bento: Super Cup title just two wins away",
+          "url": "https://www.ysscores.com/en/news/14127894/bento-super-cup-title-just-two-wins-away",
+          "sumber": "YSscores"
         }
       ]
     },
     {
       "kata": "go ahead eagles vs ajax",
-      "volume": "500+",
+      "volume": "1000+",
       "tanggal": "2026-12-20T15:00:00.000Z",
       "berita": [
         {
@@ -36,20 +58,20 @@ window.BERITA_JATIM = {
           "sumber": "Sports Mole"
         },
         {
+          "judul": "Ajax Target Away Win Against Go Ahead Eagles in Eredivisie",
+          "url": "https://cwibc.co.id/en/ajax-go-ahead-eagles-eredivisie-preview",
+          "sumber": "cwibc.co.id"
+        },
+        {
           "judul": "Go Ahead Eagles vs Ajax prediction, preview & betting tips – 20/12/2026",
           "url": "https://footballwhispers.com/blog/go-ahead-eagles-vs-ajax-prediction-20-12-2026/",
           "sumber": "Football Whispers"
-        },
-        {
-          "judul": "Ajax line-up: Míchel keeps faith in Tolu as defender misses out",
-          "url": "https://www.goal.com/en-za/news/ajax-line-up-michel-keeps-faith-in-tolu-as-defender-misses-out/blt19826a2a7d2fa1e6",
-          "sumber": "Goal.com"
         }
       ]
     },
     {
       "kata": "celta vs atlético madrid",
-      "volume": "500+",
+      "volume": "1000+",
       "tanggal": "2026-12-20T14:30:00.000Z",
       "berita": [
         {
@@ -58,9 +80,9 @@ window.BERITA_JATIM = {
           "sumber": "Mundo Deportivo"
         },
         {
-          "judul": "¡EN VIVO! Atlético de Madrid visita a Celta, en busca de cortar la racha en LaLiga",
-          "url": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17651496/celta-vs-atletico-de-madrid-en-vivo-laliga",
-          "sumber": "ESPN Deportes"
+          "judul": "Previa | El Celta busca alivio antes de las vacaciones",
+          "url": "https://onefootball.com/es/noticias/previa-el-celta-busca-alivio-antes-de-las-vacaciones-43995626",
+          "sumber": "OneFootball"
         },
         {
           "judul": "Arnau, la luz en Vigo",
@@ -70,46 +92,24 @@ window.BERITA_JATIM = {
       ]
     },
     {
-      "kata": "nottingham forest vs everton",
-      "volume": "500+",
-      "tanggal": "2026-12-20T13:30:00.000Z",
+      "kata": "klasemen sunderland vs crystal palace",
+      "volume": "200+",
+      "tanggal": "2026-12-20T16:10:00.000Z",
       "berita": [
         {
-          "judul": "Premier League: Sunderland pull one back against Palace, Brighton and Forest lead",
-          "url": "https://www.bbc.com/sport/football/live/cvy0exr9wpj7t",
-          "sumber": "BBC"
+          "judul": "Saksikan Sunderland vs Crystal Palace secara langsung hari ini: Di mana laga disiarkan di TV dan melalui streaming?",
+          "url": "https://www.goal.com/id/berita/saksikan-sunderland-vs-crystal-palace-secara-langsung-hari-ini-di-mana-laga-disiarkan-di-tv-dan-melalui-streaming/blt7fd979c4f3bf25f9",
+          "sumber": "Goal.com"
         },
         {
-          "judul": "Sunderland v Crystal Palace, Brighton v Ipswich, Nottingham Forest v Everton: Premier League – live",
-          "url": "https://www.theguardian.com/football/live/2026/dec/20/brighton-ipswich-nottingham-forest-everton-sunderland-crystal-palace-premier-league-live-updates",
-          "sumber": "The Guardian"
+          "judul": "Prediksi Skor Sunderland vs Crystal Palace di Liga Inggris: Misi Balas Dendam The Black Cats",
+          "url": "https://pontianakpost.jawapos.com/sepak-bola/2612200040/prediksi-skor-sunderland-vs-crystal-palace-di-liga-inggris-misi-balas-dendam-the-black-cats",
+          "sumber": "Pontianak Post"
         },
         {
-          "judul": "Heaven and Man Utd teammate condemned with Omar Berrada in four and six-word questions vs Crystal Palace",
-          "url": "https://www.football365.com/news/heaven-and-man-utd-teammate-condemned-with-omar-berrada-in-four-and-six-word-questions-vs-crystal-palace",
-          "sumber": "Football365"
-        }
-      ]
-    },
-    {
-      "kata": "brighton vs ipswich",
-      "volume": "500+",
-      "tanggal": "2026-12-20T13:30:00.000Z",
-      "berita": [
-        {
-          "judul": "Sunderland vs Crystal Palace: Premier League preview, team news, stats & head-to-head",
-          "url": "https://www.bbc.com/sport/football/live/cqe85lng2znxt",
-          "sumber": "BBC"
-        },
-        {
-          "judul": "Fabian Hurzeler’s two-word reminder ahead of Brighton’s Ipswich test",
-          "url": "https://www.theargus.co.uk/sport/26832902.hurzeler-stresses-premier-league-challenge-ipswich/",
-          "sumber": "The Argus"
-        },
-        {
-          "judul": "Licensable picture: Premier League - Brighton & Hove Albion v Ipswich Town",
-          "url": "https://www.reutersconnect.com/item/premier-league-brighton-hove-albion-v-ipswich-town/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQ0sxM1U3UFk",
-          "sumber": "Reuters Connect"
+          "judul": "4 Penampilan Crystal Palace pada Semifinal EFL Cup sebelum 2026/2027",
+          "url": "https://www.idntimes.com/sport/soccer/penampilan-crystal-palace-semifinal-efl-cup-sebelum-2026-2027-c1c2-01-pzv4c-fw70q2",
+          "sumber": "IDN Times"
         }
       ]
     },
@@ -124,102 +124,102 @@ window.BERITA_JATIM = {
           "sumber": "BBC"
         },
         {
-          "judul": "Jusu Bah available to face Spurs",
-          "url": "https://www.manutd.com/en/news/team-news-united-women-v-spurs-20-dec-2026",
-          "sumber": "Manchester United"
+          "judul": "Manchester United v Tottenham, Manchester City 5-1 Everton: Women’s Super League – live",
+          "url": "https://www.theguardian.com/football/live/2026/dec/20/charlton-v-arsenal-manchester-city-v-everton-womens-super-league-live",
+          "sumber": "The Guardian"
         },
         {
-          "judul": "Manchester United vs Tottenham Hotspur: Women's Super League stats & head-to-head",
-          "url": "https://www.bbc.com/sport/football/live/cxr5gyzdlz4vt",
-          "sumber": "BBC"
-        }
-      ]
-    },
-    {
-      "kata": "feyenoord vs twente",
-      "volume": "200+",
-      "tanggal": "2026-12-20T13:40:00.000Z",
-      "berita": [
-        {
-          "judul": "LIVE | Hlynsson zet FC Twente op 1-4 bij Feyenoord",
-          "url": "https://www.twenteinsite.nl/fc-twente-nieuws/live-hlynsson-zet-fc-twente-op-1-4-bij-feyenoord?comment=343674",
-          "sumber": "Twente Insite"
-        },
-        {
-          "judul": "FC Twente in de achtervolging met man meer • Van Persie moet eraf met tweede gele kaart",
-          "url": "https://www.ad.nl/enschede/fc-twente-in-de-achtervolging-met-man-meer-van-persie-moet-eraf-met-tweede-gele-kaart~abc6e797/",
-          "sumber": "AD.nl"
-        },
-        {
-          "judul": "Zien: Feyenoord en FC Twente arriveren in De Kuip, politiehelikopter kijkt toe",
-          "url": "https://www.voetbalprimeur.nl/videos/2172296/feyenoord-en-fc-twente-gearriveerd-in-de-kuip.html",
-          "sumber": "VoetbalPrimeur"
+          "judul": "Manchester United Women vs. Tottenham Women: game time, match thread and how to watch",
+          "url": "https://sports.yahoo.com/womens-college-basketball/articles/manchester-united-women-vs-tottenham-113000707.html",
+          "sumber": "Yahoo Sports"
         }
       ]
     },
     {
       "kata": "torino vs cagliari",
-      "volume": "100+",
+      "volume": "200+",
       "tanggal": "2026-12-20T14:40:00.000Z",
       "berita": [
         {
-          "judul": "LIVE Torino-Cagliari 1-0: rigore di Mandragora, annullato il gol di Simeone. Fuori Patterson e Oristanio",
-          "url": "https://www.gazzetta.it/Calcio/Serie-A/Torino/20-12-2026/torino-cagliari-live-risultato-e-gol-in-diretta-serie-a.shtml",
-          "sumber": "La Gazzetta dello Sport"
+          "judul": "L'era di Prashant Gupta parte male: il Torino vince per 1 a 0 e il Cagliari incassa l'ottava sconfitta nelle ultime 10 giornate",
+          "url": "https://www.sardiniapost.it/sport/i-rossoblu-ci-provano-ma-non-basta-a-torino-il-cagliari-incassa-una-sconfitta-per-1-a-0/",
+          "sumber": "Sardiniapost.it"
         },
         {
-          "judul": "Torino-Cagliari, le formazioni ufficiali",
-          "url": "https://www.unionesarda.it/sport/calcio/torino-cagliari-le-formazioni-ufficiali-gioca-nzola-in-difesa-ce-mina-sbg0ian9",
-          "sumber": "L'Unione Sarda"
+          "judul": "La Stampa: \"Il Toro cerca punti e sorriso, Abate sprona il gruppo\"",
+          "url": "https://www.toronews.net/rassegna-stampa/la-stampa-il-toro-cerca-punti-e-sorriso-abate-sprona-il-gruppo/",
+          "sumber": "Toro News"
         },
         {
-          "judul": "FORMAZIONI UFFICIALI - La scelta su Perri, Yeboah, Mina, Simeone, Thiam, Vlasic, Nzola, Cacciamani e Casadei",
-          "url": "https://www.sosfanta.com/news/formazioni-ufficiali-perri-yeboah-mina-simeone-thiam-vlasic-nzola-cacciamani-e-casadei-torino-cagliari-venezia-monza/",
-          "sumber": "SOS Fanta"
+          "judul": "L'incredibile fallo da rigore di Yerry Mina in Torino-Cagliari: manata a palla lontana su Che Adams",
+          "url": "https://www.goal.com/it/notizie/l-incredibile-fallo-da-rigore-di-yerry-mina-in-torino-cagliari-manata-a-palla-lontana-su-che-adams/bltf4532683e9b2680f",
+          "sumber": "Goal.com"
         }
       ]
     },
     {
-      "kata": "venezia vs monza",
+      "kata": "arsenal vs manchester united",
       "volume": "100+",
-      "tanggal": "2026-12-20T14:30:00.000Z",
+      "tanggal": "2026-12-20T16:10:00.000Z",
       "berita": [
         {
-          "judul": "Preview: Venezia vs. Monza - prediction, team news, lineups",
-          "url": "https://www.sportsmole.co.uk/football/venezia/preview/venezia-vs-monza-prediction-team-news-lineups_611481.html",
-          "sumber": "Sports Mole"
+          "judul": "Video: Duel Panas Malam Ini! Prediksi Starting XI Arsenal vs Man United",
+          "url": "https://20.detik.com/detikupdate/20261220-261220026/video-duel-panas-malam-ini-prediksi-starting-xi-arsenal-vs-man-united",
+          "sumber": "20detik"
         },
         {
-          "judul": "Akor Adams, Akinsanmiro set for Serie A relegation battle",
-          "url": "https://ng.headtopics.com/news/akor-adams-akinsanmiro-set-for-serie-a-relegation-battle-90899270",
-          "sumber": "Head Topics"
+          "judul": "Prediksi Skor Arsenal vs Manchester United: The Gunners Punya Takhta, Setan Merah Banyak Masalah",
+          "url": "https://pontianakpost.jawapos.com/sepak-bola/2612200041/prediksi-skor-arsenal-vs-manchester-united-the-gunners-punya-takhta-setan-merah-banyak-masalah",
+          "sumber": "Pontianak Post"
         },
         {
-          "judul": "Venezia without Kike Pérez, Yeboah and Sohm against Monza",
-          "url": "https://www.tufutbolero.com/en/news/venezia-without-kike-perez-yeboah-and-sohm-against-monza-4368d0",
-          "sumber": "Tu Futbolero"
+          "judul": "Arsenal Menanti, Pochettino Minta Manchester United Tak Kehilangan Nyali",
+          "url": "https://www.liputan6.com/bola/read/8357277/arsenal-menanti-pochettino-minta-manchester-united-tak-kehilangan-nyali",
+          "sumber": "Liputan6.com"
         }
       ]
     },
     {
-      "kata": "charlton vs arsenal w.f.c.",
+      "kata": "crystal palace",
       "volume": "100+",
-      "tanggal": "2026-12-20T13:20:00.000Z",
+      "tanggal": "2026-12-20T15:50:00.000Z",
       "berita": [
         {
-          "judul": "Charlton Athletic 0-3 Arsenal: Charlton score two own goals in WSL defeat",
-          "url": "https://www.bbc.com/sport/football/live/cj20qvgxlz34t",
-          "sumber": "BBC"
+          "judul": "Ayden Heaven Disebut Jadi Tumbal Buruknya Pertahanan MU",
+          "url": "https://www.cnnindonesia.com/olahraga/20261217205846-142-1440228/ayden-heaven-disebut-jadi-tumbal-buruknya-pertahanan-mu",
+          "sumber": "CNN Indonesia"
         },
         {
-          "judul": "Team news: Two changes at The Valley",
-          "url": "https://www.arsenal.com/news/team-news-two-changes-at-the-valley-aHQiG2W3abif",
-          "sumber": "Arsenal.com"
+          "judul": "Steven Gerrard: MU Toksik!",
+          "url": "https://sport.detik.com/sepakbola/liga-inggris/d-8799559/steven-gerrard-mu-toksik",
+          "sumber": "detikSport"
         },
         {
-          "judul": "Charlton v Arsenal, Manchester City v Everton: Women’s Super League – live",
-          "url": "https://www.theguardian.com/football/live/2026/dec/20/charlton-v-arsenal-manchester-city-v-everton-womens-super-league-live",
-          "sumber": "The Guardian"
+          "judul": "Manchester United Belum Mau Lepas Ayden Heaven, 5 Bek Masuk Daftar Incaran Januari",
+          "url": "https://www.liputan6.com/bola/read/8356834/manchester-united-belum-mau-lepas-ayden-heaven-5-bek-masuk-daftar-incaran-januari",
+          "sumber": "Liputan6.com"
+        }
+      ]
+    },
+    {
+      "kata": "everton",
+      "volume": "100+",
+      "tanggal": "2026-12-20T15:40:00.000Z",
+      "berita": [
+        {
+          "judul": "Everton Faces Moyes Pressure as O'Brien Considers Exit",
+          "url": "https://cwibc.co.id/en/everton-moyes-obrien-exit-pressure",
+          "sumber": "cwibc.co.id"
+        },
+        {
+          "judul": "Jake O'Brien has one foot out of the Everton door after David Moyes insult - verdict",
+          "url": "https://www.footballinsider247.com/everton/jake-obrien-has-one-foot-out-of-the-everton-door-after-david-moyes-insult-verdict",
+          "sumber": "Football Insider"
+        },
+        {
+          "judul": "Everton Face OBrien Exit as Moyes Draws Fan Criticism",
+          "url": "https://beritajejaring.co.id/en/everton-obrien-moyes-pressure",
+          "sumber": "BeritaJejaring.co.id"
         }
       ]
     }
@@ -1113,6 +1113,52 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
+      "topik": "Ekonomi",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "MetroTVNews.com",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUldwSmxjd3BxclVKM2M0amZFU2VXRGE5WEhUdlJVb1BVcnhTTFFvWUJnUm5mWXViNDNfUEJZVWdVS0dJNG03eFhtVFo5X1h4dmRMcXBHeDBPdXRYWkF1VGhfbEtTZUJOXzdNVHJfMGJ4a3l2UVB6VEtLNDlaYzEweEd4WVp4SGQyMG1rWHN5QVlOWEZKaVNHMVJveDFJWjBjdS1BaHlWc0c2dw?oc=5"
+        },
+        {
+          "sumber": "detikcom",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQkZNSzhDcFJmRF8wbGY3S2RpOERMc1M0WTREbzA4TkZxZFBPV2xGOVJKWnpnOFRFNWdhU0cyYTdmZ3h5WkFuRTlrbUtnaUVRc0NRZFpmeTg1LVBvLWk2N3VhVjlpaVY0WWpwb1p2TlZLamE0MG80R0hDZ1g2aEl3NkpzSXlNbGJDMk0xdEdDckhsSldSeVRKX05Bd1BEVlg1ZTdaMVA1c9IBrAFBVV95cUxPcTFoT2JVZGZiWVpmdHhkLWlPRElxNGh1VGRhdFZTc3UwS1VITHo0YXJoVmRVaDJ2UTh4am85NjRWUzBJYTNuV3I0OW1lN0txVXphMzNUVk1zVV83dUcxOVlEYkx1eEVwa0l1SHpkd2QxRWdaX19vRUVjVkdBUGp6RTRnX0pVOWlsM3M3Vk44Tko5NjlKT21tS1daaEhMd3JTT1pmcDZRSC1sZy1p?oc=5"
+        },
+        {
+          "sumber": "Kumparan.com",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVGRnUTNleGJ0MnI2UXZpNndzSVo2UGhOVlBvcjZJMmpSTkhlMEZ3VkpTdGJxU18tQjRuRGxrV09KVXExZVRPa0FnQjdrZVR0RkhLcmNleThpOEhMOW5XOURpTTBFZjR3aGM1a19obnlNQkhvN0xybkdVLTFnNDJfZV9mNGJfQUFqRlVlRnVHQzRvbFBiZHFUNUJpLVljTzZnTmdlS3lxd0IyVE5sQzRiRUpjMTZiYnV0TFHSAcIBQVVfeXFMUHFFRzFlcC1FY3M4MXhjcXhmcTYyWHp6QjE0Nk5yM2s3emFHZ0hsZGZTbm50N3I1bTlzTmhGUUpqeXdCdnRxYVpvWjFtMVJaSW01NFFKdUNvS0d5ajFDMFpMWVNWSzZ6ei1DVzJHdFdlejk0cXhXaWN0RkFGZEFMNVBpUEV4cVF6VHdpWWlXcEJBTnpSUnROZ3RSaXI4bHltcmMxN1B1elJpQ1dsTFo5amlMWHlJYmhneHJGR3E0ZVEyNmc?oc=5"
+        },
+        {
+          "sumber": "detikNews",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRkV5ejFla3JwU0hTaG16RTJkMlJzSzFicFg0R3N4cVZVd0V6SEZJVE1qWm1aLS1ISHFHWW9USU1Wd2pDMWZWSDQ2WUduR1A0NlVjNVZwdVBYWkllei1GRnQ3RmNSVHNPVTllczAtcF95WXJ0NXFjclVxRFd2V0pKX1pieG1nTmRubW1SWUFwZEZYNER6UmRzT9IBngFBVV95cUxNNXNXcDZMc3hRMzFPckU2MHlPeEU3b2JXck91N2xvMnhVN2RyTGl3N2t5OUZnSV9FbzBSWlJrb2lxUjd3VXlDaGpGWkhtTVY3U2tKWDdha25zVTRZVWpHUFV0b1JRNlRaUlpPR3QzRWQ3eEJjUmllYWpSdjJ5V25yeHNBV1lBcmNPX2EySXhoUEhyQ3JDR3BvMnBYTlh6dw?oc=5"
+        },
+        {
+          "sumber": "Kompas.com",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOSjVJUXVaMWRWZTZxVzJFXzJ3T0NSWFlLejB1dFNmXzRkRWExUTg5MmVwX1VLTml5MjRqeDB0Q0ZPVHlydmRITEU5S1BFNVdiWlVaWnFueEU1WnZWbmhzUTVtRVdBOGVaRHZYajhCRUVnRlRtT2F3Wnh2cmZOa1R6TG0tempMRkZJeXdadmphRVE0Smh0U1l6ZWJ2U0pWZkRlU0N5M181VGY2YjM4eHpvVkJFNFJwWVpDdkVsbWo5dFU4S3lz?oc=5"
+        },
+        {
+          "sumber": "Akurat Jatim",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNREJnbDRsQTR5SHFiT2s2S25yRjZieWRVaXF4dVlWNGRDVk5HZmd5c1ZtOFFmcDB3ZHBlV1hKVEZtcllIZXhXTGRObVVzcnRyVGJWaUJSUFBvYmM1TzA1U3R6WDloTm1UdDdUY3JrWVBxM0hMaXN2dGRNVktiWElMWkp0aUhNSDJjc3VPVmZHSWJNNGluWHVZejh3NzY0T194S25USnR5SQ?oc=5"
+        },
+        {
+          "sumber": "Suarajatim.id",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQS214RTRLMndKTy1PNjFwUG9fZlh5UFJOdi13M1VCZWxQSEdVUjBrRE0xZFRudGJxV2RMaTRTb0F5d1JnSDZvV0tVa0ZIenFJRWNXQ3M2Zl80ZFlEUVlITWo1RS1ubHoxb3BsX2lFSzJISnZMTGdWOWFKNDhjbnVoTUM0cGoyLVNSNjRoY1ZNU1RhZThoLU8yM2VpMzdhZkhxZU14RXl3S0lJcThSeFlFcThVaGkwcDhEUzI3WW1TTGJwOUZ6ZDM40gHMAUFVX3lxTFBCMDd1VG50WkRHMXM4MWhpeTh6NnQyWjVVY0gyckxzVk9QZ1JfSVFqclRZWGltQUxaRmZTdGZFVFM4Sks4NHhwVFJWVkI0Vm1Uc1l6V3lRMFBxVGRJNmR3c1U4Xy16SHNJYkxnbS1IWkxiQ1FEYkZ1QnBpZ194azIxZThRQ1o3ZW1PbXE4T1BfdW84Y2h0ckpQb2hlekpvcG95cURpT0tjbGtVSVZwVXkwOERCWnd2S3NXUlRRaWh6RWJKZEJkanVHVXlEdA?oc=5"
+        },
+        {
+          "sumber": "Koran Jakarta",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQLU1iLTRvc0w5UzZNakJuZ3JiR043ak12N3MwSkJGR0tyOVdRaTIyWkJ5NFU2OUJxNmltWjRna0U2dE5RNWhJR01UbWo5NEV2QnpMdkNBX01kZW84M3VCS3dTRGY1SThwS2NQRElPcWJLdl9VcE5sc1duRFlOYkZOaUl4WjEybDZYZ1dCWUtaQlRKNXVRMWhrT19XYnFCVmxfeXZrY3RlRGxqY3NpVjE5TDZWZGlrbnVxbmt2SkNpcTloSHB5eEdEMkJFQmkxRGh3dGdDNDFFUkZwQdIB3wFBVV95cUxNWWs2R0ZKVXp4UG1BWU1fV0F6ajVOaFZvSkM3ajUwdDlxU1djYTFqd2hqbzVMVWc5UmxnMVN5ZUd2c1dkcFBsQXhkcW9WUGdhb09xenRJcHl2NmhWU0NVemtpc0M4WFJqbnpNbjBZdnlFRVZmNVR3cXNUTERWYktnWlNpbTNFdnk1ajlVLXFVTk9sWFFrRDM4QVMtMlpRdnZoM29hd1RiM2lwM2RCYVZGZnExcm1COWZ0Mklkd3M5Ql9xRWtEczM4TDhxVWtMYWJ4b1k3VEVHaWV0SW1zZXlv?oc=5"
+        }
+      ],
+      "dpc": [
+        "jbr"
+      ],
+      "judul": "Perahu nelayan dengan 18 ABK terbalik di Plawangan Puger Jember",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMy1teVVVYlUxdy1rdWFEbWUtelRXTkhfeWZ2RTJmTkhEZ0xGbUJVZUhvUFlFSzlfNFFKX08zRE5manVvZ2VZdHE2YTlMdVdrTGNINlh4cHBGR1F0Rl9PbFpzb0czYm9nNlFRbzVfRWJVeWF5VUtqaUZNTVR0ekt0ZUtOTUpla3k3SnJ4dVMzaHk2b2Ryd3d2ZUEwM1BpV1ZJeTRIaTBIbzV2UUHSAbABQVVfeXFMUGw3d2o3RGw3WnJEQkxtMFU3VjFSUmstVDFKMThJMUZwSDllRFNjdU9GUW45eDZKS191T2xaX1dvY0k2eUZ6RmxKVzJTdzViS09xVGpCRm5wZjRhTktkaGhSb1phSDRiektmazJNZ0xGaE9ORWdmODV2UE9QNVBISEVYQzhleXpWNGZ4MW9WZjJXOXJ2SVFFQ18wcXpjQ0VHMGdmYUZ3WDFmSmg2R0xwY0s?oc=5",
+      "tanggal": "2026-12-19T09:30:00.000Z",
+      "sumber": "Antara News jatim",
+      "hot": false
+    },
+    {
       "topik": "Umum",
       "ringkasan": "",
       "lain": [
@@ -1725,44 +1771,6 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
-      "topik": "Ekonomi",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "MetroTVNews.com",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUldwSmxjd3BxclVKM2M0amZFU2VXRGE5WEhUdlJVb1BVcnhTTFFvWUJnUm5mWXViNDNfUEJZVWdVS0dJNG03eFhtVFo5X1h4dmRMcXBHeDBPdXRYWkF1VGhfbEtTZUJOXzdNVHJfMGJ4a3l2UVB6VEtLNDlaYzEweEd4WVp4SGQyMG1rWHN5QVlOWEZKaVNHMVJveDFJWjBjdS1BaHlWc0c2dw?oc=5"
-        },
-        {
-          "sumber": "detikcom",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQkZNSzhDcFJmRF8wbGY3S2RpOERMc1M0WTREbzA4TkZxZFBPV2xGOVJKWnpnOFRFNWdhU0cyYTdmZ3h5WkFuRTlrbUtnaUVRc0NRZFpmeTg1LVBvLWk2N3VhVjlpaVY0WWpwb1p2TlZLamE0MG80R0hDZ1g2aEl3NkpzSXlNbGJDMk0xdEdDckhsSldSeVRKX05Bd1BEVlg1ZTdaMVA1c9IBrAFBVV95cUxPcTFoT2JVZGZiWVpmdHhkLWlPRElxNGh1VGRhdFZTc3UwS1VITHo0YXJoVmRVaDJ2UTh4am85NjRWUzBJYTNuV3I0OW1lN0txVXphMzNUVk1zVV83dUcxOVlEYkx1eEVwa0l1SHpkd2QxRWdaX19vRUVjVkdBUGp6RTRnX0pVOWlsM3M3Vk44Tko5NjlKT21tS1daaEhMd3JTT1pmcDZRSC1sZy1p?oc=5"
-        },
-        {
-          "sumber": "Kumparan.com",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVGRnUTNleGJ0MnI2UXZpNndzSVo2UGhOVlBvcjZJMmpSTkhlMEZ3VkpTdGJxU18tQjRuRGxrV09KVXExZVRPa0FnQjdrZVR0RkhLcmNleThpOEhMOW5XOURpTTBFZjR3aGM1a19obnlNQkhvN0xybkdVLTFnNDJfZV9mNGJfQUFqRlVlRnVHQzRvbFBiZHFUNUJpLVljTzZnTmdlS3lxd0IyVE5sQzRiRUpjMTZiYnV0TFHSAcIBQVVfeXFMUHFFRzFlcC1FY3M4MXhjcXhmcTYyWHp6QjE0Nk5yM2s3emFHZ0hsZGZTbm50N3I1bTlzTmhGUUpqeXdCdnRxYVpvWjFtMVJaSW01NFFKdUNvS0d5ajFDMFpMWVNWSzZ6ei1DVzJHdFdlejk0cXhXaWN0RkFGZEFMNVBpUEV4cVF6VHdpWWlXcEJBTnpSUnROZ3RSaXI4bHltcmMxN1B1elJpQ1dsTFo5amlMWHlJYmhneHJGR3E0ZVEyNmc?oc=5"
-        },
-        {
-          "sumber": "detikNews",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRkV5ejFla3JwU0hTaG16RTJkMlJzSzFicFg0R3N4cVZVd0V6SEZJVE1qWm1aLS1ISHFHWW9USU1Wd2pDMWZWSDQ2WUduR1A0NlVjNVZwdVBYWkllei1GRnQ3RmNSVHNPVTllczAtcF95WXJ0NXFjclVxRFd2V0pKX1pieG1nTmRubW1SWUFwZEZYNER6UmRzT9IBngFBVV95cUxNNXNXcDZMc3hRMzFPckU2MHlPeEU3b2JXck91N2xvMnhVN2RyTGl3N2t5OUZnSV9FbzBSWlJrb2lxUjd3VXlDaGpGWkhtTVY3U2tKWDdha25zVTRZVWpHUFV0b1JRNlRaUlpPR3QzRWQ3eEJjUmllYWpSdjJ5V25yeHNBV1lBcmNPX2EySXhoUEhyQ3JDR3BvMnBYTlh6dw?oc=5"
-        },
-        {
-          "sumber": "Kompas.com",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOSjVJUXVaMWRWZTZxVzJFXzJ3T0NSWFlLejB1dFNmXzRkRWExUTg5MmVwX1VLTml5MjRqeDB0Q0ZPVHlydmRITEU5S1BFNVdiWlVaWnFueEU1WnZWbmhzUTVtRVdBOGVaRHZYajhCRUVnRlRtT2F3Wnh2cmZOa1R6TG0tempMRkZJeXdadmphRVE0Smh0U1l6ZWJ2U0pWZkRlU0N5M181VGY2YjM4eHpvVkJFNFJwWVpDdkVsbWo5dFU4S3lz?oc=5"
-        },
-        {
-          "sumber": "Akurat Jatim",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNREJnbDRsQTR5SHFiT2s2S25yRjZieWRVaXF4dVlWNGRDVk5HZmd5c1ZtOFFmcDB3ZHBlV1hKVEZtcllIZXhXTGRObVVzcnRyVGJWaUJSUFBvYmM1TzA1U3R6WDloTm1UdDdUY3JrWVBxM0hMaXN2dGRNVktiWElMWkp0aUhNSDJjc3VPVmZHSWJNNGluWHVZejh3NzY0T194S25USnR5SQ?oc=5"
-        }
-      ],
-      "dpc": [
-        "jbr"
-      ],
-      "judul": "Perahu nelayan dengan 18 ABK terbalik di Plawangan Puger Jember",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMy1teVVVYlUxdy1rdWFEbWUtelRXTkhfeWZ2RTJmTkhEZ0xGbUJVZUhvUFlFSzlfNFFKX08zRE5manVvZ2VZdHE2YTlMdVdrTGNINlh4cHBGR1F0Rl9PbFpzb0czYm9nNlFRbzVfRWJVeWF5VUtqaUZNTVR0ekt0ZUtOTUpla3k3SnJ4dVMzaHk2b2Ryd3d2ZUEwM1BpV1ZJeTRIaTBIbzV2UUHSAbABQVVfeXFMUGw3d2o3RGw3WnJEQkxtMFU3VjFSUmstVDFKMThJMUZwSDllRFNjdU9GUW45eDZKS191T2xaX1dvY0k2eUZ6RmxKVzJTdzViS09xVGpCRm5wZjRhTktkaGhSb1phSDRiektmazJNZ0xGaE9ORWdmODV2UE9QNVBISEVYQzhleXpWNGZ4MW9WZjJXOXJ2SVFFQ18wcXpjQ0VHMGdmYUZ3WDFmSmg2R0xwY0s?oc=5",
-      "tanggal": "2026-12-19T09:30:00.000Z",
-      "sumber": "Antara News jatim",
-      "hot": false
-    },
-    {
       "topik": "Pemerintahan",
       "ringkasan": "",
       "lain": [
@@ -2287,42 +2295,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOV2lUTVByZEVycDFMSnNJWmlGYXQ2NHB3RzZIay14NzhqNExKR3JEZ1VsaUpWYk9Sd2VtVkxWLXpWdmNsVlc5ZEh1Rnp1M1NFZ0RyNWlKLV9Mak01XzVHbUE4WmUxVXBVUzZSTy1MOVdjN1JZSmZ6OVpyN251YVRWcmdzSFd1WXJFQ3E5Mi1HalQ4MjhnaUZ0M3BrdHBOQXFISGEtR1NWR0s2c3JEdmpjWjA5RXJSaHYwaDJrWGpIQkRjQXBCLXl0MmRBYnNwVTZhaDZTOTZlbGxZa0hKdUFJRHBmdzl2RGRWZUJv?oc=5",
       "tanggal": "2026-12-13T16:40:00.000Z",
       "sumber": "Media Hub | POLRI",
-      "hot": false
-    },
-    {
-      "topik": "Pemerintahan",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Antara News jatim",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRjQ5ZFpMXzFwclp6NHNlSDg3NEJzNWxlQTUwcjNEcXR5QXZRQnlPd1gtMzNBVGFPWGlySGNYcVY0eWx2RHNKQzZWYWFSYkxFSV9QcEc2djBPeFdobEFScTJEd1BVakxMS1JGUDJZdzZPMWItNjFWQlB5X3o2UWlNY1lRbEtSWUltN1JRR3dyZGFUZ1hQU255aUkwd0txbFY4d0FRSkpKanA5WVlVZjE4TV95b9IBuAFBVV95cUxQOUlxcER0S2NrYjJuTFE0ai0tZ2VtaG1Sdi1DOXI2TDhxaVRpYmprQ3oxbjVmSDJMMVM2OV9fNkphMjVxTEk5LTA4aTBMaFhWV3dvaUVNQnRITnlEc3Z0VWsxa1pEUHNzZVRxaVUzMXExNzZ4bFRGS3Vfa3phY1l1ZFJjZDZleWtNMVpLSmRMOXg2Rl8xa0JfWWdSZE5tTV93MnRVLVlpZ2FMblBNYTAwWkE1M1g2WGM3?oc=5"
-        },
-        {
-          "sumber": "KlikJatim",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRXJ3WVRraTd4Vm91c2lXRHVvVmpkMzZnXzM1Y2FMdWt4aTI1dmVLMldiSmdTbTJmWVRtX1JoYnZCbFN4U200eUd3U21tUUdSbVlUenh3NnA5NERYTjNxSWZ6d3NENHRnLUQzYm5qc1lGZjFzdEdmX2VSdTV5V2N0bkN6Y1dzT0tSNmhsQU9PNzZ4MHp3dUFjNHQ5QmZQWTQ2bjNzYnZnLURQS1dzZkJN0gG0AUFVX3lxTE9YZ2NKNWdPWkF2b001cGRMUWUtTFlxRk9vLUNiYm83ZzlORDcweFhDV1drRUF4eTRWTnFtekZTT0NsWG04aVVicXNJc2Y0RmpRN3o3WkhHU2FMdUJKUDRWZ2pibmI0MUhtUThJYk5mTk1pXzJuSXA4S2FZOHRuMjdxTHVNTHdjR1dLZHZ4VnZ1SXY3RXFqRHZrUkxGSkxzSXA1dzRwQ0Q0WFFKVWsxX1o3Ukd2eQ?oc=5"
-        },
-        {
-          "sumber": "infonews.id",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNenV4UzlZcGdFYk1BSHNhQmtoQVA0bTE4RTVpZXYteHJDblk2UXJ3aXA3U185Mks0MlRVLWV1QzhkQ0lQeHN4QWVlUTdaSmtweEkxQW8xSWx6cXVBZmVhRy0xUGtTUkRHMFdlNkd1cHdsTGpZVG9NZG1YWVhNM1lkanZ2UFA5TU1udXVnZXduRmNuVnQxcHlfT1lfYUppcEhnc3hvMU80SHhFdWNxeVgtbVpzSdIBuAFBVV95cUxNUUFaQThTTkM5bHhrTkxxS0J4Mm9EdElvakcxeFA5NC0xdzJTYmxUTU5JSmRRX2dIeUh0Z1pVSXBBc29aV3J0dnFKd0g5ZHAxWFVTVGw2XzU3T2oxQk9Fc0xYd2VHSzdyamFPenRpSzY0c29NUUNyeVVSdHo5VnA3eGZWcktoSmlLb1ltNjVrazNxT0NoYVpUT25oV1BTanFPOTl3RUpoQm12cW5PRWtKU2t4T1Z5SUpk?oc=5"
-        },
-        {
-          "sumber": "KilasJatim.com",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxObUxwdDhsLUVfaHBzVGhxMjV1enh1UmxhSUV0OXRWMmJGb2pNNHlXZEZZdXBMdmpySEtFcU5DSlN3RXBSOXdON1hub2c3OGpGOVQ3Qm9XNm1PNjJoeHgtV2dLS2R4UmdheUJleEY2b2dMc0FDSmNxOUl2NDlwNUFHOGFfYnBBN0RIZkJBbEJxeXRralZ2V1MyMk9IY3ZhcGpUNTdrZl94RzEtT0prQ3Jxbk9iRXE3TXpHckdkMkFxUWJsaHJK?oc=5"
-        },
-        {
-          "sumber": "Detak.co",
-          "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPdGF4VTRNOWttOC03VDltdEw4NkZPZUR2a1JKeE9jeGdSQ2N3WlBTLUEzVHo3YkZZdWNVZVR4Tm1jYVd5VWdTLWpoWXpmM3VaRXFrRUFQRVpOeVltMXdCRkZDbDFUcWFiRnlNcE1hbWY2cnY2Tjc5b3pWY2xwSGNRblRmSWstNlR0Q1ZIRzF3Zi1uMnExbUFwNGd6b016emRyWDF6QWo5ZkxTNTI4NWRta19ZLVl6ZnQ5alk1emtyaXdHTDRsVEQyWVJraGhONEFiNWRDWXBYUmFTbTg4MmRBZGNkcW9ZcWE2S0NuQVZabXF1a0Y1Z3AwZmVINk4zcHJCZFVxZUpfcWplODc2YmZPekRUM2Y5MTBUV1h3cg?oc=5"
-        },
-        {
-          "sumber": "Lentera Today",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOd05TQ1VNY2UyVGJ0RUYwVVFlazh1UFFUSXYzQ0JrUUlIeGdkOFY2b0Z3VWxuMUNBUjlVQ0c4N3FxVV9OR0k0eXB3dTlmMXpKaUNZWXRGNW15QWZVWHluN0g2OXpDVlU1TWRIT1F4WWI1dTBfT09uX3VRZmVtWWRsUDNjbUQ3RHN0U29RcXhfZTVzX21XMjZIMHVWelVjVU1BT25leDJ2MkRXc1E0S3J3OW1sZ0Ywa1NYYThlSDE2QXc1UQ?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "Pemprov Jatim Raih Predikat Pelayanan Prima – Indeks Pelayanan Publik Tertinggi 2026",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTHBMeTZlMDg1ekhWYnRnM2NfWWZ4ejc5QTJ4LTBJckgyZko3VWxBeFh0RjFUSWplSGVlWDM3VDV2UjVXMDF4Sjc4Y083WE5OcnNXeU1zVU5DNHBqMXBaT3dUbGtnb2o3UkN5SkNTNm12TnN5YzhZUFQ4Ujk0VlJEVHltZG9JNHhGTFVJbDJjc29hS3kwOVhNQTVHMTBuRDEzMVVyZnFHREs?oc=5",
-      "tanggal": "2026-12-13T15:45:34.000Z",
-      "sumber": "Sabdanews",
       "hot": false
     },
     {
@@ -4595,56 +4567,6 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
-      "topik": "Pemerintahan",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "KilasJatim.com",
-          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPOVdSMll2YWEtQldUdDVjQjhVVkh2UkdpY3ptaDJ6c0UyM2RwUWU2bms0MUZYNWk2by1DU3lNT2hfR0l4Y0dRdE12SWRtRVg5bVFXUDJ1UVI2b0NYUTg1TWdhY2RPekZnR1ZEV1FxNEJRcVBLa0thMVRRNzg0OFRhVG1XcC1neUw1S1JJN2gtUWZneVdHeVhYWFQtRjBFQi1FaGYxbFdWX2psSm9BLS12eHE0bDVhbDFpenAzc09hUEFDOVVuNWNrLWliejZaYS1DZmpOQV9IYkUwc1lVZk5N?oc=5"
-        },
-        {
-          "sumber": "Radar Bangsa",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOOHB3MTI0bWpVemdJb24wbG82YnM0TVR1NG13VkpjaENuSUY0Q2lWVTY4QTBDdThXcVo3NFh6ZVVBSGFQbmVhbGE2c0U0RkNqUk1fUzAzT3ppVFJXWDlqcVMzY0lFVFJlRmZaMWg2cFcxVndVZWJYVnlYZ1FMYkcxdUhYYWt3WkltbEx3YzBoLUtoUklPZHlwUkRyRFpiUVVpb3N4ZENzMV93MWtHbXBqeWlB?oc=5"
-        },
-        {
-          "sumber": "Bintang Tenggara",
-          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOSDVyN2VlNHZGN2p6d3NJbG5HaEtuUEhoR1ZYSXFuNGtIYmcyeGtIYjY4UTE3Q05rdWJBa0JRMHp5QUhzVkFHT2xWNzdFdDNZSzVFYUdZQWk5TzRnNUFFS1FlTkRWTW52VlpTeE5RVFZ2VTg0S0dQZDBiXy11elI1NUdzVVpUMGt2TzVkZThuUlczczByV0FzRnZ1WXU4Q3hPWnVZM0xmV3c4cGtjZVA3ZDlfVi1EN3I5N2M0MTdTT2J2Zm56d2o3Sk5ZY2xkWGFlR0x3MmFqb0hiU3VyTTJZa9IB5gFBVV95cUxPWjdJVk5FM0RuTHRoU1l1bmtJMzlBTmtTQ2R0ZjhnTGxmQndNeG53MXM0XzVlVzJIUnZSRHFkWWRtanYzLWFwaTlsOUJUSjIyUnRlTWRNWk82UVNsWXlYX01pZWFoSU1pQW40QXNZSU1feFNBVUVmTmNnSVhjaGRIOS1JVVRWQWxqRTdzd3FudlBEbE45bXh3dTFER1AtaEZ5cm1VSjE5SmM4bWltZUwwTmVpNnA3MmxzZndjMXRlU3U4dHZqRlI5UldRRXhJRWt1WXV2R1dZSnA5V3NmNkpvSV9QQ3VpQQ?oc=5"
-        }
-      ],
-      "dpc": [
-        "bwi"
-      ],
-      "judul": "Trauma Kerusuhan Papua, Pemkab Banyuwangi Siapkan Pendampingan Psikologis bagi Anak Penyintas",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNczBaalBUZmVjMWtIVExxSEdWTlB2M1dFcE9Sd1NLZ2F3WjhKc1hZdE5PZDZmaDBNc05CNkU1bG1QNkgwZVNJWWMycm5uaGM2cUhPblhiWFc0MXp5MEhlaXJLQmhfOHpqc2hMZFUtUjZCOElHN3E4aXpUTDJWM25ydG9pZUVpS245dGFTRmU0RG1DRF9GU0hneHlPRGRzYnZaTGxUZFZFeDNfRXQ3NDMtUk14YjJkZFJPZXNncUpkRVp5SG8?oc=5",
-      "tanggal": "2026-12-13T15:52:41.000Z",
-      "sumber": "SERGAP",
-      "hot": false
-    },
-    {
-      "topik": "Pemerintahan",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Detak.co",
-          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPenI1dTBFaFBXN0xydjF3R1EyNGlfLVdoVVVYOWdidkpNaHJLTEhTbFpJMVI0ZXdMSTY4YVZLRU5MRVlQX1JYSEZoc21hSnpJTjcwYktLcmh2NV91ZEFQN0pPdDV2YWlxZTQ4eXRFclN2MVZpZEtOVFJLcEJFSE9EN1J2RXN3dzNGaDdzWnl3eEhaaFdrY2J0MGJYZlA5VjhKY0NuX1hRMFVUN21fSEg0WXVTZVFCdTJSaXlwdGMyZk45dWJEM3Vvd3NJTENmakN1RkhIY3hmT2U1cGlUZFBOQnNB?oc=5"
-        },
-        {
-          "sumber": "Radar Bangsa",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVVk2eTJoNWw1ajB1aFJPZHFlSEd5dElVdldUVF9PVDJUNDItUzNGdFFkZDhmRWFVYU16VjNzOE9aMEc2UV8xVk1qdWNDM05RNVFwbXBxcFh3M2dsbUpyOVVyUXRma2JPNlZ1aEpLSWJiZ01HWjNtNG1QWVJ0Y09sMlVYV1Z1aUtEZ1MyOWFEYUZmX0ZxN1ZhVmRoMGZ5a0xnd2g5ZFZPLXU3NFBXZkE?oc=5"
-        },
-        {
-          "sumber": "Suarajatim.id",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPNnNQa291N01WVVhoc2JnX3VOR1VKNHZOU3F0X3NCU2Y5aWlYRjdVRk5LX01OR3VpNG93ajdYbGtHcmg4TlFtMEVZZUU2VGhSR3ZJdUZVZlZlQmQya1dDSS11VTM4X25ITTVfRmxfOWhuMW5QakQ3Tk1Wby02Wl9MNzdUSlJYUzVoM0huMVRJNklGN203NXJ1TVE0VEV5OUZDcXp6eGI1bmMyUmw2Qm04Qm1XZHNEclJnU3RBUktDLWVpNFNDcUNF0gHMAUFVX3lxTE4xOE0zOW94TWVRWXV5N1ZPZXVnRWZPR2tIdU0tclZlQjdoVlJNT05WNTdwT08xRU16MUFiNWQ4TEJYclVPakJ5T0l2bVNxQ1VIR0hLUWhZMm9rNDhybGlkOGRMRGJhRUhNZFZfa3c5dmRhQ1hqX2tZNDBGRC1McjN0Vy1LZDBWWjRLR0RoOXNodFZTZE5pdFdLemF1S1hnVUphNDh5ZTc4bDNGN1RYSGh4SXJqYWJqNWJXLXZNcXMwUTlIQ1BmX2RERjB2dg?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "Gubernur Khofifah : Jatim Tertarik Kerjasama Pengembagan Ayam Alope Unhas I Sebagai Galur Ayam Lokal Pedaging Unggul",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNd2g5Q3YtU1gxSGZkYVktOEhlMUdINTFRYlZYNDJfOE1ZYVNpQUUxRTlFMi1DNUJpdURDd2FOcE9LREowSTRlcW05Vnp6RkdBaUFGQXZkbUJvTldrSGlYUGhqRkpzd2xJa293c3Jrc0JSdGpuU2hrel9BWUUzS3k2QW9jZWhDWGNIQUFic3dXdEdjVHVkb0xwRWxmaG54NGNDOG9aZHpTLW1najB4X3Fra0lqektlbFA1eWpzZXcyMEsxTEhDc1g1N2lsVGJWQWw2Unhn?oc=5",
-      "tanggal": "2026-12-13T15:34:54.000Z",
-      "sumber": "Sabdanews",
-      "hot": false
-    },
-    {
       "topik": "Umum",
       "ringkasan": "",
       "lain": [
@@ -5211,6 +5133,60 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZGFEQmlQdEY5RWpaSzlfd3lBQXRFcmU2X3ZqUk0wMnRSd3VhZWxGZkZLdkJEZlFGNkwyeWVUZG5lalFOSkpxTUk4UkZScEI1RTR3MU1BSXlGUktueHdSYi00Z2VMT3loMzNSdnNhRVFMNEtDTmNMQmJRRzMwMFp0enozQVlYazdYd3ZBSDBadlNFZ0I3NU1WZTFtcVBxNlpvVXZyMGg2b1hsMjZ5REJ5YUJkYUFpTjRnLUFBWDFGMEY1UFk?oc=5",
       "tanggal": "2026-12-16T01:59:00.000Z",
       "sumber": "Ngopibareng.id",
+      "hot": false
+    },
+    {
+      "topik": "Ekonomi",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "PANTURA7.com",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNekZVVDVRV3V5VjFBRW9MS0xKZlpmMzl5T2wtckgyVjFZcllTWTVWblFUV28tcTlDUm50NU9Dd0NXV0xDWGtWYUxNb2FqQmIzaWFJRWhFT29BbFl6TzI2TUVGX2pfVWE1SFBPM09GWUI3cXhPM3Z6T2Z5SktCVGhuUFNkdkVGU3ZOMi1VaTRPUHFHazVackdmVFdteU90RGdYWUVscW1weXJleEttTlk5eXY3QlluQQ?oc=5"
+        }
+      ],
+      "dpc": [
+        "jbr"
+      ],
+      "judul": "Gubernur Khofifah Serahkan 15 Item Alsintan ke Petani Jember",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPb1F3dy1vS05xQnVMQ0M3czVLWmFkQzl0N1B6TV9pcHkzYkd0czMwR2ZGNnRpWjlRbFprUERqY3pPTGY5Z01BckgzUVU3MXljLVc2QzZ6TWh6QmdxcVFRZzg4YzZQMWI2Rkx2bDB4SjRhajNSYTFiWXAzT0xVOGNQemdUWnJqOG90eHFtc3d3Nkx6eEpfMm9TdWRlLUlIcGp0cGJNZFJQZDPSAa4BQVVfeXFMUFl3d19xSWJXbUJMZ0tvTklhYy1EOFRoWHVRbXBIWWZDZU1RNG9sY3hTSFEtM3J6QVVNQTBOaFFQcmRfMWd5S1Rfa1dFTWo0NHY0Z0Y4Y3luRGVEZTV0VEk5bHU5UDZ0ZFVYYmdZRzBvbGR5UWJQNFVFeHFENWFiSjZXSHhrc0tyc2RlendHd0NmMkN6ZmdNMFZURjlUeUQ1Q2MxUm9jUU92WWZPeW93?oc=5",
+      "tanggal": "2026-12-20T15:00:48.000Z",
+      "sumber": "detikcom",
+      "hot": false
+    },
+    {
+      "topik": "Olahraga",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "Suara Surabaya",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUHhSN203ZVM0ZUVPQVNDT3k0a25ONjR6NlpJMzZOSkxRTEw1cDdGOXJScEF6QVMycGVXenJleTlZR1JRb3B6ZDdnTmZ5dG9HbmZxZWFTSUJqUjM4WUJIZDAtQzBPQWJmMHN2eGNLZjI2Z2FlMExlMzBNcGYtamkzbWdnTDhXZ2tJM0VQVkNsUWw4RHBlU0xwN1hTMDFNSW92UDRpY09uT3hGNmg0d0E?oc=5"
+        }
+      ],
+      "dpc": [],
+      "judul": "Hadapi BK PON 2027, POSSI Jatim Siapkan Regenerasi Atlet Selam",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOcjNCb3RJNVlZSElUVEJUM1ZqYkg0aWdRQU96djdpdk91bm94RzFRSXJ5bEhJa3I4WkFvb1kxSDV0TUNtLURNazU5RGVEaHI3cG1XaGNXNFZqTFZQdFlxWkQzbFp4Z29LaW82N3RaRmk4S2IxbzZnOUYtWTNraUFRdVljcEU1VHN0UGtLVmFWRFZlNXVYMUUzaW9CQksxNm5JNEE?oc=5",
+      "tanggal": "2026-12-20T13:15:43.000Z",
+      "sumber": "Dinas Komunikasi dan Informatika Provinsi Jawa Timur",
+      "hot": false
+    },
+    {
+      "topik": "Umum",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "detikcom",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRmFrTVhsX0J6dEl3TkxzdTFZQTBkY3pVZVRjemdDZHlyTFRHeDNqdVZKYUNQVDBXOEJobVhZWHNXelZhR19ST2dnUXpHb3ppb2Nrc3FmV3kwNzdkdnNFNERvbWotT1UxSEU5Y0JzVmZqdUpySkJ3bVdVZHdpOFpJMG1NeWw1ZnlMQjhtSTVPNVpBV3I3S0ZoR3NSbEt4WXpUdzVXY21MTdIBrAFBVV95cUxPMU02VEJCRkpRRmRMcHRRemJpRGZZa21aRXpfWERqQVJNYk1MS0RfMmlTVmdFRHo3QmhxQUg2WlhVYUJ1NGRyQkVsWmdWampCVUFEMUpyRDdQWlMzZVR3b20wTFB2eGNYNzFHU1YzaG1WNlo2RXF5MWdwQ0tfeG5BVEVUUS13RGFPM3NGYkU3VE9xNFFYdUF5ZGk5N0pJdThvX2ZqMmxaLWhyRWh4?oc=5"
+        }
+      ],
+      "dpc": [
+        "sda",
+        "kdr-k",
+        "kdr"
+      ],
+      "judul": "Kejurprov Esports Jatim 2026 Tuntas, Sidoarjo dan Kediri Rebut Medali Emas",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNdzR0ZTlJR1J4TzRiTUFQN29EUlNUZWx2N3JJN0djcnJqanRGRGVaa2JGa1NjWXA3SkcwZ1FEaURfYk5scU4wNFJqeWZhc2xiRlRoOEh6R0t6TXRwTjdrbjRfQ2hMWkkyckJBWll4TVU4d3AzUURPdExFZTlWYmhiYlFOb1ZaZ0lTTUdFRHpiVG1sYncxUk45QkJ1TG5vUkI0bjlEdUd5aEI4MTlNUVJSUjJxcHFHSXREVGc?oc=5",
+      "tanggal": "2026-12-20T13:01:41.000Z",
+      "sumber": "Suara Surabaya",
       "hot": false
     }
   ]
