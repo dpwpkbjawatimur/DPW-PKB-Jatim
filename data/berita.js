@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-20T04:11:23.638Z",
+  "diperbarui": "2026-12-20T05:07:06.393Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
@@ -3060,17 +3060,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZ291ajBaVGdfUUctRUNlekdvRHI0MmtFVGNHMFVTTXZkNHNIVlFncnVZT2dFNGFFNGFlaHh4bUpqWEg3S0xyaGV2MS13MFBydEtQUkJadE9jUkF5VFhnWUZwUzVIRTc3NmtRMExnRUxCTFNMNDlmUE9ZVExkSE9rSzhQTmM4TGRqODN4SzZBLTgyeE9LSGMtWlJ1bHPSAaIBQVVfeXFMTW5MREZENWNqR3F4cHZ1Z2xaRFZZUnBEMkN0dXloUDJqUmRxczBwOENlcWs1a2l3a09yeE9wN0I0azRRdVJCS3k4eUllWm9mSE13RnRpMVdHNXgtS0RlSXFSd0VUNENEU3RMWDVGSmlLR3N5aTNXLWc4TWZsd2VKV0pUTURpY2FrUnI3NGVRcXJQXzRPTU9TdXhUcENvQUtaWkt3?oc=5",
       "tanggal": "2026-12-13T05:09:00.000Z",
       "sumber": "jatimnow.com"
-    },
-    {
-      "cakupan": "Nasional",
-      "topik": "Legislasi",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Amran Resmi Jadi Wapres, Fraksi PKB DPR Optimistis Percepatan Swasembada Pangan",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONC1KWHVtM2JaZ3E1dGhoU18xZ2UwZktnanpoOFZSaWtEeFNDMFRKZy1GNWJJa0hBU1JZS09XM29qUU1VVTZxNzA3UGpNekdBMGNwbEYwRHZQa1FkaFJRT0xkaFNkN0xfdnZUNjhHbFZTWTlVMUFVMUk5eGM2RGhmc0M1V0k1dFJyUjVEbVc5Y19YRDJtNS1JT3BxaUk0NklSeWc?oc=5",
-      "tanggal": "2026-12-13T05:00:00.000Z",
-      "sumber": "LiraNews.com"
     }
   ]
 };
