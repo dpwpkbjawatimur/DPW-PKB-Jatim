@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-20T03:12:34.060Z",
+  "diperbarui": "2026-12-20T04:11:23.638Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
@@ -3049,6 +3049,10 @@ window.BERITA = {
         {
           "sumber": "beritajatim.com",
           "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1nSkhMNkZWa0N3VU53aEdDXzJ2SDFFMmVyRVlfQmpma2VMVHRBYktDUjF6Rk9CTU9FOXZfMk9nbW5EWWhMb0NZQg?oc=5"
+        },
+        {
+          "sumber": "pusaran.net",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQOUxsdFJnODJLS0EyRGxFSG9YTUozNldiRlp2YjZDSy1mMTZ2ODRpV1I3bjUyMlJjdW9Odll0MWpMZ01wc2Zuak1jWk9tU0JpUXp5VjhhNDVQTHJncnJZTXJPNGFwSTNGVVRFOXZjY3h1SnB2LWp3ZWtqWXlEb3R4WEN6RWVrVkRoanlWNHJ4Tkc1ZTJUVHBYcFZkWi0xUlRzOUllb1BR0gGrAUFVX3lxTE9iSTFiRnNZdVdLUkQxanZZaVJBa29mYVNWYm1xVV9CTndrUnhHSnJ3RzFtb0FSelNsSEJsaG5UWVFmbk4tc19HcGdWLW1razNCaGVySHN4bUY1eUk1VWZmSTVobEE3YkJvc3hDcFVJZEJhYmNNMWROWW8tQnJ4RzZyYTZ5Y3hCdFJ4a05kMms5anhlbE5ZRTJ0am1lRlZyanpDUHhmZTNROGRFcw?oc=5"
         }
       ],
       "dpc": [],
@@ -3067,17 +3071,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONC1KWHVtM2JaZ3E1dGhoU18xZ2UwZktnanpoOFZSaWtEeFNDMFRKZy1GNWJJa0hBU1JZS09XM29qUU1VVTZxNzA3UGpNekdBMGNwbEYwRHZQa1FkaFJRT0xkaFNkN0xfdnZUNjhHbFZTWTlVMUFVMUk5eGM2RGhmc0M1V0k1dFJyUjVEbVc5Y19YRDJtNS1JT3BxaUk0NklSeWc?oc=5",
       "tanggal": "2026-12-13T05:00:00.000Z",
       "sumber": "LiraNews.com"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "PKB soal Dinamika Pemilihan Wapres: Terjadi Adu Pendapat dan Saling Ngotot",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQU2k2b0l1UUd4OW1BbmVOeVJ2UFRXbWg3QW5aR1RPSE9sSnk2V0hKWXdnVDRIMVMybmVGSVdSRG5Xcm5zckdvWkFVd1JJX1RlOHZqZ1BGQnNwZVVsS09GV3gxakpETGtSYUNQYXJoU1NiZVpITzY0c1VIWTgzR2EtdHFyLVE2ZGZWRG12Vm1TYkQ1X2tvYlZkM29acEszT2cta0YzYXFiUUg4ZkRLMEZsd9IBtgFBVV95cUxNM2p4OG1KQU9WVXF6WkZjQ0ltZzZIeTdLZ2VRWDczMm9TcmdOTi1OZXBFczZRQWd6MzR6aHBPcXNwVHBzQU1FUFBQclo4dUVwM0RKdzBUQ2lOWUFnbVFPS2dsN2dpZURkNlc5cjFad0E1SjNXSmtWdmstU0c5cWh0bzkzai1Oalh1QVB0YndJSVZKMExkTlRPM2dFU0tfaks2TDRrWUY3UTBwUGduVFJkQk9YSmk2dw?oc=5",
-      "tanggal": "2026-12-13T03:54:00.000Z",
-      "sumber": "Kompas.tv"
     }
   ]
 };
