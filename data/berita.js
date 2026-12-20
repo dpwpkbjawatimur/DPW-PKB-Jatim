@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-20T11:59:39.356Z",
+  "diperbarui": "2026-12-20T12:45:32.997Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
@@ -46,6 +46,17 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOYm1HaDdRcFlaQmlBcDNuMUJYSjAtZnl2MERtQ2ZTcjh4eFZYalB0ZUp5MkZOU3I5ZE80Nnp4cXpEQ3RGclh1RFB6bU9TSzZoRDlHeDU2bG1BRXczekY3TThoLWU3eFZQSmduVl9VT3gxbWJXdG1sOGYxZTUtaFpKT25GemczT0IzRnpaRVpCMnJ3OTA1N1lIUlRJa3k2dWNPT2ZZOGRGNllUSXRwZ2dXOXRnUjdLSldkaGpzaTh0QdIBxAFBVV95cUxObWJBUGxHU2dMV1BfdXFSMlBuSnBNU3BkVVFLNGc2LW9QVGNfVkRoVWtRbE4yd1F2ZlJ5T0xQZjRqY0QtYWtrdTVYNFlhOXJMdjhQT0dQbUpEczZtdXgzS2pvbkhST25JYzhjZEk2Q2t0cjRUd0t5OEsta0lvaS1reTZEYkJLNXNJcnZQV2M4LS1OT2NpekZEeWphMzhXWnRqdWZnaHNLb1VKbVUzS0drLUhueTZxWjVKcWdsVzRQcGZESFNU?oc=5",
       "tanggal": "2026-12-20T05:40:00.000Z",
       "sumber": "Kr Jogja"
+    },
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Legislasi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Syafrinaldi: Kepedulian Harus Diikuti Tindakan Nyata, Fraksi PKB Keruk Saluran Banda Manggopoh - Liputan7.id",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQc1pTb3ZWT2t1YnJKTDZDOVhvVWlkSWhwVkdidXQ0enppWUgwSzdpNHJGRllkc053ekhSTlRLX3dKaWJrXzNsX1hMaTJDdW51OGZYSWRkN3dhbW1mMTFqMnNFaHBVNzZheF9BeG1qUHNGNGktT01sR3pwd1FmRURSQ1VJQWNCU3B2WmJGM3FzNjZ2OUJsejRkaUozU3FQbTFNLUtkNEJTaDJjeHN3dzdiVnlOOTIwd0x5YlJ1azk5RW5mcVFFSEpSZHJkSVRoMlHSAdQBQVVfeXFMUDJEWEpBci1RVWxyUTRkbGRLX25GemI3eUt3OWNuQlVHbGVQVG5mVEV4azZQeEozRFVwOTdtSXBySUZVNFdBVEs4cEVsNFdrSzhMaUsySkVIRTRheV82Vy1TU3hwQm9CUTFHdVZYT1hza0VYNHdyMDZkQlk1YTY4M2ZCYjVDeEU2eDZWamFUTU8zZTBkWDVOWFlmVTdNWmd4RGhxcnN4WFp4dXNrb256S0ppTkxGaXdybU9UeVFQaEREZVphLTl3Tmw0b1lydlJFU2Jaalo?oc=5",
+      "tanggal": "2026-12-20T05:39:59.000Z",
+      "sumber": "Liputan7.id"
     },
     {
       "cakupan": "Luar Jatim",
@@ -521,6 +532,10 @@ window.BERITA = {
         {
           "sumber": "Khazminang.id",
           "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOWW5yY0h2M1I3RkcxU3hHZUFCaWk3VHZFWjBvelNxeHRLa3M1eVJCQkk1N05JS25MYUxaeEJOZ0ozZzJQNTZXRVZDaWlxY1I3QWFobW42QWRuT0pUVk5mVHZEa1kyTl9ib2hnTUJHYlN3cUlGNjFWM3RHWktRVERsZ2k1Rl9CbDhlc0tFYXNaRmtMWUMyVFdLY1l2RXgySGx1MmZRVEppMU96UnFpeHpaOFRwRUM4NUJaLXFOS1p3dmNKODlWTGRzUzFRY3RGWTEt?oc=5"
+        },
+        {
+          "sumber": "Kontras X",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOaTNZQ0xlRjdiTDAxVU55ay0wWUN2dGozUFJvVlh6YmhlRHBYSWY3UEFyZXVkZWZ1X1I3ZkpvV0htVTk1dWhjNWk5RGw5RkhBUS1URk9YWnl1dUxKMjZWdnpiQjZQeDlwY2ptX3RUalZId0pTTDlPdENnWWdpdFhrZEFCemQ2dmZheUNGaUREZnpFSmk3dXYxXw?oc=5"
         }
       ],
       "dpc": [],
@@ -2891,37 +2906,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQYVNKa3ppMmNhMzBSdjh2ZmZBN3duVXQzSGh6YUFfT3BqangzOEVZWk0yaEZCZVhzZ0pYYm5FYUp2UkNrWkNqdWd4NU43UzJYREJRVlVQVTVwNFVWTDQtTzZEVmNSQkpKSUdPeTVabElxbnZHYzlSaHJsb0xhT2J2TUh0bW5GQ1FNdkxQYTZRSWwzWmVXd3M1RGxoajdfOE9QYTJQN2p3Zi1xRi1UVWZ6WmpBaDViOEVzWlA1ZGc2XzV5T2RPTUdPX2QtSUh2MkhIM0pEanZsNWg3NTRwNDV3RzV3?oc=5",
       "tanggal": "2026-12-13T13:00:41.000Z",
       "sumber": "Gempurnews.com"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Ekonomi",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Nasim Khan ke Pemerintah : Tutup Pinjol di Indonesia",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBoVFM1U1drUjIxRFV4cExMZnpuQ1Flc3AybHhlY0x2bzJ2dXBUSVk0OFFKY2R2VHBrWGhOYnFaQ0puOTc5SWRqOXpHT2tuMjRuZ2xzLVo0V1hEX21aVTdXR3JPZWVpQjJEeWRBdDI0dGdwLXk5ZFhLYlJiRWNKUQ?oc=5",
-      "tanggal": "2026-12-13T12:24:15.000Z",
-      "sumber": "Pojokkiri"
-    },
-    {
-      "cakupan": "Nasional",
-      "topik": "Ekonomi",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "https://www.politikindonesia.id/",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdFd0MEtOa0hpU0U5OGcxRjBqR0NvckgzSFhWVGIxU0kwRlVxdl85WlFEQk5JSGZHRnY0Nks1QUhBb0tZVnpXdTBjcGtiT2lya1FZekJRVGZfTGpVbFdjWnF5NkJwRG9ibTdRSHdPTDhJNlVqQjhDdlF0TTBKalpzaHpzb3lFSHFXVktRYk9YYmIxZExLcGNUemktbw?oc=5"
-        },
-        {
-          "sumber": "Tribunnews.com",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZF9mczBCS083dVdIX290SnBCM1JRdWZhQU1RUTRiQW1GdTlVVTdIMHdwRzJ6OUdaaTcwV29VYXBaanhSNVZGVVFEdnRzR2FaRkNDSmJVWVYzLU9Oem5pMFRLbnktSU1zTTdmLTRWdHBaNkpnLUZJSkltdUtpNk4yZTNGaUN3NmFpSEZwOGdaRFZBZTEwUm5MREVaRUo0aXRfbDJSLXZ6cXpjNFpldEFtd2pn?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "PKB Minta Prabowo-Amran Percepat Reforma Agraria, NTP Petani Bisa Meningkat",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZEZ0bVk3RlVIZERpc00zdFpzMllkdHhhbnFWeFpQYU80dERQeDFvUm93MVdTLWRfY0NoeFRMSXFCcjA3eW5xWGdVZ2s0SlFGQXlkRUktSnRxU0F0cUxUeWVJTl8wekpTdUFLVHpnUW9CN0JTb0VPSWRDMjZDcmEzZ0lNczB5cnlUaHB1Q2laT0pTOFFnd194c2xURTdpcGJYYU9ucUFyOW9lRVJub1pVYmFKZGVOZkU?oc=5",
-      "tanggal": "2026-12-13T12:00:00.000Z",
-      "sumber": "OWRITE"
     }
   ]
 };
