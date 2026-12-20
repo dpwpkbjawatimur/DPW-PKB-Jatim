@@ -1,49 +1,27 @@
 // Ditulis otomatis oleh scripts/update-berita-jatim.mjs.
 window.BERITA_JATIM = {
-  "diperbarui": "2026-12-20T20:49:46.941Z",
+  "diperbarui": "2026-12-20T21:37:12.380Z",
   "metode": "Google News RSS + Google Trends (Jawa Timur) otomatis",
   "tren": [
     {
-      "kata": "klasemen arsenal vs manchester united f.c.",
-      "volume": "10000+",
-      "tanggal": "2026-12-20T18:10:00.000Z",
-      "berita": [
-        {
-          "judul": "Video: Duel Panas Malam Ini! Prediksi Starting XI Arsenal vs Man United",
-          "url": "https://20.detik.com/detikupdate/20261220-261220026/video-duel-panas-malam-ini-prediksi-starting-xi-arsenal-vs-man-united",
-          "sumber": "20detik"
-        },
-        {
-          "judul": "MU Juru Kunci Liga Inggris usai Crystal Palace Petik Hasil Imbang",
-          "url": "https://www.cnnindonesia.com/olahraga/20261220231453-142-1441183/mu-juru-kunci-liga-inggris-usai-crystal-palace-petik-hasil-imbang",
-          "sumber": "CNN Indonesia"
-        },
-        {
-          "judul": "Hasil Arsenal Vs Man United 3-2: The Gunners Kokoh di Puncak, Red Devils Juru Kunci",
-          "url": "https://bola.kompas.com/read/2026/12/21/01294358/hasil-arsenal-vs-man-united-3-2-the-gunners-kokoh-di-puncak-red-devils-juru",
-          "sumber": "Kompas.com"
-        }
-      ]
-    },
-    {
       "kata": "deportivo vs madrid",
-      "volume": "5000+",
+      "volume": "10000+",
       "tanggal": "2026-12-20T19:10:00.000Z",
       "berita": [
         {
-          "judul": "Deportivo - Real Madrid en directo, el partido de LaLiga en vivo",
-          "url": "https://elpais.com/deportes/futbol/2026-12-20/deportivo-real-madrid-en-directo-el-partido-de-laliga-en-vivo.html",
-          "sumber": "EL PAÍS"
+          "judul": "EN VIVO: Deportivo y Real Madrid arrancan su duelo: 0-0 por la fecha 17 de La Liga",
+          "url": "https://www.directvsports.com/futbol/en-vivo-deportivo-y-real-madrid-arrancan-su-duelo-0-0-por-la-fecha-17-de-la-liga-20261217-0019.html",
+          "sumber": "DSports"
         },
         {
           "judul": "Fútbol: Sigue las noticias de última hora en directo",
-          "url": "https://www.flashscore.es/noticias/futbol-laliga-ea-sports-futbol-en-directo-l-gol-anulado-a-mbappe-por-fuera-de-juego/GzDSvkAT/",
+          "url": "https://www.flashscore.es/noticias/futbol-laliga-ea-sports-futbol-en-directo-l-paradon-de-leo-roman-ante-bellingham-gana-el-madrid-0-1-al-descanso/GzDSvkAT/",
           "sumber": "Flashscore.es"
         },
         {
-          "judul": "¡Romáaaaaan! ¡La que ha sacado a bocajarro!",
-          "url": "https://es.besoccer.com/noticia/directo-deportivo-a-coruna-real-madrid-laliga-jornada17-1448849",
-          "sumber": "BeSoccer ES"
+          "judul": "José Mourinho recupera el plan A del Real Madrid para visitar Riazor en Liga",
+          "url": "https://www.mundiario.com/deportes/depor-recibe-mbappe-riazor-hidalgo-titulares-mourinho/20261220174405459601.html",
+          "sumber": "MUNDIARIO"
         }
       ]
     },
@@ -63,8 +41,8 @@ window.BERITA_JATIM = {
           "sumber": "Reuters Connect"
         },
         {
-          "judul": "Licensable picture: Ministry of Health issues a sanitary alert for Chile's Santiago Metropolitan Regio",
-          "url": "https://www.reutersconnect.com/item/ministry-of-health-issues-a-sanitary-alert-for-chiles-santiago-metropolitan-regio/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMlNCUEE4WlUwUw",
+          "judul": "Licensable picture: LaLiga - Deportivo de A Coruna v Real Madrid",
+          "url": "https://www.reutersconnect.com/item/laliga-deportivo-de-a-coruna-v-real-madrid/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQ0sxTDlBNzE",
           "sumber": "Reuters Connect"
         }
       ]
@@ -75,19 +53,19 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-20T19:30:00.000Z",
       "berita": [
         {
-          "judul": "Atalanta-Napoli 1-2 LIVE, il risultato in diretta",
-          "url": "https://sport.sky.it/calcio/serie-a/partite/2026/giornata-16/atalanta-napoli/risultato-gol",
-          "sumber": "Sky Sport"
+          "judul": "Atalanta-Napoli, formazioni ufficiali: De Bruyne in panchina",
+          "url": "https://www.365scores.com/it/news/serie-a/atalanta-napoli-formazioni-ufficiali-de-bruyne-in-panchina/",
+          "sumber": "365Scores"
         },
         {
-          "judul": "Atalanta-Napoli, perché solo Sportiello indossa la tradizionale maglia nerazzurra?",
-          "url": "https://www.dazn.com/it-IT/news/calcio/atalanta-napoli-perche-solo-sportiello-indossa-la-tradizionale-maglia-nerazzurra/hnylqdoacawh15ff9719csat0",
-          "sumber": "DAZN"
-        },
-        {
-          "judul": "Serie A: Atalanta-Napoli 1-2 DIRETTA e FOTO",
-          "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/20/serie-a-atalanta-napoli-1-2-diretta-e-foto_1160cd80-ce72-40e5-bcdd-6fa9430b726a.html",
+          "judul": "Serie A: Atalanta-Napoli 1-1 DIRETTA e FOTO",
+          "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/20/serie-a-atalanta-napoli-1-1-diretta-e-foto_1160cd80-ce72-40e5-bcdd-6fa9430b726a.html",
           "sumber": "ANSA"
+        },
+        {
+          "judul": "Atalanta-Napoli, piccolo giallo sul gol di McTominay: controllo VAR lunghissimo, moviola inappuntabile",
+          "url": "https://www.dazn.com/it-IT/news/calcio/atalanta-napoli-piccolo-giallo-sul-gol-di-mctominay-controllo-var-lunghissimo-moviola-inappuntabile/68u8jsso33pt10msrph6y5rub",
+          "sumber": "DAZN"
         }
       ]
     },
@@ -97,85 +75,107 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-20T18:30:00.000Z",
       "berita": [
         {
+          "judul": "Bundesliga: Schalke-Wahnsinn in letzter Minute gegen Gladbach!",
+          "url": "https://www.bild.de/sport/fussball/schalke-wahnsinn-in-letzter-minute-gegen-gladbach-6b281ade8046f03a1d38ef4a",
+          "sumber": "BILD"
+        },
+        {
+          "judul": "Spielernoten: Erster Sieg in der Arena - benote jetzt die S04-Elf!",
+          "url": "https://www.reviersport.de/fussball/1bundesliga/a629969---spielernoten-erster-sieg-arena-benote-jetzt-s04-elf.html",
+          "sumber": "RevierSport online"
+        },
+        {
           "judul": "Finale furioso auf Schalke: Ayhan lässt alle Dämme brechen",
           "url": "https://www.kicker.de/schalke-gegen-mgladbach-2026-bundesliga-5226933/spielbericht",
           "sumber": "Kicker"
-        },
-        {
-          "judul": "Schalke gewinnt erstes Heimspiel - die Audio- Highlights",
-          "url": "https://www.sportschau.de/fussball/bundesliga/schalke-gewinnt-erstes-heimspiel-die-audio-highlights,audio-bundesliga-schalke-meonchengladbach-audio-highlights-100.html",
-          "sumber": "sportschau.de"
-        },
-        {
-          "judul": "Schalke – Gladbach: Startelf-Vergleich deutet auf enges Kellerduell hin",
-          "url": "https://www.waz.de/sport/fc-schalke-04/article413979588/schalke-gladbach-startelf-vergleich-deutet-auf-enges-kellerduell-hin.html",
-          "sumber": "WAZ"
         }
       ]
     },
     {
-      "kata": "genoa vs udinese",
-      "volume": "500+",
-      "tanggal": "2026-12-20T17:40:00.000Z",
-      "berita": [
-        {
-          "judul": "Saksikan Genoa vs Udinese hari ini: siapa yang menyiarkan pertandingan di TV dan live streaming?",
-          "url": "https://www.goal.com/id/berita/saksikan-genoa-vs-udinese-hari-ini-siapa-yang-menyiarkan-pertandingan-di-tv-dan-live-streaming/bltde635aaa2ed7b052",
-          "sumber": "Goal.com"
-        },
-        {
-          "judul": "Prediksi Skor Genoa vs Udinese: Statistik dan Head-to-head di Serie A Italia",
-          "url": "https://jambi.tribunnews.com/superball/1213681/prediksi-skor-genoa-vs-udinese-statistik-dan-head-to-head-di-serie-a-italia",
-          "sumber": "Tribunjambi.com"
-        },
-        {
-          "judul": "Genoa Masukkan Ostigard dalam Skuad Hadapi Udinese",
-          "url": "https://peradaban.id/genoa-ostigard-hadapi-udinese",
-          "sumber": "Peradaban.id"
-        }
-      ]
-    },
-    {
-      "kata": "alavés vs elche",
+      "kata": "madrid",
       "volume": "200+",
-      "tanggal": "2026-12-20T18:20:00.000Z",
+      "tanggal": "2026-12-20T21:00:00.000Z",
       "berita": [
         {
-          "judul": "La solidez del Alavés pasa por encima del Elche (2-0)",
-          "url": "https://kirolakeitb.eus/es/futbol/equipos/alaves/2026/12/20/solidez-alaves-pasa-encima-elche-2-0/",
-          "sumber": "kirolakeitb.eus"
+          "judul": "Deportivo de A Coruña vs Real Madrid: Spanish La Liga stats & head-to-head",
+          "url": "https://www.bbc.com/sport/football/live/crx2035y84l2t",
+          "sumber": "BBC"
         },
         {
-          "judul": "Navidad, dulce Navidad",
-          "url": "https://as.com/futbol/navidad-dulce-navidad-f202612-n/",
-          "sumber": "Diario AS"
+          "judul": "CONFIRMED lineups: Deportivo vs Real Madrid, 2026 La Liga",
+          "url": "https://www.managingmadrid.com/116916/deportivo-vs-real-madrid-2026-la-liga-live-online-stream",
+          "sumber": "Managing Madrid"
         },
         {
-          "judul": "El Chacho Coudet se estrena con derrota en Vitoria",
-          "url": "https://www.flashscore.es/noticias/futbol-laliga-ea-sports-lucas-boye-ahonda-aun-mas-en-la-crisis-de-su-exequipo-2-0/r7E9iPf4/",
-          "sumber": "Flashscore.es"
+          "judul": "Deportivo de A Coruna vs. Real Madrid Predictions: Why History Is on Mourinho’s Side",
+          "url": "https://www.si.com/soccer/deportivo-de-a-coruna-vs-real-madrid-predictions-la-liga-12-20-26",
+          "sumber": "Sports Illustrated"
         }
       ]
     },
     {
       "kata": "psv",
-      "volume": "100+",
+      "volume": "200+",
       "tanggal": "2026-12-20T19:30:00.000Z",
       "berita": [
-        {
-          "judul": "Eredivisie | PSV leidt in slotfase nipt tegen PEC Zwolle dankzij Pepi",
-          "url": "https://www.nu.nl/voetbal/6420508/eredivisie-psv-leidt-in-slotfase-nipt-tegen-pec-zwolle-dankzij-pepi.html",
-          "sumber": "NU"
-        },
-        {
-          "judul": "LIVE | PEC Zwolle met Mbayo en Cissoko de slotfase in",
-          "url": "https://www.destentor.nl/pec-zwolle/live-pec-zwolle-met-mbayo-en-cissoko-de-slotfase-in~a3f4ad66/",
-          "sumber": "de Stentor"
-        },
         {
           "judul": "Vink hekelt VAR na moment bij PSV - PEC Zwolle: 'Kom even zelf kijken'",
           "url": "https://www.voetbalprimeur.nl/nieuws/2172455/vink-vindt-dat-psv-penalty-moest-krijgen-wordt-getrokken.html",
           "sumber": "VoetbalPrimeur"
+        },
+        {
+          "judul": "Til niet te spreken over Zwolse muur: 'Het is verschrikkelijk'",
+          "url": "https://www.vi.nl/nieuws/til-niet-te-spreken-over-zwolse-muur-het-is-verschrikkelijk",
+          "sumber": "Voetbal International"
+        },
+        {
+          "judul": "LIVE | Het is vooral verdedigen voor PEC Zwolle in Eindhoven",
+          "url": "https://www.destentor.nl/pec-zwolle/live-het-is-vooral-verdedigen-voor-pec-zwolle-in-eindhoven~a3f4ad66/",
+          "sumber": "de Stentor"
+        }
+      ]
+    },
+    {
+      "kata": "atalanta",
+      "volume": "100+",
+      "tanggal": "2026-12-20T19:50:00.000Z",
+      "berita": [
+        {
+          "judul": "Napoli director Giovanni Manna hints at Kevin De Bruyne and Amir Rrahmani exits amid Massimiliano Allegri crisis",
+          "url": "https://www.goal.com/en-sa/news/napoli-director-giovanni-manna-kevin-de-bruyne-amir-rrahmani-exits-amid-massimiliano-allegri-crisis/blt7d4ff06229d29226",
+          "sumber": "Goal.com"
+        },
+        {
+          "judul": "Former Napoli boss Sarri 'made the right choice' joining Atalanta",
+          "url": "https://www.beinsports.com/en-asia/football/serie-a/articles/former-napoli-boss-sarri-made-the-right-choice-joining-atalanta-2026-12-19",
+          "sumber": "beIN SPORTS"
+        },
+        {
+          "judul": "Serie A Liveblog: Atalanta-Napoli, Fiorentina-Bologna, Torino-Cagliari and more",
+          "url": "https://football-italia.net/serie-a-liveblog-atalanta-napoli-fiorentina-bo/",
+          "sumber": "Football Italia"
+        }
+      ]
+    },
+    {
+      "kata": "klasemen go ahead eagles vs ajax",
+      "volume": "100+",
+      "tanggal": "2026-12-20T19:30:00.000Z",
+      "berita": [
+        {
+          "judul": "Ron Jans lontarkan kritik pedas di Studio Sport: 'Pemain ini membahayakan dirinya sendiri...'",
+          "url": "https://www.goal.com/id/berita/ron-jans-lontarkan-kritik-pedas-di-studio-sport-pemain-ini-membahayakan-dirinya-sendiri/bltf865d87b44a3cb3e",
+          "sumber": "Goal.com"
+        },
+        {
+          "judul": "Go Ahead Eagles Vs Ajax: Paes Tergusur Ter Stegen, James Cadangan",
+          "url": "https://sport.detik.com/sepakbola/bola-dunia/d-8806722/go-ahead-eagles-vs-ajax-paes-tergusur-ter-stegen-james-cadangan",
+          "sumber": "detikSport"
+        },
+        {
+          "judul": "Maarten Paes Hadapi Dean James, Ajax Cari Pelipur Lara",
+          "url": "https://journalarta.com/news/2026/12/19/maarten-paes-hadapi-dean-james-ajax-cari-pelipur-lara/",
+          "sumber": "JournalArta"
         }
       ]
     },
@@ -4760,6 +4760,26 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
+      "topik": "Ekonomi",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "Radar Surabaya",
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNMVYyd2VsU0hJdlVQSDVCNGt2dUF1YTU5eFA1UTMtQmpvcHplV1hYT2RJYmtVSldDT0FMOGI4Rm1fNW9Ib29CWlZIcnNINEVoMnh5X0NIOUhHM2thX0pwall1cEgtalM2SHBVWFVjUzFTN3FHS0hhX2xnZFB6d3hhUVJoWFBKNlpYOHZMWEtSb3locUZKYTFXbmdlMzQwX1pIU3Z3VjR3MENnWm1kdnVVWEFSSkFjUUVZWkxsZVprRFMzanBSNTJpR1lzb1FoNk80YzRDY0tFWTRRWEEzLXo3NUNvT0HSAeoBQVVfeXFMT2dDN1F0cm1FRlBaOU1CUy1zaERHdEZYNzZSYlVxd1ZCWkp5blBsZkY5dTJWUDJ0blQ2cGZDRkM1aFN6cUZnRld6Zmx2M3pKWjVqNDN3VlhKQVc0UDMyNXlpb001NG44dEdBM2cxcVFyMjJrOVJNTDd2ektpaDNkejFoUjAwQ0E1Mjg3cjE2emRhOHJELXFlNm1MX0kzaDlLM1JoRkxPSy1YQUctZDViQjdJZnZWN3haQ3JQdDNtQ3Zrd21uVXBLaUZ6bWxQRW91Yy1OdWYzMXVmWnl6WVJzanhKTWs0b3FrVlhB?oc=5"
+        },
+        {
+          "sumber": "Surya.co.id",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOMEtWTE5VWlJ3RUpNejBYOEFUbUp1QmNnQ3B0a2pNNnNwZ0pvU29yQXdveUY4ZmFiN2cydWVuWms4Z3d6MzlMNlpEUUR4RlRRSGpEZXZ1QkZLb1NFcFd3NG55eWxZQnFrNm1mYXBVMGQ1ZDZjOHFFbjNwaXJWUkxQX05HbU51eXItQ0c5NlRaM3duWUFldi10NHBHUmlScHhJbUI4S1JPVENhbHFzbXROUEh5eF95QmxVVFdtd3FtRTNlTXlSTUVzUTNlaDBhZw?oc=5"
+        }
+      ],
+      "dpc": [],
+      "judul": "Harga ayam, telur, cabai mulai naik jelang Nataru, DPRD Jatim ingatkan Pemprov jangan kecolongan",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQaXpHdGtfdnZfVGpuOG5GU2dwU3diV2dURWJxRTJZUjQxQVZSZkRSM2hEOUFfZGJtb1lpbGdrLW14SGk1ODJQNXA1UnR0TFZnRHROQjRiNTYzalc1Mmg0VkwxdTdkOVZQV2FrTzdadkdHQTFPVHVwZmgyNmNWQkFoY3NVdWFtWEtzc1k4c2lhVlBtN1p6anF6czdiNGV1SloxVUxvMXRLUXo0ZFZUZkpFbGtHV0lmQkNGd0NyNVg3T2hkWVU?oc=5",
+      "tanggal": "2026-12-17T16:22:41.000Z",
+      "sumber": "lensaindonesia",
+      "hot": false
+    },
+    {
       "topik": "Umum",
       "ringkasan": "",
       "lain": [
@@ -5114,25 +5134,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNdzR0ZTlJR1J4TzRiTUFQN29EUlNUZWx2N3JJN0djcnJqanRGRGVaa2JGa1NjWXA3SkcwZ1FEaURfYk5scU4wNFJqeWZhc2xiRlRoOEh6R0t6TXRwTjdrbjRfQ2hMWkkyckJBWll4TVU4d3AzUURPdExFZTlWYmhiYlFOb1ZaZ0lTTUdFRHpiVG1sYncxUk45QkJ1TG5vUkI0bjlEdUd5aEI4MTlNUVJSUjJxcHFHSXREVGc?oc=5",
       "tanggal": "2026-12-20T13:01:41.000Z",
       "sumber": "Suara Surabaya",
-      "hot": false
-    },
-    {
-      "topik": "Hukum & kriminal",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Website Resmi Polri",
-          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPTGpIcnFUZjhxYjNZSkdDLXZEVDVHbEUwalRmRnFIeEpVRS0zT2w2Y3RFbTBaNW9KZkVYczFzNXc5M1ZSeUZTalV5eDFzc0xuR0xkMlNaeXhxNXdwMkp5cFVjbVJsYWh4T0YxNVFwOHVtZUs3UkFPUTBzal9FVHJacURLNUlHY25mdFlJR3hVMVpXbFA2eWZseTRYNXlIMm9wX252SlFFd2hPdFlyaTZNQmJqV3ZER0I5WWFXY1A3bzR3MHlIMWY4cHdvZm9FWlMyaHJpSHRTLXk1ekFOWURadlVqUWsyVDJqX2YzeHlzdENRdw?oc=5"
-        }
-      ],
-      "dpc": [
-        "kdr-k",
-        "kdr"
-      ],
-      "judul": "Jelang Nataru, Polisi Beri Teguran Simpatik kepada Sopir Truk di Kediri",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPeWJxR0poOVFzV0JmTV83VFd3SG9JYkowLTBWUVRpUnNvNnVDNHFfNWp1a20zZnc4VGJGQ3lTbVBNZl82WS02dHlRYTFpcVRQUUFlN0wtLS1adUV5Q2c4SGdLeFF5XzROMlozVUNGTnZSV0hmZ2IwLWgxd2E5ZlFVc042YWlHcFpSSkNyQjFZSTYwLVpqNVNHa0w4dzlKMWFhWXJrQ1phLWtXcGswTC1uTzhR?oc=5",
-      "tanggal": "2026-12-20T09:21:55.000Z",
-      "sumber": "Korlantas Polri",
       "hot": false
     }
   ]

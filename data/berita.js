@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-20T20:49:35.140Z",
+  "diperbarui": "2026-12-20T21:37:01.819Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
@@ -2606,6 +2606,19 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxORVprdEVRSV9BLWFESEZrd3hMazFpdngwbFRnd2xMNlJvLWNyOUlvRFJ1bXNEVGs1WlhiY3JpcmdvSVNVQ2poVlNSZEJXUjdwVnVsOE1wSmVMOGpBaC0xXzFSV2JORjRmUm9IU0ZKbE9EVzB0Rk5BZl8yV09YX3I5Z3RpUEdDRU4tRndXN19HRlVLRmJrc1I3M1dHZmlFcVp3SG0xZkoxUEx0SzhuYVlNMEJqUGV2cWpHNm4yeTZ5SUVweFhuMDEyOWxYYl9ZbmowRmo0?oc=5",
       "tanggal": "2026-12-14T08:09:04.000Z",
       "sumber": "Teras Media"
+    },
+    {
+      "cakupan": "Jatim",
+      "topik": "Kemanusiaan",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [
+        "bws"
+      ],
+      "judul": "PKB Bondowoso Data 25 Penyintas Kerusuhan Papua, 4 Orang Pulang dan 21 Tunggu Proses",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNOVJtOGs2WTZnNC04QkVkbzdPOVUtSEwzWEJhZkNJYXdjT014RjVIaE5NRHRMRW1TNmtJblZtQmN0TEpjX0ptSVRSVEtVQnh1NDlPcEo4NFpBbDNiRlVQYk9WdlhTUW51Y1RzRnhhUDlsd2ZnT3VzWFBqczdFYkJKVmc1Wk1KRDVsWDJKUnRhMzNCd01QNzhMZEJSWHlfVjJTNmZvN1VONkZuaEgw?oc=5",
+      "tanggal": "2026-12-14T08:00:00.000Z",
+      "sumber": "rmoljatim.id"
     },
     {
       "cakupan": "Luar Jatim",
