@@ -1,27 +1,71 @@
 // Ditulis otomatis oleh scripts/update-berita-jatim.mjs.
 window.BERITA_JATIM = {
-  "diperbarui": "2026-12-20T19:15:43.744Z",
+  "diperbarui": "2026-12-20T19:59:01.368Z",
   "metode": "Google News RSS + Google Trends (Jawa Timur) otomatis",
   "tren": [
     {
-      "kata": "klasemen arsenal vs manchester united f.c.",
+      "kata": "arsenal",
       "volume": "5000+",
-      "tanggal": "2026-12-20T18:10:00.000Z",
+      "tanggal": "2026-12-20T17:20:00.000Z",
       "berita": [
         {
-          "judul": "Video: Duel Panas Malam Ini! Prediksi Starting XI Arsenal vs Man United",
-          "url": "https://20.detik.com/detikupdate/20261220-261220026/video-duel-panas-malam-ini-prediksi-starting-xi-arsenal-vs-man-united",
-          "sumber": "20detik"
+          "judul": "Arsenal 3-2 Manchester United: Premier League – live",
+          "url": "https://www.theguardian.com/football/live/2026/dec/20/arsenal-v-manchester-united-premier-league-live-score-updates",
+          "sumber": "The Guardian"
         },
         {
-          "judul": "Video: Diwarnai Kontroversi Wasit, Kemenangan Dramatis Kukuhkan Arsenal di Puncak dan Benamkan Manchester United ke Dasar Liga Primer Inggris",
-          "url": "https://www.goal.com/id/berita/video-diwarnai-kontroversi-wasit-kemenangan-dramatis-kukuhkan-arsenal-di-puncak-dan-benamkan-manchester-united-ke-dasar-liga-primer-inggris/blt5310c2d775772b51",
+          "judul": "Arsenal 3-2 Man Utd: Kai Havertz goal decisive as Gunners leave Red Devils bottom of Premier League at Christmas",
+          "url": "https://www.skysports.com/football/news/13623827/arsenal-3-2-man-utd-kai-havertz-goal-decisive-as-gunners-leave-red-devils-bottom-of-premier-league-at-christmas",
+          "sumber": "Sky Sports"
+        },
+        {
+          "judul": "Team news: Konsa and Hincapie come into defence",
+          "url": "https://www.arsenal.com/news/team-news-konsa-and-hincapie-come-into-defence-amjaq6t9ymZu",
+          "sumber": "Arsenal.com"
+        }
+      ]
+    },
+    {
+      "kata": "deportivo vs madrid",
+      "volume": "2000+",
+      "tanggal": "2026-12-20T19:10:00.000Z",
+      "berita": [
+        {
+          "judul": "Pronóstico Deportivo La Coruña vs Real Madrid: Un choque entre dos equipos en buena forma.",
+          "url": "https://www.vietnam.vn/es/nhan-dinh-deportivo-la-coruna-vs-real-madrid-man-so-tai-cua-hai-doi-vao-phom",
+          "sumber": "Vietnam.vn"
+        },
+        {
+          "judul": "José Mourinho recupera el plan A del Real Madrid para visitar Riazor en Liga",
+          "url": "https://www.mundiario.com/deportes/depor-recibe-mbappe-riazor-hidalgo-titulares-mourinho/20261220174405459601.html",
+          "sumber": "MUNDIARIO"
+        },
+        {
+          "judul": "Real Madrid confirmó equipo en La Coruña con Vinicius de suplente",
+          "url": "https://www.vermouth-deportivo.com.ar/real-madrid-confirmo-equipo-en-la-coruna-con-vinicius-de-suplente/",
+          "sumber": "Vermouth Deportivo"
+        }
+      ]
+    },
+    {
+      "kata": "al-nassr vs al-kholood",
+      "volume": "1000+",
+      "tanggal": "2026-12-20T19:20:00.000Z",
+      "berita": [
+        {
+          "judul": "Al Nassr Vs Al Kholood: Menang 2-0, Ronaldo Cs ke Final Saudi Super Cup",
+          "url": "https://sport.detik.com/sepakbola/bola-dunia/d-8806718/al-nassr-vs-al-kholood-menang-2-0-ronaldo-cs-ke-final-saudi-super-cup",
+          "sumber": "detikSport"
+        },
+        {
+          "judul": "Cara membeli tiket Piala Super Saudi: Jadwal, harga tiket, dan informasi lainnya",
+          "url": "https://www.goal.com/id/tiket-perjalanan/lomba/cara-membeli-tiket-piala-super-saudi-jadwal-harga-tiket-dan-informasi-lainnya/A~blt3156e17ee6dee49f",
           "sumber": "Goal.com"
         },
         {
-          "judul": "MU Juru Kunci Liga Inggris usai Crystal Palace Petik Hasil Imbang",
-          "url": "https://www.cnnindonesia.com/olahraga/20261220231453-142-1441183/mu-juru-kunci-liga-inggris-usai-crystal-palace-petik-hasil-imbang",
-          "sumber": "CNN Indonesia"
+          "judul": "Prediksi Al Nassr vs Al Kholood: Head To Head, Susunan Pemain, Tebak Skor",
+          "url": "https://www.indosport.com/sepakbola/20261219/prediksi-al-nassr-vs-al-kholood-head-to-head-susunan-pemain-tebak-skor",
+          "sumber": "Indosport.com"
         }
       ]
     },
@@ -63,31 +107,9 @@ window.BERITA_JATIM = {
           "sumber": "Goal.com"
         },
         {
-          "judul": "Prediksi Skor Celta Vigo vs Atletico Madrid: Statistik dan Head-to-head di La Liga Spanyol",
-          "url": "https://jambi.tribunnews.com/superball/1213660/prediksi-skor-celta-vigo-vs-atletico-madrid-statistik-dan-head-to-head-di-la-liga-spanyol",
-          "sumber": "Tribunjambi.com"
-        }
-      ]
-    },
-    {
-      "kata": "al nassr",
-      "volume": "500+",
-      "tanggal": "2026-12-20T17:10:00.000Z",
-      "berita": [
-        {
-          "judul": "Al Nassr Vs Al Kholood: Menang 2-0, Ronaldo Cs ke Final Saudi Super Cup",
-          "url": "https://sport.detik.com/sepakbola/bola-dunia/d-8806718/al-nassr-vs-al-kholood-menang-2-0-ronaldo-cs-ke-final-saudi-super-cup",
-          "sumber": "detikSport"
-        },
-        {
-          "judul": "Cara membeli tiket Piala Super Saudi: Jadwal, harga tiket, dan informasi lainnya",
-          "url": "https://www.goal.com/id/tiket-perjalanan/lomba/cara-membeli-tiket-piala-super-saudi-jadwal-harga-tiket-dan-informasi-lainnya/A~blt3156e17ee6dee49f",
-          "sumber": "Goal.com"
-        },
-        {
-          "judul": "Prediksi Al Nassr vs Al Kholood: Head To Head, Susunan Pemain, Tebak Skor",
-          "url": "https://www.indosport.com/sepakbola/20261219/prediksi-al-nassr-vs-al-kholood-head-to-head-susunan-pemain-tebak-skor",
-          "sumber": "Indosport.com"
+          "judul": "Celta Vigo Tantang Atletico Madrid, Kedua Tim Bidik Kemenangan Penutup Tahun",
+          "url": "https://rri.co.id/sepak-bola/2995267/celta-vigo-tantang-atletico-madrid-kedua-tim-bidik-kemenangan-penutup-tahun",
+          "sumber": "RRI.co.id"
         }
       ]
     },
@@ -97,9 +119,9 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-20T18:30:00.000Z",
       "berita": [
         {
-          "judul": "FC Schalke 04 - Gladbach im Liveticker: Kellerduell in Bundesliga",
-          "url": "https://www.focus.de/sport/fussball/fc-schalke-04-gladbach-im-liveticker-kellerduell-in-bundesliga_06de771a-9201-4a40-b441-68b81585e26a.html",
-          "sumber": "FOCUS online"
+          "judul": "Deutliche Proteste bei Schalke – Gladbach: Fans machen ihren Unmut deutlich",
+          "url": "https://www.derwesten.de/sport/fussball/s04/schalke-gladbach-fan-proteste-anstoss-id302221180.html",
+          "sumber": "DerWesten"
         },
         {
           "judul": "Kleindienst in der Startelf",
@@ -107,53 +129,75 @@ window.BERITA_JATIM = {
           "sumber": "Borussia Mönchengladbach"
         },
         {
-          "judul": "Schalke 04 muss gegen Mönchengladbach auf Vitalie Becker und Robin Gosens verzichten",
-          "url": "https://sport.sky.de/fussball/artikel/schalke-04-muss-gegen-moenchengladbach-wohl-auf-vitalie-becker-und-robin-gosens-verzichten/13626103/34942",
-          "sumber": "Sky.de"
+          "judul": "Kellerduell live: Hee-Chan Hwang schießt für Schalke 04 das erste Heimtor!",
+          "url": "https://www.tipico.de/wett-tipps/sportwetten-news/kellerduell-live-hee-chan-hwang-schiesst-fuer-schalke-04-das-erste-heimtor",
+          "sumber": "Tipico"
         }
       ]
     },
     {
-      "kata": "genoa",
+      "kata": "alavés vs elche",
       "volume": "200+",
-      "tanggal": "2026-12-20T17:20:00.000Z",
+      "tanggal": "2026-12-20T18:20:00.000Z",
       "berita": [
         {
-          "judul": "Zarraga segna: l'Udinese va avanti a Marassi sul Genoa",
-          "url": "https://www.tufutbolero.com/it/notizie/zarraga-segna-l-udinese-va-avanti-a-marassi-sul-genoa-5e3a23",
-          "sumber": "Tu Futbolero"
+          "judul": "EN VIVO: 0-0: Elche y Alavés se van al descanso sin goles",
+          "url": "https://www.directvsports.com/futbol/en-vivo-0-0-elche-y-alaves-se-van-al-descanso-sin-goles-20261217-0016.html",
+          "sumber": "DSports"
         },
         {
-          "judul": "La coreografia speciale della Gradinata Nord per l'ultima partita del 2026: in mostra tutte le maglie del Genoa",
-          "url": "https://www.corrieredellosport.it/foto/calcio/serie-a/genoa/2026/12/20-153444998/la_coreografia_speciale_della_gradinata_nord_per_l_ultima_partita_del_2026_in_mostra_tutte_le_maglie_del_genoa",
-          "sumber": "Corriere dello Sport"
+          "judul": "El Chacho Coudet se estrena con derrota en Vitoria",
+          "url": "https://www.flashscore.es/noticias/futbol-laliga-ea-sports-lucas-boye-ahonda-aun-mas-en-la-crisis-de-su-exequipo-2-0/r7E9iPf4/",
+          "sumber": "Flashscore.es"
         },
         {
-          "judul": "Genoa-Udinese 0-2",
-          "url": "https://www.udinese.it/Apps/WebObjects/Udinese.woa/wa/viewSection?id=94322&lang=ita",
-          "sumber": "Udinese"
+          "judul": "Noveno partido invicto del Alavés tras doblegar al Elche con una gran actuación coral (2-0)",
+          "url": "https://www.naiz.eus/en/info/noticia/20261220/noveno-partido-invicto-del-alaves-tras-doblegar-al-elche-con-una-gran-actuacion-coral-2-0",
+          "sumber": "naiz:"
         }
       ]
     },
     {
-      "kata": "atletico",
-      "volume": "200+",
-      "tanggal": "2026-12-20T16:50:00.000Z",
+      "kata": "atalanta vs napoli",
+      "volume": "100+",
+      "tanggal": "2026-12-20T19:30:00.000Z",
       "berita": [
         {
-          "judul": "Celta Vigo 0-2 Atletico Madrid: Llorente and Hancko strike as Simeone's men earn gritty away victory",
-          "url": "https://www.beinsports.com/en-au/football/laliga/articles/celta-vigo-0-2-atletico-madrid-llorente-and-hancko-strike-as-simeones-men-earn-gritty-away-victory-2026-12-20",
-          "sumber": "beIN SPORTS"
+          "judul": "Atalanta-Napoli, formazioni ufficiali: De Bruyne in panchina",
+          "url": "https://www.365scores.com/it/news/serie-a/atalanta-napoli-formazioni-ufficiali-de-bruyne-in-panchina/",
+          "sumber": "365Scores"
         },
         {
-          "judul": "Preview: Celta Vigo vs Atletico Madrid - prediction, team news, lineups",
-          "url": "https://www.sportsmole.co.uk/football/atletico-madrid/preview/celta-vigo-vs-atletico-prediction-team-news-lineups_611495.html",
-          "sumber": "Sports Mole"
+          "judul": "Atalanta, Bellanova tiene alta la guardia: \"Ancora tanto da migliorare\"",
+          "url": "https://www.tuttomercatoweb.com/serie-a/atalanta-bellanova-tiene-alta-guardia-ancora-migliorare-2305806",
+          "sumber": "TUTTOmercatoWEB"
         },
         {
-          "judul": "Simeone talks opportunities, defending, injuries before Celta visit",
-          "url": "https://sports.yahoo.com/soccer/articles/simeone-talks-opportunities-defending-injuries-141857964.html",
-          "sumber": "Yahoo Sports"
+          "judul": "Serie A, oggi Atalanta-Napoli: Sarri sfida Allegri – Diretta",
+          "url": "https://www.spazio50.org/serie-a-oggi-atalanta-napoli-sarri-sfida-allegri-diretta/",
+          "sumber": "Spazio50"
+        }
+      ]
+    },
+    {
+      "kata": "psv",
+      "volume": "100+",
+      "tanggal": "2026-12-20T19:30:00.000Z",
+      "berita": [
+        {
+          "judul": "Defensief PEC houdt nog stand tegen onzorgvuldig PSV • PSV met vertrouwde namen",
+          "url": "https://nos.nl/liveblog/2644753-defensief-pec-houdt-nog-stand-tegen-onzorgvuldig-psv-psv-met-vertrouwde-namen",
+          "sumber": "NOS"
+        },
+        {
+          "judul": "LIVE eredivisie | Koploper PSV wil profiteren van misstap naaste belager Ajax, laatste eredivisieduel van 2026 onderweg",
+          "url": "https://www.ad.nl/voetbal/live-eredivisie-koploper-psv-wil-profiteren-van-misstap-naaste-belager-ajax-laatste-eredivisieduel-van-2026-onderweg~a9999ff4/",
+          "sumber": "AD.nl"
+        },
+        {
+          "judul": "LIVE | Veel balbezit voor PSV, maar nog weinig gevaar voor doel Schendelaar",
+          "url": "https://www.destentor.nl/pec-zwolle/live-veel-balbezit-voor-psv-maar-nog-weinig-gevaar-voor-doel-schendelaar~a3f4ad66/",
+          "sumber": "de Stentor"
         }
       ]
     },
@@ -163,63 +207,19 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-20T18:40:00.000Z",
       "berita": [
         {
-          "judul": "Preview: Alaves vs Elche - prediction, team news, lineups",
-          "url": "https://www.sportsmole.co.uk/football/elche/preview/alaves-vs-elche-prediction-team-news-lineups_611474.html",
-          "sumber": "Sports Mole"
-        },
-        {
-          "judul": "Watch Deportivo Alaves vs Elche live today: Who is broadcasting the match on TV and via live stream?",
-          "url": "https://www.goal.com/en-ca/news/live-stream-online-tv-where-to-watch-deportivo-alaves-v-elche/blt5c11aa5de55cd999",
+          "judul": "Saksikan Deportivo Alaves vs Elche hari ini: Siapa yang menyiarkan laga ini di TV dan live streaming?",
+          "url": "https://www.goal.com/id/berita/saksikan-deportivo-alaves-vs-elche-hari-ini-siapa-yang-menyiarkan-laga-ini-di-tv-dan-live-streaming/blt5c11aa5de55cd999",
           "sumber": "Goal.com"
         },
         {
-          "judul": "Alaves Face Elche at Mendizorroza After Strong December Run",
-          "url": "https://demokratis.co.id/en/alaves-face-elche-mendizorroza-december",
-          "sumber": "Demokratis.co.id"
-        }
-      ]
-    },
-    {
-      "kata": "alavés vs elche",
-      "volume": "100+",
-      "tanggal": "2026-12-20T18:20:00.000Z",
-      "berita": [
-        {
-          "judul": "El Elche CF quiere atragantarse con el turrón y no con el descenso",
-          "url": "https://alicanteplaza.es/alicanteplaza/deportesalicante/el-elche-cf-quiere-atragantarse-con-el-turron-y-no-con-el-descenso",
-          "sumber": "Alicante Plaza"
+          "judul": "Prediksi Skor Alaves vs Elche CF: Statistik dan Head-to-head di La Liga Spanyol",
+          "url": "https://jambi.tribunnews.com/superball/1213675/prediksi-skor-alaves-vs-elche-cf-statistik-dan-head-to-head-di-la-liga-spanyol",
+          "sumber": "Tribunjambi.com"
         },
         {
-          "judul": "EN DIRECTO - Toni amplía su racha para poner el primero en el marcador (1-0)",
-          "url": "https://www.gasteizhoy.com/alaves-elche-laliga-2026/",
-          "sumber": "Gasteiz Hoy"
-        },
-        {
-          "judul": "El Alavés persigue corroborar su racha ante el Elche",
-          "url": "https://www.noticiasdealava.eus/alaves/2026/12/20/alaves-elche-laliga-previa-11874168.html",
-          "sumber": "Diario de Noticias de Álava"
-        }
-      ]
-    },
-    {
-      "kata": "besiktas",
-      "volume": "100+",
-      "tanggal": "2026-12-20T16:40:00.000Z",
-      "berita": [
-        {
-          "judul": "Beşiktaş, ÇRS Karşısında Devre Arasına 1-0 Önde Girdi",
-          "url": "https://www.beyazbelgehaber.com/haber/besiktas-crs-karsisinda-devre-arasina-1-0-onde-girdi",
-          "sumber": "www.beyazbelgehaber.com"
-        },
-        {
-          "judul": "Junior Olaitan: Şampiyonluk için savaşacağız",
-          "url": "https://www.sabah.com.tr/spor/futbol/2026/12/20/junior-olaitan-sampiyonluk-icin-savasacagiz",
-          "sumber": "Sabah"
-        },
-        {
-          "judul": "Recep Uçar Beşiktaş kazanmayı bizden çok hak etti",
-          "url": "https://beinsports.com.tr/haber/recep-ucar-besiktas-kazanmayi-bizden-cok-hak-etti",
-          "sumber": "beinsports.com.tr"
+          "judul": "Elche CF Bidik Kemenangan atas Deportivo Alavés di Vitoria",
+          "url": "https://beritajejaring.co.id/elche-bidik-kemenangan-alaves",
+          "sumber": "BeritaJejaring.co.id"
         }
       ]
     }
@@ -2307,6 +2307,41 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
+      "topik": "Hukum & kriminal",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "Tribratanews",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNSVV5TW56WDNBUVhyUW52dTJ0aFhfZ1ZyZFlNT0hKZGhPWERlRlBRS0VkZkN1ZHhMcVNqNHhsQ1VSTXVSbGtOWG45VjBoaUpuR0VnUmdXMjZ0REpEaUsyb0NUOEMtSkxNWUJtcHlwYWhXZndmMF9vdXV5M2hReUxFS1VlOWFDaHhHSThqMXlGSk1vbmlMTm5md2hDNEw0Z3dMN2hLYnhVcWs1Q1JyNmpSTDBLRHlaODFVemdiUDRUN1NONFE3YW9IR3hlaTV5Ty1f?oc=5"
+        },
+        {
+          "sumber": "Tribratanews Polres Malang",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNTVhLNVJobXdoUkZDVTBuRHdKdXJLVE5IUXl2QmVleDdEQmJZMHBkaVBySl9KUHhPV0xid3h5WXBPZG9IU2dZS05GdFFVYnM2RXZTMnRuTHRXR3M2UGNFYXhPb04yTWY5S3JwaTVlTnBVTE9XUWRDV2QwVy1fV0JPUjNZT2ZKVEZrdGVCWS1PQnh3amhnZmQ4b2s2cFhxSzFYLWRUUnZXTDczVURDTi1XbURxUC1xcHdReUpkel9LUDR0SE56cXZMblVEX0hJYU0?oc=5"
+        },
+        {
+          "sumber": "Antara News jatim",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRlBMOVdBZlpfdzZlOUtZaWl0MnlHb0xtNC1IcnRjMU1rYTgxaHlNNHY2aEV2bFM1Um1qZ25vem4wYjVsWEdtM2JlOHZHUkhhdGlaZ0MyajlWOFY5Q1NwMUtKQU1xc2RtZVRDNXVLRU5LWE1SS01MRndRWlZWN2JrbFlFbGo2OFFuOXdwM3o3UzQ2SlZJSzNRN0ZqZUtOR0RTU1h3M0dBZGcxZG9nSnlXZWNkc9IBuAFBVV95cUxNbGtrNVdrdTNLZzZjQ2gzVV9sd1l4Mlc5S3RuT2htOHlfdXZGV1dpbnJIbGZwdXlPN1pRVjZZQUZjTllrWHVFNlhoZ3pmd19MZnRLeTJRZkR3eEhZeG1jZHItNVBscy0wMEJmUkhURWtaOFBVbEM3bFJJcnFpUHFMdUMwcl9ZYWltbEE1TTZxS281TGFfWFozMmx6SkgxczZobDlaRmdjeXBFX3FxZnJvN29VbVJmZFI1?oc=5"
+        },
+        {
+          "sumber": "JTV Madiun",
+          "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE13RHllX2lOS1NOeWJMVUpxZXJ2WEVrWFlYR2tPb3Y5Rlg1Qzl4VVBzcVMtcGl3cUNDdW5nUmdHQWVVYXJP?oc=5"
+        },
+        {
+          "sumber": "detikcom",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOQ0h0cFp6VHdlSE5qdTR3Z3BfaXh5TDlRV24xekRJajd6blBSNlNVRERqYnkweTdkdVE0RU5XblRTdWFhNlVrRy1najU1WE9oZ1lBUXhQQWVZYzF0eUpIa3BRZXJuUjgxRjJtaG1kRHV3NVpEOEVkZGJBUXA0cnd3eGFVY3MxaDhja2JoSnN2RGpPSXN3bGttMVpmWjA1cGhkWGUzb0ZQd3hFbzNKLXZLZHU3eTBia1HSAbwBQVVfeXFMTldMcUpOT3dmc2F0VXhCNWlEaFpYUHM5b3RkMEZxdEZQbUhjd1dKaXcwNTkteTZGUG9mT0JHeG05U21jYTlBajA4SXRSd1VZWFFoMzVlR09PQm1PWnBQQ3d0WDBLM1ZuLThKYnZsYmRWQmo0N0Y0cmdrVThEWG85QlhvcGJXYU1WNXp3ekZ0QXNic3BHTVp0Qk5Zcy1adnFyWExNLVFVc0pWZ3V1UVV5dE42WXRYSHU5MFNYRzg?oc=5"
+        }
+      ],
+      "dpc": [
+        "mlg-k",
+        "mlg"
+      ],
+      "judul": "Jelang Nataru, Polresta Malang Kota Periksa Kesehatan Sopir Bus",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPS0VwRUdSa2dRZHJGZ01sQW9KdWxqelZrT19mWWEyeUVBX2hicUpPTFRMNWVWSnhIQ0ZuVkotNFlRZEFfSVZjTnN2dm9qN3JoNU9lTmRvV0JCZGZoTW1Ec3hsaXZhU2QxN2lrMExOaVp5VTQ3NzNGTnE1RVFaRDJHV29GZ1p2QUxaTXZSNXdlWUZxSmdXMkpmak9iZkwyLVR5ejln?oc=5",
+      "tanggal": "2026-12-18T02:56:00.000Z",
+      "sumber": "Website Resmi Polri",
+      "hot": false
+    },
+    {
       "topik": "Ekonomi",
       "ringkasan": "",
       "lain": [
@@ -2858,37 +2893,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOc3BmXy1tUDd6LXFNckNIOWtpTktBMjFVbDc5R1B1T1RfODJBLXE3THFBb3pJYVdiNVBBNVJCS21WcHpOdGxIb1FQeWZoT1FKX1JNZU5MUDk2bVNvbUR6U3ZZdXp1TmdoQ1VOWUhZb2lnUThXTllKdl9pTGJVNFJxTXhyYkRKVXhHSnJHZkR1N3dxX01KRHpBT093TnFybFZxb2tmQXBCTWFBUWJybklBZ3dFUkx2TU1GdkJYYkpPX2d1bExwQm4xd08yQUFrQ0l0S3c?oc=5",
       "tanggal": "2026-12-18T06:45:07.000Z",
       "sumber": "Portal Banyuwangi",
-      "hot": false
-    },
-    {
-      "topik": "Hukum & kriminal",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Tribratanews",
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNSVV5TW56WDNBUVhyUW52dTJ0aFhfZ1ZyZFlNT0hKZGhPWERlRlBRS0VkZkN1ZHhMcVNqNHhsQ1VSTXVSbGtOWG45VjBoaUpuR0VnUmdXMjZ0REpEaUsyb0NUOEMtSkxNWUJtcHlwYWhXZndmMF9vdXV5M2hReUxFS1VlOWFDaHhHSThqMXlGSk1vbmlMTm5md2hDNEw0Z3dMN2hLYnhVcWs1Q1JyNmpSTDBLRHlaODFVemdiUDRUN1NONFE3YW9IR3hlaTV5Ty1f?oc=5"
-        },
-        {
-          "sumber": "Tribratanews Polres Malang",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNTVhLNVJobXdoUkZDVTBuRHdKdXJLVE5IUXl2QmVleDdEQmJZMHBkaVBySl9KUHhPV0xid3h5WXBPZG9IU2dZS05GdFFVYnM2RXZTMnRuTHRXR3M2UGNFYXhPb04yTWY5S3JwaTVlTnBVTE9XUWRDV2QwVy1fV0JPUjNZT2ZKVEZrdGVCWS1PQnh3amhnZmQ4b2s2cFhxSzFYLWRUUnZXTDczVURDTi1XbURxUC1xcHdReUpkel9LUDR0SE56cXZMblVEX0hJYU0?oc=5"
-        },
-        {
-          "sumber": "Antara News jatim",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRlBMOVdBZlpfdzZlOUtZaWl0MnlHb0xtNC1IcnRjMU1rYTgxaHlNNHY2aEV2bFM1Um1qZ25vem4wYjVsWEdtM2JlOHZHUkhhdGlaZ0MyajlWOFY5Q1NwMUtKQU1xc2RtZVRDNXVLRU5LWE1SS01MRndRWlZWN2JrbFlFbGo2OFFuOXdwM3o3UzQ2SlZJSzNRN0ZqZUtOR0RTU1h3M0dBZGcxZG9nSnlXZWNkc9IBuAFBVV95cUxNbGtrNVdrdTNLZzZjQ2gzVV9sd1l4Mlc5S3RuT2htOHlfdXZGV1dpbnJIbGZwdXlPN1pRVjZZQUZjTllrWHVFNlhoZ3pmd19MZnRLeTJRZkR3eEhZeG1jZHItNVBscy0wMEJmUkhURWtaOFBVbEM3bFJJcnFpUHFMdUMwcl9ZYWltbEE1TTZxS281TGFfWFozMmx6SkgxczZobDlaRmdjeXBFX3FxZnJvN29VbVJmZFI1?oc=5"
-        },
-        {
-          "sumber": "JTV Madiun",
-          "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE13RHllX2lOS1NOeWJMVUpxZXJ2WEVrWFlYR2tPb3Y5Rlg1Qzl4VVBzcVMtcGl3cUNDdW5nUmdHQWVVYXJP?oc=5"
-        }
-      ],
-      "dpc": [
-        "mlg-k",
-        "mlg"
-      ],
-      "judul": "Jelang Nataru, Polresta Malang Kota Periksa Kesehatan Sopir Bus",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPS0VwRUdSa2dRZHJGZ01sQW9KdWxqelZrT19mWWEyeUVBX2hicUpPTFRMNWVWSnhIQ0ZuVkotNFlRZEFfSVZjTnN2dm9qN3JoNU9lTmRvV0JCZGZoTW1Ec3hsaXZhU2QxN2lrMExOaVp5VTQ3NzNGTnE1RVFaRDJHV29GZ1p2QUxaTXZSNXdlWUZxSmdXMkpmak9iZkwyLVR5ejln?oc=5",
-      "tanggal": "2026-12-18T02:56:00.000Z",
-      "sumber": "Website Resmi Polri",
       "hot": false
     },
     {

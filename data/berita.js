@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-20T19:15:32.055Z",
+  "diperbarui": "2026-12-20T19:58:49.799Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
@@ -210,6 +210,14 @@ window.BERITA = {
         {
           "sumber": "Tribunjatim.com",
           "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQVkxOcFJuOEFENVBUdjd6ZmVWUnJrVnprdVdpZV90ekZHVHEwMVVrUmhBZHdDUXlBdXpaeUJ2cHRRcDFoZ05JT2NKZVY3WTlscEJJeFlZYW9pUTN3bUlzZGtMX2syZWhUS0FrZHhQSEtxRGFBTm1wR3ZFcHMteFp0c1FIVVBBU2VMNUNTRU45NzBMUUZOMWRtUlRBZVo5TTVtcFlPOGFXZWZHV0JJU1NvTGxtNUVwZ24xcjlJU0hPdTdYN1ZsUTJQMGtjTzdja3Jma0hEQQ?oc=5"
+        },
+        {
+          "sumber": "VIVA Jatim",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdnFmZnZoZXJGMmgtZFNySmxkcWl3Mk9mWm9NVTlDQldWRDZoUGNiSWp6VUdpZGFNVXRLQkRrY1ZCWndnWE0zRFZLdUJnalZ3aHFMLTNFRUFVcnZVNDlaUHRkMUR4al82Y29pQXQ1V3FPdWs1TXFtelF3eDM0ZFpvQ1JYeHNrTlBlZ0ptM0JLWUtNdWp5dzJNbTJTM1pIeEJZZ0d5Tk5xWmwzdmsxNWx5N0VnTHRNbDRsbUhod3FCSGlESlHSAcgBQVVfeXFMTnhoa2xjbFQ2UGt2a0wzTkF6QlRQNEJKZVVEMHdxNFFNMVNDY2NYaHNqdGVWV1VQWTljbVhNTWJkZngzMUlQUHZjZndHRFNreEltZTlHMDUxb1Z1VjI3MjJhSHZwM2k1WE5RRk41S0xkTi12VnBQMk9uNzh5anItUjhnVHl5dVNuay12U2dfaHFtcHVsNWRpWm9BdV9wb1M3QV9OanZrWDl2amhESHh3WVZXMnYtNEFKU1d3YXM3N2FxSTE1R2VoSXg?oc=5"
+        },
+        {
+          "sumber": "Harian Bhirawa",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZ1pKSVZKMlljUHA5MXpHOUtlWDlmOE12RGtaYm9TQUlRMnlDR1JLU2hVM3NlX3pUd2FHMldQdkx5dWhwcnhJZzFEd1lWZEsxcUo2aDIxRFpHVkp1MWUtM1VraGRPdkdWUFY2LWRQc1dkd1JLQl90WVQzdmdkc0JVc2drOG9HSDd1YUx3S0c4ZlI5ZjJoQUlJOGVNaDZBanFDSmM5RFRhX0NtbUpRYS10SDk5TQ?oc=5"
         }
       ],
       "dpc": [
