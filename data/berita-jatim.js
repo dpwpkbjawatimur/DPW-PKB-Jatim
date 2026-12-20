@@ -1,8 +1,30 @@
 // Ditulis otomatis oleh scripts/update-berita-jatim.mjs.
 window.BERITA_JATIM = {
-  "diperbarui": "2026-12-20T06:50:27.070Z",
+  "diperbarui": "2026-12-20T07:44:17.572Z",
   "metode": "Google News RSS + Google Trends (Jawa Timur) otomatis",
   "tren": [
+    {
+      "kata": "cpns",
+      "volume": "500+",
+      "tanggal": "2026-12-20T07:20:00.000Z",
+      "berita": [
+        {
+          "judul": "Pelamar CPNS Ramai Hapus Jejak Digital, BKN Ungkap Kriteria Pemeriksaan",
+          "url": "https://nasional.kontan.co.id/news/pelamar-cpns-ramai-hapus-jejak-digital-bkn-ungkap-kriteria-pemeriksaan",
+          "sumber": "kontan.co.id"
+        },
+        {
+          "judul": "Pelamar CPNS 2026 Hapus Jejak Digital, DPR Ingatkan Panselnas soal Kritik dan Hoaks",
+          "url": "https://www.merdeka.com/politik/read/8356931/pelamar-cpns-2026-hapus-jejak-digital-dpr-ingatkan-panselnas-soal-kritik-dan-hoaks",
+          "sumber": "Merdeka"
+        },
+        {
+          "judul": "DPR Ingatkan Panselnas CPNS Tak Diskriminasi Pelamar karena Kritik",
+          "url": "https://www.ajnn.net/news/dpr-ingatkan-panselnas-cpns-tak-diskriminasi-pelamar-karena-kritik/index.html",
+          "sumber": "AJNN.net"
+        }
+      ]
+    },
     {
       "kata": "harga bahan bakar minyak di indonesia",
       "volume": "500+",
@@ -22,50 +44,6 @@ window.BERITA_JATIM = {
           "judul": "Harga BBM Pertamina 20 Desember 2026 jelang Libur Nataru, Cek Sebelum Bepergian!",
           "url": "https://www.inews.id/news/nasional/harga-bbm-pertamina-20-desember-2026-jelang-libur-nataru-cek-sebelum-bepergian",
           "sumber": "iNews.ID"
-        }
-      ]
-    },
-    {
-      "kata": "katon bagaskara",
-      "volume": "500+",
-      "tanggal": "2026-12-20T00:50:00.000Z",
-      "berita": [
-        {
-          "judul": "Foto-foto Rumah Katon Bagaskara Kebanjiran, Kini Air Sudah Surut",
-          "url": "https://www.detik.com/properti/foto-berita/d-8805871/foto-foto-rumah-katon-bagaskara-kebanjiran-kini-air-sudah-surut",
-          "sumber": "detikcom"
-        },
-        {
-          "judul": "Rumah Kebanjiran, Katon Bagaskara Minta Tolong ke Pramono Anung",
-          "url": "https://www.cnnindonesia.com/hiburan/20261219180820-234-1440931/rumah-kebanjiran-katon-bagaskara-minta-tolong-ke-pramono-anung",
-          "sumber": "CNN Indonesia"
-        },
-        {
-          "judul": "Banjir Kembali Rendam Rumah Katon Bagaskara di Kebayoran Baru",
-          "url": "https://peradaban.id/banjir-rendam-rumah-katon-bagaskara",
-          "sumber": "Peradaban.id"
-        }
-      ]
-    },
-    {
-      "kata": "cek pkh",
-      "volume": "500+",
-      "tanggal": "2026-12-20T00:40:00.000Z",
-      "berita": [
-        {
-          "judul": "Bansos PKH Cair! Cek Syarat & Cara Dapatnya di Sini",
-          "url": "https://finance.detik.com/berita-ekonomi-bisnis/d-8804988/bansos-pkh-cair-cek-syarat-cara-dapatnya-di-sini",
-          "sumber": "detikFinance"
-        },
-        {
-          "judul": "Cara Cek Penerima Bansos Kemensos Lewat Website dan Aplikasi, Cukup Pakai NIK Saja!",
-          "url": "https://www.suara.com/lifestyle/2026/12/19/170210/cara-cek-penerima-bansos-kemensos-lewat-website-dan-aplikasi-cukup-pakai-nik-saja",
-          "sumber": "Suara.com"
-        },
-        {
-          "judul": "Cara Cek Update Pencairan Bansos PKH dan BPNT Desember 2026 Lewat HP Pakai NIK KTP",
-          "url": "https://www.kompas.tv/info-publik/708595/cara-cek-update-pencairan-bansos-pkh-dan-bpnt-desember-2026-lewat-hp-pakai-nik-ktp",
-          "sumber": "Kompas.tv"
         }
       ]
     },
@@ -97,19 +75,19 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-20T04:50:00.000Z",
       "berita": [
         {
-          "judul": "Wells Fargo's blunt Micron call didn't take long to land",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/wells-fargos-blunt-micron-call-231700850.html",
-          "sumber": "Yahoo Finance"
+          "judul": "Even central bankers are urging people to hold cash as the financial sector faces more cyberattacks",
+          "url": "https://fortune.com/2026/12/19/central-banks-cash-financial-sector-ai-cyberattacks-payments-disruption/",
+          "sumber": "Fortune"
         },
         {
-          "judul": "Bank of America resets Micron stock price target after earnings",
-          "url": "https://www.thestreet.com/investing/stocks/bank-of-america-resets-micron-stock-price-target-after-earnings",
-          "sumber": "TheStreet"
+          "judul": "Exclusive | Banks Facing AI-Fueled Cyberattacks Suspected From China, State Actors",
+          "url": "https://www.wsj.com/finance/banking/banks-facing-ai-fueled-cyberattacks-suspected-from-china-state-actors-043d9930",
+          "sumber": "WSJ"
         },
         {
-          "judul": "If Micron’s Margin Is “Not Going to Decline Below 70 Percent,” One Analyst’s Target Holds. Can Micron Prove It?",
-          "url": "https://www.tikr.com/blog/if-microns-margin-is-not-going-to-decline-below-70-percent-one-analysts-target-holds-can-micron-prove-it",
-          "sumber": "TIKR.com"
+          "judul": "Bank Bonds: Cracking the code on unpriced cyber risk",
+          "url": "https://bondvigilantes.com/blog/2026/12/bank-bonds-cracking-the-code-on-unpriced-cyber-risk/",
+          "sumber": "https://bondvigilantes.com/"
         }
       ]
     },
@@ -124,9 +102,9 @@ window.BERITA_JATIM = {
           "sumber": "ESPN"
         },
         {
-          "judul": "Austin Reaves And Quentin Grimes Expose Nuggets' Problems As Jamal Murray's Big Night Ends In Defeat",
-          "url": "https://sports.ndtv.com/us/nba/austin-reaves-and-quentin-grimes-expose-nuggets-problems-as-jamal-murrays-big-night-ends-in-defeat-12489426",
-          "sumber": "NDTV Sports"
+          "judul": "Austin Reaves: “The character of these guys is second to none”",
+          "url": "https://www.talkbasket.net/235259-austin-reaves-the-character-of-these-guys-is-second-to-none",
+          "sumber": "TalkBasket.net"
         },
         {
           "judul": "Game Recap: Lakers 114, Nuggets 106 (Dec. 19)",
@@ -146,36 +124,58 @@ window.BERITA_JATIM = {
           "sumber": "ESPN"
         },
         {
-          "judul": "Josh Allen rallies Bills past Bears to clinch AFC East",
-          "url": "https://www.cbssports.com/nfl/news/josh-allen-rallies-bills-past-bears-to-clinch-afc-east/",
-          "sumber": "CBS Sports"
+          "judul": "Bears come up short as onside kickoff gamble fails in 34-28 loss to the Bills",
+          "url": "https://sports.yahoo.com/nfl/articles/bears-come-short-onside-kickoff-071111434.html",
+          "sumber": "Yahoo Sports"
         },
         {
-          "judul": "NFL Saturday Week 15 preview: NFL got a massive win when it scheduled Bears vs. Bills for primetime",
-          "url": "https://sports.yahoo.com/nfl/article/nfl-saturday-week-15-preview-nfl-got-a-massive-win-when-it-scheduled-bears-vs-bills-for-primetime-191653092.html",
-          "sumber": "Yahoo Sports"
+          "judul": "Buffalo Bills clinch AFC East, shop 2027 Bills NFL playoff tickets",
+          "url": "https://www.usatoday.com/story/shopping/sports/tickets/2026/12/19/buffalo-bills-2027-nfl-playoff-tickets/93294676007/",
+          "sumber": "USA Today"
         }
       ]
     },
     {
-      "kata": "gus iqdam banyuwangi",
-      "volume": "200+",
-      "tanggal": "2026-12-20T02:30:00.000Z",
+      "kata": "live sydney",
+      "volume": "100+",
+      "tanggal": "2026-12-20T07:00:00.000Z",
       "berita": [
         {
-          "judul": "Peringati Harjaba ke-255, Bupati Ipuk Berikan Penghargaan kepada Warga Berprestasi dan Mitra Pembangunan",
-          "url": "https://banyuwangikab.go.id/berita/peringati-harjaba-ke-255-bupati-ipuk-berikan-penghargaan-kepada-warga-berprestasi-dan-mitra-pembangunan",
-          "sumber": "Portal Banyuwangi"
+          "judul": "Live Gallery: Pond Turn Up the Psychedelic Heat at Sydney’s Metro Theatre 19.12.2026",
+          "url": "https://www.backseatmafia.com/live-gallery-pond-turn-up-the-psychedelic-heat-at-sydneys-metro-theatre-19-12-2026/",
+          "sumber": "Backseat Mafia"
         },
         {
-          "judul": "HUT ke-255 Banyuwangi, Relawan Angkut 6,8 Ton Sampah dari Sungai",
-          "url": "https://www.detik.com/jatim/berita/d-8804008/hut-ke-255-banyuwangi-relawan-angkut-6-8-ton-sampah-dari-sungai",
-          "sumber": "detikcom"
+          "judul": "Review: Pond at Freo.Social",
+          "url": "https://xpressmag.com.au/review-pond-at-freo-social-2/",
+          "sumber": "X-Press Magazine"
         },
         {
-          "judul": "Ancak Agung Meriahkan Hari Jadi ke-255 Kabupaten Banyuwangi",
-          "url": "https://www.suara.com/foto/2026/12/18/100000/ancak-agung-meriahkan-hari-jadi-ke-255-kabupaten-banyuwangi",
-          "sumber": "Suara.com"
+          "judul": "Pond 2026 setlist: Every song on the ‘Terrestrials’ Australian tour -",
+          "url": "https://happymag.tv/pond-terrestrials-setlist/",
+          "sumber": "Happy Mag"
+        }
+      ]
+    },
+    {
+      "kata": "tersangka",
+      "volume": "100+",
+      "tanggal": "2026-12-20T07:00:00.000Z",
+      "berita": [
+        {
+          "judul": "Kejagung OTT Kasus Pengadaan Alkes, Adik Gubernur Kaltim Jadi Tersangka",
+          "url": "https://news.detik.com/berita/d-8806007/kejagung-ott-kasus-pengadaan-alkes-adik-gubernur-kaltim-jadi-tersangka",
+          "sumber": "detikNews"
+        },
+        {
+          "judul": "Adik Gubernur Kaltim Diduga Atur Tender Alkes dan Minta Fee 30 Persen",
+          "url": "https://www.liputan6.com/news/read/8357396/adik-gubernur-kaltim-diduga-atur-tender-alkes-dan-minta-fee-30-persen",
+          "sumber": "Liputan6.com"
+        },
+        {
+          "judul": "Kasus Korupsi Alkes Kaltim, Kejagung Sita Rp4 M, Valas & 4 Mobil",
+          "url": "https://tirto.id/kasus-korupsi-alkes-kaltim-kejagung-sita-rp4-m-valas-4-mobil-ie2e",
+          "sumber": "Tirto.id"
         }
       ]
     },
@@ -202,24 +202,24 @@ window.BERITA_JATIM = {
       ]
     },
     {
-      "kata": "presiden",
+      "kata": "kapan hari ibu",
       "volume": "100+",
-      "tanggal": "2026-12-20T02:00:00.000Z",
+      "tanggal": "2026-12-20T03:50:00.000Z",
       "berita": [
         {
-          "judul": "Terancam Digulingkan Trump, Presiden Kuba Siapkan \"Neraka Dunia\" bagi AS",
-          "url": "https://internasional.kompas.com/read/2026/12/20/111436470/terancam-digulingkan-trump-presiden-kuba-siapkan-neraka-dunia-bagi-as",
+          "judul": "Kumpulan Ucapan dan Twibbon Hari Ibu 2026",
+          "url": "https://www.kompas.com/tren/read/2026/12/20/104000665/kumpulan-ucapan-dan-twibbon-hari-ibu-2026",
           "sumber": "Kompas.com"
         },
         {
-          "judul": "Trump Isyaratkan 'Sesuatu' Akan Terjadi di Kuba, Apakah Invasi AS?",
-          "url": "https://news.detik.com/bbc-world/d-8803318/trump-isyaratkan-sesuatu-akan-terjadi-di-kuba-apakah-invasi-as",
-          "sumber": "detikNews"
+          "judul": "Matangkan Persiapan Hari Ibu ke-98 Tahun 2026, LPKA Kelas I Palembang Gelar",
+          "url": "https://www.kompasiana.com/lpkapalembang9158/6b26347c34777c55594469b3/matangkan-persiapan-hari-ibu-ke-98-tahun-2026-lpka-kelas-i-palembang-gelar",
+          "sumber": "Kompasiana.com"
         },
         {
-          "judul": "Mencekam! Ekonomi Kuba Ambruk 12% Dihajar AS, Turis & Tambang Kolaps",
-          "url": "https://www.cnbcindonesia.com/news/20261219203400-4-795669/mencekam-ekonomi-kuba-ambruk-12-dihajar-as-turis-tambang-kolaps",
-          "sumber": "CNBC Indonesia"
+          "judul": "5 Tokoh Perempuan yang Berperan dalam Lahirnya Hari Ibu",
+          "url": "https://www.detik.com/jatim/berita/d-8805892/5-tokoh-perempuan-yang-berperan-dalam-lahirnya-hari-ibu",
+          "sumber": "detikcom"
         }
       ]
     }
@@ -953,7 +953,7 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNcVJFdXZfQzZ1VEJ0TlJ1M1AyRGVjX2hhbGlUQzVIOEdhYlhjQ1VpSk0xaHU0Q0Vod2k1YklmVV92cGJKaUxVTGxES3c0a3ZYUzE2UW9FREZlOUNUR0JQeDFvd2VuLW1DQmdHY3kzSHNkZnUxRjFQT0EzYXk3eUtEY0xkcTg2NUxKN3FYX3JMWlB6a2VPSGs2WEktckhYSGdQQ3NKSEF4Umt0ZHpIVzRvUm80Mkt0M0pROHRUOVphSjlDX21TNUV5YW5Tc05yYnlLUjVwNEFLVERnVk5sd0dPczRGeXI0Vm5LNFU1UjQtcVhNeTc2dGhTU2hCMl9MTERFZW9iaWI5a1RaeTBTemVGdnE4NVE?oc=5",
       "tanggal": "2026-12-13T17:00:00.000Z",
       "sumber": "Media Hub | POLRI",
-      "hot": false
+      "hot": true
     },
     {
       "topik": "Hukum & kriminal",
@@ -2540,7 +2540,7 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxONWlPTmRSb1hWejRkR1U2OS16X01pZlBfVUE0aDFPLV9WNGZUYTJWakJYc2FlX05TMnZvRjkzWU41S1lYa2hBbExYbGlkQjUtWmtibXZHYnppbUJOMDZQVzdGR1pndzNmXzNuTVROMDUzaVNScF9BNzc3LTVhaFRpc2tfU0dVNFl5YW93bnVreE5uWnFCZnowUG5FazR4SFYwNHhPN1J3NDNtRUNTM3pmZmRlM3XSAboBQVVfeXFMTnEyLWNTNlNsc0ViR285MFkwNlJ5cTQ1VmMya2xmRVR4bXI5VTM5SGRiWlJUc3BBQ2hHRkdCVGZKdWZIOVY0aTlHSlFEbWhBODFaYU9kdWJJQXJYbjB4UmhabFBSaEhOaGdlUkNxc2doSFZBYUhYbEhJM3k2YTVTdmRlN1FuV0RLWjZuYkNDQ01BWV9MM2d0cDhfVDgxSmpjVURRekliT0RWaTE3TzBCd0NaMm9TdlBSZmdn?oc=5",
       "tanggal": "2026-12-17T07:39:08.000Z",
       "sumber": "detikNews",
-      "hot": false
+      "hot": true
     },
     {
       "topik": "Umum",
@@ -4059,7 +4059,7 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOVFpqbzRmelhKcUZWdHg2S3hHbmJ0NmRkYmJZVVJKNkt2ZGJjbHBfNTA2TDRjcTNQbWFUREVLVGxqNmNpWTdHMzhuRFA2N2NpLVFtZGVQaTZVM2xWejUyTi1XYWUya3JMWG1Bc05IODFSYUpfSXNqc3B2a2VDNFIwWGFNYW4yaEVnemlNR3VWOWRDTGJYYURlZGRBVlDSAaIBQVVfeXFMTXBwREU5c013c216NENMQzhQZ3Z4VVJlYS1Hck9hTWRjcWRaREU5YTc1c3NnNksyOG5Sc3RoMC1wc3VYc3dORDJTTlg5NTBILXhPQWFrUDNkVFlWdW9Da2VRUW1pNHA3SERVb2lQNk10YVNwMnBRSFRHMXFLV1YtSlJUeWhiVDBBWnZTOURrVHJQa2stRkFBcElldWZTQ2tESk9n?oc=5",
       "tanggal": "2026-12-16T09:08:05.000Z",
       "sumber": "Antara News jatim",
-      "hot": false
+      "hot": true
     },
     {
       "topik": "Umum",
@@ -4472,7 +4472,7 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNbWsybUNGYUJjMjFiLUF1Qm1QRGZhNWRzbURXS3FXT09JaXNJYVBaSXQ0SU51azB5ci1sWG9PTGxTNjVScnFHVTk4cG5FWWV5U3NFc2ctb25rd2NTUmN5LVJDR3lJTUE1bFN3NWRFampDMVhJM3liekozcGpLb01uTjBNTFIzN1RUUHFFWFRFR2h3UEdncTlydFlXclhSVXdiMXFRcTlKWkZrTWQ2MmfSAbMBQVVfeXFMT3E0eEVOR2ZxZXdvTVhvQXVQR0hUdUJZVWczalA5U3Y3VWxlelhkUmkzM0FfWVcxZXl3ZGJvbEhxblMtNGRzT1lrQjN0aGR4UllrbHpSNGsxUFpVYlZ2SFZjaUFtWHBnZXRxOW9ZZnk3UnZRN2dNYjE5d0YtMVBaVTBON2VfaVVOOTRZbFVrREpWSW1WaGpTb1ZfNkdKdVZGS2tQcWE5SU5tQ0xQQ1ZROE4zOWs?oc=5",
       "tanggal": "2026-12-15T05:11:23.000Z",
       "sumber": "detikNews",
-      "hot": false
+      "hot": true
     },
     {
       "topik": "Pemerintahan",
@@ -4684,6 +4684,28 @@ window.BERITA_JATIM = {
       "ringkasan": "",
       "lain": [
         {
+          "sumber": "Inilahnews",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNalM3eU5SbmhwaXpZTVBKVS02U2sxSkhzRHZBYVpmYkJSTDhEd3pfc1d3dWxNc2FDRnNHdFA4cmJHY283TXZZWkVxMXVEUktwdEZhWHN6bUswcW1ZcUJxaGc5dGllSlVoa2xVOXN5MWNCSEI5cGRkX1VkYUlMWmVUbkZqek9kZk9ZT1AxQUtucHdaVGRUem9tTmYtMy1NeUxvSm5ncG1kTnU1N3g2S3VQMXQ0aDc5ekdrQnB5VjN3ZGhSVjFMam5xVUF0aEs3bV9wakxoUUlSN282WUpwVDBOYndR0gHnAUFVX3lxTFA1V2hYRjVCaVRzeG12RjJ3MGJYQ21ValBxT0doTkk5cHVDalJVQ0NCQ3R1YzVtS2VIOEVrOEtLZ0M1TF9fVm1hVEI2NnRibXk5LW94WlJET0lTenRBV3NtLWFWLVkxQ2VDWUZ6MTd2SmdPXzBvVVBSZ3g3VTBVLW5QcURYUGdnTEJ4NGNMajhlWlg1Mm1CXzIyakMxRENNTW5pT1EyQ0RMdjR1VThaMVdqdmpkaFFhY05GME9Cd0w2bVNTa3FMLURIVDNWS2UtbDJfZkRsYXA4ZWdPMDExVTNRZ3JIUTBiRQ?oc=5"
+        },
+        {
+          "sumber": "Lentera.co",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPWDJoRnFVNmtMNG1zdkZaSW5GMmpjbk8xWEZZamxZdjdvOGtyM0pSVVY4aUpuODAxWmRTV1NsTzF3eldZTXlITWl1T2xFTENXV3JoYnAyT2RDUFdWMV9aRGMxUTh2TFZlWkJ2dU1MSDNXaGc0Nmxfd0lSS3BqSnZaSmN5azk1N01qazBvQ2dVY1ltYzdla2JkWTVyOGNLMmVvTktRTWxuYUNTT083U3VHVUFwa1hlSnpla0M3T2tCaWZQZGNjLUpxeXdSVHFad2RFRHJ3dnVyR1RUTVlIV3Iw?oc=5"
+        }
+      ],
+      "dpc": [
+        "bkl"
+      ],
+      "judul": "Tinjau Semburan Api Bangkalan, Khofifah Beri Bantuan Warga Terdampak",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSExrU0xaSjFmUDBVbEN0RWJBYnltd2pzMDdSaDJwbzhiVnlPZDZOek9UanhjOHFPWDdIQVU2VUd6Y2FoSWh2V2JVUGY3S2pUc1RGclB4Q25wbXk2cDBPSVRHYlNKNzdhWWllMFFBazhacDc2R0k1eGhjWkZtUmZXdHR3VnJfc25nZnRmdTdyMlJlcllWdk9iME1OaWR1akxMc0taLUphQ0EyVHZBak0wSlFn0gG3AUFVX3lxTE1VUGFocWxKU1dMZUgtb1dLNndrS3hNY29yajM2aFR4WXp0X3dMOTRiUzVQeDlhUW9MZDFTcmNfN3p4MUNTVXVLYzFfM0ZMRUVUT29mMHEwVHktMVRCRXZHVVBUWHdueVo4X0txd3E2Ym9qaUV4TjY1U3BhWVVFMGNLd1FrZVZlcXRaS2JiMmN6MnM3YXBHS1VMSHAxV1l6R19UV1JLZjlsdjVLTV9QQVlNdWVibDdsUQ?oc=5",
+      "tanggal": "2026-12-19T14:57:02.000Z",
+      "sumber": "detikcom",
+      "hot": false
+    },
+    {
+      "topik": "Pemerintahan",
+      "ringkasan": "",
+      "lain": [
+        {
           "sumber": "ANTARA News",
           "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxORkxLTmRoQmctNlFJWk1jMkFKRGNPb1hrNkNzQTF4MWw1NUd4SEhJdEg2dGF3YjlBRDF1QjBMT2FTMXJYOUFHZGc3N0wxVnYxMWZsNm91T1Z4U25yWUt0Zjl1X0tWaTlBUjFfa2J1U2o5dmlnSUhOblZnMHFtY3NwdWVuR1JNYkNHLVJud3hNaUVBeldUTXczWm5NR29UR0h3OHVzTDZNcE9hLVlMdzdOSmdpeldOamxm0gG0AUFVX3lxTE1CZ0ZhUFFSdVFzTUNpeENCWTQzakJlSWp0SFYtcV9VUjVfOE1aY0NfUjJkZVZrbVlfeHN2ZWVEcm1vQWhOaWFDems5dU1KN0NnWnlaUHBMYXJOcTIxWnZndXotakRZYlpRS1BGSjYxdG5EUm0yQlI3TTAzUnNrYXpDYjI4QUFRSEUtY0hJbEpod0N3SlViaW8tS1ZfRU1NZ0xhNkZuRHM4Sl9OQ3B0OWJoTnE3dQ?oc=5"
         },
@@ -4764,7 +4786,7 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNYWJjWkgwSlhjWmhEU0E3aXZaQWQ3c1VQZU1yd2dad2NadnBubTRySVpHQXBhYmdrNmJsV2RwSjI4S1p2M0tjWmt5cDQ2V1dWTGpyS0d3WHJIeXNrT2dGLUwwaHJjWS1Cd2pocGg2RjhoN0J6czdVUXlYNlpDei1xd2lteVBaVFpPQnFmNF9KYjVGY0hrNkVZWjc2QVRvR2R4c09HbDJWelAwMU1tanNhaXhaeXEtdw?oc=5",
       "tanggal": "2026-12-18T16:30:21.000Z",
       "sumber": "Kompas.id",
-      "hot": false
+      "hot": true
     },
     {
       "topik": "Pemerintahan",
@@ -4915,7 +4937,7 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNbzZ0NWhzRWxMOGFxeHZtVlgtelJMSU10X0F4V0hmRGZlZzFlTG1pQ1FaTzNrVGN6VDZMdmpacnZzMGgwQTllM0NiZExGTWpPZ1B2ZnZLcVpDTmpXcHlpMUZDUjhSYWdKbk0zSlpQYXpKeTljZGVLNUl5NUN1MVpBanNQX00wQ2ZKcW5kZGc4b1BrN3hFTl85dTZzdEQ3VGp4M181SHRDcW9oZV9JZkhtMkVlQWhqY0FkSmtkVnpPT2d1MzcwYkYxWFFOMTdZZ3BLZkp4ZUNaUVJ4QWpfUzJJ?oc=5",
       "tanggal": "2026-12-17T18:48:46.000Z",
       "sumber": "Portal Banyuwangi",
-      "hot": true
+      "hot": false
     },
     {
       "topik": "Umum",
@@ -5180,24 +5202,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZGFEQmlQdEY5RWpaSzlfd3lBQXRFcmU2X3ZqUk0wMnRSd3VhZWxGZkZLdkJEZlFGNkwyeWVUZG5lalFOSkpxTUk4UkZScEI1RTR3MU1BSXlGUktueHdSYi00Z2VMT3loMzNSdnNhRVFMNEtDTmNMQmJRRzMwMFp0enozQVlYazdYd3ZBSDBadlNFZ0I3NU1WZTFtcVBxNlpvVXZyMGg2b1hsMjZ5REJ5YUJkYUFpTjRnLUFBWDFGMEY1UFk?oc=5",
       "tanggal": "2026-12-16T01:59:00.000Z",
       "sumber": "Ngopibareng.id",
-      "hot": false
-    },
-    {
-      "topik": "Olahraga",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Sinergia Mediatama",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxONUcyWFdjcXp2Y0JRdEtzdk9PU3Y4MGRSeFhUSVF0ZjdJUzd2bHZ2eWUzbFFPRk1DS0k4ckoyLXc2ZXlxMlZfRnVqaHNDTm1ZeXBmVlBTRmE0a29NVHpXbko4T2N2Sk1mUWc0Tmgtd3VDWW1TMWw4dTcyTXRqYlRkZFBLZUN4aG1iMDdVNmtzVU5JUlhldndTUHI3VmtJUGxEckhCcmcxb3MxMlBpbUxxbkJNanFYWkRKdVZnSzg4TWctRHJDRTdyRFRhdw?oc=5"
-        }
-      ],
-      "dpc": [
-        "pon"
-      ],
-      "judul": "Jembatan Garuda Merah Putih Ponorogo Hanyut, Perbaikan Pakai BTT 2027",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQaUxuVXF0ZzROU0YxMU9Oa3BSaWZsTW5pRkQ1NGxKWlBBM0lyeHp0MTdVcEYxazQ1M3dPRk9EMGt0ZnRlT0dqMmtfYTlOZlM3bzdiWm81aTRIei1meEFwSTVxS0NRS3VwSXExU0ZBV0x2ZFliYTBIdGQ5X3pmOXhZSmpGMTZWcHFPTkNhWTBYcmRidmpNRm1LR09mU2FhSFd0ZGJfS9IBqgFBVV95cUxOUHFRaUoyaW9xbERBa242YmY1Q0NhbEY0Zno0dGNxd0I4VzBwckxuMFhKbFRDcDE4dElFMFVINmhaSVlpZkd1ZzY0d0hSTFRicTB1WEF6Yks1dUVHZGNuUlAzWWlSRGItVjBmLWlJTzM3QnMwUG9vd0t1SjJjSTJOQ0dPSG56Szl2a0piZ2FTUVU0VjJwZ2lJcFcwSThZRzNKZ0ZJWTJTWjByUQ?oc=5",
-      "tanggal": "2026-12-19T19:30:00.000Z",
-      "sumber": "Espos.id",
       "hot": false
     }
   ]

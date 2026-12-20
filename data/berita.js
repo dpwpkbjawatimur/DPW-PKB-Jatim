@@ -1,8 +1,19 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-20T06:50:16.391Z",
+  "diperbarui": "2026-12-20T07:44:06.402Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Pemilu",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "PKB Sleman Bidik Generasi Muda, Lebih dari 200 Kader Disiapkan Menuju Pemilu 2029 - Krjogja",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOYm1HaDdRcFlaQmlBcDNuMUJYSjAtZnl2MERtQ2ZTcjh4eFZYalB0ZUp5MkZOU3I5ZE80Nnp4cXpEQ3RGclh1RFB6bU9TSzZoRDlHeDU2bG1BRXczekY3TThoLWU3eFZQSmduVl9VT3gxbWJXdG1sOGYxZTUtaFpKT25GemczT0IzRnpaRVpCMnJ3OTA1N1lIUlRJa3k2dWNPT2ZZOGRGNllUSXRwZ2dXOXRnUjdLSldkaGpzaTh0QdIBxAFBVV95cUxObWJBUGxHU2dMV1BfdXFSMlBuSnBNU3BkVVFLNGc2LW9QVGNfVkRoVWtRbE4yd1F2ZlJ5T0xQZjRqY0QtYWtrdTVYNFlhOXJMdjhQT0dQbUpEczZtdXgzS2pvbkhST25JYzhjZEk2Q2t0cjRUd0t5OEsta0lvaS1reTZEYkJLNXNJcnZQV2M4LS1OT2NpekZEeWphMzhXWnRqdWZnaHNLb1VKbVUzS0drLUhueTZxWjVKcWdsVzRQcGZESFNU?oc=5",
+      "tanggal": "2026-12-20T05:40:00.000Z",
+      "sumber": "Kr Jogja"
+    },
     {
       "cakupan": "Luar Jatim",
       "topik": "Organisasi",
@@ -70,6 +81,10 @@ window.BERITA = {
         {
           "sumber": "rmoljatim.id",
           "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTjJxS1dHS0djR05NaHQweDNwVDlWdkxfemNwTXBSMHFOR19nZnB2Ynd3QXdmNEVrZUQ5Y2F3LVR0aXlGcDN2OHhxSGMwS2poaUtmMkxrdTNScmlEVmNwd0t4dnFoaWZ2MkEzb0J4M3E3RVl0a0JNNXJaVTVMaVpMLW1oR0JfemlCRUlTN09qWE1OUkFONHdBODU4UjNwY3BCVHpqODV0ZVI0MExBTTVEWktLZ0ZFbGs?oc=5"
+        },
+        {
+          "sumber": "Memorandum.co.id",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTHdnMEV2U1daclpoTS1XSm16VUM0UEo0cG91ZXlsUGs1TWlQeklvN19BcldiazB6NkVNcTU3ZU43TDUxSi1IVUo4d2Nma0psRVZVZkV5OGM4QzlNTUtLTndudkF6UC1GWjFZTDJCUEttWUdtUjlLTkpUTVJYTTJsY3FOcTVjQjNJelVXNDFEandsMTYxYjMxbDFYRWM5eGxZVTg3WjdZQk1rWllsTGdBLWNyRTZVZDFaS3hv?oc=5"
         }
       ],
       "dpc": [
@@ -189,6 +204,17 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPR2Z4MThacFR6b2l0V1RiS2xlSzhSNFZlMXVTQUJXdVpJWTRzZ1FNb245ZGNIWFFMQlBnc0NzaDR2SnE0bEx3bXVPS2RBU05hcUx0QWJoOEZRTnZuaWpxRU9TXzFnUGZxdV9WVm5vYnJhbzBfQ1puTkx5N19hcjlLTmVqVzI5d1hFa280U0lwOFBET0dCeFhBVENINThJWjJtRmd4azZCNHlYVHlMN19xWNIBtgFBVV95cUxOb2FJdkZuT2czRXhFMDBHclQzTVRZUjBRRDBfTFpqbUNfSTBIbEVUYzNRbXczNXVGYTc4WnZxaEVXQ2h1RlNSamtLV255Umxkd2xQbkNaZXFiZU5pT2RlOGx2bnR2SkJxWWlUR2w2TC1iRWFtMDhxQVEzVkN6YjNJRm5MYjZwLUF6NmlfT0pla0hMYkJSa05jdVFtdDF1WXpFVHA2NWVpUUJpNE5LMTRGWXg2VzBsdw?oc=5",
       "tanggal": "2026-12-19T08:30:00.000Z",
       "sumber": "Warta Ekonomi"
+    },
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "PKB Serukan Bongkar Oligarki, Demokrasi Tak Boleh Dikuasai Pemilik Modal",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPREdjNHhsT0RJU3Y5OF9BaGIzOUpsQ2VRa3lwdEdLNndQZFlzWkxoRlBXc1ZyYmtWVnJiUTVOZk8zMXI0d2FJNUlnQ1B1akJrUkdjZFFjY1lDbUk1Um1qTXR0OUlrQ3VINjdiTGFMNVZlV2NEWU54ZE5rWk9HMUtaX0UwYnpvR1l1U0dBeUJYaEZJbEtwSlM3V0xEVV9QZFFPV0xYVTg0UUVNaVNV?oc=5",
+      "tanggal": "2026-12-19T06:55:00.000Z",
+      "sumber": "NTVNews.id"
     },
     {
       "cakupan": "Luar Jatim",
@@ -2833,6 +2859,17 @@ window.BERITA = {
       "sumber": "TemaNews"
     },
     {
+      "cakupan": "Jatim",
+      "topik": "Organisasi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Kukuhkan DKW dan DKC se-Jatim, Garda Bangsa Siapkan Empat Navigasi Konsolidasi",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZ0pXcFRkdmlEbWtMaU9Na05JWmlRRlZmQnlPZDlKMXZVT280alh6YkRWdEZzRzFobzBrcUNWRWJybTAwUm8ya1g5bGk3b2ZLZHUzeHhWSjBsM3ppcHZCZmpTV3lRLVZhdWthVzZBNERZX3Bvb3I3cnU5T2RPME5STTZGb2x6LVZQUHR0OW1pSXRBeEVSTVczc0VsVE5PRWpydVRxRVBTSDVBTkJvbXVBRWZwalpZNUE?oc=5",
+      "tanggal": "2026-12-13T10:59:12.000Z",
+      "sumber": "Kanalindonesia.com"
+    },
+    {
       "cakupan": "Luar Jatim",
       "topik": "Pemilu",
       "ringkasan": "",
@@ -3044,35 +3081,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZ3JsQWZmeXUwYWtBVmppZmd4ckdGNnA0eFp3SG9pVEo2d04wY1d4cGRjV2kxMnc1RUd0UVFXQy0zUl9jTUZWOU1QeENWZnN3YmtmaWRxSXZ5NEZWZ1R6T3E3NEo2MHdiNjU3RlFBQ29hcUI5RTlhbUVpbjY0RFNxVTFLS0ltWGx2YTRfZ1Y2ZXJBQWNDTkRQV1RhakpzVFVPTDBuVC1yWQ?oc=5",
       "tanggal": "2026-12-13T08:00:56.000Z",
       "sumber": "Bogor-Kita.com"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Organisasi",
-      "ringkasan": "Target pembentukan pengurus di 666 kecamatan dalam empat bulan, pelatihan 10.000 kader hingga akhir 2027, dan tim siber untuk literasi digital.",
-      "lain": [
-        {
-          "sumber": "Kanalindonesia.com",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZ0pXcFRkdmlEbWtMaU9Na05JWmlRRlZmQnlPZDlKMXZVT280alh6YkRWdEZzRzFobzBrcUNWRWJybTAwUm8ya1g5bGk3b2ZLZHUzeHhWSjBsM3ppcHZCZmpTV3lRLVZhdWthVzZBNERZX3Bvb3I3cnU5T2RPME5STTZGb2x6LVZQUHR0OW1pSXRBeEVSTVczc0VsVE5PRWpydVRxRVBTSDVBTkJvbXVBRWZwalpZNUE?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "Garda Bangsa Jatim siapkan empat navigasi konsolidasi, termasuk pasukan siber",
-      "sumber": "VIVA Jatim",
-      "url": "https://jatim.viva.co.id/kabar/29560-garda-bangsa-jatim-siapkan-empat-navigasi-konsolidasi",
-      "tanggal": "2026-12-13T14:22:00+07:00"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Kemanusiaan",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [
-        "bws"
-      ],
-      "judul": "PKB Bondowoso Himpun 25 Penyintas Kerusuhan Papua, 4 Tiba di Kampung Halaman",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPT29yLXV2MEZtVmR6MzZqQjVUVzRMc29hM3R3LUp6YVVhdnBTY0NkTmtIWURyYnBQbm9lbnVRUjRHd3AtU0J6SFJYMFJSckhwU3lXS3Rmd3hZbmk5WlRLWmJhTk1QUFdCdjZrOS1aeUVPYWpkdjNhc3RPakp4YW1YTXp2VWtHYmFLSVFRMFZ1em9WM0U2WkpYYkkzXzU3Z3g3?oc=5",
-      "tanggal": "2026-12-13T07:14:08.000Z",
-      "sumber": "beritajatim.com"
     }
   ]
 };
