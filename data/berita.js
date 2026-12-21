@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-21T06:26:55.701Z",
+  "diperbarui": "2026-12-21T07:53:51.597Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
@@ -8,6 +8,44 @@ window.BERITA = {
       "topik": "Politik",
       "ringkasan": "",
       "lain": [],
+      "dpc": [],
+      "judul": "Legislator PKB Desak Pemerintah Tata Ulang Subsidi Energi, Soroti Beban APBN",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZFZoODN4Mm5xNGgtYlAtSjVNOXBtZkxOLUVGbTNFdkZ5QkhtaUh6dnl2djZKN0xFZXc5ZzFFN0I0dkJycFFLV3l0NHVJRV95VFo1aTgwMExVdnk0NUhNZllxU2Q3dGwtdG9nNFRXV2lsclB5QzM0UGRlYnZBWWJMU1R0YkJFcHdRN0NHZzVqc3Y0cDRObVUtcXBGNWgzd0tj?oc=5",
+      "tanggal": "2026-12-21T07:05:15.000Z",
+      "sumber": "beritajatim.com"
+    },
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Pengganti Wawan Mattaliu Segera Ditentukan, PKB Maros Tak Akan Dipimpin Plt",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQdUNoTUZKZlhTd0c2N1U4QlZZcWJpd043b21DMEMxY3JJMTRTS2IzdDQ5MzhWYzZPTWRTajBybU5Jd3FKUDhHQ2IwSDlTRmlJVzlOWFIxaE02WWlQOERIcXR4NWVVa0prOERUVzNjeTlMeVJwNUdfRGVSVnJqUXVQakRzRDczQUUzaFFyLUhlY3drOEZQcmlvSGNzTElkdzc1RTZzYUxpZmt6SUFEQjM2a1FTb2p1eHUzMlhQcThBc00?oc=5",
+      "tanggal": "2026-12-21T07:00:37.000Z",
+      "sumber": "Tribun-timur.com"
+    },
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Organisasi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "PKB KBB Rampungkan Konsolidasi hingga Tingkat Bawah, Sandi Tekankan Politik Pelayanan",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSFUzc1o4V3gwUmFXVFY2TGVuVlJTcEZ0eF9XMlBjeVN1em0zMm1KYlBWbUNZOW1fY2JYSGxGNUxNZVpPYnJodDdRVFQ2RXliRm96amFSLXZRS0MzeTRmUXdxemRlSGtMOWVMLXllVndZQTZmOG52S0J2d3AzaUk0VVJsYUR6aEQxMi1QN05zNGJoQnpWaUtIdVlRa2hoeWtGejk3cTVnRDFZbGJvYTlKcA?oc=5",
+      "tanggal": "2026-12-21T06:30:49.000Z",
+      "sumber": "Inilahkoran.id"
+    },
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "Kontras X",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOaTNZQ0xlRjdiTDAxVU55ay0wWUN2dGozUFJvVlh6YmhlRHBYSWY3UEFyZXVkZWZ1X1I3ZkpvV0htVTk1dWhjNWk5RGw5RkhBUS1URk9YWnl1dUxKMjZWdnpiQjZQeDlwY2ptX3RUalZId0pTTDlPdENnWWdpdFhrZEFCemQ2dmZheUNGaUREZnpFSmk3dXYxXw?oc=5"
+        }
+      ],
       "dpc": [],
       "judul": "PKB Pidie Jaya Gelar Aksi Bersih Sampah, Wujudkan Kepedulian terhadap Lingkungan",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPYi1zOTR3SlhWRVF3THlrb0h6cGZ2cHQzdTBlc1dHUDlYSllWR01yS09zVzZwOXBmdHUtRTg1QXNoUXMzREgwbE9tZlMxbjZpTjFscmhSM2pqVENMRjZ1LVVKTmRhYWR0akNyUlJIb21jVU1RVWtYemg5S1pxOVVrWVVJWk9IeXZlRTBMLWdIRW1PcE5BX1BHTnM0QXU5X3BoaHJ0Z0FsTFFjaW5BUXc?oc=5",
@@ -1537,6 +1575,17 @@ window.BERITA = {
       "sumber": "jurnas.com"
     },
     {
+      "cakupan": "Luar Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Data PKB Diduga Masih Tercatat Fortuner, Penggunaan Pelat BD 1 H Mobnas Bupati Lebong Berpotensi Pidana?",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNWHE1NWp3N2ZTQjJvOUlkZFBGclBhYWlRWWJPSVl5cGJCaENZNWJ4RnViRy04UXhTeWxyRUt3MDRpSDZ3QUEyeXpPVGdpY1hsVDVXeVFtcHl5eFd3N2N3ejNxNjB2YzV3M0tScllnWVRBZ2pjdVoyR1VuQ0xUeWRkVk54VE1TdEd4TEpnMVoxSU5jMWQ2NGxKSVA2RlZPekNKQ1NPWkVFV0hJM1paTHdvOElsX0ZLRmdQZ0ZqYS1mMUtYWUE2NTl4bVNB?oc=5",
+      "tanggal": "2026-12-17T04:52:12.000Z",
+      "sumber": "Mitratoday.com"
+    },
+    {
       "cakupan": "Jatim",
       "topik": "Politik",
       "ringkasan": "",
@@ -2847,70 +2896,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNOVJtOGs2WTZnNC04QkVkbzdPOVUtSEwzWEJhZkNJYXdjT014RjVIaE5NRHRMRW1TNmtJblZtQmN0TEpjX0ptSVRSVEtVQnh1NDlPcEo4NFpBbDNiRlVQYk9WdlhTUW51Y1RzRnhhUDlsd2ZnT3VzWFBqczdFYkJKVmc1Wk1KRDVsWDJKUnRhMzNCd01QNzhMZEJSWHlfVjJTNmZvN1VONkZuaEgw?oc=5",
       "tanggal": "2026-12-14T08:00:00.000Z",
       "sumber": "rmoljatim.id"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Organisasi",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Kader PKB Depok Diminta Langsung Turun Gunung Atasi Persoalan di Masyarakat",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOUU9QX3pxZ2hkWWFPVnZ4XzFfd24tSW8yUERRRWdXZzFFWHhlYjRyVVpaNXFHSGZzaGhWUzBWajIwUnpuOXNZYkVwVTlWU1pkSnNhQk1KUzd0SEpVdG53SGtRRk1xaFFkVXVuSVFpc05tVFJwdzdGYlpMMjBrOThRbVdERWdva215d2NjRnR1dDhhUTEzTlNOVkJvX0hWQTNZT2V3ZC1rWGJCMXNoSmwwSnQ0VzEybXhHUnZ2YTZXbE1VNTVvaUVRRDVNQkpvdw?oc=5",
-      "tanggal": "2026-12-14T07:14:55.000Z",
-      "sumber": "Arah Kata"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Kabarpolitik.com",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQUjB5dEIzYUVQUktPN0xmSFl5QjE5RFhLR1F4WXNvYXc5SzFKMVFiN1Q4UjJLR2R4YWRXSVI3R1VhTTNGM0dmcXRQa0JZZ1hxcDIzdVh1MGZXWlVlbkVLTDgxbXFXREdGUXpTRWJGOHZSdi1pU1ZpSFdQZDhMRS1wWHBDd3V0MVBhSXpHa3ZXdXNnaE1rU0tjc0VKQXh2cmVPMzJvSGxPcXZtY1NpZTBxM1doemlIbHBCQVF5eA?oc=5"
-        }
-      ],
-      "dpc": [
-        "spg"
-      ],
-      "judul": "Kasus PMI Ilegal di Sampang, Arzeti PKB: Perlindungan Pekerja Migran Harus Dimulai dari Desa",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQVlE2dHhTR2plZDF6R3RsMWRZdE40NVB3Nlc1RWJKWW9nWjJzMEo2OXE3ZUxfNmFiVnlSVzdHaHI0ZmU3QXhuVXFPQVlQU3NMSkdCZS1jZHREdHEzTTI0ajQyT2VlVUhyWnVrRTZGLW9ETW5kOTJPaGlzUC13SHYtTjZhd3ZOLVo4cUx5SXVzVkxpRXBnLXZqWV9pU0t1cmI1bEpvdGNFdWU4YkRKU002dFU0VGtTaS1ScmU1LVZyS2FoM2tsOEhF?oc=5",
-      "tanggal": "2026-12-14T07:04:24.000Z",
-      "sumber": "FPKB DPR RI"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Tragedi Helikopter Jatuh di Ciwidey, Gus Halim Minta Ada Evaluasi Total Alutsista TNI yang Menua",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQQ2NFMkRQMlZ5S3hDbW16WWd6OGFJbDlpMTlYYy15c0xvcWN3MnByd0tDWkM5NUJQWDhMZEpqNjdwbnFDM2ZqZWdwLUpuSmxCYTBWNXVwclRWdnN1bGFSaEFwRWZoTkJVdTFZblpSNFl6bjN3eVJjR3NGbS1HenF0SkppM1ZibUx3djRuU2dYMWsxbmpHWDYwLVhaeXdrcTFCNzNxd0NNeEI2V3A2SDJlS25uNTR0NnZUVFkweFVfRGxxdEtWMnc?oc=5",
-      "tanggal": "2026-12-14T06:57:00.000Z",
-      "sumber": "Liputan Jatim"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [
-        "ngj"
-      ],
-      "judul": "DPC PKB Nganjuk Ucapkan Selamat atas Terpilihnya Ketua dan Rais Syuriah PCNU Nganjuk 2026–2031",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9mclY0cDZjeXJzdEVzTkFHWktaWUdaNm5wSUtMZnVhLWRpd3RHeVBGNTFjYmVrWFFFVGRfem5IdE10aUp5V2NhZDkyZlRxbi1ndlBmaVVBOHNwXzVPekRyQjhhTXlvVndZZnZtQUwtQ3h3bWhaZTZ0aWdlZTQ2dw?oc=5",
-      "tanggal": "2026-12-14T06:41:03.000Z",
-      "sumber": "Tugu Jatim ID"
-    },
-    {
-      "cakupan": "Nasional",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Cak Imin Coret AIM dari Struktur PKB Sulbar",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1PRTVPNi02QXZsZ3RJNDJ2Z1ktMV9LQlNlaWFfOTZVaUtMMEVFNFRiaWdERXNsakVBM2NPWTNvU1hJcEdnMkFrZzBQbXdUMTliM2lkQ2FOdHAtS3hMSjJ4YnZCM2dRYmhlX1JGelQya29INzJiMWc?oc=5",
-      "tanggal": "2026-12-14T06:28:34.000Z",
-      "sumber": "Editorial9.com"
     }
   ]
 };
