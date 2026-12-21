@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-21T12:46:41.109Z",
+  "diperbarui": "2026-12-21T13:53:50.533Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
@@ -2531,6 +2531,10 @@ window.BERITA = {
         {
           "sumber": "Fokus Satu",
           "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPdDg4UUpfT1BkLXV0X0hLeWxsdzN0M3cyUjQyNWRubnVQTmNTdUYwa3JNeEFFSktTV2tqUGVBYW5fN3NEWFY4WU80d1JOZmo1ODEtLWI4ZXJuSG1QS2FTX0VhVk8ydEpfQ1JNaXBTOFd0U2F5a25TNjZZR1A0cFRXUVVZb1IzRDViVHNmYkljRUwwVlhsUWJ2VGRwMDNqWm9GUzVldmdtZThyNEU1S1l2STcyUjNFY0Fj0gG-AUFVX3lxTE81TkYtaWFsXzdaM2lYeENfOWs2aDhIN1dmUHN2TlNuS0NkZFlDWUlVODhiMktLZVNqNFVUZ3I5Y3J5LUlYaGZrcnVxX1MxbXBfNWgtR2tGNE5oYkJJWHVWdmY1ak5lWGY5cmF3bDl4T1dwNDd2LV9faEJ1S3AyaEpOMUgzQWtRQ29UcmtPcXJkaDNLeUZILXJzZlZjMzdIakpiV0VqVWh4WllTUXJmZWJTYzdyZTlvY2ZUdDU0OXc?oc=5"
+        },
+        {
+          "sumber": "rmoljabar.id",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1pWTl0NVdXU0NMWUxwLV9UUDBfMWRILVczWHdSSnNBVUdPZmV3ak1PdWVXY1o0WTBGLUtuMUpleFgzenRXQ25sM0pKQWZrRkpsN1RBV3Ywd3kwSzNZR0tIV19uOVl0N3pjMlA3aXUxN1dsM0ZkYTc5QmRnSks?oc=5"
         }
       ],
       "dpc": [],
@@ -2775,66 +2779,6 @@ window.BERITA = {
       "sumber": "Suara.com",
       "url": "https://www.suara.com/news/2026/12/14/210601/cak-imin-usul-sekjen-di-semua-kementerian-dihapus-ini-alasannya",
       "tanggal": "2026-12-14T21:06:00+07:00"
-    },
-    {
-      "cakupan": "Nasional",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Legislator PKB Soroti Aliran Dana BUMN dan Kementerian ke RANS Entertainment Capai Rp324,8 Miliar",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOX0IxSmJOcDh6ZFE1ZUJscU9LcVhaX3lkRXY2X19Qa0w4OW9hRF9uWERyTF9ka2d3Nm5vYVBSSl9sNThDOUJ6SHJWcHB4aFF3VXY4UldFRFJsdFBtSHQ5VkVFa3h3QmcwV0xkSVh2RTFhNjBZTzgybGVUN2tGbFB6SGZ3NHprYjJTZWJDbFZjVlUtZi00b09IMWg5YUI3eXA2QmdfTy1yMFpBTC1TRXFIRE5MelVJRHBzQzZtaHF4RXVNelBYNnlMZzByeXMxcnBmU292ZDB5eDdweW9NTnlTX2Jn?oc=5",
-      "tanggal": "2026-12-14T13:50:07.000Z",
-      "sumber": "Pikiran Rakyat Garut"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Kemanusiaan",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "DPC PKB Lahat Salurkan Bantuan kepada Keluarga Korban Keracunan Sumur di Desa Arahan",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQNG9vMVMyaVhKdDFjQXYxS1E5ZThNak1XX1hJYWJ6WjVGQ2NKcnp1R1k5VUtuLS05MXRjNmJCR1RaQ0p1dnYwaDloUW50QkVNejJyLTZWVHRCcGZpeXFKN1laYllFN05objFJdFl6U00yWGVzWnIwai1BQV9oY2E2eHVqMUp5TzVJWl9OTWtHbTgwZEh4YnNTVS1wVGxLcTlNRDNUQ2ZrMFVrb2tOYnNibXJaUi1KTm1JZGNxVA?oc=5",
-      "tanggal": "2026-12-14T13:28:00.000Z",
-      "sumber": "HaluanSumatera.com"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Organisasi",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Tribun-timur.com",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQby1CSDJzTm5UU1l3dzBrZGtyRW5HS3JPczZ3dDdndFc5R2VuWUdZS0RURXhHQkF2M0J0MWV3cm5USHdsSEZFd0NBVk9MekJtU2VnbHVPZXhqQ2NvUGVSY2RhNWNtT085RnBSWVRKQW9BRXJGaG5hcHhELTlsVUdnWEVnWEx5LTVRa3pRaHB0Vm5CeDRBNTdaNEhLR2UzUklrU2szSFJTOFBPT0diZHItVXhSUk1tR3R0ODlZ?oc=5"
-        },
-        {
-          "sumber": "LintasKabar",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQOFB4cE4tc3lRYUc4Q2syU0tpQjVrVmF4U0w5WHFFbXNuNTRZWW05bUVmYjgzYmE2QllkY1ktODVTZk5RY21xMlNna3VzTW1kai1GZFlXVG5YMzJhS2M3TS1aZjlIQ1N0ZGFmRnNRWUc1U2NWZ28xMTJEQWVZTFFCUXBFTXI2ZjcwbzVMbExPT0ljQXVpNXEySEE3VDRqaEZlUzJSY2hfTHdmY28?oc=5"
-        },
-        {
-          "sumber": "harian fajar",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPVThsM0pSMEJsRXdIUVhacUZweU1iVWR2T25VSGxfUkhNaGNGeG1rQXpPdkFYdXlaNG9yaDFMdm9SMUQ2eHdkTEE5eVlrVmRRQWFKODhtemYtRmZ2WUJiRlBySDFLWVNLVC1FZXpuREFlUnN0RnpoVGFaNGJVQ0MtMm1aLTRRSFVsLXlvNFBRLXRwbTk2Q0luSVdaRGtqX2V0SnViU1V4Q245dU0yWFJ0ZC1JVQ?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "Panji Bangsa PKB Sulsel Gelar Dikbar Perdana, 100 Kader Dari 20 Daerah Digembleng",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZk56WmhFcUFHcFNGbWpjNWJhNk83Z3NKVG5wMVVDY3VZX3NrZGltcEpUbmVtZjVCd0VxRWxMd05aTUZVS1BBNjZ5T3p6ZTZJQ1cwZDdsR1BkMUI4RmM0Q1VXODhjYklWRFV3ajFPY0QxcFkzWkVOMUgwOEtadnB4RHZHU0p5WDc4Q1liVkQ5YXlSLUtzc0sxVTRmYlB1dmNwTkE0M25oQ0hCMGtmYWFZVw?oc=5",
-      "tanggal": "2026-12-14T13:17:52.000Z",
-      "sumber": "Trotoar.id"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Organisasi",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [
-        "sby",
-        "lmj"
-      ],
-      "judul": "Dilantik di Surabaya, Garda Bangsa Lumajang Siap Garap Ekraf Pemuda dan Kawal Solusi Problem Gen Z",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOYXhsNW90OENCNE92YWo2VFQzU1FnOWlKS0FIOXZ1WGJOQmdwbkVUaFFBclNId1lUVlhFMGdkRjFxU0V4WUNBczNUc2JvUTJUcnYwaVU4NktWdUpIcEdsOGZ0ZzJkLWhZUkVDVUViQllRX0RjM2JHRlpodGFaMmtMbjdfVmhvWTFVYkxOU19EeDFibVJrRzNCNFJkWk9kRXYybkVWdGpZeHlDaXBoR05TSU5mYml5ak5OVkdyVFdOQk5GSGltdHJQWHFyc1kwZ9IB0wFBVV95cUxNN2E3Z0hNYmdqeUd3STRVekpfczFQeE5wQkZDck5PUlY5NmJLVEdDTnlBM2xEcXFUNm5KOWcyZGd0MVZRbzc0RE9LUFpVQ3Y4RVBibkFwREx0NHd4bGNiTGgtNXl3ZWI0YWViOXprN0M5YkxrbHZPZ1dUUzJNVHFKMVhTV2dfRl96c1ZQNy1DVzhUckhvVlFpaEVuQzlKNkpDcWFaWjRFYzQ2aWtGSnNiSllVVlRoUkhpRlR4aXUxaEhSeDJCTmhodl9HTGF0Mm11c2dv?oc=5",
-      "tanggal": "2026-12-14T12:59:00.000Z",
-      "sumber": "Lumajang Satu"
     }
   ]
 };
