@@ -1,8 +1,19 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-21T14:44:58.169Z",
+  "diperbarui": "2026-12-21T15:41:34.998Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Kemanusiaan",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "PKB Kuansing Salurkan Bantuan untuk Korban Banjir di Empat Desa",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSWg5ZFppZUxRSUxicmt3MUxMendzY2hZcnRWSmZoMlVxb3NzZW5QLXVnaUpPN3BhYVJiNmZpUkU2Zkp5anFYRTlpR3VqTFFGNTBKLVpXRGx6UmhmdHBZSkMtRGQ3ZXQ5VEpiU0JwcFpiSHJxMld4UHlCMVNOYlVhYjV4Ykc0TVNfcEhTbW1EUFJnb1ZNaEhCaHVHYm5fSmNHYkUtdUY5UkRHVmRibTBEREhJZ09JVkhiblNv?oc=5",
+      "tanggal": "2026-12-21T14:44:00.000Z",
+      "sumber": "CAKAPLAH.com"
+    },
     {
       "cakupan": "Jatim",
       "topik": "Politik",
@@ -2778,20 +2789,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUmFsYXVwTVIwakptbzlUdDltWHFZR2h1aUh1cm5mYkYwdWhNaWhGRHRlYTQwNkNtSmdYOERQbUpwSHZ4TEtLcy1IY19Uc1ZVeWRoTkpWczhuMmFZdkE4enpEZUtiY29Vb3BQWnFNdjNYeHF6ZnpLUmp6WXRieUxUdzBicjZmdUozbk8wMll2ZHRjRjRXWUhfaDZkTTh5cXB6LWZxdFFPNUtOdTVfQVI3RkZkaw?oc=5",
       "tanggal": "2026-12-14T16:10:45.000Z",
       "sumber": "Liputan Jatim"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Kemanusiaan",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [
-        "mlg-k",
-        "mlg"
-      ],
-      "judul": "DPRD Jatim Hikmah Bafaqih Dorong Perlindungan Anak Terpadu di Malang Raya, Visum Korban Kekerasan Harus Gratis",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBybDl0RTJiclo2bTZrSmdIYm9CZ2lYdFA1ZEpUN0dpSTVtN3hnSzJ2OHB2aktySnVnM1ZTTkhpUVotX3pEZWVUTW91LUZoQU1rZ0lhbGUxdGp5TVdNMTRXTFFFeTVtemlreWwxTy02amlaV0ViUXgxNGFxak8zZjg?oc=5",
-      "tanggal": "2026-12-14T15:04:09.000Z",
-      "sumber": "JatimSatuNews"
     }
   ]
 };
