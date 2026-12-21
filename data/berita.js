@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-21T10:44:27.082Z",
+  "diperbarui": "2026-12-21T11:39:21.063Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
@@ -578,7 +578,12 @@ window.BERITA = {
       "cakupan": "Luar Jatim",
       "topik": "Organisasi",
       "ringkasan": "",
-      "lain": [],
+      "lain": [
+        {
+          "sumber": "WartaKepri.co.id",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZWpLRENfOFlVTk80MHphWWE5Z1VIS081TzFQa1Q0Rk1QaGhwbENqZFZYbGRYUkZtQWhIeVhIc1ZwSWJwT1JBRkhTVTdmdDBoT0FKR1dIMk1zQ19PN3V4UU5YVldEWlAtTGJ6T3UwRzBTdGE3d1ltVUkxT0JSdjdydXVQUGo0MHp5RjdjRHJ5MXlzV3hsM191Vk04ZENZV0E?oc=5"
+        }
+      ],
       "dpc": [],
       "judul": "Hadiri Pengukuhan Pengurus DPC PKB Gowa Periode 2026–2031",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNN05rMU5tMy1kTmd2dUVKdHNQcnh1SkVpTU8weFhFSnZ3ZEF6S2w3c1l6NUtEZGY4VGpMT2ZXUGRwYkR2Z2NaYU1CZGV0TkdQaGdWODZhT2czbDNrOGFpNHRUN3BLdXZMUnN1TWVrUERndkQzcmZXY1BzTy05bFc2c1htdDFja3dP?oc=5",
@@ -2863,28 +2868,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQSGJ4VHJvY0d5ZFpNcXdsV3gwVjhVemJEbGFsYU0wM3VjT1FNQk9rVXpZd04tLTdlRlpLd2FoX3VFZS1WUV9hZ2c2ZjhmUXZ5VTlPM2NXVnE0a2Ffamktc2NrdkptN0dsYmwwYXpLeVQtVEV0aVNtbzg4SEhTRjB2Y0Z0b19vUzFyUHNBMUNTVHhkbDFFekYybEQ4RVFKXzZEdG1CN2xfRXVnVE02UGM2Rzh3VXFFMFpVaXRackExSkhFSU1jcXlDOXgwQ2rSAdIBQVVfeXFMTmdodzZ1SVYxTVEzV0xDcWhGUTkxOEJROXNxRzFZS1V5VDktTzY2LW84akVXOWFqY1NBdnoyLUVzSnlwbFdKTHAtV2JfZzJjZ1pkaTdKRWRkTE0xZ0hzVVNqRW5EaUxnd1hGTjZJX0JnVGNOMzgwU2hVQlhSTy00QXBVUGVHWmw2WGs0c0NhU3FXWWt1eHhPTzJHSnpZWnAwc0xPLWc1WFNOOXVWQkdNVjVvRWlqUFMzelN6TmN1cHAtY2FaU3plaXBLMGFUdG9wUUt3?oc=5",
       "tanggal": "2026-12-14T11:53:47.000Z",
       "sumber": "Kr Jogja"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Nataru 2026-2027, PKB Ingatkan Pemerintah: Keselamatan 127,78 Juta Pemudik dan Wisatawan Jangan Diabaikan!",
-      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPa0ZLamlIaFgxOGszRGNYSnJfeHAwSF81TUlpVU5pdlI4QXE2Z2hXYzB4clQ0eENUYmgtR1JURTAyQjUtcmpfc2xSb1FiRVMtcHVhbDFMMEM4UWI4R18yY2xjLTJ5RkF6dl84ZEdNektGNXItUEJuTE02bExQVnN4OElfOGZmWVZNSGFrcXlHSGxvXzBzeFhJR2dKNjhkMTNoUFZvcVlHNWRmcGR3eEIwcjVIYXhkRGRhb3lmX3JZN0liRjlpYjZIb01vcW9XMjFFUXlaQnAwRDBFbGlHd25MRDBBekl4dXZUaEE0dGtsamtCZURCRXc?oc=5",
-      "tanggal": "2026-12-14T11:08:06.000Z",
-      "sumber": "Pikiran Rakyat Kuningan"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Pendidikan",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "PKB Dorong Pendidikan Dayah Diperkuat dalam Revisi UUPA, Dana Otsus Aceh Menjadi 2,25 Persen, Berlaku hingga 20 Tahun",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxORGswN01xcjRRZFZhT1RlWEZVVUF0NFBKLUdhVFJXWFQtVlRVSFM4dXk5Zk5aVThHYVplUkVpWEtZdzlOWGQ2Z0ZWOU5malNURGtNVVEwNENsSUYzUjdweVJzTmFXS0JfVUJQMGw3RFllcDU1amhqTXN1OV9acVl6cldtRHZnUUxVVlBTdXdLMWFhU0dYTTZoclJ3YllxTTJ0VnpocFczVW01ZnF1MHRYVzZxTEsyQmhBWjY4RWFfUEtNenZmYWY3ZlhxcVBsZGhZSElia3d3NGlYYWp6c2xkdElQdFpVVWdqLXVV?oc=5",
-      "tanggal": "2026-12-14T11:03:29.000Z",
-      "sumber": "acehnews.id"
     }
   ]
 };
