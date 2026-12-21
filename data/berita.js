@@ -1,8 +1,32 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-21T13:53:50.533Z",
+  "diperbarui": "2026-12-21T14:44:58.169Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [
+        "tag"
+      ],
+      "judul": "PKB Minta Plt Bupati Tulungagung Tinjau Ulang Pemangkasan 30 Persen Dana Hibah Ormas 2027",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOalpSbnZRSlAwSTVKZTNzeUFJbFZaanRmb2picVRvVFRHa19FUFF0OWZ6eEc2TVZzb2Vhb2c2dTNTby1TX3ppd3Q0Uk5UakU3aHJkcXRTYWhzZGpsNnF3NFZUbzFiRkgzZDhZSi02OUZkaDFpbmd5RGF4UERqY05YQlQwcmV6dHcwVEhVVGdPTDhDT01QSExITWtXSXlTMW5XV0FlVFdPNl9vdzVHUjFZUnhtdDIwdw?oc=5",
+      "tanggal": "2026-12-21T14:13:03.000Z",
+      "sumber": "KPK-Sigap.com"
+    },
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Pemilu",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Wacana Caleg Minimal S1, PKB Singgung Kesempatan Sama di Pemerintahan",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcTJtYWRCVWN3cW5fQWlNSWxCQV81WVZqclpQd3puUXVfMURweVUxMXFBMnpERS1uVDFEd2ZhTXpEelZNeU5ZeF9mdzlhMWRBOHRDdnJ4QnZkQmlVeVhpbkZwc05ndHRYRDdHSGQ5QjM3VmpPcV9kZEZFSzZCZjl1ZE5pUldXMlFRMldnM1ZJXzVmRUwyS3hYUm1aR0gzSGEtblFOSEZENFdudWJD0gGyAUFVX3lxTE9mMmxzZmR1TzBtOEZzcUlTb3RIRGwtb3FjbWVnakJaYW9hcDA0Sl9hOFVyWkRwdXgwd0ZxUThCeTlsWV9UMVNGWWhIcWJJN0cxWnVXeDdKOUQ0anZQWnhtNTNPRDFidmtvTVFLNTB4QTdKQk5SWkdGTFBvT1RWeWYtbWlOUzBoLXFPbjIwMndSaWhJUEdjWlIwNm51NWY5WGxuRkhfSW14UzdCWVJUN2taUmc?oc=5",
+      "tanggal": "2026-12-21T13:59:26.000Z",
+      "sumber": "detikNews"
+    },
     {
       "cakupan": "Luar Jatim",
       "topik": "Organisasi",
@@ -2768,17 +2792,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBybDl0RTJiclo2bTZrSmdIYm9CZ2lYdFA1ZEpUN0dpSTVtN3hnSzJ2OHB2aktySnVnM1ZTTkhpUVotX3pEZWVUTW91LUZoQU1rZ0lhbGUxdGp5TVdNMTRXTFFFeTVtemlreWwxTy02amlaV0ViUXgxNGFxak8zZjg?oc=5",
       "tanggal": "2026-12-14T15:04:09.000Z",
       "sumber": "JatimSatuNews"
-    },
-    {
-      "cakupan": "Nasional",
-      "topik": "Pemerintahan",
-      "ringkasan": "Ketua Umum PKB Muhaimin Iskandar mengusulkan penghapusan jabatan sekjen kementerian dan pemusatan kendali anggaran, untuk mengurangi ego sektoral. Ia menyebutnya masih gagasan awal.",
-      "lain": [],
-      "dpc": [],
-      "judul": "Cak Imin usul jabatan sekjen di semua kementerian dihapus",
-      "sumber": "Suara.com",
-      "url": "https://www.suara.com/news/2026/12/14/210601/cak-imin-usul-sekjen-di-semua-kementerian-dihapus-ini-alasannya",
-      "tanggal": "2026-12-14T21:06:00+07:00"
     }
   ]
 };
