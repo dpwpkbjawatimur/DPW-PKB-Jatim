@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-21T08:51:46.888Z",
+  "diperbarui": "2026-12-21T09:50:13.573Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
@@ -35,6 +35,19 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQdUNoTUZKZlhTd0c2N1U4QlZZcWJpd043b21DMEMxY3JJMTRTS2IzdDQ5MzhWYzZPTWRTajBybU5Jd3FKUDhHQ2IwSDlTRmlJVzlOWFIxaE02WWlQOERIcXR4NWVVa0prOERUVzNjeTlMeVJwNUdfRGVSVnJqUXVQakRzRDczQUUzaFFyLUhlY3drOEZQcmlvSGNzTElkdzc1RTZzYUxpZmt6SUFEQjM2a1FTb2p1eHUzMlhQcThBc00?oc=5",
       "tanggal": "2026-12-21T07:00:37.000Z",
       "sumber": "Tribun-timur.com"
+    },
+    {
+      "cakupan": "Jatim",
+      "topik": "Legislasi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [
+        "bwi"
+      ],
+      "judul": "Tinjau Bandara Banyuwangi Jelang Nataru, Anggota DPR RI Nasim Khan Dorong Pembukaan Rute Internasional",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNWUZVbk1CM19xbzNkMU04MGJ6YVZsVXk4OXJidEpydktUZWI4UHZoZnRpSEQtTXpWX0ZYdnVwNDVkYkJVLXRNYVNhWG5IYUxtTHZsMnpuc2UzU0RxYVNlSFVPZVJQRGNCSUV0V3BCWnU3eld1SUhBdy1HdFVCWkhBZ2xyS3p6S2JSSkVodEh4bHhhRUo3enVCTTAtYmV5YmxPZDFPVHpqVDVvdGMzNW5QSktkX1JZSWhIQVJoY19LMHFFUQ?oc=5",
+      "tanggal": "2026-12-21T06:41:06.000Z",
+      "sumber": "BWI24JAM"
     },
     {
       "cakupan": "Luar Jatim",
@@ -2850,28 +2863,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUHFCYW9IZUpmRXZBejlVZVFrcEVSa2I1RlZvZ2R5VUwtRk1UNjRLQlM4RlpqOWhTTlRMLWNlVnNyMkx2MnI1SGZOMnhPd1B6SVNGX0pjejlKNlltUml0UDBZT3FqT1Z4WW4zRE5PTm1QYWsyLVVjVGF2ZWQxaERaRnpQcXQ1VmJ2VjBnWUFOLUl3MWJHUDVCZ0gxV002c2d2N2c?oc=5",
       "tanggal": "2026-12-14T09:54:10.000Z",
       "sumber": "jurnas.com"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Berita Terkini Topik Hikmah Bafaqih",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5iRGNfblhnNV9Sa1RlOFBOVTJQRUtkUkxPMzJ4YWM1Y0tLaXBjbHUwTWlNdTlXTVI4OGhjMlpERFNwT0ZRcXl1OVpqNFdic3oxRHd2VFBB?oc=5",
-      "tanggal": "2026-12-14T09:25:33.000Z",
-      "sumber": "Jatim TIMES"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Ekonomi",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Jaelani PKB Salurkan 80 Ton Bibit Bawang Merah untuk Petani Buton Selatan",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQLVpFeE1JSXlkekJ0NmdJQUg5ZHZTRVdDalBSYWpKenQyb2pYeTRHUXo1SWlhZ09qTzVocVlmcWNIa3l5ZzN0S0xLSkN5YllZZC1rdXZUTHdxQ0g2ZXNzaHEyWkc2cElFb0hvZjA5Y2NNeTFqM1BURWN5ZU9QQng1OXlQd2N1NVhROFFUNmFDTHhDUUl2Sk9FVmwtWWwtM2dTalVMX2FSOEdUN0RTZ1pSeHl3?oc=5",
-      "tanggal": "2026-12-14T09:01:00.000Z",
-      "sumber": "Radarbangsa.com"
     }
   ]
 };
