@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-21T22:30:54.983Z",
+  "diperbarui": "2026-12-21T23:28:24.385Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
@@ -50,6 +50,17 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcTJtYWRCVWN3cW5fQWlNSWxCQV81WVZqclpQd3puUXVfMURweVUxMXFBMnpERS1uVDFEd2ZhTXpEelZNeU5ZeF9mdzlhMWRBOHRDdnJ4QnZkQmlVeVhpbkZwc05ndHRYRDdHSGQ5QjM3VmpPcV9kZEZFSzZCZjl1ZE5pUldXMlFRMldnM1ZJXzVmRUwyS3hYUm1aR0gzSGEtblFOSEZENFdudWJD0gGyAUFVX3lxTE9mMmxzZmR1TzBtOEZzcUlTb3RIRGwtb3FjbWVnakJaYW9hcDA0Sl9hOFVyWkRwdXgwd0ZxUThCeTlsWV9UMVNGWWhIcWJJN0cxWnVXeDdKOUQ0anZQWnhtNTNPRDFidmtvTVFLNTB4QTdKQk5SWkdGTFBvT1RWeWYtbWlOUzBoLXFPbjIwMndSaWhJUEdjWlIwNm51NWY5WGxuRkhfSW14UzdCWVJUN2taUmc?oc=5",
       "tanggal": "2026-12-21T13:59:26.000Z",
       "sumber": "detikNews"
+    },
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Organisasi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Harapan Wakil Bupati Kepada Pengurus DPC PKB Lingga 2026-2031",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZWpLRENfOFlVTk80MHphWWE5Z1VIS081TzFQa1Q0Rk1QaGhwbENqZFZYbGRYUkZtQWhIeVhIc1ZwSWJwT1JBRkhTVTdmdDBoT0FKR1dIMk1zQ19PN3V4UU5YVldEWlAtTGJ6T3UwRzBTdGE3d1ltVUkxT0JSdjdydXVQUGo0MHp5RjdjRHJ5MXlzV3hsM191Vk04ZENZV0E?oc=5",
+      "tanggal": "2026-12-21T10:40:10.000Z",
+      "sumber": "WartaKepri.co.id"
     },
     {
       "cakupan": "Luar Jatim",
@@ -1103,6 +1114,10 @@ window.BERITA = {
         {
           "sumber": "Warta Indonesia News",
           "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNS25OaENrbGNDbk81U2tNUUFfWVhMTjExTGZtV0Ixdms4MWNhYUstem8xT0tRc2ZmTEhnbHVGY1BpbzljNTNyM21lMWNWN1JXT21Ed05pTy1nemkxVmpqdnZncjh1Wk84eG5Cb2tQdnJSQ2lLbmF4ZG1ZTmotTzM1X3pJOGI?oc=5"
+        },
+        {
+          "sumber": "Pontianak Post",
+          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNeDB6X1RmcC1JNDdLZnBfQnZMUmk2bXZfRWdnNi1CTE5NalFuUDRQU0pPalFDOHo4YjJvT0UwMWhTZkp4ZWhWTjFxakhmQmpQUTdtZ1VxMmdtaWRNOWJ3VERXTGYtSFR0eWpvcG9WeUNET2poU3VIdWRfN0pwTkFsUmlSdlJ0OGRsdnpfOGV5ZlFJdWNvc0h4eGxacDY1dm95QTdHYXpvMzVNV0VLR2tHalViV051dHJDQVlDWUt5UGNqZE1BZUNnLS0tOFg2LVotUmF3Uk5xcDV5WGl3NXZTUmk0NEo0MXZw0gHuAUFVX3lxTE5zTmtLVjNQMUE2aHE2M18wUTJmMFJSMnZrVW5nQ25GYnQ5OWxxempYNm80LU0xZjFMNWhkVXJWSTFkeVV1SC14Q0V5VGZQblVtaEs3NDhib0xvc0RoaldjV2ZkNlpUTGc1Z252M29BcE5QUjI2Z2J0MG1jcDI4ZXdSTENYTjNNa1o4LVRzd1EzbmJyb3dHMlo5ZmpGMzVzR0g3Z09icmVFY29OcDUwZUFBTWtSVkV2cWJxUERGaFVfT3hqQ0dNZ2phQlllV25hMTlHMkpkdlhFUFFSa2MtX01QSnJQczhjYUtSMXhDT1E?oc=5"
         }
       ],
       "dpc": [],
@@ -2842,17 +2857,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOaFo1UXIxdWxFRXFHNW9GcHJDRWF5SnJfZnFReU1yVUlPUHVTYlNrci1PSGh5NTJGSjBqbjItQnFFWF9pelhfUzBER0VsQkMzcUhCZEFDS3NRajFYNDVjZHdvaGZIVFlaVWh0WERkaXRXS0VoeThfbkVHN0dJNmhyWmVVdzl0bk9ITmpjTTRzZ29wQ1hfSkJiaVhyOHJpbTctQUFBNmZOUHhJY292d3AwZFNGbWJ3ZjRkRjZ1MXU3dERYdGZVMGdESGc3Umw?oc=5",
       "tanggal": "2026-12-14T23:35:41.000Z",
       "sumber": "Kedai Pena"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Organisasi",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Anak Muda Gunungkidul Berkumpul, Bentuk Garda Bangsa PKB Gunungkidul",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPM19KX2c4OTNVRS1FZDlSM3JBMWt1eGRBX3VtSUdfQWlFVVA0SnlVUGgwWDlCNThtREdjd1FtZGZQN3Rqa0c3RnpTNlMwM2V1QW96UVQtd0dGWEp5RFQ2Rk5ZNHA2VmlEUXAzRXlyZlc4cXVvVTBwSVc0T1AtRW5mbmxQVjZZbDdyeE05VFhPYXlrb0ZhOExSYThrYTQ3czJtMFlzM01YN0FMS1VXVFB5S2tRQjdob01L0gG-AUFVX3lxTFA4TkdscHZpSThGMks0UjlDZUxiSVhSYmdZeUFEWGhaVl9DTXJnTldjdkFndldUN2NCRklpcUZnQ2d6cDBuNnlBZ1o1QS02SlU0R3FiY2NvVXM1OVRvSG5nd3U2N3JFLU5JOEFRamMxbFQ2Vk9NenBndE00ZGR6alhkR0RyM0hHamE2c2MyYXZnMl9XaGpVMGFIOUU3TmQyZThxS1BSTjhtV052bjJRYXlFRk1zZzZmcDBET2dVbWc?oc=5",
-      "tanggal": "2026-12-14T23:07:39.000Z",
-      "sumber": "Radar Jogja"
     }
   ]
 };
