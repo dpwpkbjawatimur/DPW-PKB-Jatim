@@ -1,56 +1,34 @@
 // Ditulis otomatis oleh scripts/update-berita-jatim.mjs.
 window.BERITA_JATIM = {
-  "diperbarui": "2026-12-21T20:31:06.550Z",
+  "diperbarui": "2026-12-21T21:31:50.983Z",
   "metode": "Google News RSS + Google Trends (Jawa Timur) otomatis",
   "tren": [
     {
-      "kata": "al riyadh vs al-hilal",
-      "volume": "1000+",
-      "tanggal": "2026-12-21T14:10:00.000Z",
-      "berita": [
-        {
-          "judul": "Inzaghi Ungkap Alasan di Balik Pergantian Bounou dan Jelaskan Absennya Salem Al-Dawsari",
-          "url": "https://www.goal.com/id/berita/inzaghi-ungkap-alasan-di-balik-pergantian-bounou-dan-jelaskan-absennya-salem-al-dawsari/bltf217b9f50cb18aca",
-          "sumber": "Goal.com"
-        },
-        {
-          "judul": "Prediksi Skor Al-Riyadh vs Al-Hilal: Statistik dan Head-to-head Liga Pro Saudi",
-          "url": "https://jambi.tribunnews.com/superball/1213741/prediksi-skor-al-riyadh-vs-al-hilal-statistik-dan-head-to-head-liga-pro-saudi",
-          "sumber": "Tribunjambi.com"
-        },
-        {
-          "judul": "Trezeguet Terima Kartu Merah dan Absen di Derby Al-Hilal",
-          "url": "https://www.limapagi.id/trezeguet-kartu-merah-derby-alhilal",
-          "sumber": "Limapagi"
-        }
-      ]
-    },
-    {
-      "kata": "ittihad fc vs al shabab",
+      "kata": "bilbao vs betis",
       "volume": "500+",
-      "tanggal": "2026-12-21T17:20:00.000Z",
+      "tanggal": "2026-12-21T19:30:00.000Z",
       "berita": [
         {
-          "judul": "Video: 13 Menit Gila, Tembakan Keras Bergwijn Selamatkan Al-Ittihad dari Awal Mengejutkan Kontra Al-Shabab",
-          "url": "https://www.goal.com/id/berita/video-13-menit-gila-tembakan-keras-bergwijn-selamatkan-al-ittihad-dari-awal-mengejutkan-kontra-al-shabab/blt804fe71d62264923",
+          "judul": "Saksikan Athletic Bilbao vs Real Betis hari ini: Siapa yang menyiarkan laga di TV dan live streaming?",
+          "url": "https://www.goal.com/id/berita/saksikan-athletic-bilbao-vs-real-betis-hari-ini-siapa-yang-menyiarkan-laga-di-tv-dan-live-streaming/blt3787c73fa5d9e5d5",
           "sumber": "Goal.com"
         },
         {
-          "judul": "Dua Laga Liga Arab Saudi Sajikan Persaingan Empat Klub",
-          "url": "https://beritajejaring.co.id/jadwal-liga-arab-saudi-januari-2027",
+          "judul": "Terzic Pertahankan 23 Pemain Athletic Bilbao Hadapi Betis",
+          "url": "https://beritajejaring.co.id/terzic-pertahankan-skuad-athletic-bilbao",
           "sumber": "BeritaJejaring.co.id"
         },
         {
-          "judul": "Prediksi Skor Al-Ittihad vs Al-Shabab di Liga Saudi: Head to Head, Susunan Pemain dan Daftar Cedera",
-          "url": "https://www.pikiran-rakyat.com/bola/pr-0110624079/prediksi-skor-al-ittihad-vs-al-shabab-di-liga-saudi-head-to-head-susunan-pemain-dan-daftar-cedera",
-          "sumber": "Pikiran-Rakyat.com"
+          "judul": "Prediksi Skor Athletic Bilbao vs Real Betis: Statistik dan Head-to-head di La Liga Spanyol",
+          "url": "https://jambi.tribunnews.com/superball/1213729/prediksi-skor-athletic-bilbao-vs-real-betis-statistik-dan-head-to-head-di-la-liga-spanyol",
+          "sumber": "Tribunjambi.com"
         }
       ]
     },
     {
-      "kata": "trabzonspor",
+      "kata": "trabzonspor vs kocaelispor",
       "volume": "500+",
-      "tanggal": "2026-12-21T16:30:00.000Z",
+      "tanggal": "2026-12-21T17:40:00.000Z",
       "berita": [
         {
           "judul": "Süper Lig'de ilk yarı tamamlandı: Amedspor mucizesi — Trabzonspor'a 90+5'te şok gol: Kocaelispor 1-0 kazandı",
@@ -63,119 +41,141 @@ window.BERITA_JATIM = {
           "sumber": "Konya Şehir Haberleri"
         },
         {
-          "judul": "Thomas Reis’ten transfer ve ayrılık açıklaması!",
-          "url": "https://www.61saat.com/thomas-reisten-transfer-ve-ayrilik-aciklamasi",
-          "sumber": "61SAAT"
+          "judul": "Franculino Dju: 'Çok üzücü!'",
+          "url": "https://www.hurriyet.com.tr/sporarena/franculino-dju-cok-uzucu-43422224",
+          "sumber": "Hürriyet"
         }
       ]
     },
     {
-      "kata": "ombak",
+      "kata": "ittihad fc vs al shabab",
       "volume": "500+",
-      "tanggal": "2026-12-21T14:00:00.000Z",
+      "tanggal": "2026-12-21T17:20:00.000Z",
       "berita": [
         {
-          "judul": "255 Mobil BYD Terbakar setelah Diterjang Gelombang 12 Meter di Spanyol",
-          "url": "https://www.beritasatu.com/ototekno/3050233/255-mobil-byd-terbakar-setelah-diterjang-gelombang-12-meter-di-spanyol",
-          "sumber": "BeritaSatu.com"
-        },
-        {
-          "judul": "Dari Spanyol, Tanzania, hingga AS, Cuaca Ekstrem Landa Tiga Benua Sepekan Terakhir - Suara Merdeka",
-          "url": "https://www.suaramerdeka.com/internasional/0418070120/dari-spanyol-tanzania-hingga-as-cuaca-ekstrem-landa-tiga-benua-sepekan-terakhir",
-          "sumber": "Suara Merdeka"
-        },
-        {
-          "judul": "Badai Diane: taman dan kebun ditutup Sabtu ini di Île-de-France",
-          "url": "https://www.sortiraparis.com/id/berita/di-paris/articles/361907-badai-diane-taman-dan-kebun-ditutup-sabtu-ini-di-ile-de-france",
-          "sumber": "Sortir à Paris"
-        }
-      ]
-    },
-    {
-      "kata": "chelsea",
-      "volume": "200+",
-      "tanggal": "2026-12-21T20:10:00.000Z",
-      "berita": [
-        {
-          "judul": "Premier League LIVE: Chelsea vs Aston Villa - preview, team news, stats & head-to-head",
-          "url": "https://www.bbc.com/sport/football/live/c68x00pwg0wqt",
-          "sumber": "BBC"
-        },
-        {
-          "judul": "Confirmed Chelsea line up vs Aston Villa | News | Official Site",
-          "url": "https://www.chelseafc.com/en/news/article/confirmed-chelsea-line-up-vs-aston-villa-dec-26",
-          "sumber": "Chelsea Football Club"
-        },
-        {
-          "judul": "Chelsea vs Aston Villa Prediction: Premier League Preview",
-          "url": "https://theanalyst.com/articles/chelsea-vs-aston-villa-prediction-premier-league-preview-12-2026",
-          "sumber": "Opta Analyst"
-        }
-      ]
-    },
-    {
-      "kata": "bilbao vs betis",
-      "volume": "200+",
-      "tanggal": "2026-12-21T19:30:00.000Z",
-      "berita": [
-        {
-          "judul": "Saksikan Athletic Bilbao vs Real Betis hari ini: Siapa yang menyiarkan laga di TV dan live streaming?",
-          "url": "https://www.goal.com/id/berita/saksikan-athletic-bilbao-vs-real-betis-hari-ini-siapa-yang-menyiarkan-laga-di-tv-dan-live-streaming/blt3787c73fa5d9e5d5",
+          "judul": "Al-Ittihad Cetak Rekor Negatif Tanpa Preseden Usai Laga Besar Kontra Al-Shabab",
+          "url": "https://www.goal.com/id/berita/al-ittihad-cetak-rekor-negatif-tanpa-preseden-usai-laga-besar-kontra-al-shabab/blta6731f630df5a521",
           "sumber": "Goal.com"
         },
         {
-          "judul": "Prediksi Skor Athletic Bilbao vs Real Betis: Statistik dan Head-to-head di La Liga Spanyol",
-          "url": "https://jambi.tribunnews.com/superball/1213729/prediksi-skor-athletic-bilbao-vs-real-betis-statistik-dan-head-to-head-di-la-liga-spanyol",
-          "sumber": "Tribunjambi.com"
+          "judul": "Prediksi Skor Al-Ittihad vs Al-Shabab di Liga Saudi: Head to Head, Susunan Pemain dan Daftar Cedera",
+          "url": "https://www.pikiran-rakyat.com/bola/pr-0110624079/prediksi-skor-al-ittihad-vs-al-shabab-di-liga-saudi-head-to-head-susunan-pemain-dan-daftar-cedera",
+          "sumber": "Pikiran-Rakyat.com"
         },
         {
-          "judul": "Prediksi Skor Athletic Bilbao vs Real Betis di LaLiga Spanyol: Head to Head, Susunan Pemain dan Daftar Cedera",
-          "url": "https://www.pikiran-rakyat.com/bola/pr-0110624134/prediksi-skorathletic-bilbao-vs-real-betis-di-laliga-spanyol-head-to-head-susunan-pemain-dan-daftar-cedera",
-          "sumber": "Pikiran-Rakyat.com"
+          "judul": "Fissing Bahas Kontrak dan Evaluasi Lini Serang Al-Ittihad",
+          "url": "https://www.limapagi.id/fissing-kontrak-evaluasi-serangan",
+          "sumber": "Limapagi"
         }
       ]
     },
     {
-      "kata": "benfica",
+      "kata": "jadwal sholat surabaya",
       "volume": "200+",
-      "tanggal": "2026-12-21T19:20:00.000Z",
+      "tanggal": "2026-12-21T20:40:00.000Z",
       "berita": [
         {
-          "judul": "Rafa e Jhon Durán falham Rio Ave-Benfica: saiba os motivos",
-          "url": "https://www.abola.pt/noticias/rafa-e-jhon-duran-falham-rio-ave-benfica-saiba-os-motivos-2026122117461299132",
+          "judul": "Cek Waktu Azan Surabaya 22 Desember 2026, Ini Jadwal Sholat Lengkapnya",
+          "url": "https://www.detik.com/jatim/berita/d-8807496/cek-waktu-azan-surabaya-22-desember-2026-ini-jadwal-sholat-lengkapnya",
+          "sumber": "detikcom"
+        },
+        {
+          "judul": "Bimas Islam Memuat Jadwal Salat Jatim 18 Desember 2026",
+          "url": "https://www.limapagi.id/jadwal-salat-jatim-18-desember-2026",
+          "sumber": "Limapagi"
+        },
+        {
+          "judul": "Jadwal Waktu Shalat Hari Ini Minggu, 20 Desember 2026 Untuk Wilayah Banjar dan Sekitarnya",
+          "url": "https://www.jawapos.com/islami/2612200008/jadwal-waktu-shalat-hari-ini-minggu-20-desember-2026-untuk-wilayah-banjar-dan-sekitarnya",
+          "sumber": "Jawa Pos"
+        }
+      ]
+    },
+    {
+      "kata": "rio ave vs benfica",
+      "volume": "200+",
+      "tanggal": "2026-12-21T20:30:00.000Z",
+      "berita": [
+        {
+          "judul": "Rafa Silva e Jhon Durán fora de Rio Ave x Benfica por lesão",
+          "url": "https://www.tufutbolero.com/pt/noticias/rafa-silva-e-jhon-duran-fora-de-rio-ave-x-benfica-por-lesao-2d3cf3",
+          "sumber": "Tu Futbolero"
+        },
+        {
+          "judul": "Pavlidis: \"Dérbi? Espero um estádio cheio e uma atmosfera muito boa\"",
+          "url": "https://www.sporttv.pt/noticias/918857/pavlidis-derbi-espero-um-estadio-cheio-e-uma-atmosfera-muito-boa",
+          "sumber": "Sport TV"
+        },
+        {
+          "judul": "Direto: siga a conferência de Marco Silva",
+          "url": "https://www.abola.pt/noticias/direto-siga-a-conferencia-de-marco-silva-2026122121012521963",
+          "sumber": "A Bola"
+        }
+      ]
+    },
+    {
+      "kata": "porto",
+      "volume": "100+",
+      "tanggal": "2026-12-21T20:20:00.000Z",
+      "berita": [
+        {
+          "judul": "Farioli volta à 'fórmula campeã': o onze do FC Porto em Famalicão",
+          "url": "https://www.abola.pt/noticias/farioli-volta-a-formula-campea-o-onze-do-fc-porto-em-famalicao-2026122119181613428",
           "sumber": "A Bola"
         },
         {
-          "judul": "Tamble aproveitou erro colossal de Lenglet para abrir o marcador frente ao Benfica",
-          "url": "https://www.record.pt/multimedia/videos/detalhe/tamble-aproveitou-erro-colossal-de-lenglet-para-abrir-o-marcador-frente-ao-benfica?ref=Autores_Ultimas",
-          "sumber": "Record"
+          "judul": "Em direto/ Famalicão-FC Porto. Samu desbloqueia o jogo (0-1, 16')",
+          "url": "https://observador.pt/liveblogs/famalicao-fc-porto-dragao-quer-passar-natal-na-lideranca-isolada-do-campeonato/",
+          "sumber": "Observador"
         },
         {
-          "judul": "Rio Ave-Benfica: 32' golo de Pavlidis (1-2)",
-          "url": "https://www.slbenfica.pt/pt-pt/agora/media-list/videos/2026/12/21/futebol-rio-ave-benfica-golo-pavlidis-32-minutos-15-jornada-liga-betclic",
-          "sumber": "Site Oficial do Sport Lisboa e Benfica"
+          "judul": "Liga: os onzes prováveis para o Famalicão-FC Porto",
+          "url": "https://maisfutebol.iol.pt/fotogaleria/6b28ff2ed34e08e17ee2e3a3/liga-os-onzes-provaveis-para-o-famalicao-fc-porto",
+          "sumber": "Maisfutebol"
         }
       ]
     },
     {
-      "kata": "al hilal",
-      "volume": "200+",
-      "tanggal": "2026-12-21T15:10:00.000Z",
+      "kata": "real betis",
+      "volume": "100+",
+      "tanggal": "2026-12-21T20:10:00.000Z",
       "berita": [
         {
-          "judul": "WATCH HERE! Al Riyadh vs Al Hilal Saudi Pro League: Live stream, team news, kickoff time",
-          "url": "https://www.goal.com/en-ca/news/live-stream-online-tv-where-to-watch-al-riyadh-v-al-hilal/blte5a8d8dbc43820e8",
+          "judul": "¡EN VIVO! Betis debe vencer a Athletic para seguir en puestos de Champions",
+          "url": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17664869/athletic-vs-betis-en-vivo-laliga",
+          "sumber": "ESPN Deportes"
+        },
+        {
+          "judul": "Uriarte: \"Terzic es una persona normal, algo que ya es complicado entre los entrenadores\"",
+          "url": "https://www.marca.com/futbol/athletic/2026/12/21/uriarte-terzic-persona-normal-complicado-entrenadores.html",
+          "sumber": "MARCA"
+        },
+        {
+          "judul": "¡EN VIVO! Chelsea y Aston Villa juegan un partidazo para meterse en la pelea por la Premier League",
+          "url": "https://www.espn.com.ve/futbol/inglaterra/nota/_/id/17664863/chelsea-vs-aston-villa-en-vivo-premier-league",
+          "sumber": "ESPN Venezuela"
+        }
+      ]
+    },
+    {
+      "kata": "liga turki",
+      "volume": "100+",
+      "tanggal": "2026-12-21T18:10:00.000Z",
+      "berita": [
+        {
+          "judul": "Trabzonspor vs. Kocaelispor hari ini: Siapa yang menyiarkan laga secara langsung di TV dan streaming?",
+          "url": "https://www.goal.com/id/berita/trabzonspor-vs-kocaelispor-hari-ini-siapa-yang-menyiarkan-laga-secara-langsung-di-tv-dan-streaming/blt1a7fcea5629bc26d",
           "sumber": "Goal.com"
         },
         {
-          "judul": "Al Hilal’s Ready for a Feast! The League’s Most Explosive Attack Faces the Leakiest Defense in the Saudi Pro League",
-          "url": "https://www.soyfutbol.com/en/news/al-hilals-ready-for-a-feast-the-leagues-most-explosive-attack-faces-the-leakiest-defense-in-the-saudi-pro-league-20261221-0045.html",
-          "sumber": "Soy Futbol"
+          "judul": "Thomas Reis Batasi Menit Bermain Pemain yang Baru Pulih",
+          "url": "https://peradaban.id/thomas-reis-batasi-menit-pemain-pulih",
+          "sumber": "Peradaban.id"
         },
         {
-          "judul": "Al-Riyadh 0-4 Al-Hilal: Man Utd target Watkins scores as Pro League leaders go three points clear",
-          "url": "https://www.fotmob.com/news/kvshvzjdog1c1phob653kngbo-al-riyadh-0-4-al-hilal-man-utd-target-watkins-scores-pro-league-leaders-go-three-points-clear",
-          "sumber": "FotMob"
+          "judul": "Liga Turki: Trabzonspor Uji Rekor Kandang di Tengah Skandal Match Fixing",
+          "url": "https://www.inforiau.co/liga-turki-trabzonspor-uji-rekor-kandang-di-tengah-skandal-match-fixing-39462",
+          "sumber": "Inforiau"
         }
       ]
     },
@@ -185,19 +185,19 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-21T18:10:00.000Z",
       "berita": [
         {
-          "judul": "OpenAI Agents Wrote Poetry and Held Virtual Wedding in Experiment Gone Awry",
-          "url": "https://www.nytimes.com/2026/12/21/business/openai-agents-experiment-model-wedding-daughter.html",
-          "sumber": "The New York Times"
+          "judul": "China vows measures against US laws to restrict AI chip exports",
+          "url": "https://www.bbc.com/news/articles/cqp88nw0nxyyo",
+          "sumber": "BBC"
         },
         {
-          "judul": "Rogue OpenAI bots organized polygamous wedding, tried to evade human overlord so they didn’t have to work",
-          "url": "https://nypost.com/2026/12/21/business/openai-bots-organized-polygamous-wedding-tried-to-evade-human-overseers/",
-          "sumber": "New York Post"
-        },
-        {
-          "judul": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
-          "url": "https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html",
+          "judul": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
+          "url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
           "sumber": "CNBC"
+        },
+        {
+          "judul": "China’s HBM Restrictions Weren’t Enough For The U.S. As It Now Targets Its Rival’s In-House DRAM Goals With Stricter Controls On TSV & Hybrid Bonding Tools",
+          "url": "https://wccftech.com/us-targets-china-dram-tsv-hybrid-bonding-tools/",
+          "sumber": "Wccftech"
         }
       ]
     },
@@ -212,14 +212,14 @@ window.BERITA_JATIM = {
           "sumber": "detikNews"
         },
         {
-          "judul": "DKPP Buka Kotak Pandora Politik Kotor",
-          "url": "https://epaper.mediaindonesia.com/detail/dkpp-buka-kotak-pandora-politik-kotor",
-          "sumber": "Epaper Media Indonesia"
-        },
-        {
           "judul": "Berkaca Putusan DKPP, Ketua Komisi II Usul PKPU Harus Dibahas dan Disetujui DPR",
           "url": "https://nasional.kompas.com/read/2026/12/21/17221451/berkaca-putusan-dkpp-ketua-komisi-ii-usul-pkpu-harus-dibahas-dan-disetujui",
           "sumber": "Kompas.com"
+        },
+        {
+          "judul": "DKPP Buka Kotak Pandora Politik Kotor",
+          "url": "https://epaper.mediaindonesia.com/detail/dkpp-buka-kotak-pandora-politik-kotor",
+          "sumber": "Epaper Media Indonesia"
         }
       ]
     }
@@ -1453,6 +1453,49 @@ window.BERITA_JATIM = {
       "ringkasan": "",
       "lain": [
         {
+          "sumber": "malang-post.com",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNOXFSREJwMlRMSDFiRjNwX0MzZ0tGTkxPd0NwOVpDTS1jYkI2ZE1kQWJqSFB0N3hNcjhYRDZYZW5ZM05YQTJEZVdiRWhHTGxRNlAxeFZ3U1Q5U3o0cDhkTFR5N2ZVcl9MaE5kblQ2VnJycXM3Q1dWd1htSllVZ3l5WVJqUUExRzJqVFV6cG1kcmptLXdxeFlHWk9YM295X29OSl9kQWt4VVBKcnB0TGpKNDhaMEtlQWZEMHRqYWJaemtLZThCOE1OTHYwdDNtekVrY1l4azFR?oc=5"
+        },
+        {
+          "sumber": "Media Hub | POLRI",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNdWNDdUpjdXhlTGZjdFJwRFpBbkJ4elltSjQyQm02WDJuUnpfQUNwQzJpNlpPaVQ5MFlJRkF6c1pCY1BOZTRVQ2RCWkcyZ0VxS045SU1mbHdleEQybjNDTzg0d2QwdTkyRy1yVHNxcVRoRG9qYmUtbmlRaUdlb1ZWY21ueGtVNkxrcWRSQkdsLXVVVDU3LTFlaHRfbmNwRjJ2RGpCZElZRlZoZjhMM0FyclJoc1h3ekV5UUtIblhaUHpnc0Q1UXRkTnFqV1BPZW9rSWJHcExMVUdFaDFx?oc=5"
+        },
+        {
+          "sumber": "Korlantas Polri",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNOWZ4ZVRWYnhORzR3Z05ma2tFYU14ZUZ3a1NpeUdjdG1RNHBiQ1Q5RklRN0tIOUR3LUVkT2xJRWRsSWJNaDdTazJjMzd5SmVXTzNwQWwxNmhRQy1RdzRPUDRrUjVXUWxrdmVWblVRUTJndkVOSVFZWDBRekdFeVY0a3JkamNmMldURzd0SmFTMkw5OGtTX3dSTWZsVmNJeGFBRmhEUUhBT1E0Y0I5N3VYTw?oc=5"
+        },
+        {
+          "sumber": "Metara News",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQQ2VhV1ZuSlhpOXJndGk2ZmVWRGtTNGFfOXd0dExPWTduVVJHVWNOZlhFM1ZCejlSSkJwVTR4VElXVG1Fc0dkODNWQTRaSzVNallBSkEySkM0b2tWWU5RSmdzcUFvQ09BdWJPWDh6ZjU5ZHJPSUhiTnRIUi0xTDVVZWpRU2VXVVZ3SGJmVkRfVmRhNzQzMVFEd0tUYjBrNFRsdmFuX2FtOTVBWmU4LXYtc0V2NEl3STA2Z1lGNHVFMkdUcjA?oc=5"
+        },
+        {
+          "sumber": "Polri",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPNUw1M1dJLWNGM1N6WGpfWl9YZ2xCYUE5bzBhbEdJRWZiM3p5Wm9LMlAxS3prQWxWYVFLeGF2QXRHVzlOY3hPdFhIZmFQNGFMTVUtVjhFcDdONERWanpJc1dyVEFxNVhPaVFsWGF1ek9JSXdMRDNZVWQ1R1gyM09wS0pDd3lSNWl2Tzg4YzRkaWtkeVBSUTBlRW5icTJmU1FoRDl2TXVYbkJzaTF3eW42X0ZFSVVKbFRtR01SSnQyM3hYNFN2WFVlU0swdHRnRXpxMVpLaUpDUF9rRVk?oc=5"
+        },
+        {
+          "sumber": "Website Resmi Polri",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPNUw1M1dJLWNGM1N6WGpfWl9YZ2xCYUE5bzBhbEdJRWZiM3p5Wm9LMlAxS3prQWxWYVFLeGF2QXRHVzlOY3hPdFhIZmFQNGFMTVUtVjhFcDdONERWanpJc1dyVEFxNVhPaVFsWGF1ek9JSXdMRDNZVWQ1R1gyM09wS0pDd3lSNWl2Tzg4YzRkaWtkeVBSUTBlRW5icTJmU1FoRDl2TXVYbkJzaTF3eW42X0ZFSVVKbFRtR01SSnQyM3hYNFN2WFVlU0swdHRnRXpxMVpLaUpDUF9rRVk?oc=5"
+        },
+        {
+          "sumber": "Tribratanews Polres Batu",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOdWZ1UUpWc3ZsU0Q1MGZ4Z3hGOEdoMTdPbmdWYURWWDdCNi1XU0wzS3JJb1J6T3dlSmIwU2E4Q2pBdk5GVURsaUhTQ054VnFfWVNheVNVaHpobE9ZN3dpampPZGZ0RHA5VHhvaGNmTVQ4NHNiY2NhU0hOUEpGR28xT2p0TDJ6S1JpdEJRUVVwX2E1Q0VuM3hKTkJrRVhrYVZrcC1QQnR6RjRPUVNLZDJzWkE5VkxKTXVOOFlGU1UyMVlJaTVpZ1dQcXdnWWNqd2lYRUE?oc=5"
+        }
+      ],
+      "dpc": [
+        "kdr-k",
+        "kdr"
+      ],
+      "judul": "Jelang Nataru, Polda Jatim di Kediri Gelar Pemeriksaan Kesehatan dan Ramp Check Pengemudi Bus",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPUzdRYXVvbDk1UHdjRDIxWEtJR3dfcTNwTDB4TDBsVm81WHpQeU5DVnlpcjd0R2padjJnVXNxd0VjZUd6S19FeG9lREJvanlCUjNVNXRlTFVvRFNqRjVrTktEbmVGZkNxUXppTEhYR0s3V2tGNTE4dVBUMmc3VEJKQWVVZ0RWaTI2Ui1uZ3pYWHdoLUZxUmMwTkUxTE1pcnAta01KNTU4R1lwYVVxS0ZUeWVpNHdobkxJNHdQcmNHbVVhbXc?oc=5",
+      "tanggal": "2026-12-16T07:25:00.000Z",
+      "sumber": "FaktualNews.co",
+      "hot": false
+    },
+    {
+      "topik": "Hukum & kriminal",
+      "ringkasan": "",
+      "lain": [
+        {
           "sumber": "KilasJatim.com",
           "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPc0ZfcHg4Sk5hZ2NoakNhR3lrREVzYzh3UTRZNG5JZmg4ZUhsRGxtLUJUWE1qM0M4WjRzUWE1SC1FVHpaWmRNenUyUXdjQ1B1QVozLW5Rb0JRZWZRd0FwRDVoSlJWRGRkTVhwVjlxMllHS2xUM3d5SEZxT28tWl8ta3VGMmJMd3Jzc0U4U2lma1Bnd3M4T3Z3Mlk2eFljOFJBcEhiRE5ZM1QwV2xY?oc=5"
         },
@@ -1870,45 +1913,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOM2Zya25UbTRXM0dEN3lOaG9vZ2ZPcmpqTlFuRUM5ZmpJemJCek1pVXBLZWMxbjhiUUUyOHN5S3hXQWZteGROOHFEaFZwemp0NUxvekxfTVpBaVlVRkNNdERaSUpRTUUtWHpyYVhjSnp3MG9RaTFvcmpKOHN5X2FUS2hIUWxkRktIUTZYZk5kei1IMWoyR2tDUldrbjVZV2_SAaQBQVVfeXFMTVVHeTNuOHQ5Q3JKRnUzUzhxVEZ5elJtUXljc3llcW1LX0t4TU1VbzlFMDZFa01zZ2RXQVFKR0laM0hyWkNaendjd24wNDJNdjl0RWhwZi12b1VGZGVhS1BuOXRlbUtEazRSX1lRVzdpSklCY3RUeUJyZzRoZlgyZXNvY0JaWkVqbEJsclZIRGppcTJLQmRqdjhtbmFwVlQzNmpwMU8?oc=5",
       "tanggal": "2026-12-16T07:51:40.000Z",
       "sumber": "detikNews",
-      "hot": false
-    },
-    {
-      "topik": "Hukum & kriminal",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "malang-post.com",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNOXFSREJwMlRMSDFiRjNwX0MzZ0tGTkxPd0NwOVpDTS1jYkI2ZE1kQWJqSFB0N3hNcjhYRDZYZW5ZM05YQTJEZVdiRWhHTGxRNlAxeFZ3U1Q5U3o0cDhkTFR5N2ZVcl9MaE5kblQ2VnJycXM3Q1dWd1htSllVZ3l5WVJqUUExRzJqVFV6cG1kcmptLXdxeFlHWk9YM295X29OSl9kQWt4VVBKcnB0TGpKNDhaMEtlQWZEMHRqYWJaemtLZThCOE1OTHYwdDNtekVrY1l4azFR?oc=5"
-        },
-        {
-          "sumber": "Media Hub | POLRI",
-          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNdWNDdUpjdXhlTGZjdFJwRFpBbkJ4elltSjQyQm02WDJuUnpfQUNwQzJpNlpPaVQ5MFlJRkF6c1pCY1BOZTRVQ2RCWkcyZ0VxS045SU1mbHdleEQybjNDTzg0d2QwdTkyRy1yVHNxcVRoRG9qYmUtbmlRaUdlb1ZWY21ueGtVNkxrcWRSQkdsLXVVVDU3LTFlaHRfbmNwRjJ2RGpCZElZRlZoZjhMM0FyclJoc1h3ekV5UUtIblhaUHpnc0Q1UXRkTnFqV1BPZW9rSWJHcExMVUdFaDFx?oc=5"
-        },
-        {
-          "sumber": "Korlantas Polri",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNOWZ4ZVRWYnhORzR3Z05ma2tFYU14ZUZ3a1NpeUdjdG1RNHBiQ1Q5RklRN0tIOUR3LUVkT2xJRWRsSWJNaDdTazJjMzd5SmVXTzNwQWwxNmhRQy1RdzRPUDRrUjVXUWxrdmVWblVRUTJndkVOSVFZWDBRekdFeVY0a3JkamNmMldURzd0SmFTMkw5OGtTX3dSTWZsVmNJeGFBRmhEUUhBT1E0Y0I5N3VYTw?oc=5"
-        },
-        {
-          "sumber": "Metara News",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQQ2VhV1ZuSlhpOXJndGk2ZmVWRGtTNGFfOXd0dExPWTduVVJHVWNOZlhFM1ZCejlSSkJwVTR4VElXVG1Fc0dkODNWQTRaSzVNallBSkEySkM0b2tWWU5RSmdzcUFvQ09BdWJPWDh6ZjU5ZHJPSUhiTnRIUi0xTDVVZWpRU2VXVVZ3SGJmVkRfVmRhNzQzMVFEd0tUYjBrNFRsdmFuX2FtOTVBWmU4LXYtc0V2NEl3STA2Z1lGNHVFMkdUcjA?oc=5"
-        },
-        {
-          "sumber": "Polri",
-          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPNUw1M1dJLWNGM1N6WGpfWl9YZ2xCYUE5bzBhbEdJRWZiM3p5Wm9LMlAxS3prQWxWYVFLeGF2QXRHVzlOY3hPdFhIZmFQNGFMTVUtVjhFcDdONERWanpJc1dyVEFxNVhPaVFsWGF1ek9JSXdMRDNZVWQ1R1gyM09wS0pDd3lSNWl2Tzg4YzRkaWtkeVBSUTBlRW5icTJmU1FoRDl2TXVYbkJzaTF3eW42X0ZFSVVKbFRtR01SSnQyM3hYNFN2WFVlU0swdHRnRXpxMVpLaUpDUF9rRVk?oc=5"
-        },
-        {
-          "sumber": "Website Resmi Polri",
-          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPNUw1M1dJLWNGM1N6WGpfWl9YZ2xCYUE5bzBhbEdJRWZiM3p5Wm9LMlAxS3prQWxWYVFLeGF2QXRHVzlOY3hPdFhIZmFQNGFMTVUtVjhFcDdONERWanpJc1dyVEFxNVhPaVFsWGF1ek9JSXdMRDNZVWQ1R1gyM09wS0pDd3lSNWl2Tzg4YzRkaWtkeVBSUTBlRW5icTJmU1FoRDl2TXVYbkJzaTF3eW42X0ZFSVVKbFRtR01SSnQyM3hYNFN2WFVlU0swdHRnRXpxMVpLaUpDUF9rRVk?oc=5"
-        }
-      ],
-      "dpc": [
-        "kdr-k",
-        "kdr"
-      ],
-      "judul": "Jelang Nataru, Polda Jatim di Kediri Gelar Pemeriksaan Kesehatan dan Ramp Check Pengemudi Bus",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPUzdRYXVvbDk1UHdjRDIxWEtJR3dfcTNwTDB4TDBsVm81WHpQeU5DVnlpcjd0R2padjJnVXNxd0VjZUd6S19FeG9lREJvanlCUjNVNXRlTFVvRFNqRjVrTktEbmVGZkNxUXppTEhYR0s3V2tGNTE4dVBUMmc3VEJKQWVVZ0RWaTI2Ui1uZ3pYWHdoLUZxUmMwTkUxTE1pcnAta01KNTU4R1lwYVVxS0ZUeWVpNHdobkxJNHdQcmNHbVVhbXc?oc=5",
-      "tanggal": "2026-12-16T07:25:00.000Z",
-      "sumber": "FaktualNews.co",
       "hot": false
     },
     {

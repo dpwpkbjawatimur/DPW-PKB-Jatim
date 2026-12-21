@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-21T20:30:56.184Z",
+  "diperbarui": "2026-12-21T21:31:39.666Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
@@ -2720,6 +2720,17 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNFlzZGdEWE1xem1CS0xldjVVMGxOaDU0YVROWU9EbWViTTFEMVdnVjZSOGVTYjJIeTROSnF2VkJBMmx5VHNiVmdjMVkzbWNpOTVBdFRYQTVSWGROTS1jcmhMVi1Oa2N6Tm03UU0zSFdFbTNiX2xGczEyU1ZmbWIyN1R2QnFtNXZSYS1VNUVtRVNzQzZ6cmh1QVhTcw?oc=5",
       "tanggal": "2026-12-15T06:23:00.000Z",
       "sumber": "PKB.ID"
+    },
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Ekonomi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Ketua Fraksi PKB MPR Desak Pemerintah Hentikan Pinjol yang Rugikan Rakyat",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMFhMRGUyeWN5NGExN0hOT3ZRTEVGbGx1OHNWMkFTWk5rQ2V0Ul9pLVM0Ql9ILXFPbFlqWFlEMlYyUm9xQlRwUWJYSkxuSlFfd1J4R1lMS2M4ZkRlcWZsalUyVC1oRXhUdEttSFBjbkpoQlFIbkR3SlRvTkpNNUFJT2wzOU9sSHg1ZEh4MWlQVjFYZjZlQzk3bXRYaERucmY1aUVRS3ZvVlNUcFJIZHZPbjJkVdIBuAFBVV95cUxQTHk5ekJjQTdkZDN0S3I3S2tJVmVyQ2hwbHlsMGVMc0dQS09WZ3pRbVZ2dGxfaDBPUVNqTkhyOFVvVVNLajJFZ0xDZXdtTzZtSlZpNmgyUGhlSDVrVzlwMGVVUE1fRmpvUEJTLXE2MlFMMFh3NWtWNVdzaXlVaEFSLU5DaC1vN1RSdkptNUFGdmlQaW5sT1J1d1U5eVNQelk5NU00WGxwUTRCendoVkUtSHdidFdTN2ll?oc=5",
+      "tanggal": "2026-12-15T05:54:36.000Z",
+      "sumber": "detikNews"
     },
     {
       "cakupan": "Jatim",
