@@ -1,8 +1,41 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-21T09:50:13.573Z",
+  "diperbarui": "2026-12-21T10:44:27.082Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Organisasi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "PKB KBB Tuntaskan Konsolidasi hingga Desa, Kader Diminta Aktif Selesaikan Persoalan Warga",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPYkZzdm9JTW9Ib01pTVRVb3pmOExOM0pFVkZRbVVyeGJ1SlNqMm1WUl8xdEo4VXdqVUplSDlRbmpJcjZPSTluVWVFdHpMV0UtV0NqdHBfaTFYSWREdDg2aUpJb21qRHVzMG1WYy04cXBzSjZqWVJiaG5tYlBGR2NaQnVsN2ZPQk1uNWpsRkg2bzJIYVNvbktrVEFHR1g3T05yNC1NUmdkQ0wzc3pOSTVOWmlqX2FMdUh3XzE1aVkwQjZLWU0?oc=5",
+      "tanggal": "2026-12-21T10:18:03.000Z",
+      "sumber": "Satumedia.id"
+    },
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Organisasi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "PKB KBB Panaskan Mesin Partai, Kader Diingatkan Tak Terjebak Politik Elektoral",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTkJsNzFxNUZNSjhzdFVmTUt2T1VpZjIwQ3A1bGE1eWV2aU1KR3BUZGxCd3NmQ2JyeUIySUlWczlxX2pZX3A5czF5Mnl1bmthQUtDQUZ4VFplektlWFI2REpYS25WYzgzank2TU1PbVQ5VXlRMUNpakw4aFRzWmlHQzQ5WjBjUGM3STNHejQ4b2VOYmlncXdnOXFzeEFoYmkxaDM4Qg?oc=5",
+      "tanggal": "2026-12-21T10:16:31.000Z",
+      "sumber": "rmoljabar.id"
+    },
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Mundur dari PDI Perjuangan, PKB Buka Pintu Untuk Bupati Lebak",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQMTE4WnZGcHJCZ04xeFB0VTJNNUZFQ19QUUNZOEo2Ml9icWxhblM2UHdIbjJFbEFiX3VEZ0ZtOUVIZ1NYS3p2ajRUSkFDZnoxaG5yT1FFNkZEVHUzZVVGRUwyY1hlNUJFaWtneVVWeG5KMWtzMkR4RmNETzR6bkFxREhsOERrYWxFbWtweGNyZDJCMUlOWTdIS0ctcnM?oc=5",
+      "tanggal": "2026-12-21T09:51:00.000Z",
+      "sumber": "Satelit News"
+    },
     {
       "cakupan": "Luar Jatim",
       "topik": "Politik",
@@ -145,7 +178,12 @@ window.BERITA = {
       "cakupan": "Jatim",
       "topik": "Politik",
       "ringkasan": "",
-      "lain": [],
+      "lain": [
+        {
+          "sumber": "Radarbangsa.com",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPMTZ2WmdENl9Jc1ZzMkt4QXM1b2FLR0NkVkJWTEJGQ2t5YmdpNTB4SlZycjh6Z1dFR0YyVHlUMmpfX3hwRWZHZWFON2cwYVFDdGctV2J6RGZyRW14cXh3NHZJZktXa1hGc3o2QlhGRV9DZXpnSjdtUTg2Nm80X2phWmc2Mk9fd2lGVXZBRExWQjNaQjBDdDFSa0owZzNubWFHaEhrOEVvekdhLUduaDdTc1dJWHNnY3dkN2ZycnczZnJXU25NS1ltdVhib29RbDBT?oc=5"
+        }
+      ],
       "dpc": [],
       "judul": "Calo JHT Minta Potongan hingga 50 Persen, Arzeti Bilbina Desak Pendampingan Langsung bagi Pekerja",
       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQQnFRZWFyNEVWOHBISGg0MERDVGZKbHQwMmtyTGFRRHVpZnFNM1hiRy00ZU5ZVHFycTdta0ljbnVhNWxwZE8td2pIREtfNXIxUUY3bXZVcXBHQ2RqMThCWER3Z2VndTBadlM4N0Z1b1UxWkpPX0Y0UDdKM01pQTVHTGFwWlo1dnJjdW1yMnhKS09wX3VvWGRYamp4WEo2T2Y0VE1udHRWNGdaUnlzc2h3WTE2R2doTGNlTUllN3ZrdUJPYkhEQzdpWDhjVGxZbzg?oc=5",
@@ -2709,6 +2747,20 @@ window.BERITA = {
       "sumber": "Liputan Jatim"
     },
     {
+      "cakupan": "Jatim",
+      "topik": "Kemanusiaan",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [
+        "mlg-k",
+        "mlg"
+      ],
+      "judul": "DPRD Jatim Hikmah Bafaqih Dorong Perlindungan Anak Terpadu di Malang Raya, Visum Korban Kekerasan Harus Gratis",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBybDl0RTJiclo2bTZrSmdIYm9CZ2lYdFA1ZEpUN0dpSTVtN3hnSzJ2OHB2aktySnVnM1ZTTkhpUVotX3pEZWVUTW91LUZoQU1rZ0lhbGUxdGp5TVdNMTRXTFFFeTVtemlreWwxTy02amlaV0ViUXgxNGFxak8zZjg?oc=5",
+      "tanggal": "2026-12-14T15:04:09.000Z",
+      "sumber": "JatimSatuNews"
+    },
+    {
       "cakupan": "Nasional",
       "topik": "Pemerintahan",
       "ringkasan": "Ketua Umum PKB Muhaimin Iskandar mengusulkan penghapusan jabatan sekjen kementerian dan pemusatan kendali anggaran, untuk mengurangi ego sektoral. Ia menyebutnya masih gagasan awal.",
@@ -2833,36 +2885,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxORGswN01xcjRRZFZhT1RlWEZVVUF0NFBKLUdhVFJXWFQtVlRVSFM4dXk5Zk5aVThHYVplUkVpWEtZdzlOWGQ2Z0ZWOU5malNURGtNVVEwNENsSUYzUjdweVJzTmFXS0JfVUJQMGw3RFllcDU1amhqTXN1OV9acVl6cldtRHZnUUxVVlBTdXdLMWFhU0dYTTZoclJ3YllxTTJ0VnpocFczVW01ZnF1MHRYVzZxTEsyQmhBWjY4RWFfUEtNenZmYWY3ZlhxcVBsZGhZSElia3d3NGlYYWp6c2xkdElQdFpVVWdqLXVV?oc=5",
       "tanggal": "2026-12-14T11:03:29.000Z",
       "sumber": "acehnews.id"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Kemanusiaan",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "JatimSatuNews",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBybDl0RTJiclo2bTZrSmdIYm9CZ2lYdFA1ZEpUN0dpSTVtN3hnSzJ2OHB2aktySnVnM1ZTTkhpUVotX3pEZWVUTW91LUZoQU1rZ0lhbGUxdGp5TVdNMTRXTFFFeTVtemlreWwxTy02amlaV0ViUXgxNGFxak8zZjg?oc=5"
-        }
-      ],
-      "dpc": [
-        "mlg-k",
-        "mlg"
-      ],
-      "judul": "Serius Tangani Perundungan di Malang Raya, Hikmah Bafaqih: Visum Wajib Gratis Bagi Korban!",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZ0Q4cHVoSE9ERUs0b3h4cm5vaU1fSEQ2N1R0ZUdpNHRvZ055M1V4MmVqSzFCejdqOTZ2Qm5HeWc2M2dPV19MUVFIekltcXF4d1F3MUdodzE4ZXM1cTRPUlgzY0d6bTJTQ0pBTDdpZkNBZ0xUeWx4bzh2TmtrVTRzOTVTRlRtLTVidTNiSEZKOWRXRGRiMkh5dmNFd0tQWFIwUTFZOUx4Tlh1SUtFRWs0LVlReS1IdS1mZmw40gGuAUFVX3lxTFBXblJhUUYwRGVIOE1aUGxmcVlxTFg5VDhEUkoxRnpwNEc5cDV5TkJlNk9adFV5UGJOSnl6QlcwYUdfREd4UHRSZ21lNTZ1NnVCNnVTb1dGQlBtVjhrRWgwdFpEQkJOZVZPbUdfc3hNV1NzdUl0OUtCYTQyZk81ajdJUHpIVnpKcE1Jdmh1azVKOWgwNzBySFJrdzFSc0U1ZEREVlE5QmF5bnZ1d2liQQ?oc=5",
-      "tanggal": "2026-12-14T10:38:00.000Z",
-      "sumber": "Ketik"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Ekonomi",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "PKB Desak Pemerintah Hapus Pinjol yang Menjerat Masyarakat",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUHFCYW9IZUpmRXZBejlVZVFrcEVSa2I1RlZvZ2R5VUwtRk1UNjRLQlM4RlpqOWhTTlRMLWNlVnNyMkx2MnI1SGZOMnhPd1B6SVNGX0pjejlKNlltUml0UDBZT3FqT1Z4WW4zRE5PTm1QYWsyLVVjVGF2ZWQxaERaRnpQcXQ1VmJ2VjBnWUFOLUl3MWJHUDVCZ0gxV002c2d2N2c?oc=5",
-      "tanggal": "2026-12-14T09:54:10.000Z",
-      "sumber": "jurnas.com"
     }
   ]
 };
