@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-21T11:39:21.063Z",
+  "diperbarui": "2026-12-21T12:46:41.109Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
@@ -2835,39 +2835,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOYXhsNW90OENCNE92YWo2VFQzU1FnOWlKS0FIOXZ1WGJOQmdwbkVUaFFBclNId1lUVlhFMGdkRjFxU0V4WUNBczNUc2JvUTJUcnYwaVU4NktWdUpIcEdsOGZ0ZzJkLWhZUkVDVUViQllRX0RjM2JHRlpodGFaMmtMbjdfVmhvWTFVYkxOU19EeDFibVJrRzNCNFJkWk9kRXYybkVWdGpZeHlDaXBoR05TSU5mYml5ak5OVkdyVFdOQk5GSGltdHJQWHFyc1kwZ9IB0wFBVV95cUxNN2E3Z0hNYmdqeUd3STRVekpfczFQeE5wQkZDck5PUlY5NmJLVEdDTnlBM2xEcXFUNm5KOWcyZGd0MVZRbzc0RE9LUFpVQ3Y4RVBibkFwREx0NHd4bGNiTGgtNXl3ZWI0YWViOXprN0M5YkxrbHZPZ1dUUzJNVHFKMVhTV2dfRl96c1ZQNy1DVzhUckhvVlFpaEVuQzlKNkpDcWFaWjRFYzQ2aWtGSnNiSllVVlRoUkhpRlR4aXUxaEhSeDJCTmhodl9HTGF0Mm11c2dv?oc=5",
       "tanggal": "2026-12-14T12:59:00.000Z",
       "sumber": "Lumajang Satu"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Korupsi Fiktif Telkom Rugikan Negara Rp333,6 Miliar, Anggia Erma Rini Peringatkan Seluruh BUMN",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPNDZ4VEJIVklmdkVFV18xak1Ma0dVMUluU1R1NVYwN3BESkFFRFVtUzlnYmdKb1MxQ1VLdGFkWW1xaUF3OWtpLWZmcGJIWGwwODdQMlZORlNFdWRDOUl5b2E4VjlkSTN0NTVfdnRFMG9HY0ZUYUJvNGw2UmpDQ005MkZNaUYwRExlUDgtZ1hVTElrTW1SaVJXcUdETFItT3ZqVXNlWWZsY20yQmFKVVBuc3RrTmkyN3dYOW1PcA?oc=5",
-      "tanggal": "2026-12-14T12:06:15.000Z",
-      "sumber": "Nusantaraterkini.co"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Legislasi",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Ketua Komisi VI DPR Anggia Erma Rini: Kasus Proyek Fiktif BUMN Jadi Alarm Serius Pembenahan Pengawasan",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPTnNZRjN1ejduVGNwZ2JUaS1VZU4ycGoyMFpKTUFQWU9NUWpoLUNsQjhhQXFCQzRIR2E4SlhzLXpCM05RVXZIVnphUzM5RU9ycEN2QkZoTjFFdUlpclBzVWpUbWlNeFRVSEJ1bjFQeTN2S0Z2aG9TRS1WRWNXTXBrc0I4UlpuQXNSejR1YlY0Y25qZXRFalhBTXdMNGlOZDAzNU9QWHVMa083cnJrdmVfZ2RKLWtOLV9IZjJpVzB6XzV1c0NLc25tSFNOZjk?oc=5",
-      "tanggal": "2026-12-14T11:55:02.000Z",
-      "sumber": "Suara Investor"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Ekonomi",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Garda Bangsa Siapkan Pendampingan Korban Pinjol, Perputaran di Jogja Tembus Rp1 Triliun - Krjogja",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQSGJ4VHJvY0d5ZFpNcXdsV3gwVjhVemJEbGFsYU0wM3VjT1FNQk9rVXpZd04tLTdlRlpLd2FoX3VFZS1WUV9hZ2c2ZjhmUXZ5VTlPM2NXVnE0a2Ffamktc2NrdkptN0dsYmwwYXpLeVQtVEV0aVNtbzg4SEhTRjB2Y0Z0b19vUzFyUHNBMUNTVHhkbDFFekYybEQ4RVFKXzZEdG1CN2xfRXVnVE02UGM2Rzh3VXFFMFpVaXRackExSkhFSU1jcXlDOXgwQ2rSAdIBQVVfeXFMTmdodzZ1SVYxTVEzV0xDcWhGUTkxOEJROXNxRzFZS1V5VDktTzY2LW84akVXOWFqY1NBdnoyLUVzSnlwbFdKTHAtV2JfZzJjZ1pkaTdKRWRkTE0xZ0hzVVNqRW5EaUxnd1hGTjZJX0JnVGNOMzgwU2hVQlhSTy00QXBVUGVHWmw2WGs0c0NhU3FXWWt1eHhPTzJHSnpZWnAwc0xPLWc1WFNOOXVWQkdNVjVvRWlqUFMzelN6TmN1cHAtY2FaU3plaXBLMGFUdG9wUUt3?oc=5",
-      "tanggal": "2026-12-14T11:53:47.000Z",
-      "sumber": "Kr Jogja"
     }
   ]
 };
