@@ -1,8 +1,41 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-21T05:27:54.712Z",
+  "diperbarui": "2026-12-21T06:26:55.701Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "PKB Pidie Jaya Gelar Aksi Bersih Sampah, Wujudkan Kepedulian terhadap Lingkungan",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPYi1zOTR3SlhWRVF3THlrb0h6cGZ2cHQzdTBlc1dHUDlYSllWR01yS09zVzZwOXBmdHUtRTg1QXNoUXMzREgwbE9tZlMxbjZpTjFscmhSM2pqVENMRjZ1LVVKTmRhYWR0akNyUlJIb21jVU1RVWtYemg5S1pxOVVrWVVJWk9IeXZlRTBMLWdIRW1PcE5BX1BHTnM0QXU5X3BoaHJ0Z0FsTFFjaW5BUXc?oc=5",
+      "tanggal": "2026-12-21T06:07:14.000Z",
+      "sumber": "Waspada.id"
+    },
+    {
+      "cakupan": "Jatim",
+      "topik": "Ekonomi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Stok Melimpah Tak Cukup, Nasim Khan Minta Bulog Pastikan Harga Gabah Petani Tetap Aman pada 2027",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZFZkQ1U5T1NpWUp3VTNVVDhBX21VdXpHVEp2d3dTdjBpRVRJdDJ5WFRpV2F2U0dVdjY2TlprWmEzVXdhTF9leWlYci1WRW9iTW9sWl9kRDFVeHNTMTRXUVM0YTVFN3UwdzNRbk9GdmhFb2RadkQtQ1lnYkpqaVBjOU1rS243OXFaT3l6bHdWYmZEckN6OXIySTViLXBkTzJmZkUzdThuT0tyTTl2MmVTLWFubm05bERl?oc=5",
+      "tanggal": "2026-12-21T05:47:00.000Z",
+      "sumber": "Afederasi"
+    },
+    {
+      "cakupan": "Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Sopir Truk Protes Pengalihan Rute, Anggia Erma Rini Ingatkan Ancaman Biaya Logistik",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNT2tLZEJMdWtZWUd2TkJkendpMGFwclRlYm9aOHQ4Z1N4NDBFYmhlVnZiRW5uTVJaQU5XXzJfT0VGa0dLQ1NDZ3lKRXZQbmdKd1BJTUFIZGVlU01FeVlhVkE0TjBFcTVxQy1NTVlIRW10ZXV2dE5qUUJBSDBHYWZaMVQ3RUhCT2pEc3BWMFY1WGJzc3dVLXVTaXV3R01MNS1CcHB2anI4NHpJLUpzOHR4bkNpMHBVNG9qcS1uQ3NwM3diZ0lTdkE4YlVPUF9LTTlZb1ExNGVDLU80b1hiZDYyNHlabVh5QQ?oc=5",
+      "tanggal": "2026-12-21T05:17:22.000Z",
+      "sumber": "Monitor Indonesia"
+    },
     {
       "cakupan": "Jatim",
       "topik": "Ekonomi",
@@ -18,7 +51,28 @@ window.BERITA = {
       "cakupan": "Jatim",
       "topik": "Legislasi",
       "ringkasan": "",
-      "lain": [],
+      "lain": [
+        {
+          "sumber": "Antara News jatim",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQVU5MkhhUy16WHRMd2R3YzVBWnpkUlhmZzFKQ2plVGx0cTF4OU5tUFlQYWZoYnpXOHU2bzl5Vk1WRF83cGIzMzdtcThBMGc1bG9Dd2k4WlhfZjZLR2laSHRDNHg2UGMzcF9tdzJaTDNPUWdob0dya2dsQVprTUhReUU0QUdLaUg4akFTLXNMeEE2NXBCQ2p1MnZHRmE3RTVFT0xTTU9hbmtpZ9IBrwFBVV95cUxOVlRpWlYwOWpLSWt2ZlpaTkl5WHBPQzZGRW93andIRUVoeUNBTmNSWXpnc2tFcXgtNTUxbjVjTF9SazFEb2F5YXFyTzhDZk9qaXFBMThIN0VhR2lmaDA1MWNGQkJnbDBxVjhZeG9vVVRKVkp3N3padlBvRXMtWUlhemR1bHJ0UUZ4eEQ4d2dzclpSUk9yQUhzWEpqMlhlVGkweC04eVhPcHN4VDlaV3hR?oc=5"
+        },
+        {
+          "sumber": "jatimupdate.id",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOLWI5R2NzR2s4SURuN09tak5yOG9DVkFOVllfQmF3ODF1MXNxRzhESXNacnl5Yk9tamRTSmlBRmtTa2FFSGE4cFozTHZKenl5Z3U3S1dNRXJBdDF3RHFFb25SMVlWbXpzZ2pxQnd2ZmRhQjJxMV9ZbkQ3dUlzVy1qOWRhZHpUeEIwMjBjbmNvVUhuZmFEdU5KdGFuMHpLSWRVSGtSUUIwcjQwYy0zUjk0al9ZYW1nZVB6S25YQnNQNVk?oc=5"
+        },
+        {
+          "sumber": "Memorandum.co.id",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVEZBWWtvdlF0UEM2LVZNOXUtNk1MakRiSDBhVjNTNEtxeHZiU3BJcjZPQ0NSRS1QTWZpZnl5QnB0T1F2YXZWV2Q4VUJjMHhSZmgyYVpsT0F5Y2J4MWt5R1pCR0s5LW5EeEg1UllTOEEydENxRFJyNEt3XzhNTVVYcHRWZlY5RGkwdkFvQ3NiRUlRYUtrSS1kUzVtQi1NbF91N0EtN1VVcmIxTlZ2eVZvQVNB0gGyAUFVX3lxTFBURkFZa292UXRQQzYtVk05dS02TUxqRGJIMGFWM1M0S3F4dmJTcElyNk9DQ1JFLVBNZmlmeXlCcHRPUXZhdlZXZDhVQmMweFJmaDJhWmxPQXljYngxa3lHWkJHSzktbkR4SDVSWVM4QTJ0Q3FEUnI0S3dfOE1NVVhwdFZmVjlEaTB2QW9Dc2JFSVFhS2tJLWRTNW1CLU1sX3U3QS03VVVyYjFOVnZ5Vm9BU0E?oc=5"
+        },
+        {
+          "sumber": "BANGSAONLINE.com",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOaDlvRUNUaXpFX0dKeGVkTm9zTzZNNkhWTEtwQXZJY1gzbDU3UWFvendaN2lfTFduZzJocTFHdFI3RDRyTWdoN2RFTWRsNEVlc2FmbVRfSi0zTXdJX2tNdmxUamxSVGhtOGg4elBFTHVmbThic3ZKQjQ3VTczcDNwTzM3dGZNa1RvMHBqU1c3ejNMWVJUOE1OYXVvNnd0YnlDOTBieG5MVEpGei1hdWQtalBYa1pFbHBjV0dOT2JCM2pPV1FQWWc?oc=5"
+        },
+        {
+          "sumber": "rmoljatim.id",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNczRaTGpRLWVxN0Zxc25ZeW45anlibG5zWWxPMWpUT1BoR2hZaDJkcXBObklIZWdwN214SmozTkJLSUItQkNOT0JDQzZSc01Pc3RkUjNhNjRUQUdORFlGUkxRd2dzUS1WLWJMc2dLeHV5WU9jODM0ZXBfQVl5NzgxNTFPd0VNblVfNkxNYXdPemkwQ3hoa3NwOEdWZTBZOFhTT2ZXb01LZlBlMGtS?oc=5"
+        }
+      ],
       "dpc": [],
       "judul": "Fraksi PKB DPRD Jatim Kaji Perda Reforma Agraria untuk Atasi Konflik Tanah",
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQeUVjamM2ZUNycFFUMk5yTFBEUkF6UXEtQ3BNMlJXY1FseHF3NmZLeUdOLVpjdmx5NHFWbHRscm1oSkVJS1BWbGFlZ3VYc3I4MU5LLTdKcmF3NW1jeTlxNXdRTnFfZi1xV2p0WUUtQ0xrYTRvNmNTcjlRQkRzQTA3Ui05dE5oM1NDRjcxd0VqZWlfLUctM3BqaHJJclhaT2pWMUVoVC1ITjdrQVV6eXpGTVFWX0VxS0pXX01n?oc=5",
@@ -2857,17 +2911,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1PRTVPNi02QXZsZ3RJNDJ2Z1ktMV9LQlNlaWFfOTZVaUtMMEVFNFRiaWdERXNsakVBM2NPWTNvU1hJcEdnMkFrZzBQbXdUMTliM2lkQ2FOdHAtS3hMSjJ4YnZCM2dRYmhlX1JGelQya29INzJiMWc?oc=5",
       "tanggal": "2026-12-14T06:28:34.000Z",
       "sumber": "Editorial9.com"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Organisasi",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Garda Bangsa Jatim Siapkan Strategi Gaet Generasi Muda, Bentuk Kepengurusan di Level Kecamatan",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPUzczdGZ3SFlRblJ3cGZIUGZKY2pNLUc2U0t5MFd6ZEFFdGgxeWhjRkRyWExaUTNGNzVlaGd6M2M2YUFEb3hjWFVfRWIwMUMwenpscVhqMXdnSlhDNjJFM0hwQnlwa19TZWFZdFBKZjM4R25vNkttTG9zX0NCNk80UWZFQXhmZm5NRmNfdnIwUWl2MFI4SkczNDF6THdLeXptTHFwQjdZWTZhTlBWRWVtLVVnWXd6RW9tZ2xwam9FRHAzcndqak1raU8wNUNUbGpp?oc=5",
-      "tanggal": "2026-12-14T05:33:02.000Z",
-      "sumber": "Tribunjatim.com"
     }
   ]
 };
