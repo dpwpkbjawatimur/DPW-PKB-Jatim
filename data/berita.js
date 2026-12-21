@@ -1,8 +1,19 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-21T07:53:51.597Z",
+  "diperbarui": "2026-12-21T08:51:46.888Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Lewat Kibe Lestari Project, PKB Halsel Ajak Warga Bangun Budaya Peduli Lingkungan",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOX2VhU0pqeWJGdWxYN1k0bDJuM2MyYUVUZVJWd29qTUdWT21ndGFSc3l2UnlPaWNsc3EtdnZ3aUJOYWxkSFFvX0tqY2RxZ2lyVlN2TWFKWU13SzRGOGE0OFFnTWJyRFlBUDRGRnk2QW83MTBOcUJKSUJKTFFERUdFWmJpZTVTc1ZPVUdmeUZsS3NsSWdnRnlaQlBiNmdSWG9ndVJ3NFpn?oc=5",
+      "tanggal": "2026-12-21T08:13:18.000Z",
+      "sumber": "JarumSATU.com"
+    },
     {
       "cakupan": "Luar Jatim",
       "topik": "Politik",
@@ -280,6 +291,17 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTy05aGF0QU1GVV8yNHVaNE9GbEN2WVhjR3A0bTRzazJlWks0d1haVHJCcmtOQVhSQlpHeFVGcm1kVjZQLUhjSlF4NE5SSlNaeHJTODdQMm1PblBFVVBfemdaMmRwNmxhWDlSMG80Q0pyLTl1X05qMlFEQmJycFhiOW5wUV92QWNwdDFFZUNyZkZ0Qkljb3YwTmFkQXFEbjVwamZnQUtWd9IBrAFBVV95cUxPMEQxb3dia0lWd1ZTZ1l1NTMzaEtUb24zVUVfWmVvY3FKVEJiLUJKN3RHNXdCakpxTFNJR25DMi11MlJhQmRZY0lFbXVZTDdOTVRIYnJFV0tuWTUwdldna1M2Nnh3TER5X0pFd3hnUDRkTXFkOUNwcEt0OF9lSmRVdUZHNGtjRXk3eUVjTzFrcFVsM042bFdiLUJnTG9MaldtbGpHcnRiRHF5ZlJN?oc=5",
       "tanggal": "2026-12-20T10:39:54.000Z",
       "sumber": "Metro7.co.id"
+    },
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Legislasi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Fraksi PKB Tabalong Bersihkan Drainase Laksanakan Project Nadi Kota",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPQmw1V0NzaV9UeE1nZDBzMjJ6WGJSUHFLTnlCOXdrS0JoTXZzTlNrRXFNR09QeVo4UnJFd0NZTndzYjRtTi1HbHVUN3UyYzU0dUpLZnRuOG5DMDVzTTFWN0ZuaUgzSHFLRDQtYU5ZZ1d1VTlZLU5OS2tHdGtJd2R5dzBvb25RZmxWVzdOaDloUkRkckhyaC1raE1sN21Xb19URDBj0gGiAUFVX3lxTE93SVVXaDVKMlpMTlpjS1lPalhrQW0xcWtyZXFlY0FIVE1QeDFWYUFSSTZLTUg1N0ROYk5faUF6UWk2R2M1bjR5NGRDUWtzZndPZzB3bDgtY3M3MC1XQjI1RnA2cTRhYzFTWTBNcExMR0lCeDNmMVdxOEQwSUx1OHhJLVhEM3lMMDZHY1FiTlgtMy1SUVQwZloySFJ4UkNEZzNQUQ?oc=5",
+      "tanggal": "2026-12-20T10:35:00.000Z",
+      "sumber": "Bakabar.com"
     },
     {
       "cakupan": "Luar Jatim",
@@ -2850,52 +2872,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQLVpFeE1JSXlkekJ0NmdJQUg5ZHZTRVdDalBSYWpKenQyb2pYeTRHUXo1SWlhZ09qTzVocVlmcWNIa3l5ZzN0S0xLSkN5YllZZC1rdXZUTHdxQ0g2ZXNzaHEyWkc2cElFb0hvZjA5Y2NNeTFqM1BURWN5ZU9QQng1OXlQd2N1NVhROFFUNmFDTHhDUUl2Sk9FVmwtWWwtM2dTalVMX2FSOEdUN0RTZ1pSeHl3?oc=5",
       "tanggal": "2026-12-14T09:01:00.000Z",
       "sumber": "Radarbangsa.com"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Arzeti Bilbina Minta Desa Jadi Garda Depan Cegah PMI Ilegal",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRHlCenhXcUllRzgtbHQyRkFEeHVaLTRCMXExMnZOYmdKQ1pkcjFpRDA1UElRNDFqN3dETkZ6YzFxYk9aWUNqTnBhaG02Q2Nna1FiWFJvSlJWdEhKUkFNQ051WDdqM0tsbzBuZGZuc29VR0xuWTlrRWNxSWw1VktTUF92NFJ4SnE1?oc=5",
-      "tanggal": "2026-12-14T08:33:05.000Z",
-      "sumber": "sudut kota"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Pemilu",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "PKB Kapuas Audiensi ke KPU, Bahas Pemutakhiran Data Kepengurusan dan Regulasi Pemilu",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPaWt5VHVVQXdETzJEdkVEeERKdmc1RTVhdmNzeGRUSUpMUFlhVXFSYTkxUERUc3hULUVMS3J1dWdkaUtTNDhHaFZZWEhqc085bDA4MWxlb3Nqb3F3RE9kdW9XNE9heUxHU2ZXeExCUEFyT0k3YkpQcXdXRUdEdmNtWDFwQQ?oc=5",
-      "tanggal": "2026-12-14T08:33:00.000Z",
-      "sumber": "metrokalimantan.com"
-    },
-    {
-      "cakupan": "Nasional",
-      "topik": "Organisasi",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Wasekjen Garda Bangsa Camellia Apresiasi Peluncuran Buku Gus Muhaimin, Dorong Pemikiran Pemberdayaan",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxORVprdEVRSV9BLWFESEZrd3hMazFpdngwbFRnd2xMNlJvLWNyOUlvRFJ1bXNEVGs1WlhiY3JpcmdvSVNVQ2poVlNSZEJXUjdwVnVsOE1wSmVMOGpBaC0xXzFSV2JORjRmUm9IU0ZKbE9EVzB0Rk5BZl8yV09YX3I5Z3RpUEdDRU4tRndXN19HRlVLRmJrc1I3M1dHZmlFcVp3SG0xZkoxUEx0SzhuYVlNMEJqUGV2cWpHNm4yeTZ5SUVweFhuMDEyOWxYYl9ZbmowRmo0?oc=5",
-      "tanggal": "2026-12-14T08:09:04.000Z",
-      "sumber": "Teras Media"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Kemanusiaan",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [
-        "bws"
-      ],
-      "judul": "PKB Bondowoso Data 25 Penyintas Kerusuhan Papua, 4 Orang Pulang dan 21 Tunggu Proses",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNOVJtOGs2WTZnNC04QkVkbzdPOVUtSEwzWEJhZkNJYXdjT014RjVIaE5NRHRMRW1TNmtJblZtQmN0TEpjX0ptSVRSVEtVQnh1NDlPcEo4NFpBbDNiRlVQYk9WdlhTUW51Y1RzRnhhUDlsd2ZnT3VzWFBqczdFYkJKVmc1Wk1KRDVsWDJKUnRhMzNCd01QNzhMZEJSWHlfVjJTNmZvN1VONkZuaEgw?oc=5",
-      "tanggal": "2026-12-14T08:00:00.000Z",
-      "sumber": "rmoljatim.id"
     }
   ]
 };
