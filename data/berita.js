@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-21T17:33:50.560Z",
+  "diperbarui": "2026-12-21T18:37:08.631Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
@@ -2076,6 +2076,17 @@ window.BERITA = {
       "sumber": "SumselPost"
     },
     {
+      "cakupan": "Luar Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Deri Asta Terima SK Rekomendasi Cawako dari PKB",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTl83UUVfODlzLXJYUkFoZW96VDlBRTJGNnh5QzczYV85N0ltSGdLNGx0V2lmNV9TU2ZaOVhUNzc4NlhZWFlJOEZOZWtueVMzUElab3ozRFNYT1dyeUpVTl9TRXhTdUtiRkMwWUJvUE1pcVJTTndZZlFYekhiMjM3UHZoMVFoV2tBSHBZ?oc=5",
+      "tanggal": "2026-12-16T07:49:14.000Z",
+      "sumber": "Posmetropadang.co.id"
+    },
+    {
       "cakupan": "Jatim",
       "topik": "Politik",
       "ringkasan": "",
@@ -2801,17 +2812,6 @@ window.BERITA = {
       "judul": "Anak Muda Gunungkidul Berkumpul, Bentuk Garda Bangsa PKB Gunungkidul",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPM19KX2c4OTNVRS1FZDlSM3JBMWt1eGRBX3VtSUdfQWlFVVA0SnlVUGgwWDlCNThtREdjd1FtZGZQN3Rqa0c3RnpTNlMwM2V1QW96UVQtd0dGWEp5RFQ2Rk5ZNHA2VmlEUXAzRXlyZlc4cXVvVTBwSVc0T1AtRW5mbmxQVjZZbDdyeE05VFhPYXlrb0ZhOExSYThrYTQ3czJtMFlzM01YN0FMS1VXVFB5S2tRQjdob01L0gG-AUFVX3lxTFA4TkdscHZpSThGMks0UjlDZUxiSVhSYmdZeUFEWGhaVl9DTXJnTldjdkFndldUN2NCRklpcUZnQ2d6cDBuNnlBZ1o1QS02SlU0R3FiY2NvVXM1OVRvSG5nd3U2N3JFLU5JOEFRamMxbFQ2Vk9NenBndE00ZGR6alhkR0RyM0hHamE2c2MyYXZnMl9XaGpVMGFIOUU3TmQyZThxS1BSTjhtV052bjJRYXlFRk1zZzZmcDBET2dVbWc?oc=5",
       "tanggal": "2026-12-14T23:07:39.000Z",
-      "sumber": "Radar Jogja"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Ekonomi",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Badan Kepemudaan PKB DIY Terbentuk, Langsung Advokasi Korban Pinjol",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxObk1qYlNhM0lmWFlkQ2VxUzR0RTZRS2cyYUlnRFFvSFMtclhaaVRjVVVvOWdXSGNKSTBjb0NOYWlsSjM1LXZ2Q1J0NXRlTUszN3ctSmxTUXZLNXhwcGtrbzMtWks5dmg2dDZMeTBDaUktVW5XVU80V29TREpxbi1hMGZ0VTh5NHBtTjVDRm5Ib29fYWVnV2FFYVB5VF9wUVNxRW1QREQ3RGdQaHJ3eW1ZcUlVRjF4T0HSAbwBQVVfeXFMUC1WOVFMTmx5OWx6X3o0SmRGLUJOZTczbklsUjMzblZNTUV4NkRwRE41cFotbTRoRTEwQ2NmTUFCdDRvSXJJcnRTYTkwU1B2LVRCc0RfRzRNUUZfQUl0VnhsZUFRVWdnYWsySHhIYzJRcUpsU2J0Y2NTVnhNZHhTSlJIamcxajk1T3MwNk9FRlAxcEVtWTJOckhDM1hrellCYTFndFlhUWZjQnlmd0l5TnFHcTVjU1Vlc1RrYzQ?oc=5",
-      "tanggal": "2026-12-14T18:23:06.000Z",
       "sumber": "Radar Jogja"
     }
   ]
