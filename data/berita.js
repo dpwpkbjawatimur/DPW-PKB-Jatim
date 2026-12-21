@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-21T16:39:27.599Z",
+  "diperbarui": "2026-12-21T17:33:50.560Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
@@ -114,6 +114,17 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQdUNoTUZKZlhTd0c2N1U4QlZZcWJpd043b21DMEMxY3JJMTRTS2IzdDQ5MzhWYzZPTWRTajBybU5Jd3FKUDhHQ2IwSDlTRmlJVzlOWFIxaE02WWlQOERIcXR4NWVVa0prOERUVzNjeTlMeVJwNUdfRGVSVnJqUXVQakRzRDczQUUzaFFyLUhlY3drOEZQcmlvSGNzTElkdzc1RTZzYUxpZmt6SUFEQjM2a1FTb2p1eHUzMlhQcThBc00?oc=5",
       "tanggal": "2026-12-21T07:00:37.000Z",
       "sumber": "Tribun-timur.com"
+    },
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Legislasi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Ketua DPC PKB Kuansing H Musliadi Boyong Seluruh Anggota Fraksi PKB Turun Langsung",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQYkpiSWtNYWpmal9ScGc5SEhRWFJ0M3RUNTkwWEtvQXQwS1p0ZzBaU1hSM3Q4azl0RmM0bjJHWGdTcW5pV2x1ZjE2M2ptNThramszd2I1VEhJelZManNudU44WjVlaEZFcnVCaWl0Sktqc1FUMmJyOHB6TU0xSTNBekU1TnVENWlSN2g1VkJzRVhjYWRGQ1M3N29BUnczcENWbHJ1aGRwcV9HX2xGNlNOVFc1ellybHgzMUtNLUxPRnRCQdIBwAFBVV95cUxOZjJJa3U2RVprVlRNQkhTTkFPaWQxSEd2RV9USmE5N0daa0o0NFRFcW8xX1lRN2MtZjdaMVdPUGh4bHNIMVNRRldWd1FDSUNNaWJNVEQxQkdRLWh0UWVRcVRaTnpTTXpqUndZVDFMb1FyNjhuemxQa2Y5dERBTVY2YlJabFNLSXZoYnBCdmVKQTFmOGlPSGJpcmNmM0xQVFdBek15UHR3OFM4YUJvUW1jSEdhTDBJZ2RxeS1nQlMxdkw?oc=5",
+      "tanggal": "2026-12-21T06:53:35.000Z",
+      "sumber": "RiauTribune.com"
     },
     {
       "cakupan": "Jatim",
@@ -958,6 +969,10 @@ window.BERITA = {
         {
           "sumber": "Padang Media",
           "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNcnpzeG1NWjlKRjZjbzhoZTE1YjFNcmMyUVRHOVRXRVlXNjJZTVNLTjhmTFZJUWlCNGoySlpPTHpKNWE1T0pKZDBQWXJHRFVybHo5UHlFOHh5VzBmTHNVLWlrSzlIRkdNeEJ4XzFrbFRONEVEV0dhVmVFZUQ3Smp2cW8zNzY3WHBwZldwNEdCVWo1aURWQ1RSdGp0U3VLNXNVVVE?oc=5"
+        },
+        {
+          "sumber": "Portal Lebak",
+          "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNLU9BU2k4Y2czMmw2b2NvWmNELThTaFZ5UlZ4SXN1N3N5YThMSDNfdmNvTUJSUmV0RlV5Yl9MOE4tSzMtNldhTll6TVRzVGlqeVJXZWZGXzJlb3FSZEF0MW1fWmZWRE54T1pHV1JxZ3Zza05maEZKSWJzTzRqZ3NjSGNQWDV0Nm9hRVFkSk1WalFmczF1aXBIeEh5U3h0LV9qeXFhN0h0OGNzdm4zaURXMFJ6MEhUakhtNjU3UzNIakUyNXEzY3hNWnY1NlgzQi1ScDhPT3JBazZSR2FsRmtKdVRMWm5QQndDYmlseVcxR2FMWmprLXBDXzRNWFZDZw?oc=5"
         }
       ],
       "dpc": [],
@@ -1580,6 +1595,17 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPejFpUkVUYVYtSW9sbWwtNjVFWk9jdFo0S3NEY0VQcEd0Tk5xWXFBb1hTUFhJekxMeXNJa3ZQbWhVOVlycXBYMmhHTWM4TWE4UG05b2d1Rk5IclVvOHdJbFVnQlI0MUE1a29EMVRTX0hHVFRINERJbTZZUGNtOVV1TmpIRC13dDJwempFUGtvM1d3WGpLTEljX0tlSlpWVmtXTXgzSzdBMUh1dzhDZndCODEzVkExcUwySUF5d3pjOXM?oc=5",
       "tanggal": "2026-12-17T09:36:00.000Z",
       "sumber": "Beritalima.com"
+    },
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Pemilu",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Arief Rohman, Antar Bacaleg PKB ke KPU Blora",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxObGJCUTk1eUJoNWVXVElCM3hfcUh6amVfVXdRUFZFcGRyYm40WGEwRVpfZ3psTU1IbWFKdUNCZmw0dzJpSDBEZTh5TDd0R29kQ3lxSEU1S0tIaXNkbG1PTXhwYzI0c1hKSmdTbmIxZkhuZE52Y0RIcXdFUzk1akV4T2YxZ2s2UQ?oc=5",
+      "tanggal": "2026-12-17T08:55:15.000Z",
+      "sumber": "Lingkar"
     },
     {
       "cakupan": "Luar Jatim",

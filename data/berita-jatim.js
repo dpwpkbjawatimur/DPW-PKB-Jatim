@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita-jatim.mjs.
 window.BERITA_JATIM = {
-  "diperbarui": "2026-12-21T16:39:39.422Z",
+  "diperbarui": "2026-12-21T17:34:03.196Z",
   "metode": "Google News RSS + Google Trends (Jawa Timur) otomatis",
   "tren": [
     {
@@ -9,19 +9,19 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-21T14:10:00.000Z",
       "berita": [
         {
-          "judul": "Preview: Al Riyadh vs Al-Hilal - prediction, team news, lineups",
-          "url": "https://www.sportsmole.co.uk/football/al-riyadh/preview/al-riyadh-vs-al-hilal-prediction-team-news-lineups_611533.html",
-          "sumber": "Sports Mole"
-        },
-        {
-          "judul": "WATCH HERE! Al Riyadh vs Al Hilal Saudi Pro League: Live stream, team news, kickoff time",
-          "url": "https://www.goal.com/en-ca/news/live-stream-online-tv-where-to-watch-al-riyadh-v-al-hilal/blte5a8d8dbc43820e8",
+          "judul": "Pukulan Telak: Apakah Yassine Bounou Cedera di Laga Al-Hilal vs Al-Riyadh?",
+          "url": "https://www.goal.com/id/berita/pukulan-telak-apakah-yassine-bounou-cedera-di-laga-al-hilal-vs-al-riyadh/blt9fb514d6ca446d52",
           "sumber": "Goal.com"
         },
         {
-          "judul": "Al Riyadh vs Al Hilal kicks off at 5:45pm, with a three-point lead on offer",
-          "url": "https://houseofsaud.com/al-riyadh-al-hilal-1745-kick-off-saudi-pro-league-december-21-2026/",
-          "sumber": "https://houseofsaud.com/"
+          "judul": "Al Riyadh vs Al Hilal: Tuan Rumah Krisis, Al Hilal Incar Poin Penuh di Puncak",
+          "url": "https://www.inforiau.co/al-riyadh-vs-al-hilal-tuan-rumah-krisis-al-hilal-incar-poin-penuh-di-puncak-39231",
+          "sumber": "Inforiau"
+        },
+        {
+          "judul": "Trezeguet Terima Kartu Merah Usai Tekel Aouar, Absen Lawan Al-Hilal",
+          "url": "https://gadget.qoo10.co.id/news/trezeguet-kartu-merah-absen-lawan-al-hilal/",
+          "sumber": "gadget.qoo10.co.id"
         }
       ]
     },
@@ -31,69 +31,25 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-21T13:20:00.000Z",
       "berita": [
         {
-          "judul": "Momen Jonathan Frizzy Ditangkap Terkait Narkoba, Diminta Keluarkan Bungkusan dari Lemari",
-          "url": "https://megapolitan.kompas.com/read/2026/12/21/20095441/momen-jonathan-frizzy-ditangkap-terkait-narkoba-diminta-keluarkan",
-          "sumber": "Kompas.com"
-        },
-        {
-          "judul": "Detik-detik Jonathan Frizzy Tak Berkutik Ditangkap Terkait Narkoba",
-          "url": "https://www.detik.com/bali/hukum-dan-kriminal/d-8808355/detik-detik-jonathan-frizzy-tak-berkutik-ditangkap-terkait-narkoba",
-          "sumber": "detikcom"
+          "judul": "Momen Jonathan Frizzy Ditangkap Polisi, Narkoba Diumpetin di Lemari Baju",
+          "url": "https://news.detik.com/berita/d-8808141/momen-jonathan-frizzy-ditangkap-polisi-narkoba-diumpetin-di-lemari-baju",
+          "sumber": "detikNews"
         },
         {
           "judul": "Artis Jonathan Frizzy Alias Ijonk Ditangkap, Tersangkut Kasus Narkoba",
           "url": "https://www.cnbcindonesia.com/lifestyle/20261221200653-33-796144/artis-jonathan-frizzy-alias-ijonk-ditangkap-tersangkut-kasus-narkoba",
           "sumber": "CNBC Indonesia"
-        }
-      ]
-    },
-    {
-      "kata": "google",
-      "volume": "1000+",
-      "tanggal": "2026-12-21T09:50:00.000Z",
-      "berita": [
-        {
-          "judul": "\"AI Chernobyl\": Inside the safety brain drain hitting OpenAI, Anthropic and Google",
-          "url": "https://www.axios.com/2026/12/19/ai-chernobyl-inside-the-ai-safety-brain-drain",
-          "sumber": "Axios"
         },
         {
-          "judul": "Google DeepMind Safety Lead Quits, Warns AI Needs Brakes",
-          "url": "https://www.newser.com/story/402028/google-deepmind-safety-lead-quits-wants-brakes-on-ai.html",
-          "sumber": "Newser"
-        },
-        {
-          "judul": "He studied AI’s inner mind at Google. He wants the world to know what he’s seeing.",
-          "url": "https://www.washingtonpost.com/technology/2026/12/20/google-researcher-neel-nanda-quit-warn-world-about-danger-ai/",
-          "sumber": "The Washington Post"
-        }
-      ]
-    },
-    {
-      "kata": "al hilal",
-      "volume": "200+",
-      "tanggal": "2026-12-21T15:10:00.000Z",
-      "berita": [
-        {
-          "judul": "Cara mendapatkan tiket Al Nassr FC vs Al Kholood: Harga Piala Raja, jadwal, penjualan jelang laga, dan lainnya",
-          "url": "https://www.goal.com/id/tiket-perjalanan/pertandingan/cara-mendapatkan-tiket-al-nassr-fc-vs-al-kholood-harga-piala-raja-jadwal-penjualan-jelang-laga-dan-lainnya/A~blt6f137909720564ea",
-          "sumber": "Goal.com"
-        },
-        {
-          "judul": "Al Hilal Andalkan Martinelli Jelang Piala Raja Kontra Al Hazem",
-          "url": "https://www.limapagi.id/al-hilal-martinelli-piala-raja",
-          "sumber": "Limapagi"
-        },
-        {
-          "judul": "Cara mendapatkan tiket Al Jabalain vs Al Ittihad: harga Piala Raja, informasi laga, penjualan menit terakhir, dan lainnya",
-          "url": "https://www.goal.com/id/tiket-perjalanan/pertandingan/cara-mendapatkan-tiket-al-jabalain-vs-al-ittihad-harga-piala-raja-informasi-laga-penjualan-menit-terakhir-dan-lainnya/A~blta68c6af40d29cb62",
-          "sumber": "Goal.com"
+          "judul": "Artis Jonathan Frizzy Ditangkap Terkait Narkoba, Urine Positif Etomidate",
+          "url": "https://megapolitan.kompas.com/read/2026/12/21/19092871/artis-jonathan-frizzy-ditangkap-terkait-narkoba-urine-positif-etomidate",
+          "sumber": "Kompas.com"
         }
       ]
     },
     {
       "kata": "ombak",
-      "volume": "200+",
+      "volume": "500+",
       "tanggal": "2026-12-21T14:00:00.000Z",
       "berita": [
         {
@@ -114,6 +70,28 @@ window.BERITA_JATIM = {
       ]
     },
     {
+      "kata": "chelsea vs aston villa",
+      "volume": "200+",
+      "tanggal": "2026-12-21T13:20:00.000Z",
+      "berita": [
+        {
+          "judul": "Chelsea Vs Aston Villa: Alonso Ingin The Blues Tampil Lebih Cerdas",
+          "url": "https://bola.kompas.com/read/2026/12/20/16542428/chelsea-vs-aston-villa-alonso-ingin-the-blues-tampil-lebih-cerdas",
+          "sumber": "Kompas.com"
+        },
+        {
+          "judul": "Krisis Penyerang, Xabi Alonso Ogah Belanja Striker Baru",
+          "url": "https://www.detik.com/jabar/sepakbola/d-8804756/krisis-penyerang-xabi-alonso-ogah-belanja-striker-baru",
+          "sumber": "detikcom"
+        },
+        {
+          "judul": "Link Live Streaming Chelsea vs Aston Villa di Liga Inggris, Kick-off 03.00 WIB",
+          "url": "https://www.kompas.tv/olahraga/709034/link-live-streaming-chelsea-vs-aston-villa-di-liga-inggris-kick-off-03-00-wib",
+          "sumber": "Kompas.tv"
+        }
+      ]
+    },
+    {
       "kata": "irjen ribut hari wibowo",
       "volume": "200+",
       "tanggal": "2026-12-21T11:50:00.000Z",
@@ -124,14 +102,14 @@ window.BERITA_JATIM = {
           "sumber": "detikNews"
         },
         {
-          "judul": "Irjen Ribut Dipecat Polri Buntut Kepemilikan Senpi Ilegal",
-          "url": "https://www.cnnindonesia.com/nasional/20261221172932-12-1441528/irjen-ribut-dipecat-polri-buntut-kepemilikan-senpi-ilegal",
-          "sumber": "CNN Indonesia"
-        },
-        {
           "judul": "Dipecat Melalui Sidang Etik, Eks Kapolda Jateng Irjen Ribut Ajukan Banding - kumparan.com",
           "url": "https://kumparan.com/kumparannews/dipecat-melalui-sidang-etik-eks-kapolda-jateng-irjen-ribut-ajukan-banding-28oC3glVYLK",
           "sumber": "Kumparan.com"
+        },
+        {
+          "judul": "Polri pecat Irjen RHW atas kepemilikan senpi tanpa dokumen sah",
+          "url": "https://www.antaranews.com/berita/5931134/polri-pecat-irjen-rhw-atas-kepemilikan-senpi-tanpa-dokumen-sah",
+          "sumber": "ANTARA News"
         }
       ]
     },
@@ -141,85 +119,107 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-21T10:20:00.000Z",
       "berita": [
         {
-          "judul": "Prof. Zudan: BKN Bersama Panselnas Perpanjang Pendaftaran Seleksi CPNS hingga 27 Desember 2026, Tampung Animo Pelamar dan Kebutuhan Instansi",
-          "url": "https://www.bkn.go.id/prof-zudan-bkn-bersama-panselnas-perpanjang-pendaftaran-seleksi-cpns-hingga-27-desember-2026-tampung-animo-pelamar-dan-kebutuhan-instansi/",
-          "sumber": "Badan Kepegawaian Negara"
-        },
-        {
-          "judul": "Pendaftaran CPNS 2026 Diperpanjang hingga 27 Desember",
-          "url": "https://video.kompas.com/watch/1975372/pendaftaran-cpns-2026-diperpanjang-hingga-27-desember",
-          "sumber": "Kompas.com"
+          "judul": "Pendaftaran CPNS 2026 Diperpanjang 6 Hari, Bos BKN Ungkap Alasannya",
+          "url": "https://www.cnbcindonesia.com/news/20261221155411-4-796052/pendaftaran-cpns-2026-diperpanjang-6-hari-bos-bkn-ungkap-alasannya",
+          "sumber": "CNBC Indonesia"
         },
         {
           "judul": "Jelang Penutupan Pendaftaran CPNS 2026, BKN Catat 2,88 Juta Pelamar",
           "url": "https://nasional.kontan.co.id/news/jelang-penutupan-pendaftaran-cpns-2026-bkn-catat-288-juta-pelamar",
           "sumber": "kontan.co.id"
-        }
-      ]
-    },
-    {
-      "kata": "test",
-      "volume": "200+",
-      "tanggal": "2026-12-21T09:50:00.000Z",
-      "berita": [
-        {
-          "judul": "New Zealand beat Australia in thrilling second Test in Adelaide",
-          "url": "https://www.bbc.com/sport/cricket/articles/cmpqqjwe7918o",
-          "sumber": "BBC"
         },
         {
-          "judul": "New Zealand's reluctant rockstars script a triumph on their own terms",
-          "url": "https://www.cricbuzz.com/cricket-news/141400/new-zealands-reluctant-rockstars-script-a-triumph-on-their-own-terms",
-          "sumber": "Cricbuzz"
-        },
-        {
-          "judul": "'Pretty surreal, isn't it?' - New Zealand's match-winners celebrate drought-breaking win",
-          "url": "https://www.cricinfo.com/story/aus-v-nz-2nd-test-2026-27-rachin-ravindra-tom-latham-matt-fisher-and-michael-rae-celebrate-adelaide-win-1567899",
-          "sumber": "Cricinfo"
-        }
-      ]
-    },
-    {
-      "kata": "chelsea vs aston villa",
-      "volume": "100+",
-      "tanggal": "2026-12-21T13:20:00.000Z",
-      "berita": [
-        {
-          "judul": "Prediksi Skor dan Line Up Chelsea Vs Aston Villa di Liga Inggris",
-          "url": "https://bola.kompas.com/read/2026/12/21/14405138/prediksi-skor-dan-line-up-chelsea-vs-aston-villa-di-liga-inggris",
-          "sumber": "Kompas.com"
-        },
-        {
-          "judul": "Krisis Penyerang, Xabi Alonso Ogah Belanja Striker Baru",
-          "url": "https://www.detik.com/jabar/sepakbola/d-8804756/krisis-penyerang-xabi-alonso-ogah-belanja-striker-baru",
+          "judul": "Hasil Seleksi Administrasi CPNS 2026 Diumumkan Januari 2027, Ini Jadwalnya",
+          "url": "https://www.detik.com/sumut/berita/d-8807666/hasil-seleksi-administrasi-cpns-2026-diumumkan-januari-2027-ini-jadwalnya",
           "sumber": "detikcom"
-        },
-        {
-          "judul": "Chelsea vs Aston Villa: Tim Tamu Tak Terkalahkan, The Blues Terancam?",
-          "url": "https://www.beritasatu.com/sport/3050195/chelsea-vs-aston-villa-tim-tamu-tak-terkalahkan-the-blues-terancam",
-          "sumber": "BeritaSatu.com"
         }
       ]
     },
     {
-      "kata": "flow",
+      "kata": "ittihad fc vs al shabab",
       "volume": "100+",
-      "tanggal": "2026-12-21T09:50:00.000Z",
+      "tanggal": "2026-12-21T17:20:00.000Z",
       "berita": [
         {
-          "judul": "Sanofi-ADR (NASDAQ:SNY) Looks Undervalued on Earnings and Cash Flow",
-          "url": "https://www.chartmill.com/news/SNY/Chartmill-60092-Sanofi-ADR-NASDAQSNY-Looks-Undervalued-on-Earnings-and-Cash-Flow",
-          "sumber": "ChartMill"
+          "judul": "Fissing Buka Suara soal Masa Depannya di Al-Ittihad dan Ungkap Masalah Terbesar",
+          "url": "https://www.goal.com/id/berita/fissing-buka-suara-soal-masa-depannya-di-al-ittihad-dan-ungkap-masalah-terbesar/blt80da601a7596ce55",
+          "sumber": "Goal.com"
         },
         {
-          "judul": "Blue Dolphin Energy Company: Watch Cash Flow As Loan Defaults Remain A Risk (BDCO)",
-          "url": "https://seekingalpha.com/article/4979413-blue-dolphin-energy-watch-cash-flow-loan-defaults-remain-a-risk",
-          "sumber": "Seeking Alpha"
+          "judul": "Prediksi Skor Al-Ittihad vs Al-Shabab di Liga Saudi: Head to Head, Susunan Pemain dan Daftar Cedera",
+          "url": "https://www.pikiran-rakyat.com/bola/pr-0110624079/prediksi-skor-al-ittihad-vs-al-shabab-di-liga-saudi-head-to-head-susunan-pemain-dan-daftar-cedera?page=all",
+          "sumber": "Pikiran-Rakyat.com"
         },
         {
-          "judul": "Ispire Technology Inc. (ISPR) Expects Positive Operating Cash Flow in Two to Three Quarters",
-          "url": "https://www.tradingview.com/news/tradingview:bd361683fb4af:0-ispire-technology-inc-ispr-expects-positive-operating-cash-flow-in-two-to-three-quarters/",
-          "sumber": "TradingView"
+          "judul": "Al-Ittihad Club vs Al-Shabab FC: Preview, Head to Head (H2H), Performa, dan Statistik",
+          "url": "https://m.dongqiudi.com/id/preview/54533646",
+          "sumber": "懂球帝"
+        }
+      ]
+    },
+    {
+      "kata": "trabzonspor",
+      "volume": "100+",
+      "tanggal": "2026-12-21T16:30:00.000Z",
+      "berita": [
+        {
+          "judul": "CANLI | Trabzonspor - Kocaelispor maçı Canlı Anlatım - TS - KS maçı kadrosu, skoru ve istatistikleri",
+          "url": "https://www.fanatik.com.tr/trabzonspor/live-trabzonspor-kocaelispor-maci-canli-anlatim-ts-ks-maci-kadrosu-skoru-ve-istatistikleri-2648935",
+          "sumber": "Fanatik"
+        },
+        {
+          "judul": "Selçuk İnan’dan ilk 11’de tek değişiklik",
+          "url": "https://www.ozgurkocaeli.com.tr/haber/29375119/selcuk-inandan-ilk-11de-tek-degisiklik",
+          "sumber": "Özgür Kocaeli"
+        },
+        {
+          "judul": "Trabzonspor'da Salah 90 dakika oynayabilecek mi? Thomas Reis açıkladı",
+          "url": "https://www.61saat.com/trabzonsporda-salah-90-dakika-oynayabilecek-mi-thomas-reis-acikladi",
+          "sumber": "61SAAT"
+        }
+      ]
+    },
+    {
+      "kata": "ketua kpu ri",
+      "volume": "100+",
+      "tanggal": "2026-12-21T15:20:00.000Z",
+      "berita": [
+        {
+          "judul": "Pelapor Kecewa Putusan DKPP soal Gibran: Harusnya Semua Anggota KPU Dipecat",
+          "url": "https://news.detik.com/berita/d-8807928/pelapor-kecewa-putusan-dkpp-soal-gibran-harusnya-semua-anggota-kpu-dipecat",
+          "sumber": "detikNews"
+        },
+        {
+          "judul": "DKPP Buka Kotak Pandora Politik Kotor",
+          "url": "https://epaper.mediaindonesia.com/detail/dkpp-buka-kotak-pandora-politik-kotor",
+          "sumber": "Epaper Media Indonesia"
+        },
+        {
+          "judul": "Anggota Komisi II DPR Nilai Komisioner KPU yang Terlibat Kasus Pencalonan Gibran Harus Dipidana - kumparan.com",
+          "url": "https://kumparan.com/kumparannews/anggota-komisi-ii-dpr-nilai-komisioner-kpu-yang-terlibat-kasus-pencalonan-gibran-harus-dipidana-28oAQY3PT3k",
+          "sumber": "Kumparan.com"
+        }
+      ]
+    },
+    {
+      "kata": "22 desember hari apa",
+      "volume": "100+",
+      "tanggal": "2026-12-21T13:50:00.000Z",
+      "berita": [
+        {
+          "judul": "| Berita Peringatan Hari Ibu Nasional Tahun 2026",
+          "url": "https://dinaspppa.acehprov.go.id/berita/kategori/sekretariat/peringatan-hari-ibu-nasional-tahun-2026",
+          "sumber": "Dinas Pemberdayaan Perempuan dan Perlindungan Anak Aceh"
+        },
+        {
+          "judul": "Peringatan Hari Ibu: Kowani, Ibu, dan Banalitas Politik bagi Perempuan",
+          "url": "https://epaper.mediaindonesia.com/detail/peringatan-hari-ibu-kowani-ibu-dan-banalitas-politik-bagi-perempuan",
+          "sumber": "Epaper Media Indonesia"
+        },
+        {
+          "judul": "Hari Ibu 22 Desember 2026 Apakah Libur? Cek Info hingga Pedoman Peringatannya",
+          "url": "https://news.detik.com/berita/d-8807443/hari-ibu-22-desember-2026-apakah-libur-cek-info-hingga-pedoman-peringatannya",
+          "sumber": "detikNews"
         }
       ]
     }
@@ -4842,6 +4842,22 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
+      "topik": "Pemerintahan",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "klikmu.co",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRW1aU29VdDZpOXZkM19MVUpsTkNKTkdKQjNJaUdBUmlwV25PRGZ3NDRqT3hkSlFLemk2Vk0tanoxRUdYUlEzRHNxcFVTOXZCVzRFRkYtN1NTYU5PNFpENU5wMWNldmo0YlNlLU9BRU5lU2VYTWFBY2M3aHh1ei11eUtLWUpGV2tQYjNCa2hTMk1TTktUUlRmNTZLZ2xYQXljTGVZU3BTTlowQQ?oc=5"
+        }
+      ],
+      "dpc": [],
+      "judul": "Refleksi Kinerja Pemprov Jatim 2026: Jangan Hanya Mengejar Angka, Saatnya Memastikan Dampak",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNdjBmUE5WX1V0LXNxSl9nTVVoSlgyUjQ4M2hvcUx3cUNETENLNWMwQUpOS19WcFVPR0tFVTZqWHFvUFlTbU1BYXpBTVZEZzFxZ0VvX25QMlUtWld0M2RBRVkzYkd6SGR0REMxaVZWRHZGdXVCdGFpRGFLZ3BEaUpEeE93NUVwN3l2bVEzZWIxdXpVRkJicGRYUk55OHlTWkxKRFpvdmRjV29Fb21aanBHb21kSQ?oc=5",
+      "tanggal": "2026-12-21T09:17:40.000Z",
+      "sumber": "Maklumat ID",
+      "hot": false
+    },
+    {
       "topik": "Umum",
       "ringkasan": "",
       "lain": [
@@ -4855,6 +4871,24 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQTzc3d1VfeXZWUlQ5Sm9wd0drZ1BmRU9LRFZVMnEtdnQ1U2RSZmVURWlELUdsV3VUcUYwamJrb0FrREhITy16WVZsOUN6bWI3ZWx1UTVUUER5R0dMdnJJcXVpUlpZLWN2OEFDeUtuUU5GTDVXclF6UmQ2ZXpta1pmMEE3YWpRS3FkdlVFcHNMRGJjR3JncXhMNFhKc3FsdldNRWFVN05ScndnSHpteHZRdDhaOTBIQQ?oc=5",
       "tanggal": "2026-12-21T09:04:59.000Z",
       "sumber": "Liputan Jatim",
+      "hot": false
+    },
+    {
+      "topik": "Pemerintahan",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "Antara News jatim",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNUZsQWdhZ2M1X05ad2g4a2NNdzh6dG1fczRrUW1ZSy1PSXlmcWdJcGhVaVFJSi1Mcmd1T3dGZGh3NlY2RkUtZl9MbDZwbWgyYjByaU5pMC04dW1QNXg0dy1TdzdFM0ZtM2FneG9JeWtZRjIzY0pwMkJsallMTnpKOGkwMmdfNm5zbHpJQXYzendGbnpFMi1faTJiQ0Y1eUMtTWRKYmdTdlLSAa4BQVVfeXFMT3dtbUp1amQ1UEZxUEZ5dzAzcG0xZ3c3YVc4bS1paWFNdkZJWENyaVRCWXpjdzJEUlFTYUNwNnJqRnhxLUhTVHA5Mkkwd3FjRWN2MkNnQ182NlUzajNEcG9QX1pERGUyQzJYcjlxVEVBSl9WVFVjeTQzRlU0YS1rbXU4NXZGU21QNHdJQUxxUFFRVG5HT09tME84TXhJVXJpTlR4cG9YWFRaX1VmSmlR?oc=5"
+        }
+      ],
+      "dpc": [
+        "sby"
+      ],
+      "judul": "Peringati HBN ke-78, Pemkot Surabaya Tekankan Perlindungan Data dan Layanan Publik",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPWDNVeV9LSXFaOTQ1UjdEUmdGUjdTd1VDeTlreFhHSGt2RmtTejlMN1BtS3ZSWE1EOVZ5RFpzMXpYS2pKUEFZX1pIUE10VF9zaFA1SnV6TFRCUXFUVDhyeTFCbDhZZm0waXNTNmNFZWs4WFE3N1I2MmdTM2hETUg4UUF6LVBMUklmZHFGRGl6REdGQXRGcDc3NUxVSERCRFRnVUx3VGdtU3l6ZldETkpaMzA0Skw5MjFocWxhTw?oc=5",
+      "tanggal": "2026-12-21T09:03:18.000Z",
+      "sumber": "Pemerintah Kota Surabaya",
       "hot": false
     },
     {
@@ -4907,44 +4941,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQTUphWXZrRTVwdWs5WUdpT2tKMzN2NzFIaUN5dmpnSjR0Y1h2NlpVeUotQUM5b25IaHBNd2FEQjk1d3Zjbkd6T0NVem1sUEFMSkdGMXM0bWZtZnUyOG04WHZSUDRyVzNCV1hGWDUxU25ZMWU3YmEzaGs5Z1dlbWI1UFdrdDM5aWp0TElMSXlxQ2w1cUpGeXFEZ05KQVdDNWR5c3AtTS1QcUw0M29pU0ZxTElnSUxwZw?oc=5",
       "tanggal": "2026-12-21T05:17:05.000Z",
       "sumber": "Dinas Komunikasi dan Informatika Provinsi Jawa Timur",
-      "hot": false
-    },
-    {
-      "topik": "Hukum & kriminal",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Sekilas Media -",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOcEI0eXY4SjVqUFc0cklnV05rbi10MjU5WFEtblAxbXhyeGJpX1M2YTFPaE9jY3pVckhxR2lPaXB6Z2NPdGI4bU9KZFgxQ3lEdG1mb0JmYnUyZ1RHYjdPMGFWWThfYjhHRFh0VHVjVFZ3M2l0ZGtfZGM0aEZIQllkNDBndWFRV0llRDZ2cXBuNGRSOVRlMDFTNTBLWTFfVnA0b0N0dTZrUEM0cjBySGg2eGxfUmVDbWNkenpfUVJUbw?oc=5"
-        }
-      ],
-      "dpc": [
-        "gsk"
-      ],
-      "judul": "Gandeng ASLINMAS dan ABPEDNAS, Kejari dan Pemkab Gresik Gaungkan Antikorupsi Desa",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOSUN3MVVQX1N0ckh0MkNyd1NiMlJWRDhTVVd0RE5WaURjS0JCWFhJdWlYNEQ5dW1pNTNBbEdoa05BczQwSDUzcWcteWJHOV9LTFNhUFk5bjhFSHAtSFBhQ2o4VDRXaVVreFhMVzJEMnQxRTBMV3pramJ3UGhqU25PUkhsX1F3M2FqUkJRQ2RJMXdZWWpuLXJTMHNBN25yRk1VWmJYLTAxT3dPTUJVX2FrekVSeVVrTjBra2FWZG9Gei11ajNSdml5NFE4UjhaX1lFWm0ta2RXbXRjal9SakFWbjlR0gHnAUFVX3lxTFBWc0t6b0pHWHVpbEkwcTRwNmFOQkZvWDZyRUNray1zcThSOHRYXzhXNjJMUnBIemtxNGVSWnAtZEg0U21WLTk1czU4Y3JmYlVkM3UxRlVKU002UUF0TkpUQ3JwbzNNU19sN3VvQjJRSVRVWW9sT2lXdVIybFFDa3YyMDcyYzBjVWVzbmRZQmNSU0w0cHQ3aWljX21aekJwM0E1ckR0YWhpSWRYajgzZEY2S2gtcDB1WGdVZ2Fad1dwRmRQTzhTc2k2R2F0NXZ0STZYaG1MeXRlaXQ0VW1TWFYwT0ZNWldnOA?oc=5",
-      "tanggal": "2026-12-21T05:04:54.000Z",
-      "sumber": "Radar Gresik",
-      "hot": false
-    },
-    {
-      "topik": "Hukum & kriminal",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Akurat Jatim",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPNjhHRlRtQ1RaUVIyZVB0MXFCMHFWS08tOC1ZZWRycGotZ25XeUJJN3cxOTJRREt5enNRb2Zad1FpV1QzVVhSNHFJVFlnbzhyVFRjcHp5bXpuZm5NMnM5U3Rac3k5STBaZlAtWGtZdjRiRjdBT1IyYlFwSlVMZjRnejBZQUEtRG0waGQ4V0NiTFRFYllFNHNFRi1WVlp1SkR5WmYzaEp6Yw?oc=5"
-        }
-      ],
-      "dpc": [
-        "sby",
-        "mlg-k",
-        "mlg"
-      ],
-      "judul": "Pemotor Tewas Usai Tabrak Truk yang Menyeberang di Jalur Surabaya-Malang",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMVk2X1FXclJfS19xd0dSNmV3NmtjRzA4cVpuY1NpbGtEYkhqTVRDRTNJWExraERwenZiZG5CTjRvVVlwV3VOOHdBazN2aWdBc1JUZllHQTI3dXNpVTM0MjZjYzNaMWZyNUE3TlIyUU1ya1BuQm0xbEhXZEQ2bUdpU1hkU3VwRzdKRmVuUk1xbG1lNlIwVVFQT085aU9SaVdNQmdkeWZ0cmlzMFhfRVlZQkFXSDJIanJZ0gG-AUFVX3lxTFBrQWM1NnpaZEtwZXBGcXQxa3pzUk1LUC1wUjZXeHpWMEg2eV9pdGF6MU9sMnZBUmpZWmh2akFPOTVBa3RPbjdOelp1TFRkV29Zd1NsZjd3dDNBSWtJWVEyOXlXS1NCakpEdlRfWDFDWk5wNV9MSlFINVVpT2R5VzU4VUFXVEhsNHlqVUFoNnd4TTEwaEJBZFBrNnIwRzJabEpOM0twZEc3eDc4YXR5WmJTOWZPcUJtZmpzNFFid0E?oc=5",
-      "tanggal": "2026-12-21T03:50:10.000Z",
-      "sumber": "detikcom",
       "hot": false
     }
   ]
