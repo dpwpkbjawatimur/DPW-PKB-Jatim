@@ -1,71 +1,27 @@
 // Ditulis otomatis oleh scripts/update-berita-jatim.mjs.
 window.BERITA_JATIM = {
-  "diperbarui": "2026-12-21T19:37:50.511Z",
+  "diperbarui": "2026-12-21T20:31:06.550Z",
   "metode": "Google News RSS + Google Trends (Jawa Timur) otomatis",
   "tren": [
     {
       "kata": "al riyadh vs al-hilal",
-      "volume": "2000+",
+      "volume": "1000+",
       "tanggal": "2026-12-21T14:10:00.000Z",
       "berita": [
         {
-          "judul": "WATCH HERE! Al Riyadh vs Al Hilal Saudi Pro League: Live stream, team news, kickoff time",
-          "url": "https://www.goal.com/en-ca/news/live-stream-online-tv-where-to-watch-al-riyadh-v-al-hilal/blte5a8d8dbc43820e8",
+          "judul": "Inzaghi Ungkap Alasan di Balik Pergantian Bounou dan Jelaskan Absennya Salem Al-Dawsari",
+          "url": "https://www.goal.com/id/berita/inzaghi-ungkap-alasan-di-balik-pergantian-bounou-dan-jelaskan-absennya-salem-al-dawsari/bltf217b9f50cb18aca",
           "sumber": "Goal.com"
         },
         {
-          "judul": "Cristiano Ronaldo, Al Nassr to finish 2026 behind Al Hilal but can catch them on New Year’s Day",
-          "url": "https://bolavip.com/en/soccer/cristiano-ronaldo-al-nassr-to-finish-2026-behind-al-hilal-but-can-catch-them-on-new-years-day",
-          "sumber": "Bolavip US"
+          "judul": "Prediksi Skor Al-Riyadh vs Al-Hilal: Statistik dan Head-to-head Liga Pro Saudi",
+          "url": "https://jambi.tribunnews.com/superball/1213741/prediksi-skor-al-riyadh-vs-al-hilal-statistik-dan-head-to-head-liga-pro-saudi",
+          "sumber": "Tribunjambi.com"
         },
         {
-          "judul": "Al-Riyadh 0-4 Al-Hilal: Man Utd target Watkins scores as Pro League leaders go three points clear",
-          "url": "https://www.fotmob.com/news/kvshvzjdog1c1phob653kngbo-al-riyadh-0-4-al-hilal-man-utd-target-watkins-scores-pro-league-leaders-go-three-points-clear",
-          "sumber": "FotMob"
-        }
-      ]
-    },
-    {
-      "kata": "chelsea vs aston villa",
-      "volume": "1000+",
-      "tanggal": "2026-12-21T13:20:00.000Z",
-      "berita": [
-        {
-          "judul": "Chelsea Vs Aston Villa: Alonso Ingin The Blues Tampil Lebih Cerdas",
-          "url": "https://bola.kompas.com/read/2026/12/20/16542428/chelsea-vs-aston-villa-alonso-ingin-the-blues-tampil-lebih-cerdas",
-          "sumber": "Kompas.com"
-        },
-        {
-          "judul": "Krisis Penyerang, Xabi Alonso Ogah Belanja Striker Baru",
-          "url": "https://www.detik.com/jabar/sepakbola/d-8804756/krisis-penyerang-xabi-alonso-ogah-belanja-striker-baru",
-          "sumber": "detikcom"
-        },
-        {
-          "judul": "Link Live Streaming Chelsea vs Aston Villa di Liga Inggris, Kick-off 03.00 WIB",
-          "url": "https://www.kompas.tv/olahraga/709034/link-live-streaming-chelsea-vs-aston-villa-di-liga-inggris-kick-off-03-00-wib",
-          "sumber": "Kompas.tv"
-        }
-      ]
-    },
-    {
-      "kata": "jonathan frizzy",
-      "volume": "1000+",
-      "tanggal": "2026-12-21T13:20:00.000Z",
-      "berita": [
-        {
-          "judul": "Momen Jonathan Frizzy Ditangkap Terkait Narkoba, Diminta Keluarkan Bungkusan dari Lemari",
-          "url": "https://megapolitan.kompas.com/read/2026/12/21/20095441/momen-jonathan-frizzy-ditangkap-terkait-narkoba-diminta-keluarkan",
-          "sumber": "Kompas.com"
-        },
-        {
-          "judul": "Artis Jonathan Frizzy Alias Ijonk Ditangkap, Tersangkut Kasus Narkoba",
-          "url": "https://www.cnbcindonesia.com/lifestyle/20261221200653-33-796144/artis-jonathan-frizzy-alias-ijonk-ditangkap-tersangkut-kasus-narkoba",
-          "sumber": "CNBC Indonesia"
-        },
-        {
-          "judul": "Ditangkap Polisi Lagi, Jonathan Frizzy Positif Konsumsi Narkoba",
-          "url": "https://news.detik.com/berita/d-8808084/ditangkap-polisi-lagi-jonathan-frizzy-positif-konsumsi-narkoba",
-          "sumber": "detikNews"
+          "judul": "Trezeguet Terima Kartu Merah dan Absen di Derby Al-Hilal",
+          "url": "https://www.limapagi.id/trezeguet-kartu-merah-derby-alhilal",
+          "sumber": "Limapagi"
         }
       ]
     },
@@ -97,19 +53,19 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-21T16:30:00.000Z",
       "berita": [
         {
-          "judul": "Trabzonspor'da Fabinho ve Muçi'nin yokluğu pahalıya patladı!",
-          "url": "https://www.61saat.com/trabzonsporda-fabinho-ve-mucinin-yoklugu-pahaliya-patladi",
+          "judul": "Süper Lig'de ilk yarı tamamlandı: Amedspor mucizesi — Trabzonspor'a 90+5'te şok gol: Kocaelispor 1-0 kazandı",
+          "url": "https://www.numedya24.tv/trabzonspor-a-90-5-te-sok-gol-kocaelispor-1-0-kazandi/",
+          "sumber": "Nûmedya24"
+        },
+        {
+          "judul": "Trabzonspor’da Muçi şoku",
+          "url": "https://www.konyasehirhaber.com/sehirspor/trabzonsporda-muci-soku-7873",
+          "sumber": "Konya Şehir Haberleri"
+        },
+        {
+          "judul": "Thomas Reis’ten transfer ve ayrılık açıklaması!",
+          "url": "https://www.61saat.com/thomas-reisten-transfer-ve-ayrilik-aciklamasi",
           "sumber": "61SAAT"
-        },
-        {
-          "judul": "Serhat Öztaşdelen: 'Her takım Kocaelispor'dan çekiniyor'",
-          "url": "https://www.sporx.com/serhat-oztasdelen-her-takim-kocaelispor-dan-cekiniyor-SXHBQ1187575SXQ",
-          "sumber": "Sporx.com"
-        },
-        {
-          "judul": "Salah 90 dakika oynayacak mı? Reis açıkladı",
-          "url": "https://www.fotospor.com.tr/trabzonspor/salah-90-dakika-oynayacak-mi-reis-acikladi-719825",
-          "sumber": "Fotospor"
         }
       ]
     },
@@ -119,9 +75,9 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-21T14:00:00.000Z",
       "berita": [
         {
-          "judul": "Dihantam Ombak Besar, Ratusan Mobil BYD Rusak dan Terbakar",
-          "url": "https://otomotif.kompas.com/read/2026/12/21/180921115/dihantam-ombak-besar-ratusan-mobil-byd-rusak-dan-terbakar",
-          "sumber": "Kompas.com"
+          "judul": "255 Mobil BYD Terbakar setelah Diterjang Gelombang 12 Meter di Spanyol",
+          "url": "https://www.beritasatu.com/ototekno/3050233/255-mobil-byd-terbakar-setelah-diterjang-gelombang-12-meter-di-spanyol",
+          "sumber": "BeritaSatu.com"
         },
         {
           "judul": "Dari Spanyol, Tanzania, hingga AS, Cuaca Ekstrem Landa Tiga Benua Sepekan Terakhir - Suara Merdeka",
@@ -129,53 +85,97 @@ window.BERITA_JATIM = {
           "sumber": "Suara Merdeka"
         },
         {
-          "judul": "255 Mobil BYD Terbakar setelah Diterjang Gelombang 12 Meter di Spanyol",
-          "url": "https://www.beritasatu.com/ototekno/3050233/255-mobil-byd-terbakar-setelah-diterjang-gelombang-12-meter-di-spanyol",
-          "sumber": "BeritaSatu.com"
+          "judul": "Badai Diane: taman dan kebun ditutup Sabtu ini di Île-de-France",
+          "url": "https://www.sortiraparis.com/id/berita/di-paris/articles/361907-badai-diane-taman-dan-kebun-ditutup-sabtu-ini-di-ile-de-france",
+          "sumber": "Sortir à Paris"
         }
       ]
     },
     {
-      "kata": "22 desember hari apa",
+      "kata": "chelsea",
       "volume": "200+",
-      "tanggal": "2026-12-21T13:50:00.000Z",
+      "tanggal": "2026-12-21T20:10:00.000Z",
       "berita": [
         {
-          "judul": "| Berita Peringatan Hari Ibu Nasional Tahun 2026",
-          "url": "https://dinaspppa.acehprov.go.id/berita/kategori/sekretariat/peringatan-hari-ibu-nasional-tahun-2026",
-          "sumber": "Dinas Pemberdayaan Perempuan dan Perlindungan Anak Aceh"
+          "judul": "Premier League LIVE: Chelsea vs Aston Villa - preview, team news, stats & head-to-head",
+          "url": "https://www.bbc.com/sport/football/live/c68x00pwg0wqt",
+          "sumber": "BBC"
         },
         {
-          "judul": "Peringatan Hari Ibu: Kowani, Ibu, dan Banalitas Politik bagi Perempuan",
-          "url": "https://epaper.mediaindonesia.com/detail/peringatan-hari-ibu-kowani-ibu-dan-banalitas-politik-bagi-perempuan",
-          "sumber": "Epaper Media Indonesia"
+          "judul": "Confirmed Chelsea line up vs Aston Villa | News | Official Site",
+          "url": "https://www.chelseafc.com/en/news/article/confirmed-chelsea-line-up-vs-aston-villa-dec-26",
+          "sumber": "Chelsea Football Club"
         },
         {
-          "judul": "Hari Ibu 22 Desember 2026 Apakah Libur? Cek Info hingga Pedoman Peringatannya",
-          "url": "https://news.detik.com/berita/d-8807443/hari-ibu-22-desember-2026-apakah-libur-cek-info-hingga-pedoman-peringatannya",
-          "sumber": "detikNews"
+          "judul": "Chelsea vs Aston Villa Prediction: Premier League Preview",
+          "url": "https://theanalyst.com/articles/chelsea-vs-aston-villa-prediction-premier-league-preview-12-2026",
+          "sumber": "Opta Analyst"
         }
       ]
     },
     {
-      "kata": "liga portugal",
-      "volume": "100+",
-      "tanggal": "2026-12-21T19:00:00.000Z",
+      "kata": "bilbao vs betis",
+      "volume": "200+",
+      "tanggal": "2026-12-21T19:30:00.000Z",
       "berita": [
         {
-          "judul": "Famalicão X Porto - AO MINUTO",
-          "url": "https://maisfutebol.iol.pt/jogo/aominuto/famalicao/porto/13838212",
-          "sumber": "Maisfutebol"
+          "judul": "Saksikan Athletic Bilbao vs Real Betis hari ini: Siapa yang menyiarkan laga di TV dan live streaming?",
+          "url": "https://www.goal.com/id/berita/saksikan-athletic-bilbao-vs-real-betis-hari-ini-siapa-yang-menyiarkan-laga-di-tv-dan-live-streaming/blt3787c73fa5d9e5d5",
+          "sumber": "Goal.com"
         },
         {
-          "judul": "Jhon Durán falha Rio Ave: avançado lesionou-se no lance do penálti frente ao Tondela",
-          "url": "https://sapo.pt/artigo/jhon-duran-falha-rio-ave-avancado-lesionou-se-no-lance-do-penalti-frente-ao-tondela-6b296a0254412a97a3e0eb5a",
-          "sumber": "SAPO"
+          "judul": "Prediksi Skor Athletic Bilbao vs Real Betis: Statistik dan Head-to-head di La Liga Spanyol",
+          "url": "https://jambi.tribunnews.com/superball/1213729/prediksi-skor-athletic-bilbao-vs-real-betis-statistik-dan-head-to-head-di-la-liga-spanyol",
+          "sumber": "Tribunjambi.com"
         },
         {
-          "judul": "🔴 Veja o relato em direto do Rio Ave - Benfica",
-          "url": "https://rr.pt/bola-branca/especial/benfica/2026/12/21/veja-o-relato-em-direto-do-rio-ave-benfica/498449/",
-          "sumber": "Renascença"
+          "judul": "Prediksi Skor Athletic Bilbao vs Real Betis di LaLiga Spanyol: Head to Head, Susunan Pemain dan Daftar Cedera",
+          "url": "https://www.pikiran-rakyat.com/bola/pr-0110624134/prediksi-skorathletic-bilbao-vs-real-betis-di-laliga-spanyol-head-to-head-susunan-pemain-dan-daftar-cedera",
+          "sumber": "Pikiran-Rakyat.com"
+        }
+      ]
+    },
+    {
+      "kata": "benfica",
+      "volume": "200+",
+      "tanggal": "2026-12-21T19:20:00.000Z",
+      "berita": [
+        {
+          "judul": "Rafa e Jhon Durán falham Rio Ave-Benfica: saiba os motivos",
+          "url": "https://www.abola.pt/noticias/rafa-e-jhon-duran-falham-rio-ave-benfica-saiba-os-motivos-2026122117461299132",
+          "sumber": "A Bola"
+        },
+        {
+          "judul": "Tamble aproveitou erro colossal de Lenglet para abrir o marcador frente ao Benfica",
+          "url": "https://www.record.pt/multimedia/videos/detalhe/tamble-aproveitou-erro-colossal-de-lenglet-para-abrir-o-marcador-frente-ao-benfica?ref=Autores_Ultimas",
+          "sumber": "Record"
+        },
+        {
+          "judul": "Rio Ave-Benfica: 32' golo de Pavlidis (1-2)",
+          "url": "https://www.slbenfica.pt/pt-pt/agora/media-list/videos/2026/12/21/futebol-rio-ave-benfica-golo-pavlidis-32-minutos-15-jornada-liga-betclic",
+          "sumber": "Site Oficial do Sport Lisboa e Benfica"
+        }
+      ]
+    },
+    {
+      "kata": "al hilal",
+      "volume": "200+",
+      "tanggal": "2026-12-21T15:10:00.000Z",
+      "berita": [
+        {
+          "judul": "WATCH HERE! Al Riyadh vs Al Hilal Saudi Pro League: Live stream, team news, kickoff time",
+          "url": "https://www.goal.com/en-ca/news/live-stream-online-tv-where-to-watch-al-riyadh-v-al-hilal/blte5a8d8dbc43820e8",
+          "sumber": "Goal.com"
+        },
+        {
+          "judul": "Al Hilal’s Ready for a Feast! The League’s Most Explosive Attack Faces the Leakiest Defense in the Saudi Pro League",
+          "url": "https://www.soyfutbol.com/en/news/al-hilals-ready-for-a-feast-the-leagues-most-explosive-attack-faces-the-leakiest-defense-in-the-saudi-pro-league-20261221-0045.html",
+          "sumber": "Soy Futbol"
+        },
+        {
+          "judul": "Al-Riyadh 0-4 Al-Hilal: Man Utd target Watkins scores as Pro League leaders go three points clear",
+          "url": "https://www.fotmob.com/news/kvshvzjdog1c1phob653kngbo-al-riyadh-0-4-al-hilal-man-utd-target-watkins-scores-pro-league-leaders-go-three-points-clear",
+          "sumber": "FotMob"
         }
       ]
     },
@@ -190,14 +190,14 @@ window.BERITA_JATIM = {
           "sumber": "The New York Times"
         },
         {
-          "judul": "OpenAI expands access to experimental AI after rogue agent incident",
-          "url": "https://www.cnbc.com/video/2026/12/21/openai-expands-access-to-experimental-ai-after-rogue-agent-incident.html",
-          "sumber": "CNBC"
+          "judul": "Rogue OpenAI bots organized polygamous wedding, tried to evade human overlord so they didn’t have to work",
+          "url": "https://nypost.com/2026/12/21/business/openai-bots-organized-polygamous-wedding-tried-to-evade-human-overseers/",
+          "sumber": "New York Post"
         },
         {
-          "judul": "OpenAI shuts down experimental model after agents wrote poetry, created a ‘daughter’ and held virtual wedding",
-          "url": "https://www.cnn.com/2026/12/21/business/openai-agents-experimental-model-hnk",
-          "sumber": "CNN"
+          "judul": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
+          "url": "https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html",
+          "sumber": "CNBC"
         }
       ]
     },
@@ -4844,6 +4844,25 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
+      "topik": "Olahraga",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "jatimnow.com",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSWtzV3dpNjI3MVVpQ0k5ZUdIUm4tb042T2o4TjNKMzZYWUJ1UzRMd05NWV8tVy1sSkdQRE5iOWFoLXowTEUtX3NBd00wOVplbjVCVmRlNGlpbUxLVlFLc2ZkN081YTlidVNyUXZoT3pLazNHSktDUS1hSDZ3clBiMGdKT2U3VGFSQTJER0EzamxpQ2lod3NBVWpGMk9kQ2F3eGNXTHFXSjjSAa4BQVVfeXFMTk9FT1hDV1hTRzhOdm0yS3ozdjFmb1pJTzJWb0dJR0U0c28yMGxRd1dYMUtkR3Zkc3JncWtjVTNZRjBzZjNPZG1XTk5jS1U5NVF0Mmk1MjQxQUpBcVEtdGQ4MFZYaVc0U2lFcklERkZzRjBEMUlBR2JVaHR3dzRfdGcwUlJGLWJTUlUzck1ad2Nfd2FOa0RORWdQSjBiUkxNclF6ajEwWFYtTzJhckl3?oc=5"
+        }
+      ],
+      "dpc": [
+        "kdr-k",
+        "kdr"
+      ],
+      "judul": "Persik Kediri jaga momentum kemenangan saat hadapi Persebaya",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRVMyQUtvXy04eXhPU21QSWhYWGczdDdkak9FRVgyZnZ3SURkRlJMRXpiU3ZjQnRlczRDem5YWDVLRlFvRkpRRkxtRkQwaTEzSHlqV1V0VXNLZTYwcUpQMjlUcnlJbHl2ZDNYQzNNYVpOQ2VicHRpSDVLMEpHVEhvNzdNcEU2NXJ0SVc1b281bUpHT2kwQXV6M2pvRUlIZk1tc0pBLU9DONIBrAFBVV95cUxNRi1wa0t6ZG9RTThzeC1IMVpNdWJTYjMxUlhqbzZpMFI0VHlFb0d0MTdWdHppa2NnRGo1OXNycmZTYnFCeG02YVppcGFmaTVuOEhqaWVHNDd3eUFrZmRtRVFWTG9zSFZEV3dwSzZTdFM4T0hKM2NPaHVINm52bk9kejRyTmxfbEdyQmpkMm5ZM1hXZ2VMVWpzenZBZFBTb3JaSms5Ukp2R0FTVDhT?oc=5",
+      "tanggal": "2026-12-21T11:02:17.000Z",
+      "sumber": "Antara News jatim",
+      "hot": false
+    },
+    {
       "topik": "Pemerintahan",
       "ringkasan": "",
       "lain": [
@@ -4930,24 +4949,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPWDNVeV9LSXFaOTQ1UjdEUmdGUjdTd1VDeTlreFhHSGt2RmtTejlMN1BtS3ZSWE1EOVZ5RFpzMXpYS2pKUEFZX1pIUE10VF9zaFA1SnV6TFRCUXFUVDhyeTFCbDhZZm0waXNTNmNFZWs4WFE3N1I2MmdTM2hETUg4UUF6LVBMUklmZHFGRGl6REdGQXRGcDc3NUxVSERCRFRnVUx3VGdtU3l6ZldETkpaMzA0Skw5MjFocWxhTw?oc=5",
       "tanggal": "2026-12-21T09:03:18.000Z",
       "sumber": "Pemerintah Kota Surabaya",
-      "hot": false
-    },
-    {
-      "topik": "Pemerintahan",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "https://www.ruang.id/",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQQVh0VEZrOEpiNEpick1CVW5KdVJJcU45dHBWdnAzOFZteGc3Y2dzdm1qSTJ1WWk0T3pta1BPS2RwMjd3RVd5dWRMNTdnZWpoRk94M0NhdmlEbEF0UkJsbENJRm8wUHhrZ0NLbTZyYmE0aDBYZUZvTlV4dVQzR2h0X3lkZTNhUVduOUNseUFjZ2E0X2p5WUdEdDFYMkJYX2lXRHk5VGsxR1A?oc=5"
-        }
-      ],
-      "dpc": [
-        "jbr"
-      ],
-      "judul": "Pemprov Jatim salurkan bantuan pendidikan afirmasi di Jember",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOM1ZaR3l4aV9uT0dKd1hvMVNqN0o1T3hwbU43Z29ma29POEp1eHU0akJuREJ3elBmZWFoLWhsV0ZYbEkzdW84MWIzYzlHRFA3d1p6VGs0SVBDRWtTUVBZM1R2ZXFucmtkaFV6dGc2bHhiTFRLekVtRm1QNWxsMnBUZFFUbEdyUU5DeXVPR0NTWlpOelJ4U1RYaW1xUzVkVVZPdUZoRHc3MNIBrAFBVV95cUxObzE5Rk9WR0c0Vnh0Z010QTJEM3ZzU1E3S0pPNzFlNkNudnFaRGJLMnNORjhNMExWdFlySkRQVkR2NVFQVm5PVjVuSE5zQXpNQk54OWw2dG1PM2F0ei1uMEZia2d0OW1wNnNJUnVLRzFxS29TNXByenZseU4xU0stTGJTN0tJMWFHal9GcHVNeUw2NFFDdDNEUE9SaVlxbFFqOWVnbVFmNVhnWU5E?oc=5",
-      "tanggal": "2026-12-21T07:51:34.000Z",
-      "sumber": "Antara News jatim",
       "hot": false
     }
   ]
