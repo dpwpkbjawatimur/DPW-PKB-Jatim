@@ -1,8 +1,52 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-21T04:25:14.815Z",
+  "diperbarui": "2026-12-21T05:27:54.712Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Jatim",
+      "topik": "Ekonomi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Stok Beras 4,1 Juta Ton, Nasim Khan: Bulog Harus Pastikan Serapan Petani Optimal",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNTy1DcmxuUl9QN0Y3a0hrWE5SSGtjcUdKdHZrdVhmRG5kMGtWT0d1Z0dRMkFaT1dJbVRuRnFYYlRjOUxuMG00ZjBSR3htR2VLOHpLbHQ3Wmd5VEJRR05VaVJ4RU92YUhwNHlFUjFyM3VIVi1MTEJScGdHa1JFR1lWUTN2YVBFMGE3Qnh5c2U2Vm1MSVV0bzBIQ3Rzd0txV2lTM28tNGJYNWhscGVvd1NOSXZVSGowQQ?oc=5",
+      "tanggal": "2026-12-21T05:16:22.000Z",
+      "sumber": "FPKB DPR RI"
+    },
+    {
+      "cakupan": "Jatim",
+      "topik": "Legislasi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Fraksi PKB DPRD Jatim Kaji Perda Reforma Agraria untuk Atasi Konflik Tanah",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQeUVjamM2ZUNycFFUMk5yTFBEUkF6UXEtQ3BNMlJXY1FseHF3NmZLeUdOLVpjdmx5NHFWbHRscm1oSkVJS1BWbGFlZ3VYc3I4MU5LLTdKcmF3NW1jeTlxNXdRTnFfZi1xV2p0WUUtQ0xrYTRvNmNTcjlRQkRzQTA3Ui05dE5oM1NDRjcxd0VqZWlfLUctM3BqaHJJclhaT2pWMUVoVC1ITjdrQVV6eXpGTVFWX0VxS0pXX01n?oc=5",
+      "tanggal": "2026-12-21T05:16:16.000Z",
+      "sumber": "Surya.co.id"
+    },
+    {
+      "cakupan": "Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Calo JHT Minta Potongan hingga 50 Persen, Arzeti Bilbina Desak Pendampingan Langsung bagi Pekerja",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQQnFRZWFyNEVWOHBISGg0MERDVGZKbHQwMmtyTGFRRHVpZnFNM1hiRy00ZU5ZVHFycTdta0ljbnVhNWxwZE8td2pIREtfNXIxUUY3bXZVcXBHQ2RqMThCWER3Z2VndTBadlM4N0Z1b1UxWkpPX0Y0UDdKM01pQTVHTGFwWlo1dnJjdW1yMnhKS09wX3VvWGRYamp4WEo2T2Y0VE1udHRWNGdaUnlzc2h3WTE2R2doTGNlTUllN3ZrdUJPYkhEQzdpWDhjVGxZbzg?oc=5",
+      "tanggal": "2026-12-21T04:46:17.000Z",
+      "sumber": "FPKB DPR RI"
+    },
+    {
+      "cakupan": "Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Jaga Ruang Fiskal dan Hak Warga Miskin, Ratna Juwita Sari Dorong Penataan Ulang Subsidi Energi Tepat Sasaran",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQZE13bDQ4cDFBZENrQ3plOW0yclNhVldsUjN1YzYtVEUzR2lkdFJLVTlrR0xLVHVYWkdaOFViVHZvR19KcnlMUXRvdHJzWlFXTmZIZ0tmaXZpY3phZU1LOFFLMWUzUXJJa0ZIXzFnOWtEWWxRNGIwNzdkSG9jVU13MVVwbFFFaW1Id0tTTzA3Z2hGMTFEMjkxYkdvbk5vaHdfSXE5ZXo4dHVWczQtRnRld2NnR2x3dXpMeFI4ZzNpOGJzSElCY3pzMHlSRzBMY3FSVkR4aXVJa0pGTktSRmc?oc=5",
+      "tanggal": "2026-12-21T04:31:15.000Z",
+      "sumber": "FPKB DPR RI"
+    },
     {
       "cakupan": "Luar Jatim",
       "topik": "Politik",
@@ -2824,55 +2868,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPUzczdGZ3SFlRblJ3cGZIUGZKY2pNLUc2U0t5MFd6ZEFFdGgxeWhjRkRyWExaUTNGNzVlaGd6M2M2YUFEb3hjWFVfRWIwMUMwenpscVhqMXdnSlhDNjJFM0hwQnlwa19TZWFZdFBKZjM4R25vNkttTG9zX0NCNk80UWZFQXhmZm5NRmNfdnIwUWl2MFI4SkczNDF6THdLeXptTHFwQjdZWTZhTlBWRWVtLVVnWXd6RW9tZ2xwam9FRHAzcndqak1raU8wNUNUbGpp?oc=5",
       "tanggal": "2026-12-14T05:33:02.000Z",
       "sumber": "Tribunjatim.com"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Pemilu",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Fokus Satu",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPdDg4UUpfT1BkLXV0X0hLeWxsdzN0M3cyUjQyNWRubnVQTmNTdUYwa3JNeEFFSktTV2tqUGVBYW5fN3NEWFY4WU80d1JOZmo1ODEtLWI4ZXJuSG1QS2FTX0VhVk8ydEpfQ1JNaXBTOFd0U2F5a25TNjZZR1A0cFRXUVVZb1IzRDViVHNmYkljRUwwVlhsUWJ2VGRwMDNqWm9GUzVldmdtZThyNEU1S1l2STcyUjNFY0Fj0gG-AUFVX3lxTE81TkYtaWFsXzdaM2lYeENfOWs2aDhIN1dmUHN2TlNuS0NkZFlDWUlVODhiMktLZVNqNFVUZ3I5Y3J5LUlYaGZrcnVxX1MxbXBfNWgtR2tGNE5oYkJJWHVWdmY1ak5lWGY5cmF3bDl4T1dwNDd2LV9faEJ1S3AyaEpOMUgzQWtRQ29UcmtPcXJkaDNLeUZILXJzZlZjMzdIakpiV0VqVWh4WllTUXJmZWJTYzdyZTlvY2ZUdDU0OXc?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "Kembali Pimpin Perempuan Bangsa Kabupaten Bandung, Renie Rahayu Bidik 7 Kursi Perempuan PKB pada Pemilu 2029",
-      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNWThkQVdPZmtNZXRNSDRLUjE0bmZOQk5IT0JUWUZfOVVnWG9RaHo2VWxBOHpORmo3NE1zaVA4MDRxYWFPcTBaM2RoM3k1LWpKSUUyVmZEdTFobTBnYlNGbUgzb3IyenJnQW9nSnp3eGctak9IZndYMHFzU0pVT2tNSlNpdm5ZQU52Z2NBVlVscFUtdTlrMEd0YV8wQU9sUEpXdkprLXRIc3N4MV9rNDlGem9WdmxFc01QRGh1Y1Fzcm1BbEdkMXQxaTVyRW9oa3NtQ3lGNWl1ZlAzOTd0MFliU282N2Z5RkhiRHVmSkJjVS1uU2NvZVVPcHpubHpvdw?oc=5",
-      "tanggal": "2026-12-14T05:19:55.000Z",
-      "sumber": "Jurnal Soreang"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Organisasi",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Didominasi Kader Muda Hingga Strategi Baru, PKB Optimis Raih Dua Kursi di Dapil V Depok",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNakdXc1UycnVGYjdpdmRxa0hFOEI3SEFkT1JDcWNNcEowSkY2eU5ncmp2bDVNa0toN1dHMFdYRXJmOEw3clB3RFJ5RnB2U3BUNmlha0p4cFRxc3FiUTdoTm9mSXJ4LUFIbk1ocFQ3cjUyVGFsYzZ2Uzhmd2xRUlRtcjIzXzM3U1ZXX1VaMU5FTUswMlplV01BdXlMcXljR3E5azdNWUZDdFJWZ2hIaUNEQkNiemUtLU1QakpMa1JzVEpkT05wUy1wZ3ZXWG1jSTJwUlpMdkI1MXNaanFt?oc=5",
-      "tanggal": "2026-12-14T05:11:16.000Z",
-      "sumber": "Arah Kata"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Organisasi",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "PKB Karawang Gelar Musran di Dua Dapil, 1.550 Pengurus Ranting Dikonsolidasikan",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdUdHVURvSXI0bk16d051cS1TZ3p2OTZBMkQ2eE5BT05IT19vWWFHRng5MHNHMHhRSkxzUWpnV1R1bkF1NlRxZEZfSnhOZ2JMaWtTck4tbEljU1gwSWE4eldYUGZIb2NnWU16bGxITkJiOFZhcVhLUy1sYVhHR2ZnaXlCaHpqeWxUZ3F6TldvX3RJdHdReEoyY1ZOcXA3MXNTcnpsRHVXcnVLUQ?oc=5",
-      "tanggal": "2026-12-14T04:37:33.000Z",
-      "sumber": "beritapasundan.com"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "PKB Kritik Plt Bupati Kuansing, Minta Persoalan Rakyat Dituntaskan",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOajlxcmtWUHZ5eFJpN09LX3VycWpzRzIxSWpyYTRhRnpHV01NZWpicDV0QkRRLVhCeEtGNkgzTi1SMUEwRldKeW1FMlRUYVpaREk3TGRTZVVuUTRCVEJrbzM5UHVzZmNGS0xobVo5aTBEZ0p3dUUtVFdWc0VsMWowQm1JdjFmaWR5OFlrRjhwdkJlc2o4U2RZMHpGYlVxY2I1al9tMjhjM0QxNVXSAaoBQVVfeXFMUEQycEpCLU0ycDlKcVMyaUp0OUdnbzVQclRUYm10eVVUbTJvTzlxY09BTnB4OFV3TzNFZzdodGliYkNYWWgtVEJRYUFFajNaaUhGYWxxZFFaNGZRTnprMkFGc0JaN3ZLR05UemptRzdZeld2c2d3a2RsMTFaUVJNb1YwdGxYRkhPcGJVdEhnSVRoLVBmZV9maHRwbDR5NU14MGxmT2tpcEhDSWc?oc=5",
-      "tanggal": "2026-12-14T04:30:36.000Z",
-      "sumber": "RiauAktual.com"
     }
   ]
 };
