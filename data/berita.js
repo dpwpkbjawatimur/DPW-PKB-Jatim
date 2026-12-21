@@ -1,8 +1,19 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-20T23:31:36.698Z",
+  "diperbarui": "2026-12-21T00:57:45.297Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Legislasi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "DPC-Fraksi PKB Kota Tasikmalaya Genjot PKP",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNb3RiT2t4T2IyYVowTWtpVW00QXBmWlRqTlhETGk5SHNlSUk3UHBMb29vWXlpMjZfRW42eW9JaWFtLXFJRVdiWWZITk5XUjlRTnVOOHRLQlhsTWQ5WnlWZ2NMYmJoVWRRV0tMUzUtUWIweDY1VzR3UnBRb0RkWW1wd09R?oc=5",
+      "tanggal": "2026-12-21T00:32:07.000Z",
+      "sumber": "Fokus Jabar"
+    },
     {
       "cakupan": "Nasional",
       "topik": "Organisasi",
@@ -1568,6 +1579,17 @@ window.BERITA = {
       "sumber": "DETIK PERISTIWA -"
     },
     {
+      "cakupan": "Jatim",
+      "topik": "Pemilu",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Garda Bangsa Jatim Dukung Gus Halim Maju Pilgub, Siap Perkuat Basis PKB hingga Akar Rumput",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxORVBhVXlndVowMWNoeGRwTjdjNy1aaWdncnZMQmNaZVkzUmNGVkFCekxBaE50V2ZLNjFCSVBwNGl4RXhvQlRDdEVBQWtZd3BNREtvWGJoZU9fek9BeXY1UjdWeUU4NlJLZmdUNzAxQXhWRC16RURXcm81THFoSWdlR3lfaEJTWEY3UnRiUFBVR3Awc0tKaUNvUkExcHJzbFVVTlV6WkwxcUg3SG5yMllxN0Z2R3NkRGNCMk9QYlFhSnMzVFRPQmxsLTJQWUY0Z0E?oc=5",
+      "tanggal": "2026-12-16T14:01:00.000Z",
+      "sumber": "Tribunjatim.com"
+    },
+    {
       "cakupan": "Luar Jatim",
       "topik": "Politik",
       "ringkasan": "",
@@ -2213,6 +2235,17 @@ window.BERITA = {
     },
     {
       "cakupan": "Luar Jatim",
+      "topik": "Legislasi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Renie Targetkan 7 Kursi Perempuan PKB di DPRD Kab. Banduang Pada Pileg 2029.",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOaVYtYWNCRFNDUlZYRU8wak50dVZrQ0RkeFlMaW5VUU5jQWZKb0FlUEJqY2VLU1lPZllzWjhNcmJVSUJadUdld3VxSTNkU2stRXUteDlXMXZDNTlrTE14d1E0aHg5dEJDMm5VSEEwSVhuUllVWVlFSFRGZkxTZnJNQ1ZRM0paUjU3SFJmZUVjWGN6NWlQdWl2OFl5MlpIQmNwajFrT2d4OHQ3Z09FUmZJcWlLYVQxd1VXXzFNMEw2aThtQQ?oc=5",
+      "tanggal": "2026-12-15T07:28:12.000Z",
+      "sumber": "opininews.com"
+    },
+    {
+      "cakupan": "Luar Jatim",
       "topik": "Ekonomi",
       "ringkasan": "",
       "lain": [],
@@ -2849,76 +2882,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOaThBUTlQNUp3ekpaZzRqd2hLbTFRejlVVXJzMGJaeWE0bWRORktyZVNkdUFvd2NncmNZWEo4STRHeTkzY18tSXBuXzYtTU9XWURJTmdrX2ZLRm0wSDktbHVTZlNwNWpwYVozVE1UelVHR1BaY3BybGx3ZUVwVWJyX1B2TC1VSzF3UTN4TXB6OWtMNWZ4ZWdnSA?oc=5",
       "tanggal": "2026-12-14T01:50:32.000Z",
       "sumber": "dialogpublik.com"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Legislasi",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Pikiran Rakyat Indramayu",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOWFJnZkQyemtPZ0lqNEc0VkJmeUZpRmJsZjFSUUdIV1duR3NEd09MNVNLekRaYmItZ1FUZGJhT05UZVZydndfQWlsZzlJc21MM1h6cDM0MDNzMlNxdkF6dXJGbjd6S193RzdicDVFc3FwOTZjUFh1OW1XdEVRWmZFa3JoZmpFTkQxRFZtV2xXX2ZvWXltdk5jNEV2SERpOVRseGxrUVVaOXNBWGZGNzFILVJaMkJ5dEtqdVdQbDJOQzVhdUR0N0E?oc=5"
-        },
-        {
-          "sumber": "opininews.com",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOaVYtYWNCRFNDUlZYRU8wak50dVZrQ0RkeFlMaW5VUU5jQWZKb0FlUEJqY2VLU1lPZllzWjhNcmJVSUJadUdld3VxSTNkU2stRXUteDlXMXZDNTlrTE14d1E0aHg5dEJDMm5VSEEwSVhuUllVWVlFSFRGZkxTZnJNQ1ZRM0paUjU3SFJmZUVjWGN6NWlQdWl2OFl5MlpIQmNwajFrT2d4OHQ3Z09FUmZJcWlLYVQxd1VXXzFNMEw2aThtQQ?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "PKB Targetkan Dua Kursi DPRD Tangsel Dari Dapil Pamulang Di Pileg 2029",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQeE9sRkwycDE5UERjdzJ0b0h0R1haT0RPcHFwM3JyNjZHM25NREkwRDRzeEVobTBfSml6OVNORWpCeUxXanVxRzBVckNkYWNzWlJLWGwtdXVVa0JRM21zX28yVUpaZWtNTDh1NjBPMmhndmdkVHRSVm1EMnYyd1lnLUR2bGhzVHJWcTNSaEpibmpyWXV5UTlqVlM1a3UyOTRfSjBBM21faHI?oc=5",
-      "tanggal": "2026-12-14T00:55:00.000Z",
-      "sumber": "tangselpos.id"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Arah Pembangunan Kuansing Tak Jelas, PKB: Plt Bupati Jangan Banyak Gaya!",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPQ0ZuSDVJbGZ5X2Z0TDBiMmtaNEVOQkhsUmhsdkswTXdIcW5BazUyN2UxbVYzcVYxMF9TZVN2OUxFUkl1QUg2cHBNU2ZrMHVhX2k2MFFLSWpFS09hSkJRcTVjUVEtNkNSbGNIdFlyc3ZEZGl2c2NWTkNFYnlxSFcydUJZQWlxTUY5aWZBQWZsWDdGNG1hckdPV1lMVGNOOWxraWtuaUFQRmJudw?oc=5",
-      "tanggal": "2026-12-14T00:30:00.000Z",
-      "sumber": "BukaMata.Co"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Pemilu",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "BANGSAONLINE.com",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPMU54bHFIU2tlSmMzMlNydWdtM3dPWUIyajQtbm8xVVVpMHZ6UHg4Z0szV3RmMTJhaEtKaE9fN0V2cjdSMnJwckhQTzlZWkR1Y0lZTU9ES0tiVlltRDMwT1RJRjN5MjZnQktiM1pUdGExMElIcXIzVDBfMnJJSWhMRWRSczFuTVBlN2JoQ2RQZUtROG02LUE?oc=5"
-        },
-        {
-          "sumber": "Barometer Jatim",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNRGtkemdOWURkV3N2eGFtWnFYdE5BNzJET3pBSGF1V1dSTHo2WTNpTkoyUVljNVZwY1o5QTlyMjdBRGc0ZDBTbndhX1JCTWtxeEQ3RkRWSHFRVVRCdVUwaVhodFQzckVPa3VYdGdFVk9fTGNaV04zcVB1bEtzMnhBT0x1WEZiOFRsSzRaNVVURzFHQ19kRldjZkFsX2JPMGxpa0RyQUJqVVZzSE16ejdRZtIBtgFBVV95cUxONmtBeHhkYm1nZzVzYXIyRUJubWF4a3lMRVJMclZZaU92Z21KbWxtT1JhamN5clU3NXFkUENIUHZDaWdUaEhRcDdWRXR5WVUxN19NZFF5RHU1dVh6UWVTaHdKZTBCT1hIZnlEZ2x3WlNGSWVVWDFsRHVfOHF1RzM1dXhJSGY1U19tdGo1dlBlcVZHNnZoeWg3cDQxY3NwdkFDRXlpLTN5RmNhemhieHoxbXlmMDdqQQ?oc=5"
-        },
-        {
-          "sumber": "Tribunjatim.com",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxORVBhVXlndVowMWNoeGRwTjdjNy1aaWdncnZMQmNaZVkzUmNGVkFCekxBaE50V2ZLNjFCSVBwNGl4RXhvQlRDdEVBQWtZd3BNREtvWGJoZU9fek9BeXY1UjdWeUU4NlJLZmdUNzAxQXhWRC16RURXcm81THFoSWdlR3lfaEJTWEY3UnRiUFBVR3Awc0tKaUNvUkExcHJzbFVVTlV6WkwxcUg3SG5yMllxN0Z2R3NkRGNCMk9QYlFhSnMzVFRPQmxsLTJQWUY0Z0E?oc=5"
-        },
-        {
-          "sumber": "Surya.co.id",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOX3V5SnZWMnR3MnhNeUhhTy1Bc3BlRHRCQ1Q0dXgzYTRjZXV4bmtaZDlLaUVSQlk0SDhVV3lyTk5nQkRsa19QU0RJcGRrZHVYTzdPY0FvaGZhWFhoVHE2amxWSFR6dlNvaG1aVmtTTzllNm85QzVKb0JGNDdOOE1vMXp0MXpFajZyMDIzUFpnckQzLXhGWC03d2ZmcUkxaFZxNjV5UWdncWpnMFkzaElZR3hDS0JsMmc?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "Garda Bangsa Jatim siapkan 38 daerah dukung Gus Halim di Pilgub",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZTl5eTJzVldsZXQyRTNQeXRVV1N4S0hjZmRwMHBuZF9VSUtENTlGek8xZUw2UDdfTWt1ZWVQSTVDN25rWnlHMURaSVdwaUc1aDRtb3J0ZXlPeGhldFQ4Z3p6emtZcC1LRGtJemZsZnItaE1zVTJnTmNoOS02REFlakdSQUxtZ0E4M0xoSXlDUHkxMHFWQ0hIWWxKQ2tzNExOR0Q0QVlzczlkVWPSAbABQVVfeXFMUFlXYk0zeXJFa3Vpc3MwRG9uLWxlYnhENHh3ekxoN3JyNlhONWlfRjZBQVh3eGxyUW1LdURqb0c1dHlpdnBJNnEyUFJULXJESlJKVEVKbkkzaTcwTVlTWFB6enpwZnliWjljVjl2djhBT0pJcjFTeGR1WFRyT1E0c2oyR21MUi1XdWZyclVpNWNfYXp3b2dGUWROdy1FWUpxcG1oXzZxNkZVQ2VkbllOVW4?oc=5",
-      "tanggal": "2026-12-14T00:22:50.000Z",
-      "sumber": "Antara News jatim"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Organisasi",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Garda Bangsa Jatim Siapkan Cyber Army dan Goes to School untuk Gaet Anak Muda",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxONl9Zc3hvWmUyWVFpZVotTmpwTzYtTFRpVy16SHZWUW82c29nTTFJb0htbjdYVGJpd2UwQzR3M3NuQjlMbTZ5RVB1VnNGaEtwZU4tTVJSaFFkaVp1dUFvVjFaeEdFTlpwbWRWdHJPYXluQTB0WG5yTXpNdXVrOHlHZnJjbzVUeHJNemtjOGNQUEdjV0JrX1J1UjhZQy1rVnVhc1Atc29XYXNZWWs5VjFXcVVHWXNESnpPMy1CMmhHZl84OGVENk1md0lNaEM?oc=5",
-      "tanggal": "2026-12-14T00:21:31.000Z",
-      "sumber": "Surya.co.id"
     }
   ]
 };

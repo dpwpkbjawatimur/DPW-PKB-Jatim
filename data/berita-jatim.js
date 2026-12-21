@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita-jatim.mjs.
 window.BERITA_JATIM = {
-  "diperbarui": "2026-12-20T23:31:46.567Z",
+  "diperbarui": "2026-12-21T00:57:56.593Z",
   "metode": "Google News RSS + Google Trends (Jawa Timur) otomatis",
   "tren": [
     {
@@ -9,19 +9,19 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-20T19:10:00.000Z",
       "berita": [
         {
+          "judul": "Kylian Mbappé firma doblete histórico en su cumpleaños 28 con el Real Madrid",
+          "url": "https://www.beinsports.com/es-us/football/la-liga/articles/kylian-mbapp%C3%A9-firma-doblete-hist%C3%B3rico-en-su-cumplea%C3%B1os-28-con-el-real-madrid-2026-12-21",
+          "sumber": "beIN SPORTS"
+        },
+        {
           "judul": "Deportivo - Real Madrid: resumen, resultado y goles | Última hora de LALIGA EA Sports en vivo",
           "url": "https://www.marca.com/futbol/laliga-ea-sports/deportivo-r-madrid/2026/12/20/01_0101_20261220_180_186-directo.html",
           "sumber": "MARCA"
         },
         {
-          "judul": "Un doblete de Mbappé y un gol de Bellingham certificaron la victoria del club blanco en Riazor",
-          "url": "https://www.facebook.com/InfobaeEspana/posts/un-doblete-de-mbapp%C3%A9-y-un-gol-de-bellingham-certificaron-la-victoria-del-club-bl/1157976667210866/",
-          "sumber": "Facebook"
-        },
-        {
-          "judul": "Kylian Mbappé resuelve un duelo gris del Real Madrid en su visita a Riazor",
-          "url": "https://www.mundiario.com/deportes/diomande-courtois-sostienen-real-madrid-frente-deportivo-riazor/20261220231247459640.html",
-          "sumber": "MUNDIARIO"
+          "judul": "Abanca Riazor late como en las grandes citas",
+          "url": "https://www.lavozdegalicia.es/noticia/torremarathon/2026/12/21/abanca-riazor-late-grandes-citas/00031797809461266380395.htm",
+          "sumber": "La Voz de Galicia"
         }
       ]
     },
@@ -36,20 +36,20 @@ window.BERITA_JATIM = {
           "sumber": "detikSport"
         },
         {
-          "judul": "Pakar Wasit Menjawab: Apakah Tchouameni Layak Diusir Saat Melawan Deportivo La Coruna?",
-          "url": "https://www.goal.com/id/berita/pakar-wasit-menjawab-apakah-tchouameni-layak-diusir-saat-melawan-deportivo-la-coruna/blt0c2f2559561cf375",
-          "sumber": "Goal.com"
+          "judul": "Kylian Mbappe dua gol, Real Madrid hajar Deportivo A Coruna 3-0",
+          "url": "https://kaltim.antaranews.com/berita/273680/kylian-mbappe-dua-gol-real-madrid-hajar-deportivo-a-coruna-3-0",
+          "sumber": "ANTARA News Kalimantan Timur - Berita Terkini Kalimantan Timur"
         },
         {
-          "judul": "Kylian Mbappe cetak dua gol bawa Real Madrid kalahkan Deportivo A Coruna",
-          "url": "https://bali.antaranews.com/berita/422159/kylian-mbappe-cetak-dua-gol-bawa-real-madrid-kalahkan-deportivo-a-coruna",
-          "sumber": "ANTARA News Bali"
+          "judul": "Hasil Liga Spanyol: Real Madrid Hajar Deportivo 3-0, Mbappe 2 Gol",
+          "url": "https://www.cnnindonesia.com/olahraga/20261221045757-142-1441193/hasil-liga-spanyol-real-madrid-hajar-deportivo-3-0-mbappe-2-gol",
+          "sumber": "CNN Indonesia"
         }
       ]
     },
     {
       "kata": "atalanta vs napoli",
-      "volume": "1000+",
+      "volume": "2000+",
       "tanggal": "2026-12-20T19:30:00.000Z",
       "berita": [
         {
@@ -58,36 +58,58 @@ window.BERITA_JATIM = {
           "sumber": "Facebook"
         },
         {
-          "judul": "Serie A: Atalanta-Napoli DIRETTA e FOTO",
-          "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/20/serie-a-atalanta-napoli-diretta-e-foto_1160cd80-ce72-40e5-bcdd-6fa9430b726a.html",
+          "judul": "Serie A: Atalanta-Napoli 1-1 DIRETTA e FOTO",
+          "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/20/serie-a-atalanta-napoli-1-1-diretta-e-foto_1160cd80-ce72-40e5-bcdd-6fa9430b726a.html",
           "sumber": "ANSA"
         },
         {
-          "judul": "Atalanta-Napoli, piccolo giallo sul gol di McTominay: controllo VAR lunghissimo, moviola inappuntabile",
-          "url": "https://www.dazn.com/it-IT/news/calcio/atalanta-napoli-piccolo-giallo-sul-gol-di-mctominay-controllo-var-lunghissimo-moviola-inappuntabile/68u8jsso33pt10msrph6y5rub",
-          "sumber": "DAZN"
+          "judul": "Pressing: La moviola di Atalanta-Napoli: dal rigore al gol di McTominay, i giudizi di Cesari Video",
+          "url": "https://mediasetinfinity.mediaset.it/video/pressingnelcuoredellosport/la-moviola-di-atalanta-napoli-dal-rigore-al-gol-di-mctominay-i-giudizi-di-cesari_F314718301016C11",
+          "sumber": "Mediaset Infinity"
+        }
+      ]
+    },
+    {
+      "kata": "arsenal f.c. vs manchester united f.c. standings",
+      "volume": "2000+",
+      "tanggal": "2026-12-20T18:50:00.000Z",
+      "berita": [
+        {
+          "judul": "Arsenal vs Manchester United: Premier League preview, team news, stats & head-to-head",
+          "url": "https://www.bbc.com/sport/football/live/c5j9mkye87kkt",
+          "sumber": "BBC"
+        },
+        {
+          "judul": "Team news: Konsa and Hincapie come into defence",
+          "url": "https://www.arsenal.com/news/team-news-konsa-and-hincapie-come-into-defence-amjaq6t9ymZu",
+          "sumber": "Arsenal.com"
+        },
+        {
+          "judul": "Arsenal defeat Manchester United 3-2: Premier League – as it happened",
+          "url": "https://www.aljazeera.com/sports/liveblog/2026/12/20/arsenal-vs-manchester-united-live-english-premier-league",
+          "sumber": "Al Jazeera"
         }
       ]
     },
     {
       "kata": "deportivo de la coruna vs real madrid standings",
-      "volume": "500+",
+      "volume": "1000+",
       "tanggal": "2026-12-20T22:30:00.000Z",
       "berita": [
         {
-          "judul": "Deportivo vs Real Madrid: Jose Mourinho's side aim to close gap to La Liga leaders Barcelona",
+          "judul": "Deportivo 0-3 Real Madrid: Kylian Mbappe scores twice in comfortable win",
           "url": "https://www.bbc.com/sport/football/live/crx2035y84l2t",
           "sumber": "BBC"
-        },
-        {
-          "judul": "Real Madrid player ratings vs Deportivo La Coruna: Kylian Mbappe double and brilliant Arda Guler sink the hosts",
-          "url": "https://www.goal.com/en-ca/news/real-madrid-player-ratings-vs-deportivo-la-coruna-kylian-mbappe-double-and-brilliant-arda-guler-sink-the-hosts/blt310af51c4a717ac4",
-          "sumber": "Goal.com"
         },
         {
           "judul": "Deportivo de A Coruna vs. Real Madrid Predictions: Why History Is on Mourinho’s Side",
           "url": "https://www.si.com/soccer/deportivo-de-a-coruna-vs-real-madrid-predictions-la-liga-12-20-26",
           "sumber": "Sports Illustrated"
+        },
+        {
+          "judul": "LIVE BLOG: Deportivo La Coruña vs Real Madrid | LaLiga",
+          "url": "https://www.beinsports.com/en-us/soccer/la-liga/articles/live-blog-deportivo-la-coru%C3%B1a-vs-real-madrid-laliga-2026-12-20",
+          "sumber": "beIN SPORTS"
         }
       ]
     },
@@ -102,64 +124,20 @@ window.BERITA_JATIM = {
           "sumber": "Goal.com"
         },
         {
-          "judul": "5 Laga Terakhir Atalanta dan Napoli di Serie A per 18 Desember 2026",
-          "url": "https://www.idntimes.com/sport/soccer/laga-terakhir-atalanta-vs-napoli-serie-a-per-desember-2026-c1c2-01-hd2y1-tj8t4l",
-          "sumber": "IDN Times"
-        },
-        {
-          "judul": "Jadwal Serie A 21 Desember: Hadirkan Dua Laga Penutup Pekan Ke-16 Termasuk Atalanta vs Napoli",
-          "url": "https://bewara.co.id/jadwal-serie-a-21-desember-hadirkan-dua-laga-penutup-pekan-ke-16-termasuk-atalanta-vs-napoli",
-          "sumber": "Bewara"
-        }
-      ]
-    },
-    {
-      "kata": "cuaca hari ini",
-      "volume": "200+",
-      "tanggal": "2026-12-20T22:40:00.000Z",
-      "berita": [
-        {
-          "judul": "Peringatan BMKG: Cirebon, Kabupaten Cirebon, Kabupaten Karawang, dan Sekitarnya Berpotensi Diguyur Hujan Lebat Disertai Petir Malam Tadi, Mulai Pukul 20.53 WIB",
-          "url": "https://databoks.katadata.co.id/lingkungan/statistik/9bc7f72c46d79d0/peringatan-bmkg-cirebon-kabupaten-cirebon-kabupaten-karawang-dan-sekitarnya-berpotensi-diguyur-hujan-lebat-disertai-petir-malam-tadi-mulai-pukul-20-53-wib",
-          "sumber": "Databoks"
-        },
-        {
-          "judul": "Prakiraan Cuaca Cirebon Hari Ini, Senin 21 Desember 2026",
-          "url": "https://www.detik.com/jabar/cirebon-raya/d-8805788/prakiraan-cuaca-cirebon-hari-ini-senin-21-desember-2026",
-          "sumber": "detikcom"
-        },
-        {
-          "judul": "Cuaca 21 Desember: Cirebon Berpotensi Hujan Petir, Lembursitu Lebih Basah dari Sukabumi Umumnya",
-          "url": "https://gadget.qoo10.co.id/berita-utama/cuaca-21-desember-cirebon-berpotensi-hujan-petir-lembursitu-lebih-basah-dari-sukabumi-umumnya/",
-          "sumber": "gadget.qoo10.co.id"
-        }
-      ]
-    },
-    {
-      "kata": "hasil liga spanyol",
-      "volume": "200+",
-      "tanggal": "2026-12-20T21:50:00.000Z",
-      "berita": [
-        {
-          "judul": "10 Pemain Barcelona Terlalu Kuat lawan Real Sociedad Jadi Korban Blaugrana",
-          "url": "https://tribratanews.polri.go.id/article/10-pemain-barcelona-terlalu-kuat-lawan-real-sociedad-jadi-korban-blaugrana",
-          "sumber": "Tribratanews"
-        },
-        {
-          "judul": "Hanya 34 Detik, Raphinha Bikin Gol Kilat Bersejarah",
-          "url": "https://sport.detik.com/sepakbola/liga-spanyol/d-8805716/hanya-34-detik-raphinha-bikin-gol-kilat-bersejarah",
+          "judul": "Atalanta Vs Napoli Diwarnai 4 Gol, Laga Tuntas 2-2",
+          "url": "https://sport.detik.com/sepakbola/liga-italia/d-8806759/atalanta-vs-napoli-diwarnai-4-gol-laga-tuntas-2-2",
           "sumber": "detikSport"
         },
         {
-          "judul": "Hansi Flick Lampaui Rekor Guardiola dan Enrique di Barcelona",
-          "url": "https://www.cnnindonesia.com/olahraga/20261220215136-142-1441178/hansi-flick-lampaui-rekor-guardiola-dan-enrique-di-barcelona",
-          "sumber": "CNN Indonesia"
+          "judul": "5 Laga Terakhir Atalanta dan Napoli di Serie A per 18 Desember 2026",
+          "url": "https://www.idntimes.com/sport/soccer/laga-terakhir-atalanta-vs-napoli-serie-a-per-desember-2026-c1c2-01-hd2y1-tj8t4l",
+          "sumber": "IDN Times"
         }
       ]
     },
     {
       "kata": "klasemen schalke 04 vs borussia mönchengladbach",
-      "volume": "200+",
+      "volume": "500+",
       "tanggal": "2026-12-20T21:40:00.000Z",
       "berita": [
         {
@@ -180,24 +158,46 @@ window.BERITA_JATIM = {
       ]
     },
     {
+      "kata": "cuaca hari ini",
+      "volume": "200+",
+      "tanggal": "2026-12-20T22:40:00.000Z",
+      "berita": [
+        {
+          "judul": "Peringatan Cuaca BMKG: Hujan Lebat Disertai Petir Mengancam Batam Dini Hari Ini, Mulai Pukul 04.10 WIB",
+          "url": "https://databoks.katadata.co.id/lingkungan/statistik/39fba03642fb9cf/peringatan-cuaca-bmkg-hujan-lebat-disertai-petir-mengancam-batam-dini-hari-ini-mulai-pukul-04-10-wib",
+          "sumber": "Databoks"
+        },
+        {
+          "judul": "Cuaca Kepri Senin ini masih berpotensi hujan",
+          "url": "https://kepri.antaranews.com/berita/277991/cuaca-kepri-senin-ini-masih-berpotensi-hujan",
+          "sumber": "ANTARA News Kepri"
+        },
+        {
+          "judul": "Cuaca Batam Hari Ini 21 Desember 2026: Hujan Ringan Sepanjang Hari, Suhu 25-31 Derajat",
+          "url": "https://www.batamnews.co.id/berita-132527-cuaca-batam-hari-ini-21-desember-2026-hujan-ringan-sepanjang-hari-suhu-25-31-derajat.html",
+          "sumber": "Batamnews"
+        }
+      ]
+    },
+    {
       "kata": "psv",
       "volume": "200+",
       "tanggal": "2026-12-20T19:30:00.000Z",
       "berita": [
         {
-          "judul": "Unicum: PSV voor de vierde keer op rij winterkampioen van Nederland",
-          "url": "https://www.vi.nl/nieuws/unicum-psv-voor-de-vierde-keer-op-rij-winterkampioen-van-nederland",
+          "judul": "Koploper PSV profiteert optimaal van misstap Ajax met magere zege op PEC",
+          "url": "https://www.nu.nl/voetbal/6420546/koploper-psv-profiteert-optimaal-van-misstap-ajax-met-magere-zege-op-pec.html",
+          "sumber": "NU"
+        },
+        {
+          "judul": "Til heeft geen moeite om zich opnieuw op te laden: 'Wordt een dolle boel'",
+          "url": "https://www.vi.nl/video/til-heeft-geen-moeite-om-zich-opnieuw-op-te-laden-wordt-een-dolle-boel",
           "sumber": "Voetbal International"
         },
         {
-          "judul": "Nipt verlies PEC Zwolle in Eindhoven",
-          "url": "https://peczwolle.nl/nieuws/nipt-verlies-pec-zwolle-in-eindhoven",
-          "sumber": "PEC Zwolle"
-        },
-        {
-          "judul": "Bosz: 'Kleine zege, vooral omdat we de kansen niet afmaakten'",
-          "url": "https://nos.nl/video/2644840-bosz-kleine-zege-vooral-omdat-we-de-kansen-niet-afmaakten",
-          "sumber": "NOS"
+          "judul": "Persconferentie | Bosz lovend over Obispo",
+          "url": "https://www.psv.nl/media/artikel/persconferentie-bosz-lovend-over-obispo",
+          "sumber": "PSV"
         }
       ]
     },
@@ -1145,6 +1145,10 @@ window.BERITA_JATIM = {
         {
           "sumber": "reportasepapua.co.id",
           "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNWGcxMDdrems4aElpXzdscTZ4WkxtTHV5TzNTMmxnZThNNm1PRXFkUnpiR0VLR2VUNkFPeTFrOHFpYm9oa3RKRW12M3Rna2JCTWNzaEtmQ3NMT2FaR2lpZFRHeHBTeGVuMXFidDV3UFQ5STVPR3daa1E3UlBLempDV0gyS3RyTnY0WGRRVUZDMkZQeGE5T21KLVFkbkdremVJZTFndTN2dkd3UjNHYm9XZTlJTmREOWZDbHBJRjdQQVVCQ1pQUVhoVHFFM2toMDcxZ2c?oc=5"
+        },
+        {
+          "sumber": "Databoks",
+          "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxPNGFLNUo4VUNIUC1sWTZEVHI1eF9sWGtMc0Q1RGQxUS1FWWpGUDNITzNHNmhFdEctUnJsZnlqeUpsTi1LekdBWVdPZXk1TlloWHBtSG9Ka2lQWU4zVml6ZDZGcXZSdllLaFZaMGg1WmEwQVdheGtobzRLTEVreE5jV0F1Rm1sNjNDQUEyMEVsRUlOWFdBVzctY0toV2k1WURyR0tUSmRtbmxyOGh6VkFEMmtUQ3kxaE11NUZSMWNnVGdvN3E0S0Q2OHpNenQwa3ZpR1hLRk51WHFKWnpuY1l2TE1oTWdFeXRNR3RCRW9sVDR6TU9TNGkwT045ZzN5S0VGUWJzbmhCVTBFVDdWdWc3OC11LW1NWnJGczZld200RUJaeUk?oc=5"
         }
       ],
       "dpc": [
@@ -1763,6 +1767,42 @@ window.BERITA_JATIM = {
       "ringkasan": "",
       "lain": [
         {
+          "sumber": "ANTARA News",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNYnJkYnVseVhhMkp6QkRCVGgtMlVEeEdqLTB6QWhXLXp3V2c1S1hGOVl6RHZFX3hmRzFxdkJUQnl5eVN5SXJUam1hekFvZWRhd1ZXQkxGT1dGQm8tU3l1Ty10dDBlNzhJV1liTkIxNURMa2h1MzVsTWVHWjVpeW1qX0pFbmg1SzFmWVlBRVZtelNkTUNzT1A4eG82b0N1RXN6Umlz0gGmAUFVX3lxTE1QVGRiVGlGUTZxX1gxbUxsWmxSWTdQV2N3WHp5TDNYLTdSc21mU0NncDR1ZE41QVlFZ2UwRUJseFBvQlFwcFp3ODdtS3J3TEtBNUFsWFJfdmljTTh3VDRkaExsQ1BKcGxGSWx2SXQ2RWpzWHZBblhTcVNIZFplZUU3ZmJKS04tVGRUbHp4STBKc1BhWms0aU1tM3ctWGtQOGJ4SkhLOVE?oc=5"
+        },
+        {
+          "sumber": "Koran Jakarta",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNSVRnY0Jxd083dk1OQWpwaTc4TjMyNjd6N1VrUlNxOE1zVW5SQnpsc1VnYldhcExVTkViWEY4UGZEb2xWMFF3NVRuc0pWQXZySjlhTnRJNk9yeTBlX2s5THk1SXh4NmVaWjVXY0Z1aDYzUGlvVWhBVVRUdlpGRlV6dTFpMXZqV3B4YkNnbzNETFdUdjh1enUtbUpWaDNNLU5BUDJqWkd5Mk4tSy13cEhaSVFYTTI2RUU0WS1xXzhnOENuTjd4U1ZlZzBkX2HSAdIBQVVfeXFMTkhvWllpN3FSU1c0MUhjeVpqWlFKQkV4RzRjOTN6SWw1ZWxLQ2U5TDRmbzM4aWFlNC1lZ2o5Wjctd1hOSmtva3dmdVd3T0h6M0hSbmU2TWl6RF9HY0tZQWZHVEZ4clpNYTdjZ2NmR05IQkh1bDRWN0tEeV9JSVNHQlJBNHIwV0dOc1laQ3l5VWdSczVTYXhIeF8ta3VrSWZPbThNWkVaLUZoZDlEaFhlLVVuSkdjMExIR3BSRWpMY0ZfUTEwZzZHWnQ4LVNtN2NxYlB3?oc=5"
+        },
+        {
+          "sumber": "jatimupdate.id",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNdENTQ1lQalhnVUp5VjYtbUh2N1p5VTVaeUlUMDBmV1FPWFZPQnlJaGwwNDFKXzhLdWQ5ZWhtMnhCNFlocy16R2pnTThacEJfbHN3UVpSUUhBck13VGdkZlBKRV9qZWtOQWJKek9Zek1wQTZ2dXYzRnVWOWJnc3Iwd3BIUE9JM3lTRVZOR2p4a0lia3M2ZlBYb09ETEhaV1MwU29MeFZTN1lWVUpGMGJsNlVaQQ?oc=5"
+        },
+        {
+          "sumber": "Kompas.com",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPYXE4S1R4SzQzWXFCT19ab2RfdGUzMnRsM2Roei1kYmw5bUJnNkNuX0l5RnEtbEV0cThRZmZOcXFERlY3c0hTUmFKTWU1aE5ncWJvbTZrdXlySmNwTElXdFNPbGozd0wxMXVxNzhpUWtnOGJHZTNPZnVJVDk2eFp4Qm5lUXYySXVJNk8tNnF2d0NVeV9WSmo1T2pJUE1yQjhZZ3NzckxMOTZXcFJXYnRYYVZGZlpxMmxSeS1TSUo4M3RNTmxQ?oc=5"
+        },
+        {
+          "sumber": "Antara News jatim",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVXBLd1paMU5XSnVVeDQ1djNJeFlLSWdPSEl0NjNqQ2pDVFA0eW81R25CX1NOVlM0TWZsUXlUdTBhcFlNcmpsY3FRa2xLd0xINlloVVdkMlVBZnBEZjZaem0zVW4zOTRPdVlrTTQyZVR1d1pUcko1bl9ETzdrUzhELTdkNm9GR2VUaFFZT0ZXdlFDM19RX1pvTm1QS19nSXpMZTFV0gGoAUFVX3lxTE1pM2c1MTU3eldxazUzQjN0TVEwd3IxOXZOMzRJckFqQXEtdXZ4Mm5JQVZKTkxUVkZacVBxeUVYNjhYMWFJa0ViU2NzUEdEbEgzbVRiSm1JZ200YVhiUGRUdUowZEJXODkxZTU2NFc1QVBtQkFpdDd1S2FvZ1VlM1UxczZYSUJ1Y1BJM20zVFR5UXJTbGw5elJwd2xFeTdWV2p4OXFyU1pCSg?oc=5"
+        },
+        {
+          "sumber": "Harian Merah Putih",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNYnVvX2s2OW1QNGFEdjhGeDE2TTM0OG5PQnZoMWVsckdVMXdhcDZLdFhtRWZYaHdlaFpVRXZzMHQ0ZnhZSXR4QWpFb1hqNmdEajc1dkRzbWN3Z1l3am5UMFFhNUs1WkhQSVVQdUQzdWkyTmIzOWdLbXBYN2I5UFNuNW00TW5GcGk2T3Q3dmtlcjJpRHMyNG9NZXlNYWRta1VnWTdzakNKTkJlZE1lTjZ0edIBtgFBVV95cUxNaVhCR3JYbXMxdGRLME8tOGcyMDFMMkdkQzRDRV8xRUFnY182NGhiQWplNkxmYjlHbDB0bXlXbWFyOTJnaTJRQUdyRGI1SDlIX09vWVdLRFZCUlllNzlSTVJMOWhmZ25Pd2pqN1lscWxBRmJMYk5Obl9sSUtqdWpmQ3M5bzB3SkdwRDVFa2RicllhdmZBZHlnbEhKRWdYZ1pDSUVQa0Y0UnRSaDdTc2FDX1QxNmRoZw?oc=5"
+        }
+      ],
+      "dpc": [],
+      "judul": "Khofifah Instruksikan Perbaikan Jalur Gumitir Tuntas Sebelum Natal",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNUWRubG53T09rbGxZb2JKTEVwLVhlUzNhZTRsSGNtNjRQVENjNmdHVmZIaF9fM3A5aFRBY05uVXVRQ1hvN3F6VW9rVDFjRXgyWC11X20tdHcxbGtqUHhCeEMxUENWSmNDc3BYdTZVcDRKTll4LXRrajlGSXhyZ0hUMW9lQUJlNzFXcjJMWXVYWi1BT1NzNjVYYnk0TXJ2dHJHNHlWV0tBT2NheS1ZWnZONWR6RQ?oc=5",
+      "tanggal": "2026-12-18T09:43:46.000Z",
+      "sumber": "Suara Surabaya",
+      "hot": false
+    },
+    {
+      "topik": "Pemerintahan",
+      "ringkasan": "",
+      "lain": [
+        {
           "sumber": "TIMES Indonesia",
           "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPQnM2VFhpQ3VLS25pNEhtVjFrd2FvN3B2Z3ZRQVNqSjR2V2VLdU9ZQ1hrY3lTcXRwVXFaUW53bTJzWHgxYTdyTXExRl83SndEdjNUNU9vRGY5YnR1Y21iaXZrMEpDdFZ4V3RLVkZMdkxVZnRNWGNmeHVGMHZpZmxQVTdwRE4tcTVkYjJ0aGIzRXc5Q1JwUDFHRWtGWU1SQ1VyNDVXMGIxVmJQVVZGT1lYa0VnRWcxQmVjcmY3SA?oc=5"
         },
@@ -2202,38 +2242,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNcWNId1JRT0swLVVnaExxcXpHdFQzeVQ2eHJfTzdwLWtkS3dxX0tmSjVvZ1dIaG1meXV3R2xrdlJWZndnbVEycXplRldpMFc1N2lHZHlZM2c1eVBUTjRHakR6aWVlSkItNUo5SUgyU1lyNzh2QkR0bllGUXRsVnRhenJrX3hFVFhZR3JMdEY5UzgyTmhDS2xfLTlWRXlJU2VJMXZZOHRmRGNva0JzZWE4V3JFQ2R2RWlKck91U0Nrc190Zk1qTTNObDF3?oc=5",
       "tanggal": "2026-12-19T05:02:00.000Z",
       "sumber": "TIMES Indonesia",
-      "hot": false
-    },
-    {
-      "topik": "Pemerintahan",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "ANTARA News",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNYnJkYnVseVhhMkp6QkRCVGgtMlVEeEdqLTB6QWhXLXp3V2c1S1hGOVl6RHZFX3hmRzFxdkJUQnl5eVN5SXJUam1hekFvZWRhd1ZXQkxGT1dGQm8tU3l1Ty10dDBlNzhJV1liTkIxNURMa2h1MzVsTWVHWjVpeW1qX0pFbmg1SzFmWVlBRVZtelNkTUNzT1A4eG82b0N1RXN6Umlz0gGmAUFVX3lxTE1QVGRiVGlGUTZxX1gxbUxsWmxSWTdQV2N3WHp5TDNYLTdSc21mU0NncDR1ZE41QVlFZ2UwRUJseFBvQlFwcFp3ODdtS3J3TEtBNUFsWFJfdmljTTh3VDRkaExsQ1BKcGxGSWx2SXQ2RWpzWHZBblhTcVNIZFplZUU3ZmJKS04tVGRUbHp4STBKc1BhWms0aU1tM3ctWGtQOGJ4SkhLOVE?oc=5"
-        },
-        {
-          "sumber": "Koran Jakarta",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNSVRnY0Jxd083dk1OQWpwaTc4TjMyNjd6N1VrUlNxOE1zVW5SQnpsc1VnYldhcExVTkViWEY4UGZEb2xWMFF3NVRuc0pWQXZySjlhTnRJNk9yeTBlX2s5THk1SXh4NmVaWjVXY0Z1aDYzUGlvVWhBVVRUdlpGRlV6dTFpMXZqV3B4YkNnbzNETFdUdjh1enUtbUpWaDNNLU5BUDJqWkd5Mk4tSy13cEhaSVFYTTI2RUU0WS1xXzhnOENuTjd4U1ZlZzBkX2HSAdIBQVVfeXFMTkhvWllpN3FSU1c0MUhjeVpqWlFKQkV4RzRjOTN6SWw1ZWxLQ2U5TDRmbzM4aWFlNC1lZ2o5Wjctd1hOSmtva3dmdVd3T0h6M0hSbmU2TWl6RF9HY0tZQWZHVEZ4clpNYTdjZ2NmR05IQkh1bDRWN0tEeV9JSVNHQlJBNHIwV0dOc1laQ3l5VWdSczVTYXhIeF8ta3VrSWZPbThNWkVaLUZoZDlEaFhlLVVuSkdjMExIR3BSRWpMY0ZfUTEwZzZHWnQ4LVNtN2NxYlB3?oc=5"
-        },
-        {
-          "sumber": "jatimupdate.id",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNdENTQ1lQalhnVUp5VjYtbUh2N1p5VTVaeUlUMDBmV1FPWFZPQnlJaGwwNDFKXzhLdWQ5ZWhtMnhCNFlocy16R2pnTThacEJfbHN3UVpSUUhBck13VGdkZlBKRV9qZWtOQWJKek9Zek1wQTZ2dXYzRnVWOWJnc3Iwd3BIUE9JM3lTRVZOR2p4a0lia3M2ZlBYb09ETEhaV1MwU29MeFZTN1lWVUpGMGJsNlVaQQ?oc=5"
-        },
-        {
-          "sumber": "Kompas.com",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPYXE4S1R4SzQzWXFCT19ab2RfdGUzMnRsM2Roei1kYmw5bUJnNkNuX0l5RnEtbEV0cThRZmZOcXFERlY3c0hTUmFKTWU1aE5ncWJvbTZrdXlySmNwTElXdFNPbGozd0wxMXVxNzhpUWtnOGJHZTNPZnVJVDk2eFp4Qm5lUXYySXVJNk8tNnF2d0NVeV9WSmo1T2pJUE1yQjhZZ3NzckxMOTZXcFJXYnRYYVZGZlpxMmxSeS1TSUo4M3RNTmxQ?oc=5"
-        },
-        {
-          "sumber": "Antara News jatim",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVXBLd1paMU5XSnVVeDQ1djNJeFlLSWdPSEl0NjNqQ2pDVFA0eW81R25CX1NOVlM0TWZsUXlUdTBhcFlNcmpsY3FRa2xLd0xINlloVVdkMlVBZnBEZjZaem0zVW4zOTRPdVlrTTQyZVR1d1pUcko1bl9ETzdrUzhELTdkNm9GR2VUaFFZT0ZXdlFDM19RX1pvTm1QS19nSXpMZTFV0gGoAUFVX3lxTE1pM2c1MTU3eldxazUzQjN0TVEwd3IxOXZOMzRJckFqQXEtdXZ4Mm5JQVZKTkxUVkZacVBxeUVYNjhYMWFJa0ViU2NzUEdEbEgzbVRiSm1JZ200YVhiUGRUdUowZEJXODkxZTU2NFc1QVBtQkFpdDd1S2FvZ1VlM1UxczZYSUJ1Y1BJM20zVFR5UXJTbGw5elJwd2xFeTdWV2p4OXFyU1pCSg?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "Khofifah Instruksikan Perbaikan Jalur Gumitir Tuntas Sebelum Natal",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNUWRubG53T09rbGxZb2JKTEVwLVhlUzNhZTRsSGNtNjRQVENjNmdHVmZIaF9fM3A5aFRBY05uVXVRQ1hvN3F6VW9rVDFjRXgyWC11X20tdHcxbGtqUHhCeEMxUENWSmNDc3BYdTZVcDRKTll4LXRrajlGSXhyZ0hUMW9lQUJlNzFXcjJMWXVYWi1BT1NzNjVYYnk0TXJ2dHJHNHlWV0tBT2NheS1ZWnZONWR6RQ?oc=5",
-      "tanggal": "2026-12-18T09:43:46.000Z",
-      "sumber": "Suara Surabaya",
       "hot": false
     },
     {
