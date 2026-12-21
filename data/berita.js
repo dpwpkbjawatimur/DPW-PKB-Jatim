@@ -1,8 +1,19 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-21T03:17:55.791Z",
+  "diperbarui": "2026-12-21T04:25:14.815Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "PKB Barito Utara Nyalakan Aksi Gotong Royong Bersihkan Sampah Bersama Masyarakat",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVnBfZW5LMk1xX21jWVJVSmhmVWlZOW8yZXpuOWtwV1hPZzFqNjZDWk5oTWpZaHNQZnhaQXRzc1F2UWxkT2FOMzNqdFNuT3BSeEFIQ2J3ei1td2NadUNGdzg5V09Kd0dSSWlrR0J1WHFHdS1IcmQ3Q0lJcVRCSXdmWE5oVm5BbE12cVJZWHZCemFTTXo3em0xX05US2M3M1BSblRJZ0tya2VuZW9QYk1wckJnckd4aERHc2FwdU5ucm5ZeFpD?oc=5",
+      "tanggal": "2026-12-21T04:17:54.000Z",
+      "sumber": "Sudut Kalteng"
+    },
     {
       "cakupan": "Jatim",
       "topik": "Politik",
@@ -29,7 +40,12 @@ window.BERITA = {
       "cakupan": "Luar Jatim",
       "topik": "Organisasi",
       "ringkasan": "",
-      "lain": [],
+      "lain": [
+        {
+          "sumber": "Koran Bernas",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSFdUTW4yS2NMU2U0UHhVejItWEtzZW95UnJwVEQtLVBncFBwaHJZcEhMTGlOSlpxMks5TVk1LUxGcXVmV00ydHBLSVRWNzQ3cFVXZVNGR3FYZlRrWEVXNEhNY3JiV01ZQWpPbWI0cFBzUnhLYlktMUQ2ZFFuS290ZjlOMldSakdK?oc=5"
+        }
+      ],
       "dpc": [],
       "judul": "PKB Sleman Gembleng Ratusan Kader Muda Loyalis, Umaruddin: Aktivitas di Partai seperti Kenduren",
       "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNMV9RSGdsUEZWQXh5YXl2WTNvNmVxSDF5ZUJ5Z0V3dUZxWjduOFBnZUxrSUN3TnUxNTI5N3pfeWRjaTVCRDNoVE9kUVRpSk1ZeHh2R2JHSG52R1cwVU5aMTU1azIwV0RDUFF2dHc5TzFmTE9WaEU5Wlcwcm1uazhxVndmQVRPajc4eE55RWdjXzBOdjJfOG9ueU5aSnhoTTVIUGcxYk41azh3YXptOWVGQzZNekh5UERNcGlLTU5PMUxpUEZuYzJZRVBzMmM0Q0ZYWEJMRmIxVkRFcDjSAeABQVVfeXFMTklvVjE5ZUFUMnNEaDBlSC1RQjI4SzNza0tSeE44d043c01LOExfQndheUdEUTA5NWtRdXhyRTFBTGc4amlsZDZXc2VnbEw1SVdodGhNU0tMSC02WVNWeUJMclJBTjllb0NvQ2puZDY1TzRRcmRvRmh4SGQtdEpuQXZMQW9GNVlJVmZ0M3A4WXdoUWF0NHNGZkZIZGhreEFWazF2LWJJbVQtVDk2eUxhMzZUUDJiOWJsbWZJbnRudnZjekNvRGx1QU81VzVBU0MxNFUzekUtV3VEb2l3UWlKczM?oc=5",
@@ -627,7 +643,12 @@ window.BERITA = {
       "cakupan": "Luar Jatim",
       "topik": "Politik",
       "ringkasan": "",
-      "lain": [],
+      "lain": [
+        {
+          "sumber": "pemerintah Kabupaten Aceh Barat Daya",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQdGlqZkc1NHoyQUgwWERoWGNQcE1nRHNPNnVQVzdKV1hDbnhhUTlnOWg5N1Q5LWFRMzNUMjh5eEc3RVoyeWhGdHhVTkxvOGR4bzBkcml5SUhqOWVKanBEXzZNYUdUaFFxNjRTcjZoUV9fMEQ3cHozaEVRNnNaSHVHNkIzOThkS3B6M1Z2eV9fTjZRMjZnZERWQjUwbkdNMFMwckN5NHFHSkRwNDk4eDllSm14TG5QdFF3VTQ0bXdvd2wyOTZIVWttTjBTM1p3UQ?oc=5"
+        }
+      ],
       "dpc": [],
       "judul": "Nadi di Kota Abdya, Tim KiBee Project PKB Gotong Royong dalam Dua Gampong Kecamatan Susoh",
       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNVnFEQjRYMi1yZ3dEVm11NnNVWXBKOHJRYUFwanF3XzltbVl1VTNBb1Vta3J5NG8tR2xVQmd6WTl1a0xxMlBHRHpXN2pRTjYzVUt2cE1jQ3l2NHVYSWk1TFNNLW0xNTV3UHIyYTAzVHZlWVVGcGVNMlR0N2xBMUtHNTJ4MnNFeldlYUZkbmdoVVhzblVwcjBWbHVIc2tyODhjNENrTGtoRmRMOWNfU2xSdWkwdGdMN2pDb2QzN08zNEtUenhxMkE?oc=5",
@@ -2852,63 +2873,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOajlxcmtWUHZ5eFJpN09LX3VycWpzRzIxSWpyYTRhRnpHV01NZWpicDV0QkRRLVhCeEtGNkgzTi1SMUEwRldKeW1FMlRUYVpaREk3TGRTZVVuUTRCVEJrbzM5UHVzZmNGS0xobVo5aTBEZ0p3dUUtVFdWc0VsMWowQm1JdjFmaWR5OFlrRjhwdkJlc2o4U2RZMHpGYlVxY2I1al9tMjhjM0QxNVXSAaoBQVVfeXFMUEQycEpCLU0ycDlKcVMyaUp0OUdnbzVQclRUYm10eVVUbTJvTzlxY09BTnB4OFV3TzNFZzdodGliYkNYWWgtVEJRYUFFajNaaUhGYWxxZFFaNGZRTnprMkFGc0JaN3ZLR05UemptRzdZeld2c2d3a2RsMTFaUVJNb1YwdGxYRkhPcGJVdEhnSVRoLVBmZV9maHRwbDR5NU14MGxmT2tpcEhDSWc?oc=5",
       "tanggal": "2026-12-14T04:30:36.000Z",
       "sumber": "RiauAktual.com"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "PKB Semarang, Ma’ruf Naikkan Target Jadi 10 Kursi",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTWJmVWpRN3M2eXV6U1E1UG1HSjk2V3NHd29IY3JtWHo5UFRvVFBvRVhhSDB4ZDNPNVkyZWdDT1Yza0E3Sk5rS0JWdmRucFZ6dVdQOFJPUzBBWUVmTExVem9rX2dBYmx3TTNySFlnRE83VWlYRkpmQWRkTkswSHpSQzlRRmJVdU9WVXp3?oc=5",
-      "tanggal": "2026-12-14T04:07:57.000Z",
-      "sumber": "Lingkar"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Legislasi",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "detikNews",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMFhMRGUyeWN5NGExN0hOT3ZRTEVGbGx1OHNWMkFTWk5rQ2V0Ul9pLVM0Ql9ILXFPbFlqWFlEMlYyUm9xQlRwUWJYSkxuSlFfd1J4R1lMS2M4ZkRlcWZsalUyVC1oRXhUdEttSFBjbkpoQlFIbkR3SlRvTkpNNUFJT2wzOU9sSHg1ZEh4MWlQVjFYZjZlQzk3bXRYaERucmY1aUVRS3ZvVlNUcFJIZHZPbjJkVdIBuAFBVV95cUxQTHk5ekJjQTdkZDN0S3I3S2tJVmVyQ2hwbHlsMGVMc0dQS09WZ3pRbVZ2dGxfaDBPUVNqTkhyOFVvVVNLajJFZ0xDZXdtTzZtSlZpNmgyUGhlSDVrVzlwMGVVUE1fRmpvUEJTLXE2MlFMMFh3NWtWNVdzaXlVaEFSLU5DaC1vN1RSdkptNUFGdmlQaW5sT1J1d1U5eVNQelk5NU00WGxwUTRCendoVkUtSHdidFdTN2ll?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "Ketua Fraksi PKB MPR RI Desak Pemerintah Tutup Pinjaman Online",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTzRsUGVUYU5HUVJKbmNtWVNHanBxT25sQ090NDdLSmtKX1oxZ3F4REtkOWVyU2NaVzRHYTg5bzNrTmRrVmtpd01KaUozSkkyR0NzZU5lYlNtUTJubFg2TzJIWFlTbVFudnE2TlduaEhMRjlMX21XcG9aWnNGbGQ3endGakZpSVpBUWViMlgtcFVwQUR5YkE?oc=5",
-      "tanggal": "2026-12-14T03:59:00.000Z",
-      "sumber": "Harian Bhirawa"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "FPKB DPR RI",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQY2w2bklEMHhyODBDME0waGhibnEzTHVkNXVmX3otTnJWYlJRbFR2NXZJcC12TXJWaGFoREpiV2JId0l6SmNhNEhibWswWUxySDMxdzNBaVNiVWQ4WlpENG41RkJvUkRCNms0V3c1SzNSNFBtbG02Tjg3TkFvRHliQllUdE5kZW8tU2RTcF9rMnpCS1RVaUY1Wl96bENXaVRNNnVSVmMtS2gwY09jMHdoWkFJWTMxMjNJUTVkU2ln?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "Genjot produktivitas pertanian, legislator PKB salurkan 320 mesin pompa air konverter kit",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNTHVnWnpsWFcybVROMFhuZEZXZjd1UThCekc5Mi1rNHhJS2otSHlHTENqeVI5eFZDS1dSSmNQX0lIZ0x2Q3diaVZPZVFPVjd6UGlPZzQ1TFA1Q2o3cThHRHp3WWdNTTh2VmlZRGQwZVVmam9xRGlzcFdqcHd0MlpuV3VmRjAxVWJyenhmcl9GUTRJb0pyUUxyXzBRMXNzWXVMSGpuOGU3RXVBTm1IeGEzaTZGR2JvRndSSFkwZktuc2tQUlU4c3lZWmxXR2c0dUhk?oc=5",
-      "tanggal": "2026-12-14T03:40:31.000Z",
-      "sumber": "Elshinta"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [
-        "blt-k",
-        "blt"
-      ],
-      "judul": "PKB Tidak Menolak Pembangunan Tempat Ibadah di Kankab Blitar, Inilah Catatan Muhammad Rifa’i",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMHIzZU8yOGlfMUJWN3MyRFpMN3FRQTZLVUhMZTJZOEN3aDB1eDZ6WHJkTEF2a25JeEJzQVFsUGpkMGxtaWJiVU14MGNHeVNtU1phd3BoYWFVUXh3aEx1YzZYTFJCZ3ZSNzlKMVY1LUh0bDVGWnFjY01GeFgwX0dGdXZLemFLc3ZzRWhKQlRYMWFrRklka1lYbjNpVnFsT09aS3U3N3hubkxkcUp2UWNHQzM0ZFB0bGZv?oc=5",
-      "tanggal": "2026-12-14T03:39:27.000Z",
-      "sumber": "Memo.co.id"
     }
   ]
 };
