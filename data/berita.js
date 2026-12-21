@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-21T00:57:45.297Z",
+  "diperbarui": "2026-12-21T02:13:05.688Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
@@ -40,6 +40,17 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQMWVqbXhtT2tUcnlDbUMwSmZNdFlNTHVaWWR1T3ljREJIZ25CWlVpbno5eERTOWdXX0k4Y05KZklDS0pvMUFlR2NCcEkxN1VZQ09GYVNocVJ1OXB4M3BHdzhnOWd0V3NROWEwdkZqUFRkeXBySEpMRXJGdlZnV195NGZvWVIwUU9mcXV4ODNwUEZNU0s0QjFXMHgxSjFhcUhFNEpwRjlidEtRRU44VGlSRzJsQkhLNTJJLXNTbXM5ZHp6emtTWGxxXy1jSC1VamRW?oc=5",
       "tanggal": "2026-12-20T15:55:57.000Z",
       "sumber": "Media Purna Polri"
+    },
+    {
+      "cakupan": "Nasional",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "[HOAKS] Cak Imin Sodorkan Nama Anies Baswedan sebagai Menteri",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPYm12VEtuVi1aMVdibWRuN3lUUFFVYlhGY01sVXpIZVJ3YmM4MjBTQkJtNjRvOUQxcTU4UjhTNmgxVElmWVp0WVQ3SGVoSnV1S05CMjJnRi1GOGcyWWVvQ3lNUVZDY1A3UEZZWW1nOW1USW03WGRabVZmU0lPN0pZLTlBTnI1U2dSMWtLMzN4M1FmQlhta2JfM1NDa3JTUmNnQ3c?oc=5",
+      "tanggal": "2026-12-20T14:30:00.000Z",
+      "sumber": "Tribratanews"
     },
     {
       "cakupan": "Luar Jatim",
@@ -2237,7 +2248,12 @@ window.BERITA = {
       "cakupan": "Luar Jatim",
       "topik": "Legislasi",
       "ringkasan": "",
-      "lain": [],
+      "lain": [
+        {
+          "sumber": "Fokus Satu",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPdDg4UUpfT1BkLXV0X0hLeWxsdzN0M3cyUjQyNWRubnVQTmNTdUYwa3JNeEFFSktTV2tqUGVBYW5fN3NEWFY4WU80d1JOZmo1ODEtLWI4ZXJuSG1QS2FTX0VhVk8ydEpfQ1JNaXBTOFd0U2F5a25TNjZZR1A0cFRXUVVZb1IzRDViVHNmYkljRUwwVlhsUWJ2VGRwMDNqWm9GUzVldmdtZThyNEU1S1l2STcyUjNFY0Fj0gG-AUFVX3lxTE81TkYtaWFsXzdaM2lYeENfOWs2aDhIN1dmUHN2TlNuS0NkZFlDWUlVODhiMktLZVNqNFVUZ3I5Y3J5LUlYaGZrcnVxX1MxbXBfNWgtR2tGNE5oYkJJWHVWdmY1ak5lWGY5cmF3bDl4T1dwNDd2LV9faEJ1S3AyaEpOMUgzQWtRQ29UcmtPcXJkaDNLeUZILXJzZlZjMzdIakpiV0VqVWh4WllTUXJmZWJTYzdyZTlvY2ZUdDU0OXc?oc=5"
+        }
+      ],
       "dpc": [],
       "judul": "Renie Targetkan 7 Kursi Perempuan PKB di DPRD Kab. Banduang Pada Pileg 2029.",
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOaVYtYWNCRFNDUlZYRU8wak50dVZrQ0RkeFlMaW5VUU5jQWZKb0FlUEJqY2VLU1lPZllzWjhNcmJVSUJadUdld3VxSTNkU2stRXUteDlXMXZDNTlrTE14d1E0aHg5dEJDMm5VSEEwSVhuUllVWVlFSFRGZkxTZnJNQ1ZRM0paUjU3SFJmZUVjWGN6NWlQdWl2OFl5MlpIQmNwajFrT2d4OHQ3Z09FUmZJcWlLYVQxd1VXXzFNMEw2aThtQQ?oc=5",
@@ -2871,17 +2887,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNanFja2c3NnUwNXJ0MUdIQ2dXYTVMRmJGbFdpRTNTX0pQcll4Q0JnbmZVcVRUa0FpYU5hZ3FSUmhkQ0UwUVZZT0xrbEVJUUdFSnVxcWtfcVF6UjB0NG4xcVJJMXJHbmtmcUF4NXVmTkgtbWk1R1RFQkRGVEVnTHdMY21rZkYydjU1TUlEdU5WR0xvVzE2UXJIbExESkpRS0lDdGxBdEZwUlRuVk56MXBYR0NwWFpzbXpNZnRWQmx1bU4yalHSAcgBQVVfeXFMUHZGVnYzOU9xYXV1VnFzZVk2cHpOeEh0QmtvMmlJWWgzM1MxcXk1RTBFUm1FV3VJaC1jMS1abVA4VHZwTS1OZjZNLXRLTXQtTlREa3FWdUE1cDl2SVhRZ2pMVFFaUElac194NG5vRnpHRTM4UWxxTkcxUTJ2dXB4YWhYYzd4bHlZMXRiTkVuU3lzdkRjMUx6Mk1hLWhGbEZ1cnM4Zk1XXzFXeHBFam9WTFRKRkJ4T3pRZGhwcEQ4UXBzbkhFNUFzRUY?oc=5",
       "tanggal": "2026-12-14T02:43:00.000Z",
       "sumber": "Kompas.tv"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Renie Bidik 7 Kursi Perempuan PKB, Parlemen Jangan Didominasi Lelaki",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOaThBUTlQNUp3ekpaZzRqd2hLbTFRejlVVXJzMGJaeWE0bWRORktyZVNkdUFvd2NncmNZWEo4STRHeTkzY18tSXBuXzYtTU9XWURJTmdrX2ZLRm0wSDktbHVTZlNwNWpwYVozVE1UelVHR1BaY3BybGx3ZUVwVWJyX1B2TC1VSzF3UTN4TXB6OWtMNWZ4ZWdnSA?oc=5",
-      "tanggal": "2026-12-14T01:50:32.000Z",
-      "sumber": "dialogpublik.com"
     }
   ]
 };

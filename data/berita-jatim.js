@@ -1,40 +1,13 @@
 // Ditulis otomatis oleh scripts/update-berita-jatim.mjs.
 window.BERITA_JATIM = {
-  "diperbarui": "2026-12-21T00:57:56.593Z",
+  "diperbarui": "2026-12-21T02:13:17.085Z",
   "metode": "Google News RSS + Google Trends (Jawa Timur) otomatis",
   "tren": [
-    {
-      "kata": "deportivo vs madrid",
-      "volume": "20000+",
-      "tanggal": "2026-12-20T19:10:00.000Z",
-      "berita": [
-        {
-          "judul": "Kylian Mbappé firma doblete histórico en su cumpleaños 28 con el Real Madrid",
-          "url": "https://www.beinsports.com/es-us/football/la-liga/articles/kylian-mbapp%C3%A9-firma-doblete-hist%C3%B3rico-en-su-cumplea%C3%B1os-28-con-el-real-madrid-2026-12-21",
-          "sumber": "beIN SPORTS"
-        },
-        {
-          "judul": "Deportivo - Real Madrid: resumen, resultado y goles | Última hora de LALIGA EA Sports en vivo",
-          "url": "https://www.marca.com/futbol/laliga-ea-sports/deportivo-r-madrid/2026/12/20/01_0101_20261220_180_186-directo.html",
-          "sumber": "MARCA"
-        },
-        {
-          "judul": "Abanca Riazor late como en las grandes citas",
-          "url": "https://www.lavozdegalicia.es/noticia/torremarathon/2026/12/21/abanca-riazor-late-grandes-citas/00031797809461266380395.htm",
-          "sumber": "La Voz de Galicia"
-        }
-      ]
-    },
     {
       "kata": "klasemen deportivo vs real madrid",
       "volume": "10000+",
       "tanggal": "2026-12-20T22:10:00.000Z",
       "berita": [
-        {
-          "judul": "Deportivo Vs Madrid: Mbappe Cetak Brace, Los Blancos Menang 3-0",
-          "url": "https://sport.detik.com/sepakbola/liga-spanyol/d-8806740/deportivo-vs-madrid-mbappe-cetak-brace-los-blancos-menang-3-0",
-          "sumber": "detikSport"
-        },
         {
           "judul": "Kylian Mbappe dua gol, Real Madrid hajar Deportivo A Coruna 3-0",
           "url": "https://kaltim.antaranews.com/berita/273680/kylian-mbappe-dua-gol-real-madrid-hajar-deportivo-a-coruna-3-0",
@@ -44,6 +17,11 @@ window.BERITA_JATIM = {
           "judul": "Hasil Liga Spanyol: Real Madrid Hajar Deportivo 3-0, Mbappe 2 Gol",
           "url": "https://www.cnnindonesia.com/olahraga/20261221045757-142-1441193/hasil-liga-spanyol-real-madrid-hajar-deportivo-3-0-mbappe-2-gol",
           "sumber": "CNN Indonesia"
+        },
+        {
+          "judul": "Pakar Perwasitan Menjawab: Haruskah Tchouameni Dikartu Merah Saat Melawan Deportivo La Coruna?",
+          "url": "https://www.goal.com/id/berita/pakar-perwasitan-menjawab-haruskah-tchouameni-dikartu-merah-saat-melawan-deportivo-la-coruna/blt0c2f2559561cf375",
+          "sumber": "Goal.com"
         }
       ]
     },
@@ -53,41 +31,19 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-20T19:30:00.000Z",
       "berita": [
         {
-          "judul": "Finalmente il vero Napoli di Allegri, dopo le prime epurazioni (assurdo non vincere una partita dominata)\n\n2-2 in casa dell'Atalanta. Partita dominata ma due gol regalati. Si è vista un'altra squadra. e si è visto finalmente Allegri. Aggressiva, coraggiosa, dominante. La bonifica dello spogliatoio deve continuare. Di Massimiliano Gallo",
-          "url": "https://www.facebook.com/ilnapolista/photos/finalmente-il-vero-napoli-di-allegri-dopo-le-prime-epurazioni-assurdo-non-vincer/1744330241038957/",
-          "sumber": "Facebook"
+          "judul": "Maurizio Sarri: “A great show of character” | Atalanta 2-2 Napoli | 2026/27 Serie A Enilive MD16",
+          "url": "https://en.atalanta.it/videos/maurizio-sarri-a-great-show-of-character-atalanta-2-2-napoli-2026-27-serie-a-enilive-md16",
+          "sumber": "Atalanta"
         },
         {
-          "judul": "Serie A: Atalanta-Napoli 1-1 DIRETTA e FOTO",
-          "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/20/serie-a-atalanta-napoli-1-1-diretta-e-foto_1160cd80-ce72-40e5-bcdd-6fa9430b726a.html",
-          "sumber": "ANSA"
+          "judul": "Atalanta Host Napoli as Both Clubs Close 2026 Serie A Campaign",
+          "url": "https://cwibc.co.id/en/atalanta-host-napoli-serie-a",
+          "sumber": "cwibc.co.id"
         },
         {
-          "judul": "Pressing: La moviola di Atalanta-Napoli: dal rigore al gol di McTominay, i giudizi di Cesari Video",
-          "url": "https://mediasetinfinity.mediaset.it/video/pressingnelcuoredellosport/la-moviola-di-atalanta-napoli-dal-rigore-al-gol-di-mctominay-i-giudizi-di-cesari_F314718301016C11",
-          "sumber": "Mediaset Infinity"
-        }
-      ]
-    },
-    {
-      "kata": "arsenal f.c. vs manchester united f.c. standings",
-      "volume": "2000+",
-      "tanggal": "2026-12-20T18:50:00.000Z",
-      "berita": [
-        {
-          "judul": "Arsenal vs Manchester United: Premier League preview, team news, stats & head-to-head",
-          "url": "https://www.bbc.com/sport/football/live/c5j9mkye87kkt",
-          "sumber": "BBC"
-        },
-        {
-          "judul": "Team news: Konsa and Hincapie come into defence",
-          "url": "https://www.arsenal.com/news/team-news-konsa-and-hincapie-come-into-defence-amjaq6t9ymZu",
-          "sumber": "Arsenal.com"
-        },
-        {
-          "judul": "Arsenal defeat Manchester United 3-2: Premier League – as it happened",
-          "url": "https://www.aljazeera.com/sports/liveblog/2026/12/20/arsenal-vs-manchester-united-live-english-premier-league",
-          "sumber": "Al Jazeera"
+          "judul": "Atalanta Rally Twice to Draw Napoli 2-2 in Bergamo",
+          "url": "https://demokratis.co.id/en/atalanta-napoli-serie-a-draw",
+          "sumber": "Demokratis.co.id"
         }
       ]
     },
@@ -102,14 +58,36 @@ window.BERITA_JATIM = {
           "sumber": "BBC"
         },
         {
+          "judul": "Deportivo 0-3 Real Madrid (Dec 20, 2026) Game Analysis",
+          "url": "https://www.espn.com/soccer/report/_/gameId/401882763",
+          "sumber": "ESPN"
+        },
+        {
           "judul": "Deportivo de A Coruna vs. Real Madrid Predictions: Why History Is on Mourinho’s Side",
           "url": "https://www.si.com/soccer/deportivo-de-a-coruna-vs-real-madrid-predictions-la-liga-12-20-26",
           "sumber": "Sports Illustrated"
+        }
+      ]
+    },
+    {
+      "kata": "la liga",
+      "volume": "1000+",
+      "tanggal": "2026-12-20T21:40:00.000Z",
+      "berita": [
+        {
+          "judul": "Saksikan Athletic Bilbao vs Real Betis hari ini: Siapa yang menyiarkan laga ini di TV dan streaming langsung?",
+          "url": "https://www.goal.com/id/berita/saksikan-athletic-bilbao-vs-real-betis-hari-ini-siapa-yang-menyiarkan-laga-ini-di-tv-dan-streaming-langsung/blt3787c73fa5d9e5d5",
+          "sumber": "Goal.com"
         },
         {
-          "judul": "LIVE BLOG: Deportivo La Coruña vs Real Madrid | LaLiga",
-          "url": "https://www.beinsports.com/en-us/soccer/la-liga/articles/live-blog-deportivo-la-coru%C3%B1a-vs-real-madrid-laliga-2026-12-20",
-          "sumber": "beIN SPORTS"
+          "judul": "Prediksi Skor Athletic Bilbao vs Real Betis: Statistik dan Head-to-head di La Liga Spanyol",
+          "url": "https://jambi.tribunnews.com/superball/1213729/prediksi-skor-athletic-bilbao-vs-real-betis-statistik-dan-head-to-head-di-la-liga-spanyol",
+          "sumber": "Tribunjambi.com"
+        },
+        {
+          "judul": "Prediksi Skor Athletic Bilbao vs Real Betis di La Liga: Misi Tutup Tahun dengan Kemenangan",
+          "url": "https://pontianakpost.jawapos.com/sepak-bola/2612210008/prediksi-skor-athletic-bilbao-vs-real-betis-di-la-liga-misi-tutup-tahun-dengan-kemenangan",
+          "sumber": "Pontianak Post"
         }
       ]
     },
@@ -146,14 +124,14 @@ window.BERITA_JATIM = {
           "sumber": "detikSport"
         },
         {
+          "judul": "Gol Menit Akhir Mertcan Ayhan, Schalke 04 Taklukkan Gladbach 2-1",
+          "url": "https://medan.pikiran-rakyat.com/sport/pr-31010624214/gol-menit-akhir-mertcan-ayhan-schalke-04-taklukkan-gladbach-2-1",
+          "sumber": "Pikiran Rakyat Medan"
+        },
+        {
           "judul": "Jadwal Bundesliga 21 Desember: Schalke 04 vs Borussia Monchengladbach Jadi Laga Penutup Pekan ke-14",
           "url": "https://bewara.co.id/jadwal-bundesliga-21-desember-schalke-04-vs-borussia-monchengladbach-jadi-laga-penutup-pekan-ke-14",
           "sumber": "Bewara"
-        },
-        {
-          "judul": "Lidberg Ancam Schalke dengan Rekor Enam Gol Bersama Darmstadt",
-          "url": "https://peradaban.id/lidberg-ancam-schalke-rekor-darmstadt",
-          "sumber": "Peradaban.id"
         }
       ]
     },
@@ -163,41 +141,41 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-20T22:40:00.000Z",
       "berita": [
         {
-          "judul": "Peringatan Cuaca BMKG: Hujan Lebat Disertai Petir Mengancam Batam Dini Hari Ini, Mulai Pukul 04.10 WIB",
-          "url": "https://databoks.katadata.co.id/lingkungan/statistik/39fba03642fb9cf/peringatan-cuaca-bmkg-hujan-lebat-disertai-petir-mengancam-batam-dini-hari-ini-mulai-pukul-04-10-wib",
+          "judul": "Hujan Lebat Mengintai Jateng 21-22 Desember 2026, Ini Daftar Wilayah Berstatus Siaga",
+          "url": "https://www.kompas.com/jawa-tengah/read/2026/12/20/204500788/hujan-lebat-mengintai-jateng-21-22-desember-2026-ini-daftar-wilayah",
+          "sumber": "Kompas.com"
+        },
+        {
+          "judul": "Prakiraan cuaca Kota Semarang hari ini",
+          "url": "https://jateng.antaranews.com/berita/659678/prakiraan-cuaca-kota-semarang-hari-ini",
+          "sumber": "ANTARA News Jateng"
+        },
+        {
+          "judul": "Peringatan Cuaca BMKG: Hujan Lebat Disertai Petir Mengancam Kabupaten Cilacap Pagi Ini, Mulai Pukul 07.50 WIB",
+          "url": "https://databoks.katadata.co.id/lingkungan/statistik/29eef9aa4545ed8/peringatan-cuaca-bmkg-hujan-lebat-disertai-petir-mengancam-kabupaten-cilacap-pagi-ini-mulai-pukul-07-50-wib",
           "sumber": "Databoks"
-        },
-        {
-          "judul": "Cuaca Kepri Senin ini masih berpotensi hujan",
-          "url": "https://kepri.antaranews.com/berita/277991/cuaca-kepri-senin-ini-masih-berpotensi-hujan",
-          "sumber": "ANTARA News Kepri"
-        },
-        {
-          "judul": "Cuaca Batam Hari Ini 21 Desember 2026: Hujan Ringan Sepanjang Hari, Suhu 25-31 Derajat",
-          "url": "https://www.batamnews.co.id/berita-132527-cuaca-batam-hari-ini-21-desember-2026-hujan-ringan-sepanjang-hari-suhu-25-31-derajat.html",
-          "sumber": "Batamnews"
         }
       ]
     },
     {
-      "kata": "psv",
-      "volume": "200+",
-      "tanggal": "2026-12-20T19:30:00.000Z",
+      "kata": "bank",
+      "volume": "100+",
+      "tanggal": "2026-12-20T23:10:00.000Z",
       "berita": [
         {
-          "judul": "Koploper PSV profiteert optimaal van misstap Ajax met magere zege op PEC",
-          "url": "https://www.nu.nl/voetbal/6420546/koploper-psv-profiteert-optimaal-van-misstap-ajax-met-magere-zege-op-pec.html",
-          "sumber": "NU"
+          "judul": "China holds lending benchmarks in December for 19th successive month",
+          "url": "https://www.reuters.com/markets/asia/china-holds-lending-benchmarks-december-19th-successive-month-2026-12-21/",
+          "sumber": "Reuters"
         },
         {
-          "judul": "Til heeft geen moeite om zich opnieuw op te laden: 'Wordt een dolle boel'",
-          "url": "https://www.vi.nl/video/til-heeft-geen-moeite-om-zich-opnieuw-op-te-laden-wordt-een-dolle-boel",
-          "sumber": "Voetbal International"
+          "judul": "China's central bank leaves rates unchanged",
+          "url": "https://breakingthenews.net/Article/China's-central-bank-leaves-rates-unchanged/67814793",
+          "sumber": "Breakingthenews.net"
         },
         {
-          "judul": "Persconferentie | Bosz lovend over Obispo",
-          "url": "https://www.psv.nl/media/artikel/persconferentie-bosz-lovend-over-obispo",
-          "sumber": "PSV"
+          "judul": "[Today’s Key Economic and Crypto Events] China’s December Loan Prime Rate, Spark Buyback Token Burn, Chainflip Vault Balance Settlement",
+          "url": "https://en.bloomingbit.io/feed/news/126988",
+          "sumber": "bloomingbit"
         }
       ]
     },
@@ -220,6 +198,28 @@ window.BERITA_JATIM = {
           "judul": "Atletico Madrid Chase Historic Balaidos Record Against Celta",
           "url": "https://cwibc.co.id/en/atletico-chase-balaidos-record",
           "sumber": "cwibc.co.id"
+        }
+      ]
+    },
+    {
+      "kata": "napoli",
+      "volume": "100+",
+      "tanggal": "2026-12-20T20:30:00.000Z",
+      "berita": [
+        {
+          "judul": "Pressing: La moviola di Atalanta-Napoli: dal rigore al gol di McTominay, i giudizi di Cesari Video",
+          "url": "https://mediasetinfinity.mediaset.it/video/pressingnelcuoredellosport/la-moviola-di-atalanta-napoli-dal-rigore-al-gol-di-mctominay-i-giudizi-di-cesari_F314718301016C11",
+          "sumber": "Mediaset Infinity"
+        },
+        {
+          "judul": "300 in maglia azzurra: congratulazioni a Matteo Politano!",
+          "url": "https://sscnapoli.it/news/300-in-maglia-azzurra-congratulazioni-a-matteo-politano",
+          "sumber": "SSC Napoli"
+        },
+        {
+          "judul": "Napoli frenato, Fiorentina a picco — MetroCalcio",
+          "url": "https://metrotoday.it/napoli-frenato-fiorentina-a-picco-metrocalcio/",
+          "sumber": "MetroToday"
         }
       ]
     }
@@ -2617,6 +2617,40 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
+      "topik": "Transportasi & infrastruktur",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "Kabar Banyuwangi",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNcHk3QWl1X20ydHM1bS0wSEJyWkU4Y2ZVQ0FwRjIwcFNuY1ZRd2lEMUo3T1E3eldXSkdydERLQnRQNUFlejBFS204ck1JTERqOFlZN19kaDhQVF9RLWxyOXZhemZGaDhEX083UDNJaTRkUlJiZi1wQUtHQ0VodG44UTdnYnZtc0ZoV1B3Yy0zOGNPdlBvV3NFa2lZdml0MUZkSzNBdnV1SWI2R3hqRVhtakJQakRSX28tX0o3a2tRd1lsUQ?oc=5"
+        },
+        {
+          "sumber": "Portal Banyuwangi",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQMjQ5ZExvR0ZJSW5ubjhxckVyVUNsT2M1M1N0TkVGZTczVHV2ZjF3aV9rTTRqV3F2bjB0Rk1vUjQ4Wld3TEVRa0ZJWG1BVjIyOGg0LWl4Z01IdDd5UGZEOF95aUJEZHJBVTQyQXJhRHd0TXV4NkdhNDZUcklVM2FOSXJQa0ItQXBESkJvYzI3U25uS0I2UTUxZERiWmRUaWY2S05aZi0zN0tCWEt0YXE0MFBDeVlKRHktdElJdEtIcE15SUJXdk9VSQ?oc=5"
+        },
+        {
+          "sumber": "Banyuwangi Hits",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWkRzclNQRGRNSjBJdzNqSVV0X0k1TnI3UTdBeUowYU1nMFN4MVRlQjFxczVHVHlFZmdHYTEwZ19mdjgtWUlLSVUwNFZfbHZSZFAxUGwyTmpVaU9mX3llRWxxT0h1UVFEMC12RDBLa1BhZWg0d2RTWHFKX3ktS0UwUV9WMnVTSG1GTHY4cnc0MG9UQTVLRTFGSWlFblp3OXgxOW5B?oc=5"
+        },
+        {
+          "sumber": "DPD PDI Perjuangan Jawa Timur",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZHEtX2NNWmwxY1RwTUdvUkdhOG1YTnJocnhKRTV5dVFOLXl2cThWeTNTalJZX2dwai03UnNET3FXc1pNcmZpTldPZnJzczdPNE95Y0xOZU1VMXZXNmNobGdKbkxJWlRUb0ZQaTMzVThEUnFMTmdrdWhHTzNfRnptS1hUekpMbjNFWGFPdnZ1dTRmQXBJSWRVLXpCZ2d3WmItcW5tcS02MjQ?oc=5"
+        },
+        {
+          "sumber": "Beranda Indonesia",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQaUpQUjNKSk9BNDRuYWZHUzdqQklHVlNvY1ZSZkFsalZMMjRQQ0JFMXNoOXJIb2Ffb3hrVUk5ejZkSE1lV1Z6YXZRcERFWjAyYm1BM2h4R1ZDaktyeWVfdm83R1M5R0RDVVZVSWdicTM4bENsSnJDMEdxR21sV3IxN0Jwc0UyVFVvaGkzLTg5cjNBODQ4U1JwV0dybVJfdjJ4bXA5MURsVDB2UVpPWDVDZjBqMG9RMnp1?oc=5"
+        }
+      ],
+      "dpc": [
+        "bwi"
+      ],
+      "judul": "KSP, Kemenhub dan ASDP rakor angkutan Nataru di Banyuwangi",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMENCYWlWTVNIOHdVTjNzMHJHUHJFU0kwbjlqMnFESFJZcHg4OXVYYTBubUxydmFZVjRKenFnNWR0UXA0Vk5VcmJoRzE3Skd1bEg2NkRHOU54bWpsN0haUHEtY0dSdWY5WldmQ05QeXVHNUpKVkYzNzNPMHNYdjZhYkJ4Yjk1TnNrcXN0aVJKY3cySjVoN0xNQkk3ekZyeVpKUm400gGoAUFVX3lxTE12MnZ0eERPTjBKajhYYzNFRFgzUWsyRDVaVFU3UWtwZGFxMnR0cUUzOGwydWdrRmhFZWJaY01yZ21RZVlubmtYN3lOeEtKbFRyZlBMVU5UcnZFVjh1TU9FOEowRGktLXhSSi1Rc3BsVE1JeG9RQ3NycW9ER2JuS1Jhd2VBTlJ1MjlaM2dPdXhqU3ZadGxlZ1BzU29MU2hiWVdkMm1yeHg3Mg?oc=5",
+      "tanggal": "2026-12-15T15:50:00.000Z",
+      "sumber": "Antara News jatim",
+      "hot": false
+    },
+    {
       "topik": "Hukum & kriminal",
       "ringkasan": "",
       "lain": [
@@ -3018,7 +3052,7 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZ19hUF9YZmRVcklZZW1sNUZpN012cWFjck9ZdlRlUmwtekcwUGZmMThOeUlGSjQybjdrRXpYX2hyWU5obTR3NjE0LW4xRElxUXVRMFl3RldpQ1NUcGRlMXhYWFF5aDJzb0lKYnZ1R3QxMlhtbHhtRnZFNTBmc0hCTloyRE43MTYwYmUtdXhZQzVlYjZQYW1SZTlmallscllaMHpxSDdLZHYzVXEx?oc=5",
       "tanggal": "2026-12-17T08:00:17.000Z",
       "sumber": "Dinas Komunikasi dan Informatika Provinsi Jawa Timur",
-      "hot": false
+      "hot": true
     },
     {
       "topik": "Umum",
@@ -3254,36 +3288,6 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
-      "topik": "Transportasi & infrastruktur",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Kabar Banyuwangi",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNcHk3QWl1X20ydHM1bS0wSEJyWkU4Y2ZVQ0FwRjIwcFNuY1ZRd2lEMUo3T1E3eldXSkdydERLQnRQNUFlejBFS204ck1JTERqOFlZN19kaDhQVF9RLWxyOXZhemZGaDhEX083UDNJaTRkUlJiZi1wQUtHQ0VodG44UTdnYnZtc0ZoV1B3Yy0zOGNPdlBvV3NFa2lZdml0MUZkSzNBdnV1SWI2R3hqRVhtakJQakRSX28tX0o3a2tRd1lsUQ?oc=5"
-        },
-        {
-          "sumber": "Portal Banyuwangi",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQMjQ5ZExvR0ZJSW5ubjhxckVyVUNsT2M1M1N0TkVGZTczVHV2ZjF3aV9rTTRqV3F2bjB0Rk1vUjQ4Wld3TEVRa0ZJWG1BVjIyOGg0LWl4Z01IdDd5UGZEOF95aUJEZHJBVTQyQXJhRHd0TXV4NkdhNDZUcklVM2FOSXJQa0ItQXBESkJvYzI3U25uS0I2UTUxZERiWmRUaWY2S05aZi0zN0tCWEt0YXE0MFBDeVlKRHktdElJdEtIcE15SUJXdk9VSQ?oc=5"
-        },
-        {
-          "sumber": "Banyuwangi Hits",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWkRzclNQRGRNSjBJdzNqSVV0X0k1TnI3UTdBeUowYU1nMFN4MVRlQjFxczVHVHlFZmdHYTEwZ19mdjgtWUlLSVUwNFZfbHZSZFAxUGwyTmpVaU9mX3llRWxxT0h1UVFEMC12RDBLa1BhZWg0d2RTWHFKX3ktS0UwUV9WMnVTSG1GTHY4cnc0MG9UQTVLRTFGSWlFblp3OXgxOW5B?oc=5"
-        },
-        {
-          "sumber": "DPD PDI Perjuangan Jawa Timur",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZHEtX2NNWmwxY1RwTUdvUkdhOG1YTnJocnhKRTV5dVFOLXl2cThWeTNTalJZX2dwai03UnNET3FXc1pNcmZpTldPZnJzczdPNE95Y0xOZU1VMXZXNmNobGdKbkxJWlRUb0ZQaTMzVThEUnFMTmdrdWhHTzNfRnptS1hUekpMbjNFWGFPdnZ1dTRmQXBJSWRVLXpCZ2d3WmItcW5tcS02MjQ?oc=5"
-        }
-      ],
-      "dpc": [
-        "bwi"
-      ],
-      "judul": "KSP, Kemenhub dan ASDP rakor angkutan Nataru di Banyuwangi",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMENCYWlWTVNIOHdVTjNzMHJHUHJFU0kwbjlqMnFESFJZcHg4OXVYYTBubUxydmFZVjRKenFnNWR0UXA0Vk5VcmJoRzE3Skd1bEg2NkRHOU54bWpsN0haUHEtY0dSdWY5WldmQ05QeXVHNUpKVkYzNzNPMHNYdjZhYkJ4Yjk1TnNrcXN0aVJKY3cySjVoN0xNQkk3ekZyeVpKUm400gGoAUFVX3lxTE12MnZ0eERPTjBKajhYYzNFRFgzUWsyRDVaVFU3UWtwZGFxMnR0cUUzOGwydWdrRmhFZWJaY01yZ21RZVlubmtYN3lOeEtKbFRyZlBMVU5UcnZFVjh1TU9FOEowRGktLXhSSi1Rc3BsVE1JeG9RQ3NycW9ER2JuS1Jhd2VBTlJ1MjlaM2dPdXhqU3ZadGxlZ1BzU29MU2hiWVdkMm1yeHg3Mg?oc=5",
-      "tanggal": "2026-12-15T15:50:00.000Z",
-      "sumber": "Antara News jatim",
-      "hot": false
-    },
-    {
       "topik": "Olahraga",
       "ringkasan": "",
       "lain": [
@@ -3309,7 +3313,7 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNRURGT2oyT1lRTE95UnQ5TzZPdWFMSThIUnZKU3J4NW9USVRqRThJbWo3QkFLOE5WTWRtR2lhdUhoWTdqQkVYTGUwSXVFY2tUZFhaeGs5UHI3VmcyOE9WaUJvUGtFM0lJMW8zd0lXRHVZcGFtVzlPUUFGTnp1QW8zdk5BTVNsLVhtZHdMSUJDRldwaHBRYzQ0LU52N3FCMjcyVjh0RWhKN09Ibmp0OTh2WlFvM1FVT2hIVTdKbVNmZEQ3TWtkbzJlNDJJanZsRHp5Y1Jnd1NDS2duLWxGQUdld9IB5gFBVV95cUxQWUMxTm5kR3lCd3hic1h5VjFKSzBHZ3RZWVIzSVNFdmM2d1o1SUdVdXM1NWY3ZWJvMl9IdFF6VVFNNE5adTZ0TVBMS3piWWtianFwdjNZQlJadE4zUERQVmNzSUlKbVd6WF96bjRHbG1FZnJUVURsT1plZW01RDhZSi0yQWhnSHR1SjBxaEJVeDZmRC1IMDZlRFQyWjcwU0FCazR4UVVnWEJzV3FoMkNwSkRySUVJQm5nQ1FVcnQyWEN5RFg0UkttNWdXSE00YVZtQnF0WFJZeGdzYXJQdFd1cXhLbUFwUQ?oc=5",
       "tanggal": "2026-12-15T13:49:54.000Z",
       "sumber": "Indonesiaraya.co.id",
-      "hot": false
+      "hot": true
     },
     {
       "topik": "Hukum & kriminal",
@@ -5043,6 +5047,59 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
+      "topik": "Umum",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "ANTARA News",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQU2d6YVg4Q3JwVHB3eW45Wk0yNVJYS0ZvbkNpWkFGUXIySXRHVVJ6dkNRNy1KbTVSRm9xSDlPdGJfTDF6WTQ4ZDJvVVE1Yk9iRmlGbVV2dWJHNUZIbUZxNmM5N0pIY2ZRZ0UzRmZtTV9pQ0p0T0tJdTFMcVNJVkNRRktBcFBpZVFfWGE3OFJPMDdYc2wxVXBMcFUzUkN6YUZjaVI1aU1ERS1FQdIBrAFBVV95cUxNalMzUlpzbnVrWHBwSFlaUzJnQ2g1MkQyODhGdnV5MlRleHVxb2k3Y0FqWHY3UEFmNjc1YklTLW9aV1BtSVBLMmZlQVlSOG5xZXctd2ZvMGFZVHo5dFJFcjFuUDJfRHp3UmktMDR6WHR0dklQNWREbFdJOS1vVFZOZXpSVTJXRnZxUUZQQXRxck1GNlNyN2xnOXNJdTZGYVdOTlpCdDEzTHlaOW5T?oc=5"
+        }
+      ],
+      "dpc": [
+        "jbr",
+        "bwi"
+      ],
+      "judul": "Jalur Gumitir Akses Jember-Banyuwangi Ditutup Total Hari Ini",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNVjF0WWxBZ0ZfWWNEdUY2ZzQ1N0k2aHdqS3oyRHhKaGtqMHp5eXp1TDRFQWExN0NUX1VQRkdPNjFhOUNLWUwwMTBJSHQzdXZ1bFhHSHFRZmtWUVlfa1NPWXRqc1B0QUtLUGN4RTJjQlNjeFRwelJTQV8xWU9GQU9XOHJhcTFBQzJsRzg3YVN2bHlyNFgxWWQwZmZOODBFVkVXaWfSAacBQVVfeXFMTTRXbUFJa0c4dVpPbFhUbmZGR3h2NU5zWUtDYUtqY0JaLVhlTHRkeXJUOVRwaF80cC1fRnpGU08yNUNUT3EzdzV6dC1uYmxPTkZXU1FJb0VpaVlJTU9pNHZqdWRZT3pNRU1rZTlGSUtsZXFEY2NHcE5ybnFfaWdKT2s4dmRHemlTX3RDZGpSUWY5VjZVNkRSdm04akRnQzZab1dKb25xWUk?oc=5",
+      "tanggal": "2026-12-21T01:20:27.000Z",
+      "sumber": "detikNews",
+      "hot": false
+    },
+    {
+      "topik": "Bencana & cuaca",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "RRI.co.id",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNbV9ZVWFxVlNEZmdYR1IyM2cteFU1RkVGR0c4cUpFZnQ5WUYyUFpwbGRSY1VTcERBZi1PTXFZYVFTLXB5Zkp2YkFQNVBCdFdSZVlBOW9wRUFTUjYwZDh4aE9RSV9nSXlIdnltbG02WVB6cWpGSk03TUNtUzhPZ3BVLUdwaU9GaUJMaWd5TF9Eb0NYX1gwMEVRSm0tQXlqTUl3elBQNlYwQm9Mal84RUYxaURURFdGVlI0Vms5ajlB?oc=5"
+        }
+      ],
+      "dpc": [],
+      "judul": "Cuaca Jatim Hari Ini, Hujan Ringan Dominasi 38 Daerah",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPWlFpTGRBbWpYRDRYLVNnb0lwS3YxS2JEOS1KenZpQ0V6RkJkYk8zNXBnd1hXenRxeGptYVViS1lfdWRNd19ncm1jbk1aYUN4dEFaSUIxaTZyWWExbTVXa1Ntdjl3Ujdfb29BN2ttcGdOLVBUb1Q0TjVURVdoZFJTV3pSYU14WEV5SFQ0RFBTLWc?oc=5",
+      "tanggal": "2026-12-21T01:12:28.000Z",
+      "sumber": "KilasJatim.com",
+      "hot": true
+    },
+    {
+      "topik": "Pemerintahan",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "Antara News jatim",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNWlNHdmpGZWxGa2ZQZUNzU19YeHZvSjZlRFVxSzJfcDFGOEVrcndZSmJBa0EwRHRrWHItWXlkRUZxbUZSTXp4eFhFZkRiOUtpT2xCUjNEVDZOMXVNZmJaR3E4Rk1aODVnQUVkUmdjeWxVU1h5MVhjeC1nSG96WTFwNklOWW1HZEs4M3JJcUE1SURtOXZqdkhjM3lKendqd1ZTOVVPU9IBqgFBVV95cUxNUTFtRXpaYlMwUEdJT2lFbHA3NHhmMWgwNDEwUG9lR0hycmZfSVUxdEtsTi1mTnR5VDl0WGE5M1VFZVRHTVdud01tOXJ6MjUtN1pyNWxsXzNROC1QNmN6MGtZaFVuN1NtUU4wTjNRMWhQRnlqUE5RR3VKUExLQ2N3amZwRUlac1hRNTNPcU5pR1pHSGxueWtDOS1ORVNzRW5mT2FmSEFjbFhBQQ?oc=5"
+        }
+      ],
+      "dpc": [
+        "sby"
+      ],
+      "judul": "Pemkot Surabaya Perketat Pengawasan Parkir Digital, Hentikan Pengadaan Voucer Baru",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOcEdUYTU5eE5nOXVtZjgtLUxkd2d5TjVKVFlwWkswRDJKUzRvS1BqT0lrM2dUWlRDVjFTYlg1TU1tcWVMeGRKRG8yc3dCdGZndGFSbXloSTdrX1BkUG1Lc2MwX0lDaFNaUlRtLW9VLUtDU09hazJEY0RGMHpuQ1Izb2ozWnl1U2ZjelZvQ0IzUmQyZldhZGJSSGJDakZnbXp4ZHZnd1ZJTzF3aC1RQ2RNaEl6MzU2dDdXM3hiMQ?oc=5",
+      "tanggal": "2026-12-21T01:02:14.000Z",
+      "sumber": "Pemerintah Kota Surabaya",
+      "hot": false
+    },
+    {
       "topik": "Hukum & kriminal",
       "ringkasan": "",
       "lain": [
@@ -5076,56 +5133,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPb1F3dy1vS05xQnVMQ0M3czVLWmFkQzl0N1B6TV9pcHkzYkd0czMwR2ZGNnRpWjlRbFprUERqY3pPTGY5Z01BckgzUVU3MXljLVc2QzZ6TWh6QmdxcVFRZzg4YzZQMWI2Rkx2bDB4SjRhajNSYTFiWXAzT0xVOGNQemdUWnJqOG90eHFtc3d3Nkx6eEpfMm9TdWRlLUlIcGp0cGJNZFJQZDPSAa4BQVVfeXFMUFl3d19xSWJXbUJMZ0tvTklhYy1EOFRoWHVRbXBIWWZDZU1RNG9sY3hTSFEtM3J6QVVNQTBOaFFQcmRfMWd5S1Rfa1dFTWo0NHY0Z0Y4Y3luRGVEZTV0VEk5bHU5UDZ0ZFVYYmdZRzBvbGR5UWJQNFVFeHFENWFiSjZXSHhrc0tyc2RlendHd0NmMkN6ZmdNMFZURjlUeUQ1Q2MxUm9jUU92WWZPeW93?oc=5",
       "tanggal": "2026-12-20T15:00:48.000Z",
       "sumber": "detikcom",
-      "hot": false
-    },
-    {
-      "topik": "Ekonomi",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "KlikJatim",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdXNSM2c0c2dBOFRZM0JRYXE2bFVfVkItZlJnaGM3MjduSFhyaS0zaTA5NGZvQmNGYnMwajFVWTdIcU1uWE5HLTNKNjI1QXQxU20zWlpESUtRMGI3a1ZhSzhtT2I3M3V5NER6QnE5a2ZydG5GX0twYVVmN2FNY3FrTnhlbTRiakY2UVo1aXJlSk43U1FIa0QzNW43eElIR3dr0gGmAUFVX3lxTE5ubjdkRmh6X2stcDNGdDVYdWxfS0tTdXlpVDg0VzEtWTFfUzlYRjUwRG0xUUtBbzVwd3lCbW84ZjNPeXhYNVZYVDczaDdYb0ktZGtSSEZPZ3JQU2ZwTklwR1hZbjliaHJvX3RmbnNfQWk2U3N4MFBvMExlb2Q4WVZ1WHFNbEtZcjYxdnR6c29PejgtVzNYczktaXkwLTRfVE1UVTJIY1E?oc=5"
-        }
-      ],
-      "dpc": [
-        "gsk"
-      ],
-      "judul": "Pelajari Strategi Percepatan Investasi, Bupati Morowali Utara Studi Banding ke Gresik",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdFZaYTZFN0NVUF9MZTNHU3hoV2pKN1V5N3pVSzgxSzUza3dIMnVPSWJnMnZ0WDJBSzNyVEZSSGFTbkt4a3pUVzdESmxEYVNhOXRDbHpNTjB4MzlUUEZvcm9TVFBuWENZT1JRazRLNUNsMzJfUHMzUjVFTGdFRXY1RlZCWHpCRmRNbFJROFkxOXozVlNwTVZVZUNoYUJWeFhpQVJOOVlZYXVtWC1TUVgwbFFBaHdlUHN3S2F5ZFZB0gHDAUFVX3lxTE8tMTlpelkzclBzMHVKbTA5cHo4U3ZmSDY2RzVZUU9MNmNoWGQ0RTh1cEVRdXFrcVRUWHI5cWtaNVdjVEtGYUxlZGp2R2NFT1lFaTR1TjhJaHFVNXFkRFJTSm5SQ0dnVzVua1EtQVJGMl9DZHhuOExsVHB0d3JtRzNjNFp1T2JRdDJ1OHRTbnZ2N28tSGNFTW50TUZYMS1YdENBeXN4UlJ2SnNTQWhHS0FNZk1zNXZQU0ZGR0VDUXBQalhhTQ?oc=5",
-      "tanggal": "2026-12-20T14:04:00.000Z",
-      "sumber": "VIVA Jatim",
-      "hot": false
-    },
-    {
-      "topik": "Olahraga",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Suara Surabaya",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUHhSN203ZVM0ZUVPQVNDT3k0a25ONjR6NlpJMzZOSkxRTEw1cDdGOXJScEF6QVMycGVXenJleTlZR1JRb3B6ZDdnTmZ5dG9HbmZxZWFTSUJqUjM4WUJIZDAtQzBPQWJmMHN2eGNLZjI2Z2FlMExlMzBNcGYtamkzbWdnTDhXZ2tJM0VQVkNsUWw4RHBlU0xwN1hTMDFNSW92UDRpY09uT3hGNmg0d0E?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "Hadapi BK PON 2027, POSSI Jatim Siapkan Regenerasi Atlet Selam",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOcjNCb3RJNVlZSElUVEJUM1ZqYkg0aWdRQU96djdpdk91bm94RzFRSXJ5bEhJa3I4WkFvb1kxSDV0TUNtLURNazU5RGVEaHI3cG1XaGNXNFZqTFZQdFlxWkQzbFp4Z29LaW82N3RaRmk4S2IxbzZnOUYtWTNraUFRdVljcEU1VHN0UGtLVmFWRFZlNXVYMUUzaW9CQksxNm5JNEE?oc=5",
-      "tanggal": "2026-12-20T13:15:43.000Z",
-      "sumber": "Dinas Komunikasi dan Informatika Provinsi Jawa Timur",
-      "hot": false
-    },
-    {
-      "topik": "Bencana & cuaca",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "VIVA Jatim",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNM1hpbXhQcjBfSXFRd3h3VnpuZVZRMW5LSnB3akNsLXFiY0FReFFaaUc0VUdoVmx1aEdJNXE5cm1aZTJtTjV6M1oxT2NoLU4weVIwXzBucWNsemg2RVI4alFPUUdvaTZPMDZtckw5LUxWMG5QMkM5TlpUd3R1dk1IbHR0aEpCcEpUVlBNeFlFRTlzVTNvUXpOSHExTGhjSVhDZHNjbWF5YldCOVkzV2lhV1phRi1CVTE3cUZzYlJnejTSAcYBQVVfeXFMTjREWGdoYW82eXVJdWEzNENjaVFTMWZQWHRxUWFOd196cEluWEpXcTM2UUJkNm93bkhSdGVLZW5nd3F5T1pyTG5KR1pJRGpjMWJzNWNLNXY4MUhuYjdEYlUtNjRJOGgzOTJsaGR5QmlRenZnUXdkeUJIWHlzTlF2YmRpTjkyQzNwMHZjMVlFVFZrWFNXMnJuWU1HQlRoWFlhRThhVzZhcHJLd3VtajgzU3A0am9BT0RaUnpKV1lDLWk2QWV6Nmhn?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "Gubernur Khofifah Pastikan Revitalisasi Jalur Gumitir Pasca Longsor Selesai sebelum 25 Desember 2026",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQV2hVTXVzQUt4NVRuVDZQWTdOVGxHb2IxeVRGNDNqVDBiZXJ1UEo1ZXVGYmlIbWFWWDNJU0s5YjV6QkFtbWlNeVMwZmxudkVhYjVDRlJ1R200N25wSGYtV1d0QnJUVFZUdWFucU5jbWRuVFBtM3IwVVR2TFZUTXdQMEdHV2pxLVpNVDVXajZieFN3QlZfTGVZSWVkb3B6ZWQ2UnhWR09sVU0xcjJFZ0dSYWYxaWd1RUFmdjFMTXBCQjFSYmQ2NmJCa19kZmtWOHpjUm5wS2dfcUlWM0xyZ0gtWjZyWHN0UdIB6wFBVV95cUxPb212bzVHMVFCM3U5TjE2WXk3LTl1MzNIME96eE5hSHhEckZlMkNzTWdQNDViXzdVMmwyN0xyeEs3d2FrdGFnbUZISzZycmRrM2xkQVplaDQxUlBJUkNaNV9NcmF5aUZzOVg1b3ozUzA3d1VCMUxZSkNqeXA1cm1xVGZWWlRuck9Qc0R1anF6NHRhbm02WU9MNUV2QlYxaDNtMUxEdlJ2MHB6eXdnaTNHQ3c5NE1lOElsZ2tpUTBOcVZNcmZCX0xZVHVtMVN5TDVQdExpYml5WmtLTFhLOGp3dlB5T2JfbjRaQnpF?oc=5",
-      "tanggal": "2026-12-20T13:07:22.000Z",
-      "sumber": "Radar Surabaya",
       "hot": false
     }
   ]
