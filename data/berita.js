@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-21T15:41:34.998Z",
+  "diperbarui": "2026-12-21T16:39:27.599Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
@@ -70,6 +70,17 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQMTE4WnZGcHJCZ04xeFB0VTJNNUZFQ19QUUNZOEo2Ml9icWxhblM2UHdIbjJFbEFiX3VEZ0ZtOUVIZ1NYS3p2ajRUSkFDZnoxaG5yT1FFNkZEVHUzZVVGRUwyY1hlNUJFaWtneVVWeG5KMWtzMkR4RmNETzR6bkFxREhsOERrYWxFbWtweGNyZDJCMUlOWTdIS0ctcnM?oc=5",
       "tanggal": "2026-12-21T09:51:00.000Z",
       "sumber": "Satelit News"
+    },
+    {
+      "cakupan": "Nasional",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Foto : [HOAKS] Yusril dan Muhaimin Dicopot dari Jabatan Menteri pada Desember 2026",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOWDVPRTdSZ0RvWVRuRldlMXR0SW5tTEtDb2RIazZTOXpTeG5mcGY1QVhYMUFMaXZIUU9SZkFnTmN1NFVLY29HSFFtZF94LWliek1UYnZVYnRobWpVT190U1NKU0haUlRzZmVZMDBSd3NXaXlRX3V1aHAtX0VsMC1jQ2VNdzJQQnpvNkY5OTloNzZwZVM4UVotRVNYVDU1aGVnUWdJU2NqSTVuZnZ2UFNwTHVVWTBZTHdZMkJJYWY4N2lNQk1UaS1r?oc=5",
+      "tanggal": "2026-12-21T09:28:17.000Z",
+      "sumber": "Kompas.com"
     },
     {
       "cakupan": "Luar Jatim",
@@ -2776,19 +2787,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxObk1qYlNhM0lmWFlkQ2VxUzR0RTZRS2cyYUlnRFFvSFMtclhaaVRjVVVvOWdXSGNKSTBjb0NOYWlsSjM1LXZ2Q1J0NXRlTUszN3ctSmxTUXZLNXhwcGtrbzMtWks5dmg2dDZMeTBDaUktVW5XVU80V29TREpxbi1hMGZ0VTh5NHBtTjVDRm5Ib29fYWVnV2FFYVB5VF9wUVNxRW1QREQ3RGdQaHJ3eW1ZcUlVRjF4T0HSAbwBQVVfeXFMUC1WOVFMTmx5OWx6X3o0SmRGLUJOZTczbklsUjMzblZNTUV4NkRwRE41cFotbTRoRTEwQ2NmTUFCdDRvSXJJcnRTYTkwU1B2LVRCc0RfRzRNUUZfQUl0VnhsZUFRVWdnYWsySHhIYzJRcUpsU2J0Y2NTVnhNZHhTSlJIamcxajk1T3MwNk9FRlAxcEVtWTJOckhDM1hrellCYTFndFlhUWZjQnlmd0l5TnFHcTVjU1Vlc1RrYzQ?oc=5",
       "tanggal": "2026-12-14T18:23:06.000Z",
       "sumber": "Radar Jogja"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Kemanusiaan",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [
-        "bws"
-      ],
-      "judul": "25 Warga Bondowoso Terdata Terdampak Kerusuhan Papua, PKB Koordinasikan Pemulangan",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUmFsYXVwTVIwakptbzlUdDltWHFZR2h1aUh1cm5mYkYwdWhNaWhGRHRlYTQwNkNtSmdYOERQbUpwSHZ4TEtLcy1IY19Uc1ZVeWRoTkpWczhuMmFZdkE4enpEZUtiY29Vb3BQWnFNdjNYeHF6ZnpLUmp6WXRieUxUdzBicjZmdUozbk8wMll2ZHRjRjRXWUhfaDZkTTh5cXB6LWZxdFFPNUtOdTVfQVI3RkZkaw?oc=5",
-      "tanggal": "2026-12-14T16:10:45.000Z",
-      "sumber": "Liputan Jatim"
     }
   ]
 };
