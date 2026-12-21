@@ -1,27 +1,49 @@
 // Ditulis otomatis oleh scripts/update-berita-jatim.mjs.
 window.BERITA_JATIM = {
-  "diperbarui": "2026-12-21T02:13:17.085Z",
+  "diperbarui": "2026-12-21T03:18:08.261Z",
   "metode": "Google News RSS + Google Trends (Jawa Timur) otomatis",
   "tren": [
     {
       "kata": "klasemen deportivo vs real madrid",
-      "volume": "10000+",
+      "volume": "20000+",
       "tanggal": "2026-12-20T22:10:00.000Z",
       "berita": [
         {
-          "judul": "Kylian Mbappe dua gol, Real Madrid hajar Deportivo A Coruna 3-0",
-          "url": "https://kaltim.antaranews.com/berita/273680/kylian-mbappe-dua-gol-real-madrid-hajar-deportivo-a-coruna-3-0",
-          "sumber": "ANTARA News Kalimantan Timur - Berita Terkini Kalimantan Timur"
+          "judul": "Ungguli Harry Kane dan Raphinha, Mbappe Terus Ukir Sejarah bersama Real Madrid",
+          "url": "https://www.goal.com/id/berita/ungguli-harry-kane-dan-raphinha-mbappe-terus-ukir-sejarah-bersama-real-madrid/blt5a9ef7dce7bf4005",
+          "sumber": "Goal.com"
         },
         {
-          "judul": "Hasil Liga Spanyol: Real Madrid Hajar Deportivo 3-0, Mbappe 2 Gol",
-          "url": "https://www.cnnindonesia.com/olahraga/20261221045757-142-1441193/hasil-liga-spanyol-real-madrid-hajar-deportivo-3-0-mbappe-2-gol",
+          "judul": "Liga Spanyol - Kylian Mbappe dua gol, Real Madrid hajar Deportivo A Coruna",
+          "url": "https://kupang.antaranews.com/berita/210185/liga-spanyol-kylian-mbappe-dua-gol-real-madrid-hajar-deportivo-a-coruna",
+          "sumber": "ANTARA News"
+        },
+        {
+          "judul": "Mbappe dan Bellingham Jadi Mimpi Buruk Deportivo, Real Madrid Amankan Tiga Poin",
+          "url": "https://www.bola.com/spanyol/read/8357554/mbappe-dan-bellingham-jadi-mimpi-buruk-deportivo-real-madrid-amankan-tiga-poin",
+          "sumber": "Bola.com"
+        }
+      ]
+    },
+    {
+      "kata": "la liga",
+      "volume": "2000+",
+      "tanggal": "2026-12-20T21:40:00.000Z",
+      "berita": [
+        {
+          "judul": "Rating Audero Usai Kebobolan Gol Kilat, Bawa Rayo Vallecano Menang 3-2",
+          "url": "https://bola.kompas.com/read/2026/12/20/21595168/rating-audero-usai-kebobolan-gol-kilat-bawa-rayo-vallecano-menang-3-2",
+          "sumber": "Kompas.com"
+        },
+        {
+          "judul": "Klasemen Liga Spanyol: Emil Audero Cs Intip ke 10 Besar",
+          "url": "https://www.cnnindonesia.com/olahraga/20261221092109-142-1441238/klasemen-liga-spanyol-emil-audero-cs-intip-ke-10-besar",
           "sumber": "CNN Indonesia"
         },
         {
-          "judul": "Pakar Perwasitan Menjawab: Haruskah Tchouameni Dikartu Merah Saat Melawan Deportivo La Coruna?",
-          "url": "https://www.goal.com/id/berita/pakar-perwasitan-menjawab-haruskah-tchouameni-dikartu-merah-saat-melawan-deportivo-la-coruna/blt0c2f2559561cf375",
-          "sumber": "Goal.com"
+          "judul": "Emil Audero Tampil Penuh Bawa Rayo Kalahkan Malaga 3-2",
+          "url": "https://sport.detik.com/sepakbola/liga-spanyol/d-8806640/emil-audero-tampil-penuh-bawa-rayo-kalahkan-malaga-3-2",
+          "sumber": "detikSport"
         }
       ]
     },
@@ -31,19 +53,19 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-20T19:30:00.000Z",
       "berita": [
         {
-          "judul": "Maurizio Sarri: “A great show of character” | Atalanta 2-2 Napoli | 2026/27 Serie A Enilive MD16",
-          "url": "https://en.atalanta.it/videos/maurizio-sarri-a-great-show-of-character-atalanta-2-2-napoli-2026-27-serie-a-enilive-md16",
-          "sumber": "Atalanta"
+          "judul": "300 in maglia azzurra: congratulazioni a Matteo Politano!",
+          "url": "https://sscnapoli.it/news/300-in-maglia-azzurra-congratulazioni-a-matteo-politano",
+          "sumber": "SSC Napoli"
         },
         {
-          "judul": "Atalanta Host Napoli as Both Clubs Close 2026 Serie A Campaign",
-          "url": "https://cwibc.co.id/en/atalanta-host-napoli-serie-a",
-          "sumber": "cwibc.co.id"
+          "judul": "Pressing: La moviola di Atalanta-Napoli: dal rigore al gol di McTominay, i giudizi di Cesari Video",
+          "url": "https://mediasetinfinity.mediaset.it/video/pressingnelcuoredellosport/la-moviola-di-atalanta-napoli-dal-rigore-al-gol-di-mctominay-i-giudizi-di-cesari_F314718301016C11",
+          "sumber": "Mediaset Infinity"
         },
         {
-          "judul": "Atalanta Rally Twice to Draw Napoli 2-2 in Bergamo",
-          "url": "https://demokratis.co.id/en/atalanta-napoli-serie-a-draw",
-          "sumber": "Demokratis.co.id"
+          "judul": "Napoli frenato, Fiorentina a picco — MetroCalcio",
+          "url": "https://metrotoday.it/napoli-frenato-fiorentina-a-picco-metrocalcio/",
+          "sumber": "MetroToday"
         }
       ]
     },
@@ -58,36 +80,14 @@ window.BERITA_JATIM = {
           "sumber": "BBC"
         },
         {
+          "judul": "European football: Mbappé scores twice in Real Madrid win, Napoli draw piles pressure on Allegri",
+          "url": "https://www.theguardian.com/football/2026/dec/20/european-football-kylian-mbappe-scores-twice-loanee-scores-penalty-at-parent-club",
+          "sumber": "The Guardian"
+        },
+        {
           "judul": "Deportivo 0-3 Real Madrid (Dec 20, 2026) Game Analysis",
           "url": "https://www.espn.com/soccer/report/_/gameId/401882763",
           "sumber": "ESPN"
-        },
-        {
-          "judul": "Deportivo de A Coruna vs. Real Madrid Predictions: Why History Is on Mourinho’s Side",
-          "url": "https://www.si.com/soccer/deportivo-de-a-coruna-vs-real-madrid-predictions-la-liga-12-20-26",
-          "sumber": "Sports Illustrated"
-        }
-      ]
-    },
-    {
-      "kata": "la liga",
-      "volume": "1000+",
-      "tanggal": "2026-12-20T21:40:00.000Z",
-      "berita": [
-        {
-          "judul": "Saksikan Athletic Bilbao vs Real Betis hari ini: Siapa yang menyiarkan laga ini di TV dan streaming langsung?",
-          "url": "https://www.goal.com/id/berita/saksikan-athletic-bilbao-vs-real-betis-hari-ini-siapa-yang-menyiarkan-laga-ini-di-tv-dan-streaming-langsung/blt3787c73fa5d9e5d5",
-          "sumber": "Goal.com"
-        },
-        {
-          "judul": "Prediksi Skor Athletic Bilbao vs Real Betis: Statistik dan Head-to-head di La Liga Spanyol",
-          "url": "https://jambi.tribunnews.com/superball/1213729/prediksi-skor-athletic-bilbao-vs-real-betis-statistik-dan-head-to-head-di-la-liga-spanyol",
-          "sumber": "Tribunjambi.com"
-        },
-        {
-          "judul": "Prediksi Skor Athletic Bilbao vs Real Betis di La Liga: Misi Tutup Tahun dengan Kemenangan",
-          "url": "https://pontianakpost.jawapos.com/sepak-bola/2612210008/prediksi-skor-athletic-bilbao-vs-real-betis-di-la-liga-misi-tutup-tahun-dengan-kemenangan",
-          "sumber": "Pontianak Post"
         }
       ]
     },
@@ -158,30 +158,8 @@ window.BERITA_JATIM = {
       ]
     },
     {
-      "kata": "bank",
-      "volume": "100+",
-      "tanggal": "2026-12-20T23:10:00.000Z",
-      "berita": [
-        {
-          "judul": "China holds lending benchmarks in December for 19th successive month",
-          "url": "https://www.reuters.com/markets/asia/china-holds-lending-benchmarks-december-19th-successive-month-2026-12-21/",
-          "sumber": "Reuters"
-        },
-        {
-          "judul": "China's central bank leaves rates unchanged",
-          "url": "https://breakingthenews.net/Article/China's-central-bank-leaves-rates-unchanged/67814793",
-          "sumber": "Breakingthenews.net"
-        },
-        {
-          "judul": "[Today’s Key Economic and Crypto Events] China’s December Loan Prime Rate, Spark Buyback Token Burn, Chainflip Vault Balance Settlement",
-          "url": "https://en.bloomingbit.io/feed/news/126988",
-          "sumber": "bloomingbit"
-        }
-      ]
-    },
-    {
       "kata": "celta vigo vs atlético madrid",
-      "volume": "100+",
+      "volume": "200+",
       "tanggal": "2026-12-20T20:50:00.000Z",
       "berita": [
         {
@@ -202,24 +180,46 @@ window.BERITA_JATIM = {
       ]
     },
     {
-      "kata": "napoli",
+      "kata": "bucks vs warriors",
       "volume": "100+",
-      "tanggal": "2026-12-20T20:30:00.000Z",
+      "tanggal": "2026-12-21T02:30:00.000Z",
       "berita": [
         {
-          "judul": "Pressing: La moviola di Atalanta-Napoli: dal rigore al gol di McTominay, i giudizi di Cesari Video",
-          "url": "https://mediasetinfinity.mediaset.it/video/pressingnelcuoredellosport/la-moviola-di-atalanta-napoli-dal-rigore-al-gol-di-mctominay-i-giudizi-di-cesari_F314718301016C11",
-          "sumber": "Mediaset Infinity"
+          "judul": "Warriors vs Bucks LIVE, Score Updates, Stats and NBA Play-by-Play (95-87)",
+          "url": "https://www.vavel.com/en-us/nba/2026/12/20/1284663-warriors-vs-bucks-live-score-updates-stats-and-nba-play-by-play.html",
+          "sumber": "VAVEL.com"
         },
         {
-          "judul": "300 in maglia azzurra: congratulazioni a Matteo Politano!",
-          "url": "https://sscnapoli.it/news/300-in-maglia-azzurra-congratulazioni-a-matteo-politano",
-          "sumber": "SSC Napoli"
+          "judul": "Preview: As Curry wears down supporting cast has to be enough",
+          "url": "https://dubnationhq.com/p/preview-as-curry-wears-down-supporting",
+          "sumber": "Dub Nation HQ"
         },
         {
-          "judul": "Napoli frenato, Fiorentina a picco — MetroCalcio",
-          "url": "https://metrotoday.it/napoli-frenato-fiorentina-a-picco-metrocalcio/",
-          "sumber": "MetroToday"
+          "judul": "Warriors Bucks Basketball",
+          "url": "https://www.corsicanadailysun.com/sports/national_sports/warriors-bucks-basketball/image_5bc7ccea-cb71-50bc-9f35-3aa1a2934d42.html",
+          "sumber": "Corsicana Daily Sun"
+        }
+      ]
+    },
+    {
+      "kata": "bank",
+      "volume": "100+",
+      "tanggal": "2026-12-20T23:10:00.000Z",
+      "berita": [
+        {
+          "judul": "China holds lending benchmarks in December for 19th successive month",
+          "url": "https://www.reuters.com/markets/asia/china-holds-lending-benchmarks-december-19th-successive-month-2026-12-21/",
+          "sumber": "Reuters"
+        },
+        {
+          "judul": "China's central bank leaves rates unchanged",
+          "url": "https://breakingthenews.net/Article/China's-central-bank-leaves-rates-unchanged/67814793",
+          "sumber": "Breakingthenews.net"
+        },
+        {
+          "judul": "[Today’s Key Economic and Crypto Events] China’s December Loan Prime Rate, Spark Buyback Token Burn, Chainflip Vault Balance Settlement",
+          "url": "https://en.bloomingbit.io/feed/news/126988",
+          "sumber": "bloomingbit"
         }
       ]
     }
@@ -672,6 +672,10 @@ window.BERITA_JATIM = {
         {
           "sumber": "realita.co",
           "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPb0U5ZjZNY0RnT0FxaDJJbllnUXU0V2M4RmJQWEItbno5WXBfVk13Vkt0ckpocGhIZ0hnZE5EdTRRSlVRUWF6UDVUaGNvMnE1NGV6cUJNdzdtR1VsZHhXbzdkZnF5VHo0em0wcktVeGdZbEFHUzgwWnhJajJoZElkaWV6R2VzTEJJc3R4VlhYLWE2alFqbzRsaDEwZTd6Tnc5UEpCUVc1WdIBrAFBVV95cUxOYUZnLUdQZm0zV0Zjb2hZeVlYN2NEOVNsNDR3ZmIzSG5QUXAxNlpNdmI2NnhDNHhza1UtS1pGRWxhUkFQVU5sSEtWNFB2LTlVb1dxSmFNTVFKM2dvWENTMHA1V3lES1Z5UFhtUHZqQmI1N3RLLVBpeWVwemlSRndMcmFDa2w1UUdWOGwtRkNIS3h0dnExd09vbDBmcXE1YlRULWFuLUc1N1VPeFN0?oc=5"
+        },
+        {
+          "sumber": "Pemerintah Kabupaten Sidoarjo",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPSDFKMWZYeHA2dE1TaWZ0WDdrbEgxVU5HcFdLUmZQNnphQjIyaFQ2bElJRUc2ZE5nZDZ3b2IwWnJxR2h4aDlaY21rYzNKYkg2MU1iSkhvdG10UzBOb2ZGbUY5OS1EM1gySTBpZUJkd0drdWVBNnBrNlFWWFFicHVYMHBHQnRFMGI2OFdsVlJ4TGVzTzJyOTZQQmx2MWIwQVF6Y1NJOGxGc3JndEZZQUpiaVBwd1VGVmxXQVczMEkzRQ?oc=5"
         }
       ],
       "dpc": [
@@ -5047,6 +5051,22 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
+      "topik": "Hukum & kriminal",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "Liputan6.com",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRUE5Vmtuakg4U3R5amZXVWpsMU5nZnlVT2NVaHJsUHl3c0JQRnN6Y0FyZ2QzZUlzVFhpMk45bHg0bUVBTzhMOXAxT0lzV1NLTGYyMmJJOFZfU3hTM1BucDd1Z0E2dDBwQ0R1c3p2cnR6aUk0aXhIWEtlUTZIVmRsTFBSYWZKWG9TYmVnenVUby11Yzc4VlM5Si1ncGpaaWJLMGdqcldTcUNTWU1BdUVzYzlHWW1EOGV2RGJZUUNpUXrSAbIBQVVfeXFMT1dmNXYwN2hZc0N2Sk44T0lSd3J5d2tpendsX0ZhVFBhTmNDNkpBYk5leTRYcjg1ejJqdnlxUi1MdFp0S0ZIcUx1bDM2VzhEOG1TanZDbTlkS3RUbmdUR1lXQmh6dEdqR3I3MjhBYzdjT29HSkcwcHEtVVJXeTA5d3NhWkVYNm1LLUw1anIxZHBuM2FvWWZXc3NZZkRvVGRST3lSUVVGeGE2Z0JvNFZYUnIxUQ?oc=5"
+        }
+      ],
+      "dpc": [],
+      "judul": "[PENIPUAN] Video Gubernur Jawa Timur Khofifah Berbagi Hadiah di Facebook",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNc2RXdDFUbEhtR1d5Q0g0enZnaGtyOHFnc2o5Wmp0WHFUTTFlUnVUbzhGLUJZYlhYVlFvdVAtZzVVazkyc2E1N0xDWXBVWG8zd1FFU0kwWmlIS3dJZERSUmQtamNzNzFLMm92OXRGcmFLdnRXdEJSUmJhUXFFcFJRVENuTUFFSUFpY0otMWZtMFZaeTNEc3N3MWJpd0hFekpRUm1JWnlFMXhaeHJhb3c?oc=5",
+      "tanggal": "2026-12-21T02:21:40.000Z",
+      "sumber": "TurnBackHoax",
+      "hot": false
+    },
+    {
       "topik": "Umum",
       "ringkasan": "",
       "lain": [
@@ -5115,24 +5135,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQSnFGY2dCZ0xablBHdFhxR2RBd1JoMG5FZmxPSXlQdXdQYlhFeWlIWk41ank2MFlzZ0JRUzdqODAzQkFBZEJJcXRKNXY1YUVzN3MzVjFXU2FGMnJQbXhsejFZNGZZbHloWGhXZXNNeTFzOWwzaTRQQzRWS1pqa0ZMMTBhT24zUm1LdTIzTGdsZ0tvQjZYZmw5TlhTcEltdmZYQkh1Y09UUjh4MTUwNGxaaE5FLUZnRG9mMEdmNGVaRFc4UUVPZzdjcWlnOXFSeDVYTEd3Rkx6WDBMUFU?oc=5",
       "tanggal": "2026-12-20T15:31:43.000Z",
       "sumber": "Gresikkab.go.id",
-      "hot": false
-    },
-    {
-      "topik": "Ekonomi",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "PANTURA7.com",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNekZVVDVRV3V5VjFBRW9MS0xKZlpmMzl5T2wtckgyVjFZcllTWTVWblFUV28tcTlDUm50NU9Dd0NXV0xDWGtWYUxNb2FqQmIzaWFJRWhFT29BbFl6TzI2TUVGX2pfVWE1SFBPM09GWUI3cXhPM3Z6T2Z5SktCVGhuUFNkdkVGU3ZOMi1VaTRPUHFHazVackdmVFdteU90RGdYWUVscW1weXJleEttTlk5eXY3QlluQQ?oc=5"
-        }
-      ],
-      "dpc": [
-        "jbr"
-      ],
-      "judul": "Gubernur Khofifah Serahkan 15 Item Alsintan ke Petani Jember",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPb1F3dy1vS05xQnVMQ0M3czVLWmFkQzl0N1B6TV9pcHkzYkd0czMwR2ZGNnRpWjlRbFprUERqY3pPTGY5Z01BckgzUVU3MXljLVc2QzZ6TWh6QmdxcVFRZzg4YzZQMWI2Rkx2bDB4SjRhajNSYTFiWXAzT0xVOGNQemdUWnJqOG90eHFtc3d3Nkx6eEpfMm9TdWRlLUlIcGp0cGJNZFJQZDPSAa4BQVVfeXFMUFl3d19xSWJXbUJMZ0tvTklhYy1EOFRoWHVRbXBIWWZDZU1RNG9sY3hTSFEtM3J6QVVNQTBOaFFQcmRfMWd5S1Rfa1dFTWo0NHY0Z0Y4Y3luRGVEZTV0VEk5bHU5UDZ0ZFVYYmdZRzBvbGR5UWJQNFVFeHFENWFiSjZXSHhrc0tyc2RlendHd0NmMkN6ZmdNMFZURjlUeUQ1Q2MxUm9jUU92WWZPeW93?oc=5",
-      "tanggal": "2026-12-20T15:00:48.000Z",
-      "sumber": "detikcom",
       "hot": false
     }
   ]

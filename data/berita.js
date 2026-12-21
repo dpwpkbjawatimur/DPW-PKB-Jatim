@@ -1,8 +1,41 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-21T02:13:05.688Z",
+  "diperbarui": "2026-12-21T03:17:55.791Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Komisi I Iman Sukri Dorong Kemlu Percepat Pemulangan WNI yang Jadi Tentara Rusia",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNTmZzcWhINmJIbks1SzNsSjBNRFQ4WnBPYWY5ZDN0eEQ2WEk1MG5iTU5kNUpJVU5vZUFBb3k0YjZ0cFFxNUZZTjhnMkNReEFQLVliNFA0N3BJZlh1b21yaGVKTWJwT1lmWlhOWUpaNE1sXzN4T2REY0w2djhLVnVCOXpQOGxRNDYzVkZyZXgzS2djZmVJTmxFcXAyX1pXcGYtNURuWGpVd2V3TWV2YkRJeE5FRW1xaDFqeUE?oc=5",
+      "tanggal": "2026-12-21T03:15:55.000Z",
+      "sumber": "FPKB DPR RI"
+    },
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "PKB Buka Peluang Tampung Hasbi Jayabaya yang Mundur dari PDIP",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcExfdkRMdFo1akluc0ZQRC15bS1GOWFVQzhrN3A4VHd4X3lEeHNnS2tLUm5OQkNoaEZzQkxNVGY4YXJkLUhNdzRvRDQ4aE9qVlBjQ1c3Y2U1S19nZ1czUGRrZVBUbXhPaUhkY1FZdGhUSFFZNmJ1MVFXSm9zeHFEZWNNVHUyNHBnYUNwaVVxbEpNSFI5cTk1Qlg5a3ZoXzVMMGwzOXE3SDI?oc=5",
+      "tanggal": "2026-12-21T02:42:17.000Z",
+      "sumber": "BeritaSatu.com"
+    },
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Organisasi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "PKB Sleman Gembleng Ratusan Kader Muda Loyalis, Umaruddin: Aktivitas di Partai seperti Kenduren",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNMV9RSGdsUEZWQXh5YXl2WTNvNmVxSDF5ZUJ5Z0V3dUZxWjduOFBnZUxrSUN3TnUxNTI5N3pfeWRjaTVCRDNoVE9kUVRpSk1ZeHh2R2JHSG52R1cwVU5aMTU1azIwV0RDUFF2dHc5TzFmTE9WaEU5Wlcwcm1uazhxVndmQVRPajc4eE55RWdjXzBOdjJfOG9ueU5aSnhoTTVIUGcxYk41azh3YXptOWVGQzZNekh5UERNcGlLTU5PMUxpUEZuYzJZRVBzMmM0Q0ZYWEJMRmIxVkRFcDjSAeABQVVfeXFMTklvVjE5ZUFUMnNEaDBlSC1RQjI4SzNza0tSeE44d043c01LOExfQndheUdEUTA5NWtRdXhyRTFBTGc4amlsZDZXc2VnbEw1SVdodGhNU0tMSC02WVNWeUJMclJBTjllb0NvQ2puZDY1TzRRcmRvRmh4SGQtdEpuQXZMQW9GNVlJVmZ0M3A4WXdoUWF0NHNGZkZIZGhreEFWazF2LWJJbVQtVDk2eUxhMzZUUDJiOWJsbWZJbnRudnZjekNvRGx1QU81VzVBU0MxNFUzekUtV3VEb2l3UWlKczM?oc=5",
+      "tanggal": "2026-12-21T02:20:15.000Z",
+      "sumber": "Radar Jogja"
+    },
     {
       "cakupan": "Luar Jatim",
       "topik": "Legislasi",
@@ -2876,17 +2909,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMHIzZU8yOGlfMUJWN3MyRFpMN3FRQTZLVUhMZTJZOEN3aDB1eDZ6WHJkTEF2a25JeEJzQVFsUGpkMGxtaWJiVU14MGNHeVNtU1phd3BoYWFVUXh3aEx1YzZYTFJCZ3ZSNzlKMVY1LUh0bDVGWnFjY01GeFgwX0dGdXZLemFLc3ZzRWhKQlRYMWFrRklka1lYbjNpVnFsT09aS3U3N3hubkxkcUp2UWNHQzM0ZFB0bGZv?oc=5",
       "tanggal": "2026-12-14T03:39:27.000Z",
       "sumber": "Memo.co.id"
-    },
-    {
-      "cakupan": "Nasional",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Prabowo Titip Pemerintahan ke Amran Selama KTT G20, PKB: Sinyal Soliditas Presiden-Wapres",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNanFja2c3NnUwNXJ0MUdIQ2dXYTVMRmJGbFdpRTNTX0pQcll4Q0JnbmZVcVRUa0FpYU5hZ3FSUmhkQ0UwUVZZT0xrbEVJUUdFSnVxcWtfcVF6UjB0NG4xcVJJMXJHbmtmcUF4NXVmTkgtbWk1R1RFQkRGVEVnTHdMY21rZkYydjU1TUlEdU5WR0xvVzE2UXJIbExESkpRS0lDdGxBdEZwUlRuVk56MXBYR0NwWFpzbXpNZnRWQmx1bU4yalHSAcgBQVVfeXFMUHZGVnYzOU9xYXV1VnFzZVk2cHpOeEh0QmtvMmlJWWgzM1MxcXk1RTBFUm1FV3VJaC1jMS1abVA4VHZwTS1OZjZNLXRLTXQtTlREa3FWdUE1cDl2SVhRZ2pMVFFaUElac194NG5vRnpHRTM4UWxxTkcxUTJ2dXB4YWhYYzd4bHlZMXRiTkVuU3lzdkRjMUx6Mk1hLWhGbEZ1cnM4Zk1XXzFXeHBFam9WTFRKRkJ4T3pRZGhwcEQ4UXBzbkhFNUFzRUY?oc=5",
-      "tanggal": "2026-12-14T02:43:00.000Z",
-      "sumber": "Kompas.tv"
     }
   ]
 };
