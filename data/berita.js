@@ -1,8 +1,21 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-21T18:37:08.631Z",
+  "diperbarui": "2026-12-21T19:37:38.246Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [
+        "jbr"
+      ],
+      "judul": "Reforma Agraria Jadi Sorotan di Jember, Muhammad Khozin Dorong Transparansi Data HGU dan Percepatan Penyelesaian Sengketa Tanah",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPdGN3aS1maklxTld4aExjSkxzQ3N2UU5CT2RHZjdRdzFRd1k0MzdwMzlsUjF1dW9kVmxTbUxheURub2ZJbHNPT1l4cWs1TW5LSXFRMGpJTkxhMHI3MU1RNzZ6b2VtdmxORW1JRmNfY3lUZVFROHROZFdjeUdwOGpwU0tKNlE2MEl6T0Q4Vlh1MW5JeWJHWUJvTHBLQUpDSEc4WFdHVEt2RUpHSDlhd3VUczlPeE5nbE1yRGR6b3YwWnRubUhieGxsZFd5TTRYUlowY3BEeG5adE96XzhyT1gyd19Law?oc=5",
+      "tanggal": "2026-12-21T18:56:49.000Z",
+      "sumber": "GOnews.id"
+    },
     {
       "cakupan": "Luar Jatim",
       "topik": "Kemanusiaan",
@@ -165,6 +178,17 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPYi1zOTR3SlhWRVF3THlrb0h6cGZ2cHQzdTBlc1dHUDlYSllWR01yS09zVzZwOXBmdHUtRTg1QXNoUXMzREgwbE9tZlMxbjZpTjFscmhSM2pqVENMRjZ1LVVKTmRhYWR0akNyUlJIb21jVU1RVWtYemg5S1pxOVVrWVVJWk9IeXZlRTBMLWdIRW1PcE5BX1BHTnM0QXU5X3BoaHJ0Z0FsTFFjaW5BUXc?oc=5",
       "tanggal": "2026-12-21T06:07:14.000Z",
       "sumber": "Waspada.id"
+    },
+    {
+      "cakupan": "Jatim",
+      "topik": "Kemanusiaan",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Cuaca Ekstrem Hantui Jatim, Khofidah Warning Pemprov Siaga Banjir dan Bencana - Inilahnews",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPMzVuSndVN1hPZXZocFNzdk9XdUV4S2dzdVdQMVhkZFAtbVBZZ0xHdV9jcXg3UXVxNFJoV0s2N05hTzZJUEV4MDRoV1dpSTRBQjFONUQyclJmV2VRV0UwbkVTelh2emhkX3p2cURiRUhxVUFINXZJOHhKRi1PNlJvS1R3QkNQSS01UFhRSFM0UE9WbUpWTXNnSXFuMnRIcy1BS1JQWTVNZjVLbWFBaGtaRjNzSmJIaXZEWS1HdNIBwgFBVV95cUxOQlJ2RVJaTk1KUVU1QmZra1phV2tyZmF6OWxOWmdMSnd2aXRrY0hIR3pjR3hmdWd3M1BlSFAxZzdwdjNiRnVQRzBmYU4wM3ZfZDhXT2xhVFVGdkxXa3FmM0E0Nk9PMFpyRnRjZC0zbi1qcmlfZVJFX19iQXZjdk1icXdnQ2J6UVJyeUpYbmdYVUp3Uk5wcU4wcEwxaWloeXFheTZwRmZad1RkUlUtNUxJZEVib0lmZ1RHMHJuUEdXbUVwUQ?oc=5",
+      "tanggal": "2026-12-21T05:59:41.000Z",
+      "sumber": "Inilahnews"
     },
     {
       "cakupan": "Jatim",
@@ -1955,7 +1979,12 @@ window.BERITA = {
       "cakupan": "Luar Jatim",
       "topik": "Politik",
       "ringkasan": "",
-      "lain": [],
+      "lain": [
+        {
+          "sumber": "Aktual.com",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOdUpScVpuNzJuYUhtSnFQZWVTVVdIUmwwTEdCenNSTDExNl9YaGhyeGhVU2U2dkJoS0ZucFZYSmZSV2xLUEdsNGtnNGU3WW8yYzRSdUJ4YUNvcnR4M21wMjFPWGViRUY2SUVlM1BoLW1qSHMyTUdESHBGTWlIUmRkWWNWTE1HbVBXQW4yM091bXNTVFBNOXhLcFlSRQ?oc=5"
+        }
+      ],
       "dpc": [],
       "judul": "Ekskalasi Konflik Agraria Meningkat, PKB Desak Pemerintah Tarik Polri-TNI dari Wilayah Konflik",
       "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNOXVMTmJfbkZsdXlZT21nMlpBNlFDT1hodEtmNGFUcTJvNXhEbjhNMm8wMV9kNHNwUV9VRWNlcnNmSXhyOEdVaUo0Z0Q4MmNRZms4OTZESXVRallsTDJ5dVUyY2lvc3paYVpNVk8zdy1FZkFUSnQ5MkRpQ3Qyenc0RGM4UzZGQ1R5c1F3YWRlMlpLS0pKdG9HQ2dIQ0I2N1p2WGdFVjJieThISXlKTnRaVFV3YXZpTWpxQjBJekNUSGVOQ2k0T3E1cXZVWk1YTk5PdDVz?oc=5",

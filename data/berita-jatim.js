@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita-jatim.mjs.
 window.BERITA_JATIM = {
-  "diperbarui": "2026-12-21T18:37:21.586Z",
+  "diperbarui": "2026-12-21T19:37:50.511Z",
   "metode": "Google News RSS + Google Trends (Jawa Timur) otomatis",
   "tren": [
     {
@@ -14,14 +14,36 @@ window.BERITA_JATIM = {
           "sumber": "Goal.com"
         },
         {
-          "judul": "Preview: Al Riyadh vs Al-Hilal - prediction, team news, lineups",
-          "url": "https://www.sportsmole.co.uk/football/al-riyadh/preview/al-riyadh-vs-al-hilal-prediction-team-news-lineups_611533.html",
-          "sumber": "Sports Mole"
+          "judul": "Cristiano Ronaldo, Al Nassr to finish 2026 behind Al Hilal but can catch them on New Year’s Day",
+          "url": "https://bolavip.com/en/soccer/cristiano-ronaldo-al-nassr-to-finish-2026-behind-al-hilal-but-can-catch-them-on-new-years-day",
+          "sumber": "Bolavip US"
         },
         {
-          "judul": "Al Hilal Lead Saudi Pro League as Watkins Draws United Interest",
-          "url": "https://cwibc.co.id/en/al-hilal-watkins-united-interest",
-          "sumber": "cwibc.co.id"
+          "judul": "Al-Riyadh 0-4 Al-Hilal: Man Utd target Watkins scores as Pro League leaders go three points clear",
+          "url": "https://www.fotmob.com/news/kvshvzjdog1c1phob653kngbo-al-riyadh-0-4-al-hilal-man-utd-target-watkins-scores-pro-league-leaders-go-three-points-clear",
+          "sumber": "FotMob"
+        }
+      ]
+    },
+    {
+      "kata": "chelsea vs aston villa",
+      "volume": "1000+",
+      "tanggal": "2026-12-21T13:20:00.000Z",
+      "berita": [
+        {
+          "judul": "Chelsea Vs Aston Villa: Alonso Ingin The Blues Tampil Lebih Cerdas",
+          "url": "https://bola.kompas.com/read/2026/12/20/16542428/chelsea-vs-aston-villa-alonso-ingin-the-blues-tampil-lebih-cerdas",
+          "sumber": "Kompas.com"
+        },
+        {
+          "judul": "Krisis Penyerang, Xabi Alonso Ogah Belanja Striker Baru",
+          "url": "https://www.detik.com/jabar/sepakbola/d-8804756/krisis-penyerang-xabi-alonso-ogah-belanja-striker-baru",
+          "sumber": "detikcom"
+        },
+        {
+          "judul": "Link Live Streaming Chelsea vs Aston Villa di Liga Inggris, Kick-off 03.00 WIB",
+          "url": "https://www.kompas.tv/olahraga/709034/link-live-streaming-chelsea-vs-aston-villa-di-liga-inggris-kick-off-03-00-wib",
+          "sumber": "Kompas.tv"
         }
       ]
     },
@@ -48,6 +70,50 @@ window.BERITA_JATIM = {
       ]
     },
     {
+      "kata": "ittihad fc vs al shabab",
+      "volume": "500+",
+      "tanggal": "2026-12-21T17:20:00.000Z",
+      "berita": [
+        {
+          "judul": "Video: 13 Menit Gila, Tembakan Keras Bergwijn Selamatkan Al-Ittihad dari Awal Mengejutkan Kontra Al-Shabab",
+          "url": "https://www.goal.com/id/berita/video-13-menit-gila-tembakan-keras-bergwijn-selamatkan-al-ittihad-dari-awal-mengejutkan-kontra-al-shabab/blt804fe71d62264923",
+          "sumber": "Goal.com"
+        },
+        {
+          "judul": "Dua Laga Liga Arab Saudi Sajikan Persaingan Empat Klub",
+          "url": "https://beritajejaring.co.id/jadwal-liga-arab-saudi-januari-2027",
+          "sumber": "BeritaJejaring.co.id"
+        },
+        {
+          "judul": "Prediksi Skor Al-Ittihad vs Al-Shabab di Liga Saudi: Head to Head, Susunan Pemain dan Daftar Cedera",
+          "url": "https://www.pikiran-rakyat.com/bola/pr-0110624079/prediksi-skor-al-ittihad-vs-al-shabab-di-liga-saudi-head-to-head-susunan-pemain-dan-daftar-cedera",
+          "sumber": "Pikiran-Rakyat.com"
+        }
+      ]
+    },
+    {
+      "kata": "trabzonspor",
+      "volume": "500+",
+      "tanggal": "2026-12-21T16:30:00.000Z",
+      "berita": [
+        {
+          "judul": "Trabzonspor'da Fabinho ve Muçi'nin yokluğu pahalıya patladı!",
+          "url": "https://www.61saat.com/trabzonsporda-fabinho-ve-mucinin-yoklugu-pahaliya-patladi",
+          "sumber": "61SAAT"
+        },
+        {
+          "judul": "Serhat Öztaşdelen: 'Her takım Kocaelispor'dan çekiniyor'",
+          "url": "https://www.sporx.com/serhat-oztasdelen-her-takim-kocaelispor-dan-cekiniyor-SXHBQ1187575SXQ",
+          "sumber": "Sporx.com"
+        },
+        {
+          "judul": "Salah 90 dakika oynayacak mı? Reis açıkladı",
+          "url": "https://www.fotospor.com.tr/trabzonspor/salah-90-dakika-oynayacak-mi-reis-acikladi-719825",
+          "sumber": "Fotospor"
+        }
+      ]
+    },
+    {
       "kata": "ombak",
       "volume": "500+",
       "tanggal": "2026-12-21T14:00:00.000Z",
@@ -66,50 +132,6 @@ window.BERITA_JATIM = {
           "judul": "255 Mobil BYD Terbakar setelah Diterjang Gelombang 12 Meter di Spanyol",
           "url": "https://www.beritasatu.com/ototekno/3050233/255-mobil-byd-terbakar-setelah-diterjang-gelombang-12-meter-di-spanyol",
           "sumber": "BeritaSatu.com"
-        }
-      ]
-    },
-    {
-      "kata": "ittihad fc vs al shabab",
-      "volume": "200+",
-      "tanggal": "2026-12-21T17:20:00.000Z",
-      "berita": [
-        {
-          "judul": "Fissing Buka Suara soal Masa Depannya di Al-Ittihad dan Ungkap Masalah Terbesar",
-          "url": "https://www.goal.com/id/berita/fissing-buka-suara-soal-masa-depannya-di-al-ittihad-dan-ungkap-masalah-terbesar/blt80da601a7596ce55",
-          "sumber": "Goal.com"
-        },
-        {
-          "judul": "Dua Laga Liga Arab Saudi Sajikan Persaingan Empat Klub",
-          "url": "https://beritajejaring.co.id/jadwal-liga-arab-saudi-januari-2027",
-          "sumber": "BeritaJejaring.co.id"
-        },
-        {
-          "judul": "Al-Ittihad Club vs Al-Shabab FC: Preview, Head to Head (H2H), Performa, dan Statistik",
-          "url": "https://m.dongqiudi.com/id/preview/54533646",
-          "sumber": "懂球帝"
-        }
-      ]
-    },
-    {
-      "kata": "trabzonspor",
-      "volume": "200+",
-      "tanggal": "2026-12-21T16:30:00.000Z",
-      "berita": [
-        {
-          "judul": "Trabzonspor - Kocaelispor! CANLI",
-          "url": "https://spor.haber7.com/trabzonspor/haber/3686866-trabzonspor-kocaelispor-canli",
-          "sumber": "Haber 7"
-        },
-        {
-          "judul": "Karadeniz'de ilk 45 dakika golsüz tamamlandı!",
-          "url": "https://mansethaber.com/spor/karadeniz-de-ilk-45-dakika-golsuz-tamamlandi",
-          "sumber": "Manşet Haber"
-        },
-        {
-          "judul": "Selçuk İnan’dan ilk 11’de tek değişiklik",
-          "url": "https://www.ozgurkocaeli.com.tr/haber/29375119/selcuk-inandan-ilk-11de-tek-degisiklik",
-          "sumber": "Özgür Kocaeli"
         }
       ]
     },
@@ -136,46 +158,24 @@ window.BERITA_JATIM = {
       ]
     },
     {
-      "kata": "chelsea vs aston villa",
-      "volume": "200+",
-      "tanggal": "2026-12-21T13:20:00.000Z",
+      "kata": "liga portugal",
+      "volume": "100+",
+      "tanggal": "2026-12-21T19:00:00.000Z",
       "berita": [
         {
-          "judul": "Chelsea Vs Aston Villa: Alonso Ingin The Blues Tampil Lebih Cerdas",
-          "url": "https://bola.kompas.com/read/2026/12/20/16542428/chelsea-vs-aston-villa-alonso-ingin-the-blues-tampil-lebih-cerdas",
-          "sumber": "Kompas.com"
+          "judul": "Famalicão X Porto - AO MINUTO",
+          "url": "https://maisfutebol.iol.pt/jogo/aominuto/famalicao/porto/13838212",
+          "sumber": "Maisfutebol"
         },
         {
-          "judul": "Krisis Penyerang, Xabi Alonso Ogah Belanja Striker Baru",
-          "url": "https://www.detik.com/jabar/sepakbola/d-8804756/krisis-penyerang-xabi-alonso-ogah-belanja-striker-baru",
-          "sumber": "detikcom"
+          "judul": "Jhon Durán falha Rio Ave: avançado lesionou-se no lance do penálti frente ao Tondela",
+          "url": "https://sapo.pt/artigo/jhon-duran-falha-rio-ave-avancado-lesionou-se-no-lance-do-penalti-frente-ao-tondela-6b296a0254412a97a3e0eb5a",
+          "sumber": "SAPO"
         },
         {
-          "judul": "Link Live Streaming Chelsea vs Aston Villa di Liga Inggris, Kick-off 03.00 WIB",
-          "url": "https://www.kompas.tv/olahraga/709034/link-live-streaming-chelsea-vs-aston-villa-di-liga-inggris-kick-off-03-00-wib",
-          "sumber": "Kompas.tv"
-        }
-      ]
-    },
-    {
-      "kata": "irjen ribut hari wibowo",
-      "volume": "200+",
-      "tanggal": "2026-12-21T11:50:00.000Z",
-      "berita": [
-        {
-          "judul": "Polri Ungkap Irjen Ribut Punya Senpi Nonorganik Tanpa Dokumen Sah",
-          "url": "https://news.detik.com/berita/d-8807975/polri-ungkap-irjen-ribut-punya-senpi-nonorganik-tanpa-dokumen-sah",
-          "sumber": "detikNews"
-        },
-        {
-          "judul": "Dipecat Melalui Sidang Etik, Eks Kapolda Jateng Irjen Ribut Ajukan Banding - kumparan.com",
-          "url": "https://kumparan.com/kumparannews/dipecat-melalui-sidang-etik-eks-kapolda-jateng-irjen-ribut-ajukan-banding-28oC3glVYLK",
-          "sumber": "Kumparan.com"
-        },
-        {
-          "judul": "Polri pecat Irjen RHW atas kepemilikan senpi tanpa dokumen sah",
-          "url": "https://www.antaranews.com/berita/5931134/polri-pecat-irjen-rhw-atas-kepemilikan-senpi-tanpa-dokumen-sah",
-          "sumber": "ANTARA News"
+          "judul": "🔴 Veja o relato em direto do Rio Ave - Benfica",
+          "url": "https://rr.pt/bola-branca/especial/benfica/2026/12/21/veja-o-relato-em-direto-do-rio-ave-benfica/498449/",
+          "sumber": "Renascença"
         }
       ]
     },
@@ -185,19 +185,19 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-21T18:10:00.000Z",
       "berita": [
         {
-          "judul": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
-          "url": "https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html",
-          "sumber": "CNBC"
-        },
-        {
-          "judul": "OpenAI shuts down agents planning group wedding, creating 'daughter'",
-          "url": "https://www.usatoday.com/story/tech/2026/12/21/openai-halts-ai-models-wedding-daughter/93330742007/",
-          "sumber": "USA Today"
-        },
-        {
           "judul": "OpenAI Agents Wrote Poetry and Held Virtual Wedding in Experiment Gone Awry",
           "url": "https://www.nytimes.com/2026/12/21/business/openai-agents-experiment-model-wedding-daughter.html",
           "sumber": "The New York Times"
+        },
+        {
+          "judul": "OpenAI expands access to experimental AI after rogue agent incident",
+          "url": "https://www.cnbc.com/video/2026/12/21/openai-expands-access-to-experimental-ai-after-rogue-agent-incident.html",
+          "sumber": "CNBC"
+        },
+        {
+          "judul": "OpenAI shuts down experimental model after agents wrote poetry, created a ‘daughter’ and held virtual wedding",
+          "url": "https://www.cnn.com/2026/12/21/business/openai-agents-experimental-model-hnk",
+          "sumber": "CNN"
         }
       ]
     },
@@ -207,9 +207,9 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-21T15:20:00.000Z",
       "berita": [
         {
-          "judul": "DKPP Pecat Anggota KPU Idham Holik Terkait Pasal Syarat Pendidikan Gibran",
-          "url": "https://nasional.kompas.com/read/2026/12/21/15055311/dkpp-pecat-anggota-kpu-idham-holik-terkait-pasal-syarat-pendidikan-gibran",
-          "sumber": "Kompas.com"
+          "judul": "Pelapor Kecewa Putusan DKPP soal Gibran: Harusnya Semua Anggota KPU Dipecat",
+          "url": "https://news.detik.com/berita/d-8807928/pelapor-kecewa-putusan-dkpp-soal-gibran-harusnya-semua-anggota-kpu-dipecat",
+          "sumber": "detikNews"
         },
         {
           "judul": "DKPP Buka Kotak Pandora Politik Kotor",
@@ -217,9 +217,9 @@ window.BERITA_JATIM = {
           "sumber": "Epaper Media Indonesia"
         },
         {
-          "judul": "Pelapor Kecewa Putusan DKPP soal Gibran: Harusnya Semua Anggota KPU Dipecat",
-          "url": "https://news.detik.com/berita/d-8807928/pelapor-kecewa-putusan-dkpp-soal-gibran-harusnya-semua-anggota-kpu-dipecat",
-          "sumber": "detikNews"
+          "judul": "Berkaca Putusan DKPP, Ketua Komisi II Usul PKPU Harus Dibahas dan Disetujui DPR",
+          "url": "https://nasional.kompas.com/read/2026/12/21/17221451/berkaca-putusan-dkpp-ketua-komisi-ii-usul-pkpu-harus-dibahas-dan-disetujui",
+          "sumber": "Kompas.com"
         }
       ]
     }
@@ -3331,6 +3331,32 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
+      "topik": "Umum",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "Ngopibareng.id",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTVU2U01VeWR0anVLMWFBbXo1cWUtRFY2YlhBWlBVWmtKWHpCelZzOG0xcjczTWFlb1lKaDNrQy1qY2xPN0hZR2hoZ09tTzg2U0hVTU5BcC1TVXFxSnBQUUNOU1NFVjVaWGhiVGdUSk9DdnlJRGFQNndEdGRlQllNaV9NelN3ZzNhR2xqWVVqbkt2aEdFX0pkXzlQQms2Q2prMXloQ1Iwbw?oc=5"
+        },
+        {
+          "sumber": "Kabar Banyuwangi",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcXJxdkRlaVAwa2VrLTBsc29mOFJ3Qk96V3F1alluN2hxQ0x4eU5iNnFYeXBaTzQ5bkxYc2RKTmNMeDJoalpzVWtfMTJEN2ROTTIxLXFOYVY2NkNvXzQ2S2h1RjJWNXBydnBfa1B6YWhjT25qLTBXd21zallKVUNxc3JZeVdwOEpGcEJNUGp5Z2wwTTF0d1JtOFdIRzU4RjNqLUprNHROUXR3a3VGVWk4?oc=5"
+        },
+        {
+          "sumber": "DPD PDI Perjuangan Jawa Timur",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQkVFRHJrOXJIQ2ktRGhWSWJSTExOSUQ0QVAzd3ltcC10Y09MUmlycTYwQ3E0VW43dVd3ejdMTnlwSUtjVXh4RllDeW1JcHlYQ2NNR2JyMHFEQUdfdWR5NXgtMDRxeVBkM01zLUVQVkZ0ZnRYVnVady11WGNNWG5LckRkVmxYZnkyanVsRVN4NTRCb3l3Z3R4c0ZKVDY?oc=5"
+        }
+      ],
+      "dpc": [
+        "bwi"
+      ],
+      "judul": "Bersama Gus Iqdam, Ribuan Warga dan Ulama Banyuwangi Satukan Doa di Harjaba ke-255",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOaDc2dy1EcmRzRFhDTmJ1YU9aYnpEakdnZFRfX2NaMzN1ejdkQW1uc09oZi1rbzkzUF9MTWtBeTZCTlpHSlhqMGVHd2ZEU1gyZm9heHcxakk2dmdjYVQxc3pETkMzWVA2OWF6dFlFa1FtWWQ3TE1OeThac3Y2TzZsWWlDc0xpRTFkU0NzcWM0NTZzTm5rQjNnWDd3dlVRRm5tQXg3dHRhaER5SmhHcGNSdGRBRmY2WEU?oc=5",
+      "tanggal": "2026-12-20T06:39:22.000Z",
+      "sumber": "Portal Banyuwangi",
+      "hot": false
+    },
+    {
       "topik": "Hukum & kriminal",
       "ringkasan": "",
       "lain": [
@@ -4180,28 +4206,6 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
-      "topik": "Umum",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Ngopibareng.id",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTVU2U01VeWR0anVLMWFBbXo1cWUtRFY2YlhBWlBVWmtKWHpCelZzOG0xcjczTWFlb1lKaDNrQy1qY2xPN0hZR2hoZ09tTzg2U0hVTU5BcC1TVXFxSnBQUUNOU1NFVjVaWGhiVGdUSk9DdnlJRGFQNndEdGRlQllNaV9NelN3ZzNhR2xqWVVqbkt2aEdFX0pkXzlQQms2Q2prMXloQ1Iwbw?oc=5"
-        },
-        {
-          "sumber": "Kabar Banyuwangi",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcXJxdkRlaVAwa2VrLTBsc29mOFJ3Qk96V3F1alluN2hxQ0x4eU5iNnFYeXBaTzQ5bkxYc2RKTmNMeDJoalpzVWtfMTJEN2ROTTIxLXFOYVY2NkNvXzQ2S2h1RjJWNXBydnBfa1B6YWhjT25qLTBXd21zallKVUNxc3JZeVdwOEpGcEJNUGp5Z2wwTTF0d1JtOFdIRzU4RjNqLUprNHROUXR3a3VGVWk4?oc=5"
-        }
-      ],
-      "dpc": [
-        "bwi"
-      ],
-      "judul": "Bersama Gus Iqdam, Ribuan Warga dan Ulama Banyuwangi Satukan Doa di Harjaba ke-255",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOaDc2dy1EcmRzRFhDTmJ1YU9aYnpEakdnZFRfX2NaMzN1ejdkQW1uc09oZi1rbzkzUF9MTWtBeTZCTlpHSlhqMGVHd2ZEU1gyZm9heHcxakk2dmdjYVQxc3pETkMzWVA2OWF6dFlFa1FtWWQ3TE1OeThac3Y2TzZsWWlDc0xpRTFkU0NzcWM0NTZzTm5rQjNnWDd3dlVRRm5tQXg3dHRhaER5SmhHcGNSdGRBRmY2WEU?oc=5",
-      "tanggal": "2026-12-20T06:39:22.000Z",
-      "sumber": "Portal Banyuwangi",
-      "hot": false
-    },
-    {
       "topik": "Olahraga",
       "ringkasan": "",
       "lain": [
@@ -4793,6 +4797,25 @@ window.BERITA_JATIM = {
       "ringkasan": "",
       "lain": [
         {
+          "sumber": "SEKRETARIAT DAERAH Kabupaten Malang",
+          "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNMGVzbU1hX21EQmNYOWFYcDFHN2dmNDg2Q2dhc2FqZXdmSkxiS2FYYVFlc0lwdklCY3c2TzFONUYyc3ZwOEZ3Y1RxLUh0SzhreFdnci1Ma212VDY4ZzFaODhZcER1OGY4ZDZzVlg0ZXhwaVgzQ0NBa3VtWjc0M3RCeGVVSzdIYmZVY3J6OHllLTdrSHpsbGJNVUREdnFWS1IzS2M5UkVpNXVjQnRjQUppSHZhYWhFYmZ0QnM0WUUyZmpGNllnbG1QeHBxM1lmNGt6eTRpbE8xMm80bVhibDZhc2dKMnRmMmh3VWp4U3BoRmd1UGlDUlQ4?oc=5"
+        }
+      ],
+      "dpc": [
+        "mlg-k",
+        "mlg"
+      ],
+      "judul": "Wabup Malang Hadiri Penandatanganan Perjanjian Pemanfaatan Barang Milik Daerah antara Gubernur Jawa Timur dan Menteri Sosial RI - Bagian Umum",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPcU1pV2hzVnR5UE5HNUtKUmw4NXNHNmY5VjFZV0l0ZjZyNHN3Y1dSOWhNdG95WU5JaURCMTZaRkxoS1Z5NzNiaGotb191Z2NtR0VDVEh6MG1BNkVENGtXVktUQzJJMDJrcHFMZWpHTnB6bUpGNWRMYmdPbHZfQnJpZFhtZkNEMndnakZVSlNWTEVuSWFKa0IxdW9DR3ljUXFDNWc3NmZOcEVtM3JqTnpDYThnWHd4MGhZU3hPTmk4U0t3V3EydWN2WnRtWWU0SXcySWhEZWNLWFZCRlN1Y3ZpeHNNYTFON2xCZDNycWF3SU01Q2cxTXU2STBWaw?oc=5",
+      "tanggal": "2026-12-21T17:50:38.000Z",
+      "sumber": "Bagian Umum Kabupaten Malang",
+      "hot": false
+    },
+    {
+      "topik": "Pemerintahan",
+      "ringkasan": "",
+      "lain": [
+        {
           "sumber": "Sabdanews",
           "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNb2FPM0hpX3dpZWt6UmM4eE9YX0djdXpxenpSM3V2NlpVbXI5MGg1WUppTXJBdDdnZENUaWdxcEZweGZnS1pHVkxFVE1QWGt5bEVWVDN6ZU0tbjdINkJqcU1oUnhTcE4xMTNHb1pjeGZQZ1JHYVRxQUxnaU1VbGZCRHppZU90M2dNTlBfUmhBbXoyYzFwMXBET0JYMlVlckJ4VXJYMjE4ZWFXYVhUeTNUWkdidXg?oc=5"
         }
@@ -4925,24 +4948,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOM1ZaR3l4aV9uT0dKd1hvMVNqN0o1T3hwbU43Z29ma29POEp1eHU0akJuREJ3elBmZWFoLWhsV0ZYbEkzdW84MWIzYzlHRFA3d1p6VGs0SVBDRWtTUVBZM1R2ZXFucmtkaFV6dGc2bHhiTFRLekVtRm1QNWxsMnBUZFFUbEdyUU5DeXVPR0NTWlpOelJ4U1RYaW1xUzVkVVZPdUZoRHc3MNIBrAFBVV95cUxObzE5Rk9WR0c0Vnh0Z010QTJEM3ZzU1E3S0pPNzFlNkNudnFaRGJLMnNORjhNMExWdFlySkRQVkR2NVFQVm5PVjVuSE5zQXpNQk54OWw2dG1PM2F0ei1uMEZia2d0OW1wNnNJUnVLRzFxS29TNXByenZseU4xU0stTGJTN0tJMWFHal9GcHVNeUw2NFFDdDNEUE9SaVlxbFFqOWVnbVFmNVhnWU5E?oc=5",
       "tanggal": "2026-12-21T07:51:34.000Z",
       "sumber": "Antara News jatim",
-      "hot": false
-    },
-    {
-      "topik": "Pendidikan & kesehatan",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "SuaraBojonegoro.com",
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOMWlFYmNEdGpPTGUxS2Rvdlo0cWc2RlB3cHBBVW9ISTBPOERYeERiSHEyNEgxSFktVlk2Q3Vpc3ZZY0lRQUVEZHQtd1R4YjU4a0RtNUNvZVIzX0JIMzJob0d3VE5hVTBfM1B6bThhNkZNekNRc3VtRVIzQmk3NXRxS1RGOWc4NC1FWGZTeUY0R20yYkNSRTI1TFdnc2I5T3p3MnoyMndVdFNublVsNldqNDZhV1paejN4SmZVTUs5N2tQbUM1RkNsdC01bk53NnMz?oc=5"
-        }
-      ],
-      "dpc": [
-        "bjn"
-      ],
-      "judul": "Luncurkan Hospital Tourism, Steam Cell, dan CENES: RSUD Sosodoro Akselerasi Layanan Kesehatan di Bojonegoro",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPTDdSNVN3TFNEdmRzVzJXQ2dKSzJ2cEQyaURMSkZ2a0t0TnM2X29Yb2UySVM2NmZtekFnOUFleFVCbTJWajJsUFhrYUY5X2Q3eHhUeW1FZFpXUDNHcUQ3UkZoZHBWMTkydlRXX0U2QTVZenBIdEpBbEYxMU03X1U5aEFlOG5kZHMxeDM2dzJtajFzVWpUN0hoN1Nsd3lGUUdzNkJPZTlwZG1STWE3a0NGSGlfVzVkQTVONUYxN00wcjBIS3Btd2dMYUNrTTZ3R21Qa3hya1NyZS02ZEhrQlE?oc=5",
-      "tanggal": "2026-12-21T07:25:53.000Z",
-      "sumber": "https://manajemenrumahsakit.net/",
       "hot": false
     }
   ]
