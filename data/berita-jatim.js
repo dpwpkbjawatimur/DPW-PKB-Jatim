@@ -1,55 +1,11 @@
 // Ditulis otomatis oleh scripts/update-berita-jatim.mjs.
 window.BERITA_JATIM = {
-  "diperbarui": "2026-12-22T22:09:35.561Z",
+  "diperbarui": "2026-12-22T23:00:55.095Z",
   "metode": "Google News RSS + Google Trends (Jawa Timur) otomatis",
   "tren": [
     {
-      "kata": "klasemen persijap vs persija jakarta",
-      "volume": "20000+",
-      "tanggal": "2026-12-22T14:50:00.000Z",
-      "berita": [
-        {
-          "judul": "Persijap Vs Persija: Menang 4-1, Macan Kemayoran ke Puncak Klasemen",
-          "url": "https://sport.detik.com/sepakbola/liga-indonesia/d-8809962/persijap-vs-persija-menang-4-1-macan-kemayoran-ke-puncak-klasemen",
-          "sumber": "detikSport"
-        },
-        {
-          "judul": "Libas Persijap 4-1, Persija Rebut Puncak Klasemen Super League",
-          "url": "https://www.beritasatu.com/sport/3050570/libas-persijap-4-1-persija-rebut-puncak-klasemen-super-league",
-          "sumber": "BeritaSatu.com"
-        },
-        {
-          "judul": "Hasul Persijap vs Persija: Pesta di Jepara, Macan Kemayoran Kembali ke Puncak",
-          "url": "https://www.bola.net/indonesia/hasul-persijap-vs-persija-pesta-di-jepara-macan-kemayoran-kembali-ke-puncak-e87b42.html",
-          "sumber": "Bola.net"
-        }
-      ]
-    },
-    {
-      "kata": "hasil liga 1",
-      "volume": "10000+",
-      "tanggal": "2026-12-22T10:40:00.000Z",
-      "berita": [
-        {
-          "judul": "Bali United bermain imbang lawan tuan rumah Dewa United Banten",
-          "url": "https://bali.antaranews.com/foto/422267/bali-united-bermain-imbang-lawan-tuan-rumah-dewa-united-banten",
-          "sumber": "ANTARA News Bali"
-        },
-        {
-          "judul": "Papan Atas Makin Panas, Pelatih Minta Dewa United Main Pakai Hati",
-          "url": "https://www.cnnindonesia.com/olahraga/20261222215138-142-1442059/papan-atas-makin-panas-pelatih-minta-dewa-united-main-pakai-hati",
-          "sumber": "CNN Indonesia"
-        },
-        {
-          "judul": "Jadwal Super League Hari Ini, Persija dan Dewa United Berebut Puncak Klasemen",
-          "url": "https://www.viva.co.id/bola/1952230-jadwal-super-league-hari-ini-persija-dan-dewa-united-berebut-puncak-klasemen",
-          "sumber": "VIVA.co.id"
-        }
-      ]
-    },
-    {
       "kata": "inter vs lazio",
-      "volume": "5000+",
+      "volume": "10000+",
       "tanggal": "2026-12-22T19:10:00.000Z",
       "berita": [
         {
@@ -58,36 +14,80 @@ window.BERITA_JATIM = {
           "sumber": "CNN Indonesia"
         },
         {
+          "judul": "Hasil Piala Super Italia: Kalahkan Inter, Lazio Juara!",
+          "url": "https://sport.detik.com/sepakbola/liga-italia/d-8810076/hasil-piala-super-italia-kalahkan-inter-lazio-juara",
+          "sumber": "detikSport"
+        },
+        {
           "judul": "“Kami memberikan 200%!” Kapten Lazio Mattia Zaccagni kirim peringatan tegas kepada Inter jelang final Supercoppa Italiana",
           "url": "https://www.goal.com/id/berita/kami-memberikan-200-kapten-lazio-mattia-zaccagni-kirim-peringatan-tegas-kepada-inter-jelang-final-supercoppa-italiana/blt698af907a5f2ed20",
           "sumber": "Goal.com"
-        },
-        {
-          "judul": "Inter vs Lazio di Supercoppa 2026 Asa Nerazzurri Lukai Aquile",
-          "url": "https://tirto.id/inter-vs-lazio-di-supercoppa-2026-asa-nerazzurri-lukai-aquile-ie4z",
-          "sumber": "Tirto.id"
         }
       ]
     },
     {
-      "kata": "channing tatum",
+      "kata": "korupsi",
       "volume": "500+",
-      "tanggal": "2026-12-22T14:00:00.000Z",
+      "tanggal": "2026-12-22T21:30:00.000Z",
       "berita": [
         {
-          "judul": "Profil Inka Williams, Model Asal Bali Kepergok ke Bioskop Bareng Channing Tatum",
-          "url": "https://www.tvonenews.com/lifestyle/trend/485129-profil-inka-williams-model-asal-bali-kepergok-ke-bioskop-bareng-channing-tatum",
-          "sumber": "tvOneNews"
+          "judul": "Eks Stafsus Yaqut dan 2 Swasta Divonis 2 hingga 6 Tahun di Kasus Kuota Haji",
+          "url": "https://news.detik.com/berita/d-8810056/eks-stafsus-yaqut-dan-2-swasta-divonis-2-hingga-6-tahun-di-kasus-kuota-haji",
+          "sumber": "detikNews"
         },
         {
-          "judul": "Meme Day 1 Shang-Chi Gabung Avengers, Langsung Suruh Nahan Bumi!",
-          "url": "https://www.idntimes.com/hype/humor/meme-day-1-shang-chi-gabung-avengers-00-sd4vv-tfnpwj",
-          "sumber": "IDN Times"
+          "judul": "Yaqut Divonis 6 Tahun Bui: Nihil Aliran Dana Kuota Haji hingga Respons KPK",
+          "url": "https://nasional.kompas.com/read/2026/12/23/05505531/yaqut-divonis-6-tahun-bui-nihil-aliran-dana-kuota-haji-hingga-respons-kpk",
+          "sumber": "Kompas.com"
         },
         {
-          "judul": "Dijuluki Anak Magang Avengers, Seberapa Kuat Shang-Chi di Dunia MCU?",
-          "url": "https://yoursay.suara.com/entertainment/2026/12/20/091500/dijuluki-anak-magang-avengers-seberapa-kuat-shang-chi-di-dunia-mcu",
-          "sumber": "Yoursay.id"
+          "judul": "Tak Terima Aliran Dana, Bekas Menag Yaqut Divonis 6 Tahun Penjara",
+          "url": "https://www.kompas.id/artikel/tak-terima-aliran-dana-bekas-menteri-agama-yaqut-divonis-6-tahun-penjara-dalam-kasus-korupsi-haji",
+          "sumber": "Kompas.id"
+        }
+      ]
+    },
+    {
+      "kata": "rodrygo",
+      "volume": "200+",
+      "tanggal": "2026-12-22T22:20:00.000Z",
+      "berita": [
+        {
+          "judul": "El Real Madrid prepara una oferta de renovación a Rodrygo Goes que coincidirá con su vuelta tras lesión",
+          "url": "https://cadenaser.com/nacional/2026/12/21/el-real-madrid-prepara-una-oferta-de-renovacion-a-rodrygo-goes-coincidiendo-con-su-vuelta-tras-lesion-cadena-ser/",
+          "sumber": "Cadena SER"
+        },
+        {
+          "judul": "\"Con Güler y Diomande en el equipo, su salida en verano es lo más lógico\": las reacciones de la afición al plan del Real Madrid de vender a Rodrygo en 2027",
+          "url": "https://tribuna.com/es/blogs/con-guler-y-diomande-en-el-equipo-su-salida-en-verano-es-lo/",
+          "sumber": "Tribuna.com"
+        },
+        {
+          "judul": "Florentino no se olvida de él: el Real Madrid quiere renovarle",
+          "url": "https://es-us.noticias.yahoo.com/deportes/florentino-olvida-real-madrid-renovarle-081200997.html",
+          "sumber": "Yahoo"
+        }
+      ]
+    },
+    {
+      "kata": "sporting",
+      "volume": "200+",
+      "tanggal": "2026-12-22T22:00:00.000Z",
+      "berita": [
+        {
+          "judul": "VÍDEO: Zalazar faz o golo do empate do Sporting e dedica-o a Nuno Santos",
+          "url": "https://www.abola.pt/noticias/video-zalazar-faz-o-golo-do-empate-do-sporting-e-dedica-o-a-nuno-santos-2026122222152538780",
+          "sumber": "A Bola"
+        },
+        {
+          "judul": "Presente envenenado de Begraoui não impede festa do leão",
+          "url": "https://www.sporttv.pt/noticias/920739/presente-envenenado-de-begraoui-nao-impede-festa-do-leao",
+          "sumber": "Sport TV"
+        },
+        {
+          "judul": "Sporting-Estoril (equipas): Salvador Blopa em estreia no lugar de Maxi Araújo",
+          "url": "https://tvi.iol.pt/noticias/liga/sporting/sporting-estoril-equipas-salvador-blopa-estreia-se-na-liga",
+          "sumber": "TVI"
         }
       ]
     },
@@ -97,63 +97,63 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-22T20:30:00.000Z",
       "berita": [
         {
+          "judul": "Inter-Lazio 0-1 LIVE",
+          "url": "https://www.inter.it/it/notizie/inter-lazio-supercoppa-italiana-2026-27",
+          "sumber": "Inter.it"
+        },
+        {
           "judul": "Gattuso: \"L'Inter pare una tonnara. Per Chivu siamo favoriti? Lasciamo stare...\". E se ne va via",
           "url": "https://www.gazzetta.it/Calcio/Serie-A/Lazio/21-12-2026/live-lazio-supercoppa-italiana-la-conferenza-di-gattuso.shtml",
           "sumber": "La Gazzetta dello Sport"
         },
         {
-          "judul": "Inter, Marotta: 'Ecco su chi punteremo sul calciomercato'",
-          "url": "https://sport.sky.it/calciomercato/2026/12/22/marotta-inter-supercoppa-italiana-intervista-video",
-          "sumber": "Sky Sport"
-        },
-        {
-          "judul": "La spettacolare scenografia dei tifosi della Lazio a San Siro: la curva si colora prima della sfida all'Inter",
-          "url": "https://www.corrieredellosport.it/foto/calcio/serie-a/lazio/2026/12/22-153486930/la_spettacolare_scenografia_dei_tifosi_della_lazio_a_san_siro_la_curva_si_colora_prima_della_sfida_all_inter",
+          "judul": "Il gol di Isaksen contro l'Inter è regolare: il fermo immagine che conferma tutto",
+          "url": "https://www.corrieredellosport.it/foto/calcio/2026/12/22-153486726/il_gol_di_isaksen_contro_l_inter_regolare_il_fermo_immagine_che_conferma_tutto",
           "sumber": "Corriere dello Sport"
         }
       ]
     },
     {
-      "kata": "vidio",
-      "volume": "200+",
-      "tanggal": "2026-12-22T12:20:00.000Z",
+      "kata": "sporting cp vs estoril",
+      "volume": "100+",
+      "tanggal": "2026-12-22T22:20:00.000Z",
       "berita": [
         {
-          "judul": "Film Shout at the Devil, Misi Roger Moore Menghancurkan Kapal Perang Jerman",
-          "url": "https://www.vidio.com/blog/film-shout-at-the-devil-di-vidio/",
-          "sumber": "Vidio"
+          "judul": "Prediksi Sporting Lisbon vs Estoril: Misi di Jose Alvalade, Ini Prakiraan Susunan Pemain dan Skor Akhir",
+          "url": "https://www.pikiran-rakyat.com/bola/pr-0110627144/prediksi-sporting-lisbon-vs-estoril-misi-di-jose-alvalade-ini-prakiraan-susunan-pemain-dan-skor-akhir",
+          "sumber": "Pikiran-Rakyat.com"
         },
         {
-          "judul": "Sinopsis Film Shout at the Devil di Vidio, Petualangan Dua Pria Melawan Pasukan Jerman",
-          "url": "https://www.liputan6.com/showbiz/read/8358732/sinopsis-film-shout-at-the-devil-di-vidio-petualangan-dua-pria-melawan-pasukan-jerman",
-          "sumber": "Liputan6.com"
+          "judul": "Sporting CP: pertandingan, hasil, dan pemain",
+          "url": "https://www.tufutbolero.com/id/tim/sporting-cp",
+          "sumber": "Tu Futbolero"
         },
         {
-          "judul": "Film Shout at the Devil Terinspirasi dari Peristiwa Sejarah, Tayang di Vidio",
-          "url": "https://www.merdeka.com/artis/read/8358771/film-shout-at-the-devil-terinspirasi-dari-peristiwa-sejarah-tayang-di-vidio",
-          "sumber": "Merdeka"
+          "judul": "Sporting Hadapi Estoril untuk Kejar Puncak Liga Portugal",
+          "url": "https://peradaban.id/sporting-hadapi-estoril-liga-portugal",
+          "sumber": "Peradaban.id"
         }
       ]
     },
     {
-      "kata": "yaqut cholil qoumas",
-      "volume": "200+",
-      "tanggal": "2026-12-22T11:30:00.000Z",
+      "kata": "cuaca hari ini",
+      "volume": "100+",
+      "tanggal": "2026-12-22T22:10:00.000Z",
       "berita": [
         {
-          "judul": "Tak Terima Duit Percepatan Haji Jadi Hal Meringankan Vonis Yaqut",
-          "url": "https://news.detik.com/berita/d-8809375/tak-terima-duit-percepatan-haji-jadi-hal-meringankan-vonis-yaqut",
-          "sumber": "detikNews"
+          "judul": "Prakiraan Cuaca Sukabumi Hari Ini, Minggu 20 Desember 2026: Hujan Petir Berpotensi Turun pada Sore Hari",
+          "url": "https://lingkarpena.id/prakiraan-cuaca-sukabumi-hari-ini-minggu-20-desember-2026-hujan-petir-berpotensi-turun-pada-sore-hari/",
+          "sumber": "lingkar pena"
         },
         {
-          "judul": "BREAKING NEWS: Eks Menag Yaqut Divonis 6 Tahun Penjara dalam Kasus Korupsi Kuota Haji",
-          "url": "https://nasional.kompas.com/read/2026/12/22/15122901/breaking-news-eks-menag-yaqut-divonis-6-tahun-penjara-dalam-kasus-korupsi",
-          "sumber": "Kompas.com"
+          "judul": "Prakiraan Cuaca Kota Sukabumi Selasa 22 Desember 2026, Hujan Ringan Berpotensi Turun di Sejumlah Wilayah",
+          "url": "https://sukabumiku.id/prakiraan-cuaca-kota-sukabumi-selasa-22-desember-2026-hujan-ringan-berpotensi-turun-di-sejumlah-wilayah/",
+          "sumber": "Sukabumi Ku"
         },
         {
-          "judul": "Eks Menag Yaqut Banding Usai Divonis 6 Tahun di Kasus Kuota Haji",
-          "url": "https://kabar24.bisnis.com/read/20261222/16/2031585/eks-menag-yaqut-banding-usai-divonis-6-tahun-di-kasus-kuota-haji",
-          "sumber": "Kabar24"
+          "judul": "Prakiraan Cuaca Sukabumi Hari Ini, Senin 21 Desember 2026: Waspada Hujan pada Siang Hari",
+          "url": "https://lingkarpena.id/prakiraan-cuaca-sukabumi-hari-ini-senin-21-desember-2026-waspada-hujan-pada-siang-hari/",
+          "sumber": "lingkar pena"
         }
       ]
     },
@@ -2766,6 +2766,34 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
+      "topik": "Olahraga",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "Kompas.com",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNUzBVZXh6SC1HX3lWbEZZYXYtVk5PaFl6ZnpFaFE1Zms0RzA2T29ia3pNbmsxWERESlAtVmw1dDBBZlZxYkRxSlRTVTZqcnVyOE9QdmtNRHpoNlVLSXkzTjdRaUNuOTNrWHUtSG1jaDU0cGRYMFViU2RmVFhhQmdkM096eFdUZThfVEo2ZmpfMEVhOGZKRmNuUnB0dFdleksxY3RyT0lyTXlVS3NzRUxRS05vZ1pHQlBpM2k4UHNaRVEwUQ?oc=5"
+        },
+        {
+          "sumber": "JPNN.com",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOYi1HdWxmenVWZm1QakJ3eGtNRUVua1RuYXgydWlGSFVFVXROZXhpNG91OWZMNkFvRENRaW05OEtvVXl0Tmd0Mi1UUEVBOEF3c1l4bmRVQkVjTmYzMDBuQ3EtX3dGOFE2d0VLZ0pidGpNX2lxVThpeXBVZkRNRTh5akVsRGx3V1nSAYoBQVVfeXFMTjY2V1lXX1JYTlAwTXBYTWJzMk9Fa1ZzR1lXYUh5bWx4Y0lMenQyMGpzU1lSa1JZYmhkZmhjN1RJQWpwT0U3UHJublRFYWVfdlNqOFltb2NveGlaT1RHQThYUkt4Q25FOGhhbXlKM09kaVd2cU5YRXYzTjhqYkNGUXllZG9hazZ1ekRB?oc=5"
+        },
+        {
+          "sumber": "GoNews.co",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMHFTX1BVX3hoWGxtUF9CR0RIVVkyNnpDVlg4SGF5cVhabklHSFYzTjZBdFlaSlc2dFpkYTRLX1luYmFRU1VzckFYaVk3MHdCX1dQeTdDYlNyWkxpNm0xTER0a3hvQ2dfcWtNbGxpQURoakVnYkQ0cExRNUZlSjRMM05veW56a0dtSXZuVlZCRzlmZGVyR1JEdWRIb1ZSWDV1TFE?oc=5"
+        },
+        {
+          "sumber": "MetroTVNews.com",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQeW9nRGdtbHV4Q18zVDRpZ1E4ZjR6VGRRWlc3TmdEWmhtaGlRVG1hM0x0MldfUDZBMDlmYkxjazZnTVBIWWJwRUh1YlA5ZjA2Qk50enB1TmZpNUw1X21WQVNDMlh4OXFaY19JSzN0b1FTTEVxTkRNZ1hQcDJweUkwNWhpbGIwbDVzZDczQ2NERnRPZGtDb1N1QTZJb0RUSlFRWnhieUl6dXdXcGl6NVpNZ3g4aw?oc=5"
+        }
+      ],
+      "dpc": [],
+      "judul": "Ze Gomes Ungkap Penyebab Madura United Gagal Curi Poin di Markas Persija",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNV1pnSVI3QU9yN2FQMnNzMk5DblBTOFhGa0FaanhpQTJJR3ExX3JGbGI5dnFWb21fOTFiR1Vac2dTNzRUMUd1NC11S3NGN0xhT3hVQlRRUThLOUNrQnMwM3RCRFlPRE14LTQtMjBlMVEwSVl3ZW1pWW9Id3BBRnRtUC00X3Q1bWNka2FoOFkzMEtiLWpCamZFb3VLdmlvSUxTTXA1UDN3?oc=5",
+      "tanggal": "2026-12-17T02:04:00.000Z",
+      "sumber": "ILeague",
+      "hot": false
+    },
+    {
       "topik": "Pemerintahan",
       "ringkasan": "",
       "lain": [
@@ -3357,30 +3385,6 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
-      "topik": "Olahraga",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Kompas.com",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNUzBVZXh6SC1HX3lWbEZZYXYtVk5PaFl6ZnpFaFE1Zms0RzA2T29ia3pNbmsxWERESlAtVmw1dDBBZlZxYkRxSlRTVTZqcnVyOE9QdmtNRHpoNlVLSXkzTjdRaUNuOTNrWHUtSG1jaDU0cGRYMFViU2RmVFhhQmdkM096eFdUZThfVEo2ZmpfMEVhOGZKRmNuUnB0dFdleksxY3RyT0lyTXlVS3NzRUxRS05vZ1pHQlBpM2k4UHNaRVEwUQ?oc=5"
-        },
-        {
-          "sumber": "JPNN.com",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOYi1HdWxmenVWZm1QakJ3eGtNRUVua1RuYXgydWlGSFVFVXROZXhpNG91OWZMNkFvRENRaW05OEtvVXl0Tmd0Mi1UUEVBOEF3c1l4bmRVQkVjTmYzMDBuQ3EtX3dGOFE2d0VLZ0pidGpNX2lxVThpeXBVZkRNRTh5akVsRGx3V1nSAYoBQVVfeXFMTjY2V1lXX1JYTlAwTXBYTWJzMk9Fa1ZzR1lXYUh5bWx4Y0lMenQyMGpzU1lSa1JZYmhkZmhjN1RJQWpwT0U3UHJublRFYWVfdlNqOFltb2NveGlaT1RHQThYUkt4Q25FOGhhbXlKM09kaVd2cU5YRXYzTjhqYkNGUXllZG9hazZ1ekRB?oc=5"
-        },
-        {
-          "sumber": "GoNews.co",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMHFTX1BVX3hoWGxtUF9CR0RIVVkyNnpDVlg4SGF5cVhabklHSFYzTjZBdFlaSlc2dFpkYTRLX1luYmFRU1VzckFYaVk3MHdCX1dQeTdDYlNyWkxpNm0xTER0a3hvQ2dfcWtNbGxpQURoakVnYkQ0cExRNUZlSjRMM05veW56a0dtSXZuVlZCRzlmZGVyR1JEdWRIb1ZSWDV1TFE?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "Ze Gomes Ungkap Penyebab Madura United Gagal Curi Poin di Markas Persija",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNV1pnSVI3QU9yN2FQMnNzMk5DblBTOFhGa0FaanhpQTJJR3ExX3JGbGI5dnFWb21fOTFiR1Vac2dTNzRUMUd1NC11S3NGN0xhT3hVQlRRUThLOUNrQnMwM3RCRFlPRE14LTQtMjBlMVEwSVl3ZW1pWW9Id3BBRnRtUC00X3Q1bWNka2FoOFkzMEtiLWpCamZFb3VLdmlvSUxTTXA1UDN3?oc=5",
-      "tanggal": "2026-12-17T02:04:00.000Z",
-      "sumber": "ILeague",
-      "hot": false
-    },
-    {
       "topik": "Pemerintahan",
       "ringkasan": "",
       "lain": [
@@ -3430,7 +3434,7 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQm1OLWRTMTdOLURaR0VnY0tYV1RpQTVWd2o1UENwZG5xcWxON2VyZ05hWHVVX3JOWVZqc1hvd2paUDh2UmFrUG1DeXYtSHMxSHI5U1lLYlhyTWUtN0JHb2ljRnRmV0ZGTWQ5NjZDbmI5dWhLU3BSZjBlUTlOa1ZuYmIwcXFZU01UMkp3bXJzUURGT1pHLWFNVjBDMmxaeUMxbkxJaWJXYw?oc=5",
       "tanggal": "2026-12-17T00:38:00.000Z",
       "sumber": "Bicara Surabaya",
-      "hot": false
+      "hot": true
     },
     {
       "topik": "Ekonomi",
@@ -3480,7 +3484,7 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOVFpqbzRmelhKcUZWdHg2S3hHbmJ0NmRkYmJZVVJKNkt2ZGJjbHBfNTA2TDRjcTNQbWFUREVLVGxqNmNpWTdHMzhuRFA2N2NpLVFtZGVQaTZVM2xWejUyTi1XYWUya3JMWG1Bc05IODFSYUpfSXNqc3B2a2VDNFIwWGFNYW4yaEVnemlNR3VWOWRDTGJYYURlZGRBVlDSAaIBQVVfeXFMTXBwREU5c013c216NENMQzhQZ3Z4VVJlYS1Hck9hTWRjcWRaREU5YTc1c3NnNksyOG5Sc3RoMC1wc3VYc3dORDJTTlg5NTBILXhPQWFrUDNkVFlWdW9Da2VRUW1pNHA3SERVb2lQNk10YVNwMnBRSFRHMXFLV1YtSlJUeWhiVDBBWnZTOURrVHJQa2stRkFBcElldWZTQ2tESk9n?oc=5",
       "tanggal": "2026-12-16T09:08:05.000Z",
       "sumber": "Antara News jatim",
-      "hot": false
+      "hot": true
     },
     {
       "topik": "Umum",
@@ -3636,6 +3640,28 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPeTlXOERuaHl0RjBRTmxTVzdHUU9rZV9UQk1RQ2JGb0dVQ01rZEtDNGNtSXFNaWU0TXhiMFhEMFhFel9kc19uM25TMEtLS1hmdVEyWU92RHBiQjlnTUVPVmVOMVJBdDdFZ2xkUXkwU1VIWFpQMm9GSjJjaHNMTFUtc09BOXU0X05LQ1hBV1FvdGNUV1dXZzJUbGJSa2NiMnNCNXZCZnkzZmlhcjVsaklNZzlETkFtQzdJejdtb0lWVWI?oc=5",
       "tanggal": "2026-12-15T23:01:17.000Z",
       "sumber": "Dinas Komunikasi dan Informatika Provinsi Jawa Timur",
+      "hot": false
+    },
+    {
+      "topik": "Bencana & cuaca",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "Antara News jatim",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOMllaenlZcF82SjdRRjVZaE5yLTNBOHBMX0ZoSE8tZmUzcEJaTy1NaDJ2SUh3QkVReFhkRTQ5VFBTRlpkaUtsRXBJN3NqUUVXSU1KT212bTJmOEZNLUw4Uzh4MElPN2RZNGdhd3FqdTRoYXgtbXZoQi0xSTZHcmN0ckJuSnNraWp2SmlPUVdiMVhsaEZRRjBwbjloT0l4dmIybnltd2YyVkJHUU9vdGtjWkJn0gG3AUFVX3lxTE5nTDZpZzR1VXhTeEFzR1NZUmFCY1E2cjM0Z2FNY2poVDk2QnpxMjZWRVItZzVXek81Q2k2TnZFMk9lRTNjSXhJenZ5eHIyaURiRGhSR3VaUFhmMjJzUmpvQ1oyeC1jZVM0V0JWWmN2VHB4b21iajctcTEzQThUYkk3NVh3V2NCS1ZzZURObjZMRk1DVG93SEFiU3k0TjdzamdUTWRobUJ2OVhyUXFPN0FiZm9XS0VBZw?oc=5"
+        },
+        {
+          "sumber": "Brigade Pasopati",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOM0Vqc2FUZU1rd1I1MkJWU1dNdEpKclhyWG1ndG43RlNBT0pTTWhiUk9qOXRDVlhpeEIxVmZKbnJ3VmI0Q0VkanV3aXhZdURuc0lkYjBYdFRyZUY4c1NBc1pydlphMUF0NWZBWDl2SnYyT0ZhNHFpdG01S2Z4a2V2MzdEUFRvcUdHYTJEUTR3ZGtibE85UEVOM3BaMFF5TzJtQUg0RDdiT0pZTk9YNEp5dWJTOXVlUDNXbDlJYV9QQWg3NEhxYjdzaDJDLXBpRzJlZmlF?oc=5"
+        }
+      ],
+      "dpc": [
+        "sda"
+      ],
+      "judul": "Banjir 3 Hari di Sidoarjo, Pemkab Kerahkan Puluhan Alat Berat Keruk Sungai",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPOEtsQ2QySG1KRDNHSVZybzNIVU5VUjYzQjZYQS03ekszS1N2UklVX1A1ZEZ4M2JMZ0lpV29EMk0wY1c1MFBGcjNvdkpfLWR5RjY4N3RNTDB4Vm55TzBfYXlQbnlIcENhSnlBV01zV1hNenUwYmtaakJheWJ6WXpPRmFoU2dBeUJlZnpkNEFQLWsxeXhTWGhRSzRzRW5GNXJ1eHpVOHJrOUFTUkJBWDl0NGFZXzBXUWhYOHfSAb8BQVVfeXFMTmYtMnRhTkl0bU5wMXlMaHVCamUxVjh4dzdBLWlsRzdYa080djJQQnFoLWpEQ2NBMXZEQWpLeXlvMkxVVGhCcDhSa2U1c2lwSE00NHd2ekRfS2NVdmFDZ0pNYTB0cXc3eUVveHY3MFFtRllmMzlTNjNkY0M5S2RoWGdLcjNPSmktMWpmQVdSNFRkTXpyVEdUWDd3VTItdXU2bXRrcDhnRVJjcjdNRkRVSnlKSVlzMzVNQklJZEVoek0?oc=5",
+      "tanggal": "2026-12-22T14:40:26.000Z",
+      "sumber": "detikcom",
       "hot": false
     },
     {
@@ -4013,7 +4039,7 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOQm1mU3hVM0F3OTZndFk5YkR1d0VMQk8wZ3pYWDRqZ2JKZlYxRWVXa2lIMmhjUUFYWUtnd3BGRWdfRnh3LUxoeXYzU1BLT1BoTXBZTDVLN2V3RmxmTGtuOGtMMjNybmlQSEZrUWpTcmY5LWstQzlMc0V6bzNWOFNKWkgxLXVxZ2RzMXJzU3BzbUR0ZEtBOXZPdFpudDNsWHlCTjA3SlRyUENiRDdfdHYwWktWaGltQVJBS2lJYVVsd2ZYckhYeWltMTZ5Yw?oc=5",
       "tanggal": "2026-12-20T08:00:00.000Z",
       "sumber": "Suara Gresik",
-      "hot": false
+      "hot": true
     },
     {
       "topik": "Ekonomi",
@@ -4554,24 +4580,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNzg4Q0VrdE1qcGR5cjlkLXgyTkZIclhVa3F3YnM5VHFKZUVoUGd1RnZQSVI5bTcyV19wWUJLXzI4VVNRQ0s2YTlKMVJaLTR3ZWJWajdHMGRlUEpNZkh5dU83RVppbDJuemdtc0FFOUxuaExWd29XaWI2eFdJTWJGMWdLTmNsRDJYeUVSR0xNcW5FTEFzR00tUTZDWGo0QTJVazAtMGZ4eGFXRlY5WGpGeVF30gG3AUFVX3lxTE5oVEthZTd6SzFZMUdiaElKTFdMb1RteVpuNzk1MWhfRlN3bHVpRk9FZTJvY2tkeHlJMnBZeEYwMUVnYXV2anpnR0FXWUQtU2JMRTFadk1Ra2NVSEZ1SHlRNDFjdzZZNXlLUUZhbzV4dWo5YUdwLXFjbUF0QVJoWjNlRXVWRDRmbEdqdUxBbzdPSXhFQjJSbi1qdXpNRzEtdUZYU0pLbTlvdHVBV0RzU1NheDFqNDNoSQ?oc=5",
       "tanggal": "2026-12-22T14:57:10.000Z",
       "sumber": "detikNews",
-      "hot": false
-    },
-    {
-      "topik": "Bencana & cuaca",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Antara News jatim",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOMllaenlZcF82SjdRRjVZaE5yLTNBOHBMX0ZoSE8tZmUzcEJaTy1NaDJ2SUh3QkVReFhkRTQ5VFBTRlpkaUtsRXBJN3NqUUVXSU1KT212bTJmOEZNLUw4Uzh4MElPN2RZNGdhd3FqdTRoYXgtbXZoQi0xSTZHcmN0ckJuSnNraWp2SmlPUVdiMVhsaEZRRjBwbjloT0l4dmIybnltd2YyVkJHUU9vdGtjWkJn0gG3AUFVX3lxTE5nTDZpZzR1VXhTeEFzR1NZUmFCY1E2cjM0Z2FNY2poVDk2QnpxMjZWRVItZzVXek81Q2k2TnZFMk9lRTNjSXhJenZ5eHIyaURiRGhSR3VaUFhmMjJzUmpvQ1oyeC1jZVM0V0JWWmN2VHB4b21iajctcTEzQThUYkk3NVh3V2NCS1ZzZURObjZMRk1DVG93SEFiU3k0TjdzamdUTWRobUJ2OVhyUXFPN0FiZm9XS0VBZw?oc=5"
-        }
-      ],
-      "dpc": [
-        "sda"
-      ],
-      "judul": "Banjir 3 Hari di Sidoarjo, Pemkab Kerahkan Puluhan Alat Berat Keruk Sungai",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPOEtsQ2QySG1KRDNHSVZybzNIVU5VUjYzQjZYQS03ekszS1N2UklVX1A1ZEZ4M2JMZ0lpV29EMk0wY1c1MFBGcjNvdkpfLWR5RjY4N3RNTDB4Vm55TzBfYXlQbnlIcENhSnlBV01zV1hNenUwYmtaakJheWJ6WXpPRmFoU2dBeUJlZnpkNEFQLWsxeXhTWGhRSzRzRW5GNXJ1eHpVOHJrOUFTUkJBWDl0NGFZXzBXUWhYOHfSAb8BQVVfeXFMTmYtMnRhTkl0bU5wMXlMaHVCamUxVjh4dzdBLWlsRzdYa080djJQQnFoLWpEQ2NBMXZEQWpLeXlvMkxVVGhCcDhSa2U1c2lwSE00NHd2ekRfS2NVdmFDZ0pNYTB0cXc3eUVveHY3MFFtRllmMzlTNjNkY0M5S2RoWGdLcjNPSmktMWpmQVdSNFRkTXpyVEdUWDd3VTItdXU2bXRrcDhnRVJjcjdNRkRVSnlKSVlzMzVNQklJZEVoek0?oc=5",
-      "tanggal": "2026-12-22T14:40:26.000Z",
-      "sumber": "detikcom",
       "hot": false
     },
     {
