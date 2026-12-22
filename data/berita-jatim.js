@@ -1,35 +1,18 @@
 // Ditulis otomatis oleh scripts/update-berita-jatim.mjs.
 window.BERITA_JATIM = {
-  "diperbarui": "2026-12-22T04:43:26.367Z",
+  "diperbarui": "2026-12-22T05:50:11.008Z",
   "metode": "Google News RSS + Google Trends (Jawa Timur) otomatis",
   "tren": [
     {
-      "kata": "klasemen athletic bilbao vs real betis",
-      "volume": "2000+",
-      "tanggal": "2026-12-21T22:20:00.000Z",
-      "berita": [
-        {
-          "judul": "Saksikan Athletic Bilbao vs Real Betis hari ini: Siapa yang menyiarkan laga di TV dan live streaming?",
-          "url": "https://www.goal.com/id/berita/saksikan-athletic-bilbao-vs-real-betis-hari-ini-siapa-yang-menyiarkan-laga-di-tv-dan-live-streaming/blt3787c73fa5d9e5d5",
-          "sumber": "Goal.com"
-        },
-        {
-          "judul": "Bangkit dengan 10 Pemain, Athletic Bilbao Hajar Real Betis",
-          "url": "https://www.beritasatu.com/sport/3050332/bangkit-dengan-10-pemain-athletic-bilbao-hajar-real-betis",
-          "sumber": "BeritaSatu.com"
-        },
-        {
-          "judul": "VAR Usir Iñaki Williams Saat Athletic Hadapi Real Betis",
-          "url": "https://peradaban.id/var-usir-inaki-williams-athletic-betis",
-          "sumber": "Peradaban.id"
-        }
-      ]
-    },
-    {
-      "kata": "agen perlinsos",
+      "kata": "perlinsos",
       "volume": "500+",
-      "tanggal": "2026-12-22T02:50:00.000Z",
+      "tanggal": "2026-12-21T23:20:00.000Z",
       "berita": [
+        {
+          "judul": "Penerima Bansos 2027 Wajib Daftar Ulang, Deadline 31 Desember",
+          "url": "https://janalokajournal.id/penerima-bansos-2027-wajib-daftar-ulang/",
+          "sumber": "https://janalokajournal.id/"
+        },
         {
           "judul": "Mensos Sebut Data Desil Belum Tentu Akurat, Ajak Masyarakat untuk Koreksi",
           "url": "https://news.detik.com/berita/d-8806714/mensos-sebut-data-desil-belum-tentu-akurat-ajak-masyarakat-untuk-koreksi",
@@ -39,11 +22,6 @@ window.BERITA_JATIM = {
           "judul": "Daftar Bansos 2027, Ada PKH hingga Sembako: Siapa yang Bisa Dapat?",
           "url": "https://kabar24.bisnis.com/read/20261222/243/2031398/daftar-bansos-2027-ada-pkh-hingga-sembako-siapa-yang-bisa-dapat",
           "sumber": "Kabar24"
-        },
-        {
-          "judul": "Pemerintah Mulai Cairkan Bansos Digital April 2027, Penerima Bertambah",
-          "url": "https://www.cnbcindonesia.com/news/20261221054102-4-795800/pemerintah-mulai-cairkan-bansos-digital-april-2027-penerima-bertambah",
-          "sumber": "CNBC Indonesia"
         }
       ]
     },
@@ -75,19 +53,19 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-22T03:40:00.000Z",
       "berita": [
         {
-          "judul": "Pacers vs. Lakers odds and predictions: Lakers priced at 79% to win fifth straight",
-          "url": "https://news.kalshi.com/p/pacers-vs-lakers-odds-and-predictions",
-          "sumber": "Kalshi News"
-        },
-        {
-          "judul": "Los Angeles plays Indiana, seeks 5th straight win",
-          "url": "https://abcnews.com/Sports/wireStory/los-angeles-plays-indiana-seeks-5th-straight-win-139084790",
-          "sumber": "ABC News - Breaking News, Latest News and Videos"
+          "judul": "Hot teams collide as Lakers host Pacers",
+          "url": "https://www.thesportsleader.com/2026/12/21/hot-teams-collide-as-lakers-host-pacers/",
+          "sumber": "KNBR"
         },
         {
           "judul": "【@~NBA Broadcast+++】 Pacers vs Lakers Live Week 10 NBA",
           "url": "https://www.enterprise-journal.com/node/559242",
           "sumber": "The Enterprise Journal"
+        },
+        {
+          "judul": "Lakers defense saves the day again in win over Pacers",
+          "url": "https://www.silverscreenandroll.com/lakers-scores-results/130511/lakers-vs-pacers-recap-box-score-stats-final-austin-reaves-luka-doncic",
+          "sumber": "Silver Screen and Roll"
         }
       ]
     },
@@ -114,6 +92,28 @@ window.BERITA_JATIM = {
       ]
     },
     {
+      "kata": "chelsea f.c. vs aston villa standings",
+      "volume": "200+",
+      "tanggal": "2026-12-22T00:30:00.000Z",
+      "berita": [
+        {
+          "judul": "One rushed and one overturned - Aston Villa's red card chaos",
+          "url": "https://www.bbc.com/sport/football/articles/cx7vv5vzr7reo",
+          "sumber": "BBC"
+        },
+        {
+          "judul": "Alysson’s double punishes Chelsea before red-card chaos engulfs Aston Villa",
+          "url": "https://www.theguardian.com/football/2026/dec/21/chelsea-aston-villa-premier-league-match-report",
+          "sumber": "The Guardian"
+        },
+        {
+          "judul": "Chelsea 0-2 Aston Villa: Alysson scores twice but escapes red card as Joao Gomes sent off for visitors",
+          "url": "https://www.skysports.com/football/news/13623828/chelsea-0-2-aston-villa-alysson-scores-twice-but-escapes-red-card-as-joao-gomes-sent-off-for-visitors",
+          "sumber": "Sky Sports"
+        }
+      ]
+    },
+    {
       "kata": "dividen",
       "volume": "100+",
       "tanggal": "2026-12-22T01:50:00.000Z",
@@ -124,14 +124,14 @@ window.BERITA_JATIM = {
           "sumber": "Bareksa.com"
         },
         {
-          "judul": "Investor Bisa Panen Cuan Dividen Akhir Tahun, Ini Daftar 8 Sahamnya",
-          "url": "https://www.cnbcindonesia.com/market/20261222065239-17-796182/investor-bisa-panen-cuan-dividen-akhir-tahun-ini-daftar-8-sahamnya",
-          "sumber": "CNBC Indonesia"
+          "judul": "Cek 8 Emiten yang Cum Date Dividen Sebelum Tahun Baru 2027: Ada BBRI hingga BMRI",
+          "url": "https://stocksetup.kontan.co.id/news/cek-8-emiten-yang-cum-date-dividen-sebelum-tahun-baru-2027-ada-bbri-hingga-bmri",
+          "sumber": "KONTAN"
         },
         {
-          "judul": "Delapan Emiten Tetapkan Jadwal Cum Dividend Desember 2026",
-          "url": "https://www.limapagi.id/jadwal-cum-dividend-delapan-emiten",
-          "sumber": "Limapagi"
+          "judul": "Merapat! Yuk Berburu Dividen dari 19 Emiten Buat Kado Natal-Tahun Baru",
+          "url": "https://www.cnbcindonesia.com/research/20261218163440-128-795464/merapat-yuk-berburu-dividen-dari-19-emiten-buat-kado-natal-tahun-baru",
+          "sumber": "CNBC Indonesia"
         }
       ]
     },
@@ -141,19 +141,19 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-22T01:40:00.000Z",
       "berita": [
         {
-          "judul": "Perkuat Sektor Kiper, Persib Datangkan Pelatih Goran Brasnic",
-          "url": "https://www.beritasatu.com/sport/3050389/perkuat-sektor-kiper-persib-datangkan-pelatih-goran-brasnic",
-          "sumber": "BeritaSatu.com"
+          "judul": "Persib Datangkan Goran Brasnic demi Perkuat Kiper",
+          "url": "https://www.cnnindonesia.com/olahraga/20261222043303-142-1441624/persib-datangkan-goran-brasnic-demi-perkuat-kiper",
+          "sumber": "CNN Indonesia"
         },
         {
-          "judul": "Mario Jozic Pamit, Persib Cari Pelatih Kiper Baru",
-          "url": "https://www.detik.com/jabar/sepakbola/d-8806137/mario-jozic-pamit-persib-cari-pelatih-kiper-baru",
+          "judul": "Persib Tunjuk Goran Brasnic Gantikan Mario Jozic, Ini Rekam Jejaknya",
+          "url": "https://www.detik.com/jabar/sepakbola/d-8808472/persib-tunjuk-goran-brasnic-gantikan-mario-jozic-ini-rekam-jejaknya",
           "sumber": "detikcom"
         },
         {
-          "judul": "Ada yang Berubah di Balik Layar Persib Bandung, Igor Tolic Dapat Bantuan Tambahan",
-          "url": "https://www.jpnn.com/news/ada-yang-berubah-di-balik-layar-persib-bandung-igor-tolic-dapat-bantuan-tambahan",
-          "sumber": "JPNN.com"
+          "judul": "Perkuat Sektor Kiper, Persib Datangkan Pelatih Goran Brasnic",
+          "url": "https://www.beritasatu.com/sport/3050389/perkuat-sektor-kiper-persib-datangkan-pelatih-goran-brasnic",
+          "sumber": "BeritaSatu.com"
         }
       ]
     },
@@ -163,19 +163,19 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-22T00:00:00.000Z",
       "berita": [
         {
-          "judul": "[HOAKS] Tautan Pendaftaran BSU 2026 dari Kemenaker",
-          "url": "https://jatengprov.go.id/padhang-nasional/hoaks-tautan-pendaftaran-bsu-2026-dari-kemenaker/",
-          "sumber": "Pemerintah Provinsi Jawa Tengah"
+          "judul": "Catat! Ganjil Genap Jakarta Ditiadakan pada 24 dan 25 Desember",
+          "url": "https://news.detik.com/berita/d-8808599/catat-ganjil-genap-jakarta-ditiadakan-pada-24-dan-25-desember",
+          "sumber": "detikNews"
         },
         {
-          "judul": "Teman Sekantor Dapat BSU Rp600 Ribu dan Kamu Tidak? Ini 4 Penyebab dan Syarat yang Perlu Dicek",
-          "url": "https://kabar24.bisnis.com/read/20261222/243/2031396/teman-sekantor-dapat-bsu-rp600-ribu-dan-kamu-tidak-ini-4-penyebab-dan-syarat-yang-perlu-dicek",
-          "sumber": "Kabar24"
+          "judul": "Ganjil Genap Ditiadakan Selama Libur Natal dan Tahun Baru 2027 - kumparan.com",
+          "url": "https://kumparan.com/kumparannews/ganjil-genap-ditiadakan-selama-libur-natal-dan-tahun-baru-2027-28oTRvzNbcQ",
+          "sumber": "Kumparan.com"
         },
         {
-          "judul": "Cara Dapat Kode QR Pospay untuk Ambil BSU Rp 600.000 di Kantor Pos",
-          "url": "https://www.beritasatu.com/ekonomi/3050383/cara-dapat-kode-qr-pospay-untuk-ambil-bsu-rp-600000-di-kantor-pos",
-          "sumber": "BeritaSatu.com"
+          "judul": "28 Akses Gerbang Tol Jakarta Masuk Kawasan Ganjil Genap, Ini Daftar Lengkapnya",
+          "url": "https://otomotif.kompas.com/read/2026/12/21/071200915/28-akses-gerbang-tol-jakarta-masuk-kawasan-ganjil-genap-ini-daftar",
+          "sumber": "Kompas.com"
         }
       ]
     },
@@ -207,9 +207,9 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-21T23:10:00.000Z",
       "berita": [
         {
-          "judul": "El Real Madrid toma una decisión radical con el futuro de Rodrygo Goes",
-          "url": "https://www.fichajes.com/a3503576936414919566-el-real-madrid-toma-una-decision-radical-con-el-futuro-rodrygo-goes",
-          "sumber": "Fichajes.com"
+          "judul": "El Real Madrid prepara una oferta de renovación a Rodrygo Goes que coincidirá con su vuelta tras lesión",
+          "url": "https://cadenaser.com/nacional/2026/12/21/el-real-madrid-prepara-una-oferta-de-renovacion-a-rodrygo-goes-coincidiendo-con-su-vuelta-tras-lesion-cadena-ser/",
+          "sumber": "Cadena SER"
         },
         {
           "judul": "\"Con Güler y Diomande en el equipo, su salida en verano es lo más lógico\": las reacciones de la afición al plan del Real Madrid de vender a Rodrygo en 2027",
@@ -2464,38 +2464,6 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
-      "topik": "Hukum & kriminal",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "realita.co",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPV1hvdDktNWg4anJINFNrYWJJRE01UHJCdkN3ZnJpMDduXzh4QlRRQ2VoQVd3Mkc5Qzg4cGYyM3R0UG04U3RQdGg4dkVYa1Z4S1gxcVhrZlhpeUFrZlo4T2FybTAxdWdIYjNjS3hEcU5GalFHWHV1cWhhdS1IQ291RjRRQktqRzdjZHZqVFV1QWZjS3ZZMERuVlhHdVpoaFQtSzVUX0dnS05VejIwUzRNc214eEJPYm5McWtPWER2djFXOUhVb1haZnl30gHPAUFVX3lxTE1GaGV4cE9DTW9uOTN0Zk1Jc3NSN2ZEZjgyeUNpcFktcWNRcG5wb3A3Smt0TWJVVEZVby1sNmVaMlRxYTFJd3d0aUNjVEk3bkJnUndVSmI0VVV5azRSb0FmYWUzQTdOTTNqNENMR2FRdnIzckVZeE1aVl9XbHJGbUNZX1ZWRWlkUEhLTkdtcTB4Ujl6VXhHLTBXTDJtM3Z2Unl5TThKRlhnT2FIWEpocVdIR3RNRmNGUUE2OERSQWJhSzczaUZUUUhEMUw3RkZDOA?oc=5"
-        },
-        {
-          "sumber": "Suara Surabaya",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQTWN4U1NDdG1YWnZjMW5NME9mbGNuYzVOYmUtX05TWVVLQ1didVl0emFDX041X0JoREJQTzJDenEzT2dDMTk0QmRta21iUHVCZkNtVjNnQjExYWhSbEIwODBGOGFyeEtyUjg5ZndWdDNPeER2SlF5d1JVS3BCVkE4QlN6ektvZ1NqQVVNcWQ1bjgzcGNXd2kxWHZqdnlVLWlmenc3YWNJQkp3QXlRMEEzMHZmTmZjR1VFc2gyOGpvTGZ5RlRPSlMtNTVyYnUtUlc5ZHc?oc=5"
-        },
-        {
-          "sumber": "Deliknews.com",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNMFF5MUMwa0VObm11NXFzaGNIMk5WU2FSWElDOXFxRHlKUm1zYmpHMUhtWWpnb2d3MlhmWHFVU0laelphRFU0SHJweHV5dC11UkplelB2T2dpRUVjaExJb0duTjhYaHUwNU1ZZWEteXdxNkt2aW9uTzN6dEwwM2xaQi1hcXpGMGlZdEVpRUpBMHRZWFktV2JCX2pyZWpKcWtNRDFPTEFzc3F4TTNyZFFNREptQTNqYmhpR3hZ?oc=5"
-        },
-        {
-          "sumber": "CNN Indonesia",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOUVVMMi0zSDNvWDdDdUJrRFB3aVYyUml6Rmpzc3NtVmhnNFpKYnZ6X2NfWUlkZmFDQWo1Z0pnSVo0YVp5QXM1d1l0b0V3MGdXbmR3YVJkVXA1QUNvNHZFc0R5aGFtdGZweGY4WlRtUDI4Tkh4NDZOT1p5Mk9aOEdXaW9DNmMzSDJxWkVSYXVoNjFRcGI2QUtnbW5HT1RVRU9KaTl5RHppQ0o3NlU5QnhaZTNoUFQyN0dIWFRkMHl1djJyQnBpUVRLNFI3Z9IB0AFBVV95cUxPQi1yRGNCazZfUnlROTVHaFdkN05ZNlRpUEJxc1NCS0M2LWNhWldWUVN0T1hwMDI3MFZaenZJdmVJdFhVd1BMNlpDdzE3RUliNnR6dXJHMWVkSlZGU0tvRTctTDcybHhnUlhSX1R0U2FfeHI1bUItanN3Y2FnVXVXREVqcjRUVlQzbmpoUEFiOXlvN05fTmdxVXVGVjdZWG9BMHU2WExtTnEwdVlHSDlOM0p1VDhDaHYwcDlCQ1ZhdThXVG1uRDBxZGp0RnVCcWJC?oc=5"
-        },
-        {
-          "sumber": "TINTAHIJAU.com",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPOFRDcXpJOGNQYkFfemM2djJEWEZBNGhXVmxzVThJSEIzZGdaMkdyRVFYVl94emdXYkZZd3Z5QWpVRjJvV0tVcE9rVWV4V1p4YjFDUnpwamJ1S2ZxclM1RDlUNmFNSE5MZmdNSzlRV19teGVZbWk4dG9FdmRjTUpCNk1WbXJid3Jrcy1UWEdWcGhOQV9HamJSYlhHbHNGVEFxN1cyU0dLWFRyMWlWeGYweUoweW1jZWNQSEF4WERn?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "Polda Jatim Bongkar Sindikat Lintas Negara Pembobol Fintech, Aliran Dana Tembus Rp401 Miliar",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNWVFIZjlnNm52UXVfM25waXVNR004c0RTNG9YYVhyNXJlclpyRFZXSlIwa25PTU1MVWxJT3daT0hvam1MZ3ZPeGpNRjRtQUpEcDZFcklYX29rcm9Qc3c2Q05nQVBxamFmYUFmM3RvM1JvNWpwUW5ON25qWFR1bWNrWUMwVDlzdU13cEczb1VLWkxQNlFFTmkzZG5sSEdWU1ZNWlV2X3VPRGFSLXZ5eE5HS2J0Snc1YW9Yd2hfTXlNUGNkNUhCWk9HX2xOMnJqWldqTG9zeWFhbWluTTRHWVE?oc=5",
-      "tanggal": "2026-12-15T05:00:12.000Z",
-      "sumber": "Bisnis.com - Surabaya",
-      "hot": false
-    },
-    {
       "topik": "Bencana & cuaca",
       "ringkasan": "",
       "lain": [
@@ -3895,60 +3863,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQa3o5cjMxcUlpaDRURXpaQW1ZMUU2MkJMT3htTzl0WVAzYWFFcHI1YnhjOUF4eldXRlJkWi13aUstMHhHUjltS0kyM3hUWHh1UC1aM0FMZjdBWlJIY2VHRlQ3U0ItRzhrbG50LU9pak5FaG5UeE95WU5QeVQza1ZxcEZCenh5ZEJSWHM4ZlBrRHQ2Z1BDV2V2WGYwUWcxd2ppbERMcUV1Ym9nQmZoOTY4WFZVRjE5XzBDZGtlU2JyaUI2ZWFmVFV1M2ZVNA?oc=5",
       "tanggal": "2026-12-15T08:00:29.000Z",
       "sumber": "NUGres",
-      "hot": false
-    },
-    {
-      "topik": "Hukum & kriminal",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Kompas.com",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPOUVyMVIybktfRHVJc0NGSFNTSjFlSEo3WVdhVVNnZFVRVDRkX1BMb2l6MkVMd3BaOTZrcmlRTW8yZl9HeGpMQzcwNzY5NVpCR000aXo3ZjRJMm9TbkNMaWwtbFhNTHR2NUxGanZZZmRoOWVSLTB3SnBTR00zRG9jLVZGblhuSVh5Q2o0eGZKak1fNlM5SDFWajdQdUEzaHg0TXBnN0FwYjI3UFllTlVwV3ZoN2Rid2phUFh4U0h3TUNLVFVVNkNR?oc=5"
-        },
-        {
-          "sumber": "TVRI News",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRGNwTHFtT0d1V3BxdHowVlR6NHRTN2luVkQxNmhWeXd4Tm5wYmRvaFEwdzZVcVNkTmpLUzVlZ0lWSjJPSHNrT25BZmdVTHZISWhWWDd1MXdsUmJPcTNESy1YQmxlY1BsSGRzOUVGVmFjNVByX0t6QS1tMGJQZERmeWY5TTBWc0F4OTM0ZkpvQnowQ0sxUUJOOEsyVkRKU01WVVdhQTdDR2FDSWZYMF9NTQ?oc=5"
-        },
-        {
-          "sumber": "Kompas.tv",
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOdVVaVFV5NkE4TUhLWjloQ0NiLXB0cjlRVnlMbU9zWHlJYlQtTUc2YnEyZEVzRnE1T0M0cWFpMnkzV2YtY25LQTVnb1pRcVRUTEJINGJRb3BBaEFtNEE1SG5ZbGFlekM1eUtxdzRXZTdIUFNwc0VBUGF6ZFRUdEhVLVVnR2dIYmZNRy1KTWlWNHcxMmtQRmprcU1GQmhyUWJ5Wk5ibWxQR0RTR2M1UExKRjViQTB4NzF4R1JHVFFtcjRIeTdGWENyeHhkT0d0dldE0gHWAUFVX3lxTFB4My12Y0x6NFV5bGtTWDk1cXNfQU9wSFFIa1VyQ0RuRUNkZ2VYOHJLUmx6RDd4VWFubUFjOTVxVGplcGt0ZjNiUmJGZkZuN3hkczNEVEVVTWU4Y2VXV0xiREluanJoOVZIZFJQOXZycDQ2X1Z0QU51TWtLRE8yMHlhWmt3MlRoS3BMWGtSdEtUUWg5d1dWZ0lPMmRla1AtWFJXY3BqNDJudUVTOS1raExXTTBqWGR1VkExQkcxMEd3RHpLVE11a1JTdWNMRVVka0pURHVKNVE?oc=5"
-        }
-      ],
-      "dpc": [
-        "mlg-k",
-        "mlg"
-      ],
-      "judul": "Kejagung Pertimbangkan Buka Sebagian Sidang Kasus Pembunuhan Siswi SMA Malang",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQcEZMdXVNbURIRnFWM3Q4anBKSzlnZHlBVXlLMjFZQ3VPREcySjVoM2pQdHl3YVlWVTY1M2FJUXVOdk1sRkktMi14RkR2VFFPbFZ2R19ZdUpMNnJaQldMaEJfbXVZdXhLM3N6aExzMFI2Z1lyX2tKYzlfUE9NeGJZc1AtRF96YUdHczNDUVdfb3F5YV9fRzI5QzVHN1E5YnFaYkRqSklWWE1rVVZ3Wk9KNVlCdkltbkdFcGM5MFp2QWItcTlQU1E00gG4AUFVX3lxTE9HQUUzMUhwU0JKSzBkdzNkb0FiT05TMjU2Q2RwTm5oNm9RemNfVERJMVhIWmNaNlZwamY0dDUwT1ZKTU14eTZiRU9IdUZkMEY3WUw0ZUgtYTFHR3Nna3g0b0RtRDlrNHpwMGdkYUdxeG9tUjhhdzdpWUJ5cVlVdmhYbDM1T2F4TmJJMWtUTWs3RVJVWXdicjNPQi1aWjg3M1Q3dWtEc29tY3pLM3lHZnRiRUtkRHRXNjI?oc=5",
-      "tanggal": "2026-12-15T05:45:36.000Z",
-      "sumber": "Liputan6.com",
-      "hot": false
-    },
-    {
-      "topik": "Hukum & kriminal",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Kompas.com",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPYUc4b3BPWU1McjFrWERzYjNTcmxrSUdzWC1PVHBkaUhFRG91NEVzNl80VmFpRDZmdFNmZjFLdWVSMVZ6d1RlMnA0eENxWm9nS3c1eVo4dVBLd3VKYkJETktIcHI1Q3hWRlFrbHhfMS1tM0pEWnY1cFZfenp0U1hZMm40UEJpbDJKLTAwU2JYQUc3S3habUpraHhfUElSQTFLV2lBbGtDNlF2TFhTRW9YeldpUy1kMXJxa2dZTlRmRHhOb00?oc=5"
-        },
-        {
-          "sumber": "indoposco.id",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTHRoWTE4MWpncDIxZGZhb1Q1NVh6alFUekp1RXFuQ3hkMXdZT1ZZa3IwelNETFhKa1lBWml6WHlUWEp1WVZDekxPOXJSbkx0dTBKVXo0V185QUpxRzVuZmE4V1g0VDhEWk5hR2VfZjlIN3NfUFdOV2NsSDZmRm5NeXNtNUhQUUNZUXlpVU1aYTFtYjB6RTRzM0xMVGVOMTY2QWVwMnVFV3AyQQ?oc=5"
-        },
-        {
-          "sumber": "MetroTVNews.com",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZDNfYzlpMndnN0FFMUdjcURTR29JU0pJekxVSFBTMXphUVo0aUNQcEpwMzFEdWxKTEc4OHdGTVZSUGZ2U1ptcmxDck15M2p2WFVvVnRIbTBrZVlHNTJyRGlCN0hsNnpnSDVsSEhYNU5PMlZqem9JaVZ3VVhqX1dpNld6U1hhS0lxTE1NSlluTzRiS2FxeXFneXR3Z0pjUVBRdVA4eFU2azVXWXRqcjhXLXNR?oc=5"
-        }
-      ],
-      "dpc": [
-        "mlg-k",
-        "mlg"
-      ],
-      "judul": "Bea Cukai Malang Serahkan Lima Tersangka Kasus Rokok Ilegal ke Kejari",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNbWsybUNGYUJjMjFiLUF1Qm1QRGZhNWRzbURXS3FXT09JaXNJYVBaSXQ0SU51azB5ci1sWG9PTGxTNjVScnFHVTk4cG5FWWV5U3NFc2ctb25rd2NTUmN5LVJDR3lJTUE1bFN3NWRFampDMVhJM3liekozcGpLb01uTjBNTFIzN1RUUHFFWFRFR2h3UEdncTlydFlXclhSVXdiMXFRcTlKWkZrTWQ2MmfSAbMBQVVfeXFMT3E0eEVOR2ZxZXdvTVhvQXVQR0hUdUJZVWczalA5U3Y3VWxlelhkUmkzM0FfWVcxZXl3ZGJvbEhxblMtNGRzT1lrQjN0aGR4UllrbHpSNGsxUFpVYlZ2SFZjaUFtWHBnZXRxOW9ZZnk3UnZRN2dNYjE5d0YtMVBaVTBON2VfaVVOOTRZbFVrREpWSW1WaGpTb1ZfNkdKdVZGS2tQcWE5SU5tQ0xQQ1ZROE4zOWs?oc=5",
-      "tanggal": "2026-12-15T05:11:23.000Z",
-      "sumber": "detikNews",
       "hot": false
     },
     {

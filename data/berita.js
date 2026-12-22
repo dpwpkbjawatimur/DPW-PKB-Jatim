@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-22T04:43:14.932Z",
+  "diperbarui": "2026-12-22T05:47:56.470Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
@@ -2867,28 +2867,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMFhMRGUyeWN5NGExN0hOT3ZRTEVGbGx1OHNWMkFTWk5rQ2V0Ul9pLVM0Ql9ILXFPbFlqWFlEMlYyUm9xQlRwUWJYSkxuSlFfd1J4R1lMS2M4ZkRlcWZsalUyVC1oRXhUdEttSFBjbkpoQlFIbkR3SlRvTkpNNUFJT2wzOU9sSHg1ZEh4MWlQVjFYZjZlQzk3bXRYaERucmY1aUVRS3ZvVlNUcFJIZHZPbjJkVdIBuAFBVV95cUxQTHk5ekJjQTdkZDN0S3I3S2tJVmVyQ2hwbHlsMGVMc0dQS09WZ3pRbVZ2dGxfaDBPUVNqTkhyOFVvVVNLajJFZ0xDZXdtTzZtSlZpNmgyUGhlSDVrVzlwMGVVUE1fRmpvUEJTLXE2MlFMMFh3NWtWNVdzaXlVaEFSLU5DaC1vN1RSdkptNUFGdmlQaW5sT1J1d1U5eVNQelk5NU00WGxwUTRCendoVkUtSHdidFdTN2ll?oc=5",
       "tanggal": "2026-12-15T05:54:36.000Z",
       "sumber": "detikNews"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Ekonomi",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Jangan Tunggu Korban! Iman Sukri Desak Platform Digital Setop Iklan Pinjol Ilegal",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPQURTRmZSSE9fZloza0FCY0JMVG44bVI3UFlDN1VudXI5Zk5GY0p5M0ZTaDI2TGJWTUZZZnM0czFrc20tVFNuenpZTXlYRW50d05RN3dUWEl1NEUwSE5VRTRxRVV6eHgtUXVIU2JDaVItUkVHSlR4U0lOeWxfUU50WF9haEtYS3VVcFRicjdBbk9LVGlTcGIyMy1WS0pfTVJwclBLSlZuQ2R2WDRDZXJkMTZPMVVOZ241bmc?oc=5",
-      "tanggal": "2026-12-15T05:25:26.000Z",
-      "sumber": "FPKB DPR RI"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Di Tengah Ancaman Polarisasi Digital, Abah H. Syafiuddin Asmoro Ajak Masyarakat Perkuat Empat Pilar Kebangsaan",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPcjliWHlaU1Q2VmppZFpSekZqNjA4cjhqYWkyOVE1NURrQzFMM190WEQxelhQcExMN3NDR05FUXJmVTZnQVNzVzZxRndMWUtKLVRMZzBVVFMtdGdRYXJfckpqQVBIVF9QZ3kzZXYzSl93X2ZROEpNcktkQ0tRNHhFSExQOTFFcTVIMUhiRUR0NkhwMnB0X3JvSmgwOGt4QjVZQWJjZjBsSFdKNW83YVQwOXhZRHhfX2R6ODFRbXVDYkJISlFydjk4TTBhenFZZnBZNFJaTVJwTE1wQQ?oc=5",
-      "tanggal": "2026-12-15T05:21:00.000Z",
-      "sumber": "Limadetik"
     }
   ]
 };
