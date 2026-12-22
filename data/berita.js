@@ -1,13 +1,18 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-22T09:42:54.618Z",
+  "diperbarui": "2026-12-22T10:40:40.865Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
       "cakupan": "Jatim",
       "topik": "Politik",
       "ringkasan": "",
-      "lain": [],
+      "lain": [
+        {
+          "sumber": "Nusra Inside",
+          "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNMDdxbVl1ZktKLXIxREdmcElJMk1LejhKbG9wclB5dlJDUlBlZXE1T0p3anVsSDJBVUhNcWNiQUQzR19BX2JpX2VmTDFWbGFDSmRXand5eHRhQ0VfaGFYY2F3S09KMC1laXMzZE1xdUdFS2FHcUxXSE5vSy0wb2pJMlVnT292VDh0bG0yYkFTOW1hZkxydmNjZFFGYjFMX2ozakdPdHNMeDIzZER4RDJUZi1CN3NGV3FrUEhpcEdqRXZuaHRJMnR5YVg2eWs1SGRCT2VPR0NwcXdDN0NrdzNfSjdobjNpaDFwU3MybjdKTDFhdEdtNmfSAfsBQVVfeXFMUG1jYWVFVjJOT3BCb0VTS1Q0aGJHeFhRTUMzZTNsSWUtLXk5MTNiTXJ6cU1RVnRiLVgySWI1Mmt0WFZYOU9MQkdMQlM0QUx3bzYzZ0ctaDFSdE9CWjlMQ2tyRWtNQnZmdkU2aHZmcXhrYjNpVWI4MTFBYUoyV0kzbXprWmRXUWlnOWVScXJadDhBQ0VaanQyTFI2NXJ0NHVRekd6dkJTdlpVeEpncVJZQlBGMEZVRWZnUGRfOHlrbnU1cHJKYjdtZDFnV1NEQ0daSlNKWThaT3dERkpHanI0Z1NObjZoMmc3RHdSaW5XTTE4WTd5T0F0b1hOOU0?oc=5"
+        }
+      ],
       "dpc": [
         "mgt"
       ],
@@ -93,7 +98,12 @@ window.BERITA = {
       "cakupan": "Jatim",
       "topik": "Politik",
       "ringkasan": "",
-      "lain": [],
+      "lain": [
+        {
+          "sumber": "Radarbangsa.com",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUGxodEszeU9UcXdsMThBdktFZGtJSE92cHYxekgzY0xfZTg5Z0t6cEEzQ2hub25QMUl2djJGakdFUXo4ek5qQkc3c0hCRDdlLXM4ZzM5VGx3V3gzM3pGRDg3b2gxWlJOVUkzSlZEUnZVOFhUNHdjZnNuLTFmcENyTnZ1dUxKZEFxQ0ZrUDJTNE9uYjlUWFZrMDJqcERqN0lrMWl3MVZoQkExdw?oc=5"
+        }
+      ],
       "dpc": [],
       "judul": "Iman Sukri: Pemulihan Gangguan Jaringan Seluler Nataru Harus Terukur",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQLU01ems0MnlaMTdDakRqR0lsYXVNdjRqYkJQQ3Z5T0NjcVJhTmg3Rk4yUjhPUlhMck5kNkNudWFROEdQVUs4eUxhMDJJeGdGYnVVandZeXA4ZU5Fblg4Ulp0S09EVHVlMWJuMzBOZ3ZiR01SM0syLVlrU0hMN19sdkZ4N2k0RV9kY09iZVdwYVJmNk55N2ZuaFA2em00RFgwc2RyTlpzS2E?oc=5",
@@ -314,6 +324,17 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNeGpaQWpSSlRHUFFodmRzTi1ZUTZVeDdIZmV0OFBlS1VaalludXMxRWFZajhaUmR4Q3NUTW42VE04OC1rZnRVRGN5b0N2dmdFdk02bmE5TVFsRzFJNzdBRzZGLTRjeElrc3Z6enJBVDhhbGYyQ3BsT1lEcmRCUkdIU21nVTFOTWNzOHBrdXFRYU5USVVFTkswVjNwV2FGWlNrQ0RIcUlsMUtLMHhDODZSa09XY183Um5yWl9nOE8wdmxjdWlmNzBjcUlDdm9Zb3ZE0gHWAUFVX3lxTE9wSEk1ZENoOFltZEM3V0dGcWtMT3Y2R19XS1lkRzZVRzRWVE8xS3dZalJBRXFTanI5Y0pIY3JZQnNlSm9IY3JrZHRSMFVoaGlmRlNSZktFZlhmOGs5Ri15WVNXd1BnMG9oanlLeWNIZ3QyUjZ4OHlNeTFPdlljWGktRE5DVHNqWEZPM3BEOGtzVldvZ3h4NHZlSGU5cXpQSkVNRUd3T2FkTDRTaFY2VWFBV19IazlQem9Fd3RJdjlrR2tham9ONlBPNXBGNXg5S3Vja3VuN0E?oc=5",
       "tanggal": "2026-12-22T03:17:46.000Z",
       "sumber": "SINDOnews Nasional"
+    },
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Organisasi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Musran PKB se-Kecamatan Cibadak Digelar, Perkuat Konsolidasi dan Pembentukan Ranting Desa",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNVy11MTh1M3lTYzJ3Vmd6c2FRaGZGTEhTQ0dCSThBT3lydnJab01xWmNqT0hZV0pOVm12WFFKVEd1VG15dURtbmhrVzNfcUs5bzAwZktLd05nQ0JBRWg1a0gtWnRZUWZobGhvRzlCRzNfbjQ3MmFfZ25YNlZfZUdpWWJpd20wN05GUVh3VGVOMWtwNExuOTJGdExIZlg3OVl5Wl83QlpOTWVPMTBieDNmZ3RpV2owck5kX0tXS0Z5QQ?oc=5",
+      "tanggal": "2026-12-22T03:11:00.000Z",
+      "sumber": "suarasiber.co.id"
     },
     {
       "cakupan": "Luar Jatim",
@@ -2947,17 +2968,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOSzUwbklqckstU2ljMzFUZUlyNGRCREc3NWYyNFc2Zm9FTlB4R1JkZDBCeFY5bk02c2hJUUdUU3A3VnVkM2JGaXRsLUZlU0ZUUUhjWjlXeUxLVHBzS3lzNkdaVFZkaWlaSG5Kc3JqazVOYUgzQkE2aGVBZzV6SE1uMFJhYkhxMG1vYmVGbm1JZl9ydS12Vmp1VHdQbm5OQ1VkSmVjQUlfT0ROaFlPa0lZcGVLU055eEJpZGtLVmN3VkRTemxaUWZPZDlySXhlVnpC0gHWAUFVX3lxTE1PS0taNUs4M2RiQjltc2J4WkZ5S1R0Tk5RVUtTWUVIajBpZ0NTUGZxVEZwT3NXS1VfbnY4ajRqTm8xZm16N2ZMT0tVX3Bxd3VTbWtCWnI4UkczV2dlQlQ5TndieFRwRk1DRzJCQzk2bWlhRUpYY1FOMzY0U3NDRDZZRWZ1dlpaWU10M2pCcnUtTnRzZlgxWG5ZNEhFYVVfQTVXdlUzb2gtV2NfbEVSWVZkeHJiT3lkWmhLcEs2MFU3a2tGWEVlYXMzYzkybl95T0hoSXZpUXc?oc=5",
       "tanggal": "2026-12-15T11:49:04.000Z",
       "sumber": "NTT Hits"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Organisasi",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "DPC PKB Bandung Barat Optimalkan Kader di Daerah Serap Aspirasi Masyarakat",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQeC1Ia2RhSTlsMW9GLVdwUmh1dUhOeHVwTzNRSm1yZVp3S3lJSktqNFQyeGVSeXJKZ1JCNEtyLTF2Vm5lLVdiV01rNlo5a1drZXBHZW5kR1JCNEdYb2ZoTzFvOXUtbUJuM1NpbGZBQlV2Ym5TbWp6aUJ6WEZYUXppQUhWcFZlVDdPdDJTT1d0WEwyN2s2eUphaHdJNC10YXF1dmNtZVNaeEtKNktIRGlySTBxMHTSAbwBQVVfeXFMTkVRUWFjX3FEQlhVbTZxMF9Cb0xFaTVmSGRZR3NYNUxBZFloV01zTlZncU1xMU1ySlpUUU0wRmZ2RjN3all1VFUzeEc2bDdhOVRKQUhRWTVlVGhsdUZjaFM4VWdiamRTQUVfdWxLX3dzMFk5bmtrajdDS3lNcEtMbzJIZ3NwRGVLSXZSWGlFMldaNk51alhUZFBkNFhDOU9VUjlfQTh3Zk85cDkxV1dSZWRXNV83OGZkdHZFM3Y?oc=5",
-      "tanggal": "2026-12-15T10:00:46.000Z",
-      "sumber": "Radar Bandung"
     }
   ]
 };
