@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-22T19:42:25.871Z",
+  "diperbarui": "2026-12-22T20:35:25.282Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
@@ -3051,25 +3051,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQeGtadW1ZUnJ3STV3MWJGV0ZYSV9EamhCSEY1d1lGNzlydHVhYnh0OU1wRDZudXpQNlpYT21JTHZyOTI0QjFaZDA3aHl4QWpwcGtuRmRkeG5UYldDd21jN1BTbEh0ZjNZQVZ5aEYxSmFqWXZoc01RWjlkMzlFLVNCenRHZDBVMnc1c0pMc1g3Q2NYNnRXUkVzLWlnbnA3bVJBOGdZ?oc=5",
       "tanggal": "2026-12-15T23:01:34.000Z",
       "sumber": "Posmetropadang.co.id"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Pendidikan",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "JatimSatuNews",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1sZGdERExLbVdOSkdwdFltcmhndmt1OGw5d3JjSmYyNDhCZXlPYnZXZWVvWm5EYjdxTzNPR0dTWWk0aVpHOU1KZzd0QWlIUkhMQmdUenljUlFGTko3bkFDSXMtbjVCeDNmdmFudjFibFJma0RFWEpsS3cyYm4tZFk?oc=5"
-        }
-      ],
-      "dpc": [
-        "mlg-k",
-        "mlg"
-      ],
-      "judul": "Hikmah Bafaqih Ingatkan Guru di Malang Tak Abaikan Sekecil Apa Pun Kekerasan terhadap Siswa",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPT21yVERKTjhJOGxGYm1pd1pCRHBnaWpMQnc0WWNhV3MyQm9yWEFqVU11RU4wWmxSeWtWQzVsdmdqcno2SkpOcHRTdzRDYkswNUdCVTRiT0x3MUxYNHJCVFpmV2daUEExdzdUTWZrS2dXalh2YXhwYTBNT2QyWERDeGVsa05JZHdrc2c2QVZHX19rZk93V1NPeHJ4WHo4cTdNUkY5eEJHVXk5NWM?oc=5",
-      "tanggal": "2026-12-15T20:22:26.000Z",
-      "sumber": "Malang Pariwara"
     }
   ]
 };

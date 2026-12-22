@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita-jatim.mjs.
 window.BERITA_JATIM = {
-  "diperbarui": "2026-12-22T19:42:38.523Z",
+  "diperbarui": "2026-12-22T20:35:38.872Z",
   "metode": "Google News RSS + Google Trends (Jawa Timur) otomatis",
   "tren": [
     {
@@ -14,14 +14,14 @@ window.BERITA_JATIM = {
           "sumber": "detikSport"
         },
         {
-          "judul": "Kalahkan Persijap Jepara, Kwon Chang-hoon Minta Persija Tak Cepat Puas",
-          "url": "https://www.jpnn.com/news/kalahkan-persijap-jepara-kwon-chang-hoon-minta-persija-tak-cepat-puas",
-          "sumber": "JPNN.com"
-        },
-        {
           "judul": "Persija Rebut Puncak Klasemen, Shin Tae-yong Soroti Performa Tim",
           "url": "https://www.beritasatu.com/sport/3050599/persija-rebut-puncak-klasemen-shin-tae-yong-soroti-performa-tim",
           "sumber": "BeritaSatu.com"
+        },
+        {
+          "judul": "Hasul Persijap vs Persija: Pesta di Jepara, Macan Kemayoran Kembali ke Puncak",
+          "url": "https://www.bola.net/indonesia/hasul-persijap-vs-persija-pesta-di-jepara-macan-kemayoran-kembali-ke-puncak-e87b42.html",
+          "sumber": "Bola.net"
         }
       ]
     },
@@ -53,9 +53,9 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-22T10:40:00.000Z",
       "berita": [
         {
-          "judul": "PSS menolak menyerah, paksa Java United bermain imbang 3-3",
-          "url": "https://m.antaranews.com/amp/berita/5933123/pss-menolak-menyerah-paksa-java-united-bermain-imbang-3-3",
-          "sumber": "ANTARA News"
+          "judul": "Java United imbang lawan PSS Sleman",
+          "url": "https://www.antarafoto.com/id/view/2935136/java-united-imbang-lawan-pss-sleman",
+          "sumber": "ANTARA Foto"
         },
         {
           "judul": "Hasil Super League - Dewa United Ditahan Bali United, PSIM Menang, PSS Bawa Pulang Poin dari Kandang Java United",
@@ -92,28 +92,6 @@ window.BERITA_JATIM = {
       ]
     },
     {
-      "kata": "x",
-      "volume": "500+",
-      "tanggal": "2026-12-22T18:50:00.000Z",
-      "berita": [
-        {
-          "judul": "X Is Down for Everyone",
-          "url": "https://lifehacker.com/tech/x-is-down-for-everyone",
-          "sumber": "Lifehacker"
-        },
-        {
-          "judul": "X is down for thousands — live updates on massive outage",
-          "url": "https://www.tomsguide.com/news/live/x-outage-december-22-2026",
-          "sumber": "Tom's Guide"
-        },
-        {
-          "judul": "Is X Down? Outage Reports Surge Tuesday",
-          "url": "https://www.forbes.com/sites/antoniopequenoiv/2026/12/22/x-outage-reports-surge-heres-what-we-know/",
-          "sumber": "Forbes"
-        }
-      ]
-    },
-    {
       "kata": "channing tatum",
       "volume": "500+",
       "tanggal": "2026-12-22T14:00:00.000Z",
@@ -132,6 +110,28 @@ window.BERITA_JATIM = {
           "judul": "Dijuluki Anak Magang Avengers, Seberapa Kuat Shang-Chi di Dunia MCU?",
           "url": "https://yoursay.suara.com/entertainment/2026/12/20/091500/dijuluki-anak-magang-avengers-seberapa-kuat-shang-chi-di-dunia-mcu",
           "sumber": "Yoursay.id"
+        }
+      ]
+    },
+    {
+      "kata": "vidio",
+      "volume": "200+",
+      "tanggal": "2026-12-22T12:20:00.000Z",
+      "berita": [
+        {
+          "judul": "Film Shout at the Devil, Misi Roger Moore Menghancurkan Kapal Perang Jerman",
+          "url": "https://www.vidio.com/blog/film-shout-at-the-devil-di-vidio/",
+          "sumber": "Vidio"
+        },
+        {
+          "judul": "Sinopsis Film Shout at the Devil di Vidio, Petualangan Dua Pria Melawan Pasukan Jerman",
+          "url": "https://www.liputan6.com/showbiz/read/8358732/sinopsis-film-shout-at-the-devil-di-vidio-petualangan-dua-pria-melawan-pasukan-jerman",
+          "sumber": "Liputan6.com"
+        },
+        {
+          "judul": "Film Shout at the Devil Terinspirasi dari Peristiwa Sejarah, Tayang di Vidio",
+          "url": "https://www.merdeka.com/artis/read/8358771/film-shout-at-the-devil-terinspirasi-dari-peristiwa-sejarah-tayang-di-vidio",
+          "sumber": "Merdeka"
         }
       ]
     },
@@ -158,24 +158,24 @@ window.BERITA_JATIM = {
       ]
     },
     {
-      "kata": "pengumuman tka",
-      "volume": "200+",
-      "tanggal": "2026-12-22T10:20:00.000Z",
+      "kata": "piala turki",
+      "volume": "100+",
+      "tanggal": "2026-12-22T17:40:00.000Z",
       "berita": [
         {
-          "judul": "Waktu Pengumuman TKA SMA 2026 untuk Empat Wilayah, Kapan Bisa Diakses?",
-          "url": "https://www.kompas.com/edu/read/2026/12/22/192500171/waktu-pengumuman-tka-sma-2026-untuk-empat-wilayah-kapan-bisa-diakses-",
-          "sumber": "Kompas.com"
+          "judul": "Romelu Lukaku akhiri puasa gol berbulan-bulan saat Fenerbahçe menang 6-1",
+          "url": "https://www.goal.com/id/berita/romelu-lukaku-akhiri-puasa-gol-berbulan-bulan-saat-fenerbahce-menang-6-1/blte73b00fba3f86e49",
+          "sumber": "Goal.com"
         },
         {
-          "judul": "Sertifikat Hasil TKA SMA Berisi Apa Saja? Ketahui Juga Cara Membacanya!",
-          "url": "https://www.detik.com/edu/sekolah/d-8808550/sertifikat-hasil-tka-sma-berisi-apa-saja-ketahui-juga-cara-membacanya",
-          "sumber": "detikcom"
+          "judul": "Fenerbahçe Hancurkan Erzincanspor 5-1 di Piala Turki",
+          "url": "https://centralbatam.co.id/fenerbahce-hancurkan-erzincanspor",
+          "sumber": "CentralBatam"
         },
         {
-          "judul": "Hasil TKA 2026 SMA/SMK Diumumkan 23 Desember, Ini Cara Membaca Nilainya!",
-          "url": "https://www.medcom.id/pendidikan/news-pendidikan/ybJdxxWK-hasil-tka-2026-sma-smk-diumumkan-23-desember-ini-cara-membaca-nilainya",
-          "sumber": "Medcom.id"
+          "judul": "Kojo Oppong cedera saat Fenerbahçe lawan Erzincanspor, Oosterwolde kembali",
+          "url": "https://www.tufutbolero.com/id/berita/kojo-oppong-cedera-saat-fenerbahce-lawan-erzincanspor-a7f6e2",
+          "sumber": "Tu Futbolero"
         }
       ]
     },
@@ -185,19 +185,19 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-22T15:10:00.000Z",
       "berita": [
         {
-          "judul": "Bank Loses $235 Million in Cyberattack",
-          "url": "https://futurism.com/future-society/bank-loses-235-million-cyberattack",
-          "sumber": "Futurism"
+          "judul": "Banks ‘race against time’ to keep your money safe from AI-powered cyberattacks",
+          "url": "https://www.cnn.com/2026/12/21/economy/banks-ai-encryption-protections",
+          "sumber": "CNN"
         },
         {
-          "judul": "French prosecutors say €220 million estimate for Credit Mutuel Arkea cyber heist not final",
-          "url": "https://www.reuters.com/legal/government/nbull-french-prosecutors-put-credit-mutuel-arkea-cyber-heist-220-million-euros-2026-12-20/",
-          "sumber": "Reuters"
+          "judul": "As AI makes hacking faster and easier, experts urge banks to patch vulnerabilities at machine speed",
+          "url": "https://www.dw.com/en/how-ai-is-raising-cybersecurity-risks-for-digital-banking/a-80268831",
+          "sumber": "DW.com"
         },
         {
-          "judul": "Hackers Hit French Bank in Massive Cyberattack, Causing €220 Million in Losses",
-          "url": "https://www.yahoo.com/news/world/articles/hackers-hit-french-bank-massive-192113130.html",
-          "sumber": "Yahoo"
+          "judul": "The Scariest Thing About an AI Bank Hack",
+          "url": "https://www.theatlantic.com/economy/2026/12/ai-hacking-bank-run/689857/",
+          "sumber": "The Atlantic"
         }
       ]
     },
@@ -4490,6 +4490,24 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
+      "topik": "Umum",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "detikNews",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOUTJfRHg1QllnaTQtWHhMNDNuVVY5a0dOZG0yOU5ab2hmOENXcU5wUU9HeEVZR25ZOWVLY2V2eGJBbUZXaWdLTmc2b0R4Sk9XUmZBN2FvTlBFSU1jNnphY0V4SXpXMVVfZ25NZlAzbEtlb1daYmFjR2lCTHZEZ3hhdldnSVRicEtGUmJKbHJSbDFwUlNOM1ZORXZacGFHaURHcE9HSHhn0gGrAUFVX3lxTE5SQ2g2cWZvR0llSVVnVzlBNExxSndQZXJuM3BJcEd5bHp1bXo4R0o2YXI5TWlkXzhTZUp6MmtacGtVaDQzU0lWbjNwMFdXSzFvVTE1TkQ1bDZfbFJHcHQ0cVVVLW5xci1qUGNscldfQVNGY2J2X1JFT29ZTHo0dEVKX1Nhdm16NkhQRWFPZ2xoZXYwWGg4eEw0OUVGXzFPb2l2TVd6TUdLQ2cxOA?oc=5"
+        }
+      ],
+      "dpc": [
+        "sby"
+      ],
+      "judul": "Video Serba Tertutup, 4 ABH Kasus Silva Tiba di PN Surabaya",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMm1XNzZObEJRVlFnZUhuMDhpTDFzSzVWdktZWll5SWpaMUxkQ0p4aUJKR0NCUFJ1WXlMeTFUWUJoTXZBTXlhY2E1X09VSzdsc21NN0Qtd2g4YlRfYnRHOVlPRlFzX0lKQy11bkhjSkR5VWpLRGNPTWZXN1gtMFZjVnl6MzkyTUs5dkVMWk5uUTBZUUZwNVJJS2FnQU9Uc0NsUTQzeUcwbnhQQXFhd29B?oc=5",
+      "tanggal": "2026-12-22T18:28:22.000Z",
+      "sumber": "20detik",
+      "hot": false
+    },
+    {
       "topik": "Hukum & kriminal",
       "ringkasan": "",
       "lain": [
@@ -4506,6 +4524,25 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNzg4Q0VrdE1qcGR5cjlkLXgyTkZIclhVa3F3YnM5VHFKZUVoUGd1RnZQSVI5bTcyV19wWUJLXzI4VVNRQ0s2YTlKMVJaLTR3ZWJWajdHMGRlUEpNZkh5dU83RVppbDJuemdtc0FFOUxuaExWd29XaWI2eFdJTWJGMWdLTmNsRDJYeUVSR0xNcW5FTEFzR00tUTZDWGo0QTJVazAtMGZ4eGFXRlY5WGpGeVF30gG3AUFVX3lxTE5oVEthZTd6SzFZMUdiaElKTFdMb1RteVpuNzk1MWhfRlN3bHVpRk9FZTJvY2tkeHlJMnBZeEYwMUVnYXV2anpnR0FXWUQtU2JMRTFadk1Ra2NVSEZ1SHlRNDFjdzZZNXlLUUZhbzV4dWo5YUdwLXFjbUF0QVJoWjNlRXVWRDRmbEdqdUxBbzdPSXhFQjJSbi1qdXpNRzEtdUZYU0pLbTlvdHVBV0RzU1NheDFqNDNoSQ?oc=5",
       "tanggal": "2026-12-22T14:57:10.000Z",
       "sumber": "detikNews",
+      "hot": false
+    },
+    {
+      "topik": "Olahraga",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "Suara Surabaya",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVjFFYm1BRU5ReXY4SmFHaDdZRzgyRGtIR00tTWVES29OeTBGM3pqZlJQNVV3UDBLTkVMdzBiaklBRGtEUl9uZ2gyWnNIWW1LUHpEdDdJNlZTMmhURjU2TXNJWDBMQTFYb2lGRnRwdkIyQzBRTTFSY2I0cHJadHJVWkhHbFQ1RnpaWmpoYlVYS25ZN0xydWF4RUtSdlg5NWFsek4zY3FKWlU5VXM?oc=5"
+        }
+      ],
+      "dpc": [
+        "kdr-k",
+        "kdr"
+      ],
+      "judul": "Dibungkam Persik Kediri di Stadion GBT",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE96VUtKdmlRX0lOSldoa2NVY0dUeWZTdk9jNGxHZkItbmZLZ1g0azJOM3EtLUoxZ2xRX1JuUERvbThINnB1c294dkItY0FiX181SWkyZDZYQlRrMVJRd252ZkF1OTZIdU1aWENCZEl0U093M2o2QzhHQ2Zn0gGCAUFVX3lxTE93NkRpSjFkR3ZKMHQ5SV9DaXJsX01BSkNiNUdoNGdvZ0pvaGg2X2VybmU4YnJXanpMUE16T2xNMVR1MktzaTJfUWg0YS03RFREb2V1Y1kxUDhiZDRJVEN5SnU3cTM5a3JHRDE2M1o2QXdwUVVuaHlQbXc1NlFpZVAtT0E?oc=5",
+      "tanggal": "2026-12-22T14:05:36.000Z",
+      "sumber": "Persebaya.id",
       "hot": false
     },
     {
@@ -4681,42 +4718,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOaUtrNnl0eEh3S19aRUVINDgtMEZHekhXUm5iV3FuRTZvZXBxYWppYmItc0lNcXpKeDZXcUVFVElfZzNodWswQ2VDMEgwYnBwMFR0b2FkQTJoVzNuWmQxMGt1ZWtqVDNlVFpzRFlIY0VVMWNSMVllTzEzN3FnNk84TUtKZDhjS1NCVkJENG1qVDJxTW9pbGpWaVpVMXNPa0FodTB6TVprYnRSZlVicWxodHR1V0hkdklWX2VWTWlJZV8yNVZDbUtJcEtkalljVy1kMVlsazhSWQ?oc=5",
       "tanggal": "2026-12-22T04:47:00.000Z",
       "sumber": "Pemerintah Kabupaten Pasuruan",
-      "hot": false
-    },
-    {
-      "topik": "Bencana & cuaca",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Antara News jatim",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQRjBodG4weGN2MU9TeTNxd2ZuWTBJZnltVTlCN19tQURwMUU0cXVRclZfeXY2YUl3b2hESGs2VGUtb1l3UDBLMWpQRG40b3N3WkE2ME1OMnljbHM4TjItUzJtX0RMaEpzUHVrSGdjVmFzS2pHdG9jY0N1VkNsaS1uT0x4ZUVyUzJpb1RXMUdRUF9kR3RoeXRGY2RCNkt5NnREaFJyWGd5UHhnaWtwVDAyX3Nsd9IBuAFBVV95cUxObWEzOXdDWi1CdHEtcjJFeTlHTUE0clhEUGo3c2o1VFNrcm9uWWtLcXZpMGN6djdOZHZHa3ZyaHRqOEpSbjYzYVJwZWhNXzczc1JTeE91RFpSNGN0RTMxSHVDcnVFMUZQOEJ1RE1ucVAtMkdpLXR0VENZcUVQa2JCb0tLOWNpQ1o5VDRMY2Z4RUFvclBoTlp5aFowaTZybURSQmVHNTdrNGdYTWNjUzJkZHFSdHR5bGdf?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "BNPB Tebar 24 Ton Bahan Semai Lewat Modifikasi Cuaca di Jatim untuk Antisipasi Banjir",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQVlRqTFV2VFFFUW9WN1lQNHE2a2tReF9rb0sxY1R4aTIwNjlKbDZPRE85SVhlaXdQamtpY1JOV29QcmRJTHAzcXBSVjJseEc3RjRkMHlaRFZPckozbExfRXNIMkc0TDNrT1dLa2JvaWxMcUNYTXB3SnN6bVVWbEJoTnFSM1FDaXhtZ2JHNFlYSS05QkxHUFQ2WFRDTWw3enNQZTlIWDkwTHpNTzVMaWtxYjg4Qy1SYnluU1RFVDc1cWF5NFBEUVZPTkQtdzc?oc=5",
-      "tanggal": "2026-12-22T04:40:02.000Z",
-      "sumber": "Suara Surabaya",
-      "hot": false
-    },
-    {
-      "topik": "Pemerintahan",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Radar Madiun",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPdm01NTNfOEIyTDVnWWE1R1M0RG12NWdTamtCM2h0MHp0WEZmZ1Q0ZzNodF9aOE5NNFN6azFlQWtIX2tJbHZpa0E0UWs1Zmh5ZVZFZHFWejV5STVpZm1lcnhKXy1hZGNUSnlOU1pjUHN1MDlxOXZhSzdQWmEteHJnVjVuQUF0RTRiUzVBWmNLNW5wVjVRRFp4RVdPN0ZoVG4wNWUyRUI2LUJSM25CVmpLaDJ1d0pKNXRDWUZyRTBucDVINUxybnJrUzA4cXdvMnBDWFRkVVBR0gHbAUFVX3lxTFBPUzFxdTdZV1pmNTBEdDJFQjJtcVBoUWppWDJoS0tmdy10cFdTc20zeFpTQXFYNFQ3QjFVUHBUWTZNVllORWxpYjdBdVFsRVkyZDF3cjlKMHNpa2w2VDZOQTVfVHBuN2p2SGliNEd1T09JQVBQT2hwcWtjX1FTZUJINklUSzdrZDBzdmtjbm1Xd0J5Q3ljYjlVTmFMLXZUSko0bW43QmdQYjZ6X09Cc1poT2EwVFpxQWt1V3QwclNCTVBzYnplSldwc1J4Y2JjT3pnOTdSbkpadVpOZw?oc=5"
-        }
-      ],
-      "dpc": [
-        "mdn-k",
-        "mdn",
-        "pon"
-      ],
-      "judul": "Antisipasi Pohon Tumbang, Pemkab Madiun Pangkas Pohon Rawan di Jalur Madiun-Ponorogo",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQQXB1NGNDV1VLTS1sdmhiOEpQb09pN2kzX3NmT04zSzNXWUhVdEhnejRiZmtSOE1UU3dSd0FIbjlnVlhNYmZiek41My01anVmNGRJc0xYQU1Qa1AtTE56TkdzWTBTa3VWaU5EdlhHMV8zT2hEVHF6ZkxpTnZvV2NZcHRsRkpzU2VQdlZFQTlzNEdtVElqeS16U1dkZGtyNHB0ak12NEVrdmZkVkQ4bG95ZEJNSHY5dFlOaTJFU29uMi04MVpwUDNEaUZDT1hDWXFsNjN3dWNpYklqQUE?oc=5",
-      "tanggal": "2026-12-22T04:35:00.000Z",
-      "sumber": "Portal Magetan",
       "hot": false
     }
   ]
