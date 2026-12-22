@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita-jatim.mjs.
 window.BERITA_JATIM = {
-  "diperbarui": "2026-12-22T02:44:44.790Z",
+  "diperbarui": "2026-12-22T03:42:20.628Z",
   "metode": "Google News RSS + Google Trends (Jawa Timur) otomatis",
   "tren": [
     {
@@ -22,6 +22,28 @@ window.BERITA_JATIM = {
           "judul": "VAR Usir Iñaki Williams Saat Athletic Hadapi Real Betis",
           "url": "https://peradaban.id/var-usir-inaki-williams-athletic-betis",
           "sumber": "Peradaban.id"
+        }
+      ]
+    },
+    {
+      "kata": "agen perlinsos",
+      "volume": "500+",
+      "tanggal": "2026-12-22T02:50:00.000Z",
+      "berita": [
+        {
+          "judul": "Mensos Sebut Data Desil Belum Tentu Akurat, Ajak Masyarakat untuk Koreksi",
+          "url": "https://news.detik.com/berita/d-8806714/mensos-sebut-data-desil-belum-tentu-akurat-ajak-masyarakat-untuk-koreksi",
+          "sumber": "detikNews"
+        },
+        {
+          "judul": "Daftar Bansos 2027, Ada PKH hingga Sembako: Siapa yang Bisa Dapat?",
+          "url": "https://kabar24.bisnis.com/read/20261222/243/2031398/daftar-bansos-2027-ada-pkh-hingga-sembako-siapa-yang-bisa-dapat",
+          "sumber": "Kabar24"
+        },
+        {
+          "judul": "Pemerintah Mulai Cairkan Bansos Digital April 2027, Penerima Bertambah",
+          "url": "https://www.cnbcindonesia.com/news/20261221054102-4-795800/pemerintah-mulai-cairkan-bansos-digital-april-2027-penerima-bertambah",
+          "sumber": "CNBC Indonesia"
         }
       ]
     },
@@ -70,28 +92,6 @@ window.BERITA_JATIM = {
       ]
     },
     {
-      "kata": "chelsea f.c. vs aston villa standings",
-      "volume": "200+",
-      "tanggal": "2026-12-22T00:30:00.000Z",
-      "berita": [
-        {
-          "judul": "Premier League LIVE: Chelsea vs Aston Villa - preview, team news, stats & head-to-head",
-          "url": "https://www.bbc.com/sport/football/live/c68x00pwg0wqt",
-          "sumber": "BBC"
-        },
-        {
-          "judul": "Chelsea 0-2 Aston Villa: Alysson scores twice but escapes red card as Joao Gomes sent off for visitors",
-          "url": "https://www.skysports.com/football/news/13623828/chelsea-0-2-aston-villa-alysson-scores-twice-but-escapes-red-card-as-joao-gomes-sent-off-for-visitors",
-          "sumber": "Sky Sports"
-        },
-        {
-          "judul": "10-Man Aston Villa Stun Chelsea 2-0 at Stamford Bridge",
-          "url": "https://en.tempo.co/read/2126137/10-man-aston-villa-stun-chelsea-2-0-at-stamford-bridge",
-          "sumber": "Tempo.co English"
-        }
-      ]
-    },
-    {
       "kata": "paris saint-germain f.c.",
       "volume": "200+",
       "tanggal": "2026-12-21T21:50:00.000Z",
@@ -136,46 +136,46 @@ window.BERITA_JATIM = {
       ]
     },
     {
+      "kata": "goran brasnic",
+      "volume": "100+",
+      "tanggal": "2026-12-22T01:40:00.000Z",
+      "berita": [
+        {
+          "judul": "Persib Tunjuk Goran Brasnic Gantikan Mario Jozic, Ini Rekam Jejaknya",
+          "url": "https://www.detik.com/jabar/sepakbola/d-8808472/persib-tunjuk-goran-brasnic-gantikan-mario-jozic-ini-rekam-jejaknya",
+          "sumber": "detikcom"
+        },
+        {
+          "judul": "Mario Jozic Mundur dari Pelatih Kiper Persib Akibat Cedera Panjang",
+          "url": "https://www.beritasatu.com/sport/3049882/mario-jozic-mundur-dari-pelatih-kiper-persib-akibat-cedera-panjang",
+          "sumber": "BeritaSatu.com"
+        },
+        {
+          "judul": "Ada yang Berubah di Balik Layar Persib Bandung, Igor Tolic Dapat Bantuan Tambahan",
+          "url": "https://www.jpnn.com/news/ada-yang-berubah-di-balik-layar-persib-bandung-igor-tolic-dapat-bantuan-tambahan",
+          "sumber": "JPNN.com"
+        }
+      ]
+    },
+    {
       "kata": "simak",
       "volume": "100+",
       "tanggal": "2026-12-22T00:00:00.000Z",
       "berita": [
         {
-          "judul": "Satlantas Polres Kediri Kota Perketat Teguran kepada Sopir Truk Selama Nataru",
-          "url": "https://tribratanews.restakediri.jatim.polri.go.id/satlantas-polres-kediri-kota-perketat-teguran-kepada-sopir-truk-selama-nataru",
-          "sumber": "Website Resmi Polri"
+          "judul": "Harga Emas Antam Anjlok Sedalam Ini",
+          "url": "https://finance.detik.com/berita-ekonomi-bisnis/d-8808528/harga-emas-antam-anjlok-sedalam-ini",
+          "sumber": "detikFinance"
         },
         {
-          "judul": "Pemerintah Beri Kelonggaran Operasional Truk Selama Nataru 2026/2027, Cek Aturannya",
-          "url": "https://industri.kontan.co.id/news/pemerintah-beri-kelonggaran-operasional-truk-selama-nataru-20262027-cek-aturannya",
-          "sumber": "kontan.co.id"
-        },
-        {
-          "judul": "Polisi Jemput Bola Edukasi Sopir Truk soal Pembatasan Angkutan Saat Nataru",
-          "url": "https://news.detik.com/berita/d-8807554/polisi-jemput-bola-edukasi-sopir-truk-soal-pembatasan-angkutan-saat-nataru",
-          "sumber": "detikNews"
-        }
-      ]
-    },
-    {
-      "kata": "perlinsos",
-      "volume": "100+",
-      "tanggal": "2026-12-21T23:20:00.000Z",
-      "berita": [
-        {
-          "judul": "Mensos Sebut Data Desil Belum Tentu Akurat, Ajak Masyarakat untuk Koreksi",
-          "url": "https://news.detik.com/berita/d-8806714/mensos-sebut-data-desil-belum-tentu-akurat-ajak-masyarakat-untuk-koreksi",
-          "sumber": "detikNews"
-        },
-        {
-          "judul": "Daftar Bansos 2027, Ada PKH hingga Sembako: Siapa yang Bisa Dapat?",
-          "url": "https://kabar24.bisnis.com/read/20261222/243/2031398/daftar-bansos-2027-ada-pkh-hingga-sembako-siapa-yang-bisa-dapat",
-          "sumber": "Kabar24"
-        },
-        {
-          "judul": "Pemerintah Mulai Cairkan Bansos Digital April 2027, Penerima Bertambah",
-          "url": "https://www.cnbcindonesia.com/news/20261221054102-4-795800/pemerintah-mulai-cairkan-bansos-digital-april-2027-penerima-bertambah",
+          "judul": "Harga Emas Galeri 24, UBS, Antam-Antam Retro Hari Ini Banyak yang Naik",
+          "url": "https://www.cnbcindonesia.com/research/20261222072116-128-796186/harga-emas-galeri-24-ubs-antam-antam-retro-hari-ini-banyak-yang-naik",
           "sumber": "CNBC Indonesia"
+        },
+        {
+          "judul": "Rupiah Lemah, Koreksi Emas Antam Minim",
+          "url": "https://insight.kontan.co.id/news/rupiah-lemah-koreksi-emas-antam-minim",
+          "sumber": "KONTAN"
         }
       ]
     },
@@ -2023,6 +2023,40 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
+      "topik": "Ekonomi",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "Suara Surabaya",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVzVuQ19pSGlrYXlXMEZueHNCVnJDYVlDa3RtWjBVbkpyZjYzbl9iVzNjaUhiam9lUGdSdlJ2WHAtNjh6bXM1ai1hOVFzaERSNG44YngxQXdCZGJONDFNZHduVDRCWHdsTXpIUWFYLVVQQnh6YXhCbHk4TFNGT0YzZ2kxVExLejhtdzBvN3c5TG9hVkgwUTNZMHBiTEVVMHdMM3Q5Unkwa3NQYW9WT2c?oc=5"
+        },
+        {
+          "sumber": "PANTURA7.com",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNekZVVDVRV3V5VjFBRW9MS0xKZlpmMzl5T2wtckgyVjFZcllTWTVWblFUV28tcTlDUm50NU9Dd0NXV0xDWGtWYUxNb2FqQmIzaWFJRWhFT29BbFl6TzI2TUVGX2pfVWE1SFBPM09GWUI3cXhPM3Z6T2Z5SktCVGhuUFNkdkVGU3ZOMi1VaTRPUHFHazVackdmVFdteU90RGdYWUVscW1weXJleEttTlk5eXY3QlluQQ?oc=5"
+        },
+        {
+          "sumber": "MEMOonline.co.id",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVERQdkxJbG4zY0p3TXhOSFRRSUptUGEzR0NqR2FWenBlTlIyeTZKVHJtbzZ5TUpHanBucXZVeWZPaHVVMFJkOGRrd0pvUVpLdThrUEdORElBcE9oZWktM1dGMldkaEtNWGRhOEJnMFVzWTIwSWdURVAyN1ZITXA5ZkctVjFCckt0YWpjYUxNakE?oc=5"
+        },
+        {
+          "sumber": "Sabdanews",
+          "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxNVEFUS0F3UmdhRGVRTVV0UUt3OEN6ZThLMkhQMUZXTkRXckhWaTRRczV0ekVrRGZTaVJ1UHdPZ25UUUs1b081VWd2WTdWcGUxYVJ2OHk0Z0x2ZlZuaVVVNWlsNnBQV2JhdDQ1RlQwTTNnd0RwRkJtVy1DdmdkR3BfSFh0djU2ZWJfOXp1TGM2V2szdVVGQS1WNzVVQ0NjNEh2NEM0ZlJTdzg3WmdpZFhUandZMlRjRjNQbUFPbVFjNElTQzFLMVN5cUtUMFpsMUlqRUlwdE9VbDZFRklDY1huMnFvUVRrY2d3emZGbnZwdGJRdkEwVzB5VDJPWlVSMGt5NFVGaXN3Y3l5RktPTlMzTnZLNGRudjZrMk5vUG92UTc3U2JJYWhLa3pDRjN2b2p5RVE?oc=5"
+        },
+        {
+          "sumber": "Detak.co",
+          "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPN0RVSFZTRk1lUlNWX3lzQ3lHSEVDU0pXUTRKNFRYTHpiM3VHNFBlaVY4QlkwSExhYmp2ZkN4dV8wSDM1NzQyY1A1cGlqbmVVTWtwd1NYR1lHWE5NMDNVYjV1U0piWk4tb3I4WERhQVIwaG5SaWdFVnpCc3FxREdDVkdFa0Eyd0FZdDdJdndFSmxJRDNnV3hWQzEyWUdIc2FoQ3djWnRRNmU5UXBZUE5CSV9sZTluVGs5a3dzeVoxSEp4NTFHdi0ycm1tWXJxekhtSzV3TVo3dEhlR2tINTdtTlRuM3JQOW52aElrTGo3ODJna1lXNTJDMkVnYVJ6M0JYWWc?oc=5"
+        }
+      ],
+      "dpc": [
+        "jbr"
+      ],
+      "judul": "Gubernur Khofifah Serahkan 15 Item Alsintan ke Petani Jember",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPb1F3dy1vS05xQnVMQ0M3czVLWmFkQzl0N1B6TV9pcHkzYkd0czMwR2ZGNnRpWjlRbFprUERqY3pPTGY5Z01BckgzUVU3MXljLVc2QzZ6TWh6QmdxcVFRZzg4YzZQMWI2Rkx2bDB4SjRhajNSYTFiWXAzT0xVOGNQemdUWnJqOG90eHFtc3d3Nkx6eEpfMm9TdWRlLUlIcGp0cGJNZFJQZDPSAa4BQVVfeXFMUFl3d19xSWJXbUJMZ0tvTklhYy1EOFRoWHVRbXBIWWZDZU1RNG9sY3hTSFEtM3J6QVVNQTBOaFFQcmRfMWd5S1Rfa1dFTWo0NHY0Z0Y4Y3luRGVEZTV0VEk5bHU5UDZ0ZFVYYmdZRzBvbGR5UWJQNFVFeHFENWFiSjZXSHhrc0tyc2RlendHd0NmMkN6ZmdNMFZURjlUeUQ1Q2MxUm9jUU92WWZPeW93?oc=5",
+      "tanggal": "2026-12-20T15:00:48.000Z",
+      "sumber": "detikcom",
+      "hot": false
+    },
+    {
       "topik": "Bencana & cuaca",
       "ringkasan": "",
       "lain": [
@@ -2563,36 +2597,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNWVFIZjlnNm52UXVfM25waXVNR004c0RTNG9YYVhyNXJlclpyRFZXSlIwa25PTU1MVWxJT3daT0hvam1MZ3ZPeGpNRjRtQUpEcDZFcklYX29rcm9Qc3c2Q05nQVBxamFmYUFmM3RvM1JvNWpwUW5ON25qWFR1bWNrWUMwVDlzdU13cEczb1VLWkxQNlFFTmkzZG5sSEdWU1ZNWlV2X3VPRGFSLXZ5eE5HS2J0Snc1YW9Yd2hfTXlNUGNkNUhCWk9HX2xOMnJqWldqTG9zeWFhbWluTTRHWVE?oc=5",
       "tanggal": "2026-12-15T05:00:12.000Z",
       "sumber": "Bisnis.com - Surabaya",
-      "hot": false
-    },
-    {
-      "topik": "Ekonomi",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Suara Surabaya",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVzVuQ19pSGlrYXlXMEZueHNCVnJDYVlDa3RtWjBVbkpyZjYzbl9iVzNjaUhiam9lUGdSdlJ2WHAtNjh6bXM1ai1hOVFzaERSNG44YngxQXdCZGJONDFNZHduVDRCWHdsTXpIUWFYLVVQQnh6YXhCbHk4TFNGT0YzZ2kxVExLejhtdzBvN3c5TG9hVkgwUTNZMHBiTEVVMHdMM3Q5Unkwa3NQYW9WT2c?oc=5"
-        },
-        {
-          "sumber": "PANTURA7.com",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNekZVVDVRV3V5VjFBRW9MS0xKZlpmMzl5T2wtckgyVjFZcllTWTVWblFUV28tcTlDUm50NU9Dd0NXV0xDWGtWYUxNb2FqQmIzaWFJRWhFT29BbFl6TzI2TUVGX2pfVWE1SFBPM09GWUI3cXhPM3Z6T2Z5SktCVGhuUFNkdkVGU3ZOMi1VaTRPUHFHazVackdmVFdteU90RGdYWUVscW1weXJleEttTlk5eXY3QlluQQ?oc=5"
-        },
-        {
-          "sumber": "MEMOonline.co.id",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVERQdkxJbG4zY0p3TXhOSFRRSUptUGEzR0NqR2FWenBlTlIyeTZKVHJtbzZ5TUpHanBucXZVeWZPaHVVMFJkOGRrd0pvUVpLdThrUEdORElBcE9oZWktM1dGMldkaEtNWGRhOEJnMFVzWTIwSWdURVAyN1ZITXA5ZkctVjFCckt0YWpjYUxNakE?oc=5"
-        },
-        {
-          "sumber": "Sabdanews",
-          "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxNVEFUS0F3UmdhRGVRTVV0UUt3OEN6ZThLMkhQMUZXTkRXckhWaTRRczV0ekVrRGZTaVJ1UHdPZ25UUUs1b081VWd2WTdWcGUxYVJ2OHk0Z0x2ZlZuaVVVNWlsNnBQV2JhdDQ1RlQwTTNnd0RwRkJtVy1DdmdkR3BfSFh0djU2ZWJfOXp1TGM2V2szdVVGQS1WNzVVQ0NjNEh2NEM0ZlJTdzg3WmdpZFhUandZMlRjRjNQbUFPbVFjNElTQzFLMVN5cUtUMFpsMUlqRUlwdE9VbDZFRklDY1huMnFvUVRrY2d3emZGbnZwdGJRdkEwVzB5VDJPWlVSMGt5NFVGaXN3Y3l5RktPTlMzTnZLNGRudjZrMk5vUG92UTc3U2JJYWhLa3pDRjN2b2p5RVE?oc=5"
-        }
-      ],
-      "dpc": [
-        "jbr"
-      ],
-      "judul": "Gubernur Khofifah Serahkan 15 Item Alsintan ke Petani Jember",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPb1F3dy1vS05xQnVMQ0M3czVLWmFkQzl0N1B6TV9pcHkzYkd0czMwR2ZGNnRpWjlRbFprUERqY3pPTGY5Z01BckgzUVU3MXljLVc2QzZ6TWh6QmdxcVFRZzg4YzZQMWI2Rkx2bDB4SjRhajNSYTFiWXAzT0xVOGNQemdUWnJqOG90eHFtc3d3Nkx6eEpfMm9TdWRlLUlIcGp0cGJNZFJQZDPSAa4BQVVfeXFMUFl3d19xSWJXbUJMZ0tvTklhYy1EOFRoWHVRbXBIWWZDZU1RNG9sY3hTSFEtM3J6QVVNQTBOaFFQcmRfMWd5S1Rfa1dFTWo0NHY0Z0Y4Y3luRGVEZTV0VEk5bHU5UDZ0ZFVYYmdZRzBvbGR5UWJQNFVFeHFENWFiSjZXSHhrc0tyc2RlendHd0NmMkN6ZmdNMFZURjlUeUQ1Q2MxUm9jUU92WWZPeW93?oc=5",
-      "tanggal": "2026-12-20T15:00:48.000Z",
-      "sumber": "detikcom",
       "hot": false
     },
     {
@@ -4032,6 +4036,26 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
+      "topik": "Bencana & cuaca",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "Website Resmi Polri",
+          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQWEk5TDNONjM4QXk3MWhXLVFrdjA4YzVCWEhRMjNSaUhRcm5odkN4MHFJN3lLTjBYOVhNR1k3MGljaGZJbXZXX1R4bEowQ20wRElUQkhIbmdxVmxHZi1DcW5oZG1lWjdOcXlwc29HNlVUeEpNQTdrcW15TlFpZ3ZDa0VNaU96RE1ianZuWC1Dd2NZQ182QXRRb3pQeHBzb0VyaFFRTFRwTG0ta1NOUWhEVU9pQ3VJMWVJaDUzbENKWE04dkxGd3VQWmpXRUIzd3I4N3NvMDFMT2tzaU85NFhoNWt3eEUxQQ?oc=5"
+        },
+        {
+          "sumber": "pontas.id",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOUmVRRTNEYTU1TkpBZENOVWROWnBYVy0zc1NScFRMUmNRWjdrWHZaLUpRQkdwdWY4WUtqTWw1WkVFYnBRSzlsTGd4TmMzRVJ5eEdqTERVam5hRkpRX2c0OFZldElURzNMX2hGV2tsa3FjUElMVjhfQ1F0ZWN5bHFtVlJFMWZfeWJDQmNITS1scHVOYkhUNGszV0xDODBLMnNfR19hOVlFTTVKQm9HbUpVZ2ZPVGJIbWdONjNVX1BmcjhGUi1YTnNPNmFQSVk2T0E?oc=5"
+        }
+      ],
+      "dpc": [],
+      "judul": "Pimpin Apel Operasi Lilin Semeru, Kapolda Jatim Perkuat Pengamanan Nataru",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQMzdPLVl2OWlVYVJXUmlyeEtreUZnQklQNnZ4bDU2SnhDbmRFelVOLU11OFdmV3REZ2c1SnlUVHp4RmNFOTMzWXVHc0ZUM2ZGdHhFaW5TMWhKWlV3bUs0R3RfMEhPb2dma1lZM0ZYUkVMdTBaaFQtVldIbmN4R1BieTNTM3RzZTR1MTJFUFRvbG5yYU9IeXJsTWNURGdEWlctUmJuSFoySUNwRkJOTlh0M0JR0gG3AUFVX3lxTE5SZ0ZJelpkMUhxdUFlUm5zeGEwTjlOY3BjZmtvaUNOOXhIcTY4R0d1Q2htT19maDRnS0c5cFZ0SnlpSEFaWF9EY0FycmpTYVlqMko1cGVFN1M5WFdVRjVieFFMdHczTlJBVlNDclV5REctNGpzZmFLejFWamRtdkpIUUNpQ2FBZnV1Um9nemFxZkVDNGF6cGN6VGQySlRsX2RvNV9NLVVoUGJzX2lLeHBuRjlUV25udw?oc=5",
+      "tanggal": "2026-12-22T03:06:46.000Z",
+      "sumber": "detikNews",
+      "hot": false
+    },
+    {
       "topik": "Hukum & kriminal",
       "ringkasan": "",
       "lain": [
@@ -4160,6 +4184,29 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQdWZVa1JQMm8yNFJHcWVueWZmbGZ0T0pjRjZ6MlFwM0lxTzJiSVg2SUxma1NIc3RqRVhNQ1g4bHlWTzNzQXFPNFhORU9UM3o2ZjI3OG0tYlE1eUQyd1dOWWI0Q05JaGRnVFhkdzB0TVdKSmlBcVNJSlAzbHRzZ01iZ29KbUV3U19yYl9kbnZ0NDF2V0E?oc=5",
       "tanggal": "2026-12-21T04:08:56.000Z",
       "sumber": "Antara News jatim",
+      "hot": false
+    },
+    {
+      "topik": "Umum",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "Suarajatim.id",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOVkxFa0NYcUFoNmtYWEdvSF9rV0Fvcmpla01sdG1DNEtuaWk5TUp2R2Y3WmhjT2RrTVpDdkdWd3J2ZE9fQXdfTENBT1RHVTdzaThNZk96M1ZRSnFLYmlfek1iVDQxbTVJX0p3cEVIdnczWkNCZHAtNEtTODlOSDRXeWR5VnZ0U083RFJtUE5RanFjcERzdFZfSW01MU9MQXhqRVhfZ1phNTVlUGVIbnZiTlctN2U2TVcxN2tCWFVKMGRpZHVHVmlndHZLRGNKMlJNeldJZlVqTdIB3AFBVV95cUxQQ0FQZGlBbmw1U0tjVElVd0tmNURmME9hcHpFMnY0d0NTaFkxOTNCQ2RldmFoQWV1aFlKOVhMWVlBZ216ZU14U2xEalhPNHhTUnV2dWFSTFVuZ3JGQ1dJSnBGSUdQYjhEa2pjTTZyYjFtVFNJZkZ4WS1TNVVzb0R4andFQmo5NmpiLUtXNG1pNHFDeThhTlJPWjZld21Kdklhb0Zvc0xndlJ6STVULTB4RVV4WW1rY0FoV3NPWkdjSjEtQXV2UmhJZmk0R0V0NkNNY2hTM1d6VE9ndmZl?oc=5"
+        },
+        {
+          "sumber": "ANTARA News",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQU2d6YVg4Q3JwVHB3eW45Wk0yNVJYS0ZvbkNpWkFGUXIySXRHVVJ6dkNRNy1KbTVSRm9xSDlPdGJfTDF6WTQ4ZDJvVVE1Yk9iRmlGbVV2dWJHNUZIbUZxNmM5N0pIY2ZRZ0UzRmZtTV9pQ0p0T0tJdTFMcVNJVkNRRktBcFBpZVFfWGE3OFJPMDdYc2wxVXBMcFUzUkN6YUZjaVI1aU1ERS1FQdIBrAFBVV95cUxNalMzUlpzbnVrWHBwSFlaUzJnQ2g1MkQyODhGdnV5MlRleHVxb2k3Y0FqWHY3UEFmNjc1YklTLW9aV1BtSVBLMmZlQVlSOG5xZXctd2ZvMGFZVHo5dFJFcjFuUDJfRHp3UmktMDR6WHR0dklQNWREbFdJOS1vVFZOZXpSVTJXRnZxUUZQQXRxck1GNlNyN2xnOXNJdTZGYVdOTlpCdDEzTHlaOW5T?oc=5"
+        }
+      ],
+      "dpc": [
+        "jbr",
+        "bwi"
+      ],
+      "judul": "Jalur Gumitir Akses Jember-Banyuwangi Ditutup Total Hari Ini",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNVjF0WWxBZ0ZfWWNEdUY2ZzQ1N0k2aHdqS3oyRHhKaGtqMHp5eXp1TDRFQWExN0NUX1VQRkdPNjFhOUNLWUwwMTBJSHQzdXZ1bFhHSHFRZmtWUVlfa1NPWXRqc1B0QUtLUGN4RTJjQlNjeFRwelJTQV8xWU9GQU9XOHJhcTFBQzJsRzg3YVN2bHlyNFgxWWQwZmZOODBFVkVXaWfSAacBQVVfeXFMTTRXbUFJa0c4dVpPbFhUbmZGR3h2NU5zWUtDYUtqY0JaLVhlTHRkeXJUOVRwaF80cC1fRnpGU08yNUNUT3EzdzV6dC1uYmxPTkZXU1FJb0VpaVlJTU9pNHZqdWRZT3pNRU1rZTlGSUtsZXFEY2NHcE5ybnFfaWdKT2s4dmRHemlTX3RDZGpSUWY5VjZVNkRSdm04akRnQzZab1dKb25xWUk?oc=5",
+      "tanggal": "2026-12-21T01:20:27.000Z",
+      "sumber": "detikNews",
       "hot": false
     },
     {
@@ -4910,38 +4957,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOaXVtOGd0eGZ2STZDTnZnMC1SY0U1SW9WRWpwXy1QeVpLZGpYSmYzbHdzTU5YQ3dfM09kS1NpZkMyQVJXVFFoQjhkN0tVY2N3QXhOYUNBTDJRM1FDaDdqQlhiQy1WNjVWelJ5bjg1UUJMUjItQVJvMlRtMDFVOEYxRTdGclNfcFZSRlAwQXlJMzd2Y2NlazA3eEg4aTl2ZjlYY0ROampLTkdJQnBSaENIeFdSbW5Sdld6aHc3N096ZF84V0Jk?oc=5",
       "tanggal": "2026-12-21T15:17:00.000Z",
       "sumber": "TIMES Indonesia",
-      "hot": false
-    },
-    {
-      "topik": "Hukum & kriminal",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "detikcom",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNMVZUeTZqYllPYzVQVWVqMkMwOWZDTW1FaWJ2RkNqUG9peXVRLXRacXQyakZxZnp4ek5BaGlqTmpWcmdFN0YxRHU4VThya2UzWDhBcUdiZ0N1S19WYVRZQkRtZHZMSW5GQjcwVm9yQjJUUjVtV2VHREtHemFIS05Ra3UyQkZlNkhFaGNVQXUxbTVtQ2V5d190blIzS09TTnNVVndHeHFjblI1cC1STUdmcGZHRENVZVhadEY3YUUyNG9YaDTSAcgBQVVfeXFMTmF2LS12akVpc1dJcHdzQWk2dFNvTlVFQzhBdTdJa3VGaUx2VkE5TzU0X3dIbkVTZ0t1bHNzM1MyQXA0SllhY0NvUWNmamtzS1JuQkJaUkhxZ0pDNVVBeWtZMzNpNjMya1BZOVhYSk9ka3VRNzRuSldwVkwtSWliUFBMN0J2bllBTTdIUlVJdzZDZWRyWEZtZ09tdkl1VGswLXlzM3NEZUVDYmhrOEpLQWVVS2YzeS1Ka2R5U3plVVhMLW1nRHpLdWQ?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "Sita 14 motor, Polda Jatim ungkap jaringan curanmor lintas daerah",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVGJjZ3FCeUY1WUdoVjFCNHNBZE42a1dnem10c1d4RjNHMWN0dHhFTUVYYjZIblNsX3BfdTd5TXBNNVp3bUZsckFYRHFMbGRYc0xMLVdVQWNfZnNxeUF3N2c0cVlwMnlhcndBUURaNjZQd3dJcFlLSDAzNGFjR1Q5RlRTRURhazdUZlFYdXpGbEQ2Z1hoZzRSc2RfYWs1SmlmTlpnc0EtNUtXZ0sw0gGyAUFVX3lxTE1OVnpyTFF0ZndZeXk3ZGVjZm1EUXd6Q1FOQ01iYVAwWDhKenpoNEl5UTVKOU44UGxwbGc1UFdobW5VZy1UNWVYRWJLUDFFNENEYXFqUllTUFIzT0dXVFJHMjBKSFoxNGxJN1F0cWlwM3lDUWNFZjVjSVRkaWlBMV96RXN4QW5vSkVZQmRGMjY1QkZuR2tMMl80Y0RPTUFvOGVFNWRITHp5Yk9mQkkzQ0s2OEE?oc=5",
-      "tanggal": "2026-12-21T13:10:01.000Z",
-      "sumber": "Antara News jatim",
-      "hot": false
-    },
-    {
-      "topik": "Ekonomi",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Nusantara News",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNendVd2VCU1lIdE1TN1I5cUVSN2lHdjBJNlhSRTZxaUhYbWVidGhBRGJ0UUdrWVJ6OXMtZ00tRWdMc19YZ2xmTXVTcng4M0JydG9wUWhvOExDZmEtc0ROUTFPdVlFaXJqRXRlYWx6ZDJVZC1tVV92d05neVZEWXYwbGVRWVJIYkI1Z1U0UklPS3Fnb0hnVWJUbndacTlwWGY1MVljUndfbmthVDhJclJsY1RFbkVZZnF3bDFvRnF0cE5tXzA?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "Khofifah dorong pelaku ekonomi kreatif Jatim tembus pasar global",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQ3ZCRHlFNXhsay12YXJNSnhZdVlXVTBYWHRKWGo0R1VXT3QyYk1tQnlEb3pVUG1GRjlHMFFtN1hVNWVwcEJUUDAxZVlOeEV6bDFmbjh2Y2NOTHllYVNsd251OW1XVktZckYxN0U1TWpieEp3RzVvTmpLMDZ4cUFCNm5idTdXbllOWFJ0THJWaDlvbExrR1NXZ255M2RZWGEzaEtzV0FSb2RFUdIBrAFBVV95cUxPa1Z0YjZqZFpVUFludnJPcGc3b2pqay1GU2dYOWQ4V01YMTd0RUE2R2p1WEtRY3FTR2lxcTNCODdLTTBWQ1lETVRKb0JvOW5MSUxLV0UzcS1CS013NUhmcVFrVEhNbndTYjZwb29nOVBaOUFDLTE2emRCcnRfSWNkMVd3VzdJelJFZWh4aDBsSkdqMDlUMjRBak8xWlFzbTRHNjNhdjBJd2dGMlBB?oc=5",
-      "tanggal": "2026-12-21T11:04:55.000Z",
-      "sumber": "ANTARA News",
       "hot": false
     }
   ]

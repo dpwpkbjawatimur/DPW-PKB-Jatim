@@ -1,8 +1,54 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-22T02:44:34.143Z",
+  "diperbarui": "2026-12-22T03:42:09.874Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Ekonomi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Hari Ibu 2026, PKB Dorong Perempuan Pelaku UMKM Naik Kelas dan Berdaya Saing",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOaGpkN2I2WjNfTUd5SUtsYlZINnZlcjQ5SXhKeG0wSGg2c0FQMlh1QnpYTndFOU9tYkNGNHViRTB2NXdQT2NFOHd4LThuZW5fR29KMnpISVhjVFdiMlgxZlh2OThZUGE0N01TaDlZRl9acDQ1a1RxTTR1bHJtLUZlREljYk9xektkU09lSkR5ZTBaV2s3ZEJvQ1BRbURvVlU1eWJKRHNxV3FhcGJhWVkzRUZ0aw?oc=5",
+      "tanggal": "2026-12-22T03:37:48.000Z",
+      "sumber": "FPKB DPR RI"
+    },
+    {
+      "cakupan": "Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Waspada Calo JHT! Arzeti Bilbina Kecam Praktik Pemotongan Saldo hingga 50 Persen",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSm1KbDVTVUVhelExWEZETGFVVUs1WlMxbGdQSDlJaVR5Yk9xS0tvVm56QlhtajVCV3NqbFh4Q0x0ZFJNQkp5QVEyNVNnNzhCYl9iYVNWeTlOQUlLX1RPVWptSnJUcnB5YktLeE1FbU1sbWZ4MkpFOUZJaUtiaTRfUldIWnQ1SW9hZ2FBRTNTeFVGVXBtcVVjM3p5aTk2ZVpWOWJIdFpxQ2xlbms?oc=5",
+      "tanggal": "2026-12-22T03:32:06.000Z",
+      "sumber": "Nusantaraterkini.co"
+    },
+    {
+      "cakupan": "Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Peringati Hari Ibu 2026, Ratna Juwita Sari: PKB Soroti Beban Berlapis Perempuan akibat Krisis Lingkungan",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNVWNSMlZiSkxJbGRaV1lKUTh4MlQ3bjdocG1fTFVzTzJnWk52UkIwbWNKbWl0dFplbHBUT0doZXVPV013QU10MmRvWllBZWIzTWpXTU1vOFJIUUgtLU8yNUFIUUsxTjBjMWdzU2pMRWZxRUpQVk1OLWVUUnRhWG5CZ05TN25KSjNXMkVSanlJZzY0MFBhTXg4cnNHVmpjZ3FVOV9PR242XzZ6VGZQeTl0N2FIZF8wY01nS0pPd3ZOUDRPbV96aTRoYk9GYXR4eFJKam43WERTTQ?oc=5",
+      "tanggal": "2026-12-22T03:22:14.000Z",
+      "sumber": "FPKB DPR RI"
+    },
+    {
+      "cakupan": "Jatim",
+      "topik": "Kemanusiaan",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [
+        "smp"
+      ],
+      "judul": "Fraksi PKB Sumenep Bersihkan Drainase, Cegah Banjir di Kawasan Pendidikan",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPazVSOENXZk9pQ3JCd3dvaHc0NUV2LW9FNlRiWVZTcjVqUmJjdWQzaU12QmZUN19uYk5hZkxSWmx3UkZscE9vYWVla29QazExaF9pMmRKV3BheWRaR195dUJNXzBfVzdiNTU1Q1poS2FHWG5kU2ktd005N2lsMVg1azNZeDRQdWFUbU9yeEJMUTcxZDFGWlhuZ3JSMkdXU1BXY2Exb2hNVElFYVZPeHh3c3JGLWlSQQ?oc=5",
+      "tanggal": "2026-12-22T02:41:00.000Z",
+      "sumber": "RRI.co.id"
+    },
     {
       "cakupan": "Jatim",
       "topik": "Pemilu",
@@ -2795,33 +2841,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQWThoYzBBUmN4aldGWnNhVkN4UFZmbUo2T2NlOENHZ3lLSjMxMkc0MGgzODNDR1loNkpCeS1TbzNZcGZ3UldBNTVwbUR5T0JvRDRJLWJWU2hpVU1tR1ZJbkJCYXBoRS1EMUZwN19sazYwVmo0Z3AyYjhIdmZqSk5qTmQ3WC1RYVdZU2ZKZ2lIUjZXdXpEdk9MOHdNNHkzUGc1VG4tNVJiQjlNWXJLcHAxbDRycjhSSE55VzFHb3lfVEhFM0lScWc?oc=5",
       "tanggal": "2026-12-15T04:02:00.000Z",
       "sumber": "Radarbangsa.com"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Minyakita Dijual di Atas Rp15.700, Nasim Khan Minta Satgas Pangan Turun Tangan",
-      "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE5HMDNlaV9wMGpBbnVSOWhIT2poNVB4RU9pUHA2aUhjUEZCQ3lGcnZFdkRGcjdpeTdMbDdqRXVVNA?oc=5",
-      "tanggal": "2026-12-15T03:27:00.000Z",
-      "sumber": "rentak.id"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Ekonomi",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "jabarekspres.com",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQak9tdzZHX1NfQ0RGdENvMkltaVg3V0ZtM0k4ajZIblJienBPWmU0cm9Pc0pLbEo5SE1qbGVpalRwTmNPTV9wZ21DbC1sRkI5MG82OUEtX3NjTXFoU2Z6SllqcFpScUdPOXM3SmhobmlWbFlKZFAxMDU1UTBqUkpNOXc3R1NPR0VBS2JnaHdzMWJVNDVycTMzQlRjSzNMNkNGek9vazA2NUtia3lNeUZwbFM4R2NxcktGTHc?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "PKB Bandung Barat Instruksikan Struktur Ranting Kawal Masalah Agraria hingga Jeratan Pinjol",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOS2g4d3h5V1Z2ejNtVDBhZ3l6d3dhS3pQaGZNM3JVSzNMOUNHWTRNeEFRS0pOUURCU0UwZDVBRmVKTDdTTVFMbUxUVy12NjFnbmt1aXVWMk55LWRheXZuRTNTYkQ0MzlzdWRRc3ZvcGhpdi04ZEZyOVFTZDdvZjBmWC1tN1NuMmtoSmExMFVkNU1QR1RoNHptQTZBWFFfOU9nWldVaEhReDJmRzIzX0dlV2d1WGlVWUdzS251cTYtNE0talJlOVhxUFl3?oc=5",
-      "tanggal": "2026-12-15T03:14:26.000Z",
-      "sumber": "Kanalindonesia.com"
     }
   ]
 };
