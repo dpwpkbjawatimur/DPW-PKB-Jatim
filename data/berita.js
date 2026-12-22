@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-22T15:40:00.868Z",
+  "diperbarui": "2026-12-22T16:40:49.965Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
@@ -13,6 +13,30 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQzBfei1PVHlkMC1WMFl0UExCclAtX0ZtOG0yTFJ5c1dUZnJNS0JCSjEyRlZGYW1lSVFoTVlYNC04YVg5d2VqQS04X3RLWk85TU1PMDJHc2hScjNvWEpiekJPNFYyZUZxZFpDMmlZMXFiTzRhRVBTOUtTdC1NWEF0b3ROeEZrQnVhOG00eWU2TmY5bGRfNTNjT2dQYlUybXhQaHJydVk3MGV2N3htdzBBZkRR0gG0AUFVX3lxTE1GTHlnOXppczlIUHk2aDJWbWRfSzJ2cXk1VW9vMTA5Qlo2Q1dSdzJRQUMwTnZCZjRWNTlTWF9VOHNacTlyYXJnTl9GVzZLNFRZTGpSUG9MVjlHUTFGUXJzVjJiRGRLZFUwX0Q4b2dlY2pJVU12SzJrR1I0MGdybjJ2d1E3QVpxMy1XdWdmYmM3aGhMdDFFNFhwbWdVdHZaRWQyR1dJako4RXdUR1cyVGpFblNCTw?oc=5",
       "tanggal": "2026-12-22T14:58:25.000Z",
       "sumber": "ANTARA News"
+    },
+    {
+      "cakupan": "Jatim",
+      "topik": "Legislasi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [
+        "lmg"
+      ],
+      "judul": "Wilayah Fraksi Pkb Lamongan Luncurkan Gotong Royong Bersih Drainase Di Jalan Pahlawan",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSXladXVEcEw2TG5mZ2VmcllaMDFWUTZrUEZxN1N5SkRaQlNLOWY1WVhWeTEyQTlkeVpzYUJqcE5kN3pibDFfVGlBODBCMjJMbEJRbnFiYzIzMF93WjllMW1YOFJZVzF5NWNxcjZJNGtrb1F4cHg3dVM0NzJ2a1RwdV9mUml2V3djWmlQaHJZbWZiNGRmeGJFSTBsU0pZVVIxU3o0Xzl5ZC1BbnNVMmc?oc=5",
+      "tanggal": "2026-12-22T14:48:15.000Z",
+      "sumber": "Liputan Jatim"
+    },
+    {
+      "cakupan": "Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Momentum Hari Ibu, Anisah Syakur Desak Negara Perkuat Perlindungan Perempuan dari Kekerasan",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNNV83SF9ONV9GSUVjWXhid2JFUGlkR2NveGxRTGF3alBUNVM5bTROT29TRUl6ZDFjSGw5eUFkS0xYWndseUNkVmVaWHFnUkFFMUdYN1htMmVpNlpxaUZhSFBWYUs4Qy1reFJlVDNQRkZBU2lmdW93R1NOV2lDcWVLX1Fta2pOUWxDeGtuczFMdUdkYnZkWkRBc3Zya1UtYzFSckdlMkp2aGFTbkdiZzF3ZGhUVFZ6amVPOWNvOXRBNA?oc=5",
+      "tanggal": "2026-12-22T14:27:03.000Z",
+      "sumber": "Liputan Jatim"
     },
     {
       "cakupan": "Jatim",
@@ -790,7 +814,12 @@ window.BERITA = {
       "cakupan": "Jatim",
       "topik": "Ekonomi",
       "ringkasan": "",
-      "lain": [],
+      "lain": [
+        {
+          "sumber": "Liputan Jatim",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNS2NPaDlqZTNOVGpWOHNXVGV4LXNRQlFmTVRPUXRsWjlhcVVWQVFIaUdDNDN1bUhYYzhCVEZSYzM5OFZ5TlZQUG02YWlSdkRucS0yQlZKUEZlWGQyRjE5V3Q1bFNnSnM3dDEyZTF1WW90eXgtWllRbkNCRzRHN1BibzNxU0JiYnNtOE1oSlpyQmdJOVZzRjY2bVl3VzZjNkR2Vzg3QkZxcXF1QXJQNHlfTjY5UE9USDVRVnY3UFhB?oc=5"
+        }
+      ],
       "dpc": [],
       "judul": "Stok Beras 4,1 Juta Ton, Nasim Khan: Bulog Harus Pastikan Serapan Petani Optimal",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNTy1DcmxuUl9QN0Y3a0hrWE5SSGtjcUdKdHZrdVhmRG5kMGtWT0d1Z0dRMkFaT1dJbVRuRnFYYlRjOUxuMG00ZjBSR3htR2VLOHpLbHQ3Wmd5VEJRR05VaVJ4RU92YUhwNHlFUjFyM3VIVi1MTEJScGdHa1JFR1lWUTN2YVBFMGE3Qnh5c2U2Vm1MSVV0bzBIQ3Rzd0txV2lTM28tNGJYNWhscGVvd1NOSXZVSGowQQ?oc=5",
@@ -3019,17 +3048,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTzFESG4xOUs1aVEtckh4Z3FzYUtCdzNQNjFsUXp2X1JIT2drNHRudW9neVNoQlpUd1BFUnFoRVpEQkY5REZfWWZvM19fYmFMd1J4N1Z2ZXZKRmdpTGdYTTFzUGZoOGttWjRpUXhaeTU0WThhNnVvTk9QSUlaNWF3MnRZdXJGV2p2Vkx4V09TUS1FRVoxWXZuRFkxckEyaWw0RF85OG9fTWUteHRfazR3?oc=5",
       "tanggal": "2026-12-15T16:56:35.000Z",
       "sumber": "VIVA.co.id"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Menko Muhaimin Janjikan Pusat Bahasa Jepang di Kupang untuk Pekerja Migran NTT",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNYVMxakthOUJMSVJYSXg4U0FTSDF1ZmxJOWNyaVNvQ3JfS3N0UVdHblN2dTV6NnoyeTFKV1pYTHFWNzREVEtlTUVpWlZXdEloNFpwblk2VnY3d1lEeHJwWUNrM2Yzc3MzRHMyS0hOLWJMd2lJQzVWSHhDWVJYVVlYOEFmMmFmcV9icG1Ncl9CTEZXcFJ5eWJSdjNYVV94cTJXRVk4US1UYk14eWFqR05xNHNxSVNBU0dfWE1kS1hn0gHDAUFVX3lxTE5JR0txZW54UF9zMGNCY2dEMUxvLTB5andoWXBQMFRoY3h2RTQybUg1RTY4eFpSYnQwMnl5Mi1NWTNsNjVfNzJrR0RNZk5uaG9UNUZ3a3N2bDkzd0xvMThOemxyX2NhQnlyU1YySmZQTGVWVVNSUUZFRnkyc1NwcEFmazJMRlhMZGRxcGdDWlBudzFsYkFBWlRhWnpCR2hwWnh6U3VlZllwYl8wOW1PY2F0akhTYlFuX0ZVLTZEdDFSWnJSTQ?oc=5",
-      "tanggal": "2026-12-15T15:55:46.000Z",
-      "sumber": "detikcom"
     }
   ]
 };
