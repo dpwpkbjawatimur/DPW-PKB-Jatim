@@ -1,8 +1,35 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-22T08:50:31.111Z",
+  "diperbarui": "2026-12-22T09:42:54.618Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [
+        "mgt"
+      ],
+      "judul": "Hidupkan Semangat Gotong Royong, PKB Magetan dan Warga Gelar Aksi Rawat Kota",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPeDFOYXk5MThINU9DTUxfSFJUanpVNWVfZEtTRXBqRjJQSGxXN01JdnFVaTJGYWM5eGJ6Z3loLVpPdUpXWGRBNlRsRlhkWTFYQmJYckZCTjJvVU93MWFkcElUUXVyYWJNeURqOU1MS0ViUnJyR1pZOVNqNHNQczdXZnMtcVBScHE1OVhYMHpJaWJpaTRVbXBPbnlFOXBSQQ?oc=5",
+      "tanggal": "2026-12-22T08:48:00.000Z",
+      "sumber": "Nusa Daily"
+    },
+    {
+      "cakupan": "Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [
+        "mlg-k",
+        "mlg"
+      ],
+      "judul": "Longsor TPA Supit Urang Picu Serbuan Lalat, Abdul Qodir Desak DLH Kota Malang Bertindak Cepat",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPZ2lGVXVqalNyTHVDejBwX3NRRlRXajVmTVEzM0d6UFJjZGI1bkN2eFdWeEdMRWllMUhMWGVQVTJkdlg0TFUwTVdfLUt2VkNBS21fM01uLVJKLWxVSVMydTlyWjduM1cyeXFxcFhSajZCeXZFV2c0cHhIVEkwVjlkS21GMFNqZ0dWSlFlQS1meTlhVE9TODBMcWZCU2RKSnVoM3VSZUFaRklTN0d6RElCLXdBaG5iNjFWWXgyVjVSejZIbHdiclJQWGJESHhwdERQNGt0TNIB2gFBVV95cUxOMmdORmRudnFkdEFKdVlRQWxqdkFwak1XSFpTTDNBNmVXSmswQldvc2lUY2piQVNsZU5rcFMxVGpsLUdRNGNWU1RYbUZZbEhYdmF3dHU1bVpVYmxkVm1MOHRGZGRlUjNGTElfX1ZLOU1jaTJxRm5UNGt5Z2ctRjZHbDRiTHpEZjF6S0t0bGs2anNLQXdJSnhJeHVDclpSSGVtWFZTUjMyUmJLNk9CdUFDOWtTbXJJT1BoQVBFQnhpMVRnOXgzS0ZTOFRpT2hqcnRHN3ROc1c0TFp4Zw?oc=5",
+      "tanggal": "2026-12-22T08:45:00.000Z",
+      "sumber": "gesuri.id"
+    },
     {
       "cakupan": "Jatim",
       "topik": "Kemanusiaan",
@@ -34,7 +61,12 @@ window.BERITA = {
       "cakupan": "Jatim",
       "topik": "Kemanusiaan",
       "ringkasan": "",
-      "lain": [],
+      "lain": [
+        {
+          "sumber": "RRI.co.id",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMllzRWpoeC03d3ctNUdONm01YWpQU2dWZWJUcWF3YlpfZWFJcHE1WEh0WnpMa1dqUEs3VHpzWmJPS1VIMHlfQWhzdmVMelJxdS1IZFpSbFRJZzY1a2pDbkQ2a0o5M0k2MU13bkZIZDlrVTV6MWI0U010RjM2M2ZCT0I5bnJGOHNzVVpTQUxieHNXVmtHLWZldmh1WTZwRDRCM3VHVmp2V0lQTWZaVmcxYlZ2RQ?oc=5"
+        }
+      ],
       "dpc": [
         "sit"
       ],
@@ -78,6 +110,17 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQRy14aTF1SlFNamJyeVZlQnpHWnB4N3RjaXlnQjJBWTNsaVNaWjMyd0lYazVnS2FpTVlEVjBrLXVtbFB4QXZoQ292bjE4UDg2ZlF2b09ZakVxQ0o1cEs3RGZLUk51d3NRUFdGQXpTa09pYkJrcEtlaUlmMXozX0N5dzJDbU0xWWRjOTdiam5lTGNMaDhoR1VTd1N6cUlxWm1yWG5SWHJxcV80dWZwT045cHpPZHRvTnJ0OUZfV0J30gHDAUFVX3lxTE9QQmJhZm1yclI3emlxV3pkakdhOG54QkQ5RDRmY1BpT0x4Ykp0OWZqbUo0TTdyRWV5Nm4tekFhOVE1d3AwcmlmM19ySjdVVWVFNmpGSVVyMmJsT3BXc250YVNlUnV3UUxXdjEwNy1xY1BzYnZxUnYtVG9aUUtHdE41dW9iNjhwdVlBbW92bWNtWXEyRTdldnd4bW1NbFNKTGNMQUFrU01OYU1Nc0R1enlJVWdMdXUzeXl3dGhONVdDbnJnMA?oc=5",
       "tanggal": "2026-12-22T06:07:57.000Z",
       "sumber": "CNN Indonesia"
+    },
+    {
+      "cakupan": "Nasional",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Relawan Cak Imin Kibee Project Gelar Aksi Bersih Lingkungan - memorandum.disway.id",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPS0pfZkptS2JBSTF5ck52V0hnMEdaM3FjYnZuNE9pc0dPbDc1QnFneEhxYmNCSEl3ZW9aMDhYakJ1R0VGNHEtaVVteVBFMEVvU1d2akQ4Tk5GeEZISmlxbzJsUnkxYUMtRVBMYWdmS1p1TWxsajFZSW1Sal82Mm5uNW9jZFRZZ2p6SEQyR2VGYWNzOGZGTDJBWlFMcDZxdFZQUVFweUJFdi1PRkxk0gGgAUFVX3lxTE5sSmVET2EzU2liWS1oRWlUQk5CVnczWVBCbWZ5bFIwdnprN00yQUMxU0FheEVrekxQcXVmenhmV1loYVd4NVRaLUs5WGhrVnV1WDc0NHRhbXJQWDRydXptdmhKeG83bmZDbDVHY0VUQTdTZmhrNXFUSXNZVHZkN0R2OGRrWk02RlVuWW5CZjNocUxjMjhMNHF2TjBaQ3BEZW0?oc=5",
+      "tanggal": "2026-12-22T06:02:00.000Z",
+      "sumber": "Memorandum.co.id"
     },
     {
       "cakupan": "Jatim",
@@ -271,6 +314,17 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNeGpaQWpSSlRHUFFodmRzTi1ZUTZVeDdIZmV0OFBlS1VaalludXMxRWFZajhaUmR4Q3NUTW42VE04OC1rZnRVRGN5b0N2dmdFdk02bmE5TVFsRzFJNzdBRzZGLTRjeElrc3Z6enJBVDhhbGYyQ3BsT1lEcmRCUkdIU21nVTFOTWNzOHBrdXFRYU5USVVFTkswVjNwV2FGWlNrQ0RIcUlsMUtLMHhDODZSa09XY183Um5yWl9nOE8wdmxjdWlmNzBjcUlDdm9Zb3ZE0gHWAUFVX3lxTE9wSEk1ZENoOFltZEM3V0dGcWtMT3Y2R19XS1lkRzZVRzRWVE8xS3dZalJBRXFTanI5Y0pIY3JZQnNlSm9IY3JrZHRSMFVoaGlmRlNSZktFZlhmOGs5Ri15WVNXd1BnMG9oanlLeWNIZ3QyUjZ4OHlNeTFPdlljWGktRE5DVHNqWEZPM3BEOGtzVldvZ3h4NHZlSGU5cXpQSkVNRUd3T2FkTDRTaFY2VWFBV19IazlQem9Fd3RJdjlrR2tham9ONlBPNXBGNXg5S3Vja3VuN0E?oc=5",
       "tanggal": "2026-12-22T03:17:46.000Z",
       "sumber": "SINDOnews Nasional"
+    },
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Pemilu",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "PKB Tolak Syarat Caleg Wajib S1, Ini Alasannya",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOemptYVR6T3R0SXZ0S0FSYXRXNVVMdTVLNlJ2N2pacFVXSDF1eVQ1dncyUGE1dVBuRGxlNS05T0dTQzJPdEV1WDhqeG95N05pRVowMUpfOThhNjVBbmY0NjlDQlc5SmUxSHotSU43SVVIV3k0Ql9xNUVXY2d3UWVldmFwWjktcnd4Z1dFbVJKQ041Z9IBigFBVV95cUxPUlFlRFN6c2ZIa25STW8ybi1VX3B1a2hwMEZpaE5hb1Z1anZhbHpIUThwRkdsMGRTMmplUGxFbmV5R19GeVpMdUxFQnhSNzZfVnpwOTR5NVFaOWc0RDVLSkxDZjEzYjlZck5qc1Biajh2bFNJeF9QWkhrQjZia3lsNW1ZMFkxd1c5WkE?oc=5",
+      "tanggal": "2026-12-22T02:48:35.000Z",
+      "sumber": "Liputan6.com"
     },
     {
       "cakupan": "Jatim",
@@ -2704,6 +2758,17 @@ window.BERITA = {
       "sumber": "Timex Kupang"
     },
     {
+      "cakupan": "Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Jelang Nataru, Nasim Khan Desak Satgas Pangan Awasi Minyakita, Jangan Sampai Harga Membebani Masyarakat",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPcTFVYm5sRVhaekRmU2F4VGRuNUs1Zk5Wc2dST0ljZkdXSmJ4OWpGWHF3U1pZeWdkcEx5ZW5wdzRPNzF4Uk90OTFWeDVPekV1Xzc2WDZvYW90eXo2VXRVZE1nV3p0eG1RSnp6WHRyeEU3X0puSzBwRFpSYmJQNWtIbTFUZlczeGh4d1FIZk0wdmstZ0FyMjQ5Sm1QSHRMaktHY2NsclZKX0s0QlRsZ0ZnMmVsQ3JQRGZIbFRXc2JkYXlyNVM3WHNN?oc=5",
+      "tanggal": "2026-12-16T02:15:34.000Z",
+      "sumber": "BeritaNasional.ID"
+    },
+    {
       "cakupan": "Nasional",
       "topik": "Politik",
       "ringkasan": "",
@@ -2893,59 +2958,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQeC1Ia2RhSTlsMW9GLVdwUmh1dUhOeHVwTzNRSm1yZVp3S3lJSktqNFQyeGVSeXJKZ1JCNEtyLTF2Vm5lLVdiV01rNlo5a1drZXBHZW5kR1JCNEdYb2ZoTzFvOXUtbUJuM1NpbGZBQlV2Ym5TbWp6aUJ6WEZYUXppQUhWcFZlVDdPdDJTT1d0WEwyN2s2eUphaHdJNC10YXF1dmNtZVNaeEtKNktIRGlySTBxMHTSAbwBQVVfeXFMTkVRUWFjX3FEQlhVbTZxMF9Cb0xFaTVmSGRZR3NYNUxBZFloV01zTlZncU1xMU1ySlpUUU0wRmZ2RjN3all1VFUzeEc2bDdhOVRKQUhRWTVlVGhsdUZjaFM4VWdiamRTQUVfdWxLX3dzMFk5bmtrajdDS3lNcEtMbzJIZ3NwRGVLSXZSWGlFMldaNk51alhUZFBkNFhDOU9VUjlfQTh3Zk85cDkxV1dSZWRXNV83OGZkdHZFM3Y?oc=5",
       "tanggal": "2026-12-15T10:00:46.000Z",
       "sumber": "Radar Bandung"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Abdullah Muhdi Ingatkan Potensi Kenakalan Remaja Meningkat Saat Libur Nataru",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQSE5EY1IxMG1qVDU2VDdXU1NQUVJ3N3dOWlZkbFZaQ0Q4Z0dYVlBPOEo3T0NaZ01Uc3gzN09ISzV5MVc3R2JaMDBjTk9zREhQSTJCRDVNcnV3WHpNRW9XbGFWVnQxVWViNnlOY3ZzWWVYMXJZUGd6Q2RTWEhmRkoxNmlBMVZzYThtYkpORUU2aVQyUXdBdlBpY1psLWFOeHNTMGpLYU5ZVXR2OE83?oc=5",
-      "tanggal": "2026-12-15T09:39:00.000Z",
-      "sumber": "Liputan Jatim"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Legislasi",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Dalami Suap BPK dan Temuan Honor Rp5 Miliar Bupati Klaten, KPK Periksa Ketua DPRD serta Ketua Fraksi PDIP, Gerindra, PKB, PKS, dan Golkar",
-      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQU0tCZjN6a0Y0c3VqZzlFYlN3M1VBdUVBcFNSdmN6bGtITWVxNnRBNS1rLXNqa0FtVTVtaXFSNUhkcHBSNkZVUDJVV0F5eFQxT3BZZ0pYQWFYOUZsZ0dwLWwtVVhQbWEtSnFQWEJjMUM2X19WaVFPTXZyVW16TnJ4UUdTb21wd2xGcXZFM3hkX1cxOVItUkpMNkliT3BqTTBZampadkVfQnJrTldyUncyelhPMlBlSEpnQXBOak9tZlE1SHRfakFCM0V3MnVGUGtEd0xsV0RGWFZOdWc4b2NDUmI2SzVOT2dBQTd0d1EyaGdTT0JM?oc=5",
-      "tanggal": "2026-12-15T08:57:34.000Z",
-      "sumber": "AFU.id"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "DPW Perempuan Bangsa Sumut Dikukuhkan, Bidik Kemenangan PKB 2029",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQQ0FkMG9BZm1CdVNiM1NNblBsbHBUZ0lCY0xRUWp0bVdoVTN3cXctbnEzeWs1SFF0WjFON1pPczdEWGJ4MnZ2c0xvaW1WYkhxTkdvUDZHc1lSakE5cmx1bWppS3lSa1FiMTVZNXd4S3lsWGd5ZzFlSEtadFBPb3RjUTdLY1I1T3YyeDFwZHdGallEaXVjd3hMOA?oc=5",
-      "tanggal": "2026-12-15T08:53:00.000Z",
-      "sumber": "Waspada.id"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "BeritaNasional.ID",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPcTFVYm5sRVhaekRmU2F4VGRuNUs1Zk5Wc2dST0ljZkdXSmJ4OWpGWHF3U1pZeWdkcEx5ZW5wdzRPNzF4Uk90OTFWeDVPekV1Xzc2WDZvYW90eXo2VXRVZE1nV3p0eG1RSnp6WHRyeEU3X0puSzBwRFpSYmJQNWtIbTFUZlczeGh4d1FIZk0wdmstZ0FyMjQ5Sm1QSHRMaktHY2NsclZKX0s0QlRsZ0ZnMmVsQ3JQRGZIbFRXc2JkYXlyNVM3WHNN?oc=5"
-        },
-        {
-          "sumber": "TIMES Bondowoso",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQWVZTa2tROTl5Tjh5dFo3c0JGLUFwc2FFeWI3dnVmWk5GRzJ4MW1KU3RfOEU5QWNvLUkwWDBSenM0UEZHY0kwQTlGTTNoeXdDckZkZk5HLVZzemZQUWl3dVdPZEpZdHNKSlBVUDFLWGxlQkpjRFdTUkhSQ3U0ZzNSZGJCMlBaSHE2YVNmTzVNb2V5ZXVZRnozVHlRTF9FbnZiUnQtb0o3dDloNWtoNURNS0xOUUxsSHlMSktBeGlPSk9ZY3c?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "Jelang Nataru, Nasim Khan Minta Satgas Pangan Lakukan Pengawasan MinyaKita",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPdVpCc1FkbXNFVEM2cDVpNUgwQlZnejlqdVlqeldVeTJQYUZsSjltaTNSbDBkbkM4eFo3RlVfSm5CSXhBRXBxMjc4UG5CYlBQTF8tNC02dHFzS25RQldkdjNKVk9YeGdfRk1XZVBhbW42VkRpalFhZjNuVFFPbkVtYjFlWTZ2dzk3MzVLaHJOWW04a3EtNlAtRmVRTUJnZXhpSE1VcFE1TVpTX1ZHaWtyOWl4QmprLWhWZ0JweElB?oc=5",
-      "tanggal": "2026-12-15T08:53:00.000Z",
-      "sumber": "TIMES Jatim"
     }
   ]
 };
