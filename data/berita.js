@@ -1,8 +1,32 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-22T10:40:40.865Z",
+  "diperbarui": "2026-12-22T11:35:35.323Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Bantu Daya Beli Warga, Daniel Mutaqien Syafiuddin Golkar Jabar Tebar 6.200 Paket Sembako Murah",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE03ZTlKdWQyb0t4UW5fNHF0eWszV2x0Tm9nY2pKbjZxTVU2dW5USUtaSktDY2RjeXltYzJ5T2hjbUk2ZDNJbWNqZzVzOHNVSVJnTkczTE1fLVpiTV92WTZDVTZuU2dLLXVPbk9mb0VJa1V2Z0Z4OXR5eGlKQTdHQQ?oc=5",
+      "tanggal": "2026-12-22T10:40:09.000Z",
+      "sumber": "Golkarpedia"
+    },
+    {
+      "cakupan": "Jatim",
+      "topik": "Kemanusiaan",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [
+        "sda"
+      ],
+      "judul": "Banjir Tak Cukup Hanya Mengeluh, PKB Sidoarjo Turun Bersihkan Aliran Sungai Rizza Ali Faizin Desak Solusi Sistemik",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxONl9SQk5Pd2ZObGhFNlp0Z2NoU3V4MUdaRGxsQlZMN3VKUC11OTdHZWpKeWxKM3h4QkRBc1pMLUYtNVZxNnJ4T0p0QTluZW5tMnJBX1pZMUUwbTcxdGxYZmpRbENDZHlpSmVXVTJTYzNVeDVhRm1vMW8xM0s0TnY1SHFDc2I1bUItNDQwZjgwSDBYcEtSOTctLXNQdzZ1WlZLcExJMnVSZy1WOU53bXo5YU1IUS15ZWhlWlAyMkpCUnYweDhfQ0t0T19URGNJVkdHYWR1UEo2UU0xSGxWaTZSWXJNYWnSAeoBQVVfeXFMTjRHVkZ0dFlPdDlMSXdUQlFKSnltQjRURXpyVnlUaUJ3YzZfM3BCM0dXYnYwSVEyeUJPNndhWVVYdU02SnREYzFVSzBuWW9BaDMzdVhReC1uNGdDQkxETVhrNzhuQlBnWXVURkt4UVBqUHJnTDVRWkRxVk9JR3U2M3FYcmd4blNqQTIyRTNtdE54SF9YaWl3Q0dyM2NjREltSVJ1V2k1cE9lUXJTRHAwTjl0b0JlMnQ3QUhqdE84Mnc4SU9yZ29pTjE0VjI5c0M5XzNyQ3dvS2gtQkpSMUZvSTEweEN3ai1ZZWhR?oc=5",
+      "tanggal": "2026-12-22T10:35:00.000Z",
+      "sumber": "Republik Jatim"
+    },
     {
       "cakupan": "Jatim",
       "topik": "Politik",
@@ -351,7 +375,12 @@ window.BERITA = {
       "cakupan": "Jatim",
       "topik": "Kemanusiaan",
       "ringkasan": "",
-      "lain": [],
+      "lain": [
+        {
+          "sumber": "Kelumajang",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNaDFxTi1ZbTBjMFN1M0haS3JndXNNTTAwNWFFbzFMNDVxV2taTDl4a05fTzBiYXhQUnJLT2hCak02V3Awa0JQNWxCTmIxUDZLeVNjT0RVRzd5LUpZMXZCODNXRFVzekxrV2NPdzRYYUpPdG5EVGpFd3pSWnBISi1JNmVVaTdkT1hYQ2NBQnN1TlJHUkpsLVYyaUc5UDcwYnBlbG9OeDh5UFkyNGpBOVc5NEVMM1dZRnowNVZZWdIBwgFBVV95cUxNRXJxcVlvdXJCbkRFVmt1Z0ozV1pCTTZPZU5BenBUbExXNnZVLVFnQ3J1VlV1U3MyVzJRWTlZcW82RkktMmlYd1ViOWZ3ZG1oMnVNelYyN2l5SDk5SG5MbWNhc0d6eHhHQ1dHQ0dIeVRrQUM5VXdiX05Yb1I2ZVBuOXdDOVRtSkVtb0xyLUJjYmJZTm5RNms4Ymh5Nl9CV3dRM3E1djlLcVRkdGx1aTJDMDdYekl4ZWVBa2ZLOFduTGcwUQ?oc=5"
+        }
+      ],
       "dpc": [
         "smp"
       ],
@@ -1299,7 +1328,12 @@ window.BERITA = {
       "cakupan": "Luar Jatim",
       "topik": "Politik",
       "ringkasan": "",
-      "lain": [],
+      "lain": [
+        {
+          "sumber": "surabayapagi.com",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOaUxNek5BSHJpYXFIRnlmTmlEMjJQbThCeFBaNEJYaWh1WmNYT2w1OXdTWXlhSVlIT2xTMzdiWnN1TGJ4OFJxRVd1UDdqZVhrcGViRXJrYldUNEpVYmFscVhsZkJweGdhUEd4YlVOZ0RnMHMwd2R6ZHh6alZ5N0NyR3R3UXRCWjBHelczLXBCSUx5UlAwMGVkVmRtckpoc2IwVUViNTVrZHNOVUZmUHhIcGFjQmR1aWvSAbwBQVVfeXFMTkMxeE9wSG9kTVV2QVBLRUN0WldCMUlTeUtPa3Jhbk5ndzFZSERtMmdQYTNSQWlHZ3FaeHBWc2tQRkRPZzB2ZmFLeVVPeEkzTlZUUWRUNWRBUmJIenJ4ZjU2UkV5OUdtdW00SWhnV1U0cFAtdHoxbFk4TnRqRklEWlBvS2FVbnNGbUJVSGZnQ25xaVQxbEF1U05ocy1zNTZ3U1R0UkI2bFBJbHpVcV95N1pJOW84RXpKMjN3a2E?oc=5"
+        }
+      ],
       "dpc": [],
       "judul": "Hidupkan Nadi Kota dari Jangka Buya: PKB Pidie Jaya Sulap Gotong Royong Jadi Gerakan Lingkungan Berkelanjutan",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQUGQ5bElKTkpPZk1CZjJXYTJPWGp6X3psTWJuM0M3NGtVQ3loblRtY3J1LU1Qb2kxVXE2d2FVWUhaYUhXNWIxOTBLUmhuazdlSktsNHJrNUFPVVFndzAwZHlHSjM1TmEyNXVVWlUyaThLLS1jdFZLQWt0VnJsWEtzQlVFOA?oc=5",
