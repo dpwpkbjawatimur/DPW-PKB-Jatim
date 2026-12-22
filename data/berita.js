@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-21T23:28:24.385Z",
+  "diperbarui": "2026-12-22T00:03:07.076Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
@@ -2846,17 +2846,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRXRCS2E2czZqUjZTbHBuYkpORDJibGVMaGRZYU1taXRBaEFzNENWa2REYVU5U3hTS1p3anZhWXdFTjAtaGhwd0Rod3cyYXNQN094MERqS2Roa0ZKNU0tZkRNaDdrQ295RUUyekxaM2U2ZUs1d21yVEN3WWVKNEo1RFVMRm1UdE9GUmY4SUtfczlnbjR2SktFMUMtdmx6c0tydnV1YzRIR3drQ2t6WXc?oc=5",
       "tanggal": "2026-12-15T01:58:47.000Z",
       "sumber": "ANTARA News Makassar"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Legislasi",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "RANS Raup Rp324,8 Miliar, Legislator PKB Heran BUMN Begitu Mudah Gelontorkan Anggaran untuk Satu Perusahaan",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOaFo1UXIxdWxFRXFHNW9GcHJDRWF5SnJfZnFReU1yVUlPUHVTYlNrci1PSGh5NTJGSjBqbjItQnFFWF9pelhfUzBER0VsQkMzcUhCZEFDS3NRajFYNDVjZHdvaGZIVFlaVWh0WERkaXRXS0VoeThfbkVHN0dJNmhyWmVVdzl0bk9ITmpjTTRzZ29wQ1hfSkJiaVhyOHJpbTctQUFBNmZOUHhJY292d3AwZFNGbWJ3ZjRkRjZ1MXU3dERYdGZVMGdESGc3Umw?oc=5",
-      "tanggal": "2026-12-14T23:35:41.000Z",
-      "sumber": "Kedai Pena"
     }
   ]
 };

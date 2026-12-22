@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita-jatim.mjs.
 window.BERITA_JATIM = {
-  "diperbarui": "2026-12-21T23:28:36.956Z",
+  "diperbarui": "2026-12-22T00:03:18.177Z",
   "metode": "Google News RSS + Google Trends (Jawa Timur) otomatis",
   "tren": [
     {
@@ -14,9 +14,9 @@ window.BERITA_JATIM = {
           "sumber": "Goal.com"
         },
         {
-          "judul": "Bilbao Comeback Kalahkan Real Betis 2-1, Gol Tendangan Bebas Nico Williams Jadi Penentu",
-          "url": "https://journalarta.com/news/2026/12/22/bilbao-comeback-kalahkan-real-betis-2-1-nico-williams/",
-          "sumber": "JournalArta"
+          "judul": "Bangkit dengan 10 Pemain, Athletic Bilbao Hajar Real Betis",
+          "url": "https://www.beritasatu.com/sport/3050332/bangkit-dengan-10-pemain-athletic-bilbao-hajar-real-betis",
+          "sumber": "BeritaSatu.com"
         },
         {
           "judul": "VAR Usir Iñaki Williams Saat Athletic Hadapi Real Betis",
@@ -26,24 +26,46 @@ window.BERITA_JATIM = {
       ]
     },
     {
-      "kata": "famalicão vs porto",
-      "volume": "500+",
-      "tanggal": "2026-12-21T21:40:00.000Z",
+      "kata": "porto",
+      "volume": "1000+",
+      "tanggal": "2026-12-21T20:20:00.000Z",
       "berita": [
         {
-          "judul": "Farioli faz nove mudanças e recupera Pablo Rosario no Porto",
-          "url": "https://www.tufutbolero.com/pt/noticias/farioli-faz-nove-mudancas-e-recupera-pablo-rosario-no-porto-7767b8",
+          "judul": "Pablo Rosario marca no 4-3 do Porto sobre o Famalicão",
+          "url": "https://www.tufutbolero.com/pt/noticias/pablo-rosario-marca-no-4-3-do-porto-sobre-o-famalicao-554bf3",
           "sumber": "Tu Futbolero"
         },
         {
-          "judul": "Vale estouros? Óscar Aranda bate Diogo Costa com golaço (vídeo)",
-          "url": "https://sapo.pt/artigo/vale-estouros-oscar-aranda-bate-diogo-costa-com-golaco-video-6b299d16ae1c2942d489e8a9",
-          "sumber": "SAPO"
+          "judul": "Aranda após o hat-trick: «A derrota pesa mais»",
+          "url": "https://diadejogo.pt/noticias/aranda-apos-o-hat-trick-a-derrota-pesa-mais-2026-12-21",
+          "sumber": "diadejogo.pt"
         },
         {
-          "judul": "FC Porto mantém vantagem em Famalicão antes do dérbi de Lisboa",
-          "url": "https://www.correiodamanhacanada.com/fc-porto-mantem-vantagem-em-famalicao-antes-do-derbi-de-lisboa/",
-          "sumber": "Correio da Manhã Canadá"
+          "judul": "Direto: siga a conferência de Francesco Farioli",
+          "url": "https://www.abola.pt/noticias/direto-siga-a-conferencia-de-francesco-farioli-2026122123010057556",
+          "sumber": "A Bola"
+        }
+      ]
+    },
+    {
+      "kata": "paris saint-germain f.c.",
+      "volume": "200+",
+      "tanggal": "2026-12-21T21:50:00.000Z",
+      "berita": [
+        {
+          "judul": "PSG Andalkan Akademi Lokal untuk Perkuat Tim Utama",
+          "url": "https://peradaban.id/psg-akademi-lokal-pemain-muda",
+          "sumber": "Peradaban.id"
+        },
+        {
+          "judul": "PSG Perkuat Akademi untuk Cetak Bintang Sepak Bola Lokal",
+          "url": "https://bsinews.id/psg-perkuat-akademi-pemain-lokal",
+          "sumber": "bsinews.id"
+        },
+        {
+          "judul": "PSG Perkuat Akademi untuk Cetak Talenta Muda Paris",
+          "url": "https://beritajejaring.co.id/psg-perkuat-akademi-talenta-paris",
+          "sumber": "BeritaJejaring.co.id"
         }
       ]
     },
@@ -53,19 +75,19 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-21T21:20:00.000Z",
       "berita": [
         {
-          "judul": "Sudah Kalah, Pemain Kunci MU Ini Alami Cedera di Kandang Arsenal?",
-          "url": "https://www.bola.net/inggris/sudah-kalah-pemain-kunci-mu-ini-alami-cedera-di-kandang-arsenal-8ff993.html",
-          "sumber": "Bola.net"
-        },
-        {
-          "judul": "Alonso Ikuti Jejak Pochettino, Emery Jadikan Chelsea Korban Favoritnya!",
-          "url": "https://www.goal.com/id/berita/alonso-ikuti-jejak-pochettino-emery-jadikan-chelsea-korban-favoritnya/bltb52a7b82276f9c12",
+          "judul": "Pesan Mengejutkan: Watkins Jawab Godaan Manchester United dan Tegaskan Masa Depannya di Al Hilal",
+          "url": "https://www.goal.com/id/berita/pesan-mengejutkan-watkins-jawab-godaan-manchester-united-dan-tegaskan-masa-depannya-di-al-hilal/blt0ca5a3e367d00ecd",
           "sumber": "Goal.com"
         },
         {
-          "judul": "Prediksi Skor dan Line Up Chelsea Vs Aston Villa di Liga Inggris",
-          "url": "https://bola.kompas.com/read/2026/12/21/14405138/prediksi-skor-dan-line-up-chelsea-vs-aston-villa-di-liga-inggris?page=all",
-          "sumber": "Kompas.com"
+          "judul": "Manchester United dan Arsenal Saling Sikut Rebutan Ollie Watkins",
+          "url": "https://www.bola.com/inggris/read/8357784/manchester-united-dan-arsenal-saling-sikut-rebutan-ollie-watkins",
+          "sumber": "Bola.com"
+        },
+        {
+          "judul": "Perkuat Lini Serang, Manchester United Coba Rekrut Striker Timnas Inggris Ini",
+          "url": "https://www.bola.net/inggris/perkuat-lini-serang-manchester-united-coba-rekrut-striker-timnas-inggris-ini-3e30cd.html",
+          "sumber": "Bola.net"
         }
       ]
     },
@@ -97,85 +119,85 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-21T20:30:00.000Z",
       "berita": [
         {
-          "judul": "Rio Ave vs Benfica – Melhores momentos da partida | All Football",
-          "url": "https://m.dongqiudi.com/pt/live/4578282",
-          "sumber": "懂球帝"
+          "judul": "Benfica a perder: Tamble só teve de agradecer esta 'prenda' de Lenglet (vídeo)",
+          "url": "https://sapo.pt/artigo/benfica-a-perder-tamble-so-teve-de-agradecer-esta-prenda-de-lenglet-video-6b2981a3003aafba75dc223d",
+          "sumber": "SAPO"
         },
         {
-          "judul": "Bah e Pavlidis resolveram, Trubin complicou",
-          "url": "https://diadejogo.pt/noticias/notas-benfica-rio-ave-2026-12-21",
-          "sumber": "diadejogo.pt"
+          "judul": "Marco Silva: \"Não foi o nosso melhor jogo, mas controlámos desde o primeiro minuto\"",
+          "url": "https://cnnportugal.iol.pt/liga/benfica/marco-silva-nao-foi-o-nosso-melhor-jogo-mas-controlamos-desde-o-primeiro-minuto",
+          "sumber": "CNN Portugal"
         },
         {
-          "judul": "\"Temos de continuar juntos e seguir em frente\"",
-          "url": "https://www.slbenfica.pt/pt-pt/agora/noticias/2026/12/21/futebol-pavlidis-declaracoes-pos-jogo-rio-ave-benfica-15-jornada-liga-betclic",
+          "judul": "Rio Ave-Benfica: resumo alargado do jogo",
+          "url": "https://www.slbenfica.pt/pt-pt/agora/media-list/videos/2026/12/21/futebol-rio-ave-benfica-resumo-alargado-jogo-15-jornada-liga-betclic",
           "sumber": "Site Oficial do Sport Lisboa e Benfica"
         }
       ]
     },
     {
-      "kata": "real betis",
-      "volume": "200+",
-      "tanggal": "2026-12-21T20:10:00.000Z",
-      "berita": [
-        {
-          "judul": "Nico Williams rescata al Athletic Bilbao tras la roja a Iñaki y tumba al Betis 2-1",
-          "url": "https://apnews.com/article/williams-hermanos-bilbao-betis-espana-liga-cdc284161ec50031fcace234f7a8768a",
-          "sumber": "AP News"
-        },
-        {
-          "judul": "Junior Firpo: «Es inexplicable lo que nos ha pasado en la segunda parte»",
-          "url": "https://mundobetis.com/2026/12/22/junior-firpo-es-inexplicable-lo-que-nos-ha-pasado-en-la-segunda-parte/",
-          "sumber": "MundoBetis"
-        },
-        {
-          "judul": "Pellegrini: \"Fue un exceso de confianza\"",
-          "url": "https://www.mundodeportivo.com/futbol/20261221/1004265828/pellegrini-exceso-confianza.html",
-          "sumber": "Mundo Deportivo"
-        }
-      ]
-    },
-    {
-      "kata": "ai",
-      "volume": "200+",
-      "tanggal": "2026-12-21T18:10:00.000Z",
-      "berita": [
-        {
-          "judul": "Timothee Chalamet Raises AI Concerns During SNL Christmas Episode",
-          "url": "https://en.tempo.co/read/2126083/timothee-chalamet-raises-ai-concerns-during-snl-christmas-episode",
-          "sumber": "Tempo.co English"
-        },
-        {
-          "judul": "Timothée Chalamet calls for AI guardrails while hosting ‘SNL’",
-          "url": "https://www.nbcnews.com/news/us-news/timothee-chalamet-calls-ai-guardrails-hosting-snl-rcna615581",
-          "sumber": "NBC News"
-        },
-        {
-          "judul": "2,000 Million Signatures to create an International AI Control Agency. Send us yours!",
-          "url": "https://bullyingsinfronteras.blogspot.com/2026/12/2000-million-signatures-to-create.html",
-          "sumber": "Bullying Sin Fronteras"
-        }
-      ]
-    },
-    {
-      "kata": "paris saint-germain f.c.",
+      "kata": "perlinsos",
       "volume": "100+",
-      "tanggal": "2026-12-21T21:50:00.000Z",
+      "tanggal": "2026-12-21T23:20:00.000Z",
       "berita": [
         {
-          "judul": "PSG Andalkan Akademi Lokal untuk Perkuat Tim Utama",
-          "url": "https://peradaban.id/psg-akademi-lokal-pemain-muda",
-          "sumber": "Peradaban.id"
+          "judul": "Mensos Akan Data Ulang Penerima Bansos Pakai Face Recognition",
+          "url": "https://news.detik.com/berita/d-8806378/mensos-akan-data-ulang-penerima-bansos-pakai-face-recognition",
+          "sumber": "detikNews"
         },
         {
-          "judul": "PSG Perkuat Akademi untuk Cetak Bintang Sepak Bola Lokal",
-          "url": "https://bsinews.id/psg-perkuat-akademi-pemain-lokal",
-          "sumber": "bsinews.id"
+          "judul": "Pemerintah Mulai Cairkan Bansos Digital April 2027, Penerima Bertambah",
+          "url": "https://www.cnbcindonesia.com/news/20261221054102-4-795800/pemerintah-mulai-cairkan-bansos-digital-april-2027-penerima-bertambah",
+          "sumber": "CNBC Indonesia"
         },
         {
-          "judul": "PSG Perkuat Akademi untuk Cetak Talenta Muda Paris",
-          "url": "https://beritajejaring.co.id/psg-perkuat-akademi-talenta-paris",
-          "sumber": "BeritaJejaring.co.id"
+          "judul": "Mensos: Warga Bisa Ajukan Bansos Secara Mandiri lewat Sistem Perlinsos Digital",
+          "url": "https://kumparan.com/kumparannews/mensos-warga-bisa-ajukan-bansos-secara-mandiri-lewat-sistem-perlinsos-digital-28nkbUDJyEy",
+          "sumber": "Kumparan.com"
+        }
+      ]
+    },
+    {
+      "kata": "facebook",
+      "volume": "100+",
+      "tanggal": "2026-12-21T23:20:00.000Z",
+      "berita": [
+        {
+          "judul": "Meta to Share Muse Data Across Apps To Improve Ad Targeting",
+          "url": "https://www.theinformation.com/briefings/meta-share-muse-data-across-apps-improve-ad-targeting",
+          "sumber": "The Information"
+        },
+        {
+          "judul": "Meta's AI ambitions circle back to advertising",
+          "url": "https://www.axios.com/2026/12/19/meta-muse-ai-ad-targeting-privacy",
+          "sumber": "Axios"
+        },
+        {
+          "judul": "Meta’s Muse will use AI conversations to inform ads on Facebook and Instagram",
+          "url": "https://adage.com/technology/meta/aa-muse-data-advertising-policy/",
+          "sumber": "Ad Age"
+        }
+      ]
+    },
+    {
+      "kata": "hong kong",
+      "volume": "100+",
+      "tanggal": "2026-12-21T22:30:00.000Z",
+      "berita": [
+        {
+          "judul": "Hong Kong urges stronger collaboration as cyberattacks surge, breaches rise 76%",
+          "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3378521/hong-kong-urges-stronger-collaboration-cyberattacks-surge-breaches-rise-76",
+          "sumber": "South China Morning Post"
+        },
+        {
+          "judul": "Govt proposes sweeping privacy law overhaul",
+          "url": "https://news.rthk.hk/rthk/en/component/k2/1881769-20261216.htm",
+          "sumber": "香港電台新聞網"
+        },
+        {
+          "judul": "Hong Kong Tells Crypto Brokers: Fix Withdrawal Security or Shut It Down",
+          "url": "https://finance.biggo.com/news/c4d68628-c30e-4ade-aeb8-16ae5bed94bc",
+          "sumber": "BigGo Finance"
         }
       ]
     },
@@ -190,36 +212,14 @@ window.BERITA_JATIM = {
           "sumber": "BBC"
         },
         {
-          "judul": "Chelsea player ratings vs Aston Villa: Alysson double stuns Blues as Malo Gusto struggles and Chelsea draw blank against 10 men",
-          "url": "https://www.goal.com/en-ca/news/chelsea-player-ratings-vs-aston-villa-alysson-double-stuns-blues-as-malo-gusto-struggles-and-chelsea-draw-blank-against-10-men/bltd55f91a28c09a7e4",
+          "judul": "Chelsea vs Aston Villa: The tactics board - Alysson double exposes Chelsea's structural flaws",
+          "url": "https://www.goal.com/en-sa/news/chelsea-aston-villa-tactics-board-alysson-double/blt242808e4cff301a8",
           "sumber": "Goal.com"
         },
         {
           "judul": "Emery's 'no-excuse attitude' driving much-changed Aston Villa on, says McGinn",
           "url": "https://www.beinsports.com/en-asia/football/premier-league/articles/emerys-no-excuse-attitude-driving-much-changed-aston-villa-on-says-mcginn-2026-12-21",
           "sumber": "beIN SPORTS"
-        }
-      ]
-    },
-    {
-      "kata": "liga turki",
-      "volume": "100+",
-      "tanggal": "2026-12-21T18:10:00.000Z",
-      "berita": [
-        {
-          "judul": "Diperkuat Mohamed Salah, Kocaeli Rusak Malam Solidaritas untuk Palestina dan Kejutkan Trabzonspor",
-          "url": "https://www.goal.com/id/berita/diperkuat-mohamed-salah-kocaeli-rusak-malam-solidaritas-untuk-palestina-dan-kejutkan-trabzonspor/blt9de7775571fd16e9",
-          "sumber": "Goal.com"
-        },
-        {
-          "judul": "Thomas Reis Batasi Menit Bermain Pemain yang Baru Pulih",
-          "url": "https://peradaban.id/thomas-reis-batasi-menit-pemain-pulih",
-          "sumber": "Peradaban.id"
-        },
-        {
-          "judul": "Trabzonspor Hadapi Kocaelispor pada Pekan Ke-16 Liga Turki",
-          "url": "https://beritajejaring.co.id/trabzonspor-hadapi-kocaelispor-liga-turki",
-          "sumber": "BeritaJejaring.co.id"
         }
       ]
     }
@@ -3239,6 +3239,32 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
+      "topik": "Bencana & cuaca",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "iNews.ID",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQkhUTll4d1pJeGRueDVuTnc1YU1mTzFGNVNhdU9PSE5CYUVDc0czank4cE1zZGFSMjNQYmRxQ3pjRUd1YjQ0X09OTE1EQzY4SGx0TmI3cnNZeGNxN29xWEJlMmtOS0FKeThZWnREd3dyUG56VVVZU2sxSjBoT01xSXA0NVlQcjRabFgxYnluZVlNeHdvT19RNnRkYzVjZnl2ajZGS2RrLWlob1FOX0NwdlZR0gG3AUFVX3lxTE5OaVN2bXVERENXOS13WTBUc1lmZE5TdGJGbXNNd01xREY0cjhuRWUtTVNTdV9JUVJ6TndVQ2ZHb2l1MS1WZEd2anJfY2ZLU0JoV1A5c3h4VHFjOFFKZ09pMXVpUE5ncHFSYjhiSmtQRzFIRkktZlFZcjB0cnhDcHFiMVhWekR3eXVjdVE5VklQTExlYVJIckF2STBITjBtQXFIbnpLLWszRGMzcXJldGdSc1ZPYmtlYw?oc=5"
+        },
+        {
+          "sumber": "Radar Sidoarjo",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNW84WXhQMVFUNVNnMWswUmNNNUl6OURpQ1pjWEROTnA1aHpHQzdLNWp0eXYyaVFVaklkRjlKX0psOVFNd3dxUWJGZlpMRnpGUWJCYXo1S3hzN3ROend0SGQtbUlObUc1ZEItVndmUzZYTzJnc0tXMDZ5V1BoamZQOFlwNkh2YThuVVAtTkczVHRXNEJIajhhQTdtbHdRaEYyUFgwTkR2QXV2dXp3UFNTUdIBtgFBVV95cUxPWTdpLU1KRUVlZjlOSFNuaXh4UW1jazc3OGwzUW12Qmh3RmhVT0RaaWpJSTdNNkF0NGliajZuMDVKVElNbWppdW53TU50ekwyYUlNT3RyUTRyQlJRRmVDMDJCczZhTnN5R1JhWkROdlNSQXVsNDV5aDRCMHFnMEJxbEVSR25kUnVRal9yOGptN0pWLVNmRHEtNUlicmlCc0FDTmFLbVlmeTIzbjdkY2NKWGU5YkJrQQ?oc=5"
+        },
+        {
+          "sumber": "VOICE Indonesia",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPTTR4bDRwY3ZLdnVaYk5wb01PZ1RDMXk0MUtSQlQ4Z21oVVQtUnhuQlFodXhocFo1NDVOMk0zNEZsVlBuTEk4X2lZRVdFNGkwZ0FLWDJjT2p2QUlaQ0ljbEM2bmJncmtKLTJONnc4YkViY3B6R2NzRmpkbTFBOXQyYWp4SWdOakJleUpZbg?oc=5"
+        }
+      ],
+      "dpc": [
+        "sda"
+      ],
+      "judul": "Banjir Rendam 4 Kecamatan di Sidoarjo, 983 KK Terdampak",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQTGZuLW1yWHpnUFZkeXpMdjZQNmFIa2oyWUNxOGNqb1dGWldzNlRGWThURXdxVXkwamFhdkZyY1JxVXlrTWtDeXJUenB1SV9obDc2RXhPWl9ZSmNubm9xOWg0N3haa0tneHFXOHhSOHUyc25rQWo2b2txbmJLM1ZFVDJHNTJmR2UwSXVmTFFwM2NYOUJUdThWUHRIUnVmUFNHR2lGSEpIbzFvdEoxWWx0UkJMNDlSQUx1M0HSAb8BQVVfeXFMTzk0X2pGcllORlNMZjJCSDNOckgwTExCdmpBRjZLVFVxeElTQnhvc3BKcWxiWVlWWDJiQy1kemxGSkVfWW9IUXVXblJlSzZiNllUWXZCbGFCZVY5TDdiWXUtZ1phc2hPOGlaaDNLZXpjX1JtUnAwYVBXTEVHbjBXN0ZzTHNtdnRaM2cxekJGemNieGdQek5sSkx2U3o4VGJrNy1zRUo4eUZTaEQ5WXZlS3VFcEFJaGRsOWhrWG9pT1U?oc=5",
+      "tanggal": "2026-12-21T08:56:01.000Z",
+      "sumber": "CNN Indonesia",
+      "hot": false
+    },
+    {
       "topik": "Pemerintahan",
       "ringkasan": "",
       "lain": [
@@ -4059,25 +4085,26 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
-      "topik": "Bencana & cuaca",
+      "topik": "Olahraga",
       "ringkasan": "",
       "lain": [
         {
-          "sumber": "iNews.ID",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQkhUTll4d1pJeGRueDVuTnc1YU1mTzFGNVNhdU9PSE5CYUVDc0czank4cE1zZGFSMjNQYmRxQ3pjRUd1YjQ0X09OTE1EQzY4SGx0TmI3cnNZeGNxN29xWEJlMmtOS0FKeThZWnREd3dyUG56VVVZU2sxSjBoT01xSXA0NVlQcjRabFgxYnluZVlNeHdvT19RNnRkYzVjZnl2ajZGS2RrLWlob1FOX0NwdlZR0gG3AUFVX3lxTE5OaVN2bXVERENXOS13WTBUc1lmZE5TdGJGbXNNd01xREY0cjhuRWUtTVNTdV9JUVJ6TndVQ2ZHb2l1MS1WZEd2anJfY2ZLU0JoV1A5c3h4VHFjOFFKZ09pMXVpUE5ncHFSYjhiSmtQRzFIRkktZlFZcjB0cnhDcHFiMVhWekR3eXVjdVE5VklQTExlYVJIckF2STBITjBtQXFIbnpLLWszRGMzcXJldGdSc1ZPYmtlYw?oc=5"
+          "sumber": "jatimnow.com",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSWtzV3dpNjI3MVVpQ0k5ZUdIUm4tb042T2o4TjNKMzZYWUJ1UzRMd05NWV8tVy1sSkdQRE5iOWFoLXowTEUtX3NBd00wOVplbjVCVmRlNGlpbUxLVlFLc2ZkN081YTlidVNyUXZoT3pLazNHSktDUS1hSDZ3clBiMGdKT2U3VGFSQTJER0EzamxpQ2lod3NBVWpGMk9kQ2F3eGNXTHFXSjjSAa4BQVVfeXFMTk9FT1hDV1hTRzhOdm0yS3ozdjFmb1pJTzJWb0dJR0U0c28yMGxRd1dYMUtkR3Zkc3JncWtjVTNZRjBzZjNPZG1XTk5jS1U5NVF0Mmk1MjQxQUpBcVEtdGQ4MFZYaVc0U2lFcklERkZzRjBEMUlBR2JVaHR3dzRfdGcwUlJGLWJTUlUzck1ad2Nfd2FOa0RORWdQSjBiUkxNclF6ajEwWFYtTzJhckl3?oc=5"
         },
         {
-          "sumber": "Radar Sidoarjo",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNW84WXhQMVFUNVNnMWswUmNNNUl6OURpQ1pjWEROTnA1aHpHQzdLNWp0eXYyaVFVaklkRjlKX0psOVFNd3dxUWJGZlpMRnpGUWJCYXo1S3hzN3ROend0SGQtbUlObUc1ZEItVndmUzZYTzJnc0tXMDZ5V1BoamZQOFlwNkh2YThuVVAtTkczVHRXNEJIajhhQTdtbHdRaEYyUFgwTkR2QXV2dXp3UFNTUdIBtgFBVV95cUxPWTdpLU1KRUVlZjlOSFNuaXh4UW1jazc3OGwzUW12Qmh3RmhVT0RaaWpJSTdNNkF0NGliajZuMDVKVElNbWppdW53TU50ekwyYUlNT3RyUTRyQlJRRmVDMDJCczZhTnN5R1JhWkROdlNSQXVsNDV5aDRCMHFnMEJxbEVSR25kUnVRal9yOGptN0pWLVNmRHEtNUlicmlCc0FDTmFLbVlmeTIzbjdkY2NKWGU5YkJrQQ?oc=5"
+          "sumber": "borneonews",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPTTJtWTFidXZZVFBTM3BfUkl4WTN6OEtfWWpPcGF5WW9ibXNXVl9QQU11M2VjSXMyd0tDWnYtQzlDUmtyLTRoQWtxTWNvN2c3bHlsUTlsS2M0cFo2RkduTFgyQXVvcUt2VDBOdWkyblpBQTEzWDVjTUFBS3pLeHllU0pBRGJXZlVIM1ZLMXhleE9fMmZLUjYtMg?oc=5"
         }
       ],
       "dpc": [
-        "sda"
+        "kdr-k",
+        "kdr"
       ],
-      "judul": "Banjir Rendam 4 Kecamatan di Sidoarjo, 983 KK Terdampak",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQTGZuLW1yWHpnUFZkeXpMdjZQNmFIa2oyWUNxOGNqb1dGWldzNlRGWThURXdxVXkwamFhdkZyY1JxVXlrTWtDeXJUenB1SV9obDc2RXhPWl9ZSmNubm9xOWg0N3haa0tneHFXOHhSOHUyc25rQWo2b2txbmJLM1ZFVDJHNTJmR2UwSXVmTFFwM2NYOUJUdThWUHRIUnVmUFNHR2lGSEpIbzFvdEoxWWx0UkJMNDlSQUx1M0HSAb8BQVVfeXFMTzk0X2pGcllORlNMZjJCSDNOckgwTExCdmpBRjZLVFVxeElTQnhvc3BKcWxiWVlWWDJiQy1kemxGSkVfWW9IUXVXblJlSzZiNllUWXZCbGFCZVY5TDdiWXUtZ1phc2hPOGlaaDNLZXpjX1JtUnAwYVBXTEVHbjBXN0ZzTHNtdnRaM2cxekJGemNieGdQek5sSkx2U3o4VGJrNy1zRUo4eUZTaEQ5WXZlS3VFcEFJaGRsOWhrWG9pT1U?oc=5",
-      "tanggal": "2026-12-21T08:56:01.000Z",
-      "sumber": "CNN Indonesia",
+      "judul": "Persik Kediri jaga momentum kemenangan saat hadapi Persebaya",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRVMyQUtvXy04eXhPU21QSWhYWGczdDdkak9FRVgyZnZ3SURkRlJMRXpiU3ZjQnRlczRDem5YWDVLRlFvRkpRRkxtRkQwaTEzSHlqV1V0VXNLZTYwcUpQMjlUcnlJbHl2ZDNYQzNNYVpOQ2VicHRpSDVLMEpHVEhvNzdNcEU2NXJ0SVc1b281bUpHT2kwQXV6M2pvRUlIZk1tc0pBLU9DONIBrAFBVV95cUxNRi1wa0t6ZG9RTThzeC1IMVpNdWJTYjMxUlhqbzZpMFI0VHlFb0d0MTdWdHppa2NnRGo1OXNycmZTYnFCeG02YVppcGFmaTVuOEhqaWVHNDd3eUFrZmRtRVFWTG9zSFZEV3dwSzZTdFM4T0hKM2NPaHVINm52bk9kejRyTmxfbEdyQmpkMm5ZM1hXZ2VMVWpzenZBZFBTb3JaSms5Ukp2R0FTVDhT?oc=5",
+      "tanggal": "2026-12-21T11:02:17.000Z",
+      "sumber": "Antara News jatim",
       "hot": false
     },
     {
@@ -4863,25 +4890,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQ3ZCRHlFNXhsay12YXJNSnhZdVlXVTBYWHRKWGo0R1VXT3QyYk1tQnlEb3pVUG1GRjlHMFFtN1hVNWVwcEJUUDAxZVlOeEV6bDFmbjh2Y2NOTHllYVNsd251OW1XVktZckYxN0U1TWpieEp3RzVvTmpLMDZ4cUFCNm5idTdXbllOWFJ0THJWaDlvbExrR1NXZ255M2RZWGEzaEtzV0FSb2RFUdIBrAFBVV95cUxPa1Z0YjZqZFpVUFludnJPcGc3b2pqay1GU2dYOWQ4V01YMTd0RUE2R2p1WEtRY3FTR2lxcTNCODdLTTBWQ1lETVRKb0JvOW5MSUxLV0UzcS1CS013NUhmcVFrVEhNbndTYjZwb29nOVBaOUFDLTE2emRCcnRfSWNkMVd3VzdJelJFZWh4aDBsSkdqMDlUMjRBak8xWlFzbTRHNjNhdjBJd2dGMlBB?oc=5",
       "tanggal": "2026-12-21T11:04:55.000Z",
       "sumber": "ANTARA News",
-      "hot": false
-    },
-    {
-      "topik": "Olahraga",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "jatimnow.com",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSWtzV3dpNjI3MVVpQ0k5ZUdIUm4tb042T2o4TjNKMzZYWUJ1UzRMd05NWV8tVy1sSkdQRE5iOWFoLXowTEUtX3NBd00wOVplbjVCVmRlNGlpbUxLVlFLc2ZkN081YTlidVNyUXZoT3pLazNHSktDUS1hSDZ3clBiMGdKT2U3VGFSQTJER0EzamxpQ2lod3NBVWpGMk9kQ2F3eGNXTHFXSjjSAa4BQVVfeXFMTk9FT1hDV1hTRzhOdm0yS3ozdjFmb1pJTzJWb0dJR0U0c28yMGxRd1dYMUtkR3Zkc3JncWtjVTNZRjBzZjNPZG1XTk5jS1U5NVF0Mmk1MjQxQUpBcVEtdGQ4MFZYaVc0U2lFcklERkZzRjBEMUlBR2JVaHR3dzRfdGcwUlJGLWJTUlUzck1ad2Nfd2FOa0RORWdQSjBiUkxNclF6ajEwWFYtTzJhckl3?oc=5"
-        }
-      ],
-      "dpc": [
-        "kdr-k",
-        "kdr"
-      ],
-      "judul": "Persik Kediri jaga momentum kemenangan saat hadapi Persebaya",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRVMyQUtvXy04eXhPU21QSWhYWGczdDdkak9FRVgyZnZ3SURkRlJMRXpiU3ZjQnRlczRDem5YWDVLRlFvRkpRRkxtRkQwaTEzSHlqV1V0VXNLZTYwcUpQMjlUcnlJbHl2ZDNYQzNNYVpOQ2VicHRpSDVLMEpHVEhvNzdNcEU2NXJ0SVc1b281bUpHT2kwQXV6M2pvRUlIZk1tc0pBLU9DONIBrAFBVV95cUxNRi1wa0t6ZG9RTThzeC1IMVpNdWJTYjMxUlhqbzZpMFI0VHlFb0d0MTdWdHppa2NnRGo1OXNycmZTYnFCeG02YVppcGFmaTVuOEhqaWVHNDd3eUFrZmRtRVFWTG9zSFZEV3dwSzZTdFM4T0hKM2NPaHVINm52bk9kejRyTmxfbEdyQmpkMm5ZM1hXZ2VMVWpzenZBZFBTb3JaSms5Ukp2R0FTVDhT?oc=5",
-      "tanggal": "2026-12-21T11:02:17.000Z",
-      "sumber": "Antara News jatim",
       "hot": false
     },
     {
