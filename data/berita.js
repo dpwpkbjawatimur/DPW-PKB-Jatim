@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-22T23:00:42.272Z",
+  "diperbarui": "2026-12-22T23:37:11.706Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
@@ -3060,17 +3060,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPbE1tRXhtQkdGdmRNMTB4Qmk4cERETzZab19kUmFGakgtcTd0bE4tQWF1bjVXcGdyZVhCR1lQS0x4VnpPek9nbi03WkFxT2dWNm0taGxQVy1TS2ExLVJBYWxOWHZ0aGhfY01STHJsM1RCUnJKMzhWOFBlZFF6R0w4RnRJZ2k3NjZIa0Z2NmJLSnJ1cUl4NlhV?oc=5",
       "tanggal": "2026-12-16T00:53:21.000Z",
       "sumber": "Nusantaraterkini.co"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Pemilu",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "PKB Buka Pendaftaran Bacaleg, Targetkan 4 Kursi di DPRD Payakumbuh",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQeGtadW1ZUnJ3STV3MWJGV0ZYSV9EamhCSEY1d1lGNzlydHVhYnh0OU1wRDZudXpQNlpYT21JTHZyOTI0QjFaZDA3aHl4QWpwcGtuRmRkeG5UYldDd21jN1BTbEh0ZjNZQVZ5aEYxSmFqWXZoc01RWjlkMzlFLVNCenRHZDBVMnc1c0pMc1g3Q2NYNnRXUkVzLWlnbnA3bVJBOGdZ?oc=5",
-      "tanggal": "2026-12-15T23:01:34.000Z",
-      "sumber": "Posmetropadang.co.id"
     }
   ]
 };

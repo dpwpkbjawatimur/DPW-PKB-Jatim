@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita-jatim.mjs.
 window.BERITA_JATIM = {
-  "diperbarui": "2026-12-22T23:00:55.095Z",
+  "diperbarui": "2026-12-22T23:37:23.431Z",
   "metode": "Google News RSS + Google Trends (Jawa Timur) otomatis",
   "tren": [
     {
@@ -9,14 +9,14 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-22T19:10:00.000Z",
       "berita": [
         {
+          "judul": "Nerazzurri Lagi-lagi Gagal di Piala Super Italia",
+          "url": "https://sport.detik.com/sepakbola/liga-italia/d-8810082/nerazzurri-lagi-lagi-gagal-di-piala-super-italia",
+          "sumber": "detikSport"
+        },
+        {
           "judul": "Jadwal Siaran Langsung Inter vs Lazio di Piala Super Italia",
           "url": "https://www.cnnindonesia.com/olahraga/20261222122922-142-1441760/jadwal-siaran-langsung-inter-vs-lazio-di-piala-super-italia",
           "sumber": "CNN Indonesia"
-        },
-        {
-          "judul": "Hasil Piala Super Italia: Kalahkan Inter, Lazio Juara!",
-          "url": "https://sport.detik.com/sepakbola/liga-italia/d-8810076/hasil-piala-super-italia-kalahkan-inter-lazio-juara",
-          "sumber": "detikSport"
         },
         {
           "judul": "“Kami memberikan 200%!” Kapten Lazio Mattia Zaccagni kirim peringatan tegas kepada Inter jelang final Supercoppa Italiana",
@@ -31,41 +31,63 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-22T21:30:00.000Z",
       "berita": [
         {
-          "judul": "Eks Stafsus Yaqut dan 2 Swasta Divonis 2 hingga 6 Tahun di Kasus Kuota Haji",
-          "url": "https://news.detik.com/berita/d-8810056/eks-stafsus-yaqut-dan-2-swasta-divonis-2-hingga-6-tahun-di-kasus-kuota-haji",
+          "judul": "Tak Terima Duit Percepatan Haji Jadi Hal Meringankan Vonis Yaqut",
+          "url": "https://news.detik.com/berita/d-8809375/tak-terima-duit-percepatan-haji-jadi-hal-meringankan-vonis-yaqut",
           "sumber": "detikNews"
         },
         {
-          "judul": "Yaqut Divonis 6 Tahun Bui: Nihil Aliran Dana Kuota Haji hingga Respons KPK",
-          "url": "https://nasional.kompas.com/read/2026/12/23/05505531/yaqut-divonis-6-tahun-bui-nihil-aliran-dana-kuota-haji-hingga-respons-kpk",
+          "judul": "Gus Alex Divonis 6 Tahun Bui, Direktur Maktour 3 Tahun, Ketum Kesthuri 2 Tahun",
+          "url": "https://nasional.kompas.com/read/2026/12/23/05071851/gus-alex-divonis-6-tahun-bui-direktur-maktour-3-tahun-ketum-kesthuri-2-tahun",
           "sumber": "Kompas.com"
         },
         {
-          "judul": "Tak Terima Aliran Dana, Bekas Menag Yaqut Divonis 6 Tahun Penjara",
-          "url": "https://www.kompas.id/artikel/tak-terima-aliran-dana-bekas-menteri-agama-yaqut-divonis-6-tahun-penjara-dalam-kasus-korupsi-haji",
-          "sumber": "Kompas.id"
+          "judul": "Eks Menag Yaqut Cholil Qoumas Divonis 6 Tahun Penjara, KPK Buka Suara",
+          "url": "https://www.cnbcindonesia.com/news/20261222182426-4-796464/eks-menag-yaqut-cholil-qoumas-divonis-6-tahun-penjara-kpk-buka-suara",
+          "sumber": "CNBC Indonesia"
         }
       ]
     },
     {
-      "kata": "rodrygo",
+      "kata": "lazio",
+      "volume": "500+",
+      "tanggal": "2026-12-22T20:30:00.000Z",
+      "berita": [
+        {
+          "judul": "La Supercoppa è della Lazio! Super Isaksen abbatte l'Inter, notte fonda per Chivu",
+          "url": "https://www.gazzetta.it/Calcio/Serie-A/Inter/22-12-2026/inter-lazio-supercoppa-italiana-live-risultato-diretta.shtml",
+          "sumber": "La Gazzetta dello Sport"
+        },
+        {
+          "judul": "Zaccagni fa festa con i tifosi, Gattuso bacia tutti, Lotito show in campo: la gioia della Lazio è senza freni",
+          "url": "https://www.corrieredellosport.it/foto/calcio/serie-a/lazio/2026/12/22-153491089/zaccagni_fa_festa_con_i_tifosi_gattuso_bacia_tutti_lotito_show_in_campo_la_gioia_della_lazio_senza_freni",
+          "sumber": "Corriere dello Sport"
+        },
+        {
+          "judul": "Le pagelle di Inter-Lazio: Sucic inutile, Mandas è l’acchiappasogni",
+          "url": "https://www.repubblica.it/sport/calcio/2026/12/23/news/pagelle_inter_lazio_mandas_acchiappasogni-425819904/",
+          "sumber": "la Repubblica"
+        }
+      ]
+    },
+    {
+      "kata": "sporting cp vs estoril",
       "volume": "200+",
       "tanggal": "2026-12-22T22:20:00.000Z",
       "berita": [
         {
-          "judul": "El Real Madrid prepara una oferta de renovación a Rodrygo Goes que coincidirá con su vuelta tras lesión",
-          "url": "https://cadenaser.com/nacional/2026/12/21/el-real-madrid-prepara-una-oferta-de-renovacion-a-rodrygo-goes-coincidiendo-con-su-vuelta-tras-lesion-cadena-ser/",
-          "sumber": "Cadena SER"
+          "judul": "Prediksi Sporting Lisbon vs Estoril: Misi di Jose Alvalade, Ini Prakiraan Susunan Pemain dan Skor Akhir",
+          "url": "https://www.pikiran-rakyat.com/bola/pr-0110627144/prediksi-sporting-lisbon-vs-estoril-misi-di-jose-alvalade-ini-prakiraan-susunan-pemain-dan-skor-akhir",
+          "sumber": "Pikiran-Rakyat.com"
         },
         {
-          "judul": "\"Con Güler y Diomande en el equipo, su salida en verano es lo más lógico\": las reacciones de la afición al plan del Real Madrid de vender a Rodrygo en 2027",
-          "url": "https://tribuna.com/es/blogs/con-guler-y-diomande-en-el-equipo-su-salida-en-verano-es-lo/",
-          "sumber": "Tribuna.com"
+          "judul": "Sporting CP Hadapi Estoril Praia dalam Liga Portugal",
+          "url": "https://beritajejaring.co.id/sporting-estoril-liga-portugal",
+          "sumber": "BeritaJejaring.co.id"
         },
         {
-          "judul": "Florentino no se olvida de él: el Real Madrid quiere renovarle",
-          "url": "https://es-us.noticias.yahoo.com/deportes/florentino-olvida-real-madrid-renovarle-081200997.html",
-          "sumber": "Yahoo"
+          "judul": "Salvador Blopa Debut Sebagai Starter Bersama Sporting Lawan Estoril",
+          "url": "https://www.tufutbolero.com/id/berita/salvador-blopa-debut-sebagai-starter-bersama-sporting-lawan-3b1003",
+          "sumber": "Tu Futbolero"
         }
       ]
     },
@@ -75,63 +97,19 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-22T22:00:00.000Z",
       "berita": [
         {
-          "judul": "VÍDEO: Zalazar faz o golo do empate do Sporting e dedica-o a Nuno Santos",
-          "url": "https://www.abola.pt/noticias/video-zalazar-faz-o-golo-do-empate-do-sporting-e-dedica-o-a-nuno-santos-2026122222152538780",
-          "sumber": "A Bola"
-        },
-        {
-          "judul": "Presente envenenado de Begraoui não impede festa do leão",
-          "url": "https://www.sporttv.pt/noticias/920739/presente-envenenado-de-begraoui-nao-impede-festa-do-leao",
+          "judul": "▶️ Contra a corrente do jogo, Yanis Begraoui abre o marcador para o Estoril",
+          "url": "https://www.sporttv.pt/noticias/920639/-contra-a-corrente-do-jogo-yanis-begraoui-abre-o-marcador-para-o-estoril",
           "sumber": "Sport TV"
         },
         {
-          "judul": "Sporting-Estoril (equipas): Salvador Blopa em estreia no lugar de Maxi Araújo",
-          "url": "https://tvi.iol.pt/noticias/liga/sporting/sporting-estoril-equipas-salvador-blopa-estreia-se-na-liga",
-          "sumber": "TVI"
-        }
-      ]
-    },
-    {
-      "kata": "lazio",
-      "volume": "200+",
-      "tanggal": "2026-12-22T20:30:00.000Z",
-      "berita": [
-        {
-          "judul": "Inter-Lazio 0-1 LIVE",
-          "url": "https://www.inter.it/it/notizie/inter-lazio-supercoppa-italiana-2026-27",
-          "sumber": "Inter.it"
+          "judul": "VÍDEO: Ioannidis só precisou de quatro minutos para fazer o terceiro do Sporting",
+          "url": "https://sapo.pt/artigo/video-ioannidis-so-precisou-de-quatro-minutos-para-fazer-o-terceiro-do-sporting-6b2b0066a27590ca0e971ffb",
+          "sumber": "SAPO"
         },
         {
-          "judul": "Gattuso: \"L'Inter pare una tonnara. Per Chivu siamo favoriti? Lasciamo stare...\". E se ne va via",
-          "url": "https://www.gazzetta.it/Calcio/Serie-A/Lazio/21-12-2026/live-lazio-supercoppa-italiana-la-conferenza-di-gattuso.shtml",
-          "sumber": "La Gazzetta dello Sport"
-        },
-        {
-          "judul": "Il gol di Isaksen contro l'Inter è regolare: il fermo immagine che conferma tutto",
-          "url": "https://www.corrieredellosport.it/foto/calcio/2026/12/22-153486726/il_gol_di_isaksen_contro_l_inter_regolare_il_fermo_immagine_che_conferma_tutto",
-          "sumber": "Corriere dello Sport"
-        }
-      ]
-    },
-    {
-      "kata": "sporting cp vs estoril",
-      "volume": "100+",
-      "tanggal": "2026-12-22T22:20:00.000Z",
-      "berita": [
-        {
-          "judul": "Prediksi Sporting Lisbon vs Estoril: Misi di Jose Alvalade, Ini Prakiraan Susunan Pemain dan Skor Akhir",
-          "url": "https://www.pikiran-rakyat.com/bola/pr-0110627144/prediksi-sporting-lisbon-vs-estoril-misi-di-jose-alvalade-ini-prakiraan-susunan-pemain-dan-skor-akhir",
-          "sumber": "Pikiran-Rakyat.com"
-        },
-        {
-          "judul": "Sporting CP: pertandingan, hasil, dan pemain",
-          "url": "https://www.tufutbolero.com/id/tim/sporting-cp",
-          "sumber": "Tu Futbolero"
-        },
-        {
-          "judul": "Sporting Hadapi Estoril untuk Kejar Puncak Liga Portugal",
-          "url": "https://peradaban.id/sporting-hadapi-estoril-liga-portugal",
-          "sumber": "Peradaban.id"
+          "judul": "Leão deu a volta ao Estoril Praia",
+          "url": "https://www.ligaportugal.pt/news/29475/leao-deu-a-volta-ao-estoril-praia",
+          "sumber": "Liga Portugal"
         }
       ]
     },
@@ -141,19 +119,41 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-22T22:10:00.000Z",
       "berita": [
         {
-          "judul": "Prakiraan Cuaca Sukabumi Hari Ini, Minggu 20 Desember 2026: Hujan Petir Berpotensi Turun pada Sore Hari",
-          "url": "https://lingkarpena.id/prakiraan-cuaca-sukabumi-hari-ini-minggu-20-desember-2026-hujan-petir-berpotensi-turun-pada-sore-hari/",
-          "sumber": "lingkar pena"
+          "judul": "BMKG: Waspada Hujan Lebat Disertai Petir di Bali Dini Hari Ini, Mulai Pukul 04.05 WIB",
+          "url": "https://databoks.katadata.co.id/lingkungan/statistik/78321039e30c08b/bmkg-waspada-hujan-lebat-disertai-petir-di-bali-dini-hari-ini-mulai-pukul-04-05-wib",
+          "sumber": "Databoks"
         },
         {
-          "judul": "Prakiraan Cuaca Kota Sukabumi Selasa 22 Desember 2026, Hujan Ringan Berpotensi Turun di Sejumlah Wilayah",
-          "url": "https://sukabumiku.id/prakiraan-cuaca-kota-sukabumi-selasa-22-desember-2026-hujan-ringan-berpotensi-turun-di-sejumlah-wilayah/",
-          "sumber": "Sukabumi Ku"
+          "judul": "Apakah Bali Hujan Hari Ini? Intip Prakiraan Cuaca BMKG 23 Desember 2026",
+          "url": "https://www.detik.com/bali/berita/d-8809312/apakah-bali-hujan-hari-ini-intip-prakiraan-cuaca-bmkg-23-desember-2026",
+          "sumber": "detikcom"
         },
         {
-          "judul": "Prakiraan Cuaca Sukabumi Hari Ini, Senin 21 Desember 2026: Waspada Hujan pada Siang Hari",
-          "url": "https://lingkarpena.id/prakiraan-cuaca-sukabumi-hari-ini-senin-21-desember-2026-waspada-hujan-pada-siang-hari/",
-          "sumber": "lingkar pena"
+          "judul": "Monitoring Hari Tanpa Hujan berturut-turut (HTH) Provinsi Bali update 10 Desember 2026",
+          "url": "https://bpbd.bulelengkab.go.id/informasi/detail/infografis/49_monitoring-hari-tanpa-hujan-berturut-turut-hth-provinsi-bali-update-10-desember-2026",
+          "sumber": "BPBD Buleleng"
+        }
+      ]
+    },
+    {
+      "kata": "cek pip",
+      "volume": "100+",
+      "tanggal": "2026-12-22T22:00:00.000Z",
+      "berita": [
+        {
+          "judul": "Cek Namamu Sebelum 31 Desember! Begini Cara Cek Penerima PIP Desember 2026 lewat SIPINTAR",
+          "url": "https://kabar24.bisnis.com/read/20261222/243/2031515/cek-namamu-sebelum-31-desember-begini-cara-cek-penerima-pip-desember-2026-lewat-sipintar",
+          "sumber": "Kabar24"
+        },
+        {
+          "judul": "Infografis: Panduan Cek PIP 2026 Lengkap Alur Pencairan",
+          "url": "https://www.detik.com/sumbagsel/berita/d-8806207/infografis-panduan-cek-pip-2026-lengkap-alur-pencairan",
+          "sumber": "detikcom"
+        },
+        {
+          "judul": "4,1 Juta Rekening PIP Belum Aktif, Kemendikdasmen Gandeng Pemda dan Bank",
+          "url": "https://kabar24.bisnis.com/read/20261222/79/2031376/41-juta-rekening-pip-belum-aktif-kemendikdasmen-gandeng-pemda-dan-bank",
+          "sumber": "Kabar24"
         }
       ]
     },
@@ -180,6 +180,28 @@ window.BERITA_JATIM = {
       ]
     },
     {
+      "kata": "braga",
+      "volume": "100+",
+      "tanggal": "2026-12-22T20:00:00.000Z",
+      "berita": [
+        {
+          "judul": "Papa Leão XIV vem a Portugal em 2027. Igreja portuguesa aponta para visita entre 10 e 14 de junho",
+          "url": "https://observador.pt/2026/12/22/papa-leao-xiv-vem-a-portugal-em-2027-igreja-em-portugal-aponta-para-visita-entre-10-e-14-de-junho/",
+          "sumber": "Observador"
+        },
+        {
+          "judul": "Quanto custa organizar uma visita do Papa a Portugal e quem paga a operação?",
+          "url": "https://www.plataformamedia.com/2026/12/22/quanto-custa-organizar-uma-visita-do-papa-a-portugal-e-quem-paga-a-operacao/",
+          "sumber": "Plataforma Media"
+        },
+        {
+          "judul": "Braga: Sameiro sonha receber Leão XIV em 2027, 45 anos depois da visita de João Paulo II",
+          "url": "https://ovilaverdense.pt/braga-sameiro-sonha-receber-leao-xiv-em-2027-45-anos-depois-da-visita-de-joao-paulo-ii/",
+          "sumber": "O Vilaverdense"
+        }
+      ]
+    },
+    {
       "kata": "piala turki",
       "volume": "100+",
       "tanggal": "2026-12-22T17:40:00.000Z",
@@ -198,28 +220,6 @@ window.BERITA_JATIM = {
           "judul": "Pengamat Puji Permainan Menekan Fenerbahce Usai Menang 6-1",
           "url": "https://beritajejaring.co.id/pengamat-puji-permainan-fenerbahce",
           "sumber": "BeritaJejaring.co.id"
-        }
-      ]
-    },
-    {
-      "kata": "bank",
-      "volume": "100+",
-      "tanggal": "2026-12-22T15:10:00.000Z",
-      "berita": [
-        {
-          "judul": "Bank Loses $235 Million in Cyberattack",
-          "url": "https://futurism.com/future-society/bank-loses-235-million-cyberattack",
-          "sumber": "Futurism"
-        },
-        {
-          "judul": "French prosecutors say €220 million estimate for Credit Mutuel Arkea cyber heist not final",
-          "url": "https://www.reuters.com/legal/government/nbull-french-prosecutors-put-credit-mutuel-arkea-cyber-heist-220-million-euros-2026-12-20/",
-          "sumber": "Reuters"
-        },
-        {
-          "judul": "Hackers Hit French Bank in Massive Cyberattack, Causing €220 Million in Losses",
-          "url": "https://www.yahoo.com/news/world/articles/hackers-hit-french-bank-massive-192113130.html",
-          "sumber": "Yahoo"
         }
       ]
     }
@@ -1852,6 +1852,38 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
+      "topik": "Bencana & cuaca",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "Website Resmi Polri",
+          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQWEk5TDNONjM4QXk3MWhXLVFrdjA4YzVCWEhRMjNSaUhRcm5odkN4MHFJN3lLTjBYOVhNR1k3MGljaGZJbXZXX1R4bEowQ20wRElUQkhIbmdxVmxHZi1DcW5oZG1lWjdOcXlwc29HNlVUeEpNQTdrcW15TlFpZ3ZDa0VNaU96RE1ianZuWC1Dd2NZQ182QXRRb3pQeHBzb0VyaFFRTFRwTG0ta1NOUWhEVU9pQ3VJMWVJaDUzbENKWE04dkxGd3VQWmpXRUIzd3I4N3NvMDFMT2tzaU85NFhoNWt3eEUxQQ?oc=5"
+        },
+        {
+          "sumber": "pontas.id",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOUmVRRTNEYTU1TkpBZENOVWROWnBYVy0zc1NScFRMUmNRWjdrWHZaLUpRQkdwdWY4WUtqTWw1WkVFYnBRSzlsTGd4TmMzRVJ5eEdqTERVam5hRkpRX2c0OFZldElURzNMX2hGV2tsa3FjUElMVjhfQ1F0ZWN5bHFtVlJFMWZfeWJDQmNITS1scHVOYkhUNGszV0xDODBLMnNfR19hOVlFTTVKQm9HbUpVZ2ZPVGJIbWdONjNVX1BmcjhGUi1YTnNPNmFQSVk2T0E?oc=5"
+        },
+        {
+          "sumber": "Memorandum.co.id",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOcndLeHc3T0lhclRlQ29uY3FiV1ZQUjR3SDBOME80dTFncHVJV1BUOFZ3ejVEejJWMW9xTzRLdEJLM29hTHZLcExDQ3Y3ZExkT0w2U2p3MkNreExQNkVzQmF6NllLWDE2VXgzSGZMUFl5c3JQcFFnbm44ejU4ZWpOYjhjdVlFX0ZFTVZ3eEhfbHhPUVNucDFLY1pJYkdGdzJ0cDFkNUdnV05laFQyWDVDRTVPUS1nQVhDT1Y1T1NyVF9jTG9rU2RnOEJkbmtCeXAyWHNv0gHKAUFVX3lxTE91NEl2LS1SVmUzWUxGbGdEZGtsZ3VVOVc5d0FldG1NQ25WQ0dTdzVUbWxObHJydzkxaGk4ZzUtSFRyRTRpS0xPX3BLUHJ2VnlTdGdiTjlDWmJWQ01TRlB2X2l6ZEtsOWhfOHdmbnpwY21yUENIb3NaNzBXSXhtb216YUkzNGtDYnZwajlaenVLTTYyZTMwYjl5ZmpfdGxuWk85X25xZTFuWUVsSGRQTmkxT0xnN2hJRkw0emlJX3RhNlUwdDlwMk5zbHc?oc=5"
+        },
+        {
+          "sumber": "Tribratanews",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNV1JMWlBjZG5xWEw5MVhlSmd0eFVCaVhaWFBCaThRRzRTOXdoLVUyaFdfWFdGR0JDVFdKbUFaN253U2x5MGkzdERhMXpEblR0QnhHa3B2dWJNeG9ZNjRvdHVFb3k4bXBJRy1ER1dUX1lxZkJZd2V6eHptWDU0cVlhN0hVeTREQlhWV2hJX2diUVgydU9jSUY5emF0d3pvMUFPYnQ4RGd4Mk1FNlM1UHZ3NUJyZi1sbnh0Uy1pNkw3V1k4WHJWcno5TmVoRjZNWWk5Tm5JdQ?oc=5"
+        },
+        {
+          "sumber": "Detak.co",
+          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPVzJyY19DOWNwVXdHbzdtNGlqWXNNUWs2bG5tUGFFNkp5WENpeDMtNmhwanZubmItbFhTcmE3MFdVWHluUURfQmJ3RzlUdl94LWhmVGNzWmJsLVMtTjZEMVZfMTlsbjJZaUt3SGx2WnVkenl3azRCQWR1Qk9CMHA0X3lhN2J5NXFRcEFHS09jY090NjY3TVUxY181OFBxTVBZalJpM05rZHFkM2g5ckstekQ5VHF0NnV2RU5scC1WZkR3cEp6ZW01SHRzX2tDekZlU2l5ZUNwYVpDYjZVSmw0SFE2NjNfeVN5NXo5UQ?oc=5"
+        }
+      ],
+      "dpc": [],
+      "judul": "Pimpin Apel Operasi Lilin Semeru, Kapolda Jatim Perkuat Pengamanan Nataru",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQMzdPLVl2OWlVYVJXUmlyeEtreUZnQklQNnZ4bDU2SnhDbmRFelVOLU11OFdmV3REZ2c1SnlUVHp4RmNFOTMzWXVHc0ZUM2ZGdHhFaW5TMWhKWlV3bUs0R3RfMEhPb2dma1lZM0ZYUkVMdTBaaFQtVldIbmN4R1BieTNTM3RzZTR1MTJFUFRvbG5yYU9IeXJsTWNURGdEWlctUmJuSFoySUNwRkJOTlh0M0JR0gG3AUFVX3lxTE5SZ0ZJelpkMUhxdUFlUm5zeGEwTjlOY3BjZmtvaUNOOXhIcTY4R0d1Q2htT19maDRnS0c5cFZ0SnlpSEFaWF9EY0FycmpTYVlqMko1cGVFN1M5WFdVRjVieFFMdHczTlJBVlNDclV5REctNGpzZmFLejFWamRtdkpIUUNpQ2FBZnV1Um9nemFxZkVDNGF6cGN6VGQySlRsX2RvNV9NLVVoUGJzX2lLeHBuRjlUV25udw?oc=5",
+      "tanggal": "2026-12-22T03:06:46.000Z",
+      "sumber": "detikNews",
+      "hot": false
+    },
+    {
       "topik": "Ekonomi",
       "ringkasan": "",
       "lain": [
@@ -2350,34 +2382,6 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
-      "topik": "Bencana & cuaca",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Website Resmi Polri",
-          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQWEk5TDNONjM4QXk3MWhXLVFrdjA4YzVCWEhRMjNSaUhRcm5odkN4MHFJN3lLTjBYOVhNR1k3MGljaGZJbXZXX1R4bEowQ20wRElUQkhIbmdxVmxHZi1DcW5oZG1lWjdOcXlwc29HNlVUeEpNQTdrcW15TlFpZ3ZDa0VNaU96RE1ianZuWC1Dd2NZQ182QXRRb3pQeHBzb0VyaFFRTFRwTG0ta1NOUWhEVU9pQ3VJMWVJaDUzbENKWE04dkxGd3VQWmpXRUIzd3I4N3NvMDFMT2tzaU85NFhoNWt3eEUxQQ?oc=5"
-        },
-        {
-          "sumber": "pontas.id",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOUmVRRTNEYTU1TkpBZENOVWROWnBYVy0zc1NScFRMUmNRWjdrWHZaLUpRQkdwdWY4WUtqTWw1WkVFYnBRSzlsTGd4TmMzRVJ5eEdqTERVam5hRkpRX2c0OFZldElURzNMX2hGV2tsa3FjUElMVjhfQ1F0ZWN5bHFtVlJFMWZfeWJDQmNITS1scHVOYkhUNGszV0xDODBLMnNfR19hOVlFTTVKQm9HbUpVZ2ZPVGJIbWdONjNVX1BmcjhGUi1YTnNPNmFQSVk2T0E?oc=5"
-        },
-        {
-          "sumber": "Memorandum.co.id",
-          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOcndLeHc3T0lhclRlQ29uY3FiV1ZQUjR3SDBOME80dTFncHVJV1BUOFZ3ejVEejJWMW9xTzRLdEJLM29hTHZLcExDQ3Y3ZExkT0w2U2p3MkNreExQNkVzQmF6NllLWDE2VXgzSGZMUFl5c3JQcFFnbm44ejU4ZWpOYjhjdVlFX0ZFTVZ3eEhfbHhPUVNucDFLY1pJYkdGdzJ0cDFkNUdnV05laFQyWDVDRTVPUS1nQVhDT1Y1T1NyVF9jTG9rU2RnOEJkbmtCeXAyWHNv0gHKAUFVX3lxTE91NEl2LS1SVmUzWUxGbGdEZGtsZ3VVOVc5d0FldG1NQ25WQ0dTdzVUbWxObHJydzkxaGk4ZzUtSFRyRTRpS0xPX3BLUHJ2VnlTdGdiTjlDWmJWQ01TRlB2X2l6ZEtsOWhfOHdmbnpwY21yUENIb3NaNzBXSXhtb216YUkzNGtDYnZwajlaenVLTTYyZTMwYjl5ZmpfdGxuWk85X25xZTFuWUVsSGRQTmkxT0xnN2hJRkw0emlJX3RhNlUwdDlwMk5zbHc?oc=5"
-        },
-        {
-          "sumber": "Tribratanews",
-          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNV1JMWlBjZG5xWEw5MVhlSmd0eFVCaVhaWFBCaThRRzRTOXdoLVUyaFdfWFdGR0JDVFdKbUFaN253U2x5MGkzdERhMXpEblR0QnhHa3B2dWJNeG9ZNjRvdHVFb3k4bXBJRy1ER1dUX1lxZkJZd2V6eHptWDU0cVlhN0hVeTREQlhWV2hJX2diUVgydU9jSUY5emF0d3pvMUFPYnQ4RGd4Mk1FNlM1UHZ3NUJyZi1sbnh0Uy1pNkw3V1k4WHJWcno5TmVoRjZNWWk5Tm5JdQ?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "Pimpin Apel Operasi Lilin Semeru, Kapolda Jatim Perkuat Pengamanan Nataru",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQMzdPLVl2OWlVYVJXUmlyeEtreUZnQklQNnZ4bDU2SnhDbmRFelVOLU11OFdmV3REZ2c1SnlUVHp4RmNFOTMzWXVHc0ZUM2ZGdHhFaW5TMWhKWlV3bUs0R3RfMEhPb2dma1lZM0ZYUkVMdTBaaFQtVldIbmN4R1BieTNTM3RzZTR1MTJFUFRvbG5yYU9IeXJsTWNURGdEWlctUmJuSFoySUNwRkJOTlh0M0JR0gG3AUFVX3lxTE5SZ0ZJelpkMUhxdUFlUm5zeGEwTjlOY3BjZmtvaUNOOXhIcTY4R0d1Q2htT19maDRnS0c5cFZ0SnlpSEFaWF9EY0FycmpTYVlqMko1cGVFN1M5WFdVRjVieFFMdHczTlJBVlNDclV5REctNGpzZmFLejFWamRtdkpIUUNpQ2FBZnV1Um9nemFxZkVDNGF6cGN6VGQySlRsX2RvNV9NLVVoUGJzX2lLeHBuRjlUV25udw?oc=5",
-      "tanggal": "2026-12-22T03:06:46.000Z",
-      "sumber": "detikNews",
-      "hot": false
-    },
-    {
       "topik": "Hukum & kriminal",
       "ringkasan": "",
       "lain": [
@@ -2705,7 +2709,7 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZ19hUF9YZmRVcklZZW1sNUZpN012cWFjck9ZdlRlUmwtekcwUGZmMThOeUlGSjQybjdrRXpYX2hyWU5obTR3NjE0LW4xRElxUXVRMFl3RldpQ1NUcGRlMXhYWFF5aDJzb0lKYnZ1R3QxMlhtbHhtRnZFNTBmc0hCTloyRE43MTYwYmUtdXhZQzVlYjZQYW1SZTlmallscllaMHpxSDdLZHYzVXEx?oc=5",
       "tanggal": "2026-12-17T08:00:17.000Z",
       "sumber": "Dinas Komunikasi dan Informatika Provinsi Jawa Timur",
-      "hot": true
+      "hot": false
     },
     {
       "topik": "Umum",
@@ -3616,30 +3620,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZ0xFOHl3Y3lfT1VrVGdZUUNDbzlxbzhTMWZDbVRTZ1NqM0ZKU0ktaEkwbDdCODRyVjRFczNISXJIYU5iSzlFRWJhVE1OYmt0NzJtZ0RUOERhOGkwcUNteWxoalU1cjJfa3hfSmlSeVVaeTZfQU1nSVlWb2xWOWhHa0NZd0RPNS16QkxZTUs3U1NYY1F4VGhJZ0xGYXZyQmhtZ28wVTFHN3U3dXNtY3pRbU9B?oc=5",
       "tanggal": "2026-12-16T02:05:33.000Z",
       "sumber": "Bisnis.com - Surabaya",
-      "hot": false
-    },
-    {
-      "topik": "Pemerintahan",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Deliknews.com",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPOVd4Y3ZBUU8yZHBUZmdMRG83dWdWbmZTQXVnWk00cl9xa2xEREFmeExmVk9CY2FFd0VXRlNRYTVkSWlhaUN1U1gxT2JIYmlCM2hYV1A3VmFyLTg2RGxYUnp4MnFkSDBnTENlbXZWY1NnVzB0N1hPaFI5bkxRcVhGMTJ2QXQxN0tqUDFhX1M1TGM?oc=5"
-        },
-        {
-          "sumber": "Serayu Nusantara",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMDUzQUlzSkJOenJJUmZSZE82OE5pWkV5Sm9rSUF0RUF1QUhhYmp2dmtaQXBuVHg5RjluanNMYlZGWldSVEdBaENrc3VPYWgzbDk4TVZJdktURHUzZ3FxcDk5aVZfdDlTTEpJSEJQLVhuRG9MOFI1RUZBQW9OTUFwMmNtU3V4cGJzdEJvNjRtS0h5N2EwTTZaRl9KV0M1UDd1WUl6aThqN2NBMW9ScG5j?oc=5"
-        },
-        {
-          "sumber": "HARIAN DISWAY",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPY3U4NFVqYUNtVE9pNHQwTFR5WkJXaHJoREU0UHFUaEg1NXFGQ180blhZTUoyMjJQQlZLRkN2akRmRXI0cVZFZWFXeWpBVXFxbVdVVjh4MFJoWG5aZTBDbUFDRnBLQ21pYVZnRG9ubmJkbDV5ckxURlRGZ3BlWFhXTi14LVA1LVlVbGNKNzZlUE9DVUtSeFY5WW9MWFNVZFJYZk1xN2J1S3dCZWh5Rnd2R2pJR0ZRX0U4OTZoVXlDNE13Mmdq0gHDAUFVX3lxTE1Zb3ZxN1M5X1lDX0pxTXd1T05zVTBsR0dzRTdpZTI5dndwNGhtaTVYQk53X1pSamZOWUlaeFk3MGgta3pPc2tCRTlGSHo5Rk1wUmgwVW01U2V5TlI2ZjFLVmc2VUhmZnVGLWNGRU4weHFIU2NndXVSaHhnaEJGaW51WEJDYTB2aDRkMkZ4ZkhHSUlBYUpvRWhnekNRLXBPOTdSZmRiNHNxUTlWVTBxRndUNDNOa3huWWlIdmtTc0lzMFZVOA?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "Gubernur Khofifah Dorong Penguatan Satlinmas Jaga Keamanan hingga Desa dan Kelurahan",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPeTlXOERuaHl0RjBRTmxTVzdHUU9rZV9UQk1RQ2JGb0dVQ01rZEtDNGNtSXFNaWU0TXhiMFhEMFhFel9kc19uM25TMEtLS1hmdVEyWU92RHBiQjlnTUVPVmVOMVJBdDdFZ2xkUXkwU1VIWFpQMm9GSjJjaHNMTFUtc09BOXU0X05LQ1hBV1FvdGNUV1dXZzJUbGJSa2NiMnNCNXZCZnkzZmlhcjVsaklNZzlETkFtQzdJejdtb0lWVWI?oc=5",
-      "tanggal": "2026-12-15T23:01:17.000Z",
-      "sumber": "Dinas Komunikasi dan Informatika Provinsi Jawa Timur",
       "hot": false
     },
     {
@@ -4653,6 +4633,24 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSG02YTBHQWZuLW8zeEcwSHQ0bmx4RDVpeXc0TjdkdmNwN3VFb3ZOZENjVFY3VUhNUEV3Q2MwX2VsREJmeTFYZVhIeEFuWnVTS3NEa2lmSUp4Rkc0OUs5MDZaYVJKaEdjdk40a2J0NldBajRkREpMTGpTYVp4bW9YY3ZFZWwxZVdEbkc1RzhnOFVMOTAzYndVa04tRURHQ09YdTk3eDJn0gGoAUFVX3lxTE4wbk5zYWNPRWhJYUZ2TjhKY09vX1lhQk9SVU9nekdCaF9Cci1RZXIxS2ZQcHBKVjA4NC05Uk9GUk13SkRPNUN0YzBVT1hVM3l4dXhOcldLeTFSWnBoZWVpQTZqWDdTeUZ3cXFLUVV6eUNxZC1hbEZxYk9ObVVrZFdFYnlkNUQzTzBuYVZBNVliSVVwMWxpeDZxc1Vxb2pLR2xSOUJ1a3hTUQ?oc=5",
       "tanggal": "2026-12-22T12:37:42.000Z",
       "sumber": "ANTARA News",
+      "hot": false
+    },
+    {
+      "topik": "Hukum & kriminal",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "iNews.ID",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNHNrX19kOGRZeDVCNmQ4TGJLNHg0N2JWZHhTX282aE1aRUVLQU9ucHk5ZDNya25JOFBIdzRnZnliUTJsQnZET00yazhaS29fQWNCX1g0YVlJLTFBY2RIR09uel9JcnNpYnZ4aHRVMk52NTZJWHBHT1M1OUswSUVxaXpVNjN3MlQ2TmVQWFd4R0hRNVVDcmJkclRmNUcxUGvSAZ4BQVVfeXFMTXRHOTVZNGdWM0lMOXZZREsyTDUyNDI2T1ZjREs1LWx5aFVqVWtDelI4NUd6WmxGcW8xT2Z1bURLbVpmdFpCN1FKZm40RDFIb1VLNWxUTkpvMHRJT1RFekdOX2RSMUdWWlZHOXhfS0V0Uy1WanByRURNcE40bVNHclhCSUs1TG9ORHF6V2VZRVdzc1JJWkViSWdHcTFzaWc?oc=5"
+        }
+      ],
+      "dpc": [
+        "sda"
+      ],
+      "judul": "Polresta Sidoarjo Musnahkan 400 Knalpot brong, Cegah Balap Liar dan Gangguan Ketertiban Jelang Nataru",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQMERpcmpaNzYxRzFRd1dCTEF1NE5qX0dVMXF2MWE0aEllQlJDcWNxQno3V0IzSDdiOU9nOGV5U1QzcnJjRGVHWm1kZGxQLS01T0dEenZReXFhZ1VLcHV3NjdsSHBOdzJMUTFEcGY3VUJWQ08yTzNicDNYbV96azZmT01rMWUxX1R0RWI4QUY0YUFMSDFZaUN1R2xtTlhpS0x0SkhDaTA1dklNOTRlQUJuNGNJUXBwSU55TXVYdEdhUU5WTkcxaDdzWW1uaC1YdFhD?oc=5",
+      "tanggal": "2026-12-22T12:13:28.000Z",
+      "sumber": "SURYAKABAR.com",
       "hot": false
     },
     {
