@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-22T18:38:28.350Z",
+  "diperbarui": "2026-12-22T19:42:25.871Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
@@ -115,7 +115,12 @@ window.BERITA = {
       "cakupan": "Jatim",
       "topik": "Organisasi",
       "ringkasan": "",
-      "lain": [],
+      "lain": [
+        {
+          "sumber": "Liputan Jatim",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPN3Rnd2pJMWxJZlNfRVQtalNWRXZULUJiMHotamRiUjFJWHI0NHJoYll6WjR6WEVQYWlmdnRqNktPOENfUmhFX3V5cXhaYjhOaUtNSTM0TjNMelppUzlXZ0JhR2ZTdjFjVUZxdUU2VUNBdl9HWGpuSlpWM1VuRGU2TWswS3QtMnhLcnh3cTF5djJ1NjctSXJjU1J0ZS0tRS1rR1ItX3llc1dUOUF1?oc=5"
+        }
+      ],
       "dpc": [
         "sby"
       ],

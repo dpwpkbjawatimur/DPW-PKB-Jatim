@@ -1,30 +1,8 @@
 // Ditulis otomatis oleh scripts/update-berita-jatim.mjs.
 window.BERITA_JATIM = {
-  "diperbarui": "2026-12-22T18:38:40.488Z",
+  "diperbarui": "2026-12-22T19:42:38.523Z",
   "metode": "Google News RSS + Google Trends (Jawa Timur) otomatis",
   "tren": [
-    {
-      "kata": "persebaya vs persik",
-      "volume": "50000+",
-      "tanggal": "2026-12-22T08:00:00.000Z",
-      "berita": [
-        {
-          "judul": "Persebaya vs Persik: Rachmat Irianto Kapten, Alex Martins Starter",
-          "url": "https://www.beritasatu.com/sport/3050526/persebaya-vs-persik-rachmat-irianto-kapten-alex-martins-starter",
-          "sumber": "BeritaSatu.com"
-        },
-        {
-          "judul": "Jaga Kekompakan dan Ketajaman, Persebaya Siap Hadapi Persik",
-          "url": "https://www.persebaya.id/r/4363/jaga-kekompakan-dan-ketajaman-persebaya-siap-hadapi-persik",
-          "sumber": "Persebaya.id"
-        },
-        {
-          "judul": "Hasil Persebaya Vs Persik 0-2, Bajul Ijo Tertahan di Peringkat 16",
-          "url": "https://bola.kompas.com/read/2026/12/22/21113218/hasil-persebaya-vs-persik-0-2-bajul-ijo-tertahan-di-peringkat-16",
-          "sumber": "Kompas.com"
-        }
-      ]
-    },
     {
       "kata": "klasemen persijap vs persija jakarta",
       "volume": "20000+",
@@ -36,36 +14,58 @@ window.BERITA_JATIM = {
           "sumber": "detikSport"
         },
         {
+          "judul": "Kalahkan Persijap Jepara, Kwon Chang-hoon Minta Persija Tak Cepat Puas",
+          "url": "https://www.jpnn.com/news/kalahkan-persijap-jepara-kwon-chang-hoon-minta-persija-tak-cepat-puas",
+          "sumber": "JPNN.com"
+        },
+        {
           "judul": "Persija Rebut Puncak Klasemen, Shin Tae-yong Soroti Performa Tim",
           "url": "https://www.beritasatu.com/sport/3050599/persija-rebut-puncak-klasemen-shin-tae-yong-soroti-performa-tim",
           "sumber": "BeritaSatu.com"
-        },
-        {
-          "judul": "Klasemen Super League 2026/27 Usai Persija Gilas Persijap 4-1 di Jepara",
-          "url": "https://www.inilah.com/klasemen-super-league-202627-usai-persija-gilas-persijap-4-1-di-jepara",
-          "sumber": "Inilah.com"
         }
       ]
     },
     {
-      "kata": "dewa united vs bali united",
-      "volume": "10000+",
-      "tanggal": "2026-12-22T07:40:00.000Z",
+      "kata": "inter vs lazio",
+      "volume": "1000+",
+      "tanggal": "2026-12-22T19:10:00.000Z",
       "berita": [
         {
-          "judul": "Dewa United drew against Bali United",
-          "url": "https://www.antarafoto.com/view/2935196/dewa-united-drew-against-bali-united",
-          "sumber": "ANTARA Foto"
+          "judul": "Jadwal Siaran Langsung Inter vs Lazio di Piala Super Italia",
+          "url": "https://www.cnnindonesia.com/olahraga/20261222122922-142-1441760/jadwal-siaran-langsung-inter-vs-lazio-di-piala-super-italia",
+          "sumber": "CNN Indonesia"
         },
         {
-          "judul": "Imbang Lawan Dewa United, Johnny Jansen Puji Permainan Kedua Tim",
-          "url": "https://www.detik.com/bali/sepakbola/d-8809793/imbang-lawan-dewa-united-johnny-jansen-puji-permainan-kedua-tim",
-          "sumber": "detikcom"
+          "judul": "Inter vs Lazio di Supercoppa 2026 Asa Nerazzurri Lukai Aquile",
+          "url": "https://tirto.id/inter-vs-lazio-di-supercoppa-2026-asa-nerazzurri-lukai-aquile-ie4z",
+          "sumber": "Tirto.id"
         },
         {
-          "judul": "Dewa Diimbangi Bali United, Persija Bisa Kembali Puncaki Klasemen",
-          "url": "https://www.beritasatu.com/sport/3050525/dewa-diimbangi-bali-united-persija-bisa-kembali-puncaki-klasemen",
-          "sumber": "BeritaSatu.com"
+          "judul": "Jelang Final Piala Super Italia, Chivu Tantang Inter Milan Tampil Berani Lawan Lazio",
+          "url": "https://www.liputan6.com/bola/read/8358391/jelang-final-piala-super-italia-chivu-tantang-inter-milan-tampil-berani-lawan-lazio",
+          "sumber": "Liputan6.com"
+        }
+      ]
+    },
+    {
+      "kata": "hasil liga 1",
+      "volume": "1000+",
+      "tanggal": "2026-12-22T10:40:00.000Z",
+      "berita": [
+        {
+          "judul": "PSS menolak menyerah, paksa Java United bermain imbang 3-3",
+          "url": "https://m.antaranews.com/amp/berita/5933123/pss-menolak-menyerah-paksa-java-united-bermain-imbang-3-3",
+          "sumber": "ANTARA News"
+        },
+        {
+          "judul": "Hasil Super League - Dewa United Ditahan Bali United, PSIM Menang, PSS Bawa Pulang Poin dari Kandang Java United",
+          "url": "https://www.bolasport.com/read/314442493/hasil-super-league-dewa-united-ditahan-bali-united-psim-menang-pss-bawa-pulang-poin-dari-kandang-java-united",
+          "sumber": "Bolasport.com"
+        },
+        {
+          "judul": "Hasil Akhir Java United vs PSS Sleman, Drama 6 Gol dan Berbagi Poin",
+          "url": "https://jateng.tribunnews.com/superball/1276547/hasil-akhir-java-united-vs-pss-sleman-drama-6-gol-dan-berbagi-poin",
+          "sumber": "Tribunjateng.com"
         }
       ]
     },
@@ -92,10 +92,37 @@ window.BERITA_JATIM = {
       ]
     },
     {
+      "kata": "x",
+      "volume": "500+",
+      "tanggal": "2026-12-22T18:50:00.000Z",
+      "berita": [
+        {
+          "judul": "X Is Down for Everyone",
+          "url": "https://lifehacker.com/tech/x-is-down-for-everyone",
+          "sumber": "Lifehacker"
+        },
+        {
+          "judul": "X is down for thousands — live updates on massive outage",
+          "url": "https://www.tomsguide.com/news/live/x-outage-december-22-2026",
+          "sumber": "Tom's Guide"
+        },
+        {
+          "judul": "Is X Down? Outage Reports Surge Tuesday",
+          "url": "https://www.forbes.com/sites/antoniopequenoiv/2026/12/22/x-outage-reports-surge-heres-what-we-know/",
+          "sumber": "Forbes"
+        }
+      ]
+    },
+    {
       "kata": "channing tatum",
       "volume": "500+",
       "tanggal": "2026-12-22T14:00:00.000Z",
       "berita": [
+        {
+          "judul": "Profil Inka Williams, Model Asal Bali Kepergok ke Bioskop Bareng Channing Tatum",
+          "url": "https://www.tvonenews.com/lifestyle/trend/485129-profil-inka-williams-model-asal-bali-kepergok-ke-bioskop-bareng-channing-tatum",
+          "sumber": "tvOneNews"
+        },
         {
           "judul": "Meme Day 1 Shang-Chi Gabung Avengers, Langsung Suruh Nahan Bumi!",
           "url": "https://www.idntimes.com/hype/humor/meme-day-1-shang-chi-gabung-avengers-00-sd4vv-tfnpwj",
@@ -105,33 +132,6 @@ window.BERITA_JATIM = {
           "judul": "Dijuluki Anak Magang Avengers, Seberapa Kuat Shang-Chi di Dunia MCU?",
           "url": "https://yoursay.suara.com/entertainment/2026/12/20/091500/dijuluki-anak-magang-avengers-seberapa-kuat-shang-chi-di-dunia-mcu",
           "sumber": "Yoursay.id"
-        },
-        {
-          "judul": "Ramai Meme Kocak Doomsday, Shang-Chi Dibilang Tipikal Pekerja Asia",
-          "url": "https://www.cnnindonesia.com/hiburan/20261221124406-220-1441328/ramai-meme-kocak-doomsday-shang-chi-dibilang-tipikal-pekerja-asia",
-          "sumber": "CNN Indonesia"
-        }
-      ]
-    },
-    {
-      "kata": "piala super italia",
-      "volume": "500+",
-      "tanggal": "2026-12-22T11:30:00.000Z",
-      "berita": [
-        {
-          "judul": "Jadwal Siaran Langsung Inter vs Lazio di Piala Super Italia",
-          "url": "https://www.cnnindonesia.com/olahraga/20261222122922-142-1441760/jadwal-siaran-langsung-inter-vs-lazio-di-piala-super-italia",
-          "sumber": "CNN Indonesia"
-        },
-        {
-          "judul": "Inter vs Lazio di Supercoppa 2026 Asa Nerazzurri Lukai Aquile",
-          "url": "https://tirto.id/inter-vs-lazio-di-supercoppa-2026-asa-nerazzurri-lukai-aquile-ie4z",
-          "sumber": "Tirto.id"
-        },
-        {
-          "judul": "Jelang Final Piala Super Italia, Chivu Tantang Inter Milan Tampil Berani Lawan Lazio",
-          "url": "https://www.liputan6.com/bola/read/8358391/jelang-final-piala-super-italia-chivu-tantang-inter-milan-tampil-berani-lawan-lazio",
-          "sumber": "Liputan6.com"
         }
       ]
     },
@@ -141,19 +141,19 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-22T11:30:00.000Z",
       "berita": [
         {
+          "judul": "Tak Terima Duit Percepatan Haji Jadi Hal Meringankan Vonis Yaqut",
+          "url": "https://news.detik.com/berita/d-8809375/tak-terima-duit-percepatan-haji-jadi-hal-meringankan-vonis-yaqut",
+          "sumber": "detikNews"
+        },
+        {
           "judul": "BREAKING NEWS: Eks Menag Yaqut Divonis 6 Tahun Penjara dalam Kasus Korupsi Kuota Haji",
           "url": "https://nasional.kompas.com/read/2026/12/22/15122901/breaking-news-eks-menag-yaqut-divonis-6-tahun-penjara-dalam-kasus-korupsi",
           "sumber": "Kompas.com"
         },
         {
-          "judul": "KPK Telaah Aliran Duit Percepatan Haji di Putusan Yaqut",
-          "url": "https://news.detik.com/berita/d-8810037/kpk-telaah-aliran-duit-percepatan-haji-di-putusan-yaqut",
-          "sumber": "detikNews"
-        },
-        {
-          "judul": "Yaqut Cholil Qoumas Ajukan Banding Atas Vonis 6 Tahun Penjara",
-          "url": "https://news.republika.co.id/berita/tqg9dk409/yaqut-cholil-qoumas-ajukan-banding-atas-vonis-6-tahun-penjara",
-          "sumber": "republika.co.id"
+          "judul": "Eks Menag Yaqut Cholil Qoumas Divonis 6 Tahun Penjara, KPK Buka Suara",
+          "url": "https://www.cnbcindonesia.com/news/20261222182426-4-796464/eks-menag-yaqut-cholil-qoumas-divonis-6-tahun-penjara-kpk-buka-suara",
+          "sumber": "CNBC Indonesia"
         }
       ]
     },
@@ -163,8 +163,8 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-22T10:20:00.000Z",
       "berita": [
         {
-          "judul": "Link Pengumuman TKA SMA 2026, Klik https://pengumumantka.kemendikdasmen.go.id",
-          "url": "https://edukasi.kompas.com/read/2026/12/22/165000771/link-pengumuman-tka-sma-2026-klik-https---pengumumantka.kemendikdasmen.go.id",
+          "judul": "Waktu Pengumuman TKA SMA 2026 untuk Empat Wilayah, Kapan Bisa Diakses?",
+          "url": "https://www.kompas.com/edu/read/2026/12/22/192500171/waktu-pengumuman-tka-sma-2026-untuk-empat-wilayah-kapan-bisa-diakses-",
           "sumber": "Kompas.com"
         },
         {
@@ -173,9 +173,9 @@ window.BERITA_JATIM = {
           "sumber": "detikcom"
         },
         {
-          "judul": "Hasil TKA Jenjang Menengah 2026 Dijadwalkan Diumumkan 23 Desember",
-          "url": "https://inforadar.disway.id/pendidikan/read/689041/hasil-tka-jenjang-menengah-2026-dijadwalkan-diumumkan-23-desember",
-          "sumber": "Inforadar.id"
+          "judul": "Hasil TKA 2026 SMA/SMK Diumumkan 23 Desember, Ini Cara Membaca Nilainya!",
+          "url": "https://www.medcom.id/pendidikan/news-pendidikan/ybJdxxWK-hasil-tka-2026-sma-smk-diumumkan-23-desember-ini-cara-membaca-nilainya",
+          "sumber": "Medcom.id"
         }
       ]
     },
@@ -2986,7 +2986,7 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSkY3ZWotWkVqRlYyZnZYLS1ZRXh3bF9oM0Jrcjk2RGZ2SWRNTnc4dFlCcTlBd1cxTkJCd2QzT0RSOThRU19iTUJaSTE0UWMtNjZKVDJHMjhybjVNZXlKZzFmY0dVTFdmZ2w4aWt0VzdIUXg1Zmh0VXkzdmUxNmdvdE9kU3dGZ3plQVFSSzJqV3ZJQzIxckp5Y2JTNE5tZFVoWEU5TEln0gGrAUFVX3lxTE5CMEQwbmFISHlHSWFMT3NNWWF6aWFsZFRMb0pPZktBVDZTRk5oeU5Xcy1jaG1YVXk5Z0FuZVpHMFRybmZfdWZCMnJVdWNETXlBVWlTMko3cmhoTGVUTXJ3XzdfRjdicmMyTUVvaHZFNzdFem5kOGNmTW9JMHBtQmphT0lsVmlySk9QREJLOWVPb1BPWEZETUdncGY2S0xzVWNXUjRZZ01DcWJZcw?oc=5",
       "tanggal": "2026-12-21T12:48:43.000Z",
       "sumber": "Emosi Jiwaku",
-      "hot": true
+      "hot": false
     },
     {
       "topik": "Pemerintahan",
@@ -3809,7 +3809,7 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRVMyQUtvXy04eXhPU21QSWhYWGczdDdkak9FRVgyZnZ3SURkRlJMRXpiU3ZjQnRlczRDem5YWDVLRlFvRkpRRkxtRkQwaTEzSHlqV1V0VXNLZTYwcUpQMjlUcnlJbHl2ZDNYQzNNYVpOQ2VicHRpSDVLMEpHVEhvNzdNcEU2NXJ0SVc1b281bUpHT2kwQXV6M2pvRUlIZk1tc0pBLU9DONIBrAFBVV95cUxNRi1wa0t6ZG9RTThzeC1IMVpNdWJTYjMxUlhqbzZpMFI0VHlFb0d0MTdWdHppa2NnRGo1OXNycmZTYnFCeG02YVppcGFmaTVuOEhqaWVHNDd3eUFrZmRtRVFWTG9zSFZEV3dwSzZTdFM4T0hKM2NPaHVINm52bk9kejRyTmxfbEdyQmpkMm5ZM1hXZ2VMVWpzenZBZFBTb3JaSms5Ukp2R0FTVDhT?oc=5",
       "tanggal": "2026-12-21T11:02:17.000Z",
       "sumber": "Antara News jatim",
-      "hot": true
+      "hot": false
     },
     {
       "topik": "Bencana & cuaca",
@@ -3831,6 +3831,26 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPQXo2RkU1ckR3cXNZZ2lQR2RLR2I2alEtNkw3WWlpYjQwd0dkajJWNDVDMVJ4QXk0T3Bkc0hOSWxnbFBFS0FrLTVrZ3NpZDRzbXFUQlVHM05HQjJ0bXYzX2llaHB2SEhlNUVyRW02RGtaRHBNanBoc3FCN25uYUY5M01EUGtSTDlLdzJ6UFI3VGJJc05vd3V5dUdfb2g0djFXM0ZSU3ZRamRHMTk2SUtxRldNYURjMzlpcVducmN6SlFuV2U2Mk1OM0tRVzl3T0ZlTWhkdg?oc=5",
       "tanggal": "2026-12-21T07:15:05.000Z",
       "sumber": "Suara Surabaya",
+      "hot": false
+    },
+    {
+      "topik": "Transportasi & infrastruktur",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "ANTARA News Bali",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVV9XTl83NHkxUkhfbWhXWHNIMkllQUpuUEx5VGNVYS1WLWlsQU1vZzBxWkxLVkZGZjVhLWYyYnl0VnFIMTRodmRHV1pKTmxnY0hGNXV2NFJKOF90ZmduWlhFRkswY0x0Vm90dWQwMFg1MTE3cTQycUNrbHE1a1ZrbnU3TFc5a29kV1VYb3pjT0hfZmFqbC1QQ3k5dmdnbnFsaXZ3Tmx5QXdibjTSAbABQVVfeXFMTXhmYXJWSDlidDR4Z295LXAybGFPZkhIZ0xyRWMxTk10bk9qUUJ2elNQZGdGdWNCTGF6WFBEVmJ1a00wY3RsMzdKT19rdE9hcjFHa3FVcHZOZEpkYkYza19MaWNWbzRleE43TXRDNXk0WFkzUEE4bzVjSWpDSEtJcXRVcF85blhra2NTeEoxN2tkMlVMc0lRRHNvN0hOcm1HaEZMQkNEYlIwdVBDRHFBWWU?oc=5"
+        },
+        {
+          "sumber": "Website Resmi Polri",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOQ1VxYy1oay0zWGhneEF1azFXSUwyTThtdTNZcW1KWVBiam9jSE1JZEZRWHB2NTlTVXNsdUFxMGFoQWpfcTNYU1phNnBqYmRjOGxWaEFYaWlyeWplQzA1bWswMWVyR3QxNUd6S1JHLVJ1eXdoWFp5eVdUQXpnd2pqaFpmU05qLVktUDFpWjFvMFotLXh2T2pPazRqbGY5SjFDTlR5anpiNXY2bEs0aDJBeHlxR0FpVlp0Y0RDNmxVNG1xT2N0RjFIVGlOdDZwc1U2?oc=5"
+        }
+      ],
+      "dpc": [],
+      "judul": "Kakorlantas Tekankan Pengendalian Kendaraan di Pelabuhan Jatim-Bali Harus Sesuai Kapasitas Kapal",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPZnpEVGhObThsS2FGVHV5cnZaRUwwTGJzRTM2N1l3YU5mTDNqQjNCTUxJMWxiTkxzZUxCU0NlWTFWSHR6eEhvZDZRbnZMeTBDWjY5RjA0d1VKX0U2X1ZjXzJSdzA3bmFZUUxLQlBYTGVhZUxra1h5ZC0ySWVKb2hVQ3FvTmVjcXpBQ2VkaEZyMUtiMDZsekwxWmVCbkpzMlUwT2hDZy1Pc215LTVPWXJYOUllLU1hQjN0OXhCeURlT1FscjAxN0tNclRGNDN4QU1HMGFV?oc=5",
+      "tanggal": "2026-12-21T06:02:00.000Z",
+      "sumber": "Tribratanews",
       "hot": false
     },
     {
@@ -4470,6 +4490,25 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
+      "topik": "Hukum & kriminal",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "CNN Indonesia",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQSTZfamE3OEFEemozSFpDaDVsZ09jM1hVMVFCWTVyYUIyVE9NNmU2Ym9hcFVEcVlGN01pNEFYT2lQWmI2aG83QnJzempjVTFlYmRYbFdmMjR3aFNuZ3A5ZGdBQnZFendDOVFTS2dPY2ZhNVdKb2FMZUw1UXdnNjdGMjlha0pkaklleG9MeWEyeTNUd0pNZWtOQ1RWZ3B0OHF6RTg2SDlzakdPTnRXSVNkZ2lYa1FBU1FsMEEya1lWQlVIOEpFbE50SUFnUDhEd9IB0wFBVV95cUxOSTVzUkZfNEpzR28xMjRLMWtTMGQ5eGhIeC13OC1TVUFXRXNwdW0zLXQ5akNnNlg1Wmg3WGtnNEJNM05FMm8xaElyMjFEelBncmRCa0gxOU5HTzJTQnVldGdQQnJDVUtQam5BdVB5S25CUENTV1B1eFJpemRSNWRSSC1hYTJMOXBvRktkaDB0SVhwMF84NnItVzZabEFWTHBuSTlIWlZPRFdaVUxkMHpZSlgxV00tNU5ndzNtZ0xsakJkNjcySGMySGE4d2dPVlJRSGtj?oc=5"
+        }
+      ],
+      "dpc": [
+        "mlg-k",
+        "mlg"
+      ],
+      "judul": "Eks Kapolres Malang AKBP Rulian Disanksi Demosi 7 Tahun Buntut Kerusuhan",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNzg4Q0VrdE1qcGR5cjlkLXgyTkZIclhVa3F3YnM5VHFKZUVoUGd1RnZQSVI5bTcyV19wWUJLXzI4VVNRQ0s2YTlKMVJaLTR3ZWJWajdHMGRlUEpNZkh5dU83RVppbDJuemdtc0FFOUxuaExWd29XaWI2eFdJTWJGMWdLTmNsRDJYeUVSR0xNcW5FTEFzR00tUTZDWGo0QTJVazAtMGZ4eGFXRlY5WGpGeVF30gG3AUFVX3lxTE5oVEthZTd6SzFZMUdiaElKTFdMb1RteVpuNzk1MWhfRlN3bHVpRk9FZTJvY2tkeHlJMnBZeEYwMUVnYXV2anpnR0FXWUQtU2JMRTFadk1Ra2NVSEZ1SHlRNDFjdzZZNXlLUUZhbzV4dWo5YUdwLXFjbUF0QVJoWjNlRXVWRDRmbEdqdUxBbzdPSXhFQjJSbi1qdXpNRzEtdUZYU0pLbTlvdHVBV0RzU1NheDFqNDNoSQ?oc=5",
+      "tanggal": "2026-12-22T14:57:10.000Z",
+      "sumber": "detikNews",
+      "hot": false
+    },
+    {
       "topik": "Umum",
       "ringkasan": "",
       "lain": [
@@ -4574,6 +4613,24 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
+      "topik": "Ekonomi",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "detikcom",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPT1BYNkVrZFhhWUUxcEgtZVV1c0FzSDhPNllqd281ZXZSdFo5dDlWREZWMkxEakluRERsVmhGRlJaX0hFQTdySzUxTE9BV2ZpMWp0NlBxS3gtSHZvMmN2M2JrSU9WaXRTSk12RXRodFdYdzFtQTNHUk11VEltN3RWTWRQeEdMdkZWQTdpSVh2blpWSWtiWEZWbXo0bk50dHg2WWFWVHlrQ3FFN0Zk0gGyAUFVX3lxTE1wTk1HdmtOSTZlV3FrMWpseTVjN1gtZExPX3hDNEZ2RzhNaVNUeFpZRVdMNkpxX1JEbk1pTFlIZTFPV2l2RXFuVlFuRUgwYV9pZDVuN2JMZ01zQTVub0VIc1JYbEtmYkRnOG1LMVBFRUFmZW1wODdwdFVFc2U5M2dlLU5ubHAxQ3pjb1Atb0g1aVdTUndqU1hNYTFCMXB3N3BVZTB4QS1MZlFfTUVIc1MxMFE?oc=5"
+        }
+      ],
+      "dpc": [
+        "sby"
+      ],
+      "judul": "Jelang Nataru, Beras Premium dan Gula di Surabaya Dijual di Atas HET",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZEJyMTV0N2J0ektkaVVMSTNNY1pVV2hJa3FDeVlUb1F6ZEotT2lQX05aQmhiZ0FRZC1LdzhHZm05aklsUzhHeGhnc1NyTWFnS0E0NmpNYUtJN1g3a2JJc2F1TXUtMXMtSlM0SzB5Q1dYU3FDV1kzUVFxb28xVEFVQm9PLUp3ZVluRGRyRkJ1VGtTR1kxWjRjWDgxU1dRM3FWb2ctb2dJWU15OENJZGcwOF9B?oc=5",
+      "tanggal": "2026-12-22T07:07:00.000Z",
+      "sumber": "Bicara Surabaya",
+      "hot": false
+    },
+    {
       "topik": "Olahraga",
       "ringkasan": "",
       "lain": [
@@ -4605,6 +4662,25 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQUnF3OFBRSGp2VUs1cG5aeGNGeURYMWhXM0pPYjl1aVFNQ2hWVEpkbzhHVjNYNzl0RDhwbTBkRHduTmJzY1BkRjNFaWduUnlZSHExb2YyNjZLQVFyNTlIWTE5OVVhUWxvRmVzTDJzQ01LOTNBLW55cE1vMXlGeVFrbmcxS09MYmo2Q243Q2tuMHBTY1dyYncyNGZ2TEhaZW50SUhmVUdZU1NLV01IOFdIem4ybllqa21razR1QnNOSXpIVXRqVkYw0gHGAUFVX3lxTFBaMHZkdnRVUmM3ZVpSdzg3ODJZc1hfODVLS3V3NEluSTdUbl9aaEVUaEFDZGtZRDN3YmdjbHdhMmlNS2FTOEJwWHQ5SGZSZnNrT2wzRU9BREx3d1EwTzFRenVWckJwMWtlVFhIbUlCTElOVzdvUTlLdUM3bVh2RkVNczdBN3F5czdUZjV1aXhpeE92dHF2ZFJNYVhCRFB4QVJCcGJRckU1LVU0YTh1NXpCR1lGakc0ZFJJN3JhWFdvc3V0Z2xFUQ?oc=5",
       "tanggal": "2026-12-22T06:32:00.000Z",
       "sumber": "HARIAN DISWAY",
+      "hot": false
+    },
+    {
+      "topik": "Umum",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "Potretkota.com",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNVHNsSFI0QUdmcV9YTnNjSllGc2czcnpYckFKRFJfVmlfejlkTnI0Q0NjaE1jc3NQYmlxZEZ1SlZYTWlBMVlSUUt2X3M3Rm85T0VwUG16UDZQVlRKcGpGdy1FQ0Rvb05NUXh0cmxNMU85TnVRN0xVSld3MTMyTnBoNWY5V3QtdjNQUXNyMUlYQdIBlAFBVV95cUxPNE5SY0dhczAzbVA3WkFISHhVWVZ3RnNJQ0dWVmpkYnFxcURmWVQ1bnJ1blAzZ3dGektNUWtzU01iNXpCSFNTTEk2Wi1BTHlhbnNBTXRrQ1pKUk9UbUQ5MWdVNmhwTkdscnUtcHl0eV9PcEFPeklMTXN1d2RqeU03cDV0UnE3SmZTdmxta2hMR056SnJ1?oc=5"
+        }
+      ],
+      "dpc": [
+        "psr-k",
+        "psr"
+      ],
+      "judul": "515 Personel Gabungan Siap Amankan Ibadah Natal 2026 dan Perayaan Tahun Baru 2027 di Kabupaten Pasuruan",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOaUtrNnl0eEh3S19aRUVINDgtMEZHekhXUm5iV3FuRTZvZXBxYWppYmItc0lNcXpKeDZXcUVFVElfZzNodWswQ2VDMEgwYnBwMFR0b2FkQTJoVzNuWmQxMGt1ZWtqVDNlVFpzRFlIY0VVMWNSMVllTzEzN3FnNk84TUtKZDhjS1NCVkJENG1qVDJxTW9pbGpWaVpVMXNPa0FodTB6TVprYnRSZlVicWxodHR1V0hkdklWX2VWTWlJZV8yNVZDbUtJcEtkalljVy1kMVlsazhSWQ?oc=5",
+      "tanggal": "2026-12-22T04:47:00.000Z",
+      "sumber": "Pemerintah Kabupaten Pasuruan",
       "hot": false
     },
     {
@@ -4641,75 +4717,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQQXB1NGNDV1VLTS1sdmhiOEpQb09pN2kzX3NmT04zSzNXWUhVdEhnejRiZmtSOE1UU3dSd0FIbjlnVlhNYmZiek41My01anVmNGRJc0xYQU1Qa1AtTE56TkdzWTBTa3VWaU5EdlhHMV8zT2hEVHF6ZkxpTnZvV2NZcHRsRkpzU2VQdlZFQTlzNEdtVElqeS16U1dkZGtyNHB0ak12NEVrdmZkVkQ4bG95ZEJNSHY5dFlOaTJFU29uMi04MVpwUDNEaUZDT1hDWXFsNjN3dWNpYklqQUE?oc=5",
       "tanggal": "2026-12-22T04:35:00.000Z",
       "sumber": "Portal Magetan",
-      "hot": false
-    },
-    {
-      "topik": "Transportasi & infrastruktur",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "20detik",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMm1XNzZObEJRVlFnZUhuMDhpTDFzSzVWdktZWll5SWpaMUxkQ0p4aUJKR0NCUFJ1WXlMeTFUWUJoTXZBTXlhY2E1X09VSzdsc21NN0Qtd2g4YlRfYnRHOVlPRlFzX0lKQy11bkhjSkR5VWpLRGNPTWZXN1gtMFZjVnl6MzkyTUs5dkVMWk5uUTBZUUZwNVJJS2FnQU9Uc0NsUTQzeUcwbnhQQXFhd29B?oc=5"
-        }
-      ],
-      "dpc": [
-        "sby"
-      ],
-      "judul": "Tiba di PN Surabaya, 4 ABH Pembunuh Silva Jalani Sidang Tertutup",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOUTJfRHg1QllnaTQtWHhMNDNuVVY5a0dOZG0yOU5ab2hmOENXcU5wUU9HeEVZR25ZOWVLY2V2eGJBbUZXaWdLTmc2b0R4Sk9XUmZBN2FvTlBFSU1jNnphY0V4SXpXMVVfZ25NZlAzbEtlb1daYmFjR2lCTHZEZ3hhdldnSVRicEtGUmJKbHJSbDFwUlNOM1ZORXZacGFHaURHcE9HSHhn0gGrAUFVX3lxTE5SQ2g2cWZvR0llSVVnVzlBNExxSndQZXJuM3BJcEd5bHp1bXo4R0o2YXI5TWlkXzhTZUp6MmtacGtVaDQzU0lWbjNwMFdXSzFvVTE1TkQ1bDZfbFJHcHQ0cVVVLW5xci1qUGNscldfQVNGY2J2X1JFT29ZTHo0dEVKX1Nhdm16NkhQRWFPZ2xoZXYwWGg4eEw0OUVGXzFPb2l2TVd6TUdLQ2cxOA?oc=5",
-      "tanggal": "2026-12-22T03:56:03.000Z",
-      "sumber": "detikNews",
-      "hot": false
-    },
-    {
-      "topik": "Pemerintahan",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "KlikJatim",
-          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPaGdvQjdlYWtHS0R1SEJ3dmNfcE9pdXphQUF0UkYxYThtY2NPTm52UlhWWXYxWFhsTVExTndyZ3NvRjZyMEI0MWs4cDZkR0s2NE94MmJpMFA5YUt2MUZzX0VBLThaQWlEYURydFMyMVBUOFZlNnFpN1g0LVNmM1A4QzJFMm9DY1k1VEFLTnZoWTJtNTJzcFNORWMyTmJQVjRqT3B1Nl9fZGREd1RISy1MN2ZlZldoTmdVeFc2YzNRTkFMYUoydW1RZk4ybUZhdzNxSzh3ZlpXZUPSAd4BQVVfeXFMUGU1eVJrVTVvczM5SFFydVZQOG1PVEhiN2tyNm9FWlFsRGRfVHRDemNwSGNXUmlXZWNQUDVyRTdGdk1WZzNyUHgzV0tFb2taM2hHc2o1dDZzU1NiSTFZZFgtWVpKMEVpU1BlTTk5TGxkbGhDQmk0Xzh4QS1wS0VNRHZnOTFyYmYzZGI4Q3RWeGp5algzbENVZUhINnY3STcxMnpldTZFbU1QZUwyeG0zTFhsbFo2dDRJV3AyVGE2UUwxTzg3MEVfbjh2UTdHWjVoa1RELUhOdTV0Q3cyUDVn?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "Gubernur Khofifah Lantik 54 Pengurus BKOW Jatim, Dorong Perempuan Berdaya Menuju Indonesia Emas 2045 - harian.disway.id",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOWWpNWm5SUm9IdElXd0w4SlBiTGk2XzVXUUJXb0dLQjNiWEF1aTZMdFJqSXFtXzg0YXpUTXM2ejNiWFAtMkkyNnR4SFY0a096TE9DS0RUeEx0azhQcFdTVEVwUE5TYVk3VG1lSlhjVGxYY1RLZzYwaUZ6Z2lSV2k1QVhUVjR1VTVBaHRoN2RiZW9xbTYwYTRCV2Nfdk55RmZWNDFOaHVHVlZTakUzQmloRE5NdXpIalhEZ21OSkEyYjNtTnZSLTJPaWc3WW9Nc1VDbmfSAdABQVVfeXFMTWhla0VEekZXX1d2Nlk2b1ZYdGp0Qk8xNl9pZGZPMkdDUnQ0OXFJUXlqNjB6TFZXOWc1ZmN4b2FQYUJRb3VmVVdFLWhsRXVTU1VseHo1ekJDRkNVLVdCbThkbGZVem5QdUdrYnR4elcxUXFOSUpwRE4xZ1BNclNWdldoLUNld3ctR1VwdVFJQlYzSjgxM1Z1X0ktbEdfemtmOWxhTVF0WnlXM2lzMWRwZXZXdDJXVWRDcm51WEVlbjZnN3pjS3RNSURCb1NDcU1lcA?oc=5",
-      "tanggal": "2026-12-22T02:00:00.000Z",
-      "sumber": "HARIAN DISWAY",
-      "hot": false
-    },
-    {
-      "topik": "Umum",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Bisnis.com - Ekonomi",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZlFZTWFEYzFsaEhDLTQwNHMteGNYTUpnekRZTElzM1NSYkpObmNKclN1MllrMUtDbG1QZUVYc3BDVmNsSmVESlAtUnpXN09jSUJFaVgtMkVOZmQ1aE5JTUlFQmJmU1Zxb0pjNGN4WGNTQ3JheUdHdG9idWxJdjVjTkZISnNpRXdicXU0VlVsTmxPeHZfM1lDVHh2N0M5eVRSYWhHdkF2YWI3VFNiWmVtdXdyci03T0d0ZWVNYg?oc=5"
-        }
-      ],
-      "dpc": [
-        "mlg-k",
-        "mlg"
-      ],
-      "judul": "Presiden Prabowo Dijadwalkan Hadiri Akad Massal 71 Ribu Rumah Subsidi di Malang",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNR3Z4U05IZUNiVU1oR3c3T29QdGRjRDR1X0F6OWFwVUpWRU53TTA2dWIyei1FZndoaG5rU3dhNjRuaDZPLTVqUXY4ckJKTkFRSWRMUGQ5eXdyRzBNY2Q0RUhQT01LZFVWYlg5M2txZXQ2aWp2UGtFYm1MYUpTVkhuTzItNTUzT0NhaUVSc1RmaWVPZTcwTzlIUVAyX0lfZzhxaFIwTHZoTm1tNVkxUzJBQnNCTFVKdThBSXc?oc=5",
-      "tanggal": "2026-12-22T01:31:16.000Z",
-      "sumber": "Dinas Komunikasi dan Informatika Provinsi Jawa Timur",
-      "hot": false
-    },
-    {
-      "topik": "Pemerintahan",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Maklumat ID",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOTkMxTG1uUFAzNFc4a00tN2treUMzSlZZV3k2NjFZZ0ZRbkJtMGpWRmc2SVFMYUhaOWxDd2Q3eHlSYm9uT2RJb3R1NWoyV2FuMHV0ai1mZV9yV0RKNTlJNF9GX2d6b0p1RjIwaHZSenNOcWJVbk5XMjB3TEdaUE9SV2JzODZGXzBTcVEzdzZXTkctZ2JReG1NWTVZZlllbWpj?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "Wakil Ketua DPRD Jatim Sri Wahyuni Ingatkan Pentingnya Kemandirian Perempuan pada Peringatan Hari Ibu 2026",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPdXBvWHB1RW9DRGhXZXJESlF0aE9vMWluXzM5YV82T3VCV0cyY1lGZjRHV2xTU3dlRWtET21fQjIxT1RZR0NqR29Hak1hZzJCTFpMTGhUVnR0ZGdTX3UzRUhJV2NhNWJzLWxrOFdFNUpvQUdiQ2REZks5T25XalZRZjhzN0pEMEhqR0t5OVh5cDFRQWozdjBJN3hRUm5yOEplMHpJYTltX0pyRUNSNXJoUm9RenBqdmhtd2VZTFB4TVFSb1Q4V05zTFVGSW11U2du?oc=5",
-      "tanggal": "2026-12-22T01:00:27.000Z",
-      "sumber": "Harian Bhirawa",
       "hot": false
     }
   ]
