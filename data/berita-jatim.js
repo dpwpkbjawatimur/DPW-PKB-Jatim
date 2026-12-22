@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita-jatim.mjs.
 window.BERITA_JATIM = {
-  "diperbarui": "2026-12-22T01:38:23.364Z",
+  "diperbarui": "2026-12-22T02:44:44.790Z",
   "metode": "Google News RSS + Google Trends (Jawa Timur) otomatis",
   "tren": [
     {
@@ -26,24 +26,46 @@ window.BERITA_JATIM = {
       ]
     },
     {
-      "kata": "jadwal sholat surabaya",
+      "kata": "hong kong",
       "volume": "500+",
-      "tanggal": "2026-12-21T20:40:00.000Z",
+      "tanggal": "2026-12-21T22:30:00.000Z",
       "berita": [
         {
-          "judul": "Cek Waktu Azan Surabaya 22 Desember 2026, Ini Jadwal Sholat Lengkapnya",
-          "url": "https://www.detik.com/jatim/berita/d-8807496/cek-waktu-azan-surabaya-22-desember-2026-ini-jadwal-sholat-lengkapnya",
-          "sumber": "detikcom"
+          "judul": "RI-Hong Kong Resmi Implementasikan Transaksi Mata Uang Lokal, Tunjuk 36 Bank",
+          "url": "https://ekonomi.bisnis.com/read/20261221/9/2031231/ri-hong-kong-resmi-implementasikan-transaksi-mata-uang-lokal-tunjuk-36-bank",
+          "sumber": "Bisnis.com - Ekonomi"
         },
         {
-          "judul": "Jadwal Salat 14 Kabupaten di Jatim Berlaku 18 Desember 2026",
-          "url": "https://peradaban.id/jadwal-salat-jatim-18-desember-2026",
-          "sumber": "Peradaban.id"
+          "judul": "Bye Dolar! RI-Hong Kong Resmi Transaksi Pakai Rupiah & Renminbi",
+          "url": "https://www.cnbcindonesia.com/market/20261221145211-17-796018/bye-dolar-ri-hong-kong-resmi-transaksi-pakai-rupiah-yuan",
+          "sumber": "CNBC Indonesia"
         },
         {
-          "judul": "Jadwal Waktu Shalat Hari Ini Minggu, 20 Desember 2026 Untuk Wilayah Banjar dan Sekitarnya",
-          "url": "https://www.jawapos.com/islami/2612200008/jadwal-waktu-shalat-hari-ini-minggu-20-desember-2026-untuk-wilayah-banjar-dan-sekitarnya",
-          "sumber": "Jawa Pos"
+          "judul": "BI Resmi Terapkan Transaksi Rupiah-Renminbi dengan Hong Kong",
+          "url": "https://www.metrotvnews.com/read/bzGC2g6v-bi-resmi-terapkan-transaksi-rupiah-renminbi-dengan-hong-kong",
+          "sumber": "MetroTVNews.com"
+        }
+      ]
+    },
+    {
+      "kata": "asn digital",
+      "volume": "200+",
+      "tanggal": "2026-12-22T02:20:00.000Z",
+      "berita": [
+        {
+          "judul": "Transformasi Pemerintahan Digital Butuh ASN Adaptif dan Kompeten",
+          "url": "https://rri.co.id/purwokerto/info-kementerian/2987270/transformasi-pemerintahan-digital-butuh-asn-adaptif-dan-kompeten",
+          "sumber": "RRI.co.id"
+        },
+        {
+          "judul": "Diskominfo Kolaka Siapkan Pemetaan Kompetensi Digital ASN, Bidik Program Pelatihan 2027",
+          "url": "https://kendaripos.fajar.co.id/2026/12/13/diskominfo-kolaka-siapkan-pemetaan-kompetensi-digital-asn-bidik-program-pelatihan-2027/",
+          "sumber": "kendaripos"
+        },
+        {
+          "judul": "Sekda Cilegon Tegaskan Penguatan Kompetensi Digital ASN Jadi Fondasi Transformasi Pemerintahan",
+          "url": "https://berita.cilegon.go.id/baca/Sekda-Cilegon-Tegaskan-Penguatan-Kompetensi-Digital-ASN-Jadi-Fondasi-Transformasi-Pemerintahan/20261220/MjYyNDMw",
+          "sumber": "Berita Cilegon"
         }
       ]
     },
@@ -63,31 +85,9 @@ window.BERITA_JATIM = {
           "sumber": "Sky Sports"
         },
         {
-          "judul": "Chelsea 0-2 Aston Villa (Dec 21, 2026) Game Analysis",
-          "url": "https://www.espn.com/soccer/report/_/gameId/401879202",
-          "sumber": "ESPN"
-        }
-      ]
-    },
-    {
-      "kata": "hong kong",
-      "volume": "200+",
-      "tanggal": "2026-12-21T22:30:00.000Z",
-      "berita": [
-        {
-          "judul": "Hong Kong urges stronger collaboration as cyberattacks surge, breaches rise 76%",
-          "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3378521/hong-kong-urges-stronger-collaboration-cyberattacks-surge-breaches-rise-76",
-          "sumber": "South China Morning Post"
-        },
-        {
-          "judul": "Govt proposes sweeping privacy law overhaul",
-          "url": "https://news.rthk.hk/rthk/en/component/k2/1881769-20261216.htm",
-          "sumber": "香港電台新聞網"
-        },
-        {
-          "judul": "Hong Kong Tells Crypto Brokers: Fix Withdrawal Security or Shut It Down",
-          "url": "https://finance.biggo.com/news/c4d68628-c30e-4ade-aeb8-16ae5bed94bc",
-          "sumber": "BigGo Finance"
+          "judul": "10-Man Aston Villa Stun Chelsea 2-0 at Stamford Bridge",
+          "url": "https://en.tempo.co/read/2126137/10-man-aston-villa-stun-chelsea-2-0-at-stamford-bridge",
+          "sumber": "Tempo.co English"
         }
       ]
     },
@@ -97,41 +97,41 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-21T21:50:00.000Z",
       "berita": [
         {
+          "judul": "Libur sekolah: kamp pelatihan sepak bola PSG Academy di Île-de-France",
+          "url": "https://www.sortiraparis.com/id/hobi/psg/articles/243803-liburan-sekolah-kamp-pelatihan-sepak-bola-psg-academy-di-ile-de-france",
+          "sumber": "Sortir à Paris"
+        },
+        {
           "judul": "PSG Andalkan Akademi Lokal untuk Perkuat Tim Utama",
           "url": "https://peradaban.id/psg-akademi-lokal-pemain-muda",
           "sumber": "Peradaban.id"
         },
         {
-          "judul": "PSG Perkuat Akademi untuk Cetak Bintang Sepak Bola Lokal",
-          "url": "https://bsinews.id/psg-perkuat-akademi-pemain-lokal",
-          "sumber": "bsinews.id"
-        },
-        {
-          "judul": "PSG Perkuat Akademi untuk Cetak Talenta Muda Paris",
-          "url": "https://beritajejaring.co.id/psg-perkuat-akademi-talenta-paris",
-          "sumber": "BeritaJejaring.co.id"
+          "judul": "Chelsea dan Arsenal Siap Bersaing, Wonderkid PSG Senny Mayulu Dibanderol Fantastis",
+          "url": "https://www.bola.com/inggris/read/8353949/chelsea-dan-arsenal-siap-bersaing-wonderkid-psg-senny-mayulu-dibanderol-fantastis",
+          "sumber": "Bola.com"
         }
       ]
     },
     {
-      "kata": "hasil liga inggris",
-      "volume": "200+",
-      "tanggal": "2026-12-21T21:20:00.000Z",
+      "kata": "dividen",
+      "volume": "100+",
+      "tanggal": "2026-12-22T01:50:00.000Z",
       "berita": [
         {
-          "judul": "Liga Inggris - Arsenal kokoh di puncak klasemen, Manchester United di dasar",
-          "url": "https://kupang.antaranews.com/berita/210305/liga-inggris-arsenal-kokoh-di-puncak-klasemen-manchester-united-di-dasar",
-          "sumber": "ANTARA News"
+          "judul": "Kejar Dividen Akhir 2026: BBRI, BMRI & 4 Saham Cum Date Terakhir",
+          "url": "https://www.bareksa.com/berita/saham/2026-12-21/kejar-dividen-akhir-2026-bbri-bmri-4-saham-cum-date-terakhir",
+          "sumber": "Bareksa.com"
         },
         {
-          "judul": "Manchester United Makin Terpuruk usai Dikalahkan Arsenal 2-3",
-          "url": "https://tribratanews-respringsewu.lampung.polri.go.id/detail-post/manchester-united-makin-terpuruk-usai-dikalahkan-arsenal-2-3",
-          "sumber": "Polri"
+          "judul": "Investor Bisa Panen Cuan Dividen Akhir Tahun, Ini Daftar 8 Sahamnya",
+          "url": "https://www.cnbcindonesia.com/market/20261222065239-17-796182/investor-bisa-panen-cuan-dividen-akhir-tahun-ini-daftar-8-sahamnya",
+          "sumber": "CNBC Indonesia"
         },
         {
-          "judul": "Meski Terbenam di Dasar Klasemen, 5 Alasan Manajemen Manchester United Optimistis Terhindar dari Degradasi",
-          "url": "https://www.goal.com/id/berita/meski-terbenam-di-dasar-klasemen-5-alasan-manajemen-manchester-united-optimistis-terhindar-dari-degradasi/blt659df6caf51845a2",
-          "sumber": "Goal.com"
+          "judul": "Cek 8 Emiten yang Cum Date Dividen Sebelum Tahun Baru 2027: Ada BBRI hingga BMRI",
+          "url": "https://stocksetup.kontan.co.id/news/cek-8-emiten-yang-cum-date-dividen-sebelum-tahun-baru-2027-ada-bbri-hingga-bmri",
+          "sumber": "KONTAN"
         }
       ]
     },
@@ -141,19 +141,19 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-22T00:00:00.000Z",
       "berita": [
         {
-          "judul": "Kalender Tanggal Merah 2027: Libur Nasional, Cuti Bersama, Long Weekend",
-          "url": "https://news.detik.com/berita/d-8807437/kalender-tanggal-merah-2027-libur-nasional-cuti-bersama-long-weekend",
+          "judul": "Satlantas Polres Kediri Kota Perketat Teguran kepada Sopir Truk Selama Nataru",
+          "url": "https://tribratanews.restakediri.jatim.polri.go.id/satlantas-polres-kediri-kota-perketat-teguran-kepada-sopir-truk-selama-nataru",
+          "sumber": "Website Resmi Polri"
+        },
+        {
+          "judul": "Pemerintah Beri Kelonggaran Operasional Truk Selama Nataru 2026/2027, Cek Aturannya",
+          "url": "https://industri.kontan.co.id/news/pemerintah-beri-kelonggaran-operasional-truk-selama-nataru-20262027-cek-aturannya",
+          "sumber": "kontan.co.id"
+        },
+        {
+          "judul": "Polisi Jemput Bola Edukasi Sopir Truk soal Pembatasan Angkutan Saat Nataru",
+          "url": "https://news.detik.com/berita/d-8807554/polisi-jemput-bola-edukasi-sopir-truk-soal-pembatasan-angkutan-saat-nataru",
           "sumber": "detikNews"
-        },
-        {
-          "judul": "24 Desember 2026 Cuti Bersama, Apakah Karyawan Swasta Otomatis Libur? Ini Aturannya",
-          "url": "https://kabar24.bisnis.com/read/20261221/243/2031173/24-desember-2026-cuti-bersama-apakah-karyawan-swasta-otomatis-libur-ini-aturannya",
-          "sumber": "Kabar24"
-        },
-        {
-          "judul": "Jangan Ketinggalan! Ini Cara Bisa Libur 13 Hari di Nataru 2026/2027",
-          "url": "https://www.cnbcindonesia.com/lifestyle/20261219140906-33-795622/jangan-ketinggalan-ini-cara-bisa-libur-13-hari-di-nataru-2026-2027",
-          "sumber": "CNBC Indonesia"
         }
       ]
     },
@@ -4032,6 +4032,28 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
+      "topik": "Hukum & kriminal",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "detikNews",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQQVFfRmswbUhaTTluYXIyVFVVQm5xR2lOZGYzdm1nOGRJVWNTM1lfeVI5OVNETUF3YldtbkpuMUtWUXMwa3pDa0VTTU1Fa1JQLVR6RFNvdUx3djYzdF9WeWoyalV5Ni1fb3RwVVczdGNtYVhXWXZqUVZkMzVyX2NqSVNueUMzZ3lGNU1ua0U5MHNVTjMzQllvNjh30gGfAUFVX3lxTFA3bHRJZkVIMUI5bGJ1aWg4QjF1em5jRS1zV09ZWnVnRWZTQWJSNGlsOWtYU2pYaUlSdzVkVW9rOTEwZzBTWjkta1JQaVNrei1KUndab3FTRWZxTTlnc2gzb3NSRzlNemJna0swOTd1cWQ5OUhYWTY5N0ZvSDk2cjJEUmhIb2hicm5LU09pSDZ1YTBhQnlIdHA5Zjc1N1Y2NA?oc=5"
+        },
+        {
+          "sumber": "Kompas.com",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQbmFpSGNSRFVnVmlyY1dQQWsxeXp3b29wUzVJUFBKUEhJSmZYYVlKZmZCRkdpUXRYSVlaWU9aT2hzOG9oYlMyb3JXLWZ5ZG81eXh0bTBHWVRLZWhVcl9uOWVJc29vTHNPYmszdGxfeGQzcGplRlk0QVVvbUQ4SEZVUDF1cVZvejVKUHFVQ1JWbXhkQ1JlUmdJWWtETWo2c3F2MGJrYnpqX3JqckJfNEo5cWhxLWhua1pUWDE0cGJuYTh4cXJP?oc=5"
+        }
+      ],
+      "dpc": [
+        "sby"
+      ],
+      "judul": "Sidang Perdana Kasus Silva, Polda Jatim Kerahkan Personel Amankan PN Surabaya",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxObE5ySUxtcldmNjNENG5EeHM1ak9PdEVRNzViSTFwWnl5SUpkSXdPcjRKbmczZk42Q29NNUhpTDlLd0VVYlRaeDduNURFWDVxR1EycUMtREI3OUpLUjdJT0FtQnBEdklFM3BSVVA1TUdUTVV3Zkg2dnpsWkZnOXZRci1hemViY21lS0RVNEtvendUTkFfaWhKWFc5MEM2X1VWTkg3NU14aHByb1NNdDM4aXVPUnF0emNBQmh2ZE9n?oc=5",
+      "tanggal": "2026-12-22T02:38:00.000Z",
+      "sumber": "Bicara Surabaya",
+      "hot": false
+    },
+    {
       "topik": "Bencana & cuaca",
       "ringkasan": "",
       "lain": [
@@ -4837,6 +4859,25 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
+      "topik": "Umum",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "MetroTVNews.com",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPc2tvM3JpbVd4TjF2TGxXYlAySUUwd21PaU1faFZ3eTVXNjdibTNZdGlNeTZUZlc3Z19iOFpNd2thZkxwcnh0OWRmdENJaFdhVk0xMjNJbW9FWE91QVFrd0lZNlRSYTRzNFdrTk1XQUpxdnhCVTZBM0htNDlZZTZPemM2VExneU56SWlWeGhhNnFKV2NkOVZzOEVTcmJmaHl4bTZGcVdncw?oc=5"
+        }
+      ],
+      "dpc": [
+        "jbr",
+        "bwi"
+      ],
+      "judul": "Senin malam, Jalur Gumitir penghubung Jember-Banyuwangi dibuka kembali",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOdnpxYy1SQTZnU25VNXQzS3BtM1c2SlYyR1lkYy16YjRWd1FtV3JRZjFZd05xTkZwOGIzVVg3RDJEbEp5b3ZJYUhnc3RBNEszZ1F4cWQ5OTJqTHYyZXVNUnFUWkY5NGJhc1JLa2JlLV9URFg3VWdkM3ludEdpUlV6TGtMWHlnZ01mb2ZXT1BhazhoRnp0NHpqVTRyazlIczFOb2JRTEk5ak9JZTU5aUpCLXZfUdIBuAFBVV95cUxNUjZNWEsyYkZWUGFSbEprVnNqRUlmT0VqMy00T3dTSk1oOWY4RmxtT1pkTWw0OThxTzZMaUZuZS1JUGVBM2VyUnhsSGhYa2o2R29KNFNOeVpRMnRRWGt2Z0NkM2VQVWRlUEw1ZWxkWHFpSWQ2QmZnbDZxNVZscnNwWW1ZVmN6cE5XOXJDMWYxdkQ1aUJiSUZYenVMN04tM09RYjJ0M3RDVXgtRXNpS1UtRTVrS09ERFZa?oc=5",
+      "tanggal": "2026-12-22T00:17:23.000Z",
+      "sumber": "Antara News jatim",
+      "hot": false
+    },
+    {
       "topik": "Pemerintahan",
       "ringkasan": "",
       "lain": [
@@ -4901,45 +4942,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQ3ZCRHlFNXhsay12YXJNSnhZdVlXVTBYWHRKWGo0R1VXT3QyYk1tQnlEb3pVUG1GRjlHMFFtN1hVNWVwcEJUUDAxZVlOeEV6bDFmbjh2Y2NOTHllYVNsd251OW1XVktZckYxN0U1TWpieEp3RzVvTmpLMDZ4cUFCNm5idTdXbllOWFJ0THJWaDlvbExrR1NXZ255M2RZWGEzaEtzV0FSb2RFUdIBrAFBVV95cUxPa1Z0YjZqZFpVUFludnJPcGc3b2pqay1GU2dYOWQ4V01YMTd0RUE2R2p1WEtRY3FTR2lxcTNCODdLTTBWQ1lETVRKb0JvOW5MSUxLV0UzcS1CS013NUhmcVFrVEhNbndTYjZwb29nOVBaOUFDLTE2emRCcnRfSWNkMVd3VzdJelJFZWh4aDBsSkdqMDlUMjRBak8xWlFzbTRHNjNhdjBJd2dGMlBB?oc=5",
       "tanggal": "2026-12-21T11:04:55.000Z",
       "sumber": "ANTARA News",
-      "hot": false
-    },
-    {
-      "topik": "Pemerintahan",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "info GRESIK",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPQ1BzNGRkZ1ZzQnVaUHI0WW1iaVJMb1ltaGdmNVJTX1YzaVVaUlQ3b1kyOGRXZ25WZTZzZmpocG9oRVRQYVY4dy1zUlNMeVFfZ3dfakc1a3Y2cEpBaVBZcDE4Ty1hYjNwS3BWZ0FMLTZ6cjlHUDc4QUVBdlNxUjN3OXZSNTFxSlVYbGNZd1lqVVFEa3FVb2tyM0pKLW5kdnNRYVl1ZGU1U2dkWERp?oc=5"
-        }
-      ],
-      "dpc": [
-        "gsk"
-      ],
-      "judul": "Dorong Produktivitas Hasil Pertanian, Pemkab Gresik Salurkan Traktor dan Puluhan Pompa Air",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOWHo0cktHeU5FVEROMEN2cDkzSTl4RGN4NVltSW5OUS04a0htMWNNaDZmYkxJdUxwLUh3RDgwaUxIRUdhajZyWVREVmhrU1I1Z1BDeTFqcktlV1JTUXJGZ2FoRkQ3cTJFbjBUZXJ2a0tSY0t0NVlicDRkdkxoZnhsSmduckVZcWQ0RW9ZMkNQU1VtWkIwaHg1Z1pFblh2NERvTEZ1RXRsbkJVRUt0cmQwLWdHUTFYS21hVXhud2pBUQ?oc=5",
-      "tanggal": "2026-12-21T09:47:00.000Z",
-      "sumber": "DPD PDI Perjuangan Jawa Timur",
-      "hot": false
-    },
-    {
-      "topik": "Umum",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "detikcom",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVVFJMVJLb2djUDdVdUpJNlF1a0xic0ZlY2NZODJ1b3NEdThQZF9vbkFzU0hILU4wYmE1cDI3YzlMNlJpbURKVnZPV3drWTZKRDJmaFdmLVRvNDdDX3FwTXQ1cDRsa2ZLVzV6Mm1kam1ZbzJDTjhVbmtRclU2MWo3RGpzTmJOQ0NtSE1qS2ZlTXJTWkprWXV6X2JPd2RqVWhDQkE3Z3BCU3VDd9IBrwFBVV95cUxNeFhPUVU2aDNDbFdBbktBVmhobmlRMUo3bDhmX0l5M2NFNHQ5bW5qclpQNDU1V0Rrc2dpNHFZVUNxZVZQNVVSRTZjU005YktuU2R0Wnk3WjFIYThNX25aRE54aU85NXBhZ2JMRUZPb0FUcVI2eUpsYUNJdDlZNURNb2NRWk10eEZMTFBmUng0X1h5aHhyTDNSUElqYlBLTjBWTUVaWmI3QXRta0lCT0pz?oc=5"
-        }
-      ],
-      "dpc": [
-        "mlg-k",
-        "mlg",
-        "psr-k",
-        "psr"
-      ],
-      "judul": "Pohon Asam di Jalur Malang – Pasuruan Tumbang, Timpa Innova",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRWZGMWM0VUtIY0pMY2huNU40eGQ0UkJ3TmJrTnZiaHdXb2dqZFFnYmFLZFR6T1g1TVMwVEQ4YU5HcHItNVFUZU1aX042UERCSXZmd210b0k2a3BhY3JUUTlQRXo1ZjRvM2RGRTMxaEh1OTVxMHRTa3EyLUxVYjlpamlDZHUzV2F2WWRuMnhBNm82WHdSSGVFdA?oc=5",
-      "tanggal": "2026-12-21T09:18:24.000Z",
-      "sumber": "PANTURA7.com",
       "hot": false
     }
   ]

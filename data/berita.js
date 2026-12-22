@@ -1,8 +1,19 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-22T01:38:10.134Z",
+  "diperbarui": "2026-12-22T02:44:34.143Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Jatim",
+      "topik": "Pemilu",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Muhammad Khozin: Kompetensi Caleg Tak Hanya Ijazah S1",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTEtsYWtZY3ZzMkMwcGcwNExyOElHUENUWnM1MWxWeW5RMlBJVmUyQ1NXZmx5dEpKWkMzb3dDdEVMOEdhTlhmQS1sYkE3NHBMVzhPcTNMeFhoUktWdGRsTWdfUE5qbUdidGJLaWl3MmxLRkZ4WkVGNHFQR0kxRTB3Y0Y2X0lDQnJSYVpWQ1BmdHJIMVRSdjdRVGtUZnBKUHN5XzBLMlZ5cTdMNUpNeFZvZ2VyNA?oc=5",
+      "tanggal": "2026-12-22T02:04:32.000Z",
+      "sumber": "Monitor Indonesia"
+    },
     {
       "cakupan": "Jatim",
       "topik": "Politik",
@@ -2776,6 +2787,17 @@ window.BERITA = {
     },
     {
       "cakupan": "Jatim",
+      "topik": "Legislasi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Nasim Khan: Satgas Pangan Harus Aktif Awasi Distribusi Minyakita, Tindak Tegas Pelanggaran",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQWThoYzBBUmN4aldGWnNhVkN4UFZmbUo2T2NlOENHZ3lLSjMxMkc0MGgzODNDR1loNkpCeS1TbzNZcGZ3UldBNTVwbUR5T0JvRDRJLWJWU2hpVU1tR1ZJbkJCYXBoRS1EMUZwN19sazYwVmo0Z3AyYjhIdmZqSk5qTmQ3WC1RYVdZU2ZKZ2lIUjZXdXpEdk9MOHdNNHkzUGc1VG4tNVJiQjlNWXJLcHAxbDRycjhSSE55VzFHb3lfVEhFM0lScWc?oc=5",
+      "tanggal": "2026-12-15T04:02:00.000Z",
+      "sumber": "Radarbangsa.com"
+    },
+    {
+      "cakupan": "Jatim",
       "topik": "Politik",
       "ringkasan": "",
       "lain": [],
@@ -2800,57 +2822,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOS2g4d3h5V1Z2ejNtVDBhZ3l6d3dhS3pQaGZNM3JVSzNMOUNHWTRNeEFRS0pOUURCU0UwZDVBRmVKTDdTTVFMbUxUVy12NjFnbmt1aXVWMk55LWRheXZuRTNTYkQ0MzlzdWRRc3ZvcGhpdi04ZEZyOVFTZDdvZjBmWC1tN1NuMmtoSmExMFVkNU1QR1RoNHptQTZBWFFfOU9nWldVaEhReDJmRzIzX0dlV2d1WGlVWUdzS251cTYtNE0talJlOVhxUFl3?oc=5",
       "tanggal": "2026-12-15T03:14:26.000Z",
       "sumber": "Kanalindonesia.com"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Ekonomi",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "PKB Bandung Barat Soroti Data Kemiskinan Tak Akurat hingga Jeratan Pinjol Ilegal",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZnBwM2xhMzhaZFBwcm9PN1Y1YTg5Wng3WUhsd3hGeENTOWZGbDZpRDFrZjFoWnF6SUlrOUdXMi0zVnFuOUtUSUxOT1c1M3Z0a2t4RjNaWC1DUGVBSWpwXzVZZkkxVkdZc0dvQTFDVE5wQ193YTNhbmduLU5vVEtWeFkxeFZ1dUViUEJNVE1qYTRuSEtHYzBKYzNrMnN6cGJkMk9ZTlhIRW41eFk?oc=5",
-      "tanggal": "2026-12-15T02:36:21.000Z",
-      "sumber": "Inilahkoran.id"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Legislasi",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [
-        "bwi"
-      ],
-      "judul": "Anggota DPRD Banyuwangi Fraksi PKB, Hj.Anita Rani Berharap Pemkab Beri Perhatian Atlet Berprestasi",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPVldrVDhwd3h6T2MzN2JodW9RODBSRHV3OXBkbDVFMlRvRE1fNGhpOVg3UTg0aGV3VVRaUjA3NVdGN2E1WTdVbFBZVmR6MlB2YWQ5U0dPUXZnSDVyNERLQ094TmN6UWQxY3Bwb25BSzQ1eVRHUzJ1bmphZ2ZIdTZzcFNacXFmMWIxN1kxMWNkRDZ2V0U2aGlGUXlsdmtkWlpSdGZIZFA0Y0pFT2JGdVlQMXM0TzJ6aHpCVEk0?oc=5",
-      "tanggal": "2026-12-15T02:23:00.000Z",
-      "sumber": "KABAR RAKYAT"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Legislasi",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Radarbangsa.com",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQWThoYzBBUmN4aldGWnNhVkN4UFZmbUo2T2NlOENHZ3lLSjMxMkc0MGgzODNDR1loNkpCeS1TbzNZcGZ3UldBNTVwbUR5T0JvRDRJLWJWU2hpVU1tR1ZJbkJCYXBoRS1EMUZwN19sazYwVmo0Z3AyYjhIdmZqSk5qTmQ3WC1RYVdZU2ZKZ2lIUjZXdXpEdk9MOHdNNHkzUGc1VG4tNVJiQjlNWXJLcHAxbDRycjhSSE55VzFHb3lfVEhFM0lScWc?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "Nasim Khan: Satgas Pangan Harus Aktif Awasi Distribusi Minyakita, Tindak Tegas Pelanggaran",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxORDJ2emlBbThLaWliN2VldXpMX0ZVX2MwNmFLTF9lb3B5bFhwNi03cUdQWUlaRExuejhmempKdTJ6clNGajdjTmxQY3d5c2FTaU40LUEzWXdFbTFuUU9xdXkwZWJhN09vRFFSX2h6VlY5TFdoeUoyWWF2R2VGUmMtaVRVZ1F3OEVPOTZoc21HRTVNUnNXQzl6dEZDZjdEQmxieVhobmN1SGFqOEFhS3lBOHBUc3lhSjZFc3gxMVFpSnBvcl85?oc=5",
-      "tanggal": "2026-12-15T02:09:27.000Z",
-      "sumber": "FPKB DPR RI"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Organisasi",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "100 kader Pasukan Jihad PKB se-Sulsel dilatih perkuat militansi",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRXRCS2E2czZqUjZTbHBuYkpORDJibGVMaGRZYU1taXRBaEFzNENWa2REYVU5U3hTS1p3anZhWXdFTjAtaGhwd0Rod3cyYXNQN094MERqS2Roa0ZKNU0tZkRNaDdrQ295RUUyekxaM2U2ZUs1d21yVEN3WWVKNEo1RFVMRm1UdE9GUmY4SUtfczlnbjR2SktFMUMtdmx6c0tydnV1YzRIR3drQ2t6WXc?oc=5",
-      "tanggal": "2026-12-15T01:58:47.000Z",
-      "sumber": "ANTARA News Makassar"
     }
   ]
 };
