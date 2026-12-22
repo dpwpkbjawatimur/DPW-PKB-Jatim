@@ -1,8 +1,62 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-22T07:58:01.048Z",
+  "diperbarui": "2026-12-22T08:50:31.111Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Jatim",
+      "topik": "Kemanusiaan",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [
+        "psr-k",
+        "psr"
+      ],
+      "judul": "Cegah Banjir, DPC PKB Pasuruan Gotong Royong Bersihkan Sungai",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOS0oxRFZtRjdxVHowQUZSbHltUEFFcmJ0X1ZObVFZc3RsTTN0aGZMWXZMY1dXSDQxRmdpNGh4RWlIcXE1VUQ5d3ZVSDVrYkJBdDMyM1FyRmdFUDB2Nm5fNThRQUlfUmhwZmVMYVp4UzZFYXNJMGZfb3F0SS1RSThNaHQ4M0J5Wm5hd3c?oc=5",
+      "tanggal": "2026-12-22T08:38:07.000Z",
+      "sumber": "kabarbaik.co"
+    },
+    {
+      "cakupan": "Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [
+        "tag"
+      ],
+      "judul": "PKB Tulungagung Bersihkan Enceng Gondok di Sungai Pakel, Libatkan 80 Relawan",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOeHJVek9fOXZocG12R3pGeGZqM2Z5RTh3RVFPTU8tWTNxVkhqTlVobE9xdVRYdnBhZjZ2MmdzODhLMWhBTkpYb3F3U2g0SzFtLUN4SXZQdXJ6ZkR3a3RSWk1sYUJBUmh1Mi1NX1c2QzhFcEhJRzhMR3A5LXhZdmJzY3FBZENyUjJxMVFjOFhaSjVHSkZJa0FyWEsySkotQQ?oc=5",
+      "tanggal": "2026-12-22T08:29:00.000Z",
+      "sumber": "Afederasi"
+    },
+    {
+      "cakupan": "Jatim",
+      "topik": "Kemanusiaan",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [
+        "sit"
+      ],
+      "judul": "Cegah Banjir Susulan, Ratusan Relawan KiBee Project Cak Imin Bersama Nasim Khan Bersihkan Drainase Situbondo",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPMEhlWEtndy0tX0VlSHhNeGYzZGU1LVh2d0VtcmpDYnZjZktpX0xwbUxuWVVFQ1NvYUw1SE1BOXV5T0xXMThReno2Y0tEZlM1VlhwLVRTRnMyY3VzN25KSWFJZU1sbmExUVE1R1A2QVFIUXpNaGNDQjg1MWtpTEhyU1BOMmFZVjhJWXpEV2Rqa2JpSWNqVVFuQ0hfN1I5RUFjNVNLMF96XzhWamRKbHdMOFFwNHIwY0NsUnZyYXpnZ1lEaDB6TkxTSw?oc=5",
+      "tanggal": "2026-12-22T08:09:00.000Z",
+      "sumber": "Afederasi"
+    },
+    {
+      "cakupan": "Jatim",
+      "topik": "Kemanusiaan",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [
+        "mdn-k",
+        "mdn"
+      ],
+      "judul": "Antisipasi Banjir, Fraksi PKB Kabupaten Madiun Bersama Warga Bersihkan Irigasi Persawahan Desa Sumberejo",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPc0Vob3d5Q1pWbGN5UFFHc0JHSVVjSXRyUEE1Vi1EMlliamRrbTMzTkh1WGZKWXp0Wkg0ZTN5ekRKNGVYMzJvc2lvOXBzVmJ6U24xbEhpWkpFcjI3V2trY0o1VXRMY25WelllcnZBRzBKMVZvSEtWY2dxN0Fqa2FqMG5Ta0F1UGQ1OHlZUm5WaXFac3NDaWhWZENqdWhLS3FfVm1NYm5WLU1NY3NoV3NKZUltWk1wbkxLNzROdzhSeS1kaDFkMW1NUi1WSi1yZWs?oc=5",
+      "tanggal": "2026-12-22T08:07:44.000Z",
+      "sumber": "Sinergia Mediatama"
+    },
     {
       "cakupan": "Jatim",
       "topik": "Politik",
@@ -37,6 +91,10 @@ window.BERITA = {
         {
           "sumber": "TIMES Network AI",
           "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOalNVenpvekRjeDNoWElYSXZfeW1yRDJQR1J1UHdLWUhyeVY4aDh4QVVxcFVaOUVSdEVIc01wT3hIMmliMllwa21FdGg0cUVQcTFVRVhmTFEzX0VEZlZGLTJCdTFsN2gtV2xlRlRCZzZBbUhJOEREb21iVzI5YmRhTGxvUmp0bENEdzNyOXpmcU9aQlg1VGhad3pB?oc=5"
+        },
+        {
+          "sumber": "RRI.co.id",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMllzRWpoeC03d3ctNUdONm01YWpQU2dWZWJUcWF3YlpfZWFJcHE1WEh0WnpMa1dqUEs3VHpzWmJPS1VIMHlfQWhzdmVMelJxdS1IZFpSbFRJZzY1a2pDbkQ2a0o5M0k2MU13bkZIZDlrVTV6MWI0U010RjM2M2ZCT0I5bnJGOHNzVVpTQUxieHNXVmtHLWZldmh1WTZwRDRCM3VHVmp2V0lQTWZaVmcxYlZ2RQ?oc=5"
         }
       ],
       "dpc": [
@@ -306,7 +364,12 @@ window.BERITA = {
       "cakupan": "Luar Jatim",
       "topik": "Legislasi",
       "ringkasan": "",
-      "lain": [],
+      "lain": [
+        {
+          "sumber": "Enewsindonesia.com",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8xclg2TERoNDBHQW9aXzI0WDJxY1ZxSDljSXEtMGlyM3RpRWRsM0RFN3piSlp3VXlZQzRaWURLR3l3MVl4VzZvckt0Qk80bFQtZVFiYmxCZThNWmhSVWRZSTFNZUNkdw?oc=5"
+        }
+      ],
       "dpc": [],
       "judul": "Hadapi 2029, PKB Cirebon Targetkan 14 Kursi DPRD",
       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1pWTl0NVdXU0NMWUxwLV9UUDBfMWRILVczWHdSSnNBVUdPZmV3ak1PdWVXY1o0WTBGLUtuMUpleFgzenRXQ25sM0pKQWZrRkpsN1RBV3Ywd3kwSzNZR0tIV19uOVl0N3pjMlA3aXUxN1dsM0ZkYTc5QmRnSks?oc=5",
@@ -2844,6 +2907,17 @@ window.BERITA = {
     },
     {
       "cakupan": "Luar Jatim",
+      "topik": "Legislasi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Dalami Suap BPK dan Temuan Honor Rp5 Miliar Bupati Klaten, KPK Periksa Ketua DPRD serta Ketua Fraksi PDIP, Gerindra, PKB, PKS, dan Golkar",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQU0tCZjN6a0Y0c3VqZzlFYlN3M1VBdUVBcFNSdmN6bGtITWVxNnRBNS1rLXNqa0FtVTVtaXFSNUhkcHBSNkZVUDJVV0F5eFQxT3BZZ0pYQWFYOUZsZ0dwLWwtVVhQbWEtSnFQWEJjMUM2X19WaVFPTXZyVW16TnJ4UUdTb21wd2xGcXZFM3hkX1cxOVItUkpMNkliT3BqTTBZampadkVfQnJrTldyUncyelhPMlBlSEpnQXBOak9tZlE1SHRfakFCM0V3MnVGUGtEd0xsV0RGWFZOdWc4b2NDUmI2SzVOT2dBQTd0d1EyaGdTT0JM?oc=5",
+      "tanggal": "2026-12-15T08:57:34.000Z",
+      "sumber": "AFU.id"
+    },
+    {
+      "cakupan": "Luar Jatim",
       "topik": "Politik",
       "ringkasan": "",
       "lain": [],
@@ -2872,55 +2946,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPdVpCc1FkbXNFVEM2cDVpNUgwQlZnejlqdVlqeldVeTJQYUZsSjltaTNSbDBkbkM4eFo3RlVfSm5CSXhBRXBxMjc4UG5CYlBQTF8tNC02dHFzS25RQldkdjNKVk9YeGdfRk1XZVBhbW42VkRpalFhZjNuVFFPbkVtYjFlWTZ2dzk3MzVLaHJOWW04a3EtNlAtRmVRTUJnZXhpSE1VcFE1TVpTX1ZHaWtyOWl4QmprLWhWZ0JweElB?oc=5",
       "tanggal": "2026-12-15T08:53:00.000Z",
       "sumber": "TIMES Jatim"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "PKB: Audit Hunian Berimbang Berpotensi Hasilkan 500 Ribu Rumah Murah untuk Gen Z",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSC1UcjVlT3g1MkUzZnJ0ajZ1ejdUQklrWVJQNjdxS3g2eUg3XzZYTnM5TUw4bURLeFBLcXhfVTVkMUdRdFRKT1pPendPYmlLUzRfRUJsWmd3TjBfLUFBNUl5MzRjZk9YV21PcEphd1pBcU9YdUp4cjVJekhEMGJfNU80U3JZQmx3b1NxUU9CTzJIOFp2aUtwMXpiYzR3Q0ZKckNnTWlreVnSAasBQVVfeXFMUFZScVNTYnVrcHI4eGRSbGVtcTdsdXNWRE9SRG1vb2kzUm1sVlczcHRncUI3emV5d01adERIUWdmT28xUmRLYmp3bVJTaUxxZlctZG4yX1h6NkgzUW5zNFhqNEpoX3V0eTZxV0RnWG1EaGsyQUIwb2ZfeXZhQ0lqR3hZaDEyalBtOFVBUXE1Y2pXR0JZeW9nVUliZDM2ZC1NbFJfa3l4M0x0RW1Z?oc=5",
-      "tanggal": "2026-12-15T08:40:50.000Z",
-      "sumber": "JPNN.com"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Legislasi",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "AFU.id",
-          "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQU0tCZjN6a0Y0c3VqZzlFYlN3M1VBdUVBcFNSdmN6bGtITWVxNnRBNS1rLXNqa0FtVTVtaXFSNUhkcHBSNkZVUDJVV0F5eFQxT3BZZ0pYQWFYOUZsZ0dwLWwtVVhQbWEtSnFQWEJjMUM2X19WaVFPTXZyVW16TnJ4UUdTb21wd2xGcXZFM3hkX1cxOVItUkpMNkliT3BqTTBZampadkVfQnJrTldyUncyelhPMlBlSEpnQXBOak9tZlE1SHRfakFCM0V3MnVGUGtEd0xsV0RGWFZOdWc4b2NDUmI2SzVOT2dBQTd0d1EyaGdTT0JM?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "Korupsi Klaten: KPK Panggil Ketua DPRD hingga Ketua Fraksi PDIP, Gerindra, PKB, PKS, dan Golkar",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNZkhYUVlaSnVRZzJhT0dELXNhWUdkajFHLWJSMWJHM1Bvam9IZkVjcUVPVUdqUVRzdmNJcHJYWUdYSzA5a3RaSk5na1hDR1FyVXYwUG1vUldRdE85bFlmUDNpOTJGbjJ2ZDZfa2p2YjVIT0Vrd1VabUd3LU1DQTFjTl85aEhNX21FSU1VR3lKOEpzSTB0RUcxYTZ0dThJWmIwZGRKMXRPWUk0N3FXOGJvYUprbzFQVC13b0pUVHFEbkFrY1dDLVIyOXpRTzMwWGc?oc=5",
-      "tanggal": "2026-12-15T08:40:24.000Z",
-      "sumber": "Tribunnews.com"
-    },
-    {
-      "cakupan": "Nasional",
-      "topik": "Ekonomi",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Cak Imin Minta Tak Ada Izin Baru untuk Platform Pinjol: Bunganya Setahun 110 Persen",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOZVRWOFM1cnQ2bU1RcWhQcXM1QkVzb1VEcWg1YVN6eV9kcEhfWm40b3d2alFEcEU3TUlpNDF0MExmRkUtMFF5NzVFMEZFWGlQcHlhQkR0NHBDWVQzXzVPVnlhOVBJSjJQZEJqNl9GbEplQ2s4UWxuUUhQX2tnUnhhR0lybl90X2xjclVwQUt2dGd4TGJXR3dvdWZYX08ybUpFdVh6UjFSQURYeWVaeEV0S1FheVo3YnRkUzh2US1Tckx6V2tyMTBWR0trNFB1Rnc?oc=5",
-      "tanggal": "2026-12-15T08:03:57.000Z",
-      "sumber": "Jawa Pos"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Ketua DPC Perempuan Bangsa H. Renie Rahayu Optimis Target 7 Kursi Parlemen Terpenuhi",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPd1dOdWtOSUFsQV9zSXk1cjgxVEdRMW5BZEJmVUNhQkNyUGNiUklMUWNkNzJsUHVMN292WFZZaU8yZlVBTTB1aERKejNXdUk0RWRVckctNUs3aWJIMWU0NEVxNGpNU0FURXhTN1hEeUpVMlVoYVpwT1hnQWM3dmdlUFlDeGM2SjF1eE00VFNFU3NUbnlsRWhDSmRzZURSaUI0QWd4WTVicTc?oc=5",
-      "tanggal": "2026-12-15T08:00:57.000Z",
-      "sumber": "Bedanews"
     }
   ]
 };
