@@ -1,13 +1,29 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-22T14:42:29.723Z",
+  "diperbarui": "2026-12-22T15:40:00.868Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Legislasi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Fraksi PKB MPR dorong kesetaraan akses perempuan menuju Indonesia Emas",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQzBfei1PVHlkMC1WMFl0UExCclAtX0ZtOG0yTFJ5c1dUZnJNS0JCSjEyRlZGYW1lSVFoTVlYNC04YVg5d2VqQS04X3RLWk85TU1PMDJHc2hScjNvWEpiekJPNFYyZUZxZFpDMmlZMXFiTzRhRVBTOUtTdC1NWEF0b3ROeEZrQnVhOG00eWU2TmY5bGRfNTNjT2dQYlUybXhQaHJydVk3MGV2N3htdzBBZkRR0gG0AUFVX3lxTE1GTHlnOXppczlIUHk2aDJWbWRfSzJ2cXk1VW9vMTA5Qlo2Q1dSdzJRQUMwTnZCZjRWNTlTWF9VOHNacTlyYXJnTl9GVzZLNFRZTGpSUG9MVjlHUTFGUXJzVjJiRGRLZFUwX0Q4b2dlY2pJVU12SzJrR1I0MGdybjJ2d1E3QVpxMy1XdWdmYmM3aGhMdDFFNFhwbWdVdHZaRWQyR1dJako4RXdUR1cyVGpFblNCTw?oc=5",
+      "tanggal": "2026-12-22T14:58:25.000Z",
+      "sumber": "ANTARA News"
+    },
     {
       "cakupan": "Jatim",
       "topik": "Politik",
       "ringkasan": "",
-      "lain": [],
+      "lain": [
+        {
+          "sumber": "Suara Trenggalek",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBaMU5LMUNqUHdpcVVVNXB6OWc5Wk1nREJESHlKTjMydDVfMklFRGlfdllQOWlUOTBZenpFODE2UVVPb18xcTgwQWlfamFpbHY3LU1FcGpGdURDZTJhYk5LOVdzSG9hakVCZGh0bFZXS21Ka2dTT0tPUl9JbHpHQQ?oc=5"
+        }
+      ],
       "dpc": [
         "tgl"
       ],
@@ -92,6 +108,10 @@ window.BERITA = {
         {
           "sumber": "RRI.co.id",
           "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMllzRWpoeC03d3ctNUdONm01YWpQU2dWZWJUcWF3YlpfZWFJcHE1WEh0WnpMa1dqUEs3VHpzWmJPS1VIMHlfQWhzdmVMelJxdS1IZFpSbFRJZzY1a2pDbkQ2a0o5M0k2MU13bkZIZDlrVTV6MWI0U010RjM2M2ZCT0I5bnJGOHNzVVpTQUxieHNXVmtHLWZldmh1WTZwRDRCM3VHVmp2V0lQTWZaVmcxYlZ2RQ?oc=5"
+        },
+        {
+          "sumber": "beritajatim.com",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNUl83TWp4ZE5ZQnpvSGJOLWt3eUota3dTTHJyMHp6UUUwTVQ3NkhWY3JaRExHWWd3UEtOYk9VQmVhd1RjSWxQWnEwdzhiQzNWLWU1LXFoQzJxczJicTV3SXlVTWhfQ3dpMWlYTWEtTXlULUF0ZjNyU0tFM2U0MWFMWEN4Y0VrS20walgzU1VPMEdhSV9PQnY2UEFCYl80a1ZJ?oc=5"
         }
       ],
       "dpc": [
@@ -249,7 +269,12 @@ window.BERITA = {
       "cakupan": "Nasional",
       "topik": "Politik",
       "ringkasan": "",
-      "lain": [],
+      "lain": [
+        {
+          "sumber": "ketik.com",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNMmJ4UndEc3VqWHZTbmlpVFhtT1JqVGd5MUl1M3ljUVVrd1p1V0FZa3R6ZzRUUUFrVDFNTnBKR1JOVVI3YTN2d0cxUk9zNTYxNGVjX0Q2Z1d5aEVEeklEd2x0SUFQa25KY0V3OGRTdVIzYkVTRTh3aDdzanpmdXhCeG9yYTYzYjlzYmI0UlFsMnZqWkpEMlcwcGVpdV9sUFlRZWc?oc=5"
+        }
+      ],
       "dpc": [],
       "judul": "Relawan Cak Imin Kibee Project Gelar Aksi Bersih Lingkungan - memorandum.disway.id",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPS0pfZkptS2JBSTF5ck52V0hnMEdaM3FjYnZuNE9pc0dPbDc1QnFneEhxYmNCSEl3ZW9aMDhYakJ1R0VGNHEtaVVteVBFMEVvU1d2akQ4Tk5GeEZISmlxbzJsUnkxYUMtRVBMYWdmS1p1TWxsajFZSW1Sal82Mm5uNW9jZFRZZ2p6SEQyR2VGYWNzOGZGTDJBWlFMcDZxdFZQUVFweUJFdi1PRkxk0gGgAUFVX3lxTE5sSmVET2EzU2liWS1oRWlUQk5CVnczWVBCbWZ5bFIwdnprN00yQUMxU0FheEVrekxQcXVmenhmV1loYVd4NVRaLUs5WGhrVnV1WDc0NHRhbXJQWDRydXptdmhKeG83bmZDbDVHY0VUQTdTZmhrNXFUSXNZVHZkN0R2OGRrWk02RlVuWW5CZjNocUxjMjhMNHF2TjBaQ3BEZW0?oc=5",
@@ -3005,55 +3030,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNYVMxakthOUJMSVJYSXg4U0FTSDF1ZmxJOWNyaVNvQ3JfS3N0UVdHblN2dTV6NnoyeTFKV1pYTHFWNzREVEtlTUVpWlZXdEloNFpwblk2VnY3d1lEeHJwWUNrM2Yzc3MzRHMyS0hOLWJMd2lJQzVWSHhDWVJYVVlYOEFmMmFmcV9icG1Ncl9CTEZXcFJ5eWJSdjNYVV94cTJXRVk4US1UYk14eWFqR05xNHNxSVNBU0dfWE1kS1hn0gHDAUFVX3lxTE5JR0txZW54UF9zMGNCY2dEMUxvLTB5andoWXBQMFRoY3h2RTQybUg1RTY4eFpSYnQwMnl5Mi1NWTNsNjVfNzJrR0RNZk5uaG9UNUZ3a3N2bDkzd0xvMThOemxyX2NhQnlyU1YySmZQTGVWVVNSUUZFRnkyc1NwcEFmazJMRlhMZGRxcGdDWlBudzFsYkFBWlRhWnpCR2hwWnh6U3VlZllwYl8wOW1PY2F0akhTYlFuX0ZVLTZEdDFSWnJSTQ?oc=5",
       "tanggal": "2026-12-15T15:55:46.000Z",
       "sumber": "detikcom"
-    },
-    {
-      "cakupan": "Nasional",
-      "topik": "Ekonomi",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Dulu Gelap, Kini Jadi Pusat Ekonomi Rakyat! Cak Imin Apresiasi Gebrakan Wali Kota Kupang Hidupkan Taman Nostalgia",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQOElmb25TQTdVZW5ZMlRULUF3eGdoaXQ0eGstSzRXaExDcXlTT3N0aUJPSHlaWVBSQkZmVFhVWGU3RF9XNktfem9MQzFoNjViWlJKOVIwcE1UeFV6YVJDWUZ3Z3EzOGJjaThHZlNFRzdqUExiWkxJT0dsT0R2WnF1akM1eUo2QW9NcXNUNG9naGZJazRjR3NtWXdnUC10X3pwMFlRWmMwSk5BWl95QV9oS05OUURaVkFoR0FSYUpnLUlSeEl2NEZvZkxSb3h2WDBlRW4zZg?oc=5",
-      "tanggal": "2026-12-15T15:30:57.000Z",
-      "sumber": "Jarrakpos.com"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Bedah Buku Retak Bukan Akhir, Perempuan Bangsa Soroti Kelelahan Emosional Perempuan",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNV19VdW5GUlYxSTRfYTkwYlpUVnBFSDdOenVwRTkzQjgydFpYNnJIM3BYMjg0N0NaWDdnelFEeVJiODBqSWw3QlhNTzNlNWhNVHpySGo2RTdKYk9xYUpiSURKRURIcmpuVjdsa0Z4dHE4ck5SNmhhRjBMbk85SWRMVWtGMkhJd1hra3hWcjl1aDNwRjhYRXpxb1hWY0xmT1F4NVU2ZmhGNmFLLUFuUGxnLWVpSDFmX1Z6WW1UZ1Aydjl0Snc?oc=5",
-      "tanggal": "2026-12-15T15:22:00.000Z",
-      "sumber": "JPNN.com"
-    },
-    {
-      "cakupan": "Nasional",
-      "topik": "Organisasi",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Cak Imin Dukung Tindak Kader PKB di Kasus Intimidasi dr Icha",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSXYyUTlYMjZuTUxsRHFveHl0UmN5ZWtkaXgxMDVXUm80dGFBLWRNdkRKWGxWekp2dVhiclIyZ20tbExkc0JUbTNZN0ZhN3d4MnFQeFBvbFpoZ1dGNk9pQUlQMDd5ZzV3d0hNLWxiUjNtSThWM1hfdGdtaU40SWVqelhhdlFBMjRJWUJrMkRobnlSUFdWc0FJY2FQb3NsT3g2dzlRV2pn0gGrAUFVX3lxTE5rcXZOUV9qZ0owR1RhZnNYb0Itb2xGaXJfWEx4b3h0ekhRSmtqbXhtY01yUG5FcG1iYnp2Y0xFd2Q4MnlJVUg0QXpaX3JCaWRxQVFLaDlNWWhuaWxHVEtzdHVqMGFxenlLN0ktWm91cGFGNUgxOGV0RUhsYjJfd3hodndJNnNueWZsT3QxU3pjTGUzVk5ILUF3dzB0eWZvRHlGbWZBTmlMcWlzbw?oc=5",
-      "tanggal": "2026-12-15T15:14:17.000Z",
-      "sumber": "detikcom"
-    },
-    {
-      "cakupan": "Nasional",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Kumparan.com",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNbk85cnNkYkQ5aVdldHN1T3RsSEh0YWV4RG9NNVZ6cWJab25lZnlGVW5pcFVqVXkyVlQxTnVXeXhOTXRQdlk3SGRLOTdiNVdTWTBzeEpmaHNOYWJ2X1VYMzNEVzJwYlJpOVMtYVJfRnVZRG0wOVhPVFVsZDZ3VnJBZnYzekczUnpXandLS0V0b0EzLVNZMkx3TUdJbkxrM0lGRmZPbzFqdlpSeHg3cW1YTUNURk9uYUtHcVhidDhkcnZLakRXWnluddIB0AFBVV95cUxQbGlEaTRlaVFyN1hCVFFRRGZLSm5COVhZbDR3cS1kSGZaTHJ5V3I3UkhTMzljbDBiMlN0U1Y3M2t5bXRiVXpRSm1mUzNPZzlhNGMyc0g2OVpETEFYcXhxRkRkbXJXcldPSEdjN1lYN3JEbG1ST20wT3RmVG81MUM4amlGTk5ibzlxUXc2VUltUkh6MzZIcmZ4N3VJVk16Y2xUN005S2t0eUZRMmk5bl9PUmFxUndxdmo2VUotMnVnMTRzRml1bGpkTjQ0dVR0R0lK?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "Natal Lintas Agama di Kupang, Cak Imin Tekankan Kepedulian dan Pemberdayaan Masyarakat Kecil!",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOQnRhR1JBNE9qOGpiN3lIVHJfOVdSdmh1elFRNVFJeHkxUjNmVDRqb0M5VkhwdEdUaFNRV2ZXMVVWTXV1TGxGUmZLWTlobndPdGhFZkowYXJSWXlGSWxRc3pQcjBhS3AtREtpWnRZZlV1WHlnX3Z6bnpQdUxVckx3b1ZJRjd1VEg0NFlacFhPY04yTUFnQ1pKN282VFZ6TDlxal91NUE5bV94M2g2a3RkcVdTSjF2bUZlX0E?oc=5",
-      "tanggal": "2026-12-15T15:05:57.000Z",
-      "sumber": "Jarrakpos.com"
     }
   ]
 };
