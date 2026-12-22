@@ -1,8 +1,46 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-22T11:35:35.323Z",
+  "diperbarui": "2026-12-22T12:44:35.448Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Diinisiasi Arzeti Bilbina, Relawan dan Warga Wonokromo Bersihkan Drainase Tersumbat",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOYmVralV5T013QzFaelJoVUFGQW4zVFozbkZVcmRnd3daT2RacTU2SklyS2poTHJHZjJGNGY2YWhpdm94Ynp6UXp1WWg1Y1pBcnA4YnNadzF4RV80d05FMENWaUtud3pPa2ttVU54Zl9RNFZ6S015eWFXeVl1REdVMnFNTXpZU2cwclNwMVpsUkNnZExaZkQzd2xqX0VJelJpRWY2cmtnVW55QQ?oc=5",
+      "tanggal": "2026-12-22T12:34:00.000Z",
+      "sumber": "Beritalima.com"
+    },
+    {
+      "cakupan": "Jatim",
+      "topik": "Kemanusiaan",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [
+        "lmg"
+      ],
+      "judul": "PKB Lamongan Gelar NADI KOTA, Ali Afandi Ajak Warga Bersihkan Drainase Antisipasi Banjir",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPMkcxSWNpYXVVdDN1NE8zR3pkNkwyVnpVMnBHcDJuVFNXUi1QbWJsUXJTeUNHODB3RTFFcUlSWUJVZWMyb0FZVkNITmlCSzV4VnhENGg0UDRXT1FGalZvc2xJelNCQmwyN3ZjMzJaaDNsejdyd0toMmJPSy00U01jSGRfZFpRTmttSjFILV9Ucnd4TzdkcUxTTjM2QlJUa2paOVlob25rUjlIejNJNVN1dlk0ekFmVzhfTV9n?oc=5",
+      "tanggal": "2026-12-22T11:37:00.000Z",
+      "sumber": "Liputan Jatim"
+    },
+    {
+      "cakupan": "Jatim",
+      "topik": "Kemanusiaan",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [
+        "mlg-k",
+        "mlg"
+      ],
+      "judul": "NADI KOTA Besutan Cak Imin Mulai Bergerak di Malang Raya, Relawan Bersihkan Drainase Cegah Banjir",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQYUhUd2xEamVqZWZhZTVGaXo2RS15a043UF9ZbW41dVVHZzJ0eEJ5M0tQNTMwU3l0WE9JbFk0emN4TjJoOWtIbkYwbUFVOGw4d3RybzN4TEVfNjY3TER6M2RRbGxPem1uMmlhUkdiRGZwZl9mdXVfLTR0MWQ0dXZlV3hILVd1N01sbllNbWJMZEttV0V2STU5aDN4bGtVb0o5aURXZVctSDBlYktxZVN3bFFnT3RRaUVWT2lrcEJMMXFOZ3pCM2pr0gG6AUFVX3lxTE9uMGJnVlJYVlFjUjR4TktmLXR5QUh5ZXV2cW1wVExnZF9zZGt3RktNSEFMQzM0NVpPQnJNd3JQQ0FKRzQxbWRJVm5kSzR4VFo5ZmQwdjBnZzkwMWJEZVNFd0tfVEdnN2JiZWp6QnEtV1BNQUNQSmtkNjV3bWR4aEFsODBHeWRLN0FFRV93czQzazh6dW1ESHJvNkU2NFR1M3VSc050Z0dMVDl3M0ZuZjdiZWhBWkp3NEhKQQ?oc=5",
+      "tanggal": "2026-12-22T10:46:00.000Z",
+      "sumber": "Ketik"
+    },
     {
       "cakupan": "Jatim",
       "topik": "Politik",
@@ -230,6 +268,10 @@ window.BERITA = {
         {
           "sumber": "beritajatim.com",
           "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQXFrUG91SW01UWdkRUN6RmJwenRXWS1BZnRYWTUzZ1N4WXZpQVZITWpjQkt2dkdDSUhycFpPTUtTLUpYalE3QjYzT0FDVVpZdFU2cEwzcFd4cTNJYklxSkhGd0VaM3pfZDNNdGZfMTVUUUhkOTVNX2dJaGZ5LUZpRktKTnRubGJKT19zQkE0VWo5UThRcmNGLWVDelp4cUd2TVNr?oc=5"
+        },
+        {
+          "sumber": "Radar Bangsa",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWlNjclMzTjcycVJrdFRZU3Z0NnRFSXpBR09jOEN4Sjl4Rmp2ajJ5SjJtMkZ5dVMwb3lqVm9ORDhYLTkxSU52VUU0WWhfNXB1X1FTNjR4QXl2c3J1YU1vb1RRcERwNGhNOEprN0pmdUhEaVlHY29nSGp1eXBDQWZnV0l0WE85YUlWOHJmV1BLOUtrc2pQYmRrU2NzSkp2aTd4c2wzMWhwaF9jZEw1U1lqTQ?oc=5"
         }
       ],
       "dpc": [
@@ -285,7 +327,12 @@ window.BERITA = {
       "cakupan": "Jatim",
       "topik": "Kemanusiaan",
       "ringkasan": "",
-      "lain": [],
+      "lain": [
+        {
+          "sumber": "Liputan Jatim",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPcHlKTmUxU3RQREdPb3J2RDMxY1pCbWl6OThpaG5TZlZQV04wRmdIYWJ4eDRSNVRHUG45UnhmT2d1ajlRUjJYV3U3Nm40Rnp4R3NkLWprYVlYVzZUeDJRWE4zd1hWTlRidy1ST0dLRTZ5cEVuYmZQMm9OeGpPZkZHMEc2YzdNTmFHVURTZ0F0VVNiSjN4b0xfNUM5Zl9OTk5ScXF2RnJ5ZUJjSjAxaHN2S3UybWdQdU9YUmxLMQ?oc=5"
+        }
+      ],
       "dpc": [
         "bjn"
       ],
@@ -2846,6 +2893,17 @@ window.BERITA = {
       "sumber": "Nusantaraterkini.co"
     },
     {
+      "cakupan": "Luar Jatim",
+      "topik": "Pemilu",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "PKB Buka Pendaftaran Bacaleg, Targetkan 4 Kursi di DPRD Payakumbuh",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQeGtadW1ZUnJ3STV3MWJGV0ZYSV9EamhCSEY1d1lGNzlydHVhYnh0OU1wRDZudXpQNlpYT21JTHZyOTI0QjFaZDA3aHl4QWpwcGtuRmRkeG5UYldDd21jN1BTbEh0ZjNZQVZ5aEYxSmFqWXZoc01RWjlkMzlFLVNCenRHZDBVMnc1c0pMc1g3Q2NYNnRXUkVzLWlnbnA3bVJBOGdZ?oc=5",
+      "tanggal": "2026-12-15T23:01:34.000Z",
+      "sumber": "Posmetropadang.co.id"
+    },
+    {
       "cakupan": "Jatim",
       "topik": "Pendidikan",
       "ringkasan": "",
@@ -2980,28 +3038,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdy1JaHlOSUlsTEQ1M1diSEY2YTRTbUF1MWtRRlVrZDlIbHoyOWdMVWxCbzA0Y2lpOU5XbFdFVWJ1ZG5oRXBZcE9EM0p5RllpVGNxX29wUjRWeVp4RDdaVkdKR0w3ZHA1bi15SkZvSmNUTGUxM3EwQXVPUWVQVHY4TnRmOGNOMUFTMG9Ub3hTbWZvNzRyVk5YWW9BY25xSkdUdWhqejdXWkZXNWhxM3ZlRXptSHo?oc=5",
       "tanggal": "2026-12-15T13:15:10.000Z",
       "sumber": "Lentera.co"
-    },
-    {
-      "cakupan": "Nasional",
-      "topik": "Ekonomi",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Bunga Tembus 110 Persen per Tahun, Cak Imin Minta Penerbitan Izin Baru Pinjol Dihentikan",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPc0RxdG9VOTZCdFc3RHlxUFJaa2E2WUx3cXhvYmg4WlZTRGowTl9HQjgwWm5uQzdETFdXRnJacEd4NnRzd2ZuRnRMT3hMTmRndWtBZ1Z4TnZNWC1hZHFJaTExUGVhNEpvaDVlcDFPckxSZE9Fa05tNzdlekR3NUZhWWtYcHJMU0lOemluMUhIMXhORmY4aVJlUGsxdWRIeGJHZE1QV045RlVzNUpydlNtcW5ZZVlMTExkRzZjNUUxN0JXZWZYV0VCX05uU2rSAcwBQVVfeXFMTURVaUJyNzFkREtUZ3Q2YlVJMDQ4RHh2Zll1dWowc2FPSHUwTS1XTVlNRTkwTWJZYWd1Mm1aSEJZVUdSdkJWanliZlZSU29KOVRuSkJjcVpMamVER0JJQjdUTEVDMzRDMTVLVU1wZWxZUmNvUXp5dVFXYVVnUnR3V0hlSngtNFcybmVzR2NOQmhEclVPWFIwSHZtV3BONVk3dTNGOUltMkFlbUpQdjRpa3J4elVZTi1mWTYtcXNvUFU1b2E0Vm9xWXI3LU5H?oc=5",
-      "tanggal": "2026-12-15T12:20:57.000Z",
-      "sumber": "Suara.com"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Natal PKB Lintas Agama di GMIT Center, Muhaimin Iskandar Ajak Masyarakat Perkuat Toleransi - NTT Hits",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOSzUwbklqckstU2ljMzFUZUlyNGRCREc3NWYyNFc2Zm9FTlB4R1JkZDBCeFY5bk02c2hJUUdUU3A3VnVkM2JGaXRsLUZlU0ZUUUhjWjlXeUxLVHBzS3lzNkdaVFZkaWlaSG5Kc3JqazVOYUgzQkE2aGVBZzV6SE1uMFJhYkhxMG1vYmVGbm1JZl9ydS12Vmp1VHdQbm5OQ1VkSmVjQUlfT0ROaFlPa0lZcGVLU055eEJpZGtLVmN3VkRTemxaUWZPZDlySXhlVnpC0gHWAUFVX3lxTE1PS0taNUs4M2RiQjltc2J4WkZ5S1R0Tk5RVUtTWUVIajBpZ0NTUGZxVEZwT3NXS1VfbnY4ajRqTm8xZm16N2ZMT0tVX3Bxd3VTbWtCWnI4UkczV2dlQlQ5TndieFRwRk1DRzJCQzk2bWlhRUpYY1FOMzY0U3NDRDZZRWZ1dlpaWU10M2pCcnUtTnRzZlgxWG5ZNEhFYVVfQTVXdlUzb2gtV2NfbEVSWVZkeHJiT3lkWmhLcEs2MFU3a2tGWEVlYXMzYzkybl95T0hoSXZpUXc?oc=5",
-      "tanggal": "2026-12-15T11:49:04.000Z",
-      "sumber": "NTT Hits"
     }
   ]
 };
