@@ -1,13 +1,18 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-22T21:27:57.750Z",
+  "diperbarui": "2026-12-22T22:09:22.823Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
       "cakupan": "Luar Jatim",
       "topik": "Legislasi",
       "ringkasan": "",
-      "lain": [],
+      "lain": [
+        {
+          "sumber": "pantau.com",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNYlF3WFlTemNrdzRmMWtueEdGS0wwZkxlNl9nOVhEWVF3RnJ1a2VEcnV6T2Rnd0I3SFktaG1oLWV3RUt2LUI1QThlWEI0STRiQVF5RFBBU2tnQV9ISGd5N04ta1JpVmFXb2lMLWhiX3JqZHg5SHdUbmFfY09fbWVFcERHN1ZVbkNSRnJDLVVMUmIyeWNlRURIWWhNQ3Z4cjhKb2hRMS1nNXpsYlBET1QyV00wMVBsR3NEYTZUcVpuQTYxb2tFaTh5dXZZd1lIWEtyZXJwNGhPYTY?oc=5"
+        }
+      ],
       "dpc": [],
       "judul": "Fraksi PKB MPR dorong kesetaraan akses perempuan menuju Indonesia Emas",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQzBfei1PVHlkMC1WMFl0UExCclAtX0ZtOG0yTFJ5c1dUZnJNS0JCSjEyRlZGYW1lSVFoTVlYNC04YVg5d2VqQS04X3RLWk85TU1PMDJHc2hScjNvWEpiekJPNFYyZUZxZFpDMmlZMXFiTzRhRVBTOUtTdC1NWEF0b3ROeEZrQnVhOG00eWU2TmY5bGRfNTNjT2dQYlUybXhQaHJydVk3MGV2N3htdzBBZkRR0gG0AUFVX3lxTE1GTHlnOXppczlIUHk2aDJWbWRfSzJ2cXk1VW9vMTA5Qlo2Q1dSdzJRQUMwTnZCZjRWNTlTWF9VOHNacTlyYXJnTl9GVzZLNFRZTGpSUG9MVjlHUTFGUXJzVjJiRGRLZFUwX0Q4b2dlY2pJVU12SzJrR1I0MGdybjJ2d1E3QVpxMy1XdWdmYmM3aGhMdDFFNFhwbWdVdHZaRWQyR1dJako4RXdUR1cyVGpFblNCTw?oc=5",
@@ -110,6 +115,17 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSHVNMWpZelBzcWg1TEZZcVRkNXZLVm8wOWY4YUxkZG9aejhObG1HOXI5cGxxemdQS3FVdzdhNkt4b2dndzI4U1N6bllIcWpmN2VMbkY4aFM5b2tpQlZxeS1DX3BCaXRENS16MVVEdkZwTUpXamlYYllScU96TzBnVUJKOFFVQ1JoNjNObHZJenlJRmVkNlNEY21TdXAxRVk?oc=5",
       "tanggal": "2026-12-22T12:08:00.000Z",
       "sumber": "Inilah.com"
+    },
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Kemanusiaan",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Posko Sahabat Rakyat PKB Nilai Sukawangi Layak Jadi Lokasi Prioritas Reforma Agraria",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPXzNpSnRyb0R0NjE3MGNDS1ZKc2x6VUU4RWFaZGhoR2tzOFdRMzVILUJDQVYzbXY2MXkwMmJnaGowbVdxZDRYQmFBRFdQRzJIZHVITUVEaDhjZDByckN6RDJYZzZZUnFHTU9KQ3NRck1FV1VYNUlraGx0dUlkdHQ1Mm9DUGxVd2lETEpNUjVjTjE0WWwyQ0w2TDFIMEw1c2FCZENwS1hhVDdfQlRBTVN0WGVIU3lXOTdWc3NYQjZUVmM5NzZTMnpaMjRn?oc=5",
+      "tanggal": "2026-12-22T12:04:48.000Z",
+      "sumber": "republika.co.id"
     },
     {
       "cakupan": "Jatim",
