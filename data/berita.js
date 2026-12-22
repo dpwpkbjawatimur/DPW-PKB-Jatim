@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-22T00:03:07.076Z",
+  "diperbarui": "2026-12-22T01:38:10.134Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
@@ -20,7 +20,12 @@ window.BERITA = {
       "cakupan": "Luar Jatim",
       "topik": "Kemanusiaan",
       "ringkasan": "",
-      "lain": [],
+      "lain": [
+        {
+          "sumber": "BukaMata.Co",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQNTlvZk9xOWlxM0tLMUtYRkhHY2pLTDdqdUt0T3NfN0drXzZTeGxzVEtYQlhlM0s5SDNqTk5hSFluU3N0aEp6cFdxUzc2RmQ4eWtaVnNDcEhwMXk5UHJ2V3dsc24xWHV3RzZ5R3RLUGFMeC1VQ3p6WHpxWkdWWjdGMlFXelFza3hXMWFfRWkzYVIzRG5nWjZ6MUlDTUZjVGkwZktfd01QaE1pOHpQSllNYnFzVC14RmJST2tBbVhoY3dabjhhdWZrWkRMclFPakJfc2c?oc=5"
+        }
+      ],
       "dpc": [],
       "judul": "PKB Kuansing Salurkan Bantuan untuk Korban Banjir di Empat Desa",
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSWg5ZFppZUxRSUxicmt3MUxMendzY2hZcnRWSmZoMlVxb3NzZW5QLXVnaUpPN3BhYVJiNmZpUkU2Zkp5anFYRTlpR3VqTFFGNTBKLVpXRGx6UmhmdHBZSkMtRGQ3ZXQ5VEpiU0JwcFpiSHJxMld4UHlCMVNOYlVhYjV4Ykc0TVNfcEhTbW1EUFJnb1ZNaEhCaHVHYm5fSmNHYkUtdUY5UkRHVmRibTBEREhJZ09JVkhiblNv?oc=5",
