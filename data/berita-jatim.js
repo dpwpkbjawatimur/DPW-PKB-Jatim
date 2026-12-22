@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita-jatim.mjs.
 window.BERITA_JATIM = {
-  "diperbarui": "2026-12-22T13:52:59.637Z",
+  "diperbarui": "2026-12-22T14:42:40.818Z",
   "metode": "Google News RSS + Google Trends (Jawa Timur) otomatis",
   "tren": [
     {
@@ -9,19 +9,19 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-22T08:00:00.000Z",
       "berita": [
         {
-          "judul": "Persebaya Vs Persik: Jam Berapa dan Tayang di Mana?",
-          "url": "https://www.detik.com/jatim/sepakbola/d-8809020/persebaya-vs-persik-jam-berapa-dan-tayang-di-mana",
-          "sumber": "detikcom"
-        },
-        {
-          "judul": "Persebaya Vs Persik, Reza Arya Minta Bonek Bersama Tim untuk Akhiri Tren Buruk",
-          "url": "https://bola.kompas.com/read/2026/12/22/06315188/persebaya-vs-persik-reza-arya-minta-bonek-bersama-tim-untuk-akhiri-tren-buruk",
+          "judul": "Hasil Persebaya Vs Persik 0-2, Bajul Ijo Tertahan di Peringkat 16",
+          "url": "https://bola.kompas.com/read/2026/12/22/21113218/hasil-persebaya-vs-persik-0-2-bajul-ijo-tertahan-di-peringkat-16",
           "sumber": "Kompas.com"
         },
         {
-          "judul": "Persebaya bidik tiga poin pada laga kandang terakhir putaran pertama",
-          "url": "https://www.antaranews.com/berita/5931254/persebaya-bidik-tiga-poin-pada-laga-kandang-terakhir-putaran-pertama",
-          "sumber": "ANTARA News"
+          "judul": "Persebaya vs Persik Malam Ini, Uston Nawawi Minta Green Force Lebih Klinis",
+          "url": "https://www.kompas.tv/olahraga/709077/persebaya-vs-persik-malam-ini-uston-nawawi-minta-green-force-lebih-klinis",
+          "sumber": "Kompas.tv"
+        },
+        {
+          "judul": "Tekad Persebaya Menangi Laga Kandang Terakhir di 2026",
+          "url": "https://tirto.id/tekad-persebaya-tutup-paruh-musim-dengan-kemenangan-ie4r",
+          "sumber": "Tirto.id"
         }
       ]
     },
@@ -31,52 +31,30 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-22T11:50:00.000Z",
       "berita": [
         {
-          "judul": "Susunan Pemain Persijap vs Persija, Shayne Pattynama Absen Lagi",
-          "url": "https://www.beritasatu.com/sport/3050507/susunan-pemain-persijap-vs-persija-shayne-pattynama-absen-lagi",
-          "sumber": "BeritaSatu.com"
-        },
-        {
-          "judul": "Bepe Pasang Target Tinggi, Persija Diminta Sikat Persijap dan PSS demi Rebut Puncak",
-          "url": "https://www.suara.com/bola/2026/12/21/162206/bepe-pasang-target-tinggi-persija-diminta-sikat-persijap-dan-pss-demi-rebut-puncak",
-          "sumber": "Suara.com"
-        },
-        {
-          "judul": "Hujan Deras, Laga Persijap Vs Persija Dihentikan Sementara",
-          "url": "https://sport.detik.com/sepakbola/liga-indonesia/d-8809792/hujan-deras-laga-persijap-vs-persija-dihentikan-sementara",
-          "sumber": "detikSport"
-        }
-      ]
-    },
-    {
-      "kata": "dewa united vs bali united",
-      "volume": "10000+",
-      "tanggal": "2026-12-22T07:40:00.000Z",
-      "berita": [
-        {
-          "judul": "Dewa United imbang melawan Bali United",
-          "url": "https://www.antarafoto.com/id/view/2935196/dewa-united-imbang-melawan-bali-united",
-          "sumber": "ANTARA Foto"
-        },
-        {
-          "judul": "Imbang Lawan Dewa United, Johnny Jansen Puji Permainan Kedua Tim",
-          "url": "https://www.detik.com/bali/sepakbola/d-8809793/imbang-lawan-dewa-united-johnny-jansen-puji-permainan-kedua-tim",
+          "judul": "Babak Pertama, Persijap Sementara Kandas 0-2 dari Persija Jakarta",
+          "url": "https://www.detik.com/jateng/sepakbola/d-8809843/babak-pertama-persijap-sementara-kandas-0-2-dari-persija-jakarta",
           "sumber": "detikcom"
         },
         {
-          "judul": "Dewa Diimbangi Bali United, Persija Bisa Kembali Puncaki Klasemen",
-          "url": "https://www.beritasatu.com/sport/3050525/dewa-diimbangi-bali-united-persija-bisa-kembali-puncaki-klasemen",
+          "judul": "Persijap vs Persija Kembali Dilanjutkan Seusai Terhenti Akibat Petir",
+          "url": "https://www.beritasatu.com/sport/3050540/persijap-vs-persija-kembali-dilanjutkan-seusai-terhenti-akibat-petir",
           "sumber": "BeritaSatu.com"
+        },
+        {
+          "judul": "Kwon Chang-hoon Cetak Gol, Persijap Vs Persija Ditunda Imbas Hujan Deras Disertai Petir",
+          "url": "https://www.inilah.com/kwon-chang-hoon-cetak-gol-persijap-vs-persija-ditunda-imbas-hujan-deras-disertai-petir",
+          "sumber": "Inilah.com"
         }
       ]
     },
     {
-      "kata": "malut united vs pss",
+      "kata": "klasemen liga 1",
       "volume": "5000+",
-      "tanggal": "2026-12-22T07:40:00.000Z",
+      "tanggal": "2026-12-22T13:50:00.000Z",
       "berita": [
         {
           "judul": "PSS menolak menyerah, paksa Java United bermain imbang 3-3",
-          "url": "https://www.antaranews.com/berita/5933123/pss-menolak-menyerah-paksa-java-united-bermain-imbang-3-3",
+          "url": "https://m.antaranews.com/amp/berita/5933123/pss-menolak-menyerah-paksa-java-united-bermain-imbang-3-3",
           "sumber": "ANTARA News"
         },
         {
@@ -92,10 +70,37 @@ window.BERITA_JATIM = {
       ]
     },
     {
+      "kata": "pertandingan liga 1",
+      "volume": "500+",
+      "tanggal": "2026-12-22T12:40:00.000Z",
+      "berita": [
+        {
+          "judul": "Menanti Pendar",
+          "url": "https://epaper.bisnis.com/articles/read/20261222/432/2031255/menanti-pendar",
+          "sumber": "Bisnis Indonesia e-Paper"
+        },
+        {
+          "judul": "Manchester United Degradasi Bukan Sekadar Gurauan Lagi",
+          "url": "https://www.cnnindonesia.com/olahraga/20261221124130-142-1441330/manchester-united-degradasi-bukan-sekadar-gurauan-lagi",
+          "sumber": "CNN Indonesia"
+        },
+        {
+          "judul": "Mengejutkan: Manchester United Tak Akan Menghukum Para Bintangnya Jika Terdegradasi ke Championship",
+          "url": "https://www.goal.com/id/berita/mengejutkan-manchester-united-tak-akan-menghukum-para-bintangnya-jika-terdegradasi-ke-championship/bltb2891fa08de18f63",
+          "sumber": "Goal.com"
+        }
+      ]
+    },
+    {
       "kata": "yaqut cholil qoumas",
       "volume": "200+",
       "tanggal": "2026-12-22T11:30:00.000Z",
       "berita": [
+        {
+          "judul": "Yaqut Seret Nama Jokowi Usai Divonis 6 Tahun Penjara",
+          "url": "https://news.republika.co.id/berita/tqg5a4409/yaqut-seret-nama-jokowi-usai-divonis-6-tahun-penjara",
+          "sumber": "republika.co.id"
+        },
         {
           "judul": "Hakim: Sah Tidak Ibadah Haji Khusus Tambahan Era Yaqut Urusan Jemaah dengan Allah",
           "url": "https://news.detik.com/berita/d-8809533/hakim-sah-tidak-ibadah-haji-khusus-tambahan-era-yaqut-urusan-jemaah-dengan-allah",
@@ -105,33 +110,28 @@ window.BERITA_JATIM = {
           "judul": "Tak Terima Aliran Dana, Bekas Menag Yaqut Divonis 6 Tahun Penjara",
           "url": "https://www.kompas.id/artikel/tak-terima-aliran-dana-bekas-menteri-agama-yaqut-divonis-6-tahun-penjara-dalam-kasus-korupsi-haji",
           "sumber": "Kompas.id"
-        },
-        {
-          "judul": "KPK Masih Pikir-pikir soal Vonis 6 Tahun Penjara Yaqut",
-          "url": "https://nasional.kompas.com/read/2026/12/22/18010021/kpk-masih-pikir-pikir-soal-vonis-6-tahun-penjara-yaqut",
-          "sumber": "Kompas.com"
         }
       ]
     },
     {
-      "kata": "pengumuman tka",
+      "kata": "piala super italia",
       "volume": "200+",
-      "tanggal": "2026-12-22T10:20:00.000Z",
+      "tanggal": "2026-12-22T11:30:00.000Z",
       "berita": [
         {
-          "judul": "Waktu Pengumuman TKA SMA 2026 untuk Empat Wilayah, Kapan Bisa Diakses?",
-          "url": "https://www.kompas.com/edu/read/2026/12/22/192500171/waktu-pengumuman-tka-sma-2026-untuk-empat-wilayah-kapan-bisa-diakses-",
+          "judul": "Jadwal Siaran Langsung Inter vs Lazio di Piala Super Italia",
+          "url": "https://www.cnnindonesia.com/olahraga/20261222122922-142-1441760/jadwal-siaran-langsung-inter-vs-lazio-di-piala-super-italia",
+          "sumber": "CNN Indonesia"
+        },
+        {
+          "judul": "Gennaro Gattuso abaikan perang urat saraf Cristian Chivu soal Scudetto jelang final Supercoppa Italiana Lazio kontra Inter",
+          "url": "https://www.goal.com/id/berita/gennaro-gattuso-abaikan-perang-urat-saraf-cristian-chivu-soal-scudetto-jelang-final-supercoppa-italiana-lazio-kontra-inter/blt8bc8b8a9f6ddc355",
+          "sumber": "Goal.com"
+        },
+        {
+          "judul": "Inter Milan Vs Lazio: Apresiasi Gattuso ke Maurizio Sarri",
+          "url": "https://bola.kompas.com/read/2026/12/22/09454448/inter-milan-vs-lazio-apresiasi-gattuso-ke-maurizio-sarri",
           "sumber": "Kompas.com"
-        },
-        {
-          "judul": "Sertifikat Hasil TKA SMA Berisi Apa Saja? Ketahui Juga Cara Membacanya!",
-          "url": "https://www.detik.com/edu/sekolah/d-8808550/sertifikat-hasil-tka-sma-berisi-apa-saja-ketahui-juga-cara-membacanya",
-          "sumber": "detikcom"
-        },
-        {
-          "judul": "Hasil TKA 2026 Diumumkan 23 Desember, 21.964 Peserta dari Bangka Belitung Bersiap Cek Nilai",
-          "url": "https://bangka.tribunnews.com/pendidikan/1706773/hasil-tka-2026-diumumkan-23-desember-21964-peserta-dari-bangka-belitung-bersiap-cek-nilai",
-          "sumber": "Bangkapos.com"
         }
       ]
     },
@@ -158,46 +158,46 @@ window.BERITA_JATIM = {
       ]
     },
     {
-      "kata": "klasemen persebaya",
-      "volume": "100+",
-      "tanggal": "2026-12-22T12:50:00.000Z",
+      "kata": "pengumuman tka",
+      "volume": "200+",
+      "tanggal": "2026-12-22T10:20:00.000Z",
       "berita": [
         {
-          "judul": "Persebaya Kembali Kalah, Rachmat Irianto Sampaikan Permintaan Maaf",
-          "url": "https://www.persebaya.id/r/4357/persebaya-kembali-kalah-rachmat-irianto-sampaikan-permintaan-maaf",
-          "sumber": "Persebaya.id"
+          "judul": "Waktu Pengumuman TKA SMA 2026 untuk Empat Wilayah, Kapan Bisa Diakses?",
+          "url": "https://www.kompas.com/edu/read/2026/12/22/192500171/waktu-pengumuman-tka-sma-2026-untuk-empat-wilayah-kapan-bisa-diakses-",
+          "sumber": "Kompas.com"
         },
         {
-          "judul": "Sosok Rp7,82 Miliar Milik Persita jadi Player of The Match Lawan Persebaya di Super League 2026/2027",
-          "url": "https://wow.tribunnews.com/superball/421646/sosok-rp782-miliar-milik-persita-jadi-player-of-the-match-lawan-persebaya-di-super-league-20262027",
-          "sumber": "TribunWow.com"
+          "judul": "Sertifikat Hasil TKA SMA Berisi Apa Saja? Ketahui Juga Cara Membacanya!",
+          "url": "https://www.detik.com/edu/sekolah/d-8808550/sertifikat-hasil-tka-sma-berisi-apa-saja-ketahui-juga-cara-membacanya",
+          "sumber": "detikcom"
         },
         {
-          "judul": "Nasibmu Persebaya, Kini di Zona Merah Usai Kalah Lima Kali Beruntun",
-          "url": "https://sport.detik.com/sepakbola/liga-indonesia/d-8806379/nasibmu-persebaya-kini-di-zona-merah-usai-kalah-lima-kali-beruntun",
-          "sumber": "detikSport"
+          "judul": "Hasil TKA 2026 Diumumkan 23 Desember, 21.964 Peserta dari Bangka Belitung Bersiap Cek Nilai",
+          "url": "https://bangka.tribunnews.com/pendidikan/1706773/hasil-tka-2026-diumumkan-23-desember-21964-peserta-dari-bangka-belitung-bersiap-cek-nilai",
+          "sumber": "Bangkapos.com"
         }
       ]
     },
     {
-      "kata": "piala super italia",
+      "kata": "channing tatum",
       "volume": "100+",
-      "tanggal": "2026-12-22T11:30:00.000Z",
+      "tanggal": "2026-12-22T14:00:00.000Z",
       "berita": [
         {
-          "judul": "Jelang duel Supercoppa Italiana kontra Lazio, Cristian Chivu bantah Inter terlalu bergantung pada Hakan Calhanoglu",
-          "url": "https://www.goal.com/id/berita/jelang-duel-supercoppa-italiana-kontra-lazio-cristian-chivu-bantah-inter-terlalu-bergantung-pada-hakan-calhanoglu/bltb1671ce7ed962f41",
-          "sumber": "Goal.com"
+          "judul": "Meme Day 1 Shang-Chi Gabung Avengers, Langsung Suruh Nahan Bumi!",
+          "url": "https://www.idntimes.com/hype/humor/meme-day-1-shang-chi-gabung-avengers-00-sd4vv-tfnpwj",
+          "sumber": "IDN Times"
         },
         {
-          "judul": "Inter Milan Vs Lazio: Apresiasi Gattuso ke Maurizio Sarri",
-          "url": "https://bola.kompas.com/read/2026/12/22/09454448/inter-milan-vs-lazio-apresiasi-gattuso-ke-maurizio-sarri",
-          "sumber": "Kompas.com"
+          "judul": "Simu Liu dan Channing Tatum Tanggapi Kedekatan Gambit-Shang-Chi",
+          "url": "https://peradaban.id/simu-liu-channing-tatum-gambit-shang-chi",
+          "sumber": "Peradaban.id"
         },
         {
-          "judul": "Jadwal Siaran Langsung Inter vs Lazio di Piala Super Italia",
-          "url": "https://www.cnnindonesia.com/olahraga/20261222122922-142-1441760/jadwal-siaran-langsung-inter-vs-lazio-di-piala-super-italia",
-          "sumber": "CNN Indonesia"
+          "judul": "Dijuluki Anak Magang Avengers, Seberapa Kuat Shang-Chi di Dunia MCU?",
+          "url": "https://yoursay.suara.com/entertainment/2026/12/20/091500/dijuluki-anak-magang-avengers-seberapa-kuat-shang-chi-di-dunia-mcu",
+          "sumber": "Yoursay.id"
         }
       ]
     },
@@ -207,11 +207,6 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-22T10:40:00.000Z",
       "berita": [
         {
-          "judul": "565 Personel Amankan PSIM vs Garudayaksa FC di Stadion Sultan Agung",
-          "url": "https://jogja.polri.go.id/bantul/tribrata-news/online/detail/565-personel-amankan-psim-vs-garudayaksa-fc-di-stadion-sultan-agung.html",
-          "sumber": "Polda DIY"
-        },
-        {
           "judul": "PSIM Yogyakarta incar tiga poin kontra Garudayaksa, misi jauhi zona degradasi",
           "url": "https://riau.antaranews.com/berita/462773/psim-yogyakarta-incar-tiga-poin-kontra-garudayaksa-misi-jauhi-zona-degradasi",
           "sumber": "ANTARA News Riau"
@@ -220,6 +215,11 @@ window.BERITA_JATIM = {
           "judul": "PSIM Vs Garudayaksa Imbang 1-1 di Babak Pertama",
           "url": "https://www.detik.com/jogja/sepakbola/d-8809371/psim-vs-garudayaksa-imbang-1-1-di-babak-pertama",
           "sumber": "detikcom"
+        },
+        {
+          "judul": "BRI Super League: Garudayaksa FC Baru Saja Bikin Remontada, Pelatih PSIM Kirim Pesan Khusus ke Pemain",
+          "url": "https://www.bola.com/indonesia/read/8358159/bri-super-league-garudayaksa-fc-baru-saja-bikin-remontada-pelatih-psim-kirim-pesan-khusus-ke-pemain",
+          "sumber": "Bola.com"
         }
       ]
     }
@@ -3579,30 +3579,6 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
-      "topik": "Hukum & kriminal",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Media Hub | POLRI",
-          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNZUo4SVJSbTVVOW9rWlYtbXR6Rkt2OUlCRmNtRnBVQ0Exd3JsWXp6aW9kMkdhRGNKN1pFYXY0cUo1X2JyNFRGaFFpN1l1eVFLYWlPWENDX0RDZERpQjFqaG1EY01aU2dIMENIclJmYkk1X0kxdC1fcXpqUVYwYUswZTV2ZnBaYUNyVGtrVmhlNUZuSVRUWkZwSndFbDFINVFiU1FyOFNFUlA3X1JqZ3JIY3pIbmRjUDl0eGQ4TjdmZGtkNzZKOEV2LWRseDV0ZFVZdkhsVktFY1N2ZlRTSDBaWUlMV3V6a3Vsenl1Z0EwUQ?oc=5"
-        },
-        {
-          "sumber": "iNews.ID",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZldlZ29kZGt0OFhfai1EQ25vcFZNQVEzMFdNcmZ1TVZZeUJfUzlLakd0MVRaM292TTR6RHpmUks1LVJvSUktdS0wTEVkN0tncmhSQlhvemVwTlJWM1lMdzVDdDFIYmlERzZUbEIyYlJZS0dYbkY0N0FnVVc5WHhpenZNZkVSY3VYeFVxLVU1NGxFWTFqMkhYb3RLONIBmgFBVV95cUxNTWxMS1NMTGpEQWxLV08zYnBDem05bHpXSjZRbEZTRHozVzNPbG1iYkZaUERDOU9URlI1U3lLR0hKV2hReEExVW15WnI5WnprZkhfX3BlOGJEUFZSWmRkWmxqdG5tV0ROVE5SZ09FSnlWajM2MGVFMEdoY0x0d1lnNS1jN1BWWjhpaDFGX2lCcXV1YjNjZktxbkt3?oc=5"
-        },
-        {
-          "sumber": "ANTARA News",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZVFkcC1YMVl2NWxFZGtnbTg5Qmh2S29ZRFRIal84YVo2d1lEVklGOS1aNFJtcjZ5aDFNc3pVcFktNnItTHljNE4yalFxRW5WeVg0Z0t6NWlKc253YW9TSEZoX2kxWkp1OHNpLTJYcnNFcl96NGFpQXhKcWtSdWJmNkNmSGE3NnB6VHlXdjBwX2g1dl8xTWRENGMzVEtVdUhNTjBadlpXcklRd9IBrAFBVV95cUxQajRSRVlJWl9RYnpCZnNqMy1oeE1ZQm9qNUhPMEEzd3ZFWmIwN2JIcFg0RF9tVGZzZ055Q2JLRklER3JWZHZLMzdPUWswM3Q2eDhpRjVpWldwMGpWSktrd0NCVi1UaGp2QkF1NERNNzluZTdzYndpNEpSYThXajFMSS1XSjJzVE43eTNtZWUtYjA5c1BEaURYU3Z6SGZVclAzNU8zMDFQUEJ3U3lF?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "Polda Jatim Dorong Humas Polres Lebih Terbuka dan Cepat Layani Informasi Publik",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNlB3a2E5TkREaXB2RTFvZ0Fia1A3V2x1S3lYN2s4azhIc0swSU9kTGNfXzhBWENSVUJIajZPMlVIM3VNUVpWeVdtRWE3ZnVmeWZ0a1EyYmN6Z2NGSl8zcXdNcndQSHdyME5IcHJ1eHBMTW5xd25JZUotTUdUQmxQb1BJNVhCYzdMSzRyellodUtNNWxRN05Ud2l1OFJWYXBvX1JFb2Z3OUZveUc1SmlxTW1VdWljUFNKWEJpaQ?oc=5",
-      "tanggal": "2026-12-15T14:19:00.000Z",
-      "sumber": "Tribratanews",
-      "hot": false
-    },
-    {
       "topik": "Umum",
       "ringkasan": "",
       "lain": [
@@ -4685,6 +4661,24 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPdXBvWHB1RW9DRGhXZXJESlF0aE9vMWluXzM5YV82T3VCV0cyY1lGZjRHV2xTU3dlRWtET21fQjIxT1RZR0NqR29Hak1hZzJCTFpMTGhUVnR0ZGdTX3UzRUhJV2NhNWJzLWxrOFdFNUpvQUdiQ2REZks5T25XalZRZjhzN0pEMEhqR0t5OVh5cDFRQWozdjBJN3hRUm5yOEplMHpJYTltX0pyRUNSNXJoUm9RenBqdmhtd2VZTFB4TVFSb1Q4V05zTFVGSW11U2du?oc=5",
       "tanggal": "2026-12-22T01:00:27.000Z",
       "sumber": "Harian Bhirawa",
+      "hot": false
+    },
+    {
+      "topik": "Bencana & cuaca",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "ANTARA News",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNYzgxU3p3a1pBdUktTVUxWHBvNnpVYjlrcTZVVHFwdXhuQ3NMQ2FWSVpXS1NNTTgzQS1kekxYOURERWo2dm5majlxQjBOR3VvRVdUNXJRd1J2bUtWZjRQTDZkZ2RHYkpvRkh1ZWdSaTRiUkxwQ1B0TW16VTFkdFZaOVVTNTdZZ21LelY5Q3ZYdURfN3Z2MFo3dGxCd9IBngFBVV95cUxPelV4djVsY2NpNWJFa2phc1A2ZWpWY0Z4cUJ5dlI3bEg3UVdBYXA4c2JVNEhQbk1YeTJhcDFjbnNQNS01Y1BkbVBvNi1LTEVxc1dpWG9QenozTGZZRlVsMG51VEctR1RyQklwcVBOSGk0Wll3QU41ck9URk5tM2VzRDRzUWhKMHJkTzBtdWNiNzFuZTIySlpTZGdzVlRldw?oc=5"
+        }
+      ],
+      "dpc": [
+        "sda"
+      ],
+      "judul": "1.344 jiwa terdampak akibat banjir di Sidoarjo",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNeS16WW16V205R0IwWnZOLW91V2FoX3EtSEdSR1podjBDampRd0FpQTBvVE1BR2syQmcyTE9pM2ktM3duTXQ3NmFuMWtxLUNLTndSVjRIRi1aOWJxOEM3bmsxOVVuc3BQVjVsU3FwU3dyNkFlWEhLcmJ0N0xuLU9wY3J0LW5HM2pGS216TzRLTmd6b1B4c2c?oc=5",
+      "tanggal": "2026-12-22T00:51:46.000Z",
+      "sumber": "ANTARA News Makassar",
       "hot": false
     }
   ]

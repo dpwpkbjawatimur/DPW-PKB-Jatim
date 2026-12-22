@@ -1,8 +1,21 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-22T13:52:47.034Z",
+  "diperbarui": "2026-12-22T14:42:29.723Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [
+        "tgl"
+      ],
+      "judul": "Awali Nadi Kota – Kibee Project, PKB Trenggalek Bersihkan Sampah di Sungai Depan Pasar Subuh",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQSXhKTnAyMF9Vazhqc3o1THJGY3M0OXZHa1A1VDB4SlJ5WWduaVQwLXhnb0pKb2daUFlXN1lrOFE0cWpIRUozdHUyaFlpTjdEa2QxVGRacVlfazczbGdHRWxuR1B5RVRZM1VfOEh3QzllUHFVTmE1Q3FUZFB1b2hDc2ZKMnp4U3Itc0tmaS1tZmNKQ3ZRZXVESVdPS1ctMDZ5ZDJmVkRwRzhqc0VQUDZyWUl0eGN3dEsxMlNLTWtvLW45N1ZsV0xJ?oc=5",
+      "tanggal": "2026-12-22T14:26:58.000Z",
+      "sumber": "Bioz TV"
+    },
     {
       "cakupan": "Luar Jatim",
       "topik": "Politik",
@@ -13,6 +26,17 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWUM4S1phN0NsUXBSMjFqSWN0T0Z0X1dTR2VUY3lQQ3FLODYxaG5HU3JBOUx5NnZEZURBMW0zNkRVY1J3bWlTdnJqMWRLVS1xTkFVQWZWQ29wNVlTckplLVhRdzEzOXRfbWZqWTdFR3l1dmpQM1BEMFBleFc4U253UzVuRDhFc0dwUVpKZEp0cktFZ0o3RzMzUDlB?oc=5",
       "tanggal": "2026-12-22T13:46:28.000Z",
       "sumber": "KilasJatim.com"
+    },
+    {
+      "cakupan": "Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Abdul Qodir Desak Impor Udang Ekuador Dihentikan, Pemprov Jatim Diminta Perkuat Kualitas Benih",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPRlZmTnJCSS1XeWNkRlB1aENlUWhhRThPdE1wYlhHRm5IWDhVRlZnNVU5QmJnMXc5VkttOG94aElBMG1kZ0l4aExIemdoZ0R0YlF2dlFUWHlfTUpnUFA3SHp6V3p5Q2JhV3FBVHZ5X3c4bmJyY2pPMkhnWU8zZTJCOXJSN1JJUVZzaDNzTWQ3eXc3NDRCN2s1bkxwWk9mNjRJTWh1WHNuY21fSFJ2cTR4YmxZRlZONkJDeHBOWk1HNG01Vkk?oc=5",
+      "tanggal": "2026-12-22T13:45:00.000Z",
+      "sumber": "Liputan Jatim"
     },
     {
       "cakupan": "Nasional",
@@ -3030,30 +3054,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOQnRhR1JBNE9qOGpiN3lIVHJfOVdSdmh1elFRNVFJeHkxUjNmVDRqb0M5VkhwdEdUaFNRV2ZXMVVWTXV1TGxGUmZLWTlobndPdGhFZkowYXJSWXlGSWxRc3pQcjBhS3AtREtpWnRZZlV1WHlnX3Z6bnpQdUxVckx3b1ZJRjd1VEg0NFlacFhPY04yTUFnQ1pKN282VFZ6TDlxal91NUE5bV94M2g2a3RkcVdTSjF2bUZlX0E?oc=5",
       "tanggal": "2026-12-15T15:05:57.000Z",
       "sumber": "Jarrakpos.com"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Ekonomi",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Ketua DPC PKB KBB Prihatin Banyak Masyarakat Terjerat Pinjol, Minta Kader Turun Cari Solusi",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQLTRta1AyNnBfSTRCUXZ0WkhTMzdDNVdrckROYXJ6ZUVnU0pLcXg1Vk9wa3YzeUpGZVBkNFJnN0pYLUNnb0h0X18zcmtvcG14ckJHcVBBbWVPUGdxS0VYdFFGbjhEOVlwaHlCLWtEWTRPSVFUUm85RmRJYmxsWmhZVVZZM3FjT3pzRHZBQU1aWktHdnFoZHBqTnZ4dzQwYWNfb29YamVkWUwtRldJaXo0T2QzVFREZ3JJY3doVk9DSVU4WnlWb1otTGJ0QdIBygFBVV95cUxQQmtUeGtkLUh6cTk2S2JtRUUwaXBjTkZDT3ZZWWFWMHRMbktMbFZMdjA3SkFmelZSaVQxcmNpdWZ4T1hTVm5EbnZpYTBkVHVTNkxmeXY5WGNIRXphclZJR0dyNWp0Y2owN29NZUV1SXdVMDJ2ZkxEdndYZ3dGTXhUZVFwVUR3QV9jVEtWZ2tDdEp0SjJFSDR2dGtYMzhQdm9rOGIxczludFYwdDkyQmRxaGd5YmpLR252LVJlRUI2dGM5dWZiZUNEX09n?oc=5",
-      "tanggal": "2026-12-15T14:41:07.000Z",
-      "sumber": "iNews.ID"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Pendidikan",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [
-        "smp"
-      ],
-      "judul": "Fraksi PKB DPRD Sumenep Terus Perjuangkan Raperda Pengembangan Pondok Pesantren",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNTUFFdzJMcS00SEp4dWRtdFVsUTZuSlBPWklLVmpMLVhDM1c1d01xVUxsaC1zTnBRUWJkTENXdGo3NXN6NzlIX1V6VFRBRFZaWU9IMm9yX2tHWGhXWGZlRVRPdTVFaHJmaGRINTlzWXg0VjdsSDhxWGVYNV9KTWZlQWZfV2JtZC1mY2NPdG5Ycmw0RVJNSnZWZXNCUTRRbUNkUF9RdVpnczVLRDR2SFNuSWVtVU4xUkxpemc?oc=5",
-      "tanggal": "2026-12-15T14:41:00.000Z",
-      "sumber": "Portal JTV"
     }
   ]
 };
