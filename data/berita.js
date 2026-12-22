@@ -1,8 +1,34 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-22T03:42:09.874Z",
+  "diperbarui": "2026-12-22T04:43:14.932Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Jatim",
+      "topik": "Legislasi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [
+        "bjn"
+      ],
+      "judul": "KeBee Project PKB Bojonegoro Terjunkan Fraksi Bersihkan Selokan",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMndLOExKejcxdE83M0RPT2NNdUJtU2V3ZXJ2c2dpQjkzVmZqdWw3UkJYRklyTl9UQWhIYUpuMW9ULXpZbHhLUXFDZzhrMHMyc3N2STdZazZmcmFPbERjdlBUMUE4WXRKYm85T1VKb0JfT1UxdjBOZTdEbVdtOUZnVVoxWGdEQllZVU8xWW9mX2lxRExlSjdXalpGTWtka3VIS2lEdg?oc=5",
+      "tanggal": "2026-12-22T04:36:54.000Z",
+      "sumber": "SuaraBanyuurip.com"
+    },
+    {
+      "cakupan": "Jatim",
+      "topik": "Kemanusiaan",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [
+        "pon"
+      ],
+      "judul": "Gerakan Nadi Kota PKB Sasar Pakunden Ponorogo, Sungai dan Drainase Dibersihkan Cegah Banjir",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOTldhZklEY3Z1Nk1wcENucFBrTUp3VnBUQllqdkNEY2x4bjhEOVlMdTd2WFhuUlJaWVk2V3dBRHRpdlI5amlIRnFkdjdWZ1RUbGgya2c0Z0YyWTY5VktjUENSTXo4T0FHd2FQdzItVURzM2g3cmNQZnlwc3lqWW1ERHhBZVAxS2JhVHhpTHdlRTE0WmNnOUktMUduR3BvMjl5SzFlSlFvOHh4U29lN2F4NjRTazRZLWF4aFgyUURWbTA4Wk5YZ3VTYlowUWM?oc=5",
+      "tanggal": "2026-12-22T04:32:10.000Z",
+      "sumber": "Tribunjatim.com"
+    },
     {
       "cakupan": "Luar Jatim",
       "topik": "Ekonomi",
@@ -13,6 +39,17 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOaGpkN2I2WjNfTUd5SUtsYlZINnZlcjQ5SXhKeG0wSGg2c0FQMlh1QnpYTndFOU9tYkNGNHViRTB2NXdQT2NFOHd4LThuZW5fR29KMnpISVhjVFdiMlgxZlh2OThZUGE0N01TaDlZRl9acDQ1a1RxTTR1bHJtLUZlREljYk9xektkU09lSkR5ZTBaV2s3ZEJvQ1BRbURvVlU1eWJKRHNxV3FhcGJhWVkzRUZ0aw?oc=5",
       "tanggal": "2026-12-22T03:37:48.000Z",
       "sumber": "FPKB DPR RI"
+    },
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Pemilu",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Tanggapi Wacana Caleg Minimal S1, Politisi PKB Nilai Kompetensi dan Integritas Lebih Utama",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPSkx6WGw0VFA5cDZfUlZCcnlRNlpUYWZIWklEXzUwN2xTRGhhdy1Yei1wcDctVFhyaEtDZ0dwREkwTWl1VG1rWU91Ry0xZ1JsNVdGZnhlVWhSRDBNYU02NFp6bHprZUN4MFdGeHVYbkZaSmZ1clNQUXg2aFdGQVVJS2hPWUwwU3prRU4xSV9DaERyNC1iRy1LN0tFeDZYTHRmMlNwZ1gzajAwMTZMcU5jNmt5QXoyMlVuRFc2RTRPMzEyUGdvTkd1ay1rbThfS03SAc8BQVVfeXFMTTlrOTlZbEY1ZmhYZVdlWG1xMEd3dkhsUkJLZXNLclVibFRWSEZ4em5Dd0JaUGs3Zl8xNEt6RFA2OVlxUXFJc3pSVkJQbWZsM2xWS2dYTmJzQzd6NmhlT1paMlEyRjVYRkxJY3VQdFdSZjc1V2ZzMUVaV3UzOTc5REdzUENfdVJBOEJ2ZmJjbUdXSkVNV0JVRFNjM1Nic1VNeFYzaFNlSmpvSzRzRmMyaHhYTVZjYy1NYlY3WFRsbnhENFFkTzk3bDlWdEFGdXlj?oc=5",
+      "tanggal": "2026-12-22T03:35:48.000Z",
+      "sumber": "Suara.com"
     },
     {
       "cakupan": "Jatim",
@@ -37,6 +74,17 @@ window.BERITA = {
       "sumber": "FPKB DPR RI"
     },
     {
+      "cakupan": "Luar Jatim",
+      "topik": "Pemilu",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Wacana Syarat Ijazah S1 Caleg, PKB: Terlalu Sederhanakan Masalah Kompetensi DPR",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNeGpaQWpSSlRHUFFodmRzTi1ZUTZVeDdIZmV0OFBlS1VaalludXMxRWFZajhaUmR4Q3NUTW42VE04OC1rZnRVRGN5b0N2dmdFdk02bmE5TVFsRzFJNzdBRzZGLTRjeElrc3Z6enJBVDhhbGYyQ3BsT1lEcmRCUkdIU21nVTFOTWNzOHBrdXFRYU5USVVFTkswVjNwV2FGWlNrQ0RIcUlsMUtLMHhDODZSa09XY183Um5yWl9nOE8wdmxjdWlmNzBjcUlDdm9Zb3ZE0gHWAUFVX3lxTE9wSEk1ZENoOFltZEM3V0dGcWtMT3Y2R19XS1lkRzZVRzRWVE8xS3dZalJBRXFTanI5Y0pIY3JZQnNlSm9IY3JrZHRSMFVoaGlmRlNSZktFZlhmOGs5Ri15WVNXd1BnMG9oanlLeWNIZ3QyUjZ4OHlNeTFPdlljWGktRE5DVHNqWEZPM3BEOGtzVldvZ3h4NHZlSGU5cXpQSkVNRUd3T2FkTDRTaFY2VWFBV19IazlQem9Fd3RJdjlrR2tham9ONlBPNXBGNXg5S3Vja3VuN0E?oc=5",
+      "tanggal": "2026-12-22T03:17:46.000Z",
+      "sumber": "SINDOnews Nasional"
+    },
+    {
       "cakupan": "Jatim",
       "topik": "Kemanusiaan",
       "ringkasan": "",
@@ -48,6 +96,17 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPazVSOENXZk9pQ3JCd3dvaHc0NUV2LW9FNlRiWVZTcjVqUmJjdWQzaU12QmZUN19uYk5hZkxSWmx3UkZscE9vYWVla29QazExaF9pMmRKV3BheWRaR195dUJNXzBfVzdiNTU1Q1poS2FHWG5kU2ktd005N2lsMVg1azNZeDRQdWFUbU9yeEJMUTcxZDFGWlhuZ3JSMkdXU1BXY2Exb2hNVElFYVZPeHh3c3JGLWlSQQ?oc=5",
       "tanggal": "2026-12-22T02:41:00.000Z",
       "sumber": "RRI.co.id"
+    },
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Pemilu",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Foto : PKB Ingatkan Ijazah S1 Tak Jamin Kualitas Caleg Halaman 1",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZXRxeFM4dzJDMlBZdVNoUjBhT0tlLTRld3pTV0Q3M0FCQmFlUXNFclV0TW1ZWEdsWk01ZWl0M1hnOVg0dFo4M29aQkFsMEtpR1JMWXpvYlkyMG5faENIaVZUbk9NcmZ1dnRVU0JnbE1fbU4zN1FyMnlaaG5ZR2M3Tk9tU2NubWFEb3pvTzNsOGdrZVlzZEpIekNrNm1TM1hNMlRjcXhPaUVpbC16?oc=5",
+      "tanggal": "2026-12-22T02:21:20.000Z",
+      "sumber": "Kompas.com"
     },
     {
       "cakupan": "Jatim",
@@ -2830,17 +2889,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPcjliWHlaU1Q2VmppZFpSekZqNjA4cjhqYWkyOVE1NURrQzFMM190WEQxelhQcExMN3NDR05FUXJmVTZnQVNzVzZxRndMWUtKLVRMZzBVVFMtdGdRYXJfckpqQVBIVF9QZ3kzZXYzSl93X2ZROEpNcktkQ0tRNHhFSExQOTFFcTVIMUhiRUR0NkhwMnB0X3JvSmgwOGt4QjVZQWJjZjBsSFdKNW83YVQwOXhZRHhfX2R6ODFRbXVDYkJISlFydjk4TTBhenFZZnBZNFJaTVJwTE1wQQ?oc=5",
       "tanggal": "2026-12-15T05:21:00.000Z",
       "sumber": "Limadetik"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Legislasi",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Nasim Khan: Satgas Pangan Harus Aktif Awasi Distribusi Minyakita, Tindak Tegas Pelanggaran",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQWThoYzBBUmN4aldGWnNhVkN4UFZmbUo2T2NlOENHZ3lLSjMxMkc0MGgzODNDR1loNkpCeS1TbzNZcGZ3UldBNTVwbUR5T0JvRDRJLWJWU2hpVU1tR1ZJbkJCYXBoRS1EMUZwN19sazYwVmo0Z3AyYjhIdmZqSk5qTmQ3WC1RYVdZU2ZKZ2lIUjZXdXpEdk9MOHdNNHkzUGc1VG4tNVJiQjlNWXJLcHAxbDRycjhSSE55VzFHb3lfVEhFM0lScWc?oc=5",
-      "tanggal": "2026-12-15T04:02:00.000Z",
-      "sumber": "Radarbangsa.com"
     }
   ]
 };
