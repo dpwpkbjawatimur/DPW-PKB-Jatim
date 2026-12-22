@@ -1,8 +1,30 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-22T12:44:35.448Z",
+  "diperbarui": "2026-12-22T13:52:47.034Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Lewat Pekan Nadi Kota, PKB Ajak Masyarakat Peduli Lingkungan",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWUM4S1phN0NsUXBSMjFqSWN0T0Z0X1dTR2VUY3lQQ3FLODYxaG5HU3JBOUx5NnZEZURBMW0zNkRVY1J3bWlTdnJqMWRLVS1xTkFVQWZWQ29wNVlTckplLVhRdzEzOXRfbWZqWTdFR3l1dmpQM1BEMFBleFc4U253UzVuRDhFc0dwUVpKZEp0cktFZ0o3RzMzUDlB?oc=5",
+      "tanggal": "2026-12-22T13:46:28.000Z",
+      "sumber": "KilasJatim.com"
+    },
+    {
+      "cakupan": "Nasional",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Aksi NADI KOTA KiBee Project Cak Imin Bersihkan Drainase Kawasan Pabrik Gudang Garam",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOY3I3cnRFdFAtWUJTcGZpNDIwcFFxUHNKcFVSdW5kRUwyZzV0T0xucWxFNUZWMjlpU2dXY0EwNkZnMzFrZ2NPcEs5NjZpeDFmM0RlVWFXQmI5YTlJYW5lLXA2ZzRuLVNSQ1pCTExVY0I0dVJzUDBYdENuMXkxZ25rMmJjYm9rUEkxYVdDMzJqbWtBVVpoSjI3aFJFTWRiOEhrN016d01DRFphTXJV?oc=5",
+      "tanggal": "2026-12-22T13:03:38.000Z",
+      "sumber": "beritajatim.com"
+    },
     {
       "cakupan": "Jatim",
       "topik": "Politik",
@@ -28,10 +50,26 @@ window.BERITA = {
       "sumber": "Liputan Jatim"
     },
     {
+      "cakupan": "Luar Jatim",
+      "topik": "Pemilu",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Syarat S-1 Caleg Dinilai Bukan Penentu Utama Kinerja DPR, PKB Tekankan Integritas",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOd3c0bE5RdVNFS2VicDF4bkJfZmxhaUNMb1c4Q2k3dllWU0U2aFRPbl9yMUJUOEowOEZqYjlZNVY0UUNCVUZ6T1JTazNTZFZ6S3RGdWFKeU1aS2l0VXRkUFpCenZHUG04dWg4QXktNllWaDVVcm9TczQxT2lzMkdjeFlNR0F5Zk5DOFBhR0RiQU5zdE10RUYtQ0Y1eU14d2dvb1RtS2JJT05CTkpmWFJYNjVkbHc?oc=5",
+      "tanggal": "2026-12-22T11:17:39.000Z",
+      "sumber": "news.fin.co.id"
+    },
+    {
       "cakupan": "Jatim",
       "topik": "Kemanusiaan",
       "ringkasan": "",
-      "lain": [],
+      "lain": [
+        {
+          "sumber": "RRI.co.id",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMllzRWpoeC03d3ctNUdONm01YWpQU2dWZWJUcWF3YlpfZWFJcHE1WEh0WnpMa1dqUEs3VHpzWmJPS1VIMHlfQWhzdmVMelJxdS1IZFpSbFRJZzY1a2pDbkQ2a0o5M0k2MU13bkZIZDlrVTV6MWI0U010RjM2M2ZCT0I5bnJGOHNzVVpTQUxieHNXVmtHLWZldmh1WTZwRDRCM3VHVmp2V0lQTWZaVmcxYlZ2RQ?oc=5"
+        }
+      ],
       "dpc": [
         "mlg-k",
         "mlg"
@@ -3016,28 +3054,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNTUFFdzJMcS00SEp4dWRtdFVsUTZuSlBPWklLVmpMLVhDM1c1d01xVUxsaC1zTnBRUWJkTENXdGo3NXN6NzlIX1V6VFRBRFZaWU9IMm9yX2tHWGhXWGZlRVRPdTVFaHJmaGRINTlzWXg0VjdsSDhxWGVYNV9KTWZlQWZfV2JtZC1mY2NPdG5Ycmw0RVJNSnZWZXNCUTRRbUNkUF9RdVpnczVLRDR2SFNuSWVtVU4xUkxpemc?oc=5",
       "tanggal": "2026-12-15T14:41:00.000Z",
       "sumber": "Portal JTV"
-    },
-    {
-      "cakupan": "Nasional",
-      "topik": "Ekonomi",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Gus Muhaimin Tekankan Pemberdayaan Ekonomi Rakyat dan Toleransi di Kota Kupang - Victory News",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTVdoNUxnU2I0UlZFWWVCQ09aMWY4UEgyVElkNE53MUhoQld2akFKTTRacFc5S2UxUXdhb3dwaWRJRmkzTHFFYWFOLVZDbHNnTXFxYk5JYjZvWEdaM0drb3NYeTlaX19QTmZkT05lQm44Tm9oODZhNERadDJEV3ZLRjJCcVNhcy0yazJSYk10WHJ3T3hjaUk4R2RoRjdXVFFOU1libDJqNE5vZDd5bmtkTmI3RFVFYzA5X3BHaEVJY0RfcDR20gHKAUFVX3lxTE9RZFJOVGhtWEZnNlQwWkhwR1VGSHdwVnhXRFFUNzlHQUprN2ZkSGF0aGtfMGFwRzFjTDV4NHoxWnh2SGhTRWFOYm5HeTdETnBTNDgwWWl5NlhZZG44NHFwNG84Xy0xV3VoN2FIMDlyWUtEaUlXWkJOY0NIeTktXy1wM1ZGQkJ5UHdOX00wbVJOcVV5VWhEdjNRM09hTkgtTkhRVEZyQ202NjljVVVvZllhZUpIN21oMXJwRHFEclRtMTJZRWg5Q0ZMcWc?oc=5",
-      "tanggal": "2026-12-15T13:50:06.000Z",
-      "sumber": "Victory News"
-    },
-    {
-      "cakupan": "Nasional",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Gus Muhaimin Ajak Pemuka Agama Perkuat Solidaritas dan Pemberdayaan Masyarakat",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdy1JaHlOSUlsTEQ1M1diSEY2YTRTbUF1MWtRRlVrZDlIbHoyOWdMVWxCbzA0Y2lpOU5XbFdFVWJ1ZG5oRXBZcE9EM0p5RllpVGNxX29wUjRWeVp4RDdaVkdKR0w3ZHA1bi15SkZvSmNUTGUxM3EwQXVPUWVQVHY4TnRmOGNOMUFTMG9Ub3hTbWZvNzRyVk5YWW9BY25xSkdUdWhqejdXWkZXNWhxM3ZlRXptSHo?oc=5",
-      "tanggal": "2026-12-15T13:15:10.000Z",
-      "sumber": "Lentera.co"
     }
   ]
 };
