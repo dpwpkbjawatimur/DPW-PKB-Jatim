@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-22T17:37:10.510Z",
+  "diperbarui": "2026-12-22T18:38:28.350Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
@@ -101,6 +101,30 @@ window.BERITA = {
       "sumber": "Beritalima.com"
     },
     {
+      "cakupan": "Luar Jatim",
+      "topik": "Legislasi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Kritik Wacana Minimal Sarjana, Legislator PKB Ingatkan Kompetensi Anggota DPR Tak Cukup Diukur dari Ijazah",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSHVNMWpZelBzcWg1TEZZcVRkNXZLVm8wOWY4YUxkZG9aejhObG1HOXI5cGxxemdQS3FVdzdhNkt4b2dndzI4U1N6bllIcWpmN2VMbkY4aFM5b2tpQlZxeS1DX3BCaXRENS16MVVEdkZwTUpXamlYYllScU96TzBnVUJKOFFVQ1JoNjNObHZJenlJRmVkNlNEY21TdXAxRVk?oc=5",
+      "tanggal": "2026-12-22T12:08:00.000Z",
+      "sumber": "Inilah.com"
+    },
+    {
+      "cakupan": "Jatim",
+      "topik": "Organisasi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [
+        "sby"
+      ],
+      "judul": "PKB Jatim Gerakkan Nadi Kota, Kader Turun Bersihkan Sungai di Surabaya",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPM210Z2VzQ21wZXZWMURUQl8tNDljNUplWTBLOThJZHZNc1IxREgyb29qM3VhUk9tbExsQV8zaUxxZGQ2YmlCdXdBZWlyYlFqSkdsSlBPZXBwa054dnJSY0ZUTkdMYkV3QmJ4b1Q2ODBCUXJGV0dRSHAzOXl1dThtNXZ3aDduNjB4ZDVDb3dKMnkxWUlxV0tIeHlvRG1kcWxLTFFmT0ZVS3pPamY4ci12N1lxMDVkTlBnM3JaNNIBwgFBVV95cUxQTlJQU0pBci1QdXhxaU9WS3RVMFlkWWJlSXdNa3laSm5RMjR1Q2lhYjNkdE5oaE9KWlEtT2tiNXhqN01tQjhDbjBMQmlfQXRsSjBCM1labkN6Q1k4RmRPOEJPTUVVblR5UE85ODZ1QVV6TmZEWnQ5M3I1WHl6M1lWWmxBc25kb1V1bVJ2SFdycWx2ZXM3dlBSTTh0dGVUWnRCd2R4UXNBV05yZ3N2N25vSF9WNEstcnRIVWhSc0tQOF9EQQ?oc=5",
+      "tanggal": "2026-12-22T11:41:33.000Z",
+      "sumber": "Radar Surabaya"
+    },
+    {
       "cakupan": "Jatim",
       "topik": "Kemanusiaan",
       "ringkasan": "",
@@ -136,6 +160,10 @@ window.BERITA = {
         {
           "sumber": "beritajatim.com",
           "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNUl83TWp4ZE5ZQnpvSGJOLWt3eUota3dTTHJyMHp6UUUwTVQ3NkhWY3JaRExHWWd3UEtOYk9VQmVhd1RjSWxQWnEwdzhiQzNWLWU1LXFoQzJxczJicTV3SXlVTWhfQ3dpMWlYTWEtTXlULUF0ZjNyU0tFM2U0MWFMWEN4Y0VrS20walgzU1VPMEdhSV9PQnY2UEFCYl80a1ZJ?oc=5"
+        },
+        {
+          "sumber": "JatimSatuNews",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1LYkFSVkc1Rl9lT1BnbXJkUlZaTzVIeWU0aTVGTGN0LUNZRVEyNHRHZU9zaXJ6VzMzYzZqMEVDUWJ2aXJ4VDZoaHJXZUxPMUdhU3JoTTdBR0NrY2dyZzJTNmQ2cnY3R0pJVC05QjQ3QzdoaEw1UHA0TGVNR1I4UQ?oc=5"
         }
       ],
       "dpc": [
