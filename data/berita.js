@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-22T20:35:25.282Z",
+  "diperbarui": "2026-12-22T21:27:57.750Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
@@ -330,6 +330,10 @@ window.BERITA = {
         {
           "sumber": "ketik.com",
           "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNMmJ4UndEc3VqWHZTbmlpVFhtT1JqVGd5MUl1M3ljUVVrd1p1V0FZa3R6ZzRUUUFrVDFNTnBKR1JOVVI3YTN2d0cxUk9zNTYxNGVjX0Q2Z1d5aEVEeklEd2x0SUFQa25KY0V3OGRTdVIzYkVTRTh3aDdzanpmdXhCeG9yYTYzYjlzYmI0UlFsMnZqWkpEMlcwcGVpdV9sUFlRZWc?oc=5"
+        },
+        {
+          "sumber": "Ketik",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQY1Ezcl9QbnpKemJvVDF0SmYtM1gzZEh6M2VZMC01X1RZd1hwZEszYVdJMjJvOFZhSVExSFR4b2pKT01xbkd4UDBhRGplREFNRDZWZ3ZpYkt1cmFyTENpcl9hUlRhZjJWaEF1eEFqYmx1UFY4dWNacl91VjlpM193amMtblJZWTZPaEZmUnNpaGp3MXZTV0J3RTJjeHpBVUZQUTFSRmVrSzZjUHcwWlJ6ddIBngFBVV95cUxNRXQ3RFBDZDJfdGNZWVpVajV1VFVDY3QzdEViV1BfTWRsTVlCZGFoZmZtQlE0cTBEU0pCRk9qQ3V5T3N5bl96VWhncUJ6X1ljaXljR0FFcmtuR2o1aW9FSTRsNVlvS052OFgyNFB4Yzh4dkhxZkJpOHN1VEMzSVBUbkhKS25aVExiWXJCSnotenN0ZDlfb0lsbUE1SFN6Zw?oc=5"
         }
       ],
       "dpc": [],
