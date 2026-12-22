@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-22T16:40:49.965Z",
+  "diperbarui": "2026-12-22T17:37:10.510Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
@@ -3037,17 +3037,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPT21yVERKTjhJOGxGYm1pd1pCRHBnaWpMQnc0WWNhV3MyQm9yWEFqVU11RU4wWmxSeWtWQzVsdmdqcno2SkpOcHRTdzRDYkswNUdCVTRiT0x3MUxYNHJCVFpmV2daUEExdzdUTWZrS2dXalh2YXhwYTBNT2QyWERDeGVsa05JZHdrc2c2QVZHX19rZk93V1NPeHJ4WHo4cTdNUkY5eEJHVXk5NWM?oc=5",
       "tanggal": "2026-12-15T20:22:26.000Z",
       "sumber": "Malang Pariwara"
-    },
-    {
-      "cakupan": "Nasional",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Foto PKB Usulkan Cak Imin sebagai Pengganti Gibran Jadi Wapres: Kita Tunggu Saja",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTzFESG4xOUs1aVEtckh4Z3FzYUtCdzNQNjFsUXp2X1JIT2drNHRudW9neVNoQlpUd1BFUnFoRVpEQkY5REZfWWZvM19fYmFMd1J4N1Z2ZXZKRmdpTGdYTTFzUGZoOGttWjRpUXhaeTU0WThhNnVvTk9QSUlaNWF3MnRZdXJGV2p2Vkx4V09TUS1FRVoxWXZuRFkxckEyaWw0RF85OG9fTWUteHRfazR3?oc=5",
-      "tanggal": "2026-12-15T16:56:35.000Z",
-      "sumber": "VIVA.co.id"
     }
   ]
 };
