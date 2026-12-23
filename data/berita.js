@@ -1,8 +1,58 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-23T05:42:34.225Z",
+  "diperbarui": "2026-12-23T06:48:54.728Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [
+        "sby"
+      ],
+      "judul": "PKB Surabaya Tanam 500 Cemara Udang di Tahura Jeruk Lewat Gerakan Nadi Kota - memorandum.disway.id",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNLURJcG93dXdRRHhxNEdMblJmLVJ5M1JWNGc2SDBBSGtzUnMwMzFTa2ZFc2prRXQzWmw0QXVHOVNOeEJpTHg2U1B1dWgxWU41T19WT0hlNjlEZWtFRURXdGV3YXdVRkV4aFJDNFRDYW4yVGRMc2h0ZTlaU0tMRWRHNVYzd3B0ZTNSb1lDUDJtT096bS1FYkk3NVVGS0FqUHJ0SWJpYVJVLVVWUXhTbmlrWkFxU3BWd01ZZ3FkdVVwODlRNGvSAbYBQVVfeXFMTkZLdl9RN0lYazFXLU1OaTFiZzBrdXhOM0pySHNQa2JJM1RyZUpEdUNfMktQQ1FVRE8zbmRwRnZfaW9xYlF3bVk1M055bEpvaFVEdWlrV2Jhd2NDeVZLMU9IdFZCNjVtOGVvSmVpZk9hdUtORXppTU9aTlV3Nk5FZXR5TUhTcThFVkRMVGs4aUNsZ2YyR2cxeFIwb2o4RHJjcURYczYzcnRDcjF5aDF0LXNIVnpjOEE?oc=5",
+      "tanggal": "2026-12-23T06:23:00.000Z",
+      "sumber": "Memorandum.co.id"
+    },
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Pemilu",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "PKB Garut Mulai Jaring Caleg Perempuan untuk 2029, Akui Kesiapan Figur Masih Jadi Tantangan",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPcmxLR0p1T0lfRHhYRHV2X1R0cERId2hYVVpCazBIQ2MwRkh5RnpWQ2QyRUJiZC1UZVlSYWpVMGdYV0hkYjM0UFVPMVdEcTlkc1c3TUJIWG9pT2dMZUxDeDhwS1JETU9JSjNCRHozaHdlU3JLTnlLSlZhcU1JNTNDbFFLY3E4NWxxTVdtXzk4eHowaHBuLXVueTRjUjZwNkwwQTRCOTNUWGt4QjRYUHFnNXVySzREa2VpYWZDMm4yeDc2VDctZGZDeUIyUGdteFhfNkZj?oc=5",
+      "tanggal": "2026-12-23T06:11:13.000Z",
+      "sumber": "Gosip Garut"
+    },
+    {
+      "cakupan": "Jatim",
+      "topik": "Legislasi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [
+        "jbr"
+      ],
+      "judul": "Fraksi PKB Jember Kritik Proyek Double Way Rp19,8 Miliar",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQaTN4U2ozaDhhMDBVQ0RXOHdUdm00ZEhfZG1fRlF0aFF3cTZHQndaWTUwQ3p0NXJDYld1RDdubGZFQU1JbkVnbGFoSDJEV0t4UXhHVUtTUEJ5Q1A4YUpUcXZkd0p6d3AtQ1VfemZFTjdBWl9hNVlIeWhTQ2RRcVhWcnpocFBRMncxdDJRR002dHrSAZYBQVVfeXFMUExrd2FmREFxMzFvaWJ1OTdZeXZvMzB6VnZBRy1GYlhoZXBQeW1zN3J1UHdmYTZ6MXNCaUFwUENyU1pRRWpOUnpTNFJUZVYxeElVM09ac1JXbUVuY2QwMnZNQXM4QklTYU54dlUwa0F6R01na1pvaTBpUFhnX18xT3BDMzNabGFtQkthbnQ5N1ZHX3FBMFhn?oc=5",
+      "tanggal": "2026-12-23T06:11:00.000Z",
+      "sumber": "jatimnow.com"
+    },
+    {
+      "cakupan": "Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [
+        "sby"
+      ],
+      "judul": "PKB Surabaya Tanam 500 Pohon, Afif: Politik Tak Hanya Hadir Saat Kontestasi Elektoral",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSVk3R3lZMENoWmhSRkhHcXJPT0F6WnhsRzBsU2hGTEhrY0wwWTlnVUxpS1YzWWxwbDBoWV9sdmRrbFozbEVIeWRPVTN0eHllVlVUeWszTHVRQTNBaktHRjNOY3pjaHVLckZJdHhDemdRTHJ4RmRER2lWdWM2SmhEVl9TOVNNbzIyczB1NnZfaFUzeGZORUFxUWphY3BiUEk2NUQ2ZXZKRTVHbDVoV0pqMGtZSHRxc01w?oc=5",
+      "tanggal": "2026-12-23T04:48:00.000Z",
+      "sumber": "jatimupdate.id"
+    },
     {
       "cakupan": "Jatim",
       "topik": "Politik",
@@ -162,7 +212,12 @@ window.BERITA = {
       "cakupan": "Jatim",
       "topik": "Politik",
       "ringkasan": "",
-      "lain": [],
+      "lain": [
+        {
+          "sumber": "LiraNews.com",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUXVhY2dsdVI4ZTlYWXZqVGtnYVFiTThQZFdQN2JNQlc4QzdqVF8tcWlpaTI3ZmhnUHlKQTRKUGItcDNnTnhHYUs5SHduSHpPN1hlU0cwQVYxZ2plUUp5MW42NXRJVUtOLWVFUklmUkxUaHg3a1BXaTZnV0ktMVBScGh3VWlHbkFvMDdTNTA5aFhjcTNmbkhGUS1OYkd2SVpLZEhEQlptdFdXSDJUYUdkV1RpSmM2U05KWDdDWQ?oc=5"
+        }
+      ],
       "dpc": [],
       "judul": "Momentum Hari Ibu, Anisah Syakur Desak Negara Perkuat Perlindungan Perempuan dari Kekerasan",
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNNV83SF9ONV9GSUVjWXhid2JFUGlkR2NveGxRTGF3alBUNVM5bTROT29TRUl6ZDFjSGw5eUFkS0xYWndseUNkVmVaWHFnUkFFMUdYN1htMmVpNlpxaUZhSFBWYUs4Qy1reFJlVDNQRkZBU2lmdW93R1NOV2lDcWVLX1Fta2pOUWxDeGtuczFMdUdkYnZkWkRBc3Zya1UtYzFSckdlMkp2aGFTbkdiZzF3ZGhUVFZ6amVPOWNvOXRBNA?oc=5",
@@ -439,6 +494,10 @@ window.BERITA = {
         {
           "sumber": "Pojokkiri",
           "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNOW5abVEtOF91N2pqYWlvaUhPLVc3NnIxdGg4SERNTjZfUXk3a1JyUmlVbzJhNm9jcVJaWEM5VkdLT0NEVTA3aHdnYi1FSUZGNFg0VlRQNW9aZ3JVdW5obUhQdHczUFhfTWdlUERSWWU5UHozZ29lZU5BLXcwQ1Fkc2VrTU1naGlhUTlnd183RVV0cjRaWUdraE1mUQ?oc=5"
+        },
+        {
+          "sumber": "iNews.ID",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOV3lka0QxSVdVZmxEZlJvVjJ2dkRfVWltajE2SU5kU3h3LTIyeDJLYURsZUZhVEZCTTFibHN4Tm1GR2RlNUJUVEttcFowS0M3NUtjazlBWTlaamFRTWd3YVZjTS1ETGxnaXFuWDJYN3V0ZTVrTXBNUHJ2alFycVJDUXlIMGN2Z1JhU0VuMEdUNUVrSWUyWFVFSjhiaGFmbjJLYzc0OVQ0VXU1OXJycldLcDJXTkR6QWPSAbYBQVVfeXFMTmhPX1RhZkh0QnZ1NlJXa0NUWUVkOXRUSE5WTXhQTmtwUXVtVnRuc0dMZGY4NVotQ2R0WVc4MkNOc3ZjUFdwdVdZWHRINTI4c1RSVHRhc09vQTlHM1ZKVkRhd3VjWWhlZU1LV3ZvLU9pYTNsVms2c2U1UVhPb0RNZ3ZLU1F6Wnd3VXlsWVpzUzVicWdmSDhGUUxxR2dGSGRjUzFiRkFMNzJTd2lDdE54WmljX1NjZnc?oc=5"
         }
       ],
       "dpc": [
@@ -2313,6 +2372,17 @@ window.BERITA = {
     },
     {
       "cakupan": "Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Nur Faizin Tolak Wacana Tarif Berbayar Suramadu, Dorong Penguatan Sistem Keamanan",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNQ2Z0Y3BYbUE5MzlJYVpUekJZRHBlQUJPZDBNNk9uNTdBRXE5cXBFTXFCMGtmLTNYbExXeVBNNE4tQ2VLcW01V1lnbGNxUWpEdGhISnlyVXZNaEtaXzdQc2VnUUg2UzN5dFF6aGxuc1g2M0Z4ZlUxMjFMNXJQYXctdzZieFRwNW40VzBEaXltTndEM3lwTjItY2lqdTdJdHJ4X2VBTThNMGFFdGtjcEpOYVV6akpqbUNINV9j?oc=5",
+      "tanggal": "2026-12-17T14:31:00.000Z",
+      "sumber": "Radarbangsa.com"
+    },
+    {
+      "cakupan": "Jatim",
       "topik": "Kemanusiaan",
       "ringkasan": "",
       "lain": [
@@ -3054,55 +3124,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPRUdWQ1RFbDZpZjJaSlE0WkxEZjNYNDRWWWxLYnJGNWNfdVdJV0IyU1N5bV9IMVhRWnYxa01mVVJPV0t0ZXVrQnZYdFNxLThrTkxmNjZnNlBEVDFvbTJrRFhRR1ZmbzJ1cENKaWpsRXdOQTNEOVlUSTFRMC1lUUVmNUtuVW9JSmdGWmFKQmZQcHZ4cXlIdG82Zmd1QjFPWVVsbmxoUDdZUktNRDZrTE5BZEk1cw?oc=5",
       "tanggal": "2026-12-16T07:33:38.000Z",
       "sumber": "tribunjatim-timur.com"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Radarbangsa.com",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNQ2Z0Y3BYbUE5MzlJYVpUekJZRHBlQUJPZDBNNk9uNTdBRXE5cXBFTXFCMGtmLTNYbExXeVBNNE4tQ2VLcW01V1lnbGNxUWpEdGhISnlyVXZNaEtaXzdQc2VnUUg2UzN5dFF6aGxuc1g2M0Z4ZlUxMjFMNXJQYXctdzZieFRwNW40VzBEaXltTndEM3lwTjItY2lqdTdJdHJ4X2VBTThNMGFFdGtjcEpOYVV6akpqbUNINV9j?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "Nur Faizin Tolak Tarif Suramadu dan Usulkan Penguatan Keamanan Jembatan - Indonesians.id",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMjJkYjJpQmFHX2pEaWRxbmZ4Rlo3WTRxeFJ1cS12OWpfVEFHb21fTUt0QklVM0pjdV8ySm9jWE1MYlludjl6Z0J4blpwTUE0MHlNN1VINVRJckVRSHRubTlXV3F1LXRQX0xCb2haNmNvM2lTank1R2VjZWVseWw1QjJQalVpZEw0ZWdXckRNNExPUTZFNmRjLXB4Vm42dFNEam1aaThJQnAtd2VRV3kxMlQyYU9NcmxL0gG-AUFVX3lxTFAtOE9zTGNfS0VNYlI2UzNweDU2NjlCa2tjb2NqY3c0cnJLbk16dlNMU2VONnp3VjQyUTZ2aUJSTlU3N1kybWlrVlVnTURVOHBHWHZnWi04VDFQd01rb1F0M2JLRHBqZ1lnWW1vZTRnUjA0ekpfNVp1cUdDeDBMMU15ajBVT3g2Ym91TzRtaHVXdzdYeV9PMTV4U2FDX3BlbHlxb19DOXZVbm4xbTkwNFpsaWlVYnE1Rk1NelRmRlE?oc=5",
-      "tanggal": "2026-12-16T06:36:01.000Z",
-      "sumber": "Indonesians.id"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Ekonomi",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "HM Nasim Khan : Skema 70 Persen Negara – 30 Persen Swasta di RUU Komoditas Strategis Perkuat Daulat Ekonomi Rakyat",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPekRkNndOSDVmMGRsZXRsbkpWeG9QaU82SFJ2RVBNVkYxNTZGTFpLU1lBLVhjVXJPdHFmbm1PeGp2WGM5UnppN1daU3A4aVZGS2ZOMGtPaGNvVzNsSlV2c3RlVGxxZ3EyY2VrN1Q0MnhpVXdiTkl0cl9yR1pJTHlVTGtIWlZTRFBtX0xJaTRIdXgtNExIWXh1VlBqLWhsYWpCNTZPSU53d0ZDckRoalBFQU5WQWR2WFdmV3pBTkVHcEtyUFpIa2h3amRTT0JLN1dISkFmVE9B?oc=5",
-      "tanggal": "2026-12-16T06:24:53.000Z",
-      "sumber": "Harian Bhirawa"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Tolak Bebani Rakyat lewat Tarif Suramadu, Legislator PKB Minta CCTV dan Penjagaan Diperkuat",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQQ0xnVzJvNUlsT0hmc3BzcnpJYmRpNS1rb1FZUmRiZmFVcDJJcEt6QmpDdFJieUJnQVJ5SFZCVS13Nk5Bc1RNSzJEZThvcU81ZlFKdDJhOHYzM2NZeVpJTHdBcEptTlZwZkFtUGtLOEZiSWxsS2JHWHo3WjMxVzFnWVFPVWl5bjktMG14Zm1ESTRpMTViaTZ2WHhMZmk0QWNSemhFMEcxaTN5V0lEVGJWWktfUjBfS245ZXhCa2c4V2lMcGJEUFJzcXpYRHpHUGc0cFRhZnY3Y09sNG9RUlE?oc=5",
-      "tanggal": "2026-12-16T06:14:00.000Z",
-      "sumber": "Jatim TIMES"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Ekonomi",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Lebarkan Sayap Hingga Kabupaten, PKB DIY Instruksikan 'Garda Bangsa' Advokasi Korban Pinjol",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPb25FTi1wZ0NfVFBwcm5zWFhjbE16cHkxR3luWnZaUGdlTUI2bXhWd1ptTjl0UU15eXFVUzd2aDRsSGp4VVNzczdndzZSY2hXem1aUm1hQUd3NFdfME9wLThKb0JDUmlnSXF2cVRYMHhkTlp1bml2SjJRTXJwVllIMXZPMmlOQ3o3aTFDWlV2YlBFdkRTZXNXNkhSQlpLT1pBdnVKa2xNZHJvVlVTR2x3Wlh5SFZkYnotdWpIM3FFQm8tV044SnA4Sg?oc=5",
-      "tanggal": "2026-12-16T06:12:45.000Z",
-      "sumber": "Tribunjogja.com"
     }
   ]
 };
