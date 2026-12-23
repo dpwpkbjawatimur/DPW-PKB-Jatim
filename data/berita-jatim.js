@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita-jatim.mjs.
 window.BERITA_JATIM = {
-  "diperbarui": "2026-12-23T18:39:44.337Z",
+  "diperbarui": "2026-12-23T19:40:48.680Z",
   "metode": "Google News RSS + Google Trends (Jawa Timur) otomatis",
   "tren": [
     {
@@ -9,8 +9,8 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-23T14:10:00.000Z",
       "berita": [
         {
-          "judul": "Hasil Persib Vs Bhayangkara 0-0, Maung Bandung Tertahan di Peringkat 4",
-          "url": "https://bola.kompas.com/read/2026/12/23/20582598/hasil-persib-vs-bhayangkara-0-0-maung-bandung-tertahan-di-peringkat-4?page=all",
+          "judul": "Klasemen Super League 2026-2027 Usai Hasil Persib Vs Bhayangkara FC 0-0",
+          "url": "https://bola.kompas.com/read/2026/12/23/21153218/klasemen-super-league-2026-2027-usai-hasil-persib-vs-bhayangkara-fc-0-0",
           "sumber": "Kompas.com"
         },
         {
@@ -19,9 +19,9 @@ window.BERITA_JATIM = {
           "sumber": "ANTARA News Sumbar"
         },
         {
-          "judul": "Klasemen Super League usai Persib Ditahan Bhayangkara FC, Persija Kedinginan di Puncak",
-          "url": "https://www.viva.co.id/bola/1952645-klasemen-super-league-usai-persib-ditahan-bhayangkara-fc-persija-kedinginan-di-puncak",
-          "sumber": "VIVA.co.id"
+          "judul": "Persib Gagal Tiru Strategi ala Lazio saat Hadapi Bhayangkara",
+          "url": "https://tirto.id/persib-gagal-tiru-strategi-ala-lazio-saat-hadapi-bhayangkara-ie69",
+          "sumber": "Tirto.id"
         }
       ]
     },
@@ -31,6 +31,11 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-23T15:30:00.000Z",
       "berita": [
         {
+          "judul": "Live Blog: Al-Ahli vs. Al-Nassr | Saudi Super Cup",
+          "url": "https://www.beinsports.com/en-us/soccer/articles/live-blog-al-ahli-vs-al-nassr-saudi-super-cup-2026-12-23",
+          "sumber": "beIN SPORTS"
+        },
+        {
           "judul": "Cristiano Ronaldo makes Al Nassr 2026 Saudi Super Cup champions with decisive penalty against Al Ahli",
           "url": "https://worldsoccertalk.com/news/al-ahli-vs-al-nassr-live-updates-cristiano-ronaldo-in-2026-saudi-super-cup-final/",
           "sumber": "World Soccer Talk"
@@ -39,17 +44,12 @@ window.BERITA_JATIM = {
           "judul": "ALL GOALS: Al-Ahli vs. Al-Nassr | Saudi Super Cup",
           "url": "https://www.beinsports.com/en-us/soccer/articles/all-goals-al-ahli-vs-al-nassr-saudi-super-cup-2026-12-23",
           "sumber": "beIN SPORTS"
-        },
-        {
-          "judul": "Will Ivan Toney play tonight in Al Ahli vs Al Nassr Saudi Super Cup 2026 final?",
-          "url": "https://khelnow.com/football/will-ivan-toney-play-al-ahli-vs-al-nassr-saudi-super-cup-202612",
-          "sumber": "Khel Now"
         }
       ]
     },
     {
-      "kata": "piala super saudi",
-      "volume": "1000+",
+      "kata": "al nassr",
+      "volume": "2000+",
       "tanggal": "2026-12-23T16:20:00.000Z",
       "berita": [
         {
@@ -66,6 +66,28 @@ window.BERITA_JATIM = {
           "judul": "Ronaldo Punya Kans Angkat Trofi Malam Ini",
           "url": "https://sport.detik.com/sepakbola/bola-dunia/d-8811350/ronaldo-punya-kans-angkat-trofi-malam-ini",
           "sumber": "detikSport"
+        }
+      ]
+    },
+    {
+      "kata": "galatasaray vs muş 1984 muşspor",
+      "volume": "500+",
+      "tanggal": "2026-12-23T18:00:00.000Z",
+      "berita": [
+        {
+          "judul": "Galatasaray Spor Kulübü, Muş Spor Maçı İlk 11’ini ve Yedeklerini Paylaştı",
+          "url": "https://www.beyazbelgehaber.com/haber/galatasaray-spor-kulubu-mus-spor-maci-i-lk-11-ini-ve-yedeklerini-paylasti",
+          "sumber": "www.beyazbelgehaber.com"
+        },
+        {
+          "judul": "Okan Buruk: Bu maç bizim için önemli bir ölçü",
+          "url": "https://www.star.com.tr/spor/okan-buruk-bu-mac-bizim-icin-onemli-bir-olcu-haber-2061982/",
+          "sumber": "STAR - Haberler"
+        },
+        {
+          "judul": "Galatasaray 7-0 Muş Spor",
+          "url": "https://www.galatasaray.org/haber/futbol/turkiye-kupasi/galatasaray-7-0-mus-spor/61710",
+          "sumber": "GALATASARAY.ORG"
         }
       ]
     },
@@ -88,50 +110,6 @@ window.BERITA_JATIM = {
           "judul": "Darul Takzim FC vs Selangor: Dominasi JDT dan Perburuan Tiket Asia Selangor FC",
           "url": "https://www.inforiau.co/darul-takzim-fc-vs-selangor-dominasi-jdt-dan-perburuan-tiket-asia-selangor-fc-40570",
           "sumber": "Inforiau"
-        }
-      ]
-    },
-    {
-      "kata": "galatasaray vs muş 1984 muşspor",
-      "volume": "200+",
-      "tanggal": "2026-12-23T18:00:00.000Z",
-      "berita": [
-        {
-          "judul": "Galatasaray Spor Kulübü, Muş Spor Maçı İlk 11’ini ve Yedeklerini Paylaştı",
-          "url": "https://www.beyazbelgehaber.com/haber/galatasaray-spor-kulubu-mus-spor-maci-i-lk-11-ini-ve-yedeklerini-paylasti",
-          "sumber": "www.beyazbelgehaber.com"
-        },
-        {
-          "judul": "Okan Buruk: Bu maç bizim için önemli bir ölçü",
-          "url": "https://www.star.com.tr/spor/okan-buruk-bu-mac-bizim-icin-onemli-bir-olcu-haber-2061982/",
-          "sumber": "STAR - Haberler"
-        },
-        {
-          "judul": "Galatasaray - Muş Spor! İlk 11'ler belli oldu",
-          "url": "https://spor.haber7.com/galatasaray/haber/3687451-galatasaray-mus-spor-ilk-11ler-belli-oldu",
-          "sumber": "Haber 7"
-        }
-      ]
-    },
-    {
-      "kata": "al nasr",
-      "volume": "200+",
-      "tanggal": "2026-12-23T17:20:00.000Z",
-      "berita": [
-        {
-          "judul": "Ronaldo Diyakini Tetap di Al Nassr hingga Rekor 1.000 Gol Pecah",
-          "url": "https://sport.detik.com/sepakbola/bola-dunia/d-8809979/ronaldo-diyakini-tetap-di-al-nassr-hingga-rekor-1-000-gol-pecah",
-          "sumber": "detikSport"
-        },
-        {
-          "judul": "Buru 1.000 Gol, Ronaldo Dicap Egois dan Arogan di Ujung Kariernya",
-          "url": "https://www.beritasatu.com/sport/3050464/buru-1000-gol-ronaldo-dicap-egois-dan-arogan-di-ujung-kariernya",
-          "sumber": "BeritaSatu.com"
-        },
-        {
-          "judul": "Cristiano Ronaldo Tinggal 9 Gol Menuju 1.000, tetapi Rekor Guinness Masih Milik Pele",
-          "url": "https://bangka.tribunnews.com/superball/1706866/cristiano-ronaldo-tinggal-9-gol-menuju-1000-tetapi-rekor-guinness-masih-milik-pele",
-          "sumber": "Bangkapos.com"
         }
       ]
     },
@@ -191,19 +169,41 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-23T11:30:00.000Z",
       "berita": [
         {
-          "judul": "Zelenskyy Signs Law Taxing Crypto Profits at 23%, or 10% of Sales for Existing Holders",
-          "url": "https://unchainedcrypto.com/zelenskyy-signs-law-taxing-crypto-profits-at-23-or-10-of-sales-for-existing-holders/",
-          "sumber": "unchainedcrypto.com"
+          "judul": "Ukraine expecting new delivery of air defence munitions after Zelenskiy, Trump call",
+          "url": "https://www.reuters.com/business/aerospace-defense/ukraine-expecting-new-delivery-air-defence-munitions-after-zelenskiy-trump-call-2026-12-22/",
+          "sumber": "Reuters"
         },
         {
-          "judul": "Zelensky approves record $108b war spend for 2027",
-          "url": "https://www.koreaherald.com/article/10979023",
-          "sumber": "The Korea Herald"
+          "judul": "Zelenskyy Says US Air Defenses Coming Soon After Trump Call",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-22/zelenskyy-says-us-air-defenses-to-arrive-soon-after-trump-call",
+          "sumber": "Bloomberg.com"
         },
         {
-          "judul": "Ukraine Clarifies New Cryptocurrency Market Regulations",
-          "url": "https://forklog.com/en/ukraine-clarifies-new-cryptocurrency-market-regulations/",
-          "sumber": "ForkLog"
+          "judul": "Trump gives Zelensky more air defence systems",
+          "url": "https://www.telegraph.co.uk/us/news/2026/12/22/trump-offers-zelensky-more-air-defence-systems/",
+          "sumber": "The Telegraph"
+        }
+      ]
+    },
+    {
+      "kata": "piala kaisar",
+      "volume": "100+",
+      "tanggal": "2026-12-23T10:30:00.000Z",
+      "berita": [
+        {
+          "judul": "Gol dan Assist Leo Ceara Bawa Kashima ke Semifinal Piala Kaisar",
+          "url": "https://suarapantura.com/olah-raga/21460/gol-dan-assist-leo-ceara-bawa-kashima-ke-semifinal-piala-kaisar",
+          "sumber": "Suara Pantura"
+        },
+        {
+          "judul": "J1 League Jepang: Pelatih Machida Zelvia Go Kuroda: Krisis cedera bikin enam bulan terakhir menyiksa",
+          "url": "https://m.dongqiudi.com/id/article/100102981",
+          "sumber": "懂球帝"
+        },
+        {
+          "judul": "Comeback 2-1 atas Marinos, Yokohama FC ke Semifinal Pertama Piala Kaisar",
+          "url": "https://suarapantura.com/olah-raga/21456/comeback-2-1-atas-marinos-yokohama-fc-ke-semifinal-pertama-piala-kaisar",
+          "sumber": "Suara Pantura"
         }
       ]
     }
@@ -2622,6 +2622,33 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
+      "topik": "Umum",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "malang-post.com",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOb1RVNFIyU1ZsMGtKcUZLVTFyNlpGV2RHbGtDOUsyMXpoUGFwWTUwRk42S1FweU4zeWJZZjRlaFhldG9xMHZIcUJpN1RMdjF1ck9PRWx0eXBUZkthd3FUam5jY2pfR0pzaFRaeUlfMm5MUHJVdHBKaGVxMW9iRTFkeU15cUtmcTBMd3VjU3luU3pfRW5XMGVNZEhsUVQ0d0tfMHdZQUFJTWM1dld4VnVpSg?oc=5"
+        },
+        {
+          "sumber": "bacamalang.com",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQSUhsVktMLW9EUHVaQU9jd2ljNFZ3WXY5a2hFazJsdm5sRU9ucWVmZUhjZGxCeWY4aldVNWFIVmc4eDZJOEhCejNnNEp2NFFZbFVhNkJaOEJTcDNERTUzdW9aVGpneXhJZ25mZDJaUHlCZEJvN1hZUG9sOUtfRURsLVk1LUNrdE9JOU04N0ZSWU9neVAzU19IYzVB?oc=5"
+        },
+        {
+          "sumber": "BACAMALANG.COM",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPbGg1QkNIajFHR0s3aVB4YUQwRXc3S3F2a0sxMm9KS0VnOTVHWURfQmhPQVZhVTZ1V1RRc1p2Yi10LVdHQk93ekVaMGl0UmE5aThKaEdqcVMxYUJyVElxd19CblFWWnBRbWJSRWdMVjN2X0NNUEVTbVlyVVVmdUxUU09zUnluMXFRVHNCZ1o5LTZoM2ZUUmxZV2o5aVRfVm9tYXB2VlRHMmo?oc=5"
+        }
+      ],
+      "dpc": [
+        "mlg-k",
+        "mlg"
+      ],
+      "judul": "OJK Malang sasar organisasi perempuan melek literasi keuangan",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSG02YTBHQWZuLW8zeEcwSHQ0bmx4RDVpeXc0TjdkdmNwN3VFb3ZOZENjVFY3VUhNUEV3Q2MwX2VsREJmeTFYZVhIeEFuWnVTS3NEa2lmSUp4Rkc0OUs5MDZaYVJKaEdjdk40a2J0NldBajRkREpMTGpTYVp4bW9YY3ZFZWwxZVdEbkc1RzhnOFVMOTAzYndVa04tRURHQ09YdTk3eDJn0gGoAUFVX3lxTE4wbk5zYWNPRWhJYUZ2TjhKY09vX1lhQk9SVU9nekdCaF9Cci1RZXIxS2ZQcHBKVjA4NC05Uk9GUk13SkRPNUN0YzBVT1hVM3l4dXhOcldLeTFSWnBoZWVpQTZqWDdTeUZ3cXFLUVV6eUNxZC1hbEZxYk9ObVVrZFdFYnlkNUQzTzBuYVZBNVliSVVwMWxpeDZxc1Vxb2pLR2xSOUJ1a3hTUQ?oc=5",
+      "tanggal": "2026-12-22T12:37:42.000Z",
+      "sumber": "ANTARA News",
+      "hot": false
+    },
+    {
       "topik": "Ekonomi",
       "ringkasan": "",
       "lain": [
@@ -3157,6 +3184,28 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
+      "topik": "Ekonomi",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "Kompas.id",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOck44eHdza2ZOOEtTNHo0RmdiM3NqOXVUVHhRM2F2NDBfYXBkVGtKVm5heTZPZERjVWgyTUpLcHE5d0lubU9TdVU1VDUzZlBFY2t5dTUwS2toSmJyS19NX3BIMDJTMnpQN2xpVnFQTjFiZHFmTUo0ZUJoRFFpVVlDMXlnTzItNWRkYkRUTkFWZGZXYzlfZmZvRnlCa0JmNXlFS29oU3NtOHU2Sm5mY2Vkdld3MnRIWUxFbThn?oc=5"
+        },
+        {
+          "sumber": "Pasardana",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPVEtVS1h0OXQ0TGM3SXFUOFhnbmgyN1VQSjZTTzN3X2ZZNFpfX29yVlVjWVp5aGV1QUNja2RFMlJwcDU4NC1NSXJEb04xQ0dvM1pDN3hTZVNqa3lEelF4NjZXdkJHbnQxVmV4cjUzREl1Z2hPc2VTX19TR0k1b0dmNUpCZy0wcU1Fdmp6WndmS0tHNElrSTRSRFVCWnlYUXZTb2FKV2pkWDBJekVJaFREWEpYWk1hU1FMQUdpTWd6NTZUUQ?oc=5"
+        }
+      ],
+      "dpc": [
+        "sby"
+      ],
+      "judul": "Telkom Bekali UMKM Surabaya Keterampilan AI untuk Perkuat Daya Saing Digital",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWUFXMlQtVnBBX0M1Tm85MHdDbzdOWEJpd0FfVHpzRWVQQmt1bTctalN0WjJlQzlXQjBTdFFvakd4djFPc1c2dGR4NDZfbXZwbTkxU3NETmozekQxUTc4c21SbU9mRGNfQmYyVEtUNFpydm5ZWExnbHZzMUE0RHZpaEk1SmxPdXBBRjVMTkRUWlpDalNoVWRhM0ZNdE5HVzQ1aTZUcklDeF9VZ19adGQ2TVRMbU9GZw?oc=5",
+      "tanggal": "2026-12-23T12:29:37.000Z",
+      "sumber": "Dinas Komunikasi dan Informatika Provinsi Jawa Timur",
+      "hot": false
+    },
+    {
       "topik": "Olahraga",
       "ringkasan": "",
       "lain": [
@@ -3238,29 +3287,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZE5QenBNVXZCMVVteDRDQTVMREtQODNfdDdlWjhnNmZBeDBUZXBfQXBCdm9nRkZZZnlySWFoWGtoR2xNMmVyZkozRDNBci1zMHlLYzJvZnFGYXVxdjBTLW8yU0RtVHU5NG9JLWRoeTBMdVZ4OHhmUFBjaDdzMnh2cHpJalZRRVNDY3N0RFBzTlF5RmZmVE4tdGNHazVRT3lCVHlnbHBqdVp0SUFLeE1vVnZR?oc=5",
       "tanggal": "2026-12-23T00:33:50.000Z",
       "sumber": "k-radiojember.com",
-      "hot": false
-    },
-    {
-      "topik": "Umum",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "malang-post.com",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOb1RVNFIyU1ZsMGtKcUZLVTFyNlpGV2RHbGtDOUsyMXpoUGFwWTUwRk42S1FweU4zeWJZZjRlaFhldG9xMHZIcUJpN1RMdjF1ck9PRWx0eXBUZkthd3FUam5jY2pfR0pzaFRaeUlfMm5MUHJVdHBKaGVxMW9iRTFkeU15cUtmcTBMd3VjU3luU3pfRW5XMGVNZEhsUVQ0d0tfMHdZQUFJTWM1dld4VnVpSg?oc=5"
-        },
-        {
-          "sumber": "bacamalang.com",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQSUhsVktMLW9EUHVaQU9jd2ljNFZ3WXY5a2hFazJsdm5sRU9ucWVmZUhjZGxCeWY4aldVNWFIVmc4eDZJOEhCejNnNEp2NFFZbFVhNkJaOEJTcDNERTUzdW9aVGpneXhJZ25mZDJaUHlCZEJvN1hZUG9sOUtfRURsLVk1LUNrdE9JOU04N0ZSWU9neVAzU19IYzVB?oc=5"
-        }
-      ],
-      "dpc": [
-        "mlg-k",
-        "mlg"
-      ],
-      "judul": "OJK Malang sasar organisasi perempuan melek literasi keuangan",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSG02YTBHQWZuLW8zeEcwSHQ0bmx4RDVpeXc0TjdkdmNwN3VFb3ZOZENjVFY3VUhNUEV3Q2MwX2VsREJmeTFYZVhIeEFuWnVTS3NEa2lmSUp4Rkc0OUs5MDZaYVJKaEdjdk40a2J0NldBajRkREpMTGpTYVp4bW9YY3ZFZWwxZVdEbkc1RzhnOFVMOTAzYndVa04tRURHQ09YdTk3eDJn0gGoAUFVX3lxTE4wbk5zYWNPRWhJYUZ2TjhKY09vX1lhQk9SVU9nekdCaF9Cci1RZXIxS2ZQcHBKVjA4NC05Uk9GUk13SkRPNUN0YzBVT1hVM3l4dXhOcldLeTFSWnBoZWVpQTZqWDdTeUZ3cXFLUVV6eUNxZC1hbEZxYk9ObVVrZFdFYnlkNUQzTzBuYVZBNVliSVVwMWxpeDZxc1Vxb2pLR2xSOUJ1a3hTUQ?oc=5",
-      "tanggal": "2026-12-22T12:37:42.000Z",
-      "sumber": "ANTARA News",
       "hot": false
     },
     {
@@ -4152,24 +4178,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQOVlPVjc2N3VhNDhHRGJuTWtGUnpYQkJtNU1LZXNlcmZhT3FESHZ3WmRCTTlDamxtbGZvTnRncHhfdy1YMGNKRVplcDJxbm00VFhjLWV4YTVqaDhSNEZtdzZkMUNERWtDYWxaeEdhcGdrYjJiU2kyV290MHhZT09hRWhacFk2dDBCZk1HNDZGWUk2VXFHeFUwUE9vS0hWOUhWRHB2QzBEQWZmd9IBrwFBVV95cUxQSFVJaV8zZFhhck5EWUNLbkRmd3RDZmstcU1ONTl1Vm9wclpsYW5hZ180WkFBZDR6QWRuSnZEQ1JWSUtYWF9fYVBsSzJpUlV0YkpBSFI2T0VwTEZSNC1sT2RYNzhUY29xMFY4N3pLRDdsVU01amVQVzJIWnBKY3VVRXc2UjVtWkJfaVExd0JFQjVUTlpoNUV6c1p1U1hLUU5jUG9nQ2k1SzdkX1lqLU4w?oc=5",
       "tanggal": "2026-12-23T13:25:25.000Z",
       "sumber": "Antara News jatim",
-      "hot": false
-    },
-    {
-      "topik": "Ekonomi",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Kompas.id",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOck44eHdza2ZOOEtTNHo0RmdiM3NqOXVUVHhRM2F2NDBfYXBkVGtKVm5heTZPZERjVWgyTUpLcHE5d0lubU9TdVU1VDUzZlBFY2t5dTUwS2toSmJyS19NX3BIMDJTMnpQN2xpVnFQTjFiZHFmTUo0ZUJoRFFpVVlDMXlnTzItNWRkYkRUTkFWZGZXYzlfZmZvRnlCa0JmNXlFS29oU3NtOHU2Sm5mY2Vkdld3MnRIWUxFbThn?oc=5"
-        }
-      ],
-      "dpc": [
-        "sby"
-      ],
-      "judul": "Telkom Bekali UMKM Surabaya Keterampilan AI untuk Perkuat Daya Saing Digital",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWUFXMlQtVnBBX0M1Tm85MHdDbzdOWEJpd0FfVHpzRWVQQmt1bTctalN0WjJlQzlXQjBTdFFvakd4djFPc1c2dGR4NDZfbXZwbTkxU3NETmozekQxUTc4c21SbU9mRGNfQmYyVEtUNFpydm5ZWExnbHZzMUE0RHZpaEk1SmxPdXBBRjVMTkRUWlpDalNoVWRhM0ZNdE5HVzQ1aTZUcklDeF9VZ19adGQ2TVRMbU9GZw?oc=5",
-      "tanggal": "2026-12-23T12:29:37.000Z",
-      "sumber": "Dinas Komunikasi dan Informatika Provinsi Jawa Timur",
       "hot": false
     },
     {

@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-23T18:39:32.322Z",
+  "diperbarui": "2026-12-23T19:40:35.294Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
@@ -3084,17 +3084,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPQklSUGM1aDMyUzhxRGQ4U0NMSW1ESU1aVGFKMkJiUktfMVhYY21nQnFMdnhsYUVnYk9US3loSGJ0N3lWdnFBLWtIMEhObzFBY3FQQjd4LUNWQVlqRlMwSUNuTnN3ajBreWFnY05OUDh2SmNFT2hHU1BJaEFiOUcySUlNazhjb2dsem4tenRxem9FTWx6bHByS1BjNDZfRkY5c1E3aWxHNERzNmhQZ2NPLU1xUmdwTkl6UDA0LVhOYw?oc=5",
       "tanggal": "2026-12-17T00:57:28.000Z",
       "sumber": "FPKB DPR RI"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Gus Halim Dinilai Punya Modal Memimpin Jawa Timur",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9IVXhzMzJucDFhRzZYU3drYnVVc0Fma0xQR3RRelYwQW9kdHB6QWstS2FPN3hfNDFTTXhJZFp2MDRVYi0waHVPTjJpUGZseUt2bnk3ZWVlRG50OURJY0pSOWlzX3dfR0lMSWtHbFJyMmpVLWlkOHJLVE9ldXRadTA?oc=5",
-      "tanggal": "2026-12-16T19:03:07.000Z",
-      "sumber": "duta.co"
     }
   ]
 };
