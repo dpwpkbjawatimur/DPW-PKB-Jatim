@@ -1,13 +1,18 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-23T04:44:53.318Z",
+  "diperbarui": "2026-12-23T05:42:34.225Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
       "cakupan": "Jatim",
       "topik": "Politik",
       "ringkasan": "",
-      "lain": [],
+      "lain": [
+        {
+          "sumber": "Kedai Pena",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQT2ppMEpNOFI5ZGQzT1ZzRmNtNE1QdVExSmplQXYwRlVacVk1WlFnWnJCNk1sSk9faWU0bDR6RFZCNjdqYkRPekxtM1g3RTFzZHphZmx3YUJUOHJLTVc1TmhyUUJ3ZWFCOHNCMnE5OTh6dGN4TU55dDFpYW5aMlV1X195QVF5aE9CLVlaSDVoeWtDVk15NlB4azllUnI0dHliSjJIdXNQamxNUQ?oc=5"
+        }
+      ],
       "dpc": [],
       "judul": "Jelang Puncak Libur Nataru, Arzeti Bilbina Dorong Pengawasan Pangan hingga Distributor",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPQmhobFY5VWdldXh2Nkg1R0d6Qld1b3VfekY5ZHpJUVkxc2p2STFFLWlBbmMzNjA2QnU3QVl6NEhKa1h5dERSRzU1VDNmSFk4V0VrcmJQZXBXcy1IRE9GMjlzMmFvTXd0TVBaS1hvWG5vX3FfMkg4Tmlfb0N4blR1RUh6QmRkSm10eWRucFBtQ05LTHZTa1VoTkVHRjQ3TjNiR1NnNFJ4SnpZVEpKS0c0YTNlS1NJeFR2T0lJRWJrajg?oc=5",
@@ -31,7 +36,16 @@ window.BERITA = {
       "cakupan": "Jatim",
       "topik": "Politik",
       "ringkasan": "",
-      "lain": [],
+      "lain": [
+        {
+          "sumber": "Portal Lebak",
+          "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNLU9BU2k4Y2czMmw2b2NvWmNELThTaFZ5UlZ4SXN1N3N5YThMSDNfdmNvTUJSUmV0RlV5Yl9MOE4tSzMtNldhTll6TVRzVGlqeVJXZWZGXzJlb3FSZEF0MW1fWmZWRE54T1pHV1JxZ3Zza05maEZKSWJzTzRqZ3NjSGNQWDV0Nm9hRVFkSk1WalFmczF1aXBIeEh5U3h0LV9qeXFhN0h0OGNzdm4zaURXMFJ6MEhUakhtNjU3UzNIakUyNXEzY3hNWnY1NlgzQi1ScDhPT3JBazZSR2FsRmtKdVRMWm5QQndDYmlseVcxR2FMWmprLXBDXzRNWFZDZw?oc=5"
+        },
+        {
+          "sumber": "Suara Trenggalek",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBaMU5LMUNqUHdpcVVVNXB6OWc5Wk1nREJESHlKTjMydDVfMklFRGlfdllQOWlUOTBZenpFODE2UVVPb18xcTgwQWlfamFpbHY3LU1FcGpGdURDZTJhYk5LOVdzSG9hakVCZGh0bFZXS21Ka2dTT0tPUl9JbHpHQQ?oc=5"
+        }
+      ],
       "dpc": [
         "tgl"
       ],
@@ -421,6 +435,10 @@ window.BERITA = {
         {
           "sumber": "RRI.co.id",
           "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMllzRWpoeC03d3ctNUdONm01YWpQU2dWZWJUcWF3YlpfZWFJcHE1WEh0WnpMa1dqUEs3VHpzWmJPS1VIMHlfQWhzdmVMelJxdS1IZFpSbFRJZzY1a2pDbkQ2a0o5M0k2MU13bkZIZDlrVTV6MWI0U010RjM2M2ZCT0I5bnJGOHNzVVpTQUxieHNXVmtHLWZldmh1WTZwRDRCM3VHVmp2V0lQTWZaVmcxYlZ2RQ?oc=5"
+        },
+        {
+          "sumber": "Pojokkiri",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNOW5abVEtOF91N2pqYWlvaUhPLVc3NnIxdGg4SERNTjZfUXk3a1JyUmlVbzJhNm9jcVJaWEM5VkdLT0NEVTA3aHdnYi1FSUZGNFg0VlRQNW9aZ3JVdW5obUhQdHczUFhfTWdlUERSWWU5UHozZ29lZU5BLXcwQ1Fkc2VrTU1naGlhUTlnd183RVV0cjRaWUdraE1mUQ?oc=5"
         }
       ],
       "dpc": [
@@ -2710,6 +2728,17 @@ window.BERITA = {
       "sumber": "FPKB DPR RI"
     },
     {
+      "cakupan": "Jatim",
+      "topik": "Ekonomi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Politisi Madura Nur Faizin: Suramadu Kembali Berbayar Bukan Solusi, Ekonomi Masyarakat Sedang Sulit",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOTkM2OExKRHEtUkhOallmNS04bElqRlN1dWVkRExOaFMyUklfUEVYTmpCU001bjQyaERaeGFaMEJrbjJycF9nSmI2N3huS2x0cXRHQWhaTHRlTjdvUG1MZ2d3R0dJYllGczBUT0wwNU8tMmpZQUstaFFXQ2xjT29KWTNQa2FCQUlDTDhnYWRGWWFoM1U3NjVYeEtkOWhORllpbjd2VnJkWUJweEw4dFEzc2pPRV9aNzNGY2NJUTBJbjlWY0lTeGhILQ?oc=5",
+      "tanggal": "2026-12-16T17:13:13.000Z",
+      "sumber": "Liputan Jatim"
+    },
+    {
       "cakupan": "Luar Jatim",
       "topik": "Politik",
       "ringkasan": "",
@@ -3074,17 +3103,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPb25FTi1wZ0NfVFBwcm5zWFhjbE16cHkxR3luWnZaUGdlTUI2bXhWd1ptTjl0UU15eXFVUzd2aDRsSGp4VVNzczdndzZSY2hXem1aUm1hQUd3NFdfME9wLThKb0JDUmlnSXF2cVRYMHhkTlp1bml2SjJRTXJwVllIMXZPMmlOQ3o3aTFDWlV2YlBFdkRTZXNXNkhSQlpLT1pBdnVKa2xNZHJvVlVTR2x3Wlh5SFZkYnotdWpIM3FFQm8tV044SnA4Sg?oc=5",
       "tanggal": "2026-12-16T06:12:45.000Z",
       "sumber": "Tribunjogja.com"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Ekonomi",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Politisi Madura Nur Faizin: Suramadu Kembali Berbayar Bukan Solusi, Ekonomi Masyarakat Sedang Sulit",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOTkM2OExKRHEtUkhOallmNS04bElqRlN1dWVkRExOaFMyUklfUEVYTmpCU001bjQyaERaeGFaMEJrbjJycF9nSmI2N3huS2x0cXRHQWhaTHRlTjdvUG1MZ2d3R0dJYllGczBUT0wwNU8tMmpZQUstaFFXQ2xjT29KWTNQa2FCQUlDTDhnYWRGWWFoM1U3NjVYeEtkOWhORllpbjd2VnJkWUJweEw4dFEzc2pPRV9aNzNGY2NJUTBJbjlWY0lTeGhILQ?oc=5",
-      "tanggal": "2026-12-16T05:17:00.000Z",
-      "sumber": "Liputan Jatim"
     }
   ]
 };
