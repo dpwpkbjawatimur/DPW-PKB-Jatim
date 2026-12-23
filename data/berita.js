@@ -1,8 +1,37 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-23T06:48:54.728Z",
+  "diperbarui": "2026-12-23T07:57:38.030Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "blokBojonegoro.com",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNRmZrbGxOaGFvVG0yNzNOU2hsSlZDN2FBajhXRHh6Q05Jbi1zaThWN1VKRzdyQVlTczhxXzM0eHdYWmlRX2tyZG56T3c3dTBHUG5Rc2tTamxsTVZ3THlvY2hIN1BnNEFyeGwyTUthenVVa0RUeGt6U3Z1bURaX2FOa3lEb3FTaURuQnNlanB2Mk93cE92dV9wSnhPU3hzSlE?oc=5"
+        }
+      ],
+      "dpc": [],
+      "judul": "Kabar Duka, Suami Anna Muawanah, Ali Duppa Tutup Usia",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNR0VMYVpHLVpaRGI5SnZCOEItVFlXcWNIUmlMdGN3aXhMelF1cEZHT0Z4UDg2RGRwVXVIX1ZHci1IQTVVS2NEZENlbzJZTVFHZV91N3U1OFFaVlI3RlJ4VHloX19GUXNXZVNGb1lBWG1ibTlXQXBaUnNIa2Q5SW5mMlhQTmRPTjVJenBBZw?oc=5",
+      "tanggal": "2026-12-23T07:29:00.000Z",
+      "sumber": "blokTuban.com"
+    },
+    {
+      "cakupan": "Jatim",
+      "topik": "Organisasi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [
+        "sby"
+      ],
+      "judul": "Sungai Kotor Jadi Ancaman Banjir, Kader PKB Dikerahkan Bersihkan Saluran Air di Surabaya",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQQkFOeXV1aXliQWJJbnpDdWJVaXB2MTR1OVZkZDBnRFJuNVp2NHNBQUg1NDdZbWFjaEZiZlhRck1jNm5fZWxsZk1pbjBmcGV2U195dGNpZDcyYWVXUHZJUkY1dXYzUndiVEs1RHl3MmVrSmFWcWZyOWdrdW1xTndBSndnV2ZqMDB3bTVnTndmRDlPeFl4MGcxU3Fqeld2cG1kSjc2THFrYlU5QjFZb3dWbm9aT05iQ3V4NE05aGFCcUNlNGPSAcIBQVVfeXFMTzhfcG9RQlhLbXBIckhuTWo1WWJvYTg0dmJ1bmFfTUtPOEc0MFBmR3lUc2NKNl9XWC1RNEIwNkhWQWZreXBwaFdHYW9LUVdDczZuUGZOeUZlNmVhbjcyalB5UkNvX2J0eWZoaVJDRTd0dEpoV0UyNUhYdmpWY0dLdFp6OFpXajJZQWIycXJIU0ZSd1ZJN181OWpPVm5VeFZtaDlmMFVibFBuY3A5TlhyMkliNU1tUUlrME1GU3hoSHFlZUE?oc=5",
+      "tanggal": "2026-12-23T06:34:21.000Z",
+      "sumber": "iNews.ID"
+    },
     {
       "cakupan": "Jatim",
       "topik": "Politik",
@@ -3058,72 +3087,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOUUhWMEtRX3FrWWpIc2hhcVVBVE9kWF9Lamp0cW9fMlc1Z3JOWTZSUW56RVJSQWJPREdtSkIycEoxZWJpeFY4cEZHTF9oY2ltYkpBcG5WRkE5ZFN6RXdiTWhVdnk3akU0VXZrR2IzZERQcW1BSXBqVEhENGlxeVphbkE1N1NkSlQ2VVhUNExCVzhLQl9tUU1mQV8wSTVXQk5KS3MxS2pJSUdoeHByRG9uQXQ5X2psRktoVURkRThZY3hTZw?oc=5",
       "tanggal": "2026-12-16T08:02:00.000Z",
       "sumber": "Radarbangsa.com"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Legislasi",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Peradaban.id",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9sT1RMdHRGUmVuOFZFMWEyRFZPVkpod3ZwUHdUeG5tYmVHVmR4a08yZVZxWjgwdUJsZWllTmpGSDFXQ0ZfQXllakhYMGtNSnVWNjI3OE5hSEVGZ1BFVW0zY2VkOWg?oc=5"
-        },
-        {
-          "sumber": "Demokratis.co.id",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE00Mm13Uk9GOVlGNVJuYWJNNmgtTGVLY0Vlb25nVTJ2TU5JX3Rab2U2MTJob2NjTjlROThHdEN5SmZUeGlJVTNtUDR4UzNUb1FxM0Y4c04tM3EzZDE1ZFh1WURaLTZwQm5WX2s1aw?oc=5"
-        },
-        {
-          "sumber": "gadget.qoo10.co.id",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZ2ZOT3RGMnEzQVlIbHI3dHlGWVJTV2FSUEpUazJtOXVLcUROTXhtYktNSGNMS0VxYWVFUjJzRGx2VUNvVmpuR3Y0MDluYXhUS1IyOU9ZWENaODNJVk5DTEZJbFpOcUVzNkt3OGVMUzhmVXZqRHo0cDVqeDV3U1ZKdUpEcy1aeXdMWlEtWE9OV09mUQ?oc=5"
-        },
-        {
-          "sumber": "BeritaJejaring.co.id",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBTSFM1Sm1JdFJBOUZNRkZ6OTBRV1pMZmkwcTZKSzI2dXJzRGdwd3I4VTVxdGd6aUp5ZnVnWmFEeVRsV3hCNF9tdXhaV0RDakpndENRbDJwQm9YQ1pnRVBlRERFRjJiOHVsczAwRFVaaFo4dUp1?oc=5"
-        },
-        {
-          "sumber": "MediaKompeten",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1xTExqaDZTNHVjeTRuMnJXdk54WEQ3dDVIQko4WWtBMkwxS0Z0QkpJbmhoOWpyalpXcjJldUZqT0tOeHk4am1qRnI2T09JbE9WVVdnOF8wZzhuOXFhcmpxRUZBVG9sZ0xqcmtnNkVqTQ?oc=5"
-        },
-        {
-          "sumber": "RM.ID",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxONU8yX1dRZVRSWWg5SHB3S0tDalBlZllGbUNxOW9jNEIxRGZ4TGRQWFBqT3dlVzAxNkZqdGRnYkU5WWJLRzQyRUdWekZCOTZXUkhBRnhBMmlXMEVOTm85SU1kSmJJNjZJSm83cnJpdTJLaXJzYW1Ldm96SURPNEtnSHpsTFhHOGJqek83RUNIeVJ2QWxsNzF0cHR5S0dPZEVqMHNPR1RZVWJFS011TGJ5X1NoQl8?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "Ketua FPKB DPR: Negara Harus Kuasai 70 Persen Komoditas Strategis, Kekayaan Alam Wajib Kembali ke Rakyat",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOLWlMSk1YcWJ1Uk1Wa29LRWZMSFk3MGt5TDNWN0RRZmRMVFd1MXpQREhsSHBXU3VCVk1oNEN1SER3TmttVG5RQkg1a0Y5akp0MlFDcmVwcDdReC1DdGNTQVpBMll4MGo2M1hqQVBTdmIxNnR5S2had2gyUjlqU25ZbXdhVUpMRXl5dENmRGhjRFl3cWhRaTJnWUVxRnV1U1Y5RkdINkV0VF82UXdTV0FDcEc1Qmh2Q3dlbjNtb0FUTXhRcGVwSklV?oc=5",
-      "tanggal": "2026-12-16T07:50:48.000Z",
-      "sumber": "SumselPost"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Deri Asta Terima SK Rekomendasi Cawako dari PKB",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTl83UUVfODlzLXJYUkFoZW96VDlBRTJGNnh5QzczYV85N0ltSGdLNGx0V2lmNV9TU2ZaOVhUNzc4NlhZWFlJOEZOZWtueVMzUElab3ozRFNYT1dyeUpVTl9TRXhTdUtiRkMwWUJvUE1pcVJTTndZZlFYekhiMjM3UHZoMVFoV2tBSHBZ?oc=5",
-      "tanggal": "2026-12-16T07:49:14.000Z",
-      "sumber": "Posmetropadang.co.id"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "duta.co",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBxRldTVng2WmN4RjVPeUV6b2ZHQmg5Q0NVS1ZoTDF4cVVMQmRMLWFfUFJVWVlIcmt5ZVNTM1FBOXNJMTh6MmE5NUtraDkxMGNHeDM3aEpDcDd1V2JqRHcwZnZZME9mUFBYQ0xhQWdR?oc=5"
-        }
-      ],
-      "dpc": [
-        "psr-k",
-        "psr"
-      ],
-      "judul": "PKB Pasuruan Siap Kerahkan Kekuatan Dukung Gus Halim ke Grahadi",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPRUdWQ1RFbDZpZjJaSlE0WkxEZjNYNDRWWWxLYnJGNWNfdVdJV0IyU1N5bV9IMVhRWnYxa01mVVJPV0t0ZXVrQnZYdFNxLThrTkxmNjZnNlBEVDFvbTJrRFhRR1ZmbzJ1cENKaWpsRXdOQTNEOVlUSTFRMC1lUUVmNUtuVW9JSmdGWmFKQmZQcHZ4cXlIdG82Zmd1QjFPWVVsbmxoUDdZUktNRDZrTE5BZEk1cw?oc=5",
-      "tanggal": "2026-12-16T07:33:38.000Z",
-      "sumber": "tribunjatim-timur.com"
     }
   ]
 };
