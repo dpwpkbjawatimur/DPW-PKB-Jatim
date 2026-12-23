@@ -1,8 +1,21 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-23T12:44:36.296Z",
+  "diperbarui": "2026-12-23T13:51:58.211Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Jatim",
+      "topik": "Legislasi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [
+        "jbr"
+      ],
+      "judul": "Ketua Fraksi PKB Jember Realisasi Jalan Paving Desa Pegunungan",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNbHMwUkM4MUFUZWdWREg2SGVYY1p6c2NLTTZMTlV6SEtaMUVKMFdZNGs3SENWWWJ5ZEVrNXNBOEpwN3dNQmlzaUFQNWdzYmp2NDI5eTd6a01sYzBNZk1FWjVDSXJNZEJBMEJ1OUJibkJ1eGhTTmxkNGV0ajE4a1VUcWU4RVYxcjBKell0T0FkQml6NXloZG1lNHpR?oc=5",
+      "tanggal": "2026-12-23T12:44:00.000Z",
+      "sumber": "Liputan Jatim"
+    },
     {
       "cakupan": "Jatim",
       "topik": "Politik",
@@ -101,7 +114,12 @@ window.BERITA = {
       "cakupan": "Jatim",
       "topik": "Politik",
       "ringkasan": "",
-      "lain": [],
+      "lain": [
+        {
+          "sumber": "beritajatim.com",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQUzF3OWpadF9yNzNFcFN2cU1yZi11b09QbkotSWsySERHbi13dDY4VHdFNENHR0lMRDNRV04tOFlnTTdoS3lualU5WlRuSEliVVI2TDZaakZFaExoQmNCS05JZVdyOGVkTkxfaHh1MmJyQ1JPLVhYT2hwWWpRRmgwWEoxZWppbWZCZmRHNHRPcmx5UzJjTFpYTHJ4ZnN4ZHF6aTZfd2VCZ2F5Z2pMR0k5UQ?oc=5"
+        }
+      ],
       "dpc": [
         "sby"
       ],
