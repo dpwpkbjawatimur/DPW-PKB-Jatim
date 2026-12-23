@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-23T20:31:05.145Z",
+  "diperbarui": "2026-12-23T21:29:45.701Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
@@ -637,6 +637,19 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxONl9SQk5Pd2ZObGhFNlp0Z2NoU3V4MUdaRGxsQlZMN3VKUC11OTdHZWpKeWxKM3h4QkRBc1pMLUYtNVZxNnJ4T0p0QTluZW5tMnJBX1pZMUUwbTcxdGxYZmpRbENDZHlpSmVXVTJTYzNVeDVhRm1vMW8xM0s0TnY1SHFDc2I1bUItNDQwZjgwSDBYcEtSOTctLXNQdzZ1WlZLcExJMnVSZy1WOU53bXo5YU1IUS15ZWhlWlAyMkpCUnYweDhfQ0t0T19URGNJVkdHYWR1UEo2UU0xSGxWaTZSWXJNYWnSAeoBQVVfeXFMTjRHVkZ0dFlPdDlMSXdUQlFKSnltQjRURXpyVnlUaUJ3YzZfM3BCM0dXYnYwSVEyeUJPNndhWVVYdU02SnREYzFVSzBuWW9BaDMzdVhReC1uNGdDQkxETVhrNzhuQlBnWXVURkt4UVBqUHJnTDVRWkRxVk9JR3U2M3FYcmd4blNqQTIyRTNtdE54SF9YaWl3Q0dyM2NjREltSVJ1V2k1cE9lUXJTRHAwTjl0b0JlMnQ3QUhqdE84Mnc4SU9yZ29pTjE0VjI5c0M5XzNyQ3dvS2gtQkpSMUZvSTEweEN3ai1ZZWhR?oc=5",
       "tanggal": "2026-12-22T10:35:00.000Z",
       "sumber": "Republik Jatim"
+    },
+    {
+      "cakupan": "Jatim",
+      "topik": "Kemanusiaan",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [
+        "lmj"
+      ],
+      "judul": "Cegah Banjir Saat Hujan Deras, PKB Lumajang Bersihkan Saluran Air - Jatim Hari Ini",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOQjdndVpjWHhxQmlUUjhjejh0Njl6c3B4NUdzLUlPN0lLRWZUN2pBU1p1S1FXcHB1X2RKTFBtUHcwQ19pNXlLcGlheU82NkRSMGdjdWJOdG9IWnpJVXl1aTFYWExfSXR5cGZQYVZkUm9yQ001SkpOSXdoNi1uTDN1UlUtNGxNUXlUZzZJSUlER2F6Rm9mOFRSMGYxZ1VQdkcyT0dJMEsySml3RnZrTHo4ZWJPQ1ZlaHIzcVHSAb8BQVVfeXFMTUVvWHBqWng0aXR1alhFd09xei1DalAxWmJxVElpdzJDRG5USUhGUFVmcGFlOXdib2tnV3Nlbk5LR0FON0RXQmlFWGtIVlFJaFJoVk1yWnlNaWxGYnVNbzlxNnRWZ1prT1Y4SkN0SElFdnBKaXoyeWYwa1h6RENTR2dFLW1heC1jQTFmM3doTm0zVVViaTNaSWItTnJwU0hldXVCcHhYTF8zOF96U0lWTXhaS0NEU2x6REZBM3o0cVU?oc=5",
+      "tanggal": "2026-12-22T10:22:42.000Z",
+      "sumber": "Jatim Hari Ini"
     },
     {
       "cakupan": "Luar Jatim",

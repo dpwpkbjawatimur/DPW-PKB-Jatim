@@ -1,12 +1,12 @@
 // Ditulis otomatis oleh scripts/update-berita-jatim.mjs.
 window.BERITA_JATIM = {
-  "diperbarui": "2026-12-23T20:31:15.660Z",
+  "diperbarui": "2026-12-23T21:29:57.265Z",
   "metode": "Google News RSS + Google Trends (Jawa Timur) otomatis",
   "tren": [
     {
-      "kata": "persib bandung vs bhayangkara fc",
+      "kata": "klasemen persib bandung vs bhayangkara fc",
       "volume": "20000+",
-      "tanggal": "2026-12-23T11:10:00.000Z",
+      "tanggal": "2026-12-23T14:10:00.000Z",
       "berita": [
         {
           "judul": "Persib Bandung Berbagi Poin dengan Bhayangkara FC, Laga di GBLA Berakhir Imbang Tanpa Gol",
@@ -14,13 +14,13 @@ window.BERITA_JATIM = {
           "sumber": "Tribratanews Polda Jabar"
         },
         {
-          "judul": "Adam Alis masih optimistis Persib dapat pertahankan gelar juara",
-          "url": "https://www.antaranews.com/berita/5935406/adam-alis-masih-optimistis-persib-dapat-pertahankan-gelar-juara",
-          "sumber": "ANTARA News"
+          "judul": "Adam Alis Tetap Optimistis Persib Bandung Pertahankan Gelar Juara Liga 1",
+          "url": "https://news.republika.co.id/berita/tqik7f5030000/adam-alis-tetap-optimistis-persib-bandung-pertahankan-gelar-juara-liga-1",
+          "sumber": "republika.co.id"
         },
         {
-          "judul": "Hasil Persib Vs Bhayangkara 0-0, Maung Bandung Tertahan di Peringkat 4",
-          "url": "https://bola.kompas.com/read/2026/12/23/20582598/hasil-persib-vs-bhayangkara-0-0-maung-bandung-tertahan-di-peringkat-4?page=all",
+          "judul": "Kata-kata Igor Tolic Usai Skor Persib Vs Bhayangkara FC 0-0",
+          "url": "https://bola.kompas.com/read/2026/12/23/23393838/kata-kata-igor-tolic-usai-skor-persib-vs-bhayangkara-fc-0-0",
           "sumber": "Kompas.com"
         }
       ]
@@ -48,36 +48,14 @@ window.BERITA_JATIM = {
       ]
     },
     {
-      "kata": "al nassr",
-      "volume": "2000+",
-      "tanggal": "2026-12-23T16:20:00.000Z",
-      "berita": [
-        {
-          "judul": "Peringkat Ke-35 di Liga Arab, Nilai Ronaldo Turun Jadi Rp 193 Miliar",
-          "url": "https://www.beritasatu.com/sport/3049922/peringkat-ke-35-di-liga-arab-nilai-ronaldo-turun-jadi-rp-193-miliar",
-          "sumber": "BeritaSatu.com"
-        },
-        {
-          "judul": "Kingsley Coman di Al-Nassr: Cedera, Nilai Pasar Turun, dan Keputusan Personal",
-          "url": "https://www.inforiau.co/kingsley-coman-di-al-nassr-cedera-nilai-pasar-turun-dan-keputusan-personal-40762",
-          "sumber": "Inforiau"
-        },
-        {
-          "judul": "Nilai Pasar Bintang Liga Pro Saudi Bergolak, Coman dan Reijnders Anjlok, Ronaldo Tak Terusik",
-          "url": "https://www.bola.com/dunia/read/8354611/nilai-pasar-bintang-liga-pro-saudi-bergolak-coman-dan-reijnders-anjlok-ronaldo-tak-terusik",
-          "sumber": "Bola.com"
-        }
-      ]
-    },
-    {
       "kata": "piala super saudi",
       "volume": "1000+",
       "tanggal": "2026-12-23T16:20:00.000Z",
       "berita": [
         {
-          "judul": "Tempat Nonton Al-Ahli vs Al-Nassr – Final Saudi Super Cup: Perebutan Trofi Pertama Musim 2026/27 di Kuwait",
-          "url": "https://www.vidio.com/blog/al-ahli-vs-al-nassr-final-saudi-super-cup/",
-          "sumber": "Vidio"
+          "judul": "Ronaldo Punya Kans Angkat Trofi Malam Ini",
+          "url": "https://sport.detik.com/sepakbola/bola-dunia/d-8811350/ronaldo-punya-kans-angkat-trofi-malam-ini",
+          "sumber": "detikSport"
         },
         {
           "judul": "Postecoglou: Ronaldo Bukan Orang Biasa seperti Kita, Ini Kondisinya Jelang Final",
@@ -85,9 +63,9 @@ window.BERITA_JATIM = {
           "sumber": "Goal.com"
         },
         {
-          "judul": "Ronaldo Punya Kans Angkat Trofi Malam Ini",
-          "url": "https://sport.detik.com/sepakbola/bola-dunia/d-8811350/ronaldo-punya-kans-angkat-trofi-malam-ini",
-          "sumber": "detikSport"
+          "judul": "Final Saudi Super Cup - Al-Ahli vs Al-Nassr: Duel Kualitas Pemain di Kuwait Malam Ini di Vidio",
+          "url": "https://www.liputan6.com/on-off/read/8358662/final-saudi-super-cup-al-ahli-vs-al-nassr-duel-kualitas-pemain-di-kuwait-malam-ini-di-vidio",
+          "sumber": "Liputan6.com"
         }
       ]
     },
@@ -97,9 +75,9 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-23T18:00:00.000Z",
       "berita": [
         {
-          "judul": "Jankat Yılmaz'dan galibiyet sözleri: 'Galatasaray'a bu yakışır'",
-          "url": "https://www.cumhuriyet.com.tr/spor/jankat-yilmaz-dan-galibiyet-sozleri-galatasaray-a-bu-yakisir-2567628",
-          "sumber": "Cumhuriyet"
+          "judul": "(ÖZET) Galatasaray gol oldu yağdı! Muşspor'u geçerek üst tura yükseldi | Galatasaray - Muşspor maç sonucu: 7-0",
+          "url": "https://www.fanatik.com.tr/galatasaray/live-ozet-galatasaray-gol-oldu-yagdi-mussporu-gecerek-ust-tura-yukseldi-galatasaray-musspor-mac-sonucu-7-0-2649225",
+          "sumber": "Fanatik"
         },
         {
           "judul": "Fatih Çardak: Bu maçtan alacağımız çok fazla deneyimler var! | İZLE",
@@ -132,6 +110,50 @@ window.BERITA_JATIM = {
           "judul": "Darul Takzim FC vs Selangor: Dominasi JDT dan Perburuan Tiket Asia Selangor FC",
           "url": "https://www.inforiau.co/darul-takzim-fc-vs-selangor-dominasi-jdt-dan-perburuan-tiket-asia-selangor-fc-40570",
           "sumber": "Inforiau"
+        }
+      ]
+    },
+    {
+      "kata": "jadwal sholat",
+      "volume": "200+",
+      "tanggal": "2026-12-23T21:00:00.000Z",
+      "berita": [
+        {
+          "judul": "Jadwal Sholat Palembang Hari Ini Rabu, 23 Desember 2026",
+          "url": "https://www.detik.com/sumbagsel/berita/d-8808743/jadwal-sholat-palembang-hari-ini-rabu-23-desember-2026",
+          "sumber": "detikcom"
+        },
+        {
+          "judul": "Jam Berapa Adzan Maghrib di Palembang Hari Ini? Simak Jadwal Lengkap 22 Desember 2026! - palpres.disway.id",
+          "url": "https://palpres.disway.id/life-style/read/785902/jam-berapa-adzan-maghrib-di-palembang-hari-ini-simak-jadwal-lengkap-22-desember-2026",
+          "sumber": "PALPRES.COM"
+        },
+        {
+          "judul": "Kemenag Tetapkan Jadwal Sholat Palembang 23 Desember 2026",
+          "url": "https://beritajejaring.co.id/jadwal-sholat-palembang-desember-2026",
+          "sumber": "BeritaJejaring.co.id"
+        }
+      ]
+    },
+    {
+      "kata": "jadwal sholat surabaya",
+      "volume": "200+",
+      "tanggal": "2026-12-23T20:40:00.000Z",
+      "berita": [
+        {
+          "judul": "Jangan Lewatkan Waktu Ibadah, Catat Jadwal Sholat Surabaya Hari Ini",
+          "url": "https://www.detik.com/jatim/berita/d-8809486/jangan-lewatkan-waktu-ibadah-catat-jadwal-sholat-surabaya-hari-ini",
+          "sumber": "detikcom"
+        },
+        {
+          "judul": "Jadwal Imsakiyah Kota Semarang Kamis 24 Desember 2026: Dilengkapi Waktu Salat Fardhu & Niat Puasa",
+          "url": "https://wow.tribunnews.com/news/422115/jadwal-imsakiyah-kota-semarang-kamis-24-desember-2026-dilengkapi-waktu-salat-fardhu-niat-puasa",
+          "sumber": "TribunWow.com"
+        },
+        {
+          "judul": "Jadwal Waktu Shalat Wilayah Banjar dan Sekitarnya Besok Minggu, 20 Desember 2026",
+          "url": "https://www.jawapos.com/islami/2612190373/jadwal-waktu-shalat-wilayah-banjar-dan-sekitarnya-besok-minggu-20-desember-2026",
+          "sumber": "Jawa Pos"
         }
       ]
     },
@@ -182,28 +204,6 @@ window.BERITA_JATIM = {
           "judul": "Gus Ipul Ungkap 34 Juta KPM Masuk Sistem, Penerima Bansos Bisa Berubah",
           "url": "https://www.cnbcindonesia.com/news/20261223172617-4-796896/gus-ipul-ungkap-34-juta-kpm-masuk-sistem-penerima-bansos-bisa-berubah",
           "sumber": "CNBC Indonesia"
-        }
-      ]
-    },
-    {
-      "kata": "zelensky",
-      "volume": "100+",
-      "tanggal": "2026-12-23T11:30:00.000Z",
-      "berita": [
-        {
-          "judul": "Exclusive: Zelensky says he warned Trump hours before massive Russian attack",
-          "url": "https://www.axios.com/2026/12/23/zelensky-warned-trump-russian-attack-ceasefire",
-          "sumber": "Axios"
-        },
-        {
-          "judul": "Zelenskyy Reportedly Warned Trump About Russia's Upcoming Massive Attack and Asked Him to Intervene",
-          "url": "https://www.yahoo.com/news/world/articles/zelenskyy-reportedly-warned-trump-russias-195640468.html",
-          "sumber": "Yahoo"
-        },
-        {
-          "judul": "Russia unleashes deadly attack hours before Christmas ceasefire in Ukraine",
-          "url": "https://www.cnn.com/2026/12/23/europe/russia-ukraine-attacks-christmas-ceasefire-intl",
-          "sumber": "CNN"
         }
       ]
     }
@@ -3019,6 +3019,33 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
+      "topik": "Pemerintahan",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "ANTARA News",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUE54WVpuQmgta0owcHlnUTVWb2YydWVWV1ZPOFBlU2Y4dllhTERYNC03aFFrQ1VBbWV0WDdDazZkck8ybElyeVFSelV5dGJITDUwZ3R0Unp3THJ3YVBVRmsybFpFM05PTzBOdzFmaG15OEJVUGFyUWc1UVBNTVFsYnlDTVg4ZUdPX2YxcGthd3FZY3BVN00yalAtUHZxdExWbEHSAaIBQVVfeXFMT1BOeFlabkJoLWtKMHB5Z1E1Vm9mMnVlVldWTzhQZVNmOHZZYUxEWDQtN2hRa0NVQW1ldFg3Q2s2ZHJPMmxJcnlRUnpVeXRiSEw1MGd0dFJ6d0xyd2FQVUZrMmxaRTNOT08wTncxZmhteThCVVBhclFnNVFQTU1RbGJ5Q01YOGVHT19mMXBrYXdxWWNwVTdNMmpQLVB2cXRMVmxB?oc=5"
+        },
+        {
+          "sumber": "Antara News jatim",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVXFzV08wYlVGczZzWG5nVzFuREV5SEY2cFVFNmxIMW11c3Y2S1pveGgtazU5WU45QnJOYnNiSmt5UHhoX2c4UThlcERRdlJBODdLQ3lsQ3JlY3hBN050ZU8yYk5TN0hXaVVmUXBjemNhNk1tcmNQNlZRbDktZ09TeXVNSHZPbjVVbDJTSHl0UW8teWhiejJWTVJ1ajFIcldmcFZaaGxDX20?oc=5"
+        },
+        {
+          "sumber": "lensaindonesia",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPNFJ3UVVLbFRRSUE4TG9oVlF6bUlnRF93OFNhNldaWjNxWUVzMnp0RFdWdmtNb1BQRVl0Qk4wVmptOE5Ld0hsOVpwYklpa2xWeTBoOXZ6MUl0bHJ1d1ZWRVA4b1dYcVl4NncyOWdWLTMwaFJCSjJXbGNybFVwbE95UmdBWU56QnNTYnZEM3hzQWJzLWZxeUZlLTR6Y2NRWkI5c19CR193?oc=5"
+        }
+      ],
+      "dpc": [
+        "mlg-k",
+        "mlg"
+      ],
+      "judul": "Jelang Nataru, Wali Kota Malang Wahyu Hidayat Pastikan Stok Kebutuhan Pokok dan BBM di Kota Malang Aman",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNVFlYS0N6QWhRR25aSU01YXh6RTJTWmJSOHY0X2ZWUDkySExwWkdiSFRRU0h4djgzWC1KeVNZUFdfTFlsdm50NXZ4ZVFiZV93dzdWZ2ptQzR3aVhTNlU5RzZyUlRUclVQZDZXV2RjSnRaSEFfRE8zUTQzUDNOSUFEazRfSDRJQTBhX0YtbzVBYi1QMzNaa3YycTR5b2JNUlV2VlpTb3pXWlZDd0tXbExsUzhyekp6ZzBPOWl1SUphR2xLQmI1M2VSNEZNMjJSdTNQT3NZ?oc=5",
+      "tanggal": "2026-12-18T14:23:39.000Z",
+      "sumber": "SURYAKABAR.com",
+      "hot": false
+    },
+    {
       "topik": "Olahraga",
       "ringkasan": "",
       "lain": [
@@ -3874,29 +3901,6 @@ window.BERITA_JATIM = {
       "ringkasan": "",
       "lain": [
         {
-          "sumber": "ANTARA News",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUE54WVpuQmgta0owcHlnUTVWb2YydWVWV1ZPOFBlU2Y4dllhTERYNC03aFFrQ1VBbWV0WDdDazZkck8ybElyeVFSelV5dGJITDUwZ3R0Unp3THJ3YVBVRmsybFpFM05PTzBOdzFmaG15OEJVUGFyUWc1UVBNTVFsYnlDTVg4ZUdPX2YxcGthd3FZY3BVN00yalAtUHZxdExWbEHSAaIBQVVfeXFMT1BOeFlabkJoLWtKMHB5Z1E1Vm9mMnVlVldWTzhQZVNmOHZZYUxEWDQtN2hRa0NVQW1ldFg3Q2s2ZHJPMmxJcnlRUnpVeXRiSEw1MGd0dFJ6d0xyd2FQVUZrMmxaRTNOT08wTncxZmhteThCVVBhclFnNVFQTU1RbGJ5Q01YOGVHT19mMXBrYXdxWWNwVTdNMmpQLVB2cXRMVmxB?oc=5"
-        },
-        {
-          "sumber": "Antara News jatim",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVXFzV08wYlVGczZzWG5nVzFuREV5SEY2cFVFNmxIMW11c3Y2S1pveGgtazU5WU45QnJOYnNiSmt5UHhoX2c4UThlcERRdlJBODdLQ3lsQ3JlY3hBN050ZU8yYk5TN0hXaVVmUXBjemNhNk1tcmNQNlZRbDktZ09TeXVNSHZPbjVVbDJTSHl0UW8teWhiejJWTVJ1ajFIcldmcFZaaGxDX20?oc=5"
-        }
-      ],
-      "dpc": [
-        "mlg-k",
-        "mlg"
-      ],
-      "judul": "Jelang Nataru, Wali Kota Malang Wahyu Hidayat Pastikan Stok Kebutuhan Pokok dan BBM di Kota Malang Aman",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNVFlYS0N6QWhRR25aSU01YXh6RTJTWmJSOHY0X2ZWUDkySExwWkdiSFRRU0h4djgzWC1KeVNZUFdfTFlsdm50NXZ4ZVFiZV93dzdWZ2ptQzR3aVhTNlU5RzZyUlRUclVQZDZXV2RjSnRaSEFfRE8zUTQzUDNOSUFEazRfSDRJQTBhX0YtbzVBYi1QMzNaa3YycTR5b2JNUlV2VlpTb3pXWlZDd0tXbExsUzhyekp6ZzBPOWl1SUphR2xLQmI1M2VSNEZNMjJSdTNQT3NZ?oc=5",
-      "tanggal": "2026-12-18T14:23:39.000Z",
-      "sumber": "SURYAKABAR.com",
-      "hot": false
-    },
-    {
-      "topik": "Pemerintahan",
-      "ringkasan": "",
-      "lain": [
-        {
           "sumber": "lensaindonesia",
           "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOVDhWY2hwUGlUQW51Wl9kQWh3TGJFSzZXVFAxVDdPVVhhd1h2TU5pNm5RNlhMNzNPNGU0cUNNaFAweFFjXzhwdjBxZkZHb1ZsRlI1X1AwakxlbHFDRTVuYUFiNFVBQlFCTmIxam5XLWdBWXV2UmM5cm1CRmt4Z2RJVHR2dURkai1rdEtjRXlFYkltU2ZmMkotWURtTTRac0xCSTR2NXA4QVRuOElMY05VZHVKbGZNSVpNc2tKbDg4YXFIYzJUQk51MVJtNklINVl0b1hNR2NwVWFfYXM?oc=5"
         },
@@ -4189,6 +4193,22 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
+      "topik": "Ekonomi",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "Jatimnet.com",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPMmREdExYZWs5NzA0MkhfdVAtV0UwS0JldnAwYkNwbzFuZ0c2Y1M4LVVtTDZacjdEVjEtekk0enRlempTbmVJLU00SktPaS0wallOQXZSbTVFSDZpdURkdkpGV2pBN2FsbjEtTC1YSlpnSGlYbkpCQXktek91ZXQ1WURJZnZZYUw4Y0JHTQ?oc=5"
+        }
+      ],
+      "dpc": [],
+      "judul": "Harga Tepung Tapioka di Jatim Melonjak hingga 219 Persen, Khofifah Telusuri Penyebabnya",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNNnZIc1YwdE9OMGZ5Z2VhVGwxb2VvMjZyQWQycGtVa0RMOVhCV2NIMGRfYXBpR0FsdGZLU0VMMnVzeEhic0VvamRlZS1yMFhpcUZYUVhRd2ZscFF4eHRTRV80Qnh1UlhrSHk5dmp6Mk9iSEt3NVhHR1YzUFAwdmZwbTdxV2ZJZ0JOSE11bkZQUk1BWHQ5N1ZYLU9PVWtEcmFyOHc4MV9QQlp5T243ZUp3b1gtMy1qMGFKdUg2ZWNsWkw0bERLRG5NekYzSFFQbHEyNkw5dU9R0gHbAUFVX3lxTE1qSnd1Z2VuYll1WkQ1UF9SZDVyaUViRVNYbm01R1VkVmxSNDBZWUNhNkVEMGNteUJWa3N2NllfTzh0cFM2R1NxTVFFaXJaZ1U1MllWbTZSMF9wbndHdGZ4R2hNQ2dNVjNXeTRsTldpVnZYdGstSnFOd2xCbVNmRHMwMDFDekpPempfU1RWd25JclNjU0ZZX2JEVXNQMDVKcy14LXlkVUt2ZTRObThXc1FOSzBIdDQxZWQtZkNxM1hkVFZ5dDVqN1ZIdW55Wi1QdzVrYXlmcTJjczd4OA?oc=5",
+      "tanggal": "2026-12-23T12:49:58.000Z",
+      "sumber": "Radar Surabaya",
+      "hot": false
+    },
+    {
       "topik": "Bencana & cuaca",
       "ringkasan": "",
       "lain": [
@@ -4204,6 +4224,24 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQeHgwS0xiclZVU2o1di1XN1I5NkpLV2tWeHVhcFB4N1BYR3NRSVJUSEllZVVfOUxYXzdWbWVXMl9lTGZNakpyZHlfd3dXOHVGZ0pzNFpkRU1wbVpRUDZjaDcxN2hnQVI5bVNSbGFqYnNQUFJ6WGkxSC1Ca056Y2RKb2VsMTNRWXlzZjBBclZHazF3ZGNm0gGaAUFVX3lxTFBGR19aS1JxZU9kU1doUTBJM2c5a1h6cUxfd1RZeks2SUhRYk5kejN2YWwyM01RUVhLLUI5LVpHaF84X1dTWDZvanJSQTZESDc1QkViNlpQT2RjQnFYb1RjenQ0TC16UHdkanQyY1l2ZWM1aTR5N1VEd2JaNmdPVUI3Si0xUlpGLVJ0alJiQ3NnaDlfZFBFTnJTRmc?oc=5",
       "tanggal": "2026-12-23T11:52:00.000Z",
       "sumber": "Kompas.tv",
+      "hot": false
+    },
+    {
+      "topik": "Bencana & cuaca",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "SURYAKABAR.com",
+          "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOQ2hhbXQ4MUNnSGZRX0lQTmhaLVFKUDRKREl6eURJQk1pN2hPOXUtSTV4M21fT1pXZDJLREFCZEQ3QmVjZjRkQzZrRm4tRE1nZERKa0ZCZjNZQ2pUUS1UMkZZYmVCT3JZMms4N2ZHUThWYzdwRVJkdm1Nb254alVEMGsyYlFHVVB2ODR6U3NNcGlUa1VMVDJ1TUdwak54UVVWejYwT29OQkFfQWVzdmRIVXlSQXM2R2VjeUhodFVSMmU2bVpmTm1RTldoMnI3TGRCNF9INmZlWENtTjhOMDVXUlh0azFWcTBvcWd6elp4V00zdng3eGc?oc=5"
+        }
+      ],
+      "dpc": [
+        "sda"
+      ],
+      "judul": "Wabup Sidoarjo usulkan pembangunan embung tiap kecamatan atasi banjir",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOTW9fQ183VEFVNWNFY0t5SkhIeU5xQnVZaXhFaEVmTkloR0dkLXMtWW1fb01qVHJUMUZNbmJVbVdDVHpJQkZ2ZC1ic0VkR2lOSXhLOFZBaHdfVnNzOGxlRGVYRXpHR1lud2pLSzlpaGRsY1BUNllGd2FITWNZQVAzYjlZZTV2R2hLem9RODk1SmRSZkJqSEViX240akpWejR0QXIwZ1FHUjlGVlYzZ2hrRzdITdIBuAFBVV95cUxNZkEwUFpqZDAtSU5wU3ZQMU9SLTlPYnAxajN1YzNCbjZmSU42OTZjZnBJdGhFX250UG5pS1R6TTJ1N19VLWF0N2hBYzlvbkFFWUdQTEdidHhCVlJsOGN1eF94UGtMODRnTmxsTFdkWWhMSjBRVGt4YXZFN2dWRkhvMEZ4WVhxcFA1Ymw4b2drdzFyMi1fdl9rYi1PWGcyMjJhUktCVUlKVmNhWHZnYnN1VG5acjZtZGxX?oc=5",
+      "tanggal": "2026-12-23T11:48:37.000Z",
+      "sumber": "Antara News jatim",
       "hot": false
     },
     {
@@ -4442,6 +4480,22 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
+      "topik": "Olahraga",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "Detik Sumsel",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQNThQc1N3cHNSUVVHSjNieGZySExfdGdEcFozYzNpMDN6VnFsWXpoN2l4VWs4dTh0bUJKQm1nbWFZdU9ueF8zajhnQzF1MzNKaTJBc3lSNnVZZWZVbU1CMU9tRHZSdEdnMEFZYUR2Q3p6T2wwOFQ4dWtIOTBNOTJJZUNGMjFNMENaOWp1UWVrQ2RDWFRNYW5mVHVrTjVheFNUYWQ4TnNyZElSVUIxRkRlb2Rsb9IBuAFBVV95cUxQVWJiSzdfejA3SkU3QzVHdzZHSDAwWnNyUEVvc0hKVVk2TzJIaEpsSlBtcjF6TkVSalE5QWpaOVpiLU9OZXRvNnpzZUYweDRDakJ0M2J4dWJoT1FfU2J2NksyOEVPNjJOaURSTFZ0UWZlLUxhcHlNcHFTVkxjUHptbFZwaEZlNHV2OEpmQUpQYlk3TktHTUUzNTh1UkFRSHp6ZVR5S3hEYzBLenFFMFduUzNHeVBPb01B?oc=5"
+        }
+      ],
+      "dpc": [],
+      "judul": "Persita fokus pulihkan fisik untuk hadapi Madura United",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQTzN4d2Jfckd4S19vOE1KMUV3cVRjbEpTN2JaYnRma1YzZDVlb3FEVS1MRzktRGJfUkVvNlR4eTVERURYNnpiMk9iajNDOWtCbmdiZTN2VEw3cGFCTlNzcFJkQ1FUOWxheHp1NExseENOZS1QR3I3RUdyMVpWTkIyd3JFUmpvXy15dGJOb2V2VFlJaUtGNTBFbmR5eVlDb25P0gGgAUFVX3lxTFBPM3h3Yl9yR3hLX284TUoxRXdxVGNsSlM3YlpidGZrVjNkNWVvcURVLUxHOS1EYl9SRW82VHh5NURFRFg2emIyT2JqM0M5a0JuZ2JlM3ZUTDdwYUJOU3NwUmRDUVQ5bGF4enU0TGx4Q05lLVBHcjdFR3IxWlZOQjJ3ckVSam9fLXl0Yk5vZXZUWUlpS0Y1MEVuZHl5WUNvbk8?oc=5",
+      "tanggal": "2026-12-23T05:37:17.000Z",
+      "sumber": "ANTARA News",
+      "hot": false
+    },
+    {
       "topik": "Transportasi & infrastruktur",
       "ringkasan": "",
       "lain": [
@@ -4478,57 +4532,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbW5SbTQtd0ktNWd0V080eGk1ZGV1aHVGTUEwYWNiYWszUy1QWHMxRmo3cmZBSl9UUFZnNDNoY21wSmxlell0QkZGSjk0T3JFUGc3d1Fpald5UTdGc1VramxacUtUQ1NGU2dPbXpRN1cweUtzTF9UT25YZ3dnY0FZZXpzMF9lb21pdEJrQTNyTEVRTXloOG9mNXVFUUE5anhsOVdWQ3dwamx4dw?oc=5",
       "tanggal": "2026-12-23T04:29:55.000Z",
       "sumber": "Jurnal Jatim",
-      "hot": false
-    },
-    {
-      "topik": "Umum",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "indoposco.id",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNUJlQVdoQVp4TGdWNW9oTlM4ck1WZkw1V3M3d3RuOGxLV3ZxTkNZV2l5QWVLcVFWSW1kcDNZNUFZMUppSkFQRkhCZ1pma3pTNVI3Wi0tSnNONk9ZOE80WEU2NWxwdm5ydmU3YlJ2U1VybW9yYkhSdGE4Wl9mMml2T182TE1RSUluaWdkTHdpNHNVbVYxbi04cUFOQ1g2dE0zUGVLNVRQLThnNzVsX0Iweg?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "Head to Head Madura Vs Persita: Laskar Sape Kerrab Unggul Tipis",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVFNMeGRUQkYtTTYtNXNmVGU3WjhNbXB5ZnVFRHdkSEhfbWQyQW92aEhwQTlENk53N3RKV0hKU2VsYkFwUTJJdU1xeDVtNDN5OERKeGpDWldUd3JLLWNZU1UybDlQcWhOcUI3ZTJVdXhOZFZFeDdQWVFIR2tEYnBqb2xaSWZQS2g3ZmhLZjk0SGVNLWIxNV9HeWtwdkZpb3c5M1dEcldLYWJXZmNReVVr0gG0AUFVX3lxTE8tZXIwaVktemFFbE1pT29sdWFSRlA0d1FyeHNBeHhocFlEVTdsaW84OW1qOEJsa0ttSUJVbzdUZloxRnRHQUQ5TEFwUjhIWnM2RWEzQ3VLTUUtckpVNmZWdlhlMUp5TmlyRXBxQWFMZ1Fvd2JTZC1jS094cDhTbjVRMU83MHJoc0NLS2lmck84VVdEWDgxaVVQLV8wNmstcGpBTFVJZDAtTVRpa1ZCRGg4UG9KcA?oc=5",
-      "tanggal": "2026-12-23T03:45:01.000Z",
-      "sumber": "detikcom",
-      "hot": false
-    },
-    {
-      "topik": "Umum",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "bmh.or.id",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVXIxbThjUkZwbGpSZ19iVnBELWRBLXFWNVF5Y19VX01zZkUwd3I1TkZTRk5jTkR0bG1jWm5PQ0NtcF9QSlNCVTRYamYyekN2S3p4YzNPVldhb05HMjZ3dGhGcGJrMmFTX08xS3RCQkl6X2FqaHVac1c1WlhXaFo1bzJ4SFh5aU9KemVmMDJUODd0cmw1bi1QTkczaFI4YWFFR1ZqaHhwMlJzRVVOSkgwcENUc3FOZzZTV2NLTWp3?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "LAZNAS BMH Resmikan Sumur Bor ke-312 di Jawa Timur, Hadirkan Air Bersih untuk Masjid dan Madin Ar-Rohman",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZ3M4dV9BTEJaVm9aM1lqWktjY043elJQQ3Y0UFdmN2JwU09FQkdWVzNqWnlqZHp3WmdlUlZOUEZHSVZyelZwU1BlOFJHTHBHUVlaSnBNSVh5N25tYzVlOGZXVWE4Z0VkMWY4eVFtbWNmZE83SVBaeW5ZSUhENmY1M0pNRGk2MFRud3FYT2RBczRNWFRROHBjTnI0dHB5X1gybmt0WlF6NU05WFQySXBiT2dFS3VjU1dqaHp5TUViRQ?oc=5",
-      "tanggal": "2026-12-23T03:35:47.000Z",
-      "sumber": "BMH",
-      "hot": false
-    },
-    {
-      "topik": "Umum",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Website Resmi Polri",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNLWktRDB3V01CaW5pU2tsWVN1YmJWQ0RzSm55Tzl0bnZaQmZVVkhJN2JTejFabWpEZ2ZuVDlEbTVHU2NvdXNDcVYzdGh6bGxPZDRoWVFsaEtaajJwNVdDTE5UODd1MHpQdnBhUW44MEVZM1BoWWVESE04WU9YTm45UVI2bDJsYkYzN0pwRzJSN1VxWlVXQ3NncmoxUFFIVGM4aFJGa0x2RWRPTEFYYXA1dkFvWXl6TWU3RVNUcWx3?oc=5"
-        }
-      ],
-      "dpc": [
-        "kdr-k",
-        "kdr"
-      ],
-      "judul": "Dukung Kesiapan Pengamanan Natal dan Tahun Baru, Saka Bhayangkara Kota Kediri Ikuti Apel Gelar Pasukan Operasi Lilin 2026",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOOVFDWDhBR0xod1ZQRkwydjZEVmJwelZ4N3ZCZ2VMN3RUNVlsa3RiN1Bia0pJZFlVZnB6UENsOF9aV1lrY0VUakkwUkZDdXFad1ZkTkppM183M0dqcmJ4RnpOam5RQ2I1LTRnT1NOalhsem9PWnh1NnU2Z0hUZkZJcWM5al9KMHB2ZTZjVFNCODhGRGRfZVItXy1oZXltN2d6YXNFbUtqSnJQQkwxZzNLSVRULU1YX0VYYWp6Q0NoWDhvZE9kdENNR2xub1k2bl9rbE9uNjJaTQ?oc=5",
-      "tanggal": "2026-12-23T02:38:52.000Z",
-      "sumber": "Warta Pramuka",
       "hot": false
     }
   ]
