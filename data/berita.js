@@ -1,8 +1,21 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-23T07:57:38.030Z",
+  "diperbarui": "2026-12-23T08:50:15.623Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Jatim",
+      "topik": "Pendidikan",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [
+        "sby"
+      ],
+      "judul": "PKB Surabaya Gandeng Komunitas Lingkungan Hijaukan Tahura Jeruk Lakarsantri",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQb1RYU2VDZFhfR20tckdzY3V1OEZpVUFyRkpIQW9ma3FHTzVla29Tbm1WRDFnaEZjMmowa01XSGl5Zm84Z1JWbnA4YzNBQnVqaHJxSk1CNzNsNXJ3Zk1nRkhHdkMzcFowaFQ2ZjU0RXpndVhCdVVnMVRZYjdxV3M2MUlwNUo5MkFqd292bmtxX2RjZHN5aVRPLV9HSXlFSFB4a21USnF4R2NXaUxWOU52SjFlcU1wd3FxZkQ1OHZjRGViMzhqN2lFVW5B?oc=5",
+      "tanggal": "2026-12-23T08:39:59.000Z",
+      "sumber": "Surya.co.id"
+    },
     {
       "cakupan": "Jatim",
       "topik": "Politik",
@@ -173,6 +186,10 @@ window.BERITA = {
         },
         {
           "sumber": "times.co.id",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSnQtVWd3c244T2pIc0EtZld0ME1KdnJZWmJSV1ZLQ094Mm9oM0dDNE9vTV9PNUJHVTVNZGNIeTQ2QnJQbFQ1dk1paHdDaEZPSDhKY3hYQ1lIS0Ytd0lnUVNkV3YzVUtDWFFXSW5aSkZsbDB4Si1VbFBHUFoybTd4ckhCWFFyZDFFTG16dF9KTDZIQlhtVXdN?oc=5"
+        },
+        {
+          "sumber": "TIMES Network AI",
           "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSnQtVWd3c244T2pIc0EtZld0ME1KdnJZWmJSV1ZLQ094Mm9oM0dDNE9vTV9PNUJHVTVNZGNIeTQ2QnJQbFQ1dk1paHdDaEZPSDhKY3hYQ1lIS0Ytd0lnUVNkV3YzVUtDWFFXSW5aSkZsbDB4Si1VbFBHUFoybTd4ckhCWFFyZDFFTG16dF9KTDZIQlhtVXdN?oc=5"
         }
       ],
@@ -3076,17 +3093,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZTN1YllFcnIxTDQtWlFLNzcxQ0J6a21CODlLVUJyOFdnSTdwQzc5UFF2OVV4cVgtTHNmclp0OWtrVGpMdThNTmJYYXA1cjBfU1Zkd1JMVjhPd2o1OC0yMmpMckt3bnREaWJwbi1DR1lNYWEwLWtwNTFHOFloMWlMNFNlUEctd3g3QnhQSC1BVWVjVHlwNXJqTmZPZTJsRGxmMDNZRno3alJCOW5SdGlpVFQyQnBraHdr0gG-AUFVX3lxTE9WZmx5VGNIMWN6NjZwUHNzLU5Zc0FQVDdyREM4TnpDNE4xaXVnTE9pN0FEOUJDZ0hvbzFZbV9GNHNGNjNGcnRPazJtRmtZRkNadUVlT1IydG5DT1lvWjFKN213a2NQbHJlMW41d2ZXc3BWN2d5dzNMZlozUTR2TkE2ZW94Y3JsS2IwbnIxWDlFNlhIOUZTSWNHXzBPUURWYThEVUt6dFVLaUk0SDdGOUR6UzBfMmZjb3lnZDh4cGc?oc=5",
       "tanggal": "2026-12-16T09:00:00.000Z",
       "sumber": "dialeksis.com"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Gus Halim Minta Bongkar Aktor Utama di Balik Jaringan Judol Internasional Hayam Wuruk",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOUUhWMEtRX3FrWWpIc2hhcVVBVE9kWF9Lamp0cW9fMlc1Z3JOWTZSUW56RVJSQWJPREdtSkIycEoxZWJpeFY4cEZHTF9oY2ltYkpBcG5WRkE5ZFN6RXdiTWhVdnk3akU0VXZrR2IzZERQcW1BSXBqVEhENGlxeVphbkE1N1NkSlQ2VVhUNExCVzhLQl9tUU1mQV8wSTVXQk5KS3MxS2pJSUdoeHByRG9uQXQ5X2psRktoVURkRThZY3hTZw?oc=5",
-      "tanggal": "2026-12-16T08:02:00.000Z",
-      "sumber": "Radarbangsa.com"
     }
   ]
 };
