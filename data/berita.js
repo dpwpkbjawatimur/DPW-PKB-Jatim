@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-23T02:42:44.878Z",
+  "diperbarui": "2026-12-23T03:42:07.450Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
@@ -190,7 +190,12 @@ window.BERITA = {
       "cakupan": "Luar Jatim",
       "topik": "Kemanusiaan",
       "ringkasan": "",
-      "lain": [],
+      "lain": [
+        {
+          "sumber": "FPKB DPR RI",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxObXhyTFZTQ2o3eHR2dVJtdk9RdUFWR1hjbVdLOEhGOGxzVWE0SjNfcWFQOHhWME4yLWVwTm05WDFqZmsySzhKVERQR2habDYtdXkxck5SWVNvUnZwZndERDMzajVLQncwdHRZeDU3Zm5qd3JMVWN3NnZYbm5BSEFUYXl2SEZIRW51TG9uNFRsSTVrbmFJNFAxMkhZYkNUcGMyZnJPYl9SNmFRa2kxU24yZzRBVGZ6TmlVSWtydTJuYw?oc=5"
+        }
+      ],
       "dpc": [],
       "judul": "Posko Sahabat Rakyat PKB Nilai Sukawangi Layak Jadi Lokasi Prioritas Reforma Agraria",
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPXzNpSnRyb0R0NjE3MGNDS1ZKc2x6VUU4RWFaZGhoR2tzOFdRMzVILUJDQVYzbXY2MXkwMmJnaGowbVdxZDRYQmFBRFdQRzJIZHVITUVEaDhjZDByckN6RDJYZzZZUnFHTU9KQ3NRck1FV1VYNUlraGx0dUlkdHQ1Mm9DUGxVd2lETEpNUjVjTjE0WWwyQ0w2TDFIMEw1c2FCZENwS1hhVDdfQlRBTVN0WGVIU3lXOTdWc3NYQjZUVmM5NzZTMnpaMjRn?oc=5",
@@ -3112,28 +3117,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZ1Y5cERSOXI1YmgwOTBIaTRYYjNHcVkxd09WbW4yODk2RjZsb1laNmh4TTZ5X2c0S0g5MFlaa1Zpcl9FQ25YVW04VmU4MHBqM3RqVTZ3QmZCckI3YnhLTHlqRnlVR1R1VFVyWUh6RkR5SjBEYV96bzAzMUdNcTlIeURBWU8zQVlpbWFwWUdHdzBOUE1Tb1B4OWtNcDhIV0pXZFNveWFhTXNpblNaeTF6RnBTc1JHYUsxQkk4?oc=5",
       "tanggal": "2026-12-16T03:47:08.000Z",
       "sumber": "FPKB DPR RI"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Isu Intrik Istana Era Prabowo dan Jokowi MAKIN MEMANAS! Jazilul Fawaid: Sejak Zaman Ken Arok Selalu Ada Musuh",
-      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNNzUzYUNERkh2N1NRRzJUbFFZczBFWDdUbVpwRTRURmpSdnlIdnJyV1pGUEF4bXVCbDdQVHZ1UVE4Uzk1Vlgzd3pZYVdOX2ZwQ3hfN2w0T2ZRcGZSSTlZU08tcUh6ZVNick9SNHg0cFc4UWM0TUNLSmpiT0FlczZ1aXp2SkZoOEZtMjN3YkZOQUYyNmhWNXFOMTM0SE9qUzFmbHZkcTUtTzZINDZkN0x2eFVCdl9kNmFCWmFDYmVlVlVmb1ZCeEhvaXJhclU5Q1BKNExvQ3J4NFVhRXBiSGVvWXZRRUZSb2dlNzE1M3FPZ3B3NzFpT1JJLUp3dlNfaTBPU0E?oc=5",
-      "tanggal": "2026-12-16T03:20:00.000Z",
-      "sumber": "Mantra Sukabumi"
-    },
-    {
-      "cakupan": "Nasional",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Cak Imin Minta PKB Terus Berpihak pada Masyarakat Lemah",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOT2Z6bkNFSi15NHl0S0FYN0Y3VGh1Y1dWQ18zdXRPVXZqWGlRR2hLUkU2Zkk0OEotanpob3FKbWZLUFgzbWtqTlNYYkZPWEVGQTVtNjR0OEFIRnF6TUctTXhQaklnQnhuZEJKTWF1WnlnUV85RVMyRVhTSDhLbTNGckZyRDU3Y0JHT3J1SXZHZEhtQW1kcmZHbWR3aEZkT0Ja?oc=5",
-      "tanggal": "2026-12-16T03:10:00.000Z",
-      "sumber": "Timex Kupang"
     }
   ]
 };
