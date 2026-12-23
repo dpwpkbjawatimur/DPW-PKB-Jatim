@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-23T14:43:51.218Z",
+  "diperbarui": "2026-12-23T15:40:26.643Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
@@ -954,6 +954,19 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNVy11MTh1M3lTYzJ3Vmd6c2FRaGZGTEhTQ0dCSThBT3lydnJab01xWmNqT0hZV0pOVm12WFFKVEd1VG15dURtbmhrVzNfcUs5bzAwZktLd05nQ0JBRWg1a0gtWnRZUWZobGhvRzlCRzNfbjQ3MmFfZ25YNlZfZUdpWWJpd20wN05GUVh3VGVOMWtwNExuOTJGdExIZlg3OVl5Wl83QlpOTWVPMTBieDNmZ3RpV2owck5kX0tXS0Z5QQ?oc=5",
       "tanggal": "2026-12-22T03:11:00.000Z",
       "sumber": "suarasiber.co.id"
+    },
+    {
+      "cakupan": "Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [
+        "pon"
+      ],
+      "judul": "KiBee Project PKB, Warga Pakunden Ponorogo Bersihkan Sungai dan Drainase",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOanA1Mk1xcXNzajhKcmRDQXdmbmJ4U0xPVndCWXJUYlhlRGkzenZ4c3FmWDh2NXE5N2R2X3ZsRnZZMG5XUVRWV2VNemtQMTFKcV9VaGtvY04zME1vM3JVcXQzTmwxT29tM0VhNVpTaVFaQi1CdWpSYkx0SFhHN3g5UDVUdzM3MzhPdHJoSEE5WjAyUnZpR3Npd1dwN0tpS0ZZRjVpRWFiWXFnTjUyM2xBSS01cVFYUkxFSDRMX2h4Y0XSAcYBQVVfeXFMTWphZ1otUGk0RHdwR1hobzZTbmlxc19SY1B6QjlhQ3hOUXVPZDlOR3FMbVp6cjRETUFOZTd2bDNheDdFMWpIOHFiaVJxYThNZmdyMDJmNlZGQTU1elN4MjhKRDVBaDN4WWNBS3JJVEVkRUtsZ3lDMFN4VXVidjQyM256T1dGS1pVOU5qZ2tVd2lTMTJPRVJBMGZYUFRZbmhsT0h2ekxRZjV6VllTOGl3eGZCZGdqcXp0ME5MclhMdDZFMjR3c3Fn?oc=5",
+      "tanggal": "2026-12-22T03:04:00.000Z",
+      "sumber": "Radar Madiun"
     },
     {
       "cakupan": "Luar Jatim",
@@ -3079,17 +3092,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPckQtVGIyYlhKbkNaZ2ZnMDNXNkM3a1F2Skt1cHQydUlXbnhXeVZ5alk1ODA3YkdtdVpMYVVEQThma3dzOHhHREd0LXV5ZVZUNVFGdk9YXzhVME0zNUZUM24yZDE5aFFuZUd1THN0TVVzdTBiZXNBRllZYXoxQjAtV0RtUnRUNXZIUkJHQ2k4UThEaGpmekVQblRrZE51cWU4QUVZRU9B?oc=5",
       "tanggal": "2026-12-16T16:19:09.000Z",
       "sumber": "SuaraData.com"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Legislasi",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Taufik Nurrohim Tegaskan Komitmen Fraksi PKB Dorong Perda Reforma Agraria di Jabar",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPYmVybkNiRFdSLVhScERhdGxqMVpOaG1nZDBjZ2xGMGZLR002clhlTFdNb09oaUFqMVNMSWxPbThoelRrZUNUN3lORnpSWmx2YUJwdXlVd2RyRGJYNVpBcFJBSFlTMU0zblNXZGEzazloanI1TTVEeFlKTnI2alJjSVpNS0tfam5pQ05iQnlKNVdoQ1BiWDhZbWtxTDJfalU1Mm05QzR5WTlQR09uc2RFRnBmZTFPY0ZVTnhQUlhLcVRWR0g4OXpZaHJVd2h1ME1maG13?oc=5",
-      "tanggal": "2026-12-16T14:55:31.000Z",
-      "sumber": "Tribunjabar.id"
     }
   ]
 };
