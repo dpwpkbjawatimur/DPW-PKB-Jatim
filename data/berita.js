@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-23T13:51:58.211Z",
+  "diperbarui": "2026-12-23T14:43:51.218Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
@@ -224,7 +224,12 @@ window.BERITA = {
       "cakupan": "Jatim",
       "topik": "Politik",
       "ringkasan": "",
-      "lain": [],
+      "lain": [
+        {
+          "sumber": "Nawacita Post",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOaGtDc19WVlpVb3pqT0Z6WGk5dWFtYnJpNWVyTUd6M01pc21nNVhQU2ptRFY5T25fNjdlT0dzaEJWQ0pFT0pVVVhybFR1UV9Bc1dBMk9WVm9rTllqcENidFBhOXFKWWx6eWZRN1pCcXc2dFZHanlsLU95eEgta3NPSzZwc1ZuQ0ZfaGdKOWoxMlNRTGIzcmVzX2tNaGF5b0t6emRMU1lvazdtVENKZWpNem5R0gG3AUFVX3lxTE12V0tqOG9Tb1NnWVlxcng2SjI0V3Q3Ul9tcTJpZUNvakE2a2RhWmZDVHg4TEp4RENfWGRTMmNEazJhTklDRmZoaTQ5bHNsd3FDUllDbmdib3FQVEhwSGEtZkRCQ3c4dXN1WWVXX293TDM3YWs2SlpvRTBhWm9qMElEa3VjZ05tNXVoOW1RY1ljUXJWa1RsbGZRdkpyTjlRbWNBZHFMc0pJOUNyNVFtaVNGaFRVM0Q1MA?oc=5"
+        }
+      ],
       "dpc": [
         "sby"
       ],
@@ -2479,6 +2484,17 @@ window.BERITA = {
     },
     {
       "cakupan": "Jatim",
+      "topik": "Legislasi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Fraksi PKB DPRD Jatim Soroti Ketimpangan Harga Telur dan Pakan pada Pembahasan Raperda Hilirisasi Peternakan",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZS1USzN4Z0FselVyTDNXM19CTUhTM3FXdl9aZmlLN040akNtNkJEQnoxdGJoQmRibFowWDhYUzAtcW93Uk04YWdWc1B4WEF0eTE4RFNHLS1oWUZEbUtKM0ZsR2hMWFpBTjlHUUp0YVJSbzNSZUs0ZklJRjZCall4UWVzTmRzTnhpOGVmbWE4enBxNV8xTjF2YWZyMFZMcHl6UWFZUVlSVWVEaGtYeEJuZGluTEZ2UDJZOE01RW41MUlLS2pGc1Iw?oc=5",
+      "tanggal": "2026-12-17T16:00:02.000Z",
+      "sumber": "TIMES Network AI"
+    },
+    {
+      "cakupan": "Jatim",
       "topik": "Kemanusiaan",
       "ringkasan": "",
       "lain": [],
@@ -2906,6 +2922,17 @@ window.BERITA = {
     },
     {
       "cakupan": "Luar Jatim",
+      "topik": "Organisasi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Partai PKB Kota Langsa Gelar Rapat Konsolidasi DPC-DPAC Dan Banom Dari Lima Kecamatan Di Kota Langsa,",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPUmpBbkpzcThFZlBBUFo4SGI4U0gwaVN5R3RpZlM3VnlkR2R3ZVBLS1dvTFpGU1pzcGtrcFduYlNPRGhidlNPNzlaTFJJamQ1NW81U3BQUVdVSkFvamZPZ3JreEczVnl3VGpTVmlkSVk5RmtHaDFtZUdoN1RKSzFOU1IyVndnSzNZVzhFdkpIa0ZSUTg4SUpGa2NwbV8xWGEtUmpCcFJMN2JWSXdEWkdGdHctU2RveXBEQXUtMg?oc=5",
+      "tanggal": "2026-12-17T04:29:39.000Z",
+      "sumber": "1Kabar.com"
+    },
+    {
+      "cakupan": "Luar Jatim",
       "topik": "Politik",
       "ringkasan": "",
       "lain": [],
@@ -3063,57 +3090,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPYmVybkNiRFdSLVhScERhdGxqMVpOaG1nZDBjZ2xGMGZLR002clhlTFdNb09oaUFqMVNMSWxPbThoelRrZUNUN3lORnpSWmx2YUJwdXlVd2RyRGJYNVpBcFJBSFlTMU0zblNXZGEzazloanI1TTVEeFlKTnI2alJjSVpNS0tfam5pQ05iQnlKNVdoQ1BiWDhZbWtxTDJfalU1Mm05QzR5WTlQR09uc2RFRnBmZTFPY0ZVTnhQUlhLcVRWR0g4OXpZaHJVd2h1ME1maG13?oc=5",
       "tanggal": "2026-12-16T14:55:31.000Z",
       "sumber": "Tribunjabar.id"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Legislasi",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "TIMES Indonesia",
-          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOM0N2OUxaSm9qbEtvTEcyeGxmTTJvbm1ROUk0MFJ5MDZpbXBZMUd3ZDMyWnF3SHRMazB4OXROR0xQbWlwVXBZSGl6TXVLaHRLU1JqZ2poN0ZoZk1kcDMzNzFwc3pTdzBKb0NjSXVLNlRoQTJFaWhwdjNzVjlGQ3JSQ2IzbjV3cnBPNkI3cWFXUWVZTmo3UWlPZ3J6bVlNU3VSZ1g3ZnYwV1hBdUZsZXk3Zm05Zm5melRPNm5SVEtaNEJFekw0N3QxckZOZTZJZUNYczh6YndGcUdMQWxTSjlUTVdqZ2FGVzg5UndPUnlxaldnLWc?oc=5"
-        },
-        {
-          "sumber": "times.co.id",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZS1USzN4Z0FselVyTDNXM19CTUhTM3FXdl9aZmlLN040akNtNkJEQnoxdGJoQmRibFowWDhYUzAtcW93Uk04YWdWc1B4WEF0eTE4RFNHLS1oWUZEbUtKM0ZsR2hMWFpBTjlHUUp0YVJSbzNSZUs0ZklJRjZCall4UWVzTmRzTnhpOGVmbWE4enBxNV8xTjF2YWZyMFZMcHl6UWFZUVlSVWVEaGtYeEJuZGluTEZ2UDJZOE01RW41MUlLS2pGc1Iw?oc=5"
-        },
-        {
-          "sumber": "TIMES Network AI",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZS1USzN4Z0FselVyTDNXM19CTUhTM3FXdl9aZmlLN040akNtNkJEQnoxdGJoQmRibFowWDhYUzAtcW93Uk04YWdWc1B4WEF0eTE4RFNHLS1oWUZEbUtKM0ZsR2hMWFpBTjlHUUp0YVJSbzNSZUs0ZklJRjZCall4UWVzTmRzTnhpOGVmbWE4enBxNV8xTjF2YWZyMFZMcHl6UWFZUVlSVWVEaGtYeEJuZGluTEZ2UDJZOE01RW41MUlLS2pGc1Iw?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "Fraksi PKB DPRD Jatim Soroti Ketimpangan Harga Telur, Produksi Besar Belum Jamin Kesejahteraan Peternak",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNNE1PbXJyYjBnbVJiT3BNTS0yeVA5dDlWYTZmNm1iVk1aUUk0Q1dsWUgtbE1qR1NQNmVNa1YxMlgxZmZDT0wxQl9yb3VJTHI1azNLOFFyc3lKQ2E4NS1HRlV3WXhNWndKS3dEQzNFTldFSjhpeE9ZaGcwUXh4b3c5bVo3WUthUGthSGtJOTAxb3pEYVdQZ1gtTjRtMjN1RFlzM1daYldHcjlmbnhPYkVPOGU3dEpXQTUtdFB6NmtWdENURWtIMnNiZDZ4WGRIR0E?oc=5",
-      "tanggal": "2026-12-16T14:35:17.000Z",
-      "sumber": "Liputan Jatim"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Organisasi",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "1Kabar.com",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPUmpBbkpzcThFZlBBUFo4SGI4U0gwaVN5R3RpZlM3VnlkR2R3ZVBLS1dvTFpGU1pzcGtrcFduYlNPRGhidlNPNzlaTFJJamQ1NW81U3BQUVdVSkFvamZPZ3JreEczVnl3VGpTVmlkSVk5RmtHaDFtZUdoN1RKSzFOU1IyVndnSzNZVzhFdkpIa0ZSUTg4SUpGa2NwbV8xWGEtUmpCcFJMN2JWSXdEWkdGdHctU2RveXBEQXUtMg?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "Solidkan Struktur Sampai Ke Ranting! DPC PKB Kota Langsa Gelar Konsolidasi Bersama DPAC, DPRT Dan Banom",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQYjhRa1o2bkNQcFA3ZE1UbExxZnZuLWRkZHJrZ3FjYlFiaGdGeERZUHZlLUZmX2t0aXdpLXpIWTZZYzFDNHNScFB5d2tyejdqaTIxZGU0SjZYVGtTbEEtVEZNa3ZOV19hTUhodjdoY2EwYlR1RmFjcVBib3VXQS11UVNwSFhnbTdzaWFQa2FKT21vQ3JOV0NzeE5ZaEVjY0xaQ0M3U0JDcl93TVZQU1Y5bjBwREtOOHZqWW9DYmxHU2xJRFpHYVF6bE42Zw?oc=5",
-      "tanggal": "2026-12-16T14:05:57.000Z",
-      "sumber": "DETIK PERISTIWA -"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Pemilu",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Garda Bangsa Jatim Dukung Gus Halim Maju Pilgub, Siap Perkuat Basis PKB hingga Akar Rumput",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxORVBhVXlndVowMWNoeGRwTjdjNy1aaWdncnZMQmNaZVkzUmNGVkFCekxBaE50V2ZLNjFCSVBwNGl4RXhvQlRDdEVBQWtZd3BNREtvWGJoZU9fek9BeXY1UjdWeUU4NlJLZmdUNzAxQXhWRC16RURXcm81THFoSWdlR3lfaEJTWEY3UnRiUFBVR3Awc0tKaUNvUkExcHJzbFVVTlV6WkwxcUg3SG5yMllxN0Z2R3NkRGNCMk9QYlFhSnMzVFRPQmxsLTJQWUY0Z0E?oc=5",
-      "tanggal": "2026-12-16T14:01:00.000Z",
-      "sumber": "Tribunjatim.com"
     }
   ]
 };
