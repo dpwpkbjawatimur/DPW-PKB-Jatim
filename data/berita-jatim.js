@@ -1,22 +1,22 @@
 // Ditulis otomatis oleh scripts/update-berita-jatim.mjs.
 window.BERITA_JATIM = {
-  "diperbarui": "2026-12-23T17:39:34.349Z",
+  "diperbarui": "2026-12-23T18:39:44.337Z",
   "metode": "Google News RSS + Google Trends (Jawa Timur) otomatis",
   "tren": [
     {
-      "kata": "persib bandung vs bhayangkara fc",
+      "kata": "klasemen persib bandung vs bhayangkara fc",
       "volume": "20000+",
-      "tanggal": "2026-12-23T11:10:00.000Z",
+      "tanggal": "2026-12-23T14:10:00.000Z",
       "berita": [
         {
-          "judul": "Persib diimbangi Bhayangkara FC",
-          "url": "https://makassar.antaranews.com/berita/647633/persib-diimbangi-bhayangkara-fc",
-          "sumber": "ANTARA News Makassar"
+          "judul": "Hasil Persib Vs Bhayangkara 0-0, Maung Bandung Tertahan di Peringkat 4",
+          "url": "https://bola.kompas.com/read/2026/12/23/20582598/hasil-persib-vs-bhayangkara-0-0-maung-bandung-tertahan-di-peringkat-4?page=all",
+          "sumber": "Kompas.com"
         },
         {
-          "judul": "Kata-kata Igor Tolic Usai Skor Persib Vs Bhayangkara FC 0-0",
-          "url": "https://bola.kompas.com/read/2026/12/23/23393838/kata-kata-igor-tolic-usai-skor-persib-vs-bhayangkara-fc-0-0",
-          "sumber": "Kompas.com"
+          "judul": "Persib Bandung ditahan imbang Bhayangkara FC tanpa gol",
+          "url": "https://sumbar.antaranews.com/berita/797102/persib-bandung-ditahan-imbang-bhayangkara-fc-tanpa-gol",
+          "sumber": "ANTARA News Sumbar"
         },
         {
           "judul": "Klasemen Super League usai Persib Ditahan Bhayangkara FC, Persija Kedinginan di Puncak",
@@ -26,31 +26,31 @@ window.BERITA_JATIM = {
       ]
     },
     {
-      "kata": "klasemen madura united vs persita",
+      "kata": "al-ahli saudi vs al-nassr",
       "volume": "10000+",
-      "tanggal": "2026-12-23T10:40:00.000Z",
+      "tanggal": "2026-12-23T15:30:00.000Z",
       "berita": [
         {
-          "judul": "Link Live Streaming Madura United vs Persita Tangerang di Super League",
-          "url": "https://www.cnnindonesia.com/olahraga/20261223132218-142-1442248/link-live-streaming-madura-united-vs-persita-tangerang-di-super-league",
-          "sumber": "CNN Indonesia"
+          "judul": "Cristiano Ronaldo makes Al Nassr 2026 Saudi Super Cup champions with decisive penalty against Al Ahli",
+          "url": "https://worldsoccertalk.com/news/al-ahli-vs-al-nassr-live-updates-cristiano-ronaldo-in-2026-saudi-super-cup-final/",
+          "sumber": "World Soccer Talk"
         },
         {
-          "judul": "Prediksi Madura United vs Persita Sore Ini: Line Up, Rekor Duel, dan Skor Akhir",
-          "url": "https://www.kompas.tv/olahraga/709276/prediksi-madura-united-vs-persita-sore-ini-line-up-rekor-duel-dan-skor-akhir?page=all",
-          "sumber": "Kompas.tv"
+          "judul": "ALL GOALS: Al-Ahli vs. Al-Nassr | Saudi Super Cup",
+          "url": "https://www.beinsports.com/en-us/soccer/articles/all-goals-al-ahli-vs-al-nassr-saudi-super-cup-2026-12-23",
+          "sumber": "beIN SPORTS"
         },
         {
-          "judul": "2 Gol Dibatalkan VAR, Persita Gagal Bungkam MU di Pamekasan",
-          "url": "https://www.beritasatu.com/sport/3050825/2-gol-dibatalkan-var-persita-gagal-bungkam-mu-di-pamekasan",
-          "sumber": "BeritaSatu.com"
+          "judul": "Will Ivan Toney play tonight in Al Ahli vs Al Nassr Saudi Super Cup 2026 final?",
+          "url": "https://khelnow.com/football/will-ivan-toney-play-al-ahli-vs-al-nassr-saudi-super-cup-202612",
+          "sumber": "Khel Now"
         }
       ]
     },
     {
-      "kata": "al-ahli saudi vs al-nassr",
-      "volume": "5000+",
-      "tanggal": "2026-12-23T15:30:00.000Z",
+      "kata": "piala super saudi",
+      "volume": "1000+",
+      "tanggal": "2026-12-23T16:20:00.000Z",
       "berita": [
         {
           "judul": "Tempat Nonton Al-Ahli vs Al-Nassr – Final Saudi Super Cup: Perebutan Trofi Pertama Musim 2026/27 di Kuwait",
@@ -58,36 +58,14 @@ window.BERITA_JATIM = {
           "sumber": "Vidio"
         },
         {
-          "judul": "Ronaldo Punya Kans Angkat Trofi Malam Ini",
-          "url": "https://sport.detik.com/sepakbola/bola-dunia/d-8811350/ronaldo-punya-kans-angkat-trofi-malam-ini",
-          "sumber": "detikSport"
-        },
-        {
           "judul": "Postecoglou: Ronaldo Bukan Orang Biasa seperti Kita, Ini Kondisinya Jelang Final",
           "url": "https://www.goal.com/id/berita/postecoglou-ronaldo-bukan-orang-biasa-seperti-kita-ini-kondisinya-jelang-final/blte39830d4d0215600",
           "sumber": "Goal.com"
-        }
-      ]
-    },
-    {
-      "kata": "al nassr",
-      "volume": "1000+",
-      "tanggal": "2026-12-23T16:20:00.000Z",
-      "berita": [
-        {
-          "judul": "Al Ahli vs Al Nassr – All-time head-to-head record ahead of Saudi Super Cup 2026 final",
-          "url": "https://khelnow.com/football/al-ahli-vs-al-nassr-head-to-head-record",
-          "sumber": "Khel Now"
         },
         {
-          "judul": "Live CR-7: Saudi Super Cup Live : Al Nassr vs Al Ahli Live updates",
-          "url": "https://www.stalbertgazette.com/classifieds/homes-rentals-and-real-estate/open-houses/2203745",
-          "sumber": "St. Albert Gazette"
-        },
-        {
-          "judul": "Will Ivan Toney play tonight in Al Ahli vs Al Nassr Saudi Super Cup 2026 final?",
-          "url": "https://khelnow.com/football/will-ivan-toney-play-al-ahli-vs-al-nassr-saudi-super-cup-202612",
-          "sumber": "Khel Now"
+          "judul": "Ronaldo Punya Kans Angkat Trofi Malam Ini",
+          "url": "https://sport.detik.com/sepakbola/bola-dunia/d-8811350/ronaldo-punya-kans-angkat-trofi-malam-ini",
+          "sumber": "detikSport"
         }
       ]
     },
@@ -114,23 +92,45 @@ window.BERITA_JATIM = {
       ]
     },
     {
-      "kata": "timnas",
+      "kata": "galatasaray vs muş 1984 muşspor",
       "volume": "200+",
-      "tanggal": "2026-12-23T16:00:00.000Z",
+      "tanggal": "2026-12-23T18:00:00.000Z",
       "berita": [
         {
-          "judul": "Jadwal Drawing Piala Dunia 2030 Dirilis, Siapa Lawan Timnas Indonesia?",
-          "url": "https://www.beritasatu.com/sport/3050750/jadwal-drawing-piala-dunia-2030-dirilis-siapa-lawan-timnas-indonesia",
+          "judul": "Galatasaray Spor Kulübü, Muş Spor Maçı İlk 11’ini ve Yedeklerini Paylaştı",
+          "url": "https://www.beyazbelgehaber.com/haber/galatasaray-spor-kulubu-mus-spor-maci-i-lk-11-ini-ve-yedeklerini-paylasti",
+          "sumber": "www.beyazbelgehaber.com"
+        },
+        {
+          "judul": "Okan Buruk: Bu maç bizim için önemli bir ölçü",
+          "url": "https://www.star.com.tr/spor/okan-buruk-bu-mac-bizim-icin-onemli-bir-olcu-haber-2061982/",
+          "sumber": "STAR - Haberler"
+        },
+        {
+          "judul": "Galatasaray - Muş Spor! İlk 11'ler belli oldu",
+          "url": "https://spor.haber7.com/galatasaray/haber/3687451-galatasaray-mus-spor-ilk-11ler-belli-oldu",
+          "sumber": "Haber 7"
+        }
+      ]
+    },
+    {
+      "kata": "al nasr",
+      "volume": "200+",
+      "tanggal": "2026-12-23T17:20:00.000Z",
+      "berita": [
+        {
+          "judul": "Ronaldo Diyakini Tetap di Al Nassr hingga Rekor 1.000 Gol Pecah",
+          "url": "https://sport.detik.com/sepakbola/bola-dunia/d-8809979/ronaldo-diyakini-tetap-di-al-nassr-hingga-rekor-1-000-gol-pecah",
+          "sumber": "detikSport"
+        },
+        {
+          "judul": "Buru 1.000 Gol, Ronaldo Dicap Egois dan Arogan di Ujung Kariernya",
+          "url": "https://www.beritasatu.com/sport/3050464/buru-1000-gol-ronaldo-dicap-egois-dan-arogan-di-ujung-kariernya",
           "sumber": "BeritaSatu.com"
         },
         {
-          "judul": "Piala Dunia Baru Digelar 2030 tapi Sudah Ada 6 Tim Lolos, Kok Bisa?",
-          "url": "https://www.cnnindonesia.com/olahraga/20261218101210-142-1440348/piala-dunia-baru-digelar-2030-tapi-sudah-ada-6-tim-lolos-kok-bisa",
-          "sumber": "CNN Indonesia"
-        },
-        {
-          "judul": "Skenario Timnas Indonesia di Kualifikasi Piala Duna 2030, Bakal Satu Grup dengan Raksasa Asia",
-          "url": "https://bangka.tribunnews.com/superball/1706792/skenario-timnas-indonesia-di-kualifikasi-piala-duna-2030-bakal-satu-grup-dengan-raksasa-asia",
+          "judul": "Cristiano Ronaldo Tinggal 9 Gol Menuju 1.000, tetapi Rekor Guinness Masih Milik Pele",
+          "url": "https://bangka.tribunnews.com/superball/1706866/cristiano-ronaldo-tinggal-9-gol-menuju-1000-tetapi-rekor-guinness-masih-milik-pele",
           "sumber": "Bangkapos.com"
         }
       ]
@@ -191,9 +191,9 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-23T11:30:00.000Z",
       "berita": [
         {
-          "judul": "IMF gives Ukraine until March to amend its crypto law",
-          "url": "https://www.thestreet.com/crypto/markets/imf-gives-ukraine-until-march-to-amend-its-crypto-law",
-          "sumber": "www.thestreet.com"
+          "judul": "Zelenskyy Signs Law Taxing Crypto Profits at 23%, or 10% of Sales for Existing Holders",
+          "url": "https://unchainedcrypto.com/zelenskyy-signs-law-taxing-crypto-profits-at-23-or-10-of-sales-for-existing-holders/",
+          "sumber": "unchainedcrypto.com"
         },
         {
           "judul": "Zelensky approves record $108b war spend for 2027",
@@ -201,9 +201,9 @@ window.BERITA_JATIM = {
           "sumber": "The Korea Herald"
         },
         {
-          "judul": "Zelenskyy signs Ukraine’s 2027 budget, allocating 67% of spending to security and defense",
-          "url": "https://hromadske.ua/en/society/276418-zelenskyy-signs-ukraines-2027-budget-allocating-67-of-spending-to-security-and-defense",
-          "sumber": "Hromadske"
+          "judul": "Ukraine Clarifies New Cryptocurrency Market Regulations",
+          "url": "https://forklog.com/en/ukraine-clarifies-new-cryptocurrency-market-regulations/",
+          "sumber": "ForkLog"
         }
       ]
     }
@@ -2572,6 +2572,30 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
+      "topik": "Hukum & kriminal",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "Kompas.tv",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQNlZFOUpmTWNtcWpJVmhFc1ZhQXdCenNJQkk1bWVGTm1TNC15NkhLU1JsZ25aSFlGS3VSazUybXNpeFRMa29MWWtIYkVPblRiTTVROTd0UGl3LV85OUgxWnVnTmExenZtblo0RDdkcHE0TmZFYlVNNnUxT2N6a1E4SjZTMlFMQWtTQWtVNzlPeDhRdnlSZVcxV1pCTnczR2tDZVZHYThEMDZtRFQ3NFpUR3I1RVBQTXZEOHdPOGhrUGVFVThQTXg3S1NMZi1wZnZCQ3fSAdcBQVVfeXFMTXQ3bkVTdjI5b3B3QmpiaE5nN2JZVkkyUFdBd1ZsekFPMUFheU50TjhPT1VtaWZCZ2FQSWFGTTJ1anhGa3IwMTFRS2Z2clJMQk82ZEFiS1pOenVRUVpIdEd2UHR5TF9nbFFXTXdyNGMzSXZMQlBVaWEySGxPTy1ncE9iNk5oNGd5dGlFUXMzSDJxb2F4alNoM0l2VHRabFhudTlPR0ZkN1hsTzVDZTZTalktYmg1ZTVUUUptbmtoTEpMWXNQdFBVV1lTUWNFRm4tc3dfWnFQMU0?oc=5"
+        },
+        {
+          "sumber": "detikNews",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxObmJPb05Jd2tJZGpHS01ndU44MUQ1SG9jdnlJY19FOE1ITFhmOTZCbHZmWFFEM0JfWmxoNnRjU0VxbGYyN242UG1TUDBjNU55VS1jNDBzb1ZhZUZTSXdBT29DTTQ5M2JHVVNYM21CQkdDdnZBMjg2Z3g0NlJRUkRNR3NGOHI0RHNzbHgzYmhlZHczZVJ5eUhkWTZCQ0xqcVNaU0c0ZjlyWdIBrAFBVV95cUxOMkVCQ2RNQkpMdHpZZDR6dEhHQV9ERUR0dEhXX09Hb082NTBsb1lDemRrdE12YU5YdXRqWjl6dTBkQ252eXdGZHpxd0NIczYwT25fRW41X2FfQnl2by1VdWMtZDNiSTV1WERoN0cwUHFsSV95dnhFbGR5TXQyRHlnYThwMS03cnVibk4xbm9SdzVqOTcxMWh2NklUM2NpU2RXc09GNHhFLUt0R3Ni?oc=5"
+        },
+        {
+          "sumber": "iNews.ID",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQzZvRHdQRURRczhSRG04Y2RMd3hqSjFrdWRaR1pWV3VRU3B1cXlTSWZGNVRXbHNXX3ZXSG5xLTc0bTNvTUl2YkN0SU9FTVRiMXBWakw5dFF3SDBnN3JESWE3UUU2WllTbFNRV2FjZXBZaVlXZndZbnhSUGtFbXl3c2t3RzFnTk00MGdkVzJ0TUJfUk9YV2xQcHRVZDN2WjVjWEpHeG1SQ3dHaHJiX3NsSjhSRE3SAbMBQVVfeXFMUGRVUE54NHhUUVNiVG1mQTlFMWYxZUpEVWdOUkg0VXVhbWM0MEFBTUViVUdvVjlZN0hYR3BodDg4dE5TZ0FvSFVUU2tENzBYQWtXdC1SaklWX3lUMzVPU2k5akRwbmRRaExWbWJwSW1UVEFFNVh3VlFDc0xCR09xd0xkSDRMSDdPbm5KTlJIbXlOaWw0LXF6QjRic2hlUkFQMUM4Vk5waTJvUkFqbjdkLVRta1k?oc=5"
+        }
+      ],
+      "dpc": [],
+      "judul": "Kapolri Luncurkan Poliran Ketahanan Pangan, Polda Jatim Fasilitasi Penyaluran 11.828 Tenaga Kerja",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPYjdwZTJicVR3aUcxNFVfXzBmS2FPN21nUk1ZZE9lQ1RVWFlCNV9odGU0Z1FYQ3Q1LVZ1cGdZQ2NEZjFLamdINmFfZE5IZnRBd0dEc0VPLWtJbllBc1BsdDFTc3NNUEVGWWFHTlJ4WnRTQjk0VkQ1R3NJQWJzR0l4SDdjNnl2TUc0WmxxNEwyRm1EcWMzcDRqM1NxM0w4aDFyNm15bjktcEdNVGotMVZONU5MRDlYSGExSDF0UlN0NUE3X3hRSUpjVDVFMlVHSTA?oc=5",
+      "tanggal": "2026-12-23T10:26:00.000Z",
+      "sumber": "Website Resmi Polri",
+      "hot": false
+    },
+    {
       "topik": "Bencana & cuaca",
       "ringkasan": "",
       "lain": [
@@ -3090,6 +3114,29 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
+      "topik": "Umum",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "PANTURA7.com",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPNDlScmFmUlI5S3cxcXkycldxODFqYV9UUnJ1aUJJS2YtY3hVME91czFIUEt0bkx3N2xrSTdsV0ZjUVNad1lkcHEtcUFmSXRaRmhqRGE3NjY2bGFtQXltT2Z6Y185UzRma2s4M0JWeXNuTXp4cjZhVXRFUjFuZS1iOXJGTEw5YjlKbnl1VWMwUFFlUjNLNUpaV2NPallwcGhuLWFTUngySEtoRWpqU0lJaHlHM0Q1M0lncnl6LWRkOFhQYldwb0s2Si1TQzhkRTdqSGQ0bmVibw?oc=5"
+        },
+        {
+          "sumber": "Radar Bromo",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOTGlkTlIzMElPV0tfY0ZnTnM1V1VieF9sWEhKMGlCamJveURuUFoxY2hUZS02TTBVQk5LOHc3YmJpalBST0R3UWM2MGVkN3Zwa01FRmZzeUZXSGNtTjRlRDlmdTAybkRWUnp6Wl9LczZObE9tUVpNcXpCZ29ZaUNhYnRxX0l1emdGU1ROXzd1cTdCYlRreGMwb3JBRWIxbnVYOE1tNDNzM1k4UDZSTm1seUl4VWJjdThWZXJ6VnBTWEN4Nm5ld2RKcjd1bl9PbUpud1dxSm5kdmM2Q0l6NDVOaHFn0gHnAUFVX3lxTFB1QzE4OVd0bC1UaWstTUxTSUFkSWhDcUZGQWUtbmU5MV9OSlctaHVSby1WdjFXcXVkMktDbHZPMVFRTW9Va0FwVUVaYzhTRjIzTU5Kb0x3UDBOZVMtMTItNGtBSy1OLXJBb29GSHhxd0U2cVozTHpWaDlrY2FSekVzRWRyM0I0YkVjTHN5bHo3NmJkR2xxUGtUVHEzNEUwckZUczBzUV9LdW5QN2laSVViS21oa3pXN1JIYXBTUjlEV1FtNHNiTkpfYlNNSDVqdGY2LTNzeHlhVU16NzR0NTU1RUJfbWZrYw?oc=5"
+        }
+      ],
+      "dpc": [
+        "prb-k",
+        "prb"
+      ],
+      "judul": "Luncurkan Bersolek Smart Eye dan Bersolek Mart, Percepat Transformasi Digital Kota Probolinggo",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxObV9ZRDN2YlcyMzhHT29tVGdIakpqaE9zRjlLNktWTkVkRG14bENvLXlqRHVDa2tCYkt2aWw3SU1LVHgxQU44WUpLUXlCS1o2M09TaVROYmc4bm9HYkRyZUxNVHkyV1B2enk0TERFUVROZXc1ZEVaQk1iT1VWRU5BR09JYWRKdGpEUTNLMVozeFhzN2wyR1VDNDV1X2NLakJHOG1rV25DcEo0VTlZeUNJUThpcDlEbzdGVjYtcF9ZZW1vckp5NlBXMXNzalpNLXVPRE01ZDZ3?oc=5",
+      "tanggal": "2026-12-23T14:41:26.000Z",
+      "sumber": "Portal Probolinggo Kota",
+      "hot": false
+    },
+    {
       "topik": "Olahraga",
       "ringkasan": "",
       "lain": [
@@ -3107,26 +3154,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOZjNpOWNFVlNBWEQ4YkNsbDVocmpZM3Q2a0tIdnZvdi1RdUpwOHJlejA5U1ZBRzVyMlVLYVc5UUVBa3l4VHdQOVBPOVJTSVgxQjk2SGNkMFFSdUQwWWR1N0hQVks5NWdSUUNzYll2Zjl4ajEtTDkzNU1DNDNTNkNiSHlMX1ltSmwtVEpYWUFrdDdlaUpabms1WG1iZHo0RUNWVzZyS0VKTFlmd2I4bDZreERUZ25oXzBrc0gxbkJkU1RTTzlX0gGrAUFVX3lxTE4yQjViaXpIVUZBX0ZuVUJvU0pTbFU2cVBGeEU4QmtnV200N0lsZDJTeVJWZGtkLVFuUlRwRVBRUTJWLWRYRURLYldvbkRLWmM5RVFfeUxyc05iODFXeTNvWlpjUHZTWHhtZzNKampuSjFOTEJ2Ylc0T2F4MWROOFZvZHJDNzVUNnVma0cyaEJDWXNiS011a09UQWF6NFJxcG9hS2I0VkFKYzFkbw?oc=5",
       "tanggal": "2026-12-23T13:21:22.000Z",
       "sumber": "ANTARA News Banten",
-      "hot": false
-    },
-    {
-      "topik": "Hukum & kriminal",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Kompas.tv",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQNlZFOUpmTWNtcWpJVmhFc1ZhQXdCenNJQkk1bWVGTm1TNC15NkhLU1JsZ25aSFlGS3VSazUybXNpeFRMa29MWWtIYkVPblRiTTVROTd0UGl3LV85OUgxWnVnTmExenZtblo0RDdkcHE0TmZFYlVNNnUxT2N6a1E4SjZTMlFMQWtTQWtVNzlPeDhRdnlSZVcxV1pCTnczR2tDZVZHYThEMDZtRFQ3NFpUR3I1RVBQTXZEOHdPOGhrUGVFVThQTXg3S1NMZi1wZnZCQ3fSAdcBQVVfeXFMTXQ3bkVTdjI5b3B3QmpiaE5nN2JZVkkyUFdBd1ZsekFPMUFheU50TjhPT1VtaWZCZ2FQSWFGTTJ1anhGa3IwMTFRS2Z2clJMQk82ZEFiS1pOenVRUVpIdEd2UHR5TF9nbFFXTXdyNGMzSXZMQlBVaWEySGxPTy1ncE9iNk5oNGd5dGlFUXMzSDJxb2F4alNoM0l2VHRabFhudTlPR0ZkN1hsTzVDZTZTalktYmg1ZTVUUUptbmtoTEpMWXNQdFBVV1lTUWNFRm4tc3dfWnFQMU0?oc=5"
-        },
-        {
-          "sumber": "detikNews",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxObmJPb05Jd2tJZGpHS01ndU44MUQ1SG9jdnlJY19FOE1ITFhmOTZCbHZmWFFEM0JfWmxoNnRjU0VxbGYyN242UG1TUDBjNU55VS1jNDBzb1ZhZUZTSXdBT29DTTQ5M2JHVVNYM21CQkdDdnZBMjg2Z3g0NlJRUkRNR3NGOHI0RHNzbHgzYmhlZHczZVJ5eUhkWTZCQ0xqcVNaU0c0ZjlyWdIBrAFBVV95cUxOMkVCQ2RNQkpMdHpZZDR6dEhHQV9ERUR0dEhXX09Hb082NTBsb1lDemRrdE12YU5YdXRqWjl6dTBkQ252eXdGZHpxd0NIczYwT25fRW41X2FfQnl2by1VdWMtZDNiSTV1WERoN0cwUHFsSV95dnhFbGR5TXQyRHlnYThwMS03cnVibk4xbm9SdzVqOTcxMWh2NklUM2NpU2RXc09GNHhFLUt0R3Ni?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "Kapolri Luncurkan Poliran Ketahanan Pangan, Polda Jatim Fasilitasi Penyaluran 11.828 Tenaga Kerja",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPYjdwZTJicVR3aUcxNFVfXzBmS2FPN21nUk1ZZE9lQ1RVWFlCNV9odGU0Z1FYQ3Q1LVZ1cGdZQ2NEZjFLamdINmFfZE5IZnRBd0dEc0VPLWtJbllBc1BsdDFTc3NNUEVGWWFHTlJ4WnRTQjk0VkQ1R3NJQWJzR0l4SDdjNnl2TUc0WmxxNEwyRm1EcWMzcDRqM1NxM0w4aDFyNm15bjktcEdNVGotMVZONU5MRDlYSGExSDF0UlN0NUE3X3hRSUpjVDVFMlVHSTA?oc=5",
-      "tanggal": "2026-12-23T10:26:00.000Z",
-      "sumber": "Website Resmi Polri",
       "hot": false
     },
     {
@@ -4107,25 +4134,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOb092eFhlaUVMWXhWaTl0VlNyd3BfRW51RE1TWGxGXzBxRHhEYTlNbjFIeUFoV0FINmJKU2ZWT0wtbTBKdDVad1pJYXpuUUM3NTNHeGhwVG1MbmoxSEdnVTlUeER6eS1xLXdwUE56Q2EyU29mWGNYcWREMGtPTm8waklSWWhpNVNubXpYZkJsRUt4bDlZRzBfTGFrWWFEZjlyVVVObVk1Zkx1MUxtUm9tc2psUE5HMUhPOW9jRkdITjRRdnc?oc=5",
       "tanggal": "2026-12-23T15:50:43.000Z",
       "sumber": "20detik",
-      "hot": false
-    },
-    {
-      "topik": "Umum",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "PANTURA7.com",
-          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPNDlScmFmUlI5S3cxcXkycldxODFqYV9UUnJ1aUJJS2YtY3hVME91czFIUEt0bkx3N2xrSTdsV0ZjUVNad1lkcHEtcUFmSXRaRmhqRGE3NjY2bGFtQXltT2Z6Y185UzRma2s4M0JWeXNuTXp4cjZhVXRFUjFuZS1iOXJGTEw5YjlKbnl1VWMwUFFlUjNLNUpaV2NPallwcGhuLWFTUngySEtoRWpqU0lJaHlHM0Q1M0lncnl6LWRkOFhQYldwb0s2Si1TQzhkRTdqSGQ0bmVibw?oc=5"
-        }
-      ],
-      "dpc": [
-        "prb-k",
-        "prb"
-      ],
-      "judul": "Luncurkan Bersolek Smart Eye dan Bersolek Mart, Percepat Transformasi Digital Kota Probolinggo",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxObV9ZRDN2YlcyMzhHT29tVGdIakpqaE9zRjlLNktWTkVkRG14bENvLXlqRHVDa2tCYkt2aWw3SU1LVHgxQU44WUpLUXlCS1o2M09TaVROYmc4bm9HYkRyZUxNVHkyV1B2enk0TERFUVROZXc1ZEVaQk1iT1VWRU5BR09JYWRKdGpEUTNLMVozeFhzN2wyR1VDNDV1X2NLakJHOG1rV25DcEo0VTlZeUNJUThpcDlEbzdGVjYtcF9ZZW1vckp5NlBXMXNzalpNLXVPRE01ZDZ3?oc=5",
-      "tanggal": "2026-12-23T14:41:26.000Z",
-      "sumber": "Portal Probolinggo Kota",
       "hot": false
     },
     {

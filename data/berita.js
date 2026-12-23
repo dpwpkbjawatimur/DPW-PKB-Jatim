@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-23T17:39:23.183Z",
+  "diperbarui": "2026-12-23T18:39:32.322Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
@@ -26,6 +26,17 @@ window.BERITA = {
       "sumber": "BeritaSatu.com"
     },
     {
+      "cakupan": "Nasional",
+      "topik": "Ekonomi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "PKB dukung Presiden untuk tinjau aturan hukum, termasuk soal pinjol",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQM3k3dUhBRkhWQTNNUS0zZWtQVjhuQ3hHaEkyN2FvYUVtMzdvUFJ2dG1lWUJPdHUzVHJBTXlwcWxybWNFMUhxOWQ4TFkyMGtFRnhDOWxFUG91WnpSemEzQVRzdjJmQzY0dXRUX29UdTdzTjB2VVRORjhyd1JfREI1R2lsdE5jb1J6cFA1bWIzMGJPQkI0X1JnMThvN0tDYWx6cjdNMmVWalhhb04tLWw00gGvAUFVX3lxTFAzeTd1SEFGSFZBM01RLTNla1BWOG5DeEdoSTI3YW9hRW0zN29QUnZ0bWVZQk90dTNUckFNeXBxbHJtY0UxSHE5ZDhMWTIwa0VGeEM5bEVQb3VaelJ6YTNBVHN2MmZDNjR1dFRfb1R1N3NOMHZVVE5GOHJ3Ul9EQjVHaWx0TmNvUnpwUDVtYjMwYk9CQjRfUmcxOG83S0NhbHpyN00yZVZqWGFvTi0tbDQ?oc=5",
+      "tanggal": "2026-12-23T15:35:52.000Z",
+      "sumber": "ANTARA News"
+    },
+    {
       "cakupan": "Jatim",
       "topik": "Legislasi",
       "ringkasan": "",
@@ -42,7 +53,12 @@ window.BERITA = {
       "cakupan": "Jatim",
       "topik": "Politik",
       "ringkasan": "",
-      "lain": [],
+      "lain": [
+        {
+          "sumber": "blokBojonegoro.com",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQMTIxSHcyRWt3aEdwWFNoanVMMUFIZWFtY2pvUkhUM0dseGFLMnYyUmczMmxsT1EzRnR1MXU3bXppRnB1VWlSTGtwV29OclVUMVhPRGlMYTZlU1lLTkRnLUJZU3ByMW01ekdfTkJQdUFoTWhkRC1SdU1Sa3VzN0I4dzVzWF9NOVVidVR6T21qTU5XTWh3SUlKNjVzTDNpYlh1cVJPag?oc=5"
+        }
+      ],
       "dpc": [
         "tbn"
       ],
@@ -50,6 +66,19 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOSnJRUkpCOXIybGJWX2tGTzlPX2ZJd3g0T19mVG9RaGF1dW85Y2R0a0Z2eWVEQmwzOTZJb0xaYW9hcnRxZ3lVQVNiVmtIelJEQ0lrMUEyZHhGM1NadlNNdHUzdXZwR0c2VjBxMFg1cFlOcTBuS0NFY3BRZ3VWSXFCV0pybzdFUVIwMTk5S3FkQVV5R2VyakF3ZFl1bHB4UUU5QmhJUDlmdGtyR0FWNkE0eFBoM3dKdGJzelJxamZwczFFZUhqbnktREZnVllXandGTXJzZ2VjalFEdVJUam9OX3dnRU9UcE9XRDVVM2E2SnU1b29qN3Y0ZGhhakM5Q1VyczB5THhBeXLSAY4CQVVfeXFMTTN1bFFkUVFJcDQ2azNDRnhmd2hibTFUR2pxbVprcFNTcGxmLUFsZjBOckFKNUhYOE1FRVJhU21pSkdtXzVSVndQZ19mclZDQjd4a1gxdUk3S1lNNUs4Q2xqWHotTlUzVGZldWtYVGR0ZjhrNXFXQ2ZOSXIxX193Qm5ZVDFfclB6T0c1dDZSb1ZSVUNzOXprNjNjS004SVRnb1pMZ2ExWWpndURrcmNiZ3RIVkJkbXRybVpkVHVoYlZVMGplM1JtTGdOZFFjcTlSbWNUeTdJVlo3YXhtMG5yLTdJUXdNZjV0Ulk1M0FJUlhoNHdOLTg4ZGo2ZU5QbEpheTduYmw3bkgwREhianhn?oc=5",
       "tanggal": "2026-12-23T11:19:27.000Z",
       "sumber": "Jatim Network"
+    },
+    {
+      "cakupan": "Jatim",
+      "topik": "Organisasi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [
+        "jbg"
+      ],
+      "judul": "Momen Salah Tebak, Prabowo Kira Bupati Jombang Warsubi Kader PKB Padahal Gerindra",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZEpxdmdVUjVYb0lOb19IaHUzVTZzdUF0aVYzclZwOHNkemE5ZnRxVmNQZjdrX3BNZVBxR2JXdmhNZHJrOGVFcEJhVGY2X2I0bHNyalhYRXplTXRGRlFFN3pLTUNmM1BVcDlEUzhfODZzd3d1SGR0N2lHT3F5cmVqbmYxcm56QUowM2k2Vi01eWh5TEZNUS1CUklYa0JCTmRzeU9EaUJISGtuWGVYZGJLUjExUnlWUdIBpAFBVV95cUxPemlveFRxNGJNbFVPdDBub016REpvaEtzUzdlV3BrMmhoUW5xTXp4MjMtQVE4QWMtMEN6bkg2UUNzNUdxbzc1ZWNsbWVNSC1kak84bEp4SFhBWk1HUk4tSFpYSkpqbXEydDhfWHk5TElTRjZkSEtGMUttVnRiLUdjSmh5YjFaX093SVlCWnlLUzJQTlhCZEtVM2lCYWEwNk9ja0xqTw?oc=5",
+      "tanggal": "2026-12-23T11:10:00.000Z",
+      "sumber": "Ketik"
     },
     {
       "cakupan": "Jatim",
@@ -1654,6 +1683,17 @@ window.BERITA = {
       "ringkasan": "",
       "lain": [],
       "dpc": [],
+      "judul": "Navantara Institute: Gus Halim Kaya Pengalaman, Kandidat Kuat Gubernur Jawa Timur",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPYm9rMFZJQTN1dUlKMmd5MU1SRHVXRnl1TVZhYkN0Y3pFNWFIVVVJcVQwMm9YRThKb3dpNEZqMWUwTlM3RGtwclhEc2g4SU9JNHNRN29nYVYtS3NUV3hpczdSTU5Kc1RPbWl0OTFScTNmMmhReEw4ZDRqSlFtWElRcmNwV1g5VDRGRlpYaEY1ZE1MN0JYWWNrbE91SWJ4VzE0Qi1qMWZYTQ?oc=5",
+      "tanggal": "2026-12-19T23:57:13.000Z",
+      "sumber": "rmoljatim.id"
+    },
+    {
+      "cakupan": "Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
       "judul": "4. Punya Pengalaman Daerah hingga Pusat, Gus Halim Dinilai Layak Diperhitungkan di Bursa Cagub Jatim",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZFkxTm9PaXZJaVFQel9JVlBiM0xUNWlwc2FFdVUwV0ZlUVk5anhZQ3U5dGRkc1Z6WExCYjc5SVl5WmlwT3hZR1lWd0xZYUY0ZHpMS3hPWl9FelRSNHZJMUR0R0p6N2tIZmNGRXEyb3VaWUlLQ1lDZTltRldKX2MyMjFVeGdtVV9BeUhzN0ZFeEQtQWgteVJpREMwaXN1R0dvSkVCeGE3SXlqNWV1dFJyZGs0NTlLSWZYYXVkdEFySXM?oc=5",
       "tanggal": "2026-12-19T21:01:57.000Z",
@@ -3049,17 +3089,12 @@ window.BERITA = {
       "cakupan": "Jatim",
       "topik": "Politik",
       "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "rmoljatim.id",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPYm9rMFZJQTN1dUlKMmd5MU1SRHVXRnl1TVZhYkN0Y3pFNWFIVVVJcVQwMm9YRThKb3dpNEZqMWUwTlM3RGtwclhEc2g4SU9JNHNRN29nYVYtS3NUV3hpczdSTU5Kc1RPbWl0OTFScTNmMmhReEw4ZDRqSlFtWElRcmNwV1g5VDRGRlpYaEY1ZE1MN0JYWWNrbE91SWJ4VzE0Qi1qMWZYTQ?oc=5"
-        }
-      ],
+      "lain": [],
       "dpc": [],
-      "judul": "Gus Halim Layak Diperhitungkan Jadi Kandidat Gubernur Jawa Timur",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPckQtVGIyYlhKbkNaZ2ZnMDNXNkM3a1F2Skt1cHQydUlXbnhXeVZ5alk1ODA3YkdtdVpMYVVEQThma3dzOHhHREd0LXV5ZVZUNVFGdk9YXzhVME0zNUZUM24yZDE5aFFuZUd1THN0TVVzdTBiZXNBRllZYXoxQjAtV0RtUnRUNXZIUkJHQ2k4UThEaGpmekVQblRrZE51cWU4QUVZRU9B?oc=5",
-      "tanggal": "2026-12-16T18:01:57.000Z",
-      "sumber": "SuaraData.com"
+      "judul": "Gus Halim Dinilai Punya Modal Memimpin Jawa Timur",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9IVXhzMzJucDFhRzZYU3drYnVVc0Fma0xQR3RRelYwQW9kdHB6QWstS2FPN3hfNDFTTXhJZFp2MDRVYi0waHVPTjJpUGZseUt2bnk3ZWVlRG50OURJY0pSOWlzX3dfR0lMSWtHbFJyMmpVLWlkOHJLVE9ldXRadTA?oc=5",
+      "tanggal": "2026-12-16T19:03:07.000Z",
+      "sumber": "duta.co"
     }
   ]
 };
