@@ -1,8 +1,21 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-22T23:37:11.706Z",
+  "diperbarui": "2026-12-23T00:41:35.283Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Jatim",
+      "topik": "Kemanusiaan",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [
+        "tbn"
+      ],
+      "judul": "Anna Mu’awanah Pimpin Aksi Bersih Drainase di Tuban, Warga Diajak Cegah Banjir",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVkhwamRMakg4SHdabVkwVklwUHFyRmV6SWNSQnUyaXBJT1VpNno0WWlfb2EtZElCSFI3ckExUW5HLWFiU2tiRTJlM3hYSkFiSTFZNjExeEdiMkg5QUt0NUs2T2FteW5tQl9IOExzQWJ0ZS1VQ01EMFJnQ19odUd5TVBlcU52SlhIanh4bDk1cEx4NnNwQVQ5LUhIOXRVSjBRdkNoWWFfRHY?oc=5",
+      "tanggal": "2026-12-23T00:08:43.000Z",
+      "sumber": "Suara Desa"
+    },
     {
       "cakupan": "Luar Jatim",
       "topik": "Legislasi",
@@ -228,6 +241,10 @@ window.BERITA = {
         {
           "sumber": "Nusra Inside",
           "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNMDdxbVl1ZktKLXIxREdmcElJMk1LejhKbG9wclB5dlJDUlBlZXE1T0p3anVsSDJBVUhNcWNiQUQzR19BX2JpX2VmTDFWbGFDSmRXand5eHRhQ0VfaGFYY2F3S09KMC1laXMzZE1xdUdFS2FHcUxXSE5vSy0wb2pJMlVnT292VDh0bG0yYkFTOW1hZkxydmNjZFFGYjFMX2ozakdPdHNMeDIzZER4RDJUZi1CN3NGV3FrUEhpcEdqRXZuaHRJMnR5YVg2eWs1SGRCT2VPR0NwcXdDN0NrdzNfSjdobjNpaDFwU3MybjdKTDFhdEdtNmfSAfsBQVVfeXFMUG1jYWVFVjJOT3BCb0VTS1Q0aGJHeFhRTUMzZTNsSWUtLXk5MTNiTXJ6cU1RVnRiLVgySWI1Mmt0WFZYOU9MQkdMQlM0QUx3bzYzZ0ctaDFSdE9CWjlMQ2tyRWtNQnZmdkU2aHZmcXhrYjNpVWI4MTFBYUoyV0kzbXprWmRXUWlnOWVScXJadDhBQ0VaanQyTFI2NXJ0NHVRekd6dkJTdlpVeEpncVJZQlBGMEZVRWZnUGRfOHlrbnU1cHJKYjdtZDFnV1NEQ0daSlNKWThaT3dERkpHanI0Z1NObjZoMmc3RHdSaW5XTTE4WTd5T0F0b1hOOU0?oc=5"
+        },
+        {
+          "sumber": "prudensi",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQSWhaak54blVsV2tzSHFGQWlKaUNxRjVBVUlNbjhUQWxaaGNIODhNUnpjdTV4Uy11SW80NUplX3FwMGhhSHhQT0IzU1AzRDlpOTNoeTBsQUhjbXEwbU5jTGtnOUVYSTY5YWRlYmF2a09FWjJfaFdrb0RtV2pYVk05YTVtY19PbkFFWHc?oc=5"
         }
       ],
       "dpc": [
@@ -610,6 +627,17 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZXRxeFM4dzJDMlBZdVNoUjBhT0tlLTRld3pTV0Q3M0FCQmFlUXNFclV0TW1ZWEdsWk01ZWl0M1hnOVg0dFo4M29aQkFsMEtpR1JMWXpvYlkyMG5faENIaVZUbk9NcmZ1dnRVU0JnbE1fbU4zN1FyMnlaaG5ZR2M3Tk9tU2NubWFEb3pvTzNsOGdrZVlzZEpIekNrNm1TM1hNMlRjcXhPaUVpbC16?oc=5",
       "tanggal": "2026-12-22T02:21:20.000Z",
       "sumber": "Kompas.com"
+    },
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Legislasi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Hari Ibu Bukan Sekadar Perayaan, Fraksi PKB Ingatkan Negara Hadir Lindungi Perempuan dari Kekerasan Seksual",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQSm94VENjUVh5c1h1UjdSUE00SVI1SUw3OE12aVF3UkJmdXhYcHFOcHBwQmd6WVNKcDFyT1dxYUNxN3dlWlcwSDZDTkRyMjRrTXZMQjRzY1hrbnpCcGNuaXkxdkEyRWdneVl3MEVhTHlkLTlaRUhQbGRvSzdGeDNKWktsbkVIQkJlaUQ5bTJQMEE0UnVxallXQk9CaFJPb0JVaWd0djBYQkN6Wm5KMkxuMmxBT0VyY3p1UDcxbVd0TjU0SXBUTEZQQ3FSTHk3NzFtbjlyYWpYZEZfa0Zy?oc=5",
+      "tanggal": "2026-12-22T02:11:54.000Z",
+      "sumber": "FPKB DPR RI"
     },
     {
       "cakupan": "Jatim",
@@ -2066,6 +2094,17 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQQ2VpWVdGSTFYbkJGck1WOGhremRqRW01bXlyNU1HWl80WmxlWXJ4aGcyXzk3YTl4WVJlYm12R3BndllnelRmU0xXY1I4bUpuU0ttYnZEcEQwWlppMGRWSlA3TENWbFM3ZVg4SFZZR0dPMHdCcGowX2Y0blB0Wi1wMTVyRDZ4WlFjWl8zMU0zVlM0SFNWVVNXVzFtYkhqWUtzY091QjUzMmFQcTZLVWVaR1ZtNFB5WWJDSWc?oc=5",
       "tanggal": "2026-12-17T17:16:13.000Z",
       "sumber": "Jawa Pos"
+    },
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Ekonomi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Mencekik Rakyat Kecil, PKB Minta OJK Evaluasi Bunga Pinjol",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPUmtNV01oWlZFUVJQQkxSa1QxMHJldkdNdlRGVmNpMFphQ3dDYkFhNWswel9ZYXdvMlF1c3N6aVFYTUdXRG53SnEtS1pqNXdRS0Z1Z1dlNFk1RTh2WHRCZUxKVnpTRW05eFJhdGtMeDZxdEJ6WFRqMXZhTTNRSmJxX1BCMFZTX25UdHhiOGNnU2VCT202MHJiekZJT01rX1Jz?oc=5",
+      "tanggal": "2026-12-17T16:16:00.000Z",
+      "sumber": "jurnas.com"
     },
     {
       "cakupan": "Jatim",
