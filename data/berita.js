@@ -1,8 +1,22 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-23T09:43:59.579Z",
+  "diperbarui": "2026-12-23T10:41:40.099Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [
+        "mlg-k",
+        "mlg"
+      ],
+      "judul": "Hikmah Bafaqih Ingatkan Bahaya Pola Asuh ‘Gelas Kaca’ dan Adiksi Gawai di SMAN 6 Kota Malang",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB1ODFTZmE4anVLYmkwUk9JdEEtN0hTdW9BWGFKVWVsaEdFeWhZVmdwSUNDSW1lMUJsYmJ2TGlNU2VXUmcyTC1QdXYtTlRSdzExaXkxRHpsNWozR1l0eFBJWXpFMUJxWlNocnNYcUJKRUtoeDFPWUE?oc=5",
+      "tanggal": "2026-12-23T09:49:12.000Z",
+      "sumber": "JatimSatuNews"
+    },
     {
       "cakupan": "Luar Jatim",
       "topik": "Politik",
@@ -191,6 +205,10 @@ window.BERITA = {
         {
           "sumber": "Liputan Jatim",
           "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPbXhZUlFKZVhsZHo2MFJraGJTQVB0OGhlZE1OcHVia2lSMG5LbnBPNDRacjM4NXJGRkxhRjluSjk3YjNWdXpDOENkbDVza08tWjlYV3kzb2FCQ2ZhYXBqdVhNSndmZDl6UkQ5N1dsX1BwbUMwRllXdjJ6amJmaVZPU2Z6VEhsZ1NLYnZESnctOHJWSElqNmdFWFIyaU0zTVY1dU9B?oc=5"
+        },
+        {
+          "sumber": "Lentera.co",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOcXd0VWJYYUdjdXc3c0Ryb240Sm9hby1vZ2RqMmV1SngxcmxRaEpUWmZBTWd6VzM5Q2w5NDVETndxNDdLemJ3bVh6S0FBZE43bmRha3BpMWhadEJWTW1ZalFHMFJqZTRqQkI0NUVGSE03enQ1MGhiTmhtNWVHempXeUI4eGl6MEpEZ3dpeThpRE1IUTRzS3gwWDRPTktvdkRidUFVZXJOdVo?oc=5"
         }
       ],
       "dpc": [],
@@ -3085,41 +3103,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOTW51ZVBINm1SMEpFblpjMDFPVjAzRU9QRHVWRWkxZnRFRnVGY0NIX3BzV0lvVDA0QVdKblNCN2lKSEFJWjJOSE9NV21sNTBOR2p5VWcxckdjWFFnb1JjWFJrSVhCcjMxSzZfcjI5SmIyLVM1ZmZkU0hUamRlbnhzbUJsUmVKMnowakVqdTRtdk5oNXQ1NkE5SGVHUXJjOFFqWDcwdnEyYy1rUlZzSFlqMUNPX3VFR1RaUjBlSVc4ckF4MUE?oc=5",
       "tanggal": "2026-12-16T11:56:23.000Z",
       "sumber": "JATIM POS online"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Pemilu",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "GEMPAR LAGI! Isu Loyalitas Koalisi Prabowo dan Jokowi, Jazilul Fawaid: PKB Tegas di Barisan Pemerintahan",
-      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPNnhUYUNyZWhWMTFQdDdTX1NaU25BUVd5cGVwMDVmc1VBcTZSTEtnNkdsRHlGRWxiLUhJRjdudW1MZVNlNU1aa1g3TzN2ckRtNGEyZUVPa0IxemhzZzU2d3VzOXZJbWZxTjY3M0VLd0JDTFhjb29YMHdBanhiZWJud0Z2ZG5OYUtrQU1NYzJQMmtDT1JocjRmekFGcXFzc1dQSU1zVWJnakNXb1B6OE1iODYwRGdSTm85TlpCS25VdjBJVDJWbkt3LUtjeFlsdXFPV1F6T2VEcTRSZGFsSHU2ZDNTZzRJTmVNblhQYl82aV8xUTcwbXVuaHZ3?oc=5",
-      "tanggal": "2026-12-16T10:01:00.000Z",
-      "sumber": "Mantra Sukabumi"
-    },
-    {
-      "cakupan": "Nasional",
-      "topik": "Legislasi",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "republika.co.id",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWExuMk1wNXVFMVQzVUpVdlFlbFFrWnRfaTVxeUZlSVd5bEk0eUNqRHAyX0Q3dlh3eHZJNnJDaktwNWY5bHNYb2M1ZWhiMXlHSzdaTV96MjdqWkV0aXJsRXZhcVdZVVphXzJnWE5Qb09JNWRGZ0FrM3dwdTF1WDVuZXVxRlNIeHhIdmx0WGZpMnZpYW1xaGhLV1dvQzlXdU82RDJkdS1leW9rZw?oc=5"
-        },
-        {
-          "sumber": "SINDOnews Nasional",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNMjZ4NGdiV080LU56dDh5TUJvRWs4ZWxfeEs3MWx4c3Q3MncyNTFzS0o5UVM3NG15WDJFRlVwa3I1dVJISDhqLU01eFlfYlRTRF9PQld3ZDRyTG56azJPSkVuRUd2NkJZTXlFS0xXU2tSRGJ6NlJOTVlOQWRKdHBrRVJTZE5sQS1KVjNUajZYdnhUWW9zSE9vTXRCQ0IzWE9MOUJRUjhZdW5NdTZuaHlCVzE5b2RkODZyZXfSAb8BQVVfeXFMTkhYYWhfU1pvMFF6U0Z5em9ScXdfMW9vZkJZdy1vSnNnZlUwbGRDUVBpQnR0TWpHbTU5T2lqWHVqZ0hWMTl0cE1Vd0JHYWp0dlZ0aU5kT1p0LUNBN1pLRU94eHk4T2I4bkdIT0ozV0J1VlVNLThyV2hoOGJya2V2RXZTX1prQ1VveEFwQXhia0ZKZlZlQTFTUWVKU1FpZXpUNlZwdkJVU1RsdlZxZXdINHdvbGxDMkEyakhWakF1NGs?oc=5"
-        },
-        {
-          "sumber": "news.okezone.com",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxORUw5a3ZTSDV6bzNwaTVMZUI3V0NtdnhpWktKemJBbEQ1NnEwTHFLNWc4cy03ZERZM2RJRVZhUm1LS1NUZHhrU1I1ZmxZaUFBck1vNlQxWGdWMTlCdlNXWXVNOXMtOFFfdm1HXzRBUS1aMUUxNE9kMGEtZ2ZhNTNmLVVnQUd4eEEwT1pFN3E5MFQySHdKeGRUSkVRX2xfMjRxcE5Ecm0ya3B5T0xMalJYb29PNnE3VWFsSHR0cDRJM2IzQlHSAcIBQVVfeXFMTnI0QU9qZVBmZGhrVi1aaUJ3dTFtb1R2WmhyQ1lJd0hWamlfNGNraHg2Tms4cXBvV1JQdjQwMzJpUDM5NEtEZ1l4SkxMRTNqWGozSXFGdGFqQUhmVFJTcFZnTTJXSnFMSEVCdVJJaWFGOHZYdDdhTGhBWGtwZUpYX1I4NXhyMGR5TE5ZVHJzNUplTjJmZFdrQzR1d28xN1RQdVJwYXZQVHBmRFpWSFBXNExrUEFuSEVyc0ttU1RqOUVZT3c?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "Fraksi PKB DPR Kawal Daulat Negara dalam RUU Komoditas Strategis",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPYUgtbUJMVjZhNzFwYlMtVk1YN21JTzYzQ1FKUUdkTklOdl9UTlJRS2xGOUlZUC1nRnYybmM4NWdmXzJKQVU2eGtEdmtiaHoxNURla2g2QS1sT2xiN25vSk80bUM1Q1RuaWY5VzFsa0haYWNPWTI4aGNOOHJoQzctMzkyOF9zRk4taDJ2S3Fqb1FsUnhPSmluWXlFMm56R2NsU1R2NG03bmZabFo4?oc=5",
-      "tanggal": "2026-12-16T09:57:51.000Z",
-      "sumber": "Tribunnews.com"
     }
   ]
 };
