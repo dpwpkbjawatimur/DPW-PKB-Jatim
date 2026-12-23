@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-23T11:35:42.989Z",
+  "diperbarui": "2026-12-23T12:44:36.296Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
@@ -27,6 +27,20 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPdUFnUmU3T1JGNGo3WXhlOWNSTjlfTEtwV09lVlphN3BpSG81VUdUVVJPSjFHNVYtTmlFUm1GSmZSSmFJaEYtRlJwWG1wSG01OHlWR3dhckRlejVTaXgtdVZCT3plR09CY28zOVdQY1RkMmpwZU03b2dFWUVnVm1Qdkh2Yw?oc=5",
       "tanggal": "2026-12-23T09:11:59.000Z",
       "sumber": "Popnews.id"
+    },
+    {
+      "cakupan": "Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [
+        "mlg-k",
+        "mlg"
+      ],
+      "judul": "Di Hadapan Wali Murid SMAN 6 Malang, Hikmah Bafaqih Ungkap Pemicu Utama Perundungan",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOaVo2emZnWHA4TkxjQXMzcUJ5UVR0VnMzQlNYeURLTmJCbnhvUWNQSmZCTGEzSzlSOXZpeTJNdnoxVnNaTEMxRUJKNk9HekxlM084N0ljeFUxVW1JZDVFb0FTMEktTHdEbjNrVjdiOXVTZ18wb2s1b2hudU1WZ0xzRjBmZnY5ejFTZF9OUzZ4aWNsVkcxelFDVlN1NEVTZko0ckFEbjNqaXA2SjF2ZmktNA?oc=5",
+      "tanggal": "2026-12-23T09:08:00.000Z",
+      "sumber": "Harian Bhirawa"
     },
     {
       "cakupan": "Jatim",
@@ -381,6 +395,19 @@ window.BERITA = {
       "topik": "Politik",
       "ringkasan": "",
       "lain": [],
+      "dpc": [
+        "smp"
+      ],
+      "judul": "Peduli Lingkungan Bersih, PKB Sumenep Kompak Kerja Bakti Bersihkan Saluran Air",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOOG1NV29yR2NJa3JncnU2R1FlQjd5VThIeGEyM2tZUEgyZGR5TTA2NlBEM3lPaGRsaHR0Mzh2Vmk1SnNndW15T2otbndJVWZWQWtNbmY0TTMxTjdnaXllREp2Q0I0a3ZlSjhwQlh5YktCUWVXM2hOb3YtQW5FOGY4UzhFdDhPX0w1MUtWeHFwUXJDVEJZQmNidzBoWndhYWRfbTNackEzVEdsa3VwRjA4QVdQZ2lhbHc?oc=5",
+      "tanggal": "2026-12-22T12:47:00.000Z",
+      "sumber": "Lensajatim.id"
+    },
+    {
+      "cakupan": "Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
       "dpc": [],
       "judul": "Diinisiasi Arzeti Bilbina, Relawan dan Warga Wonokromo Bersihkan Drainase Tersumbat",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOYmVralV5T013QzFaelJoVUFGQW4zVFozbkZVcmRnd3daT2RacTU2SklyS2poTHJHZjJGNGY2YWhpdm94Ynp6UXp1WWg1Y1pBcnA4YnNadzF4RV80d05FMENWaUtud3pPa2ttVU54Zl9RNFZ6S015eWFXeVl1REdVMnFNTXpZU2cwclNwMVpsUkNnZExaZkQzd2xqX0VJelJpRWY2cmtnVW55QQ?oc=5",
@@ -519,6 +546,17 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxONl9SQk5Pd2ZObGhFNlp0Z2NoU3V4MUdaRGxsQlZMN3VKUC11OTdHZWpKeWxKM3h4QkRBc1pMLUYtNVZxNnJ4T0p0QTluZW5tMnJBX1pZMUUwbTcxdGxYZmpRbENDZHlpSmVXVTJTYzNVeDVhRm1vMW8xM0s0TnY1SHFDc2I1bUItNDQwZjgwSDBYcEtSOTctLXNQdzZ1WlZLcExJMnVSZy1WOU53bXo5YU1IUS15ZWhlWlAyMkpCUnYweDhfQ0t0T19URGNJVkdHYWR1UEo2UU0xSGxWaTZSWXJNYWnSAeoBQVVfeXFMTjRHVkZ0dFlPdDlMSXdUQlFKSnltQjRURXpyVnlUaUJ3YzZfM3BCM0dXYnYwSVEyeUJPNndhWVVYdU02SnREYzFVSzBuWW9BaDMzdVhReC1uNGdDQkxETVhrNzhuQlBnWXVURkt4UVBqUHJnTDVRWkRxVk9JR3U2M3FYcmd4blNqQTIyRTNtdE54SF9YaWl3Q0dyM2NjREltSVJ1V2k1cE9lUXJTRHAwTjl0b0JlMnQ3QUhqdE84Mnc4SU9yZ29pTjE0VjI5c0M5XzNyQ3dvS2gtQkpSMUZvSTEweEN3ai1ZZWhR?oc=5",
       "tanggal": "2026-12-22T10:35:00.000Z",
       "sumber": "Republik Jatim"
+    },
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Perempuan Bangsa DIY Bagi Bingkisan Unik ke Lansia Pekerja dan Difabel",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWmxYQnhWcVdmSlpudDBtdDN0b0R6dmNNR0Fsd0VqLVMxV18waTV3b1ZZVmdUWkJsNjJrbWd5V2dENHRRME8wa0htUDljNnFQTWI4NU1kSTRiZUFfQ0lLbW9ScGhPZTBSN1FvSG1GRTVlejFNVUxvbmpKTFRtb1QwVGZLa0JUU0psS2tWanY3cGt0V1gwTFg3U09DWkZLRGhlekFsVTlzWHZ2MDhaMnc?oc=5",
+      "tanggal": "2026-12-22T09:12:29.000Z",
+      "sumber": "Harianjogja.com"
     },
     {
       "cakupan": "Jatim",
@@ -2488,6 +2526,17 @@ window.BERITA = {
       "sumber": "Radarbangsa.com"
     },
     {
+      "cakupan": "Luar Jatim",
+      "topik": "Pemilu",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "PKB Dukung Pilkada Dipilih DPRD, Sebut Ingin Kembalikan Demokrasi Perwakilan",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZ213TjU5WnpZUUxuSWV3ci1tSHB5WnRxLTBMMWc4Qlc5VC1lZTRRMXY4dmtFVVZpaXR0RWZoZkVxSk56TklEczRsdWlSNVdaWW5WWWFJdnNQWkhkenhjRm51V0RoZVFnT2ZxenRSUTk1LVE5VjNnUGtGQUV3XzBza2gwdk14VDEzdmk2dWwxYUxGbktNeDMxdTNTdnh0NEVxdFV4ZjZBck1yQjJYcGxiVA?oc=5",
+      "tanggal": "2026-12-17T14:13:33.000Z",
+      "sumber": "Lingkar"
+    },
+    {
       "cakupan": "Jatim",
       "topik": "Kemanusiaan",
       "ringkasan": "",
@@ -3047,66 +3096,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxORVBhVXlndVowMWNoeGRwTjdjNy1aaWdncnZMQmNaZVkzUmNGVkFCekxBaE50V2ZLNjFCSVBwNGl4RXhvQlRDdEVBQWtZd3BNREtvWGJoZU9fek9BeXY1UjdWeUU4NlJLZmdUNzAxQXhWRC16RURXcm81THFoSWdlR3lfaEJTWEY3UnRiUFBVR3Awc0tKaUNvUkExcHJzbFVVTlV6WkwxcUg3SG5yMllxN0Z2R3NkRGNCMk9QYlFhSnMzVFRPQmxsLTJQWUY0Z0E?oc=5",
       "tanggal": "2026-12-16T14:01:00.000Z",
       "sumber": "Tribunjatim.com"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Legislasi",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [
-        "mgt"
-      ],
-      "judul": "Fraksi PKB Klaim Sudah Usulkan Heru Isi Kekosongan Ketua Komisi D DPRD Magetan",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVk9mRTRzdmt0d1ZpOG5mZmFjdDJKbWhPNHlXeUJQczFZcmJ5NmNFOG5hS3lmdFowQmJLdTBoelh2bFJ3Vl92TUV1N2lWWGZ6bkE2MlVuclplZ2NDVG9YS09jYW5hbVhEbFBnV1hJTF9BMWNfYkRneEc3bDJHcW5DaUs4NmpmY3psQndRTzBzWXdacjlIc3ZpLXp4Um1VZnRZcGc3RA?oc=5",
-      "tanggal": "2026-12-16T12:40:37.000Z",
-      "sumber": "beritajatim.com"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Aktual.com",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOdUpScVpuNzJuYUhtSnFQZWVTVVdIUmwwTEdCenNSTDExNl9YaGhyeGhVU2U2dkJoS0ZucFZYSmZSV2xLUEdsNGtnNGU3WW8yYzRSdUJ4YUNvcnR4M21wMjFPWGViRUY2SUVlM1BoLW1qSHMyTUdESHBGTWlIUmRkWWNWTE1HbVBXQW4yM091bXNTVFBNOXhLcFlSRQ?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "Ekskalasi Konflik Agraria Meningkat, PKB Desak Pemerintah Tarik Polri-TNI dari Wilayah Konflik",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNOXVMTmJfbkZsdXlZT21nMlpBNlFDT1hodEtmNGFUcTJvNXhEbjhNMm8wMV9kNHNwUV9VRWNlcnNmSXhyOEdVaUo0Z0Q4MmNRZms4OTZESXVRallsTDJ5dVUyY2lvc3paYVpNVk8zdy1FZkFUSnQ5MkRpQ3Qyenc0RGM4UzZGQ1R5c1F3YWRlMlpLS0pKdG9HQ2dIQ0I2N1p2WGdFVjJieThISXlKTnRaVFV3YXZpTWpxQjBJekNUSGVOQ2k0T3E1cXZVWk1YTk5PdDVz?oc=5",
-      "tanggal": "2026-12-16T12:35:00.000Z",
-      "sumber": "Tribunnews.com"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "duta.co",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9POUpXaEJvS05fVndsWnpoeVdsOHcwcEQzRFQ5RThCT1ZGeG5HOHRmTlp5c3JXeHYwakRvVU9tWDRwb0lwamp3S2x5RHZiQTN6Sk1JdE91MFBWbkhqSEhnT0Q2V1ZDZkJxbVpCQ0JfOVhPMFk?oc=5"
-        },
-        {
-          "sumber": "Liputan Jatim",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNdDhCSFUwSEhnSFN3dGxHbGVZYktTREhfVGc1VW5TbmVYeTRkMzUxemlPM0ltSUY0R3FKMzhjMEJqdjQyQjE2eXRFQjVJMHVQZDJxeDVObVJTbHJYNXI5Q2wzNjNycVlvUlozV0o4VnZOeG5BVkZFVkNGekdfSVBzNTh3aVU3SEtqd3ktLWlBOXRSUS1sU0dJWXJ3OEhlNGVFMFhESzBQaHkxamJj?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "Gus Halim Dinilai Punya Modal Pengalaman untuk Pimpin Jawa Timur",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQdzBNQXphMkZwV3ZLUldBRGFZaW1fT1lwY1BqdF83eng3RG5tNGNlcHdFd3ZnTjh6TlZPbmdXUlA1S2xlX2FQVkQ1LWlmUnk4bF9Jd0RFbUZlelcwOFh1VU9jc2EzZEFjZU9wSWpCQnRPRHd2Z3NBRW13d0tDRFpXSXFBTkticnAwQmxXVkROTE9GckdpdjhtdlBsWknSAaIBQVVfeXFMUF95VHBTY3FOWXFtR0x2OWMwUEk2ZVJtbEpPZzRTSWkwbnlyWklqU0doZkRMandyUDB2cjlQdy1UaEQxSXg2aERNMjdlcTdLNU9VeXg5dkZJTENIbEFiX3djZXQyTlBYYnFtNGNBVE5lRjQtbS05NXU3NUZrQXR4YW5VaWVOZ24zWWg5S050S1cxQmVkZk5XN3dtSEFkNTNxMkN3?oc=5",
-      "tanggal": "2026-12-16T12:06:00.000Z",
-      "sumber": "jatimnow.com"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Dikritik PKB soal Harga Telur, Gubernur Khofifah Sebut Kondisi November Sudah Berubah",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOTW51ZVBINm1SMEpFblpjMDFPVjAzRU9QRHVWRWkxZnRFRnVGY0NIX3BzV0lvVDA0QVdKblNCN2lKSEFJWjJOSE9NV21sNTBOR2p5VWcxckdjWFFnb1JjWFJrSVhCcjMxSzZfcjI5SmIyLVM1ZmZkU0hUamRlbnhzbUJsUmVKMnowakVqdTRtdk5oNXQ1NkE5SGVHUXJjOFFqWDcwdnEyYy1rUlZzSFlqMUNPX3VFR1RaUjBlSVc4ckF4MUE?oc=5",
-      "tanggal": "2026-12-16T11:56:23.000Z",
-      "sumber": "JATIM POS online"
     }
   ]
 };
