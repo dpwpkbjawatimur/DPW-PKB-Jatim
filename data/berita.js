@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-23T10:41:40.099Z",
+  "diperbarui": "2026-12-23T11:35:42.989Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
@@ -141,6 +141,10 @@ window.BERITA = {
         {
           "sumber": "Kedai Pena",
           "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQT2ppMEpNOFI5ZGQzT1ZzRmNtNE1QdVExSmplQXYwRlVacVk1WlFnWnJCNk1sSk9faWU0bDR6RFZCNjdqYkRPekxtM1g3RTFzZHphZmx3YUJUOHJLTVc1TmhyUUJ3ZWFCOHNCMnE5OTh6dGN4TU55dDFpYW5aMlV1X195QVF5aE9CLVlaSDVoeWtDVk15NlB4azllUnI0dHliSjJIdXNQamxNUQ?oc=5"
+        },
+        {
+          "sumber": "Radarbangsa.com",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSHZSWUpWYi1IaGVWX1hqMWlaejU0cGZObjc3MjFzOXhjWWlxamVhMS02TFdxNnRGZ2FybGYzOUw3WTFEMjMwNnRJd1A2bkdLOENhaWNzVERlT3hpVGNabFBfdWFhM2NCOWt3ZzFCSENldERaMFRlVUZNNlVRTHp4eFMtcGZkZ1ZEaHZmZFNzQm8zXzNjVUxOQVRsRktRVHVnSDZxVUdpU2pxZmZ0MjZrMFpQeEtLZVJqREtPbUZGMkFPdw?oc=5"
         }
       ],
       "dpc": [],
