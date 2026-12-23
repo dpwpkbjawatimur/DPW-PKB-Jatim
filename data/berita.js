@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-23T16:40:13.501Z",
+  "diperbarui": "2026-12-23T17:39:23.183Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
@@ -37,6 +37,19 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNbHMwUkM4MUFUZWdWREg2SGVYY1p6c2NLTTZMTlV6SEtaMUVKMFdZNGs3SENWWWJ5ZEVrNXNBOEpwN3dNQmlzaUFQNWdzYmp2NDI5eTd6a01sYzBNZk1FWjVDSXJNZEJBMEJ1OUJibkJ1eGhTTmxkNGV0ajE4a1VUcWU4RVYxcjBKell0T0FkQml6NXloZG1lNHpR?oc=5",
       "tanggal": "2026-12-23T12:44:00.000Z",
       "sumber": "Liputan Jatim"
+    },
+    {
+      "cakupan": "Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [
+        "tbn"
+      ],
+      "judul": "Penyebab Ir. H. Muhammad Ali Duppa Meninggal Dunia karena Apa dan Umur Berapa? Suami Hj. Anna Mu'awanah, Ketua DPC PKB Tuban Wafat - Jatim Network",
+      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOSnJRUkpCOXIybGJWX2tGTzlPX2ZJd3g0T19mVG9RaGF1dW85Y2R0a0Z2eWVEQmwzOTZJb0xaYW9hcnRxZ3lVQVNiVmtIelJEQ0lrMUEyZHhGM1NadlNNdHUzdXZwR0c2VjBxMFg1cFlOcTBuS0NFY3BRZ3VWSXFCV0pybzdFUVIwMTk5S3FkQVV5R2VyakF3ZFl1bHB4UUU5QmhJUDlmdGtyR0FWNkE0eFBoM3dKdGJzelJxamZwczFFZUhqbnktREZnVllXandGTXJzZ2VjalFEdVJUam9OX3dnRU9UcE9XRDVVM2E2SnU1b29qN3Y0ZGhhakM5Q1VyczB5THhBeXLSAY4CQVVfeXFMTTN1bFFkUVFJcDQ2azNDRnhmd2hibTFUR2pxbVprcFNTcGxmLUFsZjBOckFKNUhYOE1FRVJhU21pSkdtXzVSVndQZ19mclZDQjd4a1gxdUk3S1lNNUs4Q2xqWHotTlUzVGZldWtYVGR0ZjhrNXFXQ2ZOSXIxX193Qm5ZVDFfclB6T0c1dDZSb1ZSVUNzOXprNjNjS004SVRnb1pMZ2ExWWpndURrcmNiZ3RIVkJkbXRybVpkVHVoYlZVMGplM1JtTGdOZFFjcTlSbWNUeTdJVlo3YXhtMG5yLTdJUXdNZjV0Ulk1M0FJUlhoNHdOLTg4ZGo2ZU5QbEpheTduYmw3bkgwREhianhn?oc=5",
+      "tanggal": "2026-12-23T11:19:27.000Z",
+      "sumber": "Jatim Network"
     },
     {
       "cakupan": "Jatim",
@@ -3047,57 +3060,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPckQtVGIyYlhKbkNaZ2ZnMDNXNkM3a1F2Skt1cHQydUlXbnhXeVZ5alk1ODA3YkdtdVpMYVVEQThma3dzOHhHREd0LXV5ZVZUNVFGdk9YXzhVME0zNUZUM24yZDE5aFFuZUd1THN0TVVzdTBiZXNBRllZYXoxQjAtV0RtUnRUNXZIUkJHQ2k4UThEaGpmekVQblRrZE51cWU4QUVZRU9B?oc=5",
       "tanggal": "2026-12-16T18:01:57.000Z",
       "sumber": "SuaraData.com"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Ekonomi",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Politisi Madura Nur Faizin: Suramadu Kembali Berbayar Bukan Solusi, Ekonomi Masyarakat Sedang Sulit",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOTkM2OExKRHEtUkhOallmNS04bElqRlN1dWVkRExOaFMyUklfUEVYTmpCU001bjQyaERaeGFaMEJrbjJycF9nSmI2N3huS2x0cXRHQWhaTHRlTjdvUG1MZ2d3R0dJYllGczBUT0wwNU8tMmpZQUstaFFXQ2xjT29KWTNQa2FCQUlDTDhnYWRGWWFoM1U3NjVYeEtkOWhORllpbjd2VnJkWUJweEw4dFEzc2pPRV9aNzNGY2NJUTBJbjlWY0lTeGhILQ?oc=5",
-      "tanggal": "2026-12-16T17:13:13.000Z",
-      "sumber": "Liputan Jatim"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "RM.ID",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxONU8yX1dRZVRSWWg5SHB3S0tDalBlZllGbUNxOW9jNEIxRGZ4TGRQWFBqT3dlVzAxNkZqdGRnYkU5WWJLRzQyRUdWekZCOTZXUkhBRnhBMmlXMEVOTm85SU1kSmJJNjZJSm83cnJpdTJLaXJzYW1Ldm96SURPNEtnSHpsTFhHOGJqek83RUNIeVJ2QWxsNzF0cHR5S0dPZEVqMHNPR1RZVWJFS011TGJ5X1NoQl8?oc=5"
-        },
-        {
-          "sumber": "Peradaban.id",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9sT1RMdHRGUmVuOFZFMWEyRFZPVkpod3ZwUHdUeG5tYmVHVmR4a08yZVZxWjgwdUJsZWllTmpGSDFXQ0ZfQXllakhYMGtNSnVWNjI3OE5hSEVGZ1BFVW0zY2VkOWg?oc=5"
-        },
-        {
-          "sumber": "BeritaJejaring.co.id",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBTSFM1Sm1JdFJBOUZNRkZ6OTBRV1pMZmkwcTZKSzI2dXJzRGdwd3I4VTVxdGd6aUp5ZnVnWmFEeVRsV3hCNF9tdXhaV0RDakpndENRbDJwQm9YQ1pnRVBlRERFRjJiOHVsczAwRFVaaFo4dUp1?oc=5"
-        },
-        {
-          "sumber": "Demokratis.co.id",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE00Mm13Uk9GOVlGNVJuYWJNNmgtTGVLY0Vlb25nVTJ2TU5JX3Rab2U2MTJob2NjTjlROThHdEN5SmZUeGlJVTNtUDR4UzNUb1FxM0Y4c04tM3EzZDE1ZFh1WURaLTZwQm5WX2s1aw?oc=5"
-        },
-        {
-          "sumber": "gadget.qoo10.co.id",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZ2ZOT3RGMnEzQVlIbHI3dHlGWVJTV2FSUEpUazJtOXVLcUROTXhtYktNSGNMS0VxYWVFUjJzRGx2VUNvVmpuR3Y0MDluYXhUS1IyOU9ZWENaODNJVk5DTEZJbFpOcUVzNkt3OGVMUzhmVXZqRHo0cDVqeDV3U1ZKdUpEcy1aeXdMWlEtWE9OV09mUQ?oc=5"
-        },
-        {
-          "sumber": "MediaKompeten",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1xTExqaDZTNHVjeTRuMnJXdk54WEQ3dDVIQko4WWtBMkwxS0Z0QkpJbmhoOWpyalpXcjJldUZqT0tOeHk4am1qRnI2T09JbE9WVVdnOF8wZzhuOXFhcmpxRUZBVG9sZ0xqcmtnNkVqTQ?oc=5"
-        },
-        {
-          "sumber": "Pikiran Rakyat Garut",
-          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxObXNSdk5acm9GNFR6OFFEZjBxMDhKTW41QlpJb1VxWWMtbldzNlJwalc5VDBhLV83WmE3Yk5pWFRWOFV2QWQ0bHctaU1FVmJCVzJCRkduZElrc2pqc1dyelNNeWZfTHhqcmg3ejlDdVNVTzYtZHdiTVVwMWVkSGtvZ2REdFkwdXFrR0FKVlpJUWxxNmF4Y282WTdYYXRubEZ3RVZZOG9oLU93QjdheE0tZHBiU2FoR1lOeHlTWkVuenBFa3RuLVZPcTY0ajJReHJodnAzRDFUOA?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "Legislator PKB Soroti Besarnya Ekspor SDA, Minta Negara Kuasai 70 Persen Komoditas Strategis",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPd1RBclhCODlrSW5KTmR1Q0FKM3BIY1ZQWDFSZkItNm5PZXpjaG9zVDhYYTlJdUk1MGkzYkpKR0Z2MlJRcWJ3U0tTVjJXcWxFY3hXRmc0SnBSdWpPeEJiRWNJRV8ydlN2SmlxNEFsUC1mX040OHM2ay1XNHRqcVlScEhFcHhSSm42Uk9Hd1NCWU93Y2hmVlJBVDBmcEQyMFJlYWlKUXdjbU1xWkw5TXppVDA1M1ZqbGkxYzZoUNIBwgFBVV95cUxQeHFfTUQtUDAxSVU1VjRkNmxrcGFhbk94VUxnNklxM3FiOVQ5Z1FLMEdRVXJHRkVpcW9QSHBMMzk5bjVfMy1WNlNPZkF4Y0hhVXRlcUV4V1ZaWHRYek9RUHlkX0NqME5BNUladnc2WjlRSXdMbHZlUzJPc1hUOHhnMGxnMFFWa09oUEZzXzZUYlRBaVBYMUNlYWFYNFF5WWxpbnZCbTRVMmhfTy05a3NkWExjTVBlTlV1cFlSV0RYOFYtQQ?oc=5",
-      "tanggal": "2026-12-16T16:45:55.000Z",
-      "sumber": "FIN.CO.ID"
     }
   ]
 };
