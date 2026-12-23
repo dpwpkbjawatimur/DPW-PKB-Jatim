@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-23T21:29:45.701Z",
+  "diperbarui": "2026-12-23T22:12:57.410Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
@@ -697,6 +697,17 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPZ2lGVXVqalNyTHVDejBwX3NRRlRXajVmTVEzM0d6UFJjZGI1bkN2eFdWeEdMRWllMUhMWGVQVTJkdlg0TFUwTVdfLUt2VkNBS21fM01uLVJKLWxVSVMydTlyWjduM1cyeXFxcFhSajZCeXZFV2c0cHhIVEkwVjlkS21GMFNqZ0dWSlFlQS1meTlhVE9TODBMcWZCU2RKSnVoM3VSZUFaRklTN0d6RElCLXdBaG5iNjFWWXgyVjVSejZIbHdiclJQWGJESHhwdERQNGt0TNIB2gFBVV95cUxOMmdORmRudnFkdEFKdVlRQWxqdkFwak1XSFpTTDNBNmVXSmswQldvc2lUY2piQVNsZU5rcFMxVGpsLUdRNGNWU1RYbUZZbEhYdmF3dHU1bVpVYmxkVm1MOHRGZGRlUjNGTElfX1ZLOU1jaTJxRm5UNGt5Z2ctRjZHbDRiTHpEZjF6S0t0bGs2anNLQXdJSnhJeHVDclpSSGVtWFZTUjMyUmJLNk9CdUFDOWtTbXJJT1BoQVBFQnhpMVRnOXgzS0ZTOFRpT2hqcnRHN3ROc1c0TFp4Zw?oc=5",
       "tanggal": "2026-12-22T08:45:00.000Z",
       "sumber": "gesuri.id"
+    },
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Kemanusiaan",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Jajaran PKB Kota Semarang Kompak Deklarasi Dukung Mas Wawan Calon Wakil Wali Kota, Sudah Siapkan Program Atasi Banjir",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNRm81eUxmcUd5RVJBa1JUSkxLaFRqamdIMVpiVXd1WHNzRHV2UktLVVN0RFN4cnJWeU5YY0lreEtBc2VMY25yOTVVQmdocEx0RGthVEpHdFFiczRYS3F3QnY2M1NCWFU4QmJrTFFDWWxBR0RhNzFqcEtCUWUxT0F0ZEZZYmQwbmZINHhFQlNGUlpoN3VPRjZXamRjMHNvbGtYZWFndkxZRGJObzBIU1E2eTFlTGxqa2wwemZHSjdETHlwTXZHZFR2TGZkRmR2ZmJBZjJTamVidHZpcm9QcG1WWi1FekQ2SW8?oc=5",
+      "tanggal": "2026-12-22T08:38:43.000Z",
+      "sumber": "Lingkar"
     },
     {
       "cakupan": "Jatim",
@@ -1698,7 +1709,12 @@ window.BERITA = {
       "cakupan": "Jatim",
       "topik": "Politik",
       "ringkasan": "",
-      "lain": [],
+      "lain": [
+        {
+          "sumber": "Portal JTV",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRUloUE1iOV82Q1gyMmU3aDc2b1Q5QWRLSmVvS3EtSU1JeFZ1R1RDb0xNZEZ2a2dUTjBwcnMwYUMxOWJlSURJelVLbGFhTFd2a2c2S0xWTHdVVS1UV2RIWnB2Z3lmcjBqNDNaVlBibTZvLTE1SFJxWVcwSHF6Z3F0MjZVR1owUmtSQjltNkZXQkJESkF3V2I0SklGODFrNl9tMDRmZg?oc=5"
+        }
+      ],
       "dpc": [],
       "judul": "Navantara Institute: Gus Halim Kaya Pengalaman, Kandidat Kuat Gubernur Jawa Timur",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPYm9rMFZJQTN1dUlKMmd5MU1SRHVXRnl1TVZhYkN0Y3pFNWFIVVVJcVQwMm9YRThKb3dpNEZqMWUwTlM3RGtwclhEc2g4SU9JNHNRN29nYVYtS3NUV3hpczdSTU5Kc1RPbWl0OTFScTNmMmhReEw4ZDRqSlFtWElRcmNwV1g5VDRGRlpYaEY1ZE1MN0JYWWNrbE91SWJ4VzE0Qi1qMWZYTQ?oc=5",

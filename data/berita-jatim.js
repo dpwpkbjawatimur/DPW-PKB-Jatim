@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita-jatim.mjs.
 window.BERITA_JATIM = {
-  "diperbarui": "2026-12-23T21:29:57.265Z",
+  "diperbarui": "2026-12-23T22:13:08.324Z",
   "metode": "Google News RSS + Google Trends (Jawa Timur) otomatis",
   "tren": [
     {
@@ -31,35 +31,35 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-23T15:30:00.000Z",
       "berita": [
         {
+          "judul": "Ronaldo scores 992nd goal as Al-Nassr win Super Cup",
+          "url": "https://www.bbc.com/sport/football/articles/cwdrrdlv1z56o",
+          "sumber": "BBC"
+        },
+        {
           "judul": "Once a Madridista, always a legend! - Real Madrid pay special tribute to Cristiano Ronaldo after Saudi Super Cup triumph with Al-Nassr",
           "url": "https://www.goal.com/en-ca/news/-madridista-legend-real-madrid-cristiano-ronaldo-saudi-super-cup-triumph-al-nassr/blt10a7d0dbfe424ec5",
           "sumber": "Goal.com"
         },
         {
-          "judul": "Cristiano Ronaldo makes Al Nassr 2026 Saudi Super Cup champions with decisive penalty against Al Ahli",
-          "url": "https://worldsoccertalk.com/news/al-ahli-vs-al-nassr-live-updates-cristiano-ronaldo-in-2026-saudi-super-cup-final/",
-          "sumber": "World Soccer Talk"
-        },
-        {
-          "judul": "Ronaldo on target as Al Nassr win Saudi Super Cup",
-          "url": "https://www.beinsports.com/en-mena/football/articles-video/ronaldo-on-target-as-al-nassr-win-saudi-super-cup-2026-12-23",
-          "sumber": "beIN SPORTS"
+          "judul": "Cristiano Ronaldo and Sadio Mané deliver late strikes as Al-Nassr lift Saudi Super Cup",
+          "url": "https://www.vavel.com/en-us/soccer/2026/12/23/1284934-al-ahli-vs-al-nassr-live-latest-score-goals-and-saudi-super-cup-updates.html",
+          "sumber": "VAVEL.com"
         }
       ]
     },
     {
-      "kata": "piala super saudi",
-      "volume": "1000+",
-      "tanggal": "2026-12-23T16:20:00.000Z",
+      "kata": "al-ahli vs al-nassr",
+      "volume": "5000+",
+      "tanggal": "2026-12-23T16:10:00.000Z",
       "berita": [
         {
-          "judul": "Ronaldo Punya Kans Angkat Trofi Malam Ini",
-          "url": "https://sport.detik.com/sepakbola/bola-dunia/d-8811350/ronaldo-punya-kans-angkat-trofi-malam-ini",
+          "judul": "Al Ahli Vs Al Nassr: Menang 3-1, Ronaldo dkk Juara Saudi Super Cup",
+          "url": "https://sport.detik.com/sepakbola/bola-dunia/d-8811617/al-ahli-vs-al-nassr-menang-3-1-ronaldo-dkk-juara-saudi-super-cup",
           "sumber": "detikSport"
         },
         {
-          "judul": "Postecoglou: Ronaldo Bukan Orang Biasa seperti Kita, Ini Kondisinya Jelang Final",
-          "url": "https://www.goal.com/id/berita/postecoglou-ronaldo-bukan-orang-biasa-seperti-kita-ini-kondisinya-jelang-final/blte39830d4d0215600",
+          "judul": "\"Legenda Kami\": Real Madrid Rayakan Gelar Cristiano Ronaldo bersama Al Nassr",
+          "url": "https://www.goal.com/id/berita/legenda-kami-real-madrid-rayakan-gelar-cristiano-ronaldo-bersama-al-nassr/blt52f4138e60c2987f",
           "sumber": "Goal.com"
         },
         {
@@ -75,9 +75,9 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-23T18:00:00.000Z",
       "berita": [
         {
-          "judul": "(ÖZET) Galatasaray gol oldu yağdı! Muşspor'u geçerek üst tura yükseldi | Galatasaray - Muşspor maç sonucu: 7-0",
-          "url": "https://www.fanatik.com.tr/galatasaray/live-ozet-galatasaray-gol-oldu-yagdi-mussporu-gecerek-ust-tura-yukseldi-galatasaray-musspor-mac-sonucu-7-0-2649225",
-          "sumber": "Fanatik"
+          "judul": "Galatasaray'da gençler parladı: İlklerin gecesinde golle tanıştılar!",
+          "url": "https://www.hurriyet.com.tr/sporarena/galatasarayda-gencler-parladi-ilklerin-gecesinde-golle-tanistilar-43424765",
+          "sumber": "Hürriyet"
         },
         {
           "judul": "Fatih Çardak: Bu maçtan alacağımız çok fazla deneyimler var! | İZLE",
@@ -114,53 +114,9 @@ window.BERITA_JATIM = {
       ]
     },
     {
-      "kata": "jadwal sholat",
+      "kata": "kalender desember 2026",
       "volume": "200+",
-      "tanggal": "2026-12-23T21:00:00.000Z",
-      "berita": [
-        {
-          "judul": "Jadwal Sholat Palembang Hari Ini Rabu, 23 Desember 2026",
-          "url": "https://www.detik.com/sumbagsel/berita/d-8808743/jadwal-sholat-palembang-hari-ini-rabu-23-desember-2026",
-          "sumber": "detikcom"
-        },
-        {
-          "judul": "Jam Berapa Adzan Maghrib di Palembang Hari Ini? Simak Jadwal Lengkap 22 Desember 2026! - palpres.disway.id",
-          "url": "https://palpres.disway.id/life-style/read/785902/jam-berapa-adzan-maghrib-di-palembang-hari-ini-simak-jadwal-lengkap-22-desember-2026",
-          "sumber": "PALPRES.COM"
-        },
-        {
-          "judul": "Kemenag Tetapkan Jadwal Sholat Palembang 23 Desember 2026",
-          "url": "https://beritajejaring.co.id/jadwal-sholat-palembang-desember-2026",
-          "sumber": "BeritaJejaring.co.id"
-        }
-      ]
-    },
-    {
-      "kata": "jadwal sholat surabaya",
-      "volume": "200+",
-      "tanggal": "2026-12-23T20:40:00.000Z",
-      "berita": [
-        {
-          "judul": "Jangan Lewatkan Waktu Ibadah, Catat Jadwal Sholat Surabaya Hari Ini",
-          "url": "https://www.detik.com/jatim/berita/d-8809486/jangan-lewatkan-waktu-ibadah-catat-jadwal-sholat-surabaya-hari-ini",
-          "sumber": "detikcom"
-        },
-        {
-          "judul": "Jadwal Imsakiyah Kota Semarang Kamis 24 Desember 2026: Dilengkapi Waktu Salat Fardhu & Niat Puasa",
-          "url": "https://wow.tribunnews.com/news/422115/jadwal-imsakiyah-kota-semarang-kamis-24-desember-2026-dilengkapi-waktu-salat-fardhu-niat-puasa",
-          "sumber": "TribunWow.com"
-        },
-        {
-          "judul": "Jadwal Waktu Shalat Wilayah Banjar dan Sekitarnya Besok Minggu, 20 Desember 2026",
-          "url": "https://www.jawapos.com/islami/2612190373/jadwal-waktu-shalat-wilayah-banjar-dan-sekitarnya-besok-minggu-20-desember-2026",
-          "sumber": "Jawa Pos"
-        }
-      ]
-    },
-    {
-      "kata": "cuti bersama 2026",
-      "volume": "200+",
-      "tanggal": "2026-12-23T12:20:00.000Z",
+      "tanggal": "2026-12-23T22:00:00.000Z",
       "berita": [
         {
           "judul": "Kalender 2027 Lengkap dengan Hijriyah PDF Resmi dari Kemenag, Simak Hari Libur dan Cuti Bersama",
@@ -180,30 +136,74 @@ window.BERITA_JATIM = {
       ]
     },
     {
+      "kata": "jadwal sholat hari ini",
+      "volume": "200+",
+      "tanggal": "2026-12-23T21:00:00.000Z",
+      "berita": [
+        {
+          "judul": "Jangan Lewatkan Waktu Ibadah, Catat Jadwal Sholat Surabaya Hari Ini",
+          "url": "https://www.detik.com/jatim/berita/d-8809486/jangan-lewatkan-waktu-ibadah-catat-jadwal-sholat-surabaya-hari-ini",
+          "sumber": "detikcom"
+        },
+        {
+          "judul": "Jadwal Imsakiyah Kota Semarang Kamis 24 Desember 2026: Dilengkapi Waktu Salat Fardhu & Niat Puasa",
+          "url": "https://wow.tribunnews.com/news/422115/jadwal-imsakiyah-kota-semarang-kamis-24-desember-2026-dilengkapi-waktu-salat-fardhu-niat-puasa",
+          "sumber": "TribunWow.com"
+        },
+        {
+          "judul": "Jadwal Waktu Shalat Wilayah Banjar dan Sekitarnya Besok Minggu, 20 Desember 2026",
+          "url": "https://www.jawapos.com/islami/2612190373/jadwal-waktu-shalat-wilayah-banjar-dan-sekitarnya-besok-minggu-20-desember-2026",
+          "sumber": "Jawa Pos"
+        }
+      ]
+    },
+    {
+      "kata": "jadwal sholat",
+      "volume": "200+",
+      "tanggal": "2026-12-23T21:00:00.000Z",
+      "berita": [
+        {
+          "judul": "Jadwal Sholat Palembang Hari Ini Rabu, 23 Desember 2026",
+          "url": "https://www.detik.com/sumbagsel/berita/d-8808743/jadwal-sholat-palembang-hari-ini-rabu-23-desember-2026",
+          "sumber": "detikcom"
+        },
+        {
+          "judul": "Jam Berapa Adzan Maghrib di Palembang Hari Ini? Simak Jadwal Lengkap 22 Desember 2026! - palpres.disway.id",
+          "url": "https://palpres.disway.id/life-style/read/785902/jam-berapa-adzan-maghrib-di-palembang-hari-ini-simak-jadwal-lengkap-22-desember-2026",
+          "sumber": "PALPRES.COM"
+        },
+        {
+          "judul": "Kemenag Tetapkan Waktu Sholat Palembang Berdasarkan Astronomi",
+          "url": "https://peradaban.id/jadwal-sholat-palembang-desember-2026",
+          "sumber": "Peradaban.id"
+        }
+      ]
+    },
+    {
       "kata": "promo indomaret",
       "volume": "200+",
       "tanggal": "2026-12-23T11:40:00.000Z",
       "berita": []
     },
     {
-      "kata": "perlinsos",
-      "volume": "200+",
-      "tanggal": "2026-12-23T11:30:00.000Z",
+      "kata": "ivan toney",
+      "volume": "100+",
+      "tanggal": "2026-12-23T17:20:00.000Z",
       "berita": [
         {
-          "judul": "Gus Ipul Dorong 6.000 ASN Kepulauan Aru Jadi Penggerak Data Bansos",
-          "url": "https://news.detik.com/berita/d-8811531/gus-ipul-dorong-6-000-asn-kepulauan-aru-jadi-penggerak-data-bansos",
-          "sumber": "detikNews"
+          "judul": "Ivan Toney Gacor di Arab, Jadi Incaran MU",
+          "url": "https://sport.detik.com/sepakbola/bola-dunia/d-8811177/ivan-toney-gacor-di-arab-jadi-incaran-mu",
+          "sumber": "detikSport"
         },
         {
-          "judul": "Gus Ipul Apresiasi Capaian Agen Perlinsos Magelang: Istimewa - kumparan.com",
-          "url": "https://kumparan.com/kumparannews/gus-ipul-apresiasi-capaian-agen-perlinsos-magelang-istimewa-28oqNiiLdFr",
-          "sumber": "Kumparan.com"
+          "judul": "Gara-gara Ivan Toney, Ollie Watkins Buat Al Ahli Terancam Manchester United",
+          "url": "https://www.goal.com/id/berita/gara-gara-ivan-toney-ollie-watkins-buat-al-ahli-terancam-manchester-united/blt7f5307c751154097",
+          "sumber": "Goal.com"
         },
         {
-          "judul": "Gus Ipul Ungkap 34 Juta KPM Masuk Sistem, Penerima Bansos Bisa Berubah",
-          "url": "https://www.cnbcindonesia.com/news/20261223172617-4-796896/gus-ipul-ungkap-34-juta-kpm-masuk-sistem-penerima-bansos-bisa-berubah",
-          "sumber": "CNBC Indonesia"
+          "judul": "Perburuan Penyerang Man United, Ivan Toney Masuk Daftar Belanja",
+          "url": "https://bola.kompas.com/read/2026/12/23/06530778/perburuan-penyerang-man-united-ivan-toney-masuk-daftar-belanja",
+          "sumber": "Kompas.com"
         }
       ]
     }
@@ -1531,6 +1531,38 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
+      "topik": "Hukum & kriminal",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "Kompas.tv",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQNlZFOUpmTWNtcWpJVmhFc1ZhQXdCenNJQkk1bWVGTm1TNC15NkhLU1JsZ25aSFlGS3VSazUybXNpeFRMa29MWWtIYkVPblRiTTVROTd0UGl3LV85OUgxWnVnTmExenZtblo0RDdkcHE0TmZFYlVNNnUxT2N6a1E4SjZTMlFMQWtTQWtVNzlPeDhRdnlSZVcxV1pCTnczR2tDZVZHYThEMDZtRFQ3NFpUR3I1RVBQTXZEOHdPOGhrUGVFVThQTXg3S1NMZi1wZnZCQ3fSAdcBQVVfeXFMTXQ3bkVTdjI5b3B3QmpiaE5nN2JZVkkyUFdBd1ZsekFPMUFheU50TjhPT1VtaWZCZ2FQSWFGTTJ1anhGa3IwMTFRS2Z2clJMQk82ZEFiS1pOenVRUVpIdEd2UHR5TF9nbFFXTXdyNGMzSXZMQlBVaWEySGxPTy1ncE9iNk5oNGd5dGlFUXMzSDJxb2F4alNoM0l2VHRabFhudTlPR0ZkN1hsTzVDZTZTalktYmg1ZTVUUUptbmtoTEpMWXNQdFBVV1lTUWNFRm4tc3dfWnFQMU0?oc=5"
+        },
+        {
+          "sumber": "detikNews",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxObmJPb05Jd2tJZGpHS01ndU44MUQ1SG9jdnlJY19FOE1ITFhmOTZCbHZmWFFEM0JfWmxoNnRjU0VxbGYyN242UG1TUDBjNU55VS1jNDBzb1ZhZUZTSXdBT29DTTQ5M2JHVVNYM21CQkdDdnZBMjg2Z3g0NlJRUkRNR3NGOHI0RHNzbHgzYmhlZHczZVJ5eUhkWTZCQ0xqcVNaU0c0ZjlyWdIBrAFBVV95cUxOMkVCQ2RNQkpMdHpZZDR6dEhHQV9ERUR0dEhXX09Hb082NTBsb1lDemRrdE12YU5YdXRqWjl6dTBkQ252eXdGZHpxd0NIczYwT25fRW41X2FfQnl2by1VdWMtZDNiSTV1WERoN0cwUHFsSV95dnhFbGR5TXQyRHlnYThwMS03cnVibk4xbm9SdzVqOTcxMWh2NklUM2NpU2RXc09GNHhFLUt0R3Ni?oc=5"
+        },
+        {
+          "sumber": "iNews.ID",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQzZvRHdQRURRczhSRG04Y2RMd3hqSjFrdWRaR1pWV3VRU3B1cXlTSWZGNVRXbHNXX3ZXSG5xLTc0bTNvTUl2YkN0SU9FTVRiMXBWakw5dFF3SDBnN3JESWE3UUU2WllTbFNRV2FjZXBZaVlXZndZbnhSUGtFbXl3c2t3RzFnTk00MGdkVzJ0TUJfUk9YV2xQcHRVZDN2WjVjWEpHeG1SQ3dHaHJiX3NsSjhSRE3SAbMBQVVfeXFMUGRVUE54NHhUUVNiVG1mQTlFMWYxZUpEVWdOUkg0VXVhbWM0MEFBTUViVUdvVjlZN0hYR3BodDg4dE5TZ0FvSFVUU2tENzBYQWtXdC1SaklWX3lUMzVPU2k5akRwbmRRaExWbWJwSW1UVEFFNVh3VlFDc0xCR09xd0xkSDRMSDdPbm5KTlJIbXlOaWw0LXF6QjRic2hlUkFQMUM4Vk5waTJvUkFqbjdkLVRta1k?oc=5"
+        },
+        {
+          "sumber": "TIMES Indonesia",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOUXlUSEV5R3JoRHBTZGdXSks2RFZTdG9jakctVV9VYzljZmd5T1VjMS1KUDAzU2hHT0lTRWZoWWZyRGVQdWlUaEVveTdydS01YWRKYUNDN2lPa1Frb0w2NkZubGpvNVVubzBLTWNEM3Z2WV83WmJnZlBZeWgtQm9kSzFPdXJZM0pqOFVGUkRlcVBScjVmUFJpUExKQ2hXM3NmRGNDeWRwNHV3RVZ1ZHlUS1RJMmZlWHBBdFFGT1JKd1RmbmZITHgtbV9XWms?oc=5"
+        },
+        {
+          "sumber": "Radar Surabaya",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNekpCN3A5OW9aZkFrRjN5OW45alBCSE9yRUxONTRFS0ZERUhzc1o0WnQ0c1RyQ3ZQVUhnODBxNV9Sa1FlZXY0MHhrMWF3NDhmdl83Wk9fTmdDaTVYV196UkVRZ1BzY2JVNU9YX3g3VUFial9DRW5VY0x6dkJaZWlYWk0xZS01SUc5R2JjVkhJcXk0cXRQV0lSQkdkaHhiRkpRdUVoeUhNb0NuSDNVaFBoQUZDNVVJWURuWHkwSFpPOC1tVzgzTkJDQzFTc9IB0AFBVV95cUxONW5aY3lxVEJrYWpQSHNGZUNhWlZQTlFDZ051ZXN2VGdMTkJyWlhkQnJ1RkNVTE9ZbWQtbWhiLVVkbTZ6bF9IWmJXa3BvRlcxanZHNDFIYWZjQXk2WlhpMGc4SzUwZlFLUkppQ05OQ0lheU1HeUxQcU9jakQyc1VkMm1pWHROaGQ4OXZLaGRsdDFKWHlEX3BiX0o4UE16U0syU0p1cVA5VUZaLWNXMkNMTVhEaFdWdFhFYV80Vml2VjVqZ3pzWmNtQVNEM2NxM2g4?oc=5"
+        }
+      ],
+      "dpc": [],
+      "judul": "Kapolri Luncurkan Poliran Ketahanan Pangan, Polda Jatim Fasilitasi Penyaluran 11.828 Tenaga Kerja",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPYjdwZTJicVR3aUcxNFVfXzBmS2FPN21nUk1ZZE9lQ1RVWFlCNV9odGU0Z1FYQ3Q1LVZ1cGdZQ2NEZjFLamdINmFfZE5IZnRBd0dEc0VPLWtJbllBc1BsdDFTc3NNUEVGWWFHTlJ4WnRTQjk0VkQ1R3NJQWJzR0l4SDdjNnl2TUc0WmxxNEwyRm1EcWMzcDRqM1NxM0w4aDFyNm15bjktcEdNVGotMVZONU5MRDlYSGExSDF0UlN0NUE3X3hRSUpjVDVFMlVHSTA?oc=5",
+      "tanggal": "2026-12-23T10:26:00.000Z",
+      "sumber": "Website Resmi Polri",
+      "hot": false
+    },
+    {
       "topik": "Ekonomi",
       "ringkasan": "",
       "lain": [
@@ -2005,34 +2037,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNay0tLWdfRnRjc1JjQnhwMXk0Zm9HMWZmYW1uU3dHZllnODR6M2xoVW4tUnVkaVJtR1YzQjF4OUNtUjBNWE03R0NuazJEMVRjOHhOYXFyOC1GMkwyaTVSRUx4eEV1a3RVUmM1WVA2bmF4anl6N3pIYkhJaUFOYjI0cVFYeWtlSERGaVBDc2Z4RzJ6VHBEZV8tajQycV9mYjdPUHVrcVJSNGQ?oc=5",
       "tanggal": "2026-12-16T23:26:51.000Z",
       "sumber": "Pemerintah Kabupaten Probolinggo",
-      "hot": false
-    },
-    {
-      "topik": "Hukum & kriminal",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Kompas.tv",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQNlZFOUpmTWNtcWpJVmhFc1ZhQXdCenNJQkk1bWVGTm1TNC15NkhLU1JsZ25aSFlGS3VSazUybXNpeFRMa29MWWtIYkVPblRiTTVROTd0UGl3LV85OUgxWnVnTmExenZtblo0RDdkcHE0TmZFYlVNNnUxT2N6a1E4SjZTMlFMQWtTQWtVNzlPeDhRdnlSZVcxV1pCTnczR2tDZVZHYThEMDZtRFQ3NFpUR3I1RVBQTXZEOHdPOGhrUGVFVThQTXg3S1NMZi1wZnZCQ3fSAdcBQVVfeXFMTXQ3bkVTdjI5b3B3QmpiaE5nN2JZVkkyUFdBd1ZsekFPMUFheU50TjhPT1VtaWZCZ2FQSWFGTTJ1anhGa3IwMTFRS2Z2clJMQk82ZEFiS1pOenVRUVpIdEd2UHR5TF9nbFFXTXdyNGMzSXZMQlBVaWEySGxPTy1ncE9iNk5oNGd5dGlFUXMzSDJxb2F4alNoM0l2VHRabFhudTlPR0ZkN1hsTzVDZTZTalktYmg1ZTVUUUptbmtoTEpMWXNQdFBVV1lTUWNFRm4tc3dfWnFQMU0?oc=5"
-        },
-        {
-          "sumber": "detikNews",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxObmJPb05Jd2tJZGpHS01ndU44MUQ1SG9jdnlJY19FOE1ITFhmOTZCbHZmWFFEM0JfWmxoNnRjU0VxbGYyN242UG1TUDBjNU55VS1jNDBzb1ZhZUZTSXdBT29DTTQ5M2JHVVNYM21CQkdDdnZBMjg2Z3g0NlJRUkRNR3NGOHI0RHNzbHgzYmhlZHczZVJ5eUhkWTZCQ0xqcVNaU0c0ZjlyWdIBrAFBVV95cUxOMkVCQ2RNQkpMdHpZZDR6dEhHQV9ERUR0dEhXX09Hb082NTBsb1lDemRrdE12YU5YdXRqWjl6dTBkQ252eXdGZHpxd0NIczYwT25fRW41X2FfQnl2by1VdWMtZDNiSTV1WERoN0cwUHFsSV95dnhFbGR5TXQyRHlnYThwMS03cnVibk4xbm9SdzVqOTcxMWh2NklUM2NpU2RXc09GNHhFLUt0R3Ni?oc=5"
-        },
-        {
-          "sumber": "iNews.ID",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQzZvRHdQRURRczhSRG04Y2RMd3hqSjFrdWRaR1pWV3VRU3B1cXlTSWZGNVRXbHNXX3ZXSG5xLTc0bTNvTUl2YkN0SU9FTVRiMXBWakw5dFF3SDBnN3JESWE3UUU2WllTbFNRV2FjZXBZaVlXZndZbnhSUGtFbXl3c2t3RzFnTk00MGdkVzJ0TUJfUk9YV2xQcHRVZDN2WjVjWEpHeG1SQ3dHaHJiX3NsSjhSRE3SAbMBQVVfeXFMUGRVUE54NHhUUVNiVG1mQTlFMWYxZUpEVWdOUkg0VXVhbWM0MEFBTUViVUdvVjlZN0hYR3BodDg4dE5TZ0FvSFVUU2tENzBYQWtXdC1SaklWX3lUMzVPU2k5akRwbmRRaExWbWJwSW1UVEFFNVh3VlFDc0xCR09xd0xkSDRMSDdPbm5KTlJIbXlOaWw0LXF6QjRic2hlUkFQMUM4Vk5waTJvUkFqbjdkLVRta1k?oc=5"
-        },
-        {
-          "sumber": "TIMES Indonesia",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOUXlUSEV5R3JoRHBTZGdXSks2RFZTdG9jakctVV9VYzljZmd5T1VjMS1KUDAzU2hHT0lTRWZoWWZyRGVQdWlUaEVveTdydS01YWRKYUNDN2lPa1Frb0w2NkZubGpvNVVubzBLTWNEM3Z2WV83WmJnZlBZeWgtQm9kSzFPdXJZM0pqOFVGUkRlcVBScjVmUFJpUExKQ2hXM3NmRGNDeWRwNHV3RVZ1ZHlUS1RJMmZlWHBBdFFGT1JKd1RmbmZITHgtbV9XWms?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "Kapolri Luncurkan Poliran Ketahanan Pangan, Polda Jatim Fasilitasi Penyaluran 11.828 Tenaga Kerja",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPYjdwZTJicVR3aUcxNFVfXzBmS2FPN21nUk1ZZE9lQ1RVWFlCNV9odGU0Z1FYQ3Q1LVZ1cGdZQ2NEZjFLamdINmFfZE5IZnRBd0dEc0VPLWtJbllBc1BsdDFTc3NNUEVGWWFHTlJ4WnRTQjk0VkQ1R3NJQWJzR0l4SDdjNnl2TUc0WmxxNEwyRm1EcWMzcDRqM1NxM0w4aDFyNm15bjktcEdNVGotMVZONU5MRDlYSGExSDF0UlN0NUE3X3hRSUpjVDVFMlVHSTA?oc=5",
-      "tanggal": "2026-12-23T10:26:00.000Z",
-      "sumber": "Website Resmi Polri",
       "hot": false
     },
     {
@@ -4159,6 +4163,38 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
+      "topik": "Olahraga",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "ANTARA News",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNeFFZOThtMkhwZ1RzblgyWjZiRkFfQWRRSDU0OU1wZElhc21US1Y5eFZJcFN1WUlDdmxBUHVGS1NJS1BWUG53N085XzUtZ2wteXlNWjJTOWU0TC0zV3BNOHdtN1JNelJibE9PaWpEWTVCOVctY09sYjB5S25RMC1xUkxXWjJGV0ZYUFQzY1NnVmczVGJDOGZTUWFkMXloRm1ESGs3dUxJb2RpTnVSTXc0emd30gG0AUFVX3lxTFA1VW55cFBmMy1wNF9MWmZwdUNpU1dBWlZXaFRiMlJZMG5Jb1dwVGQ5cWk4OTZrb2ZkX2V6b1pSOFVZUzN3a3c1TnBhNzVWZldkVERmU2hwSlJsOVBTQnZwWkh4ZEJfbjIzcEFNZXFDS05KMGV1Q3dLaGpQeG5aenQ2LWNmQ0NaTXNWQW5XNnhLN1IycTJTNnc3TXRMZm9INUFpX3RMUHNlbE5FWWh1MWlxMUdZZQ?oc=5"
+        }
+      ],
+      "dpc": [],
+      "judul": "Madura United Puas Raih Satu Poin Kontra Persita di Liga 1",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNLVNxRU45LTdWRUJYVVVjbnI4Nl9vTXZaWWxLQlJuTmZPbFpFc3NzWm9pQnhYUnEyM1gxcjNFNEJSRXhLS2YzMllfTEZ5WHJLdDdzRnBUaTYtWTVVY0l3WHpDUk1xUV9JVExiVjhpeWJsVnBiaXlSTHJIcWNFSnNDWjNyTnFVQm96V0owYXRHMjNDMFp3aTdtSkV4U1hVZC1SV2ZHY3dxTFFGUEtl?oc=5",
+      "tanggal": "2026-12-23T20:31:09.000Z",
+      "sumber": "republika.co.id",
+      "hot": false
+    },
+    {
+      "topik": "Umum",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "Memanggil.co",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQb2hJSUpxRUh0enhnY1Y1ak0tYUcwNjV3QXlaTUZGNnNqdGw0TDF5d0RrMDF2am52cnk3NS1sRjI0b1Nsbk9ic2psNDBiWXJpTWxFLU00YlU2UXRvS256czYxcF9LN2xaUVlBdFJsa281d2R1M1VzcUxnYV9mMVljM0FXTGN3NWlFWTNpZkdiQWR4X3QyM2FobzN4RE0zaTNzb0JNcHdqSWpkeGtfQ2x5V3RiWWh3U25hazZMMlZaRVBOUkHSAcgBQVVfeXFMUEZVc3E4SUswNlFYWlRrd3hJLUlqaG1rTGdBNUdyMmVjSkt3MlV5c2VsWmNRUU5kV0I1N2VMNWFOLW1XZ2VacEhfeDFIWGllMTBuaFBfanN0dDdxSVFOTHdSX3Y0TFNoamxJWVJRdjdRaHlrX1BiRGVwMWpCQXgyb0VxNFlNMy1xRzhZRmhVam5PS3d5aWgxLXprZVZydVc2dFVWaGZ1YUNjQnNub3htUGRpd1J5Tm5NRWR3TGp1MUdGbC1MYTZ1aEI?oc=5"
+        }
+      ],
+      "dpc": [],
+      "judul": "Jangan Terlewat! Ini Jadwal Sholat Jawa Timur Kamis 24 Desember 2026",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNa09CSW56cXBpOFBHUTRWVG5SSzI4VFUweW9LLTIxWHFUYVJrQjJwNFhibWk5X3BqWGFLampQMi1oNFpUYy1lUDZLN0ZpX2s5bW9mU3RwQ0J3SzFINk8tTkp3WENDbmRqajJtZjVLM2N3dDQ5TVl2VXlub3NaVW5laU1idHg5WWd3a01kaHV5OTEyTUVHbEs1Y2p2LTktT05DSnVSVVJhTE9uYXRYM2xyT3N30gG3AUFVX3lxTE9UWmM0OEkydkt2aVljNnJoOTZMampJOTlmY2JOSnVPUTI3ellYUTlpekFBX28wNkt4bThBVmRsX0VKemd6QkpiRFo1cXlQejJSNGkwVnlTTFJlM25FenFlOVJHNURIQVVMT1FFckstM2c1Tno2TkQtYlhFazlJUC1CVG5JeGVDYnRZNlRwa1FMRjVNNkp3YWxsM0F1M1VxR0dyQkZhQUNMc3pTTl82NFBWdXdCZUo3bw?oc=5",
+      "tanggal": "2026-12-23T17:00:01.000Z",
+      "sumber": "detikcom",
+      "hot": true
+    },
+    {
       "topik": "Umum",
       "ringkasan": "",
       "lain": [
@@ -4493,45 +4529,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQTzN4d2Jfckd4S19vOE1KMUV3cVRjbEpTN2JaYnRma1YzZDVlb3FEVS1MRzktRGJfUkVvNlR4eTVERURYNnpiMk9iajNDOWtCbmdiZTN2VEw3cGFCTlNzcFJkQ1FUOWxheHp1NExseENOZS1QR3I3RUdyMVpWTkIyd3JFUmpvXy15dGJOb2V2VFlJaUtGNTBFbmR5eVlDb25P0gGgAUFVX3lxTFBPM3h3Yl9yR3hLX284TUoxRXdxVGNsSlM3YlpidGZrVjNkNWVvcURVLUxHOS1EYl9SRW82VHh5NURFRFg2emIyT2JqM0M5a0JuZ2JlM3ZUTDdwYUJOU3NwUmRDUVQ5bGF4enU0TGx4Q05lLVBHcjdFR3IxWlZOQjJ3ckVSam9fLXl0Yk5vZXZUWUlpS0Y1MEVuZHl5WUNvbk8?oc=5",
       "tanggal": "2026-12-23T05:37:17.000Z",
       "sumber": "ANTARA News",
-      "hot": false
-    },
-    {
-      "topik": "Transportasi & infrastruktur",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "IDNFinancials",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNRDN2WDhXcF9fSVBKZktoSGpITUlHdGpNOFhtN2YwUlFId3QwTEVrd1lTVl9uMGwwaEY5bEpValM0emh5SUp4RmplSlI3M1Q1TnJQR3BQS3ZlMVBXdXJWT04xcTRwbHlsZWVod1NRMmtfY1pwelRtMFYzZURwZVREMU90NTZjbXpTQTdpMTliSE5yZ21NaXlrOGpuTnprUFE1bmVTbENuakFwZEQtM1I0RQ?oc=5"
-        }
-      ],
-      "dpc": [
-        "kdr-k",
-        "kdr",
-        "tag"
-      ],
-      "judul": "Gudang Garam (GGRM) Tambah Modal Pengelola Tol Kediri-Tulungagung",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPc2xwY3JXUDBYRDZxT1JQQVFILURrRGFZSGNhTFQ5NEhIWm5aTGxvTkV3SnhfOWhwTUVDdTZaei1WeFAtYldqREdGWHlhSHVxVVpZeXFmSjhEZXc5eG0zNDR0RnhQTk1xcjMzdDRPZmdBTTh3UjFrcmxqU3E5ellsbHJRaFBlWnZHMW1oUGluaWF3VW1mX2g2cXJOZHdOcm9NbkttcU9qbWxBU0JUcjBLMGE5MXVTdw?oc=5",
-      "tanggal": "2026-12-23T04:49:57.000Z",
-      "sumber": "Bisnis.com - Market",
-      "hot": false
-    },
-    {
-      "topik": "Hukum & kriminal",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Madu TV",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSUI4cG9uYUUxTGlzSlpoVGlveV92Vzd5UG42VlNpRGhYU2lWdjNOSnlabkRubERqVGdjWnFacVkzNDFrcEpjWFV6NDdGWnNWa01TZ0s2NmVVaGNYeFFwVFl1Wko4cWJHM0UxTTRhakthVzhxNV9kcU5sNnU0dE5qUTd5ZFVKdlAxWWlXWEFJcVdvM2V5YUFxZ2k1S000VUd0bzN1aXdjRXZfY00wRkxyNTIyTGxuS0E?oc=5"
-        }
-      ],
-      "dpc": [
-        "kdr-k",
-        "kdr"
-      ],
-      "judul": "Dugaan Korupsi Disbudpar Kota Kediri, Kejari Tunggu Bukti Tambahan Pelapor",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbW5SbTQtd0ktNWd0V080eGk1ZGV1aHVGTUEwYWNiYWszUy1QWHMxRmo3cmZBSl9UUFZnNDNoY21wSmxlell0QkZGSjk0T3JFUGc3d1Fpald5UTdGc1VramxacUtUQ1NGU2dPbXpRN1cweUtzTF9UT25YZ3dnY0FZZXpzMF9lb21pdEJrQTNyTEVRTXloOG9mNXVFUUE5anhsOVdWQ3dwamx4dw?oc=5",
-      "tanggal": "2026-12-23T04:29:55.000Z",
-      "sumber": "Jurnal Jatim",
       "hot": false
     }
   ]
