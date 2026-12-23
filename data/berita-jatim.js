@@ -1,12 +1,12 @@
 // Ditulis otomatis oleh scripts/update-berita-jatim.mjs.
 window.BERITA_JATIM = {
-  "diperbarui": "2026-12-23T15:40:36.988Z",
+  "diperbarui": "2026-12-23T16:40:24.854Z",
   "metode": "Google News RSS + Google Trends (Jawa Timur) otomatis",
   "tren": [
     {
-      "kata": "klasemen persib bandung vs bhayangkara fc",
+      "kata": "persib bandung vs bhayangkara fc",
       "volume": "20000+",
-      "tanggal": "2026-12-23T14:10:00.000Z",
+      "tanggal": "2026-12-23T11:10:00.000Z",
       "berita": [
         {
           "judul": "Persib diimbangi Bhayangkara FC",
@@ -14,36 +14,36 @@ window.BERITA_JATIM = {
           "sumber": "ANTARA News Makassar"
         },
         {
+          "judul": "Line Up Persib Vs Bhayangkara FC, Tanpa Thom Haye Usai Aksi Emosional",
+          "url": "https://bola.kompas.com/read/2026/12/23/18252498/line-up-persib-vs-bhayangkara-fc-tanpa-thom-haye-usai-aksi-emosional?page=all",
+          "sumber": "Kompas.com"
+        },
+        {
           "judul": "Klasemen Super League usai Persib Ditahan Bhayangkara FC, Persija Kedinginan di Puncak",
           "url": "https://www.viva.co.id/bola/1952645-klasemen-super-league-usai-persib-ditahan-bhayangkara-fc-persija-kedinginan-di-puncak",
           "sumber": "VIVA.co.id"
-        },
-        {
-          "judul": "Persib Gagal Tiru Strategi ala Lazio saat Hadapi Bhayangkara",
-          "url": "https://tirto.id/persib-gagal-tiru-strategi-ala-lazio-saat-hadapi-bhayangkara-ie69",
-          "sumber": "Tirto.id"
         }
       ]
     },
     {
       "kata": "al-ahli saudi vs al-nassr",
-      "volume": "1000+",
+      "volume": "5000+",
       "tanggal": "2026-12-23T15:30:00.000Z",
       "berita": [
         {
-          "judul": "Tempat Nonton Al-Ahli vs Al-Nassr – Final Saudi Super Cup: Perebutan Trofi Pertama Musim 2026/27 di Kuwait",
-          "url": "https://www.vidio.com/blog/al-ahli-vs-al-nassr-final-saudi-super-cup/",
-          "sumber": "Vidio"
+          "judul": "Live Blog: Al-Ahli vs. Al-Nassr | Saudi Super Cup",
+          "url": "https://www.beinsports.com/en-us/soccer/articles/live-blog-al-ahli-vs-al-nassr-saudi-super-cup-2026-12-23",
+          "sumber": "beIN SPORTS"
         },
         {
-          "judul": "Ronaldo Punya Kans Angkat Trofi Malam Ini",
-          "url": "https://sport.detik.com/sepakbola/bola-dunia/d-8811350/ronaldo-punya-kans-angkat-trofi-malam-ini",
-          "sumber": "detikSport"
+          "judul": "Postecoglou Confirms Ronaldo Is Ready for Saudi Super Cup Final",
+          "url": "https://cwibc.co.id/en/postecoglou-confirms-ronaldo-final",
+          "sumber": "cwibc.co.id"
         },
         {
-          "judul": "Postecoglou: Ronaldo Bukan Orang Biasa seperti Kita, Ini Kondisinya Jelang Final",
-          "url": "https://www.goal.com/id/berita/postecoglou-ronaldo-bukan-orang-biasa-seperti-kita-ini-kondisinya-jelang-final/blte39830d4d0215600",
-          "sumber": "Goal.com"
+          "judul": "When Is Cristiano Ronaldo's Next Match? Al-Nassr vs Al-Ahli Date, Time In India, Live Streaming And Goal Count",
+          "url": "https://www.esquireindia.co.in/culture/sports/cristiano-ronaldo-next-match-al-nassr-vs-al-ahli-saudi-super-cup-final-2026-time-india-fancode-goal-count",
+          "sumber": "Esquire India"
         }
       ]
     },
@@ -70,24 +70,68 @@ window.BERITA_JATIM = {
       ]
     },
     {
-      "kata": "tim nasional sepak bola indonesia",
-      "volume": "500+",
-      "tanggal": "2026-12-23T10:20:00.000Z",
+      "kata": "piala super saudi",
+      "volume": "200+",
+      "tanggal": "2026-12-23T16:20:00.000Z",
       "berita": [
         {
-          "judul": "Ranking FIFA Timnas Indonesia Naik 6 Peringkat, Gelar Juara Jadi Penentu",
-          "url": "https://www.viva.co.id/bola/1952470-ranking-fifa-timnas-indonesia-naik-6-peringkat-gelar-juara-jadi-penentu",
-          "sumber": "VIVA.co.id"
+          "judul": "Tempat Nonton Al-Ahli vs Al-Nassr – Final Saudi Super Cup: Perebutan Trofi Pertama Musim 2026/27 di Kuwait",
+          "url": "https://www.vidio.com/blog/al-ahli-vs-al-nassr-final-saudi-super-cup/",
+          "sumber": "Vidio"
         },
         {
-          "judul": "Kaleidioskop Timnas Indonesia 2026: 1 Gelar, 4 Tiket Piala Asia",
-          "url": "https://www.kompas.tv/olahraga/709268/kaleidioskop-timnas-indonesia-2026-1-gelar-4-tiket-piala-asia?page=all",
-          "sumber": "Kompas.tv"
+          "judul": "Ronaldo Punya Kans Angkat Trofi Malam Ini",
+          "url": "https://sport.detik.com/sepakbola/bola-dunia/d-8811350/ronaldo-punya-kans-angkat-trofi-malam-ini",
+          "sumber": "detikSport"
         },
         {
-          "judul": "Kilas Balik 2026: Tahun Spesial Timnas Indonesia Juara FIFA ASEAN Cup dan Empat Wakil di Piala Asia 2027",
-          "url": "https://news.republika.co.id/berita/tqgwho9230000/kilas-balik-2026-tahun-spesial-timnas-indonesia-juara-fifa-asean-cup-dan-empat-wakil-di-piala-asia-2027",
-          "sumber": "republika.co.id"
+          "judul": "Postecoglou: Ronaldo Bukan Orang Biasa seperti Kita, Ini Kondisinya Jelang Final",
+          "url": "https://www.goal.com/id/berita/postecoglou-ronaldo-bukan-orang-biasa-seperti-kita-ini-kondisinya-jelang-final/blte39830d4d0215600",
+          "sumber": "Goal.com"
+        }
+      ]
+    },
+    {
+      "kata": "timnas",
+      "volume": "200+",
+      "tanggal": "2026-12-23T16:00:00.000Z",
+      "berita": [
+        {
+          "judul": "Jadwal Drawing Piala Dunia 2030 Dirilis, Siapa Lawan Timnas Indonesia?",
+          "url": "https://www.beritasatu.com/sport/3050750/jadwal-drawing-piala-dunia-2030-dirilis-siapa-lawan-timnas-indonesia",
+          "sumber": "BeritaSatu.com"
+        },
+        {
+          "judul": "Piala Dunia Baru Digelar 2030 tapi Sudah Ada 6 Tim Lolos, Kok Bisa?",
+          "url": "https://www.cnnindonesia.com/olahraga/20261218101210-142-1440348/piala-dunia-baru-digelar-2030-tapi-sudah-ada-6-tim-lolos-kok-bisa",
+          "sumber": "CNN Indonesia"
+        },
+        {
+          "judul": "Skenario Timnas Indonesia di Kualifikasi Piala Duna 2030, Bakal Satu Grup dengan Raksasa Asia",
+          "url": "https://bangka.tribunnews.com/superball/1706792/skenario-timnas-indonesia-di-kualifikasi-piala-duna-2030-bakal-satu-grup-dengan-raksasa-asia",
+          "sumber": "Bangkapos.com"
+        }
+      ]
+    },
+    {
+      "kata": "al nassr vs al ahli",
+      "volume": "200+",
+      "tanggal": "2026-12-23T15:10:00.000Z",
+      "berita": [
+        {
+          "judul": "Licensable picture: Saudi Super Cup - Final - Al Ahli v Al Nassr",
+          "url": "https://www.reutersconnect.com/item/saudi-super-cup-final-al-ahli-v-al-nassr/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQ04xOVBRNDU",
+          "sumber": "Reuters Connect"
+        },
+        {
+          "judul": "Licensable picture: Aftermath of Russian missile and drone attracks on residential area in Kyiv",
+          "url": "https://www.reutersconnect.com/item/aftermath-of-russian-missile-and-drone-attracks-on-residential-area-in-kyiv/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMlJEUEFIVFg0UQ",
+          "sumber": "Reuters Connect"
+        },
+        {
+          "judul": "Licensable picture: Sunset seen from the holy city of Mecca",
+          "url": "https://www.reutersconnect.com/item/sunset-seen-from-the-holy-city-of-mecca/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMlJEUEExT1M0SQ",
+          "sumber": "Reuters Connect"
         }
       ]
     },
@@ -125,41 +169,19 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-23T11:30:00.000Z",
       "berita": [
         {
-          "judul": "Cara Daftar Perlinsos Digital via HP agar Dapat Bansos",
-          "url": "https://video.kompas.com/watch/1975814/cara-daftar-perlinsos-digital-via-hp-agar-dapat-bansos",
-          "sumber": "Kompas.com"
-        },
-        {
-          "judul": "Mensos Gus Ipul Tegaskan Data Desil Boleh Disanggah dan Diprotes Masyarakat",
-          "url": "https://kabar24.bisnis.com/read/20261222/15/2031565/mensos-gus-ipul-tegaskan-data-desil-boleh-disanggah-dan-diprotes-masyarakat",
-          "sumber": "Kabar24"
-        },
-        {
           "judul": "Gus Ipul Dorong 6.000 ASN Kepulauan Aru Jadi Penggerak Data Bansos",
           "url": "https://news.detik.com/berita/d-8811531/gus-ipul-dorong-6-000-asn-kepulauan-aru-jadi-penggerak-data-bansos",
           "sumber": "detikNews"
-        }
-      ]
-    },
-    {
-      "kata": "snbp",
-      "volume": "200+",
-      "tanggal": "2026-12-23T09:30:00.000Z",
-      "berita": [
-        {
-          "judul": "SNBP 2027 Wajib Punya Nilai TKA, Ini Ketentuan Lengkapnya",
-          "url": "https://www.detik.com/jatim/berita/d-8810153/snbp-2027-wajib-punya-nilai-tka-ini-ketentuan-lengkapnya",
-          "sumber": "detikcom"
         },
         {
-          "judul": "Aturan Memilih Prodi SNBP 2027: Ketentuan Pilihan Jurusan dan PTN",
-          "url": "https://www.cnnindonesia.com/edukasi/20261218094753-561-1440340/aturan-memilih-prodi-snbp-2027-ketentuan-pilihan-jurusan-dan-ptn",
-          "sumber": "CNN Indonesia"
+          "judul": "Gus Ipul Apresiasi Capaian Agen Perlinsos Magelang: Istimewa - kumparan.com",
+          "url": "https://kumparan.com/kumparannews/gus-ipul-apresiasi-capaian-agen-perlinsos-magelang-istimewa-28oqNiiLdFr",
+          "sumber": "Kumparan.com"
         },
         {
-          "judul": "Kesalahan Input Data Bisa Rugikan Siswa, Disdik Sulsel Ingatkan Kepala Sekolah Jelang SNBP 2027",
-          "url": "https://makassar.tribunnews.com/makassar/1861798/kesalahan-input-data-bisa-rugikan-siswa-disdik-sulsel-ingatkan-kepala-sekolah-jelang-snbp-2027",
-          "sumber": "Tribun-timur.com"
+          "judul": "Gus Ipul Ungkap 34 Juta KPM Masuk Sistem, Penerima Bansos Bisa Berubah",
+          "url": "https://www.cnbcindonesia.com/news/20261223172617-4-796896/gus-ipul-ungkap-34-juta-kpm-masuk-sistem-penerima-bansos-bisa-berubah",
+          "sumber": "CNBC Indonesia"
         }
       ]
     },
@@ -169,41 +191,19 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-23T11:30:00.000Z",
       "berita": [
         {
-          "judul": "Binance says Ukraine is a key market while hedging on 2027 local exchange plans",
-          "url": "https://www.coindesk.com/markets/2026/12/21/binance-says-ukraine-is-a-key-market-while-hedging-on-2027-local-exchange-plans",
-          "sumber": "CoinDesk"
+          "judul": "IMF gives Ukraine until March to amend its crypto law",
+          "url": "https://www.thestreet.com/crypto/markets/imf-gives-ukraine-until-march-to-amend-its-crypto-law",
+          "sumber": "www.thestreet.com"
         },
         {
-          "judul": "Zelensky signs 2027 state budget and cryptocurrency law",
-          "url": "https://kurs.com.ua/en/novost/1493684-zelenskii-pidpisav-derzhbjudzhet-na-2027-rik-ta-zakon-pro-kriptovaljuti",
-          "sumber": "Курс України"
+          "judul": "Zelensky approves record $108b war spend for 2027",
+          "url": "https://www.koreaherald.com/article/10979023",
+          "sumber": "The Korea Herald"
         },
         {
-          "judul": "Ukraine’s Crypto Tax Bill Targets July 2027 Start",
-          "url": "https://www.weex.com/weexview/detail/ukraines-crypto-tax-bill-targets-july-2027-start-ztbi9kp3p9qg9qrxhn971tem",
-          "sumber": "WEEX"
-        }
-      ]
-    },
-    {
-      "kata": "buruh",
-      "volume": "100+",
-      "tanggal": "2026-12-23T10:20:00.000Z",
-      "berita": [
-        {
-          "judul": "Serikat Buruh ASEAN Gandeng China, Bidik Kemandirian Ekonomi Pekerja",
-          "url": "https://money.kompas.com/read/2026/12/23/204742326/serikat-buruh-asean-gandeng-china-bidik-kemandirian-ekonomi-pekerja",
-          "sumber": "Kompas.com"
-        },
-        {
-          "judul": "Buruh RI Bakal Belajar Bisnis ke China, Mulai 2027",
-          "url": "https://finance.detik.com/berita-ekonomi-bisnis/d-8810500/buruh-ri-bakal-belajar-bisnis-ke-china-mulai-2027",
-          "sumber": "detikFinance"
-        },
-        {
-          "judul": "Program Pendidikan Buruh ASEAN TUC dan ACFTU 2027 Dirancang di Beijing dan Jakarta",
-          "url": "https://gadget.qoo10.co.id/berita-utama/program-pendidikan-buruh-asean-tuc-dan-acftu-2027-dirancang-di-beijing-dan-jakarta/",
-          "sumber": "gadget.qoo10.co.id"
+          "judul": "Zelenskyy signs Ukraine’s 2027 budget, allocating 67% of spending to security and defense",
+          "url": "https://hromadske.ua/en/society/276418-zelenskyy-signs-ukraines-2027-budget-allocating-67-of-spending-to-security-and-defense",
+          "sumber": "Hromadske"
         }
       ]
     }
@@ -680,6 +680,105 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
+      "topik": "Olahraga",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "detikcom",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSEU3alM1TFgzcUdNT1ZnVFFtT1lJVnUyWGFTaEZxZ1RBczh3UUdfQW13TGVQdzVPOWI1R2VsaFBkQmdpcEtQV3B4Qk01cWxHNXBLLXJ0NEtBa2g0cGlWVzJBQy1KZEhoM0NHc3RHeTlNSFhVUmZfUjJGVmZhaDhsX2tiSjJGdnBtRVZsLXdpSlg3c0Y1UUFHQmRXa1dyMi1QQkpMdtIBqgFBVV95cUxQNllxZTBRR3R5elg1Ym5HQ1l3X3J6RmJoOENwYXdnSXlucHR3NmlSTXdoU2J4bmxqeVhkUjhLak5OVmZHakxpMjQtYUVtT2d0SUV5dTYxZFVWdkpaZ1ZVczdrdi1pQzJIT1ZLZllhcmdGSGdXMDY1Q29zeXAybjZhcTVaZFdSUjlEVXhleFBkaGVDajNQR2NkRlVxZFQyMGs2aFVlMS13SWZUQQ?oc=5"
+        },
+        {
+          "sumber": "Gowapos",
+          "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNMkl6MDJROUxlWkt0MVNfVndGUnU4Tzg5OWdEeF9XbXdjSGpib1VtRUxUdjUtQXZRUXBkNjJRQjJ6Y2x2Z3RvcUFIcGM3T2hYRHMxV2hYRjVXSmNxU2JQX0pETzB3c0xfVTZwQXo0YUVvb1JIUmlqbEZ5bTRodHotR2FXb3pXcHJwd3B1TkJwcVdhZUViSndTUUpWUk43bWRPYjdOb3RVaXVnM3NQa2hGeVVEZnNHOFNKZEhscWxPTU1OQkxjMy1TY0ZHZGlJdjdmdHhraF95VFVhbDBkUll4b1hyVV83Vkx6bDZkdHJaUm0wZkla?oc=5"
+        },
+        {
+          "sumber": "ANTARA News",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQUE1PWFJ6VFVLUWR3cllzblFWMW1LVmh3MlFSZEl2cXFZYm9kRXRMVVV5LWVfRUs3eURGMDkwRmJXSDQ4MnlGbUswaUc4bkFMY0hERElQZkZ1bU9RZXJtR3c1MGNyQ1k4NWRvM1pVY25IcHVaZ0pRRDhrdXRoWnZFZDBNUU1sZ3JiU09yejRvcnh2WWMy0gGXAUFVX3lxTE1UOUR2QzUtbUxadHA1XzJOMHp3LWgtWFZWbWtGSF9LV0d3ekxwenZUSG9uV3ZMTUx3Y2N6VGtYYkFvWC1Qc1Y4TGhkUThNamV2TzJOY3BCa3BNU3l6Wk1sakVmbEwzYlU3MlA5MENkRkd3ek12YnU2T2R0cHBhRDU2c0t5Tzh3clM0Y2FWV09fWVJwTmtSYkE?oc=5"
+        },
+        {
+          "sumber": "Vidio",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQT2VmdkVleDgxQ2xRUmZYTlhlVUgzcFJ5dlluM0VQYUhabTEwMTlJbHdoMlZlSWg2Q0dhZnV3cHhTbkhZOWl5TGtYazhRemUtMTdSSERkbFg3b2tzSlAwajBJNnZha0MwM2ZTVGpMYXNSekdfQ0JsbzZrRHlGX2NZb0x3TWgwVjZNM0pUOFN2ZkZON05EZy1MbUVNcG9qMlU?oc=5"
+        },
+        {
+          "sumber": "detikSport",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQY0hLYTdIM2Z5QkJqLXZjWDRDZzVIMlBneVloakJpMTFWeThiU2xaamgyMzRSMGt4STltVk9pMWpyRkktYzhMM256NGw2Z3pobERxM0tJS1ZOTTcta1FZMEVIelJmUzlMdlNlSVpqVDlmbUI1ZTctbDNQam1SODZrY0FJbm9NNThsZnN0S0twXzJsdEZ1QU90QlVR0gGfAUFVX3lxTE54M2VRWG9qaGh4a0pVdThUSjd6RjBfQzBuckVMQUxkbkdvV1hyTXd6LUVqdXl1Tk1OT2VfSFhEZ2xWYXJTSmltc3NXWFB3NUtjMEhKTWJBd3B2d0xpUkF3Wm40bU5JY1ZRUk9EdG45TldkWkg1QW51RkhLM0E2ZFBNYTduUjZPQ2hUZGVSOTBqUklLNko3UlN6SHJBRmRMSQ?oc=5"
+        },
+        {
+          "sumber": "ANTARA Foto",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOTldlbXZnckZyblZFckJfTHAyQnFTaFFXQzdOZU10d2lMWTdPVEJpRE9OMTV6b3U5RV83Z3Y1OUZFbUNfdmd5bFJyUnc1Y0dTV0VhQXBYMzhMNDY3eUJrMGs0MjV6RDlsdUVMNTZ2aU1MV1pmU25WaGlzVFJ3NDNQWmJnTXAyT01ybUx0ay1MZ3nSAZYBQVVfeXFMUGZFU0x4NWR0enhFV1NJTjRjaXk1cHVVNjNzeFB4X0tNS2pmcjZxTVEyQ3F1N0FWV1kwLTRkT2FnV19mM0s0LVZoMmVIUGZUcFVNalgwcTdPaU50S1E4aklPU3Q2TENEem4wMmtiLVp5dUtzZDRyMkZLUjcxMUF5aVR3eTBpYjZJbEFCOWlsLVJJejVwZXl3?oc=5"
+        },
+        {
+          "sumber": "ANTARA News Kalsel",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSzVPbGtZTVoyMmhOMDhteHNkZl9OVEF3U19vRkdSSjIyaHdxWjBsdmc0ZWFFWi1XTzdzWVo3eTdEQXoySC1zN1ZyWW1oTGZQcjNsY3hPQmQ2OHBRaDFxeGtnVTkzU2I1MkdVSkpKTXdxaE5PZldFTkRMYmc5TWlJTXZzWTlseXNHUUd1QjdIYWRHZ1JfOFV4bS16MTVYRWPSAaMBQVVfeXFMUDBLZl9aUC1jcVJXaW1iRVE2QkRETExmdFJUUGhuYmdLYVROdEZfRmEtVElDdC03NkRydW9NSzA5ZERoaEZNNjV1OGMxb1BNNEVfLS1vcFpRU3VzNldyQWtuQ0Rxd0g4VXNiOW95UUtaTjBLZGpZQ2NIUXpqdmpkc0xZd2s2UUtSdFhLNEQzT2tLYzRKckJDY1Z3T2dTcjYzSTNETQ?oc=5"
+        },
+        {
+          "sumber": "ANTARA News Kepri",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQSFZmbU9lZnJDQlpiaExsTndBTTB4LTFOVTlCSHFjNVJ3dExsMGt2R0xHdjJhZTlVTmxjLTl4a0VMczJBM21YcGhzMG9lMnZmY0ZPZGdmb0kzTWhlV0VJQ3JKd1FkVnJCT2IzTTBydHZUOVpmYjJtbGZYdHRldHlGVDlxOUpzLVJXamUxZDF6bmw?oc=5"
+        },
+        {
+          "sumber": "borneonews",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNUFBlSWxJZjdnZm9NLVVfS2NKUjVLeGF2SUxybDlKa2NleWlUanI4NDN1bVFkS1NNWTVTbVhGYWI3SVBvM09EdEN2b1I5Y2RfUUhsZ3cybkc4eW1qUllrUVRScVZaR1d4OG10SWxCb1RlTGFIQ3E1YmgxS1dnUnVocHZfamdkY2diaWY3dF9B?oc=5"
+        }
+      ],
+      "dpc": [],
+      "judul": "Prediksi Madura United Vs Persita Tangerang di BRI Super League: Ambisi Berbeda, Target Sama",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOcnhfLVUzMTNINjRLSG55NWJWbnZvdFllUWFGTUg5aFBoRnF5cFpIUGNCREdjaUc4U3lCVXRHX3pUOW5iQkxJQzlERmVRRkVFRlpwenpsaDZSa0ZDUEMxaDFmaU5TM3pERWoyd3NWSjRMMnlhdjk2ekVxclRtVlY4dzE4TU9iZ2hUbmlBRGx4SDhaTGxyQjNfRTctWW5iUF9HQkFDYmd2cUxpdnNRdmU3cExlUnNvcUxKVDBneGM0WnFVeFBjZVhkazBlZ3hJNjTSAcABQVVfeXFMT204djdpTFRERkU2RHhJakE5N2FXRFA0V0VDMGZOR2s2VFN6NVlXT29OVXRYOGRWS0l0ek90NGU4d0l2NXdaWnFzU19QM0VCTHViWkduenJLZU1IT01CU3FPcnV0WmN0c2VQRGFmZldzTnR0MFNrUm9VQVRqYnhSdnphN2tuU2VPRUFRQXlnVEhyb0lWcGk1bDFmNUpoSzlMeEpTc2ZxM2x2eW03Z1AtY2tTUjJOWXY5bDdxeUZFRTAx?oc=5",
+      "tanggal": "2026-12-22T23:00:28.000Z",
+      "sumber": "Bola.com",
+      "hot": false
+    },
+    {
+      "topik": "Bencana & cuaca",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "pontas.id",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOTEtqSnVoaEpmaEtNYWpmNWI0ZWdpei1lTkZad1BhcFlHMWFWUm56V0lKaGRsSnNYSTZMaFk2ZjhySTZIQl95V0J1QlpLQWpFSlpndWstanZwSlVhSXlEWDE0WnJfbzRsQlRZczBPbkk0bHVJcklkMExmYUFGU0FqQzBhc0Z1VG5td2JLbEpkS0Z2Q09DaEk2QkhXOGYtZXJ4VVoxSS13MFhFcFBzM3h1d2JaeEpQN214RHZRV3ZnZWt2NHM4QUUxNG1B?oc=5"
+        },
+        {
+          "sumber": "Pemerintah Kabupaten Probolinggo",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbjZ3RVhPbUZFdlhKVF9sbHk5UkRTLUwwcC1Ib2RaOU04TVNIRkMzMHRIeW9CRVhFY0ZSVzBzYUhYRWZTTkZNSG5NOFZpY0JuQmlmN3NxVV9BZnBoTHVkNmZsbUUtM1J4MmhjWmpfMzUyVm9WYk9Mbl8tY3hqWGNlU3B2OVRmMUgtY3N6QUhjVGdLSGZ1aS0tUkYwQ2U2NEg2VU9RbUFvSld0S3BhWFJUYm9mWnZxeU1ENXpR?oc=5"
+        },
+        {
+          "sumber": "Bagian Umum Kabupaten Malang",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQZGFMWDcxQ09oYmVwdWdPOHZhRlpuOVVYMHNCOHNiQ0VLMUNtZWlsUDBVRDBWMXdGTXFJLVpxbWVNbHVWVGtIb1lvN2ZQM2xibGZiYjhYME44SDBKV1ZUeXdPb2ZIaDR3Ulg2WjhydDBVUXpPQVZHQWdseGNmYUJONmJtS3JmUUxTR1RwNkRBS2w3dndfRFczSnFtQWFSTy15NWZOTG4wRFdGTm1heG9VWGZ0Z0VZZnc0REMwX1hhYy1lVmRNY09MdmMtaHlic0pTc0JQRFI2MS1oV0JHeW1hUnFB?oc=5"
+        },
+        {
+          "sumber": "File Satu",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOSlpjeThmaWdzeEtxNUUtRWpHRHJLd1ZfMU45dlFlLUUzN211VjBVMEVuV2VqR0tUdEhmQi1KbG1KaXFxeVRNUGx6LThIdmhiYXRJQTRVbTBvR1hMR1lOa1pGUXU2V3BIZWhhanU0X0ZjdDRrang4TGE0QzFaQ3FnM3poei1zVVpfb1lVZGpZUnowSzlWNmFPYVRINk1iTVUwT1hxNjg3Tzhmay1qVjdzcGJBR0RhX2N2MmhZMkdsTk1TS09YbHZnSlVSZjRLaVF4aGh6ZllFWnlOWkk?oc=5"
+        },
+        {
+          "sumber": "InfoPublik",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOaF81MjhXQ3ZNa0ZyaWtqUWE4a1RGdGxUZUdOMzVldkJ4YU5ZaXFaS2NJLUtHcGxxeEQ3QWFWMTZlazB6dUtQT0p2UUlhMXJQMTk3SXhsaHVmRWFMbC1semx0T0s0c0NZYlNFTzNFR1ZWRXRQeDNsOVVzVDhwMGZPMjB2WkFfeGs1dFNLeS1aR3Q2REJtYVMzcnVsVk1zUk1zOXlkUkEzOFFYOXM?oc=5"
+        },
+        {
+          "sumber": "Radar Gresik",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPSEhNN29KRUdOU3FNVW84XzZYaHFYVXZoOGxOZUxCczlPYU5kcGRKcElEVzRPV2c4a25ob2hUQnpGb201Nk1FbTZWbGRGUU5GS01nZ0pRTy1wNWoxRmNOTHFXUjdSSGFJMmlqN0ZjdHQ0U2haZml5WDh1UExZUXFyNUhaM0E3VG1ILV91VUMyZndRSEVtalBYSFJPYjl4cjJ0T3Z1WWpuenl5VFZnczBUQlFMak1nUVZTd1lpaktyYTM2c1B1eVVJS2JzSWxLYWVqamFOREtjcWlQZ0hySWpzatIB5gFBVV95cUxQTTVtenNUTUticWFCWnN0ZW5oRXg4YVFiMnZqV3JaQlJpR0YzbHRBeFRMM0tzX181OUtWTzZiazlTUG5aWUtLOWRJZ2sySVZMSHQ3YTZNQmZ2ZHctZWZ5OGdVNmNOZTAyQ0VLSDBEcHZpNnFtVjdrcW1yRnNmREhzQWhUeVdIdHFlU2ExYTRWeHI3WVljQmpQLWxYcm1JQzc4Yi1nT3FzY3NqQjVESmZEZTdfSUYwcWRDczZ6OTF2YlRoTEYySmM2SE1jdXAxNUJ3N3JLSEFYUVdjcF82Ml84TS1LUER2UQ?oc=5"
+        },
+        {
+          "sumber": "Website Resmi Polri",
+          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQWEk5TDNONjM4QXk3MWhXLVFrdjA4YzVCWEhRMjNSaUhRcm5odkN4MHFJN3lLTjBYOVhNR1k3MGljaGZJbXZXX1R4bEowQ20wRElUQkhIbmdxVmxHZi1DcW5oZG1lWjdOcXlwc29HNlVUeEpNQTdrcW15TlFpZ3ZDa0VNaU96RE1ianZuWC1Dd2NZQ182QXRRb3pQeHBzb0VyaFFRTFRwTG0ta1NOUWhEVU9pQ3VJMWVJaDUzbENKWE04dkxGd3VQWmpXRUIzd3I4N3NvMDFMT2tzaU85NFhoNWt3eEUxQQ?oc=5"
+        },
+        {
+          "sumber": "SIGAP88",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNR0liOTNSWHdkMnM2RnZkTkIxVUNZd1c0aXl3NU8yX3RpZ1ctaG5pVFRaZ0xuWWpNV2hrRDl5TThVaUhYQktlZ0tZcUZtclJLUFJxaG9CMDJKMVBkSU81d0pxcnNoYzRmaWxDcWNtRkpwMXVOeE1VTVkxSEhIbzV2N183bHU?oc=5"
+        },
+        {
+          "sumber": "Malangkab",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQREpLSE1oLUNlTzFydVdXRkVZVGtoSnMyQUxVc3JkQTUtT2xYYk91VThIYTh3S05SYm1JSy1PU2xrRlZxV1Q5cUozTm9fdmNFOWtVTk5CSDZWNV9xTUw4WHgtMThNcWI2Z0FZSUx5bWpybkVtLXVqaUNva1huZTZleGNIMk1ud2s0QWVRN0g5OTVOaHppZURyVjNSWU5pMnpSbUVHVlBlcjdmaXZNU0IyM1BmZEpXeG5lZWhGbk1WbW1WMXJISEhIMDdQMVZyYzMtU1R4TXlR?oc=5"
+        }
+      ],
+      "dpc": [
+        "psr-k",
+        "psr"
+      ],
+      "judul": "Polres Pasuruan Kota Laksanakan Apel Gelar Pasukan Operasi Lilin Semeru 2026, Siap Amankan Nataru",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQcEw1UGRWUDJ3ODNfMElCVG54WGxiSTdQd1R2YWNvcXVpSzlJYVYwU3B0a2dPdk8zQ3Y1aGlkRWNUTExtRFNjek5Eek5ZOEVSN3lwUXh3X1N5ejZkV0hVWG9sMEFjOFJOTERhY094d0dWcTlBN0xORldES0MtV2pIaENUVTVQTHA5akUyZ2hJN0VPd1pIbjVuQ1Z2aURYREVwb0VhbERMX3pKMVJfWUJ5VUtDOFBnaENOdlhEbW5MNWd6WWQ5Y25ubFlUcE5oZHpDQXdsbDRRLXdFWDJm?oc=5",
+      "tanggal": "2026-12-22T05:19:26.000Z",
+      "sumber": "RAMAPATI Kota Pasuruan",
+      "hot": false
+    },
+    {
       "topik": "Ekonomi",
       "ringkasan": "",
       "lain": [
@@ -777,97 +876,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBJN2tKQzBtZUpGeFNuQkx6NnlpLUNiaThkTmFFN0liSW1lR2xTZkZ1TVpHNW1aRWJ3RE8yNndWNlNxdHBvZHNDYVZVelJsWWtCcFJZM2RvNA?oc=5",
       "tanggal": "2026-12-18T10:34:05.000Z",
       "sumber": "Jurnal News",
-      "hot": false
-    },
-    {
-      "topik": "Olahraga",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "detikcom",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSEU3alM1TFgzcUdNT1ZnVFFtT1lJVnUyWGFTaEZxZ1RBczh3UUdfQW13TGVQdzVPOWI1R2VsaFBkQmdpcEtQV3B4Qk01cWxHNXBLLXJ0NEtBa2g0cGlWVzJBQy1KZEhoM0NHc3RHeTlNSFhVUmZfUjJGVmZhaDhsX2tiSjJGdnBtRVZsLXdpSlg3c0Y1UUFHQmRXa1dyMi1QQkpMdtIBqgFBVV95cUxQNllxZTBRR3R5elg1Ym5HQ1l3X3J6RmJoOENwYXdnSXlucHR3NmlSTXdoU2J4bmxqeVhkUjhLak5OVmZHakxpMjQtYUVtT2d0SUV5dTYxZFVWdkpaZ1ZVczdrdi1pQzJIT1ZLZllhcmdGSGdXMDY1Q29zeXAybjZhcTVaZFdSUjlEVXhleFBkaGVDajNQR2NkRlVxZFQyMGs2aFVlMS13SWZUQQ?oc=5"
-        },
-        {
-          "sumber": "Gowapos",
-          "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNMkl6MDJROUxlWkt0MVNfVndGUnU4Tzg5OWdEeF9XbXdjSGpib1VtRUxUdjUtQXZRUXBkNjJRQjJ6Y2x2Z3RvcUFIcGM3T2hYRHMxV2hYRjVXSmNxU2JQX0pETzB3c0xfVTZwQXo0YUVvb1JIUmlqbEZ5bTRodHotR2FXb3pXcHJwd3B1TkJwcVdhZUViSndTUUpWUk43bWRPYjdOb3RVaXVnM3NQa2hGeVVEZnNHOFNKZEhscWxPTU1OQkxjMy1TY0ZHZGlJdjdmdHhraF95VFVhbDBkUll4b1hyVV83Vkx6bDZkdHJaUm0wZkla?oc=5"
-        },
-        {
-          "sumber": "ANTARA News",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQUE1PWFJ6VFVLUWR3cllzblFWMW1LVmh3MlFSZEl2cXFZYm9kRXRMVVV5LWVfRUs3eURGMDkwRmJXSDQ4MnlGbUswaUc4bkFMY0hERElQZkZ1bU9RZXJtR3c1MGNyQ1k4NWRvM1pVY25IcHVaZ0pRRDhrdXRoWnZFZDBNUU1sZ3JiU09yejRvcnh2WWMy0gGXAUFVX3lxTE1UOUR2QzUtbUxadHA1XzJOMHp3LWgtWFZWbWtGSF9LV0d3ekxwenZUSG9uV3ZMTUx3Y2N6VGtYYkFvWC1Qc1Y4TGhkUThNamV2TzJOY3BCa3BNU3l6Wk1sakVmbEwzYlU3MlA5MENkRkd3ek12YnU2T2R0cHBhRDU2c0t5Tzh3clM0Y2FWV09fWVJwTmtSYkE?oc=5"
-        },
-        {
-          "sumber": "Vidio",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQT2VmdkVleDgxQ2xRUmZYTlhlVUgzcFJ5dlluM0VQYUhabTEwMTlJbHdoMlZlSWg2Q0dhZnV3cHhTbkhZOWl5TGtYazhRemUtMTdSSERkbFg3b2tzSlAwajBJNnZha0MwM2ZTVGpMYXNSekdfQ0JsbzZrRHlGX2NZb0x3TWgwVjZNM0pUOFN2ZkZON05EZy1MbUVNcG9qMlU?oc=5"
-        },
-        {
-          "sumber": "detikSport",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQY0hLYTdIM2Z5QkJqLXZjWDRDZzVIMlBneVloakJpMTFWeThiU2xaamgyMzRSMGt4STltVk9pMWpyRkktYzhMM256NGw2Z3pobERxM0tJS1ZOTTcta1FZMEVIelJmUzlMdlNlSVpqVDlmbUI1ZTctbDNQam1SODZrY0FJbm9NNThsZnN0S0twXzJsdEZ1QU90QlVR0gGfAUFVX3lxTE54M2VRWG9qaGh4a0pVdThUSjd6RjBfQzBuckVMQUxkbkdvV1hyTXd6LUVqdXl1Tk1OT2VfSFhEZ2xWYXJTSmltc3NXWFB3NUtjMEhKTWJBd3B2d0xpUkF3Wm40bU5JY1ZRUk9EdG45TldkWkg1QW51RkhLM0E2ZFBNYTduUjZPQ2hUZGVSOTBqUklLNko3UlN6SHJBRmRMSQ?oc=5"
-        },
-        {
-          "sumber": "ANTARA Foto",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOTldlbXZnckZyblZFckJfTHAyQnFTaFFXQzdOZU10d2lMWTdPVEJpRE9OMTV6b3U5RV83Z3Y1OUZFbUNfdmd5bFJyUnc1Y0dTV0VhQXBYMzhMNDY3eUJrMGs0MjV6RDlsdUVMNTZ2aU1MV1pmU25WaGlzVFJ3NDNQWmJnTXAyT01ybUx0ay1MZ3nSAZYBQVVfeXFMUGZFU0x4NWR0enhFV1NJTjRjaXk1cHVVNjNzeFB4X0tNS2pmcjZxTVEyQ3F1N0FWV1kwLTRkT2FnV19mM0s0LVZoMmVIUGZUcFVNalgwcTdPaU50S1E4aklPU3Q2TENEem4wMmtiLVp5dUtzZDRyMkZLUjcxMUF5aVR3eTBpYjZJbEFCOWlsLVJJejVwZXl3?oc=5"
-        },
-        {
-          "sumber": "ANTARA News Kalsel",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSzVPbGtZTVoyMmhOMDhteHNkZl9OVEF3U19vRkdSSjIyaHdxWjBsdmc0ZWFFWi1XTzdzWVo3eTdEQXoySC1zN1ZyWW1oTGZQcjNsY3hPQmQ2OHBRaDFxeGtnVTkzU2I1MkdVSkpKTXdxaE5PZldFTkRMYmc5TWlJTXZzWTlseXNHUUd1QjdIYWRHZ1JfOFV4bS16MTVYRWPSAaMBQVVfeXFMUDBLZl9aUC1jcVJXaW1iRVE2QkRETExmdFJUUGhuYmdLYVROdEZfRmEtVElDdC03NkRydW9NSzA5ZERoaEZNNjV1OGMxb1BNNEVfLS1vcFpRU3VzNldyQWtuQ0Rxd0g4VXNiOW95UUtaTjBLZGpZQ2NIUXpqdmpkc0xZd2s2UUtSdFhLNEQzT2tLYzRKckJDY1Z3T2dTcjYzSTNETQ?oc=5"
-        },
-        {
-          "sumber": "ANTARA News Kepri",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQSFZmbU9lZnJDQlpiaExsTndBTTB4LTFOVTlCSHFjNVJ3dExsMGt2R0xHdjJhZTlVTmxjLTl4a0VMczJBM21YcGhzMG9lMnZmY0ZPZGdmb0kzTWhlV0VJQ3JKd1FkVnJCT2IzTTBydHZUOVpmYjJtbGZYdHRldHlGVDlxOUpzLVJXamUxZDF6bmw?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "Prediksi Madura United Vs Persita Tangerang di BRI Super League: Ambisi Berbeda, Target Sama",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOcnhfLVUzMTNINjRLSG55NWJWbnZvdFllUWFGTUg5aFBoRnF5cFpIUGNCREdjaUc4U3lCVXRHX3pUOW5iQkxJQzlERmVRRkVFRlpwenpsaDZSa0ZDUEMxaDFmaU5TM3pERWoyd3NWSjRMMnlhdjk2ekVxclRtVlY4dzE4TU9iZ2hUbmlBRGx4SDhaTGxyQjNfRTctWW5iUF9HQkFDYmd2cUxpdnNRdmU3cExlUnNvcUxKVDBneGM0WnFVeFBjZVhkazBlZ3hJNjTSAcABQVVfeXFMT204djdpTFRERkU2RHhJakE5N2FXRFA0V0VDMGZOR2s2VFN6NVlXT29OVXRYOGRWS0l0ek90NGU4d0l2NXdaWnFzU19QM0VCTHViWkduenJLZU1IT01CU3FPcnV0WmN0c2VQRGFmZldzTnR0MFNrUm9VQVRqYnhSdnphN2tuU2VPRUFRQXlnVEhyb0lWcGk1bDFmNUpoSzlMeEpTc2ZxM2x2eW03Z1AtY2tTUjJOWXY5bDdxeUZFRTAx?oc=5",
-      "tanggal": "2026-12-22T23:00:28.000Z",
-      "sumber": "Bola.com",
-      "hot": false
-    },
-    {
-      "topik": "Bencana & cuaca",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "pontas.id",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOTEtqSnVoaEpmaEtNYWpmNWI0ZWdpei1lTkZad1BhcFlHMWFWUm56V0lKaGRsSnNYSTZMaFk2ZjhySTZIQl95V0J1QlpLQWpFSlpndWstanZwSlVhSXlEWDE0WnJfbzRsQlRZczBPbkk0bHVJcklkMExmYUFGU0FqQzBhc0Z1VG5td2JLbEpkS0Z2Q09DaEk2QkhXOGYtZXJ4VVoxSS13MFhFcFBzM3h1d2JaeEpQN214RHZRV3ZnZWt2NHM4QUUxNG1B?oc=5"
-        },
-        {
-          "sumber": "Pemerintah Kabupaten Probolinggo",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbjZ3RVhPbUZFdlhKVF9sbHk5UkRTLUwwcC1Ib2RaOU04TVNIRkMzMHRIeW9CRVhFY0ZSVzBzYUhYRWZTTkZNSG5NOFZpY0JuQmlmN3NxVV9BZnBoTHVkNmZsbUUtM1J4MmhjWmpfMzUyVm9WYk9Mbl8tY3hqWGNlU3B2OVRmMUgtY3N6QUhjVGdLSGZ1aS0tUkYwQ2U2NEg2VU9RbUFvSld0S3BhWFJUYm9mWnZxeU1ENXpR?oc=5"
-        },
-        {
-          "sumber": "Bagian Umum Kabupaten Malang",
-          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQZGFMWDcxQ09oYmVwdWdPOHZhRlpuOVVYMHNCOHNiQ0VLMUNtZWlsUDBVRDBWMXdGTXFJLVpxbWVNbHVWVGtIb1lvN2ZQM2xibGZiYjhYME44SDBKV1ZUeXdPb2ZIaDR3Ulg2WjhydDBVUXpPQVZHQWdseGNmYUJONmJtS3JmUUxTR1RwNkRBS2w3dndfRFczSnFtQWFSTy15NWZOTG4wRFdGTm1heG9VWGZ0Z0VZZnc0REMwX1hhYy1lVmRNY09MdmMtaHlic0pTc0JQRFI2MS1oV0JHeW1hUnFB?oc=5"
-        },
-        {
-          "sumber": "File Satu",
-          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOSlpjeThmaWdzeEtxNUUtRWpHRHJLd1ZfMU45dlFlLUUzN211VjBVMEVuV2VqR0tUdEhmQi1KbG1KaXFxeVRNUGx6LThIdmhiYXRJQTRVbTBvR1hMR1lOa1pGUXU2V3BIZWhhanU0X0ZjdDRrang4TGE0QzFaQ3FnM3poei1zVVpfb1lVZGpZUnowSzlWNmFPYVRINk1iTVUwT1hxNjg3Tzhmay1qVjdzcGJBR0RhX2N2MmhZMkdsTk1TS09YbHZnSlVSZjRLaVF4aGh6ZllFWnlOWkk?oc=5"
-        },
-        {
-          "sumber": "InfoPublik",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOaF81MjhXQ3ZNa0ZyaWtqUWE4a1RGdGxUZUdOMzVldkJ4YU5ZaXFaS2NJLUtHcGxxeEQ3QWFWMTZlazB6dUtQT0p2UUlhMXJQMTk3SXhsaHVmRWFMbC1semx0T0s0c0NZYlNFTzNFR1ZWRXRQeDNsOVVzVDhwMGZPMjB2WkFfeGs1dFNLeS1aR3Q2REJtYVMzcnVsVk1zUk1zOXlkUkEzOFFYOXM?oc=5"
-        },
-        {
-          "sumber": "Radar Gresik",
-          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPSEhNN29KRUdOU3FNVW84XzZYaHFYVXZoOGxOZUxCczlPYU5kcGRKcElEVzRPV2c4a25ob2hUQnpGb201Nk1FbTZWbGRGUU5GS01nZ0pRTy1wNWoxRmNOTHFXUjdSSGFJMmlqN0ZjdHQ0U2haZml5WDh1UExZUXFyNUhaM0E3VG1ILV91VUMyZndRSEVtalBYSFJPYjl4cjJ0T3Z1WWpuenl5VFZnczBUQlFMak1nUVZTd1lpaktyYTM2c1B1eVVJS2JzSWxLYWVqamFOREtjcWlQZ0hySWpzatIB5gFBVV95cUxQTTVtenNUTUticWFCWnN0ZW5oRXg4YVFiMnZqV3JaQlJpR0YzbHRBeFRMM0tzX181OUtWTzZiazlTUG5aWUtLOWRJZ2sySVZMSHQ3YTZNQmZ2ZHctZWZ5OGdVNmNOZTAyQ0VLSDBEcHZpNnFtVjdrcW1yRnNmREhzQWhUeVdIdHFlU2ExYTRWeHI3WVljQmpQLWxYcm1JQzc4Yi1nT3FzY3NqQjVESmZEZTdfSUYwcWRDczZ6OTF2YlRoTEYySmM2SE1jdXAxNUJ3N3JLSEFYUVdjcF82Ml84TS1LUER2UQ?oc=5"
-        },
-        {
-          "sumber": "Website Resmi Polri",
-          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQWEk5TDNONjM4QXk3MWhXLVFrdjA4YzVCWEhRMjNSaUhRcm5odkN4MHFJN3lLTjBYOVhNR1k3MGljaGZJbXZXX1R4bEowQ20wRElUQkhIbmdxVmxHZi1DcW5oZG1lWjdOcXlwc29HNlVUeEpNQTdrcW15TlFpZ3ZDa0VNaU96RE1ianZuWC1Dd2NZQ182QXRRb3pQeHBzb0VyaFFRTFRwTG0ta1NOUWhEVU9pQ3VJMWVJaDUzbENKWE04dkxGd3VQWmpXRUIzd3I4N3NvMDFMT2tzaU85NFhoNWt3eEUxQQ?oc=5"
-        },
-        {
-          "sumber": "SIGAP88",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNR0liOTNSWHdkMnM2RnZkTkIxVUNZd1c0aXl3NU8yX3RpZ1ctaG5pVFRaZ0xuWWpNV2hrRDl5TThVaUhYQktlZ0tZcUZtclJLUFJxaG9CMDJKMVBkSU81d0pxcnNoYzRmaWxDcWNtRkpwMXVOeE1VTVkxSEhIbzV2N183bHU?oc=5"
-        }
-      ],
-      "dpc": [
-        "psr-k",
-        "psr"
-      ],
-      "judul": "Polres Pasuruan Kota Laksanakan Apel Gelar Pasukan Operasi Lilin Semeru 2026, Siap Amankan Nataru",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQcEw1UGRWUDJ3ODNfMElCVG54WGxiSTdQd1R2YWNvcXVpSzlJYVYwU3B0a2dPdk8zQ3Y1aGlkRWNUTExtRFNjek5Eek5ZOEVSN3lwUXh3X1N5ejZkV0hVWG9sMEFjOFJOTERhY094d0dWcTlBN0xORldES0MtV2pIaENUVTVQTHA5akUyZ2hJN0VPd1pIbjVuQ1Z2aURYREVwb0VhbERMX3pKMVJfWUJ5VUtDOFBnaENOdlhEbW5MNWd6WWQ5Y25ubFlUcE5oZHpDQXdsbDRRLXdFWDJm?oc=5",
-      "tanggal": "2026-12-22T05:19:26.000Z",
-      "sumber": "RAMAPATI Kota Pasuruan",
       "hot": false
     },
     {
@@ -1091,6 +1099,46 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOU2lBdEk0dmZpaGY3b1FvdHJ3M0lsdnFGRnR6NEw2RE85eDJUNmdlS1M2X1hFWGxCQXJJeDVvWjBkRllGLW9Cal9EZjZ6MGlPWXNvZVpOWjdkT052aDNlckFJTi1oMm5uWjh2ZGtNV0JJZVpRZjBmSzhzWmVaQkNOeVUtMGtKYk43QVpCZVQ0MVJqVlQ2NzF4ejQ4UmoxYnhtOTVia19NNHNiYVVyanNfMUZCNNIBuAFBVV95cUxOdk5aVDdPUnRSVzhFS3NVbVdvRkRYRFlpY0tnb0xtaFRvVWpPam1GOEZlWE83bm51UEd5bWpnYmd4RTJqcmNhMWdyaTRldHhCcGJ1dk5kZXc2N185dlIwMWRDSURnU1BZMFUzRGMyaWdKMS1pdVJtM0x2R1paY2F2TVNjcnFqR3c1QXhFaWktRFNmZldzbDJJT3VnZ1k1NEVrdEt6LWRQNF9VSzRuYTFGcFhfTkFiR0df?oc=5",
       "tanggal": "2026-12-18T12:16:29.000Z",
       "sumber": "Antara News jatim",
+      "hot": false
+    },
+    {
+      "topik": "Ekonomi",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "Radar Surabaya",
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNMVYyd2VsU0hJdlVQSDVCNGt2dUF1YTU5eFA1UTMtQmpvcHplV1hYT2RJYmtVSldDT0FMOGI4Rm1fNW9Ib29CWlZIcnNINEVoMnh5X0NIOUhHM2thX0pwall1cEgtalM2SHBVWFVjUzFTN3FHS0hhX2xnZFB6d3hhUVJoWFBKNlpYOHZMWEtSb3locUZKYTFXbmdlMzQwX1pIU3Z3VjR3MENnWm1kdnVVWEFSSkFjUUVZWkxsZVprRFMzanBSNTJpR1lzb1FoNk80YzRDY0tFWTRRWEEzLXo3NUNvT0HSAeoBQVVfeXFMT2dDN1F0cm1FRlBaOU1CUy1zaERHdEZYNzZSYlVxd1ZCWkp5blBsZkY5dTJWUDJ0blQ2cGZDRkM1aFN6cUZnRld6Zmx2M3pKWjVqNDN3VlhKQVc0UDMyNXlpb001NG44dEdBM2cxcVFyMjJrOVJNTDd2ektpaDNkejFoUjAwQ0E1Mjg3cjE2emRhOHJELXFlNm1MX0kzaDlLM1JoRkxPSy1YQUctZDViQjdJZnZWN3haQ3JQdDNtQ3Zrd21uVXBLaUZ6bWxQRW91Yy1OdWYzMXVmWnl6WVJzanhKTWs0b3FrVlhB?oc=5"
+        },
+        {
+          "sumber": "Surya.co.id",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOMEtWTE5VWlJ3RUpNejBYOEFUbUp1QmNnQ3B0a2pNNnNwZ0pvU29yQXdveUY4ZmFiN2cydWVuWms4Z3d6MzlMNlpEUUR4RlRRSGpEZXZ1QkZLb1NFcFd3NG55eWxZQnFrNm1mYXBVMGQ1ZDZjOHFFbjNwaXJWUkxQX05HbU51eXItQ0c5NlRaM3duWUFldi10NHBHUmlScHhJbUI4S1JPVENhbHFzbXROUEh5eF95QmxVVFdtd3FtRTNlTXlSTUVzUTNlaDBhZw?oc=5"
+        },
+        {
+          "sumber": "Jatim TIMES",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPOThZbV9Ra0xWQUVEZDlUZlRrWDNmWm52aHd2b0JBSHZ0TU9oZmNSV1pyamY4UHRuYk03SDdJQVJvTThRZ0ZJZXhIdmRoSVRTNF9ORDYwbk91YTRBZGVsdzE5YnNDNU41bGszQXlaSzV3Z3drTk0wYUJNT2FLN1E1REtrQzFKYWlnNHZNMV9YaVZ4RzVTcmFIX3ZMUDJzU2NuaWRwWUZ6dy1MamlyT3FFdVFMQlluc0dqWXBfNkZOV244VDNJc2NldWNkRUM5dXg2RmFFblhKM1Q?oc=5"
+        },
+        {
+          "sumber": "selalu.id",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTWVIeGlKZ2xXeUF6d2RXMXNNODJRMEdTaEsycnNfOE9xd1VfTUVnbGdQZTN0V0p6eU1JN3p3WjUyYjhScmtXWVpyUWVVaWxRWEVHekVhMkpndXhQRmNUWlV2WURiZWVYRFpPSkhfbXl5aUpnRjAtVS1KRDN6bFFIbWp3TEh2RUtmazhWUkdhb2JfcFpHXzR4cTh3TXlQakhaMnhYQUpB0gGrAUFVX3lxTE5qS0NucDFlS2s4bUlvaHRjck9VSklsYUJpUWtQQjBVRmJfbjBVSDlES2oyY3RMUnFxOTczM2JUdXVZOUxKX0taTUZBbWNqSlVMb2NZZzlfLU15R0tja1VkS2pIYVBFaDFONXFmRXhBQllnbi1Uekx3SlM1QWJkWXhZN2FIc29mNnhkeGg1NlA4ai03dS1UOENsZVRCZFBWRzNnQUg3bzFXSkx4MA?oc=5"
+        },
+        {
+          "sumber": "beritajatim.com",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUFk3UGp0OTdKcUxtZzM3eER2Y29zMnZSek1SS0E3cGRITnJqRjQyUDdoQzRGSDE4d3p6amdmQWJ1LWxFT1QwMjU1czRYUTVHQkpkTFN4NnBrTGx2VzJMbW9fQnZLd0JUTXdaWkV5eDNNMVV6bVl0NVhSbHY0WnBlNjNscGtrdno2T3J2dHZwU0pNdW5jQ2toLVUya25FdVVxbll1NG1lNmN5OUVt?oc=5"
+        },
+        {
+          "sumber": "Suara Surabaya",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZ2FMa01HNlFNWTQyd3d2RWJ1dFNOdXpSZ0I4dlVLU21tV3ZJZG9iWjVLck1qSVpEMWplRlk1aF9MZU10dGJOWnRlcHJjZ0lBeWRHeTk3Zi1IRmNYUzRZUFRPVjRpY2dYV1hqbkQ2VFlMQTdkWmpDVFkxSW1uSVgtN1RPRm9pMS04b2NQMmFlblF0ODRHMExvQkhkQWNPQUtoVk5lVUdPdGI5Z2pWOHhJYTZyUEt6bk1oYzN0Nk5aYw?oc=5"
+        },
+        {
+          "sumber": "detikcom",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxONWkzSDI0Q01ybmYtUmxrRlExbEFOMXNHV1dQUWVtanVhcmdiYS1CX1JYSzh0WG13ZVo1dV9BZHRnRkZ6aTFQemJjOVE5T3dQbFlkWHhKX0FOM2c1b2NPdms5cWd0MWlXb1VOb2gzT1RhSEVpakEtR0IydGtkNWdaWmZZLU1tZUE3SlhxWndueFU2OWh6MHh2Y2E1cjlYanotd1Q2cnhSYnZkQdIBrwFBVV95cUxOT1lKZTY5RlRobEY1SVlKeVpBTTFXSWlEbThJTXJLRzRZai1DSW00UjA0N084eVp0aEp3T09FSlVQeElXWDNDX0xZd3ZFV1l3TGdBTWYwT2FGR2xfNXROeTV2Z3NZWmdPREptNFM4MXFqelVVbXFTZDJvQXlDb0E0X2hYUHFaLU00UTJDbmFVd2VmcUJNakVTdHBRenJZWGZ0U3c3bkY4UmZGMUFXcnNr?oc=5"
+        }
+      ],
+      "dpc": [],
+      "judul": "Harga ayam, telur, cabai mulai naik jelang Nataru, DPRD Jatim ingatkan Pemprov jangan kecolongan",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQaXpHdGtfdnZfVGpuOG5GU2dwU3diV2dURWJxRTJZUjQxQVZSZkRSM2hEOUFfZGJtb1lpbGdrLW14SGk1ODJQNXA1UnR0TFZnRHROQjRiNTYzalc1Mmg0VkwxdTdkOVZQV2FrTzdadkdHQTFPVHVwZmgyNmNWQkFoY3NVdWFtWEtzc1k4c2lhVlBtN1p6anF6czdiNGV1SloxVUxvMXRLUXo0ZFZUZkpFbGtHV0lmQkNGd0NyNVg3T2hkWVU?oc=5",
+      "tanggal": "2026-12-17T16:22:41.000Z",
+      "sumber": "lensaindonesia",
       "hot": false
     },
     {
@@ -1434,42 +1482,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQb0ZtN01iaVBiaXI5TDRseER3XzJ5bnBqUlJfb21ZaENwakpzanc5UE15ZFRkV2M4Y2puWHhPV1FXeE5hVEpRUEhCYVhocVZOSFY0YUx4MWJ4R3JqSzE1VjJKVVd1RjZwU2ZSRWVROGdKSmloNW51c3Ftck1JaDFsQXJXU3Y0eGVLS0podTY0MHhDZUlvRlB2OEhzSF9MMzFRQlRwc1NrZ1BLa2p3bnI3ME1n0gG3AUFVX3lxTE9aaDh3MEgxX2MyQ3N0NERQV3NjQ2RXMFltTlM2My1ITmNTM2lGRHBEWWl3UEZhT21BOFRPaVlnUTl2M1ltNGFTYmVrcHIxbG9yREp6V1RaRWVWa0NrSEI3Zm1GYU9qS3plQVVxcV9TbGFGSDgwVzBzcG9sWGVNQzZPdzNoWmhMZTg1Rmh4WVdBQXFXZ1hNQzJMcVhNbHkzcVhWN1ppNGl0dFJLLS1JV2cyQlhBbmVjQQ?oc=5",
       "tanggal": "2026-12-18T04:37:22.000Z",
       "sumber": "detikcom",
-      "hot": false
-    },
-    {
-      "topik": "Ekonomi",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Radar Surabaya",
-          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNMVYyd2VsU0hJdlVQSDVCNGt2dUF1YTU5eFA1UTMtQmpvcHplV1hYT2RJYmtVSldDT0FMOGI4Rm1fNW9Ib29CWlZIcnNINEVoMnh5X0NIOUhHM2thX0pwall1cEgtalM2SHBVWFVjUzFTN3FHS0hhX2xnZFB6d3hhUVJoWFBKNlpYOHZMWEtSb3locUZKYTFXbmdlMzQwX1pIU3Z3VjR3MENnWm1kdnVVWEFSSkFjUUVZWkxsZVprRFMzanBSNTJpR1lzb1FoNk80YzRDY0tFWTRRWEEzLXo3NUNvT0HSAeoBQVVfeXFMT2dDN1F0cm1FRlBaOU1CUy1zaERHdEZYNzZSYlVxd1ZCWkp5blBsZkY5dTJWUDJ0blQ2cGZDRkM1aFN6cUZnRld6Zmx2M3pKWjVqNDN3VlhKQVc0UDMyNXlpb001NG44dEdBM2cxcVFyMjJrOVJNTDd2ektpaDNkejFoUjAwQ0E1Mjg3cjE2emRhOHJELXFlNm1MX0kzaDlLM1JoRkxPSy1YQUctZDViQjdJZnZWN3haQ3JQdDNtQ3Zrd21uVXBLaUZ6bWxQRW91Yy1OdWYzMXVmWnl6WVJzanhKTWs0b3FrVlhB?oc=5"
-        },
-        {
-          "sumber": "Surya.co.id",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOMEtWTE5VWlJ3RUpNejBYOEFUbUp1QmNnQ3B0a2pNNnNwZ0pvU29yQXdveUY4ZmFiN2cydWVuWms4Z3d6MzlMNlpEUUR4RlRRSGpEZXZ1QkZLb1NFcFd3NG55eWxZQnFrNm1mYXBVMGQ1ZDZjOHFFbjNwaXJWUkxQX05HbU51eXItQ0c5NlRaM3duWUFldi10NHBHUmlScHhJbUI4S1JPVENhbHFzbXROUEh5eF95QmxVVFdtd3FtRTNlTXlSTUVzUTNlaDBhZw?oc=5"
-        },
-        {
-          "sumber": "Jatim TIMES",
-          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPOThZbV9Ra0xWQUVEZDlUZlRrWDNmWm52aHd2b0JBSHZ0TU9oZmNSV1pyamY4UHRuYk03SDdJQVJvTThRZ0ZJZXhIdmRoSVRTNF9ORDYwbk91YTRBZGVsdzE5YnNDNU41bGszQXlaSzV3Z3drTk0wYUJNT2FLN1E1REtrQzFKYWlnNHZNMV9YaVZ4RzVTcmFIX3ZMUDJzU2NuaWRwWUZ6dy1MamlyT3FFdVFMQlluc0dqWXBfNkZOV244VDNJc2NldWNkRUM5dXg2RmFFblhKM1Q?oc=5"
-        },
-        {
-          "sumber": "selalu.id",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTWVIeGlKZ2xXeUF6d2RXMXNNODJRMEdTaEsycnNfOE9xd1VfTUVnbGdQZTN0V0p6eU1JN3p3WjUyYjhScmtXWVpyUWVVaWxRWEVHekVhMkpndXhQRmNUWlV2WURiZWVYRFpPSkhfbXl5aUpnRjAtVS1KRDN6bFFIbWp3TEh2RUtmazhWUkdhb2JfcFpHXzR4cTh3TXlQakhaMnhYQUpB0gGrAUFVX3lxTE5qS0NucDFlS2s4bUlvaHRjck9VSklsYUJpUWtQQjBVRmJfbjBVSDlES2oyY3RMUnFxOTczM2JUdXVZOUxKX0taTUZBbWNqSlVMb2NZZzlfLU15R0tja1VkS2pIYVBFaDFONXFmRXhBQllnbi1Uekx3SlM1QWJkWXhZN2FIc29mNnhkeGg1NlA4ai03dS1UOENsZVRCZFBWRzNnQUg3bzFXSkx4MA?oc=5"
-        },
-        {
-          "sumber": "beritajatim.com",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUFk3UGp0OTdKcUxtZzM3eER2Y29zMnZSek1SS0E3cGRITnJqRjQyUDdoQzRGSDE4d3p6amdmQWJ1LWxFT1QwMjU1czRYUTVHQkpkTFN4NnBrTGx2VzJMbW9fQnZLd0JUTXdaWkV5eDNNMVV6bVl0NVhSbHY0WnBlNjNscGtrdno2T3J2dHZwU0pNdW5jQ2toLVUya25FdVVxbll1NG1lNmN5OUVt?oc=5"
-        },
-        {
-          "sumber": "Suara Surabaya",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZ2FMa01HNlFNWTQyd3d2RWJ1dFNOdXpSZ0I4dlVLU21tV3ZJZG9iWjVLck1qSVpEMWplRlk1aF9MZU10dGJOWnRlcHJjZ0lBeWRHeTk3Zi1IRmNYUzRZUFRPVjRpY2dYV1hqbkQ2VFlMQTdkWmpDVFkxSW1uSVgtN1RPRm9pMS04b2NQMmFlblF0ODRHMExvQkhkQWNPQUtoVk5lVUdPdGI5Z2pWOHhJYTZyUEt6bk1oYzN0Nk5aYw?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "Harga ayam, telur, cabai mulai naik jelang Nataru, DPRD Jatim ingatkan Pemprov jangan kecolongan",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQaXpHdGtfdnZfVGpuOG5GU2dwU3diV2dURWJxRTJZUjQxQVZSZkRSM2hEOUFfZGJtb1lpbGdrLW14SGk1ODJQNXA1UnR0TFZnRHROQjRiNTYzalc1Mmg0VkwxdTdkOVZQV2FrTzdadkdHQTFPVHVwZmgyNmNWQkFoY3NVdWFtWEtzc1k4c2lhVlBtN1p6anF6czdiNGV1SloxVUxvMXRLUXo0ZFZUZkpFbGtHV0lmQkNGd0NyNVg3T2hkWVU?oc=5",
-      "tanggal": "2026-12-17T16:22:41.000Z",
-      "sumber": "lensaindonesia",
       "hot": false
     },
     {
@@ -2022,6 +2034,34 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
+      "topik": "Pemerintahan",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "beritajatim.com",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSThaMWZMcDJ0ZmRaanlianRTZlVlbjgta201amNwRWxMSXE2emZ4d3F2S0ZqU1BFU1JnVGRoVVZXU3RiSzZoZUVEU1ZtYVpNWkdkNHVPRmd6dGhkSGxNTWVHM0tGZHJCWUctWW5YVXhZc3NTeGtSLVN6R3p2SDNCSGFKZ0thUFhIb3hyWnlnNVFmYUE?oc=5"
+        },
+        {
+          "sumber": "Memorandum.co.id",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQZkx2d01uMDBwbkdoMU8xaEpQdFdKZmVCT3gtTkl1My1iQlktd2Y5dGc4cmlycFBmRVdTNmtPeW5VNDRXb3J0bExVZ2ZsMzhhaFNLRHdpS1hjNWI2blNBblljRkJPQU1GWUlPWUpRZmZyWnJvV1d4bFdTc1ktZlFWUUdlSzJ6eHloc0NmNUZZWlBSOWRkTU9fYTBNcnNMalRORFctTXlfcWM4SF9Zb2ZOMm5WcjRqb19UTnltWTFkaksxR2dpcEJwSE45NG9jX1FmVVdBVGQtcldzOTBC0gHTAUFVX3lxTE5xMEd6d09PeDYzMjhjZ3NYN2xyZDFoaDVKbUZrWXhxN0ZHUlctWmdBTjlNLVhXaWJJVnBJZXRUNGlvaTVxdzF3ekZIRHVGZXhYbTJ4MjZCOWtkQ3VSZk9DYjJzZkMzZ3F6OGpxQWp2Z3dTS0czRlgtWjYzeTVQamtpT28wV00yNS1CS25xLUNmbGd0WTc3ZXdyUFJqbWZiNTdfenlvM0s3RVFiQTJfSjJqeF83ZUxUUGpCN1c2R2JxeUF5VTlPYU5nV05iajAxTUdPMzg?oc=5"
+        },
+        {
+          "sumber": "lensaindonesia",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQNEpQUWlVR2ZTNzZEWmZuWmZPaXZlM3E3MTRxNzQwcE5HMTd3bDlVWjg1WlFpVVl2S3I5YWFPVzFHVWd1ODJiVnN2TWRtTXBXNVZfNk5MOWtFSlJNNFFzNHZFdFk3aXdJODRsNHc0eW1VWFA2YjhlYXk2bGlzZEZqcVozMExydFFONkk5dG10dl9NZ0J6aVVOTlBYSjF0d2o1VmtQUjFPUUxzcnVETmUw?oc=5"
+        },
+        {
+          "sumber": "TIMES Indonesia",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQWTh3U2d5SVY0eTRfc0phLV9ReU1ZZkk4c2dxYXNReWNQTi1SVktqdjcxeUFJRWd4azZ5Q3VwYzFNUEJJcmlLRWEySjhtNkVuWjBpSEF0M3BpbENIN2hXZVk5SzZWdlhlV0VfdUIwYWdZcGF1SWJFOU9LOVhTX2ZQVDhXSWxka3NBZGZlVkpsclJWcVQxLUFJeHpKWGI1Y0xGcXBvdEJkUk9UNHh2dWpVMVdDRkR6QVVlX0NTMG5janZBQUFjUTFudmZxWWEyMFh5OG1yMFRFOXRWeTJWZDZsdw?oc=5"
+        }
+      ],
+      "dpc": [],
+      "judul": "Fraksi PDI Perjuangan DPRD Jatim Minta Khofifah Segera Isi 8 Jabatan Kosong Kepala OPD",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOekZkRjVlbG1fUXZnR2hxUXBIYlVVU3Z2VXdqc01URGhuaVk0ZndTdVd2eld3QjdNRmhlZEhneHhWTmEwUmpBZlNzZUZDU2xSTWxpd2tIMVdmeDFMTHU1UGRGOGJxS0xneGNQa3JKNEVzZDBLeFB2RGZuLV9obzZRTmN0VWl0QlNJUER3VWZJbThTbUpMa0NfdFdnTXdTbG1KMDVrb3hObE5KVk9Rdnc?oc=5",
+      "tanggal": "2026-12-23T09:30:34.000Z",
+      "sumber": "Sabdanews",
+      "hot": false
+    },
+    {
       "topik": "Umum",
       "ringkasan": "",
       "lain": [
@@ -2555,30 +2595,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNV1pnSVI3QU9yN2FQMnNzMk5DblBTOFhGa0FaanhpQTJJR3ExX3JGbGI5dnFWb21fOTFiR1Vac2dTNzRUMUd1NC11S3NGN0xhT3hVQlRRUThLOUNrQnMwM3RCRFlPRE14LTQtMjBlMVEwSVl3ZW1pWW9Id3BBRnRtUC00X3Q1bWNka2FoOFkzMEtiLWpCamZFb3VLdmlvSUxTTXA1UDN3?oc=5",
       "tanggal": "2026-12-17T02:04:00.000Z",
       "sumber": "ILeague",
-      "hot": false
-    },
-    {
-      "topik": "Pemerintahan",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "beritajatim.com",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSThaMWZMcDJ0ZmRaanlianRTZlVlbjgta201amNwRWxMSXE2emZ4d3F2S0ZqU1BFU1JnVGRoVVZXU3RiSzZoZUVEU1ZtYVpNWkdkNHVPRmd6dGhkSGxNTWVHM0tGZHJCWUctWW5YVXhZc3NTeGtSLVN6R3p2SDNCSGFKZ0thUFhIb3hyWnlnNVFmYUE?oc=5"
-        },
-        {
-          "sumber": "Memorandum.co.id",
-          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQZkx2d01uMDBwbkdoMU8xaEpQdFdKZmVCT3gtTkl1My1iQlktd2Y5dGc4cmlycFBmRVdTNmtPeW5VNDRXb3J0bExVZ2ZsMzhhaFNLRHdpS1hjNWI2blNBblljRkJPQU1GWUlPWUpRZmZyWnJvV1d4bFdTc1ktZlFWUUdlSzJ6eHloc0NmNUZZWlBSOWRkTU9fYTBNcnNMalRORFctTXlfcWM4SF9Zb2ZOMm5WcjRqb19UTnltWTFkaksxR2dpcEJwSE45NG9jX1FmVVdBVGQtcldzOTBC0gHTAUFVX3lxTE5xMEd6d09PeDYzMjhjZ3NYN2xyZDFoaDVKbUZrWXhxN0ZHUlctWmdBTjlNLVhXaWJJVnBJZXRUNGlvaTVxdzF3ekZIRHVGZXhYbTJ4MjZCOWtkQ3VSZk9DYjJzZkMzZ3F6OGpxQWp2Z3dTS0czRlgtWjYzeTVQamtpT28wV00yNS1CS25xLUNmbGd0WTc3ZXdyUFJqbWZiNTdfenlvM0s3RVFiQTJfSjJqeF83ZUxUUGpCN1c2R2JxeUF5VTlPYU5nV05iajAxTUdPMzg?oc=5"
-        },
-        {
-          "sumber": "lensaindonesia",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQNEpQUWlVR2ZTNzZEWmZuWmZPaXZlM3E3MTRxNzQwcE5HMTd3bDlVWjg1WlFpVVl2S3I5YWFPVzFHVWd1ODJiVnN2TWRtTXBXNVZfNk5MOWtFSlJNNFFzNHZFdFk3aXdJODRsNHc0eW1VWFA2YjhlYXk2bGlzZEZqcVozMExydFFONkk5dG10dl9NZ0J6aVVOTlBYSjF0d2o1VmtQUjFPUUxzcnVETmUw?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "Fraksi PDI Perjuangan DPRD Jatim Minta Khofifah Segera Isi 8 Jabatan Kosong Kepala OPD",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOekZkRjVlbG1fUXZnR2hxUXBIYlVVU3Z2VXdqc01URGhuaVk0ZndTdVd2eld3QjdNRmhlZEhneHhWTmEwUmpBZlNzZUZDU2xSTWxpd2tIMVdmeDFMTHU1UGRGOGJxS0xneGNQa3JKNEVzZDBLeFB2RGZuLV9obzZRTmN0VWl0QlNJUER3VWZJbThTbUpMa0NfdFdnTXdTbG1KMDVrb3hObE5KVk9Rdnc?oc=5",
-      "tanggal": "2026-12-23T09:30:34.000Z",
-      "sumber": "Sabdanews",
       "hot": false
     },
     {
@@ -4068,6 +4084,22 @@ window.BERITA_JATIM = {
       "ringkasan": "",
       "lain": [
         {
+          "sumber": "Suara Surabaya",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNVHpQLTdtUFhaZFA4TERkY0FnaFpEVm9NSmoxS1FiYW5YbUZCMUFTeURVODJabzNGc0syRDZxMnpHS2VtOUpWZTlHQmIyQjltc1I2dUZ6Q0xPYXhNNTR4eVZ2WWJUWExLRE41ZlY1RktScmJpaDJtUjEwYUlvNkVfZVI4MDNid1I3VjBUNFBXTThxXy16a0FhNlVCZVp3S2xZY3k2bmRtUTRXbm1Fb085LVZvamFIdmxmOElNQ3EtN0tMNUx6?oc=5"
+        }
+      ],
+      "dpc": [],
+      "judul": "Video: Kapolri Launching Poliran di Jatim, 11 Ribu Tenaga Kerja Tersalurkan",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOb092eFhlaUVMWXhWaTl0VlNyd3BfRW51RE1TWGxGXzBxRHhEYTlNbjFIeUFoV0FINmJKU2ZWT0wtbTBKdDVad1pJYXpuUUM3NTNHeGhwVG1MbmoxSEdnVTlUeER6eS1xLXdwUE56Q2EyU29mWGNYcWREMGtPTm8waklSWWhpNVNubXpYZkJsRUt4bDlZRzBfTGFrWWFEZjlyVVVObVk1Zkx1MUxtUm9tc2psUE5HMUhPOW9jRkdITjRRdnc?oc=5",
+      "tanggal": "2026-12-23T15:50:43.000Z",
+      "sumber": "20detik",
+      "hot": false
+    },
+    {
+      "topik": "Umum",
+      "ringkasan": "",
+      "lain": [
+        {
           "sumber": "PANTURA7.com",
           "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPNDlScmFmUlI5S3cxcXkycldxODFqYV9UUnJ1aUJJS2YtY3hVME91czFIUEt0bkx3N2xrSTdsV0ZjUVNad1lkcHEtcUFmSXRaRmhqRGE3NjY2bGFtQXltT2Z6Y185UzRma2s4M0JWeXNuTXp4cjZhVXRFUjFuZS1iOXJGTEw5YjlKbnl1VWMwUFFlUjNLNUpaV2NPallwcGhuLWFTUngySEtoRWpqU0lJaHlHM0Q1M0lncnl6LWRkOFhQYldwb0s2Si1TQzhkRTdqSGQ0bmVibw?oc=5"
         }
@@ -4101,6 +4133,22 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
+      "topik": "Olahraga",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "MetroTVNews.com",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPeEhKMXVvZnZ3WUpMNDB0TmZ6SjJBM0lCZWRyNW03dWxmenVIZjRsV1RvX0RWcnNWOXhVenZaX1hPYjB6d0J4RzBjSldPdzZDTkdRZTFLMnpMZ1hwVW94Znl4SXFxZm02TUpNdWFmZ3J3Z0ZfZW5OcFJNRXcwTEpfTHdsdzZycjRnRXJVd1FkWkZZUGV6U3FFamxYTkNZR1I3dDVuR1NWLXRobGZSQk9RdlpJelZwLWdJT3dv?oc=5"
+        }
+      ],
+      "dpc": [],
+      "judul": "Persita Tangerang tahan imbang tuan rumah Madura United 1-1",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOZjNpOWNFVlNBWEQ4YkNsbDVocmpZM3Q2a0tIdnZvdi1RdUpwOHJlejA5U1ZBRzVyMlVLYVc5UUVBa3l4VHdQOVBPOVJTSVgxQjk2SGNkMFFSdUQwWWR1N0hQVks5NWdSUUNzYll2Zjl4ajEtTDkzNU1DNDNTNkNiSHlMX1ltSmwtVEpYWUFrdDdlaUpabms1WG1iZHo0RUNWVzZyS0VKTFlmd2I4bDZreERUZ25oXzBrc0gxbkJkU1RTTzlX0gGrAUFVX3lxTE4yQjViaXpIVUZBX0ZuVUJvU0pTbFU2cVBGeEU4QmtnV200N0lsZDJTeVJWZGtkLVFuUlRwRVBRUTJWLWRYRURLYldvbkRLWmM5RVFfeUxyc05iODFXeTNvWlpjUHZTWHhtZzNKampuSjFOTEJ2Ylc0T2F4MWROOFZvZHJDNzVUNnVma0cyaEJDWXNiS011a09UQWF6NFJxcG9hS2I0VkFKYzFkbw?oc=5",
+      "tanggal": "2026-12-23T13:21:22.000Z",
+      "sumber": "ANTARA News Banten",
+      "hot": false
+    },
+    {
       "topik": "Ekonomi",
       "ringkasan": "",
       "lain": [
@@ -4116,6 +4164,24 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWUFXMlQtVnBBX0M1Tm85MHdDbzdOWEJpd0FfVHpzRWVQQmt1bTctalN0WjJlQzlXQjBTdFFvakd4djFPc1c2dGR4NDZfbXZwbTkxU3NETmozekQxUTc4c21SbU9mRGNfQmYyVEtUNFpydm5ZWExnbHZzMUE0RHZpaEk1SmxPdXBBRjVMTkRUWlpDalNoVWRhM0ZNdE5HVzQ1aTZUcklDeF9VZ19adGQ2TVRMbU9GZw?oc=5",
       "tanggal": "2026-12-23T12:29:37.000Z",
       "sumber": "Dinas Komunikasi dan Informatika Provinsi Jawa Timur",
+      "hot": false
+    },
+    {
+      "topik": "Bencana & cuaca",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "Jatimnet.com",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPejRSWXVNQ3p4VUxlRXdCWEJuc2p0R3d1YUJKNmgxME1RdkJNT0NuQmRxa3FKNkZ1ZGowRmJHVHd3ajJ1LU1md1hfcDY0b204S0NwT1Y0aU02TFNSdlphQ2JsM3lRSkRzNFZEXzlod1pFSU1aSVRUWmNPUUY4QWdEVmg2NDFlSGdhWG0xak5naXc0Rk0?oc=5"
+        }
+      ],
+      "dpc": [
+        "jbr"
+      ],
+      "judul": "Longsor di Patrang Jember Rusak Tiga Rumah dan Sawah",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQeHgwS0xiclZVU2o1di1XN1I5NkpLV2tWeHVhcFB4N1BYR3NRSVJUSEllZVVfOUxYXzdWbWVXMl9lTGZNakpyZHlfd3dXOHVGZ0pzNFpkRU1wbVpRUDZjaDcxN2hnQVI5bVNSbGFqYnNQUFJ6WGkxSC1Ca056Y2RKb2VsMTNRWXlzZjBBclZHazF3ZGNm0gGaAUFVX3lxTFBGR19aS1JxZU9kU1doUTBJM2c5a1h6cUxfd1RZeks2SUhRYk5kejN2YWwyM01RUVhLLUI5LVpHaF84X1dTWDZvanJSQTZESDc1QkViNlpQT2RjQnFYb1RjenQ0TC16UHdkanQyY1l2ZWM1aTR5N1VEd2JaNmdPVUI3Si0xUlpGLVJ0alJiQ3NnaDlfZFBFTnJTRmc?oc=5",
+      "tanggal": "2026-12-23T11:52:00.000Z",
+      "sumber": "Kompas.tv",
       "hot": false
     },
     {
@@ -4169,6 +4235,22 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQRWNWSHpvbGhMYW8yVU5WNC1lUEZua1hxNzhzT1BOck5kcEE3QWVDNHlIcGJITEtQa2h1NzEtQ0xITjZscnVQUkszeDlhQUtjcWtjNndZWjg3RUdZbkRNajdENmlISWQyT1VvVFdrb1RRYk9EX2d3OFp0cXh5eHRZdUdjY29odTNKME96MW1wSkJncE5ZcndQbnFZaUQwUFo4SW5iVThFQTZJUkVFd3NmWVZzR2NQVTVTQk9UeXJWVWhSRUFtM05idHBudUJzX0haX2VWa3hzZ2IyTzJ1RUwyUjA1UFppallkWjN1Y1kzMWFkZUw0UU85S0syTQ?oc=5",
       "tanggal": "2026-12-23T09:41:38.000Z",
       "sumber": "Website Resmi Polri",
+      "hot": false
+    },
+    {
+      "topik": "Olahraga",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "Kompas.com",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPWE13aGNRZmRZLWFWUDRkTlRVN280cnhtazhWU202OEZock1hQmVoTjF2RmFmOWtFRjYtb1ZlWVpaUjNnZ3E3Z3NFamdwcnpkdXpXNjk2Rld3LXE5b0dZaGFQNnJtVENBTGx2NkJHaEh1bGFLT1JkRThzdjA5S1NIa19HRmZURHl4MUtLbDh0bllJYjV4Ymh5c29QOUo5bFNzZ1lwbE50Z1p1N3owMkZLZHZJX3E3UUt1V1J6UURMRGdpZw?oc=5"
+        }
+      ],
+      "dpc": [],
+      "judul": "Bak Pertama Persita Unggul 1-0 atas Madura United, Dua Gol Tambahan Dianulir VAR",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbE9YRHpTWDBSVHJhMExXamk2aXNKcktPeW9Cd1FxMk9vRW5PY09WdGxOMWxPLUdmdzN5UWREU0JKWGQyN0JZcldzTk5ZMUpTM191UF93Y2pHMlhSeVZNaEZWS2x6Y2ZjY0pEamN5NS1UOTc0ZHVPcmctdElTX2ctNVNwYzJEclRyZEJ1VnRkd1g1N25MaXo1MWp2T1RhX0NVSXQwc2hjdnFPeTg?oc=5",
+      "tanggal": "2026-12-23T09:27:00.000Z",
+      "sumber": "rmbanten.com",
       "hot": false
     },
     {
@@ -4422,78 +4504,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZ3M4dV9BTEJaVm9aM1lqWktjY043elJQQ3Y0UFdmN2JwU09FQkdWVzNqWnlqZHp3WmdlUlZOUEZHSVZyelZwU1BlOFJHTHBHUVlaSnBNSVh5N25tYzVlOGZXVWE4Z0VkMWY4eVFtbWNmZE83SVBaeW5ZSUhENmY1M0pNRGk2MFRud3FYT2RBczRNWFRROHBjTnI0dHB5X1gybmt0WlF6NU05WFQySXBiT2dFS3VjU1dqaHp5TUViRQ?oc=5",
       "tanggal": "2026-12-23T03:35:47.000Z",
       "sumber": "BMH",
-      "hot": false
-    },
-    {
-      "topik": "Ekonomi",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Radar Madiun",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNc2FIVks5STdSTGw1ZFhWaEhSWERIWUloOFFBMDVLa1pyNk1IYUo3ZlY2Q1JqdlAydGFTVU1EWlZ6amd3M2FwWl94dU9nMlo0Z25mUDJfQnZ3a2pvU0MzUzdXeTRNajY3MDVuUGJVWldBNjVCZ3FHTTlGY2pfV25aUEVtUmk1anZhS19KallDVkFqUU9aTmxTTzExdFl5SW1TVUZfVDBuTllLVGppMFNpd1FOMEZBUUg4Y1FXaThDNHd4bDJxR1lRdVY3akNfaU5ieXfSAdcBQVVfeXFMTzBCWkpNUDVkX0JKbXhsTTF5RUtBOEpHZ3VWVGNGZFUyWkRsQ1FCNW82SU00bnlRM3NxRHF2YTg1anhNckg4eG9OVG04Z1F0ZG94b2lFazItbm1yN3BCSEFaQVBoYjdOSjJVaEV1OE1lRHM3ckxVMkQ2ekhPOWhNeHVhYTF6cllxdlFXal9Ca01RcUQ1UG5HNTFvSTJaNjdLaHRQNk5nQ0pmekNIWlpJc3RWWGlaWndkX1ZFeVlybllfaTVSbVpRcjBFekN2bmxNaFF1MVl2U1E?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "Harga Sembako Jatim Hari Ini: Telur dan Daging Turun, Cabai Naik",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQjFBMzQtYmMtMnBHRDdleFlHcUU5QTJkVmEyRHo1Xzg0SG1uSXc5RmRoZ1JJVEJFZWJaNU9Dd3pDSG9fQkJzNG8tSjF0bkx6ck9KX2JyLWxvdmk5WTk3TzNHbDc1WmppaEktb3JDaXNfUkdLWjN5WFl2MDlvaUxxVzU4SDM3eC16dUtPczQ3OFVxcnpKZzRLUUpuTWhwUFRQQzlMbEdPMU52cknSAbABQVVfeXFMT0VJd3R6NFVWU0lMbzNlTWJBUnNIT1FOYU9nRGtBSllmQy12UU5lUHk4V21CZ3dyTXpYVXlnSnc5REsxTG1BNkgtVzBid0NIQUVTSnRaVzFXcVdackdxajdGLXhNR3J4THBZSHItY05KZG5uZGg1Y1JLU0RlazkxeDJBM05meHk2OVpaODg4MVU1M0pJMF9UVWZrNU9Bb1JnZ1U4aDkxUXhHdmM1bldfSW8?oc=5",
-      "tanggal": "2026-12-23T03:20:20.000Z",
-      "sumber": "detikcom",
-      "hot": false
-    },
-    {
-      "topik": "Umum",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Website Resmi Polri",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNLWktRDB3V01CaW5pU2tsWVN1YmJWQ0RzSm55Tzl0bnZaQmZVVkhJN2JTejFabWpEZ2ZuVDlEbTVHU2NvdXNDcVYzdGh6bGxPZDRoWVFsaEtaajJwNVdDTE5UODd1MHpQdnBhUW44MEVZM1BoWWVESE04WU9YTm45UVI2bDJsYkYzN0pwRzJSN1VxWlVXQ3NncmoxUFFIVGM4aFJGa0x2RWRPTEFYYXA1dkFvWXl6TWU3RVNUcWx3?oc=5"
-        }
-      ],
-      "dpc": [
-        "kdr-k",
-        "kdr"
-      ],
-      "judul": "Dukung Kesiapan Pengamanan Natal dan Tahun Baru, Saka Bhayangkara Kota Kediri Ikuti Apel Gelar Pasukan Operasi Lilin 2026",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOOVFDWDhBR0xod1ZQRkwydjZEVmJwelZ4N3ZCZ2VMN3RUNVlsa3RiN1Bia0pJZFlVZnB6UENsOF9aV1lrY0VUakkwUkZDdXFad1ZkTkppM183M0dqcmJ4RnpOam5RQ2I1LTRnT1NOalhsem9PWnh1NnU2Z0hUZkZJcWM5al9KMHB2ZTZjVFNCODhGRGRfZVItXy1oZXltN2d6YXNFbUtqSnJQQkwxZzNLSVRULU1YX0VYYWp6Q0NoWDhvZE9kdENNR2xub1k2bl9rbE9uNjJaTQ?oc=5",
-      "tanggal": "2026-12-23T02:38:52.000Z",
-      "sumber": "Warta Pramuka",
-      "hot": false
-    },
-    {
-      "topik": "Hukum & kriminal",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Kompas.tv",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQcFdRQVpCWXg2Ymk3X3dDUkswcXFyNm5zLS1oS1JWVm84N1B6dU1VenVzV3FzM1BJTjNTWnR5Q012M212YjVQRTFGdFkzclgxTU03SFc4OE02S1pRajNZNG9fR3pwd0hIamtOa0J0blhmLXNqdjVIT3REMVNzelhERnp1Y1F6SXJLSzl5V2pDNjl5NXpzamdtQVBwaW9mUk5RVFFxcDhhV0VPV3BidXZTVzFUSUdZYWJ0eHfSAb8BQVVfeXFMUDhnTm5kRy1EY0RFRGdqU25nMlpabFhEOXRQT2FRVlNIUEkyQUR2Qm14ZXJiaFhFbTJQeEpaRGFyQm9qRk83dTUtOGQwck04cWo1dmFOMWZTTEZreTI0R3gtU2Z4dVZaSjloSFRSOUxSVVE4bkc1NWVCbGMxSUFaX2F6WjhneHRmNkU0OUJsU3FVS2lYRFdaM3I0SUlXdzdjc2tQNVZBWEJqSDFXZVdTUUx0M2NVaVZfMXJ3MTc0bEU?oc=5"
-        }
-      ],
-      "dpc": [
-        "mlg-k",
-        "mlg"
-      ],
-      "judul": "Komisi III DPR sesalkan sidang kasus pembunuhan siswi di Malang tertutup",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPbG5NTnBELThuRzNBYTZXd0NZRTlKS2ZSdHd4RG1rMzdCbTJUZWNhSUxmb1MxLUo3LVhxXzBZUktSSHNORTYtc3hzX091RlBzZzdpVVlIaFlzOUpMOWdMdHlUNVhzS3lrUFQ0ZlAyRHVfUXE1VDBEOWJwOENQcEUtRnl6UFJsWXJfdFVaamV3V1R0VGpkdUdpQU9HUHl3UHkxbTZLOU5zTi1lUjVTNHp5RHl2ZG1NVnN5WkRvcNIBwgFBVV95cUxNQ25PNGhxc1JkbWpta1Z1eVdMR1B1TFlXQkhsTC0yR2dqWnVNN01Wd2NQc0tEWG9hbUVPX192SF9heGVqTXVkMDlwd0pWWE9pYzdCczYyVEVfeHU5UTBJZzZnYld6SHhXUkVDWktndHN6Nkc2dENBNVZZWUs0ZkJXTVUwaEdHX1l6THdMLVlvU3ExVjhVN3BCRmo4VmFjT0dMTUlPMUpnTGlHSGdmdkRUZFJjbFBZUWdyS195WGh6R2E5UQ?oc=5",
-      "tanggal": "2026-12-23T02:24:05.000Z",
-      "sumber": "ANTARA News Papua Tengah",
-      "hot": false
-    },
-    {
-      "topik": "Umum",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Suara Surabaya",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQamxxV1NCM1hnX3d1UmRpWHQxNmJDWDN5NjR4bWg5RWsxekI5MHJnSk1nUGRCMEtIRWc1Y2VMbUNvbE1KMjRHRUM5SGdzbUhuTVY3V1F4Y3JjVGp1dnJvaHd5LS11YjVYYktvSl8xR1hzUDhYZmc0V2w1WkVXQnZ6VmVzcXBCME1veVMzN21sMERaYzk1ZGJaY3JCRV9BWEV3YTZFQjR4aHFiSVh5MjlZ?oc=5"
-        }
-      ],
-      "dpc": [
-        "sby"
-      ],
-      "judul": "Penjelasan PN Surabaya Soal Keluarga Silva Tak Boleh Masuk Ruang Sidang",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQY2p3RkNUTGpaLXlpcmN1MXpmTXFudS0tRXNXcDZNa09KTzByY0lhbzZSYXNkdzEwQlhOZWdYQ2lqRDB5d0czODRodW1qdktpZi0yajFVOUlueTAzRDNDeW56ZUU0OF82am93cmkwdHNOTmdaSk1KZ3JvakdfUm43U0VrY3hEc08zcF80dTB2TVc0dGdwUGZCQmt3bGREWENGTTZyZmhTNy1OaDJ0UXdJeDVCQ0p0dWNmellPcUt4aVkzWWVTckFF0gHMAUFVX3lxTE1lUVd5Z1ZwWDctU2gwbm0tak1oNi1UWDZmQzMzZ1FXTkNrU1FLZF9reWpPTVJ0V01WZ1NHYThZN01qSl9HUTIxR0J0bEhSSHJLNUpvbWtRb3l4dnVvZVpXa3ktM0tqSl9PaUp0R0VISnVfSXRWZWc4WVV2WU56aDI5MnVPclhqX1A3Y1FiSExNSXc3TFJvSFlOTmYyMVRuMTQ5NWN6elBsSVQ3a1AwNEROY2c2SXd2U2NmNTRnSkJLQ2c0bGcxS0NDcVMwTA?oc=5",
-      "tanggal": "2026-12-23T02:15:38.000Z",
-      "sumber": "detikcom",
       "hot": false
     }
   ]

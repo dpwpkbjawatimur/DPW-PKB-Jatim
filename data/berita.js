@@ -1,8 +1,30 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-23T15:40:26.643Z",
+  "diperbarui": "2026-12-23T16:40:13.501Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "PKB Gelar Kegiatan Nadi Kota, Tekan Sampah Sungai di Jawa Timur",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVmNOLS1CUXpmbXVMOW1TNm9hT01GdUxESk9lc3lKc3M5V0U1WS1GSm5Sa2txNGg2ZE41VW4ybW1fVFZQallLUTNVVHQ5d3lmYkNaVVBrN3gwSGczSDBSN2RLS0NOMkxnZlpLWWQ0S29LVF9KQkFKOEhQUHNuUDJrc0Zvb1B3aU5SZlRVUEZoSXlmNGtISjJ6YnI3MGUtdlJEbnFVZHhEZXJPY0RXTGxFYlBlbnVEOUs2?oc=5",
+      "tanggal": "2026-12-23T16:15:26.000Z",
+      "sumber": "Surya.co.id"
+    },
+    {
+      "cakupan": "Nasional",
+      "topik": "Ekonomi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Dukung Arahan Prabowo, PKB Desak Evaluasi Bunga hingga Denda Pinjol",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPT0hweVlZbEdVbkNfRTlEYTNuMUtmNV9MZElKVjJRaU5wSEFnZkZFeWgycFZxRk43aTBFZ2NGRk0xbThUclJVQVN0YUExZUF6MkluNDlsUklDS1Y0WFFvZVMybkpBMklkUDNLUnl1VDRCeHVDQUJQRFhsMXpSMlBYRlZseGExR1BZMmR2cWJDcGZxb2Joa0tSay11aVhSQ3Rkemx1cTBzUUtXSlFyZ2U0?oc=5",
+      "tanggal": "2026-12-23T15:49:20.000Z",
+      "sumber": "BeritaSatu.com"
+    },
     {
       "cakupan": "Jatim",
       "topik": "Legislasi",
@@ -3012,6 +3034,22 @@ window.BERITA = {
     },
     {
       "cakupan": "Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "rmoljatim.id",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPYm9rMFZJQTN1dUlKMmd5MU1SRHVXRnl1TVZhYkN0Y3pFNWFIVVVJcVQwMm9YRThKb3dpNEZqMWUwTlM3RGtwclhEc2g4SU9JNHNRN29nYVYtS3NUV3hpczdSTU5Kc1RPbWl0OTFScTNmMmhReEw4ZDRqSlFtWElRcmNwV1g5VDRGRlpYaEY1ZE1MN0JYWWNrbE91SWJ4VzE0Qi1qMWZYTQ?oc=5"
+        }
+      ],
+      "dpc": [],
+      "judul": "Gus Halim Layak Diperhitungkan Jadi Kandidat Gubernur Jawa Timur",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPckQtVGIyYlhKbkNaZ2ZnMDNXNkM3a1F2Skt1cHQydUlXbnhXeVZ5alk1ODA3YkdtdVpMYVVEQThma3dzOHhHREd0LXV5ZVZUNVFGdk9YXzhVME0zNUZUM24yZDE5aFFuZUd1THN0TVVzdTBiZXNBRllZYXoxQjAtV0RtUnRUNXZIUkJHQ2k4UThEaGpmekVQblRrZE51cWU4QUVZRU9B?oc=5",
+      "tanggal": "2026-12-16T18:01:57.000Z",
+      "sumber": "SuaraData.com"
+    },
+    {
+      "cakupan": "Jatim",
       "topik": "Ekonomi",
       "ringkasan": "",
       "lain": [],
@@ -3060,38 +3098,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPd1RBclhCODlrSW5KTmR1Q0FKM3BIY1ZQWDFSZkItNm5PZXpjaG9zVDhYYTlJdUk1MGkzYkpKR0Z2MlJRcWJ3U0tTVjJXcWxFY3hXRmc0SnBSdWpPeEJiRWNJRV8ydlN2SmlxNEFsUC1mX040OHM2ay1XNHRqcVlScEhFcHhSSm42Uk9Hd1NCWU93Y2hmVlJBVDBmcEQyMFJlYWlKUXdjbU1xWkw5TXppVDA1M1ZqbGkxYzZoUNIBwgFBVV95cUxQeHFfTUQtUDAxSVU1VjRkNmxrcGFhbk94VUxnNklxM3FiOVQ5Z1FLMEdRVXJHRkVpcW9QSHBMMzk5bjVfMy1WNlNPZkF4Y0hhVXRlcUV4V1ZaWHRYek9RUHlkX0NqME5BNUladnc2WjlRSXdMbHZlUzJPc1hUOHhnMGxnMFFWa09oUEZzXzZUYlRBaVBYMUNlYWFYNFF5WWxpbnZCbTRVMmhfTy05a3NkWExjTVBlTlV1cFlSV0RYOFYtQQ?oc=5",
       "tanggal": "2026-12-16T16:45:55.000Z",
       "sumber": "FIN.CO.ID"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "jurnal9.tv",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPZGVQbnVWc1VLTThDODdpb1pYSEFPMzktdHh5QWNxaFhTVW5xV1hLcWNINWg2aTVDTHM1eXJXMmtFSVpsR3U1ZFdpWFFIaGhRTWRJVEhyVF9QMGFHOTVWZEF6bDd5ZzVlRFRjc0otc0Jmc2RiS1hZc2Z6MzRCV2N4UUw1a1pId3pnanNzOEhvSWFjazBlTndPUDkyeHFQQ2dzZjVYV19zckxZTFFJY0tQQWkwMW41X0N6cDZ3QWRBNE1TdmpldXVCVVBCSnI?oc=5"
-        },
-        {
-          "sumber": "jatimnow.com",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9LSm9FTDRFU3N4TEs3MkZzclNyaTdKMEw3YzU5WkNTSWlVUzFIYld5cnVZcDh1YWNmRU1qUTd2U0pFOTltRWZqMFpfenV2azdE?oc=5"
-        },
-        {
-          "sumber": "Portal JTV",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRUloUE1iOV82Q1gyMmU3aDc2b1Q5QWRLSmVvS3EtSU1JeFZ1R1RDb0xNZEZ2a2dUTjBwcnMwYUMxOWJlSURJelVLbGFhTFd2a2c2S0xWTHdVVS1UV2RIWnB2Z3lmcjBqNDNaVlBibTZvLTE1SFJxWVcwSHF6Z3F0MjZVR1owUmtSQjltNkZXQkJESkF3V2I0SklGODFrNl9tMDRmZg?oc=5"
-        },
-        {
-          "sumber": "BANGSAONLINE.com",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOcXV0V0VJNWxMRXMyOFJGQndjc1htc0tmNTVxSWoyakpLS3pHR1l1bzMtbF9KSklBRFhaU2h0LW1CTXhLRDMzbzZnU2xzM2VpQXluZ19OWHh1clJoMUZRUy0tSElrZ2xMWjI2anpObHVwU3EtekhncHRpZC0yUVhsd3V3MDVVLUlvVnRmWHg4RnAtVkJJSlZBVGk0ZTI2RDlyR0FJcXBSYWp4WFpMTC1meXE5dGlqakhDb3I1Yko3N2hTQVVNdnc?oc=5"
-        },
-        {
-          "sumber": "rmoljatim.id",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZE1hemhtWEJJT05BM3AySTcwRm9vVmRjS3lkNjRrQ2Ffa3BjLWlzbVJPYXRLcFJzdFloN1N0dmhIUDQtTzhNVFNVbmFFbEtRYUd2azlxam9XQnUwLXlrMEdkai1yc0VxeXVRbVVhM2FDbFRiWmhUVTVWNlVPSmRhZVk4b2JBaEtDakl0b0lxcVJqX2NBUkdYQ25EQ1VOaHFJdXIzelllRTZtZXItc2x4NVpDWQ?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "Gus Halim Layak Diperhitungkan Jadi Kandidat Gubernur Jawa Timur",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPckQtVGIyYlhKbkNaZ2ZnMDNXNkM3a1F2Skt1cHQydUlXbnhXeVZ5alk1ODA3YkdtdVpMYVVEQThma3dzOHhHREd0LXV5ZVZUNVFGdk9YXzhVME0zNUZUM24yZDE5aFFuZUd1THN0TVVzdTBiZXNBRllZYXoxQjAtV0RtUnRUNXZIUkJHQ2k4UThEaGpmekVQblRrZE51cWU4QUVZRU9B?oc=5",
-      "tanggal": "2026-12-16T16:19:09.000Z",
-      "sumber": "SuaraData.com"
     }
   ]
 };
