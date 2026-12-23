@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-23T01:54:15.048Z",
+  "diperbarui": "2026-12-23T02:42:44.878Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
@@ -8,6 +8,39 @@ window.BERITA = {
       "topik": "Politik",
       "ringkasan": "",
       "lain": [],
+      "dpc": [
+        "sby"
+      ],
+      "judul": "PKB Surabaya Tanam 500 Pohon, Faridz Afif Dorong Nadi Kota Jadi Gerakan Perubahan Berbasis Kepedulian",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNTnRVekVNZ1h4RENZZ09MV3M5Mk1lbGlvTkFKNkdYdE9CcklJdWhvYlRJZm9nZ05SMkhzTVBqZ296Y29uSjgxNnlFU18wd2RPUDh0V18tRGtXZnRoclFyQkxtcjUybmR1SEFYdUczWlVLcUxuQ3NxRDZNZDdZZ2Z3X0VUd2R0c2RQb3BlZUIyc2wwenE5S3M3UlVja3NHUFdFTGx2X2R2d2hWNjZ4ZmVKZlBzYTJpdFlUZjh4bHVYXzI0bkZNLVp5enVQd0dzd19oM2c?oc=5",
+      "tanggal": "2026-12-23T02:25:21.000Z",
+      "sumber": "Kabar Jawa Timur"
+    },
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Gus Halim Minta Komdigi dan BSSN Perkuat Keamanan Siber Jelang Nataru",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPOENJbmkwOW5od05jR1RocHpRanRwaWFVSHNwUHFUcHk2VGxFcHk2NXZYVTkxeUw2WmlRVmtYbWhmVFJWT1h6RWV2Y0FzazIyZl9rcFJ4VGc2cy1HRkxvTWtTQlJOY0RTVE05QU5sZW5zN3RUZkF6UTFmdVBnbWZRYTdnOE8yZ0FIQWdrMWIzdUdQbGdJcGZTbWJVRURoeXFfMXJ5Z3JPQXhEX0k?oc=5",
+      "tanggal": "2026-12-23T02:19:35.000Z",
+      "sumber": "FPKB DPR RI"
+    },
+    {
+      "cakupan": "Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "Liputan Jatim",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPcHlKTmUxU3RQREdPb3J2RDMxY1pCbWl6OThpaG5TZlZQV04wRmdIYWJ4eDRSNVRHUG45UnhmT2d1ajlRUjJYV3U3Nm40Rnp4R3NkLWprYVlYVzZUeDJRWE4zd1hWTlRidy1ST0dLRTZ5cEVuYmZQMm9OeGpPZkZHMEc2YzdNTmFHVURTZ0F0VVNiSjN4b0xfNUM5Zl9OTk5ScXF2RnJ5ZUJjSjAxaHN2S3UybWdQdU9YUmxLMQ?oc=5"
+        },
+        {
+          "sumber": "times.co.id",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSnQtVWd3c244T2pIc0EtZld0ME1KdnJZWmJSV1ZLQ094Mm9oM0dDNE9vTV9PNUJHVTVNZGNIeTQ2QnJQbFQ1dk1paHdDaEZPSDhKY3hYQ1lIS0Ytd0lnUVNkV3YzVUtDWFFXSW5aSkZsbDB4Si1VbFBHUFoybTd4ckhCWFFyZDFFTG16dF9KTDZIQlhtVXdN?oc=5"
+        }
+      ],
       "dpc": [
         "bws"
       ],
@@ -398,6 +431,17 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPS0pfZkptS2JBSTF5ck52V0hnMEdaM3FjYnZuNE9pc0dPbDc1QnFneEhxYmNCSEl3ZW9aMDhYakJ1R0VGNHEtaVVteVBFMEVvU1d2akQ4Tk5GeEZISmlxbzJsUnkxYUMtRVBMYWdmS1p1TWxsajFZSW1Sal82Mm5uNW9jZFRZZ2p6SEQyR2VGYWNzOGZGTDJBWlFMcDZxdFZQUVFweUJFdi1PRkxk0gGgAUFVX3lxTE5sSmVET2EzU2liWS1oRWlUQk5CVnczWVBCbWZ5bFIwdnprN00yQUMxU0FheEVrekxQcXVmenhmV1loYVd4NVRaLUs5WGhrVnV1WDc0NHRhbXJQWDRydXptdmhKeG83bmZDbDVHY0VUQTdTZmhrNXFUSXNZVHZkN0R2OGRrWk02RlVuWW5CZjNocUxjMjhMNHF2TjBaQ3BEZW0?oc=5",
       "tanggal": "2026-12-22T06:02:00.000Z",
       "sumber": "Memorandum.co.id"
+    },
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Organisasi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Konsolidasi DPC Partai PKB Taput Dan Pengurus PAC Sukses",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOeFpEOEd1RTk3MWRTVnhfVzJISEZESUdGX0prX24yTGduSW5xR25mT05PTXVBZjRCeFFLdXJFdWNVOVNFaExlWGtYTmwxRVhSZ3kzYmswWENYOU9GQjBnQm5EbXMwdDBUaVZTWW9GSU5aQ0FnZk5PRXVYV01scTVMT1J0YUpBWjYxRXNR?oc=5",
+      "tanggal": "2026-12-22T06:01:57.000Z",
+      "sumber": "Newscorner.id"
     },
     {
       "cakupan": "Jatim",
@@ -3090,17 +3134,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOT2Z6bkNFSi15NHl0S0FYN0Y3VGh1Y1dWQ18zdXRPVXZqWGlRR2hLUkU2Zkk0OEotanpob3FKbWZLUFgzbWtqTlNYYkZPWEVGQTVtNjR0OEFIRnF6TUctTXhQaklnQnhuZEJKTWF1WnlnUV85RVMyRVhTSDhLbTNGckZyRDU3Y0JHT3J1SXZHZEhtQW1kcmZHbWR3aEZkT0Ja?oc=5",
       "tanggal": "2026-12-16T03:10:00.000Z",
       "sumber": "Timex Kupang"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Jelang Nataru, Nasim Khan Desak Satgas Pangan Awasi Minyakita, Jangan Sampai Harga Membebani Masyarakat",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPcTFVYm5sRVhaekRmU2F4VGRuNUs1Zk5Wc2dST0ljZkdXSmJ4OWpGWHF3U1pZeWdkcEx5ZW5wdzRPNzF4Uk90OTFWeDVPekV1Xzc2WDZvYW90eXo2VXRVZE1nV3p0eG1RSnp6WHRyeEU3X0puSzBwRFpSYmJQNWtIbTFUZlczeGh4d1FIZk0wdmstZ0FyMjQ5Sm1QSHRMaktHY2NsclZKX0s0QlRsZ0ZnMmVsQ3JQRGZIbFRXc2JkYXlyNVM3WHNN?oc=5",
-      "tanggal": "2026-12-16T02:15:34.000Z",
-      "sumber": "BeritaNasional.ID"
     }
   ]
 };
