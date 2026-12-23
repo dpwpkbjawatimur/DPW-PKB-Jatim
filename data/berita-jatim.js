@@ -1,8 +1,30 @@
 // Ditulis otomatis oleh scripts/update-berita-jatim.mjs.
 window.BERITA_JATIM = {
-  "diperbarui": "2026-12-23T22:13:08.324Z",
+  "diperbarui": "2026-12-23T23:06:23.369Z",
   "metode": "Google News RSS + Google Trends (Jawa Timur) otomatis",
   "tren": [
+    {
+      "kata": "al-ahli saudi vs al-nassr",
+      "volume": "20000+",
+      "tanggal": "2026-12-23T15:30:00.000Z",
+      "berita": [
+        {
+          "judul": "Al Ahli Vs Al Nassr: Menang 3-1, Ronaldo dkk Juara Saudi Super Cup",
+          "url": "https://sport.detik.com/sepakbola/bola-dunia/d-8811617/al-ahli-vs-al-nassr-menang-3-1-ronaldo-dkk-juara-saudi-super-cup",
+          "sumber": "detikSport"
+        },
+        {
+          "judul": "Coman Rayakan Gelar Piala Super Bersama Al-Nassr: Kami Bermain demi Momen Ini",
+          "url": "https://www.goal.com/id/berita/coman-rayakan-gelar-piala-super-bersama-al-nassr-kami-bermain-demi-momen-ini/blt76447963b24e0e0d",
+          "sumber": "Goal.com"
+        },
+        {
+          "judul": "Jadwal Al Ahli vs Al Nassr Malam Ini: Ronaldo Berburu Trofi Super Cup",
+          "url": "https://www.medcom.id/olahraga/sports-lainnya/5b2ya7VN-jadwal-al-ahli-vs-al-nassr-malam-ini-ronaldo-berburu-trofi-super-cup",
+          "sumber": "Medcom.id"
+        }
+      ]
+    },
     {
       "kata": "klasemen persib bandung vs bhayangkara fc",
       "volume": "20000+",
@@ -19,16 +41,16 @@ window.BERITA_JATIM = {
           "sumber": "republika.co.id"
         },
         {
-          "judul": "Kata-kata Igor Tolic Usai Skor Persib Vs Bhayangkara FC 0-0",
-          "url": "https://bola.kompas.com/read/2026/12/23/23393838/kata-kata-igor-tolic-usai-skor-persib-vs-bhayangkara-fc-0-0",
-          "sumber": "Kompas.com"
+          "judul": "Igor apresiasi perjuangan Persib Bandung saat diimbangi Bhayangkara FC",
+          "url": "https://www.antaranews.com/berita/5935403/igor-apresiasi-perjuangan-persib-bandung-saat-diimbangi-bhayangkara-fc",
+          "sumber": "ANTARA News"
         }
       ]
     },
     {
-      "kata": "al-ahli saudi vs al-nassr",
-      "volume": "10000+",
-      "tanggal": "2026-12-23T15:30:00.000Z",
+      "kata": "al nassr vs al ahli",
+      "volume": "1000+",
+      "tanggal": "2026-12-23T15:10:00.000Z",
       "berita": [
         {
           "judul": "Ronaldo scores 992nd goal as Al-Nassr win Super Cup",
@@ -48,46 +70,24 @@ window.BERITA_JATIM = {
       ]
     },
     {
-      "kata": "al-ahli vs al-nassr",
-      "volume": "5000+",
-      "tanggal": "2026-12-23T16:10:00.000Z",
-      "berita": [
-        {
-          "judul": "Al Ahli Vs Al Nassr: Menang 3-1, Ronaldo dkk Juara Saudi Super Cup",
-          "url": "https://sport.detik.com/sepakbola/bola-dunia/d-8811617/al-ahli-vs-al-nassr-menang-3-1-ronaldo-dkk-juara-saudi-super-cup",
-          "sumber": "detikSport"
-        },
-        {
-          "judul": "\"Legenda Kami\": Real Madrid Rayakan Gelar Cristiano Ronaldo bersama Al Nassr",
-          "url": "https://www.goal.com/id/berita/legenda-kami-real-madrid-rayakan-gelar-cristiano-ronaldo-bersama-al-nassr/blt52f4138e60c2987f",
-          "sumber": "Goal.com"
-        },
-        {
-          "judul": "Final Saudi Super Cup - Al-Ahli vs Al-Nassr: Duel Kualitas Pemain di Kuwait Malam Ini di Vidio",
-          "url": "https://www.liputan6.com/on-off/read/8358662/final-saudi-super-cup-al-ahli-vs-al-nassr-duel-kualitas-pemain-di-kuwait-malam-ini-di-vidio",
-          "sumber": "Liputan6.com"
-        }
-      ]
-    },
-    {
       "kata": "galatasaray vs muş 1984 muşspor",
       "volume": "500+",
       "tanggal": "2026-12-23T18:00:00.000Z",
       "berita": [
         {
-          "judul": "Galatasaray'da gençler parladı: İlklerin gecesinde golle tanıştılar!",
-          "url": "https://www.hurriyet.com.tr/sporarena/galatasarayda-gencler-parladi-ilklerin-gecesinde-golle-tanistilar-43424765",
-          "sumber": "Hürriyet"
+          "judul": "Muşspor hangi ligde, kaçıncı sırada? Galatasaray - Muşspor maçı neden Esenler'de oynanıyor?",
+          "url": "https://www.sporx.com/musspor-hangi-ligde-kacinci-sirada-galatasaray-musspor-maci-neden-esenler-de-oynaniyor-SXHBQ1187794SXQ",
+          "sumber": "Sporx.com"
         },
         {
-          "judul": "Fatih Çardak: Bu maçtan alacağımız çok fazla deneyimler var! | İZLE",
-          "url": "https://www.aspor.com.tr/turkiye-kupasi/kupatv/turkiye-kupasi/fatih-cardak-bu-mactan-alacagimiz-cok-fazla-deneyimler-var-izle",
-          "sumber": "A Spor"
+          "judul": "Son Dakika Spor Haberi | Galatasaray ve Muşspor’dan Filistin’e anlamlı destek",
+          "url": "https://www.cnnturk.com/spor/futbol/galatasaray-ve-musspordan-filistine-anlamli-destek-3511514",
+          "sumber": "CNN Türk"
         },
         {
-          "judul": "Galatasaray'da Ada Yüzgeç: İlk golümü attığım için çok mutluyum",
-          "url": "https://www.haberturk.com/spor/galatasaray-da-ada-yuzgec-ilk-golumu-attigim-icin-cok-mutluyum-3937367",
-          "sumber": "Habertürk"
+          "judul": "Muşspor'un kazancı deneyim oldu. Teknik direktör Çardak. \"Bizim için test maçıydı\"",
+          "url": "https://radyodurak.net/haberler/musspor-un-kazanci-deneyim-oldu-teknik-direktor-cardak-bizim-icin-test-maciydi",
+          "sumber": "Radyo Durak 92.0"
         }
       ]
     },
@@ -114,6 +114,28 @@ window.BERITA_JATIM = {
       ]
     },
     {
+      "kata": "berita",
+      "volume": "200+",
+      "tanggal": "2026-12-23T22:30:00.000Z",
+      "berita": [
+        {
+          "judul": "Bursa Asia Bergerak Beda Arah, Investor Cermati Data Inflasi AS",
+          "url": "https://www.cnbcindonesia.com/market/20261223083208-17-796587/bursa-asia-bergerak-beda-arah-investor-cermati-data-inflasi-as",
+          "sumber": "CNBC Indonesia"
+        },
+        {
+          "judul": "Bursa Asia Berpeluang Menguat Terbatas Kamis (24/12), Waspadai Likuiditas Tipis",
+          "url": "https://investasi.kontan.co.id/news/bursa-asia-berpeluang-menguat-terbatas-kamis-2412-waspadai-likuiditas-tipis",
+          "sumber": "kontan.co.id"
+        },
+        {
+          "judul": "Bursa Saham Asia Bervariasi, Indeks Kospi Merosot 0,61%",
+          "url": "https://www.liputan6.com/bisnis/read/8358207/bursa-saham-asia-bervariasi-indeks-kospi-merosot-061",
+          "sumber": "Liputan6.com"
+        }
+      ]
+    },
+    {
       "kata": "kalender desember 2026",
       "volume": "200+",
       "tanggal": "2026-12-23T22:00:00.000Z",
@@ -129,31 +151,9 @@ window.BERITA_JATIM = {
           "sumber": "detikcom"
         },
         {
-          "judul": "Daftar Libur dan Cuti Bersama 2027, Lengkap dengan Jadwal Long Weekend",
-          "url": "https://kabar24.bisnis.com/read/20261222/243/2031491/daftar-libur-dan-cuti-bersama-2027-lengkap-dengan-jadwal-long-weekend",
-          "sumber": "Kabar24"
-        }
-      ]
-    },
-    {
-      "kata": "jadwal sholat hari ini",
-      "volume": "200+",
-      "tanggal": "2026-12-23T21:00:00.000Z",
-      "berita": [
-        {
-          "judul": "Jangan Lewatkan Waktu Ibadah, Catat Jadwal Sholat Surabaya Hari Ini",
-          "url": "https://www.detik.com/jatim/berita/d-8809486/jangan-lewatkan-waktu-ibadah-catat-jadwal-sholat-surabaya-hari-ini",
-          "sumber": "detikcom"
-        },
-        {
-          "judul": "Jadwal Imsakiyah Kota Semarang Kamis 24 Desember 2026: Dilengkapi Waktu Salat Fardhu & Niat Puasa",
-          "url": "https://wow.tribunnews.com/news/422115/jadwal-imsakiyah-kota-semarang-kamis-24-desember-2026-dilengkapi-waktu-salat-fardhu-niat-puasa",
-          "sumber": "TribunWow.com"
-        },
-        {
-          "judul": "Jadwal Waktu Shalat Wilayah Banjar dan Sekitarnya Besok Minggu, 20 Desember 2026",
-          "url": "https://www.jawapos.com/islami/2612190373/jadwal-waktu-shalat-wilayah-banjar-dan-sekitarnya-besok-minggu-20-desember-2026",
-          "sumber": "Jawa Pos"
+          "judul": "Libur Panjang Nataru Dimulai, Ini Jadwal Tanggal Merah & Cuti Bersama Desember 2026",
+          "url": "https://nasional.kontan.co.id/news/libur-panjang-nataru-dimulai-ini-jadwal-tanggal-merah-cuti-bersama-desember-2026",
+          "sumber": "kontan.co.id"
         }
       ]
     },
@@ -180,32 +180,32 @@ window.BERITA_JATIM = {
       ]
     },
     {
+      "kata": "jadwal sholat surabaya",
+      "volume": "200+",
+      "tanggal": "2026-12-23T20:40:00.000Z",
+      "berita": [
+        {
+          "judul": "Jangan Lewatkan Waktu Ibadah, Catat Jadwal Sholat Surabaya Hari Ini",
+          "url": "https://www.detik.com/jatim/berita/d-8809486/jangan-lewatkan-waktu-ibadah-catat-jadwal-sholat-surabaya-hari-ini",
+          "sumber": "detikcom"
+        },
+        {
+          "judul": "Jadwal Imsakiyah Kota Semarang Kamis 24 Desember 2026: Dilengkapi Waktu Salat Fardhu & Niat Puasa",
+          "url": "https://wow.tribunnews.com/news/422115/jadwal-imsakiyah-kota-semarang-kamis-24-desember-2026-dilengkapi-waktu-salat-fardhu-niat-puasa",
+          "sumber": "TribunWow.com"
+        },
+        {
+          "judul": "Jadwal Waktu Shalat Wilayah Banjar dan Sekitarnya Besok Minggu, 20 Desember 2026",
+          "url": "https://www.jawapos.com/islami/2612190373/jadwal-waktu-shalat-wilayah-banjar-dan-sekitarnya-besok-minggu-20-desember-2026",
+          "sumber": "Jawa Pos"
+        }
+      ]
+    },
+    {
       "kata": "promo indomaret",
       "volume": "200+",
       "tanggal": "2026-12-23T11:40:00.000Z",
       "berita": []
-    },
-    {
-      "kata": "ivan toney",
-      "volume": "100+",
-      "tanggal": "2026-12-23T17:20:00.000Z",
-      "berita": [
-        {
-          "judul": "Ivan Toney Gacor di Arab, Jadi Incaran MU",
-          "url": "https://sport.detik.com/sepakbola/bola-dunia/d-8811177/ivan-toney-gacor-di-arab-jadi-incaran-mu",
-          "sumber": "detikSport"
-        },
-        {
-          "judul": "Gara-gara Ivan Toney, Ollie Watkins Buat Al Ahli Terancam Manchester United",
-          "url": "https://www.goal.com/id/berita/gara-gara-ivan-toney-ollie-watkins-buat-al-ahli-terancam-manchester-united/blt7f5307c751154097",
-          "sumber": "Goal.com"
-        },
-        {
-          "judul": "Perburuan Penyerang Man United, Ivan Toney Masuk Daftar Belanja",
-          "url": "https://bola.kompas.com/read/2026/12/23/06530778/perburuan-penyerang-man-united-ivan-toney-masuk-daftar-belanja",
-          "sumber": "Kompas.com"
-        }
-      ]
     }
   ],
   "items": [
@@ -3813,6 +3813,28 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
+      "topik": "Umum",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "InfoPublik",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZDBQbmxodTRiMmcyNFF0UDczSkV6ZDVtYzh3T3FOR0FoMVZfQVRaZE1jOGJOdG82VERkQjdFQnN0LVd3VVI2cUI4SE0xMEhMWUY3dE9lMjRtVkJFRGxvYkVVd0RlRmhJT29rQ1RJQ1JuRTg0YlZ5TmZxTUo1Yk1MMk5xN2JZa2hPWktIV29obmQwYU9wVEJUUHRhOHhBbGQzLVBzb2hwSUdNekF1bDc3MWJ3cGpvS05JQVhsQXEyUQ?oc=5"
+        },
+        {
+          "sumber": "detikcom",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQXJMNDY4TjZNRWNEcVNWRy0yYlBmenZEa29OYzk1eE03TTlzdDdOWERJOFR6ZUZSa3FMVV9YS0FvX0pFX01jZnRleDc1UmhjcjVYSkdhWVl1YnQ1Y2lUaTlrRjVENlA2WnZ6eWZ3YXhMTHBaNldxa3hnUjhuOFJPdENBaG1JZXhJMmI2S0VXUzNMYUpHdktLNXh3djZoSXhjVXljcl9zVk9GejVkNHRWMw?oc=5"
+        }
+      ],
+      "dpc": [
+        "bwi"
+      ],
+      "judul": "Pawai Budaya Osing Meriahkan Apresiasi Desa Budaya 2026 di Kemiren Banyuwangi",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNV2x6d1pZMFEwM2V5MTlERWhXWEpabUJMeWZmUTViSElvV3ltenFkNk1wOTdlNlpOS2J1aWJzUmZsN0F1R21LRmFGWUY0TjhDcmdvZjF0cDdldmNKS0lQdHp3QmxPS2pDSzRWQkhlX0xacGozaDZrMGtkN1hDTElLVWswaXo5Y0QzQklxWkZqY2lqSm1vQUh2Z1BWeXVCb2dSRFR6WUFXeFFWS0QxNkFNa19n?oc=5",
+      "tanggal": "2026-12-19T18:42:02.000Z",
+      "sumber": "Portal Banyuwangi",
+      "hot": false
+    },
+    {
       "topik": "Pemerintahan",
       "ringkasan": "",
       "lain": [
@@ -4163,6 +4185,24 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
+      "topik": "Bencana & cuaca",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "TIMES Indonesia",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPWERyOGpBcXhfNFlEVVBZZEtjdjR4WjJTdTdPbVoySlN4dXFULWhxUThoWm1BVG9NbmtIU1F6NjZydHFBcWhTVkxpeEpSVFA0dlE3VmZjYlpsekx2OVhsVHdfQnpvdkN6QmhRUFBCNHNXRVpBYTV2V280MTRFVVd1cEVxUEcyX1BZUEw1V0cwc2NKdmF3ektUWHZFamRGZkdTeDRvdWVPdEExR29TbGdBeTgyWm54UHhNc182eFRwMGxiRlF4NTdv?oc=5"
+        }
+      ],
+      "dpc": [
+        "sda"
+      ],
+      "judul": "Dari Penyakit Kulit hingga ISPA, Dinkes Sidoarjo Waspadai Gangguan Kesehatan akibat Banjir",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQQU9weHc4ZTZhbUV0RXNaZ09RNHVZaHNyZHB4S0J5NmdSNjhOblN3TkxvZFkyZGxOTS1ZRktGSTJyWGl2aEZPaTl4UzlCbzVrTmZ5NnJqaVpaMmZYdVRndFV5VldjcDZhb1NBSjE5UENvbExhT3NRRi1kcTQtQzhuSU9yQm53bGhDcThrNzFENUFrVkk3c2tjRDRhUFNJQ0dfY19mazVkT0V5SHpOQ0N6RTlVLTFGUkpkYUFLV3FMWkgxTWg5V0Rmc3RRYm9pTXNWcFE?oc=5",
+      "tanggal": "2026-12-23T22:22:00.000Z",
+      "sumber": "InfoPublik",
+      "hot": false
+    },
+    {
       "topik": "Olahraga",
       "ringkasan": "",
       "lain": [
@@ -4494,41 +4534,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPeFZkOFoxRVdsdmc5eXhyQzFqTW1ZU2Z2a0VYVWF3UGl4N296eFhMalpjVG4xWmtPSzI0RUxudU0tOGtkQndsOGhnb3d0TENYcXByN2htREJkQmhXYUsxRUxVbTBKZ0JwREF6WGVBVTg5NjlUY0JWOU9yRUlFcXQ1Q3MwWE5oSmt3UFpoUGlzTFJiOC1sUnZKTlExTlEycGZaVkFOSkFoN2ZxakdMSWpWUE9B?oc=5",
       "tanggal": "2026-12-23T05:44:00.000Z",
       "sumber": "Tribratanews Polres Malang",
-      "hot": false
-    },
-    {
-      "topik": "Hukum & kriminal",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "malang-post.com",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNd19Cd2pEb0tjNmpGUXA0cnVBeU9sVmEwS0Y3U3VYVjI1TWJIYlNiY3gyNlRRVnBEMUV6RVhFYVNtY1hjRTdoeFV5QVNKYmtZTmhEMFBDXzYtbjRYLUljakx2eV9Ob0hMQ0ZWRFpQaUwtVHo0ZEJMemotRXZNam54bmVfYjhzTWRLMk0tY09XT0VqNEg5ZVlMUkdhYWxwQQ?oc=5"
-        }
-      ],
-      "dpc": [
-        "mlg-k",
-        "mlg"
-      ],
-      "judul": "Polres Malang Musnahkan Bekas Arena Sabung Ayam di Singosari",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQU2E2MDdhVWJlOWJ2azBkU3BPOFhyQ0NTbmRJMXNCaHhyVkFaV0Y1QlVubVk2LVV1bXJ4SmVDWEJVSHNQRW5HVGhid2NBZjdQTVktSDlLd1VfcTZXc1gwbUd2T2s0UVFPTXg4eG1QOE1EV280VnJPekNqLVlaYlQ2X0dEc1hWZll3VHBpVlphcGQ4RHd6N1hwODRaMkNOZHNwZ0hRb19DcDZ2c3JjQXc?oc=5",
-      "tanggal": "2026-12-23T05:40:00.000Z",
-      "sumber": "Tribratanews Polres Malang",
-      "hot": false
-    },
-    {
-      "topik": "Olahraga",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Detik Sumsel",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQNThQc1N3cHNSUVVHSjNieGZySExfdGdEcFozYzNpMDN6VnFsWXpoN2l4VWs4dTh0bUJKQm1nbWFZdU9ueF8zajhnQzF1MzNKaTJBc3lSNnVZZWZVbU1CMU9tRHZSdEdnMEFZYUR2Q3p6T2wwOFQ4dWtIOTBNOTJJZUNGMjFNMENaOWp1UWVrQ2RDWFRNYW5mVHVrTjVheFNUYWQ4TnNyZElSVUIxRkRlb2Rsb9IBuAFBVV95cUxQVWJiSzdfejA3SkU3QzVHdzZHSDAwWnNyUEVvc0hKVVk2TzJIaEpsSlBtcjF6TkVSalE5QWpaOVpiLU9OZXRvNnpzZUYweDRDakJ0M2J4dWJoT1FfU2J2NksyOEVPNjJOaURSTFZ0UWZlLUxhcHlNcHFTVkxjUHptbFZwaEZlNHV2OEpmQUpQYlk3TktHTUUzNTh1UkFRSHp6ZVR5S3hEYzBLenFFMFduUzNHeVBPb01B?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "Persita fokus pulihkan fisik untuk hadapi Madura United",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQTzN4d2Jfckd4S19vOE1KMUV3cVRjbEpTN2JaYnRma1YzZDVlb3FEVS1MRzktRGJfUkVvNlR4eTVERURYNnpiMk9iajNDOWtCbmdiZTN2VEw3cGFCTlNzcFJkQ1FUOWxheHp1NExseENOZS1QR3I3RUdyMVpWTkIyd3JFUmpvXy15dGJOb2V2VFlJaUtGNTBFbmR5eVlDb25P0gGgAUFVX3lxTFBPM3h3Yl9yR3hLX284TUoxRXdxVGNsSlM3YlpidGZrVjNkNWVvcURVLUxHOS1EYl9SRW82VHh5NURFRFg2emIyT2JqM0M5a0JuZ2JlM3ZUTDdwYUJOU3NwUmRDUVQ5bGF4enU0TGx4Q05lLVBHcjdFR3IxWlZOQjJ3ckVSam9fLXl0Yk5vZXZUWUlpS0Y1MEVuZHl5WUNvbk8?oc=5",
-      "tanggal": "2026-12-23T05:37:17.000Z",
-      "sumber": "ANTARA News",
       "hot": false
     }
   ]

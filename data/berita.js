@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-23T22:12:57.410Z",
+  "diperbarui": "2026-12-23T23:06:11.259Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
@@ -29,7 +29,12 @@ window.BERITA = {
       "cakupan": "Nasional",
       "topik": "Ekonomi",
       "ringkasan": "",
-      "lain": [],
+      "lain": [
+        {
+          "sumber": "ANTARA News Mataram",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQk9LUFRPSEd1Mkp3VzZEd25Lc010OXhuTk4wSnlmVDluWUJiYkF3TXlyZU1pRGlZcDA2ZzQ5SEF0YVl2SFQzVGFFWll3NFJHLTkzRnJVSV8xS0N3aUJvVVZJaWFSNzlvTmZ3YzFVXzlLZks5MXRKZ1RXTS1TQzlyV1hIeVZ4d0poQ0VyMnJfeWVLLS16RmI5SUZ0bkVsd2tfSGVscWFMLTJ3V0FoOElN?oc=5"
+        }
+      ],
       "dpc": [],
       "judul": "PKB dukung Presiden untuk tinjau aturan hukum, termasuk soal pinjol",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQM3k3dUhBRkhWQTNNUS0zZWtQVjhuQ3hHaEkyN2FvYUVtMzdvUFJ2dG1lWUJPdHUzVHJBTXlwcWxybWNFMUhxOWQ4TFkyMGtFRnhDOWxFUG91WnpSemEzQVRzdjJmQzY0dXRUX29UdTdzTjB2VVRORjhyd1JfREI1R2lsdE5jb1J6cFA1bWIzMGJPQkI0X1JnMThvN0tDYWx6cjdNMmVWalhhb04tLWw00gGvAUFVX3lxTFAzeTd1SEFGSFZBM01RLTNla1BWOG5DeEdoSTI3YW9hRW0zN29QUnZ0bWVZQk90dTNUckFNeXBxbHJtY0UxSHE5ZDhMWTIwa0VGeEM5bEVQb3VaelJ6YTNBVHN2MmZDNjR1dFRfb1R1N3NOMHZVVE5GOHJ3Ul9EQjVHaWx0TmNvUnpwUDVtYjMwYk9CQjRfUmcxOG83S0NhbHpyN00yZVZqWGFvTi0tbDQ?oc=5",
