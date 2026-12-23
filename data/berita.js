@@ -1,8 +1,32 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-23T08:50:15.623Z",
+  "diperbarui": "2026-12-23T09:43:59.579Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Saefuddin Zuhri Ajak PKB Perkuat Sinergi Bangun Samarinda",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPdUFnUmU3T1JGNGo3WXhlOWNSTjlfTEtwV09lVlphN3BpSG81VUdUVVJPSjFHNVYtTmlFUm1GSmZSSmFJaEYtRlJwWG1wSG01OHlWR3dhckRlejVTaXgtdVZCT3plR09CY28zOVdQY1RkMmpwZU03b2dFWUVnVm1Qdkh2Yw?oc=5",
+      "tanggal": "2026-12-23T09:11:59.000Z",
+      "sumber": "Popnews.id"
+    },
+    {
+      "cakupan": "Jatim",
+      "topik": "Kemanusiaan",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [
+        "sit"
+      ],
+      "judul": "Jalur Pantura Situbondo Sempat Banjir, Fraksi PKB Bersihkan Saluran Air",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZV9fR2JwTWZtM2tEd2ZsZzZjZ0JZWHVNWXdPTXc0eGRvN2x5WURqYzBGSno2VndoR0pRTUU4ekQybXBVdFFvV0N1czVQLS1tN2xSQlVQNnBEZnYxa0lJS0syX1ZuMWNwNjlQTjhMMFZ1SFdwSGZZWDRNN3hnMHFLQ2xFUEhha0RGdXd4TTZETHZwYk1ZQ20tdldxOVp0U004cWpTZA?oc=5",
+      "tanggal": "2026-12-23T09:04:00.000Z",
+      "sumber": "Liputan Jatim"
+    },
     {
       "cakupan": "Jatim",
       "topik": "Pendidikan",
@@ -191,6 +215,10 @@ window.BERITA = {
         {
           "sumber": "TIMES Network AI",
           "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSnQtVWd3c244T2pIc0EtZld0ME1KdnJZWmJSV1ZLQ094Mm9oM0dDNE9vTV9PNUJHVTVNZGNIeTQ2QnJQbFQ1dk1paHdDaEZPSDhKY3hYQ1lIS0Ytd0lnUVNkV3YzVUtDWFFXSW5aSkZsbDB4Si1VbFBHUFoybTd4ckhCWFFyZDFFTG16dF9KTDZIQlhtVXdN?oc=5"
+        },
+        {
+          "sumber": "Bakabar.com",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOY3ZZcllSRjllMV9LT2FQM2xobjFLQnZGLVZNZVA2a1MxRXFBX0EzdWt3RzIxS1lfdkZNN0hXTEhHZGYtQ0xWUDhDSW1YUWN6Y2daSUtJbEJYOUlpMDdzRjZRVlVZNm1OYTlSMjZMWU9RUHZJblRueWpkaGdJSHBialVwNUlleW4zOG9KY1Jjc3ZVcVcyY1dtVU1FdTdGRXJSQjJwaVlkOE13ZWl1Q2lYbDJPRkxzbmZOV2lib1RuSGEyQXAwTWxCetIBxwFBVV95cUxQSDVfYzFYN0tEVUJIWUFsLTlHTUdTMXdhdEFxNmtmRXFQOTNtZ3czbTJ6ZjJGNmFXQkQ5UnpRUV9qVXFnN0JMSmk4Mk1hY0RVbXFoN1ZTWk45WG5CcjRBV1J1RXoyQmhLdll3WWRrWURWTGNidl9rNFlBWUU3TXV2WUdTd2pkc2w2eXZITGUyS1U2NUREWU5sckpQVnFRWlo0MWV4X0RHSGJBbGRmMkVYQ1V0SXBLZ0lhM1Z5Z0Fzd2htZW9PTXdF?oc=5"
         }
       ],
       "dpc": [
@@ -292,7 +320,12 @@ window.BERITA = {
       "cakupan": "Luar Jatim",
       "topik": "Politik",
       "ringkasan": "",
-      "lain": [],
+      "lain": [
+        {
+          "sumber": "Tribunjatim.com",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPR0xyLURHYWM4YXhrZXFjWVBnQk40XzFxMlU4Nmhva25ybi1VZ2NEWVNsNldJeDlxa1VqQUg5RTdoTnZ6V3hmamJhV1pxano0bjhMYXU5SUhZdGVyZGxCdE84SUZuQ2JINUUwNGFiTVg5eEdsQ1lqQlk1UkZfcDdISDE1RlNWYnBXYjROcTlrWFVObUJFOVpuRElLS29WTDRlYW80aFZwRmowRWtCQk1uYVhmTE1zUEFPUDJIWW5hRWt0MzExWHZfTExlMXpScU9vaFhWa2VDa2p6QQ?oc=5"
+        }
+      ],
       "dpc": [],
       "judul": "Lewat Pekan Nadi Kota, PKB Ajak Masyarakat Peduli Lingkungan",
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWUM4S1phN0NsUXBSMjFqSWN0T0Z0X1dTR2VUY3lQQ3FLODYxaG5HU3JBOUx5NnZEZURBMW0zNkRVY1J3bWlTdnJqMWRLVS1xTkFVQWZWQ29wNVlTckplLVhRdzEzOXRfbWZqWTdFR3l1dmpQM1BEMFBleFc4U253UzVuRDhFc0dwUVpKZEp0cktFZ0o3RzMzUDlB?oc=5",
@@ -883,7 +916,12 @@ window.BERITA = {
       "cakupan": "Luar Jatim",
       "topik": "Legislasi",
       "ringkasan": "",
-      "lain": [],
+      "lain": [
+        {
+          "sumber": "Beritaind",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOdUx3UWRIX1pGZHVJY0REMDY2eVJoWWJjVDIwZ19EZWlINTZYaGdtcGQtREhpdFlHUElydGF1RE9JVy15Mlk3SWo2aGpMcFMtMnVWQkN6MHR3SllnUm9HcFd6Z2lhbGF2cnZ2S2FZN3BvZHRhckVldk9idFJxd1BBM2I1d29QTHpPbzAzSDhTaHA2cUlMMVFOSnlXUW9IdGRCank1RllqRXBEMjJH0gGyAUFVX3lxTE9RZ0ZkaldLQjBhcjM0aTd5aG51dExIZlhDNkx6NEZKT2o3Z1pqanNmYUxHLTZKMXUwTGhNTHpoVVZiM3UxRlNkd0ZicWVzYVdTbmlLMkctTlcwcGhJMDljalBEejZLTHBRRGhkQ294WGpFSjBOTzdmbW1mNVAtNzRxZWNBMVFHczRwWFV3SDBjVFgtU0lKX2ZHOU1CVHBSeHNUeUY5ZTNKN3BFQUE5OFM1WlE?oc=5"
+        }
+      ],
       "dpc": [],
       "judul": "Hari Ibu Bukan Sekadar Perayaan, Fraksi PKB Ingatkan Negara Hadir Lindungi Perempuan dari Kekerasan Seksual",
       "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQSm94VENjUVh5c1h1UjdSUE00SVI1SUw3OE12aVF3UkJmdXhYcHFOcHBwQmd6WVNKcDFyT1dxYUNxN3dlWlcwSDZDTkRyMjRrTXZMQjRzY1hrbnpCcGNuaXkxdkEyRWdneVl3MEVhTHlkLTlaRUhQbGRvSzdGeDNKWktsbkVIQkJlaUQ5bTJQMEE0UnVxallXQk9CaFJPb0JVaWd0djBYQkN6Wm5KMkxuMmxBT0VyY3p1UDcxbVd0TjU0SXBUTEZQQ3FSTHk3NzFtbjlyYWpYZEZfa0Zy?oc=5",
@@ -3082,17 +3120,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPYUgtbUJMVjZhNzFwYlMtVk1YN21JTzYzQ1FKUUdkTklOdl9UTlJRS2xGOUlZUC1nRnYybmM4NWdmXzJKQVU2eGtEdmtiaHoxNURla2g2QS1sT2xiN25vSk80bUM1Q1RuaWY5VzFsa0haYWNPWTI4aGNOOHJoQzctMzkyOF9zRk4taDJ2S3Fqb1FsUnhPSmluWXlFMm56R2NsU1R2NG03bmZabFo4?oc=5",
       "tanggal": "2026-12-16T09:57:51.000Z",
       "sumber": "Tribunnews.com"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Kemanusiaan",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Banjir Perumahan Berulang, Muhammad Khozin Minta Kemendagri dan ATR/BPN Awasi Pemda »",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZTN1YllFcnIxTDQtWlFLNzcxQ0J6a21CODlLVUJyOFdnSTdwQzc5UFF2OVV4cVgtTHNmclp0OWtrVGpMdThNTmJYYXA1cjBfU1Zkd1JMVjhPd2o1OC0yMmpMckt3bnREaWJwbi1DR1lNYWEwLWtwNTFHOFloMWlMNFNlUEctd3g3QnhQSC1BVWVjVHlwNXJqTmZPZTJsRGxmMDNZRno3alJCOW5SdGlpVFQyQnBraHdr0gG-AUFVX3lxTE9WZmx5VGNIMWN6NjZwUHNzLU5Zc0FQVDdyREM4TnpDNE4xaXVnTE9pN0FEOUJDZ0hvbzFZbV9GNHNGNjNGcnRPazJtRmtZRkNadUVlT1IydG5DT1lvWjFKN213a2NQbHJlMW41d2ZXc3BWN2d5dzNMZlozUTR2TkE2ZW94Y3JsS2IwbnIxWDlFNlhIOUZTSWNHXzBPUURWYThEVUt6dFVLaUk0SDdGOUR6UzBfMmZjb3lnZDh4cGc?oc=5",
-      "tanggal": "2026-12-16T09:00:00.000Z",
-      "sumber": "dialeksis.com"
     }
   ]
 };
