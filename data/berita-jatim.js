@@ -1,27 +1,27 @@
 // Ditulis otomatis oleh scripts/update-berita-jatim.mjs.
 window.BERITA_JATIM = {
-  "diperbarui": "2026-12-23T19:40:48.680Z",
+  "diperbarui": "2026-12-23T20:31:15.660Z",
   "metode": "Google News RSS + Google Trends (Jawa Timur) otomatis",
   "tren": [
     {
-      "kata": "klasemen persib bandung vs bhayangkara fc",
+      "kata": "persib bandung vs bhayangkara fc",
       "volume": "20000+",
-      "tanggal": "2026-12-23T14:10:00.000Z",
+      "tanggal": "2026-12-23T11:10:00.000Z",
       "berita": [
         {
-          "judul": "Klasemen Super League 2026-2027 Usai Hasil Persib Vs Bhayangkara FC 0-0",
-          "url": "https://bola.kompas.com/read/2026/12/23/21153218/klasemen-super-league-2026-2027-usai-hasil-persib-vs-bhayangkara-fc-0-0",
+          "judul": "Persib Bandung Berbagi Poin dengan Bhayangkara FC, Laga di GBLA Berakhir Imbang Tanpa Gol",
+          "url": "https://tribratanews.jabar.polri.go.id/persib-bandung-berbagi-poin-dengan-bhayangkara-fc-laga-di-gbla-berakhir-imbang-tanpa-gol/",
+          "sumber": "Tribratanews Polda Jabar"
+        },
+        {
+          "judul": "Adam Alis masih optimistis Persib dapat pertahankan gelar juara",
+          "url": "https://www.antaranews.com/berita/5935406/adam-alis-masih-optimistis-persib-dapat-pertahankan-gelar-juara",
+          "sumber": "ANTARA News"
+        },
+        {
+          "judul": "Hasil Persib Vs Bhayangkara 0-0, Maung Bandung Tertahan di Peringkat 4",
+          "url": "https://bola.kompas.com/read/2026/12/23/20582598/hasil-persib-vs-bhayangkara-0-0-maung-bandung-tertahan-di-peringkat-4?page=all",
           "sumber": "Kompas.com"
-        },
-        {
-          "judul": "Persib Bandung ditahan imbang Bhayangkara FC tanpa gol",
-          "url": "https://sumbar.antaranews.com/berita/797102/persib-bandung-ditahan-imbang-bhayangkara-fc-tanpa-gol",
-          "sumber": "ANTARA News Sumbar"
-        },
-        {
-          "judul": "Persib Gagal Tiru Strategi ala Lazio saat Hadapi Bhayangkara",
-          "url": "https://tirto.id/persib-gagal-tiru-strategi-ala-lazio-saat-hadapi-bhayangkara-ie69",
-          "sumber": "Tirto.id"
         }
       ]
     },
@@ -31,9 +31,9 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-23T15:30:00.000Z",
       "berita": [
         {
-          "judul": "Live Blog: Al-Ahli vs. Al-Nassr | Saudi Super Cup",
-          "url": "https://www.beinsports.com/en-us/soccer/articles/live-blog-al-ahli-vs-al-nassr-saudi-super-cup-2026-12-23",
-          "sumber": "beIN SPORTS"
+          "judul": "Once a Madridista, always a legend! - Real Madrid pay special tribute to Cristiano Ronaldo after Saudi Super Cup triumph with Al-Nassr",
+          "url": "https://www.goal.com/en-ca/news/-madridista-legend-real-madrid-cristiano-ronaldo-saudi-super-cup-triumph-al-nassr/blt10a7d0dbfe424ec5",
+          "sumber": "Goal.com"
         },
         {
           "judul": "Cristiano Ronaldo makes Al Nassr 2026 Saudi Super Cup champions with decisive penalty against Al Ahli",
@@ -41,8 +41,8 @@ window.BERITA_JATIM = {
           "sumber": "World Soccer Talk"
         },
         {
-          "judul": "ALL GOALS: Al-Ahli vs. Al-Nassr | Saudi Super Cup",
-          "url": "https://www.beinsports.com/en-us/soccer/articles/all-goals-al-ahli-vs-al-nassr-saudi-super-cup-2026-12-23",
+          "judul": "Ronaldo on target as Al Nassr win Saudi Super Cup",
+          "url": "https://www.beinsports.com/en-mena/football/articles-video/ronaldo-on-target-as-al-nassr-win-saudi-super-cup-2026-12-23",
           "sumber": "beIN SPORTS"
         }
       ]
@@ -50,6 +50,28 @@ window.BERITA_JATIM = {
     {
       "kata": "al nassr",
       "volume": "2000+",
+      "tanggal": "2026-12-23T16:20:00.000Z",
+      "berita": [
+        {
+          "judul": "Peringkat Ke-35 di Liga Arab, Nilai Ronaldo Turun Jadi Rp 193 Miliar",
+          "url": "https://www.beritasatu.com/sport/3049922/peringkat-ke-35-di-liga-arab-nilai-ronaldo-turun-jadi-rp-193-miliar",
+          "sumber": "BeritaSatu.com"
+        },
+        {
+          "judul": "Kingsley Coman di Al-Nassr: Cedera, Nilai Pasar Turun, dan Keputusan Personal",
+          "url": "https://www.inforiau.co/kingsley-coman-di-al-nassr-cedera-nilai-pasar-turun-dan-keputusan-personal-40762",
+          "sumber": "Inforiau"
+        },
+        {
+          "judul": "Nilai Pasar Bintang Liga Pro Saudi Bergolak, Coman dan Reijnders Anjlok, Ronaldo Tak Terusik",
+          "url": "https://www.bola.com/dunia/read/8354611/nilai-pasar-bintang-liga-pro-saudi-bergolak-coman-dan-reijnders-anjlok-ronaldo-tak-terusik",
+          "sumber": "Bola.com"
+        }
+      ]
+    },
+    {
+      "kata": "piala super saudi",
+      "volume": "1000+",
       "tanggal": "2026-12-23T16:20:00.000Z",
       "berita": [
         {
@@ -75,19 +97,19 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-23T18:00:00.000Z",
       "berita": [
         {
-          "judul": "Galatasaray Spor Kulübü, Muş Spor Maçı İlk 11’ini ve Yedeklerini Paylaştı",
-          "url": "https://www.beyazbelgehaber.com/haber/galatasaray-spor-kulubu-mus-spor-maci-i-lk-11-ini-ve-yedeklerini-paylasti",
-          "sumber": "www.beyazbelgehaber.com"
+          "judul": "Jankat Yılmaz'dan galibiyet sözleri: 'Galatasaray'a bu yakışır'",
+          "url": "https://www.cumhuriyet.com.tr/spor/jankat-yilmaz-dan-galibiyet-sozleri-galatasaray-a-bu-yakisir-2567628",
+          "sumber": "Cumhuriyet"
         },
         {
-          "judul": "Okan Buruk: Bu maç bizim için önemli bir ölçü",
-          "url": "https://www.star.com.tr/spor/okan-buruk-bu-mac-bizim-icin-onemli-bir-olcu-haber-2061982/",
-          "sumber": "STAR - Haberler"
+          "judul": "Fatih Çardak: Bu maçtan alacağımız çok fazla deneyimler var! | İZLE",
+          "url": "https://www.aspor.com.tr/turkiye-kupasi/kupatv/turkiye-kupasi/fatih-cardak-bu-mactan-alacagimiz-cok-fazla-deneyimler-var-izle",
+          "sumber": "A Spor"
         },
         {
-          "judul": "Galatasaray 7-0 Muş Spor",
-          "url": "https://www.galatasaray.org/haber/futbol/turkiye-kupasi/galatasaray-7-0-mus-spor/61710",
-          "sumber": "GALATASARAY.ORG"
+          "judul": "Galatasaray'da Ada Yüzgeç: İlk golümü attığım için çok mutluyum",
+          "url": "https://www.haberturk.com/spor/galatasaray-da-ada-yuzgec-ilk-golumu-attigim-icin-cok-mutluyum-3937367",
+          "sumber": "Habertürk"
         }
       ]
     },
@@ -169,41 +191,19 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-23T11:30:00.000Z",
       "berita": [
         {
-          "judul": "Ukraine expecting new delivery of air defence munitions after Zelenskiy, Trump call",
-          "url": "https://www.reuters.com/business/aerospace-defense/ukraine-expecting-new-delivery-air-defence-munitions-after-zelenskiy-trump-call-2026-12-22/",
-          "sumber": "Reuters"
+          "judul": "Exclusive: Zelensky says he warned Trump hours before massive Russian attack",
+          "url": "https://www.axios.com/2026/12/23/zelensky-warned-trump-russian-attack-ceasefire",
+          "sumber": "Axios"
         },
         {
-          "judul": "Zelenskyy Says US Air Defenses Coming Soon After Trump Call",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-22/zelenskyy-says-us-air-defenses-to-arrive-soon-after-trump-call",
-          "sumber": "Bloomberg.com"
+          "judul": "Zelenskyy Reportedly Warned Trump About Russia's Upcoming Massive Attack and Asked Him to Intervene",
+          "url": "https://www.yahoo.com/news/world/articles/zelenskyy-reportedly-warned-trump-russias-195640468.html",
+          "sumber": "Yahoo"
         },
         {
-          "judul": "Trump gives Zelensky more air defence systems",
-          "url": "https://www.telegraph.co.uk/us/news/2026/12/22/trump-offers-zelensky-more-air-defence-systems/",
-          "sumber": "The Telegraph"
-        }
-      ]
-    },
-    {
-      "kata": "piala kaisar",
-      "volume": "100+",
-      "tanggal": "2026-12-23T10:30:00.000Z",
-      "berita": [
-        {
-          "judul": "Gol dan Assist Leo Ceara Bawa Kashima ke Semifinal Piala Kaisar",
-          "url": "https://suarapantura.com/olah-raga/21460/gol-dan-assist-leo-ceara-bawa-kashima-ke-semifinal-piala-kaisar",
-          "sumber": "Suara Pantura"
-        },
-        {
-          "judul": "J1 League Jepang: Pelatih Machida Zelvia Go Kuroda: Krisis cedera bikin enam bulan terakhir menyiksa",
-          "url": "https://m.dongqiudi.com/id/article/100102981",
-          "sumber": "懂球帝"
-        },
-        {
-          "judul": "Comeback 2-1 atas Marinos, Yokohama FC ke Semifinal Pertama Piala Kaisar",
-          "url": "https://suarapantura.com/olah-raga/21456/comeback-2-1-atas-marinos-yokohama-fc-ke-semifinal-pertama-piala-kaisar",
-          "sumber": "Suara Pantura"
+          "judul": "Russia unleashes deadly attack hours before Christmas ceasefire in Ukraine",
+          "url": "https://www.cnn.com/2026/12/23/europe/russia-ukraine-attacks-christmas-ceasefire-intl",
+          "sumber": "CNN"
         }
       ]
     }
@@ -2008,6 +2008,34 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
+      "topik": "Hukum & kriminal",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "Kompas.tv",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQNlZFOUpmTWNtcWpJVmhFc1ZhQXdCenNJQkk1bWVGTm1TNC15NkhLU1JsZ25aSFlGS3VSazUybXNpeFRMa29MWWtIYkVPblRiTTVROTd0UGl3LV85OUgxWnVnTmExenZtblo0RDdkcHE0TmZFYlVNNnUxT2N6a1E4SjZTMlFMQWtTQWtVNzlPeDhRdnlSZVcxV1pCTnczR2tDZVZHYThEMDZtRFQ3NFpUR3I1RVBQTXZEOHdPOGhrUGVFVThQTXg3S1NMZi1wZnZCQ3fSAdcBQVVfeXFMTXQ3bkVTdjI5b3B3QmpiaE5nN2JZVkkyUFdBd1ZsekFPMUFheU50TjhPT1VtaWZCZ2FQSWFGTTJ1anhGa3IwMTFRS2Z2clJMQk82ZEFiS1pOenVRUVpIdEd2UHR5TF9nbFFXTXdyNGMzSXZMQlBVaWEySGxPTy1ncE9iNk5oNGd5dGlFUXMzSDJxb2F4alNoM0l2VHRabFhudTlPR0ZkN1hsTzVDZTZTalktYmg1ZTVUUUptbmtoTEpMWXNQdFBVV1lTUWNFRm4tc3dfWnFQMU0?oc=5"
+        },
+        {
+          "sumber": "detikNews",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxObmJPb05Jd2tJZGpHS01ndU44MUQ1SG9jdnlJY19FOE1ITFhmOTZCbHZmWFFEM0JfWmxoNnRjU0VxbGYyN242UG1TUDBjNU55VS1jNDBzb1ZhZUZTSXdBT29DTTQ5M2JHVVNYM21CQkdDdnZBMjg2Z3g0NlJRUkRNR3NGOHI0RHNzbHgzYmhlZHczZVJ5eUhkWTZCQ0xqcVNaU0c0ZjlyWdIBrAFBVV95cUxOMkVCQ2RNQkpMdHpZZDR6dEhHQV9ERUR0dEhXX09Hb082NTBsb1lDemRrdE12YU5YdXRqWjl6dTBkQ252eXdGZHpxd0NIczYwT25fRW41X2FfQnl2by1VdWMtZDNiSTV1WERoN0cwUHFsSV95dnhFbGR5TXQyRHlnYThwMS03cnVibk4xbm9SdzVqOTcxMWh2NklUM2NpU2RXc09GNHhFLUt0R3Ni?oc=5"
+        },
+        {
+          "sumber": "iNews.ID",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQzZvRHdQRURRczhSRG04Y2RMd3hqSjFrdWRaR1pWV3VRU3B1cXlTSWZGNVRXbHNXX3ZXSG5xLTc0bTNvTUl2YkN0SU9FTVRiMXBWakw5dFF3SDBnN3JESWE3UUU2WllTbFNRV2FjZXBZaVlXZndZbnhSUGtFbXl3c2t3RzFnTk00MGdkVzJ0TUJfUk9YV2xQcHRVZDN2WjVjWEpHeG1SQ3dHaHJiX3NsSjhSRE3SAbMBQVVfeXFMUGRVUE54NHhUUVNiVG1mQTlFMWYxZUpEVWdOUkg0VXVhbWM0MEFBTUViVUdvVjlZN0hYR3BodDg4dE5TZ0FvSFVUU2tENzBYQWtXdC1SaklWX3lUMzVPU2k5akRwbmRRaExWbWJwSW1UVEFFNVh3VlFDc0xCR09xd0xkSDRMSDdPbm5KTlJIbXlOaWw0LXF6QjRic2hlUkFQMUM4Vk5waTJvUkFqbjdkLVRta1k?oc=5"
+        },
+        {
+          "sumber": "TIMES Indonesia",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOUXlUSEV5R3JoRHBTZGdXSks2RFZTdG9jakctVV9VYzljZmd5T1VjMS1KUDAzU2hHT0lTRWZoWWZyRGVQdWlUaEVveTdydS01YWRKYUNDN2lPa1Frb0w2NkZubGpvNVVubzBLTWNEM3Z2WV83WmJnZlBZeWgtQm9kSzFPdXJZM0pqOFVGUkRlcVBScjVmUFJpUExKQ2hXM3NmRGNDeWRwNHV3RVZ1ZHlUS1RJMmZlWHBBdFFGT1JKd1RmbmZITHgtbV9XWms?oc=5"
+        }
+      ],
+      "dpc": [],
+      "judul": "Kapolri Luncurkan Poliran Ketahanan Pangan, Polda Jatim Fasilitasi Penyaluran 11.828 Tenaga Kerja",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPYjdwZTJicVR3aUcxNFVfXzBmS2FPN21nUk1ZZE9lQ1RVWFlCNV9odGU0Z1FYQ3Q1LVZ1cGdZQ2NEZjFLamdINmFfZE5IZnRBd0dEc0VPLWtJbllBc1BsdDFTc3NNUEVGWWFHTlJ4WnRTQjk0VkQ1R3NJQWJzR0l4SDdjNnl2TUc0WmxxNEwyRm1EcWMzcDRqM1NxM0w4aDFyNm15bjktcEdNVGotMVZONU5MRDlYSGExSDF0UlN0NUE3X3hRSUpjVDVFMlVHSTA?oc=5",
+      "tanggal": "2026-12-23T10:26:00.000Z",
+      "sumber": "Website Resmi Polri",
+      "hot": false
+    },
+    {
       "topik": "Pemerintahan",
       "ringkasan": "",
       "lain": [
@@ -2572,30 +2600,6 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
-      "topik": "Hukum & kriminal",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Kompas.tv",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQNlZFOUpmTWNtcWpJVmhFc1ZhQXdCenNJQkk1bWVGTm1TNC15NkhLU1JsZ25aSFlGS3VSazUybXNpeFRMa29MWWtIYkVPblRiTTVROTd0UGl3LV85OUgxWnVnTmExenZtblo0RDdkcHE0TmZFYlVNNnUxT2N6a1E4SjZTMlFMQWtTQWtVNzlPeDhRdnlSZVcxV1pCTnczR2tDZVZHYThEMDZtRFQ3NFpUR3I1RVBQTXZEOHdPOGhrUGVFVThQTXg3S1NMZi1wZnZCQ3fSAdcBQVVfeXFMTXQ3bkVTdjI5b3B3QmpiaE5nN2JZVkkyUFdBd1ZsekFPMUFheU50TjhPT1VtaWZCZ2FQSWFGTTJ1anhGa3IwMTFRS2Z2clJMQk82ZEFiS1pOenVRUVpIdEd2UHR5TF9nbFFXTXdyNGMzSXZMQlBVaWEySGxPTy1ncE9iNk5oNGd5dGlFUXMzSDJxb2F4alNoM0l2VHRabFhudTlPR0ZkN1hsTzVDZTZTalktYmg1ZTVUUUptbmtoTEpMWXNQdFBVV1lTUWNFRm4tc3dfWnFQMU0?oc=5"
-        },
-        {
-          "sumber": "detikNews",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxObmJPb05Jd2tJZGpHS01ndU44MUQ1SG9jdnlJY19FOE1ITFhmOTZCbHZmWFFEM0JfWmxoNnRjU0VxbGYyN242UG1TUDBjNU55VS1jNDBzb1ZhZUZTSXdBT29DTTQ5M2JHVVNYM21CQkdDdnZBMjg2Z3g0NlJRUkRNR3NGOHI0RHNzbHgzYmhlZHczZVJ5eUhkWTZCQ0xqcVNaU0c0ZjlyWdIBrAFBVV95cUxOMkVCQ2RNQkpMdHpZZDR6dEhHQV9ERUR0dEhXX09Hb082NTBsb1lDemRrdE12YU5YdXRqWjl6dTBkQ252eXdGZHpxd0NIczYwT25fRW41X2FfQnl2by1VdWMtZDNiSTV1WERoN0cwUHFsSV95dnhFbGR5TXQyRHlnYThwMS03cnVibk4xbm9SdzVqOTcxMWh2NklUM2NpU2RXc09GNHhFLUt0R3Ni?oc=5"
-        },
-        {
-          "sumber": "iNews.ID",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQzZvRHdQRURRczhSRG04Y2RMd3hqSjFrdWRaR1pWV3VRU3B1cXlTSWZGNVRXbHNXX3ZXSG5xLTc0bTNvTUl2YkN0SU9FTVRiMXBWakw5dFF3SDBnN3JESWE3UUU2WllTbFNRV2FjZXBZaVlXZndZbnhSUGtFbXl3c2t3RzFnTk00MGdkVzJ0TUJfUk9YV2xQcHRVZDN2WjVjWEpHeG1SQ3dHaHJiX3NsSjhSRE3SAbMBQVVfeXFMUGRVUE54NHhUUVNiVG1mQTlFMWYxZUpEVWdOUkg0VXVhbWM0MEFBTUViVUdvVjlZN0hYR3BodDg4dE5TZ0FvSFVUU2tENzBYQWtXdC1SaklWX3lUMzVPU2k5akRwbmRRaExWbWJwSW1UVEFFNVh3VlFDc0xCR09xd0xkSDRMSDdPbm5KTlJIbXlOaWw0LXF6QjRic2hlUkFQMUM4Vk5waTJvUkFqbjdkLVRta1k?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "Kapolri Luncurkan Poliran Ketahanan Pangan, Polda Jatim Fasilitasi Penyaluran 11.828 Tenaga Kerja",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPYjdwZTJicVR3aUcxNFVfXzBmS2FPN21nUk1ZZE9lQ1RVWFlCNV9odGU0Z1FYQ3Q1LVZ1cGdZQ2NEZjFLamdINmFfZE5IZnRBd0dEc0VPLWtJbllBc1BsdDFTc3NNUEVGWWFHTlJ4WnRTQjk0VkQ1R3NJQWJzR0l4SDdjNnl2TUc0WmxxNEwyRm1EcWMzcDRqM1NxM0w4aDFyNm15bjktcEdNVGotMVZONU5MRDlYSGExSDF0UlN0NUE3X3hRSUpjVDVFMlVHSTA?oc=5",
-      "tanggal": "2026-12-23T10:26:00.000Z",
-      "sumber": "Website Resmi Polri",
-      "hot": false
-    },
-    {
       "topik": "Bencana & cuaca",
       "ringkasan": "",
       "lain": [
@@ -2672,6 +2676,33 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZEJyMTV0N2J0ektkaVVMSTNNY1pVV2hJa3FDeVlUb1F6ZEotT2lQX05aQmhiZ0FRZC1LdzhHZm05aklsUzhHeGhnc1NyTWFnS0E0NmpNYUtJN1g3a2JJc2F1TXUtMXMtSlM0SzB5Q1dYU3FDV1kzUVFxb28xVEFVQm9PLUp3ZVluRGRyRkJ1VGtTR1kxWjRjWDgxU1dRM3FWb2ctb2dJWU15OENJZGcwOF9B?oc=5",
       "tanggal": "2026-12-22T07:07:00.000Z",
       "sumber": "Bicara Surabaya",
+      "hot": false
+    },
+    {
+      "topik": "Umum",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "Potretkota.com",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNVHNsSFI0QUdmcV9YTnNjSllGc2czcnpYckFKRFJfVmlfejlkTnI0Q0NjaE1jc3NQYmlxZEZ1SlZYTWlBMVlSUUt2X3M3Rm85T0VwUG16UDZQVlRKcGpGdy1FQ0Rvb05NUXh0cmxNMU85TnVRN0xVSld3MTMyTnBoNWY5V3QtdjNQUXNyMUlYQdIBlAFBVV95cUxPNE5SY0dhczAzbVA3WkFISHhVWVZ3RnNJQ0dWVmpkYnFxcURmWVQ1bnJ1blAzZ3dGektNUWtzU01iNXpCSFNTTEk2Wi1BTHlhbnNBTXRrQ1pKUk9UbUQ5MWdVNmhwTkdscnUtcHl0eV9PcEFPeklMTXN1d2RqeU03cDV0UnE3SmZTdmxta2hMR056SnJ1?oc=5"
+        },
+        {
+          "sumber": "Akurat Jatim",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQOG5xUmZvQUlQWWJQR0VydUk1NWRqRVI2VmZ4QWdLdC1LcnhxLVNFSUlOa3RZcUthMnNZZHhOdWpiVTVJc09IYzNHakFlNVA2cXhfemNBQnRqNmw3TnlFZkplYThVUjdmajRabzl1RUhSOFl4dW1fU05lS1pIbldLa0RKTTJiMEFmczMtX1hGU3BBamp2VFFMMU83ZGNZZDZVWEdaR2xnYUQzdUUwZ3ZURk93?oc=5"
+        },
+        {
+          "sumber": "pusaran.net",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQWFo5eVN0SXE3Y0RzWjR3N256VXg5dlFNVU5qN3ppWlZ0Y3B0bFdvT25RcUhZcy1lLWtBSG9FcmJBcVE0eVh2YXJmZDVfaENjZUh1MllwZU1ncjdGdnhfU3Z1cDZaZXM2WFJLUmRZbTdzMEpNY3ZpQ2VzWjg2VU1tRDI1S2Q1cFdNR1g1ZEMxTEpsTFZfUFHSAZsBQVVfeXFMTlFxcV93UGVZSmE4UDR6OHZINzdQRVAxVXo2eEpwNDUyN1Bqc1F0T09PUEFPSDB0dVl2Uko4eF9UTGc4ay1LeW9LRVN0cnRlWm1hVmNTQkVIUDFXOGoxOUxGSGpWMG5HY2x1MXREMnFwQ3ZERldjZnd5ZUdxOHNndFhIQ0FQNmNkd21RaGI2MmtQMUt3TjRUelZPOFE?oc=5"
+        }
+      ],
+      "dpc": [
+        "psr-k",
+        "psr"
+      ],
+      "judul": "515 Personel Gabungan Siap Amankan Ibadah Natal 2026 dan Perayaan Tahun Baru 2027 di Kabupaten Pasuruan",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOaUtrNnl0eEh3S19aRUVINDgtMEZHekhXUm5iV3FuRTZvZXBxYWppYmItc0lNcXpKeDZXcUVFVElfZzNodWswQ2VDMEgwYnBwMFR0b2FkQTJoVzNuWmQxMGt1ZWtqVDNlVFpzRFlIY0VVMWNSMVllTzEzN3FnNk84TUtKZDhjS1NCVkJENG1qVDJxTW9pbGpWaVpVMXNPa0FodTB6TVprYnRSZlVicWxodHR1V0hkdklWX2VWTWlJZV8yNVZDbUtJcEtkalljVy1kMVlsazhSWQ?oc=5",
+      "tanggal": "2026-12-22T04:47:00.000Z",
+      "sumber": "Pemerintah Kabupaten Pasuruan",
       "hot": false
     },
     {
@@ -3377,29 +3408,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQVmVXVHM5MUxQd0tQZmYyX1lUYnNxYWxaZEM2TGxCdXNBT2JpNWtRaHFQOE82LVp1OGhlNVZPVDFCM3RKX2laY2NrcWR3MGt1MVVtNWtudzQybHZ6cXZlQUZMZHJxSjZYVFVCMzJsN2lJNEU3S014S3M2M3otU0JsV2JvbHlwcVhVVEdEekFZcDR5MUFQWlRwSmstdnJ3enFiQjlBSGZfRWx4Rm8tSFVYNmI1aHExUUVYb1pLUGZKdlBpakFSa0pZQ3B3?oc=5",
       "tanggal": "2026-12-22T07:05:57.000Z",
       "sumber": "Portal Banyuwangi",
-      "hot": false
-    },
-    {
-      "topik": "Umum",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Potretkota.com",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNVHNsSFI0QUdmcV9YTnNjSllGc2czcnpYckFKRFJfVmlfejlkTnI0Q0NjaE1jc3NQYmlxZEZ1SlZYTWlBMVlSUUt2X3M3Rm85T0VwUG16UDZQVlRKcGpGdy1FQ0Rvb05NUXh0cmxNMU85TnVRN0xVSld3MTMyTnBoNWY5V3QtdjNQUXNyMUlYQdIBlAFBVV95cUxPNE5SY0dhczAzbVA3WkFISHhVWVZ3RnNJQ0dWVmpkYnFxcURmWVQ1bnJ1blAzZ3dGektNUWtzU01iNXpCSFNTTEk2Wi1BTHlhbnNBTXRrQ1pKUk9UbUQ5MWdVNmhwTkdscnUtcHl0eV9PcEFPeklMTXN1d2RqeU03cDV0UnE3SmZTdmxta2hMR056SnJ1?oc=5"
-        },
-        {
-          "sumber": "Akurat Jatim",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQOG5xUmZvQUlQWWJQR0VydUk1NWRqRVI2VmZ4QWdLdC1LcnhxLVNFSUlOa3RZcUthMnNZZHhOdWpiVTVJc09IYzNHakFlNVA2cXhfemNBQnRqNmw3TnlFZkplYThVUjdmajRabzl1RUhSOFl4dW1fU05lS1pIbldLa0RKTTJiMEFmczMtX1hGU3BBamp2VFFMMU83ZGNZZDZVWEdaR2xnYUQzdUUwZ3ZURk93?oc=5"
-        }
-      ],
-      "dpc": [
-        "psr-k",
-        "psr"
-      ],
-      "judul": "515 Personel Gabungan Siap Amankan Ibadah Natal 2026 dan Perayaan Tahun Baru 2027 di Kabupaten Pasuruan",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOaUtrNnl0eEh3S19aRUVINDgtMEZHekhXUm5iV3FuRTZvZXBxYWppYmItc0lNcXpKeDZXcUVFVElfZzNodWswQ2VDMEgwYnBwMFR0b2FkQTJoVzNuWmQxMGt1ZWtqVDNlVFpzRFlIY0VVMWNSMVllTzEzN3FnNk84TUtKZDhjS1NCVkJENG1qVDJxTW9pbGpWaVpVMXNPa0FodTB6TVprYnRSZlVicWxodHR1V0hkdklWX2VWTWlJZV8yNVZDbUtJcEtkalljVy1kMVlsazhSWQ?oc=5",
-      "tanggal": "2026-12-22T04:47:00.000Z",
-      "sumber": "Pemerintah Kabupaten Pasuruan",
       "hot": false
     },
     {

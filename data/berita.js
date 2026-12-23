@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-23T19:40:35.294Z",
+  "diperbarui": "2026-12-23T20:31:05.145Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
@@ -292,6 +292,10 @@ window.BERITA = {
         {
           "sumber": "Nawacita Post",
           "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOaGtDc19WVlpVb3pqT0Z6WGk5dWFtYnJpNWVyTUd6M01pc21nNVhQU2ptRFY5T25fNjdlT0dzaEJWQ0pFT0pVVVhybFR1UV9Bc1dBMk9WVm9rTllqcENidFBhOXFKWWx6eWZRN1pCcXc2dFZHanlsLU95eEgta3NPSzZwc1ZuQ0ZfaGdKOWoxMlNRTGIzcmVzX2tNaGF5b0t6emRMU1lvazdtVENKZWpNem5R0gG3AUFVX3lxTE12V0tqOG9Tb1NnWVlxcng2SjI0V3Q3Ul9tcTJpZUNvakE2a2RhWmZDVHg4TEp4RENfWGRTMmNEazJhTklDRmZoaTQ5bHNsd3FDUllDbmdib3FQVEhwSGEtZkRCQ3c4dXN1WWVXX293TDM3YWs2SlpvRTBhWm9qMElEa3VjZ05tNXVoOW1RY1ljUXJWa1RsbGZRdkpyTjlRbWNBZHFMc0pJOUNyNVFtaVNGaFRVM0Q1MA?oc=5"
+        },
+        {
+          "sumber": "Bacasaja.id",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPU29BbUpOLWZYdkoyWHZBTXQ0djNnVklNUXhOOEVMUDlGUlZ0OXF0R3htUUM2ekdoSjBKbDlNdVNsamt1YUdkTEJwRVdaMDJUcllYWU1mYUZ2SzZmNzNLZHROcW40UHBIREZ2eXBSU3hEX0hsb0FTV2VnU0tWM2dyQ0gzUGRTYXh3a2dydWxJeXBJREpsLWdXalVMUWR1V2VpNUZnSmVDTVhfUW100gGyAUFVX3lxTE1ObDdLTVhMSFlUWldtMHViZGN1LXF6LW5RamJwbHJRbWNocTNxYjR4LWVwWGNsQm9OZk5vMG9USkEtRVg1dXJQdG9zUEN6X2pMOUJ6QUE3NGZjYU1pZlNpM1pGNkpORVNGekZqUHY1SXFpMDU1RjQ4S1NyVnNZQjY0S2Q1OFU0LTBTeC1CZ0YwSkFSblV4OFJNbGs5NGYtN0tfSUhqTTg1R0NiWC1fQmhkeEE?oc=5"
         }
       ],
       "dpc": [
