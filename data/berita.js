@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-24T02:44:18.863Z",
+  "diperbarui": "2026-12-24T03:43:07.446Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
@@ -3100,17 +3100,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPUmpBbkpzcThFZlBBUFo4SGI4U0gwaVN5R3RpZlM3VnlkR2R3ZVBLS1dvTFpGU1pzcGtrcFduYlNPRGhidlNPNzlaTFJJamQ1NW81U3BQUVdVSkFvamZPZ3JreEczVnl3VGpTVmlkSVk5RmtHaDFtZUdoN1RKSzFOU1IyVndnSzNZVzhFdkpIa0ZSUTg4SUpGa2NwbV8xWGEtUmpCcFJMN2JWSXdEWkdGdHctU2RveXBEQXUtMg?oc=5",
       "tanggal": "2026-12-17T04:29:39.000Z",
       "sumber": "1Kabar.com"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "PKB-PKS Bongkar Persoalan Tata Ruang, Mitigasi dan Konservasi Jadi Taruhan",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOOEFPX202MjNPbFh1djhfa2NXaHhoNk8wSXdFOEFQdko3eWY4bm9IQS15STlINFd0b0Fjb1NTSE1URk56TDk4OC1fOE9QUTFVSmJSbjRUSGhnd0M5Mlh6dlFSaE9jdWJsOXNvS25DZG4tTVQ4bVpraE1PM1IxMmNzNEhteUN4QTAxX2U1cHFnVTZEQVlDSGl3OHh4TmhURzQ1bGVQM1dUbXJpWUVCbnRhVDdRZWxDZWM?oc=5",
-      "tanggal": "2026-12-17T03:39:00.000Z",
-      "sumber": "RRI.co.id"
     }
   ]
 };
