@@ -1,8 +1,19 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-24T09:44:26.269Z",
+  "diperbarui": "2026-12-24T10:45:31.002Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Tersumbat Sampah Bambu dan Plastik, PKB Sragen Bersihkan Pintu Sungai Garuda",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQU3NReTU5YWdUaUdlZzRqLVVGUWE2VTM4Y01kRzFDMXFZU1ltOGxsODA5MThwQXVjRkhfNjRveUhNVHhGMUVxd0JyZmtjYnB4Ynd4ZUx4ZW5rUWhlZTM4eGFyOXZfSHNMalAzdU9XZ2Z5Y05Ya0xyaVZucjJmbEhFMVJpbkJLdEtaS2FOdXVOSGwxbk5Kd2FOTk1KT2pkLWhvQWxTbllXYm0zNWs2YjkzMlZDa3dPVlhiN05YSkJINmjSAcYBQVVfeXFMTUh3LWN6RDZINFdjalJJZW80cGJmdnBkWTVjMjhyOFFob1pIbVJDVFIzbGxLTlJLVnFoTVY2UEZYR1NzRzRoZkk3MUg0RjBiOFZSY196NEg0UW9Hd2dEeS0yRW1vOER2OXE5TzhqS1hrdTVsZlVjYkdDTHZwSVFvTzc3bEFRdXFzM3dURTRqMm1iZHZGQWsxTE5BdHdlNFlYbDVMOTVsdXpDZllpN0lWdUN2OHlqSVQ3N2EwNG5MNm12a1NEV0VR?oc=5",
+      "tanggal": "2026-12-24T10:01:18.000Z",
+      "sumber": "Radar Solo"
+    },
     {
       "cakupan": "Luar Jatim",
       "topik": "Politik",
@@ -130,6 +141,17 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQR0xrSlJySndOOVhLY0ZGTDhtNU5xRFVjSUxlUUZwcDgyTmNzQXl5WENfYjIydWVBcGdRU21EWVZwVlplVlgxU3Z4OXRDQ0Rkc2ctTURqMlBveEtHVURHYk81QXlUMHliTVZwcnkyNHowMG9yZnFaUGVET1E3UmxhdzdRaHA3cnhRT0lLamJzTG5LSDd4ZFlXSjdXbU1fWnVzUnFFSkFHOXlyYVNvN0pqLVZ0VlktRXNKekF3?oc=5",
       "tanggal": "2026-12-24T05:28:41.000Z",
       "sumber": "beritapasundan.com"
+    },
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Ekonomi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "PKB Minta Aturan Pinjol Diubah, Soroti Bunga hingga Denda yang Bebani Warga",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMmtXNGVjQ3BuSGo4VEQtU2VoSTVKME0wX2Q2Nkx6YlhfZnhaLWk1alRFWC0yOUViNkZ3N3RrdnVpc0wycllaeGp3OW53dVEzYkdwOHI2MGF6ckx1LVd2YWxIWld5cVA1MEZzV2NEUkk5RzNqaHhxQU9xX2tGTkZCQ2R3eWdad3ByUkJ0SHRUMWtPenBUTTE0bktXdEI1Mjl3NGhVclJBbUREM2F2OThNWG14QUNlV25YMW9F?oc=5",
+      "tanggal": "2026-12-24T02:42:23.000Z",
+      "sumber": "Merdeka"
     },
     {
       "cakupan": "Luar Jatim",
@@ -2945,6 +2967,24 @@ window.BERITA = {
     },
     {
       "cakupan": "Jatim",
+      "topik": "Kemanusiaan",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "beritajatim.com",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNOFcyRHlWX0t4aHRSM1A2ellxQjdDMkRKaVE3LU1qTGY1bTNPaWNCeWVuLTVtZWVJWk9YNDRhVVRtRkprZEJmR0JLeHU2cE5jbkdoQzhadUluS3YxaFcxRVlmMWx0bDR5Um1JdnBHWGJBUWgwWmVGY3hNREtqZ2tSeGN2V2U5RHdGMWpPM01aQjdaZzhHdFd4MzdVYXllelg3Y1NNLVFENHBzaUZxWGtEbVA3N05hVGctN3lXY0VCeHQ?oc=5"
+        }
+      ],
+      "dpc": [
+        "bwi"
+      ],
+      "judul": "Nihayatul Wafiroh Kecam Bullying di Banyuwangi, Instruksikan Perempuan Bangsa Sambangi Korban",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZ2t2MXQ2MFZXX2ZPS1lGVDJoMWFJWklBY29qc0NDT3JpMmUxb215X1JVMFYxVDhvLVVEQmFfZ0ZjZU1DbExRWHlrOGFyVEVqVlViMnY3VkZwZFFPOWpHT0JYQmV2RGg4S2ljQjNzblBEZzNyTDZXMWdQNUhCbjVkSHpHVi1uSEplLWt1WGprVVd3NC1SZ2IyVnY0LTQzalBjN0Yyd3B1bGZYb0h0NTR2V3RsbHZqb1doVVdF?oc=5",
+      "tanggal": "2026-12-17T11:33:00.000Z",
+      "sumber": "PKB.ID"
+    },
+    {
+      "cakupan": "Jatim",
       "topik": "Politik",
       "ringkasan": "",
       "lain": [],
@@ -3028,53 +3068,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNktnbHp3Qzdidk5HcGVUZW1oTnZXWVppTW0yNGxMSG5ERXZGZVBPWlc0ZU1BNkRxVk1yTm1hbmZsZVNGaGlodDhaUFZ4Ql9Xbjdya2xZdDlFMzJZUnF0LXBPVWpQY0l0dl8yRktBbVVDTndXV1l5bVI1LURmMmcxR29OSEQyaVB0enI0clVmU0l5RzNUekhzbVFlRVNDZ0pXcTVuV3lHRjNodXg1Mjd0ZmtFanl0Uy1wekE?oc=5",
       "tanggal": "2026-12-17T10:51:12.000Z",
       "sumber": "FPKB DPR RI"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Kemanusiaan",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Radarbangsa.com",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQNk1yOWIxRm1LN0dDSTJoU3F2YktIX3lOeDBSSWVWZVA5NjQyOVRFeUk2Wm5hUmd0M3NaM0VnVmd3eVJuM191Y25PaVF6anVCREowMl9vbTNxaV9Wa3BESUdsdlFTSHp1c0lTZ3pfUkdYSjNhYWd3RjVkclptMVZjVGJ5TnNSVkdqR2tiMkRlRWdoVWJrZDl5VS05WlpRWWRrMW9hclBOTVZiVXhBazF2N0Y1dk9CM0d1aE9UQzgya0VxaHNGQU03cTB6QTVNZnU2LUE?oc=5"
-        },
-        {
-          "sumber": "FPKB DPR RI",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNNVVHZXJMRmpuQUhSWDNYY3ZzU3FqLVBhQkNGVVdMM3BCWmJQOUVEcXVMQzZxb1lQcmRyT0Q5UlVrZGRBempVUlFDUEhPdHItdXhTU09UbU1DV1VhQndYeDdRRjV0cEZ4eGp0dmZ5V2RwQktFY3NLa3BENGpRVlcxY3JjUWxrY3VTbFZpVHBMX3Rrcy1qYVpUbkFXN0NEc3NBYXN3MzJDZ1BTdW9MM1A1ZkNuR2FhZkVuWm9QT0tUNURZM2ZidWFCaWF3?oc=5"
-        },
-        {
-          "sumber": "PKB.ID",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZ2t2MXQ2MFZXX2ZPS1lGVDJoMWFJWklBY29qc0NDT3JpMmUxb215X1JVMFYxVDhvLVVEQmFfZ0ZjZU1DbExRWHlrOGFyVEVqVlViMnY3VkZwZFFPOWpHT0JYQmV2RGg4S2ljQjNzblBEZzNyTDZXMWdQNUhCbjVkSHpHVi1uSEplLWt1WGprVVd3NC1SZ2IyVnY0LTQzalBjN0Yyd3B1bGZYb0h0NTR2V3RsbHZqb1doVVdF?oc=5"
-        },
-        {
-          "sumber": "rmoljatim.id",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNU1BmT19HdjZxQUgzRkF5NVd4T1RhWWNySURwZkswY1piMTBqYXp6NDFubzN6NFBqZUNwdnZiQmlTRkltU0JKRGU2NVh2b1FLdE4xb01IV1RtTjZBdDFHS0ZpV1NsVlduMTZ0NHR0QXIzVGpJRW96dmJZSFRwYUd4ZmhoYnUxUHVPdDVzRlB2RTh0LVJ1cllGdWk0bTE5MUJOWDUyQlgxYUxTV1NfWlV4aE9CdnB4VnM5?oc=5"
-        },
-        {
-          "sumber": "beritajatim.com",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNOFcyRHlWX0t4aHRSM1A2ellxQjdDMkRKaVE3LU1qTGY1bTNPaWNCeWVuLTVtZWVJWk9YNDRhVVRtRkprZEJmR0JLeHU2cE5jbkdoQzhadUluS3YxaFcxRVlmMWx0bDR5Um1JdnBHWGJBUWgwWmVGY3hNREtqZ2tSeGN2V2U5RHdGMWpPM01aQjdaZzhHdFd4MzdVYXllelg3Y1NNLVFENHBzaUZxWGtEbVA3N05hVGctN3lXY0VCeHQ?oc=5"
-        }
-      ],
-      "dpc": [
-        "bwi"
-      ],
-      "judul": "Nihayatul Wafiroh Kecam Bullying di Banyuwangi, Instruksikan Perempuan Bangsa Sambangi Korban",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOMXVFcnd3enVyNWxtdWdlOFBGOHA3TlAyZGVWQU5aSS1xTTdOM2dTWnYyM3lwc1EyUGhCSzRmYzhLQ0xXbkZoUGFWclRBN3ZTT3I1dnpkMG1KTUlWcnluNGx5OFMtSnhRWEYzZ0hqR0txellWVHNzS2NyV29lZmZPcUhycFBLX25ZMGpFZldBeENISHE3ME9XcXJVX2EwUXVtY05lMWpJb19IVmVxcDMyOE1uRFZrZ01JZm9hdzBTWlJXTjNDVmx4VtIBzgFBVV95cUxOU2U0WklBY19EUW9xQWozQzl2S3BLdnRGTzl3Z3hYa2RsdmViVmVDS19nbDdQOWZYX3VmaGM1b0tzVnRrQ2xjZFNtRmMwRFJqNFhpOXRBbXVsWmJGVjQ1bU9iWFgzdUc5bjBjZGNiend2XzNUNk9kWl81SHBwVXZkdVFyNG50dkw1eUh0cHJzWG9EVzF4UDk4WUVGdHFJajBEaVB0bkhBUzUzUktuY3c1RXdleXRLZ1dUaFlJd251NGZydzNLd3RBSHdBUUQ2QQ?oc=5",
-      "tanggal": "2026-12-17T10:40:00.000Z",
-      "sumber": "VIVA Jatim"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [
-        "bwi"
-      ],
-      "judul": "Perundungan Remaja di Banyuwangi Berujung Kekerasan, Perempuan Bangsa Desak Penanganan Tuntas",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQRGFFZlRVX0NuOWhCU0xpaWstMm5BNVZvbGExSHNzeWc1aDNWSzhaZW9RdzNIMXRTRV9udThxM0xCb3JQSEp3ODdxMlBmalNTa2xvcjlJbDF5Nm5kd2JMbjBZMFMzQWhReF9uUkNFOGViUFYzVmdudjN6eTBoM0xuUUFhZV9MTXBtWDlLdDlOQ1pTejZMN1VBdTVoeDdKUWI5VWs0Unc4NGFQMFBMc09aUVYzR1d6X0pZVlFYV1hDdE9SVTNjbi1Ma1JseVNxajI0dUVCUUEyQnlPUVNSWUxJZGs3SXhHZw?oc=5",
-      "tanggal": "2026-12-17T10:31:25.000Z",
-      "sumber": "Pikiran Rakyat Jatim"
     }
   ]
 };
