@@ -1,27 +1,49 @@
 // Ditulis otomatis oleh scripts/update-berita-jatim.mjs.
 window.BERITA_JATIM = {
-  "diperbarui": "2026-12-24T04:45:56.747Z",
+  "diperbarui": "2026-12-24T05:43:10.628Z",
   "metode": "Google News RSS + Google Trends (Jawa Timur) otomatis",
   "tren": [
     {
       "kata": "berita",
-      "volume": "1000+",
+      "volume": "2000+",
       "tanggal": "2026-12-23T22:30:00.000Z",
       "berita": [
         {
-          "judul": "Polisi yang Ditabrak Guru Mesum di Tol Lebak Meninggal Dunia",
-          "url": "https://news.detik.com/berita/d-8811870/polisi-yang-ditabrak-guru-mesum-di-tol-lebak-meninggal-dunia",
+          "judul": "Viral Maling Bobol Tembok Klinik di Bogor, Pelaku Diburu",
+          "url": "https://news.detik.com/berita/d-8811932/viral-maling-bobol-tembok-klinik-di-bogor-pelaku-diburu",
           "sumber": "detikNews"
         },
         {
-          "judul": "Polda Banten Sampaikan Duka Cita atas Berpulangnya Bripda Muhammad Rizki Novyandri",
-          "url": "https://targetberita.co.id/polda-banten-sampaikan-duka-cita-atas-berpulangnya-bripda-muhammad-rizki-novyandri/",
-          "sumber": "Target Berita"
+          "judul": "Sterling hari ini: Pound melemah saat dolar menguat jelang data inflasi AS",
+          "url": "https://id.investing.com/news/forex-news/pound-melemah-saat-dolar-menguat-jelang-data-inflasi-as-3159123",
+          "sumber": "Investing.com Indonesia"
         },
         {
-          "judul": "Polda Banten Penanganan Kasus Kecelakaan Anggota PJR Telah Sesuai SOP dan Prosedur Hukum",
-          "url": "https://indosatunews.com/polda-banten-penanganan-kasus-kecelakaan-anggota-pjr-telah-sesuai-sop-dan-prosedur-hukum/",
-          "sumber": "IndoSatuNews.com"
+          "judul": "Poundsterling Menguat Tipis terhadap Dolar AS, Pasar Cermati Arah Suku Bunga BoE",
+          "url": "https://internasional.kontan.co.id/news/poundsterling-menguat-tipis-terhadap-dolar-as-pasar-cermati-arah-suku-bunga-boe",
+          "sumber": "kontan.co.id"
+        }
+      ]
+    },
+    {
+      "kata": "kalender desember 2026",
+      "volume": "1000+",
+      "tanggal": "2026-12-23T22:00:00.000Z",
+      "berita": [
+        {
+          "judul": "Libur Telah Tiba!",
+          "url": "https://www.kompas.id/artikel/libur-telah-tiba",
+          "sumber": "Kompas.id"
+        },
+        {
+          "judul": "Kalender 2027 Lengkap dengan Hijriyah PDF Resmi dari Kemenag, Simak Hari Libur dan Cuti Bersama",
+          "url": "https://www.kompas.com/kalimantan-barat/read/2026/12/23/063100288/kalender-2027-lengkap-dengan-hijriyah-pdf-resmi-dari-kemenag?page=all",
+          "sumber": "Kompas.com"
+        },
+        {
+          "judul": "Jadwal Libur Desember 2026, Ada Cuti Bersama dan Long Weekend Natal",
+          "url": "https://www.detik.com/jabar/jabar-gaskeun/d-8810282/jadwal-libur-desember-2026-ada-cuti-bersama-dan-long-weekend-natal",
+          "sumber": "detikcom"
         }
       ]
     },
@@ -48,68 +70,24 @@ window.BERITA_JATIM = {
       ]
     },
     {
-      "kata": "natal tanggal berapa",
-      "volume": "500+",
-      "tanggal": "2026-12-23T23:40:00.000Z",
-      "berita": [
-        {
-          "judul": "Libur Telah Tiba!",
-          "url": "https://www.kompas.id/artikel/libur-telah-tiba",
-          "sumber": "Kompas.id"
-        },
-        {
-          "judul": "Kalender 2027 Lengkap dengan Hijriyah PDF Resmi dari Kemenag, Simak Hari Libur dan Cuti Bersama",
-          "url": "https://www.kompas.com/kalimantan-barat/read/2026/12/23/063100288/kalender-2027-lengkap-dengan-hijriyah-pdf-resmi-dari-kemenag?page=all",
-          "sumber": "Kompas.com"
-        },
-        {
-          "judul": "Jadwal Libur Desember 2026, Ada Cuti Bersama dan Long Weekend Natal",
-          "url": "https://www.detik.com/jabar/jabar-gaskeun/d-8810282/jadwal-libur-desember-2026-ada-cuti-bersama-dan-long-weekend-natal",
-          "sumber": "detikcom"
-        }
-      ]
-    },
-    {
-      "kata": "kalender desember 2026",
-      "volume": "500+",
-      "tanggal": "2026-12-23T22:00:00.000Z",
-      "berita": [
-        {
-          "judul": "Kalender Jawa Kamis Kliwon 24 Desember 2026: Banyak Musuh Menghadang",
-          "url": "https://www.detik.com/jateng/budaya/d-8811241/kalender-jawa-kamis-kliwon-24-desember-2026-banyak-musuh-menghadang",
-          "sumber": "detikcom"
-        },
-        {
-          "judul": "Kalender Jawa 24 Desember 2026 Weton Kamis Kliwon, Diperingati HUT ke-77 Kodam Jaya dan Malam Natal",
-          "url": "https://belitung.tribunnews.com/news/220349/kalender-jawa-24-desember-2026-weton-kamis-kliwon-diperingati-hut-ke-77-kodam-jaya-dan-malam-natal",
-          "sumber": "Posbelitung.co"
-        },
-        {
-          "judul": "Orang Yang Lahir Hari ini, Karakternya Mirip Lakuning Bumi. Suka Memberi Tanpa Minta Imbalan. Sehingga Begini Garis Kariernya ! - Berita Jogja",
-          "url": "https://www.beritajogja.com/budaya/187717935/orang-yang-lahir-hari-ini-karakternya-mirip-lakuning-bumi-suka-memberi-tanpa-minta-imbalan-sehingga-begini-garis-kariernya",
-          "sumber": "Berita Jogja"
-        }
-      ]
-    },
-    {
       "kata": "clippers vs warriors",
       "volume": "200+",
       "tanggal": "2026-12-24T04:20:00.000Z",
       "berita": [
         {
-          "judul": "Stephen Curry, Draymond Green injury updates for Clippers game",
-          "url": "https://clutchpoints.com/nba/golden-state-warriors/warriors-news-stephen-curry-draymond-green-injury-updates-clippers",
-          "sumber": "ClutchPoints"
-        },
-        {
-          "judul": "Los Angeles faces Golden State, aims to break home losing streak",
-          "url": "https://abcnews.com/Sports/wireStory/los-angeles-faces-golden-state-aims-break-home-139141269",
-          "sumber": "ABC News - Breaking News, Latest News and Videos"
-        },
-        {
           "judul": "Steve Kerr addresses Stephen Curry’s status ahead of Christmas",
           "url": "https://www.talkbasket.net/?p=235911",
           "sumber": "TalkBasket.net"
+        },
+        {
+          "judul": "Steph Curry, Draymond Green WILL play for Warriors against Clippers",
+          "url": "https://www.goldenstateofmind.com/general/114283/steph-curry-draymond-green-will-play-against-clippers",
+          "sumber": "Golden State Of Mind"
+        },
+        {
+          "judul": "GSW starts Curry, Podz, Lendeborg, Santos, Green",
+          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-23/gsw-starts-curry-podz-lendeborg-santos-green",
+          "sumber": "NBC Sports"
         }
       ]
     },
@@ -119,11 +97,6 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-24T03:50:00.000Z",
       "berita": [
         {
-          "judul": "Rui Hachimura takes aim at another former team as Nuggets visit Lakers",
-          "url": "https://www.reuters.com/sports/basketball/rui-hachimura-takes-aim-another-former-team-nuggets-visit-lakers--flm-2026-12-23/",
-          "sumber": "Reuters"
-        },
-        {
           "judul": "Preview: New Nuggets get a real test in LA against Luka and the surging Lakers",
           "url": "https://www.denverstiffs.com/preview-new-nuggets-get-a-real-test-in-la-against-luka-and-the-surging-lakers/",
           "sumber": "Denver Stiffs"
@@ -132,6 +105,55 @@ window.BERITA_JATIM = {
           "judul": "Walker Kessler: Lakers \"extremely encouraged\" after sweeping road trip to reach 22-6",
           "url": "https://m.dongqiudi.com/en/news/490647",
           "sumber": "懂球帝"
+        },
+        {
+          "judul": "Los Angeles Lakers vs. Denver Nuggets - 1st Quarter Highlights",
+          "url": "https://www.nba.com/watch/video/los-angeles-lakers-vs-denver-nuggets-1st-quarter-highlights-3?plsrc=nba&collection=luka-doncic",
+          "sumber": "NBA.com"
+        }
+      ]
+    },
+    {
+      "kata": "uang",
+      "volume": "200+",
+      "tanggal": "2026-12-24T03:00:00.000Z",
+      "berita": [
+        {
+          "judul": "Bila Pasar Keuangan RI Buka Hari Ini, Rupiah Mungkin Menguat - Market",
+          "url": "https://www.bloombergtechnoz.com/detail-news/131579/bila-pasar-keuangan-ri-buka-hari-ini-rupiah-mungkin-menguat",
+          "sumber": "Bloomberg Technoz"
+        },
+        {
+          "judul": "Dolar AS Turun Tipis ke Level Rp 18.438",
+          "url": "https://finance.detik.com/bursa-dan-valas/d-8810269/dolar-as-turun-tipis-ke-level-rp-18-438",
+          "sumber": "detikFinance"
+        },
+        {
+          "judul": "Mata Uang Asia Hari ini: Yuan-Yen Melesat, Rupiah - Ringgit Melemah",
+          "url": "https://www.cnbcindonesia.com/research/20261223092722-128-796622/mata-uang-asia-hari-ini-yuan-yen-melesat-rupiah--ringgit-melemah",
+          "sumber": "CNBC Indonesia"
+        }
+      ]
+    },
+    {
+      "kata": "dugaan",
+      "volume": "200+",
+      "tanggal": "2026-12-24T02:50:00.000Z",
+      "berita": [
+        {
+          "judul": "[KLARIFIKASI] Video Ini Bukan Bantahan Jokowi Terkait Kasus Penyadapan",
+          "url": "https://www.kompas.com/cekfakta/read/2026/12/22/130000482/-klarifikasi-video-ini-bukan-bantahan-jokowi-terkait-kasus-penyadapan?page=all",
+          "sumber": "Kompas.com"
+        },
+        {
+          "judul": "Susno: Dugaan Makar Mengarah Kudeta Senyap, Mustahil Polisi Saja",
+          "url": "https://www.metrotvnews.com/read/NxGCXzXJ-susno-dugaan-makar-mengarah-kudeta-senyap-mustahil-polisi-saja",
+          "sumber": "MetroTVNews.com"
+        },
+        {
+          "judul": "Nama Jokowi Jadi Sorotan, Rocky Gerung dan Reza Indragiri Debat Panas soal Aktor Makar Listyo Sigit ke Prabowo",
+          "url": "https://www.viva.co.id/berita/nasional/1952511-nama-jokowi-jadi-sorotan-rocky-gerung-dan-reza-indragiri-debat-panas-soal-aktor-makar-listyo-sigit-ke-prabowo",
+          "sumber": "VIVA.co.id"
         }
       ]
     },
@@ -141,19 +163,19 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-24T00:10:00.000Z",
       "berita": [
         {
-          "judul": "Bank Siap Siaga 24 Jam",
-          "url": "https://www.kompas.id/pro/artikel/bank-siap-siaga-24-jam",
-          "sumber": "Kompas.id"
+          "judul": "Rilis Akhir Tahun 2026, Polda Metro Jaya Perkuat Penegakan Hukum dan Pelayanan kepada Masyarakat",
+          "url": "https://tribratanews.metro.polri.go.id/rilis-akhir-tahun-2026-polda-metro-jaya-perkuat-penegakan-hukum-dan-pelayanan-kepada-masyarakat/",
+          "sumber": "Humas Polri"
         },
         {
-          "judul": "Waspada Modus Siber Libur Akhir Tahun, Ini Pesan OJK ke Nasabah",
-          "url": "https://www.bareksa.com/berita/belajar-investasi/2026-12-22/waspada-modus-siber-libur-akhir-tahun-ini-pesan-ojk-ke-nasabah",
-          "sumber": "Bareksa.com"
+          "judul": "Kejahatan Siber Ditangani Polda Metro Naik, Penipuan Online Terbanyak",
+          "url": "https://news.detik.com/berita/d-8811979/kejahatan-siber-ditangani-polda-metro-naik-penipuan-online-terbanyak",
+          "sumber": "detikNews"
         },
         {
-          "judul": "Maling Digital Makin Ganas, Ini Daftar Bank yang Jadi Korban di 2026",
-          "url": "https://www.cnbcindonesia.com/market/20261222153627-17-796399/maling-digital-makin-ganas-ini-daftar-bank-yang-jadi-korban-di-2026",
-          "sumber": "CNBC Indonesia"
+          "judul": "Penipuan Jadi Kasus Terbanyak yang Ditangani Polda Metro Jaya Sepanjang 2026",
+          "url": "https://megapolitan.kompas.com/read/2026/12/24/10245871/penipuan-jadi-kasus-terbanyak-yang-ditangani-polda-metro-jaya-sepanjang",
+          "sumber": "Kompas.com"
         }
       ]
     },
@@ -163,65 +185,27 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-23T21:00:00.000Z",
       "berita": [
         {
-          "judul": "Jadwal Sholat di Cirebon Hari Ini, Kamis 24 Desember 2026",
-          "url": "https://www.detik.com/jabar/cirebon-raya/d-8810226/jadwal-sholat-di-cirebon-hari-ini-kamis-24-desember-2026",
+          "judul": "Jadwal Sholat di Bandung Hari Ini, Kamis 24 Desember 2026",
+          "url": "https://www.detik.com/jabar/berita/d-8810222/jadwal-sholat-di-bandung-hari-ini-kamis-24-desember-2026",
           "sumber": "detikcom"
         },
         {
-          "judul": "Jadwal Salat Cirebon 18 Desember 2026 Pandu Ibadah",
-          "url": "https://peradaban.id/jadwal-salat-cirebon-desember-2026",
-          "sumber": "Peradaban.id"
+          "judul": "Jadwal salat Bandung hari ini, 24 Desember 2026: Jangan sampai telat!",
+          "url": "https://jabar.antaranews.com/berita/726572/jadwal-salat-bandung-hari-ini-24-desember-2026-jangan-sampai-telat",
+          "sumber": "ANTARA News Jawa Barat"
         },
         {
-          "judul": "Kemenag Rilis Jadwal Sholat Cirebon 24 Desember 2026",
-          "url": "https://www.limapagi.id/jadwal-sholat-cirebon-24-desember-2026",
-          "sumber": "Limapagi"
+          "judul": "Jadwal Waktu Shalat Wilayah Bandung Barat dan Sekitarnya Besok Rabu, 23 Desember 2026",
+          "url": "https://www.jawapos.com/islami/2612220279/jadwal-waktu-shalat-wilayah-bandung-barat-dan-sekitarnya-besok-rabu-23-desember-2026?page=all",
+          "sumber": "Jawa Pos"
         }
       ]
     },
     {
-      "kata": "uang",
-      "volume": "100+",
-      "tanggal": "2026-12-24T03:00:00.000Z",
-      "berita": [
-        {
-          "judul": "Ke Mana Masyarakat Bepergian saat Natal-Tahun Baru 2026/2027? Ini 5 Daerah Tujuan Terbesar",
-          "url": "https://nasional.kompas.com/read/2026/12/24/08255961/ke-mana-masyarakat-bepergian-saat-natal-tahun-baru-2026-2027-ini-5-daerah",
-          "sumber": "Kompas.com"
-        },
-        {
-          "judul": "Belanja Nataru Berpotensi Tembus Rp 127 Triliun, Daya Beli Masih Tertekan",
-          "url": "https://nasional.kontan.co.id/news/belanja-nataru-berpotensi-tembus-rp-127-triliun-daya-beli-masih-tertekan",
-          "sumber": "kontan.co.id"
-        },
-        {
-          "judul": "Liburan Hampir Tiba! Yuk Cari Tahu Update Terkini di Exploring Nataru",
-          "url": "https://www.cnbcindonesia.com/news/20261222130925-4-796340/liburan-hampir-tiba-yuk-cari-tahu-update-terkini-di-exploring-nataru",
-          "sumber": "CNBC Indonesia"
-        }
-      ]
-    },
-    {
-      "kata": "dugaan",
-      "volume": "100+",
-      "tanggal": "2026-12-24T02:50:00.000Z",
-      "berita": [
-        {
-          "judul": "Tiga Warga Batam Disebut Ajukan Permohonan Suntik Mati karena Miskin",
-          "url": "https://regional.kompas.com/read/2026/12/23/175527978/tiga-warga-batam-disebut-ajukan-permohonan-suntik-mati-karena-miskin?page=all",
-          "sumber": "Kompas.com"
-        },
-        {
-          "judul": "Hoax soal Permohonan Suntik Mati 3 Warga Batam, Polisi Selidiki",
-          "url": "https://news.detik.com/berita/d-8811618/hoax-soal-permohonan-suntik-mati-3-warga-batam-polisi-selidiki",
-          "sumber": "detikNews"
-        },
-        {
-          "judul": "BP Batam pastikan warga Kampung Aceh telah terima sagu hati",
-          "url": "https://www.antaranews.com/berita/5935538/bp-batam-pastikan-warga-kampung-aceh-telah-terima-sagu-hati",
-          "sumber": "ANTARA News"
-        }
-      ]
+      "kata": "jadwal sholat surabaya",
+      "volume": "200+",
+      "tanggal": "2026-12-23T20:40:00.000Z",
+      "berita": []
     }
   ],
   "items": [
@@ -1588,6 +1572,40 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQVDNsa21RTW5QWjRIRXY0WkxkRzctTnpLRWpKcFU0U1RnZ3hkZWFycjFQdkxYOHBTQllXbGZ2MmdkdkhLZVhueGE5MWw0Qm5WaGJaTEhiWXdlcmpEMmhETzVnSWplYlFZUHdkNHAwd3VFTHNhalU4QVduSC1ybFhWRnlNcEN6YWFDYVQtTVJ5dnJTdjZrQWFuS21qVWJkQmF1TkM2d2MwVWk5UjBTZFJKUHhIS0VGLUtwSUNmQXFaSDRMRjAyVnlMd3h0VXFSOEhaRktBb0F1cTdKM2RMTjF5eXZyTE90VVk?oc=5",
       "tanggal": "2026-12-17T09:08:18.000Z",
       "sumber": "Pemkab Bojonegoro",
+      "hot": false
+    },
+    {
+      "topik": "Umum",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "Kompas.com",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOYmllZXVpb1R6dTN6djAycV8yWHY5Nmp3X2dFMFZFTHVXZHgzUld3d005QV83TmJjSFhaZktBaksxanlKcVQtZUpxd2U0UHFONTRtMWt3Wm5sOW40N3lBbzE3QW9lLTdyMXA3Y1dEQ1M4MGdOR2pORElwMzBzNENQSzhSRWUyME9RdkNnbXB3RWNzT3dnbGE4Q0xYTllJc2hZYzVYTFhNc0hzRVl0eXgwanhuQ0NwVERhYmpMM18ySkJmWjl3VWlJ?oc=5"
+        },
+        {
+          "sumber": "detikNews",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPdV85OWtUeF9OdzdrcFFROEFWNlFLc2tqa2EyYzVJS2J1ajdCSnJLR1J1Sk9NdU9kRzFrTHR4c2RsZThxRmhxU29nbWd1ZFVNcHo0YURVVktMSjltdzA2eHdZWGk5M0xzSDQ3bG4yaVZySkd1SXRBQUJaNnM2RXpfSThPRjZHQVluNXFQTURVSmNiLUhUZlVjbmh0Z0JyeG1mNVIyU3Zld0dFdWJqYTNuVEZGUURYaG1tZkHSAb8BQVVfeXFMTlpDTHF3cmtpVWc4MmhCVHUzV2pxMmxxaTBodzdZS1Juam0yY3hfSjlQeEJCak5faEV6em9xdDBqajdCem01bnpSU1J2dWRXSTdQak44c3ZRLUpKcTdjT3lreC1OYmJ3Z3ZJYmI1c0tWeHBJejRKbkVGZGdycjNLOXl3cjQtTHNyVDVpV2RTNlZ1Y1JFY1B2RlAxd1gwLW5Ed2VOaGxpMGZNOVBPc2ZPczdNSVpLRXM5X0ptcGtJLVk?oc=5"
+        },
+        {
+          "sumber": "detikFinance",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPN2xKWjZlaTdLakVBWE9CbmlQQnR2V1Yya0VKRE9tTUF2Wk1GTkFyeUZpTVFHTTJaWHRWblRUMkZoMEhkRl9PdW01c3ZMcW1JanEzQkRxdHB3alMtazVLZEdIZ1l2Y2RodGxkZjR6LURBMzF2VDlVX2VKS3NzV05TU0daampBS3UyZ1BOOFZBRnJwaHlGZXplUHk5cm5Tb1FOajlqUWQzZEgzNUk5aWc5a0lPNWozenJYM09RYUhmRDFCbzQxdUM0dkhn0gHPAUFVX3lxTE1fekFNOS0zdGczaXd2UXMzR01RZldIWXVqTi1CS3hWMkFacXk0bl93SjAwaC1sMkUtWDNKUUtBMXNuSjJ0MXNqaG5vM0ZGZ1dqdnVycHhCaGY2MWJmazFVT1llYkxBaWlpajhiV1NlZnNMNko0TjNMajI2TUQyclg5QUFZOTlJdDJWenVaMThrMVNCWVU3UGFzQzgtb3g4UWo0M0JwdWxNTS1Nam8zU2p4SWJaWmptc2k5cUFWU1ZDVnBxOUlvbHQ2VlktaGh3VQ?oc=5"
+        },
+        {
+          "sumber": "Kompas.id",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPd0ZxT1Q1bVp1dXowQ2gzSFV5dE5QQ2RoYTU0OGtOZDZPd2lpLThrVXUxX29yR3dDd3Jpd1hxcWdVZTh0M1FwelllUUJTWVpZa0RTTVQ2TGZuUzNRX3E2V1RXWUhxei1fRnJpeExXWDRRZE5ibFBMdTVvb2FCaUFsd21JTFpMV2puTWY4Zkxzd2hXTElldnJmRW0xSUFwNko1NzJGTVJvQWk5TUZH?oc=5"
+        },
+        {
+          "sumber": "20detik",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQUlh0eTV5cnZDWHBvTUFYV01rNlJGVzhZaWI5cUN4Y3JaRGh3V01Nd0h3V2JUbi12QzVWb01tRHpGZ25ybnFmMEQxUkpyWXhPMjFFMFNObzNXVUFnUkVsM2hpUWo0SHJ3eUtqUTR3X093aWE0eTNjWE5JcXRjcVU3M082T1FGdjBiOVg5c29uMVhYejUyTFB5emlLajZPcWVIRUp2N1cxZ0p2Mnp0M3BpV3d6ZVo2RUozZGtxMDdicGs4eEZwNmFlOUstWkNEd0lvUEE?oc=5"
+        }
+      ],
+      "dpc": [
+        "sby"
+      ],
+      "judul": "Muncul Asap di Kabin, Pelita Air Tujuan Jakarta Kembali ke Surabaya",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPSmNGZlF1OVFCVnRFYl9UNHZPY3ZTZXoyRzdHMERzSGhuZGt1Y1hwaDN3VmQxekNmTWExU2wxbU5jZU5ON3FBcVJubjBFUU9nYm9HTmZ0WkpZa1hnVUxMZHc1LWdleDVzM1cxYl96WHpRY19nOFJqeFR3UFlwRUotcG1abldIV25qWEtsOWJsZXBIREdLb3AwTE1Gblc2QjFXSGxVNE8zR2YxR0dBN2dvN1dna0JPak1aVU5sLVVvd1JiMmpkd2xSckd30gHPAUFVX3lxTE9WVk85ZkhpVzJMVlpfQW45OXdBV0ZmUWV4bDMzUTJlLXM1VFNzVG1ZelBuQm1hNFhPeldVeWZzRkZ2ZE4xR2ZnQmVFMjdEUDJYMjhKXzI3RU01Z2tYeE5MaTJDSFp5ZjRtNndGdmdzTHNxa3dnSFpTTGxsQWFZY1hGWTF1YURCU0NfNW56bEg1TjFpbW5lOEtzNjc3M2hTVU40Y3JvZ3VhbXFvekVPSldOS0F2YXo1d19wMENya09KLVNRdWNtT3Y1WjdvaGM5OA?oc=5",
+      "tanggal": "2026-12-24T01:59:46.000Z",
+      "sumber": "CNN Indonesia",
       "hot": false
     },
     {
@@ -3089,55 +3107,6 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
-      "topik": "Pemerintahan",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "DPD PDI Perjuangan Jawa Timur",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPRmIxellHZDUxZmo0MzN5TWtMTlQ4bW1KN2E0bWd4MG9zOVcwQmhWLTZfZEZURHBzY2VjQjNzN2NTLTNnMnVIc1hPMmU1a0V5Sl9QeHpjb2xaMU9LbExTdlJLVVVkOVNzTDVpTFllZWRrUXlBMVlmWE5KeWRHdFQyelFSLWJUeGlfNHI3VmN3bXFuR3l2NTMwakdwSFkzTzhNenF6UERtUFV2TmUzN0hVZGdadUx4dw?oc=5"
-        },
-        {
-          "sumber": "Antara News jatim",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMFN6TmhfdTlhUlUzRHA5YXREY0dxNzVkNEt4NGItSHZqbm4xVUZEdHgxc2JhN0RmZnc1WkpXak1YUm1jbWtWeFdHR2xESGVRc3UyaGd3X3VsVmNnSF9JeG1Obmh4S21iRTBUbTBqOWxkZkpoQjhHR2Nva3otdlA3UXFfMGFQMzJNU3EzdEZvbV9NUElsSU1rZnJwa1lxZXktREJF0gGoAUFVX3lxTE1QaEw3Z3Q4WkQ2anZsNGQ1bkV5VDVfUk5FcjBMOEJ6QVE4dThFSHhBWHFHMEFFSUZOU2RJWE4tY3cwaDE0R0F1N2JUWlFIY09oOXJpaE56dDVvQkxUU0k1VE1mamhTeWtFVEppeWlIdU9NWndGTWo1TkJpQWxmZ1hLNDBTd1RmaDBvMUFfT3YyTHBUWl85S2psREx6eTJ0aldQY256aUlQRA?oc=5"
-        },
-        {
-          "sumber": "Pemerintah Kabupaten Sidoarjo",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZ05oSHEwUWxkZU5vVl82TUk0OF9qSksyYnNvbWtWZHVqQno3eDdPODlERjZ1UFBkSFFYZTRpcmlyMU82VlluTjEycC0zdktDRnBsM05oeURqZHBZdUpRdXgtU0hOYXFLM3RQWjJLOGwtQ2kxTFQwNExTeHZZSWNYSXVxS0JqUzVMVFpsWGhETW1Va3pFZ0J6RkU2MU82WFdW?oc=5"
-        }
-      ],
-      "dpc": [
-        "sda",
-        "mgt"
-      ],
-      "judul": "Kerahkan 500 Personel Linmas, Bupati Magetan Bunda Nanik Ikuti Apel Akbar Satlinmas se-Jawa Timur di Sidoarjo",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPVVRiaHVEcFQ1eGQtTmlJLXFtc1c3UjBzQmwtX3E4azlta205RFlkd2ExelphNW0tVzAyMlpvcEpMNXdqX2w5RHNsVnh2dTFENEtra0tQZmVhRl9mWkkzLU1vMXZkSG5BWXNnT25EX0ZFSFBDSjJUY1EwcUFRaHRZaGNoQ0hNcHZnNUhWQk93ZFZVS0wyTmZpMlBHR28ycy0tZmcwRENqbVR4TGJEcnZKWTdNMXVjMEJydWhwSWNjcWNJdndrYVZFMzNQMA?oc=5",
-      "tanggal": "2026-12-17T05:32:00.000Z",
-      "sumber": "magetan.go.id",
-      "hot": false
-    },
-    {
-      "topik": "Umum",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Kompas.com",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOYmllZXVpb1R6dTN6djAycV8yWHY5Nmp3X2dFMFZFTHVXZHgzUld3d005QV83TmJjSFhaZktBaksxanlKcVQtZUpxd2U0UHFONTRtMWt3Wm5sOW40N3lBbzE3QW9lLTdyMXA3Y1dEQ1M4MGdOR2pORElwMzBzNENQSzhSRWUyME9RdkNnbXB3RWNzT3dnbGE4Q0xYTllJc2hZYzVYTFhNc0hzRVl0eXgwanhuQ0NwVERhYmpMM18ySkJmWjl3VWlJ?oc=5"
-        },
-        {
-          "sumber": "detikNews",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPdV85OWtUeF9OdzdrcFFROEFWNlFLc2tqa2EyYzVJS2J1ajdCSnJLR1J1Sk9NdU9kRzFrTHR4c2RsZThxRmhxU29nbWd1ZFVNcHo0YURVVktMSjltdzA2eHdZWGk5M0xzSDQ3bG4yaVZySkd1SXRBQUJaNnM2RXpfSThPRjZHQVluNXFQTURVSmNiLUhUZlVjbmh0Z0JyeG1mNVIyU3Zld0dFdWJqYTNuVEZGUURYaG1tZkHSAb8BQVVfeXFMTlpDTHF3cmtpVWc4MmhCVHUzV2pxMmxxaTBodzdZS1Juam0yY3hfSjlQeEJCak5faEV6em9xdDBqajdCem01bnpSU1J2dWRXSTdQak44c3ZRLUpKcTdjT3lreC1OYmJ3Z3ZJYmI1c0tWeHBJejRKbkVGZGdycjNLOXl3cjQtTHNyVDVpV2RTNlZ1Y1JFY1B2RlAxd1gwLW5Ed2VOaGxpMGZNOVBPc2ZPczdNSVpLRXM5X0ptcGtJLVk?oc=5"
-        }
-      ],
-      "dpc": [
-        "sby"
-      ],
-      "judul": "Muncul Asap di Kabin, Pelita Air Tujuan Jakarta Kembali ke Surabaya",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPSmNGZlF1OVFCVnRFYl9UNHZPY3ZTZXoyRzdHMERzSGhuZGt1Y1hwaDN3VmQxekNmTWExU2wxbU5jZU5ON3FBcVJubjBFUU9nYm9HTmZ0WkpZa1hnVUxMZHc1LWdleDVzM1cxYl96WHpRY19nOFJqeFR3UFlwRUotcG1abldIV25qWEtsOWJsZXBIREdLb3AwTE1Gblc2QjFXSGxVNE8zR2YxR0dBN2dvN1dna0JPak1aVU5sLVVvd1JiMmpkd2xSckd30gHPAUFVX3lxTE9WVk85ZkhpVzJMVlpfQW45OXdBV0ZmUWV4bDMzUTJlLXM1VFNzVG1ZelBuQm1hNFhPeldVeWZzRkZ2ZE4xR2ZnQmVFMjdEUDJYMjhKXzI3RU01Z2tYeE5MaTJDSFp5ZjRtNndGdmdzTHNxa3dnSFpTTGxsQWFZY1hGWTF1YURCU0NfNW56bEg1TjFpbW5lOEtzNjc3M2hTVU40Y3JvZ3VhbXFvekVPSldOS0F2YXo1d19wMENya09KLVNRdWNtT3Y1WjdvaGM5OA?oc=5",
-      "tanggal": "2026-12-24T01:59:46.000Z",
-      "sumber": "CNN Indonesia",
-      "hot": false
-    },
-    {
       "topik": "Umum",
       "ringkasan": "",
       "lain": [
@@ -3264,6 +3233,26 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbE9YRHpTWDBSVHJhMExXamk2aXNKcktPeW9Cd1FxMk9vRW5PY09WdGxOMWxPLUdmdzN5UWREU0JKWGQyN0JZcldzTk5ZMUpTM191UF93Y2pHMlhSeVZNaEZWS2x6Y2ZjY0pEamN5NS1UOTc0ZHVPcmctdElTX2ctNVNwYzJEclRyZEJ1VnRkd1g1N25MaXo1MWp2T1RhX0NVSXQwc2hjdnFPeTg?oc=5",
       "tanggal": "2026-12-23T09:27:00.000Z",
       "sumber": "rmbanten.com",
+      "hot": false
+    },
+    {
+      "topik": "Umum",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "indoposco.id",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNUJlQVdoQVp4TGdWNW9oTlM4ck1WZkw1V3M3d3RuOGxLV3ZxTkNZV2l5QWVLcVFWSW1kcDNZNUFZMUppSkFQRkhCZ1pma3pTNVI3Wi0tSnNONk9ZOE80WEU2NWxwdm5ydmU3YlJ2U1VybW9yYkhSdGE4Wl9mMml2T182TE1RSUluaWdkTHdpNHNVbVYxbi04cUFOQ1g2dE0zUGVLNVRQLThnNzVsX0Iweg?oc=5"
+        },
+        {
+          "sumber": "AFU.id",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNSUZjeXJESHU5RUtGYklJZ1RfalZDcDF1M0gxUnI5Y0pkRXhvdXhraVpmZGczcVVQZG12dVMtSDhqRGU0WEJsUkV0MHc3Zm9QMnpNSnlrcU1kbXNvT00tRjBEV01XSHhwVzRCTTg5V3hLMHB1d0xabjZsRzRzUDduSlkxTmw3ck9jSmRZY3R1QjVuQlpWaVpGLXJnMnRNVUQwd0VPeEZWcnZOT0hiOERCOUVCenJXbDdiOFM5S1BNekQySUxOSjZhaGdZd1lSUzZRVU1pM1FyY1E1UQ?oc=5"
+        }
+      ],
+      "dpc": [],
+      "judul": "Head to Head Madura Vs Persita: Laskar Sape Kerrab Unggul Tipis",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVFNMeGRUQkYtTTYtNXNmVGU3WjhNbXB5ZnVFRHdkSEhfbWQyQW92aEhwQTlENk53N3RKV0hKU2VsYkFwUTJJdU1xeDVtNDN5OERKeGpDWldUd3JLLWNZU1UybDlQcWhOcUI3ZTJVdXhOZFZFeDdQWVFIR2tEYnBqb2xaSWZQS2g3ZmhLZjk0SGVNLWIxNV9HeWtwdkZpb3c5M1dEcldLYWJXZmNReVVr0gG0AUFVX3lxTE8tZXIwaVktemFFbE1pT29sdWFSRlA0d1FyeHNBeHhocFlEVTdsaW84OW1qOEJsa0ttSUJVbzdUZloxRnRHQUQ5TEFwUjhIWnM2RWEzQ3VLTUUtckpVNmZWdlhlMUp5TmlyRXBxQWFMZ1Fvd2JTZC1jS094cDhTbjVRMU83MHJoc0NLS2lmck84VVdEWDgxaVVQLV8wNmstcGpBTFVJZDAtTVRpa1ZCRGg4UG9KcA?oc=5",
+      "tanggal": "2026-12-23T03:45:01.000Z",
+      "sumber": "detikcom",
       "hot": false
     },
     {
@@ -4142,6 +4131,24 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
+      "topik": "Transportasi & infrastruktur",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "Harian Merah Putih",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQNjl2anYxR0ZiZWk1SkpicmxOTlZYdVdzUHNTNU8ySzh0em16Vmk1dl9vLU5rRU5XVzhVVG9oXzVsVzNXa0M2RXU0NFhlN200eVFaOUVjQUtQOTJNT3c2dk5OZmdDaHJ6MHZ1TlFnNEo5XzdZZWtrWkx2T2x3ZGQ3ZTE5NmlEMV9oMlFUSFV5THR2ZkdkTUlrdDRQaGhCR1I2d0wxemhDaE5GdmRHNHJB0gG0AUFVX3lxTE5FZ0U4RzRCeFo4NVdyQ0U4QnFmVy1zeGJScWNrR08zekx1b1F4M3lwdkF2M3VWX0lQbjdfb2k0cEcxczEwWjFXLTl4dllCRGIzMFROM18zMG1jWHpnQWREUjN2ZGNyQWRoY3FjeFhvVGVBS0VhOHptVVdnOENXM1V4UkVOQk9MTVBwWnIxNzdCNU1XVVZvMVQxQm1LTE9sRGtmeUF1N3pMQzcxQndDcVVvVDczdw?oc=5"
+        }
+      ],
+      "dpc": [
+        "sby"
+      ],
+      "judul": "Surabaya Benahi Kabel Semrawut, 437 Tiang Utilitas Terpadu Disiapkan di 6 Ruas Jalan",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNQUVRT2JfNFd5NjI4MkxTVjltV20zU2NSS29mczFpSm1BWXJGWi0yUmJzRkdkaGVzT25ybnFTaWFDckNFYVo4eXNFblBwODRhdjFJR0luc2JiREU3YnJqc1FiWGRnZ2VrZzM0SEp6RzNCeEN4VEYwMUJLY2wtaXBNNVJfa1NTR2UyUThVQ2lsSHZsaXBDNVp0M2xVUGtvYzIycEVWY2JGU2FsYXgxM2VnTW5BQV9UODIzZ0RqbEVSWmlZM0kt?oc=5",
+      "tanggal": "2026-12-24T05:19:53.000Z",
+      "sumber": "Pemerintah Kota Surabaya",
+      "hot": false
+    },
+    {
       "topik": "Olahraga",
       "ringkasan": "",
       "lain": [
@@ -4328,6 +4335,25 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
+      "topik": "Bencana & cuaca",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "Polres Kediri Kota",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNWDRQUkhmbVR5ck00SnVlSkhfdURaSzZhNGx5T0ZFWUp4OHExTGlwQ25vb1NGVmZQRG9Qa0RDbDc2NzJJYUdJVEZZVk8yX1E0UFJFTmIyVnpOUU54cHRFV3JsUk9zSW5KTk1YUE9JanR1aGttTzBrUHhxd0N2SVpvQU5pSDdocVZLRkZ1RXhveTNGOC0xaHo5aXBWM1RQeEtyQzFUaWhPZjFjMnN0RDdPOHhyYThGRXFPWHJCQmhGM2RoWEgzdnRlZGdDYURSS1EzX2ZQN1NJaVdpTV81SWY5cFVB?oc=5"
+        }
+      ],
+      "dpc": [
+        "kdr-k",
+        "kdr"
+      ],
+      "judul": "Satgas Operasi Lilin Semeru 2026 Polres Kediri Kota Patroli Kamtibcar Lantas",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNdm5CWVhpMzJEalV2WDVKSjY1eE5zWWpKVU5Sb0k0dWR4eUtOUTYwU0sxYk50eEswRzdzQXQ2dXlWMVkyMGNDdzRRRUV3bWFUbE5LTlA5aE9FdWhDOFFuWEFVc2RLajBLa09LOWxXUVJkX3FJMnZnN0xPbHZBaUFmb0xxYy1ITk1ncGZGRVJROUc4dUlvNnJUMmIyOS0yVGM0b2Rodi1Md2V5Yml2b3FpazVZamN1el84VEJJdVFMWWc2LVhJX1E?oc=5",
+      "tanggal": "2026-12-23T14:54:39.000Z",
+      "sumber": "Website Resmi Polri",
+      "hot": false
+    },
+    {
       "topik": "Hukum & kriminal",
       "ringkasan": "",
       "lain": [
@@ -4483,41 +4509,6 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-23T09:41:38.000Z",
       "sumber": "Website Resmi Polri",
       "hot": true
-    },
-    {
-      "topik": "Pemerintahan",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Antara News jatim",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPT1E2Ynp0VEdWM1FzTkhwbDJKYS1OVVVfZUdwV0hkby1LNWM2NFZ3ek5tTUFUX1g4cm1jd0JFUDRvVmlhZ29DSGFrckRKRWh3dUFjdS0xVXVVSVd1aUphclVWbXgtWS1mSHFLMDZZM1ppT1lobkxLLWJWdjRuc1UtRVhKMXk1WkhhaTZMbklveFlEd3F0bVpycFRjLVBNZTVEUE4wSDN6WE80VjZVWTFsZUduTVdDRGFQ0gG-AUFVX3lxTE43LUptcEF1UkgwWlBocDFVdFUtdVp0UjRUeW05a1E5U3puM1UwZzh5dEN4WEo0TUtLeldiMHlxWVdlbElyYXEtLVktbnVkcmJmYmd3ZGRueUdGSUZ3UzRhNGhJQXlmNXdOaTBhT3cxM1MtanBBLUlvblFSVlp5Y29KNTZodWVNQk5KeEZmbGFqamVxQzQxdUoydURvTWVVdXNGenRLaWZ1OEpYbE9xMjNaaUhOMDdJZFVTOGt6LVE?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "Fraksi PDIP Minta Gubernur Segera Tuntaskan Pengisian Jabatan Strategis Pemprov Jatim",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVzdpd0dWVy1TemozTkxRLW9wM3diQmRMTl9Kc3ZGVGRGNkJFSWhSajd5akIxWFlRWXRxbXZWSmpnakdLZGQtZkRkaHdFekx6OHVPWWx1U2t0bjJmdlJrU0gzY3JNVlI0ZWsxaWJWbzFlaUREcHlDX1ZBNWpKX0tOeWlBUjBxbUxJSGEyZF92U1lLZHZWOWc0T1JrNUVXTmFORFJzaVRlX1Q1MnZCY0dCQnVsdk8tand4OGc?oc=5",
-      "tanggal": "2026-12-23T09:39:00.000Z",
-      "sumber": "DPD PDI Perjuangan Jawa Timur",
-      "hot": false
-    },
-    {
-      "topik": "Bencana & cuaca",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "ANTARA News",
-          "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPcThNbGQ4bEhJUUp2MGZkNVdvUzkyTlpjcGxsZ3d1V21lZGFkSlMxaUZ4Vzd5N01DWDRQNEg2RUNrZU93a19YUkIwY092d1pRd2IyTk56dlRzNGM3ZThPb0lDZEwxaHRnTkhvRGtoaVZ1UzU3eHNHOXhFVG9MdzZieWxtbllzYnBNeS0xQlhqcXRDb1NYYVNzTlYwSWdrU0toajNrR0R0TnFTUHNJeDVnVGVIa0hkaF83dnVMazhpUk9TYTB0b1BTUkkwZXlnaUlfa2tCVE1nOHd1Z0dLczA4WFpZWVNVQTB6ZVo5bjZJSG93RjhvY2dpdEo0VEFUNGlOYWhlVFRhc0vSAbABQVVfeXFMTmVBQkJpdVgxUUhxV2Y3dG0tQ1dUU2NmTVAxWmh4UHVtUTN4cnhidWpaRFhYR1NGQnZKSU9Qb3RkemxGS0Q5XzQxTUlMYV80U016NkVNelFUVVRoUFA1RGozcmpaWXRmYVUzbjFzOXNrY3JkVGRENk1JNlM1b29kZ01qMEFxUC1aZVYwbjVhQVg4cnhsVEF4MHBvaExDczVrdDRVRkhJMGt0eGJuUHJNWXY?oc=5"
-        }
-      ],
-      "dpc": [
-        "prb-k",
-        "prb"
-      ],
-      "judul": "Operasi Lilin Semeru 2026, Polres Probolinggo Kota Terjunkan Tim Khusus Anti Kejahatan Jalanan",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNVTVBV3dqNHcyemlIN3hYdXBIbVM5QUprMWpidTZjTDBHdEVTa29RLW1aTWZhOVgxM0dMTnF5aUFYdzZaREZERjNzczdQUEJGaWJoQ2VjcHF1NFRzZTY0cElucUkwNVBFT0lEYllmWEhwMjdCSTBkUlBjWTJhamFMeHVDRTZ3RjVDMlNJQko4VTQ0aTdfbWNOVHRzeV9xTDNJMWVfNzJnVlFBMWtxek5PdXp4WmxPM0Nyc3lubEhSQkpNbnhFU1JLaHVtMWctc0E?oc=5",
-      "tanggal": "2026-12-23T09:30:00.000Z",
-      "sumber": "Tribratanews",
-      "hot": false
     }
   ]
 };

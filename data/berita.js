@@ -1,8 +1,30 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-24T04:45:44.634Z",
+  "diperbarui": "2026-12-24T05:42:59.268Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Organisasi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Hadapi Musim Hujan, Seratusan Kader PKB Demak Turun Bersihkan Drainase Kota - Suara Merdeka",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQYXY2U29kN05XVVJESTE1czBjbGhTY2dpRTJwSTl4bS1OcW9IaWt4TEZ5S1RuVmZNNzQxaFRxeDlfdUJpWTNXY0FvOUtFSndBaTNFRlVGZnduWTROQVNKYUNSU25rN0F1M1FmcVB4V1dUWW42cHNBQldXTTRHOERtekpWWFJWQ3daUm5HcmMxS1E0UXZKS1JEa0NrblFyLVpPYzlNMlc5MlhPbXQyOWh6Q3YxZGJ2cnRXS2ozeG1QdXdDdTRfYjhF0gHMAUFVX3lxTE1ycUxjLXEwQm9WLUtMdHZMMDRUemRQVjFLS1Z1UHBRV2pYNVdBMm9kV2dTUzVrTlhWdTJ2TVVUc0l1blJvb0pyNnppbXpRVnF3ZWlXQWI0aHRHVTNWeDRmS3pPTGhlbGdQMHNkQ05UM0ZBS1ZIN1RlRlI5ZE1qeW9IZE5BZnVRN1lacm95b0Z3bUJXajZ4NnRzc2tHYm5JYmlzN2VEajk0RGNhNVNZUDZfT2F6TEZpX3poMEMza1g3QVJ5YkpGTzlYT2txdA?oc=5",
+      "tanggal": "2026-12-24T05:35:00.000Z",
+      "sumber": "Suara Merdeka"
+    },
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Hadiri Sosialisasi Bawaslu, Ketua PKB Bekasi Dorong Masyarakat Tak Apatis terhadap Demokrasi",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQR0xrSlJySndOOVhLY0ZGTDhtNU5xRFVjSUxlUUZwcDgyTmNzQXl5WENfYjIydWVBcGdRU21EWVZwVlplVlgxU3Z4OXRDQ0Rkc2ctTURqMlBveEtHVURHYk81QXlUMHliTVZwcnkyNHowMG9yZnFaUGVET1E3UmxhdzdRaHA3cnhRT0lLamJzTG5LSDd4ZFlXSjdXbU1fWnVzUnFFSkFHOXlyYVNvN0pqLVZ0VlktRXNKekF3?oc=5",
+      "tanggal": "2026-12-24T05:28:41.000Z",
+      "sumber": "beritapasundan.com"
+    },
     {
       "cakupan": "Luar Jatim",
       "topik": "Politik",
@@ -3049,55 +3071,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5SZXM1elBUekhhZXJyUXZxT0d3U3daU2ZENGYtME9ncFV1LWpOMlNPYko0TnZQSnRDa1ZJbVpyeTZRcEo1?oc=5",
       "tanggal": "2026-12-17T06:33:26.000Z",
       "sumber": "JTV Madiun"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Ekonomi",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "UMKM Pekanbaru Didorong Naik Kelas, FPKB Siapkan Pelatihan Gratis",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNVmlWbEJ1UXU0QWhIVjc0M3pSRHozYkhfTEVycnBxdnQ4QUNBTjJkaTRobEc5QkJBeVJnMEttdHFTNEZKTWpLbFlqRzBDeFBCX2RuVGVrV3lmTGQ4NHNJcXhuLUVRdW5nTElYamkyUGdJOTZmVXRlZjJhSlJPWFpQTm9zdnZud1VTT3p1ZEp3Yw?oc=5",
-      "tanggal": "2026-12-17T05:21:42.000Z",
-      "sumber": "prudensi"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Legislasi",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Iman Sukri DPR: Perdamaian Aceh Harus Dijaga Lewat Kesejahteraan",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWFBsNEZ0dDZzRVF3MjJiQ3Q2eVgtSE5pUTRNNVVoaUFRZ1dnbnlVenhkRXZfdndYT05KV1NjNjZxZmtrSjhaM0RoT2hweVRqeUlPMVo3WXQ2aWQtbktnT0lRZ3dHMXl5VDBHY2tySUlZQVpkMXdwQ0tqaHVmTS02aVZIYVA2MEQtdUZOY25VYnlkUkhNR0k5NlR3SjZObHBpM1RsU1pWYjN0bi0teGxKd3k2STZvX01J?oc=5",
-      "tanggal": "2026-12-17T05:10:31.000Z",
-      "sumber": "jurnas.com"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Data PKB Diduga Masih Tercatat Fortuner, Penggunaan Pelat BD 1 H Mobnas Bupati Lebong Berpotensi Pidana?",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNWHE1NWp3N2ZTQjJvOUlkZFBGclBhYWlRWWJPSVl5cGJCaENZNWJ4RnViRy04UXhTeWxyRUt3MDRpSDZ3QUEyeXpPVGdpY1hsVDVXeVFtcHl5eFd3N2N3ejNxNjB2YzV3M0tScllnWVRBZ2pjdVoyR1VuQ0xUeWRkVk54VE1TdEd4TEpnMVoxSU5jMWQ2NGxKSVA2RlZPekNKQ1NPWkVFV0hJM1paTHdvOElsX0ZLRmdQZ0ZqYS1mMUtYWUE2NTl4bVNB?oc=5",
-      "tanggal": "2026-12-17T04:52:12.000Z",
-      "sumber": "Mitratoday.com"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Kabarpolitik.com",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOT2JTZjcwaVVXVjAxTmptcU92MkF2UUhSMFRRbXZLWVdsdDNSRG9xSTdPbElud25vSlNFQ2sxM0dtNHN0OUVhQUxVS1BaWmNFeTZDaDJrRHQwR0g2bUhsZHMzOGpCSU1LeEd6Zm5tN2VkUE1pZHk0MURUWmcyZWdjZGs4UlkxTTRsUnMyRnhfMlN3UjY1cUFBVDlQWUJtM0lWLWxr?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "Anggia Erma Rini Minta Investasi RI-AS Rp62,56 Triliun Serap Tenaga Kerja",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOYTNoTmZKWGFZUVhCNWszek5mZHZqeTlQbXVTbktLQ0lmSmViNEd6LTRGRlNEbkw3N2Z4WGlOQ2ZaWEJZY2ppQ3RRZGRNdlpTOXJZVlpsSnRGN1FmTUI0SkMwWi1MTXFJRnZiQjZpeDg4bkFPMlFsTUNiczVETVdzMWR6UktxNXBMc3FSX01fNXB3b3EtYzVWRGFFbENjTGtTX1E?oc=5",
-      "tanggal": "2026-12-17T04:47:19.000Z",
-      "sumber": "Nusantaraterkini.co"
     }
   ]
 };
