@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-24T14:42:02.640Z",
+  "diperbarui": "2026-12-24T15:45:40.429Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
@@ -2890,74 +2890,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZS1USzN4Z0FselVyTDNXM19CTUhTM3FXdl9aZmlLN040akNtNkJEQnoxdGJoQmRibFowWDhYUzAtcW93Uk04YWdWc1B4WEF0eTE4RFNHLS1oWUZEbUtKM0ZsR2hMWFpBTjlHUUp0YVJSbzNSZUs0ZklJRjZCall4UWVzTmRzTnhpOGVmbWE4enBxNV8xTjF2YWZyMFZMcHl6UWFZUVlSVWVEaGtYeEJuZGluTEZ2UDJZOE01RW41MUlLS2pGc1Iw?oc=5",
       "tanggal": "2026-12-17T16:00:02.000Z",
       "sumber": "TIMES Network AI"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Kemanusiaan",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [
-        "kdr-k",
-        "kdr"
-      ],
-      "judul": "PKB Kota Kediri Sambangi Keluarga Warga di Papua, Berikan Dukungan dan Penguatan",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNV0JPdFhleWdZM2pCcHp4VUdJejZ1U0ttb2k1NmdPWjJDYXl1REJUemJ3WmxESFdfMTMtWF93RjN6aVlzMG9rTGM0V2ktanBVdkFNcGg0WnFmU2RmVmtDQVFLWFpuUnNIRWxKUm9aVkFJUlFlS1N6YmM5SGR3S0l1MWg2WnVTNjdlSnBvNEpwZEhoYVhFVVpTVDNWazlhNVVDT0dYcExR?oc=5",
-      "tanggal": "2026-12-17T15:33:33.000Z",
-      "sumber": "beritajatim.com"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Kemanusiaan",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [
-        "bwi"
-      ],
-      "judul": "Pulihkan Trauma, Perempuan Bangsa Banyuwangi Siapkan Psikolog untuk Korban Bullying Kalipuro",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNThRbGg5TXJmMkF2YnJ4SElFbTA5ckhwMzRWbWQ0b2h2N0gtOUxtS2FuWGVrbDNjM0lpby1IRUI5Z29VWmFkSGxBS0w0SEEzVHIySmpZcUJ2N050TzkzdGRxN1F3eGd3QVlzN2Z4UnlnSjB6RWZ6bG9EV2ZRV3NEelkzYzNhV2hKbGtwQXc3MERicmZCWGg0MTdlZHYwSmZSOFpteWUtNEVmRW1ZSnU4UA?oc=5",
-      "tanggal": "2026-12-17T15:30:02.000Z",
-      "sumber": "TIMES Network AI"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Kemanusiaan",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [
-        "bwi"
-      ],
-      "judul": "Kecam Perundungan Remaja di Banyuwangi, Ketua Umum Perempuan Bangsa Instruksikan Pendampingan Korban",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNOFcyRHlWX0t4aHRSM1A2ellxQjdDMkRKaVE3LU1qTGY1bTNPaWNCeWVuLTVtZWVJWk9YNDRhVVRtRkprZEJmR0JLeHU2cE5jbkdoQzhadUluS3YxaFcxRVlmMWx0bDR5Um1JdnBHWGJBUWgwWmVGY3hNREtqZ2tSeGN2V2U5RHdGMWpPM01aQjdaZzhHdFd4MzdVYXllelg3Y1NNLVFENHBzaUZxWGtEbVA3N05hVGctN3lXY0VCeHQ?oc=5",
-      "tanggal": "2026-12-17T15:00:42.000Z",
-      "sumber": "beritajatim.com"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Kemanusiaan",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [
-        "kdr-k",
-        "kdr"
-      ],
-      "judul": "DPC PKB Kota Kediri Resmikan Posko Sahabat Rakyat, Siap Tampung Aspirasi dan Berikan Pendampingan kepada Masyarakat - Dhaha News",
-      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQRTN1MlpNQ1lhUHdwa091UVBiWVNOdXZaUVU0TmNSTXZZV19kQkh1UDRGRnl1VGMyYzYxcFZwNzVDYkZRTFJ2clBPekVmNWFua21TckJWVnVFNGxzUlhuTXp1XzVBVUhiWjN6NTFXVHFfcFdNbFpGRGp1SVpNcFliSDJ6SEZYZTVNMm1ZYjVRVTZ3REFBNEdqekZMZ1VCX0k5c0JMYjFpY0RuNnUzMjBhanh4YnQ5bjNQMzlqVDhBdFE1UHNIZ1hza0NKVWtJWkpCRFJLV1lQOGZDNjMyWmhFNjI2RHo0YXMwYTBEaVZOSWZ4TS1HZE1r0gH8AUFVX3lxTE41UkJsOEhVSDh3Sl9XZmZJSU9LeTl2MXdLbDJTR3VGT3FJN0xlNlFzS1huZm03aUkyVnNsNlBwLVo5cnNtaWdwb294akh0SFBqTkxRYTk2dXVCR1lFN0U4SDIyV0Q2X2FzWjRPc3A2cG0yVm5ibGpXU2tjZHRJZ1QzaWZQVEJFd293SUtub2szY2syYkd3NmYtMTlXTFBxd3pKWm5IS0J0LXZ0VWcta1BQbkJZaXpFWDRhekVkY1FXamZ1cTZXTWgzUWI5QU1yZXFycEFUZlV2ekFmeVBqRVFjX3p5UU5hRHh1R05VTldJbWxNWEJzUDhncVVxTw?oc=5",
-      "tanggal": "2026-12-17T14:49:29.000Z",
-      "sumber": "Dhaha News"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Organisasi",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [
-        "mlg-k",
-        "mlg"
-      ],
-      "judul": "PKB Dukung Regenerasi Karang Taruna Kabupaten Malang, Siapkan Kader Muda untuk Berkarya",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPVmpSa2UwUGx6cG12Um9nS2RBMzd2R1g3azQ1NGZyU1VIWVpSX0ljZFJoME5Xa0UyNTBqRTlMRzFTUUJJb3B4bnpNZzFyTXBxMzFXcnRpWjg2cndxamZJYXZyb211YzFpZEU0NDk3R21TM1dvLVBKaWdWa0RUX2JuelhxV2NDbUpUckdQMVcydmc0RDl0QWZZOXRfeVlWUllwaklDQ0pfM00zWGhZNmhLcklCUF9udDZ3RW9OQ1Zfa3hyb0poNnZNcm9B?oc=5",
-      "tanggal": "2026-12-17T14:46:00.000Z",
-      "sumber": "TIMES Indonesia"
     }
   ]
 };
