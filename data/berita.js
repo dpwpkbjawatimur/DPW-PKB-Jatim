@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-24T13:51:58.494Z",
+  "diperbarui": "2026-12-24T14:42:02.640Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
@@ -2958,41 +2958,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPVmpSa2UwUGx6cG12Um9nS2RBMzd2R1g3azQ1NGZyU1VIWVpSX0ljZFJoME5Xa0UyNTBqRTlMRzFTUUJJb3B4bnpNZzFyTXBxMzFXcnRpWjg2cndxamZJYXZyb211YzFpZEU0NDk3R21TM1dvLVBKaWdWa0RUX2JuelhxV2NDbUpUckdQMVcydmc0RDl0QWZZOXRfeVlWUllwaklDQ0pfM00zWGhZNmhLcklCUF9udDZ3RW9OQ1Zfa3hyb0poNnZNcm9B?oc=5",
       "tanggal": "2026-12-17T14:46:00.000Z",
       "sumber": "TIMES Indonesia"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Nur Faizin Tolak Wacana Tarif Berbayar Suramadu, Dorong Penguatan Sistem Keamanan",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNQ2Z0Y3BYbUE5MzlJYVpUekJZRHBlQUJPZDBNNk9uNTdBRXE5cXBFTXFCMGtmLTNYbExXeVBNNE4tQ2VLcW01V1lnbGNxUWpEdGhISnlyVXZNaEtaXzdQc2VnUUg2UzN5dFF6aGxuc1g2M0Z4ZlUxMjFMNXJQYXctdzZieFRwNW40VzBEaXltTndEM3lwTjItY2lqdTdJdHJ4X2VBTThNMGFFdGtjcEpOYVV6akpqbUNINV9j?oc=5",
-      "tanggal": "2026-12-17T14:31:00.000Z",
-      "sumber": "Radarbangsa.com"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Pemilu",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "PKB Dukung Pilkada Dipilih DPRD, Sebut Ingin Kembalikan Demokrasi Perwakilan",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZ213TjU5WnpZUUxuSWV3ci1tSHB5WnRxLTBMMWc4Qlc5VC1lZTRRMXY4dmtFVVZpaXR0RWZoZkVxSk56TklEczRsdWlSNVdaWW5WWWFJdnNQWkhkenhjRm51V0RoZVFnT2ZxenRSUTk1LVE5VjNnUGtGQUV3XzBza2gwdk14VDEzdmk2dWwxYUxGbktNeDMxdTNTdnh0NEVxdFV4ZjZBck1yQjJYcGxiVA?oc=5",
-      "tanggal": "2026-12-17T14:13:33.000Z",
-      "sumber": "Lingkar"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Kemanusiaan",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [
-        "bwi"
-      ],
-      "judul": "Kecam Bullying Pelajar di Kalipuro, PKB Banyuwangi Siap Kawal Pemulihan Korban",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQeFFmdWVsZnROSF81Y25EeHdWdWdKRE40R0I5U19yb0FrMWdXX2xIb0c2RFNvWFU2eWNxckZaSnZKTVZNQlJkeXJEdVVtMTdSTXpNekhLdUwxUmhKQWVDWGp1ZmZZTVNjOEdhVHpWYThxdkRCWWZCUHhMN0E3QzVWN3FFNWg2Z3JibUJ3cEJnNUJGUVl4SmdXNXdPT0JaQQ?oc=5",
-      "tanggal": "2026-12-17T14:00:03.000Z",
-      "sumber": "TIMES Network AI"
     }
   ]
 };

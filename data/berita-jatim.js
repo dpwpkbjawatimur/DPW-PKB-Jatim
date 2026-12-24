@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita-jatim.mjs.
 window.BERITA_JATIM = {
-  "diperbarui": "2026-12-24T13:52:08.341Z",
+  "diperbarui": "2026-12-24T14:42:13.599Z",
   "metode": "Google News RSS + Google Trends (Jawa Timur) otomatis",
   "tren": [
     {
@@ -8,6 +8,11 @@ window.BERITA_JATIM = {
       "volume": "20000+",
       "tanggal": "2026-12-24T10:40:00.000Z",
       "berita": [
+        {
+          "judul": "Borneo FC Vs Arema: Pesut Etam Gebuk Singo Edan 4-0",
+          "url": "https://sport.detik.com/sepakbola/liga-indonesia/d-8812450/borneo-fc-vs-arema-pesut-etam-gebuk-singo-edan-4-0",
+          "sumber": "detikSport"
+        },
         {
           "judul": "Klasemen Super League 2026-2027: Libas Arema FC 4-0, Borneo FC ke Peringkat 8",
           "url": "https://bola.kompas.com/read/2026/12/24/17451718/klasemen-super-league-2026-2027-libas-arema-fc-4-0-borneo-fc-ke-peringkat-8",
@@ -17,11 +22,28 @@ window.BERITA_JATIM = {
           "judul": "Hasil Super League: Debut Souza di Arema Dinodai Pesta 4 Gol Borneo",
           "url": "https://www.cnnindonesia.com/olahraga/20261224171145-142-1442719/hasil-super-league-debut-souza-di-arema-dinodai-pesta-4-gol-borneo",
           "sumber": "CNN Indonesia"
+        }
+      ]
+    },
+    {
+      "kata": "cristiano ronaldo al nassr",
+      "volume": "20000+",
+      "tanggal": "2026-12-24T04:00:00.000Z",
+      "berita": [
+        {
+          "judul": "Cristiano Ronaldo Sentuh Trofi Duluan, Untung Jadi Juara",
+          "url": "https://sport.detik.com/sepakbola/bola-dunia/d-8812257/cristiano-ronaldo-sentuh-trofi-duluan-untung-jadi-juara",
+          "sumber": "detikSport"
         },
         {
-          "judul": "Mauricio de Souza Minta Maaf Arema Dibantai Borneo FC",
-          "url": "https://www.detik.com/kalimantan/sepakbola/d-8812646/mauricio-de-souza-minta-maaf-arema-dibantai-borneo-fc",
-          "sumber": "detikcom"
+          "judul": "Detik-Detik Ronaldo Bawa Al-Nassr Juara Piala Super Arab",
+          "url": "https://www.cnbcindonesia.com/lifestyle/20261224155855-34-797049/detik-detik-ronaldo-bawa-al-nassr-juara-piala-super-arab",
+          "sumber": "CNBC Indonesia"
+        },
+        {
+          "judul": "Setelah Real Madrid, Raksasa Eropa Ucapkan Selamat kepada Cristiano atas Gelar Piala Super Saudi",
+          "url": "https://www.goal.com/id/berita/setelah-real-madrid-raksasa-eropa-ucapkan-selamat-kepada-cristiano-atas-gelar-piala-super-saudi/bltde6d4f3e2abdb067",
+          "sumber": "Goal.com"
         }
       ]
     },
@@ -44,28 +66,6 @@ window.BERITA_JATIM = {
           "judul": "Chicago Bulls vs Miami Heat Dec 23, 2026 Play-by-Play",
           "url": "https://www.nba.com/game/chi-vs-mia-0022600428/play-by-play",
           "sumber": "NBA.com"
-        }
-      ]
-    },
-    {
-      "kata": "pelita air",
-      "volume": "500+",
-      "tanggal": "2026-12-24T03:30:00.000Z",
-      "berita": [
-        {
-          "judul": "18 Menit Terbang, Kabin Pesawat Pelita Air Keluar Asap",
-          "url": "https://video.kompas.com/watch/1975976/18-menit-terbang-kabin-pesawat-pelita-air-keluar-asap",
-          "sumber": "Kompas.com"
-        },
-        {
-          "judul": "Kabin Pelita Air Berasap, Kemenhub Ungkap Biang Kerok-Nasib Penumpang",
-          "url": "https://www.cnbcindonesia.com/news/20261224130632-4-797029/kabin-pelita-air-berasap-kemenhub-ungkap-biang-kerok-nasib-penumpang",
-          "sumber": "CNBC Indonesia"
-        },
-        {
-          "judul": "Asap & Api Muncul di Kabin, Pelita Air Duga Perangkat Baterai Lithium & Pastikan Aman",
-          "url": "https://industri.kontan.co.id/news/asap-api-muncul-di-kabin-pelita-air-duga-perangkat-baterai-lithium-pastikan-aman",
-          "sumber": "kontan.co.id"
         }
       ]
     },
@@ -97,19 +97,19 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-24T11:20:00.000Z",
       "berita": [
         {
+          "judul": "Man charged for brake checking school bus, causing interstate crash that injured several children",
+          "url": "https://fox59.com/indiana-news/man-charged-for-brake-checking-school-bus-causing-interstate-crash-that-injured-several-children/",
+          "sumber": "Fox 59"
+        },
+        {
           "judul": "Indianapolis man faces 12 charges in I-465 school bus crash that sent 8 children, 5 adults to hospital",
           "url": "https://www.wthr.com/article/traffic/traffic-news/indy-man-facing-dozen-charges-for-allegedly-causing-school-bus-crash-that-sent-13-people-including-children-to-the-hospital/531-82d660cc-160f-4213-bd36-b6e89f2457d7",
           "sumber": "WTHR"
         },
         {
-          "judul": "Man charged and arrested in I-465 bus crash that injured multiple students",
-          "url": "https://www.wishtv.com/news/crime/man-charged-and-arrested-in-i-465-bus-crash-that-injured-multiple-students/",
-          "sumber": "WISH-TV"
-        },
-        {
-          "judul": "Man charged for brake checking school bus, causing interstate crash that injured several children",
-          "url": "https://fox59.com/indiana-news/man-charged-for-brake-checking-school-bus-causing-interstate-crash-that-injured-several-children/",
-          "sumber": "Fox 59"
+          "judul": "Elderly Indiana driver Michael Irgang charged with causing school bus crash that injured several children",
+          "url": "https://nypost.com/2026/12/24/us-news/indiana-driver-michael-irgang-arrested-for-bus-crash-that-injured-several-students/",
+          "sumber": "New York Post"
         }
       ]
     },
@@ -119,19 +119,19 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-24T11:00:00.000Z",
       "berita": [
         {
+          "judul": "Prabowo Ucapkan Selamat Natal 2026, Ajak Rakyat Perkuat Persatuan Bangsa",
+          "url": "https://news.detik.com/berita/d-8812711/prabowo-ucapkan-selamat-natal-2026-ajak-rakyat-perkuat-persatuan-bangsa",
+          "sumber": "detikNews"
+        },
+        {
           "judul": "Presiden Prabowo Ucapkan Selamat Natal 2026, Ajak Rakyat Perkokoh Persatuan Bangsa",
           "url": "https://nasional.kompas.com/read/2026/12/24/20203281/presiden-prabowo-ucapkan-selamat-natal-2026-ajak-rakyat-perkokoh-persatuan",
           "sumber": "Kompas.com"
         },
         {
-          "judul": "Jemaat Kristen Surabaya terima paket bantuan Presiden Prabowo",
-          "url": "https://jatim.antaranews.com/berita/1133735/jemaat-kristen-surabaya-terima-paket-bantuan-presiden-prabowo",
-          "sumber": "Antara News jatim"
-        },
-        {
-          "judul": "3.400 Paket Sembako Natal Presiden Disalurkan ke 37 Gereja di Kalteng",
-          "url": "https://www.detik.com/kalimantan/berita/d-8811783/3-400-paket-sembako-natal-presiden-disalurkan-ke-37-gereja-di-kalteng",
-          "sumber": "detikcom"
+          "judul": "Prabowo salurkan 4.900 paket sembako Natal untuk umat Kristiani di Kalteng",
+          "url": "https://kalteng.antaranews.com/berita/858419/prabowo-salurkan-4900-paket-sembako-natal-untuk-umat-kristiani-di-kalteng",
+          "sumber": "ANTARA News Kalteng"
         }
       ]
     },
@@ -141,19 +141,19 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-24T05:40:00.000Z",
       "berita": [
         {
-          "judul": "Investor Pasar Modal 35,78 Juta, Reksadana Jadi Pintu Masuk",
-          "url": "https://www.bareksa.com/berita/saham/2026-12-23/investor-pasar-modal-3578-juta-reksadana-jadi-pintu-masuk",
-          "sumber": "Bareksa.com"
-        },
-        {
-          "judul": "Investor Asing Cuma 1% di Pasar Modal RI, Asetnya Hampir Setara Ritel Domestik - kumparan.com",
-          "url": "https://kumparan.com/kumparanbisnis/investor-asing-cuma-1-di-pasar-modal-ri-asetnya-hampir-setara-ritel-domestik-28pHbX18aQP",
+          "judul": "OJK Kembalikan Dana Keuntungan Ilegal di Pasar Modal ke Investor, Total Rp 5 M - kumparan.com",
+          "url": "https://kumparan.com/kumparanbisnis/ojk-kembalikan-dana-keuntungan-ilegal-di-pasar-modal-ke-investor-total-rp-5-m-28pFOMEKs2c",
           "sumber": "Kumparan.com"
         },
         {
-          "judul": "Begini Proyeksi KSEI Soal Prospek Jumlah Investor Pasar Modal pada Tahun 2027",
-          "url": "https://investasi.kontan.co.id/news/begini-proyeksi-ksei-soal-prospek-jumlah-investor-pasar-modal-pada-tahun-2027",
-          "sumber": "kontan.co.id"
+          "judul": "Dana Korban Manipulasi Saham Rp5-6 M Siap Cair, KSEI Tunggu Data OJK",
+          "url": "https://www.cnbcindonesia.com/market/20261223194814-17-796942/dana-korban-manipulasi-saham-rp5-6-m-siap-cair-ksei-tunggu-data-ojk",
+          "sumber": "CNBC Indonesia"
+        },
+        {
+          "judul": "KSEI Bakal Bagikan Rp 5 M Keuntungan Ilegal Pasar Modal",
+          "url": "https://finance.detik.com/bursa-dan-valas/d-8811316/ksei-bakal-bagikan-rp-5-m-keuntungan-ilegal-pasar-modal",
+          "sumber": "detikFinance"
         }
       ]
     },
@@ -190,13 +190,13 @@ window.BERITA_JATIM = {
           "sumber": "Louisiana First News"
         },
         {
-          "judul": "In the Know: Christmas Eve weather, holiday trash pickup changes and last-minute holiday plans",
-          "url": "https://www.nbc26.com/news/local-news/in-the-know-christmas-eve-weather-holiday-trash-pickup-changes-and-last-minute-holiday-plans",
-          "sumber": "NBC26"
+          "judul": "Snow arrives in time for Christmas",
+          "url": "https://www.whio.com/news/local/snow-arrives-time-christmas/TWEFC2IW4FAGBMZ56CENNNR6BE/",
+          "sumber": "WHIO TV"
         },
         {
           "judul": "Winter chill back in East Texas for the holidays",
-          "url": "https://www.kltv.com/video/2026/12/24/winter-chill-back-east-texas-holidays/",
+          "url": "https://www.kltv.com/2026/12/24/winter-chill-back-east-texas-holidays/",
           "sumber": "KLTV.com"
         }
       ]
@@ -207,19 +207,19 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-24T11:20:00.000Z",
       "berita": [
         {
-          "judul": "Millions on alert from deadly cross-country storm",
-          "url": "https://weather.com/2026/12/24/travel/christmas-travel-forecast-storm",
-          "sumber": "The Weather Channel"
+          "judul": "NYC and NJ brace for heavy winds, rain as last-minute travelers scramble through storm",
+          "url": "https://gothamist.com/news/nyc-and-nj-brace-for-heavy-winds-rain-as-last-minute-travelers-scramble-through-storm",
+          "sumber": "Gothamist"
+        },
+        {
+          "judul": "Powerful winter storm disrupts holiday travel across the U.S.",
+          "url": "https://www.cnbc.com/video/2026/12/24/powerful-winter-storm-disrupts-holiday-travel-across-the-us.html",
+          "sumber": "CNBC"
         },
         {
           "judul": "More Storms Are Set to Bring Rain and Snow to the West Coast",
           "url": "https://www.nytimes.com/2026/12/24/weather/snow-storm-forecast-christmas-weather.html",
           "sumber": "The New York Times"
-        },
-        {
-          "judul": "Live updates: Forecasters warn of ‘expansive travel disruptions’ as major Christmas storm pummels U.S.",
-          "url": "https://www.nbcnews.com/weather/winter-weather/live-blog/live-updates-winter-weather-travel-disruptions-christmas-eve-storm-rcna616246",
-          "sumber": "NBC News"
         }
       ]
     }
@@ -1114,7 +1114,7 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPSmNGZlF1OVFCVnRFYl9UNHZPY3ZTZXoyRzdHMERzSGhuZGt1Y1hwaDN3VmQxekNmTWExU2wxbU5jZU5ON3FBcVJubjBFUU9nYm9HTmZ0WkpZa1hnVUxMZHc1LWdleDVzM1cxYl96WHpRY19nOFJqeFR3UFlwRUotcG1abldIV25qWEtsOWJsZXBIREdLb3AwTE1Gblc2QjFXSGxVNE8zR2YxR0dBN2dvN1dna0JPak1aVU5sLVVvd1JiMmpkd2xSckd30gHPAUFVX3lxTE9WVk85ZkhpVzJMVlpfQW45OXdBV0ZmUWV4bDMzUTJlLXM1VFNzVG1ZelBuQm1hNFhPeldVeWZzRkZ2ZE4xR2ZnQmVFMjdEUDJYMjhKXzI3RU01Z2tYeE5MaTJDSFp5ZjRtNndGdmdzTHNxa3dnSFpTTGxsQWFZY1hGWTF1YURCU0NfNW56bEg1TjFpbW5lOEtzNjc3M2hTVU40Y3JvZ3VhbXFvekVPSldOS0F2YXo1d19wMENya09KLVNRdWNtT3Y1WjdvaGM5OA?oc=5",
       "tanggal": "2026-12-24T01:59:46.000Z",
       "sumber": "CNN Indonesia",
-      "hot": true
+      "hot": false
     },
     {
       "topik": "Hukum & kriminal",
@@ -2250,7 +2250,7 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVDVXVjFPZUxvRENlMFNpWDRfdzQwcWdUMVRBVkszald4dlpOeUM2SkZLNHVLZExpT3lxS0Y0YzJTdU9ENnljY0otNnM2cEFvdFlIaUllbWkwOUJXZ1FJbEVQLTJPNFFuZEhReDVNdjNzbEo5ajRxTFhvejZHai1hYlgwTDdWdUJkUVdraG4zQ2wtalBiTzhSYVI4LWtYVUVsZzZiemNyZHdmVDFWSVpDOE90TnZHTDFydU1udnJB?oc=5",
       "tanggal": "2026-12-24T00:51:14.000Z",
       "sumber": "Suara Surabaya",
-      "hot": true
+      "hot": false
     },
     {
       "topik": "Transportasi & infrastruktur",
@@ -2804,6 +2804,33 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
+      "topik": "Hukum & kriminal",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "detikcom",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxONldvQ01qRk1rcFpfbTVNakxVeGVpZ1dlQ1oyU3hWb0FpNzRuWloxNDMwVkl6RjlUaU5yU05BWmYxY2VSSmZyYURIUjhLNWNwSUk0VVJyUTN1T1BRME9LblNTX0gtWGdKVDBkZUtKakZFTVZ3NmZOczB3amR4T2VldzhQcF9tZ2pxSHNfMC1YMDBXaURmQVVTNm1OV3dYLUdfTndvSWhKTy1nVHZjQWMwWGxTcHFfUEk?oc=5"
+        },
+        {
+          "sumber": "Kompas.com",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPMkkzSTI4MTJYb0tOdDFqQk5GUE5sVldYc0pYYWcyQWZSNUhkdmpjQmVfaFYtWG9YaE84NnhDYm5USk43aUZPRVM5NGFzMTc4Q1RiMWZ5RG5iRk5DNVRzQzJ5YmpfWVpGT0lfN3lnMHRFd0xlSlRjZ0IyVlJHNF94bGthalRtWEFrRXAtdm1DY0U2OFNGYV94MDY5UlNiOFVfcVppVGtRN2FsQmZFVzcycGJLeG53QUZicktELUh3UVlWNnhXaUE3cg?oc=5"
+        },
+        {
+          "sumber": "detikNews",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOemFiZm9Rd0luVDlDTUllSTcxUTBJeVlLSGxSS3NVWDRZLTNKV3E5WHZCanQweEcteGkzR09tODZBd3dGRUl3RFlOcEZXWFd2RDE5d0xzaVpvU0RKd213dWtvVEt1QVY0WEZuNnlaU0g2V2YtRW82OFJaS0ZRMmFpMGhQaWRlenVCRDVZNGs4T3l5aU9GdGFQendZLUYyTEJjdWN1WHlMS2E5dzd6Y0htTzdmWW3SAboBQVVfeXFMTk5vTFJBZ2FpZGg2cGoyazNHRjRkeFpFbTdHQ1F0UmNYLTJWRmkxX0U3bDRpRmFrR3AtMnE0Zk43YXlqMFdBNm1vendyUHQ4QmZEbXNEZkF3bEFzUGZILUlXMG5ic3lEVUkwa0t2NXFtLTM5UnZkUjMxMEJHdmZ6YnhpczFPOU8wXzI2WnNCRmZOZXZwVGN6bmE2S0d1MS1NbVR2ck80VGVNOUFBd0xEcHhIVVVwQ0xtOU1B?oc=5"
+        }
+      ],
+      "dpc": [
+        "psr-k",
+        "psr"
+      ],
+      "judul": "Video: Kronologi Kecelakaan Beruntun di Pasuruan Tewaskan 9 Orang",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNdHVHTmYzVURWNEZvYi1uQ2RMUWcyN2RqYzBocWVNUlhfSndvNzRFUkpYQnd3OXlXdU1WRnJXNjZwQU94TUxTX3VrS21lWWhUMHNRYUdBcU5MbUdjem05Ml8ycy1FZTlFMGRnZDNOTldrZGluVm02ZnUwa3RzUUo3Mjd0VktDRWYxT2RheFZmTy1FNFRxTFY4X0U3MVhnNW9RcUlXdXYxdXBiTjlzc1FEYUI1NGx3ZWM?oc=5",
+      "tanggal": "2026-12-17T15:01:55.000Z",
+      "sumber": "20detik",
+      "hot": false
+    },
+    {
       "topik": "Pemerintahan",
       "ringkasan": "",
       "lain": [
@@ -2823,6 +2850,28 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQX0taeU9VSldyZi1vczI0a3V1S01ZakxVMk8xWEs5SW9vU0RtUWxhNC1JU0dxdk95d1JzQ0NxSFJCbjFsN2VyZXBOWW45SzFkQzlQMS1xVVJzVGNGSnlyd0VZOU9wTHBQMFJ1eTJpZjl0Um1nSTFzV1pfT0VYYm9JbzFMRWtXa0llT0MxZ1g3S3ZRTUJqSEN0RWlYZTJiNGFxcHdKenRvZUZKVnpURGZELUVZMXUwOW1mVjVYVmJRTGJxUlZ1WWl2RjUwa0x5OGV4ZUIw?oc=5",
       "tanggal": "2026-12-24T12:32:58.000Z",
       "sumber": "Suara Surabaya",
+      "hot": false
+    },
+    {
+      "topik": "Bencana & cuaca",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "Suara Surabaya",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOVnpzaUI2ZGlKX19MM0FxTEpjbHlxU0hIVnd0VnlwVllySGhldHI0Yk9kNnE1YXJBSzB1S2puT1AyVmZMRVBzcUdDR2lGN0F4ckN0NXlTTm9JQnFoSXQ0Z1hhc3Y1SG9EYXdSeTRSTVJESXlEOEdORThVRS16UDd2V3h6aUx5cjU0bGdIYVZaQWh2NElrVGVUT19QVEk0YWk3bE03QmxpRXVnMjF3M1RmbVhzSGI5eGJoaWxyRG9nYnRNSEh3N0lrZnBEMlM?oc=5"
+        },
+        {
+          "sumber": "Kompas.com",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNRDdPcnZvOENRd2owb0Y4T2RTRzJKRk5sdEtMeFVrbC0wSEkyQ0dIS2RmOXhYcllNSmJJd1pLckx1N2dMWVVObUxOdkFKbVFMdTc3d28ycXZrU2ExdWJYUHJaX1Z4Qk5yVy1rN1NIcElUY0NwN0kyUVlzZHc5eXZic2N1ZnpiR1VOc1F4RmdyQmFHcmtsZUZVV0k2V3lVejBZOXg5ZkdhOVFvMEtWc0ZiekV6Q0l3cjNudGJIM3NrUXJzQQ?oc=5"
+        }
+      ],
+      "dpc": [
+        "sby"
+      ],
+      "judul": "Hujan Deras Landa Surabaya, Sejumlah Titik Tergenang dan Pohon Tumbang",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQTQ5b0hIVGwwTzRGdEdwVXVvRy1ldjBoYU9HajBvWEZyX1ZQelpRdVFoT3FHYS1mcGZwV1VHVWlmWVFkLXE2cUhZLU5IQkw4ekVSNnBSZGplZ1RWZ24yQUtCUnN5bzN5emdXek9PU1RWd25QNTJLdDVBQzh4eDZiRi1ZaExSajhHMEpKX2xYZTBiclFESmZoWUNEMHpneTFHYTlVT1pUUVNGM0xGc05QNDNZWVfSAboBQVVfeXFMUE1BcVFvYlJqM3N0SEFFcTBzQ19ZY01SNm1IQnpmRm1TdTFLOEY1R05uLVdGQWk2Wjlyc2dyUmlXRjgzaUtxMjVvR2pYRGJRWHh3VV9jSXZxSmxUNFlqWDdYMnNOVmI1MDlrZVYya2pEZmY5WFVwdmhCTHdGTHdLQVYwZFB1ZU5sQnFRd2NPc1FxckNzcThMQ1FwY0J1cF9DdllLeDRPa0RIc2RLTXNXTDA5YlFhNm5WUVRR?oc=5",
+      "tanggal": "2026-12-24T10:03:21.000Z",
+      "sumber": "detikcom",
       "hot": false
     },
     {
@@ -3752,29 +3801,6 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
-      "topik": "Hukum & kriminal",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "detikcom",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxONldvQ01qRk1rcFpfbTVNakxVeGVpZ1dlQ1oyU3hWb0FpNzRuWloxNDMwVkl6RjlUaU5yU05BWmYxY2VSSmZyYURIUjhLNWNwSUk0VVJyUTN1T1BRME9LblNTX0gtWGdKVDBkZUtKakZFTVZ3NmZOczB3amR4T2VldzhQcF9tZ2pxSHNfMC1YMDBXaURmQVVTNm1OV3dYLUdfTndvSWhKTy1nVHZjQWMwWGxTcHFfUEk?oc=5"
-        },
-        {
-          "sumber": "Kompas.com",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPMkkzSTI4MTJYb0tOdDFqQk5GUE5sVldYc0pYYWcyQWZSNUhkdmpjQmVfaFYtWG9YaE84NnhDYm5USk43aUZPRVM5NGFzMTc4Q1RiMWZ5RG5iRk5DNVRzQzJ5YmpfWVpGT0lfN3lnMHRFd0xlSlRjZ0IyVlJHNF94bGthalRtWEFrRXAtdm1DY0U2OFNGYV94MDY5UlNiOFVfcVppVGtRN2FsQmZFVzcycGJLeG53QUZicktELUh3UVlWNnhXaUE3cg?oc=5"
-        }
-      ],
-      "dpc": [
-        "psr-k",
-        "psr"
-      ],
-      "judul": "Video: Kronologi Kecelakaan Beruntun di Pasuruan Tewaskan 9 Orang",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNdHVHTmYzVURWNEZvYi1uQ2RMUWcyN2RqYzBocWVNUlhfSndvNzRFUkpYQnd3OXlXdU1WRnJXNjZwQU94TUxTX3VrS21lWWhUMHNRYUdBcU5MbUdjem05Ml8ycy1FZTlFMGRnZDNOTldrZGluVm02ZnUwa3RzUUo3Mjd0VktDRWYxT2RheFZmTy1FNFRxTFY4X0U3MVhnNW9RcUlXdXYxdXBiTjlzc1FEYUI1NGx3ZWM?oc=5",
-      "tanggal": "2026-12-17T15:01:55.000Z",
-      "sumber": "20detik",
-      "hot": false
-    },
-    {
       "topik": "Transportasi & infrastruktur",
       "ringkasan": "",
       "lain": [
@@ -3809,24 +3835,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOT29MTWVSakRYekd5SmZPV3RvSG9aVjNsRTUtRHNzUXEtcy0zWW1nQVVQMktqSXFybTZZaWxyTDJ1c0tsaUNnTUpkMU1RQU9ObDRNcEVwNFFMUUV6R3Fid1l1RXpiS1ZQT0kxVkdjam5oemlGeXBFZEhROUZYMGt3TXpNUllQS1hJZXNDdWRCNmtxeVp2U3JGYWJoUWV2ZHVvNllVWUEyV1BPQXlaZEV2ajl6V0FuMmc2M25jd2NR0gG8AUFVX3lxTE5la0pMWDhjUE5WeTFTcGZ4ZTlVeFdXYWFUY2w4cUJnSWhxWjRUbHRMbVN5ZGhGUzBURHBjS3dWaXUwM09SRHpEMk9wUTJFTTlYVGtvU2szWjNFNkNCOHdXYS1sQTRYd0diZDQ1SVZwNmZfSTU4S0RPTjROcDRuNW1OaVRCZVhyWEc1dUpwQ2lnVU1TbURqYWNranc2aV8taGVleEVIRDF5dnlJdFJ6TzJaTVhoZnFrYWhVZUhs?oc=5",
       "tanggal": "2026-12-24T10:41:13.000Z",
       "sumber": "iNews.ID",
-      "hot": false
-    },
-    {
-      "topik": "Bencana & cuaca",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Suara Surabaya",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOVnpzaUI2ZGlKX19MM0FxTEpjbHlxU0hIVnd0VnlwVllySGhldHI0Yk9kNnE1YXJBSzB1S2puT1AyVmZMRVBzcUdDR2lGN0F4ckN0NXlTTm9JQnFoSXQ0Z1hhc3Y1SG9EYXdSeTRSTVJESXlEOEdORThVRS16UDd2V3h6aUx5cjU0bGdIYVZaQWh2NElrVGVUT19QVEk0YWk3bE03QmxpRXVnMjF3M1RmbVhzSGI5eGJoaWxyRG9nYnRNSEh3N0lrZnBEMlM?oc=5"
-        }
-      ],
-      "dpc": [
-        "sby"
-      ],
-      "judul": "Hujan Deras Landa Surabaya, Sejumlah Titik Tergenang dan Pohon Tumbang",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQTQ5b0hIVGwwTzRGdEdwVXVvRy1ldjBoYU9HajBvWEZyX1ZQelpRdVFoT3FHYS1mcGZwV1VHVWlmWVFkLXE2cUhZLU5IQkw4ekVSNnBSZGplZ1RWZ24yQUtCUnN5bzN5emdXek9PU1RWd25QNTJLdDVBQzh4eDZiRi1ZaExSajhHMEpKX2xYZTBiclFESmZoWUNEMHpneTFHYTlVT1pUUVNGM0xGc05QNDNZWVfSAboBQVVfeXFMUE1BcVFvYlJqM3N0SEFFcTBzQ19ZY01SNm1IQnpmRm1TdTFLOEY1R05uLVdGQWk2Wjlyc2dyUmlXRjgzaUtxMjVvR2pYRGJRWHh3VV9jSXZxSmxUNFlqWDdYMnNOVmI1MDlrZVYya2pEZmY5WFVwdmhCTHdGTHdLQVYwZFB1ZU5sQnFRd2NPc1FxckNzcThMQ1FwY0J1cF9DdllLeDRPa0RIc2RLTXNXTDA5YlFhNm5WUVRR?oc=5",
-      "tanggal": "2026-12-24T10:03:21.000Z",
-      "sumber": "detikcom",
       "hot": false
     },
     {
