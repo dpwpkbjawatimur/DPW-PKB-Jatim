@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita-jatim.mjs.
 window.BERITA_JATIM = {
-  "diperbarui": "2026-12-24T19:38:08.140Z",
+  "diperbarui": "2026-12-24T20:30:49.876Z",
   "metode": "Google News RSS + Google Trends (Jawa Timur) otomatis",
   "tren": [
     {
@@ -27,22 +27,22 @@ window.BERITA_JATIM = {
     },
     {
       "kata": "merry christmas",
-      "volume": "1000+",
+      "volume": "2000+",
       "tanggal": "2026-12-24T05:40:00.000Z",
       "berita": [
         {
-          "judul": "Happy Holidays from Borussia Dortmund",
-          "url": "https://sports.yahoo.com/soccer/articles/happy-holidays-borussia-dortmund-122900662.html",
+          "judul": "Merry Christmas from everyone at Celtic Football Club",
+          "url": "https://www.celticfc.com/news/2026/december/24/merry-christmas-from-everyone-at-celtic-football-club/",
+          "sumber": "Celtic FC"
+        },
+        {
+          "judul": "Merry Christmas from everyone at Celtic Football Club",
+          "url": "https://sports.yahoo.com/soccer/articles/merry-christmas-everyone-celtic-football-193000852.html",
           "sumber": "Yahoo Sports"
         },
         {
-          "judul": "Borussia Dortmund wishes you a merry Christmas",
-          "url": "https://onefootball.com/en/news/borussia-dortmund-wishes-you-a-merry-christmas-44019129",
-          "sumber": "OneFootball"
-        },
-        {
-          "judul": "Borussia Dortmund wishes you a merry Christmas",
-          "url": "https://sports.yahoo.com/soccer/articles/borussia-dortmund-wishes-merry-christmas-125000796.html",
+          "judul": "Happy Holidays from Borussia Dortmund",
+          "url": "https://sports.yahoo.com/soccer/articles/happy-holidays-borussia-dortmund-122900662.html",
           "sumber": "Yahoo Sports"
         }
       ]
@@ -53,9 +53,9 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-24T16:20:00.000Z",
       "berita": [
         {
-          "judul": "Arseniy Batagov: Geri döndüğüm için çok mutluyum",
-          "url": "https://www.haberturk.com/spor/arseniy-batagov-geri-dondugum-icin-cok-mutluyum-3937653",
-          "sumber": "Habertürk"
+          "judul": "Trabzonspor'da Batagov aylar sonra geri döndü: \"Süre bulduğum için çok mutluyum\"",
+          "url": "https://www.ntvspor.net/futbol/trabzonsporda-batagov-aylar-sonra-geri-dondu-sure-buldugum-icin-cok-mutluyum-435342",
+          "sumber": "NTVSpor"
         },
         {
           "judul": "Yasin Dülger: Onların kalitesi ve büyüklüğü tartışılmaz! | İZLE",
@@ -63,26 +63,26 @@ window.BERITA_JATIM = {
           "sumber": "A Spor"
         },
         {
-          "judul": "Başkan Ekim’den Trabzonspor ve Sebatspor’a şampiyonluk mesajı!",
-          "url": "https://www.61saat.com/baskan-ekimden-trabzonspor-ve-sebatspora-sampiyonluk-mesaji",
-          "sumber": "61SAAT"
+          "judul": "Turgay Karslı, öğrencisine rakip olmanın mutluluğunu yaşadı! “Onun adına çok seviniyorum”",
+          "url": "https://www.haber61.net/trabzonspor/turgay-karsli-ogrencisine-rakip-olmanin-mutlulugunu-yasadi-onun-adina-cok-seviniyorum/653816",
+          "sumber": "Haber61"
         }
       ]
     },
     {
-      "kata": "nyelip",
+      "kata": "nyelip game",
       "volume": "200+",
-      "tanggal": "2026-12-24T11:40:00.000Z",
+      "tanggal": "2026-12-24T11:30:00.000Z",
       "berita": [
-        {
-          "judul": "Link Main Game NYELIP Gratis Kini Ada di 4 Kota, Medan-Binjai Jadi Rute Terbaru",
-          "url": "https://radarsitubondo.jawapos.com/anime/2612240040/link-main-game-nyelip-gratis-kini-ada-di-4-kota-medan-binjai-jadi-rute-terbaru",
-          "sumber": "Radar Situbondo"
-        },
         {
           "judul": "Skor Nyelip Cepat Turun? Ini 5 Cara Menjaga Poin hingga Finis",
           "url": "https://www.inilah.com/skor-nyelip-cara-dapat-poin-tinggi-hingga-finis",
           "sumber": "Inilah.com"
+        },
+        {
+          "judul": "Dhany Indraswara Hadirkan Game Nyelip dari Macet TB Simatupang",
+          "url": "https://peradaban.id/dhany-indraswara-game-nyelip-tb-simatupang",
+          "sumber": "Peradaban.id"
         },
         {
           "judul": "Nyelip Hadirkan Permainan Motor dari Macet TB Simatupang",
@@ -107,9 +107,9 @@ window.BERITA_JATIM = {
           "sumber": "amNewYork"
         },
         {
-          "judul": "Christmas week storm threatens travel across the U.S.: What to expect day by day",
-          "url": "https://www.yahoo.com/news/weather-news/article/christmas-week-storm-threatens-travel-across-most-of-the-us-what-to-expect-day-by-day-102649398.html",
-          "sumber": "Yahoo"
+          "judul": "Live updates: Flash flood warnings extended, high winds disrupt NYC area travel",
+          "url": "https://www.nbcnewyork.com/weather/weather-stories/live-updates-nyc-slammed-christmas-eve-storm/6588278/",
+          "sumber": "NBC New York"
         }
       ]
     },
@@ -129,9 +129,9 @@ window.BERITA_JATIM = {
           "sumber": "The Guardian"
         },
         {
-          "judul": "Bus Driver Shot Dead After Dramatic Highway Chase Leaves 21 People Injured and 45 Vehicles Damaged",
-          "url": "https://people.com/bus-driver-shot-dead-after-highway-chase-leaves-21-people-injured-12412697",
-          "sumber": "People.com"
+          "judul": "Stronger safeguards, not bans: Experts urge better mental health checks for vocational drivers after CTE incident",
+          "url": "https://www.channelnewsasia.com/singapore/bus-cte-vocational-driver-stronger-safeguards-mental-health-6736241",
+          "sumber": "CNA"
         }
       ]
     },
@@ -185,9 +185,9 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-24T16:20:00.000Z",
       "berita": [
         {
-          "judul": "Son Dakika Spor Haberi | Çorum FK, Göztepe deplasmanında son 16’ya yükseldi",
-          "url": "https://www.cnnturk.com/spor/futbol/corum-fk-goztepe-deplasmaninda-son-16ya-yukseldi-3511965",
-          "sumber": "CNN Türk"
+          "judul": "Göztepe - Arca Çorum FK CANLI İZLE | Ziraat Türkiye Kupası A SPOR CANLI YAYIN",
+          "url": "https://www.aspor.com.tr/turkiye-kupasi/2026/12/24/goztepe-arca-corum-fk-canli-izle-ziraat-turkiye-kupasi-a-spor-canli-yayin",
+          "sumber": "A Spor"
         },
         {
           "judul": "Göztepe kupaya uzatmalarda veda etti!",
@@ -207,19 +207,19 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-24T12:20:00.000Z",
       "berita": [
         {
-          "judul": "See how windy it was in your town. Ocean County tops NJ wind gust chart",
-          "url": "https://www.app.com/story/weather/2026/12/24/see-how-windy-it-is-ocean-county-tops-wind-speed-chart/93373450007/",
-          "sumber": "Asbury Park Press"
+          "judul": "Christmas Eve storm brings flooding to the Jersey Shore",
+          "url": "https://www.nbcphiladelphia.com/video/news/local/christmas-eve-storm-brings-flooding-to-the-jersey-shore/4517161/",
+          "sumber": "NBC10 Philadelphia"
         },
         {
-          "judul": "Winter storm could drop 2 feet of snow in parts of northern Wisconsin",
-          "url": "https://www.wpr.org/news/winter-storm-2-feet-of-snow-northern-wisconsin",
-          "sumber": "WPR"
+          "judul": "Raritan Borough, Bridgewater Reporting Road Closures Due to Flooding",
+          "url": "https://www.tapinto.net/towns/bridgewater-and-raritan-borough/articles/raritan-borough-bridgewater-reporting-road-closures-due-to-flooding",
+          "sumber": "TAPinto"
         },
         {
-          "judul": "Colder temperatures and strong winds across the state",
-          "url": "https://www.wkow.com/weather/forecast/colder-temperatures-and-strong-winds-across-the-state/article_0ac34d82-0517-4f30-853b-9ab34e4d1d71.html",
-          "sumber": "WKOW"
+          "judul": "State of emergency declared as winter storm slams US and leaves thousands without power",
+          "url": "https://www.newsbreak.com/daily-mail-560402/5089268376656-state-of-emergency-declared-as-winter-storm-slams-us-and-leaves-thousands-without-power",
+          "sumber": "NewsBreak: Local News & Alerts"
         }
       ]
     }
@@ -1371,6 +1371,40 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
+      "topik": "Bencana & cuaca",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "Lentera.co",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxONkw5ZDhnTGN5TE1HT0JVRW5kOUg2OXR6TlRZVV9yRXhqVTNXRzhCVFV5MGwtdjloUjc5a0N6YU5DajVpb3h0RHFuSVhTcjU2SVJBTndrSjFXNWJNZ0dOVVl6RmZfREVzQVYyem8yVkY2SlVmVmk2UHdzczBNdUV2ZHpNUXBZcXF4M2RSd1NLNkM0d3ExNDFTV3l3cWVTQkNOeU5yd3QxSUg2VnhlZm9jTjBSQVpJdW9LQkpYMg?oc=5"
+        },
+        {
+          "sumber": "Dinas Komunikasi dan Informatika Provinsi Jawa Timur",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQX3ZxSXJ1RHg0ZzE2WmZfRTNEVUdVc1lDZ3pkMzBmVFA1Q0tacWk2VThjajZsTmVSQVh4M0VsN3duUTdieFd4Rk0zX0xUZGhRaWhxRERSZGpyS1ZDbkYxRld3TXdfRURvRlEweGZVTWI3REJTVGFsVG1jYWxxbnVGWnVEUWFMS1lQUG9WX0swekZFd08yUzFOdnkzclBmcmFWZVNNTmJBNkhRbmtvWlhodV8xa29tUHpmZjA5NA?oc=5"
+        },
+        {
+          "sumber": "Surabaya Today",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPbzBrV283bWEwNGQ1aVRIekJYdDdKZlRNb1hOa3RRMnhvZXp3YXJLOThJTURnUHhJM1pZc09sejVDdjJTRnJZZmtWQjM0cU5FWHAxWkJmVHZVdHJFX2V1SlhyU2ZzYVg4VEpDZmFEM2x6M2Y0QVhpdmxKOEdteGVJNDNlWGJzWlRlNFRYcQ?oc=5"
+        },
+        {
+          "sumber": "Lentera Today",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPcmk0clpFUDlBYTJfQTVRLU1QS0NEYWtWTDI3TlFwakZVbzdXTmFyZWhGZmRHcFNKNkgxR0hucHBETXhQRHMwWmtybmdOZ19IYXJra3ZxWU5JdXJ3blFzTWMyQWkwbWlVUEU0b1lrNUhnUFBsVWUtTWYzZ2VZWTRrTkFtY2NqeUNzbEtYUmlkWkwzTnFyVkx3V1BSSFJpRUlKU0xLMnpHVlk3bjYwM2pDRzZnbUt1SUxHdVpoYVV5ZUdPZXVa?oc=5"
+        },
+        {
+          "sumber": "TIMES Indonesia",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNRGtXdGRUZW5vQkVURVF2c0cxSnA1VTRocXFTMHBHLXMwNVNYbTN2dGtkUkpRM2ZtSEEzUjFYMEJVczZyYWFCYkhPTmZTRE1PS1dPRGdSRmNQTEx1djlBdzRSeC11WWNzZmxrTExsM3d3SDZ4RVZmTGlyVjduaVdrQ3ZBZE93SU5LOHhHVHpjckVuTUo3azBpRFpfZ3NVWkVTRk9OVUw5YjM2X29pd2YwTnNNLVN2bF84S1VTU1FpamIzMHlybDBLeHZKN2s3VkMtUER6RVNGX2JPTzQ?oc=5"
+        }
+      ],
+      "dpc": [
+        "sda"
+      ],
+      "judul": "Khofifah minta penanganan banjir Sidoarjo dilakukan terpadu",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOY2E4ZGtDYkJYZ2ZIUi1obUNRaDBKZ1Q5V2syTHR5bFpNUmM0Qk9iSFhFV1N1LW1PRlhlWVNIbUl0YWUzYmtackNTTnpuTUpzM3RxVFpNWFhHU19EZXhTTy1IWGNKejVtUE03NWE0UjlWM18wMGkxeFFoOUk1ZmIwc0Q2OFJ3aXRQQ1k1VDJnRWpWNHFmOTlIYnVfS3lTcDBKdzBDNllR0gGrAUFVX3lxTFBQZDNIZlo0MHdOMjhfZGRyTnpUWDZPMFBDNkxOOVpKTkV1YWFTS0doWHRpcVpSeHdTMWJlcnF3bUJIUHJyUEJPM0FiXzJobzJtY3RjanNNbVMxU3BNLU9BVEFIVnJyOVcwQVcwQ1hfMGJGZVltNE5iTlp6NXRhdzR3ak9lQURWbUNGR1BJU1M1OEhpUWNwS3B3bmotQXh4WkRyXzJybGJqalhhOA?oc=5",
+      "tanggal": "2026-12-24T07:04:16.000Z",
+      "sumber": "Antara News jatim",
+      "hot": false
+    },
+    {
       "topik": "Ekonomi",
       "ringkasan": "",
       "lain": [
@@ -1667,36 +1701,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbUhwZXUwYnVsek1LRzRlNmFkVVZWcENtSWZWR0thVXl3SHA2LUR6SE11RFYxUnd0MkVSM1MzZWRjOXE5cllTcW5RNkxnN1FfWTlGMmpkMkZnZE9pZHlMLWxZeTFncFI0N0ZadG1wTXlZNThabXZhUlVGUTRZX0NTaDloVVBrZUlBSWFwQzRhLXNyQTd1c2FZNVA5ZE1VVkxlR0E?oc=5",
       "tanggal": "2026-12-24T08:15:00.000Z",
       "sumber": "Jatimnet.com",
-      "hot": false
-    },
-    {
-      "topik": "Bencana & cuaca",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Lentera.co",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxONkw5ZDhnTGN5TE1HT0JVRW5kOUg2OXR6TlRZVV9yRXhqVTNXRzhCVFV5MGwtdjloUjc5a0N6YU5DajVpb3h0RHFuSVhTcjU2SVJBTndrSjFXNWJNZ0dOVVl6RmZfREVzQVYyem8yVkY2SlVmVmk2UHdzczBNdUV2ZHpNUXBZcXF4M2RSd1NLNkM0d3ExNDFTV3l3cWVTQkNOeU5yd3QxSUg2VnhlZm9jTjBSQVpJdW9LQkpYMg?oc=5"
-        },
-        {
-          "sumber": "Dinas Komunikasi dan Informatika Provinsi Jawa Timur",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQX3ZxSXJ1RHg0ZzE2WmZfRTNEVUdVc1lDZ3pkMzBmVFA1Q0tacWk2VThjajZsTmVSQVh4M0VsN3duUTdieFd4Rk0zX0xUZGhRaWhxRERSZGpyS1ZDbkYxRld3TXdfRURvRlEweGZVTWI3REJTVGFsVG1jYWxxbnVGWnVEUWFMS1lQUG9WX0swekZFd08yUzFOdnkzclBmcmFWZVNNTmJBNkhRbmtvWlhodV8xa29tUHpmZjA5NA?oc=5"
-        },
-        {
-          "sumber": "Surabaya Today",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPbzBrV283bWEwNGQ1aVRIekJYdDdKZlRNb1hOa3RRMnhvZXp3YXJLOThJTURnUHhJM1pZc09sejVDdjJTRnJZZmtWQjM0cU5FWHAxWkJmVHZVdHJFX2V1SlhyU2ZzYVg4VEpDZmFEM2x6M2Y0QVhpdmxKOEdteGVJNDNlWGJzWlRlNFRYcQ?oc=5"
-        },
-        {
-          "sumber": "Lentera Today",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPcmk0clpFUDlBYTJfQTVRLU1QS0NEYWtWTDI3TlFwakZVbzdXTmFyZWhGZmRHcFNKNkgxR0hucHBETXhQRHMwWmtybmdOZ19IYXJra3ZxWU5JdXJ3blFzTWMyQWkwbWlVUEU0b1lrNUhnUFBsVWUtTWYzZ2VZWTRrTkFtY2NqeUNzbEtYUmlkWkwzTnFyVkx3V1BSSFJpRUlKU0xLMnpHVlk3bjYwM2pDRzZnbUt1SUxHdVpoYVV5ZUdPZXVa?oc=5"
-        }
-      ],
-      "dpc": [
-        "sda"
-      ],
-      "judul": "Khofifah minta penanganan banjir Sidoarjo dilakukan terpadu",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOY2E4ZGtDYkJYZ2ZIUi1obUNRaDBKZ1Q5V2syTHR5bFpNUmM0Qk9iSFhFV1N1LW1PRlhlWVNIbUl0YWUzYmtackNTTnpuTUpzM3RxVFpNWFhHU19EZXhTTy1IWGNKejVtUE03NWE0UjlWM18wMGkxeFFoOUk1ZmIwc0Q2OFJ3aXRQQ1k1VDJnRWpWNHFmOTlIYnVfS3lTcDBKdzBDNllR0gGrAUFVX3lxTFBQZDNIZlo0MHdOMjhfZGRyTnpUWDZPMFBDNkxOOVpKTkV1YWFTS0doWHRpcVpSeHdTMWJlcnF3bUJIUHJyUEJPM0FiXzJobzJtY3RjanNNbVMxU3BNLU9BVEFIVnJyOVcwQVcwQ1hfMGJGZVltNE5iTlp6NXRhdzR3ak9lQURWbUNGR1BJU1M1OEhpUWNwS3B3bmotQXh4WkRyXzJybGJqalhhOA?oc=5",
-      "tanggal": "2026-12-24T07:04:16.000Z",
-      "sumber": "Antara News jatim",
       "hot": false
     },
     {
@@ -2521,6 +2525,32 @@ window.BERITA_JATIM = {
       "judul": "Bersama Gus Iqdam, Ribuan Warga dan Ulama Banyuwangi Satukan Doa di Harjaba ke-255",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOaDc2dy1EcmRzRFhDTmJ1YU9aYnpEakdnZFRfX2NaMzN1ejdkQW1uc09oZi1rbzkzUF9MTWtBeTZCTlpHSlhqMGVHd2ZEU1gyZm9heHcxakk2dmdjYVQxc3pETkMzWVA2OWF6dFlFa1FtWWQ3TE1OeThac3Y2TzZsWWlDc0xpRTFkU0NzcWM0NTZzTm5rQjNnWDd3dlVRRm5tQXg3dHRhaER5SmhHcGNSdGRBRmY2WEU?oc=5",
       "tanggal": "2026-12-20T06:39:22.000Z",
+      "sumber": "Portal Banyuwangi",
+      "hot": false
+    },
+    {
+      "topik": "Umum",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "InfoPublik",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZDBQbmxodTRiMmcyNFF0UDczSkV6ZDVtYzh3T3FOR0FoMVZfQVRaZE1jOGJOdG82VERkQjdFQnN0LVd3VVI2cUI4SE0xMEhMWUY3dE9lMjRtVkJFRGxvYkVVd0RlRmhJT29rQ1RJQ1JuRTg0YlZ5TmZxTUo1Yk1MMk5xN2JZa2hPWktIV29obmQwYU9wVEJUUHRhOHhBbGQzLVBzb2hwSUdNekF1bDc3MWJ3cGpvS05JQVhsQXEyUQ?oc=5"
+        },
+        {
+          "sumber": "detikcom",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQXJMNDY4TjZNRWNEcVNWRy0yYlBmenZEa29OYzk1eE03TTlzdDdOWERJOFR6ZUZSa3FMVV9YS0FvX0pFX01jZnRleDc1UmhjcjVYSkdhWVl1YnQ1Y2lUaTlrRjVENlA2WnZ6eWZ3YXhMTHBaNldxa3hnUjhuOFJPdENBaG1JZXhJMmI2S0VXUzNMYUpHdktLNXh3djZoSXhjVXljcl9zVk9GejVkNHRWMw?oc=5"
+        },
+        {
+          "sumber": "SURYAKABAR.com",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWGRPWkxhVkpoUW5uYV9nZ2ZPWEJwbmhsOWdod0Z4dlphdDdTV3EwVEdqeF83alNSM3dETmJTSFFyLXNzRnk2N3V5eHRxZ1VnbG5KWXNNaENBcDBwaEtvOFB1M0lTQUR0MlJmekZWU3FRZzNQQlBNVzdNX01WWFhNenpGN3VNYWd5V3UyaVlWbjd1Si1Zc1BlaHdtZDZkZ1FtWC0tbEUyeDRIUjFtVXdoUEp3?oc=5"
+        }
+      ],
+      "dpc": [
+        "bwi"
+      ],
+      "judul": "Pawai Budaya Osing Meriahkan Apresiasi Desa Budaya 2026 di Kemiren Banyuwangi",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNV2x6d1pZMFEwM2V5MTlERWhXWEpabUJMeWZmUTViSElvV3ltenFkNk1wOTdlNlpOS2J1aWJzUmZsN0F1R21LRmFGWUY0TjhDcmdvZjF0cDdldmNKS0lQdHp3QmxPS2pDSzRWQkhlX0xacGozaDZrMGtkN1hDTElLVWswaXo5Y0QzQklxWkZqY2lqSm1vQUh2Z1BWeXVCb2dSRFR6WUFXeFFWS0QxNkFNa19n?oc=5",
+      "tanggal": "2026-12-19T18:42:02.000Z",
       "sumber": "Portal Banyuwangi",
       "hot": false
     },
@@ -3415,28 +3445,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQaUxuVXF0ZzROU0YxMU9Oa3BSaWZsTW5pRkQ1NGxKWlBBM0lyeHp0MTdVcEYxazQ1M3dPRk9EMGt0ZnRlT0dqMmtfYTlOZlM3bzdiWm81aTRIei1meEFwSTVxS0NRS3VwSXExU0ZBV0x2ZFliYTBIdGQ5X3pmOXhZSmpGMTZWcHFPTkNhWTBYcmRidmpNRm1LR09mU2FhSFd0ZGJfS9IBqgFBVV95cUxOUHFRaUoyaW9xbERBa242YmY1Q0NhbEY0Zno0dGNxd0I4VzBwckxuMFhKbFRDcDE4dElFMFVINmhaSVlpZkd1ZzY0d0hSTFRicTB1WEF6Yks1dUVHZGNuUlAzWWlSRGItVjBmLWlJTzM3QnMwUG9vd0t1SjJjSTJOQ0dPSG56Szl2a0piZ2FTUVU0VjJwZ2lJcFcwSThZRzNKZ0ZJWTJTWjByUQ?oc=5",
       "tanggal": "2026-12-19T19:30:00.000Z",
       "sumber": "Espos.id",
-      "hot": false
-    },
-    {
-      "topik": "Umum",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "InfoPublik",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZDBQbmxodTRiMmcyNFF0UDczSkV6ZDVtYzh3T3FOR0FoMVZfQVRaZE1jOGJOdG82VERkQjdFQnN0LVd3VVI2cUI4SE0xMEhMWUY3dE9lMjRtVkJFRGxvYkVVd0RlRmhJT29rQ1RJQ1JuRTg0YlZ5TmZxTUo1Yk1MMk5xN2JZa2hPWktIV29obmQwYU9wVEJUUHRhOHhBbGQzLVBzb2hwSUdNekF1bDc3MWJ3cGpvS05JQVhsQXEyUQ?oc=5"
-        },
-        {
-          "sumber": "detikcom",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQXJMNDY4TjZNRWNEcVNWRy0yYlBmenZEa29OYzk1eE03TTlzdDdOWERJOFR6ZUZSa3FMVV9YS0FvX0pFX01jZnRleDc1UmhjcjVYSkdhWVl1YnQ1Y2lUaTlrRjVENlA2WnZ6eWZ3YXhMTHBaNldxa3hnUjhuOFJPdENBaG1JZXhJMmI2S0VXUzNMYUpHdktLNXh3djZoSXhjVXljcl9zVk9GejVkNHRWMw?oc=5"
-        }
-      ],
-      "dpc": [
-        "bwi"
-      ],
-      "judul": "Pawai Budaya Osing Meriahkan Apresiasi Desa Budaya 2026 di Kemiren Banyuwangi",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNV2x6d1pZMFEwM2V5MTlERWhXWEpabUJMeWZmUTViSElvV3ltenFkNk1wOTdlNlpOS2J1aWJzUmZsN0F1R21LRmFGWUY0TjhDcmdvZjF0cDdldmNKS0lQdHp3QmxPS2pDSzRWQkhlX0xacGozaDZrMGtkN1hDTElLVWswaXo5Y0QzQklxWkZqY2lqSm1vQUh2Z1BWeXVCb2dSRFR6WUFXeFFWS0QxNkFNa19n?oc=5",
-      "tanggal": "2026-12-19T18:42:02.000Z",
-      "sumber": "Portal Banyuwangi",
       "hot": false
     },
     {
