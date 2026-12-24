@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-24T00:56:58.136Z",
+  "diperbarui": "2026-12-24T01:55:19.969Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
@@ -13,6 +13,17 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPbzF5c1Y2S3lWczZ3bGlJMkxhbkhoa0hnaC1EUEplSEZqTzlQbWRlMkVVdng5RDZyanFsNFg3dUYycUFsb2M1ekJMMERLai1vX19FeUJ5LWxuYVRjNGNTTlFseEgzV3JNaDF4U2tfTUhLeGZ0blBtUk4yb2N5a0tOMG9XNWxQbDVod3BnMVdtZWJxUWQwazJ1UHJqcVFmeUlZSmpMaQ?oc=5",
       "tanggal": "2026-12-23T23:43:22.000Z",
       "sumber": "Berita Nasional - Media Pencerah Bangsa"
+    },
+    {
+      "cakupan": "Jatim",
+      "topik": "Organisasi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Anak dan Istri Ir. H. Muhammad Ali Duppa Pengurus Kadin Siapa? Profil Anna Mu'awanah Disorot Usai Suami Meninggal Dunia Umur 58 Tahun, Asal Jatim? - Jatim Network",
+      "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxPRE5sMEJLX282ZFg4TWQxVFVJaGJFUFVnM2t3bHBEUzNsUVRUQTI2ZjZtaG5pVlNkN1hUaDdSYnBmUEVSYTc1QWtVXzgwZThrc1ljUlBOTGNCbjA1Yy0tbjZ3bzZMc05jVmUxaXpTT0JHRHg1RnNIbUg3YTMzVTFuRXoyZDlHMk45Y1NUWGQ4UzJsT0duT2tPWXlMeWxFZ01lNnNwdEZadGs1N0N3S0I2cHdTWGlSXzFXQzREMHVvdlBrUkdTVzJKb1l2bTVZelBEamJvYUw2enpKTkF3YU04cWt2TUtaOWJnOFdhX0RrNC1seERjeW1qb1YxNUNsOG1XNzhldExDa3k5TEQ5V3ljMHBPbWtQZTNMZUlhNHBn0gGjAkFVX3lxTFBHaXI5SzVGWVdvWjBhaFJabWd0aVQwaWswWlNEbHA3R0xJbFg5TWRJX0Y1MHlscE9pVFM2MEEyTXJCX3VJWkVoZWZPYjk4STRhVzBJdE45elBBaTN3cmZEVTkxczdNVE1Mb0s5SHpjY2tFSGYwTlNSSlZ1UlFuaWNmcnZFRVpmMzFGcHdXQ1JuUmFlQ3ZvdXFiN05TQjRpSjc5LTYtR3BJMU94dXNxUjBKbUl1LVJ1a0h3aldPMEt3a1RDNTFFWG5uRklrTFhFN3l3VnNrUS1hUHpLVU5NZjFjQUhwUkQxREIteWZua2otV2pDMUFUN2pLRWFmNTBZWGlDVVU3T3h2aER6NWFWdE1Wd2hfRkJack5FZUxGWUc4aDQxYw?oc=5",
+      "tanggal": "2026-12-23T23:18:05.000Z",
+      "sumber": "Jatim Network"
     },
     {
       "cakupan": "Jatim",
@@ -3078,61 +3089,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOOEFPX202MjNPbFh1djhfa2NXaHhoNk8wSXdFOEFQdko3eWY4bm9IQS15STlINFd0b0Fjb1NTSE1URk56TDk4OC1fOE9QUTFVSmJSbjRUSGhnd0M5Mlh6dlFSaE9jdWJsOXNvS25DZG4tTVQ4bVpraE1PM1IxMmNzNEhteUN4QTAxX2U1cHFnVTZEQVlDSGl3OHh4TmhURzQ1bGVQM1dUbXJpWUVCbnRhVDdRZWxDZWM?oc=5",
       "tanggal": "2026-12-17T03:39:00.000Z",
       "sumber": "RRI.co.id"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "RM.ID",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxONU8yX1dRZVRSWWg5SHB3S0tDalBlZllGbUNxOW9jNEIxRGZ4TGRQWFBqT3dlVzAxNkZqdGRnYkU5WWJLRzQyRUdWekZCOTZXUkhBRnhBMmlXMEVOTm85SU1kSmJJNjZJSm83cnJpdTJLaXJzYW1Ldm96SURPNEtnSHpsTFhHOGJqek83RUNIeVJ2QWxsNzF0cHR5S0dPZEVqMHNPR1RZVWJFS011TGJ5X1NoQl8?oc=5"
-        },
-        {
-          "sumber": "Warta Ekonomi",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNd29KcC1RWDcyZmlaVFllZWExLWl1cHFENGxGZnAzM2pBMW1XNldudkJ1WV9QUUZ2eHliYWpOTXlTTXlrTXBMVndZdXdfMUNFUUxBaHhGSDh4OVFneVNXVHlBWXFfM1p5eWJwb3RjSXRnV0ZBcGFVbno5VjFDcmNLOS1MLWI4Nl9KTWgtZGdGbFhKNjFxN1VPU0tvT05TTlNlUmJydTBpZXhWRjdCR2N4UXJGbEtOc1nSAbwBQVVfeXFMTmZmeVpEcWFHU3A0VmFlXzMwVzRkM1VyYTVna2Q0OHljZnFpZXAtVG1zbGRvSGlJckxUYnc2Tk9XOTRXM0tCSGpQZ2xVTHduUk9jUU9GUnlfT3htb2FOa2NvY2ZCVE9RckRieHpQZ0N0N3BoLVV3UGxWMEhyVFRMdzhWUkxTcndYeW43ZXdnLXBFVGpETEp5dHNtQ2p5MXU1M0JFWUh6WDJ1TmtrQ2FCTE5ZMHFZRFVmTi1nbDU?oc=5"
-        },
-        {
-          "sumber": "Demokratis.co.id",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE00Mm13Uk9GOVlGNVJuYWJNNmgtTGVLY0Vlb25nVTJ2TU5JX3Rab2U2MTJob2NjTjlROThHdEN5SmZUeGlJVTNtUDR4UzNUb1FxM0Y4c04tM3EzZDE1ZFh1WURaLTZwQm5WX2s1aw?oc=5"
-        },
-        {
-          "sumber": "gadget.qoo10.co.id",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZ2ZOT3RGMnEzQVlIbHI3dHlGWVJTV2FSUEpUazJtOXVLcUROTXhtYktNSGNMS0VxYWVFUjJzRGx2VUNvVmpuR3Y0MDluYXhUS1IyOU9ZWENaODNJVk5DTEZJbFpOcUVzNkt3OGVMUzhmVXZqRHo0cDVqeDV3U1ZKdUpEcy1aeXdMWlEtWE9OV09mUQ?oc=5"
-        },
-        {
-          "sumber": "MediaKompeten",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1xTExqaDZTNHVjeTRuMnJXdk54WEQ3dDVIQko4WWtBMkwxS0Z0QkpJbmhoOWpyalpXcjJldUZqT0tOeHk4am1qRnI2T09JbE9WVVdnOF8wZzhuOXFhcmpxRUZBVG9sZ0xqcmtnNkVqTQ?oc=5"
-        },
-        {
-          "sumber": "BeritaJejaring.co.id",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBTSFM1Sm1JdFJBOUZNRkZ6OTBRV1pMZmkwcTZKSzI2dXJzRGdwd3I4VTVxdGd6aUp5ZnVnWmFEeVRsV3hCNF9tdXhaV0RDakpndENRbDJwQm9YQ1pnRVBlRERFRjJiOHVsczAwRFVaaFo4dUp1?oc=5"
-        },
-        {
-          "sumber": "Kabarpolitik.com",
-          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOYjBwZV9HcTJhaGFVN2xkV0ZXYmFKS05LcWc5R3lWV2pCU3hCbU1TQ0czLXZfQW4tT29qSkk2VDVBZGFQN2RTXzZGaUQ4MU5ySldadTYzV1NvTFRJRWxZN0hBWE5lS0ZvOXBNZVZ4OUpBanVGejhRWmRVeVNUY3R3WHlEREVzRkRCYXRIUmx1Qnp0Uzc2dkFzd0p4YjFXdDZ6ZjVlVXppbEdpT1FVNU1IYjZUNUF2TmpfRVhtWWtsWVZRSmFDUU1ncndGakx1UHhHUUNfUGhuM3FrbEk?oc=5"
-        },
-        {
-          "sumber": "tvOneNews",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZVlHM1M3emRLT3U3TUVvZXRBdFRYNWVVWlpRRllDLXdzVWJmQ09taVl6T29GZmZWSi1laTZiUG9QcFhyOUE1dlhxR1hwbEZObmk4R3d0MlZyMVRVTlBVMm4wZWtLYUlzZkFQLXZpbm9zeGY0VjJZQVhLMnRESWUxT3ktWlo5cFBhOVNOMkNLekpRWElMeDEwaWxUX2FObFMyU0NmVUFqcGzSAa4BQVVfeXFMT0djSTF3MjFYT3VFaHhMWkZrbjNaSUttYzQtUVQ0dEtGTncxdm45cEQ1WFlZa0tSRHNkY2hMTVM5UWVwdFVVdEt2Q05jcV9KZkhzU1NqQWhoNFVfNmVCZk12X3RuRG43UUNVWlVnQUlVTVdGZGV6blZDeXFxQ3FxUUZRcGs5dV81RGc4OFlEeDJSN2RzWnRTdzROMmE5Q0ltVnVja3JWT3R5QU5sUHF3?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "PKB Beberkan Komoditas Strategis yang Harus Dikuasai Negara, Usulkan Porsi 70 Persen",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSWxyZVhLRWVOQTdfTEUwbW1UZElCekJwemt5cmdHeGExMC1GeDVuZjNYZ2IwbjdUM1EyMUIxbGYtaFhNZlZaMFBsMnd5UkZIMm9uRDFLTUF2MXhGeGhQaEl2ZVIxYW91Z3J1MFplWW1tWUNkQ21aT3g1c1QtZWVsTTF3RmZ4ZEFtazRZRWJiN2h1SnRZeFJoeHV6SElDc1ZmM0NJNW10WE44Zw?oc=5",
-      "tanggal": "2026-12-17T01:18:00.000Z",
-      "sumber": "Inilah.com"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Polemik Proyek Rumput Laut di Karimunjawa, Hindun PKB Desak KKP Beri Kepastian Zonasi",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPQklSUGM1aDMyUzhxRGQ4U0NMSW1ESU1aVGFKMkJiUktfMVhYY21nQnFMdnhsYUVnYk9US3loSGJ0N3lWdnFBLWtIMEhObzFBY3FQQjd4LUNWQVlqRlMwSUNuTnN3ajBreWFnY05OUDh2SmNFT2hHU1BJaEFiOUcySUlNazhjb2dsem4tenRxem9FTWx6bHByS1BjNDZfRkY5c1E3aWxHNERzNmhQZ2NPLU1xUmdwTkl6UDA0LVhOYw?oc=5",
-      "tanggal": "2026-12-17T00:57:28.000Z",
-      "sumber": "FPKB DPR RI"
     }
   ]
 };
