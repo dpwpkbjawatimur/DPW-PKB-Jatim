@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita-jatim.mjs.
 window.BERITA_JATIM = {
-  "diperbarui": "2026-12-24T20:30:49.876Z",
+  "diperbarui": "2026-12-24T21:13:37.957Z",
   "metode": "Google News RSS + Google Trends (Jawa Timur) otomatis",
   "tren": [
     {
@@ -26,24 +26,24 @@ window.BERITA_JATIM = {
       ]
     },
     {
-      "kata": "merry christmas",
+      "kata": "ucapan natal 2026",
       "volume": "2000+",
-      "tanggal": "2026-12-24T05:40:00.000Z",
+      "tanggal": "2026-12-24T06:40:00.000Z",
       "berita": [
         {
-          "judul": "Merry Christmas from everyone at Celtic Football Club",
-          "url": "https://www.celticfc.com/news/2026/december/24/merry-christmas-from-everyone-at-celtic-football-club/",
-          "sumber": "Celtic FC"
+          "judul": "50 Ucapan Natal 2026, Singkat, Penuh Doa dan Harapan",
+          "url": "https://www.cnbcindonesia.com/lifestyle/20261224180109-33-797064/50-ucapan-natal-2026-singkat-penuh-doa-dan-harapan",
+          "sumber": "CNBC Indonesia"
         },
         {
-          "judul": "Merry Christmas from everyone at Celtic Football Club",
-          "url": "https://sports.yahoo.com/soccer/articles/merry-christmas-everyone-celtic-football-193000852.html",
-          "sumber": "Yahoo Sports"
+          "judul": "100 Ucapan Tahun Baru 2027 buat Dibagikan ke Medsos, Singkat dan Penuh Harapan",
+          "url": "https://tekno.kompas.com/read/2026/12/24/13150077/100-ucapan-tahun-baru-2027-buat-dibagikan-ke-medsos-singkat-dan-penuh-harapan",
+          "sumber": "Kompas.com"
         },
         {
-          "judul": "Happy Holidays from Borussia Dortmund",
-          "url": "https://sports.yahoo.com/soccer/articles/happy-holidays-borussia-dortmund-122900662.html",
-          "sumber": "Yahoo Sports"
+          "judul": "30 Ucapan Selamat Natal 2026, Cocok untuk Ditulis di Kartu Ucapan",
+          "url": "https://www.cnnindonesia.com/edukasi/20261203144353-561-1434623/30-ucapan-selamat-natal-2026-cocok-untuk-ditulis-di-kartu-ucapan",
+          "sumber": "CNN Indonesia"
         }
       ]
     },
@@ -53,19 +53,19 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-24T16:20:00.000Z",
       "berita": [
         {
-          "judul": "Trabzonspor'da Batagov aylar sonra geri döndü: \"Süre bulduğum için çok mutluyum\"",
-          "url": "https://www.ntvspor.net/futbol/trabzonsporda-batagov-aylar-sonra-geri-dondu-sure-buldugum-icin-cok-mutluyum-435342",
-          "sumber": "NTVSpor"
+          "judul": "Batagov’dan geri dönüş sözleri: “Süre aldığım için çok mutluyum”",
+          "url": "https://radyodurak.net/haberler/batagov-dan-geri-donus-sozleri-sure-aldigim-icin-cok-mutluyum",
+          "sumber": "Radyo Durak 92.0"
         },
         {
-          "judul": "Yasin Dülger: Onların kalitesi ve büyüklüğü tartışılmaz! | İZLE",
-          "url": "https://www.aspor.com.tr/turkiye-kupasi/kupatv/turkiye-kupasi/yasin-dulger-onlarin-kalitesi-ve-buyuklugu-tartisilmaz-izle",
-          "sumber": "A Spor"
+          "judul": "Batista Mendy: Çok sıkı çalışıyorum!",
+          "url": "https://www.fotomac.com.tr/trabzonspor/2026/12/24/batista-mendy-cok-siki-calisiyorum",
+          "sumber": "Fotomaç"
         },
         {
-          "judul": "Turgay Karslı, öğrencisine rakip olmanın mutluluğunu yaşadı! “Onun adına çok seviniyorum”",
-          "url": "https://www.haber61.net/trabzonspor/turgay-karsli-ogrencisine-rakip-olmanin-mutlulugunu-yasadi-onun-adina-cok-seviniyorum/653816",
-          "sumber": "Haber61"
+          "judul": "Trabzonspor'da, Reis, Richarlison ve tranfser sorusuna yanıt verdi...",
+          "url": "https://www.trabzonhaber24.com/trabzonsporda-reis-richarlison-ve-tranfser-sorusuna-yanit-verdi",
+          "sumber": "Trabzonhaber24"
         }
       ]
     },
@@ -75,14 +75,14 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-24T11:30:00.000Z",
       "berita": [
         {
+          "judul": "Link Main Game NYELIP Gratis Kini Ada di 4 Kota, Medan-Binjai Jadi Rute Terbaru",
+          "url": "https://radarsitubondo.jawapos.com/anime/2612240040/link-main-game-nyelip-gratis-kini-ada-di-4-kota-medan-binjai-jadi-rute-terbaru",
+          "sumber": "Radar Situbondo"
+        },
+        {
           "judul": "Skor Nyelip Cepat Turun? Ini 5 Cara Menjaga Poin hingga Finis",
           "url": "https://www.inilah.com/skor-nyelip-cara-dapat-poin-tinggi-hingga-finis",
           "sumber": "Inilah.com"
-        },
-        {
-          "judul": "Dhany Indraswara Hadirkan Game Nyelip dari Macet TB Simatupang",
-          "url": "https://peradaban.id/dhany-indraswara-game-nyelip-tb-simatupang",
-          "sumber": "Peradaban.id"
         },
         {
           "judul": "Nyelip Hadirkan Permainan Motor dari Macet TB Simatupang",
@@ -97,19 +97,19 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-24T11:20:00.000Z",
       "berita": [
         {
-          "judul": "More Storms Set to Bring Rain and Snow to Washington, Oregon and California",
-          "url": "https://www.nytimes.com/2026/12/24/weather/snow-storm-forecast-christmas-weather.html",
-          "sumber": "The New York Times"
+          "judul": "West Bank: Taybeh’s Christians prepare for Christmas rooted in hope",
+          "url": "https://www.vaticannews.va/en/church/news/2026-12/west-bank-taybeh-s-christians-prepare-for-christmas.html",
+          "sumber": "Vatican News"
         },
         {
-          "judul": "Heavy rain soaks NYC on Christmas Eve, floods subways and roads",
-          "url": "https://www.amny.com/news/rain-nyc-floods-subways-roads-christmas-eve/",
-          "sumber": "amNewYork"
+          "judul": "Bethlehem revives Christmas celebrations amid Israeli occupation and war",
+          "url": "https://www.trtworld.com/article/9f50686974b5",
+          "sumber": "TRT World"
         },
         {
-          "judul": "Live updates: Flash flood warnings extended, high winds disrupt NYC area travel",
-          "url": "https://www.nbcnewyork.com/weather/weather-stories/live-updates-nyc-slammed-christmas-eve-storm/6588278/",
-          "sumber": "NBC New York"
+          "judul": "Jerusalem Daily: Palestinians mark a muted Christmas Eve",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/jerusalem-daily-palestinians-mark-a-muted-christmas-eve",
+          "sumber": "Al Jazeera"
         }
       ]
     },
@@ -129,9 +129,9 @@ window.BERITA_JATIM = {
           "sumber": "The Guardian"
         },
         {
-          "judul": "Stronger safeguards, not bans: Experts urge better mental health checks for vocational drivers after CTE incident",
-          "url": "https://www.channelnewsasia.com/singapore/bus-cte-vocational-driver-stronger-safeguards-mental-health-6736241",
-          "sumber": "CNA"
+          "judul": "Bus Driver Shot Dead After Dramatic Highway Chase Leaves 21 People Injured and 45 Vehicles Damaged",
+          "url": "https://people.com/bus-driver-shot-dead-after-highway-chase-leaves-21-people-injured-12412697",
+          "sumber": "People.com"
         }
       ]
     },
@@ -163,19 +163,19 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-24T16:40:00.000Z",
       "berita": [
         {
-          "judul": "7 Cara Nonton Video Viral di Yandex, Bisa Tanpa VPN",
-          "url": "https://www.bloombergtechnoz.com/detail-news/131598/7-cara-nonton-video-viral-di-yandex-bisa-tanpa-vpn",
+          "judul": "7 Cara Nonton Video Viral di Yandex, Bisa Tanpa VPN - Teknologi",
+          "url": "https://www.bloombergtechnoz.com/detail-news/131598/7-cara-nonton-video-viral-di-yandex-bisa-tanpa-vpn/2",
           "sumber": "Bloomberg Technoz"
-        },
-        {
-          "judul": "Pengguna Mengakses Video Yandex Lewat Tujuh Metode",
-          "url": "https://bsinews.id/akses-video-yandex-tujuh-metode",
-          "sumber": "bsinews.id"
         },
         {
           "judul": "Cara Menonton Video Viral Dari Berbagai Negara Dengan Yandex Tanpa VPN",
           "url": "https://nwonline.or.id/yandex-tanpa-vpn-cara-menonton-video-viral/",
           "sumber": "Nahdlatul Wathan Online"
+        },
+        {
+          "judul": "Pengguna Mengakses Video Yandex Lewat Tujuh Metode",
+          "url": "https://bsinews.id/akses-video-yandex-tujuh-metode",
+          "sumber": "bsinews.id"
         }
       ]
     },
@@ -185,19 +185,19 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-24T16:20:00.000Z",
       "berita": [
         {
-          "judul": "Göztepe - Arca Çorum FK CANLI İZLE | Ziraat Türkiye Kupası A SPOR CANLI YAYIN",
-          "url": "https://www.aspor.com.tr/turkiye-kupasi/2026/12/24/goztepe-arca-corum-fk-canli-izle-ziraat-turkiye-kupasi-a-spor-canli-yayin",
-          "sumber": "A Spor"
-        },
-        {
-          "judul": "Göztepe kupaya uzatmalarda veda etti!",
-          "url": "https://www.izmirdesondakika.com.tr/goztepe-kupaya-uzatmalarda-veda-etti",
-          "sumber": "İzmir’de Son Dakika"
+          "judul": "ÇORUM FK, İZMİR'DE GÖZTEPE'Yİ UZATMALARDA DEVİRDİ: ZİRAAT TÜRKİYE KUPASI'NDA SON 16'YA YÜKSELDİ",
+          "url": "https://www.avrupagazete.co.uk/corum-fk-izmirde-goztepeyi-uzatmalarda-devirdi-ziraat-turkiye-kupasinda-son-16ya-yukseldi",
+          "sumber": "Avrupa Gazete"
         },
         {
           "judul": "Başkan Savaş Balçık yeniden dümene geçti",
           "url": "https://corumhaber.net/baskan-savas-balcik-yeniden-dumene-gecti",
           "sumber": "Çorum Haber Gazetesi"
+        },
+        {
+          "judul": "Göztepe-Çorum FK maçı hangi kanalda, nasıl izlenir?",
+          "url": "https://www.alanyapostasi.com.tr/goztepe-corum-fk-maci-hangi-kanalda-nasil-izlenir",
+          "sumber": "Alanya Postası"
         }
       ]
     },
@@ -212,8 +212,8 @@ window.BERITA_JATIM = {
           "sumber": "NBC10 Philadelphia"
         },
         {
-          "judul": "Raritan Borough, Bridgewater Reporting Road Closures Due to Flooding",
-          "url": "https://www.tapinto.net/towns/bridgewater-and-raritan-borough/articles/raritan-borough-bridgewater-reporting-road-closures-due-to-flooding",
+          "judul": "Raritan Township Reporting Roads Closed Due to Flooding",
+          "url": "https://www.tapinto.net/towns/flemington-and-raritan-and-readington/articles/raritan-township-reporting-roads-closed-due-to-flooding-3",
           "sumber": "TAPinto"
         },
         {
@@ -2884,6 +2884,29 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
+      "topik": "Hukum & kriminal",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "Kompas.com",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPdThuamRrNWx5OUFPcllHZUZoS0JUMTRaZl80emhHZkVrMXJ6ei05c0ZfVmpGU1Q5d29xWWMxcHFlTHRRQnBCS1NFeXRETXlRV1dvWXg1cHlSTkdSTUk2LWwzVkRKSTBtZExtbFRXTE1aMTdPLUl6bGRJWF83UHlBekJJSnhHVURqTC04SnN6bjZ5ZG9fX1dsX1B3ZDVkUUoyZjJnRGRERWxkT2JLdEo5WjhyNmdPSGR5dG9Sd3ZkbmdyYnN0ckltNEJ4aWpodnpuSXFJTQ?oc=5"
+        },
+        {
+          "sumber": "iNews.ID",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPc20zb2JZemFDMVRSdzlYVHl3YzhtR0U0Z2NWaU5xVWI4dlF3MWxmclg4SVlQYk43bFJyT0J1dW9WZEVVajhBeHFMSFhmZHhQeC1CbVdQdTRQN01neGlnbFRCSTlySFZUM0FFMEtWTUhiNkR2dXNOZ1EtYWJEVFVtOTZLanFUY0NJVDFrcG1KUXc0dWxJT2JaVlE0TkI1bHAwLURJb1hxbjc0cm9ma2ZvcFhyaV9Wd1VlU0JmQjJSSUJ5TVBaSEVyNWFXbHIyVVXSAc4BQVVfeXFMTVl3MWdndFFFTmNXWGFWc0J4UUFGLUY4Y2pkTkdRM19hWjhFWUxXVnNBSUZrMGVWbGxrd0ZhbmpEZmZqQmdaX2pmODNWQ042RnNUYW5HOXFBUFFfM1IxeFJlU2ZZUWd6R0NJZTBNbVZUenNCM1dNYmxJTGVjUm9TVjI0QzV0OXlONlpmQ2I3Yzc0TUk5NVplTEdfMWFiRnUzbVFfaVRYT3NBVGhqeTJsRlVnQzhMOFk2MDNGNzlCOC1za0otSWlhUEIwRDNnUHc?oc=5"
+        }
+      ],
+      "dpc": [
+        "mlg-k",
+        "mlg"
+      ],
+      "judul": "Polresta Malang Kota Ungkap Dugaan Penggelapan Uang Perusahaan Transportasi Rp1,14 Miliar, Mantan Direktur Operasional Ditahan",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQRWNWSHpvbGhMYW8yVU5WNC1lUEZua1hxNzhzT1BOck5kcEE3QWVDNHlIcGJITEtQa2h1NzEtQ0xITjZscnVQUkszeDlhQUtjcWtjNndZWjg3RUdZbkRNajdENmlISWQyT1VvVFdrb1RRYk9EX2d3OFp0cXh5eHRZdUdjY29odTNKME96MW1wSkJncE5ZcndQbnFZaUQwUFo4SW5iVThFQTZJUkVFd3NmWVZzR2NQVTVTQk9UeXJWVWhSRUFtM05idHBudUJzX0haX2VWa3hzZ2IyTzJ1RUwyUjA1UFppallkWjN1Y1kzMWFkZUw0UU85S0syTQ?oc=5",
+      "tanggal": "2026-12-23T09:41:38.000Z",
+      "sumber": "Website Resmi Polri",
+      "hot": false
+    },
+    {
       "topik": "Pemerintahan",
       "ringkasan": "",
       "lain": [
@@ -4256,24 +4279,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNNnZIc1YwdE9OMGZ5Z2VhVGwxb2VvMjZyQWQycGtVa0RMOVhCV2NIMGRfYXBpR0FsdGZLU0VMMnVzeEhic0VvamRlZS1yMFhpcUZYUVhRd2ZscFF4eHRTRV80Qnh1UlhrSHk5dmp6Mk9iSEt3NVhHR1YzUFAwdmZwbTdxV2ZJZ0JOSE11bkZQUk1BWHQ5N1ZYLU9PVWtEcmFyOHc4MV9QQlp5T243ZUp3b1gtMy1qMGFKdUg2ZWNsWkw0bERLRG5NekYzSFFQbHEyNkw5dU9R0gHbAUFVX3lxTE1qSnd1Z2VuYll1WkQ1UF9SZDVyaUViRVNYbm01R1VkVmxSNDBZWUNhNkVEMGNteUJWa3N2NllfTzh0cFM2R1NxTVFFaXJaZ1U1MllWbTZSMF9wbndHdGZ4R2hNQ2dNVjNXeTRsTldpVnZYdGstSnFOd2xCbVNmRHMwMDFDekpPempfU1RWd25JclNjU0ZZX2JEVXNQMDVKcy14LXlkVUt2ZTRObThXc1FOSzBIdDQxZWQtZkNxM1hkVFZ5dDVqN1ZIdW55Wi1QdzVrYXlmcTJjczd4OA?oc=5",
       "tanggal": "2026-12-23T12:49:58.000Z",
       "sumber": "Radar Surabaya",
-      "hot": false
-    },
-    {
-      "topik": "Bencana & cuaca",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Jatimnet.com",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPejRSWXVNQ3p4VUxlRXdCWEJuc2p0R3d1YUJKNmgxME1RdkJNT0NuQmRxa3FKNkZ1ZGowRmJHVHd3ajJ1LU1md1hfcDY0b204S0NwT1Y0aU02TFNSdlphQ2JsM3lRSkRzNFZEXzlod1pFSU1aSVRUWmNPUUY4QWdEVmg2NDFlSGdhWG0xak5naXc0Rk0?oc=5"
-        }
-      ],
-      "dpc": [
-        "jbr"
-      ],
-      "judul": "Longsor di Patrang Jember Rusak Tiga Rumah dan Sawah",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQeHgwS0xiclZVU2o1di1XN1I5NkpLV2tWeHVhcFB4N1BYR3NRSVJUSEllZVVfOUxYXzdWbWVXMl9lTGZNakpyZHlfd3dXOHVGZ0pzNFpkRU1wbVpRUDZjaDcxN2hnQVI5bVNSbGFqYnNQUFJ6WGkxSC1Ca056Y2RKb2VsMTNRWXlzZjBBclZHazF3ZGNm0gGaAUFVX3lxTFBGR19aS1JxZU9kU1doUTBJM2c5a1h6cUxfd1RZeks2SUhRYk5kejN2YWwyM01RUVhLLUI5LVpHaF84X1dTWDZvanJSQTZESDc1QkViNlpQT2RjQnFYb1RjenQ0TC16UHdkanQyY1l2ZWM1aTR5N1VEd2JaNmdPVUI3Si0xUlpGLVJ0alJiQ3NnaDlfZFBFTnJTRmc?oc=5",
-      "tanggal": "2026-12-23T11:52:00.000Z",
-      "sumber": "Kompas.tv",
       "hot": false
     }
   ]
