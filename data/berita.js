@@ -1,8 +1,19 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-23T23:06:11.259Z",
+  "diperbarui": "2026-12-24T00:00:23.522Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Nasional",
+      "topik": "Ekonomi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Prabowo Minta UU Tak Bela Rakyat Ditinjau, PKB Singgung Pinjol",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPbzF5c1Y2S3lWczZ3bGlJMkxhbkhoa0hnaC1EUEplSEZqTzlQbWRlMkVVdng5RDZyanFsNFg3dUYycUFsb2M1ekJMMERLai1vX19FeUJ5LWxuYVRjNGNTTlFseEgzV3JNaDF4U2tfTUhLeGZ0blBtUk4yb2N5a0tOMG9XNWxQbDVod3BnMVdtZWJxUWQwazJ1UHJqcVFmeUlZSmpMaQ?oc=5",
+      "tanggal": "2026-12-23T23:43:22.000Z",
+      "sumber": "Berita Nasional - Media Pencerah Bangsa"
+    },
     {
       "cakupan": "Jatim",
       "topik": "Politik",

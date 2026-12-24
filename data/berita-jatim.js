@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita-jatim.mjs.
 window.BERITA_JATIM = {
-  "diperbarui": "2026-12-23T23:06:23.369Z",
+  "diperbarui": "2026-12-24T00:00:35.670Z",
   "metode": "Google News RSS + Google Trends (Jawa Timur) otomatis",
   "tren": [
     {
@@ -9,71 +9,32 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-23T15:30:00.000Z",
       "berita": [
         {
-          "judul": "Al Ahli Vs Al Nassr: Menang 3-1, Ronaldo dkk Juara Saudi Super Cup",
-          "url": "https://sport.detik.com/sepakbola/bola-dunia/d-8811617/al-ahli-vs-al-nassr-menang-3-1-ronaldo-dkk-juara-saudi-super-cup",
+          "judul": "Setelah Real Madrid, Raksasa Eropa Ucapkan Selamat kepada Cristiano atas Gelar Piala Super Saudi",
+          "url": "https://www.goal.com/id/berita/setelah-real-madrid-raksasa-eropa-ucapkan-selamat-kepada-cristiano-atas-gelar-piala-super-saudi/bltde6d4f3e2abdb067",
+          "sumber": "Goal.com"
+        },
+        {
+          "judul": "Ronaldo Sudah Cetak 992 Gol, Semakin Dekat dengan Rekor 1000 Gol",
+          "url": "https://sport.detik.com/sepakbola/bola-dunia/d-8811648/ronaldo-sudah-cetak-992-gol-semakin-dekat-dengan-rekor-1000-gol",
           "sumber": "detikSport"
         },
         {
-          "judul": "Coman Rayakan Gelar Piala Super Bersama Al-Nassr: Kami Bermain demi Momen Ini",
-          "url": "https://www.goal.com/id/berita/coman-rayakan-gelar-piala-super-bersama-al-nassr-kami-bermain-demi-momen-ini/blt76447963b24e0e0d",
-          "sumber": "Goal.com"
-        },
-        {
-          "judul": "Jadwal Al Ahli vs Al Nassr Malam Ini: Ronaldo Berburu Trofi Super Cup",
-          "url": "https://www.medcom.id/olahraga/sports-lainnya/5b2ya7VN-jadwal-al-ahli-vs-al-nassr-malam-ini-ronaldo-berburu-trofi-super-cup",
-          "sumber": "Medcom.id"
-        }
-      ]
-    },
-    {
-      "kata": "klasemen persib bandung vs bhayangkara fc",
-      "volume": "20000+",
-      "tanggal": "2026-12-23T14:10:00.000Z",
-      "berita": [
-        {
-          "judul": "Persib Bandung Berbagi Poin dengan Bhayangkara FC, Laga di GBLA Berakhir Imbang Tanpa Gol",
-          "url": "https://tribratanews.jabar.polri.go.id/persib-bandung-berbagi-poin-dengan-bhayangkara-fc-laga-di-gbla-berakhir-imbang-tanpa-gol/",
-          "sumber": "Tribratanews Polda Jabar"
-        },
-        {
-          "judul": "Adam Alis Tetap Optimistis Persib Bandung Pertahankan Gelar Juara Liga 1",
-          "url": "https://news.republika.co.id/berita/tqik7f5030000/adam-alis-tetap-optimistis-persib-bandung-pertahankan-gelar-juara-liga-1",
-          "sumber": "republika.co.id"
-        },
-        {
-          "judul": "Igor apresiasi perjuangan Persib Bandung saat diimbangi Bhayangkara FC",
-          "url": "https://www.antaranews.com/berita/5935403/igor-apresiasi-perjuangan-persib-bandung-saat-diimbangi-bhayangkara-fc",
-          "sumber": "ANTARA News"
-        }
-      ]
-    },
-    {
-      "kata": "al nassr vs al ahli",
-      "volume": "1000+",
-      "tanggal": "2026-12-23T15:10:00.000Z",
-      "berita": [
-        {
-          "judul": "Ronaldo scores 992nd goal as Al-Nassr win Super Cup",
-          "url": "https://www.bbc.com/sport/football/articles/cwdrrdlv1z56o",
-          "sumber": "BBC"
-        },
-        {
-          "judul": "Once a Madridista, always a legend! - Real Madrid pay special tribute to Cristiano Ronaldo after Saudi Super Cup triumph with Al-Nassr",
-          "url": "https://www.goal.com/en-ca/news/-madridista-legend-real-madrid-cristiano-ronaldo-saudi-super-cup-triumph-al-nassr/blt10a7d0dbfe424ec5",
-          "sumber": "Goal.com"
-        },
-        {
-          "judul": "Cristiano Ronaldo and Sadio Mané deliver late strikes as Al-Nassr lift Saudi Super Cup",
-          "url": "https://www.vavel.com/en-us/soccer/2026/12/23/1284934-al-ahli-vs-al-nassr-live-latest-score-goals-and-saudi-super-cup-updates.html",
-          "sumber": "VAVEL.com"
+          "judul": "Al Nassr juara Piala Super Saudi setelah bekuk Al Ahli 3-1",
+          "url": "https://bali.antaranews.com/berita/422384/al-nassr-juara-piala-super-saudi-setelah-bekuk-al-ahli-3-1",
+          "sumber": "ANTARA News Bali"
         }
       ]
     },
     {
       "kata": "galatasaray vs muş 1984 muşspor",
-      "volume": "500+",
+      "volume": "1000+",
       "tanggal": "2026-12-23T18:00:00.000Z",
       "berita": [
+        {
+          "judul": "Berat Luş ve Renato Nhaga şov yaptı: 7-0",
+          "url": "https://kibrisgazetesi.com/berat-lus-ve-renato-nhaga-sov-yapti-7-0/",
+          "sumber": "Kıbrıs Gazetesi"
+        },
         {
           "judul": "Muşspor hangi ligde, kaçıncı sırada? Galatasaray - Muşspor maçı neden Esenler'de oynanıyor?",
           "url": "https://www.sporx.com/musspor-hangi-ligde-kacinci-sirada-galatasaray-musspor-maci-neden-esenler-de-oynaniyor-SXHBQ1187794SXQ",
@@ -83,11 +44,28 @@ window.BERITA_JATIM = {
           "judul": "Son Dakika Spor Haberi | Galatasaray ve Muşspor’dan Filistin’e anlamlı destek",
           "url": "https://www.cnnturk.com/spor/futbol/galatasaray-ve-musspordan-filistine-anlamli-destek-3511514",
           "sumber": "CNN Türk"
+        }
+      ]
+    },
+    {
+      "kata": "berita",
+      "volume": "500+",
+      "tanggal": "2026-12-23T22:30:00.000Z",
+      "berita": [
+        {
+          "judul": "Kejar OECD 2028, Kemendag Dorong Revisi UU Perlindungan Konsumen",
+          "url": "https://industri.kontan.co.id/news/kejar-oecd-2028-kemendag-dorong-revisi-uu-perlindungan-konsumen",
+          "sumber": "kontan.co.id"
         },
         {
-          "judul": "Muşspor'un kazancı deneyim oldu. Teknik direktör Çardak. \"Bizim için test maçıydı\"",
-          "url": "https://radyodurak.net/haberler/musspor-un-kazanci-deneyim-oldu-teknik-direktor-cardak-bizim-icin-test-maciydi",
-          "sumber": "Radyo Durak 92.0"
+          "judul": "3.207 Aduan, Alarm Etika Bisnis Digital Indonesia Halaman 1",
+          "url": "https://www.kompasiana.com/idamancintaku5597/6b26835eed64150cdd30a9bc/3-207-aduan-alarm-etika-bisnis-digital-indonesia",
+          "sumber": "Kompasiana.com"
+        },
+        {
+          "judul": "Ida Fauziyah: Revisi UU Perlindungan Konsumen Harus Jawab Persoalan Transaksi Online",
+          "url": "https://www.fraksipkb.com/2026/12/22/ida-fauziyah-revisi-uu-perlindungan-konsumen-harus-jawab-persoalan-transaksi-online/",
+          "sumber": "FPKB DPR RI"
         }
       ]
     },
@@ -114,24 +92,24 @@ window.BERITA_JATIM = {
       ]
     },
     {
-      "kata": "berita",
+      "kata": "portal perlinsos",
       "volume": "200+",
-      "tanggal": "2026-12-23T22:30:00.000Z",
+      "tanggal": "2026-12-23T23:20:00.000Z",
       "berita": [
         {
-          "judul": "Bursa Asia Bergerak Beda Arah, Investor Cermati Data Inflasi AS",
-          "url": "https://www.cnbcindonesia.com/market/20261223083208-17-796587/bursa-asia-bergerak-beda-arah-investor-cermati-data-inflasi-as",
+          "judul": "Gus Ipul Dorong 6.000 ASN Kepulauan Aru Jadi Penggerak Data Bansos",
+          "url": "https://news.detik.com/berita/d-8811531/gus-ipul-dorong-6-000-asn-kepulauan-aru-jadi-penggerak-data-bansos",
+          "sumber": "detikNews"
+        },
+        {
+          "judul": "Gus Ipul Apresiasi Capaian Agen Perlinsos Magelang: Istimewa - kumparan.com",
+          "url": "https://kumparan.com/kumparannews/gus-ipul-apresiasi-capaian-agen-perlinsos-magelang-istimewa-28oqNiiLdFr",
+          "sumber": "Kumparan.com"
+        },
+        {
+          "judul": "Gus Ipul Ungkap 34 Juta KPM Masuk Sistem, Penerima Bansos Bisa Berubah",
+          "url": "https://www.cnbcindonesia.com/news/20261223172617-4-796896/gus-ipul-ungkap-34-juta-kpm-masuk-sistem-penerima-bansos-bisa-berubah",
           "sumber": "CNBC Indonesia"
-        },
-        {
-          "judul": "Bursa Asia Berpeluang Menguat Terbatas Kamis (24/12), Waspadai Likuiditas Tipis",
-          "url": "https://investasi.kontan.co.id/news/bursa-asia-berpeluang-menguat-terbatas-kamis-2412-waspadai-likuiditas-tipis",
-          "sumber": "kontan.co.id"
-        },
-        {
-          "judul": "Bursa Saham Asia Bervariasi, Indeks Kospi Merosot 0,61%",
-          "url": "https://www.liputan6.com/bisnis/read/8358207/bursa-saham-asia-bervariasi-indeks-kospi-merosot-061",
-          "sumber": "Liputan6.com"
         }
       ]
     },
@@ -141,19 +119,19 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-23T22:00:00.000Z",
       "berita": [
         {
-          "judul": "Kalender 2027 Lengkap dengan Hijriyah PDF Resmi dari Kemenag, Simak Hari Libur dan Cuti Bersama",
-          "url": "https://www.kompas.com/kalimantan-barat/read/2026/12/23/063100288/kalender-2027-lengkap-dengan-hijriyah-pdf-resmi-dari-kemenag?page=all",
-          "sumber": "Kompas.com"
-        },
-        {
-          "judul": "Jadwal Libur Desember 2026, Ada Cuti Bersama dan Long Weekend Natal",
-          "url": "https://www.detik.com/jabar/jabar-gaskeun/d-8810282/jadwal-libur-desember-2026-ada-cuti-bersama-dan-long-weekend-natal",
+          "judul": "Kalender Jawa 24 Desember 2026, Simak Watak Weton Kamis Kliwon",
+          "url": "https://www.detik.com/jatim/budaya/d-8810833/kalender-jawa-24-desember-2026-simak-watak-weton-kamis-kliwon",
           "sumber": "detikcom"
         },
         {
-          "judul": "Libur Panjang Nataru Dimulai, Ini Jadwal Tanggal Merah & Cuti Bersama Desember 2026",
-          "url": "https://nasional.kontan.co.id/news/libur-panjang-nataru-dimulai-ini-jadwal-tanggal-merah-cuti-bersama-desember-2026",
-          "sumber": "kontan.co.id"
+          "judul": "Orang Yang Lahir Hari ini, Karakternya Mirip Lakuning Bumi. Suka Memberi Tanpa Minta Imbalan. Sehingga Begini Garis Kariernya ! - Berita Jogja",
+          "url": "https://www.beritajogja.com/budaya/187717935/orang-yang-lahir-hari-ini-karakternya-mirip-lakuning-bumi-suka-memberi-tanpa-minta-imbalan-sehingga-begini-garis-kariernya",
+          "sumber": "Berita Jogja"
+        },
+        {
+          "judul": "19 Desember 2026 Jatuh pada Sabtu, 10 Rajab 1448 H dan Weton Sabtu Kliwon",
+          "url": "https://www.inforiau.co/19-desember-2026-jatuh-pada-sabtu-10-rajab-1448-h-dan-weton-sabtu-kliwon-37462",
+          "sumber": "Inforiau"
         }
       ]
     },
@@ -163,19 +141,19 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-23T21:00:00.000Z",
       "berita": [
         {
-          "judul": "Jadwal Sholat Palembang Hari Ini Rabu, 23 Desember 2026",
-          "url": "https://www.detik.com/sumbagsel/berita/d-8808743/jadwal-sholat-palembang-hari-ini-rabu-23-desember-2026",
+          "judul": "Jadwal Sholat di Bandung Hari Ini, Kamis 24 Desember 2026",
+          "url": "https://www.detik.com/jabar/berita/d-8810222/jadwal-sholat-di-bandung-hari-ini-kamis-24-desember-2026",
           "sumber": "detikcom"
         },
         {
-          "judul": "Jam Berapa Adzan Maghrib di Palembang Hari Ini? Simak Jadwal Lengkap 22 Desember 2026! - palpres.disway.id",
-          "url": "https://palpres.disway.id/life-style/read/785902/jam-berapa-adzan-maghrib-di-palembang-hari-ini-simak-jadwal-lengkap-22-desember-2026",
-          "sumber": "PALPRES.COM"
+          "judul": "Jadwal salat Bandung hari ini, 24 Desember 2026: Jangan sampai telat!",
+          "url": "https://jabar.antaranews.com/berita/726572/jadwal-salat-bandung-hari-ini-24-desember-2026-jangan-sampai-telat",
+          "sumber": "ANTARA News Jawa Barat"
         },
         {
-          "judul": "Kemenag Tetapkan Waktu Sholat Palembang Berdasarkan Astronomi",
-          "url": "https://peradaban.id/jadwal-sholat-palembang-desember-2026",
-          "sumber": "Peradaban.id"
+          "judul": "Jadwal Waktu Shalat Wilayah Bandung Barat dan Sekitarnya Besok Rabu, 23 Desember 2026",
+          "url": "https://www.jawapos.com/islami/2612220279/jadwal-waktu-shalat-wilayah-bandung-barat-dan-sekitarnya-besok-rabu-23-desember-2026?page=all",
+          "sumber": "Jawa Pos"
         }
       ]
     },
@@ -202,10 +180,48 @@ window.BERITA_JATIM = {
       ]
     },
     {
-      "kata": "promo indomaret",
+      "kata": "al-nassr fc",
       "volume": "200+",
-      "tanggal": "2026-12-23T11:40:00.000Z",
-      "berita": []
+      "tanggal": "2026-12-23T17:40:00.000Z",
+      "berita": [
+        {
+          "judul": "Ronaldo scores 992nd goal as Al-Nassr win Super Cup",
+          "url": "https://www.bbc.com/sport/football/articles/cwdrrdlv1z56o",
+          "sumber": "BBC"
+        },
+        {
+          "judul": "Once a Madridista, always a legend! - Real Madrid pay special tribute to Cristiano Ronaldo after Saudi Super Cup triumph with Al-Nassr",
+          "url": "https://www.goal.com/en-ca/news/-madridista-legend-real-madrid-cristiano-ronaldo-saudi-super-cup-triumph-al-nassr/blt10a7d0dbfe424ec5",
+          "sumber": "Goal.com"
+        },
+        {
+          "judul": "Cristiano Ronaldo and Sadio Mané deliver late strikes as Al-Nassr lift Saudi Super Cup",
+          "url": "https://www.vavel.com/en-us/soccer/2026/12/23/1284934-al-ahli-vs-al-nassr-live-latest-score-goals-and-saudi-super-cup-updates.html",
+          "sumber": "VAVEL.com"
+        }
+      ]
+    },
+    {
+      "kata": "ivan toney",
+      "volume": "100+",
+      "tanggal": "2026-12-23T17:20:00.000Z",
+      "berita": [
+        {
+          "judul": "Ivan Toney Gacor di Arab, Jadi Incaran MU",
+          "url": "https://sport.detik.com/sepakbola/bola-dunia/d-8811177/ivan-toney-gacor-di-arab-jadi-incaran-mu",
+          "sumber": "detikSport"
+        },
+        {
+          "judul": "Manchester United Akui Kesalahan soal Toney, Kekhawatiran Muncul akan Amarah Bruno Fernandes",
+          "url": "https://www.goal.com/id/berita/manchester-united-akui-kesalahan-soal-toney-kekhawatiran-muncul-akan-amarah-bruno-fernandes/blt4e2a22791f7c2aae",
+          "sumber": "Goal.com"
+        },
+        {
+          "judul": "Perburuan Penyerang Man United, Ivan Toney Masuk Daftar Belanja",
+          "url": "https://bola.kompas.com/read/2026/12/23/06530778/perburuan-penyerang-man-united-ivan-toney-masuk-daftar-belanja",
+          "sumber": "Kompas.com"
+        }
+      ]
     }
   ],
   "items": [
@@ -2002,41 +2018,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOcW1kVGxBM0VlRk9iU1l6Zmw2VFhlaUNYSGFFVFRTb1lFNVo3a0FsclhXUlRITEpYWWlHRzV1N1R4V0JtaFdiMDFrWnR6QlRrWEdOLU1wSFZhOFpaTEc5Vkw3alh2MDRzaGo5SFdjbjZqVnFPYWRLX0RYTldXMkFXaEpwTzVqeEMwZ1Q5cC15dnRqY2RHc2pXODB1Zy1lYURCNzAzc21QWGJid0RiclU0RTU0SldaUEN2QWFuLUo1STk1MUhEWkNpZjByLWR0TDlVdjFweXlOLTdqWjZTWVlhZGNn?oc=5",
       "tanggal": "2026-12-17T00:55:37.000Z",
       "sumber": "Dinas Komunikasi dan Informatika Provinsi Jawa Timur",
-      "hot": false
-    },
-    {
-      "topik": "Pemerintahan",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Pemerintah Kabupaten Ponorogo",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNek5sczRKUFVrSGV6d3V1Sm9xNHV3MlFsYy1oaUxHMkFvRlVXdGtQMDU4anpiSFREano4S1Z6djNLT09NVHByNkJ5V3h5ZVFJQmJiNm1sWW5fQXZDeG5Mc3FQRkVKd1drcEY1eFNzNTQwR0VaMU43XzRMSmd2QWNzQXpncGVxc2lJVS1SWV9lMU1ONUJ3SzRzQXN6dDBpRVA2QW8xdTJsVXY3aF9keXpnbVFxUmN6ak5IdFZR?oc=5"
-        },
-        {
-          "sumber": "Pemkab Bojonegoro",
-          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQdnIyU3h3ajlqUlMwOUptVmVFeVdjcEpQU1BjWl8ySDAwUHlYTVM3amtEY2ppUWxzNWVFS0FlclkwX0VHNVAtdlVhYlFkVENGNjVjSVBLSG9TS2JkMWpvUURaUi0zZWYyMDVIci1UVkgyUVVLRzVXM3l5eE83eUZKbC1LckJDZlV2b3hVbmU2N1JtamRINnV5U3FmMlM4eFRPVXJJbDY2OFJlc3lvRDJUR0VfbnpMSi1ZVEhycEhqa1J5Nkl2NXdobGxsbzMyazJocXd6aFdKUS1SeW1KSV9YNXNPOA?oc=5"
-        },
-        {
-          "sumber": "Portal Probolinggo Kota",
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNX1hxeFRMd2xMVUlCQS1xc1NXclFlb0s5V1QtOE5XYUctM3RpN29IWHI4OUJ1Z2RzUHN1Uk9pSXNGVHlEcUxkVjhyU3hkX1hvSkNVNW9HbkxDelFDMGpoX1FoRWZqVkZyb0tyOHVZUnBucnQ3WWtzZUVYbDhSSzFXbkd5SG41QnJCcGhwOVR3UFR5U2tGUVQxaXZNR2dOQTdVV3k3U3dQNUxvSHBHb0s2ZWFDQ016blFvcnVsZGliSjNUTDdVQUZpbmxDWExTN19s?oc=5"
-        },
-        {
-          "sumber": "brilian-news.id",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQOUJ6c2x0SzJ2bFlnZ2JrYkxWckpTRU1VRDdpSXRUQ3F2cFRqZTUwcmIzbUZUMDJwMDdXRHFBMnp5ZWQ0bXRsZ0YxamxqRmhlM3N6dm9hQmtsWlVabVd0R1phcGlBY3hyT1dFNHc3V1ZfR0V3aHM5VmxJOXVIWjRvck01al92WEhCdGtybGJiT0swdVZSN2xRaEZFaFBBQks0a1pHZTFYTnh6UXVndE5renJyTWlZTERKejVGWl84UlRQVmlDZjdCRmJjVlA3U3c?oc=5"
-        },
-        {
-          "sumber": "Pemerintah Kabupaten Blitar",
-          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQNjk5Q3V4NV91R1prd1BQM3dZRDd0ZGR3QmVFNHpGcm16d1ZaZVAtSTZ2dEFIMHBiNDB0R1pwNGJydXpPV2xKVVNPS2R0OWlTWU0tcUlMbUlRWWRURXNaOEZPNzZZM1B3ZGo0X25IZGlhS2dNcW0zMXdITW15S0FxUENaQTY4Ym5MM2xVaEFkUk40Wno0azRCN1NfZlZ1TEhyRzR2WklaWnpiektYVXJLN1N2MjU4QXZwSlFLV2pSR1ZrT19YaHR5MjNlbWNhcnBLcnhGNkJzU1phcFE?oc=5"
-        }
-      ],
-      "dpc": [
-        "prb-k",
-        "prb"
-      ],
-      "judul": "Apel Akbar Satlinmas Jatim, Bupati Haris Pimpin Defile Satlinmas Kabupaten Probolinggo",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNay0tLWdfRnRjc1JjQnhwMXk0Zm9HMWZmYW1uU3dHZllnODR6M2xoVW4tUnVkaVJtR1YzQjF4OUNtUjBNWE03R0NuazJEMVRjOHhOYXFyOC1GMkwyaTVSRUx4eEV1a3RVUmM1WVA2bmF4anl6N3pIYkhJaUFOYjI0cVFYeWtlSERGaVBDc2Z4RzJ6VHBEZV8tajQycV9mYjdPUHVrcVJSNGQ?oc=5",
-      "tanggal": "2026-12-16T23:26:51.000Z",
-      "sumber": "Pemerintah Kabupaten Probolinggo",
       "hot": false
     },
     {
@@ -4534,6 +4515,22 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPeFZkOFoxRVdsdmc5eXhyQzFqTW1ZU2Z2a0VYVWF3UGl4N296eFhMalpjVG4xWmtPSzI0RUxudU0tOGtkQndsOGhnb3d0TENYcXByN2htREJkQmhXYUsxRUxVbTBKZ0JwREF6WGVBVTg5NjlUY0JWOU9yRUlFcXQ1Q3MwWE5oSmt3UFpoUGlzTFJiOC1sUnZKTlExTlEycGZaVkFOSkFoN2ZxakdMSWpWUE9B?oc=5",
       "tanggal": "2026-12-23T05:44:00.000Z",
       "sumber": "Tribratanews Polres Malang",
+      "hot": false
+    },
+    {
+      "topik": "Olahraga",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "Detik Sumsel",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQNThQc1N3cHNSUVVHSjNieGZySExfdGdEcFozYzNpMDN6VnFsWXpoN2l4VWs4dTh0bUJKQm1nbWFZdU9ueF8zajhnQzF1MzNKaTJBc3lSNnVZZWZVbU1CMU9tRHZSdEdnMEFZYUR2Q3p6T2wwOFQ4dWtIOTBNOTJJZUNGMjFNMENaOWp1UWVrQ2RDWFRNYW5mVHVrTjVheFNUYWQ4TnNyZElSVUIxRkRlb2Rsb9IBuAFBVV95cUxQVWJiSzdfejA3SkU3QzVHdzZHSDAwWnNyUEVvc0hKVVk2TzJIaEpsSlBtcjF6TkVSalE5QWpaOVpiLU9OZXRvNnpzZUYweDRDakJ0M2J4dWJoT1FfU2J2NksyOEVPNjJOaURSTFZ0UWZlLUxhcHlNcHFTVkxjUHptbFZwaEZlNHV2OEpmQUpQYlk3TktHTUUzNTh1UkFRSHp6ZVR5S3hEYzBLenFFMFduUzNHeVBPb01B?oc=5"
+        }
+      ],
+      "dpc": [],
+      "judul": "Persita fokus pulihkan fisik untuk hadapi Madura United",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQTzN4d2Jfckd4S19vOE1KMUV3cVRjbEpTN2JaYnRma1YzZDVlb3FEVS1MRzktRGJfUkVvNlR4eTVERURYNnpiMk9iajNDOWtCbmdiZTN2VEw3cGFCTlNzcFJkQ1FUOWxheHp1NExseENOZS1QR3I3RUdyMVpWTkIyd3JFUmpvXy15dGJOb2V2VFlJaUtGNTBFbmR5eVlDb25P0gGgAUFVX3lxTFBPM3h3Yl9yR3hLX284TUoxRXdxVGNsSlM3YlpidGZrVjNkNWVvcURVLUxHOS1EYl9SRW82VHh5NURFRFg2emIyT2JqM0M5a0JuZ2JlM3ZUTDdwYUJOU3NwUmRDUVQ5bGF4enU0TGx4Q05lLVBHcjdFR3IxWlZOQjJ3ckVSam9fLXl0Yk5vZXZUWUlpS0Y1MEVuZHl5WUNvbk8?oc=5",
+      "tanggal": "2026-12-23T05:37:17.000Z",
+      "sumber": "ANTARA News",
       "hot": false
     }
   ]
