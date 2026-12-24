@@ -1,8 +1,19 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-24T08:52:45.360Z",
+  "diperbarui": "2026-12-24T09:44:26.269Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "UP PKB Kedaung Angke Siapkan 3 Titik Pengecekan Ramp Chek, Pastikan Pemudik Aman",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPMEkzNUh4QnJBa1BhZXZ2NTlHb0tCSzNlYlNBMXp0c1FhUG5rQThKZ0ptUnE3RmNtMzZYOWZleE1mdE1BaHhiemdjYmNEeXhXTThoMnpMTDBUbjQ1LWhzMUo3RkhsbWgtTVgwcDBtZl9IX0NYQTZZMG1PSGNPWThqRFBhLTEyUQ?oc=5",
+      "tanggal": "2026-12-24T08:59:00.000Z",
+      "sumber": "Lampumerahnews.Id"
+    },
     {
       "cakupan": "Jatim",
       "topik": "Legislasi",
@@ -214,6 +225,17 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNbHMwUkM4MUFUZWdWREg2SGVYY1p6c2NLTTZMTlV6SEtaMUVKMFdZNGs3SENWWWJ5ZEVrNXNBOEpwN3dNQmlzaUFQNWdzYmp2NDI5eTd6a01sYzBNZk1FWjVDSXJNZEJBMEJ1OUJibkJ1eGhTTmxkNGV0ajE4a1VUcWU4RVYxcjBKell0T0FkQml6NXloZG1lNHpR?oc=5",
       "tanggal": "2026-12-23T12:44:00.000Z",
       "sumber": "Liputan Jatim"
+    },
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Kemanusiaan",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "PKB Kota Pekalongan Buka Posko Sahabat Rakyat, Warga hingga Gen Z Bisa Adukan Persoalan - jateng.disway.id",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPb1EwT1JCMWxud1lpVzRNdkd1bXhERjZidkRlY3A4Wm9DYUxuTWx2VnFKQk9JdFF4cnpKQjBrM1JQTk9iU19FREtqeDlmX2JjVXlUSS1mNkxFa0VYRHNqVHpKNEduQy15ekNveHR6OEJBS2hQNWw5Z0kzZGZ0TXEwVGVQOFRBZGpnaGh6eFJkSnR2TXQ3T09MeUg2bUpSZUlqemRXUWZISnFoc1pjMHhoNUw5N3NRZXl0T3N6WGV4TjNrSk9sWGFhbWhXVDZ2WnJkcjBBOUV1ek7SAb8BQVVfeXFMTndOVmFmLWRBMjFUTE1PUFFyM3hXSnNtRkY3blNsa3J3czdLLUIydTlnaVJlVHV2UW83OHJOQk9xQjREbUU5V1FCNFpnallCQzZ5eHNZVzNzcGxuSjNSbzRidE1wSGZoTHkzQ1lCSkJYb2pHa3R0QmtVaVo4N2I3aTZNR3VOUzZTeFJudzVCWExYY0UydldiZUd3SWR0dDB6eUZFZ2NiNGZudDVpRDg2ejZKb09HR2dKV3ltUEpLRWM?oc=5",
+      "tanggal": "2026-12-23T11:44:00.000Z",
+      "sumber": "Disway"
     },
     {
       "cakupan": "Jatim",
@@ -3053,28 +3075,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQRGFFZlRVX0NuOWhCU0xpaWstMm5BNVZvbGExSHNzeWc1aDNWSzhaZW9RdzNIMXRTRV9udThxM0xCb3JQSEp3ODdxMlBmalNTa2xvcjlJbDF5Nm5kd2JMbjBZMFMzQWhReF9uUkNFOGViUFYzVmdudjN6eTBoM0xuUUFhZV9MTXBtWDlLdDlOQ1pTejZMN1VBdTVoeDdKUWI5VWs0Unc4NGFQMFBMc09aUVYzR1d6X0pZVlFYV1hDdE9SVTNjbi1Ma1JseVNxajI0dUVCUUEyQnlPUVNSWUxJZGs3SXhHZw?oc=5",
       "tanggal": "2026-12-17T10:31:25.000Z",
       "sumber": "Pikiran Rakyat Jatim"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Ahmad Tamim Dorong Sinergi Pemprov, Pemkab, dan Masyarakat Percepat Penanganan Perlintasan Kereta Api",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPejFpUkVUYVYtSW9sbWwtNjVFWk9jdFo0S3NEY0VQcEd0Tk5xWXFBb1hTUFhJekxMeXNJa3ZQbWhVOVlycXBYMmhHTWM4TWE4UG05b2d1Rk5IclVvOHdJbFVnQlI0MUE1a29EMVRTX0hHVFRINERJbTZZUGNtOVV1TmpIRC13dDJwempFUGtvM1d3WGpLTEljX0tlSlpWVmtXTXgzSzdBMUh1dzhDZndCODEzVkExcUwySUF5d3pjOXM?oc=5",
-      "tanggal": "2026-12-17T09:36:00.000Z",
-      "sumber": "Beritalima.com"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Pemilu",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Arief Rohman, Antar Bacaleg PKB ke KPU Blora",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxObGJCUTk1eUJoNWVXVElCM3hfcUh6amVfVXdRUFZFcGRyYm40WGEwRVpfZ3psTU1IbWFKdUNCZmw0dzJpSDBEZTh5TDd0R29kQ3lxSEU1S0tIaXNkbG1PTXhwYzI0c1hKSmdTbmIxZkhuZE52Y0RIcXdFUzk1akV4T2YxZ2s2UQ?oc=5",
-      "tanggal": "2026-12-17T08:55:15.000Z",
-      "sumber": "Lingkar"
     }
   ]
 };
