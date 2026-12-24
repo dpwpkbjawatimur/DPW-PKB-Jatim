@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-24T11:38:54.977Z",
+  "diperbarui": "2026-12-24T12:44:33.767Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
@@ -15,10 +15,29 @@ window.BERITA = {
       "sumber": "Liputan Jatim"
     },
     {
-      "cakupan": "Luar Jatim",
+      "cakupan": "Jatim",
       "topik": "Politik",
       "ringkasan": "",
       "lain": [],
+      "dpc": [
+        "mlg-k",
+        "mlg"
+      ],
+      "judul": "Serapan Belanja Modal APBD Kabupaten Malang Baru 15,79 Persen, Abdul Qodir Soroti Kinerja OPD",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQeXlhdnlEa1dqWkE3QzVlMU5tNlhid0ZoLWtiNzZlQjY2M3BZVXdLVWxlRnl2RkNvR0FyaHR4X05CNFZXSldMeVVUaTRjb1BJUnA2NkdWUjdldmNJazNTT1BTS1h5R3JZaTUxX19NNWFXZHRVaGw4OE9hTkM4WlFVa1FiaHVFdl9sSGlaNVplZ2tWeDV4UmNGRjUzZGl6RjRIYnRoMW85dUd4X3E5RUlhZXlGaFVSRi1FVnRoTnpUZU55UQ?oc=5",
+      "tanggal": "2026-12-24T10:41:00.000Z",
+      "sumber": "DPD PDI Perjuangan Jawa Timur"
+    },
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "Kr Jogja",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNLW0xQTFxWHRDdEYtQWRrWVRldWJMTmtFakhKOGg5UDBVZ2NrM1Jrb3RZWlZxQXdvOEhyTGRvM3dHS3JmTC04b2Q0TmpHa1MwZDhpOXNXRVVhb2NQaHROaTFic21Cc2NYajNfdUpFbi1aQnc0dmJnNmxGNXlTc3pTMmpFX0R4bkhHMXhoUUFNTWphNUdMWUU5XzhWOTV1a0tRZnREVVMtRGRvWHNrbk5PMTgwd2FwNTjSAbwBQVVfeXFMTWVFTGNsQm9tNVRMVGIzZzM0UGhvZHJOZFJaWmJCcUNySHkzMVFtSFMzZTJoUHRqcHRIYk5JUWtGYUFza1B6aWZ5QU45WExSRk5BTHVkWTBOc0pVb3ozdlY4ZWtLeTVQTy1tbXp3QzRMaXVBM2lCTEo4X3hQTTkzUWMyOXg2VnZ5eXFyVERZWERwN0J1UWVsa3RUbzhvWXhvWDQ5eThmWGU5MUtTS18yY3h0eUVMZVhSVFAybkM?oc=5"
+        }
+      ],
       "dpc": [],
       "judul": "Tersumbat Sampah Bambu dan Plastik, PKB Sragen Bersihkan Pintu Sungai Garuda",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQU3NReTU5YWdUaUdlZzRqLVVGUWE2VTM4Y01kRzFDMXFZU1ltOGxsODA5MThwQXVjRkhfNjRveUhNVHhGMUVxd0JyZmtjYnB4Ynd4ZUx4ZW5rUWhlZTM4eGFyOXZfSHNMalAzdU9XZ2Z5Y05Ya0xyaVZucjJmbEhFMVJpbkJLdEtaS2FOdXVOSGwxbk5Kd2FOTk1KT2pkLWhvQWxTbllXYm0zNWs2YjkzMlZDa3dPVlhiN05YSkJINmjSAcYBQVVfeXFMTUh3LWN6RDZINFdjalJJZW80cGJmdnBkWTVjMjhyOFFob1pIbVJDVFIzbGxLTlJLVnFoTVY2UEZYR1NzRzRoZkk3MUg0RjBiOFZSY196NEg0UW9Hd2dEeS0yRW1vOER2OXE5TzhqS1hrdTVsZlVjYkdDTHZwSVFvTzc3bEFRdXFzM3dURTRqMm1iZHZGQWsxTE5BdHdlNFlYbDVMOTVsdXpDZllpN0lWdUN2OHlqSVQ3N2EwNG5MNm12a1NEV0VR?oc=5",
@@ -2966,28 +2985,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNT3RKUGczek1NcGw2eUc2RWJacTM4dDRKRnNQWDQ0b3JxZnBXeWI2Tm1TV0FvN1FybzRlY2JQbHpiYjBsS1BkMllzcm5IR3l4MlFvSzdubm4xX2owd25hQjFGWF91YlVSMzFieV9KdnZlel9HZ3AyQjdJV0laR3FZbU5XeWhsSXBtRnNaYThyN0R2NTRfcjRnZk96OXhtS183bjUwSy02bi1CdnBlWFUtN3Z6Y3FneUZrVGpaVTREc3pSelVJemxLQWFvWWlMTFpJbEdLOEVfdkNnV2lyWFBJbDhEWFN5VllINkVFbDB30gHkAUFVX3lxTFBVUFExY3FvLVVvNG0wcXl6YjdRTjUzWXN2NEsyLW5KVW9Vd2U3elNpalFKQkJmMlgxRTVwdlhhSE9fWWpzb1dhc2x4Q3oteGpDbU1wSHVOYllYai1pU3BjbDlhWHd2Zk51S0UzNUNuZlk0bzh5UmpWMTZ6MnVRX0ZqU2t3VEg5SlFKa3RhSmlVQmkxSEVzSmN6dEJCamoxYlpkVF9rVkQySWd4N2tNUzFNbHU3RFc0SVl0bGk1c2gzdjV4OGNKSEJQbXJTNUE1U0FuLUxBMVp5Y0ZBQ1B2MzlvTXZHag?oc=5",
       "tanggal": "2026-12-17T13:05:00.000Z",
       "sumber": "Radar Pekalongan"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Pendidikan",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "RUU Sistem Perbukuan Jadi Usul Inisiatif DPR, Fraksi PKB Perjuangkan Hak Literasi Santri dan Pesantren",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNeXh4YkZzZ2t1MHpJZmRBQ2Q0VThXM1lDSUYwMExGaG9QdHpRejZZVVB3QVFUTjFyQWw5SzF3U1BSWjFnN3FnQ2xrZ0hZT1hlVDlVNWJQQU9OMVhGVFU1TlpLMkJnTEFxclg3Vl9YZ2lBXzY4amt2NV9BbFptR2c4WlNlVGpIMnhna3A1cnl2MWtIVDR4c3VKSzY4WFE5bzFjT0lRc3JyS3FLR3NOc3VYUFFPWW95dEhCQ2JSZzI2VXIyRUFZWHFBUmZ6QU1vcUlNNXJVd3h3?oc=5",
-      "tanggal": "2026-12-17T12:11:34.000Z",
-      "sumber": "FPKB DPR RI"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Ekonomi",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Nasim Khan Minta BINA Great Sale 2026 Tak Sekadar Kejar Transaksi, UMKM Harus Diuntungkan",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOeFlwRTZUSHNldHUtbl9TNFk2X0hkeGlyX0RZNVBQREQ2NEdpSHJPYUpqMGhWUUl1c0tHSlZWWWljNl9nTFZrbzQ2LVFSdGo0dEZ3MHlRZjdjc05kM044cXBtSEhZZTZSS2Jvakk0eFM0Y0pQaElaTG5QUDVrVzNBNzU3bEp3U0F6dkM3YVdtSjN4aGdOaW1hdV8zZ0JFbmdYZnpBeDA1NERIa2tfdW5vclNsUGVEWGVNOVRKX3h4bUJBdURyaFdKQVpWWkxpOVVuVjVHMDBaUDJYTlhBTUtyNTRrbnI?oc=5",
-      "tanggal": "2026-12-17T11:47:42.000Z",
-      "sumber": "Monitor Indonesia"
     }
   ]
 };
