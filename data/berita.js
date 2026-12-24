@@ -1,8 +1,30 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-24T05:42:59.268Z",
+  "diperbarui": "2026-12-24T06:50:46.863Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "PKB Kotamobagu Rangkul Pemerintah dan Tokoh Agama, Bergerak Bersihkan Lingkungan Lewat NADI Kota",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQUDd1M20wQ0tEY0J4WENIOGtSWGxIWVVLVnJFc2FjZGtibjNJMUtfOUc5YVR6VFNoNDhRbE16SkpHZmFWU0NuZjVoNmpxd0RNS2RJcFBpd0NDbUVwbXlzS2I3RG1OeVVFSGZZOEVOM01sOE9hVHgzc3pFOUZFMHRQTWhmTjFwclVaSGJ2RzZNTE1wQmRteEtkU2Fma1lHbUZDZEdaNWxlOUJseUVFeDRkMkROUi1uY0xmdlFOVA?oc=5",
+      "tanggal": "2026-12-24T06:18:43.000Z",
+      "sumber": "DetikManado.com"
+    },
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "PKB Kotamobagu Bersinergi dengan Pemkot dan Gereja untuk NADI Kota",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPeEtjM2RzNFR4Ym5uOFY0QnJFM1BXT0xySkVKQmtsTFE2RlRLdmNsTFBIWGw5RHpZS3p4RzNPQzRsVmVld0pBVGprLUU0WVlXU0VCSERmVnB6RnJVMEtmQnRXemJmTUJ5bDNINTItclhKbmltVzd2QmozQVRpeWZFQWtxQ3AtbmNseGJ0ZjE2V3hZOVV5MUhfZWI0U0xpMjEtbVRpeXFobw?oc=5",
+      "tanggal": "2026-12-24T06:12:57.000Z",
+      "sumber": "totabuan.news"
+    },
     {
       "cakupan": "Luar Jatim",
       "topik": "Organisasi",
@@ -13,6 +35,19 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQYXY2U29kN05XVVJESTE1czBjbGhTY2dpRTJwSTl4bS1OcW9IaWt4TEZ5S1RuVmZNNzQxaFRxeDlfdUJpWTNXY0FvOUtFSndBaTNFRlVGZnduWTROQVNKYUNSU25rN0F1M1FmcVB4V1dUWW42cHNBQldXTTRHOERtekpWWFJWQ3daUm5HcmMxS1E0UXZKS1JEa0NrblFyLVpPYzlNMlc5MlhPbXQyOWh6Q3YxZGJ2cnRXS2ozeG1QdXdDdTRfYjhF0gHMAUFVX3lxTE1ycUxjLXEwQm9WLUtMdHZMMDRUemRQVjFLS1Z1UHBRV2pYNVdBMm9kV2dTUzVrTlhWdTJ2TVVUc0l1blJvb0pyNnppbXpRVnF3ZWlXQWI0aHRHVTNWeDRmS3pPTGhlbGdQMHNkQ05UM0ZBS1ZIN1RlRlI5ZE1qeW9IZE5BZnVRN1lacm95b0Z3bUJXajZ4NnRzc2tHYm5JYmlzN2VEajk0RGNhNVNZUDZfT2F6TEZpX3poMEMza1g3QVJ5YkpGTzlYT2txdA?oc=5",
       "tanggal": "2026-12-24T05:35:00.000Z",
       "sumber": "Suara Merdeka"
+    },
+    {
+      "cakupan": "Jatim",
+      "topik": "Pendidikan",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [
+        "bkl"
+      ],
+      "judul": "Revitalisasi 50 Sekolah di Bangkalan, Politikus PKB ini Minta Dispendik Transparan",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNE9RX212V0xadVpjdnNPN1N0YW9uNzdXdW0wTURYRFdZT1lYYnRSZGdWSjNRcDVONThuY3VzRVFGVUhXeUpOLXc5c3ZHelVMbzJteHplMl8tMm41WVNkYUIzak9BNk9kR2ZJbkpzTm5JZWl1SDdncFNKdEU1OGNHRFA0V0thY0s3bEJaemlqc2xYRnlGYlhFRnBraVhfcm90TEl4UDIwTExxWk1BVXNRNDJSN3RUdDNpemdfdzFVdWVoUQ?oc=5",
+      "tanggal": "2026-12-24T05:34:00.000Z",
+      "sumber": "BANGSAONLINE.com"
     },
     {
       "cakupan": "Luar Jatim",
@@ -2291,6 +2326,10 @@ window.BERITA = {
         {
           "sumber": "RRI.co.id",
           "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNcDJ3SGlsWnJ0QTlCaHRwLU9IV0E2U2JiN3VIbm9nZTYxdUJ3VmV3U216UzdCQm5XT1hQWkc2UnE1VDZRcFV2ME0tX251bUhWbktkMlBlTTl4bk5XaTZMeE5XOWllQll2Y2ZaSDlyZk1adm5seEFnLWlobkZuVUFFTW1ubGwxbVJTbHBfZWYwemlTeW5ldDhCWmJPRjhUVk05cG1JcWY5aG5na1lzU0UydGFEVGlfTHllekxFaTJVcVFpU1NaUmkw?oc=5"
+        },
+        {
+          "sumber": "iNews.ID",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPbWpLakdXcy02Uk1QVmduQmFXSXJKVkxVLURqOFJkRHlZOUxRSDZVN0VxZUtXQkQwdU5uRnl5Q211YjhQTFpBVk1SazlwbkcyeUhjT1dCT0RGSnJoOXlvdGZWZXNDZE90WEc5ZVVwX1RTeF9sWFFnWjlEVFlxVEtSZDBubUpPOG9pRGt6TGxjRlVsdlNFNi1FWWlmV3otNzR2cWVsWEZNNjZHUC1XV09CRFR5bzZtWjhUZ21mU1JFUzUzem9WWGxlTVc4aU_SAcsBQVVfeXFMUEswNWtNOGx6ajZRU2RLV3BSVmRiWDg0U2hnRWJ6YXVrSHB6UG11ZzJVdUUyMHk3WGZGdmkyWmpURTBwTWF0NUFLcnR1ZzFQMloyRk1aYlhrbXExZEYxZFYtXzNPaUNHNHJwbzdsMW8xOGlwN2Vsc3pMNXZaVnNrbmI2YmNQREVLTE9sOG9qZlFZbU03UTdpakFkRG9LSWk3bUlyTW56X1BjdHAtbFZQRVdpYndIZ2ZIenp1eUhaZ0RYZE1LVklfM2REN3c?oc=5"
         }
       ],
       "dpc": [],
@@ -3047,30 +3086,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNd1pqSExPeXM0RTlTWTR0TnBxLUI2Y0xBOHVOLXI0eGdWVDdwdDJsekRCWVNERl9DNVlYOHVDUW1Ldk03bEpzc1VIV01EaXZFd1JESmVxOTM0ek51VHVpVFRiRGZVQ195bjVPbFR6ZXhHMjVVek1hdVdaMnU5N21rWmtIZkNMUzZRZlk4b0lMUHJJYXR3N0VvZG9Nd1d5UmVGZ3c?oc=5",
       "tanggal": "2026-12-17T06:54:49.000Z",
       "sumber": "jurnas.com"
-    },
-    {
-      "cakupan": "Nasional",
-      "topik": "Pendidikan",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Dorong Pesantren Hijau dalam Transisi Energi Nasional, Fauqi PKB: Pemerintah Harus Berperan Aktif",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNQTd2V2VlQWpUV19fRzJ0bUQ0M0JacWFVRk5XeUprVTI0d0NoM2ZZWHNqZ0hudzNpS2Z6NUkyNlh4RGNPUTlKcXRYN0dVTDVlOTQ1SW1MQ0tpVUVJb3k3ME1rVmJ6WmkxR0NyWjdXX1dzdXhRMjJoVVVzVDB6c0ZCYm1ES010d0xSNi1yejJaWnR1dU9WTHhEc1NyTno2X2xoM0kyWHdjaV9rUUJXWG4yeEtIVHVVS2RwQkVta2pqVkRBZC1yMm85eEdERFJjdw?oc=5",
-      "tanggal": "2026-12-17T06:39:47.000Z",
-      "sumber": "FPKB DPR RI"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Legislasi",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [
-        "mgt"
-      ],
-      "judul": "PKB Sudah Ajukan Pengganti, Kursi Ketua Komisi D DPRD Magetan Masih Lowong",
-      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5SZXM1elBUekhhZXJyUXZxT0d3U3daU2ZENGYtME9ncFV1LWpOMlNPYko0TnZQSnRDa1ZJbVpyeTZRcEo1?oc=5",
-      "tanggal": "2026-12-17T06:33:26.000Z",
-      "sumber": "JTV Madiun"
     }
   ]
 };
