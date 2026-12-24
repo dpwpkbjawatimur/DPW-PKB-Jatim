@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-24T15:45:40.429Z",
+  "diperbarui": "2026-12-24T16:39:32.479Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
@@ -2868,28 +2868,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQQ2VpWVdGSTFYbkJGck1WOGhremRqRW01bXlyNU1HWl80WmxlWXJ4aGcyXzk3YTl4WVJlYm12R3BndllnelRmU0xXY1I4bUpuU0ttYnZEcEQwWlppMGRWSlA3TENWbFM3ZVg4SFZZR0dPMHdCcGowX2Y0blB0Wi1wMTVyRDZ4WlFjWl8zMU0zVlM0SFNWVVNXVzFtYkhqWUtzY091QjUzMmFQcTZLVWVaR1ZtNFB5WWJDSWc?oc=5",
       "tanggal": "2026-12-17T17:16:13.000Z",
       "sumber": "Jawa Pos"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Ekonomi",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Mencekik Rakyat Kecil, PKB Minta OJK Evaluasi Bunga Pinjol",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPUmtNV01oWlZFUVJQQkxSa1QxMHJldkdNdlRGVmNpMFphQ3dDYkFhNWswel9ZYXdvMlF1c3N6aVFYTUdXRG53SnEtS1pqNXdRS0Z1Z1dlNFk1RTh2WHRCZUxKVnpTRW05eFJhdGtMeDZxdEJ6WFRqMXZhTTNRSmJxX1BCMFZTX25UdHhiOGNnU2VCT202MHJiekZJT01rX1Jz?oc=5",
-      "tanggal": "2026-12-17T16:16:00.000Z",
-      "sumber": "jurnas.com"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Legislasi",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Fraksi PKB DPRD Jatim Soroti Ketimpangan Harga Telur dan Pakan pada Pembahasan Raperda Hilirisasi Peternakan",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZS1USzN4Z0FselVyTDNXM19CTUhTM3FXdl9aZmlLN040akNtNkJEQnoxdGJoQmRibFowWDhYUzAtcW93Uk04YWdWc1B4WEF0eTE4RFNHLS1oWUZEbUtKM0ZsR2hMWFpBTjlHUUp0YVJSbzNSZUs0ZklJRjZCall4UWVzTmRzTnhpOGVmbWE4enBxNV8xTjF2YWZyMFZMcHl6UWFZUVlSVWVEaGtYeEJuZGluTEZ2UDJZOE01RW41MUlLS2pGc1Iw?oc=5",
-      "tanggal": "2026-12-17T16:00:02.000Z",
-      "sumber": "TIMES Network AI"
     }
   ]
 };
