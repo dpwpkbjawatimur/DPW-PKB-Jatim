@@ -1,8 +1,19 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-24T10:45:31.002Z",
+  "diperbarui": "2026-12-24T11:38:54.977Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Organisasi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Dukung Gerakan Nadi Kota, Neng Abidah Ajak Kader PKB Turun Tangan Rawat Lingkungan",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPOFRIWlFkUmpVUDMydWt4ZFRDRG4yeEZDcndnSU9fTDZkSzZZV2JqYlo0NkQwU0lmSjljUTQ2REJFa2lIejBqUnhQU29Gc1lDSXBXX29xQ1lQN2JPQ2ZCSnlMeHFCaFV4RkcwZ3pFUWp1VWY5QkJxcEVuV2hkdFBQV2lkT3hJdi1fdHFidG5WdzVadVYta0hRdkRfcUk4RTZuY1psbmZlNTNXZUhQc1pJVmY4RQ?oc=5",
+      "tanggal": "2026-12-24T11:12:00.000Z",
+      "sumber": "Liputan Jatim"
+    },
     {
       "cakupan": "Luar Jatim",
       "topik": "Politik",
@@ -2870,6 +2881,19 @@ window.BERITA = {
       "ringkasan": "",
       "lain": [],
       "dpc": [
+        "bwi"
+      ],
+      "judul": "Kecam Perundungan Remaja di Banyuwangi, Ketua Umum Perempuan Bangsa Instruksikan Pendampingan Korban",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNOFcyRHlWX0t4aHRSM1A2ellxQjdDMkRKaVE3LU1qTGY1bTNPaWNCeWVuLTVtZWVJWk9YNDRhVVRtRkprZEJmR0JLeHU2cE5jbkdoQzhadUluS3YxaFcxRVlmMWx0bDR5Um1JdnBHWGJBUWgwWmVGY3hNREtqZ2tSeGN2V2U5RHdGMWpPM01aQjdaZzhHdFd4MzdVYXllelg3Y1NNLVFENHBzaUZxWGtEbVA3N05hVGctN3lXY0VCeHQ?oc=5",
+      "tanggal": "2026-12-17T15:00:42.000Z",
+      "sumber": "beritajatim.com"
+    },
+    {
+      "cakupan": "Jatim",
+      "topik": "Kemanusiaan",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [
         "kdr-k",
         "kdr"
       ],
@@ -2964,110 +2988,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOeFlwRTZUSHNldHUtbl9TNFk2X0hkeGlyX0RZNVBQREQ2NEdpSHJPYUpqMGhWUUl1c0tHSlZWWWljNl9nTFZrbzQ2LVFSdGo0dEZ3MHlRZjdjc05kM044cXBtSEhZZTZSS2Jvakk0eFM0Y0pQaElaTG5QUDVrVzNBNzU3bEp3U0F6dkM3YVdtSjN4aGdOaW1hdV8zZ0JFbmdYZnpBeDA1NERIa2tfdW5vclNsUGVEWGVNOVRKX3h4bUJBdURyaFdKQVpWWkxpOVVuVjVHMDBaUDJYTlhBTUtyNTRrbnI?oc=5",
       "tanggal": "2026-12-17T11:47:42.000Z",
       "sumber": "Monitor Indonesia"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Kemanusiaan",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "beritajatim.com",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNOFcyRHlWX0t4aHRSM1A2ellxQjdDMkRKaVE3LU1qTGY1bTNPaWNCeWVuLTVtZWVJWk9YNDRhVVRtRkprZEJmR0JLeHU2cE5jbkdoQzhadUluS3YxaFcxRVlmMWx0bDR5Um1JdnBHWGJBUWgwWmVGY3hNREtqZ2tSeGN2V2U5RHdGMWpPM01aQjdaZzhHdFd4MzdVYXllelg3Y1NNLVFENHBzaUZxWGtEbVA3N05hVGctN3lXY0VCeHQ?oc=5"
-        }
-      ],
-      "dpc": [
-        "bwi"
-      ],
-      "judul": "Nihayatul Wafiroh Kecam Bullying di Banyuwangi, Instruksikan Perempuan Bangsa Sambangi Korban",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZ2t2MXQ2MFZXX2ZPS1lGVDJoMWFJWklBY29qc0NDT3JpMmUxb215X1JVMFYxVDhvLVVEQmFfZ0ZjZU1DbExRWHlrOGFyVEVqVlViMnY3VkZwZFFPOWpHT0JYQmV2RGg4S2ljQjNzblBEZzNyTDZXMWdQNUhCbjVkSHpHVi1uSEplLWt1WGprVVd3NC1SZ2IyVnY0LTQzalBjN0Yyd3B1bGZYb0h0NTR2V3RsbHZqb1doVVdF?oc=5",
-      "tanggal": "2026-12-17T11:33:00.000Z",
-      "sumber": "PKB.ID"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Nasim Khan: Integrasi Data Jadi Dasar Kebijakan Komoditas Strategis yang Tepat",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNM0dUMHB4dEFxdWtfMjM1dW1UM1NxNVJJcG5xUk5qY0kyREhfSmdsUmhNRVlUY3l5OEc2UFVwVkpYWFo1OWRJZFIyODdIb0hES2lLazAzYkNtV0NkQTljWXdwbDJCYklTaDV0UlRTQVcwYXZMYXZwT0lkcU1TeDYyTkpqSS1KV1pfQW9jY3VpTHhIcTlzRjRPUEwtVURDNTNpSjFXT19vMndDVWJ5ZlE?oc=5",
-      "tanggal": "2026-12-17T11:29:18.000Z",
-      "sumber": "Media Nikel Indonesia"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Legislasi",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Transfer ke Daerah Turun, Fraksi PKB Minta Pemkab Klaten Lebih Cermat Atur APBD 2027",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPT3dfUUdUQ2RDSFM0SUZScjNMOGVTck1lTVhodU56MGRNcWV0R2lVOG0tNURFeWFJRlhDTFZQUUV5WHVxdFRib1dyTXRFMW1HVHI4SHo2NXotMzdXZ01MRm9POEVRdzhYTFFhS0RoblFrR2duaVZLMnpVMVZFNEVueUJUTS1MbU1KcGI2aC05eElsUjRDUFRvTktZRVQxTWdQR0p1LXBSS3BmTTBsY2dLYkdhaTMyNHdSYnVub2RmV2MxUTA?oc=5",
-      "tanggal": "2026-12-17T11:24:24.000Z",
-      "sumber": "TribunTrends.com"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [
-        "mgt"
-      ],
-      "judul": "Tiga Bulan Ketua Komisi D Kosong, PKB Magetan Klaim Sudah Ajukan Usulan",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVHJYcVZRdEZGNFhmWmk4a0xjUlNic09SUEtsQVhCZnBjVDAzY00yRXJWbmlUVUZ3M2hTejJWazY1d0pUQTZzQmVXN2s1NHlXUW1RdVRIYV9WVmxZcnY2dk5NcHBDTnNIRFlQNGg5bHN5TjZHZzBLMjlkSXdWdlhGV3pHeVNGVk16Ykl2Z1YyRm84QTAydFdR?oc=5",
-      "tanggal": "2026-12-17T11:08:00.000Z",
-      "sumber": "Nusa Daily"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Legislasi",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "republika.co.id",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWExuMk1wNXVFMVQzVUpVdlFlbFFrWnRfaTVxeUZlSVd5bEk0eUNqRHAyX0Q3dlh3eHZJNnJDaktwNWY5bHNYb2M1ZWhiMXlHSzdaTV96MjdqWkV0aXJsRXZhcVdZVVphXzJnWE5Qb09JNWRGZ0FrM3dwdTF1WDVuZXVxRlNIeHhIdmx0WGZpMnZpYW1xaGhLV1dvQzlXdU82RDJkdS1leW9rZw?oc=5"
-        },
-        {
-          "sumber": "SINDOnews Nasional",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNMjZ4NGdiV080LU56dDh5TUJvRWs4ZWxfeEs3MWx4c3Q3MncyNTFzS0o5UVM3NG15WDJFRlVwa3I1dVJISDhqLU01eFlfYlRTRF9PQld3ZDRyTG56azJPSkVuRUd2NkJZTXlFS0xXU2tSRGJ6NlJOTVlOQWRKdHBrRVJTZE5sQS1KVjNUajZYdnhUWW9zSE9vTXRCQ0IzWE9MOUJRUjhZdW5NdTZuaHlCVzE5b2RkODZyZXfSAb8BQVVfeXFMTkhYYWhfU1pvMFF6U0Z5em9ScXdfMW9vZkJZdy1vSnNnZlUwbGRDUVBpQnR0TWpHbTU5T2lqWHVqZ0hWMTl0cE1Vd0JHYWp0dlZ0aU5kT1p0LUNBN1pLRU94eHk4T2I4bkdIT0ozV0J1VlVNLThyV2hoOGJya2V2RXZTX1prQ1VveEFwQXhia0ZKZlZlQTFTUWVKU1FpZXpUNlZwdkJVU1RsdlZxZXdINHdvbGxDMkEyakhWakF1NGs?oc=5"
-        },
-        {
-          "sumber": "RCTI+",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUkNvTmNBb1pWQlNtOXpPaWtETy1feXJMUGF2LVRNQ2dnWGNLRHFxamdyRnloRTZrb1QzTjVQcS1rS29HNTZCdmotekttSGNpdjJoci15XzlJQUFTcV80dkRBcmlUbGJTeGw1NE1hVEhCZk53SkU5V1Jac3c0VENENEdaMmliSFFkdmFaTnVPbGF5M2JHWVEtZFNaS3h3Q1RrTnlPY2MxaVY3YkdBY2pNZmRtcm8?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "Nasim Khan Dorong Penguatan Daulat Negara dalam RUU Komoditas Strategis, Jangan Sampai Kaya SDA Tetapi Kehilangan Kendali",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOZEdGejBjdUJEc0lCeW1DSnE2ZTlhc2QxZ1dWQ05GTUJ0M0NEUHB4ZXh2eWQ0Q2kzR203YzRncFNheVd3Si1tdTk2Tng1SFF4OXVQd1d1SkU4RVJmWk5ORzFTRnNVMFVLSEEyME1pVW5KTTFnbXp0RVhucVZkblN3SzFWZTlrTVRTTHRQTU5xZGR1TnY1dU5rLTVPM0p4MDdXeGstcDNfWnZtaGVMNEVUWjlmQTRwbUh4T00yN2NCa2pOMW9aMFBKZWVyRU52TDZOeERONjAtcWZVRkFkNVQweXhJSQ?oc=5",
-      "tanggal": "2026-12-17T11:01:02.000Z",
-      "sumber": "Harian Bhirawa"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "PKB Soroti Pelaksanaan APBD Klaten 2027, Jangan Sampai Program Terlambat dan Tak Maksimal",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPbk1ESUIwN1J3U0hhMmZnMVk0WWsxcDRwZlRSNU5OX09rSldYc0R6M3ZPSExuajVLaWFtczRBM01YOHFheHdQQzJlekdmaVBWOXNlS1JuQU5PYjI3SDlSbmVXV2syVklRcmtJSVFBSFB0MHlVbEV3aWdtV0xqYU0xdy1RVU1GRnVubXJYMlZjRTFheHR4aVBhNkNUT3JqUXZLZVBJdmRTMDIyd2ItODI1eDVvYk4wVF9rbTRKZktpVzJsUkM3TlhTZlpn?oc=5",
-      "tanggal": "2026-12-17T10:54:03.000Z",
-      "sumber": "TribunTrends.com"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Ekonomi",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Kompas.com",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOU1QtRjV3V2laUk9VV3RCeFYzcDV2bS1iU1Y0T05ha2ExbmhEZFVJOUkxbGJkcDkyUjN3OHZfaldNdGxqWEFFeTVfTjM2aEYzbnBCZl9sYVhNOHpDNGcwRklDeHFvQjhYODZrd0lBcklIV1lHY0dHT2k4VS1tSnFMWWxaTEV3TXJuZTQxdWVxWVNBQ045am82NDBNQk5GNUwyWTV1NTYxRUhEVkZWUllhQnM1bw?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "Sekjen PKB Tantang OJK: Samakan Skema Bunga Pinjol dengan Kartu Kredit atau Tutup!",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNktnbHp3Qzdidk5HcGVUZW1oTnZXWVppTW0yNGxMSG5ERXZGZVBPWlc0ZU1BNkRxVk1yTm1hbmZsZVNGaGlodDhaUFZ4Ql9Xbjdya2xZdDlFMzJZUnF0LXBPVWpQY0l0dl8yRktBbVVDTndXV1l5bVI1LURmMmcxR29OSEQyaVB0enI0clVmU0l5RzNUekhzbVFlRVNDZ0pXcTVuV3lHRjNodXg1Mjd0ZmtFanl0Uy1wekE?oc=5",
-      "tanggal": "2026-12-17T10:51:12.000Z",
-      "sumber": "FPKB DPR RI"
     }
   ]
 };
