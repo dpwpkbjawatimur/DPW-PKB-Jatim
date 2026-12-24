@@ -1,8 +1,30 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-24T01:55:19.969Z",
+  "diperbarui": "2026-12-24T02:44:18.863Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Jelang Natal, PKB Kotamobagu Turun Bersihkan Drainase Gereja GMIBM Pusat, Gandeng DLH hingga Jemaat",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPYTI0eHFUMGV6X0d3TXJ2NVZzUlRYZHctakhvN2VxODAwR2UtM1lzX3ppODFRWmF5SUdzMkV3X3pid19nQ1gwVzhjaWJGVTJMZ2J3c3RhSzNWbnZ0NnpuczZNQ2pnRUt4Z25xN1R4YWxyUmE0OG5Ub3F2YWRvVTZDbGVjWXByTHp2c1dXQkJmaHZnaVVpeUs3Q0lKcDlpOFhFZ3J4S0hrMG92aEhSYm1jbVpUZ0s2TnQ1cVlhSW56aV9KQVk3d05xVHlrN2ZMUWtXLXc?oc=5",
+      "tanggal": "2026-12-24T02:02:05.000Z",
+      "sumber": "ProBMR"
+    },
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "PKB dan Jemaat GMIBM Bahu-Membahu Jaga Kelestarian Lingkungan Kotamobagu",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZi1MNWd4ZGtoOThjUWhITUw4ZjBEcTlhOEdkSWFzOF9kY2V4VXJJc0xZMFlDTGItNGR4VXZIbllRVFZIZHlrcVY4QUNMeW12azdDRW9KWUlycldScUNSbXl0bWtjS29mUGtRbm9TS2FuVmVvRTdobTZ1Wk5FcXY3dmNHcmdXMTNybTFRMEtJaXVZWjAzVmxXRHNRQWNWRzczXzFabF85YUk1UGRnWTlz?oc=5",
+      "tanggal": "2026-12-24T02:00:44.000Z",
+      "sumber": "DetikSulawesi.com"
+    },
     {
       "cakupan": "Nasional",
       "topik": "Ekonomi",
