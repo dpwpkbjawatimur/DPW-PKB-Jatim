@@ -1,8 +1,32 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-24T12:44:33.767Z",
+  "diperbarui": "2026-12-24T13:51:58.494Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "PKB Kabupaten Tegal Luncurkan 17 Mobil SEMAR, Siap Layani Aduan dan Aspirasi Masyarakat",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSG5RNWJZY1ZzSGc4eXhmM0E2Y3RPRFVxdktvNk9vRUVldGZvc09yTThXZk83YjVfSGM1Mi05SVR2UVJGNjBQc0xKVXpvQlJnNkg0LTNfRldnTE80N3RQUGdXNm83a2ZOMVBnbmR4TVBKcGV1eFl4MmxwWjdqdVJJTjlXZ3Z5Unk1aVZWZWpxai1rSVNtaThyaVp6aGRjQzRzbjFRX0pfMG1mNlBqcmJMZ3FEN3Y?oc=5",
+      "tanggal": "2026-12-24T13:20:24.000Z",
+      "sumber": "SMPANTURA"
+    },
+    {
+      "cakupan": "Jatim",
+      "topik": "Legislasi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [
+        "ngj"
+      ],
+      "judul": "Semangat Penghijauan, Ketua Fraksi PKB DPRD Jatim Salurkan 1.000 Bibit Pohon kepada Relawan Nganjuk",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNGw0UVg4SUQ0dzV2YkdKcU13SERpazRLSEx1ZTlyZlFRdTktTHhiSGYzbnR1MFI5cExHZjdYc1RzcFI4djRKOHh1OEg3c2QwaXFNVl9UbFd5TWdUblRCNjBiaG4yT2dZVVdwQzdWMC1FenIwZ25TOUlVOEE5cEZjNjlSS1NNNVRocnBwTldqVlEyXzhNRHNfN0RjQkx4M3BoOWNwNDVIZGQtanJxMzgwemJmYkNqSV91VTg1QzBHcjNrMmFBRFFiTQ?oc=5",
+      "tanggal": "2026-12-24T12:43:00.000Z",
+      "sumber": "Liputan Jatim"
+    },
     {
       "cakupan": "Luar Jatim",
       "topik": "Organisasi",
@@ -2961,30 +2985,14 @@ window.BERITA = {
       "cakupan": "Jatim",
       "topik": "Kemanusiaan",
       "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "TIMES Network AI",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQeFFmdWVsZnROSF81Y25EeHdWdWdKRE40R0I5U19yb0FrMWdXX2xIb0c2RFNvWFU2eWNxckZaSnZKTVZNQlJkeXJEdVVtMTdSTXpNekhLdUwxUmhKQWVDWGp1ZmZZTVNjOEdhVHpWYThxdkRCWWZCUHhMN0E3QzVWN3FFNWg2Z3JibUJ3cEJnNUJGUVl4SmdXNXdPT0JaQQ?oc=5"
-        }
-      ],
+      "lain": [],
       "dpc": [
         "bwi"
       ],
       "judul": "Kecam Bullying Pelajar di Kalipuro, PKB Banyuwangi Siap Kawal Pemulihan Korban",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOd0VLVUt1U3JDWlNtTVg3bVI5aGkzNXdINm5sRmVKRTgxdW5aMDlvTTlmeUJNajRZbnhqRnlGdzFYOUo2cm1hYUlERzdZR3pqekRuNkQ2LVNsYlJMc1lGNXpkT3RzV1hPb0Z6QXNvNnFQSUVjZnRxb3pxaTQ5QVhwR0RWSi1vdFB5S3FxNXR2WVcwR19rZHhKRElBT1pqX080elVpM0dJVTFGWkFwR0JSbUxXWWdKZU55b3BoODJraVVsWUgzczE5di1R?oc=5",
-      "tanggal": "2026-12-17T13:21:00.000Z",
-      "sumber": "TIMES Indonesia"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Perkuat Struktur Akar Rumput, DPC PKB Kabupaten Pekalongan Terima SK DPAC Se-Kabupaten dari DPW PKB Jateng - radarpekalongan.disway.id",
-      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNT3RKUGczek1NcGw2eUc2RWJacTM4dDRKRnNQWDQ0b3JxZnBXeWI2Tm1TV0FvN1FybzRlY2JQbHpiYjBsS1BkMllzcm5IR3l4MlFvSzdubm4xX2owd25hQjFGWF91YlVSMzFieV9KdnZlel9HZ3AyQjdJV0laR3FZbU5XeWhsSXBtRnNaYThyN0R2NTRfcjRnZk96OXhtS183bjUwSy02bi1CdnBlWFUtN3Z6Y3FneUZrVGpaVTREc3pSelVJemxLQWFvWWlMTFpJbEdLOEVfdkNnV2lyWFBJbDhEWFN5VllINkVFbDB30gHkAUFVX3lxTFBVUFExY3FvLVVvNG0wcXl6YjdRTjUzWXN2NEsyLW5KVW9Vd2U3elNpalFKQkJmMlgxRTVwdlhhSE9fWWpzb1dhc2x4Q3oteGpDbU1wSHVOYllYai1pU3BjbDlhWHd2Zk51S0UzNUNuZlk0bzh5UmpWMTZ6MnVRX0ZqU2t3VEg5SlFKa3RhSmlVQmkxSEVzSmN6dEJCamoxYlpkVF9rVkQySWd4N2tNUzFNbHU3RFc0SVl0bGk1c2gzdjV4OGNKSEJQbXJTNUE1U0FuLUxBMVp5Y0ZBQ1B2MzlvTXZHag?oc=5",
-      "tanggal": "2026-12-17T13:05:00.000Z",
-      "sumber": "Radar Pekalongan"
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQeFFmdWVsZnROSF81Y25EeHdWdWdKRE40R0I5U19yb0FrMWdXX2xIb0c2RFNvWFU2eWNxckZaSnZKTVZNQlJkeXJEdVVtMTdSTXpNekhLdUwxUmhKQWVDWGp1ZmZZTVNjOEdhVHpWYThxdkRCWWZCUHhMN0E3QzVWN3FFNWg2Z3JibUJ3cEJnNUJGUVl4SmdXNXdPT0JaQQ?oc=5",
+      "tanggal": "2026-12-17T14:00:03.000Z",
+      "sumber": "TIMES Network AI"
     }
   ]
 };
