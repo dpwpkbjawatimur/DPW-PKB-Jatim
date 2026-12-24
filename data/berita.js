@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-24T16:39:32.479Z",
+  "diperbarui": "2026-12-24T17:34:00.816Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
@@ -2762,6 +2762,20 @@ window.BERITA = {
       "sumber": "Media Nikel Indonesia"
     },
     {
+      "cakupan": "Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [
+        "kdr-k",
+        "kdr"
+      ],
+      "judul": "PKB Kota Kediri Bersihkan 300 Meter Selokan di Bangsal, Tindak Lanjuti Keluhan Warga",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPTzNncFpMS1FLNC00cE5tLVZiQ0J6R2Y2UnlldmlxV0x1NDBMdzdmUTlFRWhsb1JSbE5kSm5yeVd4bXc2QW9JdkRGWUdRTjFKUU5RdE4xLVZsRGtRWVAtT2pHRnlUNTNUdnRvQWJyYmFsaXFpRV9zOVBtb3dkUjVtZDV6V2dBbDRORFhnVGRMOHphbXVnX1hpWEI2bnJhaVVsWnRNY2plOWsxT00?oc=5",
+      "tanggal": "2026-12-18T01:51:08.000Z",
+      "sumber": "beritajatim.com"
+    },
+    {
       "cakupan": "Luar Jatim",
       "topik": "Politik",
       "ringkasan": "",
@@ -2838,36 +2852,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNdk5mb3pPUmtyc1pJbERwZFhDZ1dNeDYwVVl5aWdDcnBqZEJ4ZlVnUzdFbkxkelZxbk05QlVGMFVBSVhRYlpteC1Wd3VSZWN0cVhWT2lCS2NZaHFjZ2EzcDlUSHl2UDMzT1p2VV81dFkzQjBBOVREZmh5RGhQV3A1TElva0dYSnlYTVVlS3QwQURySjIzbkJOZFlhSFdqN0NyUkJvdVp1V3BEa0c2?oc=5",
       "tanggal": "2026-12-17T23:30:00.000Z",
       "sumber": "rentak.id"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "beritajatim.com",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPTzNncFpMS1FLNC00cE5tLVZiQ0J6R2Y2UnlldmlxV0x1NDBMdzdmUTlFRWhsb1JSbE5kSm5yeVd4bXc2QW9JdkRGWUdRTjFKUU5RdE4xLVZsRGtRWVAtT2pHRnlUNTNUdnRvQWJyYmFsaXFpRV9zOVBtb3dkUjVtZDV6V2dBbDRORFhnVGRMOHphbXVnX1hpWEI2bnJhaVVsWnRNY2plOWsxT00?oc=5"
-        }
-      ],
-      "dpc": [
-        "kdr-k",
-        "kdr"
-      ],
-      "judul": "Responsif Keluhan Warga, PKB Kota Kediri Bersihkan 300 Meter Selokan di Bangsal",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQQlpHQ0NYc2lKSF9jMkFqNU5tTGpYZFI5YnF0LXVlbFhDWmpWVlN5RFBBalNEQTBJekc4OTBBVGtVejlfT3I3VkJNdmMtem9raElURTFEMzY5MDBZbkU3bXRKdHNrMzk5NElyN0lYcWlPYkdVcHZ5X3Y0MlZLTmNmU2ZrSFFiTDhXc010TlF0RFEzRnpIM3oyZnc4TTVXaENSb1NyWmdn?oc=5",
-      "tanggal": "2026-12-17T17:30:14.000Z",
-      "sumber": "rmoljatim.id"
-    },
-    {
-      "cakupan": "Nasional",
-      "topik": "Pendidikan",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Muhaimin: Pesantren Harus Lakukan Revolusi, Jangan Normalisasi Ketertinggalan",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQQ2VpWVdGSTFYbkJGck1WOGhremRqRW01bXlyNU1HWl80WmxlWXJ4aGcyXzk3YTl4WVJlYm12R3BndllnelRmU0xXY1I4bUpuU0ttYnZEcEQwWlppMGRWSlA3TENWbFM3ZVg4SFZZR0dPMHdCcGowX2Y0blB0Wi1wMTVyRDZ4WlFjWl8zMU0zVlM0SFNWVVNXVzFtYkhqWUtzY091QjUzMmFQcTZLVWVaR1ZtNFB5WWJDSWc?oc=5",
-      "tanggal": "2026-12-17T17:16:13.000Z",
-      "sumber": "Jawa Pos"
     }
   ]
 };
