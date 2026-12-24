@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-24T03:43:07.446Z",
+  "diperbarui": "2026-12-24T04:45:44.634Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
@@ -1594,7 +1594,12 @@ window.BERITA = {
       "cakupan": "Luar Jatim",
       "topik": "Organisasi",
       "ringkasan": "",
-      "lain": [],
+      "lain": [
+        {
+          "sumber": "BeritaKalteng.Com",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSmNUZkItY1pwekh6RWxPVTJIX3N4LTJrSUJLV25oWXZjVTZkTUVzQWlhbnRQeWI4T3F5YmliR091QVdtLVVBWlp4c3lrZnQwTU5kZndVQVdydk9vMm5GM2kyU1g1TG1ZYVZ3S0J4X2NSMXJrMDRtYVo4cktRc1FCWGdLQzJtemZwT3oxN3Z2clI3NDNSdWJJSWk5WU1VUQ?oc=5"
+        }
+      ],
       "dpc": [],
       "judul": "PKB Murung Raya Gelar Muskercab, Konsolidasi Internal Jadi Modal Hadapi Kontestasi Politik 2029",
       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQTm5GdW1VeUhoU0x1OEZVNXZmc0JscWxfemV6Wm1YMDY3X0xMWUZTY2xVbzl0NXZ5dDNEclBrcW5DenphcF83X19iZjhpQkJsQk1keU1GX0U5Y0tQYmFrcHpSWDVVTmdCYUs3YVE4MTI0MHl1a0xGMEZFYV9oNW95QlIyQ0R2SEZkWkJ3S08tTl92enhjV19HMjZsMWVVa3ZJRkI2Y1czeDE5RWRLY3RSSk4zdzBpNm5BWDN4LWtJR2k0MWkwTC1xVEdENTYzUVk?oc=5",
@@ -2260,6 +2265,10 @@ window.BERITA = {
         {
           "sumber": "Tribunjatim.com",
           "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNOEpXTTZYeUk1YzVhcUljOVptanhKOTZmSV8yY3pydlAzODRMaTF2a3IzVnVBRGI3NXFRMkFjeVVyZUx6a1E2eGlkWXJJSkZaQWpkVEY1c0RhTzZOOEVSNkg1a1JNMXU4MHB4dHY4b3RWTEhzMURyMFBiTVFPYm5rQVBUX3YwVnFHS0JaSVBhbTZBNW5pMjN1QlF4Vld3UnJoZWd1ZTVNTUt3TzhBNkxna2k2eGw4UHFpV3RBUURjdWZVNUM0R3plUTZBUUM?oc=5"
+        },
+        {
+          "sumber": "RRI.co.id",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNcDJ3SGlsWnJ0QTlCaHRwLU9IV0E2U2JiN3VIbm9nZTYxdUJ3VmV3U216UzdCQm5XT1hQWkc2UnE1VDZRcFV2ME0tX251bUhWbktkMlBlTTl4bk5XaTZMeE5XOWllQll2Y2ZaSDlyZk1adm5seEFnLWlobkZuVUFFTW1ubGwxbVJTbHBfZWYwemlTeW5ldDhCWmJPRjhUVk05cG1JcWY5aG5na1lzU0UydGFEVGlfTHllekxFaTJVcVFpU1NaUmkw?oc=5"
         }
       ],
       "dpc": [],
@@ -3089,17 +3098,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOYTNoTmZKWGFZUVhCNWszek5mZHZqeTlQbXVTbktLQ0lmSmViNEd6LTRGRlNEbkw3N2Z4WGlOQ2ZaWEJZY2ppQ3RRZGRNdlpTOXJZVlpsSnRGN1FmTUI0SkMwWi1MTXFJRnZiQjZpeDg4bkFPMlFsTUNiczVETVdzMWR6UktxNXBMc3FSX01fNXB3b3EtYzVWRGFFbENjTGtTX1E?oc=5",
       "tanggal": "2026-12-17T04:47:19.000Z",
       "sumber": "Nusantaraterkini.co"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Organisasi",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Partai PKB Kota Langsa Gelar Rapat Konsolidasi DPC-DPAC Dan Banom Dari Lima Kecamatan Di Kota Langsa,",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPUmpBbkpzcThFZlBBUFo4SGI4U0gwaVN5R3RpZlM3VnlkR2R3ZVBLS1dvTFpGU1pzcGtrcFduYlNPRGhidlNPNzlaTFJJamQ1NW81U3BQUVdVSkFvamZPZ3JreEczVnl3VGpTVmlkSVk5RmtHaDFtZUdoN1RKSzFOU1IyVndnSzNZVzhFdkpIa0ZSUTg4SUpGa2NwbV8xWGEtUmpCcFJMN2JWSXdEWkdGdHctU2RveXBEQXUtMg?oc=5",
-      "tanggal": "2026-12-17T04:29:39.000Z",
-      "sumber": "1Kabar.com"
     }
   ]
 };
