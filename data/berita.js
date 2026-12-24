@@ -1,8 +1,30 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-24T06:50:46.863Z",
+  "diperbarui": "2026-12-24T07:58:30.819Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "PKB Kotamobagu Libatkan Berbagai Elemen dalam Aksi NADI Kota",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOWXpUXzY0N2hCUkhIMVg3U2dLMUxWUW1nWXhoYUR6bEUxZUZzUzFiQlNGbU5BUlFRYWF0TUFvOTJseU1PQUxVN0ZaSWhkbkd3NUVQajlkZVlCcFM2elZNN24wNVhrUlpQR2dfM2lVUEZxZXNJNmw5MG9tUVVYSkJRSC1XaExVeW5RMmh6OW82T3pxbms?oc=5",
+      "tanggal": "2026-12-24T07:56:20.000Z",
+      "sumber": "satubmr"
+    },
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "PKB Sula Bersih-bersih Kota Sanana Lewat KiBee Lestari Project",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQcDV3NGVaU0p2dWZlTExUQ1dVNGJVcGtkcHNGYVA0RXBxMWVsSVBqdVVNcEViRG01MHBrT2VBMnFDeVB6TW1STTQ3TkhnSG1PWGlOR01Gb2NzeEZtaHJrOVRTUHBmWDJQejhOLVRrT01uNnZMNklXVjdTTlhqcFZUd29UZ1d2LVpkWExGMWRzVm5EUlIwNE42bVdmbHJtV0U0S3c?oc=5",
+      "tanggal": "2026-12-24T07:37:13.000Z",
+      "sumber": "tandaseru.com"
+    },
     {
       "cakupan": "Luar Jatim",
       "topik": "Politik",
@@ -13,6 +35,17 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQUDd1M20wQ0tEY0J4WENIOGtSWGxIWVVLVnJFc2FjZGtibjNJMUtfOUc5YVR6VFNoNDhRbE16SkpHZmFWU0NuZjVoNmpxd0RNS2RJcFBpd0NDbUVwbXlzS2I3RG1OeVVFSGZZOEVOM01sOE9hVHgzc3pFOUZFMHRQTWhmTjFwclVaSGJ2RzZNTE1wQmRteEtkU2Fma1lHbUZDZEdaNWxlOUJseUVFeDRkMkROUi1uY0xmdlFOVA?oc=5",
       "tanggal": "2026-12-24T06:18:43.000Z",
       "sumber": "DetikManado.com"
+    },
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Kemanusiaan",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "PKB Grobogan Gelar Aksi Bersih Lingkungan, Launching Posko Sahabat Rakyat",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPdjZRUkt5RkttUnlDdjJHV2lQSVowanZqc3ZvR0VqaUZjXy12ekZ4U2tvOTY0Wmxab1oxcHRsbnpDZnpTeEw5QktNQ1Z4Q2pBZVVKS193OWVmVXNoZGtULXVkZG1hdTFkaTNOY1FNR3BqX3FZNjI3LTFxcnQzN2U1bURzMzN3RVI2X1QtcjExenNlWlRrMHowbm9kay1kSTlZVXQ0bDkxdG1rLU5rRS1GZXhUNExLeVlXT3hrNngzMkfSAcYBQVVfeXFMT1pUMlREWUxMMVRLM0t4MFpzZWlxbjZtcEpLRTlFSXhKNlFMTmhsdzFrX3NkZmI1WXhNNUxhQk1nbHJVYVpFZ0NsTmFrcWZLck5NMXR1RFNuNXQwbkd2STRFTzhIdGlkOVNvTXFFTU5CTk51OVJSalFhSGFhTHgtVkZ4Q0EtOW4wZERJNVpfT2JaalQ0bEpLUy16Y21HU3BrYVdKRlNKNGo1VF9LejJpdmpOLUo3YnU3Y0Nscmk4Ql84bkNVMjhn?oc=5",
+      "tanggal": "2026-12-24T06:14:54.000Z",
+      "sumber": "Radar Kudus"
     },
     {
       "cakupan": "Luar Jatim",
@@ -3053,39 +3086,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOc2lScDRqdzk2a1UzVi1yM2pjeWhQVlZLazNqVGptVDAydXEtVGVpRFJPeXI2MGhQU2ZGOWQwWVlqcTdzU2tza1o3VnJLNUR1a09waEFiRnh3bGdWUnM3QWJtQlZFRGVWVi1mNW5odnB4V011cHF2c3RDUDd1bVFfaDNsamplZw?oc=5",
       "tanggal": "2026-12-17T08:00:00.000Z",
       "sumber": "sudut kota"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Kemanusiaan",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Banjir Berulang, Muhammad Khozin: Izin Pembangunan Jangan Ugal-ugalan",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOQUxreGk5bS13ZU13Mklqb1pyYmpNUGh5cEc2dVNWeFVnOWF0ZWhyWDgzSG5pYlVMZVRROGZ1aG9UenNDanlrcnMzTHd2N2hBTUc5NzRaMDRoTmNySHFSV3pkb1dDLTlEOXFrQjZ0X2NKdDVOeTE1Q2I0QTZkQ0dEcWhncF9JakRzd00yMko4TTJLZl9HUEJtdw?oc=5",
-      "tanggal": "2026-12-17T07:28:02.000Z",
-      "sumber": "Kabarpolitik.com"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Kurangi Ketergantungan Asing, Nasim Khan Minta Indonesia Perkuat Kapasitas Pengujian Mineral",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMlZ5VTBYdnRSbDAtdWFXYk9naDdGYjg0djFjS0E0ZWljbXpsOEZLXzI3ZFlkelBud01oZUEydnV1YlhwQnpBMTQ2Rkp4TWRHWXFOVGZKOVJHVlh0d2pWOXdfSXl2WWxRc1AyQTAwd2xrUWJIVXVKOER4TWVJcDF0c3drSGF6cEFTa3RseXJVZk42bVRvRTJMb3lmN3lkZFJ6Z0o1VVd3YmNOT3FkUlcxVzBCYThtc0lu?oc=5",
-      "tanggal": "2026-12-17T07:14:14.000Z",
-      "sumber": "Kabarpolitik.com"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Legislasi",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Iman Sukri DPR: Tiap Pasal Bawa Harapan dan Keadilan Rakyat Aceh",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNd1pqSExPeXM0RTlTWTR0TnBxLUI2Y0xBOHVOLXI0eGdWVDdwdDJsekRCWVNERl9DNVlYOHVDUW1Ldk03bEpzc1VIV01EaXZFd1JESmVxOTM0ek51VHVpVFRiRGZVQ195bjVPbFR6ZXhHMjVVek1hdVdaMnU5N21rWmtIZkNMUzZRZlk4b0lMUHJJYXR3N0VvZG9Nd1d5UmVGZ3c?oc=5",
-      "tanggal": "2026-12-17T06:54:49.000Z",
-      "sumber": "jurnas.com"
     }
   ]
 };
