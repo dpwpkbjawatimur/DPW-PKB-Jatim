@@ -1,13 +1,31 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-24T07:58:30.819Z",
+  "diperbarui": "2026-12-24T08:52:45.360Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Jatim",
+      "topik": "Legislasi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [
+        "jbr"
+      ],
+      "judul": "PKB Jember Kritisi Proyek Median Jalan, Nilai Anggaran Besar Abaikan Jalanan Desa",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxON2lXS3gyci1WRk1WSWlRc0ZoQWNGdGd3OW92Mkp4dl8xVjN6QzUyaTBtQ21abjg0RUxUbm9UaG9lYWE4aEhNR0xpbFplUmhBU1paakVIT1FvZVdBZW5wS0Izam1ySzNMRnlJbFFyTFdOYWlqQWZVMm9TbEUtOEppR3NpcEFHbnpoVnpWbVVPM3hWR1plekJpWmg1TG5MaHM2cWZRUVNzRzFjN00?oc=5",
+      "tanggal": "2026-12-24T08:03:00.000Z",
+      "sumber": "Pojoksatu"
+    },
     {
       "cakupan": "Luar Jatim",
       "topik": "Politik",
       "ringkasan": "",
-      "lain": [],
+      "lain": [
+        {
+          "sumber": "Pos Aceh",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNDltOTdQaTY3ZlJNeGlhc3FTdkdXaWdoUk5lc25rUG5wVVo5azJTWnBUdThFbUtpU1hiT2w2UWFrVW9SWmZHZkRsbWZQaldsa1Bxci01cWdlU1Y0QVJSR3h6SDIxWTUtRlBRYi1IZkRMeDR3b1p0NWxrSkJTREZfQnNCRWJRbTcwMjhYd0Y5OTZEWUV0a3libWh4MXg0c3pLZjFESm1TTQ?oc=5"
+        }
+      ],
       "dpc": [],
       "judul": "PKB Kotamobagu Libatkan Berbagai Elemen dalam Aksi NADI Kota",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOWXpUXzY0N2hCUkhIMVg3U2dLMUxWUW1nWXhoYUR6bEUxZUZzUzFiQlNGbU5BUlFRYWF0TUFvOTJseU1PQUxVN0ZaSWhkbkd3NUVQajlkZVlCcFM2elZNN24wNVhrUlpQR2dfM2lVUEZxZXNJNmw5MG9tUVVYSkJRSC1XaExVeW5RMmh6OW82T3pxbms?oc=5",
@@ -40,7 +58,16 @@ window.BERITA = {
       "cakupan": "Luar Jatim",
       "topik": "Kemanusiaan",
       "ringkasan": "",
-      "lain": [],
+      "lain": [
+        {
+          "sumber": "iNews.ID",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPbWpLakdXcy02Uk1QVmduQmFXSXJKVkxVLURqOFJkRHlZOUxRSDZVN0VxZUtXQkQwdU5uRnl5Q211YjhQTFpBVk1SazlwbkcyeUhjT1dCT0RGSnJoOXlvdGZWZXNDZE90WEc5ZVVwX1RTeF9sWFFnWjlEVFlxVEtSZDBubUpPOG9pRGt6TGxjRlVsdlNFNi1FWWlmV3otNzR2cWVsWEZNNjZHUC1XV09CRFR5bzZtWjhUZ21mU1JFUzUzem9WWGxlTVc4aU_SAcsBQVVfeXFMUEswNWtNOGx6ajZRU2RLV3BSVmRiWDg0U2hnRWJ6YXVrSHB6UG11ZzJVdUUyMHk3WGZGdmkyWmpURTBwTWF0NUFLcnR1ZzFQMloyRk1aYlhrbXExZEYxZFYtXzNPaUNHNHJwbzdsMW8xOGlwN2Vsc3pMNXZaVnNrbmI2YmNQREVLTE9sOG9qZlFZbU03UTdpakFkRG9LSWk3bUlyTW56X1BjdHAtbFZQRVdpYndIZ2ZIenp1eUhaZ0RYZE1LVklfM2REN3c?oc=5"
+        },
+        {
+          "sumber": "Kontras X",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOaTNZQ0xlRjdiTDAxVU55ay0wWUN2dGozUFJvVlh6YmhlRHBYSWY3UEFyZXVkZWZ1X1I3ZkpvV0htVTk1dWhjNWk5RGw5RkhBUS1URk9YWnl1dUxKMjZWdnpiQjZQeDlwY2ptX3RUalZId0pTTDlPdENnWWdpdFhrZEFCemQ2dmZheUNGaUREZnpFSmk3dXYxXw?oc=5"
+        }
+      ],
       "dpc": [],
       "judul": "PKB Grobogan Gelar Aksi Bersih Lingkungan, Launching Posko Sahabat Rakyat",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPdjZRUkt5RkttUnlDdjJHV2lQSVowanZqc3ZvR0VqaUZjXy12ekZ4U2tvOTY0Wmxab1oxcHRsbnpDZnpTeEw5QktNQ1Z4Q2pBZVVKS193OWVmVXNoZGtULXVkZG1hdTFkaTNOY1FNR3BqX3FZNjI3LTFxcnQzN2U1bURzMzN3RVI2X1QtcjExenNlWlRrMHowbm9kay1kSTlZVXQ0bDkxdG1rLU5rRS1GZXhUNExLeVlXT3hrNngzMkfSAcYBQVVfeXFMT1pUMlREWUxMMVRLM0t4MFpzZWlxbjZtcEpLRTlFSXhKNlFMTmhsdzFrX3NkZmI1WXhNNUxhQk1nbHJVYVpFZ0NsTmFrcWZLck5NMXR1RFNuNXQwbkd2STRFTzhIdGlkOVNvTXFFTU5CTk51OVJSalFhSGFhTHgtVkZ4Q0EtOW4wZERJNVpfT2JaalQ0bEpLUy16Y21HU3BrYVdKRlNKNGo1VF9LejJpdmpOLUo3YnU3Y0Nscmk4Ql84bkNVMjhn?oc=5",
@@ -3048,44 +3075,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxObGJCUTk1eUJoNWVXVElCM3hfcUh6amVfVXdRUFZFcGRyYm40WGEwRVpfZ3psTU1IbWFKdUNCZmw0dzJpSDBEZTh5TDd0R29kQ3lxSEU1S0tIaXNkbG1PTXhwYzI0c1hKSmdTbmIxZkhuZE52Y0RIcXdFUzk1akV4T2YxZ2s2UQ?oc=5",
       "tanggal": "2026-12-17T08:55:15.000Z",
       "sumber": "Lingkar"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "jatimnow.com",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9LSm9FTDRFU3N4TEs3MkZzclNyaTdKMEw3YzU5WkNTSWlVUzFIYld5cnVZcDh1YWNmRU1qUTd2U0pFOTltRWZqMFpfenV2azdE?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "Bayar PKB Tanpa KTP Pemilik Lama Berlaku di Jawa Barat hingga Akhir 2026 - Indonesians.id",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQYk9XMlVFWU9yNzQzS1R4VWtwUkFMZHZPUmg4U1E5QmtzbERtaGdydktRR0pvR2ZzXzg3OEFwMTBVUGU4dFJ3WjRXampkUEVKenl0cmFMY1FaXzFYOVVqZXFkbDRqQXBWQ0VLcGtFNVgtOUpSREJlaFphdXlmVXBwSi1IWHh1eWRZeldCWC12ZmFhTDZHOUs5ZEgxcjNhSEZjLUNJYlNQVTY1ZWg1d0JmemZseHVELWxHblJ3ckxkOGzSAcYBQVVfeXFMTVNwZUROOGo0QkRqeWdYY3AyeExFUE1ram9Iakt4c2NJMjZRbkloWXROQ0JJSzZkaEoyTVI2U1c5NWxXTlR2SEFTc1BtVVVibThoTTVHRVRKd1dSeGN4eDZkbVdJb3hhYnhLYU94UjZVbXdpOVZhS2tZY2RvTzNaYVJCZHZYYzhCbWM0RE5JMC1pVzVDekFxSktQZFVVa1VocnpXTFg4dmxSRUZYc2VfQkZ1NlNjcTVWNXJ0V2hIYVltZHhZWGxR?oc=5",
-      "tanggal": "2026-12-17T08:49:22.000Z",
-      "sumber": "Indonesians.id"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Kemanusiaan",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Perkuat Pelayanan Konstituen, Fauzi Andi Wawo Bentuk Posko Sahabat Rakyat dan Terbitkan KTA PKB",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdmR6NWxWa2xkMXhoU2VYNnNGalFuZTVoZk9XSVoyS0hBbVFjNDI0MHVrVTF5VDIzN1MyWGMzd1REa3FrcHNqQnh5M3UzWmFGMlBDN1RkY3daUUFteUJWMjJwRnFrUUlEQ096ZVNtVkRJZl9qYzBsRlFkQWp0bXhOX0oySzZna3R5aWpkWFRXZkpPenozTUpUcXE5QlV0Zk1Ma19EUG5pXzB3dlBWMkZWekJzdmxON0dBMDQ4ZjJPd0g?oc=5",
-      "tanggal": "2026-12-17T08:19:34.000Z",
-      "sumber": "Makassar Terkini"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Anggia Erma Rini Ingatkan BUMN Jangan Gagap Hadapi Nataru",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOc2lScDRqdzk2a1UzVi1yM2pjeWhQVlZLazNqVGptVDAydXEtVGVpRFJPeXI2MGhQU2ZGOWQwWVlqcTdzU2tza1o3VnJLNUR1a09waEFiRnh3bGdWUnM3QWJtQlZFRGVWVi1mNW5odnB4V011cHF2c3RDUDd1bVFfaDNsamplZw?oc=5",
-      "tanggal": "2026-12-17T08:00:00.000Z",
-      "sumber": "sudut kota"
     }
   ]
 };

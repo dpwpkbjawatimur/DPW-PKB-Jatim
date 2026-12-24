@@ -1,55 +1,11 @@
 // Ditulis otomatis oleh scripts/update-berita-jatim.mjs.
 window.BERITA_JATIM = {
-  "diperbarui": "2026-12-24T07:58:43.369Z",
+  "diperbarui": "2026-12-24T08:52:55.918Z",
   "metode": "Google News RSS + Google Trends (Jawa Timur) otomatis",
   "tren": [
     {
-      "kata": "prancis",
-      "volume": "1000+",
-      "tanggal": "2026-12-24T02:50:00.000Z",
-      "berita": [
-        {
-          "judul": "France advances 2027 presidential election by a week",
-          "url": "https://www.reuters.com/world/france-moves-presidential-election-rounds-forward-2026-12-23/",
-          "sumber": "Reuters"
-        },
-        {
-          "judul": "France's 2027 presidential election brought forward to avoid post-May Day vote",
-          "url": "https://www.france24.com/en/france/20261223-france-s-2027-presidential-election-brought-forward-to-avoid-post-may-day-vote",
-          "sumber": "France 24"
-        },
-        {
-          "judul": "France reschedules 2027 presidential election following May Day concerns",
-          "url": "https://www.euronews.com/2026/12/23/france-reschedules-2027-presidential-election-following-may-day-concerns",
-          "sumber": "Euronews.com"
-        }
-      ]
-    },
-    {
-      "kata": "lakers vs nuggets",
-      "volume": "500+",
-      "tanggal": "2026-12-24T03:50:00.000Z",
-      "berita": [
-        {
-          "judul": "Nikola Jokic applauds ‘partner in crime’ Jamal Murray: “Really high level”",
-          "url": "https://www.eurohoops.net/en/nba-news/2054790/nikola-jokic-talks-jamal-murray-denver-nuggets-nba/",
-          "sumber": "Eurohoops"
-        },
-        {
-          "judul": "TST Images: Nuggets defeat Lakers, 132-110, at Crypto.com Arena",
-          "url": "https://www.thesportingtribune.com/2026/12/23/261223-nuggets-lakers-photos",
-          "sumber": "The Sporting Tribune"
-        },
-        {
-          "judul": "Nuggets blow Lakers out on Thursday",
-          "url": "https://www.nba.com/nuggets/news/nuggets-blow-lakers-out-on-thursday",
-          "sumber": "NBA.com"
-        }
-      ]
-    },
-    {
       "kata": "borneo fc vs arema fc",
-      "volume": "200+",
+      "volume": "5000+",
       "tanggal": "2026-12-24T07:40:00.000Z",
       "berita": [
         {
@@ -70,6 +26,116 @@ window.BERITA_JATIM = {
       ]
     },
     {
+      "kata": "prancis",
+      "volume": "1000+",
+      "tanggal": "2026-12-24T02:50:00.000Z",
+      "berita": [
+        {
+          "judul": "France advances 2027 presidential election by a week",
+          "url": "https://www.reuters.com/world/france-moves-presidential-election-rounds-forward-2026-12-23/",
+          "sumber": "Reuters"
+        },
+        {
+          "judul": "France's 2027 presidential election brought forward to avoid post-May Day vote",
+          "url": "https://www.france24.com/en/france/20261223-france-s-2027-presidential-election-brought-forward-to-avoid-post-may-day-vote",
+          "sumber": "France 24"
+        },
+        {
+          "judul": "France brings forward election to avoid clash with protests",
+          "url": "https://www.telegraph.co.uk/world-news/2026/12/23/france-pulls-election-forward-to-avoid-clash-with-protests/",
+          "sumber": "The Telegraph"
+        }
+      ]
+    },
+    {
+      "kata": "ucapan natal dan tahun baru 2027",
+      "volume": "500+",
+      "tanggal": "2026-12-24T04:10:00.000Z",
+      "berita": [
+        {
+          "judul": "30 Ucapan Selamat Natal 2026, Cocok untuk Ditulis di Kartu Ucapan",
+          "url": "https://www.cnnindonesia.com/edukasi/20261203144353-561-1434623/30-ucapan-selamat-natal-2026-cocok-untuk-ditulis-di-kartu-ucapan",
+          "sumber": "CNN Indonesia"
+        },
+        {
+          "judul": "10 Twibbon Hari Natal 2026, Yuk Pasang dan Bagikan di Media Sosial",
+          "url": "https://news.detik.com/berita/d-8810562/10-twibbon-hari-natal-2026-yuk-pasang-dan-bagikan-di-media-sosial",
+          "sumber": "detikNews"
+        },
+        {
+          "judul": "20 Ucapan Selamat Tahun Baru 2027 dalam Bahasa Indonesia & Inggris",
+          "url": "https://www.cnbcindonesia.com/research/20261223151730-128-796829/20-ucapan-selamat-tahun-baru-2027-dalam-bahasa-indonesia-inggris",
+          "sumber": "CNBC Indonesia"
+        }
+      ]
+    },
+    {
+      "kata": "lakers vs nuggets",
+      "volume": "500+",
+      "tanggal": "2026-12-24T03:50:00.000Z",
+      "berita": [
+        {
+          "judul": "Nikola Jokic applauds ‘partner in crime’ Jamal Murray: “Really high level”",
+          "url": "https://www.eurohoops.net/en/nba-news/2054790/nikola-jokic-talks-jamal-murray-denver-nuggets-nba/",
+          "sumber": "Eurohoops"
+        },
+        {
+          "judul": "TST Images: Nuggets defeat Lakers, 132-110, at Crypto.com Arena",
+          "url": "https://www.thesportingtribune.com/2026/12/23/261223-nuggets-lakers-photos",
+          "sumber": "The Sporting Tribune"
+        },
+        {
+          "judul": "Nuggets blow Lakers out on Thursday",
+          "url": "https://nuggets.com/news/nuggets-blow-lakers-out-on-thursday",
+          "sumber": "NBA.com"
+        }
+      ]
+    },
+    {
+      "kata": "pelita air",
+      "volume": "500+",
+      "tanggal": "2026-12-24T03:30:00.000Z",
+      "berita": [
+        {
+          "judul": "Usai Insiden Asap di Pelita Air, Kemenhub Ingatkan Aturan Power Bank",
+          "url": "https://money.kompas.com/read/2026/12/24/144428326/usai-insiden-asap-di-pelita-air-kemenhub-ingatkan-aturan-power-bank",
+          "sumber": "Kompas.com"
+        },
+        {
+          "judul": "Pelita Air putar balik ke Surabaya usai asap mengepul di kabin, diduga karena baterai lithium",
+          "url": "https://bali.antaranews.com/berita/422393/pelita-air-putar-balik-ke-surabaya-usai-asap-mengepul-di-kabin-diduga-karena-baterai-lithium",
+          "sumber": "ANTARA News Bali"
+        },
+        {
+          "judul": "Asap & Api Muncul di Kabin, Pelita Air Duga Perangkat Baterai Lithium & Pastikan Aman",
+          "url": "https://industri.kontan.co.id/news/asap-api-muncul-di-kabin-pelita-air-duga-perangkat-baterai-lithium-pastikan-aman",
+          "sumber": "kontan.co.id"
+        }
+      ]
+    },
+    {
+      "kata": "investor",
+      "volume": "200+",
+      "tanggal": "2026-12-24T05:40:00.000Z",
+      "berita": [
+        {
+          "judul": "Investor Pasar Modal 35,78 Juta, Reksadana Jadi Pintu Masuk",
+          "url": "https://www.bareksa.com/berita/saham/2026-12-23/investor-pasar-modal-3578-juta-reksadana-jadi-pintu-masuk",
+          "sumber": "Bareksa.com"
+        },
+        {
+          "judul": "Investor Asing Cuma 1% di Pasar Modal RI, Asetnya Hampir Setara Ritel Domestik - kumparan.com",
+          "url": "https://kumparan.com/kumparanbisnis/investor-asing-cuma-1-di-pasar-modal-ri-asetnya-hampir-setara-ritel-domestik-28pHbX18aQP",
+          "sumber": "Kumparan.com"
+        },
+        {
+          "judul": "Begini Proyeksi KSEI Soal Prospek Jumlah Investor Pasar Modal pada Tahun 2027",
+          "url": "https://investasi.kontan.co.id/news/begini-proyeksi-ksei-soal-prospek-jumlah-investor-pasar-modal-pada-tahun-2027",
+          "sumber": "kontan.co.id"
+        }
+      ]
+    },
+    {
       "kata": "clippers vs warriors",
       "volume": "200+",
       "tanggal": "2026-12-24T04:20:00.000Z",
@@ -85,9 +151,9 @@ window.BERITA_JATIM = {
           "sumber": "Reuters Connect"
         },
         {
-          "judul": "The LA Clippers hold off Warriors' late surge with bench depth",
-          "url": "https://www.nba.com/inside-the-game/blueprint/0022600437/postgame",
-          "sumber": "NBA.com"
+          "judul": "CLIPPERS POSTCAST: Looking good from beyond the arc. Ty Lue shaking up the rotations beating the Warriors",
+          "url": "https://www.ktvb.com/video/sports/locked-on/lo-la/postcast-locked-on-clippers/clippers-postcast-looking-good-from-beyond-the-arc-ty-lue-shaking-up-the-rotations-beating-the-warriors/535-945cd756-5dc1-41ba-bca5-c142e645b3f7",
+          "sumber": "KTVB"
         }
       ]
     },
@@ -97,18 +163,18 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-24T03:00:00.000Z",
       "berita": [
         {
-          "judul": "Anggota DPR Desak Pemeriksaan Kelaikan Kendaraan Diperketat Selama Libur Nataru",
-          "url": "https://nasional.kompas.com/read/2026/12/24/14145461/anggota-dpr-desak-pemeriksaan-kelaikan-kendaraan-diperketat-selama-libur",
-          "sumber": "Kompas.com"
+          "judul": "Ramai-Ramai Tarik Uang Tunai di ATM, Warga Panik Hadapi Ancaman Hacker",
+          "url": "https://www.cnbcindonesia.com/tech/20261224103702-37-796997/ramai-ramai-tarik-uang-tunai-di-atm-warga-panik-hadapi-ancaman-hacker",
+          "sumber": "CNBC Indonesia"
         },
         {
-          "judul": "Pemerintah Diminta Pastikan Kelaikan Bus, Kereta, dan Kapal pada Natal dan Tahun Baru",
-          "url": "https://nasional.kompas.com/read/2026/12/24/14334881/pemerintah-diminta-pastikan-kelaikan-bus-kereta-dan-kapal-pada-natal-dan",
-          "sumber": "Kompas.com"
+          "judul": "Ancaman Serangan Siber, Warga Kanada Ramai-ramai Tarik Tunai ATM",
+          "url": "https://www.cnnindonesia.com/internasional/20261224094254-134-1442564/ancaman-serangan-siber-warga-kanada-ramai-ramai-tarik-tunai-atm",
+          "sumber": "CNN Indonesia"
         },
         {
-          "judul": "Belanja Nataru Berpotensi Tembus Rp 127 Triliun, Daya Beli Masih Tertekan",
-          "url": "https://nasional.kontan.co.id/news/belanja-nataru-berpotensi-tembus-rp-127-triliun-daya-beli-masih-tertekan",
+          "judul": "​5 Negara Imbau Warga Simpan Uang Tunai dan Stok Makanan, Ini Alasannya!",
+          "url": "https://internasional.kontan.co.id/news/5-negara-imbau-warga-simpan-uang-tunai-dan-stok-makanan-ini-alasannya",
           "sumber": "kontan.co.id"
         }
       ]
@@ -119,19 +185,19 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-24T02:50:00.000Z",
       "berita": [
         {
-          "judul": "Dugaan Korupsi Rp5,54 M di Dinkes Aceh Tengah, Terdakwa Dituntut 9 Tahun Penjara",
-          "url": "https://lintasgayo.com/dugaan-korupsi-rp554-m-di-dinkes-aceh-tengah-terdakwa-dituntut-9-tahun-penjara/",
-          "sumber": "Lintas Gayo"
+          "judul": "Polri Tegaskan Kesetaraan Hukum dalam Sidang Etik Irjen DM",
+          "url": "https://tribratanews.polri.go.id/article/polri-tegaskan-kesetaraan-hukum-dalam-sidang-etik-irjen-dm",
+          "sumber": "Tribratanews"
         },
         {
-          "judul": "Mantan Kadis dan Bendahara Dinkes Aceh Tengah Dituntut 9 Tahun Penjara",
-          "url": "https://www.kanalinspirasi.com/news/mantan-kadis-dan-bendahara-dinkes-aceh-tengah-dituntut-9-tahun-penjara/index.html",
-          "sumber": "Kanalinspirasi.com"
+          "judul": "Bertambah, Ini Daftar Jenderal Polisi Dipecat di Kasus Dugaan Makar ke Presiden",
+          "url": "https://news.detik.com/berita/d-8810329/bertambah-ini-daftar-jenderal-polisi-dipecat-di-kasus-dugaan-makar-ke-presiden",
+          "sumber": "detikNews"
         },
         {
-          "judul": "Mantan Kadiskes Aceh Tengah Dituntut 9 Tahun Penjara »",
-          "url": "https://dialeksis.com/aceh/mantan-kadiskes-aceh-tengah-dituntut-9-tahun-penjara/",
-          "sumber": "dialeksis.com"
+          "judul": "Mengapa Banyak Eks Staf Pribadi Kapolri Terseret Kasus Makar",
+          "url": "https://www.tempo.co/hukum/mengapa-banyak-eks-staf-pribadi-kapolri-terseret-kasus-makar-2311783",
+          "sumber": "Tempo.co"
         }
       ]
     },
@@ -141,71 +207,21 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-24T00:10:00.000Z",
       "berita": [
         {
-          "judul": "Polda Metro Gelar 10 Operasi Kepolisian dan 134 Ribu Patroli Sepanjang 2026",
-          "url": "https://news.detik.com/berita/d-8812032/polda-metro-gelar-10-operasi-kepolisian-dan-134-ribu-patroli-sepanjang-2026",
-          "sumber": "detikNews"
-        },
-        {
-          "judul": "Penipuan Jadi Kasus Terbanyak yang Ditangani Polda Metro Jaya Sepanjang 2026",
-          "url": "https://megapolitan.kompas.com/read/2026/12/24/10245871/penipuan-jadi-kasus-terbanyak-yang-ditangani-polda-metro-jaya-sepanjang",
-          "sumber": "Kompas.com"
+          "judul": "Polda Metro Jaya Tuntaskan 788 Kasus Siber dan Blokir 274 Situs Judi Online",
+          "url": "https://tribratanews.polri.go.id/article/polda-metro-jaya-tuntaskan-788-kasus-siber-dan-blokir-274-situs-judi-online",
+          "sumber": "Tribratanews"
         },
         {
           "judul": "Polda Metro Ungkap 38.298 Kasus Kejahatan Sepanjang 2026: Penipuan Paling Banyak - kumparan.com",
           "url": "https://kumparan.com/kumparannews/polda-metro-ungkap-38-298-kasus-kejahatan-sepanjang-2026-penipuan-paling-banyak-28pH4zoLVn0",
           "sumber": "Kumparan.com"
-        }
-      ]
-    },
-    {
-      "kata": "investor",
-      "volume": "100+",
-      "tanggal": "2026-12-24T05:40:00.000Z",
-      "berita": [
-        {
-          "judul": "Investor Pasar Modal 35,78 Juta, Reksadana Jadi Pintu Masuk",
-          "url": "https://www.bareksa.com/berita/saham/2026-12-23/investor-pasar-modal-3578-juta-reksadana-jadi-pintu-masuk",
-          "sumber": "Bareksa.com"
         },
         {
-          "judul": "Porsi Asing di Pasar Modal RI Sisa 1%, tapi Asetnya Jumbo",
-          "url": "https://finance.detik.com/bursa-dan-valas/d-8811389/porsi-asing-di-pasar-modal-ri-sisa-1-tapi-asetnya-jumbo",
-          "sumber": "detikFinance"
-        },
-        {
-          "judul": "Investor RI Tembus 40,5 Juta SID Sepanjang 2026, Tumbuh 61 Persen - kumparan.com",
-          "url": "https://kumparan.com/kumparanbisnis/investor-ri-tembus-40-5-juta-sid-sepanjang-2026-tumbuh-61-persen-28pEIyhFkJ3",
-          "sumber": "Kumparan.com"
-        }
-      ]
-    },
-    {
-      "kata": "ucapan natal dan tahun baru 2027",
-      "volume": "100+",
-      "tanggal": "2026-12-24T04:10:00.000Z",
-      "berita": [
-        {
-          "judul": "30 Ucapan Selamat Natal 2026, Cocok untuk Ditulis di Kartu Ucapan",
-          "url": "https://www.cnnindonesia.com/edukasi/20261203144353-561-1434623/30-ucapan-selamat-natal-2026-cocok-untuk-ditulis-di-kartu-ucapan",
-          "sumber": "CNN Indonesia"
-        },
-        {
-          "judul": "50 Link Download Gambar Tahun Baru 2027 yang Keren dan Menarik",
-          "url": "https://tekno.kompas.com/read/2026/12/23/11350067/50-link-download-gambar-tahun-baru-2027-yang-keren-dan-menarik-",
-          "sumber": "Kompas.com"
-        },
-        {
-          "judul": "10 Twibbon Hari Natal 2026, Yuk Pasang dan Bagikan di Media Sosial",
-          "url": "https://news.detik.com/berita/d-8810562/10-twibbon-hari-natal-2026-yuk-pasang-dan-bagikan-di-media-sosial",
+          "judul": "Kompolnas Apresiasi Kinerja Polda Metro Selama 2026, Dorong Penguatan 110",
+          "url": "https://news.detik.com/berita/d-8812283/kompolnas-apresiasi-kinerja-polda-metro-selama-2026-dorong-penguatan-110",
           "sumber": "detikNews"
         }
       ]
-    },
-    {
-      "kata": "tanggalan desember 2026",
-      "volume": "100+",
-      "tanggal": "2026-12-23T23:50:00.000Z",
-      "berita": []
     }
   ],
   "items": [
@@ -1597,7 +1613,7 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPSmNGZlF1OVFCVnRFYl9UNHZPY3ZTZXoyRzdHMERzSGhuZGt1Y1hwaDN3VmQxekNmTWExU2wxbU5jZU5ON3FBcVJubjBFUU9nYm9HTmZ0WkpZa1hnVUxMZHc1LWdleDVzM1cxYl96WHpRY19nOFJqeFR3UFlwRUotcG1abldIV25qWEtsOWJsZXBIREdLb3AwTE1Gblc2QjFXSGxVNE8zR2YxR0dBN2dvN1dna0JPak1aVU5sLVVvd1JiMmpkd2xSckd30gHPAUFVX3lxTE9WVk85ZkhpVzJMVlpfQW45OXdBV0ZmUWV4bDMzUTJlLXM1VFNzVG1ZelBuQm1hNFhPeldVeWZzRkZ2ZE4xR2ZnQmVFMjdEUDJYMjhKXzI3RU01Z2tYeE5MaTJDSFp5ZjRtNndGdmdzTHNxa3dnSFpTTGxsQWFZY1hGWTF1YURCU0NfNW56bEg1TjFpbW5lOEtzNjc3M2hTVU40Y3JvZ3VhbXFvekVPSldOS0F2YXo1d19wMENya09KLVNRdWNtT3Y1WjdvaGM5OA?oc=5",
       "tanggal": "2026-12-24T01:59:46.000Z",
       "sumber": "CNN Indonesia",
-      "hot": false
+      "hot": true
     },
     {
       "topik": "Ekonomi",
@@ -2388,65 +2404,6 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
-      "topik": "Hukum & kriminal",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Akurat Jatim",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNOUtXZ0JMc01KZ2RLdVpLV2hjZmdORTh3MTBndEgzR3VLaTJkNmVjQ1ZNNjdNR3Mwb2JlX29teWdxTDBRMlo5QzR3RnozUzZuWkt0eDhLVE1EUXZFRWNfWkdBbE4ta2RtSFpTbDBWa2RZWnhON3pzV2JUYVBrSEFXb0pnRVFJM1A2cmRZZUlkc3lyVU5VREhnOVZubGFiSkpRX2w1VXNmZUVRVnpOcVhr?oc=5"
-        },
-        {
-          "sumber": "Kompas.com",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNQlM2YlZjNV9kVVFDa2liTlVMaU5pNGU4NnZyUkFaMGFPVFdNRUw0QkpHLVg2VVd5YjdMMGlXaUMzeS1SU0s0N0o0WXp1Qm9uRnM3TWozSnkxbzhLUEV3Z3E2MGl5LWZQSC1BMjk3UHdRdmFYcVNUOFNrallVU3BrMnlJZjF3djByUzhYWU9RRjlNaThlMkxucE1sNU52eFA1dU5KZlA1bUxHRG9TUlFJdGJHU3d3LWNkckh6VlNmMVVIU2M?oc=5"
-        },
-        {
-          "sumber": "detikcom",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPVG5HYWk4TXRHWHRZdUh1M2xwZEQzQUg0ZHNVZTNPU1RZV2NfalB0TFBJOXdnWUc1Zjg5UEhsYm1BU3dyMFZ2ZUZza2Nmbkt4WHRFWndCLXF5X0lrRVhyMC1hVlkxYlQtVmVBclg4RVc0OXFrZkU3R3U5QlVLdUJRWkJOUWxsYkhQb1ZjeDBiM29KVFBrOWZOY2dmTDNKZ3dYb3lRWjNjTGlOWkJXTlI4NE5PONIBuAFBVV95cUxNeTBzUDVjTnhzWm40N2dXblRYZFM1aDZmdnVFcFB4YVVOZmRMRFljd0ZIazYzamJZVEhZWC1iQ2tNTDZYZ0lIZTBNZkFNUkFNN1lVQXhodVBTMXJTYUhwTW04MThweUgtTi1JNDI2M25tY2JUUWR4aWdYVDktaDRBZFdnaUJlTlJsMUJ1UXN3TVJhbENiaDdxMXI5d1dwaUdYcnNnOWVxeE5vUkZLTmhYaXNveU5BOFc5?oc=5"
-        },
-        {
-          "sumber": "20detik",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPQVV5UEw5VzRDUmZvTy1Ma2UzTURJTlVfcDdlRjJvdTR4WEgtZXFaWGhXT1l4VTA1ZWlhYWl4SkFpZU50ZkE3Wm1JSjliWWJaZVRpTVA3am41eVM1WGNUSmQtTHB6akl3R29FWW1ZMUxMMlg4LXU2RGQzeXpESnR2UkNGV2hfcHBadTgwT1JhOW5jWUxrWloxRTdhbU5ZTFMxTU80MURic1dGa042bU8waWZDRGNRUDg?oc=5"
-        }
-      ],
-      "dpc": [
-        "psr-k",
-        "psr"
-      ],
-      "judul": "Polisi Usut Penyebab Kecelakaan Maut di Pasuruan yang Tewaskan 6 Orang",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUDhFTkMzZUFmZHFfNFViRjl4Q250bGpVdC1lNFk2cTJRemwtZ1h5S2RHQmk0ZndqOXBIR2g5enBzWHdXemFxT01UTjhMMXd5MU9yaVptVUJOdEhMUFVZZ3ZVcHZkd2hFNWZvUU9uYk1XOWE1Z2hKSFBmcFk0SjNBNmM1NV9QQUZFQTJ2M3F5TC1kc0pLMmdqOEI4SEJ6SEphV2NpZEFUd3lISktvYmQw0gG0AUFVX3lxTE5LMTZIclF5QlZlMmZhVzd4Njc4MFdlRjc3c0QyS0lWbHJ3YV84eFdEa1VLc1NGcEdEbC1Ga3NNVkRvTnZFdUhQMW9yQkR4QjYzRUV1SVJDblZNTG5wU1dWNlZ6dVNSYTdUbmwtQ1lTVTRJSHE2YUtveHpfaEtiTEZvUWx2QU54ZnlHX01MbE5XamFmaWxtZTBGdG51d05udGp4SGZicEhjeTdweDJ1LTlnMlFKUQ?oc=5",
-      "tanggal": "2026-12-17T08:45:18.000Z",
-      "sumber": "detikNews",
-      "hot": false
-    },
-    {
-      "topik": "Ekonomi",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Bisnis.com - Surabaya",
-          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOaFY2RmVYZDVxY3JrOGh3X01xMkluZ1U0NWFNaTJ6Um1RdVkzLWJqMVF5VEFtYVl1Y2NKYXp5U2drcEZDX3hobU1HaGp1dllTckFmMDNYVENWZTV5Q0puMG51ZlhsRUFnclZleVVEU3oySVJ6dl9xTnk4MlljZXF4enRWQWxmdjN3TEZ2U1lhbEkydUc4RFJ5NmlzMW5FUlN5UG9KeWMwSklybWpsTEJIekVlRUhjSF9LMGs5Z1p1NHdJR19PbXVpUi04TVctUUlwWVlSRDFMN3dZMXZUQV9CMFljbw?oc=5"
-        },
-        {
-          "sumber": "Barometer Jatim",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQczFZaVRPQzdtd0Nsd2hMZzUyZUEtNk9ULXU4bjE1ZnJ5SzhkUURnYlVZSTN6VjNwLUtlUFdRSTlYUlRoNlNHZjlxSTBIYm5VN192VkIzaUZVY0cydUZtX0haQWJtc0NFZEdVN1lkVlkyNFZJOTl0RnQwdThMUllwU3hUd2F6SS1YdDduVXZrUUZlRnUzWXFSU3pqV2NSTGdwZVVNTk9lTzVWaVdFNmQzekdabm80XzTSAbwBQVVfeXFMT3RXekxQYTl3Z0VoRG5vQVVONkNsMXUwbVB3d3VLamhnT1RXbzd2UHpKSjZnMHJlNWFuZ1E1ZzVtb2Y1WTBoTXh6WEN6R0lKcGFyUkZvN0FEZ0t3YndjY1cwRmlhS09TZVpmNmxUa2RJb092UDROcVVXSWNLQzEzblNZMFh2TldzT2lpbjZxbGxkbU1tbTJYdGFYUUJLSmFKV0xsU0lvT2ZzeEV0QzFRaXZfckQzOF85V1A3M3Q?oc=5"
-        },
-        {
-          "sumber": "lensaindonesia",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcHRuWEU5YTR3enhPalRiOE5fakdiZlROSWNnZlBTUGk3Z0w4WFpqTlk2UmVVNDR2dEhscGFfVThTRzBVU3JCYkxRM3VIQkN1Z3NCUzJhcmpRZTJuZTR5N0FJRzI3RVdXaXU2aUxUTzVrTWRITktNQkxWV1owdlRzb0pLMHFfMWg3Qlo3OWpEclRXT3FEU1pvcncxVWpRcjQ2aEliVVBUS0pXUUJsRnI1TQ?oc=5"
-        },
-        {
-          "sumber": "Antara News jatim",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTWxsU3ZjN1dqYkUycm1ZYjdjSEt3YmhFZVYtTWZ5Y0NIRGRxWGphSlJkM3czVDFZbkJ5cHJFcU9ORFljWDJ5MFUwMktsU2ZxS2RlS1AwVVZCRUZNdF8zdmx1Sy1lZDU3T01QenF2a1hfVGxlOFo5dXVFNHVtbG90b2lKYVlkWm5vQ3ZmQnp2SE1IaDZVTWN6TFZkcDFMcU1WckdSNNIBqgFBVV95cUxQN3VoN25tZ29obmpXbFJRVVE1cGFJMG9vTzdpa095ZWxhdWFDdnBBLWlXMXNBcEIya2owRDNGQVRkTWVqMDFSLXFpRkhXNEpTTlZQNVJIV2V5V1JkWWNFRlJwYXFMTWlreS0tekdSZmx5ZUdPY1hvckFJLTVMcndiYjBISG5pQmtyeUsyalFIanc3R2JqWTdSNDdHQkRqc1NldXZIcUtlTmdnZw?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "Bank Jatim Jalin Kerja Sama Trade Processing Agent dengan Bank Banten",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZ19hUF9YZmRVcklZZW1sNUZpN012cWFjck9ZdlRlUmwtekcwUGZmMThOeUlGSjQybjdrRXpYX2hyWU5obTR3NjE0LW4xRElxUXVRMFl3RldpQ1NUcGRlMXhYWFF5aDJzb0lKYnZ1R3QxMlhtbHhtRnZFNTBmc0hCTloyRE43MTYwYmUtdXhZQzVlYjZQYW1SZTlmallscllaMHpxSDdLZHYzVXEx?oc=5",
-      "tanggal": "2026-12-17T08:00:17.000Z",
-      "sumber": "Dinas Komunikasi dan Informatika Provinsi Jawa Timur",
-      "hot": false
-    },
-    {
       "topik": "Transportasi & infrastruktur",
       "ringkasan": "",
       "lain": [
@@ -2980,6 +2937,26 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVDVXVjFPZUxvRENlMFNpWDRfdzQwcWdUMVRBVkszald4dlpOeUM2SkZLNHVLZExpT3lxS0Y0YzJTdU9ENnljY0otNnM2cEFvdFlIaUllbWkwOUJXZ1FJbEVQLTJPNFFuZEhReDVNdjNzbEo5ajRxTFhvejZHai1hYlgwTDdWdUJkUVdraG4zQ2wtalBiTzhSYVI4LWtYVUVsZzZiemNyZHdmVDFWSVpDOE90TnZHTDFydU1udnJB?oc=5",
       "tanggal": "2026-12-24T00:51:14.000Z",
       "sumber": "Suara Surabaya",
+      "hot": true
+    },
+    {
+      "topik": "Pemerintahan",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "TurnBackHoax",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNc2RXdDFUbEhtR1d5Q0g0enZnaGtyOHFnc2o5Wmp0WHFUTTFlUnVUbzhGLUJZYlhYVlFvdVAtZzVVazkyc2E1N0xDWXBVWG8zd1FFU0kwWmlIS3dJZERSUmQtamNzNzFLMm92OXRGcmFLdnRXdEJSUmJhUXFFcFJRVENuTUFFSUFpY0otMWZtMFZaeTNEc3N3MWJpd0hFekpRUm1JWnlFMXhaeHJhb3c?oc=5"
+        },
+        {
+          "sumber": "InfoPublik",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOUzJodDA5YnI3QzlxLXFpand3M0tZWkp1Z1BPOWpHd2ZxN00tanFUSjV6T2gzSmk3d3FWb0RRWS0yRDBLblpUbU1tRnhmWkZNTkJaMDUwdlZVV2hiNkUxSGpZWTQ5Vm5feC02cU1zOEd1LVA4UDlCTWthZFVzYnN6X1JPaC0wbnpPTS1LaXl5MWp6OUtBNW5zeThxN0VYc2cta2lrdlVvUHJHYlIzTEYxWHRTRlFjX1E?oc=5"
+        }
+      ],
+      "dpc": [],
+      "judul": "[HOAKS] Video Gubernur Jawa Timur Khofifah Berbagi Hadiah di Facebook",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQYTRYYU9pNEtkSEE1VWgyR0hjeFkyY3o2bW9teThCNEU0b0JqRDdZNXREUVVfODU2ZnVGNGZOT2FlX1c1Q1ZMOEF4NjlnSHNTNGdwWVFuY21iNFRfRUJwRDRDek9ZNFJjMjA5bVNOdDBoazNSUXdtMzBkd0pPbEdpN2RpQjdaRGRSQ3NMVnRoSE8zYXp4RlRyNmJyWmd0djRDX29ZOVNpT05CX053YlVnUDJnV0ppRnRxU0RXRg?oc=5",
+      "tanggal": "2026-12-23T16:01:00.000Z",
+      "sumber": "Kementerian Komunikasi dan Digital",
       "hot": false
     },
     {
@@ -3026,6 +3003,26 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxObV9ZRDN2YlcyMzhHT29tVGdIakpqaE9zRjlLNktWTkVkRG14bENvLXlqRHVDa2tCYkt2aWw3SU1LVHgxQU44WUpLUXlCS1o2M09TaVROYmc4bm9HYkRyZUxNVHkyV1B2enk0TERFUVROZXc1ZEVaQk1iT1VWRU5BR09JYWRKdGpEUTNLMVozeFhzN2wyR1VDNDV1X2NLakJHOG1rV25DcEo0VTlZeUNJUThpcDlEbzdGVjYtcF9ZZW1vckp5NlBXMXNzalpNLXVPRE01ZDZ3?oc=5",
       "tanggal": "2026-12-23T14:41:26.000Z",
       "sumber": "Portal Probolinggo Kota",
+      "hot": false
+    },
+    {
+      "topik": "Hukum & kriminal",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "BERITAKORUPSI.CO",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxORGZlQnNJUTVFYVNwMWc2dWN2aFIxRjVrNzNSMzQ2NW1ueDRDUzFRdzBiWDNraGZvYjZhYmZwNFU4OXcxYUFvdW01ZzYwTGZ2VXFvNTU1UzdEZ19nbTM2SVlITFlIaTNDUXcyX3hSVmlOU3VBT0REc185ZmItVnRROVhGemVULXM?oc=5"
+        },
+        {
+          "sumber": "rmoljatim.id",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxORmx1eURiMmRMUm52azdOcFpCSzJIcmdWdlVLT3d0NW94SjJNaHN0X0RMdjZibUl2X0w4U05OMmN3Mmdjb0lYTjhDWW9TekVtanJvOGxVOFRGd3djZkFZWmJjMzJ0Q0ppVEpjT0dWQUVkcTVmQUU5U3FsTm9kQWZZSHExRU1xcjduNHAyTElUODJud3F5M2VRdw?oc=5"
+        }
+      ],
+      "dpc": [],
+      "judul": "Terbukti Suap Anwar Sadad, Empat Terdakwa Korupsi Hibah Pokir DPRD Jatim Divonis 2,5 Tahun Penjara",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQM280dFN1aDJNQ2ZNQkFhTGlCWjdNdmhqcnlieDNtTFEtZUQxSHlucXlkbXJPZEttY1IwLXJ1VUNuNjhQcWpDZXd3dE5iY2pZQlRrZ2lmdmtwUXlFXzhQQ3U1d1dPMFkyUktCX05HSGg5Z2JrYkpVU3RtbGpTZGVjalZ2YnVpWlRnenBIcm90dHdhcjJyR183RU1HZ25VQnJWM1NBSHF1Sm5jOFk0RXdNSWNwanFmZk5o?oc=5",
+      "tanggal": "2026-12-23T13:34:00.000Z",
+      "sumber": "Jatimnet.com",
       "hot": false
     },
     {
@@ -3989,22 +3986,17 @@ window.BERITA_JATIM = {
       "ringkasan": "",
       "lain": [
         {
-          "sumber": "HARIAN DISWAY",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVkJMQ1l1WV9sRmVldmoweW9qUmd5WWdKbGs2bk0zZzl3b1Rqc0NfRS01X2F5VTVod0hlVVFaTFNvWU9SNVRhX1hCQUFSM2xRV3U5bG9aS0hyQl9oODhCWERMM3dsdFd1NXZGQ1laSlltYW5HTDlVTUIwX2FwTWVyQ1NqM0l6ZEtlVjJGMWFUaVl3eEx6cHN4MkFrYUtxbktOUlVzNG1WdWhCeEVfeVlGd1dNT03SAbMBQVVfeXFMUE1ZZHU5NWxocFJhRDJVX0hjdzJhRXNEbWhWTXVOTThReDJkMjVuNi1hZ3MzdFpTZ09Fcm4tbmhkd3kxNjNKNWRocm5WZU9qcmJJd2FLb0pwbkc2NHYtdjE1QUV5cFVmelR6dEc1M3VDNUdCZlZkQzl5MnEteTlCVGtjQVlXRUo5VzVoazRhSHpJMEw2dkpJVnppVGQ4dWZMSk00a3VTdVhSMnA5Y2RuNnFrZUE?oc=5"
-        },
-        {
-          "sumber": "Lentera.co",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNeGZHUTRoelc0Yk44MmNaV3JqWDFDUG0tUmh1OW5EYWJLUGdkR1ZkeTJiS2FIWWRLVlljSG12QjJoMUdHTkQ5ZXRXbUk3eHFxRUF1M0hDOUtmYVBJaDU5Z2FVbGhjQTFzd2ZkbnNzaUNjMm43dDRWNGM0MG16c1ZVMXV4T3hjMk9MaXRDMll3NjVQdUcySjA0ajZvdjMxUDNFeUp5UzktRUJDQVlfR3RWVnNOMlZCbzB2Qm5ZOFdPNHdNdw?oc=5"
+          "sumber": "Jatimnet.com",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOaEJ2bTJnMm1XVGhBWTRvUGdjWS1wbm5maW5UZFY1aU43dmlRS085Mk5HNkF0WWhGOE1kdWxLX2IzbGw1SEw4UjdfSkQ3S3poNmU5Q0laNDI4NllXR1I2SXZJZHpvbjNuUy05bEdnZVFZRXNIUGNTLVNEUmp0NE9XQ1l2MVVNRmJfRWN1VXQwRGIwbGpzT2h2Ug?oc=5"
         }
       ],
       "dpc": [
-        "mdn-k",
-        "mdn"
+        "jbr"
       ],
-      "judul": "Pasar Murah di Klecorejo, Gubernur Khofifah Bersama Bupati Madiun Bantu Jaga Daya Beli Masyarakat",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNMGZ6ek9rcGlxWjc0bk1EZ2tOTG80V0YtRmREQjRMeVNoX1N0NHhPTnNESFF1eWVUNDZLY1FDdjV1ZHlGRlVPU2RtNHd5WnFuZU4wdjdVVnljMXh2RHNyWnczSTYyd1ZjVWFhb3hVaDRnUkZxempSZlp6cXExaDJ2ZXpOeGhFQzNTV2xpRDhBSWk3dVYzMVpfSkZyeEo5WmtkT0I5eVh5NU5ZQVZ4b2taZUM0R3pkdVVheGs0QkhR?oc=5",
-      "tanggal": "2026-12-17T08:00:00.000Z",
-      "sumber": "https://madiunkab.go.id/",
+      "judul": "KAI Daop 9 Jember layani 194 ribu penumpang jelang Nataru",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVHRZUlhkMW9qeS1rQjYxYThaVEhiNDRScHhhZ2hXSE5mX244TnN1U251akhENmQzWlJmTTdkUElSazRrRUNfNFB1bm5uTzY0Y0VRNWlJbVNfTmZDdU92MGJyUUx1eFpla0FYTUc2em5pSDZWZG1raUZCYTRRRmlXTUxHOHY4MEFVM0l3blU1QkR4QklBQmszR2pHVnRXZkhK0gGjAUFVX3lxTE1vLUZyR1pkcmYyVmdzdTVrcFN4Z2RuOFhkSVRkVFl6U0YwWUZMdjBLMkpydnJTLUduOHBQNWxpM2xDNWVPVmV4RUVSZEFTMmdwcWVfNHNlMzlnamt4VEVsOGdRSHB1dVRlSVU3TnA1NEtGS2pLb0tvZklta1NxMlJlTUllWVVWNXJTUmg5djQyb083b2QzSVE1Z3NHckRSRjZabnc?oc=5",
+      "tanggal": "2026-12-24T08:01:28.000Z",
+      "sumber": "ANTARA News",
       "hot": false
     },
     {
@@ -4023,6 +4015,24 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNZUpobk1xUlp5WjVUY0tqYkhWWGs1Z1hST0UyV29PWnRjcndjajU1VDBTd0FzUS14MFE4N3pjZjV1RGZ6RHVFOEQ5cjZJbzQ0cDVBODNpWGF0aXpqUXBoNjd2cXE4dW5HajJ0aUN6QTlCMUo1QUx6d1J6blkyYWFUQTluenNLLUpYT1ZfRVUzT0JudW9ZWmE3bEFDQjFlWVg1WDdSWThBY3hBRWliZkx0SFVaemRXR2FiZHc?oc=5",
       "tanggal": "2026-12-24T07:41:26.000Z",
       "sumber": "Seblang.com",
+      "hot": false
+    },
+    {
+      "topik": "Bencana & cuaca",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "Lentera.co",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxONkw5ZDhnTGN5TE1HT0JVRW5kOUg2OXR6TlRZVV9yRXhqVTNXRzhCVFV5MGwtdjloUjc5a0N6YU5DajVpb3h0RHFuSVhTcjU2SVJBTndrSjFXNWJNZ0dOVVl6RmZfREVzQVYyem8yVkY2SlVmVmk2UHdzczBNdUV2ZHpNUXBZcXF4M2RSd1NLNkM0d3ExNDFTV3l3cWVTQkNOeU5yd3QxSUg2VnhlZm9jTjBSQVpJdW9LQkpYMg?oc=5"
+        }
+      ],
+      "dpc": [
+        "sda"
+      ],
+      "judul": "Khofifah minta penanganan banjir Sidoarjo dilakukan terpadu",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOY2E4ZGtDYkJYZ2ZIUi1obUNRaDBKZ1Q5V2syTHR5bFpNUmM0Qk9iSFhFV1N1LW1PRlhlWVNIbUl0YWUzYmtackNTTnpuTUpzM3RxVFpNWFhHU19EZXhTTy1IWGNKejVtUE03NWE0UjlWM18wMGkxeFFoOUk1ZmIwc0Q2OFJ3aXRQQ1k1VDJnRWpWNHFmOTlIYnVfS3lTcDBKdzBDNllR0gGrAUFVX3lxTFBQZDNIZlo0MHdOMjhfZGRyTnpUWDZPMFBDNkxOOVpKTkV1YWFTS0doWHRpcVpSeHdTMWJlcnF3bUJIUHJyUEJPM0FiXzJobzJtY3RjanNNbVMxU3BNLU9BVEFIVnJyOVcwQVcwQ1hfMGJGZVltNE5iTlp6NXRhdzR3ak9lQURWbUNGR1BJU1M1OEhpUWNwS3B3bmotQXh4WkRyXzJybGJqalhhOA?oc=5",
+      "tanggal": "2026-12-24T07:04:16.000Z",
+      "sumber": "Antara News jatim",
       "hot": false
     },
     {
@@ -4133,6 +4143,22 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
+      "topik": "Umum",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "Antara News jatim",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxObk01TjM3LW1qQmJJWTV6S3Bxc2tuaDFHNzh4TTA1T0RaRmI2cDdLSkk0SERvUDhVUlBFS0E0ZDZvZ01GT2NKd1dKQmJab3JjRG4wekxUZzVnaDhSOGlDMlJjOEMwdUxCLVFsR29FWnViR2tXaFBnejFHMGx5ZnAteDF1RzVWM2pEQ0Nqd1JubU1oQTdueWMxWjFUVdIBoAFBVV95cUxOOE9SVHVkZmxnSTE0RFhKSDExenlwbWhpcHY0NkJYSUtqT3VlZDAxOUlrRHh4WWIyRlBOdnAxVDdVQkNlcXBvV2ZCdXdiMlVQVHFQcVhZYWVDZTJ4eHB0NmVZYlJERWN5eGZ4d2ltdzkwMFBOOGo2T3Uxclo0Y092WFVXbmtOTE4ybmZPeDAyM3JaRmdiZThUS1RTX3ZRRzky?oc=5"
+        }
+      ],
+      "dpc": [],
+      "judul": "Arin Setiyowati Pimpin PW Nasyiatul Aisyiyah Jawa Timur 2026–2030",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNRXVrdkpmTW9saDFhTzdHQmRuQUJPVkdOSFNfZ0EySllCVHMzelp2REQ5RHdGR0p5ZEgySUJXTnp1bkU3TENSUWk1NExNNEtwRjNxd2tzWWc3aVQwT3NPaFBFdnZOQmdmbjRZZVpZdFBNM1RpVWJ5aVhUT1hzbkF1REFKdW9ZNERsVnc?oc=5",
+      "tanggal": "2026-12-23T22:58:48.000Z",
+      "sumber": "PWMU.CO",
+      "hot": false
+    },
+    {
       "topik": "Bencana & cuaca",
       "ringkasan": "",
       "lain": [
@@ -4217,22 +4243,6 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
-      "topik": "Pemerintahan",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "TurnBackHoax",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNc2RXdDFUbEhtR1d5Q0g0enZnaGtyOHFnc2o5Wmp0WHFUTTFlUnVUbzhGLUJZYlhYVlFvdVAtZzVVazkyc2E1N0xDWXBVWG8zd1FFU0kwWmlIS3dJZERSUmQtamNzNzFLMm92OXRGcmFLdnRXdEJSUmJhUXFFcFJRVENuTUFFSUFpY0otMWZtMFZaeTNEc3N3MWJpd0hFekpRUm1JWnlFMXhaeHJhb3c?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "[HOAKS] Video Gubernur Jawa Timur Khofifah Berbagi Hadiah di Facebook",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQYTRYYU9pNEtkSEE1VWgyR0hjeFkyY3o2bW9teThCNEU0b0JqRDdZNXREUVVfODU2ZnVGNGZOT2FlX1c1Q1ZMOEF4NjlnSHNTNGdwWVFuY21iNFRfRUJwRDRDek9ZNFJjMjA5bVNOdDBoazNSUXdtMzBkd0pPbEdpN2RpQjdaRGRSQ3NMVnRoSE8zYXp4RlRyNmJyWmd0djRDX29ZOVNpT05CX053YlVnUDJnV0ppRnRxU0RXRg?oc=5",
-      "tanggal": "2026-12-23T16:01:00.000Z",
-      "sumber": "Kementerian Komunikasi dan Digital",
-      "hot": false
-    },
-    {
       "topik": "Umum",
       "ringkasan": "",
       "lain": [
@@ -4265,22 +4275,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNdm5CWVhpMzJEalV2WDVKSjY1eE5zWWpKVU5Sb0k0dWR4eUtOUTYwU0sxYk50eEswRzdzQXQ2dXlWMVkyMGNDdzRRRUV3bWFUbE5LTlA5aE9FdWhDOFFuWEFVc2RLajBLa09LOWxXUVJkX3FJMnZnN0xPbHZBaUFmb0xxYy1ITk1ncGZGRVJROUc4dUlvNnJUMmIyOS0yVGM0b2Rodi1Md2V5Yml2b3FpazVZamN1el84VEJJdVFMWWc2LVhJX1E?oc=5",
       "tanggal": "2026-12-23T14:54:39.000Z",
       "sumber": "Website Resmi Polri",
-      "hot": false
-    },
-    {
-      "topik": "Hukum & kriminal",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "BERITAKORUPSI.CO",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxORGZlQnNJUTVFYVNwMWc2dWN2aFIxRjVrNzNSMzQ2NW1ueDRDUzFRdzBiWDNraGZvYjZhYmZwNFU4OXcxYUFvdW01ZzYwTGZ2VXFvNTU1UzdEZ19nbTM2SVlITFlIaTNDUXcyX3hSVmlOU3VBT0REc185ZmItVnRROVhGemVULXM?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "Terbukti Suap Anwar Sadad, Empat Terdakwa Korupsi Hibah Pokir DPRD Jatim Divonis 2,5 Tahun Penjara",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQM280dFN1aDJNQ2ZNQkFhTGlCWjdNdmhqcnlieDNtTFEtZUQxSHlucXlkbXJPZEttY1IwLXJ1VUNuNjhQcWpDZXd3dE5iY2pZQlRrZ2lmdmtwUXlFXzhQQ3U1d1dPMFkyUktCX05HSGg5Z2JrYkpVU3RtbGpTZGVjalZ2YnVpWlRnenBIcm90dHdhcjJyR183RU1HZ25VQnJWM1NBSHF1Sm5jOFk0RXdNSWNwanFmZk5o?oc=5",
-      "tanggal": "2026-12-23T13:34:00.000Z",
-      "sumber": "Jatimnet.com",
       "hot": false
     },
     {
