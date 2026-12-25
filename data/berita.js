@@ -1,8 +1,19 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-25T09:41:03.797Z",
+  "diperbarui": "2026-12-25T10:38:59.807Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Pemilu",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Musyawarah Ranting PKB Kecamatan Kunduran, Siapkan Strategi Pemilu 2029",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOMzNlekN0VmhsUGtWalNuU3lRNlhhQmExWlhxb1ZXeWd6TjRvWERvWXhuNDcteWFRX2tvN3dOQlA1X055cHVWNEo1a0psN0h1bDZGUWdtY1FRSHR5YXZRSHJIdEp2Yl9ZNzhRb2xZUFluTkpLZy1PNmZNNVNBMFUzNkh3YS1za0R5SkJCYVJONm96S0xaWFlvUzVzb2lPQUs5RHVlTQ?oc=5",
+      "tanggal": "2026-12-25T10:32:11.000Z",
+      "sumber": "infodesanews"
+    },
     {
       "cakupan": "Luar Jatim",
       "topik": "Politik",
@@ -583,6 +594,10 @@ window.BERITA = {
         {
           "sumber": "Radarbangsa.com",
           "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSHZSWUpWYi1IaGVWX1hqMWlaejU0cGZObjc3MjFzOXhjWWlxamVhMS02TFdxNnRGZ2FybGYzOUw3WTFEMjMwNnRJd1A2bkdLOENhaWNzVERlT3hpVGNabFBfdWFhM2NCOWt3ZzFCSENldERaMFRlVUZNNlVRTHp4eFMtcGZkZ1ZEaHZmZFNzQm8zXzNjVUxOQVRsRktRVHVnSDZxVUdpU2pxZmZ0MjZrMFpQeEtLZVJqREtPbUZGMkFPdw?oc=5"
+        },
+        {
+          "sumber": "sudut kota",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOY0Y1V21IaWExVFRrQ3E0M1pDdHZ4MUlPZWs3bW5IM0Nya0RIUkY2Uk1LaXlLMnVCbm14YWIxVE5CTHlIQVRtUEFqMnloblNzQjNFRVc5aWU5QTlhdHhHNS1rV21NUVpUVWZBOUhPYi1sb1RMRk1mYjFjUlRTMFVwRG5lNHFhdF9IQ3VvRFNvUUxKQ0RCYTY0?oc=5"
         }
       ],
       "dpc": [],
@@ -2205,6 +2220,17 @@ window.BERITA = {
     },
     {
       "cakupan": "Luar Jatim",
+      "topik": "Legislasi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Gandeng Relawan, Fraksi PKB Majalengka Bersihkan dan Tata Drainase",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdTBjNmZweWRFVDBvVzdHeXBqMnRzbGVveHBQY2VOUXlIMHo3S2JTQjJkaV9nemJGbkp0b1RyS2FvcDRJVXA4eUx2N0hrYW9zcVpiN3E1LWJMTHh6QkczU0pkdFlIc1FXRGIxb0oxS2FkMG1NdEstRE13cHRmaWp6V0FxVVVUMGpzOWdGOGNNY0Z2aUNSYjdjaXF5WkhvdGZK?oc=5",
+      "tanggal": "2026-12-19T12:49:35.000Z",
+      "sumber": "TINTAHIJAU.com"
+    },
+    {
+      "cakupan": "Luar Jatim",
       "topik": "Organisasi",
       "ringkasan": "",
       "lain": [
@@ -2696,28 +2722,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQWjd5QUVESDFqeDBrSklmN2puR1NHLXFZZGVWa3pYZEQ5QmpXTmIzbUVWaG5sUWNSdWpKTFZZSXJRUktiUDFuZzBVUVlrUS1zZF95T3E3dDJ2dVR6alNzdDBiajlzS2tnMTZuME1fVDhZWGZ5SFlkVG5ZVjhGaWJEd3J1Ql9zS0xQNFNFVEU1d2JYNC02dENyOEl2b0MxTW9CRTk0WkFTaDhLYWhGeXVuajByek1aWi1ST25DRXI0OFBUYWEwQThfeVBaaHhPVzhTQ2QtOFpQQmtWU1Izc2xwSXpqYkR0Vlp3Tk5yWlJ30gHzAUFVX3lxTFBxeEw0aWtsNFBvZ2toYUpJYVhzcVBtM184MGxsRFNqUWhYU1VrSm5FVmpiYzBNemw5aHBqcVBianRZT1JCUEJmMG0wa0prMUFZZFgyd0FYQjlwSDk2VndZSzU1a2dkX3Z4S21tZ2ViWGV4VHItVlI4QWlnWVZDYnU0LUNOZjRWY3Blc3VaTlhxZVBhemowdVRSekdPLUVocl9SVGhleS1RaHNwT2RnMkJQR3F1ZjFmb2tFYktyeC0zY1BjWG1hSWtkU1VFWE5Ya2tNa3RUX1N4M3MzTkJNQ1lKVXowcFFzblB5U01LaXhLTW5Xdw?oc=5",
       "tanggal": "2026-12-18T10:44:55.000Z",
       "sumber": "Insiden 24"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Ramai Hapus Jejak Digital Jelang CPNS 2026, Khozin PKB Minta Panselnas Selektif dan Objektif",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNMlJKcUVTSEZtMExHM1UzX053VEdhVGU5d3lDbWNCcTNuT1p0eHlMSEMwbmdzYm9udzg2OExJVUxSZFJxSVMyVHEtSjdTU1NkS1phWHZuS3NrTlJXTkNIb05kZkJjdzFsVnlIcDBvQWVqN3pRQVd3MXlHbHZQZFBkRVY2Ny1sUlVFZTN5Z2J3WTFEeTUxc2l1ZWZjSTdHWG5iWlgwR2F0VzRoTWlDNkxQYjdqdzhmWlh2bmc?oc=5",
-      "tanggal": "2026-12-18T10:13:00.000Z",
-      "sumber": "PKB.ID"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Legislasi",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Gandeng Relawan, Fraksi PKB Majalengka Bersihkan dan Tata Drainase",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdTBjNmZweWRFVDBvVzdHeXBqMnRzbGVveHBQY2VOUXlIMHo3S2JTQjJkaV9nemJGbkp0b1RyS2FvcDRJVXA4eUx2N0hrYW9zcVpiN3E1LWJMTHh6QkczU0pkdFlIc1FXRGIxb0oxS2FkMG1NdEstRE13cHRmaWp6V0FxVVVUMGpzOWdGOGNNY0Z2aUNSYjdjaXF5WkhvdGZK?oc=5",
-      "tanggal": "2026-12-18T09:44:33.000Z",
-      "sumber": "TINTAHIJAU.com"
     }
   ]
 };
