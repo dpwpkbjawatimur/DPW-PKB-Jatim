@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-25T00:56:56.771Z",
+  "diperbarui": "2026-12-25T01:55:06.874Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
@@ -2793,31 +2793,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdnI1dTltSFY5aDdoN2FMRXJpdVJkbkJMRGpWdnFZSUI4UUJZLWJxdTJoSldYTGJqcFEtVWxyQU1uVDZNZEs5Q3dDb2RVZ01yc1dEVVBnNlc5eXo4cmxfT0tGdFBtaUZaM0hhNjdRaUF1dGdjZ3NGM0xyLWlHVk03YXFsckdSRHdOVTY5ZUpIWWl4eVVJUGRodkZzN09tWmM3RHlaR0NROWpVT0FqdExfTWZB?oc=5",
       "tanggal": "2026-12-18T01:55:06.000Z",
       "sumber": "Media Nikel Indonesia"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [
-        "kdr-k",
-        "kdr"
-      ],
-      "judul": "PKB Kota Kediri Bersihkan 300 Meter Selokan di Bangsal, Tindak Lanjuti Keluhan Warga",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPTzNncFpMS1FLNC00cE5tLVZiQ0J6R2Y2UnlldmlxV0x1NDBMdzdmUTlFRWhsb1JSbE5kSm5yeVd4bXc2QW9JdkRGWUdRTjFKUU5RdE4xLVZsRGtRWVAtT2pHRnlUNTNUdnRvQWJyYmFsaXFpRV9zOVBtb3dkUjVtZDV6V2dBbDRORFhnVGRMOHphbXVnX1hpWEI2bnJhaVVsWnRNY2plOWsxT00?oc=5",
-      "tanggal": "2026-12-18T01:51:08.000Z",
-      "sumber": "beritajatim.com"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "DPC PKB se-Kepri Ikuti Digital Media Academy, Asah Kemampuan Produksi Konten",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPeWhsMEs1R0tXSFJ3TzB1LXpmNDhSekNDZ2NIR1Q1YlJIbWZhY0tCWTI0dDNYWWhjQ3dVSkRXT19KR0ZjTWZqYkphaXRJUVNXalotT1M4R0l1ZFJ5Sk9STEJIb0xUREFZQmFmZDlVMm1rVTZVVkk4bjU3U0pxaE9ySzh3RzNCaEVfclpLMUN5MmthM1VRcUQzbWVqMXh5V3pVTzEwcFc4d3J0UnRQVWZEVXFPNGNWOGNfUlhnc0NnNEp4d2dqTXJv?oc=5",
-      "tanggal": "2026-12-18T01:04:07.000Z",
-      "sumber": "Kepri Post"
     }
   ]
 };

@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita-jatim.mjs.
 window.BERITA_JATIM = {
-  "diperbarui": "2026-12-25T00:57:08.266Z",
+  "diperbarui": "2026-12-25T01:55:16.881Z",
   "metode": "Google News RSS + Google Trends (Jawa Timur) otomatis",
   "tren": [
     {
@@ -9,14 +9,14 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-24T16:20:00.000Z",
       "berita": [
         {
-          "judul": "Reis'tan Richarlison yorumu",
-          "url": "https://www.trtspor.com.tr/haber/futbol/reistan-richarlison-yorumu-34685675",
-          "sumber": "TRTSpor"
-        },
-        {
           "judul": "Arseniy Batagov: Geri döndüğüm için mutluyum",
           "url": "https://t24.com.tr/spor/arseniy-batagov-geri-dondugum-icin-mutluyum,1365987",
           "sumber": "T24"
+        },
+        {
+          "judul": "Haberi Yapay Zeka ile Özetinden Okuyun - Thomas Reis'ten Transfer Mesajı!",
+          "url": "https://www.habokado.com/haber/thomas-reisten-transfer-mesaji/18475038/",
+          "sumber": "Habokado"
         },
         {
           "judul": "Turgay Karslı'dan Trabzonspor mağlubiyeti ve lig hedefi açıklaması",
@@ -26,24 +26,46 @@ window.BERITA_JATIM = {
       ]
     },
     {
+      "kata": "pt. taspen",
+      "volume": "200+",
+      "tanggal": "2026-12-24T22:40:00.000Z",
+      "berita": [
+        {
+          "judul": "Catat Tingkat Keberhasilan Autentikasi Digital 99,51 Persen, Taspen Tingkatkan Performa Aplikasi",
+          "url": "https://ekonomi.republika.co.id/berita/tqj5zt456/catat-tingkat-keberhasilan-autentikasi-digital-9951-persen-taspen-tingkatkan-performa-aplikasi",
+          "sumber": "republika.co.id"
+        },
+        {
+          "judul": "Kinerja Taspen 2026: Layanan Pensiun Makin Cepat, Beban Dana Hari Tua Membesar",
+          "url": "https://bataviapos.id/news/kinerja-taspen-2026-layanan-pensiun-makin-cepat-beban-dana-hari-tua-membesar/wahyono/",
+          "sumber": "bataviapos.id"
+        },
+        {
+          "judul": "PT Taspen: autentikasi digital Taspen Capai 99,51 Persen, Layanan Pensiun Makin Cepat",
+          "url": "https://www.inforiau.co/pt-taspen-autentikasi-digital-taspen-capai-9951-persen-layanan-pensiun-makin-cepat-41029",
+          "sumber": "Inforiau"
+        }
+      ]
+    },
+    {
       "kata": "listyo sigit prabowo",
       "volume": "200+",
       "tanggal": "2026-12-24T21:10:00.000Z",
       "berita": [
         {
-          "judul": "[HOAKS] Jokowi Temui Listyo Sigit di Penjara",
-          "url": "https://tribratanews.polri.go.id/article/hoaks-jokowi-temui-listyo-sigit-di-penjara",
-          "sumber": "Tribratanews"
+          "judul": "Pastikan Misa Natal Berjalan Aman dan Kondusif, Kapolri Tinjau GPIB Immanuel Jakarta",
+          "url": "https://mediahub.polri.go.id/in/polda/aceh/image/detail/645829-pastikan-misa-natal-berjalan-aman-dan-kondusif-kapolri-tinjau-gpib-immanuel-jakarta",
+          "sumber": "Media Hub | POLRI"
         },
         {
-          "judul": "Foto Jokowi Temui Listyo Sigit di Penjara Terbukti Rekayasa AI",
-          "url": "https://peradaban.id/foto-jokowi-listyo-sigit-rekayasa-ai",
-          "sumber": "Peradaban.id"
+          "judul": "Kapolri Pastikan Perayaan Natal di Gereja Katedral Malam Ini Aman",
+          "url": "https://news.detik.com/berita/d-8812937/kapolri-pastikan-perayaan-natal-di-gereja-katedral-malam-ini-aman",
+          "sumber": "detikNews"
         },
         {
-          "judul": "Foto Jokowi Menjenguk Listyo Sigit di Tahanan Bukan Bukti Pertemuan, Ini Hasil Pemeriksaannya",
-          "url": "https://gadget.qoo10.co.id/berita-utama/foto-jokowi-menjenguk-listyo-sigit-di-tahanan-bukan-bukti-pertemuan-ini-hasil-pemeriksaannya/",
-          "sumber": "gadget.qoo10.co.id"
+          "judul": "Pesan-pesan Pramono di Hari Natal: Pertahankan Toleransi dan Janji soal Pemimpin",
+          "url": "https://megapolitan.kompas.com/read/2026/12/25/07205881/pesan-pesan-pramono-di-hari-natal-pertahankan-toleransi-dan-janji-soal",
+          "sumber": "Kompas.com"
         }
       ]
     },
@@ -53,63 +75,41 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-24T13:10:00.000Z",
       "berita": [
         {
-          "judul": "Iran live updates: Tanker attacked near Oman with 'multiple casualties,' UKMTO says",
-          "url": "https://abcnews.com/International/live-updates/iran-live-updates-bulk-carrier-hit-projectile-strait/?id=139085063",
-          "sumber": "ABC News - Breaking News, Latest News and Videos"
+          "judul": "Where is Santa right now? NORAD tracker maps his 2026 Christmas flight",
+          "url": "https://www.cbsnews.com/news/santa-tracker-2026/",
+          "sumber": "CBS News"
         },
         {
-          "judul": "Middle East war: Trump warns Iran of further strikes as Saudi Arabia intercepts Houthi missile",
-          "url": "https://gulfnews.com/world/americas/middle-east-war-trump-warns-iran-of-further-strikes-as-saudi-arabia-intercepts-houthi-missile-1.500794599",
-          "sumber": "Gulf News"
+          "judul": "US military tracks Santa's journey in decades-old Christmas tradition",
+          "url": "https://www.yahoo.com/lifestyle/family-relationships/articles/us-military-tracks-santas-journey-010336201.html",
+          "sumber": "Yahoo"
         },
         {
-          "judul": "Under pressure: Clock is ticking for Trump as Iran war heats up again",
-          "url": "https://www.smh.com.au/business/markets/under-pressure-clock-is-ticking-for-trump-as-iran-war-heats-up-again-20261223-p61oea.html",
-          "sumber": "SMH.com.au"
+          "judul": "Santa Tracker 2026: Here's How To Follow St. Nick In MD",
+          "url": "https://patch.com/maryland/across-md/santa-tracker-2026-heres-how-follow-st-nick-md",
+          "sumber": "Patch"
         }
       ]
     },
     {
-      "kata": "nyelip",
-      "volume": "200+",
-      "tanggal": "2026-12-24T11:40:00.000Z",
-      "berita": [
-        {
-          "judul": "Link Main Game NYELIP Gratis Kini Ada di 4 Kota, Medan-Binjai Jadi Rute Terbaru",
-          "url": "https://radarsitubondo.jawapos.com/anime/2612240040/link-main-game-nyelip-gratis-kini-ada-di-4-kota-medan-binjai-jadi-rute-terbaru",
-          "sumber": "Radar Situbondo"
-        },
-        {
-          "judul": "Skor Nyelip Cepat Turun? Ini 5 Cara Menjaga Poin hingga Finis",
-          "url": "https://www.inilah.com/skor-nyelip-cara-dapat-poin-tinggi-hingga-finis",
-          "sumber": "Inilah.com"
-        },
-        {
-          "judul": "Nyelip Hadirkan Permainan Motor dari Macet TB Simatupang",
-          "url": "https://www.suaralandak.co.id/nyelip-game-macet-tb-simatupang",
-          "sumber": "https://www.suaralandak.co.id/"
-        }
-      ]
-    },
-    {
-      "kata": "pt. taspen",
+      "kata": "penipuan",
       "volume": "100+",
-      "tanggal": "2026-12-24T22:40:00.000Z",
+      "tanggal": "2026-12-25T01:10:00.000Z",
       "berita": [
         {
-          "judul": "Rayakan Natal dan Tahun Baru Tanpa Gratifikasi",
-          "url": "https://ojk.go.id/id/berita-dan-kegiatan/info-terkini/Pages/Rayakan-Natal-dan-Tahun-Baru-Tanpa-Gratifikasi.aspx",
-          "sumber": "OJK"
+          "judul": "Polda Metro Jaya Tuntaskan 788 Kasus Siber dan Blokir 274 Situs Judi Online",
+          "url": "https://tribratanews.polri.go.id/article/polda-metro-jaya-tuntaskan-788-kasus-siber-dan-blokir-274-situs-judi-online",
+          "sumber": "Tribratanews"
         },
         {
-          "judul": "Hakordia 2026, TASPEN Palembang Perkuat Integritas dan Tata Kelola",
-          "url": "https://rri.co.id/palembang/ekonomi/bisnis/3005048/hakordia-2026-taspen-palembang-perkuat-integritas-dan-tata-kelola",
-          "sumber": "RRI.co.id"
+          "judul": "Penipuan Jadi Kasus Terbanyak yang Ditangani Polda Metro Jaya Sepanjang 2026",
+          "url": "https://megapolitan.kompas.com/read/2026/12/24/10245871/penipuan-jadi-kasus-terbanyak-yang-ditangani-polda-metro-jaya-sepanjang",
+          "sumber": "Kompas.com"
         },
         {
-          "judul": "OJK Larang Insan OJK Terima Gratifikasi Saat Natal 2026",
-          "url": "https://beritajejaring.co.id/ojk-larang-gratifikasi-natal-2026",
-          "sumber": "BeritaJejaring.co.id"
+          "judul": "Kompolnas Apresiasi Kinerja Polda Metro Selama 2026, Dorong Penguatan 110",
+          "url": "https://news.detik.com/berita/d-8812283/kompolnas-apresiasi-kinerja-polda-metro-selama-2026-dorong-penguatan-110",
+          "sumber": "detikNews"
         }
       ]
     },
@@ -129,9 +129,9 @@ window.BERITA_JATIM = {
           "sumber": "İstikbal Gazetesi"
         },
         {
-          "judul": "Maç bitimi Rashica'ya hücum başladı. Takım arkadaşları forma için birbirleri ile yarıştılar",
-          "url": "https://radyodurak.net/haberler/mac-bitimi-rashica-ya-hucum-basladi-takim-arkadaslari-forma-icin-birbirleri-ile-yaristilar",
-          "sumber": "Radyo Durak 92.0"
+          "judul": "Kartal Kayra Yılmaz: En iyisini yapmaya çalışıyorum",
+          "url": "https://www.star.com.tr/spor/kartal-kayra-yilmaz-en-iyisini-yapmaya-calisiyorum-haber-2062261/",
+          "sumber": "STAR - Haberler"
         }
       ]
     },
@@ -207,19 +207,19 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-24T12:20:00.000Z",
       "berita": [
         {
-          "judul": "FIRST ALERT WEATHER DAYS for more rain for Thursday",
-          "url": "https://www.wistv.com/2026/12/23/first-alert-weather-days-heavy-rain-storms-continue-this-afternoon/",
-          "sumber": "WIS News 10"
+          "judul": "Strong storms possible tonight, followed by a very chilly Christmas!",
+          "url": "https://www.winknews.com/weather/strong-storms-possible-tonight-followed-by-a-very-chilly-christmas/article_a39a58da-3fa0-41e6-868b-adc789080199.html",
+          "sumber": "WINK News"
+        },
+        {
+          "judul": "First Alert - Rain and Some Snow for Some, Before Ending Tonight. Brisk & Cold Christmas Day",
+          "url": "https://www.29news.com/2026/12/24/first-alert-rain-some-snow-some-before-ending-tonight-brisk-cold-christmas-day/",
+          "sumber": "WVIR"
         },
         {
           "judul": "Heavy rains bring flooded streets in Myrtle Beach, Christmas Day to be cooler",
           "url": "https://www.myhorrynews.com/news/heavy-rains-bring-flooded-streets-in-myrtle-beach-christmas-day-to-be-cooler/article_6a846aea-ef9a-48e5-94eb-30b69f6cb529.html",
           "sumber": "MyHorryNews.com"
-        },
-        {
-          "judul": "Much colder and drier after rain departs this afternoon",
-          "url": "https://www.localmemphis.com/video/weather/forecast/much-colder-and-drier-after-rain-departs-this-afternoon/522-401b1682-be14-4103-9dfe-0a4b992e6408",
-          "sumber": "localmemphis.com"
         }
       ]
     }
@@ -2820,6 +2820,28 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
+      "topik": "Ekonomi",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "Jatimnet.com",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOaEJ2bTJnMm1XVGhBWTRvUGdjWS1wbm5maW5UZFY1aU43dmlRS085Mk5HNkF0WWhGOE1kdWxLX2IzbGw1SEw4UjdfSkQ3S3poNmU5Q0laNDI4NllXR1I2SXZJZHpvbjNuUy05bEdnZVFZRXNIUGNTLVNEUmp0NE9XQ1l2MVVNRmJfRWN1VXQwRGIwbGpzT2h2Ug?oc=5"
+        },
+        {
+          "sumber": "K Radio Jember 102,9 FM",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbjJtVG5BN0xHdHNMdGQ1MTZnRk9YQWlZcUhfUV9XWGxjTVRnUDY0VlhfT3I2bmJ1Q2U5V2FaaXA5aVVxOWZkWWdPSlR3Rmx0dVhPRW9FSThVUzVZc3RHM3V3RVJmY0c0dks5bE1UTklteHQ3QjNUY3ByUElBb0cwcDZlaUxWT2g3cGtCcWNybUJvR0x3YURobkFGTQ?oc=5"
+        }
+      ],
+      "dpc": [
+        "jbr"
+      ],
+      "judul": "KAI Daop 9 Jember layani 194 ribu penumpang jelang Nataru",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVHRZUlhkMW9qeS1rQjYxYThaVEhiNDRScHhhZ2hXSE5mX244TnN1U251akhENmQzWlJmTTdkUElSazRrRUNfNFB1bm5uTzY0Y0VRNWlJbVNfTmZDdU92MGJyUUx1eFpla0FYTUc2em5pSDZWZG1raUZCYTRRRmlXTUxHOHY4MEFVM0l3blU1QkR4QklBQmszR2pHVnRXZkhK0gGjAUFVX3lxTE1vLUZyR1pkcmYyVmdzdTVrcFN4Z2RuOFhkSVRkVFl6U0YwWUZMdjBLMkpydnJTLUduOHBQNWxpM2xDNWVPVmV4RUVSZEFTMmdwcWVfNHNlMzlnamt4VEVsOGdRSHB1dVRlSVU3TnA1NEtGS2pLb0tvZklta1NxMlJlTUllWVVWNXJTUmg5djQyb083b2QzSVE1Z3NHckRSRjZabnc?oc=5",
+      "tanggal": "2026-12-24T08:01:28.000Z",
+      "sumber": "ANTARA News",
+      "hot": false
+    },
+    {
       "topik": "Bencana & cuaca",
       "ringkasan": "",
       "lain": [
@@ -3928,24 +3950,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQOGVPM29fQnVZclZ1cHNqSHg3RE9sempLT3o5NFd5T3FaaUlsX0RGSDZYSGQ0cFN1amRjcEVYeXVqbFFSUEFKZmM4dGkyNVp6LWdkS2d5cDRHVmhUYjFueGdGN1BSMDZab2hNRG1yZTFlVnFFWG5wdXhYMW9RUmVsdEh2SFlhcDJDbkxXY0ZRT3pMU1htaVI1VjZyREoyeGtaVHFBVUZHUHFoeFlpTXFqOXhERFVQR04xNUJIYVd4UkRacHJXRWJ0VVJNUVk5aW0z?oc=5",
       "tanggal": "2026-12-24T08:19:00.000Z",
       "sumber": "Website Resmi Polri",
-      "hot": false
-    },
-    {
-      "topik": "Ekonomi",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Jatimnet.com",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOaEJ2bTJnMm1XVGhBWTRvUGdjWS1wbm5maW5UZFY1aU43dmlRS085Mk5HNkF0WWhGOE1kdWxLX2IzbGw1SEw4UjdfSkQ3S3poNmU5Q0laNDI4NllXR1I2SXZJZHpvbjNuUy05bEdnZVFZRXNIUGNTLVNEUmp0NE9XQ1l2MVVNRmJfRWN1VXQwRGIwbGpzT2h2Ug?oc=5"
-        }
-      ],
-      "dpc": [
-        "jbr"
-      ],
-      "judul": "KAI Daop 9 Jember layani 194 ribu penumpang jelang Nataru",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVHRZUlhkMW9qeS1rQjYxYThaVEhiNDRScHhhZ2hXSE5mX244TnN1U251akhENmQzWlJmTTdkUElSazRrRUNfNFB1bm5uTzY0Y0VRNWlJbVNfTmZDdU92MGJyUUx1eFpla0FYTUc2em5pSDZWZG1raUZCYTRRRmlXTUxHOHY4MEFVM0l3blU1QkR4QklBQmszR2pHVnRXZkhK0gGjAUFVX3lxTE1vLUZyR1pkcmYyVmdzdTVrcFN4Z2RuOFhkSVRkVFl6U0YwWUZMdjBLMkpydnJTLUduOHBQNWxpM2xDNWVPVmV4RUVSZEFTMmdwcWVfNHNlMzlnamt4VEVsOGdRSHB1dVRlSVU3TnA1NEtGS2pLb0tvZklta1NxMlJlTUllWVVWNXJTUmg5djQyb083b2QzSVE1Z3NHckRSRjZabnc?oc=5",
-      "tanggal": "2026-12-24T08:01:28.000Z",
-      "sumber": "ANTARA News",
       "hot": false
     },
     {
