@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-25T20:00:50.419Z",
+  "diperbarui": "2026-12-25T21:03:56.360Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
@@ -1420,6 +1420,17 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOdnlYVW81Rkd3UGVkdjc1Sk4zWDdnSkE2X1k2eHRNXzBCUm1ZajliVnhTUDZMUHdtZ0YwTmhvTWNJQ05nYmNfYlpIRW1NSUpWY2JKZFJOQmMtZXlCanU2U3d3ODdYTldaVHFkM2ZHRFAtQTZZM1JwQ3BleFo1bGQ1UFA4VFZWM2Q3T0YyYzVNRFE2SGstWWxrVlVwYTFjUHJnZnJ0bzdVVFZtcUFvTjJBaV9HWlkzSHNNUGtOSnZ5TUoxaDZlQXBoU2FzZFlLLXVkM0J2U0l3?oc=5",
       "tanggal": "2026-12-22T04:48:34.000Z",
       "sumber": "Harian Merdeka Post"
+    },
+    {
+      "cakupan": "Nasional",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Menko Muhaimin Dorong JKP bagi Pekerja Informal",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZFNlVlJVZ25SSkZHZldaTHhzSmkwVG1KMlFIdGkxa1k2a2hDUUE1VFdNaXBJbWJLdm4ycDk5WWhNWlZGdEpyQ0NxVV9xdXU1Y0wxeXFuS01Lc2t2N1dRVHpfVWtaUEZtLXRmNmN4ZnIzSDZvUXVxdXU0M01IeklfVHlJQ2tSNjhVMHdtZUMtQTNuSWt5UzFnc0NMSld0TmdkX3pzXzNTSEdkc3hoVDNVQmlKTVF5S2c?oc=5",
+      "tanggal": "2026-12-22T04:48:00.000Z",
+      "sumber": "Kompas.com"
     },
     {
       "cakupan": "Jatim",

@@ -1,12 +1,12 @@
 // Ditulis otomatis oleh scripts/update-berita-jatim.mjs.
 window.BERITA_JATIM = {
-  "diperbarui": "2026-12-25T20:01:02.276Z",
+  "diperbarui": "2026-12-25T21:04:07.579Z",
   "metode": "Google News RSS + Google Trends (Jawa Timur) otomatis",
   "tren": [
     {
-      "kata": "hbo max",
+      "kata": "vpn online",
       "volume": "500+",
-      "tanggal": "2026-12-25T10:50:00.000Z",
+      "tanggal": "2026-12-25T19:10:00.000Z",
       "berita": [
         {
           "judul": "Harry Potter fans and critics give their verdicts on new TV show",
@@ -14,14 +14,14 @@ window.BERITA_JATIM = {
           "sumber": "BBC"
         },
         {
-          "judul": "Harry Potter and the Philosopher’s Stone review – the most magical TV imaginable",
-          "url": "https://www.theguardian.com/tv-and-radio/2026/dec/25/harry-potter-and-philosophers-stone-hbo-series-review",
-          "sumber": "The Guardian"
-        },
-        {
           "judul": "Harry Potter Season 1 Review: HBO Tries To Recapture The Magic",
           "url": "https://www.slashfilm.com/2353136/harry-potter-season-1-review-hbo-tv-series/",
           "sumber": "SlashFilm"
+        },
+        {
+          "judul": "What 'celebrified transphobia' has to do with the Harry Potter reboot",
+          "url": "https://www.abc.net.au/news/2026-12-25/the-long-road-to-rebooting-harry-potter/107527768",
+          "sumber": "ABC News & Headlines – Australian Broadcasting Corporation"
         }
       ]
     },
@@ -92,24 +92,46 @@ window.BERITA_JATIM = {
       ]
     },
     {
+      "kata": "knicks vs spurs",
+      "volume": "100+",
+      "tanggal": "2026-12-25T19:20:00.000Z",
+      "berita": [
+        {
+          "judul": "San Antonio Spurs vs New York Knicks Prediction, Picks & Odds | NBA Friday",
+          "url": "https://www.sportsgambler.com/betting-tips/basketball/san-antonio-spurs-vs-new-york-knicks-prediction-odds-6014368/",
+          "sumber": "Sportsgambler"
+        },
+        {
+          "judul": "What happened to Victor Wembanyama? Spurs star suffers injury exit vs. Knicks",
+          "url": "https://basketnews.com/news-261896-what-happened-to-victor-wembanyama-spurs-star-suffers-injury-exit-vs-knicks.html",
+          "sumber": "BasketNews.com"
+        },
+        {
+          "judul": "It’s time for Basketball: San Antonio Spurs at New York Knicks",
+          "url": "https://sports.yahoo.com/nba/articles/time-basketball-san-antonio-spurs-163000884.html",
+          "sumber": "Yahoo Sports"
+        }
+      ]
+    },
+    {
       "kata": "ai",
       "volume": "100+",
       "tanggal": "2026-12-25T18:30:00.000Z",
       "berita": [
-        {
-          "judul": "Pope Leo’s Christmas message: ‘Wake-up call’ needed on AI",
-          "url": "https://www.cnn.com/2026/12/25/world/pope-leo-christmas-message-ai-intl",
-          "sumber": "CNN"
-        },
         {
           "judul": "Pope Leo issues Christmas 'wake-up' call over AI and global wars",
           "url": "https://www.reuters.com/world/europe/pope-leo-sounds-alarm-about-ai-christmas-sermon-2026-12-25/",
           "sumber": "Reuters"
         },
         {
-          "judul": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message",
-          "url": "https://apnews.com/article/vatican-pope-leo-christmas-ai-4af28768a48ee51e052a2bcdfdc97d3e",
-          "sumber": "AP News"
+          "judul": "Pope Leo XIV Issues Stark Warning About AI in Christmas Day Message: ‘Let Us Wake Up’",
+          "url": "https://people.com/pope-leo-xiv-issues-stark-warning-about-ai-in-christmas-day-message-12415460",
+          "sumber": "People.com"
+        },
+        {
+          "judul": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
+          "url": "https://www.bbc.com/news/articles/crp331wp7gnlo",
+          "sumber": "BBC"
         }
       ]
     },
@@ -163,19 +185,19 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-25T10:10:00.000Z",
       "berita": [
         {
-          "judul": "Scattered showers and stray storms possible Christmas Eve",
-          "url": "https://www.gulfcoastnewsnow.com/article/weather-florida-forecast-fortmyers-naples-temperatures/74788480",
-          "sumber": "Gulf Coast News and Weather"
+          "judul": "Casper to see dry, windy Christmas before snowy Saturday night",
+          "url": "https://oilcity.news/weather-2/2026/12/25/casper-to-see-dry-windy-christmas-before-snowy-saturday-night/",
+          "sumber": "Oil City News"
         },
         {
-          "judul": "FOX29 First Alert Weather Forecast: Dec. 25, 2026",
-          "url": "https://www.wflx.com/2026/12/25/fox29-first-alert-weather-forecast-dec-25-2026/",
-          "sumber": "WFLX"
+          "judul": "High wind warning issued for Natrona County Lower Elevations, Wyoming",
+          "url": "https://cedarnews.net/newstasks/1336491/high-wind-warning-issued-for-natrona-county-lower-elevations-wyoming/",
+          "sumber": "cedarnews.net"
         },
         {
-          "judul": "Cold front ushers in holiday chill",
-          "url": "https://www.cfpublic.org/2026-12-24/cold-front-ushers-in-holiday-chill",
-          "sumber": "Central Florida Public Media"
+          "judul": "High winds expected in Natrona County heading into Christmas",
+          "url": "https://oilcity.news/community/weather/2026/12/24/high-winds-expected-in-natrona-county-heading-into-christmas/",
+          "sumber": "Oil City News"
         }
       ]
     },
@@ -195,31 +217,9 @@ window.BERITA_JATIM = {
           "sumber": "IDN Times"
         },
         {
-          "judul": "Sutradara Mark Mylod Bongkar Tantangan Besar Serial Harry Potter Baru",
-          "url": "https://www.medcom.id/hiburan/film/Gbm026eN-sutradara-mark-mylod-bongkar-tantangan-besar-serial-harry-potter-baru",
+          "judul": "Jadwal Tayang Serial Harry Potter and the Philosophers Stone Episode 1-8 di HBO Max",
+          "url": "https://www.medcom.id/hiburan/film/yNLZrxPk-jadwal-tayang-serial-harry-potter-and-the-philosopher-s-stone-episode-1-8-di-hbo-max",
           "sumber": "Medcom.id"
-        }
-      ]
-    },
-    {
-      "kata": "bp",
-      "volume": "100+",
-      "tanggal": "2026-12-25T05:50:00.000Z",
-      "berita": [
-        {
-          "judul": "Shell, BP, VIVO Kompak Angkat Kaki dari Bisnis SPBU RI",
-          "url": "https://finance.detik.com/energi/d-8812684/shell-bp-vivo-kompak-angkat-kaki-dari-bisnis-spbu-ri",
-          "sumber": "detikFinance"
-        },
-        {
-          "judul": "Shell, BP, dan VIVO Lepas Bisnis SPBU, Apa Artinya bagi Indonesia? Halaman 1",
-          "url": "https://www.kompasiana.com/karnitakar4943/6b2e382ac925c43957510df4/shell-bp-dan-vivo-lepas-bisnis-spbu-apa-artinya-bagi-indonesia",
-          "sumber": "Kompasiana.com"
-        },
-        {
-          "judul": "Perusahaan Asing Lepas SPBU di Indonesia: Shell, BP, dan Vivo Jadi Sorotan",
-          "url": "https://nwonline.or.id/perusahaan-asing-melepas-spbu-perusahaan-asing-lepas-spbu-indonesia/",
-          "sumber": "Nahdlatul Wathan Online"
         }
       ]
     }
@@ -800,6 +800,48 @@ window.BERITA_JATIM = {
       "ringkasan": "",
       "lain": [
         {
+          "sumber": "Kompas.com",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOYmllZXVpb1R6dTN6djAycV8yWHY5Nmp3X2dFMFZFTHVXZHgzUld3d005QV83TmJjSFhaZktBaksxanlKcVQtZUpxd2U0UHFONTRtMWt3Wm5sOW40N3lBbzE3QW9lLTdyMXA3Y1dEQ1M4MGdOR2pORElwMzBzNENQSzhSRWUyME9RdkNnbXB3RWNzT3dnbGE4Q0xYTllJc2hZYzVYTFhNc0hzRVl0eXgwanhuQ0NwVERhYmpMM18ySkJmWjl3VWlJ?oc=5"
+        },
+        {
+          "sumber": "detikNews",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPdV85OWtUeF9OdzdrcFFROEFWNlFLc2tqa2EyYzVJS2J1ajdCSnJLR1J1Sk9NdU9kRzFrTHR4c2RsZThxRmhxU29nbWd1ZFVNcHo0YURVVktMSjltdzA2eHdZWGk5M0xzSDQ3bG4yaVZySkd1SXRBQUJaNnM2RXpfSThPRjZHQVluNXFQTURVSmNiLUhUZlVjbmh0Z0JyeG1mNVIyU3Zld0dFdWJqYTNuVEZGUURYaG1tZkHSAb8BQVVfeXFMTlpDTHF3cmtpVWc4MmhCVHUzV2pxMmxxaTBodzdZS1Juam0yY3hfSjlQeEJCak5faEV6em9xdDBqajdCem01bnpSU1J2dWRXSTdQak44c3ZRLUpKcTdjT3lreC1OYmJ3Z3ZJYmI1c0tWeHBJejRKbkVGZGdycjNLOXl3cjQtTHNyVDVpV2RTNlZ1Y1JFY1B2RlAxd1gwLW5Ed2VOaGxpMGZNOVBPc2ZPczdNSVpLRXM5X0ptcGtJLVk?oc=5"
+        },
+        {
+          "sumber": "detikFinance",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPN2xKWjZlaTdLakVBWE9CbmlQQnR2V1Yya0VKRE9tTUF2Wk1GTkFyeUZpTVFHTTJaWHRWblRUMkZoMEhkRl9PdW01c3ZMcW1JanEzQkRxdHB3alMtazVLZEdIZ1l2Y2RodGxkZjR6LURBMzF2VDlVX2VKS3NzV05TU0daampBS3UyZ1BOOFZBRnJwaHlGZXplUHk5cm5Tb1FOajlqUWQzZEgzNUk5aWc5a0lPNWozenJYM09RYUhmRDFCbzQxdUM0dkhn0gHPAUFVX3lxTE1fekFNOS0zdGczaXd2UXMzR01RZldIWXVqTi1CS3hWMkFacXk0bl93SjAwaC1sMkUtWDNKUUtBMXNuSjJ0MXNqaG5vM0ZGZ1dqdnVycHhCaGY2MWJmazFVT1llYkxBaWlpajhiV1NlZnNMNko0TjNMajI2TUQyclg5QUFZOTlJdDJWenVaMThrMVNCWVU3UGFzQzgtb3g4UWo0M0JwdWxNTS1Nam8zU2p4SWJaWmptc2k5cUFWU1ZDVnBxOUlvbHQ2VlktaGh3VQ?oc=5"
+        },
+        {
+          "sumber": "Kompas.id",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPd0ZxT1Q1bVp1dXowQ2gzSFV5dE5QQ2RoYTU0OGtOZDZPd2lpLThrVXUxX29yR3dDd3Jpd1hxcWdVZTh0M1FwelllUUJTWVpZa0RTTVQ2TGZuUzNRX3E2V1RXWUhxei1fRnJpeExXWDRRZE5ibFBMdTVvb2FCaUFsd21JTFpMV2puTWY4Zkxzd2hXTElldnJmRW0xSUFwNko1NzJGTVJvQWk5TUZH?oc=5"
+        },
+        {
+          "sumber": "20detik",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQUlh0eTV5cnZDWHBvTUFYV01rNlJGVzhZaWI5cUN4Y3JaRGh3V01Nd0h3V2JUbi12QzVWb01tRHpGZ25ybnFmMEQxUkpyWXhPMjFFMFNObzNXVUFnUkVsM2hpUWo0SHJ3eUtqUTR3X093aWE0eTNjWE5JcXRjcVU3M082T1FGdjBiOVg5c29uMVhYejUyTFB5emlLajZPcWVIRUp2N1cxZ0p2Mnp0M3BpV3d6ZVo2RUozZGtxMDdicGs4eEZwNmFlOUstWkNEd0lvUEE?oc=5"
+        },
+        {
+          "sumber": "Bicara Surabaya",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNLUxleUlyMHJXODhFVVhHLUJEQ1RLbjJZclU0WmtkRjUzOGRLUDRiNGwxdmw4MDhUTXB6dUZGYUFMOThpaExtMTRVNXdmRVRwN1pObkdzYjdNd3VxU09IbHRyV0xMZ3JSajJGQmdkRmVVVHVzajBhZ1UxWnpoc0h2X1lndDZHRUtNRlBaSFdfQThLVTdIU1NvdXpHYjZPT2FrTzJkUWp2MnpmeFd0d2djQjNCWQ?oc=5"
+        },
+        {
+          "sumber": "detikcom",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZ2tyTUhfWFN2U3BnR2t3dU5ab0tENGpoc1c0bmtaY0ZiUU91VDBLbkR2alBqZjFWVl9uaElWcWxuMDA0YlRudmpuZ085UTd5a2N3MTNhT2ZFNUIwTGxvMGw4WjN5WFBsTUs0N2ROaEg0NnBoSjlPdUhoQ1pQX3hxWEFlZ0VxRlJGS19WLXNlNGtwVXVDYm56dWN4MGFmS2NmSTdfWHNKQUpoUdIBrwFBVV95cUxOZVBUdFhVaUZKV0FObDZEcnJlWlE1Q0dNZktfMXpLbk5TaVptQ1kwOTNfVjN1b3dqaDV3Vm1VdHJraHZFT25uY2JfTUhrelRobDh6bHBueTR3WXVxSFZvZ2JEMjQ5M2ZnREVidV8tT3VYeFlXN1N6LWd3d1ktRDNyeF8yYTBZbnhiV0hZQUc5dDBiVnZPN0dXY2NrQ2Ntb2U1MjNDRUJiV2h6UFV2XzVr?oc=5"
+        }
+      ],
+      "dpc": [
+        "sby"
+      ],
+      "judul": "Muncul Asap di Kabin, Pelita Air Tujuan Jakarta Kembali ke Surabaya",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPSmNGZlF1OVFCVnRFYl9UNHZPY3ZTZXoyRzdHMERzSGhuZGt1Y1hwaDN3VmQxekNmTWExU2wxbU5jZU5ON3FBcVJubjBFUU9nYm9HTmZ0WkpZa1hnVUxMZHc1LWdleDVzM1cxYl96WHpRY19nOFJqeFR3UFlwRUotcG1abldIV25qWEtsOWJsZXBIREdLb3AwTE1Gblc2QjFXSGxVNE8zR2YxR0dBN2dvN1dna0JPak1aVU5sLVVvd1JiMmpkd2xSckd30gHPAUFVX3lxTE9WVk85ZkhpVzJMVlpfQW45OXdBV0ZmUWV4bDMzUTJlLXM1VFNzVG1ZelBuQm1hNFhPeldVeWZzRkZ2ZE4xR2ZnQmVFMjdEUDJYMjhKXzI3RU01Z2tYeE5MaTJDSFp5ZjRtNndGdmdzTHNxa3dnSFpTTGxsQWFZY1hGWTF1YURCU0NfNW56bEg1TjFpbW5lOEtzNjc3M2hTVU40Y3JvZ3VhbXFvekVPSldOS0F2YXo1d19wMENya09KLVNRdWNtT3Y1WjdvaGM5OA?oc=5",
+      "tanggal": "2026-12-24T01:59:46.000Z",
+      "sumber": "CNN Indonesia",
+      "hot": false
+    },
+    {
+      "topik": "Umum",
+      "ringkasan": "",
+      "lain": [
+        {
           "sumber": "Madu TV",
           "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPSDd4SnRyQWstMjNnNEo1eWRrdk83SUpvX1JMUE1qSFNpVlFKU1ZyNWJzUjcyVXo5MkIzSTZBVmtHdlM5LWRUR1RjZ0RMWHFKaG9oLWpZWlJicFFIZDV1dWFkbnlBeFJ0cEtMOTY5Z0hLeUVmZjRUTUtqanp2ZDZhc3RnaE0wdDNLYmExSVJpUUxfM3VsamdsU0RpYXRtc0J0REE?oc=5"
         },
@@ -992,44 +1034,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOY2E4ZGtDYkJYZ2ZIUi1obUNRaDBKZ1Q5V2syTHR5bFpNUmM0Qk9iSFhFV1N1LW1PRlhlWVNIbUl0YWUzYmtackNTTnpuTUpzM3RxVFpNWFhHU19EZXhTTy1IWGNKejVtUE03NWE0UjlWM18wMGkxeFFoOUk1ZmIwc0Q2OFJ3aXRQQ1k1VDJnRWpWNHFmOTlIYnVfS3lTcDBKdzBDNllR0gGrAUFVX3lxTFBQZDNIZlo0MHdOMjhfZGRyTnpUWDZPMFBDNkxOOVpKTkV1YWFTS0doWHRpcVpSeHdTMWJlcnF3bUJIUHJyUEJPM0FiXzJobzJtY3RjanNNbVMxU3BNLU9BVEFIVnJyOVcwQVcwQ1hfMGJGZVltNE5iTlp6NXRhdzR3ak9lQURWbUNGR1BJU1M1OEhpUWNwS3B3bmotQXh4WkRyXzJybGJqalhhOA?oc=5",
       "tanggal": "2026-12-24T07:04:16.000Z",
       "sumber": "Antara News jatim",
-      "hot": false
-    },
-    {
-      "topik": "Umum",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Kompas.com",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOYmllZXVpb1R6dTN6djAycV8yWHY5Nmp3X2dFMFZFTHVXZHgzUld3d005QV83TmJjSFhaZktBaksxanlKcVQtZUpxd2U0UHFONTRtMWt3Wm5sOW40N3lBbzE3QW9lLTdyMXA3Y1dEQ1M4MGdOR2pORElwMzBzNENQSzhSRWUyME9RdkNnbXB3RWNzT3dnbGE4Q0xYTllJc2hZYzVYTFhNc0hzRVl0eXgwanhuQ0NwVERhYmpMM18ySkJmWjl3VWlJ?oc=5"
-        },
-        {
-          "sumber": "detikNews",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPdV85OWtUeF9OdzdrcFFROEFWNlFLc2tqa2EyYzVJS2J1ajdCSnJLR1J1Sk9NdU9kRzFrTHR4c2RsZThxRmhxU29nbWd1ZFVNcHo0YURVVktMSjltdzA2eHdZWGk5M0xzSDQ3bG4yaVZySkd1SXRBQUJaNnM2RXpfSThPRjZHQVluNXFQTURVSmNiLUhUZlVjbmh0Z0JyeG1mNVIyU3Zld0dFdWJqYTNuVEZGUURYaG1tZkHSAb8BQVVfeXFMTlpDTHF3cmtpVWc4MmhCVHUzV2pxMmxxaTBodzdZS1Juam0yY3hfSjlQeEJCak5faEV6em9xdDBqajdCem01bnpSU1J2dWRXSTdQak44c3ZRLUpKcTdjT3lreC1OYmJ3Z3ZJYmI1c0tWeHBJejRKbkVGZGdycjNLOXl3cjQtTHNyVDVpV2RTNlZ1Y1JFY1B2RlAxd1gwLW5Ed2VOaGxpMGZNOVBPc2ZPczdNSVpLRXM5X0ptcGtJLVk?oc=5"
-        },
-        {
-          "sumber": "detikFinance",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPN2xKWjZlaTdLakVBWE9CbmlQQnR2V1Yya0VKRE9tTUF2Wk1GTkFyeUZpTVFHTTJaWHRWblRUMkZoMEhkRl9PdW01c3ZMcW1JanEzQkRxdHB3alMtazVLZEdIZ1l2Y2RodGxkZjR6LURBMzF2VDlVX2VKS3NzV05TU0daampBS3UyZ1BOOFZBRnJwaHlGZXplUHk5cm5Tb1FOajlqUWQzZEgzNUk5aWc5a0lPNWozenJYM09RYUhmRDFCbzQxdUM0dkhn0gHPAUFVX3lxTE1fekFNOS0zdGczaXd2UXMzR01RZldIWXVqTi1CS3hWMkFacXk0bl93SjAwaC1sMkUtWDNKUUtBMXNuSjJ0MXNqaG5vM0ZGZ1dqdnVycHhCaGY2MWJmazFVT1llYkxBaWlpajhiV1NlZnNMNko0TjNMajI2TUQyclg5QUFZOTlJdDJWenVaMThrMVNCWVU3UGFzQzgtb3g4UWo0M0JwdWxNTS1Nam8zU2p4SWJaWmptc2k5cUFWU1ZDVnBxOUlvbHQ2VlktaGh3VQ?oc=5"
-        },
-        {
-          "sumber": "Kompas.id",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPd0ZxT1Q1bVp1dXowQ2gzSFV5dE5QQ2RoYTU0OGtOZDZPd2lpLThrVXUxX29yR3dDd3Jpd1hxcWdVZTh0M1FwelllUUJTWVpZa0RTTVQ2TGZuUzNRX3E2V1RXWUhxei1fRnJpeExXWDRRZE5ibFBMdTVvb2FCaUFsd21JTFpMV2puTWY4Zkxzd2hXTElldnJmRW0xSUFwNko1NzJGTVJvQWk5TUZH?oc=5"
-        },
-        {
-          "sumber": "20detik",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQUlh0eTV5cnZDWHBvTUFYV01rNlJGVzhZaWI5cUN4Y3JaRGh3V01Nd0h3V2JUbi12QzVWb01tRHpGZ25ybnFmMEQxUkpyWXhPMjFFMFNObzNXVUFnUkVsM2hpUWo0SHJ3eUtqUTR3X093aWE0eTNjWE5JcXRjcVU3M082T1FGdjBiOVg5c29uMVhYejUyTFB5emlLajZPcWVIRUp2N1cxZ0p2Mnp0M3BpV3d6ZVo2RUozZGtxMDdicGs4eEZwNmFlOUstWkNEd0lvUEE?oc=5"
-        },
-        {
-          "sumber": "Bicara Surabaya",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNLUxleUlyMHJXODhFVVhHLUJEQ1RLbjJZclU0WmtkRjUzOGRLUDRiNGwxdmw4MDhUTXB6dUZGYUFMOThpaExtMTRVNXdmRVRwN1pObkdzYjdNd3VxU09IbHRyV0xMZ3JSajJGQmdkRmVVVHVzajBhZ1UxWnpoc0h2X1lndDZHRUtNRlBaSFdfQThLVTdIU1NvdXpHYjZPT2FrTzJkUWp2MnpmeFd0d2djQjNCWQ?oc=5"
-        }
-      ],
-      "dpc": [
-        "sby"
-      ],
-      "judul": "Muncul Asap di Kabin, Pelita Air Tujuan Jakarta Kembali ke Surabaya",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPSmNGZlF1OVFCVnRFYl9UNHZPY3ZTZXoyRzdHMERzSGhuZGt1Y1hwaDN3VmQxekNmTWExU2wxbU5jZU5ON3FBcVJubjBFUU9nYm9HTmZ0WkpZa1hnVUxMZHc1LWdleDVzM1cxYl96WHpRY19nOFJqeFR3UFlwRUotcG1abldIV25qWEtsOWJsZXBIREdLb3AwTE1Gblc2QjFXSGxVNE8zR2YxR0dBN2dvN1dna0JPak1aVU5sLVVvd1JiMmpkd2xSckd30gHPAUFVX3lxTE9WVk85ZkhpVzJMVlpfQW45OXdBV0ZmUWV4bDMzUTJlLXM1VFNzVG1ZelBuQm1hNFhPeldVeWZzRkZ2ZE4xR2ZnQmVFMjdEUDJYMjhKXzI3RU01Z2tYeE5MaTJDSFp5ZjRtNndGdmdzTHNxa3dnSFpTTGxsQWFZY1hGWTF1YURCU0NfNW56bEg1TjFpbW5lOEtzNjc3M2hTVU40Y3JvZ3VhbXFvekVPSldOS0F2YXo1d19wMENya09KLVNRdWNtT3Y1WjdvaGM5OA?oc=5",
-      "tanggal": "2026-12-24T01:59:46.000Z",
-      "sumber": "CNN Indonesia",
       "hot": false
     },
     {
@@ -4149,6 +4153,22 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
+      "topik": "Umum",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "Kompas.com",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPRUpDbFBRNXpYZkdBQzJHc01oT3lrR2U0N0kzTmZzSTlHak9MR2ZNZ2tqbXZZRFdxY0VfTEpEYzlPdm5heThKOWdXOXE4clFfd0FSUjZIRzV2NXU0eVhvRXJZdUUxQ2d2UjI4MnQ4RGYxRE5fbWtBT2k5UGJESmdIVGRMQ3Ftd0lIWkNhcVEzQlg0Sk5oMEgyLVJvTXJVR1JIR0Zucm90VHVoM0pFeWU2Qkp6dmlfNDh6d19HUVpKUjYzZUloaUdxaA?oc=5"
+        }
+      ],
+      "dpc": [],
+      "judul": "Wakajati Jatim Juga Dicopot di Tengah Sidang Kasus Silva",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdUdXVFBhYWszMFkxUlVTbDlKWTh5RXA1VWMtZWRLcFQ4MGQtMVZYeFgteTJTUFBsZFNPY1JuLTRQYjEzZHhONVRtczJFc1V3WUlld0gxT1FONVZBZ18tWXBOTkhwLUVyS1I4XzMteEIyN296Ry1SRzVxaS05N010NGFONVE4bVF4THY0bjdQQWpIVUcxZUNObVl4c0RCZXR2a3BB0gGoAUFVX3lxTFBTQk1UbVctLVoza2taVTNnSzR4eDhTWDlZeVlsZ2plUUtRRTdQSGdNVllwTzJWZkQ3VjdmMjJyaU45UVpFQW9rbFFmVVJRQ2hsSnZza01iTjBuUzBUWS1KbFA3bk4weDEzU2Q5a01wS3N6bTFHRDBWTnVXMW9YUHVwbmZUOUV5Ymxwb0JTRDQ5TW4xY0k4cWRwV2U3MGFyM3pObGRMTTVHVg?oc=5",
+      "tanggal": "2026-12-24T14:20:55.000Z",
+      "sumber": "detikcom",
+      "hot": false
+    },
+    {
       "topik": "Ekonomi",
       "ringkasan": "",
       "lain": [
@@ -4183,26 +4203,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNdm1VYS1TOTY3VGFyQUJpZnBhSVpsVEN4NXdQdkpCRGRIVUw2d2FHSEVYYmpQaU1rTmxQR3ItR1hDR0pXUnlGMHpFdHpGRUV1Wm9GVnlsdTA3U1hJNXRQVzVkMlEzU1kxcjJUdFJaVEcxNUxIY1JVNk5lYmwtZ1NtbnNKdkN4bld5c2NmZ082dkdwTXFhNTJoQVRUc1RaMmFJWVhyckZaM09NNzEweEFmblp4eXlENGZId0liVTVxcXBXMjZvU1VMaTIzelk2TDA?oc=5",
       "tanggal": "2026-12-24T13:20:00.000Z",
       "sumber": "Kompas.com",
-      "hot": false
-    },
-    {
-      "topik": "Umum",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "SURYAKABAR.com",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPdEZ2dElVVkpBSU00U0gyVVFrZEtKdElEUWoxSE5iLWUzdUNjcm5nR3FqTjl3Y3VhTjRyRmxFVk4tSFpQbEdnbDlUdHVBZ0VjVkVzNnRtNC14YVp3dnpYdVd3SHJ5M1E1Y01SXzRaRko5bmFjTHZSYXZNTkxKcmtEY1N3R1pMX3VSUW5xZUY4WE1ybU1ITE85ZzBTVTRhVUdjU0pQbHVzRFRGbWxKay0wSVIzOTBOX1JxQkFnOWpKMFo?oc=5"
-        }
-      ],
-      "dpc": [
-        "sby",
-        "mlg-k",
-        "mlg"
-      ],
-      "judul": "Resmi Jadi Ketum KONI Kota Malang 2026–2030, Djoni Sudjatmoko Bidik 222 Emas demi Geser Surabaya di Porprov 2027",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZ2swLUNoazM2d2N6S2t2QXJNeUdrQlJ6QWo2R2w3RDlRYVlIN1JQb2pxeEFGM0RuZWRucFIzRzc0elNReU5LRVZfLUJiQjZIZjhMbnlON05xSmduTXg3cjlycW5iYURabDlfeEpoa0s1TExkXy1VOVJ1S0pnYWlaa1o0enhxcl9naXpPOThiSHR4NkZGNXIyZ1R0WDczakhBMHo0WGI0TQ?oc=5",
-      "tanggal": "2026-12-24T12:14:05.000Z",
-      "sumber": "malang-post.com",
       "hot": false
     }
   ]
