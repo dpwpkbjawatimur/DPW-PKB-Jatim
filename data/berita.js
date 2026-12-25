@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-24T23:59:54.117Z",
+  "diperbarui": "2026-12-25T00:56:56.771Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
@@ -118,6 +118,17 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOWXpUXzY0N2hCUkhIMVg3U2dLMUxWUW1nWXhoYUR6bEUxZUZzUzFiQlNGbU5BUlFRYWF0TUFvOTJseU1PQUxVN0ZaSWhkbkd3NUVQajlkZVlCcFM2elZNN24wNVhrUlpQR2dfM2lVUEZxZXNJNmw5MG9tUVVYSkJRSC1XaExVeW5RMmh6OW82T3pxbms?oc=5",
       "tanggal": "2026-12-24T07:56:20.000Z",
       "sumber": "satubmr"
+    },
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Gerakan NADI Kota, PKB Kotamobagu Bangun Kolaborasi Jaga Kebersihan",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQUFhuUHZQT0F2ZjBUcjh4RmRUcV9wVmxlTEp3b1NQZ0x6MTBybzVhdHc4S0pxalJmWGJFanZDNFhKYnhtRUxhVmxfS2x1M3pNZmtZVEdMMlZSMG9DYjhDU0lUdWN0X1hFZWh1Z2F4MWpOYVVkSEhHS01VMUwta1NGQVhzT0huQ1dGcEZtRUR0b0lPZEk?oc=5",
+      "tanggal": "2026-12-24T07:52:42.000Z",
+      "sumber": "https://detailnews.id/"
     },
     {
       "cakupan": "Luar Jatim",
@@ -2807,57 +2818,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPeWhsMEs1R0tXSFJ3TzB1LXpmNDhSekNDZ2NIR1Q1YlJIbWZhY0tCWTI0dDNYWWhjQ3dVSkRXT19KR0ZjTWZqYkphaXRJUVNXalotT1M4R0l1ZFJ5Sk9STEJIb0xUREFZQmFmZDlVMm1rVTZVVkk4bjU3U0pxaE9ySzh3RzNCaEVfclpLMUN5MmthM1VRcUQzbWVqMXh5V3pVTzEwcFc4d3J0UnRQVWZEVXFPNGNWOGNfUlhnc0NnNEp4d2dqTXJv?oc=5",
       "tanggal": "2026-12-18T01:04:07.000Z",
       "sumber": "Kepri Post"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Legislasi",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "RM.ID",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxONU8yX1dRZVRSWWg5SHB3S0tDalBlZllGbUNxOW9jNEIxRGZ4TGRQWFBqT3dlVzAxNkZqdGRnYkU5WWJLRzQyRUdWekZCOTZXUkhBRnhBMmlXMEVOTm85SU1kSmJJNjZJSm83cnJpdTJLaXJzYW1Ldm96SURPNEtnSHpsTFhHOGJqek83RUNIeVJ2QWxsNzF0cHR5S0dPZEVqMHNPR1RZVWJFS011TGJ5X1NoQl8?oc=5"
-        },
-        {
-          "sumber": "Demokratis.co.id",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE00Mm13Uk9GOVlGNVJuYWJNNmgtTGVLY0Vlb25nVTJ2TU5JX3Rab2U2MTJob2NjTjlROThHdEN5SmZUeGlJVTNtUDR4UzNUb1FxM0Y4c04tM3EzZDE1ZFh1WURaLTZwQm5WX2s1aw?oc=5"
-        },
-        {
-          "sumber": "gadget.qoo10.co.id",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZ2ZOT3RGMnEzQVlIbHI3dHlGWVJTV2FSUEpUazJtOXVLcUROTXhtYktNSGNMS0VxYWVFUjJzRGx2VUNvVmpuR3Y0MDluYXhUS1IyOU9ZWENaODNJVk5DTEZJbFpOcUVzNkt3OGVMUzhmVXZqRHo0cDVqeDV3U1ZKdUpEcy1aeXdMWlEtWE9OV09mUQ?oc=5"
-        },
-        {
-          "sumber": "MediaKompeten",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1xTExqaDZTNHVjeTRuMnJXdk54WEQ3dDVIQko4WWtBMkwxS0Z0QkpJbmhoOWpyalpXcjJldUZqT0tOeHk4am1qRnI2T09JbE9WVVdnOF8wZzhuOXFhcmpxRUZBVG9sZ0xqcmtnNkVqTQ?oc=5"
-        },
-        {
-          "sumber": "Warta Ekonomi",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNd29KcC1RWDcyZmlaVFllZWExLWl1cHFENGxGZnAzM2pBMW1XNldudkJ1WV9QUUZ2eHliYWpOTXlTTXlrTXBMVndZdXdfMUNFUUxBaHhGSDh4OVFneVNXVHlBWXFfM1p5eWJwb3RjSXRnV0ZBcGFVbno5VjFDcmNLOS1MLWI4Nl9KTWgtZGdGbFhKNjFxN1VPU0tvT05TTlNlUmJydTBpZXhWRjdCR2N4UXJGbEtOc1nSAbwBQVVfeXFMTmZmeVpEcWFHU3A0VmFlXzMwVzRkM1VyYTVna2Q0OHljZnFpZXAtVG1zbGRvSGlJckxUYnc2Tk9XOTRXM0tCSGpQZ2xVTHduUk9jUU9GUnlfT3htb2FOa2NvY2ZCVE9RckRieHpQZ0N0N3BoLVV3UGxWMEhyVFRMdzhWUkxTcndYeW43ZXdnLXBFVGpETEp5dHNtQ2p5MXU1M0JFWUh6WDJ1TmtrQ2FCTE5ZMHFZRFVmTi1nbDU?oc=5"
-        },
-        {
-          "sumber": "BeritaJejaring.co.id",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBTSFM1Sm1JdFJBOUZNRkZ6OTBRV1pMZmkwcTZKSzI2dXJzRGdwd3I4VTVxdGd6aUp5ZnVnWmFEeVRsV3hCNF9tdXhaV0RDakpndENRbDJwQm9YQ1pnRVBlRERFRjJiOHVsczAwRFVaaFo4dUp1?oc=5"
-        },
-        {
-          "sumber": "Peradaban.id",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9sT1RMdHRGUmVuOFZFMWEyRFZPVkpod3ZwUHdUeG5tYmVHVmR4a08yZVZxWjgwdUJsZWllTmpGSDFXQ0ZfQXllakhYMGtNSnVWNjI3OE5hSEVGZ1BFVW0zY2VkOWg?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "Fraksi PKB Usul Swasta Hanya Kuasai 30 Persen Komoditas Strategis",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxObXh3RzEyMGt4dllxc2lrVTk0UENDbEdDX3pWOXJZZ214bC1tVFRMaS1JeUtQbl9lMWYweWktTENIZ0c3c0pwMlBuTkJfcXJwMkMxWV9IenYwNnFBVWhqNTJwSFZSVWVRRU00QmYyUG5sOVVIX0RlaEFBS1o3ajc0ZmRmMngyd25IdDlVQWV4anloNmlKaTlHZjZqV21neUNETmFDUC1FWFhWcXRxMEE?oc=5",
-      "tanggal": "2026-12-18T00:45:00.000Z",
-      "sumber": "Timex Kupang"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Ekonomi",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Brief Update - Usulan Batas Bunga Pinjol oleh PKB| Listen",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOX0N6S2o5Z0pWd0QzTlZob1RueVBiVklpRlFuSlB4N2lyWEVScVpQNU1ueHloSVFEY0ZWNmxfc0llUXdpdENyQ2RDNUpmUjY5cEFPRlNUMXhVZl9ZZmNKS0xyQjk1Nk82eHVjekxvMFlMY0ZaMk5KS1BtZkpTV1JlYXZYVW96T0xYd0VBdE9WdW12eWdha2tka2JMM0Z6MkpwbDZrNHFydWRTUTRsN19NeUdSZHUtc2t5a1BaZUsycGQtclc4ZkJRRnd3SngtaUstNUg5dHNLVDYxUVk?oc=5",
-      "tanggal": "2026-12-18T00:14:16.000Z",
-      "sumber": "Kompas.com"
     }
   ]
 };
