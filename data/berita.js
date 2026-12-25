@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-25T23:00:06.669Z",
+  "diperbarui": "2026-12-25T23:33:45.268Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
@@ -1241,6 +1241,19 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPc0Vob3d5Q1pWbGN5UFFHc0JHSVVjSXRyUEE1Vi1EMlliamRrbTMzTkh1WGZKWXp0Wkg0ZTN5ekRKNGVYMzJvc2lvOXBzVmJ6U24xbEhpWkpFcjI3V2trY0o1VXRMY25WelllcnZBRzBKMVZvSEtWY2dxN0Fqa2FqMG5Ta0F1UGQ1OHlZUm5WaXFac3NDaWhWZENqdWhLS3FfVm1NYm5WLU1NY3NoV3NKZUltWk1wbkxLNzROdzhSeS1kaDFkMW1NUi1WSi1yZWs?oc=5",
       "tanggal": "2026-12-22T08:07:44.000Z",
       "sumber": "Sinergia Mediatama"
+    },
+    {
+      "cakupan": "Jatim",
+      "topik": "Kemanusiaan",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [
+        "pon"
+      ],
+      "judul": "Antisipasi Banjir Saat Musim Hujan, PKB Gelar Gerakan Nadi Kota di Ponorogo",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUXFfLWpXMTB4UGpEX09WSGNVWlpycHFncGdaTWR1VUJOVmgwU3kzM21Wd25zcDV3LUVRdHYtbXZhUHRUWEM2cjV1Y2Iyd1hIaXJ3X2hzeV9yRTJUaEtMRExOMldlMEc5S2FNYTliRkU2R3J2R3IzX0JFdDJCMjkwVlRvLXJKRzcwaFdtVHdocTVUWVNBbjVkZXpfRE16N1dyOVZSdmxwNTRsaVBpZVNzRm130gGwAUFVX3lxTE5pa0xNUEh5aDlrQTEyYWxmYmhGaGhPQUo0M0NhWmFtN29PRm13SFQwQktBMGx5Vk1RejBJYWpwRGd0U3VMNm45TmZGcFBRVXh5N3N2dFRDU3hwUWttZXlpTGxsNHE2MkVsLVdFZkpUYTdXNjVBNmlRZC10alV1RDlrWmZjQ3lkOGdfZ1RmY2xPaHFZQ056aWV4d3E0QXdwbUE4c25NTkJKVzZQa041ZldJ?oc=5",
+      "tanggal": "2026-12-22T07:35:14.000Z",
+      "sumber": "iNews.ID"
     },
     {
       "cakupan": "Jatim",
@@ -2501,6 +2514,17 @@ window.BERITA = {
       "ringkasan": "",
       "lain": [],
       "dpc": [],
+      "judul": "PKB Sebut Usul Jimly Soal Wapres Dipilih MPR Seperti Menggantang Asap Tanpa Amendemen UUD",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQMG1hMmdZUzVpaW95RGFBaElNY19hdGpxMTBVaTg0Qkc3WjBzZWhzM1dCRHJEcmNIVW5OUjBOb25tSVE1TkIzR28wTUphcXFLVDZ1cWU4QjhVcUZGVmFkMXJldGF3a0pNMEhUOUtKZUR5Yk8zZXQ2dmkxLTlnaTM0VVVVcHNzcmU3U1Q2TVNyMEhaOGhqemN0NFllMzl4cFpjeUJ1eUtCd29KQzlHYTdhdmJYcDdUTFNYVDV6NjhWZWJDVnhJbWfSAcsBQVVfeXFMUEs2UjY1MmxoMElKdlQ1Vy1sTmZZSTVZd3NjZ3Nma0sxRFQyU19DNm5lRXlGMml2a24xLU5ncUVmQmVQdlV1M0loRl9vT0lpTm1neDlTcnJqVHRXQ3dkbGc5eXU1djZFU284ZHNyUDlFRVNDaElZY19vX0tVTGVEdzhiWXZUNlBocFZQZkYyS2RvRnQxdnhvR0NEalhuTG8xOUxXVXZtcGVZaXZ1bDU0NHhoYUd6TWNVVExwalFPRnllN21SNVh4bkRWQVE?oc=5",
+      "tanggal": "2026-12-19T08:10:00.000Z",
+      "sumber": "Warta Ekonomi"
+    },
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
       "judul": "PKB Serukan Bongkar Oligarki, Demokrasi Tak Boleh Dikuasai Pemilik Modal",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPREdjNHhsT0RJU3Y5OF9BaGIzOUpsQ2VRa3lwdEdLNndQZFlzWkxoRlBXc1ZyYmtWVnJiUTVOZk8zMXI0d2FJNUlnQ1B1akJrUkdjZFFjY1lDbUk1Um1qTXR0OUlrQ3VINjdiTGFMNVZlV2NEWU54ZE5rWk9HMUtaX0UwYnpvR1l1U0dBeUJYaEZJbEtwSlM3V0xEVV9QZFFPV0xYVTg0UUVNaVNV?oc=5",
       "tanggal": "2026-12-19T06:55:00.000Z",
@@ -2582,22 +2606,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNS2Fla3lWOWUwZXpyN2pjNUtxc1VXaDI1d0NpcjlXQjNuNkQ2Ull3SXhNME5KQURnS0xNdGxudmhBT0JVZHE4NFBkWTFoOS1sZGVubmxfM1F6blpkXzVpeEgwLU5Pb3ZBT1AxTDF6c0kxcTMyYUduRWNGX1VaVVA0RXAwLTlXSGV3enNjMEt4YUJ6U0RkWEFGUm4zWm1LcWQtYVpzRi1NaEEtYUtwTkRMbURWeFNYSm8?oc=5",
       "tanggal": "2026-12-19T00:55:55.000Z",
       "sumber": "medianasional.id"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Kemanusiaan",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "iNews.ID",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUXFfLWpXMTB4UGpEX09WSGNVWlpycHFncGdaTWR1VUJOVmgwU3kzM21Wd25zcDV3LUVRdHYtbXZhUHRUWEM2cjV1Y2Iyd1hIaXJ3X2hzeV9yRTJUaEtMRExOMldlMEc5S2FNYTliRkU2R3J2R3IzX0JFdDJCMjkwVlRvLXJKRzcwaFdtVHdocTVUWVNBbjVkZXpfRE16N1dyOVZSdmxwNTRsaVBpZVNzRm130gGwAUFVX3lxTE5pa0xNUEh5aDlrQTEyYWxmYmhGaGhPQUo0M0NhWmFtN29PRm13SFQwQktBMGx5Vk1RejBJYWpwRGd0U3VMNm45TmZGcFBRVXh5N3N2dFRDU3hwUWttZXlpTGxsNHE2MkVsLVdFZkpUYTdXNjVBNmlRZC10alV1RDlrWmZjQ3lkOGdfZ1RmY2xPaHFZQ056aWV4d3E0QXdwbUE4c25NTkJKVzZQa041ZldJ?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "Cegah Banjir Saat Musim Hujan, PKB Majalengka Gulirkan Gerakan Nadi Kota",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOSnhGSDB5TkdKd1lKQUJKcGRDNUFoODZsY0pzcC1la1RfeW1NQ2NXTE9Bc25XR3lleHJmZmtnc3dEWEViYzIxY3pwM2FkZ3VWcGpfY3U5bVk3N1FJYkhGQ3BKc2xWb2djMHpSdE5CNi1jdHdWajRpMFQ5YXpMaTZzNzd4TFVzeEpYXzRTdHdKNEJIVnE4WHJ0Z21QdGN6MXdhSktyN3FKTDJGdFF1R2ZXQzQya0hqWlVoV3VYNHlhMGJjM3lydGk4V1YzZGhTXy1HSEl2eDQtM0ozaWRCVVgteQ?oc=5",
-      "tanggal": "2026-12-18T23:31:43.000Z",
-      "sumber": "Kabar Majalengka"
     }
   ]
 };

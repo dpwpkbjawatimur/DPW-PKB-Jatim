@@ -1,12 +1,12 @@
 // Ditulis otomatis oleh scripts/update-berita-jatim.mjs.
 window.BERITA_JATIM = {
-  "diperbarui": "2026-12-25T23:00:18.049Z",
+  "diperbarui": "2026-12-25T23:33:56.651Z",
   "metode": "Google News RSS + Google Trends (Jawa Timur) otomatis",
   "tren": [
     {
-      "kata": "hbo max",
+      "kata": "harry potter",
       "volume": "500+",
-      "tanggal": "2026-12-25T10:50:00.000Z",
+      "tanggal": "2026-12-25T12:40:00.000Z",
       "berita": [
         {
           "judul": "Harry Potter fans and critics give their verdicts on new TV show",
@@ -31,19 +31,19 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-25T21:40:00.000Z",
       "berita": [
         {
-          "judul": "Prakiraan Cuaca Wilayah Krayan Hari Ini",
-          "url": "https://rri.co.id/nunukan/daerah-3t/2996611/prakiraan-cuaca-wilayah-krayan-hari-ini",
-          "sumber": "RRI.co.id"
+          "judul": "Jakarta Hujan Ringan, Cek Prakiraan Cuaca Wilayah RI Sabtu 26 Desember",
+          "url": "https://www.cnbcindonesia.com/tech/20261225192700-37-797230/jakarta-hujan-ringan-cek-prakiraan-cuaca-wilayah-ri-sabtu-26-desember",
+          "sumber": "CNBC Indonesia"
         },
         {
-          "judul": "Prakiraan Cuaca Sukabumi Hari Ini, Minggu 20 Desember 2026: Hujan Petir Berpotensi Turun pada Sore Hari",
-          "url": "https://lingkarpena.id/prakiraan-cuaca-sukabumi-hari-ini-minggu-20-desember-2026-hujan-petir-berpotensi-turun-pada-sore-hari/",
-          "sumber": "lingkar pena"
+          "judul": "Jakarta diprakirakan hujan dari pagi hingga malam",
+          "url": "https://www.antaranews.com/berita/5936753/jakarta-diprakirakan-hujan-dari-pagi-hingga-malam",
+          "sumber": "ANTARA News"
         },
         {
-          "judul": "Prakiraan Cuaca Kota Sukabumi Kamis 24 Desember 2026, Seluruh Kecamatan Berpotensi Diguyur Hujan Ringan",
-          "url": "https://sukabumiku.id/prakiraan-cuaca-kota-sukabumi-kamis-24-desember-2026-seluruh-kecamatan-berpotensi-diguyur-hujan-ringan/",
-          "sumber": "Sukabumi Ku"
+          "judul": "Hujan Sedang dan Lebat Diprediksi Landa Jabodetabek pada 26 Desember",
+          "url": "https://www.beritasatu.com/dki-jakarta/3051395/hujan-sedang-hingga-lebat-akan-landa-jabodetabek-pada-26-desember",
+          "sumber": "BeritaSatu.com"
         }
       ]
     },
@@ -92,6 +92,28 @@ window.BERITA_JATIM = {
       ]
     },
     {
+      "kata": "nba",
+      "volume": "200+",
+      "tanggal": "2026-12-25T20:20:00.000Z",
+      "berita": [
+        {
+          "judul": "San Antonio Spurs vs New York Knicks Prediction, Picks & Odds | NBA Friday",
+          "url": "https://www.sportsgambler.com/betting-tips/basketball/san-antonio-spurs-vs-new-york-knicks-prediction-odds-6014368/",
+          "sumber": "Sportsgambler"
+        },
+        {
+          "judul": "Wembanyama youngest with multiple 40-point games on Christmas",
+          "url": "https://www.nba.com/news/victor-wembanyama-uses-another-huge-game-on-christmas-day-to-make-sure-the-spurs-finish-the-knicks-this-time",
+          "sumber": "NBA.com"
+        },
+        {
+          "judul": "It’s time for Basketball: San Antonio Spurs at New York Knicks",
+          "url": "https://sports.yahoo.com/nba/articles/time-basketball-san-antonio-spurs-163000884.html",
+          "sumber": "Yahoo Sports"
+        }
+      ]
+    },
+    {
       "kata": "kekayaan",
       "volume": "200+",
       "tanggal": "2026-12-25T11:50:00.000Z",
@@ -107,16 +129,16 @@ window.BERITA_JATIM = {
           "sumber": "Journalist Independent"
         },
         {
-          "judul": "Harta Elon Musk Melejit Capai Rp 3.700 Triliun, Lampaui PDB Belgia - kumparan.com",
-          "url": "https://kumparan.com/kumparanbisnis/harta-elon-musk-melejit-capai-rp-3-700-triliun-lampaui-pdb-belgia-28pFv9bdMsw",
-          "sumber": "Kumparan.com"
+          "judul": "Empat Bos Panen Paket Gaji, Saham Justru Anjlok",
+          "url": "https://www.nanovest.io/blog/berita/empat-bos-panen-paket-gaji-saham-justru-anjlok-36411/",
+          "sumber": "Nanovest"
         }
       ]
     },
     {
-      "kata": "nba",
+      "kata": "lakers vs 76ers",
       "volume": "100+",
-      "tanggal": "2026-12-25T20:20:00.000Z",
+      "tanggal": "2026-12-25T23:20:00.000Z",
       "berita": [
         {
           "judul": "Visualizing the Game: LeBron James' historic Christmas Day numbers",
@@ -129,53 +151,31 @@ window.BERITA_JATIM = {
           "sumber": "bsinews.id"
         },
         {
-          "judul": "\"Nepotism at Its Finest\": Bronny James Faces Fresh Criticism Ahead of Christmas Day Clash Against His Father",
-          "url": "https://sports.ndtv.com/us/nba/nepotism-at-its-finest-bronny-james-faces-fresh-criticism-ahead-of-christmas-day-clash-against-his-father-12513318",
-          "sumber": "NDTV Sports"
+          "judul": "✦ 𝐂𝐇𝐑𝐈𝐒𝐓𝐌𝐀𝐒 𝐁𝐀𝐒𝐊𝐄𝐓𝐁𝐀𝐋𝐋 ✦ 76ers vs Lakers Live Strea",
+          "url": "https://steady.page/en/bce17578-7732-4436-9e4d-feeb857643c2/posts/183a85c8-0087-4d4f-a48f-e6d890b45766/",
+          "sumber": "Steady"
         }
       ]
     },
     {
-      "kata": "knicks vs spurs",
+      "kata": "utang",
       "volume": "100+",
-      "tanggal": "2026-12-25T19:20:00.000Z",
+      "tanggal": "2026-12-25T13:00:00.000Z",
       "berita": [
         {
-          "judul": "San Antonio Spurs vs New York Knicks Prediction, Picks & Odds | NBA Friday",
-          "url": "https://www.sportsgambler.com/betting-tips/basketball/san-antonio-spurs-vs-new-york-knicks-prediction-odds-6014368/",
-          "sumber": "Sportsgambler"
+          "judul": "Teganya Pria di Lampung Bunuh Pelajar Saat Tagih Rp 75 Ribu",
+          "url": "https://news.detik.com/berita/d-8814084/teganya-pria-di-lampung-bunuh-pelajar-saat-tagih-rp-75-ribu",
+          "sumber": "detikNews"
         },
         {
-          "judul": "Wemby says he needs to be 'careful' after hurting his ankle during Spurs win",
-          "url": "https://www.hitc.com/victor-wembanyama-reacts-to-teams-being-aggressive-after-hurting-his-ankle-during-93-91-win-vs-knicks/",
-          "sumber": "HITC"
+          "judul": "Utang Rp 75 Ribu Berujung Maut: Pelajar di Lampung Selatan Tewas Ditikam, Ayahnya Luka Dibacok - kumparan.com",
+          "url": "https://kumparan.com/kumparannews/utang-rp-75-ribu-berujung-maut-pelajar-di-lampung-selatan-tewas-ditikam-ayahnya-luka-dibacok-28pm22HUSH7",
+          "sumber": "Kumparan.com"
         },
         {
-          "judul": "The San Antonio Spurs held off New York's fourth-quarter surge",
-          "url": "https://www.nba.com/inside-the-game/blueprint/0022600010/postgame",
-          "sumber": "NBA.com"
-        }
-      ]
-    },
-    {
-      "kata": "ai",
-      "volume": "100+",
-      "tanggal": "2026-12-25T18:30:00.000Z",
-      "berita": [
-        {
-          "judul": "Pope Leo issues Christmas 'wake-up' call over AI and global wars",
-          "url": "https://www.reuters.com/world/europe/pope-leo-sounds-alarm-about-ai-christmas-sermon-2026-12-25/",
-          "sumber": "Reuters"
-        },
-        {
-          "judul": "Remember the Children of War, Pope Urges",
-          "url": "https://www.newser.com/story/402300/remember-the-children-of-war-pope-urges.html",
-          "sumber": "Newser"
-        },
-        {
-          "judul": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
-          "url": "https://www.bbc.com/news/articles/crp331wp7gnlo",
-          "sumber": "BBC"
+          "judul": "Cekcok Utang Keluarga, Pelajar 17 Tahun Tewas Ditusuk Pasutri Lamsel",
+          "url": "https://lampung.idntimes.com/news/lampung/cekcok-utang-keluarga-pelajar-17-tahun-tewas-ditusuk-pasutri-lamsel-00-5h6fh-yk2b0z",
+          "sumber": "IDN Times Lampung"
         }
       ]
     },
@@ -185,19 +185,19 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-25T11:30:00.000Z",
       "berita": [
         {
-          "judul": "Promo JSM Indomaret 25-27 Desember 2026, Ada Diskon Vaseline hingga SilverQueen",
-          "url": "https://money.kompas.com/read/2026/12/25/084718026/promo-jsm-indomaret-25-27-desember-2026-ada-diskon-vaseline-hingga-silverqueen",
-          "sumber": "Kompas.com"
+          "judul": "Promo Indomaret Harga Spesial 24-28 Desember 2026, Ceres-SilverQueen Diskon 20%",
+          "url": "https://momsmoney.kontan.co.id/news/promo-indomaret-harga-spesial-24-28-desember-2026-ceres-silverqueen-diskon-20",
+          "sumber": "kontan.co.id"
         },
         {
-          "judul": "Promo Snack Fair Nasional, Beli 2 Gratis 1",
-          "url": "https://kupang.tribunnews.com/bisnis/991185/promo-snack-fair-nasional-beli-2-gratis-1",
+          "judul": "Promo JSM Indomaret Akhir Pekan Ini, Begini Cara Cek Katalog Resminya",
+          "url": "https://nwonline.or.id/promo-jsm-indomaret-akhir-pekan-ini-begini-cara-cek-katalog-resminya/",
+          "sumber": "Nahdlatul Wathan Online"
+        },
+        {
+          "judul": "Promo Indomaret Susu dan Diapers Berakhir 23 Desember 2026",
+          "url": "https://kupang.tribunnews.com/bisnis/991315/promo-indomaret-susu-dan-diapers-berakhir-23-desember-2026",
           "sumber": "Pos-kupang.com"
-        },
-        {
-          "judul": "Katalog Promo Indomaret Terbaru 21-23 Desember 2026, Cek Daftar Diskon Hemat!",
-          "url": "https://www.suara.com/lifestyle/2026/12/21/175500/katalog-promo-indomaret-terbaru-21-23-desember-2026-cek-daftar-diskon-hemat",
-          "sumber": "Suara.com"
         }
       ]
     },
@@ -217,9 +217,9 @@ window.BERITA_JATIM = {
           "sumber": "BeritaSatu.com"
         },
         {
-          "judul": "Gempa Magnitudo 5.9 Mengguncang Toli, Sulawesi Tengah",
-          "url": "https://totabuan.news/info-bmkg/gempa-magnitudo-5-9-mengguncang-toli-sulawesi-tengah/",
-          "sumber": "totabuan.news"
+          "judul": "Gempa Hari Ini di Indonesia: Toli-Toli Diguncang Magnitudo 5,9",
+          "url": "https://penasultra.com/gempa-hari-ini-di-indonesia-toli-toli-diguncang-magnitudo-59/",
+          "sumber": "Penasultra"
         }
       ]
     }
@@ -1370,6 +1370,38 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
+      "topik": "Ekonomi",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "jatimupdate.id",
+          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNYmFZMDN0YW1uVWpCZGNXcjQ3ejQxMUtjZmU0MmdqSjdYUVZjWHNvZzhnSnRlc3BCdEZHRG5DTkhyT2F0TkpTeVk5amVpMjB3QVRCV0VKdUVwWGZJaTVyMWlvdWl6b3NLTWtaRG01bkNwWVV6QUFIclFLOGZsX09UZVhPQTA4bVpmdjQ1VHplcnlYci1LcE5jcnJqUC1qUFo4YnFIMl9ISndRTjBjUm84WkQyWW4zLWJXSlp3Y3ZWZ191V1hjX1h4Qzk4WWxLR0FyUFByYU1YUVhZSW1va3U3ZkJ3cjNQQQ?oc=5"
+        },
+        {
+          "sumber": "Antara News jatim",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxObWdPdlZGdkZ2MFhYZjA1Wm04SV9USGZSWEFmU3hLN2s4cWNjbkd1UnNHM2I0aWtaU213Q2FYUDAtbGxic3hMUEhoNFFnNllaeWFjMW1zVlJ1eG9vRzh1aDE1R3NGVmt4cDFvamozUGxvOVVhZWtBQThPYTJKNDlCSXlHbHo3MENvNHJXWVdsN0tQMncya0w1azJkdC1oQQ?oc=5"
+        },
+        {
+          "sumber": "rmoljatim.id",
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNTDU5Zmo3eGMtNE1SVWtLcU12cDY0d18ySVNlN3QxQnZHaE1PVjFTTmVNN2dZbWxHU3FVNEF0aTBUeHlTNUE1Z01qdXlFdzNWakoxeS05aEJoN1JDemJJeWRISWp3aHVkTmFXbUtFcFZOUmtRRl9BNURpUmhCZ0stZVFvTU56blhIMmNsNEFOaFhQVGpUamdNWEFuR2hYMkhZaUtBdUlrWXZkWDd4d0MzZWxEY2tXZEFvLUd4b0dOSG94RlpSaGh0T25JWkdKdEJ0UFFYRXFGMUtBSTE0MzVZM1dPdw?oc=5"
+        },
+        {
+          "sumber": "Lentera.co",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOT1FfZWdvMjRqTkdfZklDU2EwdmJ0SHE0bGx1RGFiSEcwUi1zTURvVFhRSjhabGNJaGVpQUpGTVFVYkxNX1JyajZ5dDhOT25pYm81X1pZVUthaXBJNFZYazhETTgwZGsweEcybDJ5bHM5SUdYRTg5SlVIZXRaU0NZMDN0YUQ5RXphNTNnMll0RE4tZTdNQUtZUTdvTHpkUmpIazdXT2NOYmpTSG1Ddk5EUzQtSjlhdw?oc=5"
+        },
+        {
+          "sumber": "mili.id",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQQkNpalcyT21jd3dTTE5oWGlzRUdtT3kzcXlKcE1tM19VQklxWU5aR1FZekJCdHcxYS1wYU11WWo3YzNrZ1VsZlJRQWQzSU9CWHduejFSSXdzdXduYy1oVGpDQ2s3d2FvamdSZEZub0VRN21jcmRRa0tQRlQwbTlpNWFtcW43ZDFEMTY5MQ?oc=5"
+        }
+      ],
+      "dpc": [],
+      "judul": "Momentum Hari Ibu, Pemprov Jatim Raih Penghargaan Parahita Ekapraya 2026, Khofifah Ajak Tingkatkan Indeks Pembangunan Gender",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPTGlyY2p0VUI1bmViM3pKSHpZNHVLN2dqLV9MSTUzOU56bnBMaW9HSkM5Qm11RHNPZ2JiTWZzdDdiSTBxWHBDcXM5eGZQZ0RxQnc3WWVyX1pWT1RSRWdlS0FVbTF5QzQ0UXZVUkR3WEVpQjNEb1hGUUwtMVl1bW1kNzJfMldLNkJhT0E?oc=5",
+      "tanggal": "2026-12-23T02:47:00.000Z",
+      "sumber": "Kabar Nusantara",
+      "hot": false
+    },
+    {
       "topik": "Bencana & cuaca",
       "ringkasan": "",
       "lain": [
@@ -1757,34 +1789,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZ2R6XzZaSjhLeE5MVHRBOU13cXAyV2p0bFhRTURVZ29KSkpVbVAyNC1BWnp3a1gtX3pRUVRoME0zRFVWdE40c1Y5VFRLX3BVcGEyOERDMnoyQTZVWWtjRE8za2NuWk85dnIzbzRCM0JQVHpSUVhFUFAwWGtwN2o0SW5fVEU0TDRUUUJPcm11ZTRGc1pHdHUyQklGYjR2TTFs?oc=5",
       "tanggal": "2026-12-23T06:31:00.000Z",
       "sumber": "TIMES Indonesia",
-      "hot": false
-    },
-    {
-      "topik": "Ekonomi",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "jatimupdate.id",
-          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNYmFZMDN0YW1uVWpCZGNXcjQ3ejQxMUtjZmU0MmdqSjdYUVZjWHNvZzhnSnRlc3BCdEZHRG5DTkhyT2F0TkpTeVk5amVpMjB3QVRCV0VKdUVwWGZJaTVyMWlvdWl6b3NLTWtaRG01bkNwWVV6QUFIclFLOGZsX09UZVhPQTA4bVpmdjQ1VHplcnlYci1LcE5jcnJqUC1qUFo4YnFIMl9ISndRTjBjUm84WkQyWW4zLWJXSlp3Y3ZWZ191V1hjX1h4Qzk4WWxLR0FyUFByYU1YUVhZSW1va3U3ZkJ3cjNQQQ?oc=5"
-        },
-        {
-          "sumber": "Antara News jatim",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxObWdPdlZGdkZ2MFhYZjA1Wm04SV9USGZSWEFmU3hLN2s4cWNjbkd1UnNHM2I0aWtaU213Q2FYUDAtbGxic3hMUEhoNFFnNllaeWFjMW1zVlJ1eG9vRzh1aDE1R3NGVmt4cDFvamozUGxvOVVhZWtBQThPYTJKNDlCSXlHbHo3MENvNHJXWVdsN0tQMncya0w1azJkdC1oQQ?oc=5"
-        },
-        {
-          "sumber": "rmoljatim.id",
-          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNTDU5Zmo3eGMtNE1SVWtLcU12cDY0d18ySVNlN3QxQnZHaE1PVjFTTmVNN2dZbWxHU3FVNEF0aTBUeHlTNUE1Z01qdXlFdzNWakoxeS05aEJoN1JDemJJeWRISWp3aHVkTmFXbUtFcFZOUmtRRl9BNURpUmhCZ0stZVFvTU56blhIMmNsNEFOaFhQVGpUamdNWEFuR2hYMkhZaUtBdUlrWXZkWDd4d0MzZWxEY2tXZEFvLUd4b0dOSG94RlpSaGh0T25JWkdKdEJ0UFFYRXFGMUtBSTE0MzVZM1dPdw?oc=5"
-        },
-        {
-          "sumber": "Lentera.co",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOT1FfZWdvMjRqTkdfZklDU2EwdmJ0SHE0bGx1RGFiSEcwUi1zTURvVFhRSjhabGNJaGVpQUpGTVFVYkxNX1JyajZ5dDhOT25pYm81X1pZVUthaXBJNFZYazhETTgwZGsweEcybDJ5bHM5SUdYRTg5SlVIZXRaU0NZMDN0YUQ5RXphNTNnMll0RE4tZTdNQUtZUTdvTHpkUmpIazdXT2NOYmpTSG1Ddk5EUzQtSjlhdw?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "Momentum Hari Ibu, Pemprov Jatim Raih Penghargaan Parahita Ekapraya 2026, Khofifah Ajak Tingkatkan Indeks Pembangunan Gender",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPTGlyY2p0VUI1bmViM3pKSHpZNHVLN2dqLV9MSTUzOU56bnBMaW9HSkM5Qm11RHNPZ2JiTWZzdDdiSTBxWHBDcXM5eGZQZ0RxQnc3WWVyX1pWT1RSRWdlS0FVbTF5QzQ0UXZVUkR3WEVpQjNEb1hGUUwtMVl1bW1kNzJfMldLNkJhT0E?oc=5",
-      "tanggal": "2026-12-23T02:47:00.000Z",
-      "sumber": "Kabar Nusantara",
       "hot": false
     },
     {
