@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-25T16:36:29.165Z",
+  "diperbarui": "2026-12-25T17:30:15.722Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
@@ -15,6 +15,17 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNRWhLaHJ6UVR6TnN3Tmg5WWJaWXZaNEdBYmNGVVNwZE1Da3VKWDRTa1Z5SFBMaW40MU8wZ0Y4UWtDQmNJUUMxUEhiZXJpRF8zVDU4QWFnTElUMlNJb2ZRNlVzbmdNd0wzb2N5YkVKZG5pWWVENHBHQV9FQlc3MnhGZ19fT3lCQVNhbTFQVWVrS3RlMlgxbUJKRmhmQXd4RTJtdUh0bG1MUzBEYWMwWC1uVndJbDQwNnFZbmlmNndnN19EQy1BM0E?oc=5",
       "tanggal": "2026-12-25T14:49:04.000Z",
       "sumber": "BeritaNasional.ID"
+    },
+    {
+      "cakupan": "Jatim",
+      "topik": "Kemanusiaan",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Sriatun Subandi Sambangi Warga Terdampak Banjir, Empat Desa di Waru Terima Bantuan",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQV0JlVjNSZXJxZFNQUVBwWHFzNWlLdkRYUVhIRHNhSlpUMXRmSWVDS2U1c1lNbWtFQ0FVSklTNzlvQjBkZjZxaDZEaUNqOXBSRVc4bm82MHk3T21ZSW1HaFZKM2Rtb0NRYVNGN2F4SkVob2M2UnZwNW5GWU9yRmxsd1lTYVBtS1RaWVNtb3oycnFKV2JzR1k0b3dWSzc4V0g0eHVUUHNzME_SAbABQVVfeXFMUEtFSlppTUhST1pOWWNmVXVyUXRWeTFheTJqSHpfNTEwdnMwaF9vbG5yNzRFZnNHSDdMRGhZX2NBOWJXRlkxejZEanUwMTlwVnQ3bUVoY2JLMUw3ekp0dWVDUlIwc1M3MVB6dzZFT1JISGtCcU9nOXJJcFU1SVd4eGJsenhWSFNKQlpBSW9na1VCREg5dl9Da3pncUdJUjFhSklaQUo2cnFLMXNrNnpLVjc?oc=5",
+      "tanggal": "2026-12-25T14:11:35.000Z",
+      "sumber": "MediaGetar.com"
     },
     {
       "cakupan": "Jatim",
@@ -443,6 +454,20 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTGMyemlKcldNbGlsU0czaUFLa2IyR1ZUSnNoakFWOEZya19ZNXdiRE94V3hHNXhHd3UwZEZ4RGhCNng1MlU4aXRsb1dMb3ItUUxhSk9LM2xrZkx6S05YUDZYVEEyYWhEdm5CTlhCNklGOWxpTEZJQU54RFJTVGppaWFCNGR6RHUxQnRqZXFGLWhVNlhjN3h4SGNna2tQUTFrY2c?oc=5",
       "tanggal": "2026-12-23T13:18:41.000Z",
       "sumber": "bidiknasional.com"
+    },
+    {
+      "cakupan": "Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [
+        "psr-k",
+        "psr"
+      ],
+      "judul": "Pasuruan Bersholawat Bersama Habib Syech bin Abdul Qodir Assegaf Dilaksanakan Kapan dan di Mana? Simak Informasinya di Sini! - Jatim Network",
+      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPN1VaUnc0SDBmeDZNdVotQmprUEtLZmVWa0hMYmdzeGdGcjI3SE42bGtOZFBSWGhrVjFsaEVGUW93OE1raEw3N1BqcUFwaVlNcF9BeHNaczdrb0VoNnhJQThGakZUMnM4VGEtSkttdVhkQmluTHpqcjZVUXZvMjh5T1U0YnZCem44VGFpSHViQVNYUUNmdlZOdFNicW5ocUFqZTdZbHZIRGgzdHd6RWcyLURsbDk5ZGdPOS0zZTlZakdSS2VXczM0X2ZlMVh5OXRtTlM5OXVGTUxIUmV6Q29hLVhMNkdKNXlvVTlETDkwWi1XZGxHRjlzSm5RdU5wcFppUWVaeHJrdm1tai1xcF9B0gGUAkFVX3lxTE1NU3FMdmtUQnEtcGxXTmZRM21NOU91UlVPRHBkcFRXNG1yNWpWR2xVRjBXa29NdzR1S0czRWFTVEdOa0Y5cUg4c3hGTkl4QXkwaGJKS3VGOW9LOU1rRy1kZ0kyc1pMU3FvMUFpbEEyM1VkY1hDOElQbC1XaWxBS3ByanVWc21kVWxKc1lKc0lZQ2ZGOGxFTVRZbWE3bV9PMHdPMmZOX2Znd2JUcXdobnpXaG45QklpVzBPVXJPZlhJVC1YTTlaSld3Y1J0UTNjdER6d0NaRTdqbW1ta0JnSFh6YUtHbUhTYzBDc2l4R0hKYnlFRTdzN0RlYjVnb1dqUkctdWV0d3U5WGhwcUJFU0p1SVNwSQ?oc=5",
+      "tanggal": "2026-12-23T13:00:00.000Z",
+      "sumber": "Jatim Network"
     },
     {
       "cakupan": "Jatim",

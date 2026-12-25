@@ -1,8 +1,30 @@
 // Ditulis otomatis oleh scripts/update-berita-jatim.mjs.
 window.BERITA_JATIM = {
-  "diperbarui": "2026-12-25T16:36:41.194Z",
+  "diperbarui": "2026-12-25T17:30:26.085Z",
   "metode": "Google News RSS + Google Trends (Jawa Timur) otomatis",
   "tren": [
+    {
+      "kata": "hbo max",
+      "volume": "500+",
+      "tanggal": "2026-12-25T10:50:00.000Z",
+      "berita": [
+        {
+          "judul": "Harry Potter fans and critics give their verdicts on new TV show",
+          "url": "https://www.bbc.com/news/articles/c6dj1vp210eeo",
+          "sumber": "BBC"
+        },
+        {
+          "judul": "Harry Potter Season 1 Review: HBO Tries To Recapture The Magic",
+          "url": "https://www.slashfilm.com/2353136/harry-potter-season-1-review-hbo-tv-series/",
+          "sumber": "SlashFilm"
+        },
+        {
+          "judul": "What 'celebrified transphobia' has to do with the Harry Potter reboot",
+          "url": "https://www.abc.net.au/news/2026-12-25/the-long-road-to-rebooting-harry-potter/107527768",
+          "sumber": "ABC News & Headlines – Australian Broadcasting Corporation"
+        }
+      ]
+    },
     {
       "kata": "beasiswa",
       "volume": "500+",
@@ -31,41 +53,19 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-25T05:30:00.000Z",
       "berita": [
         {
-          "judul": "Heboh Permohonan Suntik Mati di Batam, DPR: Hukum RI Tak Mengenal Hak Dimatikan karena Miskin",
-          "url": "https://nasional.kompas.com/read/2026/12/25/18343271/heboh-permohonan-suntik-mati-di-batam-dpr-hukum-ri-tak-mengenal-hak",
-          "sumber": "Kompas.com"
+          "judul": "EXCLUSIVE: Turkey to begin transfer of Russian S-400s to Indonesia in coming hours, sources say",
+          "url": "https://www.reuters.com/world/asia-pacific/turkey-set-transfer-russian-s-400-missile-systems-indonesia-sources-say-2026-12-24/",
+          "sumber": "Reuters"
         },
         {
-          "judul": "Hukum Euthanasia dalam Islam: Bolehkah Suntik Mati Saat Kritis?",
-          "url": "https://mozaik.inilah.com/dakwah/hukum-euthanasia-dalam-islam-bolehkah-suntik-mati-saat-kritis",
-          "sumber": "Mozaik Islam"
+          "judul": "Turkiye begins transfer of Russian S-400 missile systems",
+          "url": "https://www.aljazeera.com/news/2026/12/24/turkiye-begins-transfer-of-russian-s-400-missile-systems",
+          "sumber": "Al Jazeera"
         },
         {
-          "judul": "Kontroversi Permohonan 3 Warga Batam Suntik Mati di Depan Prabowo",
-          "url": "https://www.detik.com/sumut/berita/d-8813146/kontroversi-permohonan-3-warga-batam-suntik-mati-di-depan-prabowo",
-          "sumber": "detikcom"
-        }
-      ]
-    },
-    {
-      "kata": "harry potter",
-      "volume": "200+",
-      "tanggal": "2026-12-25T12:40:00.000Z",
-      "berita": [
-        {
-          "judul": "Harry Potter fans and critics give their verdicts on new TV show",
-          "url": "https://www.bbc.com/news/articles/c6dj1vp210eeo",
-          "sumber": "BBC"
-        },
-        {
-          "judul": "Harry Potter and the Philosopher’s Stone review – the most magical TV imaginable",
-          "url": "https://www.theguardian.com/tv-and-radio/2026/dec/25/harry-potter-and-philosophers-stone-hbo-series-review",
-          "sumber": "The Guardian"
-        },
-        {
-          "judul": "What 'celebrified transphobia' has to do with the Harry Potter reboot",
-          "url": "https://www.abc.net.au/news/2026-12-25/the-long-road-to-rebooting-harry-potter/107527768",
-          "sumber": "ABC News & Headlines – Australian Broadcasting Corporation"
+          "judul": "Türkiye set to deliver S-400 systems to Indonesia, obtain US jets in 2027 | Daily Sabah",
+          "url": "https://www.dailysabah.com/politics/turkiye-set-to-deliver-s-400-systems-to-indonesia-obtain-us-jets-in-2027/news",
+          "sumber": "Daily Sabah"
         }
       ]
     },
@@ -75,19 +75,19 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-25T11:50:00.000Z",
       "berita": [
         {
-          "judul": "Harta Elon Musk Melejit Capai Rp 3.700 Triliun, Lampaui PDB Belgia - kumparan.com",
-          "url": "https://kumparan.com/kumparanbisnis/harta-elon-musk-melejit-capai-rp-3-700-triliun-lampaui-pdb-belgia-28pFv9bdMsw",
-          "sumber": "Kumparan.com"
+          "judul": "Harta Kekayaan 8 Presiden RI: Ini Dia yang Paling Tajir",
+          "url": "https://www.cnbcindonesia.com/market/20261225070632-17-797134/harta-kekayaan-8-presiden-ri-ini-dia-yang-paling-tajir",
+          "sumber": "CNBC Indonesia"
         },
         {
-          "judul": "Daftar 10 Crazy Rich yang Hartanya Melesat Rp29,5 T per Hari Tahun Ini",
-          "url": "https://www.cnnindonesia.com/ekonomi/20261224132450-92-1442642/daftar-10-crazy-rich-yang-hartanya-melesat-rp295-t-per-hari-tahun-ini",
-          "sumber": "CNN Indonesia"
+          "judul": "Daftar Harta Kekayaan 8 Presiden Indonesia, Prabowo Tembus Rp2 Triliun",
+          "url": "https://journalistindependent.com/2026/12/25/daftar-harta-kekayaan-8-presiden-indonesia-prabowo-tembus-rp2-triliun/",
+          "sumber": "Journalist Independent"
         },
         {
-          "judul": "Elon Musk Jadi Orang Terkaya Dunia, Hartanya Hampir USD1 Triliun",
-          "url": "https://www.metrotvnews.com/read/KYVC0DQw-elon-musk-jadi-orang-terkaya-dunia-hartanya-hampir-usd1-triliun",
-          "sumber": "MetroTVNews.com"
+          "judul": "KPK Temukan LHKPN Kepala Daerah Terindikasi Korupsi, Harta Naik Tak Wajar",
+          "url": "https://news.detik.com/berita/d-8811573/kpk-temukan-lhkpn-kepala-daerah-terindikasi-korupsi-harta-naik-tak-wajar",
+          "sumber": "detikNews"
         }
       ]
     },
@@ -107,9 +107,9 @@ window.BERITA_JATIM = {
           "sumber": "Kompas.com"
         },
         {
-          "judul": "Cerita ARMY Sambut Konser BTS di Jakarta, Tiket CAT 2 Dibanderol Sekitar Rp 2,6 Juta",
-          "url": "https://industri.kontan.co.id/news/cerita-army-sambut-konser-bts-di-jakarta-tiket-cat-2-dibanderol-sekitar-rp-26-juta",
-          "sumber": "kontan.co.id"
+          "judul": "Promotor umumkan penambahan tiket konser BTS di Jakarta",
+          "url": "https://jogja.antaranews.com/berita/877487/promotor-umumkan-penambahan-tiket-konser-bts-di-jakarta",
+          "sumber": "ANTARA News Yogyakarta"
         }
       ]
     },
@@ -120,7 +120,7 @@ window.BERITA_JATIM = {
       "berita": [
         {
           "judul": "Promo JSM Indomaret 25-27 Desember 2026, Ada Diskon Vaseline hingga SilverQueen",
-          "url": "https://money.kompas.com/read/2026/12/25/084718026/promo-jsm-indomaret-25-27-desember-2026-ada-diskon-vaseline-hingga-silverqueen?page=all",
+          "url": "https://money.kompas.com/read/2026/12/25/084718026/promo-jsm-indomaret-25-27-desember-2026-ada-diskon-vaseline-hingga-silverqueen",
           "sumber": "Kompas.com"
         },
         {
@@ -141,19 +141,19 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-25T10:30:00.000Z",
       "berita": [
         {
-          "judul": "Bibit Siklon Tropis 95P Aktif Dekat RI, Waspada Cuaca Ekstrem",
-          "url": "https://www.cnnindonesia.com/teknologi/20261224141452-641-1442649/bibit-siklon-tropis-95p-aktif-dekat-ri-waspada-cuaca-ekstrem",
-          "sumber": "CNN Indonesia"
+          "judul": "BMKG Prediksi Puncak Musim Hujan pada Januari 2027: Kebanyakan Ada di Jawa",
+          "url": "https://nasional.kompas.com/read/2026/12/25/22171511/bmkg-prediksi-puncak-musim-hujan-pada-januari-2027-kebanyakan-ada-di-jawa",
+          "sumber": "Kompas.com"
         },
         {
-          "judul": "BMKG Pantau Bibit Siklon Tropis 96P, Hujan Sedang-Lebat Berpotensi Guyur Maluku dan Papua Selatan",
-          "url": "https://www.kompas.tv/info-publik/709774/bmkg-pantau-bibit-siklon-tropis-96p-hujan-sedang-lebat-berpotensi-guyur-maluku-dan-papua-selatan",
-          "sumber": "Kompas.tv"
+          "judul": "Ancaman El Nino 2027 Berpotensi Bebani Ekonomi Rp 136,8 Triliun",
+          "url": "https://ekonomi.republika.co.id/berita/tqlgdn423/ancaman-el-nino-2027-berpotensi-bebani-ekonomi-rp-1368-triliun",
+          "sumber": "republika.co.id"
         },
         {
-          "judul": "Waspadai Cuaca Buruk saat Liburan, BMKG Pantau Bibit Siklon Tropis 95P",
-          "url": "https://muria.inews.id/read/739440/waspadai-cuaca-buruk-saat-liburan-bmkg-pantau-bibit-siklon-tropis-95p",
-          "sumber": "iNews.ID"
+          "judul": "PBB Prediksi Puncak El Nino Januari 2027, Ini Dampaknya ke Kesehatan",
+          "url": "https://health.detik.com/berita-detikhealth/d-8811601/pbb-prediksi-puncak-el-nino-januari-2027-ini-dampaknya-ke-kesehatan",
+          "sumber": "detikHealth"
         }
       ]
     },
@@ -195,9 +195,9 @@ window.BERITA_JATIM = {
           "sumber": "IDN Times"
         },
         {
-          "judul": "Tuai Pujian, Serial Harry Potter Disebut Lampaui Versi Film",
-          "url": "https://www.detik.com/pop/movie/d-8811149/tuai-pujian-serial-harry-potter-disebut-lampaui-versi-film",
-          "sumber": "detikcom"
+          "judul": "Sutradara Mark Mylod Bongkar Tantangan Besar Serial Harry Potter Baru",
+          "url": "https://www.medcom.id/hiburan/film/Gbm026eN-sutradara-mark-mylod-bongkar-tantangan-besar-serial-harry-potter-baru",
+          "sumber": "Medcom.id"
         }
       ]
     },
@@ -212,14 +212,14 @@ window.BERITA_JATIM = {
           "sumber": "detikFinance"
         },
         {
-          "judul": "Shell, BP, dan VIVO Lepas Bisnis SPBU, Apa Artinya bagi Indonesia? Halaman 1",
-          "url": "https://www.kompasiana.com/karnitakar4943/6b2e382ac925c43957510df4/shell-bp-dan-vivo-lepas-bisnis-spbu-apa-artinya-bagi-indonesia",
-          "sumber": "Kompasiana.com"
-        },
-        {
           "judul": "Perusahaan Asing Lepas SPBU di Indonesia: Shell, BP, dan Vivo Jadi Sorotan",
           "url": "https://nwonline.or.id/perusahaan-asing-melepas-spbu-perusahaan-asing-lepas-spbu-indonesia/",
           "sumber": "Nahdlatul Wathan Online"
+        },
+        {
+          "judul": "Shell, BP dan Vivo Lepas Bisnis SPBU di Indonesia, Benarkah Akan Tutup?",
+          "url": "https://aktualita.co/ekonomi/shell-bp-vivo-lepas-bisnis-spbu",
+          "sumber": "Aktualita.co"
         }
       ]
     }
@@ -3685,6 +3685,28 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
+      "topik": "Hukum & kriminal",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "Portal Banyuwangi",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQYUFZTnVIWjhWcTIxVTl3Q3FOMnRkZ213LXlVNTB3cjRCcklwUGpPVGFCTGw1VEVHREtQeEp5OW5wbTJONi11bXc1REhwZzNQNlRmNVhKdTRrekFqZ0c1WUNxaDdWVHNNU0gyVlhaeUpxQTdwdUhZYzJiLUl3MGdoLWdDSU1iemxpRGQ1RGhCLTd6MmNpM0REc2RUQVpLYk9nQlR4TEdhX29aamVsOElfczVRbG1BREdEQlhXczlKWWVmN21DVEdiNg?oc=5"
+        },
+        {
+          "sumber": "Kompas.com",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQaXc0RzluTGp1UllOSzNIbzNhQ3JqeFZqNVB3LUpfRVl4c3ZKLVZLRUJhSHl3VTFBQ0Mxa2Z4R3BkN0J0dGtpWmN2alJIeWJZY0MxcS10RDROVDZMMUhoUTY5TzZGZlJWd2VHR0RPZUpVWUtGUmlId3BQNmItcXlSY0pKVE9mOG1zRmJ5cjBXVWphU2p6NGJHZXBJcUtLa3p1S0Vjd3pqTWd5bEhCTV9EXzNxaV83ajVQZ1dpMkdIZ2o5TmFOYzZCWUJhSHkxa3oxU2c?oc=5"
+        }
+      ],
+      "dpc": [
+        "bwi"
+      ],
+      "judul": "Akhir Tragis Siswa Sekolah Rakyat Banyuwangi Tewas Tenggelam Saat Kabur",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOSzFsNlpzQTZvMHl0VDdfLTdtZXQtWkNzbzlxQTJWZGllS0hDXzZDUUtfMTd4eUo4ZlBOTTdfVVNwMTFBMHRzRTBuVGVRaFoyMFBNS3BQVnFsN25zd3JBUW04WjIxNHFvLTlaODdEbU0yYjAyUDhyaXZzdGpkWUYxejBtOEp6VFVRdGhHNGxqdGlHc0xlLU5MNmxfcmRaTlBROVM3U2FWQ2E0Ql83aG5xVjg1TGRYS0XSAbwBQVVfeXFMTllDeUxwX0ZlZTVQSjhiRkotOWZJYjZDaG1nbDJuMExqV2M1X2hUUE1TaFpuYVRORk8yRXlWOXozZjRaMU1ZaGhJSGtMeXBqT0FJSDJUY19nYkhxM1RRMVAwTS1Oc0NTZ3hwNG5zQVQ3UURCVmFQNV9nQzF6Y0t2V1ZjMmk3T1BadjYxRllDMHZSSDJjWTNxVV9Sc0h3VDRPTTBqbU9TeTR3R2NqOVpGUURRdzhVMUFJR1d1Wnk?oc=5",
+      "tanggal": "2026-12-19T02:00:13.000Z",
+      "sumber": "detikcom",
+      "hot": false
+    },
+    {
       "topik": "Olahraga",
       "ringkasan": "",
       "lain": [
@@ -3841,6 +3863,25 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxONllBUlVuUXlNTzdRMEVNUzl2SWZjZ2UxZHFYQV82N1h0M1dLTU90dDJkMmxNV1puc055UzUxTnpwOERleWxOblRkUk5QcXU4d0RMYjBuaHFuVm5tZ2JCODZtM1dqdTlCQU9pS2trR0dtOC1DQlhwTFZUYTZydnFLQWNXNy1aWXQ4SDdSUWVzRk0xOXhWWFFPZURvc0RLZk1qdmZlWXdyVEZVYmVJY2M2WllUM3pkUmxEbVpqag?oc=5",
       "tanggal": "2026-12-25T05:54:23.000Z",
       "sumber": "Sinergia Mediatama",
+      "hot": false
+    },
+    {
+      "topik": "Hukum & kriminal",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "Akurat Jatim",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQNTJtQ19VTUxlNVpXaFlOaTBVblUwbFFidWhPR251YjNXVk02S2RDcElhamJ4U090VU93YkNlaFJ1TFZkb2lpM016blVRU0UyVWpyQnI1aUZfQWxKQVpyamlTZWJ0WEJXY3F6azVhemVlYUJqZENQcGRTOEUwZW5DR1NmU1RWSUo1SEVoV3B3?oc=5"
+        }
+      ],
+      "dpc": [
+        "mlg-k",
+        "mlg"
+      ],
+      "judul": "Amankan 55 Gereja di Malam Natal dan 110 Gereja saat Natal, Polres Malang Siagakan Layanan Darurat 110",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPV3pPWnBBNmdjTU9md2RqLWlYdGx0aE1yZ1hGTlVYYlpyRjZiaU5HTF8zUkZLNThFWXo2T245Y3hZTVM1bDM1RHJaR1JCekhDWDVkdW9URVc2OFRxM0NMZWFWVl9scHA5cVNPamhELUhBa05TLVFHTGpQYTYzTDNBTVhSR0JkSEROWVI0d29wWlRmMkdZX0R1OXAyV01qeU9wbUNpYTlqUTZ3TDFidjRWSA?oc=5",
+      "tanggal": "2026-12-25T03:28:12.000Z",
+      "sumber": "malang-post.com",
       "hot": false
     },
     {
@@ -4153,42 +4194,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOT29MTWVSakRYekd5SmZPV3RvSG9aVjNsRTUtRHNzUXEtcy0zWW1nQVVQMktqSXFybTZZaWxyTDJ1c0tsaUNnTUpkMU1RQU9ObDRNcEVwNFFMUUV6R3Fid1l1RXpiS1ZQT0kxVkdjam5oemlGeXBFZEhROUZYMGt3TXpNUllQS1hJZXNDdWRCNmtxeVp2U3JGYWJoUWV2ZHVvNllVWUEyV1BPQXlaZEV2ajl6V0FuMmc2M25jd2NR0gG8AUFVX3lxTE5la0pMWDhjUE5WeTFTcGZ4ZTlVeFdXYWFUY2w4cUJnSWhxWjRUbHRMbVN5ZGhGUzBURHBjS3dWaXUwM09SRHpEMk9wUTJFTTlYVGtvU2szWjNFNkNCOHdXYS1sQTRYd0diZDQ1SVZwNmZfSTU4S0RPTjROcDRuNW1OaVRCZVhyWEc1dUpwQ2lnVU1TbURqYWNranc2aV8taGVleEVIRDF5dnlJdFJ6TzJaTVhoZnFrYWhVZUhs?oc=5",
       "tanggal": "2026-12-24T10:41:13.000Z",
       "sumber": "iNews.ID",
-      "hot": false
-    },
-    {
-      "topik": "Bencana & cuaca",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "detikcom",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQS21LbGRCS0ZUTkoxdjJuaXUwdGVmTDU0WnM4Mkh5Q3d0cUt0TktsMndYYmttZEhyUjd3V2poWTkxa2Y4Yk1rSUZ1V3V4LW1lcEZycHRaQnh2ZTlwcHMyczdqVnhWWC01N2Jpc2J5bUdEVmU2LUJFMUx5blhtQlZkcUp0U3NtZ1k5QW56Q2lWdkxRa1RlaE1qZURVc3p0QWNhWm9EU2tacTFHMnpPeUEw0gG0AUFVX3lxTE1LSzhIdVp0ZjJjMkoyNnR5Z0JNaVBMLXlBSmxrQm9MeGY0Ym5LUm1sLXZHSUhaaEhPQjhQOEZ5YmR1bzBPd2ZMWTBXVlBsX1RqOThReWlmUl96LXlfb2lUNllYbDBnd09zaC1GR0xITU1URlh5SnNyc3ZWdlZjUU1jVHA3QUtfR1c5c3llbHNZZ3F6RVpBUFdfV1paZkh0YjBqX2VpcV93SDA5MDhFV1hOS0NTRg?oc=5"
-        }
-      ],
-      "dpc": [
-        "sda"
-      ],
-      "judul": "Banjir Rendam Gereja di Sidoarjo, Perayaan Natal Ditunda",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPc2Jfay0yRDFxWm1oNFVNQlVYajNocnV1d3NMS2NHYlQwNWpaSG1heHpPOW5MWFo0eTdjSzVQNzNNR2psRl9VWFZ0SU5ScGVlVzdmbExuRDRKYWRJeGdmaHRVSno3UEx4a3lCSzlIUElkR3ltYUIyV2VjMGc2UDBhTTR6MlExTlpsWDB3Qk5FdDJxZW1NQVZCb2gzbS1zY0lSQWpCaXFkaWg0Q3Z0dVE4Vkx0SzR3WkNGQ1VN0gHAAUFVX3lxTFB0bEhYNmpGcXhOMHphTnNiOWJiVmtsbzNMVnNwMW5MT0FHZHVaQk01Z055V1VfYnF5UXJyblNDWWp3Wm9EQzN1ZThvUkw4RFpoa1pVZDByd0xrVW44MnF2dW5qRGdQbVdoX2NsTWhSdXNCa3R5Tk9uMjNCdEloX1NqUDQ1c2NpLXVkYmROWHRmdnlpMGR4YTVldzR4SWNhZnoxOUQ4dS1vd3BiLTdtdFRsaVhqaHJiSnViNGNscy1hOA?oc=5",
-      "tanggal": "2026-12-24T09:56:41.000Z",
-      "sumber": "CNN Indonesia",
-      "hot": false
-    },
-    {
-      "topik": "Bencana & cuaca",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "VISI.NEWS",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPeGVwTGpjRy13UlFtbHdtT2FUWmVSeHRXSjdNaTVCbW9MRXdLc0xCQzZfVzJoZ2NxTE9EdGRtTzlzMUphbTJNSXgwOTdwa1dRWkN2emV4bVM1SkRWU2ZkUVdtQVgxOUh6STd6dkFYM1U1NHA1c01XVGRYbHl1VkhVaFc4N2ItQ3hxMkh6R2tEaFY2dy1DODA0VUMzcTRrUU5heUxGbGdiV0R3TFE?oc=5"
-        }
-      ],
-      "dpc": [
-        "sda"
-      ],
-      "judul": "Banjir Sidoarjo, Pemprov Jatim Kerahkan 8 Ekskavator untuk Normalisasi Sungai",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOdGs5dm5iSkRHaE9mVFN5Mmx4QUZSQjhyb2hmd0VvM19nZHhBdVdDSzRZLU5KbWZhSENuSWE2UUFzb3dkNXcwY0dYLWV2a2hMT0t2YmtaWW1kc0xnLUc1NmlnUW9WN2NyejVmSlBpcWRnUmpfaUNhQ0Vxd0w4NDNqX3NkOFVJNEY1RllSX3NJSXVoMzBlZ0xTTlJzZURDRTNUZHJYc2V6R1NINVN5QWRON3Y2NXpxMmNZWWRUQjJjZVZYZ2VUWnRiLWJBRHg?oc=5",
-      "tanggal": "2026-12-24T09:54:00.000Z",
-      "sumber": "Kompas.com",
       "hot": false
     }
   ]
