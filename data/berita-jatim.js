@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita-jatim.mjs.
 window.BERITA_JATIM = {
-  "diperbarui": "2026-12-25T19:15:27.323Z",
+  "diperbarui": "2026-12-25T20:01:02.276Z",
   "metode": "Google News RSS + Google Trends (Jawa Timur) otomatis",
   "tren": [
     {
@@ -97,6 +97,11 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-25T18:30:00.000Z",
       "berita": [
         {
+          "judul": "Pope Leo’s Christmas message: ‘Wake-up call’ needed on AI",
+          "url": "https://www.cnn.com/2026/12/25/world/pope-leo-christmas-message-ai-intl",
+          "sumber": "CNN"
+        },
+        {
           "judul": "Pope Leo issues Christmas 'wake-up' call over AI and global wars",
           "url": "https://www.reuters.com/world/europe/pope-leo-sounds-alarm-about-ai-christmas-sermon-2026-12-25/",
           "sumber": "Reuters"
@@ -105,11 +110,6 @@ window.BERITA_JATIM = {
           "judul": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message",
           "url": "https://apnews.com/article/vatican-pope-leo-christmas-ai-4af28768a48ee51e052a2bcdfdc97d3e",
           "sumber": "AP News"
-        },
-        {
-          "judul": "Pope Leo’s Christmas message: ‘Wake-up call’ needed on AI",
-          "url": "https://www.cnn.com/2026/12/25/world/pope-leo-christmas-message-ai-intl",
-          "sumber": "CNN"
         }
       ]
     },
@@ -119,19 +119,19 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-25T11:30:00.000Z",
       "berita": [
         {
-          "judul": "Promo JSM Indomaret 25-27 Desember 2026, Ada Diskon Vaseline hingga SilverQueen",
-          "url": "https://money.kompas.com/read/2026/12/25/084718026/promo-jsm-indomaret-25-27-desember-2026-ada-diskon-vaseline-hingga-silverqueen?page=all",
-          "sumber": "Kompas.com"
-        },
-        {
           "judul": "Promo Indomaret Harga Spesial 24-28 Desember 2026, Ceres-SilverQueen Diskon 20%",
           "url": "https://momsmoney.kontan.co.id/news/promo-indomaret-harga-spesial-24-28-desember-2026-ceres-silverqueen-diskon-20",
           "sumber": "kontan.co.id"
         },
         {
-          "judul": "Promo Indomaret Bakery Sweet Deals, Roti Manis Sobek Rp 17.000, Say Bread Beli 2 Gratis 1",
-          "url": "https://kupang.tribunnews.com/bisnis/991314/promo-indomaret-bakery-sweet-deals-roti-manis-sobek-rp-17000-say-bread-beli-2-gratis-1",
+          "judul": "Promo Indomaret Susu dan Diapers Berakhir 23 Desember 2026",
+          "url": "https://kupang.tribunnews.com/bisnis/991315/promo-indomaret-susu-dan-diapers-berakhir-23-desember-2026",
           "sumber": "Pos-kupang.com"
+        },
+        {
+          "judul": "Indomaret Gelar Promo Frozen Food hingga 50 Persen",
+          "url": "https://www.suaralandak.co.id/promo-frozen-food-indomaret",
+          "sumber": "https://www.suaralandak.co.id/"
         }
       ]
     },
@@ -141,19 +141,19 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-25T10:30:00.000Z",
       "berita": [
         {
-          "judul": "Prakiraan Cuaca Lampung Kamis 24 Desember 2026, Dominan Hujan Ringan-Sedang",
-          "url": "https://lampung.tribunnews.com/lampung/1224985/prakiraan-cuaca-lampung-kamis-24-desember-2026-dominan-hujan-ringan-sedang",
-          "sumber": "Tribunlampung.co.id"
+          "judul": "Ancaman El Nino 2027 Berpotensi Bebani Ekonomi Rp 136,8 Triliun",
+          "url": "https://ekonomi.republika.co.id/berita/tqlgdn423/ancaman-el-nino-2027-berpotensi-bebani-ekonomi-rp-1368-triliun",
+          "sumber": "republika.co.id"
         },
         {
-          "judul": "BMKG: Waspada Hujan Lebat Disertai Petir di Kabupaten Lampung Tengah Dini Hari Ini, Mulai Pukul 00.10 WIB",
-          "url": "https://databoks.katadata.co.id/datapublish/2026/12/25/bmkg-waspada-hujan-lebat-disertai-petir-di-kabupaten-lampung-tengah-dini-hari-ini-mulai-pukul-00-10-wib",
-          "sumber": "Databoks"
+          "judul": "BMKG Ramal 2027 Lebih Basah, 47% Wilayah RI Diguyur Hujan",
+          "url": "https://www.cnbcindonesia.com/news/20261225155655-4-797218/bmkg-ramal-2027-lebih-basah-47-wilayah-ri-diguyur-hujan",
+          "sumber": "CNBC Indonesia"
         },
         {
-          "judul": "Waspada Peringatan Dini Dampak Hujan di Pesisir Barat",
-          "url": "https://lampost.co/cuaca/waspada-peringatan-dini-dampak-hujan-di-pesisir-barat/",
-          "sumber": "Lampost.co"
+          "judul": "PBB Prediksi Puncak El Nino Januari 2027, Ini Dampaknya ke Kesehatan",
+          "url": "https://health.detik.com/berita-detikhealth/d-8811601/pbb-prediksi-puncak-el-nino-januari-2027-ini-dampaknya-ke-kesehatan",
+          "sumber": "detikHealth"
         }
       ]
     },
@@ -163,19 +163,19 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-25T10:10:00.000Z",
       "berita": [
         {
-          "judul": "Casper to see dry, windy Christmas before snowy Saturday night",
-          "url": "https://oilcity.news/weather-2/2026/12/25/casper-to-see-dry-windy-christmas-before-snowy-saturday-night/",
-          "sumber": "Oil City News"
+          "judul": "Scattered showers and stray storms possible Christmas Eve",
+          "url": "https://www.gulfcoastnewsnow.com/article/weather-florida-forecast-fortmyers-naples-temperatures/74788480",
+          "sumber": "Gulf Coast News and Weather"
         },
         {
-          "judul": "High wind warning issued for Natrona County Lower Elevations, Wyoming",
-          "url": "https://cedarnews.net/newstasks/1336491/high-wind-warning-issued-for-natrona-county-lower-elevations-wyoming/",
-          "sumber": "cedarnews.net"
+          "judul": "FOX29 First Alert Weather Forecast: Dec. 25, 2026",
+          "url": "https://www.wflx.com/2026/12/25/fox29-first-alert-weather-forecast-dec-25-2026/",
+          "sumber": "WFLX"
         },
         {
-          "judul": "High winds expected in Natrona County heading into Christmas",
-          "url": "https://oilcity.news/community/weather/2026/12/24/high-winds-expected-in-natrona-county-heading-into-christmas/",
-          "sumber": "Oil City News"
+          "judul": "Cold front ushers in holiday chill",
+          "url": "https://www.cfpublic.org/2026-12-24/cold-front-ushers-in-holiday-chill",
+          "sumber": "Central Florida Public Media"
         }
       ]
     },
@@ -195,8 +195,8 @@ window.BERITA_JATIM = {
           "sumber": "IDN Times"
         },
         {
-          "judul": "Jadwal Tayang Serial Harry Potter and the Philosophers Stone Episode 1-8 di HBO Max",
-          "url": "https://www.medcom.id/hiburan/film/yNLZrxPk-jadwal-tayang-serial-harry-potter-and-the-philosopher-s-stone-episode-1-8-di-hbo-max",
+          "judul": "Sutradara Mark Mylod Bongkar Tantangan Besar Serial Harry Potter Baru",
+          "url": "https://www.medcom.id/hiburan/film/Gbm026eN-sutradara-mark-mylod-bongkar-tantangan-besar-serial-harry-potter-baru",
           "sumber": "Medcom.id"
         }
       ]
@@ -3754,6 +3754,24 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
+      "topik": "Ekonomi",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "SURYAKABAR.com",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNcWVPb043N0ZhS25qWlFoNTNLc2xwUS1xVGZ0ZFBTYnJzeXBHVk9uRjVIUm4wM2VuN3dacDhYSGxLdEdhb2JXcmIzX2xCdFZFaVNqTUtLQXp2Z196czN4ZTVua2Y1STJHNFVacmpPdDhIakJEN0NIWVR0SmZPZldJWWwxRnBjdXdNVE1xYk50d2NHMjhKTGpwcUJ2Y1lUaUFBNnkta1V2WQ?oc=5"
+        }
+      ],
+      "dpc": [
+        "sby"
+      ],
+      "judul": "Hampir 50 Ribu Penumpang di Area KAI Daop 8 Surabaya pada Hari Raya Natal",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOQVFnbnBMUlQ0YjdJc2VTa2tZN1NlWC0wSTJUeFFXR0hvbjlnRTNDeGFlNnBtSjh3Nm9KVXNJTkNMZ1FDWmRDdzF2dmFQNVNJYlo1cDM0amxRdkVMbkdoU2RrektFcHdoOHdZRXVrN3o5Um03R0VNOVFnbDdVS1RXeDlITGdnLVpsM1JxYmxwempQM3JhbGpyRXZ5THdZangzcS1wWTd0cTE0bDVpT1JNNlV1WHNoNUh4TV9kMA?oc=5",
+      "tanggal": "2026-12-25T14:34:36.000Z",
+      "sumber": "Suara Surabaya",
+      "hot": false
+    },
+    {
       "topik": "Pemerintahan",
       "ringkasan": "",
       "lain": [
@@ -4185,22 +4203,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZ2swLUNoazM2d2N6S2t2QXJNeUdrQlJ6QWo2R2w3RDlRYVlIN1JQb2pxeEFGM0RuZWRucFIzRzc0elNReU5LRVZfLUJiQjZIZjhMbnlON05xSmduTXg3cjlycW5iYURabDlfeEpoa0s1TExkXy1VOVJ1S0pnYWlaa1o0enhxcl9naXpPOThiSHR4NkZGNXIyZ1R0WDczakhBMHo0WGI0TQ?oc=5",
       "tanggal": "2026-12-24T12:14:05.000Z",
       "sumber": "malang-post.com",
-      "hot": false
-    },
-    {
-      "topik": "Umum",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Kompas.com",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQb1BVUW82cVZWQ2w1ZTVLVW13SDItSmFxTXR2TkhxNHU0YUg5WnVFYmpoTVZEdEZUTjNPNy1MVWQ4dm5JbFh4bGVhSGJWN3ZZQ3ZSVjZzTVFjUG1DSENvOHlLeVFuaU1TbU9ycWdiLTJkSUFWNFAxZkVQb09YTUwwYWNaZUstZUpIVFN5Mmkwd1BxZ19HLVBFbnZUY1dTTW4tQ2RVOVlFZUZNS2x3cDh4cUE3UUt3TkNQcEdzXzdBOWFrR2h1?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "Jaksa Agung Rotasi 30 Pejabat, Ada Kajati Jatim hingga Sulut",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQVFpsUWY3djdMcmdsNW1tNHZ5SXhyTExmcldQNEpFYXg0WW5aY2JqN0tOeWREaUhpX0RmSkd3WEw2eTUzQWNrQzhYT1FITzZ4MVdpdGp5ZUl0S3M2QkFhamlmcFZPLWVkN1pqajJFUEJNOTYtUzVGTDJhQjhmR3NyTHZVcFBKeXRpSFZzLVNmaGVuQlNNQjZCQzB5VU9hS1FM0gGmAUFVX3lxTE91TFM0UEJmMlVEVU1pdWpiWjVVVzRwb2VEaXhadVRoZC1FOVdkUmhzYzIyLXVHSEdsV2Q0bi1XMkloZzd5VGxRaFNDV1NoVUtvdjRYcTVBQi1udDBfUnVCbnpjUU13Z2FMdXM5SU5oRE5fZjlmcGxkRzJtWXktNXp2aHZGUW1uTFFGNE9BTFFBSTRhdnYyN2IwYjZsQ1BHcUt5Q29jMmc?oc=5",
-      "tanggal": "2026-12-24T11:44:53.000Z",
-      "sumber": "detikNews",
       "hot": false
     }
   ]
