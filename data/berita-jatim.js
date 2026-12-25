@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita-jatim.mjs.
 window.BERITA_JATIM = {
-  "diperbarui": "2026-12-24T23:09:42.287Z",
+  "diperbarui": "2026-12-25T00:00:06.176Z",
   "metode": "Google News RSS + Google Trends (Jawa Timur) otomatis",
   "tren": [
     {
@@ -26,24 +26,46 @@ window.BERITA_JATIM = {
       ]
     },
     {
+      "kata": "listyo sigit prabowo",
+      "volume": "200+",
+      "tanggal": "2026-12-24T21:10:00.000Z",
+      "berita": [
+        {
+          "judul": "[HOAKS] Foto Jokowi Diam-diam Temui Listyo Sigit di Penjara",
+          "url": "https://dinkominfo.purworejokab.go.id/hoaks-foto-jokowi-diamdiam-temui-listyo-sigit-di-penjara",
+          "sumber": "Dinas Komunikasi, Informatika, Statistik dan Persandian Kabupaten Purworejo"
+        },
+        {
+          "judul": "[HOAKS] Jokowi Temui Listyo Sigit di Penjara",
+          "url": "https://tribratanews.polri.go.id/article/hoaks-jokowi-temui-listyo-sigit-di-penjara",
+          "sumber": "Tribratanews"
+        },
+        {
+          "judul": "Foto Jokowi Temui Listyo Sigit di Penjara Terbukti Rekayasa AI",
+          "url": "https://peradaban.id/foto-jokowi-listyo-sigit-rekayasa-ai",
+          "sumber": "Peradaban.id"
+        }
+      ]
+    },
+    {
       "kata": "christmas eve",
       "volume": "200+",
       "tanggal": "2026-12-24T13:10:00.000Z",
       "berita": [
         {
-          "judul": "11-year-old shot in Milwaukee; police investigating circumstances",
-          "url": "https://www.wisn.com/article/milwaukee-child-shooting-christmas-eve/74791551",
-          "sumber": "WISN"
+          "judul": "Where's Santa? Follow his sleigh with US military's annual tracker",
+          "url": "https://www.bbc.com/news/videos/cmd99ngq5yz0o",
+          "sumber": "BBC"
         },
         {
-          "judul": "11-year-old injured in Milwaukee shooting on city’s north side",
-          "url": "https://www.tmj4.com/news/local-news/county-reporting/milwaukee-county/11-year-old-injured-in-milwaukee-shooting-on-citys-north-side",
-          "sumber": "TMJ4 News"
+          "judul": "Where is Santa right now? NORAD tracker maps his 2026 Christmas flight",
+          "url": "https://www.cbsnews.com/news/santa-tracker-2026/",
+          "sumber": "CBS News"
         },
         {
-          "judul": "Milwaukee shooting on Christmas Eve, 11-year-old wounded",
-          "url": "https://www.fox6now.com/news/milwaukee-shooting-thursday-122426",
-          "sumber": "FOX6 News Milwaukee"
+          "judul": "NORAD Santa Tracker 2026: How to follow Santa Claus's sleigh around the world on his Christmas Eve flight",
+          "url": "https://www.yahoo.com/news/us/article/santa-claus-is-coming-to-town--and-hell-be-on-norads-radar-heres-how-to-track-his-2026-christmas-eve-flight-202136071.html",
+          "sumber": "Yahoo"
         }
       ]
     },
@@ -70,6 +92,28 @@ window.BERITA_JATIM = {
       ]
     },
     {
+      "kata": "christmas",
+      "volume": "200+",
+      "tanggal": "2026-12-24T11:20:00.000Z",
+      "berita": [
+        {
+          "judul": "Christmas week storm threatens travel across the U.S.: What to expect day by day",
+          "url": "https://www.yahoo.com/news/weather-news/article/christmas-week-storm-threatens-travel-across-most-of-the-us-what-to-expect-day-by-day-102649398.html",
+          "sumber": "Yahoo"
+        },
+        {
+          "judul": "Heavy rain, flooding and strong winds cause Christmas Eve disruptions in Philadelphia suburbs",
+          "url": "https://6abc.com/post/heavy-rain-flooding-strong-winds-cause-christmas-eve-disruptions-philadelphia-suburbs/20193852/",
+          "sumber": "6abc Philadelphia"
+        },
+        {
+          "judul": "Weather blog: Flash flood warnings extended, high winds disrupt NYC area travel",
+          "url": "https://www.nbcnewyork.com/weather/weather-stories/live-updates-nyc-slammed-christmas-eve-storm/6588278/",
+          "sumber": "NBC New York"
+        }
+      ]
+    },
+    {
       "kata": "bus",
       "volume": "200+",
       "tanggal": "2026-12-24T11:20:00.000Z",
@@ -92,68 +136,24 @@ window.BERITA_JATIM = {
       ]
     },
     {
-      "kata": "christmas",
-      "volume": "200+",
-      "tanggal": "2026-12-24T11:20:00.000Z",
-      "berita": [
-        {
-          "judul": "Winter storm wallops the Northeast, wiping out power and stranding holiday travelers nationwide",
-          "url": "https://www.cnn.com/2026/12/24/weather/christmas-winter-storm",
-          "sumber": "CNN"
-        },
-        {
-          "judul": "Heavy rain, flooding and strong winds cause Christmas Eve disruptions in Pa. suburbs",
-          "url": "https://6abc.com/videoClip/20193934/",
-          "sumber": "6abc Philadelphia"
-        },
-        {
-          "judul": "Weather blog: Flash flood warnings extended, high winds disrupt NYC area travel",
-          "url": "https://www.nbcnewyork.com/weather/weather-stories/live-updates-nyc-slammed-christmas-eve-storm/6588278/",
-          "sumber": "NBC New York"
-        }
-      ]
-    },
-    {
       "kata": "henry baskoro hendarso enji baskoro",
       "volume": "100+",
       "tanggal": "2026-12-24T21:30:00.000Z",
       "berita": [
         {
-          "judul": "Terungkap Asal-usul Pistol Enji Dipakai Steven Bos Showroom Bunuh Diri",
-          "url": "https://news.detik.com/berita/d-8811616/terungkap-asal-usul-pistol-enji-dipakai-steven-bos-showroom-bunuh-diri",
-          "sumber": "detikNews"
+          "judul": "Heboh soal Etomidate, Ini Sejarah Penggunaannya di Dunia Kedokteran",
+          "url": "https://health.detik.com/berita-detikhealth/d-8812932/heboh-soal-etomidate-ini-sejarah-penggunaannya-di-dunia-kedokteran",
+          "sumber": "detikHealth"
         },
         {
-          "judul": "[FULL] Kasus Kematian Steven di Rumah Enji, Pembuktian Kapolri Jenderal Suyudi | SATU MEJA THE FORUM",
-          "url": "https://www.kompas.tv/talkshow/709464/full-kasus-kematian-steven-di-rumah-enji-pembuktian-kapolri-jenderal-suyudi-satu-meja-the-forum",
+          "judul": "Kematian Steven Sisakan Pertanyaan, Sahroni Minta Polisi Gelar Olah TKP Live",
+          "url": "https://www.kompas.tv/nasional/709635/kematian-steven-sisakan-pertanyaan-sahroni-minta-polisi-gelar-olah-tkp-live",
           "sumber": "Kompas.tv"
         },
         {
           "judul": "Steven Tulis Surat untuk Keluarga Sebelum Tewas di Rumah Enji, Apa Isinya?",
           "url": "https://news.detik.com/berita/d-8811613/steven-tulis-surat-untuk-keluarga-sebelum-tewas-di-rumah-enji-apa-isinya",
           "sumber": "detikNews"
-        }
-      ]
-    },
-    {
-      "kata": "listyo sigit prabowo",
-      "volume": "100+",
-      "tanggal": "2026-12-24T21:10:00.000Z",
-      "berita": [
-        {
-          "judul": "[HOAKS] Foto Jokowi Diam-diam Temui Listyo Sigit di Penjara",
-          "url": "https://dinkominfo.purworejokab.go.id/hoaks-foto-jokowi-diamdiam-temui-listyo-sigit-di-penjara",
-          "sumber": "Dinas Komunikasi, Informatika, Statistik dan Persandian Kabupaten Purworejo"
-        },
-        {
-          "judul": "[HOAKS] Jokowi Temui Listyo Sigit di Penjara",
-          "url": "https://tribratanews.polri.go.id/article/hoaks-jokowi-temui-listyo-sigit-di-penjara",
-          "sumber": "Tribratanews"
-        },
-        {
-          "judul": "Foto Jokowi Temui Listyo Sigit di Penjara Terbukti Rekayasa AI",
-          "url": "https://peradaban.id/foto-jokowi-listyo-sigit-rekayasa-ai",
-          "sumber": "Peradaban.id"
         }
       ]
     },
@@ -207,19 +207,19 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-24T12:20:00.000Z",
       "berita": [
         {
-          "judul": "Strong storms possible tonight, followed by a very chilly Christmas!",
-          "url": "https://www.winknews.com/weather/strong-storms-possible-tonight-followed-by-a-very-chilly-christmas/article_a39a58da-3fa0-41e6-868b-adc789080199.html",
-          "sumber": "WINK News"
-        },
-        {
-          "judul": "More rain and falling temperatures today",
-          "url": "https://wach.com/weather/skywach-weather-blog/more-rain-and-falling-temperatures-today",
-          "sumber": "WACH.com"
+          "judul": "FIRST ALERT WEATHER DAYS for more rain for Thursday",
+          "url": "https://www.wistv.com/2026/12/23/first-alert-weather-days-heavy-rain-storms-continue-this-afternoon/",
+          "sumber": "WIS News 10"
         },
         {
           "judul": "Heavy rains bring flooded streets in Myrtle Beach, Christmas Day to be cooler",
           "url": "https://www.myhorrynews.com/news/heavy-rains-bring-flooded-streets-in-myrtle-beach-christmas-day-to-be-cooler/article_6a846aea-ef9a-48e5-94eb-30b69f6cb529.html",
           "sumber": "MyHorryNews.com"
+        },
+        {
+          "judul": "Much colder and drier after rain departs this afternoon",
+          "url": "https://www.localmemphis.com/video/weather/forecast/much-colder-and-drier-after-rain-departs-this-afternoon/522-401b1682-be14-4103-9dfe-0a4b992e6408",
+          "sumber": "localmemphis.com"
         }
       ]
     }
@@ -1036,6 +1036,44 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
+      "topik": "Pemerintahan",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "detikcom",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQU2pXajI4c1VQa3VEbFhiemN5MjVFcDNtNXlpWXR5QmFPb05idXp4VGZxblBrMGJtT3YtMnZHLTlnNWczblFGbzRSV21PdFZQSDN1cW5vRjFoSUwtMWlvaGhRamZIZFB6d1BYV2NDbk9OQkg1Q0JtT1JFODVZeTc2X3dVN2psRjVTbkF6N0tIMFdjVDNaY1A4SUdFemlYcFk2TmpkY1JYcHl2Q1Zfc29EejVRTkFCd2Ex0gG-AUFVX3lxTE1IbERYWFNSMklmSllCME9adU5zVlNwNmZZTF9uTFNXRWhWbkFIZWF0eFBsUXlVUnNCYWJTQUR3aXFHZlpxeWJ5aEdqVlg4NkdseEtnY19mN2djRUVJaE1MMm8xdVFDN1Y3MGF0TkxrOUNudEdRdUpDUXV4LVJUZl91TzJ6SGhiWnFyeXBxOE1kOFpEdTlQdWJuWXJNOW9jRHBDMllHVmtNRmNrOHIzc1pCei1BU194YWd6bGJsRXc?oc=5"
+        },
+        {
+          "sumber": "Deliknews.com",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPRUdjOWpYVTJtTWxCSjVPVVpDSjJGQkhxclk3RktSbFdLUjlrbUVFb1hHNWoxOEprSzNJb19HZXg0S1Y2XzNYbU1pLTNyeGc0R3NidWpUYXFMOFpITGNXc01Eb2tFZ0JETXNJNHZpYnJzQjdFbW9NZGpWcHdYQnk0MGhpaTRhQWtJaDJ1R0NmM25fX0NZeUdXTXRUSmdGU29XXzZN?oc=5"
+        },
+        {
+          "sumber": "TIMES Indonesia",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNU0VvLWNIVVBRQUdjZWlON0FMcWNYNVBtOVRwQm5Bc2MxbHB3YlJmTU91T3J1ZVNZajFWVWhoVWpSU19QRWV4TEt4SXNTcHJpNnprY2txTGViQmdkSEFLcTdUT2xXbXQ5Vy12eWFZMmdLSjhNUW5WQWxMY29MWklKQjlJZ1lYT0hBaXVrRlpwWi1NNE9Sa0V3cVpSOEJ0b0twMENwZnR6N1ZPcl9tOWc5MXBDRmFvRklZV2hrQzhPbzNTbWNzdU1n?oc=5"
+        },
+        {
+          "sumber": "SIGAP88",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOV3AtWVNnX0VLVWNvckQ5RWtjYkk0bXRxS1FxS1NNWUJEYjZOMGxfZ3AzSzY1VWQ4SVJWM0xkVzZSaDBrbDFPQkdCRkNwYmZXaUxFTGlKRkR4cUplNmhQdm9NdEZHZU90QzhRTFZpeEIxLWF1NjBfaVlfQWdIbURSTXVNV3VMUmdmbk5XdnctNThoQlk?oc=5"
+        },
+        {
+          "sumber": "Lentera.co",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNbHo5OVo5RHI3M0ZzdkVGNGJlbzhNZ0ZVZFkwRXBoR2Fhc1N6azVITmtHeXJGUkxSUkZjYWdtVFBWVnJzOEV5aTgydncwNTl1cVpZTnpwRjNZS0dPcG9MTWR0WFotVW1XZmM1bzREOVZPQVRtdFgtWkpEWUFrMHl1b0cwVUJQUkdyYmQxam1CNDlxd2oweThFM3d5d1pOYUN4aVdIRGNJeHF1cEdULU1CQVpOSlJzcUx4bHBDR1hiTVhkdXFOMkdN?oc=5"
+        },
+        {
+          "sumber": "Liputan Jatim",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNaC1tX05TMHR5SEJZci1UZ0R6M2pDYUtBRDZVcVcxNEZPbFctWXJNandUVXh6a1h5cXZ3Y21uN2h6RVZEamN6RkExM2JGRTFXTG1aZjZXLW55NmZiUHhQQ1l0LUVyZjU1ZVRIY2JQYUZZeUVldE9CZ0pmWXlEeDhRZzZMeTJZOG5YWDJHLVVNODdtd1lVYkpabmFjWWhSR2ltQ290ejM3SkJEOFJEYXh6N0lrdlBqYjVQTUxVVHNzUkJJSmdaUEM3enBqMlNJSVdMTEh0VUJR?oc=5"
+        }
+      ],
+      "dpc": [
+        "sby"
+      ],
+      "judul": "Khofifah Bersama Forkopimda Jatim Pastikan Keamanan Misa Natal di Sejumlah Gereja Surabaya",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQX0taeU9VSldyZi1vczI0a3V1S01ZakxVMk8xWEs5SW9vU0RtUWxhNC1JU0dxdk95d1JzQ0NxSFJCbjFsN2VyZXBOWW45SzFkQzlQMS1xVVJzVGNGSnlyd0VZOU9wTHBQMFJ1eTJpZjl0Um1nSTFzV1pfT0VYYm9JbzFMRWtXa0llT0MxZ1g3S3ZRTUJqSEN0RWlYZTJiNGFxcHdKenRvZUZKVnpURGZELUVZMXUwOW1mVjVYVmJRTGJxUlZ1WWl2RjUwa0x5OGV4ZUIw?oc=5",
+      "tanggal": "2026-12-24T12:32:58.000Z",
+      "sumber": "Suara Surabaya",
+      "hot": false
+    },
+    {
       "topik": "Umum",
       "ringkasan": "",
       "lain": [
@@ -1297,6 +1335,44 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
+      "topik": "Hukum & kriminal",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "Harianjogja.com",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQb25lRk9PM3Q0MDhlZkNsc0hMUXNteS03MG9BVllGZTIzWnZqSUh6ZXQwZjlpbDJoQ1doTldsMXJ1LXdPR3FCQlo4ZE82MWJTaXU5N2Vna1ZjTjZFQVdKUEVjN0lOaVQyOFNOMWhXcWdzejF2NW5fUVR1S3g2aVZPRVVKeVhKZTltb2FJWV81LUMwa0tCallzOG5pbFAwSHBEeC1N?oc=5"
+        },
+        {
+          "sumber": "ANTARA News",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTzdFUVBhdE13Y2JObEJyY0wyVWFCMGV0VllvWTZqS0FaVXVEand5SWphUnYtVVdzLXcyOF9zT0hQMjl4aGNiMTRGNlJyVExRNEJleV9uVTZIUmdrU2pURkZVYmlfUDZkampYZmNJbFFpYXhsci1odDVNNmpvTWQ5Q0FtMmlMdTVKNGRuakxIYm1zZnhvb0c1cllFRUlndDFwNF9ObE94aU_SAasBQVVfeXFMTXZJZWR2aFJRN1NvVFYzRnB6X2I3NWE4R2FPblMxZlZQOGJyNmxScUYwUFRhdWQ1dkZDQ0JEaDRkOGR0eWVLdVI5NFpFMWVSNXNzWElQcmhUbndiUGlqQWxxdlM3eXEwcjhUNmswMnJvU1drb0s3UXAyaEdscjdaWk5sZ2tJUjBma0QtLUNZRlFub29VejZ5bUtUcVM2T2tqckJFd3lfYThWWVBN?oc=5"
+        },
+        {
+          "sumber": "Polri",
+          "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOdEdsanhjZnBxM0s3V09USUVxVFllRHFnYWQxblJXT1o3Uzh0SDRTOC1ucmFvZlg5eHlUVGptaWk2SVdtNW02bXBoVW84WGR4MTRISTFlSTFUZTItZFdyOTFoN2gxYWdtSWlXSWp4WGVranNIWUdadUlRY1NibHlMWmhCUUs4ZkFhemlNUEhaZHZjOERYdGJPcXZVc2RkUHJFYmRISm1RU2JqbVhhVmlMVDJFUEh2VWxFOVJkdi1kbWJOcG1yeUhUNWZjblFIYmRPcW9kUGtsUk1xQ3ZJUTRNbEhJQUtLNUUzbzNsWXA4alZjbldnbjZ3YmwwZw?oc=5"
+        },
+        {
+          "sumber": "Website Resmi Polri",
+          "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOdEdsanhjZnBxM0s3V09USUVxVFllRHFnYWQxblJXT1o3Uzh0SDRTOC1ucmFvZlg5eHlUVGptaWk2SVdtNW02bXBoVW84WGR4MTRISTFlSTFUZTItZFdyOTFoN2gxYWdtSWlXSWp4WGVranNIWUdadUlRY1NibHlMWmhCUUs4ZkFhemlNUEhaZHZjOERYdGJPcXZVc2RkUHJFYmRISm1RU2JqbVhhVmlMVDJFUEh2VWxFOVJkdi1kbWJOcG1yeUhUNWZjblFIYmRPcW9kUGtsUk1xQ3ZJUTRNbEhJQUtLNUUzbzNsWXA4alZjbldnbjZ3YmwwZw?oc=5"
+        },
+        {
+          "sumber": "Zona Peristiwa",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNVmN4V0pXdGZ3cEllWHo0akZ3eWNVQi0xWE9CYTQ1QU9YY3lZcE1JZGpwa282d2Q4UktyZktzeEJvUjlyTzhSRmlTUm40TThqLTZuTUluQ2phMjIyUzZ5UVFhLTdfSjJKcEVub3JRRENabDZZSF81eGswa2lnaUQ4MGF3ZC1UUml1WFA4cDBjV1F3UWZUdHFqSDBGX2JHY0hsR0QwNkRCcTUyRC1lTkFRcWJJU05Kd0o3bXZRd19RQklyS1I4U19QNE01cDBfWmxCOGwwatIB2gFBVV95cUxPVDhhQ2IyS2RHYmMtMmlQZElwU19lUXI0RlhGZ1ZEbmJtdnRPMXZJMFI1cEppMmVfaDFwS01QMmNkR3pFcEczRWdJMHJYQU1hZXNsVm1tWDc4bHpxVDU3QkZjUDRrdHFQV0dUQmJsZ1kxb2k1VGZWNVJFX2NaY1RLbU1ZZldTdExodUFmNi1jVnZ0VU52U0R4UVBqV1I5VkNfSmd3WXNCbmFERGJidWhLcGdIUnpCeDY2Um94bXpKRnNUaWVVN1EyaklHcFk1dkxKYnlRa0ZBUGU5UQ?oc=5"
+        },
+        {
+          "sumber": "Gempurnews.com",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxObllhVHdTdXktNlBHX2hwQTBzVHZKZGplbzZnMk9tbUJHZTQ4RC14TVphX3RxWks4WGdLRmFvZGw2dnpaNHFKY3RxVUYyX2xRbFdvLXJEcXQxU1JuYlhTSVowNGRlajN5bWtyUzcwNFRDdW1oU3dMNGJmQjl2SUotRDZJZWhoalhxUXJQOUlXV2txWk0ySjlFbmtYV3VlVmtaRURSWk5NSFlEUVEtWF9Qc0hHZFRMd2I5cUtDSExGeGYyR3hrZHNINGl0MVc2T0dpSDRSeXlNMA?oc=5"
+        }
+      ],
+      "dpc": [
+        "bkl"
+      ],
+      "judul": "Lindungi Konsumen, Polda Jatim Ungkap Dugaan Perdagangan Beras Submedium Berlabel Premium di Bangkalan",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPbi1lQjZ0Z2trTHlXYjRIOFdxYWM4ZG1ZMnJ6TUt6SElobnZkTjlBcUdsQy0tdjU0OHE5WFZ3d0tlQ1RNT2RtVi1WeWpTbkwtQXFicjV3WFQtWERucnlOOW1TZkhtaEpQcV9rVHFVNHJ0OVd2LXE1dTFrM193cDhacFZwWEotVUJBYmJnNXlSeTcxaUFVU3B2OUVqMEJGS2ZXczBiUi1VdnZIQm1sZ2xyc3VaNTZmbGl6SGs2aVI5T3VXYktoemtaUHNTOHoxRHRhOWVQX0FtNERuUQ?oc=5",
+      "tanggal": "2026-12-18T14:00:00.000Z",
+      "sumber": "Tribratanews",
+      "hot": false
+    },
+    {
       "topik": "Pemerintahan",
       "ringkasan": "",
       "lain": [
@@ -1372,40 +1448,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQb0ZtN01iaVBiaXI5TDRseER3XzJ5bnBqUlJfb21ZaENwakpzanc5UE15ZFRkV2M4Y2puWHhPV1FXeE5hVEpRUEhCYVhocVZOSFY0YUx4MWJ4R3JqSzE1VjJKVVd1RjZwU2ZSRWVROGdKSmloNW51c3Ftck1JaDFsQXJXU3Y0eGVLS0podTY0MHhDZUlvRlB2OEhzSF9MMzFRQlRwc1NrZ1BLa2p3bnI3ME1n0gG3AUFVX3lxTE9aaDh3MEgxX2MyQ3N0NERQV3NjQ2RXMFltTlM2My1ITmNTM2lGRHBEWWl3UEZhT21BOFRPaVlnUTl2M1ltNGFTYmVrcHIxbG9yREp6V1RaRWVWa0NrSEI3Zm1GYU9qS3plQVVxcV9TbGFGSDgwVzBzcG9sWGVNQzZPdzNoWmhMZTg1Rmh4WVdBQXFXZ1hNQzJMcVhNbHkzcVhWN1ppNGl0dFJLLS1JV2cyQlhBbmVjQQ?oc=5",
       "tanggal": "2026-12-18T04:37:22.000Z",
       "sumber": "detikcom",
-      "hot": false
-    },
-    {
-      "topik": "Pemerintahan",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "detikcom",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQU2pXajI4c1VQa3VEbFhiemN5MjVFcDNtNXlpWXR5QmFPb05idXp4VGZxblBrMGJtT3YtMnZHLTlnNWczblFGbzRSV21PdFZQSDN1cW5vRjFoSUwtMWlvaGhRamZIZFB6d1BYV2NDbk9OQkg1Q0JtT1JFODVZeTc2X3dVN2psRjVTbkF6N0tIMFdjVDNaY1A4SUdFemlYcFk2TmpkY1JYcHl2Q1Zfc29EejVRTkFCd2Ex0gG-AUFVX3lxTE1IbERYWFNSMklmSllCME9adU5zVlNwNmZZTF9uTFNXRWhWbkFIZWF0eFBsUXlVUnNCYWJTQUR3aXFHZlpxeWJ5aEdqVlg4NkdseEtnY19mN2djRUVJaE1MMm8xdVFDN1Y3MGF0TkxrOUNudEdRdUpDUXV4LVJUZl91TzJ6SGhiWnFyeXBxOE1kOFpEdTlQdWJuWXJNOW9jRHBDMllHVmtNRmNrOHIzc1pCei1BU194YWd6bGJsRXc?oc=5"
-        },
-        {
-          "sumber": "Deliknews.com",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPRUdjOWpYVTJtTWxCSjVPVVpDSjJGQkhxclk3RktSbFdLUjlrbUVFb1hHNWoxOEprSzNJb19HZXg0S1Y2XzNYbU1pLTNyeGc0R3NidWpUYXFMOFpITGNXc01Eb2tFZ0JETXNJNHZpYnJzQjdFbW9NZGpWcHdYQnk0MGhpaTRhQWtJaDJ1R0NmM25fX0NZeUdXTXRUSmdGU29XXzZN?oc=5"
-        },
-        {
-          "sumber": "TIMES Indonesia",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNU0VvLWNIVVBRQUdjZWlON0FMcWNYNVBtOVRwQm5Bc2MxbHB3YlJmTU91T3J1ZVNZajFWVWhoVWpSU19QRWV4TEt4SXNTcHJpNnprY2txTGViQmdkSEFLcTdUT2xXbXQ5Vy12eWFZMmdLSjhNUW5WQWxMY29MWklKQjlJZ1lYT0hBaXVrRlpwWi1NNE9Sa0V3cVpSOEJ0b0twMENwZnR6N1ZPcl9tOWc5MXBDRmFvRklZV2hrQzhPbzNTbWNzdU1n?oc=5"
-        },
-        {
-          "sumber": "SIGAP88",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOV3AtWVNnX0VLVWNvckQ5RWtjYkk0bXRxS1FxS1NNWUJEYjZOMGxfZ3AzSzY1VWQ4SVJWM0xkVzZSaDBrbDFPQkdCRkNwYmZXaUxFTGlKRkR4cUplNmhQdm9NdEZHZU90QzhRTFZpeEIxLWF1NjBfaVlfQWdIbURSTXVNV3VMUmdmbk5XdnctNThoQlk?oc=5"
-        },
-        {
-          "sumber": "Lentera.co",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNbHo5OVo5RHI3M0ZzdkVGNGJlbzhNZ0ZVZFkwRXBoR2Fhc1N6azVITmtHeXJGUkxSUkZjYWdtVFBWVnJzOEV5aTgydncwNTl1cVpZTnpwRjNZS0dPcG9MTWR0WFotVW1XZmM1bzREOVZPQVRtdFgtWkpEWUFrMHl1b0cwVUJQUkdyYmQxam1CNDlxd2oweThFM3d5d1pOYUN4aVdIRGNJeHF1cEdULU1CQVpOSlJzcUx4bHBDR1hiTVhkdXFOMkdN?oc=5"
-        }
-      ],
-      "dpc": [
-        "sby"
-      ],
-      "judul": "Khofifah Bersama Forkopimda Jatim Pastikan Keamanan Misa Natal di Sejumlah Gereja Surabaya",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQX0taeU9VSldyZi1vczI0a3V1S01ZakxVMk8xWEs5SW9vU0RtUWxhNC1JU0dxdk95d1JzQ0NxSFJCbjFsN2VyZXBOWW45SzFkQzlQMS1xVVJzVGNGSnlyd0VZOU9wTHBQMFJ1eTJpZjl0Um1nSTFzV1pfT0VYYm9JbzFMRWtXa0llT0MxZ1g3S3ZRTUJqSEN0RWlYZTJiNGFxcHdKenRvZUZKVnpURGZELUVZMXUwOW1mVjVYVmJRTGJxUlZ1WWl2RjUwa0x5OGV4ZUIw?oc=5",
-      "tanggal": "2026-12-24T12:32:58.000Z",
-      "sumber": "Suara Surabaya",
       "hot": false
     },
     {
@@ -1575,40 +1617,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxObE5ySUxtcldmNjNENG5EeHM1ak9PdEVRNzViSTFwWnl5SUpkSXdPcjRKbmczZk42Q29NNUhpTDlLd0VVYlRaeDduNURFWDVxR1EycUMtREI3OUpLUjdJT0FtQnBEdklFM3BSVVA1TUdUTVV3Zkg2dnpsWkZnOXZRci1hemViY21lS0RVNEtvendUTkFfaWhKWFc5MEM2X1VWTkg3NU14aHByb1NNdDM4aXVPUnF0emNBQmh2ZE9n?oc=5",
       "tanggal": "2026-12-22T02:38:00.000Z",
       "sumber": "Bicara Surabaya",
-      "hot": false
-    },
-    {
-      "topik": "Hukum & kriminal",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Harianjogja.com",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQb25lRk9PM3Q0MDhlZkNsc0hMUXNteS03MG9BVllGZTIzWnZqSUh6ZXQwZjlpbDJoQ1doTldsMXJ1LXdPR3FCQlo4ZE82MWJTaXU5N2Vna1ZjTjZFQVdKUEVjN0lOaVQyOFNOMWhXcWdzejF2NW5fUVR1S3g2aVZPRVVKeVhKZTltb2FJWV81LUMwa0tCallzOG5pbFAwSHBEeC1N?oc=5"
-        },
-        {
-          "sumber": "ANTARA News",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTzdFUVBhdE13Y2JObEJyY0wyVWFCMGV0VllvWTZqS0FaVXVEand5SWphUnYtVVdzLXcyOF9zT0hQMjl4aGNiMTRGNlJyVExRNEJleV9uVTZIUmdrU2pURkZVYmlfUDZkampYZmNJbFFpYXhsci1odDVNNmpvTWQ5Q0FtMmlMdTVKNGRuakxIYm1zZnhvb0c1cllFRUlndDFwNF9ObE94aU_SAasBQVVfeXFMTXZJZWR2aFJRN1NvVFYzRnB6X2I3NWE4R2FPblMxZlZQOGJyNmxScUYwUFRhdWQ1dkZDQ0JEaDRkOGR0eWVLdVI5NFpFMWVSNXNzWElQcmhUbndiUGlqQWxxdlM3eXEwcjhUNmswMnJvU1drb0s3UXAyaEdscjdaWk5sZ2tJUjBma0QtLUNZRlFub29VejZ5bUtUcVM2T2tqckJFd3lfYThWWVBN?oc=5"
-        },
-        {
-          "sumber": "Polri",
-          "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOdEdsanhjZnBxM0s3V09USUVxVFllRHFnYWQxblJXT1o3Uzh0SDRTOC1ucmFvZlg5eHlUVGptaWk2SVdtNW02bXBoVW84WGR4MTRISTFlSTFUZTItZFdyOTFoN2gxYWdtSWlXSWp4WGVranNIWUdadUlRY1NibHlMWmhCUUs4ZkFhemlNUEhaZHZjOERYdGJPcXZVc2RkUHJFYmRISm1RU2JqbVhhVmlMVDJFUEh2VWxFOVJkdi1kbWJOcG1yeUhUNWZjblFIYmRPcW9kUGtsUk1xQ3ZJUTRNbEhJQUtLNUUzbzNsWXA4alZjbldnbjZ3YmwwZw?oc=5"
-        },
-        {
-          "sumber": "Website Resmi Polri",
-          "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOdEdsanhjZnBxM0s3V09USUVxVFllRHFnYWQxblJXT1o3Uzh0SDRTOC1ucmFvZlg5eHlUVGptaWk2SVdtNW02bXBoVW84WGR4MTRISTFlSTFUZTItZFdyOTFoN2gxYWdtSWlXSWp4WGVranNIWUdadUlRY1NibHlMWmhCUUs4ZkFhemlNUEhaZHZjOERYdGJPcXZVc2RkUHJFYmRISm1RU2JqbVhhVmlMVDJFUEh2VWxFOVJkdi1kbWJOcG1yeUhUNWZjblFIYmRPcW9kUGtsUk1xQ3ZJUTRNbEhJQUtLNUUzbzNsWXA4alZjbldnbjZ3YmwwZw?oc=5"
-        },
-        {
-          "sumber": "Zona Peristiwa",
-          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNVmN4V0pXdGZ3cEllWHo0akZ3eWNVQi0xWE9CYTQ1QU9YY3lZcE1JZGpwa282d2Q4UktyZktzeEJvUjlyTzhSRmlTUm40TThqLTZuTUluQ2phMjIyUzZ5UVFhLTdfSjJKcEVub3JRRENabDZZSF81eGswa2lnaUQ4MGF3ZC1UUml1WFA4cDBjV1F3UWZUdHFqSDBGX2JHY0hsR0QwNkRCcTUyRC1lTkFRcWJJU05Kd0o3bXZRd19RQklyS1I4U19QNE01cDBfWmxCOGwwatIB2gFBVV95cUxPVDhhQ2IyS2RHYmMtMmlQZElwU19lUXI0RlhGZ1ZEbmJtdnRPMXZJMFI1cEppMmVfaDFwS01QMmNkR3pFcEczRWdJMHJYQU1hZXNsVm1tWDc4bHpxVDU3QkZjUDRrdHFQV0dUQmJsZ1kxb2k1VGZWNVJFX2NaY1RLbU1ZZldTdExodUFmNi1jVnZ0VU52U0R4UVBqV1I5VkNfSmd3WXNCbmFERGJidWhLcGdIUnpCeDY2Um94bXpKRnNUaWVVN1EyaklHcFk1dkxKYnlRa0ZBUGU5UQ?oc=5"
-        }
-      ],
-      "dpc": [
-        "bkl"
-      ],
-      "judul": "Lindungi Konsumen, Polda Jatim Ungkap Dugaan Perdagangan Beras Submedium Berlabel Premium di Bangkalan",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPbi1lQjZ0Z2trTHlXYjRIOFdxYWM4ZG1ZMnJ6TUt6SElobnZkTjlBcUdsQy0tdjU0OHE5WFZ3d0tlQ1RNT2RtVi1WeWpTbkwtQXFicjV3WFQtWERucnlOOW1TZkhtaEpQcV9rVHFVNHJ0OVd2LXE1dTFrM193cDhacFZwWEotVUJBYmJnNXlSeTcxaUFVU3B2OUVqMEJGS2ZXczBiUi1VdnZIQm1sZ2xyc3VaNTZmbGl6SGs2aVI5T3VXYktoemtaUHNTOHoxRHRhOWVQX0FtNERuUQ?oc=5",
-      "tanggal": "2026-12-18T14:00:00.000Z",
-      "sumber": "Tribratanews",
       "hot": false
     },
     {
@@ -2327,6 +2335,30 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
+      "topik": "Pemerintahan",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "Antara News jatim",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPT1E2Ynp0VEdWM1FzTkhwbDJKYS1OVVVfZUdwV0hkby1LNWM2NFZ3ek5tTUFUX1g4cm1jd0JFUDRvVmlhZ29DSGFrckRKRWh3dUFjdS0xVXVVSVd1aUphclVWbXgtWS1mSHFLMDZZM1ppT1lobkxLLWJWdjRuc1UtRVhKMXk1WkhhaTZMbklveFlEd3F0bVpycFRjLVBNZTVEUE4wSDN6WE80VjZVWTFsZUduTVdDRGFQ0gG-AUFVX3lxTE43LUptcEF1UkgwWlBocDFVdFUtdVp0UjRUeW05a1E5U3puM1UwZzh5dEN4WEo0TUtLeldiMHlxWVdlbElyYXEtLVktbnVkcmJmYmd3ZGRueUdGSUZ3UzRhNGhJQXlmNXdOaTBhT3cxM1MtanBBLUlvblFSVlp5Y29KNTZodWVNQk5KeEZmbGFqamVxQzQxdUoydURvTWVVdXNGenRLaWZ1OEpYbE9xMjNaaUhOMDdJZFVTOGt6LVE?oc=5"
+        },
+        {
+          "sumber": "surabayapagi.com",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQWUtmcnc1enJnZ3BhRUtzNldOTXdhYklneU95azBnRTM3SklhWkZxTUNQQTFaTk9QMXFOdEZoelAwYjh2VHotTFRGUnVpWklPaDhucnVrT1lGVTg1ejNYZVgzY3lDckN4eHhMOWhwdHZRekpFSk5GMWVVRUJPbWkwQ1pRMk1TSXBMRzVFUDY5MzFoUXA2RGNmYVQtcUZSTVZQUE15dEo3VzZ4dGFucC1oSW1yczgwYVJmMDlz0gHAAUFVX3lxTE1oek5CQm9ySERtWHBrNmROdUFQTlpxSTBETnRMZXJBT1A2TGpXaGdzSDZiU1BLRmdpZ2J6QTg4bFJsbmp1NDhlV3lJWEwyU3Zhc0lFQ0VVellCb1pnRjI0QUlUaFBVLTI5bUJzWE96ajRuV2JDMS1NNUQ3NnBtMUUybzllalhWYzRHZDZLRllIZHFZMVh5cU85R0wtRUFhSU5YNHhWX3lnN0hEUzVaaWx6WDhqQU12a0xoUEJHa0hYNA?oc=5"
+        },
+        {
+          "sumber": "rmoljatim.id",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPaXE3aG4zY2s1dnJEYTdsMzBlQmZ4Nm43d1JPdTNtamN4a1ctWm1oRTlWbXYzM2MtY2pwSEdvS0oySU5lLUpSWTJ3M3l0NnhaRFh5dkI5U2pGZFNqaW5iMlR1Z2tVejB3dFdXUzBfQUhMSXNnaTE2dEwxYW51NTBGQVhEOHFOWUg0TmRPNUxXT3RmZWM5TGNzZWtOOUlpWWk2MFB4Z005NDllZDg?oc=5"
+        }
+      ],
+      "dpc": [],
+      "judul": "Fraksi PDIP Minta Gubernur Segera Tuntaskan Pengisian Jabatan Strategis Pemprov Jatim",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVzdpd0dWVy1TemozTkxRLW9wM3diQmRMTl9Kc3ZGVGRGNkJFSWhSajd5akIxWFlRWXRxbXZWSmpnakdLZGQtZkRkaHdFekx6OHVPWWx1U2t0bjJmdlJrU0gzY3JNVlI0ZWsxaWJWbzFlaUREcHlDX1ZBNWpKX0tOeWlBUjBxbUxJSGEyZF92U1lLZHZWOWc0T1JrNUVXTmFORFJzaVRlX1Q1MnZCY0dCQnVsdk8tand4OGc?oc=5",
+      "tanggal": "2026-12-23T09:39:00.000Z",
+      "sumber": "DPD PDI Perjuangan Jawa Timur",
+      "hot": false
+    },
+    {
       "topik": "Umum",
       "ringkasan": "",
       "lain": [
@@ -2930,26 +2962,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQRWNWSHpvbGhMYW8yVU5WNC1lUEZua1hxNzhzT1BOck5kcEE3QWVDNHlIcGJITEtQa2h1NzEtQ0xITjZscnVQUkszeDlhQUtjcWtjNndZWjg3RUdZbkRNajdENmlISWQyT1VvVFdrb1RRYk9EX2d3OFp0cXh5eHRZdUdjY29odTNKME96MW1wSkJncE5ZcndQbnFZaUQwUFo4SW5iVThFQTZJUkVFd3NmWVZzR2NQVTVTQk9UeXJWVWhSRUFtM05idHBudUJzX0haX2VWa3hzZ2IyTzJ1RUwyUjA1UFppallkWjN1Y1kzMWFkZUw0UU85S0syTQ?oc=5",
       "tanggal": "2026-12-23T09:41:38.000Z",
       "sumber": "Website Resmi Polri",
-      "hot": false
-    },
-    {
-      "topik": "Pemerintahan",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Antara News jatim",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPT1E2Ynp0VEdWM1FzTkhwbDJKYS1OVVVfZUdwV0hkby1LNWM2NFZ3ek5tTUFUX1g4cm1jd0JFUDRvVmlhZ29DSGFrckRKRWh3dUFjdS0xVXVVSVd1aUphclVWbXgtWS1mSHFLMDZZM1ppT1lobkxLLWJWdjRuc1UtRVhKMXk1WkhhaTZMbklveFlEd3F0bVpycFRjLVBNZTVEUE4wSDN6WE80VjZVWTFsZUduTVdDRGFQ0gG-AUFVX3lxTE43LUptcEF1UkgwWlBocDFVdFUtdVp0UjRUeW05a1E5U3puM1UwZzh5dEN4WEo0TUtLeldiMHlxWVdlbElyYXEtLVktbnVkcmJmYmd3ZGRueUdGSUZ3UzRhNGhJQXlmNXdOaTBhT3cxM1MtanBBLUlvblFSVlp5Y29KNTZodWVNQk5KeEZmbGFqamVxQzQxdUoydURvTWVVdXNGenRLaWZ1OEpYbE9xMjNaaUhOMDdJZFVTOGt6LVE?oc=5"
-        },
-        {
-          "sumber": "surabayapagi.com",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQWUtmcnc1enJnZ3BhRUtzNldOTXdhYklneU95azBnRTM3SklhWkZxTUNQQTFaTk9QMXFOdEZoelAwYjh2VHotTFRGUnVpWklPaDhucnVrT1lGVTg1ejNYZVgzY3lDckN4eHhMOWhwdHZRekpFSk5GMWVVRUJPbWkwQ1pRMk1TSXBMRzVFUDY5MzFoUXA2RGNmYVQtcUZSTVZQUE15dEo3VzZ4dGFucC1oSW1yczgwYVJmMDlz0gHAAUFVX3lxTE1oek5CQm9ySERtWHBrNmROdUFQTlpxSTBETnRMZXJBT1A2TGpXaGdzSDZiU1BLRmdpZ2J6QTg4bFJsbmp1NDhlV3lJWEwyU3Zhc0lFQ0VVellCb1pnRjI0QUlUaFBVLTI5bUJzWE96ajRuV2JDMS1NNUQ3NnBtMUUybzllalhWYzRHZDZLRllIZHFZMVh5cU85R0wtRUFhSU5YNHhWX3lnN0hEUzVaaWx6WDhqQU12a0xoUEJHa0hYNA?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "Fraksi PDIP Minta Gubernur Segera Tuntaskan Pengisian Jabatan Strategis Pemprov Jatim",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVzdpd0dWVy1TemozTkxRLW9wM3diQmRMTl9Kc3ZGVGRGNkJFSWhSajd5akIxWFlRWXRxbXZWSmpnakdLZGQtZkRkaHdFekx6OHVPWWx1U2t0bjJmdlJrU0gzY3JNVlI0ZWsxaWJWbzFlaUREcHlDX1ZBNWpKX0tOeWlBUjBxbUxJSGEyZF92U1lLZHZWOWc0T1JrNUVXTmFORFJzaVRlX1Q1MnZCY0dCQnVsdk8tand4OGc?oc=5",
-      "tanggal": "2026-12-23T09:39:00.000Z",
-      "sumber": "DPD PDI Perjuangan Jawa Timur",
       "hot": false
     },
     {
@@ -3821,6 +3833,25 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
+      "topik": "Hukum & kriminal",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "Akurat Jatim",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQNTJtQ19VTUxlNVpXaFlOaTBVblUwbFFidWhPR251YjNXVk02S2RDcElhamJ4U090VU93YkNlaFJ1TFZkb2lpM016blVRU0UyVWpyQnI1aUZfQWxKQVpyamlTZWJ0WEJXY3F6azVhemVlYUJqZENQcGRTOEUwZW5DR1NmU1RWSUo1SEVoV3B3?oc=5"
+        }
+      ],
+      "dpc": [
+        "kdr-k",
+        "kdr"
+      ],
+      "judul": "Amankan Ibadah Natal, 400 Lebih Personel Polres Kediri Kota Disiagakan di Gereja",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPSGlTSXdldjgxSG9leEh4ZlB3d1lqRzgxQ01YOFB5NzR0LXMwSzJSWW1tQ1BNbmQ0ZnJqM1N4TUxEUlQzYzlRMXdOYUZvVk1wVEFJRW54R2JsWHlrUFdHS0hhTG5rWThhUWoxMThEa3VpVVFQSGRGbmtzdHg0bUd3bFN4cnppRFFHZ1U5YUdnMnlLcmJPdDFPQmlPclNlem43VVRZcUFVc2l5aVBfbVRxN2VvODVTd9IBtAFBVV95cUxPeWRXdTRSWHNRN2xnaFFaZnB4N0RtOXFCNFMzNTZEZ3FfV0Z4SzFfVGJQd2pzaVQtX1puWE1iR3E0OUNqMGFSUUt6ck9JN0tBajF0cFYzdGxScF9sQVZ3djFFdUhFbW12UVJkZXN3bGJEeko5S1BPRXN2SUVQUzVrVUNCQzFWY01Zd25HTkI5UXgwYmt1aUVSRHY1V1dxa0FjeGJ1WjFXQ0NDY1J5MndvTVlONUQ?oc=5",
+      "tanggal": "2026-12-24T09:11:25.000Z",
+      "sumber": "iNews.ID",
+      "hot": false
+    },
+    {
       "topik": "Ekonomi",
       "ringkasan": "",
       "lain": [
@@ -4273,22 +4304,6 @@ window.BERITA_JATIM = {
       "judul": "Hiburan Malam di Surabaya Harus Tutup Pukul 18.00 WIB Jelang Natal",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZ2pFdC1HazN1X3ZsNXFXNjN6UVlDTDZjRXphdWhDa1hsVzVCY2VFV05vUzhnOWpMb0hveEpScEplVW5KWkgwX3hzN2RGdXFROVJ0eGRYd3FJV29sTFZiMjNhQXM5aUN4SXZYLURPTHNHY3ZWSVBYQVhJT1dxT0cxMnl3cUloNUxaT1kzaFpxNlM3QXFCSl9yeDJWaXo0NTlZdFE3clJWS05uV3VzXzhaYdIBtgFBVV95cUxObHM2cm5CdndTaDg5ZGNPb20tQm5xM0lrZ01mSE1OcHB1ckVXcDZXTmdQbG1YSWJXTjVMZTVuZEhYeHAyajg3UktUeWVqMXFWX21zRzV2SkNpSGhvbXdFTW5lZlBnSXQ2OF9ZOGs2U2xZWXU4QWw1eUVqMzgxWVIwX3dDLWM4NTZlZ3Rfd3ZtcVJVR0JLNHl3NkRqMlR5RU5QM2hnWlpvOHYtSzZpYmM3eXprUkxDQQ?oc=5",
       "tanggal": "2026-12-23T16:45:11.000Z",
-      "sumber": "detikcom",
-      "hot": false
-    },
-    {
-      "topik": "Ekonomi",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Radar Surabaya",
-          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNMVYyd2VsU0hJdlVQSDVCNGt2dUF1YTU5eFA1UTMtQmpvcHplV1hYT2RJYmtVSldDT0FMOGI4Rm1fNW9Ib29CWlZIcnNINEVoMnh5X0NIOUhHM2thX0pwall1cEgtalM2SHBVWFVjUzFTN3FHS0hhX2xnZFB6d3hhUVJoWFBKNlpYOHZMWEtSb3locUZKYTFXbmdlMzQwX1pIU3Z3VjR3MENnWm1kdnVVWEFSSkFjUUVZWkxsZVprRFMzanBSNTJpR1lzb1FoNk80YzRDY0tFWTRRWEEzLXo3NUNvT0HSAeoBQVVfeXFMT2dDN1F0cm1FRlBaOU1CUy1zaERHdEZYNzZSYlVxd1ZCWkp5blBsZkY5dTJWUDJ0blQ2cGZDRkM1aFN6cUZnRld6Zmx2M3pKWjVqNDN3VlhKQVc0UDMyNXlpb001NG44dEdBM2cxcVFyMjJrOVJNTDd2ektpaDNkejFoUjAwQ0E1Mjg3cjE2emRhOHJELXFlNm1MX0kzaDlLM1JoRkxPSy1YQUctZDViQjdJZnZWN3haQ3JQdDNtQ3Zrd21uVXBLaUZ6bWxQRW91Yy1OdWYzMXVmWnl6WVJzanhKTWs0b3FrVlhB?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "Jelang Nataru Harga Bapok Mulai Naik, Ini Langkah Pemprov Jatim",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNLTFpMW9wVVBWZ0NSNGd3aHpGdUJfZ0x4SnBoamJwa0FQQkd4S0NmaXpMR2NzaldFbEVETkktSk4wUS11Y19SR2JNem9QSjU5dmRhY2lHNHNSNmVqLXB0MGNaYmNma3J0VFhtQjNvWnN0d1RjZ0FKZ21tME9pbHNfc3RPNlpBanFWNXVVZkVVeTRreFRYSGZSYUFVdUwySGN2X2dUbmJDc1VHNGPSAbABQVVfeXFMTUJTTURnMmpDaGNoNFBaLWZVWWF2bFEtelgzNVVYdXFubHg1TDNObF9JUEJod3FJZUFGWFJKbmo3NWdMdW1hTHR0d245QVFDdnVCS3pYZGsyc05hZ2hVbTQwOElZTDhQb3VVbWxSYVhYSXNqV1RTc1h4cmNDM2drRTVyZ3Joc3JqYUJ2YmFJOVhkeVQ3SmdNWU1wbjRjRUp3MXMxOHJPTmRKb05pSC1aS08?oc=5",
-      "tanggal": "2026-12-23T16:30:00.000Z",
       "sumber": "detikcom",
       "hot": false
     }

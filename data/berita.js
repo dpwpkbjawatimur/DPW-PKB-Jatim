@@ -1,8 +1,19 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-24T23:09:31.627Z",
+  "diperbarui": "2026-12-24T23:59:54.117Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Legislator PKB Sebut Putusan MK Perkuat BRAN dalam Agenda Reforma Agraria",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSXR0Zzc0MURQTERiM1lxU2pQOFpMNDBudnRZUEk4RXRCZlF3ZUd1d2NrcnQxTzRDeVYzckgyNnFaR1JMcElCdFZ3RjZSYzVzdl9KaHNXTFgzNjV1SXM4bnBLQ2F1cHlqMEl2cDhXMWdxX0NRX0kzMUpqMmZ4QlptUTNVRVZmbUpVdUFVMUliRnJHa0pIamJFUVFFR21SUDQ5cU5GMnJ3a2pwcjBZQjJDYVBOMC0?oc=5",
+      "tanggal": "2026-12-24T23:32:38.000Z",
+      "sumber": "Berita Nasional - Media Pencerah Bangsa"
+    },
     {
       "cakupan": "Luar Jatim",
       "topik": "Politik",
@@ -2756,6 +2767,17 @@ window.BERITA = {
       "ringkasan": "",
       "lain": [],
       "dpc": [],
+      "judul": "Target Rp45 Triliun, Nasim Khan: UMKM Lokal Jangan Cuma Jadi Penonton di BINA Great Sale 2026",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWkg4M1NsbE90MkNpekhfZ2ZUSld4VTU2NUI5TTN2X1hvaDFHSzJ3bFRyUFBnMjdKN0hDbHlVUjVqSGpoNEtrdzNsRFRmQ0ZuU0F0Tk5jcFlHMjBNdFpvSDZocm42cVN0NGFoTlBuaGcxb3I5Ym9EZ1NZZkdYaGdMMF9qYnN5X2NNd2JITHdfNFV5R2pJWlhmbXc4SzlGMjVGb3hzZVpEeDVZY1M4M2RLVlB3NkhoZw?oc=5",
+      "tanggal": "2026-12-18T01:55:51.000Z",
+      "sumber": "Penarakyat.Com"
+    },
+    {
+      "cakupan": "Jatim",
+      "topik": "Ekonomi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
       "judul": "Nasim Khan: Hilirisasi Kunci Tingkatkan Nilai Tambah dan Perkuat Ekonomi Nasional",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdnI1dTltSFY5aDdoN2FMRXJpdVJkbkJMRGpWdnFZSUI4UUJZLWJxdTJoSldYTGJqcFEtVWxyQU1uVDZNZEs5Q3dDb2RVZ01yc1dEVVBnNlc5eXo4cmxfT0tGdFBtaUZaM0hhNjdRaUF1dGdjZ3NGM0xyLWlHVk03YXFsckdSRHdOVTY5ZUpIWWl4eVVJUGRodkZzN09tWmM3RHlaR0NROWpVT0FqdExfTWZB?oc=5",
       "tanggal": "2026-12-18T01:55:06.000Z",
@@ -2836,22 +2858,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOX0N6S2o5Z0pWd0QzTlZob1RueVBiVklpRlFuSlB4N2lyWEVScVpQNU1ueHloSVFEY0ZWNmxfc0llUXdpdENyQ2RDNUpmUjY5cEFPRlNUMXhVZl9ZZmNKS0xyQjk1Nk82eHVjekxvMFlMY0ZaMk5KS1BtZkpTV1JlYXZYVW96T0xYd0VBdE9WdW12eWdha2tka2JMM0Z6MkpwbDZrNHFydWRTUTRsN19NeUdSZHUtc2t5a1BaZUsycGQtclc4ZkJRRnd3SngtaUstNUg5dHNLVDYxUVk?oc=5",
       "tanggal": "2026-12-18T00:14:16.000Z",
       "sumber": "Kompas.com"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Ekonomi",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Penarakyat.Com",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWkg4M1NsbE90MkNpekhfZ2ZUSld4VTU2NUI5TTN2X1hvaDFHSzJ3bFRyUFBnMjdKN0hDbHlVUjVqSGpoNEtrdzNsRFRmQ0ZuU0F0Tk5jcFlHMjBNdFpvSDZocm42cVN0NGFoTlBuaGcxb3I5Ym9EZ1NZZkdYaGdMMF9qYnN5X2NNd2JITHdfNFV5R2pJWlhmbXc4SzlGMjVGb3hzZVpEeDVZY1M4M2RLVlB3NkhoZw?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "Nasim Khan Ingatkan Bahaya Diskon Semu di BINA Great Sale 2026, UMKM Jangan Dikesampingkan",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNdk5mb3pPUmtyc1pJbERwZFhDZ1dNeDYwVVl5aWdDcnBqZEJ4ZlVnUzdFbkxkelZxbk05QlVGMFVBSVhRYlpteC1Wd3VSZWN0cVhWT2lCS2NZaHFjZ2EzcDlUSHl2UDMzT1p2VV81dFkzQjBBOVREZmh5RGhQV3A1TElva0dYSnlYTVVlS3QwQURySjIzbkJOZFlhSFdqN0NyUkJvdVp1V3BEa0c2?oc=5",
-      "tanggal": "2026-12-17T23:30:00.000Z",
-      "sumber": "rentak.id"
     }
   ]
 };
