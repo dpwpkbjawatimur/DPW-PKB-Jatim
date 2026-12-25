@@ -1,40 +1,13 @@
 // Ditulis otomatis oleh scripts/update-berita-jatim.mjs.
 window.BERITA_JATIM = {
-  "diperbarui": "2026-12-25T10:39:10.433Z",
+  "diperbarui": "2026-12-25T11:33:35.642Z",
   "metode": "Google News RSS + Google Trends (Jawa Timur) otomatis",
   "tren": [
-    {
-      "kata": "anas urbaningrum",
-      "volume": "1000+",
-      "tanggal": "2026-12-25T00:40:00.000Z",
-      "berita": [
-        {
-          "judul": "Urgensi Reshuffle Kabinet",
-          "url": "https://nasional.kompas.com/read/2026/12/24/07451071/urgensi-reshuffle-kabinet?page=all",
-          "sumber": "Kompas.com"
-        },
-        {
-          "judul": "Jelang Reshuffle Besar-besaran, Anas Urbaningrum Tantang Prabowo Singkirkan Menteri Tak Berprestasi - Laman 2",
-          "url": "https://fajar.co.id/2026/12/24/jelang-reshuffle-besar-besaran-anas-urbaningrum-tantang-prabowo-singkirkan-menteri-tak-berprestasi/2/",
-          "sumber": "FAJAR"
-        },
-        {
-          "judul": "Dr. Tifa Sepakati Pernyataan Rocky: Tukang Kayu Sebentar Lagi Jadi Tahanan",
-          "url": "https://wartaekonomi.co.id/read657055/dr-tifa-sepakati-pernyataan-rocky-tukang-kayu-sebentar-lagi-jadi-tahanan",
-          "sumber": "Warta Ekonomi"
-        }
-      ]
-    },
     {
       "kata": "windy",
       "volume": "500+",
       "tanggal": "2026-12-25T10:10:00.000Z",
       "berita": [
-        {
-          "judul": "Cold Christmas morning, mild afternoon for Omaha area",
-          "url": "https://www.ketv.com/article/cold-christmas-morning-mild-afternoon-omaha/74791475",
-          "sumber": "KETV"
-        },
         {
           "judul": "Snow winds down, but winds persist into Christmas",
           "url": "https://www.wbay.com/2026/12/25/snow-winds-down-winds-persist-into-christmas/",
@@ -44,6 +17,11 @@ window.BERITA_JATIM = {
           "judul": "Santa is coming to town and bringing the colder air from the North Pole with him",
           "url": "https://www.qcnews.com/weather/santa-is-coming-to-town-and-bringing-the-colder-air-from-the-north-pole-with-him/",
           "sumber": "Queen City News"
+        },
+        {
+          "judul": "Tracking a quiet but cold Christmas Eve night ahead",
+          "url": "https://www.perhamfocus.com/video/NtsyQ86M",
+          "sumber": "Perham Focus"
         }
       ]
     },
@@ -124,14 +102,58 @@ window.BERITA_JATIM = {
           "sumber": "CNN"
         },
         {
-          "judul": "Trump plans to sign sweeping AI chip export bill as China threatens countermeasures",
-          "url": "https://www.foxbusiness.com/politics/trump-ai-chip-export-bill-china-retaliation",
-          "sumber": "Fox Business"
+          "judul": "Trump says he will sign a bill curbing China's access to advanced US computing chips",
+          "url": "https://www.dallasnews.com/news/politics/article/trump-says-he-will-sign-a-bill-curbing-china-s-22597035.php",
+          "sumber": "Dallas News"
         },
         {
-          "judul": "Exclusive | Trump Says Bill Restricting Chip Exports to China Will Likely Cause Trade War, Drive Stock Prices Down",
-          "url": "https://www.wsj.com/politics/policy/trump-expresses-reservations-about-bill-restricting-chip-exports-c634041a",
-          "sumber": "WSJ"
+          "judul": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation",
+          "url": "https://www.reuters.com/world/trump-sign-chip-export-controls-into-law-soon-nbc-news-reports-2026-12-24/",
+          "sumber": "Reuters"
+        }
+      ]
+    },
+    {
+      "kata": "bmkg",
+      "volume": "100+",
+      "tanggal": "2026-12-25T10:30:00.000Z",
+      "berita": [
+        {
+          "judul": "Supermoon terakhir dan terbesar pada 2026 menerangi langit malam di Indonesia dan berbagai penjuru dunia",
+          "url": "https://www.bbc.com/indonesia/articles/c6m22zm8rp3yo",
+          "sumber": "BBC"
+        },
+        {
+          "judul": "Catat Jamnya! Bulan Bakal Berjarak Paling Dekat dengan Bumi Sepanjang 2026 pada 24 Desember",
+          "url": "https://megapolitan.kompas.com/read/2026/12/23/12440241/catat-jamnya-bulan-bakal-berjarak-paling-dekat-dengan-bumi-sepanjang-2026",
+          "sumber": "Kompas.com"
+        },
+        {
+          "judul": "Fenomena Supermoon Malam Ini 24 Desember, Cek Jadwal-Cara Mengamati",
+          "url": "https://www.cnbcindonesia.com/tech/20261224102548-37-796994/fenomena-supermoon-malam-ini-24-desember-cek-jadwal-cara-mengamati",
+          "sumber": "CNBC Indonesia"
+        }
+      ]
+    },
+    {
+      "kata": "hbo",
+      "volume": "100+",
+      "tanggal": "2026-12-25T08:20:00.000Z",
+      "berita": [
+        {
+          "judul": "8 Benda Sihir Harry Potter yang Kembali Hadir dalam Serial HBO",
+          "url": "https://www.idntimes.com/hype/entertainment/benda-sihir-harry-potter-yang-kembali-hadir-dalam-serial-hbo-c1c2-01-hjrfk-nn7b05",
+          "sumber": "IDN Times"
+        },
+        {
+          "judul": "Tuai Pujian, Serial Harry Potter Disebut Lampaui Versi Film",
+          "url": "https://www.detik.com/pop/movie/d-8811149/tuai-pujian-serial-harry-potter-disebut-lampaui-versi-film",
+          "sumber": "detikcom"
+        },
+        {
+          "judul": "Sutradara Mark Mylod Bongkar Tantangan Besar Serial Harry Potter Baru",
+          "url": "https://www.medcom.id/hiburan/film/Gbm026eN-sutradara-mark-mylod-bongkar-tantangan-besar-serial-harry-potter-baru",
+          "sumber": "Medcom.id"
         }
       ]
     },
@@ -163,11 +185,6 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-25T03:10:00.000Z",
       "berita": [
         {
-          "judul": "Kakorlantas Polri Prediksi Arus Balik Libur Natal Terjadi 27 Desember 2026",
-          "url": "https://korlantas.polri.go.id/2026-12-25-kakorlantas-polri-prediksi-arus-balik-libur-natal-terjadi-27-desember-2026/",
-          "sumber": "Korlantas Polri"
-        },
-        {
           "judul": "Polri Pantau Arus Lalu Lintas melalui Udara pada Hari Natal 2026",
           "url": "https://tribratanews.restakediri.jatim.polri.go.id/polri-pantau-arus-lalu-lintas-melalui-udara-pada-hari-natal-2026",
           "sumber": "Website Resmi Polri"
@@ -176,6 +193,11 @@ window.BERITA_JATIM = {
           "judul": "Kakorlantas Imbau Warga Siapkan Saldo Uang Elektronik demi Cegah Antrean Tol",
           "url": "https://news.detik.com/berita/d-8813328/kakorlantas-imbau-warga-siapkan-saldo-uang-elektronik-demi-cegah-antrean-tol",
           "sumber": "detikNews"
+        },
+        {
+          "judul": "Korlantas Sebut Bensin dan Saldo e-Toll Habis Jadi Pemicu Macet saat Nataru - kumparan.com",
+          "url": "https://kumparan.com/kumparannews/korlantas-sebut-bensin-dan-saldo-e-toll-habis-jadi-pemicu-macet-saat-nataru-28phIraf68G",
+          "sumber": "Kumparan.com"
         }
       ]
     },
@@ -195,31 +217,9 @@ window.BERITA_JATIM = {
           "sumber": "Mozaik Islam"
         },
         {
-          "judul": "Natal di Hari Jumat, MUI Imbau Umat Muslim Tunjukkan Sikap Toleran",
-          "url": "https://news.okezone.com/read/2026/12/25/337/3261892/natal-di-hari-jumat-mui-imbau-umat-muslim-tunjukkan-sikap-toleran?page=2",
-          "sumber": "Okezone.com"
-        }
-      ]
-    },
-    {
-      "kata": "penipuan",
-      "volume": "100+",
-      "tanggal": "2026-12-25T01:10:00.000Z",
-      "berita": [
-        {
-          "judul": "BI Buka Opsi Limit Transaksi, Bagaimana Melindungi M-Banking?",
-          "url": "https://www.kompas.id/artikel/bi-buka-opsi-limit-transaksi-bagaimana-melindungi-m-banking",
-          "sumber": "Kompas.id"
-        },
-        {
-          "judul": "Ancaman Siber Saat Nataru, Penyelenggara Layanan Digital Diminta Waspada",
-          "url": "https://inet.detik.com/security/d-8813086/ancaman-siber-saat-nataru-penyelenggara-layanan-digital-diminta-waspada",
-          "sumber": "detikInet"
-        },
-        {
-          "judul": "Libur Nataru, bank bjb Imbau Nasabah Waspadai Modus Penipuan Digital",
-          "url": "https://www.cnbcindonesia.com/news/20261225104446-4-797169/libur-nataru-bank-bjb-imbau-nasabah-waspadai-modus-penipuan-digital",
-          "sumber": "CNBC Indonesia"
+          "judul": "Natal dan Kedewasaan Kita dalam Beragama",
+          "url": "https://timesindonesia.co.id/indonesia-positif/624116/natal-dan-kedewasaan-kita-dalam-beragama",
+          "sumber": "TIMES Indonesia"
         }
       ]
     }
@@ -1430,6 +1430,41 @@ window.BERITA_JATIM = {
       "ringkasan": "",
       "lain": [
         {
+          "sumber": "Tribratanews",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNRFV3Z1NqZVF0RDZvcThHREtRbzAzSm1RYlJLYmJVVk9WazVvek9TUEpvaWh5a2V4M09FcEtIcXhGZFJUaWIzUnl2OV93bFlsVnpDN1dUOVQ1Ukd3UXBnTlJiZHdLUUFBS0xQZXN6bDZsY3RMRC1aVGR2dFRvM2JrWjFBZzRmR2thVlR6Q3JnNFZHMGNraDlxR3lNWmdmOXRFZDF3Y0JGN1pCc2k3NGwzekRWZ1RkQ0NaREtNTDZXWQ?oc=5"
+        },
+        {
+          "sumber": "Pemerintah Kabupaten Probolinggo",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNdjBRdUlfdW1OTmhtTjRVYXlwbFBrUktFeFFRdjJtdEJmWnBnT2k3Mk9GamZBMUR3V3FSb2hQNmNURzhVZ3I1RFU0S2VnczRSYmxaTW1qcU04OENiMWlWeTlrb2dzQnJSVTZTa1N4N1ZDRWRET0lCejdqNkJkZU5tazFLNklIZWJhZ2tVUzBwRGRPeXMxNGJOdlRTemJ0elloZ3NGUQ?oc=5"
+        },
+        {
+          "sumber": "Tribratanews Polres Malang",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQW4wWHBpVXdZLU9NMWhLQkZLSVl1c0dzX0lDN2JLbmt2YUhGY09qeG1jS0V6UDlsWVFhV3lSaUdyNlJ3a05Rb3hGRWRmWDlkZGstMUFseHMtbTNnUDV2LU5ScFV5ODBZODVSbFlNNEw3UkhySGJjQU1OODB5djBPVjItekVvc0lRaTV2TWVCVUE4M1JPNXcyd0d1QVBVREd2REU3S1JSazYwVVJtVWVqVGpRdlJrLVJHZDd6V2MtczBlUQ?oc=5"
+        },
+        {
+          "sumber": "ANTARA News",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPOXFxQzIyVFZTNlBSODFSV0dES0habFdOR09DUk5LVGFGblZ6TXh3bEJ1cEo1VnpDek1mSHRyWDA4b0xLSnJ0dFZCUlFVMUtTR1dwUllTWDZ5dTY1VkZFMUdjcWN3YTFsS1ZzcnFUMmJVaGtqUGtFZHZOcnJvdGRCaGotc3NGM3hNWlJMU1Q0WUFqM3hrUG5DRUxDRlFiUmF0N2JFeUdUN2JFVllW0gGvAUFVX3lxTFBSVXhVUUlUZTJvZlkwZFlUdzFNcXh5TGhLVGhsSWFOd09EVkIxdUd3OXNtSjMzbnRKVGRTaVdjajdKYXR5ekJVWUI0cTRiandZdWxhMlBmUFgzenpvMjNmYTFEVGdvYUVJRVNVMVg0eDM0U3FFa3VEaXN4ZUtObEc3WmpwQ21kaHRFei12Z0hKZElOUlVnUEEwbXVxNzJlTHUzUGd6UG15cUQwWjFBbkE?oc=5"
+        },
+        {
+          "sumber": "Website Resmi Polri",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPRzc3UzdtMWFsX09NNWY3Q3l6WnNJckR2eWpwa2RLeDljNGx5OC1HOHp4QzRLZ3MwWTdLSnhBOGJmV1lPVlZrZjdwSGY5eXg2cEFTdURHdEFHV2ZKNFd5LTZsMDlaVkVwWDVwWVlXbHBTMEVNU3NMdGFoUUxnbFVoX3d4bDJPQkpla2ItWjNyaE9rQ0poR2pnWFM4VXN4OTBLNU1RSXR4MmtyYTdvQW9jdTByNXhaOGdBTXV3dEJMUGZRSXJNV3B1YUhR?oc=5"
+        }
+      ],
+      "dpc": [
+        "mlg-k",
+        "mlg"
+      ],
+      "judul": "Jelang Libur Nataru, Polres Malang Uji Kelaikan Jeep Wisata Bromo dalam Operasi Lilin Semeru 2026",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNQ1d3bUEyd1FxbmtnMGdHclRUMldNNjJrY3N5ZlBaalpXcURJZ1B5OGYwN2NXYVFHaHJtNkd0Yi1TYmo3SkhSeVVUSGFKMXQ4bllHdWlKaC14LV9CMElud3BMRUNQS3pTeGVMd08zcnItSE9CN3U1WVhfeUttNVkxNXhaNDhtQzJhR1FNRnNLVTFXV09wUDNRYk1YZFBLbWdNV1VhWEVQcFdUYlVxX0N3MlNBeTJIa0tsek9hWWZ1Yk10VkRIT0hCUnNvNmpfQnFuaWdJamNDSW9yT1hDTUJnMm5n?oc=5",
+      "tanggal": "2026-12-23T14:49:00.000Z",
+      "sumber": "Media Hub | POLRI",
+      "hot": false
+    },
+    {
+      "topik": "Bencana & cuaca",
+      "ringkasan": "",
+      "lain": [
+        {
           "sumber": "Antara News jatim",
           "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOMllaenlZcF82SjdRRjVZaE5yLTNBOHBMX0ZoSE8tZmUzcEJaTy1NaDJ2SUh3QkVReFhkRTQ5VFBTRlpkaUtsRXBJN3NqUUVXSU1KT212bTJmOEZNLUw4Uzh4MElPN2RZNGdhd3FqdTRoYXgtbXZoQi0xSTZHcmN0ckJuSnNraWp2SmlPUVdiMVhsaEZRRjBwbjloT0l4dmIybnltd2YyVkJHUU9vdGtjWkJn0gG3AUFVX3lxTE5nTDZpZzR1VXhTeEFzR1NZUmFCY1E2cjM0Z2FNY2poVDk2QnpxMjZWRVItZzVXek81Q2k2TnZFMk9lRTNjSXhJenZ5eHIyaURiRGhSR3VaUFhmMjJzUmpvQ1oyeC1jZVM0V0JWWmN2VHB4b21iajctcTEzQThUYkk3NVh3V2NCS1ZzZURObjZMRk1DVG93SEFiU3k0TjdzamdUTWRobUJ2OVhyUXFPN0FiZm9XS0VBZw?oc=5"
         },
@@ -1717,37 +1752,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNQzhPcGt1MjBud3hBdnRCWVpqOXpzelVuVEFGODZpYXJLN2xJTFNuQktVU2JweW82WllmUmJuQzV0eWtrUU5IczVKU0dCU2JCUWxvWXBOZ3RvYXo2aUxpclo4WHRFajRMVE5BSmZnRFpLX0FfWF9jejJNWDRsNlpNYU9Fa2ZCMUU1bjVsUWhsQVZzd3p6N1YtS3pyVXFYMW1DWEREY3hVWllLcFlVY0Ywbk5rcGl1NnZHQlpZ0gHAAUFVX3lxTFBWVHlvY1hXZUZreGFkWGljUGFUTl9UeTdZNWpwOEZ0M21BM2NZdjhyeWdWbTRUbXZrYjZJUkpDdEdvUE1QUHE3MG9iWlpkbGgwWmFDZnRhc0YyTVliVDN1YlA0T3c3X2xHcTczanpSX1QtVEs1WWd1ZkRzNHhsYldrbVVZTlJGczRQR2dhQm02M1ZxclF5RDJFWnJKRG9SRG1aVEhhck5wTmJadzlZcUpiMFdSVlB1WmxGUmdVRjFVRA?oc=5",
       "tanggal": "2026-12-23T14:52:45.000Z",
       "sumber": "detikcom",
-      "hot": false
-    },
-    {
-      "topik": "Bencana & cuaca",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Tribratanews",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNRFV3Z1NqZVF0RDZvcThHREtRbzAzSm1RYlJLYmJVVk9WazVvek9TUEpvaWh5a2V4M09FcEtIcXhGZFJUaWIzUnl2OV93bFlsVnpDN1dUOVQ1Ukd3UXBnTlJiZHdLUUFBS0xQZXN6bDZsY3RMRC1aVGR2dFRvM2JrWjFBZzRmR2thVlR6Q3JnNFZHMGNraDlxR3lNWmdmOXRFZDF3Y0JGN1pCc2k3NGwzekRWZ1RkQ0NaREtNTDZXWQ?oc=5"
-        },
-        {
-          "sumber": "Pemerintah Kabupaten Probolinggo",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNdjBRdUlfdW1OTmhtTjRVYXlwbFBrUktFeFFRdjJtdEJmWnBnT2k3Mk9GamZBMUR3V3FSb2hQNmNURzhVZ3I1RFU0S2VnczRSYmxaTW1qcU04OENiMWlWeTlrb2dzQnJSVTZTa1N4N1ZDRWRET0lCejdqNkJkZU5tazFLNklIZWJhZ2tVUzBwRGRPeXMxNGJOdlRTemJ0elloZ3NGUQ?oc=5"
-        },
-        {
-          "sumber": "Tribratanews Polres Malang",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQW4wWHBpVXdZLU9NMWhLQkZLSVl1c0dzX0lDN2JLbmt2YUhGY09qeG1jS0V6UDlsWVFhV3lSaUdyNlJ3a05Rb3hGRWRmWDlkZGstMUFseHMtbTNnUDV2LU5ScFV5ODBZODVSbFlNNEw3UkhySGJjQU1OODB5djBPVjItekVvc0lRaTV2TWVCVUE4M1JPNXcyd0d1QVBVREd2REU3S1JSazYwVVJtVWVqVGpRdlJrLVJHZDd6V2MtczBlUQ?oc=5"
-        },
-        {
-          "sumber": "ANTARA News",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPOXFxQzIyVFZTNlBSODFSV0dES0habFdOR09DUk5LVGFGblZ6TXh3bEJ1cEo1VnpDek1mSHRyWDA4b0xLSnJ0dFZCUlFVMUtTR1dwUllTWDZ5dTY1VkZFMUdjcWN3YTFsS1ZzcnFUMmJVaGtqUGtFZHZOcnJvdGRCaGotc3NGM3hNWlJMU1Q0WUFqM3hrUG5DRUxDRlFiUmF0N2JFeUdUN2JFVllW0gGvAUFVX3lxTFBSVXhVUUlUZTJvZlkwZFlUdzFNcXh5TGhLVGhsSWFOd09EVkIxdUd3OXNtSjMzbnRKVGRTaVdjajdKYXR5ekJVWUI0cTRiandZdWxhMlBmUFgzenpvMjNmYTFEVGdvYUVJRVNVMVg0eDM0U3FFa3VEaXN4ZUtObEc3WmpwQ21kaHRFei12Z0hKZElOUlVnUEEwbXVxNzJlTHUzUGd6UG15cUQwWjFBbkE?oc=5"
-        }
-      ],
-      "dpc": [
-        "mlg-k",
-        "mlg"
-      ],
-      "judul": "Jelang Libur Nataru, Polres Malang Uji Kelaikan Jeep Wisata Bromo dalam Operasi Lilin Semeru 2026",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNQ1d3bUEyd1FxbmtnMGdHclRUMldNNjJrY3N5ZlBaalpXcURJZ1B5OGYwN2NXYVFHaHJtNkd0Yi1TYmo3SkhSeVVUSGFKMXQ4bllHdWlKaC14LV9CMElud3BMRUNQS3pTeGVMd08zcnItSE9CN3U1WVhfeUttNVkxNXhaNDhtQzJhR1FNRnNLVTFXV09wUDNRYk1YZFBLbWdNV1VhWEVQcFdUYlVxX0N3MlNBeTJIa0tsek9hWWZ1Yk10VkRIT0hCUnNvNmpfQnFuaWdJamNDSW9yT1hDTUJnMm5n?oc=5",
-      "tanggal": "2026-12-23T14:49:00.000Z",
-      "sumber": "Media Hub | POLRI",
       "hot": false
     },
     {
@@ -2637,6 +2641,50 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
+      "topik": "Bencana & cuaca",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "CNN Indonesia",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNT3lxTG5LbWtlTVliWERQVU9ZTTRVeFdOYTF1M2pFYktwa01rcjJ5VnNzVGtobkJ2cXFjTXBKaXZrSkhFZ2xTVWVlNzlGZ29VeVdFaFVtMUQ2NmpsNXc2czI4NUN0cGFoSFBqLWNaaDZ5Y1RNbFFlSjhFOHpNM1puRl8teHVSNG1oWG5hRWR0N2hwRGtjRk5wbEt3N0lRTC1nMThGQ2NzRnA4M1VPQVY5M3hNcDdZTXI4OExmNHhiUzN5cVhUYUZKQXNRcUjSAdIBQVVfeXFMT3pVTHR1YjEzLXI0aFYyR3B3bzJFUklNckozcVd1RkthcWhkRGpGVjR3VkFvWGU2cXItRkVSaDN0VC1WclFvUEdhN0Q2cTJkckc2ZlV4ekk2X2lHMGRNS3hvZW9NLXlZX2ZicGFub1lJZVNZTTNZM2x0N2M5MzNiVjEwdGgxMUpBNzZjNXVJdjd1Xy0wUFE3TnFhbzVKZ0ticl9lSFU1X0duMlBodkxWUktJcE1zOTV5OGFwRVlqT2g0VjlzeXpDLVNBbmNobzNRV2t3?oc=5"
+        },
+        {
+          "sumber": "Jatimnet.com",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPMlE3OTZZYUp1YUtUdkFUelBXaDE3b2hVMk9NWTZTVWRHRVNJaXQ3ZkNZRkF0cXZ1Y1loUDZwZUlsY2VRb2M0VldCMlhReldNLVdsOHBna09hbnB4NTJTTUZoa09KR0U5Mnh4eE1VanU4Q0JiOGN1alE2TWtjdXQzRDR0RzBhcC1lYi1kV1pvek0tSUxwTzZaM3FjU1c?oc=5"
+        }
+      ],
+      "dpc": [
+        "sda"
+      ],
+      "judul": "Jenuh Dilanda Banjir, Warga Bungurasih Sidoarjo Tebar 24 Kg Lele dan Mancing Bareng di Jalan Kampung",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxONGhUN0d1azh0OTNTdXJVTkVISXdvSjN0WVc5aDZfRUpvRFhKMVJBLWc3YmUtMDRNWlFFM0I4M1B0RTZpNlJnRWxzb2NoTmo0QzMwQTJIczIxTGpRUjU4U3BhMVFlVUplSEptN29iRjZ3V2R5ZWg1UW94WVB5YjhVM2lxSkRrQVV0a0Y4M0NzRnMyWGN2RTYxWFRXNVhHYmFOYTh6U2kzRUNaQWZZU1A2RHhJcVI5eExOVXZpYzJsUTQwNHctdEUzNmNKY2Nxb1FQbVdDYXptblVZcHh1Z253?oc=5",
+      "tanggal": "2026-12-25T01:45:00.000Z",
+      "sumber": "Suara Surabaya",
+      "hot": false
+    },
+    {
+      "topik": "Pemerintahan",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "detikcom",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQmpScTllZjBHTEFETkliODZGakMzbHBXd0o2YUdDalZSOGQxS2JwUWQ1OW13ZVVyZ3RMYUt4X0hwZHlNSkw1bGwtaVdJcFlkb3IzQTBJTURBQUdCbzZpWEFuZExsTlBzMXNROXd5Q3B3NEtTYTYzTzNJWFgtRWF0WkxhZFY3SHhuWXJDS0djUVdyR3JuaFVSakhzS29LVnZFTjVQb2J1THpGNzhBcWN30gG0AUFVX3lxTFA0N0FjdkF0N2NuamVoZjVNT0VtdVJjM2lGZ1hCYVhXbnpOaDU3Z0JmLWF4MjdkWEVNS3lzcDViazhyS20xQ3lzR2xfVU9uVnpGWVJPQTkwQm1LVENIdGllNktfb2Z3T25sc1h2bWhfb0taRFV0ZFdtUkdSM0JIeENyc1FzWm44YVVQWTNUTUpBWEFSMDBYUC1xS1hpeFk4T1Ixc3VscUZjTWFkV3BMWXlPRGh2OA?oc=5"
+        },
+        {
+          "sumber": "Bintang Tenggara",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPVEVRSW43THRHNy16NjlZYjN0ejFCMElGRGJwbEl4Z0YxMXYyZzBuenJBNXJhNFpQN196bnQwNE8zQUh6a0pZWm1iVUZoNi13dTBOaE14ZmlXTlkwdUh3cUVPdlNTRjdKeGZtQ19EZ09QYUtaeWlwejE3VGpOQmdIZU5fQ2NWYUpLTVFMZldBcXZ2SmVfWXozbUJmbnhJX281d1NLVVJwT19iMmVaaDdUeC1TUGVYekNsamZibVRiM0VXWkVwdEx1UTBLTDJWY25F0gHWAUFVX3lxTE9TOHJtbVJUbGFIc0hKOEFfUWJrdjJEdExLbXUybXdrOUYtaHE1T1dNY0g2ZFQtVWxkSlNyM3lDdUxnMFNEUUdVYmlnczdvdVY4ODQ3VFRqR0dET3V2TzZVOTc2Y1FPdjA0V1poR0QzWnR5VjRMZWlkRTNiVVh5ODF0bHFVQjVuaEpYbkxLMFZreEd2YnRGSFNzUW1CTXo3a3dWeUdJdy1hZDFYajRhZm1hdmtDdnJ0QWo2NnMzWkNHeGoycks5NE85bVpEaDNtQUZxZGNRc0E?oc=5"
+        }
+      ],
+      "dpc": [
+        "bwi"
+      ],
+      "judul": "Bupati Ipuk dan Forkopimda Tinjau Misa Natal di Banyuwangi",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOYTkybUxONEdwU0MzbUlmQmZkaW5WT3NEeUIzbnN1WWNWRGlMUTdkQ0JZcEpPWTJsM3JudjEyT05IQV84UHc2M1R3TE9DOEtfOVZqMUQyVDlOVXJlTkFiUXVzZHdmaVFka2NsendrWVZoT2xodjhMY0lmOWNxOWZERnVnMFk2aS1rajc0TGM2UkpCWk9DUDdlWQ?oc=5",
+      "tanggal": "2026-12-24T15:32:25.000Z",
+      "sumber": "Portal Banyuwangi",
+      "hot": false
+    },
+    {
       "topik": "Umum",
       "ringkasan": "",
       "lain": [
@@ -3085,6 +3133,29 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZFN3c09TMjc5djQxRDVEcWNrUVZIblVtQlpQUGMyZGpvR0lxWS12MmxVb3hMelFrRThHdnhnMmcteFdubHd4VG9JQ25hZXVxQVZMcmRoV1B4dlBqUkJlZTBkbjNzOFBCeXVJWTJZVjJWUU80TjJDR1BveUcwaGdWaF9FMEtwVzB5MDBuTWF0ZzdSSWpMbW8tSk90SGxZOE1pRGdmVFlGS0xHbG9hby1qNkN3?oc=5",
       "tanggal": "2026-12-23T02:27:13.000Z",
       "sumber": "Memo Indonesia",
+      "hot": false
+    },
+    {
+      "topik": "Bencana & cuaca",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "Pemerintah Kabupaten Probolinggo",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdW8xLTNqcnlCUFk1dVhIZHZZNDY1MS1XcXY5VkJEM3lRcHp5akQxX1pucUZTUEVkOWN1S3V1SVk1UUFqLXN2cEs3YzQ5RDQ5RXlWRzJrYWZaUTVMTU54R21DbjFyaXBqUkJFSm5zbWV4eTBVRkcxcHFxZXZoNXY2bGxaYXFJY0xWbTdKRTFWcTRQbzNsNVVIUHJtbG5TemJkOHIxZ21UdmN3czhzT3VTWg?oc=5"
+        },
+        {
+          "sumber": "Antara News jatim",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVUlkN2tkWmZKWDBab3J4U2pYNjNnVjMxMnpfMEpKMjRCV1JlQnhPY1VudHB4U0xWanNqZE4xRUx3ZkpaNW1YNTNEeXdfVTZfT2NwVUhFVHk2bmdfVURBNUstRVgzSFNMVlNRZW5uNUt0blZ3YnZ3aDBXdDYta2FmR1o5RmQtNEZGblVOSFJxTmdrcHFqQ2cxNzNLdzdzTHFuTmlHOVRaYmJ2WHfSAbABQVVfeXFMTVZ6ejlhc1dETVlaamdLbjhfQ3pnUkItZVN0TW1nZ0N0SHRkQWEwUV9lXzAwTXdENnFQVW5hV3VnOUtNbHBYQlNwU2RGa0dKZy1zb3F0ZGtrbGQ5Yy1XUTFDR3hvdkhtYTQwLTFJTjJsaF9wQVZsWWtnTHlxSUJlcVlmOTBRbEtDZW9PTG1SbXhvWUptOTc2dnZJUjJyeUpHZ3lXb0NuUG13WnVrUzdQLTU?oc=5"
+        }
+      ],
+      "dpc": [
+        "prb-k",
+        "prb"
+      ],
+      "judul": "Ops Lilin Semeru Polres Probolinggo Siapkan Dua Buffer Zone Antisipasi Kepadatan Lalu Lintas Libur Nataru",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPRnp6d1E3czNLU3BTRDdrTDRZSHAxV3RtX01CZ2FLbndUbnhDcUJZLU45UGlqLTFTVm9ybUFFSlFUeDc3OUhLWUNUYnpzVjhlM3FjYjBvc01FVFJkeHl3enBaVUllQlNQQW9fWkVWUG1tMGdVY0tDV2FNc0JaOUFyQjQ0T3BZekhpNDZCNjdUaG0zYlhkRTU4UVZZZ1ZGMGdYTy00amZINnV5UzhtNDd2VEFLYm95dmhoNlRIMDNiN1lMNTBzTkhSeW9ZRGhLd2g4azU4d3M2M1B3OU5X?oc=5",
+      "tanggal": "2026-12-23T01:31:00.000Z",
+      "sumber": "Website Resmi Polri",
       "hot": false
     },
     {
@@ -3637,26 +3708,6 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
-      "topik": "Pemerintahan",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "lensaindonesia",
-          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOVDhWY2hwUGlUQW51Wl9kQWh3TGJFSzZXVFAxVDdPVVhhd1h2TU5pNm5RNlhMNzNPNGU0cUNNaFAweFFjXzhwdjBxZkZHb1ZsRlI1X1AwakxlbHFDRTVuYUFiNFVBQlFCTmIxam5XLWdBWXV2UmM5cm1CRmt4Z2RJVHR2dURkai1rdEtjRXlFYkltU2ZmMkotWURtTTRac0xCSTR2NXA4QVRuOElMY05VZHVKbGZNSVpNc2tKbDg4YXFIYzJUQk51MVJtNklINVl0b1hNR2NwVWFfYXM?oc=5"
-        },
-        {
-          "sumber": "VIVA Jatim",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQWnJpTlVVTUxOcmZXVUVLY045ZTdZbG1IMXRQUnhZR2hyWUVzaUY3M0RLa3dmd1FhdWVlWHRkYUo2SU0xMHpfR2p1bHhfQWNYeUR1VWhmU19OaUNsTmNPemlmM3RDRTV5WlFkUGZNLTZBZ2FscDdHTlNpU29EOGl2bm56OURiSzNaX2NxU2VxeWd0VkozTXMtcURvdzA4d2dTeGRGekZKb0dzX243ZlBGRWo2dWlVNk90Z1ZWMURSNTRjMldFbzZF0gHMAUFVX3lxTE5WLVZlaks1SzBDVkpWcElyN0FKemRHdXNlR1M3aVhVN0xqQWRwcjRSRVJ0Sm5RR2hDc2NCQ3ZMVy1ieElwdVltRUdiOE5TdHRfdllyT2dCMzdXN1c2ek4xbTJPTGZfRVlLQ2RpRlpQM3FtTHBaWUJfamRpVFNuSW9pUEt1UEVYWFBUOHJtR0dTYXc4cHpfVmw1WmJjaXp6Qk5GTll5S2ltaTdjYldlOFFrQTZrbXEyWENCWmljVVBILS1Ua3RJZHVjdTN3WA?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "Khofifah Siapkan Antisipasi Kepadatan Ketapang-Gilimanuk Saat Nataru",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNeDNTWEhZdjVLSWVSWU1sVE1hT1Z1YnpGOE9XYnJoNTlYSVNFSnR5TjFVN0dkMEtLYjdvNnZBSVNnTDJJeUNoU2VqUXQ0bFVyQ203cFM4eU5rajlJeFBlYThYdE94Sm1DaTVfdFpmOUhaS18zbzJDR2ItMGIwYTJYbi1EM2RUdkZDU0lvNElOVkpJR2VkUjYybXo5WFJLUnZ6cTB1UnhDWTNFWC1oRk9sczF4c9IBuAFBVV95cUxNYmRSVFNobGxFT185Y2FRWHJlR3p5QzFtc29hUHlHcTVyVEpwcWJVZ20yek83ejJucWNta3VwenJzZFo1NWpiOXBZVUMyWk9aUy1zMWJiRkplQ0JSbVBXUVlBQzA4UjE5MFhYTFRJZVZGNWpKeXJoZTdGUkpMczZOT3Uyd2Q2WTMwVkpyTzNkQWk5dEd2TVhqM0ZYT2JCRVNfbzBEVkNjN24tUUZteUlZSFpBOHBrYU41?oc=5",
-      "tanggal": "2026-12-18T11:15:04.000Z",
-      "sumber": "detikcom",
-      "hot": false
-    },
-    {
       "topik": "Ekonomi",
       "ringkasan": "",
       "lain": [
@@ -3715,24 +3766,6 @@ window.BERITA_JATIM = {
       "ringkasan": "",
       "lain": [
         {
-          "sumber": "CNN Indonesia",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNT3lxTG5LbWtlTVliWERQVU9ZTTRVeFdOYTF1M2pFYktwa01rcjJ5VnNzVGtobkJ2cXFjTXBKaXZrSkhFZ2xTVWVlNzlGZ29VeVdFaFVtMUQ2NmpsNXc2czI4NUN0cGFoSFBqLWNaaDZ5Y1RNbFFlSjhFOHpNM1puRl8teHVSNG1oWG5hRWR0N2hwRGtjRk5wbEt3N0lRTC1nMThGQ2NzRnA4M1VPQVY5M3hNcDdZTXI4OExmNHhiUzN5cVhUYUZKQXNRcUjSAdIBQVVfeXFMT3pVTHR1YjEzLXI0aFYyR3B3bzJFUklNckozcVd1RkthcWhkRGpGVjR3VkFvWGU2cXItRkVSaDN0VC1WclFvUEdhN0Q2cTJkckc2ZlV4ekk2X2lHMGRNS3hvZW9NLXlZX2ZicGFub1lJZVNZTTNZM2x0N2M5MzNiVjEwdGgxMUpBNzZjNXVJdjd1Xy0wUFE3TnFhbzVKZ0ticl9lSFU1X0duMlBodkxWUktJcE1zOTV5OGFwRVlqT2g0VjlzeXpDLVNBbmNobzNRV2t3?oc=5"
-        }
-      ],
-      "dpc": [
-        "sda"
-      ],
-      "judul": "Jenuh Dilanda Banjir, Warga Bungurasih Sidoarjo Tebar 24 Kg Lele dan Mancing Bareng di Jalan Kampung",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxONGhUN0d1azh0OTNTdXJVTkVISXdvSjN0WVc5aDZfRUpvRFhKMVJBLWc3YmUtMDRNWlFFM0I4M1B0RTZpNlJnRWxzb2NoTmo0QzMwQTJIczIxTGpRUjU4U3BhMVFlVUplSEptN29iRjZ3V2R5ZWg1UW94WVB5YjhVM2lxSkRrQVV0a0Y4M0NzRnMyWGN2RTYxWFRXNVhHYmFOYTh6U2kzRUNaQWZZU1A2RHhJcVI5eExOVXZpYzJsUTQwNHctdEUzNmNKY2Nxb1FQbVdDYXptblVZcHh1Z253?oc=5",
-      "tanggal": "2026-12-25T01:45:00.000Z",
-      "sumber": "Suara Surabaya",
-      "hot": false
-    },
-    {
-      "topik": "Bencana & cuaca",
-      "ringkasan": "",
-      "lain": [
-        {
           "sumber": "detikcom",
           "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPcGhJV04xeE94NTNnSjBuOUR1dVZGbVczNm9xSGJzRTN2SWF6aFg3LVJmMEF6azZ0cVZteG9iRWMxSDR5M0pERElubUJ1ZFdWb1pkNmxPcTNsTEhLYi0yVHNIYktUYmJMNHpGd3N5TG4yMGgxekZBQk1UTl90Ymg3ZVJvbGNFb2hyWXFHZ0NHQmlzdjM1ajNKV1h3cEZQQ1Jh0gGmAUFVX3lxTE81ME43Q1VjWkRLMFVIY3N3VnFqdC1RalhvU0JZM19zc0JvM09HVjVhV2ItSnB3MFMwTE9fNnZ2M1VESVRzLVZqTjJWT0NHUVV1WkowcEkwTl9EVXIydHNDdkZGVmFDaHNRV3V4c3hVNTRiZDI2REN3R2toNVlzdVBIQWNma3c1WTZISF81eGNYNzl3NnlKdUM5X2xRMnJLMHRQQjV0VkE?oc=5"
         }
@@ -3758,7 +3791,7 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOZ3JKSXlkdmNpTEF4amktWnpTdktlVFpvbFFydmUwdjBCQXYybGlTTmVnMnhpbkFtZTJkUWh6N0E4QU1rVk1CWV9ra25QR1ZWckpsbnpxeXNxT2M2SEo1M3pFeGd6LXJBR1BqRWR2X2c3Tk1OQS1ucW9OZjV3cmM5QUhzQldVNGZBMUR4VU94TEpqY25RSDBpTEVja2hkTnpUX2d0RjdudjRLRTg5bXd0LUJOdExEM3dPTWFWRkFyaEJqSS1QQVFV?oc=5",
       "tanggal": "2026-12-25T00:31:13.000Z",
       "sumber": "Suara Surabaya",
-      "hot": false
+      "hot": true
     },
     {
       "topik": "Bencana & cuaca",
@@ -3797,7 +3830,7 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxNMEZKLXBFOU15XzhKZjhmZEg5cDNjX0ZMbXgzX05FRGtNUW9xY3RueGdWQkZ5OWpJS2d6YTVyaHY5U3VGblVRU2Vwc0VTdVd4bjRPNlVQM3hqbTBJblBDR0p2akJiSVRSdk9FN1NJbkJxVWhtOGt3WXpBWExKREVIMUtoX0NOYXRfV3VmSTNHbHFScWFEWlRqd2w4UXhXdXZ1SWgtS1c5VWlYTDhhLWNGZXZmTjhMM0JjN0ZUWkNFU2FVaExGZHZwTFEwY3drUTFSc0ZFS19IckVCWC00a0lDU2NfaVpJYldxZGZXTUU4cFJpZklYUm9kSTE5RzNmdXhTVWhoMVRubDZqbjlyYlNfU2p5M19mOGxFQmFadnFncTFpbzk1dFd3aGZNOHFOLWRfWTFvdW9FVFVyV0djRGVfMHFnc1NGLUE2WVYxeHNjaHNWNVFHWGhxaFFBSFgySlRkTDdpNXdWYUR5VkpN?oc=5",
       "tanggal": "2026-12-24T22:27:17.000Z",
       "sumber": "Databoks",
-      "hot": false
+      "hot": true
     },
     {
       "topik": "Transportasi & infrastruktur",
@@ -3850,21 +3883,21 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
-      "topik": "Pemerintahan",
+      "topik": "Hukum & kriminal",
       "ringkasan": "",
       "lain": [
         {
-          "sumber": "detikcom",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQmpScTllZjBHTEFETkliODZGakMzbHBXd0o2YUdDalZSOGQxS2JwUWQ1OW13ZVVyZ3RMYUt4X0hwZHlNSkw1bGwtaVdJcFlkb3IzQTBJTURBQUdCbzZpWEFuZExsTlBzMXNROXd5Q3B3NEtTYTYzTzNJWFgtRWF0WkxhZFY3SHhuWXJDS0djUVdyR3JuaFVSakhzS29LVnZFTjVQb2J1THpGNzhBcWN30gG0AUFVX3lxTFA0N0FjdkF0N2NuamVoZjVNT0VtdVJjM2lGZ1hCYVhXbnpOaDU3Z0JmLWF4MjdkWEVNS3lzcDViazhyS20xQ3lzR2xfVU9uVnpGWVJPQTkwQm1LVENIdGllNktfb2Z3T25sc1h2bWhfb0taRFV0ZFdtUkdSM0JIeENyc1FzWm44YVVQWTNUTUpBWEFSMDBYUC1xS1hpeFk4T1Ixc3VscUZjTWFkV3BMWXlPRGh2OA?oc=5"
+          "sumber": "VIVA Jatim",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPRHhQaGlkRzBJZ1NGa0I4Z2xIcm1pSmE3VHl0bE4tT1d0aDVWTDdXQzBLdVAtSUw1cEpHbmRYcFRkRHBBd050UjBBdU1ySkVrNWxMM0Q1QkF1LTR1S3YxU21nc1FXeWFQZVg1RF9qX2c4Vi11eVhEQW9hcldDeHBiM0NoRFZDM2hSVko0aGVEUUFfNWNTeHFOOE8tNXlpWjdnenJBYzQ4WVNSQnc5T1g1bUhhVkdGQdIBuwFBVV95cUxQeVVjNkFZS091YlptVTd2cVdJXzVvRVg3bl9faUd3U0NnLTd6bUlrZ0xjaUdIT3NCTFd6UTNPOUdSY2l1Qzd3QkZ2aWVTMG1PNXJ6c2R5bVF4SEpmaXo2SDNuT29Lenp6TXphalJJbDlCV3AyVzYzNmt4c3FwQmRkaHZySlBuV1F1Y2pnQ0UxenBWdUF2YjVqcG5NdFpFbEhuU3J0OG9LV1dNYU9mZzJkTGNYcnozM1hhYVZv?oc=5"
         }
       ],
       "dpc": [
-        "bwi"
+        "sby"
       ],
-      "judul": "Bupati Ipuk dan Forkopimda Tinjau Misa Natal di Banyuwangi",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOYTkybUxONEdwU0MzbUlmQmZkaW5WT3NEeUIzbnN1WWNWRGlMUTdkQ0JZcEpPWTJsM3JudjEyT05IQV84UHc2M1R3TE9DOEtfOVZqMUQyVDlOVXJlTkFiUXVzZHdmaVFka2NsendrWVZoT2xodjhMY0lmOWNxOWZERnVnMFk2aS1rajc0TGM2UkpCWk9DUDdlWQ?oc=5",
-      "tanggal": "2026-12-24T15:32:25.000Z",
-      "sumber": "Portal Banyuwangi",
+      "judul": "Polda Jatim Pastikan Ibadah Natal di Surabaya Berlangsung Aman, PJU Turun Langsung Pantau Gereja",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOMG9wcXYzZWIxX2xybERGVkRJNEJjU1BHZHgtQ25JMllyT0dfQzlVdE4yNkk5MHRKMDZoTlhDd2NCV2o4Y3hGdGJmZDZUTFFyc1RnaGJFTW11SEtzdEVyN3o4RkFqejZhM2FtNUhnZHVocU5UN2V6aFRRUk1CcEpyX19ocU04S2lzVnJRVllQRWx4UjNMWHpQcXUyR1lSWFA5amdMSXo5bjFJVGZqWGZjM1Z0R1Flc1RxRmtYSE9pOTdfQ0lxYjVzbHBPRzZ4Wlh2SERCOTd6cHk3QjNi?oc=5",
+      "tanggal": "2026-12-24T15:39:00.000Z",
+      "sumber": "Media Hub | POLRI",
       "hot": false
     },
     {
@@ -4066,6 +4099,24 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
+      "topik": "Bencana & cuaca",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "iNews.ID",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZFhIOWxhVTVnLXNvdzNYRnBzaXdIalZFNE1IUmV1VXR4WnNPdE5OMGVqZE5CMWs1bmpzTE9SUzVQZE9FLVpjaTNRSEF1VE83c3pmWmt6TXVnNE9wMjRFN2tQQWpONEVRdmRBbEJ4R2xCTk1JTXItQnROMzFMMjJGZlpOdy1VRFJjN2k2bm9TNU5HOV9INzd0UThpYTlKTVVCWUFBdXRrWUs2aThFVWViUE82Z9IBsgFBVV95cUxOM0dpdGtIMmxxQXFnT29TTFRTYmlnZVNRb0J5dnhpeURJd0ludFI4TFZsTjFsT21LOE5kZ19iR1B2dm45UzE2ZDVBVS15ekp6elZHcmxjR2hUWmlMaHltajBOa3hTak15LU9jTHlpOU82amFpa2RpYmxYbkhxZU9nTnhXY0tGa2pIN3o2YlBqWTc2Sy1mdXdHa3BjSThodTBNcVJHUTFtT0hfRk5rOFY3ZmV3?oc=5"
+        }
+      ],
+      "dpc": [
+        "sda"
+      ],
+      "judul": "Macet di Jembatan Trosobo Sidoarjo gegara Banjir",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQWktXQ3VuZ1FQT0lkckZVRlRNRktlSk9wMGM3UVBYOGpBYlNnRmNYNW40U3NXLWRHVGJ1UkVNQW1oaTJTMW56M0I4TzBraW5ONGZad1FVNlVXVUJSc0NSZHBnS0VNc2FaX3BONk9IekIxOVRsTFZPNV9iVGY4UFRSNFlGZ0pZZFFCeER1SmJPcGdsY2tlbWpIa9IBngFBVV95cUxQNUVWcjBybDB6ZmF1V2VTOWVXRHpueVBBRDdhZW5ZTzBoSkxPMXBHS21BLVFZMVpRNFFhSTlzNTlod29aaUFBdDlmLWl6Y0VwazBSc09ZVFdVWF9keDFBZ1psdjdDLWk5WnNuZU9mZWYwZndmdHZKMXRhbHpabExOT29yVDN1bFMxaWxNT3JmV2YzN1p1U2Zka0haSnotZw?oc=5",
+      "tanggal": "2026-12-24T09:15:13.000Z",
+      "sumber": "detikcom",
+      "hot": false
+    },
+    {
       "topik": "Hukum & kriminal",
       "ringkasan": "",
       "lain": [
@@ -4208,44 +4259,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNaS1rVC1EeTdaUFRiWFpidm13a09raXJUbUFtYmJrdTJ6c1ZmeUJXSWpFMDMzT1B3bmFUZVkwRVdYeG5JeVkxTWM5YTdsX05sUlY0OF9fcWx1ZVA5NkVyMFpDTmd1alZ3Y2RhNVN2aDJic1hCZElQNEY5dzk5TXY4dnpLZVpONUMteUQydldzS01uRGdhV2V2SUFpYlBNbExGYW1kT1lxaTdGMTlxNVJnOFc5cFJ2WWFlZDBxWFJNOElrREU?oc=5",
       "tanggal": "2026-12-24T06:00:00.000Z",
       "sumber": "Website Resmi Polri",
-      "hot": false
-    },
-    {
-      "topik": "Hukum & kriminal",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Kompas.com",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQeUpRTy1LeFEtdHQ2cjZlNTlCWWpYVnJnemtxa2VhSnhQQmktZWUzZ3ZQcXJXaG9OVFNkWXFmdy1nRm5nUW1wNzRJcEVPalRDSGszdWpiaXV5cE1kRXdHUUxGbnl2cTk2Z2Y0VnFERENCaVUzbjZwUWZ0ZkQ4U2lYTlZnS3l3UTN3dzM0TUo4UjE2TmhmcmZYWWs2V3lHSUZqUFE?oc=5"
-        }
-      ],
-      "dpc": [
-        "mlg-k",
-        "mlg"
-      ],
-      "judul": "Libur Nataru 2026, Polres Malang Petakan Tiga Titik Rawan Macet Menuju Wisata",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPMHVQSDlvYXZzaURFV09LSG9YQjdIZUhSWWxGclhxR1hBOGdnODBjTVZkSDdUa3MwYkdyak9nSkJBbmhYdEMzNmVZZ3RvTnd1MVdfeEhrWDVQUHJZUHAtNV9yNGIxZ1EyazFpM0ZzX19lcV9nY2E3WDhmSTcwZVFhUTRRdFM0Ykp6R3hmNm5kd09zMEUtUlNKTzRtNkdWbFdsYlRfeFhOVG5jQlhZMUJockZfWTFyUWUwUFE?oc=5",
-      "tanggal": "2026-12-24T05:51:19.000Z",
-      "sumber": "Korlantas Polri",
-      "hot": false
-    },
-    {
-      "topik": "Hukum & kriminal",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Potretkota.com",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOaTV0bm9zUHc1VG5oZmpJdnlBWTZObVNJSXhSR1VyWkYwSXp3VWNfdXlaTW1VaE1wRUV3T0lLVXQ5ekdTc0JzcG0xUmNjR1o2YnpuZERoa29rLVIxdFBlemEyd3A5WHVmZ1IwX3BUd0hSLXlzekVxeGVrQ284LWZUc21hYnFqZ9IBiwFBVV95cUxNOWQ2Z01HVHhGckpYTTJMVm1OUHpBdUxCRmxocFNxalAzY2xidFl0SDBkM3VQOG05cG1lSEhsSGp3ZV9KdkJSQmctcDNmV2dTZjZMVVBDYnZKVmI3Rm1XaFRzR3cxTWZzaUQ4cU13TnRzWnZMTnJfMFU3b0VhN1ltb2xWNVRWMENqcko0?oc=5"
-        }
-      ],
-      "dpc": [
-        "mlg-k",
-        "mlg"
-      ],
-      "judul": "Satlantas Polres Malang Periksa 44 Jeep Wisata Jalur Bromo, Pastikan Kendaraan Laik Jalan Jelang Nataru",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPT3VWSGhuUV9oV0tOLVp2WFZuZWxVV0hlT0lZeDZrUXRFdjFSbTJfOUhyWWJVUlplVHhzY2VUU3dBdEFaMEl2czVIVzI4QWV5cVpkdHNDc25jekJoamNOSUt5aU5ELXpiS2xIQ1FzQ3Iyd1FDMmQ1a1ViRFA2LWdqOXJySWtLUk56SXp2bjlEa3A1ZmMyak5XZEJWZWhEOGFvY1c3WjVrdVBZeHR4V29KNDQ5a1FudWI0dXFlaldRUUpWaV9KTFJ5S2NvbEEtMVNvMW5sQnVrOFBDbUlE?oc=5",
-      "tanggal": "2026-12-24T04:42:59.000Z",
-      "sumber": "Korlantas Polri",
       "hot": false
     }
   ]

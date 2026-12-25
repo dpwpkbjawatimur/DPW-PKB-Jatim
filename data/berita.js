@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-25T10:38:59.807Z",
+  "diperbarui": "2026-12-25T11:33:24.622Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
@@ -2647,81 +2647,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPU29tSk4xR0hQRTBFZ1d5SnlZZTVmSk9mVUY3NFFBZzVlYnlYNDlHNzRoTDQyeW02TnpOTFFaREZqN2UtUzJPNE9BS1ZKUzNhRFB5T016bzFuRWxWeUloVXJSU2hFOXdBVTdTSlE5VFZPRFlndG5MelpwRFFVRXF6R0FwM2NyTGtXODlwYzNKRUpZcExa?oc=5",
       "tanggal": "2026-12-18T12:13:04.000Z",
       "sumber": "Rakyat Sulsel"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Pos Aceh",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNDltOTdQaTY3ZlJNeGlhc3FTdkdXaWdoUk5lc25rUG5wVVo5azJTWnBUdThFbUtpU1hiT2w2UWFrVW9SWmZHZkRsbWZQaldsa1Bxci01cWdlU1Y0QVJSR3h6SDIxWTUtRlBRYi1IZkRMeDR3b1p0NWxrSkJTREZfQnNCRWJRbTcwMjhYd0Y5OTZEWUV0a3libWh4MXg0c3pLZjFESm1TTQ?oc=5"
-        },
-        {
-          "sumber": "Indonesia Investigasi",
-          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPRFhhTExwY2dfWEpvVUlEbzZNVUlGMEFwckhnRTR6MlFKVl9kQnp5OWZ5MHlFRGR2NmM0ay1kOFkyRTJlU2xiU2JQYVNKb3hfRFV6ZE5FX3ZZajR6NFhCZE9Nd1hkYnZWcG95d3U1WUxtU3J1MEVSS19ZQWpnV29TblF6c2JkdEF1ZDZCSGhqcXpTNzI3dlhtVjZsSGNGeDZwTk9nLTJhUlYtSWhYQ2lYTkM2TS1GTWNrTHZOWEFWUFBUWUVud1laTXlSZ0ZiY2pKaElvUnJJMEExaERt0gHkAUFVX3lxTE9iTDI2UXcycWpXdXNrdHhWOFZxUGthMlMtZ3Zzamc0dnBqTXFWVG10c1luNE9VY2xsaVVYTndnQ3EwTkVVTTcwVHZRbzlGaXI3RWhLS2RQTlIwRk1VdlVmM2hJUXVRYUpmVm9rcnYwTDNhYVJGWXA0ZFp2Z3lSWUtEM3pSeHR5cUtocFVtNThNM3UzZnpyaUlzVUZHR2x5OHp2aGtlb2liYXE5VHFXeFJTVmtmU0haTG1VQzJZaDZNSGMtdkVCX3YtWXk2Z05KQjJvbXR3aE1Ba3BVOXhRZUpfZ19RSw?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "PKB Gelar Pekan NADI KOTA di Aceh Utara",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9pVjhvcHhhUFRfNHlFUWFxRnBnT2JFNmQ0aHdpTjVqVUFpblVBMDZHS3ZhczMydU5fc21ob3RtQTVsMTd4MzMxSDdCR1RwRVM2WXEzeVV1SXpvRHJCUGctU0lNSlZFVDdER3hxV2xaeGhlZw?oc=5",
-      "tanggal": "2026-12-18T11:23:45.000Z",
-      "sumber": "MEDIAACEH.CO.ID"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Pemilu",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "‘SIMBAR’ Perkuat Silaturahmi Bawaslu Badung dan PKB Menuju Pemilu 2029",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxONVZEd0JpUGUzQjJ5OFUyblpRekNTZHhIaWJjcTFabHpOUVNzcVBkcDhQQTU2WFlKcmdCbEV3Q1hPVGNETVh3RWtMQ2Y2d0NvY3J2Y1BicDh2bDhrbEpzclI0MTczSXBiUU8xWDBpN3dMbzV3cXoxR1ZVcDF3bkc4c3BfWE9qQjVNall1cWtRMUpaYmFEZ0ZsT3p0bDFLRnJTS3VDZHpFV2JUdw?oc=5",
-      "tanggal": "2026-12-18T10:55:32.000Z",
-      "sumber": "KabarBaliHits"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "DPC PKB Aceh Tamiang Gelar Jumat Berkah di Seruway, Santuni Anak Yatim dan Jalin Silaturahmi dengan Masyarakat",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQMEt2TnRBTno5S0lQNEI3UlBBMHZOMGMzTGxYQjQ4QnZRRWJ3d2Z3Z2oyelg2Q3hTdlpzc0NJRHlyRkpVQVJZUGhOTFpxUzFjSVNNenB3LW1Nc1l5VElzeDhPRWVxajUtREZkYmEyWGlVMjRrWjBrSmdZd0dkbHRGbHptd3hDbjlhRUZZQlMzR1kybzdENVZiM2JBTUlSbW9YRUJDQnRTT0tscU9EUk5ScGEwcWhaancyQWRUQ2tYRkQ4NHFMZVRMeG91bEMtcFJ6ZGlxWGRDVEtPY1lZU1hURUZUalLSAeIBQVVfeXFMTmNncTBpTW1PMDFrNm9MX2VOZ1QtSnUtbFRtR2pmWW5hWTN4NTNOclNPcFVHMlpjMXlGUy1SU010anlYQjRmSEZMc283dGFoUmoyZkxEX2hVNlQ5djh3WFVrX085SnhjMS1Xdkk4S0R6Zjk2c1prVW9RQmtwWE5JQlpSM1NhZ3QyaXY3VUFIZHBIRDlNVUxnOVJiZ0xQX2QzVDQzaEd6aU8xNUIxX0g3R2xCZHg3Ny1Xb3ZaMlhxZVRJc2pXLUhwWWlPVl8zdW9HMDNqRWpSMmxiR1M5bUJLb2Nrdw?oc=5",
-      "tanggal": "2026-12-18T10:50:16.000Z",
-      "sumber": "Kabar Tamiang"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Naik Gojek ke Forum PKB, Miftahul Akhyar Menangis Bahas Kesenjangan Sosial - memorandum.disway.id",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNWlRscUlvZlk5WkVacG9ESTVFaklOZ1Fidy1WLWxRUVBETG11RmJjZjJRclZtSE5ycG5HVmtiN29kM2I2ZjgzNHZJN2ZSMG9XaDdUb1QwOFc1QngtRnJDSHJBTUpZMDlRMHRjQ0wwQjZDSE82dk5iTS1Xc1pFNWZkaGVVc0NGR0hnMDN3MTFieTdjb2x1ZDl5WFR3MldaMGR4NGNNOHZfc0Z6NXYwX2JNMEpycjZtYWxBWjdnWTFYTlbSAbMBQVVfeXFMTm1jcWItWDM0WmN1bDQ5ZENLemxURmY0aUpLeTl4dzBYSV9nT2kxa0psbVBfWHlmbzAwWmQ2ZHI1OUZoZ2xlTXBHalZEajdCMG5WeUd2c3kxaHhmWlR0aFdwYy1lNVVUZlpGMF9VN2drMGJlMlRuNEhRd0UyODQ2V2V6WVV4VDB0NmNfR3poWVZKSGpqOHRJdjNGazVscDdmSzNkYjJOT0ZRTnBiaGFkUEd5T0k?oc=5",
-      "tanggal": "2026-12-18T10:46:55.000Z",
-      "sumber": "Memorandum.co.id"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Cak Udin: Oligarki Mengancam Demokrasi, PKB Harus Berani Melawan!",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMFhOakFpSW50Nkw5QzZJTkNfNlZMcjRkdkdpRzF3YVVkUnZuV3BPWS0xYjlxcG1NVENwTzd0RkszU0c0T2NzUk9VdVl0dUxoZnVUMnhPLUxoNVpxOUFMUzd1MXZpMXB0OGdMTUtULURpd0I0bkRlVHNHb3RDaHVwenFjRy1SNERLRUNmZXZCTlZoRWV0a2tZc0VjeENZTjNsTm5V?oc=5",
-      "tanggal": "2026-12-18T10:45:00.000Z",
-      "sumber": "Radarbangsa.com"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Organisasi",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Diguyur Hujan, 200 Lebih Kader PKB Kota Banjar Tetap Semangat Ikuti Musran, Supriana Targetkan Kader di Setiap RT - Insiden 24",
-      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQWjd5QUVESDFqeDBrSklmN2puR1NHLXFZZGVWa3pYZEQ5QmpXTmIzbUVWaG5sUWNSdWpKTFZZSXJRUktiUDFuZzBVUVlrUS1zZF95T3E3dDJ2dVR6alNzdDBiajlzS2tnMTZuME1fVDhZWGZ5SFlkVG5ZVjhGaWJEd3J1Ql9zS0xQNFNFVEU1d2JYNC02dENyOEl2b0MxTW9CRTk0WkFTaDhLYWhGeXVuajByek1aWi1ST25DRXI0OFBUYWEwQThfeVBaaHhPVzhTQ2QtOFpQQmtWU1Izc2xwSXpqYkR0Vlp3Tk5yWlJ30gHzAUFVX3lxTFBxeEw0aWtsNFBvZ2toYUpJYVhzcVBtM184MGxsRFNqUWhYU1VrSm5FVmpiYzBNemw5aHBqcVBianRZT1JCUEJmMG0wa0prMUFZZFgyd0FYQjlwSDk2VndZSzU1a2dkX3Z4S21tZ2ViWGV4VHItVlI4QWlnWVZDYnU0LUNOZjRWY3Blc3VaTlhxZVBhemowdVRSekdPLUVocl9SVGhleS1RaHNwT2RnMkJQR3F1ZjFmb2tFYktyeC0zY1BjWG1hSWtkU1VFWE5Ya2tNa3RUX1N4M3MzTkJNQ1lKVXowcFFzblB5U01LaXhLTW5Xdw?oc=5",
-      "tanggal": "2026-12-18T10:44:55.000Z",
-      "sumber": "Insiden 24"
     }
   ]
 };
