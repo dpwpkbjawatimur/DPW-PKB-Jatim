@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-25T05:45:50.894Z",
+  "diperbarui": "2026-12-25T06:52:49.109Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
@@ -2736,28 +2736,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZklvOEJUY0hpdWMxNXVYSkY0UC1YS2hrU3ZKNkNtSjY4c1BoRy1HUVkxYnVVZlpwMGYyZlFRSFhCSlJHbXp5OUh0M3phMDNLQWM0UXp0cGQzX1pQeVFiZ3FEMlNQXzB6VlRaSUVrWlNxUkdHVVFWVDBNQ3hCNFdiSWFrZWlPSkpzZWhQM1FyM3pYVDRZdjU3enZFU25IcmNqMTNDcGcxTl9VOXhaVHc?oc=5",
       "tanggal": "2026-12-18T07:05:00.000Z",
       "sumber": "Liputan Jatim"
-    },
-    {
-      "cakupan": "Nasional",
-      "topik": "Pemilu",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Cak Imin Dukung Koalisi Besar Dibentuk: Tambah Kekuatan Lebih Baik, Semakin Bagus",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQcXpwWFRnbTQwT0x6RTJvYWNBQUNrOHNod3hZRHExSXNUSTNTQVFOUFNzODNIZVcwV0hnX3BNVHJqalRkSHZnU0gtQU44bGJGNHJmcV9RdF9QY2NWYVl4Nnp4OE9LdGtDWTJEZ2RGOE1tVE1aSG9EN1B6WjZ5d1hoeHJFdU12OGItNEszaGFlV2FhNU1zZERYSkZtMlctOThOQk11YUgyOFFJMnNWVndmLTBKa1RuQQ?oc=5",
-      "tanggal": "2026-12-18T06:35:09.000Z",
-      "sumber": "Lingkar"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Aksi Pengerukan Drainase di Mamajang, PKB Makassar Eksekusi...",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNXzNiQm5pWWpYSFc2bkNPQjBrUlZFZ2doNUpLVW9LaThjZ3RpTC1oSzRMakpueC1FMXZWYzMwTjNZRGNJdTVQMmw3N2dUOXRPSjlucEpFZTVPXzQtVzg5WGpLQ3lFMWl1WHJXdk44RU9jNUwtWEczZ1NIR3RJTURRRTlFSTc0RjZYVUpWdm5NY3VHNFpVUmRGWlFtVW1qME9RYTItTDRfSm1Gc1ItWnJrOHF3YnVIaXVoaEJfQzFuekdzbllJekFZYktkX01yelo0THB6QWNGSUZnWFg0VzVtNURTaVp1cGpBRWxv0gHyAUFVX3lxTE1wTXE2NXFNSmpxd3p3bHlyTDQ0bWtXTHU0QzFoZ2pCSzdPaXQ3UkczR0todE9XM1BXSnc0Rk95U3JqZlkyc3BsMzZWUXgxbDI1TldnQzFYSlNxcVhZWDd4YVBwbHZMeTBMWDhyRENWeElyUjRNQVVmcHJLRnFrbkE4dHplWXotTlR4MGtZS1Z2RGlLaVZoRXBaNUlxUkdGZFpvT2ZXajdnaXZNQmQ3Wk5TNy1FZFJ5ZlkzS255Nm9SdHcxVlhrVXdSR09EQUN1VkxGOGo3T2tiRHlOVjQxbHZBNmR2aW01Q2lxRXVRdDAzZ19n?oc=5",
-      "tanggal": "2026-12-18T05:51:47.000Z",
-      "sumber": "SINDOmakassar"
     }
   ]
 };
