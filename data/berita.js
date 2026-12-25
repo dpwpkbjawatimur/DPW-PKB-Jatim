@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-25T13:47:38.652Z",
+  "diperbarui": "2026-12-25T14:40:03.627Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
@@ -2041,7 +2041,12 @@ window.BERITA = {
       "cakupan": "Luar Jatim",
       "topik": "Legislasi",
       "ringkasan": "",
-      "lain": [],
+      "lain": [
+        {
+          "sumber": "Radar Pekalongan",
+          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOcHRUaXFTUHNRSzVwU2VJWlppakIyQjR3TVItTEJqcXZGOE1nM2hhdXhhUjJLV3RaaUNvZHRLcC1iNUhwREoxay1YeWVmOVRHYnhQenVYSUxTUVUzTTJlNTY2bjFPV3JlQk1lSVZqZXlnT0xLS2xwZEpiaW9uRF9NeWpIam15Uk91ODBaa2djdmQxSWt3SkVhWWZvenBVM0QzT0Y0YVJqcTJJakdUSTN5UnNmTG9JYzAzRWJCNEdfVXJVQ2dhcXZtcGg5bjRFT2ZmTGZTcVJ0eWgwYnlLWWs0anRVUTZDUmQ10gHoAUFVX3lxTE5wdFRpcVNQc1FLNXBTZUlaWmlqQjJCNHdNUi1MQmpxdkY4TWczaGF1eGFSMktXdFppQ29kdEtwLWI1SHBESjFrLVh5ZWY5VEdieFB6dVhJTFNRVTNNMmU1NjZuMU9XcmVCTWVJVmpleWdPTEtLbHBkSmJpb25EX015akhqbXlST3U4MFprZ2N2ZDFJa3dKRWFZZm96cFUzRDNPRjRhUmpxMklqR1RJM3lSc2ZMb0ljMDNFYkI0R19VclVDZ2Fxdm1waDluNEVPZmZMZlNxUnR5aDBieUtZazRqdFVRNkNSZDU?oc=5"
+        }
+      ],
       "dpc": [],
       "judul": "Fraksi PKB Tabalong Bersihkan Drainase Laksanakan Project Nadi Kota",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPQmw1V0NzaV9UeE1nZDBzMjJ6WGJSUHFLTnlCOXdrS0JoTXZzTlNrRXFNR09QeVo4UnJFd0NZTndzYjRtTi1HbHVUN3UyYzU0dUpLZnRuOG5DMDVzTTFWN0ZuaUgzSHFLRDQtYU5ZZ1d1VTlZLU5OS2tHdGtJd2R5dzBvb25RZmxWVzdOaDloUkRkckhyaC1raE1sN21Xb19URDBj0gGiAUFVX3lxTE93SVVXaDVKMlpMTlpjS1lPalhrQW0xcWtyZXFlY0FIVE1QeDFWYUFSSTZLTUg1N0ROYk5faUF6UWk2R2M1bjR5NGRDUWtzZndPZzB3bDgtY3M3MC1XQjI1RnA2cTRhYzFTWTBNcExMR0lCeDNmMVdxOEQwSUx1OHhJLVhEM3lMMDZHY1FiTlgtMy1SUVQwZloySFJ4UkNEZzNQUQ?oc=5",
@@ -2590,17 +2595,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOdmdidFhEQ1pxVjBwRWxWeUlMdFV6UFppeFhDeWR4eGxtSm9SdkFZemMwUHQ0ZGJvYkEyVm5FdXJiWTV5SEpSTFRqcktvRVE2N2xkQ2NsVEpaLTZyeVB5V0FpQUtpdnd4ZzhkRkpTTzBkSjh1dm5kYVlVejBQdjhLYw?oc=5",
       "tanggal": "2026-12-18T14:41:00.000Z",
       "sumber": "Radar Aceh"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Ekonomi",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "PKB Soroti Oligarki dan Ketimpangan Kekayaan, Dorong Pemerataan Ekonomi",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZFZLeS03c0ZHVWxFanIxbGhOWUczM29DWU1vaHdHSU11WDc2Z0tDVWsydF94cXA1UjlyX3VOaHVlb1lKRXg1Z0VZdkZrQlJHZWpod2xVTkk5am1IMUlaOW5CY0pFdGVMZWxlLUl3OUlrTkg0LVU1OUdvU0NhN0FtTk5wN3BLRGhuUl9ick5aNFZrcTVFLUNSUEtyZk5Ed0FMSEdoTUJoakRtSDU4cEhRbnpRdmdfZWs0bE4w?oc=5",
-      "tanggal": "2026-12-18T14:10:44.000Z",
-      "sumber": "Wartakotalive.com"
     }
   ]
 };
