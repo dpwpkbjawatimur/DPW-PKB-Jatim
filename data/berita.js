@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-25T06:52:49.109Z",
+  "diperbarui": "2026-12-25T07:59:20.105Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
@@ -2640,6 +2640,17 @@ window.BERITA = {
     },
     {
       "cakupan": "Luar Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Ramai Hapus Jejak Digital Jelang CPNS 2026, Khozin PKB Minta Panselnas Selektif dan Objektif",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNMlJKcUVTSEZtMExHM1UzX053VEdhVGU5d3lDbWNCcTNuT1p0eHlMSEMwbmdzYm9udzg2OExJVUxSZFJxSVMyVHEtSjdTU1NkS1phWHZuS3NrTlJXTkNIb05kZkJjdzFsVnlIcDBvQWVqN3pRQVd3MXlHbHZQZFBkRVY2Ny1sUlVFZTN5Z2J3WTFEeTUxc2l1ZWZjSTdHWG5iWlgwR2F0VzRoTWlDNkxQYjdqdzhmWlh2bmc?oc=5",
+      "tanggal": "2026-12-18T10:13:00.000Z",
+      "sumber": "PKB.ID"
+    },
+    {
+      "cakupan": "Luar Jatim",
       "topik": "Legislasi",
       "ringkasan": "",
       "lain": [],
@@ -2700,42 +2711,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQdUJiSThkbDZCd0lQdzhJNVVOYVpKZzM4Qi1MOHpKUVN0TXIzb241c1l4Mk9VS2g3NXRKOGxDMFpIc0JnMVZqOXlielFNNUtXWU1HdVRMYUxpSl9vcWdRWEhjSThZRVF5Y2JtZGFWYW55RmZlT1hLS29aaTlIVTdCbGEwM0dxemxxNURmVm8xQUJxSkhLUGgzcXZRYUlFcVY5TVFxcW45N0o5ZXJUOExIQ0JKN1R1NlptdE5CcUQzRjY?oc=5",
       "tanggal": "2026-12-18T08:46:41.000Z",
       "sumber": "Teras Media"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Head Topics",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxObWpEaUtPOElwTDFtamVOck5yOGlFNWJwUG9QQTltMVJRQldzOHh3QklqQWpMNG9Iai1oX2xYWXZZOVJGWU5KRVF3SHp2OGJpVHFiUGRnLThoU0JUcm5UR1otMmdGcmlwYTVpWDZoMmNzSTZ1VVRDRllzT0EwU0dtaGlwLW1KdlQxZDNfN0QtdV9YWmEyNlQ4dnN3?oc=5"
-        },
-        {
-          "sumber": "PKB.ID",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNMlJKcUVTSEZtMExHM1UzX053VEdhVGU5d3lDbWNCcTNuT1p0eHlMSEMwbmdzYm9udzg2OExJVUxSZFJxSVMyVHEtSjdTU1NkS1phWHZuS3NrTlJXTkNIb05kZkJjdzFsVnlIcDBvQWVqN3pRQVd3MXlHbHZQZFBkRVY2Ny1sUlVFZTN5Z2J3WTFEeTUxc2l1ZWZjSTdHWG5iWlgwR2F0VzRoTWlDNkxQYjdqdzhmWlh2bmc?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "Ramai Hapus Jejak Digital Jelang CPNS 2026, Khozin PKB Minta Panselnas Selektif dan Objektif",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNMExRQ3AtWnh5eFBQNV9wR3lEZFk0Q1BqTVR0MmJHMGtPR0p5VUdJLVU4VkVJYlVWcmdLREVIMTRybnFwZVNNM1B6TnJmZjN6N2ZGVmVkbmdGSXpNbnhIUGV1Y0hSeHhyTEp0c013YXpzbzVWbThPcldoSWZ3R0pNNlNhd2xLZ2RQVDI1WUlHLW1yc09XSmhXb1FnZlRySnlTVXZwT1E3X3Z5aU9aN3FMMDdpWHFpdkFmWnBTTk5PTGV3ZENPYmFDOHlR?oc=5",
-      "tanggal": "2026-12-18T07:35:00.000Z",
-      "sumber": "Radarbangsa.com"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Ekonomi",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Kompas.com",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxON1RKZkRQZmlwWVltTi1UNEVGZ3g0czRHb3V6aktqeDdMdC1UQkVDZ1R2ZjFnWnVaX3BNT0pMUWxSRzdNNE1falJ5R2FUWnN1R01OWlMzWE9YdkZvS3h1bTMyb01wc1hjMnU3RU9taEs0SEUtVHVkc3VWdEZaTi0zLU9yM2xPazQwSGlXU1NELVZJU2lxNVZHOElhSDRDclpWMzdSNmFkdGhqRDQ3N05Zd1lxZmRQSzluR0RobVRB?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "Dinilai Lebih Tinggi dari Kartu Kredit, PKB Desak OJK Ubah Aturan Bunga Pinjol",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZklvOEJUY0hpdWMxNXVYSkY0UC1YS2hrU3ZKNkNtSjY4c1BoRy1HUVkxYnVVZlpwMGYyZlFRSFhCSlJHbXp5OUh0M3phMDNLQWM0UXp0cGQzX1pQeVFiZ3FEMlNQXzB6VlRaSUVrWlNxUkdHVVFWVDBNQ3hCNFdiSWFrZWlPSkpzZWhQM1FyM3pYVDRZdjU3enZFU25IcmNqMTNDcGcxTl9VOXhaVHc?oc=5",
-      "tanggal": "2026-12-18T07:05:00.000Z",
-      "sumber": "Liputan Jatim"
     }
   ]
 };
