@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita-jatim.mjs.
 window.BERITA_JATIM = {
-  "diperbarui": "2026-12-25T17:30:26.085Z",
+  "diperbarui": "2026-12-25T18:06:29.310Z",
   "metode": "Google News RSS + Google Trends (Jawa Timur) otomatis",
   "tren": [
     {
@@ -107,9 +107,9 @@ window.BERITA_JATIM = {
           "sumber": "Kompas.com"
         },
         {
-          "judul": "Promotor umumkan penambahan tiket konser BTS di Jakarta",
-          "url": "https://jogja.antaranews.com/berita/877487/promotor-umumkan-penambahan-tiket-konser-bts-di-jakarta",
-          "sumber": "ANTARA News Yogyakarta"
+          "judul": "IME Buka Suara Setelah Ramai Kritik Jual Lagi Tiket H-1 Konser BTS",
+          "url": "https://www.cnnindonesia.com/hiburan/20261225173332-227-1442960/ime-buka-suara-setelah-ramai-kritik-jual-lagi-tiket-h-1-konser-bts",
+          "sumber": "CNN Indonesia"
         }
       ]
     },
@@ -120,7 +120,7 @@ window.BERITA_JATIM = {
       "berita": [
         {
           "judul": "Promo JSM Indomaret 25-27 Desember 2026, Ada Diskon Vaseline hingga SilverQueen",
-          "url": "https://money.kompas.com/read/2026/12/25/084718026/promo-jsm-indomaret-25-27-desember-2026-ada-diskon-vaseline-hingga-silverqueen",
+          "url": "https://money.kompas.com/read/2026/12/25/084718026/promo-jsm-indomaret-25-27-desember-2026-ada-diskon-vaseline-hingga-silverqueen?page=all",
           "sumber": "Kompas.com"
         },
         {
@@ -151,9 +151,9 @@ window.BERITA_JATIM = {
           "sumber": "republika.co.id"
         },
         {
-          "judul": "PBB Prediksi Puncak El Nino Januari 2027, Ini Dampaknya ke Kesehatan",
-          "url": "https://health.detik.com/berita-detikhealth/d-8811601/pbb-prediksi-puncak-el-nino-januari-2027-ini-dampaknya-ke-kesehatan",
-          "sumber": "detikHealth"
+          "judul": "Beban Ekonomi El Nino Tembus Rp136,8 Triliun, Petani Gurem Paling Terpukul",
+          "url": "https://ekonomi.bisnis.com/read/20261225/12/2032062/beban-ekonomi-el-nino-tembus-rp1368-triliun-petani-gurem-paling-terpukul",
+          "sumber": "Bisnis.com - Ekonomi"
         }
       ]
     },
