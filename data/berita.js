@@ -1,8 +1,19 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-25T04:47:40.895Z",
+  "diperbarui": "2026-12-25T05:45:50.894Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Jadi Pelopor di Jawa Tengah, DPC PKB Kabupaten Tegal Luncurkan Mobil SEMAR - radartegal.disway.id",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNdFN0dXZNaVFYUUthTHdINjFpMzRWdjBvRnU1VkpkQ19WeG5qQUJ4V1JfN2dKblZpelM1YW9KcnA0M3VfcEdGZUhnakdzcHNuRnpTT0tKQkd1d2NUTG5EYS01dUU4UG5LanZpc0JsMjBJb3dIbDRzYkpsY3dfNm9pMDJaMVBpdzZRLVR0VGNkRUpaU1VlSVR1YnUtQS10UXlidndvLVRlbE9WbGl3X29yaExENjhiTVpKZUtOYtIBswFBVV95cUxOaUIyVHJUaEJ4M3owWnJQWnY2NGRHQjNSMXhjTkpIUXluc1RndUU0TzBwZUl6dHlkVEtrZzNkSV91YVRtc1ozSzZ0dks3UjAya2tTWV9UcDhhMXhWWEYxY1BpeHBFMUZHbnJiRDd2aDJWajdsTldZTTBCdlN3MWpmdDVSMWk5TE1UZGx6RmJfZFJxVnJ2bWY5RWRHYnlmZ0tyeC13MU8tSTVHSmFZOS1mY2haOA?oc=5",
+      "tanggal": "2026-12-25T05:00:00.000Z",
+      "sumber": "Radartegal.com"
+    },
     {
       "cakupan": "Luar Jatim",
       "topik": "Politik",
@@ -2220,6 +2231,17 @@ window.BERITA = {
       "ringkasan": "",
       "lain": [],
       "dpc": [],
+      "judul": "Lindungi Konsumen, Nasim Khan: Pesta Diskon Akhir Tahun Harus Jujur",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQLTA2cmlPYzE2ZjFZRXNXSnhLS09QNzFnWVh6SFUxUi1lZURibzM0ZkFmNFBScjdNcjY2d1dQdUZ0RndCUTk4UUptSlhzVTdoRzAwcFNQb2taWHJkM29zUlg2TDZmZ2NTR1N2VTlKb3dubzRGZ0F4Z2xIOHZpbWxfMEwwX21XZlFpY0xmSUJsdTFsS3J6NGdPdUJDWk9KaFowdVZjY1Jic2hyVmFxcTRr?oc=5",
+      "tanggal": "2026-12-19T08:31:20.000Z",
+      "sumber": "Askara.co"
+    },
+    {
+      "cakupan": "Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
       "judul": "Respons Usul Jimly Soal Wapres Dipilih MPR, Jazilul Fawaid: Biaya Bisa Naik",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPR2Z4MThacFR6b2l0V1RiS2xlSzhSNFZlMXVTQUJXdVpJWTRzZ1FNb245ZGNIWFFMQlBnc0NzaDR2SnE0bEx3bXVPS2RBU05hcUx0QWJoOEZRTnZuaWpxRU9TXzFnUGZxdV9WVm5vYnJhbzBfQ1puTkx5N19hcjlLTmVqVzI5d1hFa280U0lwOFBET0dCeFhBVENINThJWjJtRmd4azZCNHlYVHlMN19xWNIBtgFBVV95cUxOb2FJdkZuT2czRXhFMDBHclQzTVRZUjBRRDBfTFpqbUNfSTBIbEVUYzNRbXczNXVGYTc4WnZxaEVXQ2h1RlNSamtLV255Umxkd2xQbkNaZXFiZU5pT2RlOGx2bnR2SkJxWWlUR2w2TC1iRWFtMDhxQVEzVkN6YjNJRm5MYjZwLUF6NmlfT0pla0hMYkJSa05jdVFtdDF1WXpFVHA2NWVpUUJpNE5LMTRGWXg2VzBsdw?oc=5",
       "tanggal": "2026-12-19T08:30:00.000Z",
@@ -2736,26 +2758,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNXzNiQm5pWWpYSFc2bkNPQjBrUlZFZ2doNUpLVW9LaThjZ3RpTC1oSzRMakpueC1FMXZWYzMwTjNZRGNJdTVQMmw3N2dUOXRPSjlucEpFZTVPXzQtVzg5WGpLQ3lFMWl1WHJXdk44RU9jNUwtWEczZ1NIR3RJTURRRTlFSTc0RjZYVUpWdm5NY3VHNFpVUmRGWlFtVW1qME9RYTItTDRfSm1Gc1ItWnJrOHF3YnVIaXVoaEJfQzFuekdzbllJekFZYktkX01yelo0THB6QWNGSUZnWFg0VzVtNURTaVp1cGpBRWxv0gHyAUFVX3lxTE1wTXE2NXFNSmpxd3p3bHlyTDQ0bWtXTHU0QzFoZ2pCSzdPaXQ3UkczR0todE9XM1BXSnc0Rk95U3JqZlkyc3BsMzZWUXgxbDI1TldnQzFYSlNxcVhZWDd4YVBwbHZMeTBMWDhyRENWeElyUjRNQVVmcHJLRnFrbkE4dHplWXotTlR4MGtZS1Z2RGlLaVZoRXBaNUlxUkdGZFpvT2ZXajdnaXZNQmQ3Wk5TNy1FZFJ5ZlkzS255Nm9SdHcxVlhrVXdSR09EQUN1VkxGOGo3T2tiRHlOVjQxbHZBNmR2aW01Q2lxRXVRdDAzZ19n?oc=5",
       "tanggal": "2026-12-18T05:51:47.000Z",
       "sumber": "SINDOmakassar"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "VISI.NEWS",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMlQ4VFlVcHk4cHc4c3kxSHBzcEdTSVo4VkoxZ0x6TE1QZ0IxOEN3bVp0c0VaVzUyOWJBNnJDVHQ0eThtMVZRMzcyaTgwTkZPMTZrY2Z1QndvX0RueUNYeG5NLVFTdjlHZGJNZ0FfaWNjSW0zbjVSc1pWa2xYdUU5aEtaSEZyNFFLOXpuTmxHeGFUcXhDdjkwTkxn?oc=5"
-        },
-        {
-          "sumber": "Askara.co",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQLTA2cmlPYzE2ZjFZRXNXSnhLS09QNzFnWVh6SFUxUi1lZURibzM0ZkFmNFBScjdNcjY2d1dQdUZ0RndCUTk4UUptSlhzVTdoRzAwcFNQb2taWHJkM29zUlg2TDZmZ2NTR1N2VTlKb3dubzRGZ0F4Z2xIOHZpbWxfMEwwX21XZlFpY0xmSUJsdTFsS3J6NGdPdUJDWk9KaFowdVZjY1Jic2hyVmFxcTRr?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "Nasim Khan Minta Pesta Diskon Akhir Tahun Harus Produk Lokal dan Lindungi Konsumen",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOV3NpYmhMcDNVMFJjbFRJcXNMcGhDNVVrTmxXOTZnZi1kZGp1MGtLY2RvLUNnclJOeFdwN2lYU1dycEJIczBPVW1GY3F1V2NoRjJsd1ZmTGFMaXBpREpRWncxX05zMGdPemhBMGZ5ZjZsWWhvZDRabXl1ZVJITmw4V2VybTRHUTlISWVaN3hpR1hiU3o5MmpzS1NqQU1nWm5mS1ZrZTN1Z2ZVRFQ4LUtsbw?oc=5",
-      "tanggal": "2026-12-18T04:54:16.000Z",
-      "sumber": "Harian Bhirawa"
     }
   ]
 };
