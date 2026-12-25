@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-25T07:59:20.105Z",
+  "diperbarui": "2026-12-25T08:52:11.570Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
@@ -2700,17 +2700,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMkVzNmJoc2txeTFITDBscW15M2pUU3E1ZWlUOVlaamdTejFudjNsbFdTZDhCbXJ3UWZrZGNhYXlrOFVucWJIam5UZmVkZ2U5d3NYLURUUGtjNmdtUDlwQnhQaXh1TDZPdUs5RFNCNXpBWkFKcy1YckVaUS1oUHJjX2lKY09ZTHoydVdxTGxELUI3Y2VBaUJ5UGhEb2xidw?oc=5",
       "tanggal": "2026-12-18T09:12:00.000Z",
       "sumber": "Nusa Daily"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Organisasi",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Acep Dimyati Perkuat Konsolidasi PKB Lebak, Perempuan Bangsa Matangkan Kepengurusan PAC",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQdUJiSThkbDZCd0lQdzhJNVVOYVpKZzM4Qi1MOHpKUVN0TXIzb241c1l4Mk9VS2g3NXRKOGxDMFpIc0JnMVZqOXlielFNNUtXWU1HdVRMYUxpSl9vcWdRWEhjSThZRVF5Y2JtZGFWYW55RmZlT1hLS29aaTlIVTdCbGEwM0dxemxxNURmVm8xQUJxSkhLUGgzcXZRYUlFcVY5TVFxcW45N0o5ZXJUOExIQ0JKN1R1NlptdE5CcUQzRjY?oc=5",
-      "tanggal": "2026-12-18T08:46:41.000Z",
-      "sumber": "Teras Media"
     }
   ]
 };
