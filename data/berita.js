@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-25T01:55:06.874Z",
+  "diperbarui": "2026-12-25T02:42:44.950Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
@@ -493,7 +493,12 @@ window.BERITA = {
       "cakupan": "Jatim",
       "topik": "Legislasi",
       "ringkasan": "",
-      "lain": [],
+      "lain": [
+        {
+          "sumber": "kabarbaik.co",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQaHVEWkx6OERmMjFRYkJWRXlwLUVVaVRvT3JyTEQ1Um9jU1BnYlRiUXhDNGh3RWNqTXhpVE5wdXk2Y0FQWmIxZU1YbGJITFUyMlZpUE9wQzlMZFpSTWNqU2dYS1I2NjRCeWdENEZqNHF3eTExWVpsXzM5c3c2RGVnTmV5NHgwVF9BakNobmlmR2dMQ3JETGNFTjd4NEJWMGU4bEJ2OUdCS0h6bHJpRklzQUNB?oc=5"
+        }
+      ],
       "dpc": [
         "jbr"
       ],
@@ -2760,39 +2765,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPaUViQkJWUnRyZXhlblpSa1VQSU9Zbk5VZVRHbmlRbnUtVGZlSkx6WF9SVW9BNHNtNjdSa0c4RUhiWXhWNzRhRk1YY3NXaTFUWnZReTRiLU5nOVowNlJkS2ZEd2c2X01fX0V3TWVkRkF5WkMwT0liSVl0VlZPN1lyMG1DZ2Nhcld4aTk1eG43ZGhkM3dSTnJMUTJnbDdadkVWb0FZNjhwZVJ4XzdJU0JvWWIzMFNYeDQ?oc=5",
       "tanggal": "2026-12-18T03:09:58.000Z",
       "sumber": "rmoljatim.id"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Nasim Khan Soroti Under-Invoicing, Negara Berpotensi Kehilangan Penerimaan Ekspor Komoditas",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQWDJiR2RidEtqTUFzaDNScnNIMzVEMnh4UzNZTkRPaXZUMDdQbGlieFJLcnpITkFWMVRMNkdGb1BtTGJpbHQ1R0VyYkItdm4wQjRVSW4tMTBSb3pac25DbVlCdk9vVTZiY2c4M2FFU0V1SVdqV3hvcTFCbVhWSVJxNWF6dFFTZDdRSDBSZzFyWEhJaWxYODRWWGpGOEdpZ0h1MENzeW1tVTNKZjk5aHNMX3ZHSDdoNEdkN3FhcVlsUQ?oc=5",
-      "tanggal": "2026-12-18T02:17:18.000Z",
-      "sumber": "Media Nikel Indonesia"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Ekonomi",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Target Rp45 Triliun, Nasim Khan: UMKM Lokal Jangan Cuma Jadi Penonton di BINA Great Sale 2026",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWkg4M1NsbE90MkNpekhfZ2ZUSld4VTU2NUI5TTN2X1hvaDFHSzJ3bFRyUFBnMjdKN0hDbHlVUjVqSGpoNEtrdzNsRFRmQ0ZuU0F0Tk5jcFlHMjBNdFpvSDZocm42cVN0NGFoTlBuaGcxb3I5Ym9EZ1NZZkdYaGdMMF9qYnN5X2NNd2JITHdfNFV5R2pJWlhmbXc4SzlGMjVGb3hzZVpEeDVZY1M4M2RLVlB3NkhoZw?oc=5",
-      "tanggal": "2026-12-18T01:55:51.000Z",
-      "sumber": "Penarakyat.Com"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Ekonomi",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Nasim Khan: Hilirisasi Kunci Tingkatkan Nilai Tambah dan Perkuat Ekonomi Nasional",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdnI1dTltSFY5aDdoN2FMRXJpdVJkbkJMRGpWdnFZSUI4UUJZLWJxdTJoSldYTGJqcFEtVWxyQU1uVDZNZEs5Q3dDb2RVZ01yc1dEVVBnNlc5eXo4cmxfT0tGdFBtaUZaM0hhNjdRaUF1dGdjZ3NGM0xyLWlHVk03YXFsckdSRHdOVTY5ZUpIWWl4eVVJUGRodkZzN09tWmM3RHlaR0NROWpVT0FqdExfTWZB?oc=5",
-      "tanggal": "2026-12-18T01:55:06.000Z",
-      "sumber": "Media Nikel Indonesia"
     }
   ]
 };
