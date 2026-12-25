@@ -1,8 +1,21 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-25T14:40:03.627Z",
+  "diperbarui": "2026-12-25T15:35:27.638Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Jatim",
+      "topik": "Ekonomi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [
+        "sit"
+      ],
+      "judul": "Nasim Khan Gandeng Bank BTN Dorong UMKM Situbondo Naik Kelas, Dua TikToker Lokal Bikin Suasana Meriah",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNRWhLaHJ6UVR6TnN3Tmg5WWJaWXZaNEdBYmNGVVNwZE1Da3VKWDRTa1Z5SFBMaW40MU8wZ0Y4UWtDQmNJUUMxUEhiZXJpRF8zVDU4QWFnTElUMlNJb2ZRNlVzbmdNd0wzb2N5YkVKZG5pWWVENHBHQV9FQlc3MnhGZ19fT3lCQVNhbTFQVWVrS3RlMlgxbUJKRmhmQXd4RTJtdUh0bG1MUzBEYWMwWC1uVndJbDQwNnFZbmlmNndnN19EQy1BM0E?oc=5",
+      "tanggal": "2026-12-25T14:49:04.000Z",
+      "sumber": "BeritaNasional.ID"
+    },
     {
       "cakupan": "Jatim",
       "topik": "Politik",
@@ -35,6 +48,19 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPYUk2UWtqUll2RkZQb3JQZXBmT01iTEZITC1QZ2dINlBKYkFIYzNzLU4xcTFEbHl5LWp6OGZGQlRQbUF2d3JUTXV4SjVVc2YzM2V4YVF4RFJsWlZLSG04ZVUwUk1rUzVvOE1PYlM5R3EtVE1ud2d6RWZsSERUc0VNR29CMlZTTHFncWo1a3AzXzB2MmRSQnBsRi16aXBvSlprV2fSAacBQVVfeXFMTUU1YUlKTVhZWlNJVFhuNHNPRXhZdUVfYnVIckxuejV6VVgwQXJPb2dFeGlKQnlXbjJtaFlvclpocWhYWGpIZzVVZDJwbk1CRm1Eems5LXFKV1FZMEZ1THV0SC04U2N0ajdHTS1UbzBXMjdsNDBPNVByR29fb0xsWVZrVFZSeVd1Q2UzNnUwakstcklDVG4yUWEwWlgzSV9EWjFoMGQ0ZUk?oc=5",
       "tanggal": "2026-12-25T09:28:34.000Z",
       "sumber": "detikNews"
+    },
+    {
+      "cakupan": "Jatim",
+      "topik": "Kemanusiaan",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [
+        "ngj"
+      ],
+      "judul": "Terjang Ancaman Banjir, Ide Brilian Cak Imin Lewat KiBee Project Hidupkan Kembali Gotong Royong di Nganjuk - Nawacita Post",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPUUZsZmdLbUFaSHdCWEFkXzh4RGNkcXgxQ1dhRjhVUHhacXNfZjNGS295akhBUmRhaEpiS1hWVkJQQ3ZULWMwWmtnTTZCeGp4NWJOdHgtaGtSeHh1UDR6WFNzMmFwd0ttcXUxVmdtQzVSQU5xRlFSbEVUOGJHRVRaTjBxVE0tTjlsLTdpdTdmaFlEWkw0Zm45a0RUOHZCeGJ2TXZlbWlOZmdFekt4TmpfV2ZRUGxpMTFkMDllMW9scXBSR0NwWXVadlhxWmpEUEFENE9PUElvLURTTXNoWFpZNVhJSmlmeFXSAewBQVVfeXFMT1hWVXhBdTROenpHbDJYd3JqZU1RMzVEcHhBeDlncF9VQ3paRTN5Ukp0QVBDVXhyai1ZZGZjWHhlWTdqaEtpZjVaYzdGN0tDQlplQVJaYmdRMkdzNVVBb0dJdFpGNW11eDFXVUdELWdTU1RvaHByTlhGVTIzTVBZUHJOeUdXMlJwdWM3dWNydWdFb2VkcXZLR2hDU0ZBSlVWekpOVTJHTmROS0pOcDFFRFJZRTNCdHdwQ0g4X1pUNkhmTU8xSlpFb0VoLWZud1VPcEM3N05hZWt4bGstR1lpLTU1bEZpa1J5Uk1MZHQ?oc=5",
+      "tanggal": "2026-12-25T09:25:34.000Z",
+      "sumber": "Nawacita Post"
     },
     {
       "cakupan": "Luar Jatim",
@@ -102,7 +128,12 @@ window.BERITA = {
       "cakupan": "Jatim",
       "topik": "Legislasi",
       "ringkasan": "",
-      "lain": [],
+      "lain": [
+        {
+          "sumber": "Radarbangsa.com",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNclItNFRxWEJiMXVObkx2Nm9KSFU4anJ6TVJadTAyaVhPMEE5ZFJDZVVkSjF3SzVkZExIRzdGc0hSM05oQUlSOFU1WF8tV0dUQXJPRjZKNTl4WDU5dHp0WDhDS2R3Nk5USVVFeVNjakQ4RHFlLXZiQkVkTS1nLXZXcTNNVkRrUDVZSFJyd2dkN2FuVVRFTmZoenRoT3lqckpacGFRTVM2VW1UNnFTaW5Z?oc=5"
+        }
+      ],
       "dpc": [
         "ngj"
       ],
@@ -1206,7 +1237,12 @@ window.BERITA = {
       "cakupan": "Jatim",
       "topik": "Kemanusiaan",
       "ringkasan": "",
-      "lain": [],
+      "lain": [
+        {
+          "sumber": "Kelumajang",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNaDFxTi1ZbTBjMFN1M0haS3JndXNNTTAwNWFFbzFMNDVxV2taTDl4a05fTzBiYXhQUnJLT2hCak02V3Awa0JQNWxCTmIxUDZLeVNjT0RVRzd5LUpZMXZCODNXRFVzekxrV2NPdzRYYUpPdG5EVGpFd3pSWnBISi1JNmVVaTdkT1hYQ2NBQnN1TlJHUkpsLVYyaUc5UDcwYnBlbG9OeDh5UFkyNGpBOVc5NEVMM1dZRnowNVZZWdIBwgFBVV95cUxNRXJxcVlvdXJCbkRFVmt1Z0ozV1pCTTZPZU5BenBUbExXNnZVLVFnQ3J1VlV1U3MyVzJRWTlZcW82RkktMmlYd1ViOWZ3ZG1oMnVNelYyN2l5SDk5SG5MbWNhc0d6eHhHQ1dHQ0dIeVRrQUM5VXdiX05Yb1I2ZVBuOXdDOVRtSkVtb0xyLUJjYmJZTm5RNms4Ymh5Nl9CV3dRM3E1djlLcVRkdGx1aTJDMDdYekl4ZWVBa2ZLOFduTGcwUQ?oc=5"
+        }
+      ],
       "dpc": [
         "lmj"
       ],
@@ -2533,68 +2569,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1iVDRXS1Y0b0tWV2xhV2hHMl9vSFp4a0RyTk9MX2ZJbDI4dmpZb205UlpkeDN2Mnh4Y0dQWjlmMGlQd2M1d0Q0eVlOeGdDZ3VuZHZCak95X3o5U1RqRGxGR0o5VEViWElhVUJFMnVBX3o5QlMxeXAwaUVJRzVfZm8?oc=5",
       "tanggal": "2026-12-18T21:52:00.000Z",
       "sumber": "Media Literasi"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "PKB Wanti-Wanti Oligarki Bersekutu dengan Kekuasaan, Cak Udin: Sulit Dikalahkan",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNY0tJbjYtSUYwNHJDak0xUU5EX2EwODJCazA3LWYyTUF3bkpaa0lELVF3QmV2VjM5Nk5iTWxydzNwOHZaUWxzZEh3b21IblE0OWU4RXA2SzhNa0lwVU84MnVHbm9FeDBnc2hDck9oZldySXplV0ZFZGtGc08tM3otZkRBVnJ5R2R0eV9jSmtadzZobllhaVl1S3AzN1VaZUl4YVBfVmpTRjFUWTloX0FHc0lpdTZrcHQ0WGx3eHdyNA?oc=5",
-      "tanggal": "2026-12-18T15:17:30.000Z",
-      "sumber": "Merdeka"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "PKB tidak ingin demokrasi menjadi alat oligark melanggengkan kekayaan",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZ0JHcEV5VUh4Tk5oSVdBckNRZmYtS2E3anF6X2RHeDYtejZ3WlFEYXJuUlFfT1RQczdVUDV3aU1jejZQV3pWdkU0b3VsbEZDNG5TXzFWWGc1WHZzdFVONjl5TE5oajJxMWpnMU5vYVZTemdpaGlQUkd0S3JWOWZHQ1ZoQlNDMS0xRm50YkhYcTdZM2N6VTRhNWpBN2xaMHVhTVM4ZVIwQnVDSzBGTXJhV1hXWdIBswFBVV95cUxNZ0JHcEV5VUh4Tk5oSVdBckNRZmYtS2E3anF6X2RHeDYtejZ3WlFEYXJuUlFfT1RQczdVUDV3aU1jejZQV3pWdkU0b3VsbEZDNG5TXzFWWGc1WHZzdFVONjl5TE5oajJxMWpnMU5vYVZTemdpaGlQUkd0S3JWOWZHQ1ZoQlNDMS0xRm50YkhYcTdZM2N6VTRhNWpBN2xaMHVhTVM4ZVIwQnVDSzBGTXJhV1hXWQ?oc=5",
-      "tanggal": "2026-12-18T14:51:51.000Z",
-      "sumber": "ANTARA News"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [
-        "bwi"
-      ],
-      "judul": "Nihayatul Wafiroh Kecam Perundungan Brutal Remaja di Banyuwangi",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOckQyTTdCZXdxZWxfdVNmd2IzZ1ZzWEp4S0licEF6MXdDRmtlVDNBdV9PVFFpRERBeVE2cnZ0elltRXNhVGtVTlF5dTNJWXNnRVpkZHM0ZzBsRVNnd1o3TVdNcmRUQ2czQlhFLV9zYVoxY1ZNVFpwSFBiQWRoYVI0N3dhZnpkZExmU24wMVUzVlBQU0NGOFZscjRBQQ?oc=5",
-      "tanggal": "2026-12-18T14:51:23.000Z",
-      "sumber": "Liputan Jatim"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "surabayapagi.com",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOaUxNek5BSHJpYXFIRnlmTmlEMjJQbThCeFBaNEJYaWh1WmNYT2w1OXdTWXlhSVlIT2xTMzdiWnN1TGJ4OFJxRVd1UDdqZVhrcGViRXJrYldUNEpVYmFscVhsZkJweGdhUEd4YlVOZ0RnMHMwd2R6ZHh6alZ5N0NyR3R3UXRCWjBHelczLXBCSUx5UlAwMGVkVmRtckpoc2IwVUViNTVrZHNOVUZmUHhIcGFjQmR1aWvSAbwBQVVfeXFMTkMxeE9wSG9kTVV2QVBLRUN0WldCMUlTeUtPa3Jhbk5ndzFZSERtMmdQYTNSQWlHZ3FaeHBWc2tQRkRPZzB2ZmFLeVVPeEkzTlZUUWRUNWRBUmJIenJ4ZjU2UkV5OUdtdW00SWhnV1U0cFAtdHoxbFk4TnRqRklEWlBvS2FVbnNGbUJVSGZnQ25xaVQxbEF1U05ocy1zNTZ3U1R0UkI2bFBJbHpVcV95N1pJOW84RXpKMjN3a2E?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "Hidupkan Nadi Kota dari Jangka Buya: PKB Pidie Jaya Sulap Gotong Royong Jadi Gerakan Lingkungan Berkelanjutan",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQUGQ5bElKTkpPZk1CZjJXYTJPWGp6X3psTWJuM0M3NGtVQ3loblRtY3J1LU1Qb2kxVXE2d2FVWUhaYUhXNWIxOTBLUmhuazdlSktsNHJrNUFPVVFndzAwZHlHSjM1TmEyNXVVWlUyaThLLS1jdFZLQWt0VnJsWEtzQlVFOA?oc=5",
-      "tanggal": "2026-12-18T14:48:00.000Z",
-      "sumber": "Radar Aceh"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Safari Jum’at PKB Pidie Jaya di Masjid Jamik Baiturrahman: Satukan Khutbah, Silaturahmi, dan Gerakan Berbagi Nasi Bungkus",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOdmdidFhEQ1pxVjBwRWxWeUlMdFV6UFppeFhDeWR4eGxtSm9SdkFZemMwUHQ0ZGJvYkEyVm5FdXJiWTV5SEpSTFRqcktvRVE2N2xkQ2NsVEpaLTZyeVB5V0FpQUtpdnd4ZzhkRkpTTzBkSjh1dm5kYVlVejBQdjhLYw?oc=5",
-      "tanggal": "2026-12-18T14:41:00.000Z",
-      "sumber": "Radar Aceh"
     }
   ]
 };
