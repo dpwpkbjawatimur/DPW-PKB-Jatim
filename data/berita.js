@@ -1,8 +1,19 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-25T12:39:08.626Z",
+  "diperbarui": "2026-12-25T13:47:38.652Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Nasim Khan Apresiasi Sirkuit BMX Pump Track di Asembagus, Jadi Wadah Anak Muda Hindari Balap Liar",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNYXIxZGZIZXd1N2Nsa3hteFoxX0ZtRDlIMmIyVWZGc0lreW05eGFnREVsU1k0VWREcUFLRTFwdDJGd0RWSWxXVXUzTVNRY3hjVWhVVVlfbUYtRDlETkstNWE0OEtmb2ZCcXVQbkpjV3puc2pCUWNqb3NYQm5CNlFxdmswX09BUmtReTY0aTJ0VUczc3Y0cHlJUzZzZ2ZnUnlSVzVpQnB5QnA0d1ZMWW1td3J0Y2NzX2VNQ3dHSA?oc=5",
+      "tanggal": "2026-12-25T11:34:48.000Z",
+      "sumber": "Penarakyat.Com"
+    },
     {
       "cakupan": "Luar Jatim",
       "topik": "Pemilu",
@@ -2590,39 +2601,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZFZLeS03c0ZHVWxFanIxbGhOWUczM29DWU1vaHdHSU11WDc2Z0tDVWsydF94cXA1UjlyX3VOaHVlb1lKRXg1Z0VZdkZrQlJHZWpod2xVTkk5am1IMUlaOW5CY0pFdGVMZWxlLUl3OUlrTkg0LVU1OUdvU0NhN0FtTk5wN3BLRGhuUl9ick5aNFZrcTVFLUNSUEtyZk5Ed0FMSEdoTUJoakRtSDU4cEhRbnpRdmdfZWs0bE4w?oc=5",
       "tanggal": "2026-12-18T14:10:44.000Z",
       "sumber": "Wartakotalive.com"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Organisasi",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Hujan Tak Halangi Konsolidasi PKB Banjar, 200 Pengurus Ranting Perkuat Barisan",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOSUlNRzdIX1ZmTUJhVTlkbFZlUjZqbTdDRnd3QWx3bzQxUXFfeEhRbERFc1F6dS1BbUpqdnFDbjBWbll6QkpxREJfaTlCanlFak1nVkRSYmx3SGh2MElEQzZmWTRQYTUzallkcTJpNzF5STkyNERVUzlQME1Xc0d5cVdBSWU3RmlqMVl4YUVDcTE4SU50R3kxSURSUHpianhidFRQUlJoNjE1RmgtVlVMaQ?oc=5",
-      "tanggal": "2026-12-18T12:57:02.000Z",
-      "sumber": "Fokus Jabar"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Legislasi",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "PERKUAT STRUKTUR HINGGA DESA, PKB LANGKAT MULAI PEMBENTUKAN DPRt DI DAPIL SATU, LIMA DAPIL LAINNYA DITARGETKAN JANUARI 2027",
-      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNUGdwbjBsQlpuYi1yalJMOHlrSTZKaExIODFNemNreWk2UFhPSEpHalZpR3FuZjJPSDBVNWtwNUxmalV4Nm5qaHdyUG9nMy1qZmFmU0lHNDJncjBpMVdjWnFxTTd2ZXpCclBldFVOemdrX25iRnUwR0daMUtON3VFNUZHOG9xQjZCZkNlaEg1OUhwbTNnVFpKVFZhMVFKX0YxeW9CbE5pNzJwbVZCVXRrQlU0TXdzd1ljRG1BM3ZiU3NwMEVRdjh3Sk0weG5jR1J3ckVFQUpUbXdQMTN6b1VWdVpCNnhRQ214NWplLTN30gHuAUFVX3lxTE10UndyQU1IdnNEeDlFdGhmUzVfaWI4MW03emt3X21CcjllSWxaNnp2S3lMMnNWb1V2cXotRUdJdHpNX1M1cThZSmI0WDhVYlJKb29KdU1IZjBOWXpsRHU0M1d3TmRydHVKRldCbEoyZG9hWmJWUUlQekZldFd1N0o1S3VEQ3BrNVh0blpYMmNselpYM2VncUVoaHJ2cFZERmFTcmtZSEt4SWdrX2NoZ0hRQVNwS1g2NDhMazJNb1JIOEczeVhBREVJQlNUTXZDRjNZRXdSSlZLXzd4Z0ZVTk5hM0ZIeUtxZ0FQV09SRHc?oc=5",
-      "tanggal": "2026-12-18T12:54:00.000Z",
-      "sumber": "Sumut24"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Legislasi",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Dari Drainase ke Pemberdayaan, Fraksi PKB Purwakarta Buktikan Politik Bisa Hadirkan Solusi Nyata",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZnJTcHVVZEFMcjNzZWk2LVFScUVGaFZ1Z1lXTXFXRVp2dVF6Qkxzdk5PaWI4SXZTYzFPS3ZiTzNSMXJqMGNCNzRFRXZCM1FvcTNmX0ZVQ3BiMjlJd0RhX1JzV0JqWDg5UHZfajVnY0xiNTlnUFpYZlBLUDgyN3E4UmZUNndYc01mT21rMFdEa0VVMTBOazlfdFhNNXFsNWdLaDRuOUNZSzJobjA4OHZoS01EbUZvXzlG?oc=5",
-      "tanggal": "2026-12-18T12:50:26.000Z",
-      "sumber": "Mattanews.co"
     }
   ]
 };
