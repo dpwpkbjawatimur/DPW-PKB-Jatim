@@ -1,8 +1,30 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-25T08:52:11.570Z",
+  "diperbarui": "2026-12-25T09:41:03.797Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Legislator PKB Angkat Topi Kapolri Bongkar Judol: Hukum Berat!",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPYUk2UWtqUll2RkZQb3JQZXBmT01iTEZITC1QZ2dINlBKYkFIYzNzLU4xcTFEbHl5LWp6OGZGQlRQbUF2d3JUTXV4SjVVc2YzM2V4YVF4RFJsWlZLSG04ZVUwUk1rUzVvOE1PYlM5R3EtVE1ud2d6RWZsSERUc0VNR29CMlZTTHFncWo1a3AzXzB2MmRSQnBsRi16aXBvSlprV2fSAacBQVVfeXFMTUU1YUlKTVhZWlNJVFhuNHNPRXhZdUVfYnVIckxuejV6VVgwQXJPb2dFeGlKQnlXbjJtaFlvclpocWhYWGpIZzVVZDJwbk1CRm1Eems5LXFKV1FZMEZ1THV0SC04U2N0ajdHTS1UbzBXMjdsNDBPNVByR29fb0xsWVZrVFZSeVd1Q2UzNnUwakstcklDVG4yUWEwWlgzSV9EWjFoMGQ0ZUk?oc=5",
+      "tanggal": "2026-12-25T09:28:34.000Z",
+      "sumber": "detikNews"
+    },
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Polemik Pers di Subulussalam: PKB Desak Sekda Buka Data CSR Perusahaan",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUVBRcmh4eXFYSkpKSHJZQWMyaXVOelQ1UGpHdjBpZTR0SG9uSWE0MDhSSEhEOVM1aXFhRnFRYk13dUxxQ0hyRmVXcUdhVS1HNlBUWlhQUmZJMmJMeUZKX19qWGNqSFpJd2oweXJ6QmVlWFRVUHNfbWVGdVFfNUpGU01nVFRfenRUX05aaUdPdFVDV2FyOWt1OWVPRlZCcmNWVk9rUDMwOVNhTjMxeko1SzM1STJrNC1t?oc=5",
+      "tanggal": "2026-12-25T09:24:00.000Z",
+      "sumber": "RRI.co.id"
+    },
     {
       "cakupan": "Luar Jatim",
       "topik": "Politik",
@@ -326,6 +348,19 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQM3k3dUhBRkhWQTNNUS0zZWtQVjhuQ3hHaEkyN2FvYUVtMzdvUFJ2dG1lWUJPdHUzVHJBTXlwcWxybWNFMUhxOWQ4TFkyMGtFRnhDOWxFUG91WnpSemEzQVRzdjJmQzY0dXRUX29UdTdzTjB2VVRORjhyd1JfREI1R2lsdE5jb1J6cFA1bWIzMGJPQkI0X1JnMThvN0tDYWx6cjdNMmVWalhhb04tLWw00gGvAUFVX3lxTFAzeTd1SEFGSFZBM01RLTNla1BWOG5DeEdoSTI3YW9hRW0zN29QUnZ0bWVZQk90dTNUckFNeXBxbHJtY0UxSHE5ZDhMWTIwa0VGeEM5bEVQb3VaelJ6YTNBVHN2MmZDNjR1dFRfb1R1N3NOMHZVVE5GOHJ3Ul9EQjVHaWx0TmNvUnpwUDVtYjMwYk9CQjRfUmcxOG83S0NhbHpyN00yZVZqWGFvTi0tbDQ?oc=5",
       "tanggal": "2026-12-23T15:35:52.000Z",
       "sumber": "ANTARA News"
+    },
+    {
+      "cakupan": "Jatim",
+      "topik": "Legislasi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [
+        "tag"
+      ],
+      "judul": "Fraksi PKB Tulungagung Beri Catatan Kritis di Akhir Tahun 2026",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTGMyemlKcldNbGlsU0czaUFLa2IyR1ZUSnNoakFWOEZya19ZNXdiRE94V3hHNXhHd3UwZEZ4RGhCNng1MlU4aXRsb1dMb3ItUUxhSk9LM2xrZkx6S05YUDZYVEEyYWhEdm5CTlhCNklGOWxpTEZJQU54RFJTVGppaWFCNGR6RHUxQnRqZXFGLWhVNlhjN3h4SGNna2tQUTFrY2c?oc=5",
+      "tanggal": "2026-12-23T13:18:41.000Z",
+      "sumber": "bidiknasional.com"
     },
     {
       "cakupan": "Jatim",
@@ -1098,6 +1133,19 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQLU01ems0MnlaMTdDakRqR0lsYXVNdjRqYkJQQ3Z5T0NjcVJhTmg3Rk4yUjhPUlhMck5kNkNudWFROEdQVUs4eUxhMDJJeGdGYnVVandZeXA4ZU5Fblg4Ulp0S09EVHVlMWJuMzBOZ3ZiR01SM0syLVlrU0hMN19sdkZ4N2k0RV9kY09iZVdwYVJmNk55N2ZuaFA2em00RFgwc2RyTlpzS2E?oc=5",
       "tanggal": "2026-12-22T07:09:05.000Z",
       "sumber": "FPKB DPR RI"
+    },
+    {
+      "cakupan": "Jatim",
+      "topik": "Kemanusiaan",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [
+        "lmj"
+      ],
+      "judul": "Antisipasi Banjir Jelang Musim Hujan, PKB Lumajang Bersihkan Drainase",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQaGtMT1JrTVpUOHR0aFNrRThwUW9UUkhsQk1rbS1ocFBkQXBfTkFTcHlseUdZVzMxaG1LTUo4TnBpN3E4WU44NWJhSEo2N1ppcE5BbFd1X0E3c3lEQWRfdkFTeUk2dENRYlotYU1CM1ZBRmQxVnpiT09zS0hucGxHWmV2eFpWSnJNOFRlN2R4N09qRjY4dENn?oc=5",
+      "tanggal": "2026-12-22T06:36:35.000Z",
+      "sumber": "beritajatim.com"
     },
     {
       "cakupan": "Luar Jatim",
@@ -2469,6 +2517,17 @@ window.BERITA = {
       "sumber": "Mattanews.co"
     },
     {
+      "cakupan": "Nasional",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Cegah Genangan Saat Hujan, PKB Pangandaran Bersihkan Drainase Jalur Nasional",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQN1poMnFxMWMycXh3UVYtVURjNHhoaDdGbFlyYnhkcjBocWRiUHpWUGpBdWhleEVUcVd5bEQzd010ak5Gbm9xa1lEU1ZQMEwydW9YVmNYdU9jVXBBS3hibkpsX2o5Q2cwdFlCcWQzMEc0NnEwbDBlNFRUdVJXSFlMZGhKZ1pRamhlREhpUmY4M2lTZElUbkdaYWtEdm14VS0xOVI0S21GU1gtOC1BVFE?oc=5",
+      "tanggal": "2026-12-18T12:34:36.000Z",
+      "sumber": "Fokus Jabar"
+    },
+    {
       "cakupan": "Luar Jatim",
       "topik": "Politik",
       "ringkasan": "",
@@ -2659,47 +2718,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdTBjNmZweWRFVDBvVzdHeXBqMnRzbGVveHBQY2VOUXlIMHo3S2JTQjJkaV9nemJGbkp0b1RyS2FvcDRJVXA4eUx2N0hrYW9zcVpiN3E1LWJMTHh6QkczU0pkdFlIc1FXRGIxb0oxS2FkMG1NdEstRE13cHRmaWp6V0FxVVVUMGpzOWdGOGNNY0Z2aUNSYjdjaXF5WkhvdGZK?oc=5",
       "tanggal": "2026-12-18T09:44:33.000Z",
       "sumber": "TINTAHIJAU.com"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Kemanusiaan",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Fokus Jabar",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQN1poMnFxMWMycXh3UVYtVURjNHhoaDdGbFlyYnhkcjBocWRiUHpWUGpBdWhleEVUcVd5bEQzd010ak5Gbm9xa1lEU1ZQMEwydW9YVmNYdU9jVXBBS3hibkpsX2o5Q2cwdFlCcWQzMEc0NnEwbDBlNFRUdVJXSFlMZGhKZ1pRamhlREhpUmY4M2lTZElUbkdaYWtEdm14VS0xOVI0S21GU1gtOC1BVFE?oc=5"
-        },
-        {
-          "sumber": "Warta Indonesia News",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNS25OaENrbGNDbk81U2tNUUFfWVhMTjExTGZtV0Ixdms4MWNhYUstem8xT0tRc2ZmTEhnbHVGY1BpbzljNTNyM21lMWNWN1JXT21Ed05pTy1nemkxVmpqdnZncjh1Wk84eG5Cb2tQdnJSQ2lLbmF4ZG1ZTmotTzM1X3pJOGI?oc=5"
-        },
-        {
-          "sumber": "Pontianak Post",
-          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNeDB6X1RmcC1JNDdLZnBfQnZMUmk2bXZfRWdnNi1CTE5NalFuUDRQU0pPalFDOHo4YjJvT0UwMWhTZkp4ZWhWTjFxakhmQmpQUTdtZ1VxMmdtaWRNOWJ3VERXTGYtSFR0eWpvcG9WeUNET2poU3VIdWRfN0pwTkFsUmlSdlJ0OGRsdnpfOGV5ZlFJdWNvc0h4eGxacDY1dm95QTdHYXpvMzVNV0VLR2tHalViV051dHJDQVlDWUt5UGNqZE1BZUNnLS0tOFg2LVotUmF3Uk5xcDV5WGl3NXZTUmk0NEo0MXZw0gHuAUFVX3lxTE5zTmtLVjNQMUE2aHE2M18wUTJmMFJSMnZrVW5nQ25GYnQ5OWxxempYNm80LU0xZjFMNWhkVXJWSTFkeVV1SC14Q0V5VGZQblVtaEs3NDhib0xvc0RoaldjV2ZkNlpUTGc1Z252M29BcE5QUjI2Z2J0MG1jcDI4ZXdSTENYTjNNa1o4LVRzd1EzbmJyb3dHMlo5ZmpGMzVzR0g3Z09icmVFY29OcDUwZUFBTWtSVkV2cWJxUERGaFVfT3hqQ0dNZ2phQlllV25hMTlHMkpkdlhFUFFSa2MtX01QSnJQczhjYUtSMXhDT1E?oc=5"
-        },
-        {
-          "sumber": "beritajatim.com",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQaGtMT1JrTVpUOHR0aFNrRThwUW9UUkhsQk1rbS1ocFBkQXBfTkFTcHlseUdZVzMxaG1LTUo4TnBpN3E4WU44NWJhSEo2N1ppcE5BbFd1X0E3c3lEQWRfdkFTeUk2dENRYlotYU1CM1ZBRmQxVnpiT09zS0hucGxHWmV2eFpWSnJNOFRlN2R4N09qRjY4dENn?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "PKB Kukar Bersihkan Drainase di Tenggarong, Ajak Warga Cegah Banjir saat Musim Hujan",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNQm1jRHBVNGYtX3BOd1BKSHpuWFhMbnI3WHljdG5XeDl3ak9OOGwyaGZsWDBhYTE0azdFR0ZmVGlaMUVnVjVzeUtCTlBiSDZPcl90SGdTeFdSRDlBYmZVV1RuaWR6S3NNWDNyX1FBTFV3QUktcTVNaGR3a2U2OXlERzBFNlgyTWxPVmdxMDhtRmxLR1U4cXdmYVU0eURXdHAwdnV5UDRWUFFTM3k5VTBvZ0FLOFZ6NDZMLWM0Z2JOWDRkazIwRFFkaTdxZWtLdw?oc=5",
-      "tanggal": "2026-12-18T09:39:29.000Z",
-      "sumber": "Tribunkaltim.co"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Ekonomi",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [
-        "mgt"
-      ],
-      "judul": "Pupuk Telat di Musim Tanam, PKB Magetan: Jangan Paksa Petani Beli Pupuk Mahal!",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMkVzNmJoc2txeTFITDBscW15M2pUU3E1ZWlUOVlaamdTejFudjNsbFdTZDhCbXJ3UWZrZGNhYXlrOFVucWJIam5UZmVkZ2U5d3NYLURUUGtjNmdtUDlwQnhQaXh1TDZPdUs5RFNCNXpBWkFKcy1YckVaUS1oUHJjX2lKY09ZTHoydVdxTGxELUI3Y2VBaUJ5UGhEb2xidw?oc=5",
-      "tanggal": "2026-12-18T09:12:00.000Z",
-      "sumber": "Nusa Daily"
     }
   ]
 };
