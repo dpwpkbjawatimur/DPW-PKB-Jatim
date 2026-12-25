@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-25T21:03:56.360Z",
+  "diperbarui": "2026-12-25T22:00:54.507Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
@@ -1916,6 +1916,10 @@ window.BERITA = {
         {
           "sumber": "rmoljatim.id",
           "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNczRaTGpRLWVxN0Zxc25ZeW45anlibG5zWWxPMWpUT1BoR2hZaDJkcXBObklIZWdwN214SmozTkJLSUItQkNOT0JDQzZSc01Pc3RkUjNhNjRUQUdORFlGUkxRd2dzUS1WLWJMc2dLeHV5WU9jODM0ZXBfQVl5NzgxNTFPd0VNblVfNkxNYXdPemkwQ3hoa3NwOEdWZTBZOFhTT2ZXb01LZlBlMGtS?oc=5"
+        },
+        {
+          "sumber": "Harian Bhirawa",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZ1pKSVZKMlljUHA5MXpHOUtlWDlmOE12RGtaYm9TQUlRMnlDR1JLU2hVM3NlX3pUd2FHMldQdkx5dWhwcnhJZzFEd1lWZEsxcUo2aDIxRFpHVkp1MWUtM1VraGRPdkdWUFY2LWRQc1dkd1JLQl90WVQzdmdkc0JVc2drOG9HSDd1YUx3S0c4ZlI5ZjJoQUlJOGVNaDZBanFDSmM5RFRhX0NtbUpRYS10SDk5TQ?oc=5"
         }
       ],
       "dpc": [],
@@ -2594,17 +2598,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOSnhGSDB5TkdKd1lKQUJKcGRDNUFoODZsY0pzcC1la1RfeW1NQ2NXTE9Bc25XR3lleHJmZmtnc3dEWEViYzIxY3pwM2FkZ3VWcGpfY3U5bVk3N1FJYkhGQ3BKc2xWb2djMHpSdE5CNi1jdHdWajRpMFQ5YXpMaTZzNzd4TFVzeEpYXzRTdHdKNEJIVnE4WHJ0Z21QdGN6MXdhSktyN3FKTDJGdFF1R2ZXQzQya0hqWlVoV3VYNHlhMGJjM3lydGk4V1YzZGhTXy1HSEl2eDQtM0ozaWRCVVgteQ?oc=5",
       "tanggal": "2026-12-18T23:31:43.000Z",
       "sumber": "Kabar Majalengka"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Sentuhan Kecil PKB, Manfaat Besar bagi Masyarakat",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1iVDRXS1Y0b0tWV2xhV2hHMl9vSFp4a0RyTk9MX2ZJbDI4dmpZb205UlpkeDN2Mnh4Y0dQWjlmMGlQd2M1d0Q0eVlOeGdDZ3VuZHZCak95X3o5U1RqRGxGR0o5VEViWElhVUJFMnVBX3o5QlMxeXAwaUVJRzVfZm8?oc=5",
-      "tanggal": "2026-12-18T21:52:00.000Z",
-      "sumber": "Media Literasi"
     }
   ]
 };
