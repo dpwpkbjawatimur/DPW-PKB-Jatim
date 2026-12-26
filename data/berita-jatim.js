@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita-jatim.mjs.
 window.BERITA_JATIM = {
-  "diperbarui": "2026-12-26T20:01:05.993Z",
+  "diperbarui": "2026-12-26T21:00:05.747Z",
   "metode": "Google News RSS + Google Trends (Jawa Timur) otomatis",
   "tren": [
     {
@@ -14,14 +14,14 @@ window.BERITA_JATIM = {
           "sumber": "BBC"
         },
         {
-          "judul": "Hull City vs Liverpool LIVE! Premier League score updates, news, prediction, line-ups and how to watch or stream",
-          "url": "https://www.skysports.com/football/live-blog/13626771/hull-city-vs-liverpool-live-premier-league-score-updates-news-prediction-line-ups-and-how-to-watch-or-stream",
-          "sumber": "Sky Sports"
-        },
-        {
           "judul": "Andoni Iraola explains Barcola, Gakpo and Van Dijk absences at Hull City",
           "url": "https://www.liverpoolfc.com/news/andoni-iraola-explains-barcola-gakpo-and-van-dijk-absences-at-hull-city",
           "sumber": "Liverpool FC"
+        },
+        {
+          "judul": "Hull City 1-1 Liverpool: Player Ratings",
+          "url": "https://www.thisisanfield.com/2026/12/hull-city-1-1-liverpool-player-ratings/",
+          "sumber": "This Is Anfield"
         }
       ]
     },
@@ -29,6 +29,94 @@ window.BERITA_JATIM = {
       "kata": "tottenham vs bournemouth",
       "volume": "5000+",
       "tanggal": "2026-12-26T14:10:00.000Z",
+      "berita": [
+        {
+          "judul": "Tottenham Vs Bournemouth: Maddison Menangkan Spurs",
+          "url": "https://sport.detik.com/sepakbola/liga-inggris/d-8815053/tottenham-vs-bournemouth-maddison-menangkan-spurs",
+          "sumber": "detikSport"
+        },
+        {
+          "judul": "Saksikan Tottenham Hotspur vs AFC Bournemouth hari ini: Siapa yang menyiarkan pertandingan di TV dan lewat streaming langsung?",
+          "url": "https://www.goal.com/id/berita/saksikan-tottenham-hotspur-vs-afc-bournemouth-hari-ini-siapa-yang-menyiarkan-pertandingan-di-tv-dan-lewat-streaming-langsung/blt2292626925f5efb2",
+          "sumber": "Goal.com"
+        },
+        {
+          "judul": "Akhiri Tren Negatif, Tottenham Kalahkan Bournemouth 1-0",
+          "url": "https://www.beritasatu.com/sport/3051636/akhiri-tren-negatif-tottenham-kalahkan-bournemouth-1-0",
+          "sumber": "BeritaSatu.com"
+        }
+      ]
+    },
+    {
+      "kata": "newcastle vs man city",
+      "volume": "2000+",
+      "tanggal": "2026-12-26T19:20:00.000Z",
+      "berita": [
+        {
+          "judul": "Newcastle United vs Manchester City: Premier League preview, team news, stats & head-to-head",
+          "url": "https://www.bbc.com/sport/football/live/cm200679g4e5t",
+          "sumber": "BBC"
+        },
+        {
+          "judul": "Latest. Matthias Jaissle's team news update: 'Big question mark' over Burn ahead of Boxing Day City visit",
+          "url": "https://www.newcastleunited.com/en/news/matthias-jaissles-team-news-update-big-question-mark-over-burn-ahead-of-boxing-day-city-visit",
+          "sumber": "Newcastle United"
+        },
+        {
+          "judul": "Maresca warns Man City must find consistency to catch Arsenal",
+          "url": "https://www.beinsports.com/en-us/soccer/premier-league/articles/maresca-warns-man-city-must-find-consistency-to-catch-arsenal-2026-12-26",
+          "sumber": "beIN SPORTS"
+        }
+      ]
+    },
+    {
+      "kata": "ipswich vs brentford",
+      "volume": "1000+",
+      "tanggal": "2026-12-26T14:50:00.000Z",
+      "berita": [
+        {
+          "judul": "Ipswich Town 0-0 Brentford: Managerless hosts earn goalless draw to halt losing run",
+          "url": "https://www.bbc.com/sport/football/live/c62kkdjw0232t",
+          "sumber": "BBC"
+        },
+        {
+          "judul": "Managerless Ipswich digs in to earn vital point",
+          "url": "https://www.beinsports.com/en-nz/football/premier-league/articles/managerless-ipswich-digs-in-to-earn-vital-point-2026-12-26",
+          "sumber": "beIN SPORTS"
+        },
+        {
+          "judul": "How to watch Premier League Live Stream, TV Channel and Time for a EPL game on December 26, 2026",
+          "url": "https://steady.page/en/cca51888-8567-46a5-ada6-103c5a481ef4/posts/d8b4b64b-7ce2-4d53-8c7b-00c75185348a",
+          "sumber": "Steady"
+        }
+      ]
+    },
+    {
+      "kata": "fulham vs brighton",
+      "volume": "1000+",
+      "tanggal": "2026-12-26T14:20:00.000Z",
+      "berita": [
+        {
+          "judul": "Fulham 0-4 Brighton: Hinshelwood double helps Brighton move second in Premier League",
+          "url": "https://www.bbc.com/sport/football/live/cmx22kxzd1z9t",
+          "sumber": "BBC"
+        },
+        {
+          "judul": "Fulham 0-4 Brighton: Alvaro Arbeloa booed as Jack Hinshelwood scores twice in dominant Premier League win for Seagulls",
+          "url": "https://www.skysports.com/football/news/13626795/fulham-0-4-brighton-alvaro-arbeloa-booed-as-jack-hinshelwood-scores-twice-in-dominant-premier-league-win-for-seagulls",
+          "sumber": "Sky Sports"
+        },
+        {
+          "judul": "Spurs 1-0 Bournemouth, Everton 0-2 Sunderland, Fulham 0-4 Brighton: Boxing Day football – as it happened",
+          "url": "https://www.theguardian.com/football/live/2026/dec/26/tottenham-bournemouth-everton-sunderland-fulham-brighton-ipswich-brentford-boxing-day-football-live",
+          "sumber": "The Guardian"
+        }
+      ]
+    },
+    {
+      "kata": "spurs vs bournemouth",
+      "volume": "200+",
+      "tanggal": "2026-12-26T15:10:00.000Z",
       "berita": [
         {
           "judul": "Spurs 1-0 Bournemouth: James Maddison hits winner as Tottenham see off Cherries in Premier League clash",
@@ -48,92 +136,10 @@ window.BERITA_JATIM = {
       ]
     },
     {
-      "kata": "newcastle vs man city",
-      "volume": "1000+",
-      "tanggal": "2026-12-26T19:20:00.000Z",
-      "berita": [
-        {
-          "judul": "Preview: Newcastle United vs Manchester City - prediction, team news, lineups",
-          "url": "https://www.sportsmole.co.uk/football/man-city/preview/newcastle-vs-man-city-prediction-team-news-lineups_611725.html",
-          "sumber": "Sports Mole"
-        },
-        {
-          "judul": "Latest. Matthias Jaissle's team news update: 'Big question mark' over Burn ahead of Boxing Day City visit",
-          "url": "https://www.newcastleunited.com/en/news/matthias-jaissles-team-news-update-big-question-mark-over-burn-ahead-of-boxing-day-city-visit",
-          "sumber": "Newcastle United"
-        },
-        {
-          "judul": "LIVE BLOG: Newcastle vs Manchester City | Premier League",
-          "url": "https://www.beinsports.com/en-us/soccer/premier-league/articles/live-blog-newcastle-vs-manchester-city-premier-league-2026-12-26",
-          "sumber": "beIN SPORTS"
-        }
-      ]
-    },
-    {
-      "kata": "ipswich vs brentford",
-      "volume": "1000+",
-      "tanggal": "2026-12-26T14:50:00.000Z",
-      "berita": [
-        {
-          "judul": "Everton 0-2 Sunderland: Toffees' problems mount with loss to Sunderland",
-          "url": "https://www.bbc.com/sport/football/live/cr5yy3dex763t",
-          "sumber": "BBC"
-        },
-        {
-          "judul": "Ipswich 0-0 Brentford: Tractor Boys show signs of life after Gary O'Neil sacking",
-          "url": "https://www.skysports.com/football/news/13626797/ipswich-0-0-brentford-tractor-boys-show-signs-of-life-after-gary-oneil-sacking",
-          "sumber": "Sky Sports"
-        },
-        {
-          "judul": "How to watch Premier League Live Stream, TV Channel and Time for a EPL game on December 26, 2026",
-          "url": "https://steady.page/en/cca51888-8567-46a5-ada6-103c5a481ef4/posts/d8b4b64b-7ce2-4d53-8c7b-00c75185348a",
-          "sumber": "Steady"
-        }
-      ]
-    },
-    {
-      "kata": "fulham vs brighton",
-      "volume": "1000+",
-      "tanggal": "2026-12-26T14:20:00.000Z",
-      "berita": [
-        {
-          "judul": "Spurs 1-0 Bournemouth, Everton 0-2 Sunderland, Fulham 0-4 Brighton: Boxing Day football – as it happened",
-          "url": "https://www.theguardian.com/football/live/2026/dec/26/tottenham-bournemouth-everton-sunderland-fulham-brighton-ipswich-brentford-boxing-day-football-live",
-          "sumber": "The Guardian"
-        },
-        {
-          "judul": "Fulham 0-4 Brighton highlights",
-          "url": "https://www.skysports.com/football/live-blog/13626716/fulham-vs-brighton-live-premier-league-match-updates-team-news-and-score",
-          "sumber": "Sky Sports"
-        },
-        {
-          "judul": "Preview: Fulham vs. Brighton & Hove Albion - prediction, team news, lineups",
-          "url": "https://www.sportsmole.co.uk/football/fulham/relegation-battle/preview/fulham-vs-brighton-prediction-team-news-lineups_611716.html",
-          "sumber": "Sports Mole"
-        }
-      ]
-    },
-    {
-      "kata": "liverpool",
-      "volume": "500+",
-      "tanggal": "2026-12-26T18:50:00.000Z",
-      "berita": [
-        {
-          "judul": "Prediksi Hull Vs Liverpool: The Reds Diunggulkan Supercomputer, tapi...",
-          "url": "https://sport.detik.com/sepakbola/liga-inggris/d-8814165/prediksi-hull-vs-liverpool-the-reds-diunggulkan-supercomputer-tapi",
-          "sumber": "detikSport"
-        },
-        {
-          "judul": "Saksikan Hull City vs Liverpool langsung hari ini: Siapa yang menayangkan laga di TV dan streaming?",
-          "url": "https://www.goal.com/id/berita/saksikan-hull-city-vs-liverpool-langsung-hari-ini-siapa-yang-menayangkan-laga-di-tv-dan-streaming/blt4fe75a625a99e542",
-          "sumber": "Goal.com"
-        },
-        {
-          "judul": "Hasil Hull City Vs Liverpool 1-1, The Reds Terpleset di Kandang Macan",
-          "url": "https://bola.kompas.com/read/2026/12/27/02344938/hasil-hull-city-vs-liverpool-1-1-the-reds-terpleset-di-kandang-macan",
-          "sumber": "Kompas.com"
-        }
-      ]
+      "kata": "subuh hari ini",
+      "volume": "100+",
+      "tanggal": "2026-12-26T20:40:00.000Z",
+      "berita": []
     },
     {
       "kata": "konser bts jakarta",
@@ -141,14 +147,14 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-26T17:20:00.000Z",
       "berita": [
         {
-          "judul": "Polri Terapkan Pengamanan Berlapis Selama Pelaksanaan Konser BTS",
-          "url": "https://nasional.kompas.com/read/2026/12/26/16071561/polri-terapkan-pengamanan-berlapis-selama-pelaksanaan-konser-bts",
-          "sumber": "Kompas.com"
+          "judul": "Ribuan ARMY Tak Kebagian Tiket Konser BTS Tetap Heboh di Luar GBK",
+          "url": "https://www.cnbcindonesia.com/lifestyle/20261226215906-34-797419/ribuan-army-tak-kebagian-tiket-konser-bts-tetap-heboh-di-luar-gbk",
+          "sumber": "CNBC Indonesia"
         },
         {
-          "judul": "BTS Guncang GBK! ARMY Membludak, Jungkook Ngomong Bahasa Indonesia",
-          "url": "https://www.cnbcindonesia.com/lifestyle/20261226194550-34-797406/bts-guncang-gbk-army-membludak-jungkook-ngomong-bahasa-indonesia",
-          "sumber": "CNBC Indonesia"
+          "judul": "Makeup Konser BTS Jadi Ladang Cuan, MUA Raup Omzet Rp 10 Juta",
+          "url": "https://megapolitan.kompas.com/read/2026/12/26/15303731/makeup-konser-bts-jadi-ladang-cuan-mua-raup-omzet-rp-10-juta",
+          "sumber": "Kompas.com"
         },
         {
           "judul": "Video: Kemenkes Rilis Kiat Sehat Nonton Konser BTS di GBK, Simak 3 Tahapannya!",
@@ -173,31 +179,9 @@ window.BERITA_JATIM = {
           "sumber": "Sports Mole"
         },
         {
-          "judul": "‘Nasty’: Celtic facing injury crisis ahead of Rangers clash as festive issues mount up",
-          "url": "https://www.scotsman.com/sport/football/celtic/latest-celtic-news/nasty-celtic-facing-injury-crisis-ahead-of-rangers-clash-as-festive-issues-mount-up-9527670",
-          "sumber": "The Scotsman"
-        }
-      ]
-    },
-    {
-      "kata": "tottenham",
-      "volume": "100+",
-      "tanggal": "2026-12-26T16:50:00.000Z",
-      "berita": [
-        {
-          "judul": "Tottenham Vs Bournemouth: Maddison Menangkan Spurs",
-          "url": "https://sport.detik.com/sepakbola/liga-inggris/d-8815053/tottenham-vs-bournemouth-maddison-menangkan-spurs",
-          "sumber": "detikSport"
-        },
-        {
-          "judul": "Saksikan Tottenham Hotspur vs AFC Bournemouth hari ini: Siapa yang menyiarkan pertandingan di TV dan lewat streaming langsung?",
-          "url": "https://www.goal.com/id/berita/saksikan-tottenham-hotspur-vs-afc-bournemouth-hari-ini-siapa-yang-menyiarkan-pertandingan-di-tv-dan-lewat-streaming-langsung/blt2292626925f5efb2",
-          "sumber": "Goal.com"
-        },
-        {
-          "judul": "Akhiri Tren Negatif, Tottenham Kalahkan Bournemouth 1-0",
-          "url": "https://www.beritasatu.com/sport/3051636/akhiri-tren-negatif-tottenham-kalahkan-bournemouth-1-0",
-          "sumber": "BeritaSatu.com"
+          "judul": "Injuries and dropped points spell frustration for Martin O’Neill",
+          "url": "https://www.irishnews.com/sport/soccer/injuries-and-dropped-points-spell-frustration-for-martin-oneill-2BJWENYGTNNF3EDKSHL3MFJ3DY/",
+          "sumber": "The Irish News"
         }
       ]
     },
@@ -217,9 +201,9 @@ window.BERITA_JATIM = {
           "sumber": "Sky Sports"
         },
         {
-          "judul": "Millwall boss Alex Neil delighted to see attacking duo in tandem after long wait",
-          "url": "https://www.essexcountynews.co.uk/sport/national/26848262.millwall-boss-alex-neil-delighted-see-attacking-duo-tandem-long-wait/",
-          "sumber": "www.essexcountynews.co.uk"
+          "judul": "【WATCH LIVE】Millwall vs Cardiff City Live Match – EFL Championship 2026",
+          "url": "https://steady.page/en/634bdbb7-36f0-4a64-942a-5ce36e5736e4/posts/c09105bf-2157-4d08-b196-c67fa058b28d",
+          "sumber": "Steady"
         }
       ]
     }
@@ -1992,6 +1976,34 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
+      "topik": "Bencana & cuaca",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "Limapagi",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9yUnhpMlBoSUJfRVhGNnNkRFA2UUs3MzRiZFJRY2gwcW9GYWcyRlY1aTdYcm9BTXN2OG05dmYxZnhBTVhVZHNCQnJUMEhXa1YwbEdEcjZPLVh6MEZ4Nk44QXd2NXh5UmJRb3Nhag?oc=5"
+        },
+        {
+          "sumber": "BeritaBojonegoro.com",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcEpBaW5ocVJsa2FnNmg3UTRfTUh3R295LW95cDlrM3pxY0xFNWNmR1MwbzlWelk5TlRzSjdJeE9uaVZxNFVuVnZRdmlWcFJLM0hlSlk3aWh2NDR5bWdxVUhXYmkzU3hBajJ5cEV5XzRFSHpJM0JhMl9ZbG15ZTlKRGdnRUFqYXNMYWtjTE5EeHl4dw?oc=5"
+        },
+        {
+          "sumber": "beritablora.com",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxORkJWQktFbTFJTENHQlplS0R6SHBjdVJvNUY0UnRGQjVqRmNhcFdQS0w5QWVUaGRGTFRWSjU1NDBqM0JBNklhWDVNb25LMmtwcUFDMFVTQjBVNDRUcG1wdEFQZWNFRnY2OFRTcUpJRVNQaDhYemhoczZMdl9kTXoyLVRVOFgxbUxYZEc4?oc=5"
+        }
+      ],
+      "dpc": [
+        "tbn",
+        "lmg",
+        "bjn"
+      ],
+      "judul": "BMKG Keluarkan Peringatan Cuaca Ekstrem di Bojonegoro, Tuban, dan Lamongan hingga 28 Desember 2026",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNVkhrUTRkRk1Bck4yaGJ6dGkycEl1X2JQYkhZOTFzZzA2MnRxOXZzckkxamVFb1Z1MERaODJxNlE3MUl2TFlvckJJdzRLWTBERk1LS1ZzQm11WmFCaVF2TGNRVHMtOWNYZlBoMUhvMmRKRERmUlc3MThJMGNtcUpJTjllTzkxTHpsQXVNUVpjMHE1SENkYXVEN01ZRFpXUERieXl0T0pmWUstQUIyX3VtdDIyM25LUERjak1EQlUtSGphaFQ5N3Rsb3FFVjBPRXJ2VVHSAdABQVVfeXFMTUxqRGZudUg5RkZxRk5zQXNsV3RWQ1hRWFhBTU1MeDVYaXRFbjIxUHdxQ3VwYWVWZTJvcFpnNkg3cFRnUERSa1FMb3kyQllleWZ4WDg4N09LLUxURVJIa2Nrb3NzYzJaRy15LXZVRUdGMzFEbGp6MUtMaDd6X2dYQ01UbFRZREg1Ykh3eHNvS1NhZUFpUVNyRmdmbjVYV2VuLTJURHBTaC1HbEJtbWRyUXV4QUt0cEFid3BleDJ6a29mZEw0SEUtSVZtdlVCWHRlQg?oc=5",
+      "tanggal": "2026-12-26T05:27:55.000Z",
+      "sumber": "iNews.ID",
+      "hot": false
+    },
+    {
       "topik": "Hukum & kriminal",
       "ringkasan": "",
       "lain": [
@@ -2013,6 +2025,30 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPam5ObmJ5TVkxSjRmNERIcVM5Y1dFTVpZUkUxN1JoLW1xSUR3WUUzZDFDWkowX3drWXBpbmdBT1UxdDNTUFVKY2N5cjFxcHJiNXpvRHlzSHluQXRIUXVISmxpWEdzWTREM1dXeGp4aU5ZcC1qTUtyd2V1cC1yUEQwbUVRY21ULUEyQ1RadFEzT2Z3VGlW0gGaAUFVX3lxTE5zbjEwdzZUN2k2Q0Z0dzFVVWl1WkJTMUpVbXRtaFBoVkp3Y2lhVFF4R1cwTUNmUlY1SWZFUTVNT25KV1NHdjNPMEh0YmJyS2VneWtueTN4NmN6WUhjeXEwTTQxY256UERab2UzMUs0aFEyZEt6alVmTnc5MVgwU0ZPVFo1R05VSDNYQTA3YnpuaDNQTHJ5WXpsbFE?oc=5",
       "tanggal": "2026-12-26T04:20:12.000Z",
       "sumber": "Antara News jatim",
+      "hot": false
+    },
+    {
+      "topik": "Bencana & cuaca",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "RRI.co.id",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNbV9ZVWFxVlNEZmdYR1IyM2cteFU1RkVGR0c4cUpFZnQ5WUYyUFpwbGRSY1VTcERBZi1PTXFZYVFTLXB5Zkp2YkFQNVBCdFdSZVlBOW9wRUFTUjYwZDh4aE9RSV9nSXlIdnltbG02WVB6cWpGSk03TUNtUzhPZ3BVLUdwaU9GaUJMaWd5TF9Eb0NYX1gwMEVRSm0tQXlqTUl3elBQNlYwQm9Mal84RUYxaURURFdGVlI0Vms5ajlB?oc=5"
+        },
+        {
+          "sumber": "Radar Malang",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNRWpmM1hQampianFZY1R0X01pLWdWSU5hRXdnWjhIbkY1WjlYTzhMVFJYd2ZxLVVEUm5kZjFJWGEwc3FoSFpsT0FLZks5d3JLOFB2Tzk2ci1HTUEwVlJzMURDNFZYd3UxR2RSRHJlWTdOZjZsMzhMR1Q2V290TVowX0JOb0c1N085Nk5VN3dORmVZRUJVTUhQb2dmZG9oWF9SazNuX0dSQnVYTVp6UE40M0VsdHliQWZ2TEVBZXdrd1l5U2tMa240QVBhdm1kRDQ30gHWAUFVX3lxTE1aT2E1dU82OVFzVHlfakw4Sjl1S015M3c3MEFhT2VHbWNhdE9hakx1VTZHQ3dTUVMtNEI0Ukw5X3FqcjUxQVl4R2k2QTZMVlpPQjFqNU1oNW1qSDlqT2hQSWJmdVUwdjV1dUN2YW9HSDhUcEwzN0JWeGJaR3o2dV9JVlRvSmFzenVEZ0RLbEptNUtpeWhkZDNUTkdZdzRoRFR2aElQV2xLZDJGMVNJSXBBYThWQnJhS2ljQlE2VVFPVlFKUTNJLUh6dHNaOE5NRVF3d2xsYUE?oc=5"
+        },
+        {
+          "sumber": "Suara Desa",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOZjhrQWlnbkVpRE1JQWNLTUdUczFia0JEcHg2TkEtWkV2ZEsyM2tNbzhlOXpNQ2trbEl6TllySWZ4UjNlaERLd3gtc0VqRmdjdHVzQW13WHpvTE9MRW4yVldqeFU4aV9vZElNTTA3aXVpVVFUVGNkUVQwVUV5akJxTzdldEdUd3MwdWladHhzSVU3RWZXNFp5UW5tRHdiZk1VdUx5MldUc3ZzOGVuSkZ1MzNLaVlhN2RuUk5uU0d4dlJTeWtNUG04MGtvaWlzV2ZHTndrMktn?oc=5"
+        }
+      ],
+      "dpc": [],
+      "judul": "Cuaca Jatim di Hari Natal 25 Desember, 24 Daerah Berpotensi Hujan Ringan",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNN3RMVTgzbDZMMEZQQndsU1l2VHZhQXZ5cnA3NXM3NWN6Nk5UelhZUTkxc29GM052NEZWWHRQS2NhS1NHcEZCNlNzY2l3YkhaOVRGNmt2X1gtV0tiN0VKMkVLWFhyNGswSldXNWdlWFNfSEVlX2RSSmFIQW1zQjJMNk5KelRXcDh5YTBTY0JSZVJlYzd6TUdiLUo0RS1uMzhndVhlQnJhamdsR0dZdzY1RGdSWTBwNWfSAbwBQVVfeXFMT0pKZDBVNmRBNTczcDN5WF9QOEZRSC1veTBGVm5YRE93QzI3c2Nzd1BrMTNYUGNqdjNMak9TalVJTk9fbDRhY1pXMW5YU0QzMngyX05ORHRrV2xXWHNxMWRwQ3U3SFNNN1JFZjJoLVhldzJmelhCTzF3dHVqRG5JZFZqMTZZM3M4aUwyWnV3cEZET3VaTUI1em9PUU5Wc3AzSkN6aHBwaDBPXzY0V1V0SmRDa1VLcGxBRTVicUM?oc=5",
+      "tanggal": "2026-12-24T18:00:10.000Z",
+      "sumber": "detikcom",
       "hot": false
     },
     {
@@ -2706,26 +2742,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxNMEZKLXBFOU15XzhKZjhmZEg5cDNjX0ZMbXgzX05FRGtNUW9xY3RueGdWQkZ5OWpJS2d6YTVyaHY5U3VGblVRU2Vwc0VTdVd4bjRPNlVQM3hqbTBJblBDR0p2akJiSVRSdk9FN1NJbkJxVWhtOGt3WXpBWExKREVIMUtoX0NOYXRfV3VmSTNHbHFScWFEWlRqd2w4UXhXdXZ1SWgtS1c5VWlYTDhhLWNGZXZmTjhMM0JjN0ZUWkNFU2FVaExGZHZwTFEwY3drUTFSc0ZFS19IckVCWC00a0lDU2NfaVpJYldxZGZXTUU4cFJpZklYUm9kSTE5RzNmdXhTVWhoMVRubDZqbjlyYlNfU2p5M19mOGxFQmFadnFncTFpbzk1dFd3aGZNOHFOLWRfWTFvdW9FVFVyV0djRGVfMHFnc1NGLUE2WVYxeHNjaHNWNVFHWGhxaFFBSFgySlRkTDdpNXdWYUR5VkpN?oc=5",
       "tanggal": "2026-12-24T22:27:17.000Z",
       "sumber": "Databoks",
-      "hot": false
-    },
-    {
-      "topik": "Bencana & cuaca",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "RRI.co.id",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNbV9ZVWFxVlNEZmdYR1IyM2cteFU1RkVGR0c4cUpFZnQ5WUYyUFpwbGRSY1VTcERBZi1PTXFZYVFTLXB5Zkp2YkFQNVBCdFdSZVlBOW9wRUFTUjYwZDh4aE9RSV9nSXlIdnltbG02WVB6cWpGSk03TUNtUzhPZ3BVLUdwaU9GaUJMaWd5TF9Eb0NYX1gwMEVRSm0tQXlqTUl3elBQNlYwQm9Mal84RUYxaURURFdGVlI0Vms5ajlB?oc=5"
-        },
-        {
-          "sumber": "Radar Malang",
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNRWpmM1hQampianFZY1R0X01pLWdWSU5hRXdnWjhIbkY1WjlYTzhMVFJYd2ZxLVVEUm5kZjFJWGEwc3FoSFpsT0FLZks5d3JLOFB2Tzk2ci1HTUEwVlJzMURDNFZYd3UxR2RSRHJlWTdOZjZsMzhMR1Q2V290TVowX0JOb0c1N085Nk5VN3dORmVZRUJVTUhQb2dmZG9oWF9SazNuX0dSQnVYTVp6UE40M0VsdHliQWZ2TEVBZXdrd1l5U2tMa240QVBhdm1kRDQ30gHWAUFVX3lxTE1aT2E1dU82OVFzVHlfakw4Sjl1S015M3c3MEFhT2VHbWNhdE9hakx1VTZHQ3dTUVMtNEI0Ukw5X3FqcjUxQVl4R2k2QTZMVlpPQjFqNU1oNW1qSDlqT2hQSWJmdVUwdjV1dUN2YW9HSDhUcEwzN0JWeGJaR3o2dV9JVlRvSmFzenVEZ0RLbEptNUtpeWhkZDNUTkdZdzRoRFR2aElQV2xLZDJGMVNJSXBBYThWQnJhS2ljQlE2VVFPVlFKUTNJLUh6dHNaOE5NRVF3d2xsYUE?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "Cuaca Jatim di Hari Natal 25 Desember, 24 Daerah Berpotensi Hujan Ringan",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNN3RMVTgzbDZMMEZQQndsU1l2VHZhQXZ5cnA3NXM3NWN6Nk5UelhZUTkxc29GM052NEZWWHRQS2NhS1NHcEZCNlNzY2l3YkhaOVRGNmt2X1gtV0tiN0VKMkVLWFhyNGswSldXNWdlWFNfSEVlX2RSSmFIQW1zQjJMNk5KelRXcDh5YTBTY0JSZVJlYzd6TUdiLUo0RS1uMzhndVhlQnJhamdsR0dZdzY1RGdSWTBwNWfSAbwBQVVfeXFMT0pKZDBVNmRBNTczcDN5WF9QOEZRSC1veTBGVm5YRE93QzI3c2Nzd1BrMTNYUGNqdjNMak9TalVJTk9fbDRhY1pXMW5YU0QzMngyX05ORHRrV2xXWHNxMWRwQ3U3SFNNN1JFZjJoLVhldzJmelhCTzF3dHVqRG5JZFZqMTZZM3M4aUwyWnV3cEZET3VaTUI1em9PUU5Wc3AzSkN6aHBwaDBPXzY0V1V0SmRDa1VLcGxBRTVicUM?oc=5",
-      "tanggal": "2026-12-24T18:00:10.000Z",
-      "sumber": "detikcom",
       "hot": false
     },
     {
@@ -3784,26 +3800,6 @@ window.BERITA_JATIM = {
       "ringkasan": "",
       "lain": [
         {
-          "sumber": "Limapagi",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9yUnhpMlBoSUJfRVhGNnNkRFA2UUs3MzRiZFJRY2gwcW9GYWcyRlY1aTdYcm9BTXN2OG05dmYxZnhBTVhVZHNCQnJUMEhXa1YwbEdEcjZPLVh6MEZ4Nk44QXd2NXh5UmJRb3Nhag?oc=5"
-        }
-      ],
-      "dpc": [
-        "tbn",
-        "lmg",
-        "bjn"
-      ],
-      "judul": "BMKG Keluarkan Peringatan Cuaca Ekstrem di Bojonegoro, Tuban, dan Lamongan hingga 28 Desember 2026",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNVkhrUTRkRk1Bck4yaGJ6dGkycEl1X2JQYkhZOTFzZzA2MnRxOXZzckkxamVFb1Z1MERaODJxNlE3MUl2TFlvckJJdzRLWTBERk1LS1ZzQm11WmFCaVF2TGNRVHMtOWNYZlBoMUhvMmRKRERmUlc3MThJMGNtcUpJTjllTzkxTHpsQXVNUVpjMHE1SENkYXVEN01ZRFpXUERieXl0T0pmWUstQUIyX3VtdDIyM25LUERjak1EQlUtSGphaFQ5N3Rsb3FFVjBPRXJ2VVHSAdABQVVfeXFMTUxqRGZudUg5RkZxRk5zQXNsV3RWQ1hRWFhBTU1MeDVYaXRFbjIxUHdxQ3VwYWVWZTJvcFpnNkg3cFRnUERSa1FMb3kyQllleWZ4WDg4N09LLUxURVJIa2Nrb3NzYzJaRy15LXZVRUdGMzFEbGp6MUtMaDd6X2dYQ01UbFRZREg1Ykh3eHNvS1NhZUFpUVNyRmdmbjVYV2VuLTJURHBTaC1HbEJtbWRyUXV4QUt0cEFid3BleDJ6a29mZEw0SEUtSVZtdlVCWHRlQg?oc=5",
-      "tanggal": "2026-12-26T05:27:55.000Z",
-      "sumber": "iNews.ID",
-      "hot": false
-    },
-    {
-      "topik": "Bencana & cuaca",
-      "ringkasan": "",
-      "lain": [
-        {
           "sumber": "Antara News jatim",
           "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWGt4cE1PY2Vrb0RzWmJKZjhlZDM0MWxObFNsX2xnRXVqcXBmUkJOU05fXzdOYkhDWnVEZTg1MWoyUFpNQm40Xy03eUJJdVotb2dBRXU2WG1mVk9KakhybWNGdURCVVBzcUYxMmZHa1dMV3hDdGVOYjExdXZEM2FRVHg0SmdfVGN2NFJEMjZrWnJqMmxsTEFPR2kyZTYyUDNLbnAzalZoU2NUckJMdjhTa2FR0gG3AUFVX3lxTE13bkUyWXFic0x6REZUdzJRbWZOaWZZN0JVNnNJNU5MaTRsU19lazVRdkNBWU1HMGZ4eFFMSG8xZkVjWUk1cVdHNmRwOXk4bVAwOHo4N2hHTzdlSHlCMnlrU0FZZThfOURFZnc3ZmJWUzNPdG5CT1FmdTVhdUtYQXdWNmhIMWdwX25wN3RTdFQ0SWdWSmtwZTNQMDcxTlAwTXpvX25EdldIR3dGVWZ2THBWUk00N2JoNA?oc=5"
         }
@@ -4197,6 +4193,22 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
+      "topik": "Bencana & cuaca",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "Deliknews.com",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOOUhpMzRhX1E2dDhUQm9YcXNrMGUwcGtfQXhsU3hyZGdTbVEtdEhhNkRMankwQXIxT1JFalV1SFRBcW5wMDJnNHNHbERKY0Y3Z29ZY3NGVENMY2k3ZkFIYUFKekRBZW5ZX21XcVZQX2VtQmxOVkkyQUx5eTdMM3VyMEphbmlob0daMGdiV3dqUzNuVU51LXFid1ptNG44aWFsZ0lLZDRB?oc=5"
+        }
+      ],
+      "dpc": [],
+      "judul": "Operasi Lilin Semeru 2026, 420 Ribu Kendaraan Melintasi Tol di Jatim",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVGNucDFDbFJ2ZTB1RUFQQm5vdW1IMHVJeUpfeWxZdmcxdUNkMXptYkJGbDg1a29PaTBYclV5TmdaMWJ3Z2d5ZHZqV2tPd2oyRDZuVUtkRW9OWnJzQ2lSdmtzZEcwSWc2eTFfTkpWdG95X1ZZcnJDX0lQZUFleUxncXpGMXFBa0FuTXZqOXktazVuWUxUQzlYa09hVjR5YnVzcUF6TWhrR2zSAacBQVVfeXFMTWgzZzBrYkZBYndWbmJiTGp5V25OZUoxaWhKVTF3M1BoV0txdHZnV0FWblo4YWItN3hCRHBlWGxhN19hT1Z5aXRmdGpzWkN5S2Jvc1I4OUZiNXo2Z3Q4b0U0LU5WRV9hcGEwOVVycEQ4OW5OU0RqbmFTaURMaTdqdnR0U0gzb0VrTVZxTEJPZXNBUmJyNFVHc1JlbDhVVkl4Vy1IOU9XWGs?oc=5",
+      "tanggal": "2026-12-25T03:27:22.000Z",
+      "sumber": "iNews.ID",
+      "hot": false
+    },
+    {
       "topik": "Umum",
       "ringkasan": "",
       "lain": [
@@ -4212,22 +4224,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQT2I1MlNUX3F5SGVmOE5VeVRXVHkyMWlTZTczOUpqOVdEX1NkZ1M4eXJna2p6OFBvY3ZrS2QtWjZKWHlLbnhfV3gyQUxiaWhIVGpzVTN5cVRjMVVHQkFQWEVxTU12ZnVFVHh4V1p4X3hzeW9jUlpsRllyeVJNMVViZ0dOMEJSamRJVHZKbTd2U3BYOFZ5QjR2Q3JSSTB2bUJTbExVVnVSOG9MTFpJZHo4ekxOeHrSAboBQVVfeXFMTl8zWC1BU1JuTnkyclBFbl94NUgydHpoQXRUb0c1ZG9pQXFybmJZOHp1YThFY2t4OWFhSUVkYjFSeDlrcS1fWWN6c0JCU3NCeVdaOVd0b3FGWWVIcGpidlJIYzZ2OWg0Mkp2RndGdHpXVmZpWmhxNUROQ2RKMWZYczhhc1pSSnpQalVYTU1HWF9lM3ZZenI5cHQyQWVMSWJLcGs0UDVoT1pCQTNjZThBMmtqb2taNVNLTDdB?oc=5",
       "tanggal": "2026-12-25T02:00:20.000Z",
       "sumber": "detikcom",
-      "hot": false
-    },
-    {
-      "topik": "Pemerintahan",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Akurat Jatim",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTTZEdW9wT1A3ZWFxOHA4TjZlNDJiMFZFaUlfT3lHektmYlZfc2wtX0h0QlRZV1BQUUJSQjhkNTVVTFlraGstSlJvLWpKREdUeFFtOTlZVkxiUldCUE9BRkVERjR5U0lEVWIxelMtalk4bDF1WUROejNDdEp4N1JrNFNVekwycUh4Uzd5R2VNS2NLaWRIbVpRalNONDlnM1J6cTU2VU16MGNaREZSVVI0?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "Tertabrak Bus, Brigpol Laila Eks Sekpri Gubernur Jatim Khofifah Meninggal Dunia",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPemVlSkl1dFlUMncwcW0tMmM3RWwtekN4LUZueTZ1LXpqU0pMcXJONWxpNHd4SE5jbVRyOG1rOE1DU2g1dHNpdVhKd3g3N1oyMnFGelFsNkpKOU1yT2hWVEFDTDcwZnlpejlzZGFFS3hKeHVSRUpBNXE0REhhazR0ZC0yRksxT0JWYjhHaEJGRVhld2pwTzhSWWIyTHNjTzBHcmhfMVJWbXQzcC02SWpB0gG0AUFVX3lxTE9VMUY5aHp2aHhVTUJTckhYMDZIajlKTjk1RXB2aVc3T0lPa0puVkJqMlpqYWd6dmdEN0RSS01aMFJabWNmVTVUeFAxSGlLeGt3Qi13cm5jdmk0Y2g0cGRyRHREdGhqOER5azZHVUsyXzQzMF8wX1k3QS1FeFg0UXBLUWoycVRNbEZxQjc3VEJlUnpsQTJtT2dxRU1vc3Qwcjk2SUFQZThPWjNyMmVkYXFzb0tKMw?oc=5",
-      "tanggal": "2026-12-25T00:00:00.000Z",
-      "sumber": "jatimnow.com",
       "hot": false
     }
   ]
