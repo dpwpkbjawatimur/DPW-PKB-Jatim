@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-26T04:39:30.329Z",
+  "diperbarui": "2026-12-26T05:33:36.121Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
@@ -13,6 +13,19 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPMTMweVVvV082b2ducWluSjU1NWplNnN1bU9uZFJGUUxXMUtWNW9yckNINURJX2t2ZHd6N2hGUnJuNzZSODhuTVY5SmV6WXV3X2ZlblBnblhOcXplbmxTeUFRS19DcjlqLXR1NmRKZ0VmNVdqTjdWRVFVeG5CX1lvWXJDRG9tcXVTQ3kzZk4ybERQWHlrbGtKTmxxQUpQN3o5ZlZjZFI3d0ZjbWUxTnptbUt4V3NtUDVQclHSAb8BQVVfeXFMUHZDZ282T0p0VmQwWUNYcU1jTHhiMVVCem1sbE1SVG90SE9VOWJfYWlEQm5pXzhaclRMcmlGN3luTTBjTWZ4MmYwQTJDeFAxVUFvSk5oOFlBUXJmd05qOGNuX2tHeDdqSVJUNzRyMWpsMUcyWmFXRFhkLTcySjZrUUNlY3hadmxaNl9oOTFoeFc5MktOWmplVTV5ZmY2OU9Lb3BzOGdjckwtdTE5d21wVV9xdlF2NkRRY1ZSWllkTms?oc=5",
       "tanggal": "2026-12-26T03:40:21.000Z",
       "sumber": "GenPI.co"
+    },
+    {
+      "cakupan": "Jatim",
+      "topik": "Ekonomi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [
+        "sit"
+      ],
+      "judul": "Perkuat Ekonomi Rakyat, Nasim Khan Buka Akses Digital dan Permodalan bagi UMKM Situbondo",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNOTlVVEVJRXU2UXV2Tlc1eU1WVk13a3RXdEdMRndsZjNYRzRRUENoNDhsWUtrOGpLT0hwemtYVmQwMnZXQkI1OUMwTVRPaHpyakxZLVNFSENhdjI0WnY5Rnd4M0lvYmFCcEJ4TEpvcVN2Z2xKLXVSWFBKaHFFU01XYm5Bb0hjS1hzdEU5MGc4d2pTcXozY3ZLTTdfN0c4MDZ4OERsMGdEdXF0eXlDYklkNQ?oc=5",
+      "tanggal": "2026-12-26T03:39:00.000Z",
+      "sumber": "Beritalima.com"
     },
     {
       "cakupan": "Jatim",
@@ -233,6 +246,17 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQU3NReTU5YWdUaUdlZzRqLVVGUWE2VTM4Y01kRzFDMXFZU1ltOGxsODA5MThwQXVjRkhfNjRveUhNVHhGMUVxd0JyZmtjYnB4Ynd4ZUx4ZW5rUWhlZTM4eGFyOXZfSHNMalAzdU9XZ2Z5Y05Ya0xyaVZucjJmbEhFMVJpbkJLdEtaS2FOdXVOSGwxbk5Kd2FOTk1KT2pkLWhvQWxTbllXYm0zNWs2YjkzMlZDa3dPVlhiN05YSkJINmjSAcYBQVVfeXFMTUh3LWN6RDZINFdjalJJZW80cGJmdnBkWTVjMjhyOFFob1pIbVJDVFIzbGxLTlJLVnFoTVY2UEZYR1NzRzRoZkk3MUg0RjBiOFZSY196NEg0UW9Hd2dEeS0yRW1vOER2OXE5TzhqS1hrdTVsZlVjYkdDTHZwSVFvTzc3bEFRdXFzM3dURTRqMm1iZHZGQWsxTE5BdHdlNFlYbDVMOTVsdXpDZllpN0lWdUN2OHlqSVQ3N2EwNG5MNm12a1NEV0VR?oc=5",
       "tanggal": "2026-12-24T10:01:18.000Z",
       "sumber": "Radar Solo"
+    },
+    {
+      "cakupan": "Nasional",
+      "topik": "Pendidikan",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Foto : Cak Imin Minta Koperasi Pesantren Dibuka untuk Publik agar Tak Bangkrut",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNYXF1bjg1dERXZ1dFaldqRGNqZWFXTFRlMG4yS0xkWUdZaVhuTVBNLUFVRE5ZM3ZUaGVVeXRRaDhiUmEwZVI0RnZsVXRVSHdfVzVjbzVOdUh5cGJ5Y2FSLUVXOWVINXpJdnd2WjlrTlBJVlBxaTdLcm9MUHhUb0haQ01ZM2pfaGZucUxYNmw0cEEyNzZIN0lNV0d0c2tWdV9WRjhCTXF2Z05kUW5OV0JVLUI0dDlGLXdKUDNES2o3NHBMUm8?oc=5",
+      "tanggal": "2026-12-24T09:54:58.000Z",
+      "sumber": "Kompas.com"
     },
     {
       "cakupan": "Luar Jatim",
