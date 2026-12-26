@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-26T00:40:56.751Z",
+  "diperbarui": "2026-12-26T01:50:32.759Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
@@ -2608,17 +2608,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOSjVKTWNOV0ZuYkFlamlGVTVod082eE13eE5RdUZudnhTdjVfNFpZMUNONFJvdllEeGtIU09hUENfY185SzExbXhSaE9LeWFuckhRR2EyY00ybERjd05RT3ZPR0RPY244SjlIajZiY0drNjE2c2c0Qmk5X1E5bjVHWVU4d2R3Y1duV0N3UFEyb1JGZ3J2QUtUOUVKZGR3dDFmLVFSUXAxeW1vOTU0T01aU2hYX1F2Sy1s0gG-AUFVX3lxTE9VYWlCOHhvU1R1cVVSTTd1b01LbVR0cC1fNV9MQmlqbGp2LWNKMUw4TC1Cbmk2Ynh3dUN5UzQ3NHpQS2lEQm9IZ3I0RnZnRHk4ZVI1ZzRrUU1KUmd5Z01oNnI0c2dMX21DT0RCYXBJdnZ6UGREV1dNc0JhREdUcXpISDJ0b2Z3cWJpcGx4ajUtS1kwZVU5Z0xxNWhtTnNWUUNRYjBSZ2pJUENlMFFlbkdvZkxkRjZ2MWRuNzJ6Qnc?oc=5",
       "tanggal": "2026-12-19T01:59:42.000Z",
       "sumber": "detikNews"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Legislasi",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Anggota DPRD Indramayu Kiki Arindi dan PAC PKB Jatibarang Kawal Kasus KDRT di Widasari",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNS2Fla3lWOWUwZXpyN2pjNUtxc1VXaDI1d0NpcjlXQjNuNkQ2Ull3SXhNME5KQURnS0xNdGxudmhBT0JVZHE4NFBkWTFoOS1sZGVubmxfM1F6blpkXzVpeEgwLU5Pb3ZBT1AxTDF6c0kxcTMyYUduRWNGX1VaVVA0RXAwLTlXSGV3enNjMEt4YUJ6U0RkWEFGUm4zWm1LcWQtYVpzRi1NaEEtYUtwTkRMbURWeFNYSm8?oc=5",
-      "tanggal": "2026-12-19T00:55:55.000Z",
-      "sumber": "medianasional.id"
     }
   ]
 };
