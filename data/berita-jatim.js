@@ -1,8 +1,30 @@
 // Ditulis otomatis oleh scripts/update-berita-jatim.mjs.
 window.BERITA_JATIM = {
-  "diperbarui": "2026-12-26T22:58:25.633Z",
+  "diperbarui": "2026-12-26T23:27:45.984Z",
   "metode": "Google News RSS + Google Trends (Jawa Timur) otomatis",
   "tren": [
+    {
+      "kata": "klasemen newcastle vs man city",
+      "volume": "5000+",
+      "tanggal": "2026-12-26T22:10:00.000Z",
+      "berita": [
+        {
+          "judul": "Newcastle Vs Man City: The Citizens Menang 2-1, Donnarumma Blunder Lagi",
+          "url": "https://sport.detik.com/sepakbola/liga-inggris/d-8815116/newcastle-vs-man-city-the-citizens-menang-2-1-donnarumma-blunder-lagi",
+          "sumber": "detikSport"
+        },
+        {
+          "judul": "Newcastle vs Man City, Riwayat Buruk Laga Natal Bayangi The Magpies",
+          "url": "https://www.beritasatu.com/sport/3051638/newcastle-vs-man-city-riwayat-buruk-laga-natal-bayangi-the-magpies",
+          "sumber": "BeritaSatu.com"
+        },
+        {
+          "judul": "Jadwal Liga Inggris Malam Ini: Liverpool dan Manchester City, Main, Cek Jam Kick Off - Suara Merdeka",
+          "url": "https://www.suaramerdeka.com/bola/0418090945/jadwal-liga-inggris-malam-ini-liverpool-dan-manchester-city-main-cek-jam-kick-off",
+          "sumber": "Suara Merdeka"
+        }
+      ]
+    },
     {
       "kata": "newcastle vs man city",
       "volume": "5000+",
@@ -14,7 +36,7 @@ window.BERITA_JATIM = {
           "sumber": "BBC"
         },
         {
-          "judul": "Newcastle United v Manchester City: Premier League – live",
+          "judul": "Newcastle United 1-2 Manchester City: Premier League – as it happened",
           "url": "https://www.theguardian.com/football/live/2026/dec/26/newcastle-united-v-manchester-city-premier-league-live",
           "sumber": "The Guardian"
         },
@@ -26,74 +48,8 @@ window.BERITA_JATIM = {
       ]
     },
     {
-      "kata": "hull city vs liverpool",
-      "volume": "5000+",
-      "tanggal": "2026-12-26T16:40:00.000Z",
-      "berita": [
-        {
-          "judul": "Hull Vs Liverpool: The Reds Diredam The Tigers",
-          "url": "https://sport.detik.com/sepakbola/liga-inggris/d-8815092/hull-vs-liverpool-the-reds-diredam-the-tigers",
-          "sumber": "detikSport"
-        },
-        {
-          "judul": "Saksikan Hull City vs Liverpool langsung hari ini: Siapa yang menayangkan laga di TV dan streaming?",
-          "url": "https://www.goal.com/id/berita/saksikan-hull-city-vs-liverpool-langsung-hari-ini-siapa-yang-menayangkan-laga-di-tv-dan-streaming/blt4fe75a625a99e542",
-          "sumber": "Goal.com"
-        },
-        {
-          "judul": "Hull City Vs Liverpool: Inkonsistensi The Reds Diuji Rekor Kandang The Tigers",
-          "url": "https://bola.kompas.com/read/2026/12/26/06420318/hull-city-vs-liverpool-inkonsistensi-the-reds-diuji-rekor-kandang-the-tigers?page=all",
-          "sumber": "Kompas.com"
-        }
-      ]
-    },
-    {
-      "kata": "klasemen newcastle vs man city",
-      "volume": "2000+",
-      "tanggal": "2026-12-26T22:10:00.000Z",
-      "berita": [
-        {
-          "judul": "Newcastle Vs Man City: The Citizens Menang 2-1, Donnarumma Blunder Lagi",
-          "url": "https://sport.detik.com/sepakbola/liga-inggris/d-8815116/newcastle-vs-man-city-the-citizens-menang-2-1-donnarumma-blunder-lagi",
-          "sumber": "detikSport"
-        },
-        {
-          "judul": "Hasil Liga Inggris: Manchester City Bungkam Newcastle United 2-1",
-          "url": "https://www.beritasatu.com/sport/3051662/hasil-liga-inggris-manchester-city-bungkam-newcastle-united-2-1",
-          "sumber": "BeritaSatu.com"
-        },
-        {
-          "judul": "Prediksi Skor Newcastle vs Man City: The Citizens Incar Kemenangan Ketiga Beruntun - harian.disway.id",
-          "url": "https://harian.disway.id/read/986575/prediksi-skor-newcastle-vs-man-city-the-citizens-incar-kemenangan-ketiga-beruntun/30",
-          "sumber": "HARIAN DISWAY"
-        }
-      ]
-    },
-    {
-      "kata": "hull vs liverpool",
-      "volume": "1000+",
-      "tanggal": "2026-12-26T17:20:00.000Z",
-      "berita": [
-        {
-          "judul": "Andoni Iraola explains Barcola, Gakpo and Van Dijk absences at Hull City",
-          "url": "https://www.liverpoolfc.com/news/andoni-iraola-explains-barcola-gakpo-and-van-dijk-absences-at-hull-city",
-          "sumber": "Liverpool FC"
-        },
-        {
-          "judul": "Hull 1-1 Liverpool: How the players rated",
-          "url": "https://www.bbc.com/sport/football/articles/cm7886yxy2qpo",
-          "sumber": "BBC"
-        },
-        {
-          "judul": "Liverpool’s Iraola left fuming as Egan earns Hull point with controversial goal",
-          "url": "https://www.theguardian.com/football/2026/dec/26/hull-liverpool-premier-league-match-report",
-          "sumber": "The Guardian"
-        }
-      ]
-    },
-    {
       "kata": "jadwal salat",
-      "volume": "500+",
+      "volume": "200+",
       "tanggal": "2026-12-26T20:40:00.000Z",
       "berita": [
         {
@@ -110,28 +66,6 @@ window.BERITA_JATIM = {
           "judul": "Jakarta Tetapkan Jadwal Salat dan Imsak 25 Desember 2026",
           "url": "https://peradaban.id/jadwal-salat-jakarta-desember-2026",
           "sumber": "Peradaban.id"
-        }
-      ]
-    },
-    {
-      "kata": "krisis",
-      "volume": "200+",
-      "tanggal": "2026-12-26T22:00:00.000Z",
-      "berita": [
-        {
-          "judul": "Siap-Siap Dihantam Krisis, Warga Ramai-Ramai Borong Komputer",
-          "url": "https://www.cnbcindonesia.com/tech/20261223150904-37-796824/siap-siap-dihantam-krisis-warga-ramai-ramai-borong-komputer",
-          "sumber": "CNBC Indonesia"
-        },
-        {
-          "judul": "Kabar Baik Buat Perakit PC! Harga RAM & SSD Diprediksi Mulai \"Mendingan\" di Akhir 2027",
-          "url": "https://winpoin.com/kabar-baik-buat-perakit-pc-harga-ram-ssd-diprediksi-mulai-mendingan-di-akhir-2027/",
-          "sumber": "WinPoin"
-        },
-        {
-          "judul": "Harga Laptop 2026 Naik Imbas Krisis Memori AI, Beban Pelajar dan Pekerja Meningkat",
-          "url": "https://journalarta.com/news/2026/12/25/harga-laptop-2026-naik-imbas-krisis-memori-ai-beban-pelajar-dan-pekerja-meningkat/",
-          "sumber": "JournalArta"
         }
       ]
     },
@@ -173,31 +107,97 @@ window.BERITA_JATIM = {
           "sumber": "Kompas.com"
         },
         {
-          "judul": "Video: Kemenkes Rilis Kiat Sehat Nonton Konser BTS di GBK, Simak 3 Tahapannya!",
-          "url": "https://health.detik.com/detiktv/d-8814591/video-kemenkes-rilis-kiat-sehat-nonton-konser-bts-di-gbk-simak-3-tahapannya",
-          "sumber": "detikHealth"
+          "judul": "\"If I Ruled the World\" dan \"Save Me\" jadi lagu kejutan BTS hari ke-1",
+          "url": "https://bali.antaranews.com/berita/422585/if-i-ruled-the-world-dan-save-me-jadi-lagu-kejutan-bts-hari-ke-1",
+          "sumber": "ANTARA News Bali"
         }
       ]
     },
     {
-      "kata": "brentford",
-      "volume": "200+",
-      "tanggal": "2026-12-26T16:00:00.000Z",
+      "kata": "chelsea f.c.",
+      "volume": "100+",
+      "tanggal": "2026-12-26T22:10:00.000Z",
       "berita": [
         {
-          "judul": "Confirmed Ipswich v Brentford team news: Balcombe makes Premier League debut",
-          "url": "https://www.brentfordfc.com/en/news/confirmed-ipswich-town-v-brentford-team-news-balcombe-premier-league-debut",
-          "sumber": "Brentford FC"
+          "judul": "Xabi Alonso confirms Chelsea team news for Coventry | News | Official Site",
+          "url": "https://www.chelseafc.com/en/news/article/xabi-alonso-confirms-chelsea-team-news-for-coventry",
+          "sumber": "Chelsea Football Club"
         },
         {
-          "judul": "Premier League goalkeeper, 27, makes league debut 19 YEARS after joining club",
-          "url": "https://www.thesun.ie/sport/18120199/brentford-goalkeeper-makes-ellery-balcombe-league-debut-19-years/",
-          "sumber": "The Irish Sun"
+          "judul": "Xabi Alonso gives update on Joao Pedro as Chelsea fans pray striker can start against Coventry",
+          "url": "https://www.talkchelsea.net/news/xabi-alonso-joao-pedro-injury-update/",
+          "sumber": "Talk Chelsea"
         },
         {
-          "judul": "Brentford will be without a star man at Town on Boxing Day after red card",
-          "url": "https://www.eadt.co.uk/sport/26839992.ipswich-town-v-brentford---bees-star-caoimhn-kelleher-miss-clash/",
-          "sumber": "East Anglian Daily Times"
+          "judul": "Chelsea Team News at Coventry City: Reece James, Jorrel Hato, Levi Colwill, Jamie Gittens",
+          "url": "https://www.thesportsbank.net/football/chelsea/james-hato-colwill/",
+          "sumber": "The Sports Bank"
+        }
+      ]
+    },
+    {
+      "kata": "krisis",
+      "volume": "100+",
+      "tanggal": "2026-12-26T22:00:00.000Z",
+      "berita": [
+        {
+          "judul": "Krisis Energi Berlanjut, Kantor dan Pusat Layanan di Iran Tutup Total Besok",
+          "url": "https://news.detik.com/internasional/d-8808349/krisis-energi-berlanjut-kantor-dan-pusat-layanan-di-iran-tutup-total-besok",
+          "sumber": "detikNews"
+        },
+        {
+          "judul": "Menkeu AS Ejek Iran Hemat Listrik & BBM: Selamat Libur Nasional",
+          "url": "https://www.cnnindonesia.com/internasional/20261223105330-134-1442168/menkeu-as-ejek-iran-hemat-listrik-bbm-selamat-libur-nasional",
+          "sumber": "CNN Indonesia"
+        },
+        {
+          "judul": "Iran Tutup Kantor Pemerintahan Nasional untuk Menghemat Energi",
+          "url": "https://www.beritasatu.com/internasional/3050229/iran-tutup-kantor-pemerintahan-nasional-untuk-menghemat-energi",
+          "sumber": "BeritaSatu.com"
+        }
+      ]
+    },
+    {
+      "kata": "subuh hari ini",
+      "volume": "100+",
+      "tanggal": "2026-12-26T20:40:00.000Z",
+      "berita": [
+        {
+          "judul": "Jadwal Sholat di Bandung Hari Ini, Minggu 27 Desember 2026",
+          "url": "https://www.detik.com/jabar/jabar-gaskeun/d-8814142/jadwal-sholat-di-bandung-hari-ini-minggu-27-desember-2026",
+          "sumber": "detikcom"
+        },
+        {
+          "judul": "Kemenag Jadi Acuan Jadwal Salat Bandung 27 Desember 2026",
+          "url": "https://bsinews.id/jadwal-salat-bandung-desember-2026",
+          "sumber": "bsinews.id"
+        },
+        {
+          "judul": "Waktu Sholat Bandung Jumat, 25 Desember 2026",
+          "url": "https://rri.co.id/bandung/berita-lain/3008119/waktu-sholat-bandung-jumat-25-desember-2026",
+          "sumber": "RRI.co.id"
+        }
+      ]
+    },
+    {
+      "kata": "liverpool f.c.",
+      "volume": "100+",
+      "tanggal": "2026-12-26T18:20:00.000Z",
+      "berita": [
+        {
+          "judul": "Andoni Iraola explains Barcola, Gakpo and Van Dijk absences at Hull City",
+          "url": "https://www.liverpoolfc.com/news/andoni-iraola-explains-barcola-gakpo-and-van-dijk-absences-at-hull-city",
+          "sumber": "Liverpool FC"
+        },
+        {
+          "judul": "Hull 1-1 Liverpool: How the players rated",
+          "url": "https://www.bbc.com/sport/football/articles/cm7886yxy2qpo",
+          "sumber": "BBC"
+        },
+        {
+          "judul": "Liverpool’s Iraola left fuming as Egan earns Hull point with controversial goal",
+          "url": "https://www.theguardian.com/football/2026/dec/26/hull-liverpool-premier-league-match-report",
+          "sumber": "The Guardian"
         }
       ]
     },
@@ -213,8 +213,8 @@ window.BERITA_JATIM = {
         },
         {
           "judul": "Injuries and dropped points spell frustration for Martin O’Neill",
-          "url": "https://www.irishnews.com/sport/soccer/injuries-and-dropped-points-spell-frustration-for-martin-oneill-2BJWENYGTNNF3EDKSHL3MFJ3DY/",
-          "sumber": "The Irish News"
+          "url": "https://www.hackneygazette.co.uk/sport/national/26848226.injuries-dropped-points-spell-frustration-martin-oneill/",
+          "sumber": "Hackney Gazette"
         },
         {
           "judul": "Celtic give Rangers a massive Christmas present as talisman fluffs his record-matching lines",
