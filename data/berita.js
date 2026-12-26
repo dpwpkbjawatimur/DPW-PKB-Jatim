@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-26T12:35:11.573Z",
+  "diperbarui": "2026-12-26T13:38:34.250Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
@@ -2529,44 +2529,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPdzVVZUNHT3FWa0V5ajZyWENQTXI1bUY3NlBDODgwM3I3VkJ1djBPUHJ1UUlzZGdoM21JZ1pxc3hzVHB3b3lsYVpwQWV0YVNUZjl5UXRkQUpvM1I5RDFEZTAxNG01YkNUWmpXNGVseEZ1NC1JRnl3YzJnbWlxMXVIdVlYeURmMF9LN04zM1lBM2JKS1k3V2hvcnFYbHJkWVBTLVlQUW5DZHdTNWRyd3FOQ2lyWEtNTWpKRGFYbXBuZ0nSAcYBQVVfeXFMT0xxQlp4b1VPdG5fX3QyakdvZUFxMlozM0s3OUJhUDJlRWQ0M0EteURyOGlWOXV3ZHBMUWZHZ1YyZGVyZ0pTNVRuR2dGRVRWSzYybWFPWjZYSDhTaTM0aThtdkFPSjRCYzROd1U0aHlzSVNKUW1jdEJfemNaUUZTUjhETmlaaThJMHdVWHRMR0FDZUU4RWxuOG0ybjBnQm9SZXlTVGpEaFQ0NGpoQmZPS21HbU5nX0hnTnVINnpkQmU4LW9PN1RB?oc=5",
       "tanggal": "2026-12-19T13:40:03.000Z",
       "sumber": "Ayo Bandung"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "prudensi",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQSWhaak54blVsV2tzSHFGQWlKaUNxRjVBVUlNbjhUQWxaaGNIODhNUnpjdTV4Uy11SW80NUplX3FwMGhhSHhQT0IzU1AzRDlpOTNoeTBsQUhjbXEwbU5jTGtnOUVYSTY5YWRlYmF2a09FWjJfaFdrb0RtV2pYVk05YTVtY19PbkFFWHc?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "Nyalakan Aksi Rawat Kota Kita, PKB Mempawah Gotong Royong Bersihkan Drainase",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxON1NpcHd6TnNJS2FhVGIySWdLRzRlRHRTeG03dFBNNGNNUTVIb291ZFF2RW41N0EzT0ZnYS1KNG1fN1ptUlR3aEMtbDJLU0Rpc0tyRElObEI5WDNwZWlHV1RaUUU2eThSb3p1T1lTOGtwQWZPczFpSDh6SGIxUkVxVGZ5VGdlczV6eG5Sb05XQzByR2thT2tkMldZT2lpWnJadGlBN3pVejVpUzJaUy1iLWxQcks?oc=5",
-      "tanggal": "2026-12-19T13:06:00.000Z",
-      "sumber": "Suara Kalbar"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Jelang Pengukuhan dan Muskercab 2026, Bendera PKB Mulai Berkibar di Bantaeng",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQbVFraWNab0Z0WlFzTWZtMUVBOUtFNmxpblNzcGpPeHQyTjVuWGU0LU41YnhUUjdPNEJNVXpxdEdwVnpGUlpsXzNMMjV6UTYtQXBrek9RWjFJVU4ydWtTTkxXNUZTamxvNVlnTXQyakR1WnFsWnFEVFFrTUMtc1luaEh2RjBKM05rLTJaRWl0N1ZZMmhmOHZ2RFpvZUFSSEEwRDNBbXYwNE5hVnkyS3EyXzlSd0xhU2pWcVR0LQ?oc=5",
-      "tanggal": "2026-12-19T12:52:29.000Z",
-      "sumber": "Rakyat Sulsel"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Legislasi",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Gandeng Relawan, Fraksi PKB Majalengka Bersihkan dan Tata Drainase",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdTBjNmZweWRFVDBvVzdHeXBqMnRzbGVveHBQY2VOUXlIMHo3S2JTQjJkaV9nemJGbkp0b1RyS2FvcDRJVXA4eUx2N0hrYW9zcVpiN3E1LWJMTHh6QkczU0pkdFlIc1FXRGIxb0oxS2FkMG1NdEstRE13cHRmaWp6V0FxVVVUMGpzOWdGOGNNY0Z2aUNSYjdjaXF5WkhvdGZK?oc=5",
-      "tanggal": "2026-12-19T12:49:35.000Z",
-      "sumber": "TINTAHIJAU.com"
     }
   ]
 };
