@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-26T08:35:31.670Z",
+  "diperbarui": "2026-12-26T09:29:07.926Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
@@ -64,7 +64,12 @@ window.BERITA = {
       "cakupan": "Jatim",
       "topik": "Politik",
       "ringkasan": "",
-      "lain": [],
+      "lain": [
+        {
+          "sumber": "Radarbangsa.com",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPMi12MWszWjZPQnkyQ0plbHdtWU1Ib3dSSGg3MHRRUG9MUjE1LVVnYUhuamFJQWVLYjh4UkxZblR2LVozeFBNRFJZQUdVajgzbkZfVFcycllFRHpMVzM4djhhYzNQRWl2cV9venNxRU1JcmdLM1NINmVtclpNellHdW5ydW5DSEZRZUdIc0d4dFREc1c2eHVuYjVZWUtmUk05Uk0yWHVzS1VqSXJMZDFZYmdRMmFaSUc0MDNqeGhn?oc=5"
+        }
+      ],
       "dpc": [],
       "judul": "Libur Nataru, Arzeti Bilbina Minta Layanan JKN di Luar Domisili dan UGD Tetap Optimal",
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNclZLOENiWk0yQ2Jtc3EzZ3lSTk53M202b2JsamlfTWgwcjVaelhiVGxfcl9JdGo2T3dJdHl3b19NeEFRX3RDMVNHaTRUNU1zdm51UkU2ZUtsVmptVDRPRzhudnEtVVJ3bUcwQnhKYUFZY1dCZ2pjSGtyVG1aQ01aNHJNY2pLVWZqOFQ5Tl9lN05ndTU4T2JEazRqOHhmWEJUMmp6aVFvT2t5VERPRlQ0b1hWSkJUa2s0Y0RfT1ZfOA?oc=5",
@@ -2586,17 +2591,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPd1YzR0pfeHpzaUJWcVJCa3B1S1VZSGpRS3BhcXZNWE9wQV9IQjdaMDV6MjhqaXNodEpwbnlzd1dSaHlKejVjeWwwMlgyNDZMQmZibWZmazdwQU9CU1NKendVclVGaF9DR0R2ZnA3ajZwY2FhcmN1S3U0aFZEdm5yRGQ4bFdVa1l5MnZxYTV6b1RnV3E0MlZtakdQZ3pNX2VsaFAxanNMSWdKNFBs?oc=5",
       "tanggal": "2026-12-19T09:40:28.000Z",
       "sumber": "Suara Investor"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "PKB Ingatkan Bahaya Jika Demokrasi Prosedural Dijadikan Alat bagi Oligarki",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcEYwenZ5OWZ6ano3UjVaVlhLbGVCVWNHTlhGQ2tjN1czZ0dWMTRXY3hwa05GVHZ1LUxRNUxRamc5VE1fSmpGZTVHS3RkdUs4dWs2Y3ZMZ0NyVFd3YmtUcXJDYlUxZEViamQ1TE14aEhwdHZHczd1THRaWlRXWTBKUUtlbjdIZnRwbmdiaFZ4OHp1SjBIR3dhZVE2UjhQZw?oc=5",
-      "tanggal": "2026-12-19T08:48:00.000Z",
-      "sumber": "Inilah.com"
     }
   ]
 };
