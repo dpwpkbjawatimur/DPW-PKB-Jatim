@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita-jatim.mjs.
 window.BERITA_JATIM = {
-  "diperbarui": "2026-12-26T15:32:54.335Z",
+  "diperbarui": "2026-12-26T16:27:57.711Z",
   "metode": "Google News RSS + Google Trends (Jawa Timur) otomatis",
   "tren": [
     {
@@ -9,19 +9,19 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-26T13:50:00.000Z",
       "berita": [
         {
-          "judul": "Persija Unggul 1-0 atas PSS Sleman di Babak Pertama",
-          "url": "https://www.detik.com/jogja/sepakbola/d-8814855/persija-unggul-1-0-atas-pss-sleman-di-babak-pertama",
+          "judul": "Hasil HT PSS Vs Persija 0-1: Kwon Cetak Gol Lagi, Macan Unggul di Babak I",
+          "url": "https://bola.kompas.com/read/2026/12/26/19561498/hasil-ht-pss-vs-persija-0-1-kwon-cetak-gol-lagi-macan-unggul-di-babak-i",
+          "sumber": "Kompas.com"
+        },
+        {
+          "judul": "STY Tak Puas Persija Ditahan PSS, Isyaratkan Bongkar Skuad",
+          "url": "https://www.detik.com/jogja/sepakbola/d-8815001/sty-tak-puas-persija-ditahan-pss-isyaratkan-bongkar-skuad",
           "sumber": "detikcom"
         },
         {
-          "judul": "Penalti Mamut Selamatkan Muka Persija di Kandang PSS",
-          "url": "https://www.beritasatu.com/sport/3051619/penalti-mamut-selamatkan-muka-persija-di-kandang-pss",
+          "judul": "Susunan Pemain PSS Sleman Vs Persija: Arhan dan Ridho Starter",
+          "url": "https://www.beritasatu.com/sport/3051593/susunan-pemain-pss-sleman-vs-persija-arhan-dan-ridho-starter",
           "sumber": "BeritaSatu.com"
-        },
-        {
-          "judul": "Jadwal Bola Sabtu Minggu 26-27 Desember 2026 Live SCTV, Moji TV, Indosiar, RCTI Malam Hari",
-          "url": "https://banjarmasin.tribunnews.com/superball/1388955/jadwal-bola-sabtu-minggu-26-27-desember-2026-live-sctv-moji-tv-indosiar-rcti-malam-hari",
-          "sumber": "Tribunnews.com"
         }
       ]
     },
@@ -43,7 +43,7 @@ window.BERITA_JATIM = {
         {
           "judul": "Daniel Farke reveals fresh injury doubts along with possible good news for Aston Villa clash",
           "url": "https://www.leedsunited.com/en/news/daniel-farke-reveals-fresh-injury-doubts-along-with-possible-good-news-for-aston-villa-clash",
-          "sumber": "Leeds United | Official Website"
+          "sumber": "Leeds United"
         }
       ]
     },
@@ -53,19 +53,19 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-26T14:10:00.000Z",
       "berita": [
         {
-          "judul": "Preview: Tottenham Hotspur vs. Bournemouth - prediction, team news, lineups",
-          "url": "https://www.sportsmole.co.uk/football/spurs/preview/spurs-vs-bournemouth-prediction-team-news-lineups_611718.html",
-          "sumber": "Sports Mole"
-        },
-        {
           "judul": "Team news | Luca available, latest on Tosin and Savio",
           "url": "https://www.tottenhamhotspur.com/news/1272068/team-news-luca-available-latest-on-tosin-and-savio",
           "sumber": "Tottenham Hotspur"
         },
         {
-          "judul": "Predicted XI: How Should AFCB Line Up For The Boxing Day Clash At Spurs?",
-          "url": "https://roundtable.io/sports/soccer/premier-league/afc-bournemouth/opinion/predicted-xi-how-should-afcb-line-up-for-the-boxing-day-clash-at-spurs",
-          "sumber": "roundtable.io"
+          "judul": "Spurs vs Bournemouth LIVE! Premier League match updates, team news and score",
+          "url": "https://www.skysports.com/football/live-blog/13623743/spurs-vs-bournemouth-live-premier-league-match-updates-team-news-and-score",
+          "sumber": "Sky Sports"
+        },
+        {
+          "judul": "Van de Ven and 72.6-mile Tottenham teammate among trio who should be axed vs Bournemouth",
+          "url": "https://www.footballinsider247.com/tottenham-hotspur/van-de-ven-and-726-mile-tottenham-teammate-among-trio-who-should-be-axed-vs-bournemouth",
+          "sumber": "Football Insider"
         }
       ]
     },
@@ -85,59 +85,37 @@ window.BERITA_JATIM = {
           "sumber": "iNews.ID"
         },
         {
-          "judul": "Persijap Bidik Kemenangan Pertama Saat Jamu PSM Makassar",
-          "url": "https://www.beritasatu.com/sport/3051472/persijap-bidik-kemenangan-pertama-saat-jamu-psm-makassar",
-          "sumber": "BeritaSatu.com"
-        }
-      ]
-    },
-    {
-      "kata": "cek bansos",
-      "volume": "1000+",
-      "tanggal": "2026-12-26T11:30:00.000Z",
-      "berita": [
-        {
-          "judul": "5 Bansos Cair Desember 2026: PKH, BPNT hingga BSU, Cek Besaran dan Penerimanya",
-          "url": "https://koma.id/5-bansos-cair-desember-2026-pkh-bpnt-hingga-bsu-cek-besaran-dan-penerimanya/",
-          "sumber": "Koma.id"
-        },
-        {
-          "judul": "Cara Cek Bansos Cair Desember 2026 Secara Online Lewat HP Pakai NIK KTP",
-          "url": "https://sumsel.tribunnews.com/nasional/1039771/cara-cek-bansos-cair-desember-2026-secara-online-lewat-hp-pakai-nik-ktp?page=2",
-          "sumber": "Tribunsumsel.com"
-        },
-        {
-          "judul": "Mengenal Arti SPM, SI, Sukses Top-Up, dan Salur dalam Pencairan PKH",
-          "url": "https://www.beritasatu.com/ekonomi/3050397/mengenal-arti-spm-si-sukses-top-up-dan-salur-dalam-pencairan-pkh",
+          "judul": "Menang di Kandang Persijap, Darije Kalezic Puji Perjuangan Pemain PSM",
+          "url": "https://www.beritasatu.com/sport/3051630/menang-di-kandang-persijap-darije-kalezic-puji-perjuangan-pemain-psm",
           "sumber": "BeritaSatu.com"
         }
       ]
     },
     {
       "kata": "fulham vs brighton",
-      "volume": "500+",
+      "volume": "1000+",
       "tanggal": "2026-12-26T14:20:00.000Z",
       "berita": [
         {
-          "judul": "Preview: Fulham vs. Brighton & Hove Albion - prediction, team news, lineups",
-          "url": "https://www.sportsmole.co.uk/football/fulham/relegation-battle/preview/fulham-vs-brighton-prediction-team-news-lineups_611716.html",
-          "sumber": "Sports Mole"
+          "judul": "Can I watch Fulham vs Brighton on TV? Live Stream Details",
+          "url": "https://www.fourfourtwo.com/competition/watch-fulham-vs-brighton-premier-league-2026-27-free",
+          "sumber": "FourFourTwo"
         },
         {
-          "judul": "December 30, 2026: Estoril Praia vs FC Alverca Soccer Prediction Market",
-          "url": "https://robinhood.com/us/en/prediction-markets/soccer/events/e8370838-3d13-4be5-a776-a0198bfd752d/",
-          "sumber": "Robinhood"
+          "judul": "Pascal Gross to score or assist at Fulham: A Boxing Day 27/20 (2.35) form bet",
+          "url": "https://footballwhispers.com/blog/pascal-gross-to-score-or-assist-at-fulham/",
+          "sumber": "Football Whispers"
         },
         {
-          "judul": "Fulham v Brighton Odds",
-          "url": "https://sportsbook.fanduel.com/soccer/english-fa-cup/fulham-v-brighton-36458285",
-          "sumber": "FanDuel Sportsbook"
+          "judul": "'We cannot make any mistakes!' - Fulham boss Alvaro Arbeloa puts Christmas on hold ahead of daunting Brighton test",
+          "url": "https://www.goal.com/en-gb/news/fulham-alvaro-arbeloa-christmas-on-hold-brighton-test/blt3f506ca9f6bd145f",
+          "sumber": "Goal.com"
         }
       ]
     },
     {
       "kata": "everton vs sunderland",
-      "volume": "500+",
+      "volume": "1000+",
       "tanggal": "2026-12-26T14:10:00.000Z",
       "berita": [
         {
@@ -146,22 +124,27 @@ window.BERITA_JATIM = {
           "sumber": "Sports Mole"
         },
         {
-          "judul": "Watch Moyes' Press Conference & Follow Blog",
-          "url": "https://www.evertonfc.com/news/2026/december/23/watch-moyes--press-conference--9-30am-gmt----follow-live-blog/",
-          "sumber": "Everton FC"
+          "judul": "(LIVE^NOW)Liverpool vs Hull City live stream Ｆｒｅｅ Ｓｔｒｅａｍ ON Ｔｖ Ｃｈａｎｎｅｌ",
+          "url": "https://steady.page/en/video/posts/a723fc44-ed2a-46e4-b962-5dab48902c6f",
+          "sumber": "Steady"
         },
         {
-          "judul": "talkSPORT BET sign up offer: Get up to £30 ahead of Everton vs Sunderland",
-          "url": "https://talksport.com/betting/4780017/everton-vs-sunderland-talksport-bet-sign-up-offer/",
-          "sumber": "talkSPORT"
+          "judul": "Everton Confirm Lineup Against Sunderland on Boxing Day",
+          "url": "https://cwibc.co.id/en/everton-sunderland-confirmed-lineups",
+          "sumber": "cwibc.co.id"
         }
       ]
     },
     {
       "kata": "ipswich vs brentford",
-      "volume": "200+",
+      "volume": "500+",
       "tanggal": "2026-12-26T14:50:00.000Z",
       "berita": [
+        {
+          "judul": "Tottenham Hotspur vs Bournemouth: Premier League preview, team news, stats & head-to-head",
+          "url": "https://www.bbc.com/sport/football/live/cm3vvkx4l22xt",
+          "sumber": "BBC"
+        },
         {
           "judul": "Ipswich vs Brentford LIVE! Premier League match updates, team news and score",
           "url": "https://www.skysports.com/football/live-blog/13626718/ipswich-vs-brentford-live-premier-league-match-updates-team-news-and-score",
@@ -171,11 +154,6 @@ window.BERITA_JATIM = {
           "judul": "OFFICIAL: African Coach To Manage Premier League Team",
           "url": "https://www.soccerladuma.co.za/international/english-premier-league/sone-aluko-becomes-first-african-manager-in-premier-league",
           "sumber": "Soccer Laduma"
-        },
-        {
-          "judul": "How to watch Premier League Live Stream, TV Channel and Time for a EPL game on December 26, 2026",
-          "url": "https://steady.page/en/cca51888-8567-46a5-ada6-103c5a481ef4/posts/d8b4b64b-7ce2-4d53-8c7b-00c75185348a",
-          "sumber": "Steady"
         }
       ]
     },
@@ -185,41 +163,63 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-26T14:00:00.000Z",
       "berita": [
         {
-          "judul": "LIVE (13u30). Potts en Virgili staan aan de aftrap, Diakhon niet in de selectie: dit is de opstelling van Club Brugge voor duel met Charleroi",
-          "url": "https://www.hln.be/jupiler-pro-league/live-13u30-potts-en-virgili-staan-aan-de-aftrap-diakhon-niet-in-de-selectie-dit-is-de-opstelling-van-club-brugge-voor-duel-met-charleroi~aec226ce/",
-          "sumber": "HLN"
-        },
-        {
           "judul": "Club Brugge wordt hard geconfronteerd met nieuwe realiteit in België",
           "url": "https://www.vi.nl/nieuws/club-brugge-wordt-hard-geconfronteerd-met-nieuwe-realiteit-in-belgie",
           "sumber": "Voetbal International"
         },
         {
-          "judul": "LIVE - Club speelt met vuur: Sommer houdt blauw-zwart meermaals recht, Charleroi jaagt op een doelpunt",
-          "url": "https://sporza.be/nl/matches/voetbal/jupiler-pro-league/2026-2027/regulier/16/club-brugge-charleroi-live-club-speelt-met-vuur-sommer-houdt-blauw-zwart-meermaals-recht-charleroi-jaagt-op-een-doelpunt~1781872329992/",
-          "sumber": "Sporza"
+          "judul": "De integrale persconferentie van Ivan Leko na pijnlijke 2-2 tegen Charleroi: “Dit was een van onze slechtste prestaties in lange tijd”",
+          "url": "https://www.nieuwsblad.be/sport/voetbal/de-integrale-persconferentie-van-ivan-leko-na-pijnlijke-2-2-tegen-charleroi-dit-was-een-van-onze-slechtste-prestaties-in-lange-tijd/166758740.html",
+          "sumber": "Nieuwsblad"
+        },
+        {
+          "judul": "Club sluit 2027 af met ferme kater door straffe Zebra's",
+          "url": "https://www.voetbalnieuws.be/news/942910/club-sluit-2027-af-met-ferme-kater-door-straffe-zebras",
+          "sumber": "VoetbalNieuws.be"
         }
       ]
     },
     {
-      "kata": "durian",
-      "volume": "200+",
-      "tanggal": "2026-12-26T11:10:00.000Z",
+      "kata": "brentford",
+      "volume": "100+",
+      "tanggal": "2026-12-26T16:00:00.000Z",
       "berita": [
         {
-          "judul": "Durian RI Bisa Diekspor Utuh ke China",
-          "url": "https://finance.detik.com/berita-ekonomi-bisnis/d-8814516/durian-ri-bisa-diekspor-utuh-ke-china",
-          "sumber": "detikFinance"
+          "judul": "Sone Aluko yakin skuad Ipswich Town siap hadapi Brentford setelah Gary O'Neil dipecat | Goal.com Indonesia",
+          "url": "https://www.goal.com/id/berita/pelatih-interim-ipswich-town-sone-aluko-yakin-skuadnya-siap-menghadapi-tantangan-brentford-setelah-gary-o-neil-dipecat/blt797943cdd3b2b09f",
+          "sumber": "Goal.com"
         },
         {
-          "judul": "Ekspor Durian ke China Akhirnya Utuh, tak Lagi Kirim Versi 'Beku'",
-          "url": "https://www.inilah.com/ekspor-durian-ke-china-akhirnya-utuh-tak-lagi-kirim-versi-beku",
-          "sumber": "Inilah.com"
+          "judul": "Pratinjau dan Analisis Ipswich Town vs Brentford, Tuan Rumah Tanpa Pelatih, The Bees Ingin Bangkit",
+          "url": "https://radarjogja.jawapos.com/mainbola/2612260014/pratinjau-dan-analisis-ipswich-town-vs-brentford-tuan-rumah-tanpa-pelatih-the-bees-ingin-bangkit",
+          "sumber": "Radar Jogja"
         },
         {
-          "judul": "Barantin siapkan satgas buka akses ekspor lima buah tropis ke China",
-          "url": "https://www.antaranews.com/berita/5931512/barantin-siapkan-satgas-buka-akses-ekspor-lima-buah-tropis-ke-china",
-          "sumber": "ANTARA News"
+          "judul": "Ipswich vs Brentford Sabtu, Brentford datang tanpa enam pemain",
+          "url": "https://www.tufutbolero.com/id/berita/ipswich-vs-brentford-sabtu-brentford-datang-tanpa-enam-bfa86d",
+          "sumber": "Tu Futbolero"
+        }
+      ]
+    },
+    {
+      "kata": "cardiff vs millwall",
+      "volume": "100+",
+      "tanggal": "2026-12-26T15:40:00.000Z",
+      "berita": [
+        {
+          "judul": "Preview: Cardiff City vs Millwall - prediction, team news, lineups",
+          "url": "https://www.sportsmole.co.uk/football/cardiff-city/preview/cardiff-vs-millwall-prediction-team-news-lineups_611682.html",
+          "sumber": "Sports Mole"
+        },
+        {
+          "judul": "【LIVESTREAMS】#West Ham United vs Norwich City LIVE fREE On EPL",
+          "url": "https://steady.page/en/c8a7d953-f5c5-4b98-8490-c382b976eecb/posts/37359de2-8b9f-492d-9d05-b8b555f559ed/",
+          "sumber": "Steady"
+        },
+        {
+          "judul": "Cardiff City Hosts Millwall in Championship Match",
+          "url": "https://cwibc.co.id/en/cardiff-millwall-championship-match",
+          "sumber": "cwibc.co.id"
         }
       ]
     }
@@ -1653,6 +1653,37 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
+      "topik": "Ekonomi",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "Antara News jatim",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPOF9CS1FJSnc4cGtfNzRNNUo2ZnN4Q1Ytb0p6MDhqcmxrRTVHenUwTzVHcnJGTmZKMkUtcWJPSUFXWVp4bnNCUnNRRjZIT1FzR29fanJjR2wxeFRORGdLMUsxejhzcUM1ajVHSndwOVR0UlJIaUV5YVliZFdoNTdRUzE0c2gwV2RROGRpZDU1WQ?oc=5"
+        },
+        {
+          "sumber": "Persada Blitar",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOQ0trM1N5Z1V2cTVtOWdKU0Y0Q0RYdVZzcnU0aVRQZXQ1N1BMOF9rbXRwV1dMTFNhWXhiX3JJem9sZEc5QnpEWEp0WFpDTTIyUU9MMzdVQUVaaEJpSEtTVlU2X1M1ZlhFLWppRXpHaXFSV0tOeXVjbFo0SGdoVzdVTFFCd3FPdkZ6dU9DSjFONUw4VTZNNTdZbDhwXzdMY1Y0VjkxdzNDTjBSbG9ja1ZWdmQzZE1LT1Vqd3haaWd4QVRfSjA0TktPdQ?oc=5"
+        },
+        {
+          "sumber": "FaktualNews.co",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNS3VvQXRJQm9jaE9OdnU1ZHFQUVRMejJNSGNIeU0tamFhb1FFeXlFa1VsVmpVT3FVaUMwclJXRDBxd2JMa2RRT0hab3lOcTJCUmRob29ZaW9RZkxlUlBjbTdNZnNySUJtZE94cEVWT1lDT2tfWWtvQzJPcU41aFpLV3VuakN6NlRTNkV0Y0hBX0JoVWxxZ2JyYmpxTW5LeTdtYm5DLUQ1Wml2TjdwQkE?oc=5"
+        },
+        {
+          "sumber": "Pemerintah Kabupaten Blitar",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOYTZ6VmFUNGdoSldPQWwzOHp3UDNXYjBNVGZoQ0szRjdTS1FDUnJjZDlYSmlfMk1ISmlFcWNDU0pia1dIWWNudS1BUWp2a0ZQR24wZ29lMDlVcW9ITkFfa19qa0k5MGR0ME82VlFUdFRwNWU2Q0lCOERseGhmSHhxcGpuS2N2ZDZubnNNTE1JWUlKQnNSWTdwTW5ZdnUyME1fUGI3bERkVjlvdk1Q?oc=5"
+        }
+      ],
+      "dpc": [
+        "blt-k",
+        "blt"
+      ],
+      "judul": "Program sapa nelayan Pemprov Jatim di Blitar",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUzJLREVISzBSdWxqdXZMeDczd3ZfZmRqenFld2xuc1hZby1xQnhYOVdDTm1GMDh0bWN0aGtSbjdCTHZvVzZyYkhzMGtDVjhlSWs0bS1HcHBVeTBBOS1ObU5FeVJ5dFBBd21TTEEyeENBcGY0VXVKWTVQUjJzNjNsUGJ1NloyeDFfdklHUGpKNUPSAZYBQVVfeXFMUGk1ZHFUUUtqRzF5N0NaZ3N4elFOS1RPaHNRMkpHZ2xXcU5oNTU0eVdrNXZ5bEFxOXd4dk9ULXJkRHdoRkQ5RDZIUFBocktCbEpCcjlPQmdIVGkzZjlWbEt1WW1iZTlyLS1CMk50WDdWR3p3SC1ZaU82RTNmSnRjNFgtZm5TU3ltX0sxbE5TWVo3dDNWczFR?oc=5",
+      "tanggal": "2026-12-26T10:49:00.000Z",
+      "sumber": "ANTARA Foto",
+      "hot": false
+    },
+    {
       "topik": "Pemerintahan",
       "ringkasan": "",
       "lain": [
@@ -1920,33 +1951,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPbF9BOVlaREIxUUgyV0RsYWtrYXRpZXg5elY2M3NFWlMyV3o1V1M1dW1FbjRMUkl2ekhlU0hYMVk1UF8xd25LUkVMMDNKdVl0MGRDNk1wNExWbldYV1VvQko4c2txMno3Zm5WU0kyZnZWS0JIbGFEODBXX2F4ODBDVGtTdTYza1ZnZ0duZWxhOU53VjlIZUNMSEp5dDVPTlhOcWh5dmdiZE0za2M3V2JKd2I0V0l3bVZ4cmxzMEhuZFhOS2E5enFtdQ?oc=5",
       "tanggal": "2026-12-21T09:18:22.000Z",
       "sumber": "Gresikkab.go.id",
-      "hot": false
-    },
-    {
-      "topik": "Ekonomi",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Antara News jatim",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPOF9CS1FJSnc4cGtfNzRNNUo2ZnN4Q1Ytb0p6MDhqcmxrRTVHenUwTzVHcnJGTmZKMkUtcWJPSUFXWVp4bnNCUnNRRjZIT1FzR29fanJjR2wxeFRORGdLMUsxejhzcUM1ajVHSndwOVR0UlJIaUV5YVliZFdoNTdRUzE0c2gwV2RROGRpZDU1WQ?oc=5"
-        },
-        {
-          "sumber": "Persada Blitar",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOQ0trM1N5Z1V2cTVtOWdKU0Y0Q0RYdVZzcnU0aVRQZXQ1N1BMOF9rbXRwV1dMTFNhWXhiX3JJem9sZEc5QnpEWEp0WFpDTTIyUU9MMzdVQUVaaEJpSEtTVlU2X1M1ZlhFLWppRXpHaXFSV0tOeXVjbFo0SGdoVzdVTFFCd3FPdkZ6dU9DSjFONUw4VTZNNTdZbDhwXzdMY1Y0VjkxdzNDTjBSbG9ja1ZWdmQzZE1LT1Vqd3haaWd4QVRfSjA0TktPdQ?oc=5"
-        },
-        {
-          "sumber": "FaktualNews.co",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNS3VvQXRJQm9jaE9OdnU1ZHFQUVRMejJNSGNIeU0tamFhb1FFeXlFa1VsVmpVT3FVaUMwclJXRDBxd2JMa2RRT0hab3lOcTJCUmRob29ZaW9RZkxlUlBjbTdNZnNySUJtZE94cEVWT1lDT2tfWWtvQzJPcU41aFpLV3VuakN6NlRTNkV0Y0hBX0JoVWxxZ2JyYmpxTW5LeTdtYm5DLUQ1Wml2TjdwQkE?oc=5"
-        }
-      ],
-      "dpc": [
-        "blt-k",
-        "blt"
-      ],
-      "judul": "Program sapa nelayan Pemprov Jatim di Blitar",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUzJLREVISzBSdWxqdXZMeDczd3ZfZmRqenFld2xuc1hZby1xQnhYOVdDTm1GMDh0bWN0aGtSbjdCTHZvVzZyYkhzMGtDVjhlSWs0bS1HcHBVeTBBOS1ObU5FeVJ5dFBBd21TTEEyeENBcGY0VXVKWTVQUjJzNjNsUGJ1NloyeDFfdklHUGpKNUPSAZYBQVVfeXFMUGk1ZHFUUUtqRzF5N0NaZ3N4elFOS1RPaHNRMkpHZ2xXcU5oNTU0eVdrNXZ5bEFxOXd4dk9ULXJkRHdoRkQ5RDZIUFBocktCbEpCcjlPQmdIVGkzZjlWbEt1WW1iZTlyLS1CMk50WDdWR3p3SC1ZaU82RTNmSnRjNFgtZm5TU3ltX0sxbE5TWVo3dDNWczFR?oc=5",
-      "tanggal": "2026-12-26T10:49:00.000Z",
-      "sumber": "ANTARA Foto",
       "hot": false
     },
     {
@@ -3762,6 +3766,22 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
+      "topik": "Hukum & kriminal",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "Suara Merdeka Jatim",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQRUFYV3IzOFZCcG9UbjN2bFNRd1V2MzdDVFM0eFlzM2ZFYU9LOUI1WnlUTDJSanJuSGhlVEtYeVJaY2lzMm1SXzljSzZyZHB3V01aMnRTT3E0a0NkY2s1cHZPREJBSGctOFM4dUpQdVNPUkVRLUFxOGlxelVqTjhuUTFYa0hrMEN3aUdoVTJLa0ZPNlRldEpadTZDOXZiekh0VGRkZ1BoTTdPaGVTYU04ZEVjcjhhdzZyaGJzektIeGpJeE15ajViRNIBzgFBVV95cUxOelFEVDlUclRTdm5RSy1nQUNRYUo1cjA3bm0ya3dwY1RlaFhJZUhJd1lFc24zVTVhcXhzb2t2WFhnaDh0OGpVdHJZSmpDbGVXWmdzdUFvN3hqYkVzR3ZyLTk4aW1CT05SemU5elNjMW54cnNKWm1sLXlvWlp3b09QdmxadzZJbEVFMGpSaG82azhYWU10TUVRRGN4cGNKdU5Db19sU0ZHRm5vT19YZF9BcWF4ZlV3VEdwZGJqdV9rNXgtaXp5M0QzU2hOaFJlQQ?oc=5"
+        }
+      ],
+      "dpc": [],
+      "judul": "Dishub Jatim Periksa 5 CCTV Trans Jatim, Ini Hasilnya soal Kecelakaan Brigpol Lailia",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPeFpoLVlrRlRHM3d0WTZKcWZ3ZXl5OG96MXRfVGtSUjNrQVBhVWdiT3FsRWd2a1hIZnpOUGhSSUgyb01RSW85TGZyekN0d3FvVkZQVGVFZjlucWtWdnFNUTZ3aUhvamdXblZoak1DYWxSMUV1WFYwV3p2X3pJT25hYndLcEVzTngwcF9TNjVkSHVQUUVzSUlOb3JFTFpjT241V1UwaTNNblFhWTIzWWRsWnA2RlN0Z9IBuwFBVV95cUxOT2FiLXNNTkxNaFc2RHFFbHhPZ0NiQi1YWHdoWUVPbFFuZy1HRnBRaXdtSkNjV2VPWXdjdWlqT3MwZzFpQUkwcGVyc2c5VG1NNHg4TjNZcGtkVV9WRkpteGtWQjI3cHpVTUJPc3Y2V0U3bkd5bXdoMGhKdVV2cms5RTdkaDlHTjVDb2xWOVQ2aWRWU2tJZXZzYXdzWldzLU1KZUZ4bXdEMG12X3N3VXZ2THBWenllT3Y4MHVV?oc=5",
+      "tanggal": "2026-12-26T07:49:00.000Z",
+      "sumber": "jatimnow.com",
+      "hot": false
+    },
+    {
       "topik": "Bencana & cuaca",
       "ringkasan": "",
       "lain": [
@@ -4214,22 +4234,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPV3pPWnBBNmdjTU9md2RqLWlYdGx0aE1yZ1hGTlVYYlpyRjZiaU5HTF8zUkZLNThFWXo2T245Y3hZTVM1bDM1RHJaR1JCekhDWDVkdW9URVc2OFRxM0NMZWFWVl9scHA5cVNPamhELUhBa05TLVFHTGpQYTYzTDNBTVhSR0JkSEROWVI0d29wWlRmMkdZX0R1OXAyV01qeU9wbUNpYTlqUTZ3TDFidjRWSA?oc=5",
       "tanggal": "2026-12-25T03:28:12.000Z",
       "sumber": "malang-post.com",
-      "hot": false
-    },
-    {
-      "topik": "Bencana & cuaca",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Deliknews.com",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOOUhpMzRhX1E2dDhUQm9YcXNrMGUwcGtfQXhsU3hyZGdTbVEtdEhhNkRMankwQXIxT1JFalV1SFRBcW5wMDJnNHNHbERKY0Y3Z29ZY3NGVENMY2k3ZkFIYUFKekRBZW5ZX21XcVZQX2VtQmxOVkkyQUx5eTdMM3VyMEphbmlob0daMGdiV3dqUzNuVU51LXFid1ptNG44aWFsZ0lLZDRB?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "Operasi Lilin Semeru 2026, 420 Ribu Kendaraan Melintasi Tol di Jatim",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVGNucDFDbFJ2ZTB1RUFQQm5vdW1IMHVJeUpfeWxZdmcxdUNkMXptYkJGbDg1a29PaTBYclV5TmdaMWJ3Z2d5ZHZqV2tPd2oyRDZuVUtkRW9OWnJzQ2lSdmtzZEcwSWc2eTFfTkpWdG95X1ZZcnJDX0lQZUFleUxncXpGMXFBa0FuTXZqOXktazVuWUxUQzlYa09hVjR5YnVzcUF6TWhrR2zSAacBQVVfeXFMTWgzZzBrYkZBYndWbmJiTGp5V25OZUoxaWhKVTF3M1BoV0txdHZnV0FWblo4YWItN3hCRHBlWGxhN19hT1Z5aXRmdGpzWkN5S2Jvc1I4OUZiNXo2Z3Q4b0U0LU5WRV9hcGEwOVVycEQ4OW5OU0RqbmFTaURMaTdqdnR0U0gzb0VrTVZxTEJPZXNBUmJyNFVHc1JlbDhVVkl4Vy1IOU9XWGs?oc=5",
-      "tanggal": "2026-12-25T03:27:22.000Z",
-      "sumber": "iNews.ID",
       "hot": false
     }
   ]

@@ -1,8 +1,26 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-26T15:32:43.320Z",
+  "diperbarui": "2026-12-26T16:27:45.822Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "Beritalima.com",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNWFlTc04yUVBiTkEySlZqZXRjYXZXUjgxYk5rMnJIYkZyY0xhVUZkVjVoTEIzRXBSXzRVVlRUS0VyN0p0Q2F3WVo4czM2UXUzNVdyYy1Jd0hDZ244ZmwyRGxXTXN6ZHBselNIVnFMeU8ydkNwVjRjdnNzRkJCcnFnMDFBdWRnTDNLOEU1OXMwclZtT1pXVUlRQVo4THl1X0dLSjhZbl9WRUw2bmZGVTUzMWVxX2JrektyblVBRzVpYVJTN2xlR2c?oc=5"
+        }
+      ],
+      "dpc": [
+        "bws"
+      ],
+      "judul": "Nasim Khan Ajak Masyarakat Bondowoso Melek Keuangan Digital",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdTFNX1V1MkNacndPWmo3R2pRMFFZamhYOWpSOFBnQ3JHQTdTOFh0SU9yWTNiOWZlUURmVXBmX0J1OEN3S1VadjZZeUdaOHA4eXY3NTlyRkd6dW9wMEdVOXZmdm9XamRUbUNEQTI2NTkwZFdRWTl4a1BPOGlRQmpjbG40T0o5bV9maG1TVUoxckJ4TTRHWkduX253TXRkTGxPMHBYM3cyeFk?oc=5",
+      "tanggal": "2026-12-26T15:48:00.000Z",
+      "sumber": "TIMES Indonesia"
+    },
     {
       "cakupan": "Jatim",
       "topik": "Politik",
@@ -289,6 +307,17 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNGw0UVg4SUQ0dzV2YkdKcU13SERpazRLSEx1ZTlyZlFRdTktTHhiSGYzbnR1MFI5cExHZjdYc1RzcFI4djRKOHh1OEg3c2QwaXFNVl9UbFd5TWdUblRCNjBiaG4yT2dZVVdwQzdWMC1FenIwZ25TOUlVOEE5cEZjNjlSS1NNNVRocnBwTldqVlEyXzhNRHNfN0RjQkx4M3BoOWNwNDVIZGQtanJxMzgwemJmYkNqSV91VTg1QzBHcjNrMmFBRFFiTQ?oc=5",
       "tanggal": "2026-12-24T12:43:00.000Z",
       "sumber": "Liputan Jatim"
+    },
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Ingatkan Risiko Pemanfaatan Balpres Ilegal sebagai Bahan Bakar PLTU, Fauqi PKB: Jangan Bebani Negara",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNX01VVVhxUHA3UjE2WnR2QkJLakRRUG5hQlY2NDFMMU5nVHZUM19EejBmcDFCZ1oySDNrUUVxTDhIUUlUaFh2YUx1aU1NcGFpbGJ3aWZGWTJuZE53VDBKWDRXSFhTcTlqeHAyUTJMa05CUXlkWFBJUXR2MXh6RGN0d2dRbXFKdlJNRHFIZlVDaWk4MUl2MGhXQTlON2FpSjBnNnl1Z3VlcXkwVWhycVFKUUcxWWNZQnRjQWFGZnRKVkd1eGJXTFNvZWtISXBrcDFQNE5J?oc=5",
+      "tanggal": "2026-12-24T12:02:00.000Z",
+      "sumber": "Radarbangsa.com"
     },
     {
       "cakupan": "Luar Jatim",
@@ -2501,17 +2530,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNOWM5b0hod2g1TjltRmNzOTl1U3B3MEdwUGVBZDV0QXJBbDc4NW9yUkpfWHFtX19Ca0J6MXliZF9yWkdORGczcHNMYzRfeGc5WkhzZmpYWk5iMkhVZ1ZCRmNTQzRhNDhiQlBRUmo5MUl5UWxoTWFxY0JTT0FqaE1ZY2F3dG9OblNHR2ZYdUZkY08wOHVpTnNvYVczV0JsVldkUWdIUGpHeXY1N3JFYkpycDZ4V2RlN2FOYkF5Tg?oc=5",
       "tanggal": "2026-12-19T16:39:00.000Z",
       "sumber": "Liputan Jatim"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Jazilul Fawaid: Politik Tanpa Ideologi Hanya Intrik",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBYNE41SDB3ZWU5M0xNLW5ya2FBVUs2dGJkUkpmS1c0QUJrRkZFWkwydUdTTnRVcldXOTVCNnpkNE5ENS0tN1dDV2l5RkhVd2NXMmpLeUdPVHlwUkl4MXJjX1ZWSHlaQQ?oc=5",
-      "tanggal": "2026-12-19T16:07:39.000Z",
-      "sumber": "IBTimes.ID"
     }
   ]
 };
