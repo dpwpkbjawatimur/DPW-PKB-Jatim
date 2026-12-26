@@ -1,8 +1,19 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-26T07:47:18.374Z",
+  "diperbarui": "2026-12-26T08:35:31.670Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Kukuhkan DPAC se-Kabupaten Bangka, PKB Bidik Tambahan Kursi dan Pulihkan Kepercayaan Publik",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNcTNHUVdHRzhxTHFwYXJHQ00weWVKNWJzN2U5X1hDRGV1ZGEzT0wtOE5MRG04WlN1VmNOM0F6WWpWNkRUODdlRElOaWlVRmhyYU92NEJLSlB0MU9oeHdVZ1hQRi1DYWR4dHI1NEZZNHg4NkNZNFE0NGZyS0ZaVlBaaFRYNnBEUTYyRi1sTXREWlFSQzVWd3RYdzZYOVY1ZEFURlkxLVdYLUZ2N190NkJRVEZlZkpNOGR5OXBTQy1XaDZXT19jeWx0ay1kZXN5NWs?oc=5",
+      "tanggal": "2026-12-26T08:02:28.000Z",
+      "sumber": "Bangkapos.com"
+    },
     {
       "cakupan": "Jatim",
       "topik": "Ekonomi",
@@ -107,6 +118,17 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNYXIxZGZIZXd1N2Nsa3hteFoxX0ZtRDlIMmIyVWZGc0lreW05eGFnREVsU1k0VWREcUFLRTFwdDJGd0RWSWxXVXUzTVNRY3hjVWhVVVlfbUYtRDlETkstNWE0OEtmb2ZCcXVQbkpjV3puc2pCUWNqb3NYQm5CNlFxdmswX09BUmtReTY0aTJ0VUczc3Y0cHlJUzZzZ2ZnUnlSVzVpQnB5QnA0d1ZMWW1td3J0Y2NzX2VNQ3dHSA?oc=5",
       "tanggal": "2026-12-25T11:34:48.000Z",
       "sumber": "Penarakyat.Com"
+    },
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Natal 2026, PKB Ajak Masyarakat Perkuat Toleransi",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOSW80bmlSeXFoSTZ4YkJCTzVwMDdkXzFkUWVBaDdKaFlKc1JLajhhWFg3Mkp1RUptMGpzcG9CQlZlc0NYaGN4Tkt1Y21EcEZOaTB0SUxjbkp0R3U4a0hXdTRHUk1yLXlaVGFvcGRKWWQwZDNtQnpiOC1JRUxkUUwxSkZ5WEVLdWNLUVloUEFDNXc?oc=5",
+      "tanggal": "2026-12-25T10:51:00.000Z",
+      "sumber": "Rmol.id"
     },
     {
       "cakupan": "Luar Jatim",
@@ -2575,39 +2597,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcEYwenZ5OWZ6ano3UjVaVlhLbGVCVWNHTlhGQ2tjN1czZ0dWMTRXY3hwa05GVHZ1LUxRNUxRamc5VE1fSmpGZTVHS3RkdUs4dWs2Y3ZMZ0NyVFd3YmtUcXJDYlUxZEViamQ1TE14aEhwdHZHczd1THRaWlRXWTBKUUtlbjdIZnRwbmdiaFZ4OHp1SjBIR3dhZVE2UjhQZw?oc=5",
       "tanggal": "2026-12-19T08:48:00.000Z",
       "sumber": "Inilah.com"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Lindungi Konsumen, Nasim Khan: Pesta Diskon Akhir Tahun Harus Jujur",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQLTA2cmlPYzE2ZjFZRXNXSnhLS09QNzFnWVh6SFUxUi1lZURibzM0ZkFmNFBScjdNcjY2d1dQdUZ0RndCUTk4UUptSlhzVTdoRzAwcFNQb2taWHJkM29zUlg2TDZmZ2NTR1N2VTlKb3dubzRGZ0F4Z2xIOHZpbWxfMEwwX21XZlFpY0xmSUJsdTFsS3J6NGdPdUJDWk9KaFowdVZjY1Jic2hyVmFxcTRr?oc=5",
-      "tanggal": "2026-12-19T08:31:20.000Z",
-      "sumber": "Askara.co"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Respons Usul Jimly Soal Wapres Dipilih MPR, Jazilul Fawaid: Biaya Bisa Naik",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPR2Z4MThacFR6b2l0V1RiS2xlSzhSNFZlMXVTQUJXdVpJWTRzZ1FNb245ZGNIWFFMQlBnc0NzaDR2SnE0bEx3bXVPS2RBU05hcUx0QWJoOEZRTnZuaWpxRU9TXzFnUGZxdV9WVm5vYnJhbzBfQ1puTkx5N19hcjlLTmVqVzI5d1hFa280U0lwOFBET0dCeFhBVENINThJWjJtRmd4azZCNHlYVHlMN19xWNIBtgFBVV95cUxOb2FJdkZuT2czRXhFMDBHclQzTVRZUjBRRDBfTFpqbUNfSTBIbEVUYzNRbXczNXVGYTc4WnZxaEVXQ2h1RlNSamtLV255Umxkd2xQbkNaZXFiZU5pT2RlOGx2bnR2SkJxWWlUR2w2TC1iRWFtMDhxQVEzVkN6YjNJRm5MYjZwLUF6NmlfT0pla0hMYkJSa05jdVFtdDF1WXpFVHA2NWVpUUJpNE5LMTRGWXg2VzBsdw?oc=5",
-      "tanggal": "2026-12-19T08:30:00.000Z",
-      "sumber": "Warta Ekonomi"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "PKB Sebut Usul Jimly Soal Wapres Dipilih MPR Seperti Menggantang Asap Tanpa Amendemen UUD",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQMG1hMmdZUzVpaW95RGFBaElNY19hdGpxMTBVaTg0Qkc3WjBzZWhzM1dCRHJEcmNIVW5OUjBOb25tSVE1TkIzR28wTUphcXFLVDZ1cWU4QjhVcUZGVmFkMXJldGF3a0pNMEhUOUtKZUR5Yk8zZXQ2dmkxLTlnaTM0VVVVcHNzcmU3U1Q2TVNyMEhaOGhqemN0NFllMzl4cFpjeUJ1eUtCd29KQzlHYTdhdmJYcDdUTFNYVDV6NjhWZWJDVnhJbWfSAcsBQVVfeXFMUEs2UjY1MmxoMElKdlQ1Vy1sTmZZSTVZd3NjZ3Nma0sxRFQyU19DNm5lRXlGMml2a24xLU5ncUVmQmVQdlV1M0loRl9vT0lpTm1neDlTcnJqVHRXQ3dkbGc5eXU1djZFU284ZHNyUDlFRVNDaElZY19vX0tVTGVEdzhiWXZUNlBocFZQZkYyS2RvRnQxdnhvR0NEalhuTG8xOUxXVXZtcGVZaXZ1bDU0NHhoYUd6TWNVVExwalFPRnllN21SNVh4bkRWQVE?oc=5",
-      "tanggal": "2026-12-19T08:10:00.000Z",
-      "sumber": "Warta Ekonomi"
     }
   ]
 };
