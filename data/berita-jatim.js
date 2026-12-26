@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita-jatim.mjs.
 window.BERITA_JATIM = {
-  "diperbarui": "2026-12-26T22:25:52.978Z",
+  "diperbarui": "2026-12-26T22:58:25.633Z",
   "metode": "Google News RSS + Google Trends (Jawa Timur) otomatis",
   "tren": [
     {
@@ -48,9 +48,31 @@ window.BERITA_JATIM = {
       ]
     },
     {
-      "kata": "man city",
+      "kata": "klasemen newcastle vs man city",
+      "volume": "2000+",
+      "tanggal": "2026-12-26T22:10:00.000Z",
+      "berita": [
+        {
+          "judul": "Newcastle Vs Man City: The Citizens Menang 2-1, Donnarumma Blunder Lagi",
+          "url": "https://sport.detik.com/sepakbola/liga-inggris/d-8815116/newcastle-vs-man-city-the-citizens-menang-2-1-donnarumma-blunder-lagi",
+          "sumber": "detikSport"
+        },
+        {
+          "judul": "Hasil Liga Inggris: Manchester City Bungkam Newcastle United 2-1",
+          "url": "https://www.beritasatu.com/sport/3051662/hasil-liga-inggris-manchester-city-bungkam-newcastle-united-2-1",
+          "sumber": "BeritaSatu.com"
+        },
+        {
+          "judul": "Prediksi Skor Newcastle vs Man City: The Citizens Incar Kemenangan Ketiga Beruntun - harian.disway.id",
+          "url": "https://harian.disway.id/read/986575/prediksi-skor-newcastle-vs-man-city-the-citizens-incar-kemenangan-ketiga-beruntun/30",
+          "sumber": "HARIAN DISWAY"
+        }
+      ]
+    },
+    {
+      "kata": "hull vs liverpool",
       "volume": "1000+",
-      "tanggal": "2026-12-26T20:40:00.000Z",
+      "tanggal": "2026-12-26T17:20:00.000Z",
       "berita": [
         {
           "judul": "Andoni Iraola explains Barcola, Gakpo and Van Dijk absences at Hull City",
@@ -63,7 +85,7 @@ window.BERITA_JATIM = {
           "sumber": "BBC"
         },
         {
-          "judul": "Liverpool left fuming as John Egan earns Hull point with controversial equaliser",
+          "judul": "Liverpool’s Iraola left fuming as Egan earns Hull point with controversial goal",
           "url": "https://www.theguardian.com/football/2026/dec/26/hull-liverpool-premier-league-match-report",
           "sumber": "The Guardian"
         }
@@ -92,28 +114,6 @@ window.BERITA_JATIM = {
       ]
     },
     {
-      "kata": "klasemen newcastle vs man city",
-      "volume": "200+",
-      "tanggal": "2026-12-26T22:10:00.000Z",
-      "berita": [
-        {
-          "judul": "Man City Menyambut Periode Sulit: Lebih Sering Tandang Sebulan ke Depan",
-          "url": "https://sport.detik.com/sepakbola/liga-inggris/d-8814511/man-city-menyambut-periode-sulit-lebih-sering-tandang-sebulan-ke-depan",
-          "sumber": "detikSport"
-        },
-        {
-          "judul": "Jadwal Liga Inggris Nanti Malam: Boxing Day Hull vs Liverpool dan Newcastle vs Man City",
-          "url": "https://www.medcom.id/olahraga/liga-inggris/ybDyxYmk-jadwal-liga-inggris-nanti-malam-boxing-day-hull-vs-liverpool-dan-newcastle-vs-man-city",
-          "sumber": "Medcom.id"
-        },
-        {
-          "judul": "Sambangi Markas Newcastle, Maresca Menuntut Man City Terus Berkembang",
-          "url": "https://www.beritasatu.com/sport/3051540/sambangi-markas-newcastle-maresca-menuntut-man-city-terus-berkembang",
-          "sumber": "BeritaSatu.com"
-        }
-      ]
-    },
-    {
       "kata": "krisis",
       "volume": "200+",
       "tanggal": "2026-12-26T22:00:00.000Z",
@@ -132,6 +132,28 @@ window.BERITA_JATIM = {
           "judul": "Harga Laptop 2026 Naik Imbas Krisis Memori AI, Beban Pelajar dan Pekerja Meningkat",
           "url": "https://journalarta.com/news/2026/12/25/harga-laptop-2026-naik-imbas-krisis-memori-ai-beban-pelajar-dan-pekerja-meningkat/",
           "sumber": "JournalArta"
+        }
+      ]
+    },
+    {
+      "kata": "klasemen everton vs sunderland",
+      "volume": "200+",
+      "tanggal": "2026-12-26T19:30:00.000Z",
+      "berita": [
+        {
+          "judul": "Peta Persaingan Liga Primer Inggris Berubah: Sunderland Kejar Everton, Tottenham Hentikan Tren Buruk",
+          "url": "https://www.goal.com/id/berita/peta-persaingan-liga-primer-inggris-berubah-sunderland-kejar-everton-tottenham-hentikan-tren-buruk/blt6322af002f30e788",
+          "sumber": "Goal.com"
+        },
+        {
+          "judul": "10 Pertemuan Everton dan Sunderland pada Boxing Day sebelum 2026",
+          "url": "https://www.idntimes.com/sport/soccer/pertemuan-everton-dan-sunderland-pada-boxing-day-sebelum-2026-c1c2-01-pzv4c-f15v4j",
+          "sumber": "IDN Times"
+        },
+        {
+          "judul": "Pratinjau dan Analisis Everton vs Sunderland: The Toffees Andalkan Catatan Kandang, Tamu Pincang",
+          "url": "https://radarjogja.jawapos.com/mainbola/2612260013/pratinjau-dan-analisis-everton-vs-sunderland-the-toffees-andalkan-catatan-kandang-tamu-pincang",
+          "sumber": "Radar Jogja"
         }
       ]
     },
@@ -158,24 +180,24 @@ window.BERITA_JATIM = {
       ]
     },
     {
-      "kata": "klasemen everton vs sunderland",
-      "volume": "100+",
-      "tanggal": "2026-12-26T19:30:00.000Z",
+      "kata": "brentford",
+      "volume": "200+",
+      "tanggal": "2026-12-26T16:00:00.000Z",
       "berita": [
         {
-          "judul": "Peta Persaingan Liga Primer Inggris Berubah: Sunderland Kejar Everton, Tottenham Hentikan Tren Buruk",
-          "url": "https://www.goal.com/id/berita/peta-persaingan-liga-primer-inggris-berubah-sunderland-kejar-everton-tottenham-hentikan-tren-buruk/blt6322af002f30e788",
-          "sumber": "Goal.com"
+          "judul": "Confirmed Ipswich v Brentford team news: Balcombe makes Premier League debut",
+          "url": "https://www.brentfordfc.com/en/news/confirmed-ipswich-town-v-brentford-team-news-balcombe-premier-league-debut",
+          "sumber": "Brentford FC"
         },
         {
-          "judul": "10 Pertemuan Everton dan Sunderland pada Boxing Day sebelum 2026",
-          "url": "https://www.idntimes.com/sport/soccer/pertemuan-everton-dan-sunderland-pada-boxing-day-sebelum-2026-c1c2-01-pzv4c-f15v4j",
-          "sumber": "IDN Times"
+          "judul": "Premier League goalkeeper, 27, makes league debut 19 YEARS after joining club",
+          "url": "https://www.thesun.ie/sport/18120199/brentford-goalkeeper-makes-ellery-balcombe-league-debut-19-years/",
+          "sumber": "The Irish Sun"
         },
         {
-          "judul": "Pratinjau dan Analisis Everton vs Sunderland: The Toffees Andalkan Catatan Kandang, Tamu Pincang",
-          "url": "https://radarjogja.jawapos.com/mainbola/2612260013/pratinjau-dan-analisis-everton-vs-sunderland-the-toffees-andalkan-catatan-kandang-tamu-pincang",
-          "sumber": "Radar Jogja"
+          "judul": "Brentford will be without a star man at Town on Boxing Day after red card",
+          "url": "https://www.eadt.co.uk/sport/26839992.ipswich-town-v-brentford---bees-star-caoimhn-kelleher-miss-clash/",
+          "sumber": "East Anglian Daily Times"
         }
       ]
     },
@@ -198,28 +220,6 @@ window.BERITA_JATIM = {
           "judul": "Celtic give Rangers a massive Christmas present as talisman fluffs his record-matching lines",
           "url": "https://www.scotsman.com/sport/football/celtic/latest-celtic-news/celtic-give-rangers-a-massive-christmas-present-as-talisman-fluffs-his-record-matching-lines-9527832",
           "sumber": "The Scotsman"
-        }
-      ]
-    },
-    {
-      "kata": "cardiff vs millwall",
-      "volume": "100+",
-      "tanggal": "2026-12-26T15:40:00.000Z",
-      "berita": [
-        {
-          "judul": "Preview: Cardiff City vs Millwall - prediction, team news, lineups",
-          "url": "https://www.sportsmole.co.uk/football/cardiff-city/preview/cardiff-vs-millwall-prediction-team-news-lineups_611682.html",
-          "sumber": "Sports Mole"
-        },
-        {
-          "judul": "EFL club doctor sends MANAGER home ahead of Boxing Day clash over fears he'll infect injury-ravaged squad",
-          "url": "https://www.thesun.co.uk/sport/41514358/efl-cardiff-millwall-championship-brian-barry-murphy/",
-          "sumber": "The Sun"
-        },
-        {
-          "judul": "Match Report | Cardiff City 0-1 Millwall",
-          "url": "https://www.cardiffcityfc.co.uk/news/match-report-cardiff-city-0-1-millwall-0",
-          "sumber": "Cardiff City"
         }
       ]
     }
@@ -3718,6 +3718,22 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
+      "topik": "Bencana & cuaca",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "HARIAN DISWAY",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPSm5ZVFVsOExLa29ENzBGMG5Uc1dUM0ExSzZnZ2gwOEhYUzJaR0xoSHV3aVRCTG9TMVhtU1NCWm9idHNDM3JxYXJPQ1I4QWh2ZVZvdFVMRFg1Wkp4cjhIQlM2czhzT2hFWUFvb2w4dXhSNEw0WWt1czN2S0NJQUhNX2VEb2FhLTBlNzcxT1dxZUlsSjTSAZIBQVVfeXFMTjlaQVF2bUJuQ2VPZDdaQkFXcHB5QmpyV0tEVlZtdkVUNVhYN19HZUJXcG9uMnVPajFuRmdRWHNvcWRMM1FabWpxOFFaT2Rfd1ZYU0hpZGR4YkxmSDQ3NjItWjV6UGk4ZUtOUEZNd0d1eGZrRXVTcWVnRHpjT2tLX3hpdTNuMUpvdHlfbXRlS3BMcnc?oc=5"
+        }
+      ],
+      "dpc": [],
+      "judul": "Tinjau Dapur Umum Banjir Trosobo, Gubernur Khofifah Pastikan Makanan Warga Layak dan Bergizi",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQOGt3MTZSTC1QQWpsVU5RRGVkQmNOUWNXSXlDck9FZ1ptQXVXczVvUXBUYkU0SGUybktDZG9mZDdDMjZpOW15Zl9yakJVOVhfZTN2clJyUVY1OW5wcVdxdkJpZS1FS3BROVNfTnFFc0prLTEwRFAwRVROUml3d2hLUXE5aF9neHU3Q3BHelFDSm5tdDRYYThaTzR2U0J2cTFpbUZtX25zVjRDOUs3THRQcm5fcF96NktGYWFDNDNfdGExQdIBxwFBVV95cUxNUU9rQmo3Y3NTYWh4YXB1TG0tS002Z0MtT29FY01nXzZQZ0xNaTc0bndOTExsYTk1ZENKako0bS1zX3VkUTZnNjdTeXpYSE01UXkzVUEwZjhmZHp6elVadGtSdlo3Wk5jTThyRndmblpjWDJrNVYwNjcwY0ZzeFI2TEZGVm9pWkExUlEyZllBN0dUV3I0Nk5qLWZRNjNDQnUyMWNMSmd5YjB3UmxrVGhuYWRHUXVVeDVKVkFUQjhaT0Y5aDVzT29V?oc=5",
+      "tanggal": "2026-12-26T22:07:00.000Z",
+      "sumber": "KlikJatim",
+      "hot": false
+    },
+    {
       "topik": "Ekonomi",
       "ringkasan": "",
       "lain": [
@@ -4236,22 +4252,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPVUoxV1h3em4tU0dYOExVM0x4eEdPUlp4YmVhc0tfNS01bXhGanpZdElfbUZOa0dFUmJNSm5JSTJya0l1N2ZUX2ZwNmZLZnV5NkxHb3F4ODR2Rnc5M1RJQzlqMjZmZU1TMjlFd29LTE4yTXRrVy1tbzBoYjJJbUNTX29ZQkNnR19EbmZtckRyQktlMVF5YVRMSWVIeUNrcEI2ZnAyR21pc1hNUEsxUWVjVThSaC1ZT3BwamsycTh4VERXRzQySFd2RkNXbV9XX1A0dUlr?oc=5",
       "tanggal": "2026-12-25T04:16:00.000Z",
       "sumber": "Website Resmi Polri",
-      "hot": false
-    },
-    {
-      "topik": "Bencana & cuaca",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Deliknews.com",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOOUhpMzRhX1E2dDhUQm9YcXNrMGUwcGtfQXhsU3hyZGdTbVEtdEhhNkRMankwQXIxT1JFalV1SFRBcW5wMDJnNHNHbERKY0Y3Z29ZY3NGVENMY2k3ZkFIYUFKekRBZW5ZX21XcVZQX2VtQmxOVkkyQUx5eTdMM3VyMEphbmlob0daMGdiV3dqUzNuVU51LXFid1ptNG44aWFsZ0lLZDRB?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "Operasi Lilin Semeru 2026, 420 Ribu Kendaraan Melintasi Tol di Jatim",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVGNucDFDbFJ2ZTB1RUFQQm5vdW1IMHVJeUpfeWxZdmcxdUNkMXptYkJGbDg1a29PaTBYclV5TmdaMWJ3Z2d5ZHZqV2tPd2oyRDZuVUtkRW9OWnJzQ2lSdmtzZEcwSWc2eTFfTkpWdG95X1ZZcnJDX0lQZUFleUxncXpGMXFBa0FuTXZqOXktazVuWUxUQzlYa09hVjR5YnVzcUF6TWhrR2zSAacBQVVfeXFMTWgzZzBrYkZBYndWbmJiTGp5V25OZUoxaWhKVTF3M1BoV0txdHZnV0FWblo4YWItN3hCRHBlWGxhN19hT1Z5aXRmdGpzWkN5S2Jvc1I4OUZiNXo2Z3Q4b0U0LU5WRV9hcGEwOVVycEQ4OW5OU0RqbmFTaURMaTdqdnR0U0gzb0VrTVZxTEJPZXNBUmJyNFVHc1JlbDhVVkl4Vy1IOU9XWGs?oc=5",
-      "tanggal": "2026-12-25T03:27:22.000Z",
-      "sumber": "iNews.ID",
       "hot": false
     }
   ]
