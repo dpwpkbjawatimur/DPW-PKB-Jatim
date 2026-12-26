@@ -1,8 +1,19 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-26T03:37:11.135Z",
+  "diperbarui": "2026-12-26T04:39:30.329Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Muhammad Khozin Soroti WFA ASN Desember 2026, Layanan Publik Diminta Tak Terganggu - GenPI.co",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPMTMweVVvV082b2ducWluSjU1NWplNnN1bU9uZFJGUUxXMUtWNW9yckNINURJX2t2ZHd6N2hGUnJuNzZSODhuTVY5SmV6WXV3X2ZlblBnblhOcXplbmxTeUFRS19DcjlqLXR1NmRKZ0VmNVdqTjdWRVFVeG5CX1lvWXJDRG9tcXVTQ3kzZk4ybERQWHlrbGtKTmxxQUpQN3o5ZlZjZFI3d0ZjbWUxTnptbUt4V3NtUDVQclHSAb8BQVVfeXFMUHZDZ282T0p0VmQwWUNYcU1jTHhiMVVCem1sbE1SVG90SE9VOWJfYWlEQm5pXzhaclRMcmlGN3luTTBjTWZ4MmYwQTJDeFAxVUFvSk5oOFlBUXJmd05qOGNuX2tHeDdqSVJUNzRyMWpsMUcyWmFXRFhkLTcySjZrUUNlY3hadmxaNl9oOTFoeFc5MktOWmplVTV5ZmY2OU9Lb3BzOGdjckwtdTE5d21wVV9xdlF2NkRRY1ZSWllkTms?oc=5",
+      "tanggal": "2026-12-26T03:40:21.000Z",
+      "sumber": "GenPI.co"
+    },
     {
       "cakupan": "Jatim",
       "topik": "Politik",
@@ -181,7 +192,12 @@ window.BERITA = {
       "cakupan": "Luar Jatim",
       "topik": "Organisasi",
       "ringkasan": "",
-      "lain": [],
+      "lain": [
+        {
+          "sumber": "surabayapagi.com",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOaUxNek5BSHJpYXFIRnlmTmlEMjJQbThCeFBaNEJYaWh1WmNYT2w1OXdTWXlhSVlIT2xTMzdiWnN1TGJ4OFJxRVd1UDdqZVhrcGViRXJrYldUNEpVYmFscVhsZkJweGdhUEd4YlVOZ0RnMHMwd2R6ZHh6alZ5N0NyR3R3UXRCWjBHelczLXBCSUx5UlAwMGVkVmRtckpoc2IwVUViNTVrZHNOVUZmUHhIcGFjQmR1aWvSAbwBQVVfeXFMTkMxeE9wSG9kTVV2QVBLRUN0WldCMUlTeUtPa3Jhbk5ndzFZSERtMmdQYTNSQWlHZ3FaeHBWc2tQRkRPZzB2ZmFLeVVPeEkzTlZUUWRUNWRBUmJIenJ4ZjU2UkV5OUdtdW00SWhnV1U0cFAtdHoxbFk4TnRqRklEWlBvS2FVbnNGbUJVSGZnQ25xaVQxbEF1U05ocy1zNTZ3U1R0UkI2bFBJbHpVcV95N1pJOW84RXpKMjN3a2E?oc=5"
+        }
+      ],
       "dpc": [],
       "judul": "Dukung Gerakan Nadi Kota, Neng Abidah Ajak Kader PKB Turun Tangan Rawat Lingkungan",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPOFRIWlFkUmpVUDMydWt4ZFRDRG4yeEZDcndnSU9fTDZkSzZZV2JqYlo0NkQwU0lmSjljUTQ2REJFa2lIejBqUnhQU29Gc1lDSXBXX29xQ1lQN2JPQ2ZCSnlMeHFCaFV4RkcwZ3pFUWp1VWY5QkJxcEVuV2hkdFBQV2lkT3hJdi1fdHFidG5WdzVadVYta0hRdkRfcUk4RTZuY1psbmZlNTNXZUhQc1pJVmY4RQ?oc=5",
@@ -2590,28 +2606,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWG1NWDNhdS1vNldiTmNRejhQTXg2dVJxWllrTGNvSmdPTHlrenhZSjdGSFZ5MXhmTmtTc2hVUTBRelBYcjBxRGdNSDkwWlNmODZGUmxIaF9nZjRQaTA3Z0tYenIxN2N1bXJ2N1Fna0JMT3M0RXlEUWNSS2dPU1ZEQWRZRGdVb0x5MkZlall6Yk1ZMGNyQVJSZVNEMTZDOGNlaGFHalRPWXVlUk0xMzlFaA?oc=5",
       "tanggal": "2026-12-19T05:49:26.000Z",
       "sumber": "Nusantaraterkini.co"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Ahmad Iman Sukri: Demokrasi Berjalan Jika Partisipasi Publik Diutamakan",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNcnMwWXo2MTdTRGw4aDVZWVVTc3BmYmhvZG1UTm1kY05pN1BjbkxwUElMTllOZDJCdkNqRHNhd0RxUnhtdERDeWpDMjVUVUk0S243ZEZ5NjZISDUwaTVhOG81Slc4TUwtMmZKRVRTRFRuZ0ZNTUxNelBJMUh3VUtSZWI3aERwSzR0Q3hJMndodmlVSVNRc1ViTS0yN1rSAZ8BQVVfeXFMTk1Fb3k5RlpwVXNFNTB0UVhQX0w1OEg3RmZhNEVYS2JUUUx0REZpYk44bzMwVDBNQUoyenY2aUN2ZXdkbnIwUWdSSksxR1JPbWpBMHhiclN5WjFzcHZfRTFDQmtYLW1nanJuaDJTcjhYQXdaS0VUWEUwTmNpSTlBVmxDVUlxSjkxUG91V1Z0b1JpSGtzOFlPbGEwTXYyTFNr?oc=5",
-      "tanggal": "2026-12-19T04:08:28.000Z",
-      "sumber": "JPNN.com"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Legislasi",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Diskusi CENTRIS, Waka Baleg DPR Iman Sukri Bicara Demokrasi",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTm0yNjk3MUU0ejI1ZUc5LVA4TmtJc08wSnE2MGM5RG1HWE5MOWNYbkJTVDNDSDFZV0ZLdXItaEtXVDdmUkJRaTdxM0IxbTE3dFVmV1hXTVdRSVM5UUpscklyeGRzaFI4elMzSDdPSUZCMVNTQTRkZVN0eDQ0LTJrTVJLR0VzbUhyaElXNHdFWk5hV3pmdTJoVHp2MVdUc3BJdmc?oc=5",
-      "tanggal": "2026-12-19T03:55:00.000Z",
-      "sumber": "RM.ID"
     }
   ]
 };
