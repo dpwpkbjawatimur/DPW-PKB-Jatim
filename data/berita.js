@@ -1,8 +1,21 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-26T10:06:39.384Z",
+  "diperbarui": "2026-12-26T10:59:25.242Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Jatim",
+      "topik": "Ekonomi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [
+        "sit"
+      ],
+      "judul": "HM Nasim Khan dan BTN Suntikan Motivasi kepada UMKM di Asembagus Situbondo",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbTllMnd2emVUSzNwR09sWXpLRThJWWNCVmNTLUU2QXFjX3o0eVgwYXYzWVlvQTVtcjBkS1VsQ2RrYk1HMVFtWGJ5ZXA0alo5V180aG54Vl9GekJzTjhnZVR3Y1FlWGJwaE80elctdWJYUzlGRTNhdE9YOW9lcWtHdjRFRndPQTY4UThwcXhrUDNFSDlaSFBLdWx3ekLSAZwBQVVfeXFMT205ZTJ3dnplVEszcEdPbFl6S0U4SVljQlZjUy1FNkFxY196NHlYMGF2M1lZb0E1bXIwZEtVbENka2JNRzFRbVhieWVwNGpaOVdfNGhueFZfRnpCc044Z2VUd2NRZVhicGhPNHpXLXViWFM5RkUzYXRPWDlvZXFrR3Y0RUZ3T0E2OFE4cHF4a1AzRUg5WkhQS3Vsd3pC?oc=5",
+      "tanggal": "2026-12-26T08:23:00.000Z",
+      "sumber": "Ketik"
+    },
     {
       "cakupan": "Luar Jatim",
       "topik": "Politik",
