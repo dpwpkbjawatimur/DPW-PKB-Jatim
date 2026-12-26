@@ -1,33 +1,11 @@
 // Ditulis otomatis oleh scripts/update-berita-jatim.mjs.
 window.BERITA_JATIM = {
-  "diperbarui": "2026-12-26T18:31:26.369Z",
+  "diperbarui": "2026-12-26T19:29:56.858Z",
   "metode": "Google News RSS + Google Trends (Jawa Timur) otomatis",
   "tren": [
     {
-      "kata": "tottenham vs bournemouth",
-      "volume": "5000+",
-      "tanggal": "2026-12-26T14:10:00.000Z",
-      "berita": [
-        {
-          "judul": "Maddison seals Spurs win to extend Bournemouth's barren streak",
-          "url": "https://www.bbc.com/sport/football/live/cm3vvkx4l22xt",
-          "sumber": "BBC"
-        },
-        {
-          "judul": "Spurs 1-0 Bournemouth: James Maddison hits winner as Tottenham see off Cherries in Premier League clash",
-          "url": "https://www.skysports.com/football/news/13626800/spurs-1-0-bournemouth-james-maddison-hits-winner-as-tottenham-see-off-cherries-in-premier-league-clash",
-          "sumber": "Sky Sports"
-        },
-        {
-          "judul": "Tottenham vs Bournemouth: The tactics board - Roberto De Zerbi baiting the press as James Maddison finds the pockets",
-          "url": "https://www.goal.com/en-sa/news/tottenham-vs-bournemouth-tactics-board-roberto-de-zerbi-james-maddison/blt5637a2fecb5f5e01",
-          "sumber": "Goal.com"
-        }
-      ]
-    },
-    {
       "kata": "hull city vs liverpool",
-      "volume": "2000+",
+      "volume": "5000+",
       "tanggal": "2026-12-26T16:40:00.000Z",
       "berita": [
         {
@@ -36,14 +14,36 @@ window.BERITA_JATIM = {
           "sumber": "BBC"
         },
         {
-          "judul": "Team news: Confirmed Liverpool line-up v Hull City",
-          "url": "https://www.liverpoolfc.com/news/team-news-confirmed-liverpool-line-up-v-hull-city",
-          "sumber": "Liverpool FC"
-        },
-        {
           "judul": "Hull City vs Liverpool LIVE! Premier League score updates, news, prediction, line-ups and how to watch or stream",
           "url": "https://www.skysports.com/football/live-blog/13626771/hull-city-vs-liverpool-live-premier-league-score-updates-news-prediction-line-ups-and-how-to-watch-or-stream",
           "sumber": "Sky Sports"
+        },
+        {
+          "judul": "Team news: Confirmed Liverpool line-up v Hull City",
+          "url": "https://www.liverpoolfc.com/news/team-news-confirmed-liverpool-line-up-v-hull-city",
+          "sumber": "Liverpool FC"
+        }
+      ]
+    },
+    {
+      "kata": "tottenham vs bournemouth",
+      "volume": "2000+",
+      "tanggal": "2026-12-26T14:10:00.000Z",
+      "berita": [
+        {
+          "judul": "Tottenham Vs Bournemouth: Maddison Menangkan Spurs",
+          "url": "https://sport.detik.com/sepakbola/liga-inggris/d-8815053/tottenham-vs-bournemouth-maddison-menangkan-spurs",
+          "sumber": "detikSport"
+        },
+        {
+          "judul": "Saksikan Tottenham Hotspur vs AFC Bournemouth hari ini: Siapa yang menyiarkan pertandingan di TV dan lewat streaming langsung?",
+          "url": "https://www.goal.com/id/berita/saksikan-tottenham-hotspur-vs-afc-bournemouth-hari-ini-siapa-yang-menyiarkan-pertandingan-di-tv-dan-lewat-streaming-langsung/blt2292626925f5efb2",
+          "sumber": "Goal.com"
+        },
+        {
+          "judul": "Akhiri Tren Negatif, Tottenham Kalahkan Bournemouth 1-0",
+          "url": "https://www.beritasatu.com/sport/3051636/akhiri-tren-negatif-tottenham-kalahkan-bournemouth-1-0",
+          "sumber": "BeritaSatu.com"
         }
       ]
     },
@@ -70,28 +70,6 @@ window.BERITA_JATIM = {
       ]
     },
     {
-      "kata": "klasemen persijap vs psm makassar",
-      "volume": "2000+",
-      "tanggal": "2026-12-26T14:10:00.000Z",
-      "berita": [
-        {
-          "judul": "Hasil Super League: Persijap Dipermalukan Tamunya PSM Makassar 1-2",
-          "url": "https://www.detik.com/jateng/sepakbola/d-8814914/hasil-super-league-persijap-dipermalukan-tamunya-psm-makassar-1-2",
-          "sumber": "detikcom"
-        },
-        {
-          "judul": "Nasib Tragis Persijap Jepara, Terpuruk di Dasar Klasemen Super League hingga 4 Kali Ganti Pelatih",
-          "url": "https://semarang.inews.id/read/739894/nasib-tragis-persijap-jepara-terpuruk-di-dasar-klasemen-super-league-hingga-4-kali-ganti-pelatih",
-          "sumber": "iNews.ID"
-        },
-        {
-          "judul": "Persijap Dibungkam PSM, Antonio Menyesal Gagal Menang di GBK",
-          "url": "https://www.beritasatu.com/sport/3051641/persijap-dibungkam-psm-antonio-menyesal-gagal-menang-di-gbk",
-          "sumber": "BeritaSatu.com"
-        }
-      ]
-    },
-    {
       "kata": "ipswich vs brentford",
       "volume": "1000+",
       "tanggal": "2026-12-26T14:50:00.000Z",
@@ -102,9 +80,9 @@ window.BERITA_JATIM = {
           "sumber": "BBC"
         },
         {
-          "judul": "Preview: Ipswich Town vs Brentford - prediction, team news, lineups",
-          "url": "https://www.sportsmole.co.uk/football/ipswich-town/preview/ipswich-vs-brentford-prediction-team-news-lineups_611724.html",
-          "sumber": "Sports Mole"
+          "judul": "Ipswich 0-0 Brentford: Tractor Boys show signs of life after Gary O'Neil sacking",
+          "url": "https://www.skysports.com/football/news/13626797/ipswich-0-0-brentford-tractor-boys-show-signs-of-life-after-gary-oneil-sacking",
+          "sumber": "Sky Sports"
         },
         {
           "judul": "How to watch Premier League Live Stream, TV Channel and Time for a EPL game on December 26, 2026",
@@ -119,11 +97,6 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-26T14:20:00.000Z",
       "berita": [
         {
-          "judul": "Brighton Bantai Fulham dan Naik ke Posisi Kedua Liga Primer Inggris",
-          "url": "https://www.goal.com/id/berita/brighton-bantai-fulham-dan-naik-ke-posisi-kedua-liga-primer-inggris/blt80a070f6179dec3f",
-          "sumber": "Goal.com"
-        },
-        {
           "judul": "Hasil Liga Inggris: Brighton dan Spurs Perkasa di Boxing Day",
           "url": "https://www.cnnindonesia.com/olahraga/20261226234510-142-1443231/hasil-liga-inggris-brighton-dan-spurs-perkasa-di-boxing-day",
           "sumber": "CNN Indonesia"
@@ -132,6 +105,55 @@ window.BERITA_JATIM = {
           "judul": "Fulham Vs Brighton: The Cottagers Terancam Gantikan MU Jadi Juru Kunci",
           "url": "https://bola.kompas.com/read/2026/12/26/07064138/fulham-vs-brighton-the-cottagers-terancam-gantikan-mu-jadi-juru-kunci",
           "sumber": "Kompas.com"
+        },
+        {
+          "judul": "Fulham vs Brighton: Tempat Menonton, Live Streaming, Saluran TV, dan Waktu Kick-off | Goal.com Indonesia",
+          "url": "https://www.goal.com/id/berita/tonton-fulham-vs-brighton-and-hove-albion-secara-langsung-hari-ini-siapa-yang-menyiarkan-laga-ini-di-tv-dan-melalui-streaming/bltac047ad66bcf2c9f",
+          "sumber": "Goal.com"
+        }
+      ]
+    },
+    {
+      "kata": "liverpool",
+      "volume": "200+",
+      "tanggal": "2026-12-26T18:50:00.000Z",
+      "berita": [
+        {
+          "judul": "Prediksi Hull Vs Liverpool: The Reds Diunggulkan Supercomputer, tapi...",
+          "url": "https://sport.detik.com/sepakbola/liga-inggris/d-8814165/prediksi-hull-vs-liverpool-the-reds-diunggulkan-supercomputer-tapi",
+          "sumber": "detikSport"
+        },
+        {
+          "judul": "Saksikan Hull City vs Liverpool langsung hari ini: Siapa yang menayangkan laga di TV dan streaming?",
+          "url": "https://www.goal.com/id/berita/saksikan-hull-city-vs-liverpool-langsung-hari-ini-siapa-yang-menayangkan-laga-di-tv-dan-streaming/blt4fe75a625a99e542",
+          "sumber": "Goal.com"
+        },
+        {
+          "judul": "Hull City Vs Liverpool: Inkonsistensi The Reds Diuji Rekor Kandang The Tigers",
+          "url": "https://bola.kompas.com/read/2026/12/26/06420318/hull-city-vs-liverpool-inkonsistensi-the-reds-diuji-rekor-kandang-the-tigers?page=all",
+          "sumber": "Kompas.com"
+        }
+      ]
+    },
+    {
+      "kata": "spurs vs bournemouth",
+      "volume": "200+",
+      "tanggal": "2026-12-26T15:10:00.000Z",
+      "berita": [
+        {
+          "judul": "Spurs 1-0 Bournemouth: James Maddison hits winner as Tottenham see off Cherries in Premier League clash",
+          "url": "https://www.skysports.com/football/news/13626800/spurs-1-0-bournemouth-james-maddison-hits-winner-as-tottenham-see-off-cherries-in-premier-league-clash",
+          "sumber": "Sky Sports"
+        },
+        {
+          "judul": "Tottenham vs Bournemouth: The tactics board - Roberto De Zerbi baiting the press as James Maddison finds the pockets",
+          "url": "https://www.goal.com/en-sa/news/tottenham-vs-bournemouth-tactics-board-roberto-de-zerbi-james-maddison/blt5637a2fecb5f5e01",
+          "sumber": "Goal.com"
+        },
+        {
+          "judul": "Team news | Luca available, latest on Tosin and Savio",
+          "url": "https://www.tottenhamhotspur.com/news/1272068/team-news-luca-available-latest-on-tosin-and-savio",
+          "sumber": "Tottenham Hotspur"
         }
       ]
     },
@@ -173,31 +195,9 @@ window.BERITA_JATIM = {
           "sumber": "Sports Mole"
         },
         {
-          "judul": "Key talking points as late Donovan leveller cannot disguise Celtic's shortcomings",
-          "url": "https://www.heraldscotland.com/sport/26847943.late-donovan-leveller-cannot-disguise-celtics-shortcomings/",
-          "sumber": "The Herald"
-        }
-      ]
-    },
-    {
-      "kata": "tottenham",
-      "volume": "100+",
-      "tanggal": "2026-12-26T16:50:00.000Z",
-      "berita": [
-        {
-          "judul": "Tottenham Vs Bournemouth: Maddison Menangkan Spurs",
-          "url": "https://sport.detik.com/sepakbola/liga-inggris/d-8815053/tottenham-vs-bournemouth-maddison-menangkan-spurs",
-          "sumber": "detikSport"
-        },
-        {
-          "judul": "De Zerbi Waspadai Kekompakan Bournemouth Jelang Duel Kontra Tottenham",
-          "url": "https://borneonews.co.id/berita/10007517-de-zerbi-waspadai-kekompakan-bournemouth-jelang-duel-kontra-tottenham",
-          "sumber": "borneonews"
-        },
-        {
-          "judul": "Saksikan Tottenham Hotspur vs AFC Bournemouth hari ini: Siapa yang menyiarkan pertandingan di TV dan lewat streaming langsung?",
-          "url": "https://www.goal.com/id/berita/saksikan-tottenham-hotspur-vs-afc-bournemouth-hari-ini-siapa-yang-menyiarkan-pertandingan-di-tv-dan-lewat-streaming-langsung/blt2292626925f5efb2",
-          "sumber": "Goal.com"
+          "judul": "‘Nasty’: Celtic facing injury crisis ahead of Rangers clash as festive issues mount up",
+          "url": "https://www.scotsman.com/sport/football/celtic/latest-celtic-news/nasty-celtic-facing-injury-crisis-ahead-of-rangers-clash-as-festive-issues-mount-up-9527670",
+          "sumber": "The Scotsman"
         }
       ]
     },
@@ -2564,32 +2564,6 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
-      "topik": "Umum",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "InfoPublik",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZDBQbmxodTRiMmcyNFF0UDczSkV6ZDVtYzh3T3FOR0FoMVZfQVRaZE1jOGJOdG82VERkQjdFQnN0LVd3VVI2cUI4SE0xMEhMWUY3dE9lMjRtVkJFRGxvYkVVd0RlRmhJT29rQ1RJQ1JuRTg0YlZ5TmZxTUo1Yk1MMk5xN2JZa2hPWktIV29obmQwYU9wVEJUUHRhOHhBbGQzLVBzb2hwSUdNekF1bDc3MWJ3cGpvS05JQVhsQXEyUQ?oc=5"
-        },
-        {
-          "sumber": "detikcom",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQXJMNDY4TjZNRWNEcVNWRy0yYlBmenZEa29OYzk1eE03TTlzdDdOWERJOFR6ZUZSa3FMVV9YS0FvX0pFX01jZnRleDc1UmhjcjVYSkdhWVl1YnQ1Y2lUaTlrRjVENlA2WnZ6eWZ3YXhMTHBaNldxa3hnUjhuOFJPdENBaG1JZXhJMmI2S0VXUzNMYUpHdktLNXh3djZoSXhjVXljcl9zVk9GejVkNHRWMw?oc=5"
-        },
-        {
-          "sumber": "SURYAKABAR.com",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWGRPWkxhVkpoUW5uYV9nZ2ZPWEJwbmhsOWdod0Z4dlphdDdTV3EwVEdqeF83alNSM3dETmJTSFFyLXNzRnk2N3V5eHRxZ1VnbG5KWXNNaENBcDBwaEtvOFB1M0lTQUR0MlJmekZWU3FRZzNQQlBNVzdNX01WWFhNenpGN3VNYWd5V3UyaVlWbjd1Si1Zc1BlaHdtZDZkZ1FtWC0tbEUyeDRIUjFtVXdoUEp3?oc=5"
-        }
-      ],
-      "dpc": [
-        "bwi"
-      ],
-      "judul": "Pawai Budaya Osing Meriahkan Apresiasi Desa Budaya 2026 di Kemiren Banyuwangi",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNV2x6d1pZMFEwM2V5MTlERWhXWEpabUJMeWZmUTViSElvV3ltenFkNk1wOTdlNlpOS2J1aWJzUmZsN0F1R21LRmFGWUY0TjhDcmdvZjF0cDdldmNKS0lQdHp3QmxPS2pDSzRWQkhlX0xacGozaDZrMGtkN1hDTElLVWswaXo5Y0QzQklxWkZqY2lqSm1vQUh2Z1BWeXVCb2dSRFR6WUFXeFFWS0QxNkFNa19n?oc=5",
-      "tanggal": "2026-12-19T18:42:02.000Z",
-      "sumber": "Portal Banyuwangi",
-      "hot": false
-    },
-    {
       "topik": "Olahraga",
       "ringkasan": "",
       "lain": [
@@ -3756,6 +3730,22 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdGhFemRMUHYwZG9ySlpSM3dVS3U4Tzh3OGotRmtIdmg0TXdTOFR5ZWRNLThncXE2R0FxSG1uRFoycWhoOWN6LTNxa0VpRnJ5NDAxeVpSSHJNU2VnWWtjM256dzI5akZoRDUzcDZEVkJLRXpIQlpGdXVrLV9yeTh6aGhwLXNreXlPcDFwb3ZiUE5GUmp2U3FnR0YxVEM3dWRFbDZpRndFN0xjZGvSAbABQVVfeXFMTnNBZDhTdHlHbERSUFlGQU5kQW9nU1p4UkNGeHQtaFpBWmZhZkpjVUQ1eDZlbFhPdUZPclhqbEpXUlI5Ym5VQ0xPU1M3cXp3dW5kb29BYnBrdHZUYkd6VW1vaGVGRkZuMUN1TE9CRmgtYUNkRkFLNTFYekhMdzFoR25fQzBNcWctU19VbEFaVmpYUXJHczVYNVhiZ0hEemdZREdPNjRRcDU3X21MdTNQODM?oc=5",
       "tanggal": "2026-12-26T13:10:26.000Z",
       "sumber": "detikcom",
+      "hot": false
+    },
+    {
+      "topik": "Hukum & kriminal",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "TIMES Indonesia",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNemZpY2d2cGRpSTA4dE5seEhEelNva3hVV1J4c1hiUGUwczNzODkzRWpqRXRSdUo3OTlMcTlWeWJ2WkNadm9zbk85ZUNQMy1uSXltMXNqQXRyVzU5T0dvMmpoSk9YQWF5ZGlGWWVJVmp1RTFRVFBSSTF1RXZTbmhzQ21WWUEzYzRFMmMtQ3lnandaT1NzZW8yZzUwdm5YVEhmdEJ4NFcwOU9sSHg2UmxkNWsxOGRxU04wUjNRb1p3bXJsOUxOc096bVVxN2w3MXhHaWNJdno4cFU?oc=5"
+        }
+      ],
+      "dpc": [],
+      "judul": "Dishub Pastikan Bus Trans Jatim Tak Terlibat Kecelakaan di Bungurasih",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQR2Nibjlad0lsbGJkTnVSODRzNFh0ZGJQSU80aGtJYmh1OE1KQU5aY28yNnpXcm5jTlpWc1BVZkhwY3NIcUpYRFVtMEVvUnpmNkplRzVoRmtYbWM4TWZKdEpvRTd6NDBESVZqTW5uRWNPRkpyVzhlbWsyNGp0NEhiZkxBSmdybUUwdjJycUFtUWwzeU8xV3dXa19LV3VCQlVURU40OXZYd1pvX2xrMFdUVHU0aVNoUzA?oc=5",
+      "tanggal": "2026-12-26T13:00:52.000Z",
+      "sumber": "Suara Surabaya",
       "hot": false
     },
     {
