@@ -1,49 +1,49 @@
 // Ditulis otomatis oleh scripts/update-berita-jatim.mjs.
 window.BERITA_JATIM = {
-  "diperbarui": "2026-12-26T17:56:54.707Z",
+  "diperbarui": "2026-12-26T18:31:26.369Z",
   "metode": "Google News RSS + Google Trends (Jawa Timur) otomatis",
   "tren": [
+    {
+      "kata": "tottenham vs bournemouth",
+      "volume": "5000+",
+      "tanggal": "2026-12-26T14:10:00.000Z",
+      "berita": [
+        {
+          "judul": "Maddison seals Spurs win to extend Bournemouth's barren streak",
+          "url": "https://www.bbc.com/sport/football/live/cm3vvkx4l22xt",
+          "sumber": "BBC"
+        },
+        {
+          "judul": "Spurs 1-0 Bournemouth: James Maddison hits winner as Tottenham see off Cherries in Premier League clash",
+          "url": "https://www.skysports.com/football/news/13626800/spurs-1-0-bournemouth-james-maddison-hits-winner-as-tottenham-see-off-cherries-in-premier-league-clash",
+          "sumber": "Sky Sports"
+        },
+        {
+          "judul": "Tottenham vs Bournemouth: The tactics board - Roberto De Zerbi baiting the press as James Maddison finds the pockets",
+          "url": "https://www.goal.com/en-sa/news/tottenham-vs-bournemouth-tactics-board-roberto-de-zerbi-james-maddison/blt5637a2fecb5f5e01",
+          "sumber": "Goal.com"
+        }
+      ]
+    },
     {
       "kata": "hull city vs liverpool",
       "volume": "2000+",
       "tanggal": "2026-12-26T16:40:00.000Z",
       "berita": [
         {
-          "judul": "Prediksi Hull Vs Liverpool: The Reds Diunggulkan Supercomputer, tapi...",
-          "url": "https://sport.detik.com/sepakbola/liga-inggris/d-8814165/prediksi-hull-vs-liverpool-the-reds-diunggulkan-supercomputer-tapi",
-          "sumber": "detikSport"
+          "judul": "Premier League LIVE: Fulham vs Brighton, Tottenham vs Bournemouth, Everton vs Sunderland and Ipswich vs Brentford",
+          "url": "https://www.bbc.com/sport/football/live/cw33gzx0yv51t",
+          "sumber": "BBC"
         },
         {
-          "judul": "Hull City Vs Liverpool: Inkonsistensi The Reds Diuji Rekor Kandang The Tigers",
-          "url": "https://bola.kompas.com/read/2026/12/26/06420318/hull-city-vs-liverpool-inkonsistensi-the-reds-diuji-rekor-kandang-the-tigers?page=all",
-          "sumber": "Kompas.com"
+          "judul": "Team news: Confirmed Liverpool line-up v Hull City",
+          "url": "https://www.liverpoolfc.com/news/team-news-confirmed-liverpool-line-up-v-hull-city",
+          "sumber": "Liverpool FC"
         },
         {
-          "judul": "Saksikan Hull City vs Liverpool langsung hari ini: Siapa yang menayangkan laga di TV dan streaming?",
-          "url": "https://www.goal.com/id/berita/saksikan-hull-city-vs-liverpool-langsung-hari-ini-siapa-yang-menayangkan-laga-di-tv-dan-streaming/blt4fe75a625a99e542",
-          "sumber": "Goal.com"
-        }
-      ]
-    },
-    {
-      "kata": "tottenham vs bournemouth",
-      "volume": "2000+",
-      "tanggal": "2026-12-26T14:10:00.000Z",
-      "berita": [
-        {
-          "judul": "Tottenham Vs Bournemouth: Maddison Menangkan Spurs",
-          "url": "https://sport.detik.com/sepakbola/liga-inggris/d-8815053/tottenham-vs-bournemouth-maddison-menangkan-spurs",
-          "sumber": "detikSport"
-        },
-        {
-          "judul": "Saksikan Tottenham Hotspur vs AFC Bournemouth hari ini: Siapa yang menyiarkan pertandingan di TV dan lewat streaming langsung?",
-          "url": "https://www.goal.com/id/berita/saksikan-tottenham-hotspur-vs-afc-bournemouth-hari-ini-siapa-yang-menyiarkan-pertandingan-di-tv-dan-lewat-streaming-langsung/blt2292626925f5efb2",
-          "sumber": "Goal.com"
-        },
-        {
-          "judul": "Akhiri Tren Negatif, Tottenham Kalahkan Bournemouth 1-0",
-          "url": "https://www.beritasatu.com/sport/3051636/akhiri-tren-negatif-tottenham-kalahkan-bournemouth-1-0",
-          "sumber": "BeritaSatu.com"
+          "judul": "Hull City vs Liverpool LIVE! Premier League score updates, news, prediction, line-ups and how to watch or stream",
+          "url": "https://www.skysports.com/football/live-blog/13626771/hull-city-vs-liverpool-live-premier-league-score-updates-news-prediction-line-ups-and-how-to-watch-or-stream",
+          "sumber": "Sky Sports"
         }
       ]
     },
@@ -58,13 +58,57 @@ window.BERITA_JATIM = {
           "sumber": "BBC"
         },
         {
-          "judul": "Preview: Everton vs. Sunderland - prediction, team news, lineups",
-          "url": "https://www.sportsmole.co.uk/football/everton/relegation-battle/preview/everton-vs-sunderland-prediction-team-news-lineups_611715.html",
+          "judul": "+$$%EPL Streams: Premier League Soccer Live Stream From Anywhere",
+          "url": "https://steady.page/en/livetv/posts/1de8131f-466b-4ccc-a579-fd12ca287250",
+          "sumber": "Steady"
+        },
+        {
+          "judul": "Who Won Everton vs Sunderland? Sunderland Beat Everton 2-0 as Angulo and Sadiki Score",
+          "url": "https://aroundprague.cz/en/news/sport/who-won-everton-vs-sunderland-sunderland-beat-everton-2-0-as-angulo-and-sadiki",
+          "sumber": "Around Prague"
+        }
+      ]
+    },
+    {
+      "kata": "klasemen persijap vs psm makassar",
+      "volume": "2000+",
+      "tanggal": "2026-12-26T14:10:00.000Z",
+      "berita": [
+        {
+          "judul": "Hasil Super League: Persijap Dipermalukan Tamunya PSM Makassar 1-2",
+          "url": "https://www.detik.com/jateng/sepakbola/d-8814914/hasil-super-league-persijap-dipermalukan-tamunya-psm-makassar-1-2",
+          "sumber": "detikcom"
+        },
+        {
+          "judul": "Nasib Tragis Persijap Jepara, Terpuruk di Dasar Klasemen Super League hingga 4 Kali Ganti Pelatih",
+          "url": "https://semarang.inews.id/read/739894/nasib-tragis-persijap-jepara-terpuruk-di-dasar-klasemen-super-league-hingga-4-kali-ganti-pelatih",
+          "sumber": "iNews.ID"
+        },
+        {
+          "judul": "Persijap Dibungkam PSM, Antonio Menyesal Gagal Menang di GBK",
+          "url": "https://www.beritasatu.com/sport/3051641/persijap-dibungkam-psm-antonio-menyesal-gagal-menang-di-gbk",
+          "sumber": "BeritaSatu.com"
+        }
+      ]
+    },
+    {
+      "kata": "ipswich vs brentford",
+      "volume": "1000+",
+      "tanggal": "2026-12-26T14:50:00.000Z",
+      "berita": [
+        {
+          "judul": "Everton 0-2 Sunderland: Toffees' problems mount with loss to Sunderland",
+          "url": "https://www.bbc.com/sport/football/live/cr5yy3dex763t",
+          "sumber": "BBC"
+        },
+        {
+          "judul": "Preview: Ipswich Town vs Brentford - prediction, team news, lineups",
+          "url": "https://www.sportsmole.co.uk/football/ipswich-town/preview/ipswich-vs-brentford-prediction-team-news-lineups_611724.html",
           "sumber": "Sports Mole"
         },
         {
-          "judul": "+$$%EPL Streams: Premier League Soccer Live Stream From Anywhere",
-          "url": "https://steady.page/en/livetv/posts/1de8131f-466b-4ccc-a579-fd12ca287250",
+          "judul": "How to watch Premier League Live Stream, TV Channel and Time for a EPL game on December 26, 2026",
+          "url": "https://steady.page/en/cca51888-8567-46a5-ada6-103c5a481ef4/posts/d8b4b64b-7ce2-4d53-8c7b-00c75185348a",
           "sumber": "Steady"
         }
       ]
@@ -75,85 +119,19 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-26T14:20:00.000Z",
       "berita": [
         {
-          "judul": "Hasil Liga Inggris: Brighton dan Spurs Perkasa di Boxing Day",
-          "url": "https://www.cnnindonesia.com/olahraga/20261226234510-142-1443231/hasil-liga-inggris-brighton-dan-spurs-perkasa-di-boxing-day",
-          "sumber": "CNN Indonesia"
-        },
-        {
           "judul": "Brighton Bantai Fulham dan Naik ke Posisi Kedua Liga Primer Inggris",
           "url": "https://www.goal.com/id/berita/brighton-bantai-fulham-dan-naik-ke-posisi-kedua-liga-primer-inggris/blt80a070f6179dec3f",
           "sumber": "Goal.com"
         },
         {
+          "judul": "Hasil Liga Inggris: Brighton dan Spurs Perkasa di Boxing Day",
+          "url": "https://www.cnnindonesia.com/olahraga/20261226234510-142-1443231/hasil-liga-inggris-brighton-dan-spurs-perkasa-di-boxing-day",
+          "sumber": "CNN Indonesia"
+        },
+        {
           "judul": "Fulham Vs Brighton: The Cottagers Terancam Gantikan MU Jadi Juru Kunci",
           "url": "https://bola.kompas.com/read/2026/12/26/07064138/fulham-vs-brighton-the-cottagers-terancam-gantikan-mu-jadi-juru-kunci",
           "sumber": "Kompas.com"
-        }
-      ]
-    },
-    {
-      "kata": "ipswich vs brentford",
-      "volume": "500+",
-      "tanggal": "2026-12-26T14:50:00.000Z",
-      "berita": [
-        {
-          "judul": "Sone Aluko yakin skuad Ipswich Town siap hadapi Brentford setelah Gary O'Neil dipecat | Goal.com Indonesia",
-          "url": "https://www.goal.com/id/berita/pelatih-interim-ipswich-town-sone-aluko-yakin-skuadnya-siap-menghadapi-tantangan-brentford-setelah-gary-o-neil-dipecat/blt797943cdd3b2b09f",
-          "sumber": "Goal.com"
-        },
-        {
-          "judul": "Pratinjau dan Analisis Ipswich Town vs Brentford, Tuan Rumah Tanpa Pelatih, The Bees Ingin Bangkit",
-          "url": "https://radarjogja.jawapos.com/mainbola/2612260014/pratinjau-dan-analisis-ipswich-town-vs-brentford-tuan-rumah-tanpa-pelatih-the-bees-ingin-bangkit",
-          "sumber": "Radar Jogja"
-        },
-        {
-          "judul": "Ipswich vs Brentford Sabtu, Brentford datang tanpa enam pemain",
-          "url": "https://www.tufutbolero.com/id/berita/ipswich-vs-brentford-sabtu-brentford-datang-tanpa-enam-bfa86d",
-          "sumber": "Tu Futbolero"
-        }
-      ]
-    },
-    {
-      "kata": "brentford",
-      "volume": "200+",
-      "tanggal": "2026-12-26T16:00:00.000Z",
-      "berita": [
-        {
-          "judul": "Confirmed Ipswich v Brentford team news: Balcombe makes Premier League debut",
-          "url": "https://www.brentfordfc.com/en/news/confirmed-ipswich-town-v-brentford-team-news-balcombe-premier-league-debut",
-          "sumber": "Brentford FC"
-        },
-        {
-          "judul": "Andrews backs Brentford’s stand-in keeper Valdimarsson",
-          "url": "https://www.westlondonsport.com/brentford/andrews-backs-brentfords-stand-in-keeper-valdimarsson",
-          "sumber": "West London Sport"
-        },
-        {
-          "judul": "Andrews praises 'mental strength' of back-up goalkeepers",
-          "url": "https://sports.yahoo.com/soccer/articles/andrews-praises-mental-strength-back-161928948.html",
-          "sumber": "Yahoo Sports"
-        }
-      ]
-    },
-    {
-      "kata": "spurs vs bournemouth",
-      "volume": "200+",
-      "tanggal": "2026-12-26T15:10:00.000Z",
-      "berita": [
-        {
-          "judul": "Maddison seals Spurs win to extend Bournemouth's barren streak",
-          "url": "https://www.bbc.com/sport/football/live/cm3vvkx4l22xt",
-          "sumber": "BBC"
-        },
-        {
-          "judul": "Tottenham vs Bournemouth: The tactics board - Roberto De Zerbi baiting the press as James Maddison finds the pockets",
-          "url": "https://www.goal.com/en-sa/news/tottenham-vs-bournemouth-tactics-board-roberto-de-zerbi-james-maddison/blt5637a2fecb5f5e01",
-          "sumber": "Goal.com"
-        },
-        {
-          "judul": "Team news | Luca available, latest on Tosin and Savio",
-          "url": "https://www.tottenhamhotspur.com/news/1272068/team-news-luca-available-latest-on-tosin-and-savio",
-          "sumber": "Tottenham Hotspur"
         }
       ]
     },
@@ -195,9 +173,31 @@ window.BERITA_JATIM = {
           "sumber": "Sports Mole"
         },
         {
-          "judul": "Nine points in nine days will bring title winning cheer",
-          "url": "https://onefootball.com/en/news/nine-points-in-nine-days-will-bring-title-winning-cheer-44025990",
-          "sumber": "OneFootball"
+          "judul": "Key talking points as late Donovan leveller cannot disguise Celtic's shortcomings",
+          "url": "https://www.heraldscotland.com/sport/26847943.late-donovan-leveller-cannot-disguise-celtics-shortcomings/",
+          "sumber": "The Herald"
+        }
+      ]
+    },
+    {
+      "kata": "tottenham",
+      "volume": "100+",
+      "tanggal": "2026-12-26T16:50:00.000Z",
+      "berita": [
+        {
+          "judul": "Tottenham Vs Bournemouth: Maddison Menangkan Spurs",
+          "url": "https://sport.detik.com/sepakbola/liga-inggris/d-8815053/tottenham-vs-bournemouth-maddison-menangkan-spurs",
+          "sumber": "detikSport"
+        },
+        {
+          "judul": "De Zerbi Waspadai Kekompakan Bournemouth Jelang Duel Kontra Tottenham",
+          "url": "https://borneonews.co.id/berita/10007517-de-zerbi-waspadai-kekompakan-bournemouth-jelang-duel-kontra-tottenham",
+          "sumber": "borneonews"
+        },
+        {
+          "judul": "Saksikan Tottenham Hotspur vs AFC Bournemouth hari ini: Siapa yang menyiarkan pertandingan di TV dan lewat streaming langsung?",
+          "url": "https://www.goal.com/id/berita/saksikan-tottenham-hotspur-vs-afc-bournemouth-hari-ini-siapa-yang-menyiarkan-pertandingan-di-tv-dan-lewat-streaming-langsung/blt2292626925f5efb2",
+          "sumber": "Goal.com"
         }
       ]
     },
@@ -2355,6 +2355,33 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
+      "topik": "Umum",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "MetroTVNews.com",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPc2tvM3JpbVd4TjF2TGxXYlAySUUwd21PaU1faFZ3eTVXNjdibTNZdGlNeTZUZlc3Z19iOFpNd2thZkxwcnh0OWRmdENJaFdhVk0xMjNJbW9FWE91QVFrd0lZNlRSYTRzNFdrTk1XQUpxdnhCVTZBM0htNDlZZTZPemM2VExneU56SWlWeGhhNnFKV2NkOVZzOEVTcmJmaHl4bTZGcVdncw?oc=5"
+        },
+        {
+          "sumber": "ANTARA News Bali",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVkVCWmZJQkI3bGs3Yl8yLWdsNDJTbk4wSDFVdmdWRTFoSmRPR2psU1lndG0wc1JiMUQ4ZWs3dmdtMDZVaGFsVXh6bmNadEJUSGp5MkZnMG1fLWozTWU5YVZOU2ZVblBFN2N0Q3JnbEJJRU1pYU5uY2hfTm1SQW03TEdnS3ZtZFhtVmYtZUxFSEhSV1g5V1hQVmJBS2ZhYnBHTkxSdNIBpgFBVV95cUxNWWFMUE1DSkM0eWlHazMtODB3OFpwUUdIb0xJa3VOWGx0d1BQdVFLQmN2WUhveENqc016NVBEQ290aU4yMzNjYlB1TWhjbWpSeDRuUzVPOEZ3TGJNTWxnQUdjaWJnSDVLbHNDd21CeE1oRkhjN0puMVRrMUhDc1BSbDRKcFBRckV6b0hiTmRNTFpzSENkRzdrUjdCTTN0N25kWENjT0VB?oc=5"
+        },
+        {
+          "sumber": "Suarajatim.id",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPVmZPeGgtS3lvd1l3eXdGaEs2cWF3eURHc0F4MTV4dVU3NjdYNTdZamhhQi1yNDFZUFdhbFE2TzFPUFZfODktampRT0Z3UE5lWTJHOE11eEpxNVpBeW9MTTQtcEtYN2pPT2FIeXpkT3FxczRpUnp6dHM4UmxHeHdZclBkMzBjZDdQVTB0OVVuWC01ZTIzZDd6R1RFZlNVOWtDeHRJcmZoY0FpVFE5RWg4V3BaWkNZQ1BKM2000gHAAUFVX3lxTE9lek9kSUxUOTlCMlVuTXRoS2Fta291ZEFDd1JEQjBzX3RYVWI5VjZfXzdKV1FGVkRtVEZtU2R6VEVVQWpocmlST1BZM3IxQVNsQ0x1R2l4Qmw4OWhvRmZTVnVnRC1LZkFjUWpxUVdZaGpUaHpxYUQ1dGp2bkYwclpaRXdWcmtjeTI1YnJ1a0dJZE55OGF1dFNWd1pFc2YxTldJRTdtalRVLWtJa29YcmxNYmh6RC1EcGgzb0hIOVhsMA?oc=5"
+        }
+      ],
+      "dpc": [
+        "jbr",
+        "bwi"
+      ],
+      "judul": "Senin malam, Jalur Gumitir penghubung Jember-Banyuwangi dibuka kembali",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOdnpxYy1SQTZnU25VNXQzS3BtM1c2SlYyR1lkYy16YjRWd1FtV3JRZjFZd05xTkZwOGIzVVg3RDJEbEp5b3ZJYUhnc3RBNEszZ1F4cWQ5OTJqTHYyZXVNUnFUWkY5NGJhc1JLa2JlLV9URFg3VWdkM3ludEdpUlV6TGtMWHlnZ01mb2ZXT1BhazhoRnp0NHpqVTRyazlIczFOb2JRTEk5ak9JZTU5aUpCLXZfUdIBuAFBVV95cUxNUjZNWEsyYkZWUGFSbEprVnNqRUlmT0VqMy00T3dTSk1oOWY4RmxtT1pkTWw0OThxTzZMaUZuZS1JUGVBM2VyUnhsSGhYa2o2R29KNFNOeVpRMnRRWGt2Z0NkM2VQVWRlUEw1ZWxkWHFpSWQ2QmZnbDZxNVZscnNwWW1ZVmN6cE5XOXJDMWYxdkQ1aUJiSUZYenVMN04tM09RYjJ0M3RDVXgtRXNpS1UtRTVrS09ERFZa?oc=5",
+      "tanggal": "2026-12-22T00:17:23.000Z",
+      "sumber": "Antara News jatim",
+      "hot": false
+    },
+    {
       "topik": "Olahraga",
       "ringkasan": "",
       "lain": [
@@ -3451,29 +3478,6 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
-      "topik": "Umum",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "MetroTVNews.com",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPc2tvM3JpbVd4TjF2TGxXYlAySUUwd21PaU1faFZ3eTVXNjdibTNZdGlNeTZUZlc3Z19iOFpNd2thZkxwcnh0OWRmdENJaFdhVk0xMjNJbW9FWE91QVFrd0lZNlRSYTRzNFdrTk1XQUpxdnhCVTZBM0htNDlZZTZPemM2VExneU56SWlWeGhhNnFKV2NkOVZzOEVTcmJmaHl4bTZGcVdncw?oc=5"
-        },
-        {
-          "sumber": "ANTARA News Bali",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVkVCWmZJQkI3bGs3Yl8yLWdsNDJTbk4wSDFVdmdWRTFoSmRPR2psU1lndG0wc1JiMUQ4ZWs3dmdtMDZVaGFsVXh6bmNadEJUSGp5MkZnMG1fLWozTWU5YVZOU2ZVblBFN2N0Q3JnbEJJRU1pYU5uY2hfTm1SQW03TEdnS3ZtZFhtVmYtZUxFSEhSV1g5V1hQVmJBS2ZhYnBHTkxSdNIBpgFBVV95cUxNWWFMUE1DSkM0eWlHazMtODB3OFpwUUdIb0xJa3VOWGx0d1BQdVFLQmN2WUhveENqc016NVBEQ290aU4yMzNjYlB1TWhjbWpSeDRuUzVPOEZ3TGJNTWxnQUdjaWJnSDVLbHNDd21CeE1oRkhjN0puMVRrMUhDc1BSbDRKcFBRckV6b0hiTmRNTFpzSENkRzdrUjdCTTN0N25kWENjT0VB?oc=5"
-        }
-      ],
-      "dpc": [
-        "jbr",
-        "bwi"
-      ],
-      "judul": "Senin malam, Jalur Gumitir penghubung Jember-Banyuwangi dibuka kembali",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOdnpxYy1SQTZnU25VNXQzS3BtM1c2SlYyR1lkYy16YjRWd1FtV3JRZjFZd05xTkZwOGIzVVg3RDJEbEp5b3ZJYUhnc3RBNEszZ1F4cWQ5OTJqTHYyZXVNUnFUWkY5NGJhc1JLa2JlLV9URFg3VWdkM3ludEdpUlV6TGtMWHlnZ01mb2ZXT1BhazhoRnp0NHpqVTRyazlIczFOb2JRTEk5ak9JZTU5aUpCLXZfUdIBuAFBVV95cUxNUjZNWEsyYkZWUGFSbEprVnNqRUlmT0VqMy00T3dTSk1oOWY4RmxtT1pkTWw0OThxTzZMaUZuZS1JUGVBM2VyUnhsSGhYa2o2R29KNFNOeVpRMnRRWGt2Z0NkM2VQVWRlUEw1ZWxkWHFpSWQ2QmZnbDZxNVZscnNwWW1ZVmN6cE5XOXJDMWYxdkQ1aUJiSUZYenVMN04tM09RYjJ0M3RDVXgtRXNpS1UtRTVrS09ERFZa?oc=5",
-      "tanggal": "2026-12-22T00:17:23.000Z",
-      "sumber": "Antara News jatim",
-      "hot": false
-    },
-    {
       "topik": "Pemerintahan",
       "ringkasan": "",
       "lain": [
@@ -3805,6 +3809,24 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTWdrdzdkU3pSWDktUFRaUHZsdEoxUXNhY0gtcm5URHVLdEwwUG52Y2dEWERJR2QzUnhNc1Rod3N0NHFXRUhZaVhoY3hHTUNLVk90STRwWmVWOE0xQmpWN0tDUXkzTTlfcDg2SnRZWTZmdnZOWVpNNHkwbXI4NXdNa28xWDUwMjRHaDhNUFdFM1FZVFhxM1ZITTV2Qmt5Y2h6RDI0QjJUUFdGRUhaeWFz?oc=5",
       "tanggal": "2026-12-26T09:06:18.000Z",
       "sumber": "Pemerintah Kabupaten Probolinggo",
+      "hot": false
+    },
+    {
+      "topik": "Pendidikan & kesehatan",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "https://www.indonesiainfo.id/",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQYk5Seml5WmR2amVUb29uX0RhTThZQldQWk1ycnNrVXgwYXJrVUJKVi1Cbnd4V0dDTVhtbTJmZ0FhRmlYRV8zLVlmOWtyN1g1YUlaeVZCRW9aMVRxYWVNemhrcS1XMGw1emVYX1V3dTRhWDVLTWZsY0xTdnoyazZmOGRWcHZUTU5XV29yOE5SOEdSRko2blZIVDI5Zy1TMlNaclBoYk1xNlBNbk1W?oc=5"
+        }
+      ],
+      "dpc": [
+        "bwi"
+      ],
+      "judul": "Sudaryono Ajak Kiai dan Santri Banyuwangi Dukung Perbaikan MBG",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPdmJxdGJJcVRVYTEtaktzLXlsQ0ZkM2MxVWhYeW9rUmFOTDhoNFk2bFhZRGNjc2xoVE1DOXNJNmJHZnBCRktpelNIdzAxaU1wRURFRC1rNHUzaE9tZXJocERaZEE3NFVBR3dNNUJzaU1LVkwycEl3SWFMZXZqYWFUT1dXdS1MRmdvQ0thVGJBaHZHNDdLTkVSc2t0QWtxMmdMR1doNtIBqgFBVV95cUxOTFZ0ZjZnRVpYZlZoeFRkNW1GaTNzZ1ZDSVg0dF9VT2ltc2FibFRIOUhIZ09nRkJ0cUxfeHVsVExRZFJ2QWlJXzVBWTJMWktpRmdlS2FPemVjSHZ3TnVOcTFDT1lOWUwxZnFGeG1JU2hwUEF2eFh4ZnVlV0F0VmN3dmJFSFAweUxXQTYtM2pIUHNfd0hYUE5feV81Ymhoc09zek50cU02WHZiQQ?oc=5",
+      "tanggal": "2026-12-26T07:59:22.000Z",
+      "sumber": "detikNews",
       "hot": false
     },
     {
@@ -4238,25 +4260,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPVUoxV1h3em4tU0dYOExVM0x4eEdPUlp4YmVhc0tfNS01bXhGanpZdElfbUZOa0dFUmJNSm5JSTJya0l1N2ZUX2ZwNmZLZnV5NkxHb3F4ODR2Rnc5M1RJQzlqMjZmZU1TMjlFd29LTE4yTXRrVy1tbzBoYjJJbUNTX29ZQkNnR19EbmZtckRyQktlMVF5YVRMSWVIeUNrcEI2ZnAyR21pc1hNUEsxUWVjVThSaC1ZT3BwamsycTh4VERXRzQySFd2RkNXbV9XX1A0dUlr?oc=5",
       "tanggal": "2026-12-25T04:16:00.000Z",
       "sumber": "Website Resmi Polri",
-      "hot": false
-    },
-    {
-      "topik": "Transportasi & infrastruktur",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Kompas.com",
-          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQVzJRZ29aaUZNNjAyTklSQm5QZXRQbHRiVDh6azlkNTBDUWlnQURsMkRsclpNbDZnM0xQSXdVbnVFNWk2a0tSTUg0RllTUm5wSUJnT1NaNURvOUNNRXVReVVMYVlqcHNOQUhHNkFxSWdvT0FxZUd4c052WGtUZ2RUR245UWpUQ2QxRm1DUUI2TGhRVl9pOWR5WlhfVjlyX2o4Y0FBUlJfNFYwSWFIcEpiWmtvbUhSQUJ6UHVwalF2TEctR0FaeVBMOGxBVVViUVVUeFA2UlJpMGpuNDhaM0JTTzlQQQ?oc=5"
-        }
-      ],
-      "dpc": [
-        "mlg-k",
-        "mlg"
-      ],
-      "judul": "Direktur Operasional PO Bus Terkenal di Malang Tilep Uang Rp 1,14 Miliar, Ini Modusnya",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMmhLTmlLTDc2UEp3dHpzcjZpYWh4OHFsbTV5Q1lFUmFrdWFyV2ZwLTR6Q1RaQTQxY190ZzRjcXpMT1NmTHo2T3IyRUNfQWRZUTU2TEZpVjBnRzB5WkVDcDhjS05GX0NwM0stSjBYbHZ6Q1NoOXBzMTVlYkt6RUFLYWg1RUl0cmZaTWY4MVVrUGY3TWctM01qdkJMV0N2emI3bEtuX25TRUhUdWNLQVFVY2pBNTRjQnRPU3lvcjB6TkvSAb8BQVVfeXFMTXRwcERTTDJrUjBkeWVhbmd0MFZud3RmdmI3WFhlZTVpVGh3MktZRFFQWkdURzBBSjAwZGVXY0c3aGhoRkR4Y2pDR1czWXFsNGU0dDgzeTNROHdJVG5oZVozWkUzaTliZW56eXdtUWJxM0NaM3RZRFpBalJ4Rkw3V3RZVGxERjZoaE80NVQzR1lxRkljNEZxNlI3NzI3YXZxMVpaT1NfU1RZQm8yeE1DSnpob1U1UThTeFJGc2QwUms?oc=5",
-      "tanggal": "2026-12-25T04:00:00.000Z",
-      "sumber": "Gridoto",
       "hot": false
     }
   ]
