@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-26T16:27:45.822Z",
+  "diperbarui": "2026-12-26T17:02:35.139Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
@@ -170,6 +170,19 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQV0JlVjNSZXJxZFNQUVBwWHFzNWlLdkRYUVhIRHNhSlpUMXRmSWVDS2U1c1lNbWtFQ0FVSklTNzlvQjBkZjZxaDZEaUNqOXBSRVc4bm82MHk3T21ZSW1HaFZKM2Rtb0NRYVNGN2F4SkVob2M2UnZwNW5GWU9yRmxsd1lTYVBtS1RaWVNtb3oycnFKV2JzR1k0b3dWSzc4V0g0eHVUUHNzME_SAbABQVVfeXFMUEtFSlppTUhST1pOWWNmVXVyUXRWeTFheTJqSHpfNTEwdnMwaF9vbG5yNzRFZnNHSDdMRGhZX2NBOWJXRlkxejZEanUwMTlwVnQ3bUVoY2JLMUw3ekp0dWVDUlIwc1M3MVB6dzZFT1JISGtCcU9nOXJJcFU1SVd4eGJsenhWSFNKQlpBSW9na1VCREg5dl9Da3pncUdJUjFhSklaQUo2cnFLMXNrNnpLVjc?oc=5",
       "tanggal": "2026-12-25T14:11:35.000Z",
       "sumber": "MediaGetar.com"
+    },
+    {
+      "cakupan": "Jatim",
+      "topik": "Kemanusiaan",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [
+        "sda"
+      ],
+      "judul": "Susuri Permukiman Terdampak Banjir di Waru, Ketua PKK Sidoarjo Sriatun Salurkan Sembako hingga Vitamin di 4 Desa",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQQkptLWlINWtzYlpjVWRhcXBObmdrNzNWdTZtaExhMDFlU2R5UlRLMHdvMllCVGpzMnRyTmdLY3MtLU9zVXZQakcxVmZMMng4cXVQUU1OVVZZcHhWN2l3eUxfeDZVZkluVWlTMzB4RFpkRXVlVmwzZzM5M2Z0S0pnSWZEa04wenNPR1RjMEJ3clRPN2lxWEFkc05zcmlSMHJ1N0pDVVJnM01NeE1TTTVDUE1PQ1RmdWRHWmFzdVdjRjNXLV9pR1M1S19QVGlha1dRVlFGS1B1ZVZOa2NLNmFBOHl30gHnAUFVX3lxTE40a1Q5SEVLVGQyNHF0OUVva1hxSEdLVzhJLXp4Q1prNG5abEdoWkM5eWdld09menYxa1FTcHBINGE3eGQtdHltWHVxSVM5aDF2OF9RcG5XNGhkUmd0Z255aGZBZWdUMXBZSUhoWHlBRGdCMTVxdmU3U3VTQVU2Q1JGTTlDOVNQOS1VV0ZINEZYSUJQekVlamJvc0xrM3VaZWZHMlZ3QkZiRXFveV81NnBCZkRnb2M4bGNPaDJDU2c5b29YTmFFRmtlRjlreXhpZjNUZW9qcVIxNkc4d0c3X2x6ZVFqeF92RQ?oc=5",
+      "tanggal": "2026-12-25T13:44:00.000Z",
+      "sumber": "Republik Jatim"
     },
     {
       "cakupan": "Jatim",
@@ -2264,6 +2277,22 @@ window.BERITA = {
       "sumber": "Tribratanews"
     },
     {
+      "cakupan": "Jatim",
+      "topik": "Legislasi",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "Maklumat ID",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxObWxWT3JRRW41NzBOYUtWWXZHbTFNU2hmYWdhYUpJRWN2TjJIU294NnBUd2lLVlg3YUxxTTdXMlZBZHJEWldrQ2RWUTFHWHR4czdCQXJ1a2UySGQ1SGU1TkRJc1BoYmYxWThjRzhaNmlKME5EbnBWTDhWODJHSEQxOFJwM3V4UHdTeVZZbTZHN2FqUzE4eklsRkZOUWdpd2ZX?oc=5"
+        }
+      ],
+      "dpc": [],
+      "judul": "Fraksi PKB Dorong Perda Reforma Agraria di Jatim untuk Perjuangkan Kepastian Hukum Bagi Warga",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQVkxOcFJuOEFENVBUdjd6ZmVWUnJrVnprdVdpZV90ekZHVHEwMVVrUmhBZHdDUXlBdXpaeUJ2cHRRcDFoZ05JT2NKZVY3WTlscEJJeFlZYW9pUTN3bUlzZGtMX2syZWhUS0FrZHhQSEtxRGFBTm1wR3ZFcHMteFp0c1FIVVBBU2VMNUNTRU45NzBMUUZOMWRtUlRBZVo5TTVtcFlPOGFXZWZHV0JJU1NvTGxtNUVwZ24xcjlJU0hPdTdYN1ZsUTJQMGtjTzdja3Jma0hEQQ?oc=5",
+      "tanggal": "2026-12-20T13:19:00.000Z",
+      "sumber": "Tribunjatim.com"
+    },
+    {
       "cakupan": "Luar Jatim",
       "topik": "Organisasi",
       "ringkasan": "",
@@ -2479,57 +2508,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZFkxTm9PaXZJaVFQel9JVlBiM0xUNWlwc2FFdVUwV0ZlUVk5anhZQ3U5dGRkc1Z6WExCYjc5SVl5WmlwT3hZR1lWd0xZYUY0ZHpMS3hPWl9FelRSNHZJMUR0R0p6N2tIZmNGRXEyb3VaWUlLQ1lDZTltRldKX2MyMjFVeGdtVV9BeUhzN0ZFeEQtQWgteVJpREMwaXN1R0dvSkVCeGE3SXlqNWV1dFJyZGs0NTlLSWZYYXVkdEFySXM?oc=5",
       "tanggal": "2026-12-19T21:01:57.000Z",
       "sumber": "rmoljatim.id"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Legislasi",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Maklumat ID",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNVRMaFd0bUZTbjQ0SXlDN0NEWkRxTTNzaWtxRzE3dGhXZHp1TWMtMnFwVU5uNDN4aG1MZWNiRzJWMFNoekl5WDYwMWFUeDRpSzRWMW5rZUc4d1FHRUdzR3AzY1Z6TnJIVklhaUFqV1lGS0Y2Nk9CeXFuUlN3dkZJdkYtcEdVZHZFVUhYSmVhWjFlTUpqSnhXUGQ1RDdnWGRPejNUWjM1bWJvRnoxQlFlUm5R?oc=5"
-        },
-        {
-          "sumber": "rmoljatim.id",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTjJxS1dHS0djR05NaHQweDNwVDlWdkxfemNwTXBSMHFOR19nZnB2Ynd3QXdmNEVrZUQ5Y2F3LVR0aXlGcDN2OHhxSGMwS2poaUtmMkxrdTNScmlEVmNwd0t4dnFoaWZ2MkEzb0J4M3E3RVl0a0JNNXJaVTVMaVpMLW1oR0JfemlCRUlTN09qWE1OUkFONHdBODU4UjNwY3BCVHpqODV0ZVI0MExBTTVEWktLZ0ZFbGs?oc=5"
-        },
-        {
-          "sumber": "Memorandum.co.id",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTHdnMEV2U1daclpoTS1XSm16VUM0UEo0cG91ZXlsUGs1TWlQeklvN19BcldiazB6NkVNcTU3ZU43TDUxSi1IVUo4d2Nma0psRVZVZkV5OGM4QzlNTUtLTndudkF6UC1GWjFZTDJCUEttWUdtUjlLTkpUTVJYTTJsY3FOcTVjQjNJelVXNDFEandsMTYxYjMxbDFYRWM5eGxZVTg3WjdZQk1rWllsTGdBLWNyRTZVZDFaS3hv?oc=5"
-        },
-        {
-          "sumber": "Antara News jatim",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQVU5MkhhUy16WHRMd2R3YzVBWnpkUlhmZzFKQ2plVGx0cTF4OU5tUFlQYWZoYnpXOHU2bzl5Vk1WRF83cGIzMzdtcThBMGc1bG9Dd2k4WlhfZjZLR2laSHRDNHg2UGMzcF9tdzJaTDNPUWdob0dya2dsQVprTUhReUU0QUdLaUg4akFTLXNMeEE2NXBCQ2p1MnZHRmE3RTVFT0xTTU9hbmtpZ9IBrwFBVV95cUxOVlRpWlYwOWpLSWt2ZlpaTkl5WHBPQzZGRW93andIRUVoeUNBTmNSWXpnc2tFcXgtNTUxbjVjTF9SazFEb2F5YXFyTzhDZk9qaXFBMThIN0VhR2lmaDA1MWNGQkJnbDBxVjhZeG9vVVRKVkp3N3padlBvRXMtWUlhemR1bHJ0UUZ4eEQ4d2dzclpSUk9yQUhzWEpqMlhlVGkweC04eVhPcHN4VDlaV3hR?oc=5"
-        },
-        {
-          "sumber": "BANGSAONLINE.com",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQSzc5UXNEMGVTV0hkWlZ4czFUUEFTbXJldnVJeEtEakk5ZUxpUDNOM3NBOHc1dGxhNEZISEs1ZDBSNWQwa1ZkSkUzZVRwdkVlQkxXUjhVQkVkOU5PanM5SVNjWXdDZzNlTWJKUWg1bDBXZC0wbG1RWktuTTVQb2NDQkRKRnE0THVCZlk4WFRGXzEwTEI4TG13dnhFUjJuTlA2bzNtMm9ndGFJRHVWOUNzVHp2bVAzZ1VfZHNHNVlLdXJadFNQNXVVRlprVQ?oc=5"
-        },
-        {
-          "sumber": "jatimupdate.id",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOLWI5R2NzR2s4SURuN09tak5yOG9DVkFOVllfQmF3ODF1MXNxRzhESXNacnl5Yk9tamRTSmlBRmtTa2FFSGE4cFozTHZKenl5Z3U3S1dNRXJBdDF3RHFFb25SMVlWbXpzZ2pxQnd2ZmRhQjJxMV9ZbkQ3dUlzVy1qOWRhZHpUeEIwMjBjbmNvVUhuZmFEdU5KdGFuMHpLSWRVSGtSUUIwcjQwYy0zUjk0al9ZYW1nZVB6S25YQnNQNVk?oc=5"
-        },
-        {
-          "sumber": "Tribunjatim.com",
-          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQVkxOcFJuOEFENVBUdjd6ZmVWUnJrVnprdVdpZV90ekZHVHEwMVVrUmhBZHdDUXlBdXpaeUJ2cHRRcDFoZ05JT2NKZVY3WTlscEJJeFlZYW9pUTN3bUlzZGtMX2syZWhUS0FrZHhQSEtxRGFBTm1wR3ZFcHMteFp0c1FIVVBBU2VMNUNTRU45NzBMUUZOMWRtUlRBZVo5TTVtcFlPOGFXZWZHV0JJU1NvTGxtNUVwZ24xcjlJU0hPdTdYN1ZsUTJQMGtjTzdja3Jma0hEQQ?oc=5"
-        },
-        {
-          "sumber": "VIVA Jatim",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdnFmZnZoZXJGMmgtZFNySmxkcWl3Mk9mWm9NVTlDQldWRDZoUGNiSWp6VUdpZGFNVXRLQkRrY1ZCWndnWE0zRFZLdUJnalZ3aHFMLTNFRUFVcnZVNDlaUHRkMUR4al82Y29pQXQ1V3FPdWs1TXFtelF3eDM0ZFpvQ1JYeHNrTlBlZ0ptM0JLWUtNdWp5dzJNbTJTM1pIeEJZZ0d5Tk5xWmwzdmsxNWx5N0VnTHRNbDRsbUhod3FCSGlESlHSAcgBQVVfeXFMTnhoa2xjbFQ2UGt2a0wzTkF6QlRQNEJKZVVEMHdxNFFNMVNDY2NYaHNqdGVWV1VQWTljbVhNTWJkZngzMUlQUHZjZndHRFNreEltZTlHMDUxb1Z1VjI3MjJhSHZwM2k1WE5RRk41S0xkTi12VnBQMk9uNzh5anItUjhnVHl5dVNuay12U2dfaHFtcHVsNWRpWm9BdV9wb1M3QV9OanZrWDl2amhESHh3WVZXMnYtNEFKU1d3YXM3N2FxSTE1R2VoSXg?oc=5"
-        },
-        {
-          "sumber": "Harian Bhirawa",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZ1pKSVZKMlljUHA5MXpHOUtlWDlmOE12RGtaYm9TQUlRMnlDR1JLU2hVM3NlX3pUd2FHMldQdkx5dWhwcnhJZzFEd1lWZEsxcUo2aDIxRFpHVkp1MWUtM1VraGRPdkdWUFY2LWRQc1dkd1JLQl90WVQzdmdkc0JVc2drOG9HSDd1YUx3S0c4ZlI5ZjJoQUlJOGVNaDZBanFDSmM5RFRhX0NtbUpRYS10SDk5TQ?oc=5"
-        }
-      ],
-      "dpc": [
-        "psr-k",
-        "psr"
-      ],
-      "judul": "UU Reforma Agraria Jadi Harapan Warga Pasuruan, Fraksi PKB Jatim Dorong Pembentukan Perda",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNOWM5b0hod2g1TjltRmNzOTl1U3B3MEdwUGVBZDV0QXJBbDc4NW9yUkpfWHFtX19Ca0J6MXliZF9yWkdORGczcHNMYzRfeGc5WkhzZmpYWk5iMkhVZ1ZCRmNTQzRhNDhiQlBRUmo5MUl5UWxoTWFxY0JTT0FqaE1ZY2F3dG9OblNHR2ZYdUZkY08wOHVpTnNvYVczV0JsVldkUWdIUGpHeXY1N3JFYkpycDZ4V2RlN2FOYkF5Tg?oc=5",
-      "tanggal": "2026-12-19T16:39:00.000Z",
-      "sumber": "Liputan Jatim"
     }
   ]
 };

@@ -1,71 +1,27 @@
 // Ditulis otomatis oleh scripts/update-berita-jatim.mjs.
 window.BERITA_JATIM = {
-  "diperbarui": "2026-12-26T16:27:57.711Z",
+  "diperbarui": "2026-12-26T17:02:46.378Z",
   "metode": "Google News RSS + Google Trends (Jawa Timur) otomatis",
   "tren": [
-    {
-      "kata": "klasemen pss sleman vs persija jakarta",
-      "volume": "20000+",
-      "tanggal": "2026-12-26T13:50:00.000Z",
-      "berita": [
-        {
-          "judul": "Hasil HT PSS Vs Persija 0-1: Kwon Cetak Gol Lagi, Macan Unggul di Babak I",
-          "url": "https://bola.kompas.com/read/2026/12/26/19561498/hasil-ht-pss-vs-persija-0-1-kwon-cetak-gol-lagi-macan-unggul-di-babak-i",
-          "sumber": "Kompas.com"
-        },
-        {
-          "judul": "STY Tak Puas Persija Ditahan PSS, Isyaratkan Bongkar Skuad",
-          "url": "https://www.detik.com/jogja/sepakbola/d-8815001/sty-tak-puas-persija-ditahan-pss-isyaratkan-bongkar-skuad",
-          "sumber": "detikcom"
-        },
-        {
-          "judul": "Susunan Pemain PSS Sleman Vs Persija: Arhan dan Ridho Starter",
-          "url": "https://www.beritasatu.com/sport/3051593/susunan-pemain-pss-sleman-vs-persija-arhan-dan-ridho-starter",
-          "sumber": "BeritaSatu.com"
-        }
-      ]
-    },
-    {
-      "kata": "aston villa vs leeds",
-      "volume": "5000+",
-      "tanggal": "2026-12-26T11:40:00.000Z",
-      "berita": [
-        {
-          "judul": "Match Summary",
-          "url": "https://www.bbc.com/sport/football/live/cw33gzx0yv51t",
-          "sumber": "BBC"
-        },
-        {
-          "judul": "Aston Villa 2-0 Leeds: Ilia Gruev's own goal after Nicolas Jackson's opener helps Villa leapfrog opponents into fifth",
-          "url": "https://www.skysports.com/football/news/13626813/aston-villa-2-0-leeds-ilia-gruevs-own-goal-after-nicolas-jacksons-opener-helps-villa-leapfrog-opponents-into-fifth",
-          "sumber": "Sky Sports"
-        },
-        {
-          "judul": "Daniel Farke reveals fresh injury doubts along with possible good news for Aston Villa clash",
-          "url": "https://www.leedsunited.com/en/news/daniel-farke-reveals-fresh-injury-doubts-along-with-possible-good-news-for-aston-villa-clash",
-          "sumber": "Leeds United"
-        }
-      ]
-    },
     {
       "kata": "tottenham vs bournemouth",
       "volume": "2000+",
       "tanggal": "2026-12-26T14:10:00.000Z",
       "berita": [
         {
-          "judul": "Team news | Luca available, latest on Tosin and Savio",
-          "url": "https://www.tottenhamhotspur.com/news/1272068/team-news-luca-available-latest-on-tosin-and-savio",
-          "sumber": "Tottenham Hotspur"
+          "judul": "De Zerbi Soal Dicoretnya Marmoush Lawan Bournemouth: Kondisinya Tidak Bagus",
+          "url": "https://www.goal.com/id/berita/de-zerbi-soal-dicoretnya-marmoush-lawan-bournemouth-kondisinya-tidak-bagus/blt35196d91c7e8a2e1",
+          "sumber": "Goal.com"
         },
         {
-          "judul": "Spurs vs Bournemouth LIVE! Premier League match updates, team news and score",
-          "url": "https://www.skysports.com/football/live-blog/13623743/spurs-vs-bournemouth-live-premier-league-match-updates-team-news-and-score",
-          "sumber": "Sky Sports"
+          "judul": "Prediksi Tottenham vs Bournemouth: Head to Head, Susunan Pemain dan Perkiraan Skor",
+          "url": "https://www.medcom.id/olahraga/liga-inggris/ObzRlPxb-prediksi-tottenham-vs-bournemouth-head-to-head-susunan-pemain-dan-perkiraan-skor",
+          "sumber": "Medcom.id"
         },
         {
-          "judul": "Van de Ven and 72.6-mile Tottenham teammate among trio who should be axed vs Bournemouth",
-          "url": "https://www.footballinsider247.com/tottenham-hotspur/van-de-ven-and-726-mile-tottenham-teammate-among-trio-who-should-be-axed-vs-bournemouth",
-          "sumber": "Football Insider"
+          "judul": "Pratinjau dan Analisis Tottenham vs Bournemouth, Sama-sama Puasa Kemenangan, Siapa Yang Bangkit?",
+          "url": "https://radarjogja.jawapos.com/mainbola/2612260011/pratinjau-dan-analisis-tottenham-vs-bournemouth-sama-sama-puasa-kemenangan-siapa-yang-bangkit",
+          "sumber": "Radar Jogja"
         }
       ]
     },
@@ -75,8 +31,8 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-26T14:10:00.000Z",
       "berita": [
         {
-          "judul": "Susunan Pemain Persijap Vs PSM: Navarone Foor Starter",
-          "url": "https://www.detik.com/sulsel/sepakbola/d-8814758/susunan-pemain-persijap-vs-psm-navarone-foor-starter",
+          "judul": "Hasil Super League: Persijap Dipermalukan Tamunya PSM Makassar 1-2",
+          "url": "https://www.detik.com/jateng/sepakbola/d-8814914/hasil-super-league-persijap-dipermalukan-tamunya-psm-makassar-1-2",
           "sumber": "detikcom"
         },
         {
@@ -85,9 +41,31 @@ window.BERITA_JATIM = {
           "sumber": "iNews.ID"
         },
         {
-          "judul": "Menang di Kandang Persijap, Darije Kalezic Puji Perjuangan Pemain PSM",
-          "url": "https://www.beritasatu.com/sport/3051630/menang-di-kandang-persijap-darije-kalezic-puji-perjuangan-pemain-psm",
+          "judul": "Persijap Dibungkam PSM, Antonio Menyesal Gagal Menang di GBK",
+          "url": "https://www.beritasatu.com/sport/3051641/persijap-dibungkam-psm-antonio-menyesal-gagal-menang-di-gbk",
           "sumber": "BeritaSatu.com"
+        }
+      ]
+    },
+    {
+      "kata": "hull city vs liverpool",
+      "volume": "1000+",
+      "tanggal": "2026-12-26T16:40:00.000Z",
+      "berita": [
+        {
+          "judul": "Saksikan Hull City vs Liverpool langsung hari ini: Siapa yang menyiarkan laga ini di TV dan streaming?",
+          "url": "https://www.goal.com/id/berita/saksikan-hull-city-vs-liverpool-langsung-hari-ini-siapa-yang-menyiarkan-laga-ini-di-tv-dan-streaming/blt4fe75a625a99e542",
+          "sumber": "Goal.com"
+        },
+        {
+          "judul": "Hull City Vs Liverpool: Inkonsistensi The Reds Diuji Rekor Kandang The Tigers",
+          "url": "https://bola.kompas.com/read/2026/12/26/06420318/hull-city-vs-liverpool-inkonsistensi-the-reds-diuji-rekor-kandang-the-tigers?page=all",
+          "sumber": "Kompas.com"
+        },
+        {
+          "judul": "Prediksi Hull Vs Liverpool: The Reds Diunggulkan Supercomputer, tapi...",
+          "url": "https://sport.detik.com/sepakbola/liga-inggris/d-8814165/prediksi-hull-vs-liverpool-the-reds-diunggulkan-supercomputer-tapi",
+          "sumber": "detikSport"
         }
       ]
     },
@@ -97,19 +75,19 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-26T14:20:00.000Z",
       "berita": [
         {
+          "judul": "Fulham 0-4 Brighton: Hinshelwood double helps Brighton move second in Premier League",
+          "url": "https://www.bbc.com/sport/football/live/cmx22kxzd1z9t",
+          "sumber": "BBC"
+        },
+        {
+          "judul": "Fulham vs Brighton LIVE! Premier League match updates, team news and score",
+          "url": "https://www.skysports.com/football/live-blog/13626716/fulham-vs-brighton-live-premier-league-match-updates-team-news-and-score",
+          "sumber": "Sky Sports"
+        },
+        {
           "judul": "Can I watch Fulham vs Brighton on TV? Live Stream Details",
           "url": "https://www.fourfourtwo.com/competition/watch-fulham-vs-brighton-premier-league-2026-27-free",
           "sumber": "FourFourTwo"
-        },
-        {
-          "judul": "Pascal Gross to score or assist at Fulham: A Boxing Day 27/20 (2.35) form bet",
-          "url": "https://footballwhispers.com/blog/pascal-gross-to-score-or-assist-at-fulham/",
-          "sumber": "Football Whispers"
-        },
-        {
-          "judul": "'We cannot make any mistakes!' - Fulham boss Alvaro Arbeloa puts Christmas on hold ahead of daunting Brighton test",
-          "url": "https://www.goal.com/en-gb/news/fulham-alvaro-arbeloa-christmas-on-hold-brighton-test/blt3f506ca9f6bd145f",
-          "sumber": "Goal.com"
         }
       ]
     },
@@ -124,8 +102,8 @@ window.BERITA_JATIM = {
           "sumber": "Sports Mole"
         },
         {
-          "judul": "(LIVE^NOW)Liverpool vs Hull City live stream Ｆｒｅｅ Ｓｔｒｅａｍ ON Ｔｖ Ｃｈａｎｎｅｌ",
-          "url": "https://steady.page/en/video/posts/a723fc44-ed2a-46e4-b962-5dab48902c6f",
+          "judul": "+$$%EPL Streams: Premier League Soccer Live Stream From Anywhere",
+          "url": "https://steady.page/en/livetv/posts/1de8131f-466b-4ccc-a579-fd12ca287250",
           "sumber": "Steady"
         },
         {
@@ -139,50 +117,6 @@ window.BERITA_JATIM = {
       "kata": "ipswich vs brentford",
       "volume": "500+",
       "tanggal": "2026-12-26T14:50:00.000Z",
-      "berita": [
-        {
-          "judul": "Tottenham Hotspur vs Bournemouth: Premier League preview, team news, stats & head-to-head",
-          "url": "https://www.bbc.com/sport/football/live/cm3vvkx4l22xt",
-          "sumber": "BBC"
-        },
-        {
-          "judul": "Ipswich vs Brentford LIVE! Premier League match updates, team news and score",
-          "url": "https://www.skysports.com/football/live-blog/13626718/ipswich-vs-brentford-live-premier-league-match-updates-team-news-and-score",
-          "sumber": "Sky Sports"
-        },
-        {
-          "judul": "OFFICIAL: African Coach To Manage Premier League Team",
-          "url": "https://www.soccerladuma.co.za/international/english-premier-league/sone-aluko-becomes-first-african-manager-in-premier-league",
-          "sumber": "Soccer Laduma"
-        }
-      ]
-    },
-    {
-      "kata": "club brugge",
-      "volume": "200+",
-      "tanggal": "2026-12-26T14:00:00.000Z",
-      "berita": [
-        {
-          "judul": "Club Brugge wordt hard geconfronteerd met nieuwe realiteit in België",
-          "url": "https://www.vi.nl/nieuws/club-brugge-wordt-hard-geconfronteerd-met-nieuwe-realiteit-in-belgie",
-          "sumber": "Voetbal International"
-        },
-        {
-          "judul": "De integrale persconferentie van Ivan Leko na pijnlijke 2-2 tegen Charleroi: “Dit was een van onze slechtste prestaties in lange tijd”",
-          "url": "https://www.nieuwsblad.be/sport/voetbal/de-integrale-persconferentie-van-ivan-leko-na-pijnlijke-2-2-tegen-charleroi-dit-was-een-van-onze-slechtste-prestaties-in-lange-tijd/166758740.html",
-          "sumber": "Nieuwsblad"
-        },
-        {
-          "judul": "Club sluit 2027 af met ferme kater door straffe Zebra's",
-          "url": "https://www.voetbalnieuws.be/news/942910/club-sluit-2027-af-met-ferme-kater-door-straffe-zebras",
-          "sumber": "VoetbalNieuws.be"
-        }
-      ]
-    },
-    {
-      "kata": "brentford",
-      "volume": "100+",
-      "tanggal": "2026-12-26T16:00:00.000Z",
       "berita": [
         {
           "judul": "Sone Aluko yakin skuad Ipswich Town siap hadapi Brentford setelah Gary O'Neil dipecat | Goal.com Indonesia",
@@ -202,6 +136,72 @@ window.BERITA_JATIM = {
       ]
     },
     {
+      "kata": "spurs vs bournemouth",
+      "volume": "200+",
+      "tanggal": "2026-12-26T15:10:00.000Z",
+      "berita": [
+        {
+          "judul": "Tottenham v Bournemouth, Everton v Sunderland and more: Boxing Day football – live",
+          "url": "https://www.theguardian.com/football/live/2026/dec/26/tottenham-bournemouth-everton-sunderland-fulham-brighton-ipswich-brentford-boxing-day-football-live",
+          "sumber": "The Guardian"
+        },
+        {
+          "judul": "Can I watch Tottenham Hotspur vs Bournemouth on TV? Free Live Streams",
+          "url": "https://www.fourfourtwo.com/competition/watch-tottenham-hotspur-vs-bournemouth-premier-league-2026-27-free",
+          "sumber": "FourFourTwo"
+        },
+        {
+          "judul": "Team news | Luca available, latest on Tosin and Savio",
+          "url": "https://www.tottenhamhotspur.com/news/1272068/team-news-luca-available-latest-on-tosin-and-savio",
+          "sumber": "Tottenham Hotspur"
+        }
+      ]
+    },
+    {
+      "kata": "club brugge",
+      "volume": "200+",
+      "tanggal": "2026-12-26T14:00:00.000Z",
+      "berita": [
+        {
+          "judul": "Club Brugge wordt hard geconfronteerd met nieuwe realiteit in België",
+          "url": "https://www.vi.nl/nieuws/club-brugge-wordt-hard-geconfronteerd-met-nieuwe-realiteit-in-belgie",
+          "sumber": "Voetbal International"
+        },
+        {
+          "judul": "Club sluit 2027 af met ferme kater door straffe Zebra's",
+          "url": "https://www.voetbalnieuws.be/news/942910/club-sluit-2027-af-met-ferme-kater-door-straffe-zebras",
+          "sumber": "VoetbalNieuws.be"
+        },
+        {
+          "judul": "Freddy Mbemba levelt en Charleroi redt een 2-2 bij Club Brugge",
+          "url": "https://www.tufutbolero.com/nl/nieuws/freddy-mbemba-levelt-en-charleroi-redt-een-2-2-bij-club-3ac461",
+          "sumber": "Tu Futbolero"
+        }
+      ]
+    },
+    {
+      "kata": "celtic",
+      "volume": "100+",
+      "tanggal": "2026-12-26T16:50:00.000Z",
+      "berita": [
+        {
+          "judul": "Preview: Celtic vs Motherwell - prediction, team news, lineups",
+          "url": "https://www.sportsmole.co.uk/football/celtic/preview/celtic-vs-motherwell-prediction-team-news-lineups_611759.html",
+          "sumber": "Sports Mole"
+        },
+        {
+          "judul": "Nine points in nine days will bring title winning cheer",
+          "url": "https://onefootball.com/en/news/nine-points-in-nine-days-will-bring-title-winning-cheer-44025990",
+          "sumber": "OneFootball"
+        },
+        {
+          "judul": "SBK Sign-Up Offer | Bet £10 & Get £40 in Free Bets",
+          "url": "https://www.live-darts.com/betting-offers/sbk-40-new-customer-welcome-bonus-dec-26/",
+          "sumber": "Live Darts"
+        }
+      ]
+    },
+    {
       "kata": "cardiff vs millwall",
       "volume": "100+",
       "tanggal": "2026-12-26T15:40:00.000Z",
@@ -212,8 +212,8 @@ window.BERITA_JATIM = {
           "sumber": "Sports Mole"
         },
         {
-          "judul": "【LIVESTREAMS】#West Ham United vs Norwich City LIVE fREE On EPL",
-          "url": "https://steady.page/en/c8a7d953-f5c5-4b98-8490-c382b976eecb/posts/37359de2-8b9f-492d-9d05-b8b555f559ed/",
+          "judul": "~!@@【LIVESTREAMS】#West Ham United vs Norwich City LIVE fREE On EPL",
+          "url": "https://steady.page/en//ghops/posts/16a68e1c-38c6-474a-b97e-b6f5ec98f66e",
           "sumber": "Steady"
         },
         {
@@ -1684,6 +1684,36 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
+      "topik": "Pendidikan & kesehatan",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "Penasultra",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPeldzLWVWdWlLZjBPMVZRZ3JTWnNqV1R3UkE4dzRjdVBwZFlPWHNMM2IzVUVnMl9fTUY1YUVWYnRhU1ktWGxSdHVqMjZXNUg2T0hHalZJUW44NFp5ZmZVNktZeUJRYWhieF9nVzA5X29veTBiUTMycmxKaEJvdHVNSQ?oc=5"
+        },
+        {
+          "sumber": "Portal Banyuwangi",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQYUFZTnVIWjhWcTIxVTl3Q3FOMnRkZ213LXlVNTB3cjRCcklwUGpPVGFCTGw1VEVHREtQeEp5OW5wbTJONi11bXc1REhwZzNQNlRmNVhKdTRrekFqZ0c1WUNxaDdWVHNNU0gyVlhaeUpxQTdwdUhZYzJiLUl3MGdoLWdDSU1iemxpRGQ1RGhCLTd6MmNpM0REc2RUQVpLYk9nQlR4TEdhX29aamVsOElfczVRbG1BREdEQlhXczlKWWVmN21DVEdiNg?oc=5"
+        },
+        {
+          "sumber": "ANTARA Foto",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVmc4U2w1OGVkRUZTOEFiQ1ZzWkd3czA4d0JLLVFPaDEzaWkyM3B1Smc3djRRNGxEZk9faElSTnpOdS15WElIeHk1bVhwYUE3QmEzaW01OGQzdmVFUkV1eDNuRVFHNTBOQWNQZFJDNXh5M1lMN0xmeHV5Q1YzdllEUWFXVWxGM2FP0gGOAUFVX3lxTE9WRkJRT2hpc05aSHdsZ2xjLVgwRnIybGg2YjNvN0Juc3g5UzN5clBldk8xRDM4dVM0ZlNSdzg2WkIzang5akFLQzAxWUwteVUtcmx4WVhyeC00SFRGSnB1YWlTUVJaQklIemp5LWhtd3dVa0dGMWRHMkUtU25HY05OemhXSkNFOEpnbzllcUE?oc=5"
+        },
+        {
+          "sumber": "suara indonesia banyuwangi",
+          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPaExyZk52MlRjbFUtcjVvYXRhWEktVkV0MlY5bXRKZmdfRVdOdGFOOWUxYllBMnV4WW56SmxLSGhCc054QXZqS1AxeEdWMmlWeHo5eUpiVXRkMm9CaTJxd2NodlI1UDhWZUNTRG5VU3ZldnBXMUsyNmNzR005d1VpZ3BkM0Ezajdpa0JMWmJCVk9YaF9wTUU4MUtQYXdYcDNlak10dk9Dc0ZmOE95RWpJM2pac3dZQTdzUUZ3NXp5cFRYLVRacFU5TzBnb1B1V3FxamJGLUx5OHFWNE5kZ1IwOW5aeE50UQ?oc=5"
+        }
+      ],
+      "dpc": [
+        "bwi"
+      ],
+      "judul": "Mensos Perkuat Pengawasan Sekolah Rakyat Banyuwangi",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOa3pCVmFSblFTZlhpczNtS180M3RmZl84OHo2dUQ3VWZEdW56NVM3ampyUURia0RpY2JUNjFGbkxTX09HWFRCZHdKd011akRkTldsQUI4VWZrZDZxWTBWMVNsNmtmWkFtYVFPbXZYTTI5Rk1ORXFXR1FYUnk1U2o1SU8xWUxhM083SE1CY1FyTHkzemNoT2JNd2JqUlpPQQ?oc=5",
+      "tanggal": "2026-12-25T11:00:09.000Z",
+      "sumber": "Bisnis.com - Foto",
+      "hot": false
+    },
+    {
       "topik": "Pemerintahan",
       "ringkasan": "",
       "lain": [
@@ -1954,6 +1984,36 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
+      "topik": "Pemerintahan",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "https://www.ruang.id/",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQQVh0VEZrOEpiNEpick1CVW5KdVJJcU45dHBWdnAzOFZteGc3Y2dzdm1qSTJ1WWk0T3pta1BPS2RwMjd3RVd5dWRMNTdnZWpoRk94M0NhdmlEbEF0UkJsbENJRm8wUHhrZ0NLbTZyYmE0aDBYZUZvTlV4dVQzR2h0X3lkZTNhUVduOUNseUFjZ2E0X2p5WUdEdDFYMkJYX2lXRHk5VGsxR1A?oc=5"
+        },
+        {
+          "sumber": "Gempurnews.com",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPaE9seldTeU54eGo0eTlxaWpKVUthMGstTHkyamlEZVprLXl0c0NmLUdOWEo5MVJfVkxYSDc4X3h6bTIyTmlyUTAzYk5BTVBGT1FMb2I3cnNNbVRnZmtHVVVRN1kwLS1yRjJNQTlaWDQtMTdCM2Y2MmxDUXFnSlgwQmhKRDNneTNMSkgzUjJES20xdEZ3NVBVbllud1RpZVZ2b200N3M3WnkweHc4WVB4UWZmRFNhNEpUaWZodGdieGxuS0RsOHNvSDhPOE5QLWxKUFQxUFdwUEN0NzQ?oc=5"
+        },
+        {
+          "sumber": "Suara Jatim Post",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOOVFvNjBqcEIxYklLYXUtcFBFbW1RSVFNQ3lQZHlwNTBFR0lCRHR4ODU0LXoycUdTMm9QcGtpQjBxNEJPR1hHZzRRTmJIeDBUdlgta1VYMDEtRlNMSXZRZF91NzI2aHFKR2Jqa1BrYkFvOUpaSno0NXdWUEhPTzF2TktNUkVFQVJFam9zdHNrU0c0d2ZBSHpDZlpxSDhvVlNySHJz?oc=5"
+        },
+        {
+          "sumber": "ruang.id",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQQVh0VEZrOEpiNEpick1CVW5KdVJJcU45dHBWdnAzOFZteGc3Y2dzdm1qSTJ1WWk0T3pta1BPS2RwMjd3RVd5dWRMNTdnZWpoRk94M0NhdmlEbEF0UkJsbENJRm8wUHhrZ0NLbTZyYmE0aDBYZUZvTlV4dVQzR2h0X3lkZTNhUVduOUNseUFjZ2E0X2p5WUdEdDFYMkJYX2lXRHk5VGsxR1A?oc=5"
+        }
+      ],
+      "dpc": [
+        "jbr"
+      ],
+      "judul": "Pemprov Jatim salurkan bantuan pendidikan afirmasi di Jember",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOM1ZaR3l4aV9uT0dKd1hvMVNqN0o1T3hwbU43Z29ma29POEp1eHU0akJuREJ3elBmZWFoLWhsV0ZYbEkzdW84MWIzYzlHRFA3d1p6VGs0SVBDRWtTUVBZM1R2ZXFucmtkaFV6dGc2bHhiTFRLekVtRm1QNWxsMnBUZFFUbEdyUU5DeXVPR0NTWlpOelJ4U1RYaW1xUzVkVVZPdUZoRHc3MNIBrAFBVV95cUxObzE5Rk9WR0c0Vnh0Z010QTJEM3ZzU1E3S0pPNzFlNkNudnFaRGJLMnNORjhNMExWdFlySkRQVkR2NVFQVm5PVjVuSE5zQXpNQk54OWw2dG1PM2F0ei1uMEZia2d0OW1wNnNJUnVLRzFxS29TNXByenZseU4xU0stTGJTN0tJMWFHal9GcHVNeUw2NFFDdDNEUE9SaVlxbFFqOWVnbVFmNVhnWU5E?oc=5",
+      "tanggal": "2026-12-21T07:51:34.000Z",
+      "sumber": "Antara News jatim",
+      "hot": false
+    },
+    {
       "topik": "Hukum & kriminal",
       "ringkasan": "",
       "lain": [
@@ -1975,32 +2035,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPam5ObmJ5TVkxSjRmNERIcVM5Y1dFTVpZUkUxN1JoLW1xSUR3WUUzZDFDWkowX3drWXBpbmdBT1UxdDNTUFVKY2N5cjFxcHJiNXpvRHlzSHluQXRIUXVISmxpWEdzWTREM1dXeGp4aU5ZcC1qTUtyd2V1cC1yUEQwbUVRY21ULUEyQ1RadFEzT2Z3VGlW0gGaAUFVX3lxTE5zbjEwdzZUN2k2Q0Z0dzFVVWl1WkJTMUpVbXRtaFBoVkp3Y2lhVFF4R1cwTUNmUlY1SWZFUTVNT25KV1NHdjNPMEh0YmJyS2VneWtueTN4NmN6WUhjeXEwTTQxY256UERab2UzMUs0aFEyZEt6alVmTnc5MVgwU0ZPVFo1R05VSDNYQTA3YnpuaDNQTHJ5WXpsbFE?oc=5",
       "tanggal": "2026-12-26T04:20:12.000Z",
       "sumber": "Antara News jatim",
-      "hot": false
-    },
-    {
-      "topik": "Pendidikan & kesehatan",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Penasultra",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPeldzLWVWdWlLZjBPMVZRZ3JTWnNqV1R3UkE4dzRjdVBwZFlPWHNMM2IzVUVnMl9fTUY1YUVWYnRhU1ktWGxSdHVqMjZXNUg2T0hHalZJUW44NFp5ZmZVNktZeUJRYWhieF9nVzA5X29veTBiUTMycmxKaEJvdHVNSQ?oc=5"
-        },
-        {
-          "sumber": "Portal Banyuwangi",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQYUFZTnVIWjhWcTIxVTl3Q3FOMnRkZ213LXlVNTB3cjRCcklwUGpPVGFCTGw1VEVHREtQeEp5OW5wbTJONi11bXc1REhwZzNQNlRmNVhKdTRrekFqZ0c1WUNxaDdWVHNNU0gyVlhaeUpxQTdwdUhZYzJiLUl3MGdoLWdDSU1iemxpRGQ1RGhCLTd6MmNpM0REc2RUQVpLYk9nQlR4TEdhX29aamVsOElfczVRbG1BREdEQlhXczlKWWVmN21DVEdiNg?oc=5"
-        },
-        {
-          "sumber": "ANTARA Foto",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVmc4U2w1OGVkRUZTOEFiQ1ZzWkd3czA4d0JLLVFPaDEzaWkyM3B1Smc3djRRNGxEZk9faElSTnpOdS15WElIeHk1bVhwYUE3QmEzaW01OGQzdmVFUkV1eDNuRVFHNTBOQWNQZFJDNXh5M1lMN0xmeHV5Q1YzdllEUWFXVWxGM2FP0gGOAUFVX3lxTE9WRkJRT2hpc05aSHdsZ2xjLVgwRnIybGg2YjNvN0Juc3g5UzN5clBldk8xRDM4dVM0ZlNSdzg2WkIzang5akFLQzAxWUwteVUtcmx4WVhyeC00SFRGSnB1YWlTUVJaQklIemp5LWhtd3dVa0dGMWRHMkUtU25HY05OemhXSkNFOEpnbzllcUE?oc=5"
-        }
-      ],
-      "dpc": [
-        "bwi"
-      ],
-      "judul": "Mensos Perkuat Pengawasan Sekolah Rakyat Banyuwangi",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOa3pCVmFSblFTZlhpczNtS180M3RmZl84OHo2dUQ3VWZEdW56NVM3ampyUURia0RpY2JUNjFGbkxTX09HWFRCZHdKd011akRkTldsQUI4VWZrZDZxWTBWMVNsNmtmWkFtYVFPbXZYTTI5Rk1ORXFXR1FYUnk1U2o1SU8xWUxhM083SE1CY1FyTHkzemNoT2JNd2JqUlpPQQ?oc=5",
-      "tanggal": "2026-12-25T11:00:09.000Z",
-      "sumber": "Bisnis.com - Foto",
       "hot": false
     },
     {
@@ -2333,32 +2367,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSkY3ZWotWkVqRlYyZnZYLS1ZRXh3bF9oM0Jrcjk2RGZ2SWRNTnc4dFlCcTlBd1cxTkJCd2QzT0RSOThRU19iTUJaSTE0UWMtNjZKVDJHMjhybjVNZXlKZzFmY0dVTFdmZ2w4aWt0VzdIUXg1Zmh0VXkzdmUxNmdvdE9kU3dGZ3plQVFSSzJqV3ZJQzIxckp5Y2JTNE5tZFVoWEU5TEln0gGrAUFVX3lxTE5CMEQwbmFISHlHSWFMT3NNWWF6aWFsZFRMb0pPZktBVDZTRk5oeU5Xcy1jaG1YVXk5Z0FuZVpHMFRybmZfdWZCMnJVdWNETXlBVWlTMko3cmhoTGVUTXJ3XzdfRjdicmMyTUVvaHZFNzdFem5kOGNmTW9JMHBtQmphT0lsVmlySk9QREJLOWVPb1BPWEZETUdncGY2S0xzVWNXUjRZZ01DcWJZcw?oc=5",
       "tanggal": "2026-12-21T12:48:43.000Z",
       "sumber": "Emosi Jiwaku",
-      "hot": false
-    },
-    {
-      "topik": "Pemerintahan",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "https://www.ruang.id/",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQQVh0VEZrOEpiNEpick1CVW5KdVJJcU45dHBWdnAzOFZteGc3Y2dzdm1qSTJ1WWk0T3pta1BPS2RwMjd3RVd5dWRMNTdnZWpoRk94M0NhdmlEbEF0UkJsbENJRm8wUHhrZ0NLbTZyYmE0aDBYZUZvTlV4dVQzR2h0X3lkZTNhUVduOUNseUFjZ2E0X2p5WUdEdDFYMkJYX2lXRHk5VGsxR1A?oc=5"
-        },
-        {
-          "sumber": "Gempurnews.com",
-          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPaE9seldTeU54eGo0eTlxaWpKVUthMGstTHkyamlEZVprLXl0c0NmLUdOWEo5MVJfVkxYSDc4X3h6bTIyTmlyUTAzYk5BTVBGT1FMb2I3cnNNbVRnZmtHVVVRN1kwLS1yRjJNQTlaWDQtMTdCM2Y2MmxDUXFnSlgwQmhKRDNneTNMSkgzUjJES20xdEZ3NVBVbllud1RpZVZ2b200N3M3WnkweHc4WVB4UWZmRFNhNEpUaWZodGdieGxuS0RsOHNvSDhPOE5QLWxKUFQxUFdwUEN0NzQ?oc=5"
-        },
-        {
-          "sumber": "Suara Jatim Post",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOOVFvNjBqcEIxYklLYXUtcFBFbW1RSVFNQ3lQZHlwNTBFR0lCRHR4ODU0LXoycUdTMm9QcGtpQjBxNEJPR1hHZzRRTmJIeDBUdlgta1VYMDEtRlNMSXZRZF91NzI2aHFKR2Jqa1BrYkFvOUpaSno0NXdWUEhPTzF2TktNUkVFQVJFam9zdHNrU0c0d2ZBSHpDZlpxSDhvVlNySHJz?oc=5"
-        }
-      ],
-      "dpc": [
-        "jbr"
-      ],
-      "judul": "Pemprov Jatim salurkan bantuan pendidikan afirmasi di Jember",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOM1ZaR3l4aV9uT0dKd1hvMVNqN0o1T3hwbU43Z29ma29POEp1eHU0akJuREJ3elBmZWFoLWhsV0ZYbEkzdW84MWIzYzlHRFA3d1p6VGs0SVBDRWtTUVBZM1R2ZXFucmtkaFV6dGc2bHhiTFRLekVtRm1QNWxsMnBUZFFUbEdyUU5DeXVPR0NTWlpOelJ4U1RYaW1xUzVkVVZPdUZoRHc3MNIBrAFBVV95cUxObzE5Rk9WR0c0Vnh0Z010QTJEM3ZzU1E3S0pPNzFlNkNudnFaRGJLMnNORjhNMExWdFlySkRQVkR2NVFQVm5PVjVuSE5zQXpNQk54OWw2dG1PM2F0ei1uMEZia2d0OW1wNnNJUnVLRzFxS29TNXByenZseU4xU0stTGJTN0tJMWFHal9GcHVNeUw2NFFDdDNEUE9SaVlxbFFqOWVnbVFmNVhnWU5E?oc=5",
-      "tanggal": "2026-12-21T07:51:34.000Z",
-      "sumber": "Antara News jatim",
       "hot": false
     },
     {
@@ -3731,6 +3739,24 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
+      "topik": "Olahraga",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "ANTARA News Bali",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPUUVhUmVLTUp0M0w2enFMRW9OcDVwM2N5bi1sTEp6eXQ1V25yV3ZWWWFFVkVkcUt2RGJKeUZLVDloX1RiZXRTZnBjVlZnQ2lKR2twUXlzcE9mQ2ZoTGdOQjNFTkJ4VkRlZEptTHFYUFY0dlhWQ2pGdE1fRThWNnlnQmlBTnU4UksyNGM0RmdmWWlwVHZFMFBaU2IzZERXSUZ1?oc=5"
+        }
+      ],
+      "dpc": [
+        "sby"
+      ],
+      "judul": "Bali United defeats Persebaya Surabaya",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOdG1NZnBVV3lKMDc5N0I1RDdKVGJ2d0NZNUtnanE5SXMxNmQ5cmtoYTIyVWVuNVBDcWxlNEJsMkxQSEtvUzRsc1llczFuVVhLeUVWU2dTTG9rU2pNTkdhMmxTRlpWZEVDUGZzalBEQ2VsQVh2QnhHRXZsUjEzOFVSM0wzSEp1emtPUHfSAYoBQVVfeXFMTnRtTWZwVVd5SjA3OTdCNUQ3SlRidndDWTVLZ2pxOUlzMTZkOXJraGEyMlVlbjVQQ3FsZTRCbDJMUEhLb1M0bHNZZXMxblVYS3lFVlNnU0xva1NqTU5HYTJsU0ZaVmRFQ1Bmc2pQRENlbEFYdkJ4R0V2bFIxMzhVUjNMM0hKdXprT1B3?oc=5",
+      "tanggal": "2026-12-26T12:03:00.000Z",
+      "sumber": "ANTARA Foto",
+      "hot": false
+    },
+    {
       "topik": "Hukum & kriminal",
       "ringkasan": "",
       "lain": [
@@ -4215,25 +4241,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMmhLTmlLTDc2UEp3dHpzcjZpYWh4OHFsbTV5Q1lFUmFrdWFyV2ZwLTR6Q1RaQTQxY190ZzRjcXpMT1NmTHo2T3IyRUNfQWRZUTU2TEZpVjBnRzB5WkVDcDhjS05GX0NwM0stSjBYbHZ6Q1NoOXBzMTVlYkt6RUFLYWg1RUl0cmZaTWY4MVVrUGY3TWctM01qdkJMV0N2emI3bEtuX25TRUhUdWNLQVFVY2pBNTRjQnRPU3lvcjB6TkvSAb8BQVVfeXFMTXRwcERTTDJrUjBkeWVhbmd0MFZud3RmdmI3WFhlZTVpVGh3MktZRFFQWkdURzBBSjAwZGVXY0c3aGhoRkR4Y2pDR1czWXFsNGU0dDgzeTNROHdJVG5oZVozWkUzaTliZW56eXdtUWJxM0NaM3RZRFpBalJ4Rkw3V3RZVGxERjZoaE80NVQzR1lxRkljNEZxNlI3NzI3YXZxMVpaT1NfU1RZQm8yeE1DSnpob1U1UThTeFJGc2QwUms?oc=5",
       "tanggal": "2026-12-25T04:00:00.000Z",
       "sumber": "Gridoto",
-      "hot": false
-    },
-    {
-      "topik": "Hukum & kriminal",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Akurat Jatim",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQNTJtQ19VTUxlNVpXaFlOaTBVblUwbFFidWhPR251YjNXVk02S2RDcElhamJ4U090VU93YkNlaFJ1TFZkb2lpM016blVRU0UyVWpyQnI1aUZfQWxKQVpyamlTZWJ0WEJXY3F6azVhemVlYUJqZENQcGRTOEUwZW5DR1NmU1RWSUo1SEVoV3B3?oc=5"
-        }
-      ],
-      "dpc": [
-        "mlg-k",
-        "mlg"
-      ],
-      "judul": "Amankan 55 Gereja di Malam Natal dan 110 Gereja saat Natal, Polres Malang Siagakan Layanan Darurat 110",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPV3pPWnBBNmdjTU9md2RqLWlYdGx0aE1yZ1hGTlVYYlpyRjZiaU5HTF8zUkZLNThFWXo2T245Y3hZTVM1bDM1RHJaR1JCekhDWDVkdW9URVc2OFRxM0NMZWFWVl9scHA5cVNPamhELUhBa05TLVFHTGpQYTYzTDNBTVhSR0JkSEROWVI0d29wWlRmMkdZX0R1OXAyV01qeU9wbUNpYTlqUTZ3TDFidjRWSA?oc=5",
-      "tanggal": "2026-12-25T03:28:12.000Z",
-      "sumber": "malang-post.com",
       "hot": false
     }
   ]
