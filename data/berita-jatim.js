@@ -1,11 +1,33 @@
 // Ditulis otomatis oleh scripts/update-berita-jatim.mjs.
 window.BERITA_JATIM = {
-  "diperbarui": "2026-12-26T02:39:19.412Z",
+  "diperbarui": "2026-12-26T03:37:21.765Z",
   "metode": "Google News RSS + Google Trends (Jawa Timur) otomatis",
   "tren": [
     {
+      "kata": "rudal s 400 turki",
+      "volume": "500+",
+      "tanggal": "2026-12-26T03:20:00.000Z",
+      "berita": [
+        {
+          "judul": "Benarkah Indonesia Akan Borong Sistem Rudal S-400 dari Turki?",
+          "url": "https://www.cnnindonesia.com/internasional/20261226073643-134-1443027/benarkah-indonesia-akan-borong-sistem-rudal-s-400-dari-turki",
+          "sumber": "CNN Indonesia"
+        },
+        {
+          "judul": "Turkiye Siap Kirim Sistem Rudal S-400 Rusia ke Indonesia",
+          "url": "https://video.kompas.com/watch/1976251/turkiye-siap-kirim-sistem-rudal-s-400-rusia-ke-indonesia",
+          "sumber": "Kompas.com"
+        },
+        {
+          "judul": "Turki Dilaporkan Segera Kirim Sistem Rudal S-400 ke RI, Kemhan: Tidak Benar",
+          "url": "https://news.detik.com/berita/d-8813825/turki-dilaporkan-segera-kirim-sistem-rudal-s-400-ke-ri-kemhan-tidak-benar",
+          "sumber": "detikNews"
+        }
+      ]
+    },
+    {
       "kata": "lakers vs 76ers",
-      "volume": "1000+",
+      "volume": "500+",
       "tanggal": "2026-12-25T23:20:00.000Z",
       "berita": [
         {
@@ -19,9 +41,53 @@ window.BERITA_JATIM = {
           "sumber": "cwibc.co.id"
         },
         {
-          "judul": "WATCH Nuggets vs Warriors Live Free Score Updates, Stats and NBA Play-by-Play (Christmas Night, Dec 25, 2026)",
-          "url": "https://steady.page/en/c8febe4e-a63b-4317-b328-0791eafd3126/posts/1314546b-bc0f-4182-be7a-c38104422a94",
-          "sumber": "Steady"
+          "judul": "#TSRDaddyDuties: History made on Christmas Day! 👏🏾 #LeBronJames and his son, #BronnyJames, have officially become the first father-son duo to face off against each other in NBA history. 🏀❤️ (📸: @gettyimages) ✍🏾: #TSRStaffLG",
+          "url": "https://www.instagram.com/p/DhZUEN4B-Iw/",
+          "sumber": "Instagram"
+        }
+      ]
+    },
+    {
+      "kata": "cuaca hari ini",
+      "volume": "500+",
+      "tanggal": "2026-12-25T21:40:00.000Z",
+      "berita": [
+        {
+          "judul": "Peringatan BMKG: Waspada Gelombang Tinggi 6 Meter",
+          "url": "https://www.cnbcindonesia.com/news/20261225113411-4-797174/peringatan-bmkg-waspada-gelombang-tinggi-6-meter",
+          "sumber": "CNBC Indonesia"
+        },
+        {
+          "judul": "BMKG Ingatkan Potensi Gelombang Tinggi 2,5 Meter di Perairan Nias",
+          "url": "https://www.detik.com/sumut/berita/d-8813547/bmkg-ingatkan-potensi-gelombang-tinggi-2-5-meter-di-perairan-nias",
+          "sumber": "detikcom"
+        },
+        {
+          "judul": "Perairan yang Akan Dihantam Gelombang Tinggi pada Sabtu 26 Desember",
+          "url": "https://www.beritasatu.com/nusantara/3051396/perairan-yang-akan-dihantam-gelombang-tinggi-pada-sabtu-26-desember",
+          "sumber": "BeritaSatu.com"
+        }
+      ]
+    },
+    {
+      "kata": "marinir",
+      "volume": "200+",
+      "tanggal": "2026-12-25T23:30:00.000Z",
+      "berita": [
+        {
+          "judul": "Marinir TNI AL Tak Lagi Pakai PDL Malvinas Mulai Januari 2027",
+          "url": "https://www.cnnindonesia.com/nasional/20261225203419-12-1443002/marinir-tni-al-tak-lagi-pakai-pdl-malvinas-mulai-januari-2027",
+          "sumber": "CNN Indonesia"
+        },
+        {
+          "judul": "PDL Malvinas Pensiun di Tubuh Marinir Mulai 2027, Ini Alasan Penggantiannya",
+          "url": "https://indonesiadefense.com/pdl-malvinas-pensiun-di-tubuh-marinir-mulai-2027-ini-alasan-penggantiannya",
+          "sumber": "Indonesia Defense"
+        },
+        {
+          "judul": "Korps Marinir Ganti Seragam, Terima 18 Tank Amfibi, dan Berduka di Filipina",
+          "url": "https://www.inforiau.co/korps-marinir-ganti-seragam-terima-18-tank-amfibi-dan-berduka-di-filipina-41575",
+          "sumber": "Inforiau"
         }
       ]
     },
@@ -48,6 +114,28 @@ window.BERITA_JATIM = {
       ]
     },
     {
+      "kata": "timberwolves vs thunder",
+      "volume": "100+",
+      "tanggal": "2026-12-26T03:00:00.000Z",
+      "berita": [
+        {
+          "judul": "Live: Timberwolves, Thunder locked in tight Christmas Day battle at Target Center",
+          "url": "https://www.startribune.com/minnesota-timberwolves-thunder-score-today-nba-christmas-day-results-donte-divincenzo-injury-return/601946208",
+          "sumber": "Star Tribune"
+        },
+        {
+          "judul": "Wolves Host OKC in First Home Christmas Game | Daily Howl",
+          "url": "https://twolvesblog.com/daily-howl-2026-12-25/",
+          "sumber": "twolvesblog.com"
+        },
+        {
+          "judul": "Christmas Day Matchup Reminds Thunder How Far They Have Fallen",
+          "url": "https://sports.yahoo.com/nba/articles/christmas-day-matchup-reminds-thunder-180002141.html",
+          "sumber": "Yahoo Sports"
+        }
+      ]
+    },
+    {
       "kata": "harga emas hari ini",
       "volume": "100+",
       "tanggal": "2026-12-26T00:40:00.000Z",
@@ -63,9 +151,9 @@ window.BERITA_JATIM = {
           "sumber": "ANTARA News Sulteng"
         },
         {
-          "judul": "Harga Emas Hari Ini di Pegadaian 26 Desember 2026: Galeri 24-UBS",
-          "url": "https://money.kompas.com/read/2026/12/26/081941026/harga-emas-hari-ini-di-pegadaian-26-desember-2026-galeri-24-ubs",
-          "sumber": "Kompas.com"
+          "judul": "Harga Emas Galeri 24, UBS, Antam & Antam Retro Hari Ini, Cek Daftarnya",
+          "url": "https://www.cnbcindonesia.com/research/20261226074621-128-797281/harga-emas-galeri-24-ubs-antam-antam-retro-hari-ini-cek-daftarnya",
+          "sumber": "CNBC Indonesia"
         }
       ]
     },
@@ -114,28 +202,6 @@ window.BERITA_JATIM = {
       ]
     },
     {
-      "kata": "marinir",
-      "volume": "100+",
-      "tanggal": "2026-12-25T23:30:00.000Z",
-      "berita": [
-        {
-          "judul": "Korps Marinir Ganti Seragam, Terima 18 Tank Amfibi, dan Berduka di Filipina",
-          "url": "https://www.inforiau.co/korps-marinir-ganti-seragam-terima-18-tank-amfibi-dan-berduka-di-filipina-41575",
-          "sumber": "Inforiau"
-        },
-        {
-          "judul": "PDL Malvinas Pensiun di Tubuh Marinir Mulai 2027, Ini Alasan Penggantiannya",
-          "url": "https://indonesiadefense.com/pdl-malvinas-pensiun-di-tubuh-marinir-mulai-2027-ini-alasan-penggantiannya",
-          "sumber": "Indonesia Defense"
-        },
-        {
-          "judul": "Marinir Ganti PDL Malvinas dengan PDL Prima pada 2027",
-          "url": "https://beritajejaring.co.id/marinir-ganti-pdl-malvinas-prima",
-          "sumber": "BeritaJejaring.co.id"
-        }
-      ]
-    },
-    {
       "kata": "subuh surabaya",
       "volume": "100+",
       "tanggal": "2026-12-25T20:50:00.000Z",
@@ -154,72 +220,6 @@ window.BERITA_JATIM = {
           "judul": "Motor Guru Ngaji di Sukolilo Surabaya Dicuri saat Shalat Subuh, Pelaku Terekam CCTV",
           "url": "https://www.jawapos.com/surabaya-raya/2612250486/motor-guru-ngaji-di-sukolilo-surabaya-dicuri-saat-shalat-subuh-pelaku-terekam-cctv?page=all",
           "sumber": "Jawa Pos"
-        }
-      ]
-    },
-    {
-      "kata": "liga utama inggris",
-      "volume": "100+",
-      "tanggal": "2026-12-25T20:40:00.000Z",
-      "berita": [
-        {
-          "judul": "Tempat Nonton Premier League 2026/27 Pekan Ke-17: Laga Krusial Jelang Pergantian Tahun",
-          "url": "https://www.vidio.com/blog/premier-league-2026-27-pekan-ke-17/",
-          "sumber": "Vidio"
-        },
-        {
-          "judul": "Liga Inggris: Manchester City, Liverpool, dan MU main di Boxing Day",
-          "url": "https://kupang.antaranews.com/berita/210506/liga-inggris-manchester-city-liverpool-dan-mu-main-di-boxing-day",
-          "sumber": "ANTARA News"
-        },
-        {
-          "judul": "Saksikan Newcastle United vs Manchester City secara langsung hari ini: Tayang di TV dan layanan streaming mana?",
-          "url": "https://www.goal.com/id/berita/saksikan-newcastle-united-vs-manchester-city-secara-langsung-hari-ini-tayang-di-tv-dan-layanan-streaming-mana/blt46bd1212f92a6a7c",
-          "sumber": "Goal.com"
-        }
-      ]
-    },
-    {
-      "kata": "franco mastantuono",
-      "volume": "100+",
-      "tanggal": "2026-12-25T20:30:00.000Z",
-      "berita": [
-        {
-          "judul": "El Real Madrid, pendiente de la situación de Mastantuono en la Fiorentina",
-          "url": "https://www.beinsports.com/es-us/football/serie-a/articles/el-futuro-de-mastantuono-en-la-fiorentina-en-duda-2026-12-25",
-          "sumber": "beIN SPORTS"
-        },
-        {
-          "judul": "Franco mastantuano en conflicto con Fiorentina por la falta de continuidad",
-          "url": "https://www.noticiasdebariloche.com.ar/franco-mastantuano-en-conflicto-con-fiorentina-por-la-falta-de-continuidad/",
-          "sumber": "Noticias de Bariloche"
-        },
-        {
-          "judul": "Real Madrid analiza cortar la cesión de Mastantuono y River tiene una postura: “Alternativa”",
-          "url": "https://soydelmillo.com/mercado-de-pases/2026/12/25/real-madrid-cortar-cesion-mastantuono-river/",
-          "sumber": "Soy del Millo"
-        }
-      ]
-    },
-    {
-      "kata": "knicks vs spurs",
-      "volume": "100+",
-      "tanggal": "2026-12-25T19:20:00.000Z",
-      "berita": [
-        {
-          "judul": "Spurs 93-91 Knicks (Dec 25, 2026) Game Recap",
-          "url": "https://www.espn.com/nba/recap?gameId=401909097",
-          "sumber": "ESPN"
-        },
-        {
-          "judul": "San Antonio Spurs vs New York Knicks Prediction, Picks & Odds | NBA Friday",
-          "url": "https://www.sportsgambler.com/betting-tips/basketball/san-antonio-spurs-vs-new-york-knicks-prediction-odds-6014368/",
-          "sumber": "Sportsgambler"
-        },
-        {
-          "judul": "Caitlin Clark has two-word reaction to Victor Wembanyama’s Christmas Day",
-          "url": "https://www.hitc.com/caitlin-clark-has-two-word-reaction-to-victor-wembanyamas-christmas-day/",
-          "sumber": "HITC"
         }
       ]
     }
@@ -842,6 +842,46 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
+      "topik": "Hukum & kriminal",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "jatimterkini.com",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQS0FDZGNmMFVKbExMS0UxNlQzVjItaE5hZE9wRERYZ21XZDJ0SnZWREZTb1RoVS1rUnBWV2I4SzR1a1c0b2RqeDNITzJMRWFXQllXVWRGX0hUYlJvOUJ4bk15N1pjakpxT1FmTTZRRnFHNFh4cnZjbDYtX2ZIY3hrSjF6OUJINTFObkdDcERCWHlOZTktdF80c0VsZ0R0M1pMVXdJazBKbzdRZzR1YXA3ZVZ2QWh3Q1dkLUFfOGlrcnFVRUoxaHhOa3p2OEVUWTNMVGpSRGUzM1Nna1d6UDFr?oc=5"
+        },
+        {
+          "sumber": "beritajatim.com",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQVkY4UUVBN2o4dHh6b3NXM0ZPcGR6QXlfNWNlRTNHcUFmZVNvdEhwbmwzRmpvR1VHR29md3FfZEN3MmJsVXoxbWpIczZqRC1HbWJ5aC1VbGMwOTRJT1FYNlVHSERQNDBReTliNGlXQkd0alVBU1E2Zm5SNUZNdm5jOFAyaHJWdWVDNm9saVI1b29ZUExwTnBCWXJR?oc=5"
+        },
+        {
+          "sumber": "KilasJatim.com",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOQXpXclNaYXkwUk1Lb3A5d25zYklJNElaVGYzSjBnR0dlV0xheEVXRlVJaHdXOEFwZ2txOXA1bjhOYi1CUVltSVVwVUo3bnZraWxYOFFVM2JTWmxEY09Lcmh2NTlDRUhuNUEtd0JycEZKN1J3SUhfNktybkJGa0pUdS1scmJCZFl5MGlqdnNtWjhQc2FvdWdLVFpEWE9ON1lvZk95QjBabw?oc=5"
+        },
+        {
+          "sumber": "JatimTerkini.com",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQS0FDZGNmMFVKbExMS0UxNlQzVjItaE5hZE9wRERYZ21XZDJ0SnZWREZTb1RoVS1rUnBWV2I4SzR1a1c0b2RqeDNITzJMRWFXQllXVWRGX0hUYlJvOUJ4bk15N1pjakpxT1FmTTZRRnFHNFh4cnZjbDYtX2ZIY3hrSjF6OUJINTFObkdDcERCWHlOZTktdF80c0VsZ0R0M1pMVXdJazBKbzdRZzR1YXA3ZVZ2QWh3Q1dkLUFfOGlrcnFVRUoxaHhOa3p2OEVUWTNMVGpSRGUzM1Nna1d6UDFr?oc=5"
+        },
+        {
+          "sumber": "Suara Surabaya",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOMTJ3RlRZclVGc3RMVUhteml0OWNtMEpQcjRUdGhyZTFaZHpYNVlOZFZRSHl4UFdpZkl5SHlKOE1mX3NwUm9UekhFR180Z2FZaHVrNkZTUDV2Y0V0QVJNRHhWZ1RfR0JybENNdHo0V2d1dDhqaWZkdWpvNndDY2c5eWl5aklLZTA5d3RPOTFzQzlPcHZnUEZDMnV5eUdLUmtsYXZJNTR1ZnlFRlBHWEhfV2lVbG1UdTZqQlc2eXZ0eUd4S0hFWFFhd1BHeE1DbEZjRk5EQ2NwSEtKUkk?oc=5"
+        },
+        {
+          "sumber": "Tribratanews",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxObFZzTVpkNmc0SjVfVHZxZGpPSHA4WGZkdkNfZzdlTVVBX25tSWtSYU5sMXNXOF9EeldyZFFsZ1hzU0NHSUNFOWxvSVZKTHV0RE02bldaMFpvdjB4elNJS2lxa3VuZmdJTGgwT3BiSTRmUlY4NHFCMk5OY2o1YWJDemRQWFBOMWVvU2swQ2xRSWNITmd3bFdwMS1EWEN0SlREWWZ5QkNPZndyNkoxNkpCSG9uZ1M5V0diRU9kd3ZsMHdfRnB2eFE?oc=5"
+        },
+        {
+          "sumber": "Kabar Terdepan",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9xXzdWeXpjQWxFT0ljRjc2Yll5T2ZRLUI2MkFXbndWcG5qdjN5MG92NDZKZW9OdUh1ZkFTTXRvb2ZFaVlrZldLM3RRZDU2dExaeFBWOGZzdGZ0OWVmNWF1eE9JWEgyN0hDN0pDdFIwN0l6ZEdiWWhtUTJiRktqdw?oc=5"
+        }
+      ],
+      "dpc": [],
+      "judul": "Polda Jatim pantau 420 ribu kendaraan pada hari kedua Operasi Lilin",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPOVFYZWdMS01sVXhkRHBlSjBPWm1UOGZycHhEN3dGbng4Zkh0UUZUYmlyMzVqSWhpMmJiOU4ycDhOcGRfY2pwZUZpNElYZmMyYzJyTjhzQThRQTNJZ2ZjaTc1UUpkSmllbVN6dG9Id2ZqLWtlYkh4SzZkWHdXdlBtaWkyVS12bHdLY2VvanVib2JXTzExOVk4WHlWVnZWWmtWd3l0ai05aHRyMlpMNkHSAbABQVVfeXFMTTJ3ek5BM25PT2FjY01vN1BieVJlSjhQbktWQzZGQm5Tb1huYVRnb0h4YzFFeEZhR0pKOG5kNG5mdmZFeFI5bTBRVV9yU0x3VUhMLU85emR1Rm44ekJaU2VOZEprNDB1TUtUdk5KSWJ4ODFBSzE4bzdJYnVKaU9NRUtwVVZFQk9ZRkl6MXBpdXNiRm5tYnQ1M2ZSbHpPTF9EdmlzWndYNVBWNlp1Ry0wVGY?oc=5",
+      "tanggal": "2026-12-25T07:36:30.000Z",
+      "sumber": "ANTARA News",
+      "hot": false
+    },
+    {
       "topik": "Umum",
       "ringkasan": "",
       "lain": [
@@ -1046,42 +1086,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQV2hVTXVzQUt4NVRuVDZQWTdOVGxHb2IxeVRGNDNqVDBiZXJ1UEo1ZXVGYmlIbWFWWDNJU0s5YjV6QkFtbWlNeVMwZmxudkVhYjVDRlJ1R200N25wSGYtV1d0QnJUVFZUdWFucU5jbWRuVFBtM3IwVVR2TFZUTXdQMEdHV2pxLVpNVDVXajZieFN3QlZfTGVZSWVkb3B6ZWQ2UnhWR09sVU0xcjJFZ0dSYWYxaWd1RUFmdjFMTXBCQjFSYmQ2NmJCa19kZmtWOHpjUm5wS2dfcUlWM0xyZ0gtWjZyWHN0UdIB6wFBVV95cUxPb212bzVHMVFCM3U5TjE2WXk3LTl1MzNIME96eE5hSHhEckZlMkNzTWdQNDViXzdVMmwyN0xyeEs3d2FrdGFnbUZISzZycmRrM2xkQVplaDQxUlBJUkNaNV9NcmF5aUZzOVg1b3ozUzA3d1VCMUxZSkNqeXA1cm1xVGZWWlRuck9Qc0R1anF6NHRhbm02WU9MNUV2QlYxaDNtMUxEdlJ2MHB6eXdnaTNHQ3c5NE1lOElsZ2tpUTBOcVZNcmZCX0xZVHVtMVN5TDVQdExpYml5WmtLTFhLOGp3dlB5T2JfbjRaQnpF?oc=5",
       "tanggal": "2026-12-20T13:07:22.000Z",
       "sumber": "Radar Surabaya",
-      "hot": false
-    },
-    {
-      "topik": "Hukum & kriminal",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "jatimterkini.com",
-          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQS0FDZGNmMFVKbExMS0UxNlQzVjItaE5hZE9wRERYZ21XZDJ0SnZWREZTb1RoVS1rUnBWV2I4SzR1a1c0b2RqeDNITzJMRWFXQllXVWRGX0hUYlJvOUJ4bk15N1pjakpxT1FmTTZRRnFHNFh4cnZjbDYtX2ZIY3hrSjF6OUJINTFObkdDcERCWHlOZTktdF80c0VsZ0R0M1pMVXdJazBKbzdRZzR1YXA3ZVZ2QWh3Q1dkLUFfOGlrcnFVRUoxaHhOa3p2OEVUWTNMVGpSRGUzM1Nna1d6UDFr?oc=5"
-        },
-        {
-          "sumber": "beritajatim.com",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQVkY4UUVBN2o4dHh6b3NXM0ZPcGR6QXlfNWNlRTNHcUFmZVNvdEhwbmwzRmpvR1VHR29md3FfZEN3MmJsVXoxbWpIczZqRC1HbWJ5aC1VbGMwOTRJT1FYNlVHSERQNDBReTliNGlXQkd0alVBU1E2Zm5SNUZNdm5jOFAyaHJWdWVDNm9saVI1b29ZUExwTnBCWXJR?oc=5"
-        },
-        {
-          "sumber": "KilasJatim.com",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOQXpXclNaYXkwUk1Lb3A5d25zYklJNElaVGYzSjBnR0dlV0xheEVXRlVJaHdXOEFwZ2txOXA1bjhOYi1CUVltSVVwVUo3bnZraWxYOFFVM2JTWmxEY09Lcmh2NTlDRUhuNUEtd0JycEZKN1J3SUhfNktybkJGa0pUdS1scmJCZFl5MGlqdnNtWjhQc2FvdWdLVFpEWE9ON1lvZk95QjBabw?oc=5"
-        },
-        {
-          "sumber": "JatimTerkini.com",
-          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQS0FDZGNmMFVKbExMS0UxNlQzVjItaE5hZE9wRERYZ21XZDJ0SnZWREZTb1RoVS1rUnBWV2I4SzR1a1c0b2RqeDNITzJMRWFXQllXVWRGX0hUYlJvOUJ4bk15N1pjakpxT1FmTTZRRnFHNFh4cnZjbDYtX2ZIY3hrSjF6OUJINTFObkdDcERCWHlOZTktdF80c0VsZ0R0M1pMVXdJazBKbzdRZzR1YXA3ZVZ2QWh3Q1dkLUFfOGlrcnFVRUoxaHhOa3p2OEVUWTNMVGpSRGUzM1Nna1d6UDFr?oc=5"
-        },
-        {
-          "sumber": "Suara Surabaya",
-          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOMTJ3RlRZclVGc3RMVUhteml0OWNtMEpQcjRUdGhyZTFaZHpYNVlOZFZRSHl4UFdpZkl5SHlKOE1mX3NwUm9UekhFR180Z2FZaHVrNkZTUDV2Y0V0QVJNRHhWZ1RfR0JybENNdHo0V2d1dDhqaWZkdWpvNndDY2c5eWl5aklLZTA5d3RPOTFzQzlPcHZnUEZDMnV5eUdLUmtsYXZJNTR1ZnlFRlBHWEhfV2lVbG1UdTZqQlc2eXZ0eUd4S0hFWFFhd1BHeE1DbEZjRk5EQ2NwSEtKUkk?oc=5"
-        },
-        {
-          "sumber": "Tribratanews",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxObFZzTVpkNmc0SjVfVHZxZGpPSHA4WGZkdkNfZzdlTVVBX25tSWtSYU5sMXNXOF9EeldyZFFsZ1hzU0NHSUNFOWxvSVZKTHV0RE02bldaMFpvdjB4elNJS2lxa3VuZmdJTGgwT3BiSTRmUlY4NHFCMk5OY2o1YWJDemRQWFBOMWVvU2swQ2xRSWNITmd3bFdwMS1EWEN0SlREWWZ5QkNPZndyNkoxNkpCSG9uZ1M5V0diRU9kd3ZsMHdfRnB2eFE?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "Polda Jatim pantau 420 ribu kendaraan pada hari kedua Operasi Lilin",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPOVFYZWdMS01sVXhkRHBlSjBPWm1UOGZycHhEN3dGbng4Zkh0UUZUYmlyMzVqSWhpMmJiOU4ycDhOcGRfY2pwZUZpNElYZmMyYzJyTjhzQThRQTNJZ2ZjaTc1UUpkSmllbVN6dG9Id2ZqLWtlYkh4SzZkWHdXdlBtaWkyVS12bHdLY2VvanVib2JXTzExOVk4WHlWVnZWWmtWd3l0ai05aHRyMlpMNkHSAbABQVVfeXFMTTJ3ek5BM25PT2FjY01vN1BieVJlSjhQbktWQzZGQm5Tb1huYVRnb0h4YzFFeEZhR0pKOG5kNG5mdmZFeFI5bTBRVV9yU0x3VUhMLU85emR1Rm44ekJaU2VOZEprNDB1TUtUdk5KSWJ4ODFBSzE4bzdJYnVKaU9NRUtwVVZFQk9ZRkl6MXBpdXNiRm5tYnQ1M2ZSbHpPTF9EdmlzWndYNVBWNlp1Ry0wVGY?oc=5",
-      "tanggal": "2026-12-25T07:36:30.000Z",
-      "sumber": "ANTARA News",
       "hot": false
     },
     {
@@ -1682,6 +1686,36 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
+      "topik": "Hukum & kriminal",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "detikcom",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNUV9zek5YQWFOdzUxampZRllkOUhyNnRpWWNJQ3VITjN0VjAwdU1hSFcxWmpEQlhuS0UzeV9yR1dLZklsXzZSUG5kQUN3V3JOLW9kZVFIY3AtMzNXNlRqSzB0SVR2LW1JMUpQbUN0VHh5MmM2eEYzeFFNTDQ2YmJnZzM4WTdaaUZKbWhITE5kdkJUbVRLdXRIaVRPbnhyQU1FM2UyTEZ5LWZWT1RvYWxwZld5eDk0QdIBuwFBVV95cUxNMVhsMHkwWjY4YVFlSGdrRVpFS0V3X0FrWm9jTlJSMXlzbGQyclZKV1RMSDROQ1I0Q0J3NUxpbUJfcUtQdUZ6Y0t1aGc1dTZxaXdVaHJrU19aaGg4eGtVeUVuVnpLaTdJQzNINURSMDBXVlM1OUFXTHFQNWNwemgyRTVnV0I1SGhiYV84RTNvN1cwQlhmYlg4dVY3a3hfX0F5Q2NySkxvaWtvdVVyNWNrYWIwbXlMXy1XQnlZ?oc=5"
+        },
+        {
+          "sumber": "CNN Indonesia",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQNk9abjhyZ0toYXpvdGtRT3NIa3V5cGM2WklodmpjMXUxakpVZnA0bGFsNmxNakplRVRLcklOdEpFZ1J6WVN4bVJqLTNiOThybzJ0QmlHN3k5TUxKaWlDY2VBT1JwSVhxMWxTRHNuVTJMa2hrcFF5bHkwN3pKS1FQTDY3RUVfNmFhc25pMExhOWZZcVUxZGFVcVNtdGtFX0wzTURtR191S3pUeFdIYWZJNFVEa2VmbHZQeHR0VjZKVVA3QXPSAcgBQVVfeXFMT3kzYVpKYXBUd1lVVlNjWjhfMVJtbFJBaFQxUkFnMU9BSzc1dFh3Tmlud0hMdWMzTFhab2pvTkRYMjVDWER6dFJ4WHZFUjN3X2NRM2JmRlZrZXN3R0VXYUV4eUF1VzVEYUZoZEY5NVF3V19fOUdmQkRpRl8yTkdGNUtYZ0NhU2RXTU84NHdpa2prVzl6d2hzWTk5d3RyM1NXUDBTWU1pNXhHMmx2VVZwX3JIZVhRQlRueFlwLWctYjg1ZjJ1SUEyOGc?oc=5"
+        },
+        {
+          "sumber": "Portal Banyuwangi",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQYUFZTnVIWjhWcTIxVTl3Q3FOMnRkZ213LXlVNTB3cjRCcklwUGpPVGFCTGw1VEVHREtQeEp5OW5wbTJONi11bXc1REhwZzNQNlRmNVhKdTRrekFqZ0c1WUNxaDdWVHNNU0gyVlhaeUpxQTdwdUhZYzJiLUl3MGdoLWdDSU1iemxpRGQ1RGhCLTd6MmNpM0REc2RUQVpLYk9nQlR4TEdhX29aamVsOElfczVRbG1BREdEQlhXczlKWWVmN21DVEdiNg?oc=5"
+        },
+        {
+          "sumber": "Aktual.com",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPdGFXRmpjVFVoVEN1N1oyTXVXY2hCdEt0Wk5NVE43Q1VUUFUxYVRuaGpzeVlyelRwb0R2STlGNHRrSFhHcnBYZnc1ZTc3WXpVTHNHbkVVQzdpQjljTU0xOXZ1TVNybFVVMXg5UXJERVBqX3lEdk1JLU1LX3c5cEF6ZmQ2SXBfUTJFSDU1YVRKSmIybV9YV0pnbUFiVnBtTmVrRXNzOHJJN2RhQ3liVVhIQg?oc=5"
+        }
+      ],
+      "dpc": [
+        "bwi"
+      ],
+      "judul": "Siswa Tewas Tenggelam, 13 Pendidik Sekolah Rakyat Banyuwangi Diberhentikan",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQaXc0RzluTGp1UllOSzNIbzNhQ3JqeFZqNVB3LUpfRVl4c3ZKLVZLRUJhSHl3VTFBQ0Mxa2Z4R3BkN0J0dGtpWmN2alJIeWJZY0MxcS10RDROVDZMMUhoUTY5TzZGZlJWd2VHR0RPZUpVWUtGUmlId3BQNmItcXlSY0pKVE9mOG1zRmJ5cjBXVWphU2p6NGJHZXBJcUtLa3p1S0Vjd3pqTWd5bEhCTV9EXzNxaV83ajVQZ1dpMkdIZ2o5TmFOYzZCWUJhSHkxa3oxU2c?oc=5",
+      "tanggal": "2026-12-25T14:01:00.000Z",
+      "sumber": "Kompas.com",
+      "hot": false
+    },
+    {
       "topik": "Pemerintahan",
       "ringkasan": "",
       "lain": [
@@ -2060,6 +2094,30 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPUFRFdGVEa3BmbTg3UGFmUnNodmRhZG1RLTM5MS1YUmNRa0VNSERnbzRkZ0NCU1pib01DY0dyNUNUaWE2dXNGaXpBZUNUcDN6aUJnV3ZmUXlpU3hEWEdRcHAyeEVRY0wzV0I2NmpqWU1qRHoxM2pkUmY5emMtWkRodkdEZTJyWERKaUZ5ejVXME10ZUlNclhiMEx6aVN0T2dYd1h3V0R3aWplR2RqQmgxZXhrREk4emRCVUdBVXZHMUo0NV9OaTA1cWMtOENJVVRDWUVBRk1LONIB0AFBVV95cUxPVVRVN08zZnJibUJyODlnV0RJXzMydmFYRTByUW51bXRuUW9ua1dOSmdSS3ZuLTA3Q3RMeFVieWxGbjRzd0xWREV3ZkhIdl90TFlWbE1CdEJ2QUZJZ3RUNVdRUnQ3cVNmcGVfOG95QVpZWWI1MHhHc2ZMM1F0OUdDdUJBUGFmSnd3RWtzNlRiRl90WmllTGplV3VoRklfRWtmbVFHempud2dBU1ZKbDFBZXg4WUtRSFVxdFpQcV9kb1FCSDZvaFUzbXZFeHBSdkpX?oc=5",
       "tanggal": "2026-12-24T08:51:00.000Z",
       "sumber": "Kompas.tv",
+      "hot": false
+    },
+    {
+      "topik": "Hukum & kriminal",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "KilasJatim.com",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOQXpXclNaYXkwUk1Lb3A5d25zYklJNElaVGYzSjBnR0dlV0xheEVXRlVJaHdXOEFwZ2txOXA1bjhOYi1CUVltSVVwVUo3bnZraWxYOFFVM2JTWmxEY09Lcmh2NTlDRUhuNUEtd0JycEZKN1J3SUhfNktybkJGa0pUdS1scmJCZFl5MGlqdnNtWjhQc2FvdWdLVFpEWE9ON1lvZk95QjBabw?oc=5"
+        },
+        {
+          "sumber": "Zona Peristiwa",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNWgxOGFtZ3YyVjN6Qlg3U3pnUDdGUDdFR1U2aEpNNmFSSnJrbE90REFUR25QcXRhZHdBZFJ3eDFUTzBNNkdxUTNjMi1zNkh3Mktmc2gxRjJpYUs1TUdyNl82MnZNRnJfRUFUS0o1a2ZnamhxRmd3NzVxY2ZxUUFPLWMyZEJuek5SQlJyMWhDc3hOMVBlcHN5bkt5SHlQSWVnMDlkZGZmcGY?oc=5"
+        },
+        {
+          "sumber": "Website Resmi Polri",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQWV9PT2VTcTBldWtTcWZqWVpaa2lZcWlVR21oNE9OajFRYmc5NjdMSFlmRFhrMXMwVWdqUnpLWEk2V1luLXE4cGZiU3NmcXRhQXNKTDlYak1KUTRZM3F4UkZMZWZyR1dOZC1PLXRGb08tOHZoZEtFaWJtMjNXMzJqQUFldVQ4c3N2TWhfMWE4XzRkcGVkMUxnYnVDd2Y3U0p0N05nbTdWTEEzby1nMlMxUFBuZGJqS2I3SmdreF9DcDFWS1hS?oc=5"
+        }
+      ],
+      "dpc": [],
+      "judul": "Polda Jatim catat 236.724 kendaraan pada hari pertama Operasi Lilin",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOSGw5d25GVXhSX1pPQzFZR28xVTJCWmZQa1JveWFETURXMVUzN0F4Q3lvUmFULUNoYXZEblptdEhSR0NmMlNhSWtRaGVWUmxjS3o4MlIxUjA5TjdCQXFDdWxXdjVwU2dLNUwtWExQQU05Tkd1Y19sdTUtOGV6Z0k4Qi11cE9CbUhDem9MVVFZVzI2Xzlfa1dVU1lVUUd0ZlZhNFhOV1ZJSzNqOGpoVGdz0gG0AUFVX3lxTE5PQW5weTBKRTVEWEtNUy1CU2lCNVJrSDVMQXZtUlRRdG5Cc1hIclcxdHdWTWhGQTlha3JjS1h4MDVLdE9kWFB4VXJqamZ5NElpSGlseGpnOGY5SmRKOHBjWGw1YVBfUEowamZGT2wyY1Rmdmh2ODlhWDk2SHR1ZGs4OUNrTnpwNHhmZlo0QkQ2WWE2M1FQYllsZ0ZWdlpjQ0dabHZzbFRScUZtT25MSFZrcktsZg?oc=5",
+      "tanggal": "2026-12-24T07:47:12.000Z",
+      "sumber": "Antara News jatim",
       "hot": false
     },
     {
@@ -2621,28 +2679,6 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
-      "topik": "Hukum & kriminal",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "detikcom",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNUV9zek5YQWFOdzUxampZRllkOUhyNnRpWWNJQ3VITjN0VjAwdU1hSFcxWmpEQlhuS0UzeV9yR1dLZklsXzZSUG5kQUN3V3JOLW9kZVFIY3AtMzNXNlRqSzB0SVR2LW1JMUpQbUN0VHh5MmM2eEYzeFFNTDQ2YmJnZzM4WTdaaUZKbWhITE5kdkJUbVRLdXRIaVRPbnhyQU1FM2UyTEZ5LWZWT1RvYWxwZld5eDk0QdIBuwFBVV95cUxNMVhsMHkwWjY4YVFlSGdrRVpFS0V3X0FrWm9jTlJSMXlzbGQyclZKV1RMSDROQ1I0Q0J3NUxpbUJfcUtQdUZ6Y0t1aGc1dTZxaXdVaHJrU19aaGg4eGtVeUVuVnpLaTdJQzNINURSMDBXVlM1OUFXTHFQNWNwemgyRTVnV0I1SGhiYV84RTNvN1cwQlhmYlg4dVY3a3hfX0F5Q2NySkxvaWtvdVVyNWNrYWIwbXlMXy1XQnlZ?oc=5"
-        },
-        {
-          "sumber": "CNN Indonesia",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQNk9abjhyZ0toYXpvdGtRT3NIa3V5cGM2WklodmpjMXUxakpVZnA0bGFsNmxNakplRVRLcklOdEpFZ1J6WVN4bVJqLTNiOThybzJ0QmlHN3k5TUxKaWlDY2VBT1JwSVhxMWxTRHNuVTJMa2hrcFF5bHkwN3pKS1FQTDY3RUVfNmFhc25pMExhOWZZcVUxZGFVcVNtdGtFX0wzTURtR191S3pUeFdIYWZJNFVEa2VmbHZQeHR0VjZKVVA3QXPSAcgBQVVfeXFMT3kzYVpKYXBUd1lVVlNjWjhfMVJtbFJBaFQxUkFnMU9BSzc1dFh3Tmlud0hMdWMzTFhab2pvTkRYMjVDWER6dFJ4WHZFUjN3X2NRM2JmRlZrZXN3R0VXYUV4eUF1VzVEYUZoZEY5NVF3V19fOUdmQkRpRl8yTkdGNUtYZ0NhU2RXTU84NHdpa2prVzl6d2hzWTk5d3RyM1NXUDBTWU1pNXhHMmx2VVZwX3JIZVhRQlRueFlwLWctYjg1ZjJ1SUEyOGc?oc=5"
-        }
-      ],
-      "dpc": [
-        "bwi"
-      ],
-      "judul": "Siswa Tewas Tenggelam, 13 Pendidik Sekolah Rakyat Banyuwangi Diberhentikan",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQaXc0RzluTGp1UllOSzNIbzNhQ3JqeFZqNVB3LUpfRVl4c3ZKLVZLRUJhSHl3VTFBQ0Mxa2Z4R3BkN0J0dGtpWmN2alJIeWJZY0MxcS10RDROVDZMMUhoUTY5TzZGZlJWd2VHR0RPZUpVWUtGUmlId3BQNmItcXlSY0pKVE9mOG1zRmJ5cjBXVWphU2p6NGJHZXBJcUtLa3p1S0Vjd3pqTWd5bEhCTV9EXzNxaV83ajVQZ1dpMkdIZ2o5TmFOYzZCWUJhSHkxa3oxU2c?oc=5",
-      "tanggal": "2026-12-25T14:01:00.000Z",
-      "sumber": "Kompas.com",
-      "hot": false
-    },
-    {
       "topik": "Pendidikan & kesehatan",
       "ringkasan": "",
       "lain": [
@@ -2929,26 +2965,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVHRZUlhkMW9qeS1rQjYxYThaVEhiNDRScHhhZ2hXSE5mX244TnN1U251akhENmQzWlJmTTdkUElSazRrRUNfNFB1bm5uTzY0Y0VRNWlJbVNfTmZDdU92MGJyUUx1eFpla0FYTUc2em5pSDZWZG1raUZCYTRRRmlXTUxHOHY4MEFVM0l3blU1QkR4QklBQmszR2pHVnRXZkhK0gGjAUFVX3lxTE1vLUZyR1pkcmYyVmdzdTVrcFN4Z2RuOFhkSVRkVFl6U0YwWUZMdjBLMkpydnJTLUduOHBQNWxpM2xDNWVPVmV4RUVSZEFTMmdwcWVfNHNlMzlnamt4VEVsOGdRSHB1dVRlSVU3TnA1NEtGS2pLb0tvZklta1NxMlJlTUllWVVWNXJTUmg5djQyb083b2QzSVE1Z3NHckRSRjZabnc?oc=5",
       "tanggal": "2026-12-24T08:01:28.000Z",
       "sumber": "ANTARA News",
-      "hot": false
-    },
-    {
-      "topik": "Hukum & kriminal",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "KilasJatim.com",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOQXpXclNaYXkwUk1Lb3A5d25zYklJNElaVGYzSjBnR0dlV0xheEVXRlVJaHdXOEFwZ2txOXA1bjhOYi1CUVltSVVwVUo3bnZraWxYOFFVM2JTWmxEY09Lcmh2NTlDRUhuNUEtd0JycEZKN1J3SUhfNktybkJGa0pUdS1scmJCZFl5MGlqdnNtWjhQc2FvdWdLVFpEWE9ON1lvZk95QjBabw?oc=5"
-        },
-        {
-          "sumber": "Zona Peristiwa",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNWgxOGFtZ3YyVjN6Qlg3U3pnUDdGUDdFR1U2aEpNNmFSSnJrbE90REFUR25QcXRhZHdBZFJ3eDFUTzBNNkdxUTNjMi1zNkh3Mktmc2gxRjJpYUs1TUdyNl82MnZNRnJfRUFUS0o1a2ZnamhxRmd3NzVxY2ZxUUFPLWMyZEJuek5SQlJyMWhDc3hOMVBlcHN5bkt5SHlQSWVnMDlkZGZmcGY?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "Polda Jatim catat 236.724 kendaraan pada hari pertama Operasi Lilin",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOSGw5d25GVXhSX1pPQzFZR28xVTJCWmZQa1JveWFETURXMVUzN0F4Q3lvUmFULUNoYXZEblptdEhSR0NmMlNhSWtRaGVWUmxjS3o4MlIxUjA5TjdCQXFDdWxXdjVwU2dLNUwtWExQQU05Tkd1Y19sdTUtOGV6Z0k4Qi11cE9CbUhDem9MVVFZVzI2Xzlfa1dVU1lVUUd0ZlZhNFhOV1ZJSzNqOGpoVGdz0gG0AUFVX3lxTE5PQW5weTBKRTVEWEtNUy1CU2lCNVJrSDVMQXZtUlRRdG5Cc1hIclcxdHdWTWhGQTlha3JjS1h4MDVLdE9kWFB4VXJqamZ5NElpSGlseGpnOGY5SmRKOHBjWGw1YVBfUEowamZGT2wyY1Rmdmh2ODlhWDk2SHR1ZGs4OUNrTnpwNHhmZlo0QkQ2WWE2M1FQYllsZ0ZWdlpjQ0dabHZzbFRScUZtT25MSFZrcktsZg?oc=5",
-      "tanggal": "2026-12-24T07:47:12.000Z",
-      "sumber": "Antara News jatim",
       "hot": false
     },
     {
