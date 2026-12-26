@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita-jatim.mjs.
 window.BERITA_JATIM = {
-  "diperbarui": "2026-12-26T19:29:56.858Z",
+  "diperbarui": "2026-12-26T20:01:05.993Z",
   "metode": "Google News RSS + Google Trends (Jawa Timur) otomatis",
   "tren": [
     {
@@ -19,53 +19,53 @@ window.BERITA_JATIM = {
           "sumber": "Sky Sports"
         },
         {
-          "judul": "Team news: Confirmed Liverpool line-up v Hull City",
-          "url": "https://www.liverpoolfc.com/news/team-news-confirmed-liverpool-line-up-v-hull-city",
+          "judul": "Andoni Iraola explains Barcola, Gakpo and Van Dijk absences at Hull City",
+          "url": "https://www.liverpoolfc.com/news/andoni-iraola-explains-barcola-gakpo-and-van-dijk-absences-at-hull-city",
           "sumber": "Liverpool FC"
         }
       ]
     },
     {
       "kata": "tottenham vs bournemouth",
-      "volume": "2000+",
+      "volume": "5000+",
       "tanggal": "2026-12-26T14:10:00.000Z",
       "berita": [
         {
-          "judul": "Tottenham Vs Bournemouth: Maddison Menangkan Spurs",
-          "url": "https://sport.detik.com/sepakbola/liga-inggris/d-8815053/tottenham-vs-bournemouth-maddison-menangkan-spurs",
-          "sumber": "detikSport"
+          "judul": "Spurs 1-0 Bournemouth: James Maddison hits winner as Tottenham see off Cherries in Premier League clash",
+          "url": "https://www.skysports.com/football/news/13626800/spurs-1-0-bournemouth-james-maddison-hits-winner-as-tottenham-see-off-cherries-in-premier-league-clash",
+          "sumber": "Sky Sports"
         },
         {
-          "judul": "Saksikan Tottenham Hotspur vs AFC Bournemouth hari ini: Siapa yang menyiarkan pertandingan di TV dan lewat streaming langsung?",
-          "url": "https://www.goal.com/id/berita/saksikan-tottenham-hotspur-vs-afc-bournemouth-hari-ini-siapa-yang-menyiarkan-pertandingan-di-tv-dan-lewat-streaming-langsung/blt2292626925f5efb2",
+          "judul": "Tottenham vs Bournemouth: The tactics board - Roberto De Zerbi baiting the press as James Maddison finds the pockets",
+          "url": "https://www.goal.com/en-sa/news/tottenham-vs-bournemouth-tactics-board-roberto-de-zerbi-james-maddison/blt5637a2fecb5f5e01",
           "sumber": "Goal.com"
         },
         {
-          "judul": "Akhiri Tren Negatif, Tottenham Kalahkan Bournemouth 1-0",
-          "url": "https://www.beritasatu.com/sport/3051636/akhiri-tren-negatif-tottenham-kalahkan-bournemouth-1-0",
-          "sumber": "BeritaSatu.com"
+          "judul": "Team news | Luca available, latest on Tosin and Savio",
+          "url": "https://www.tottenhamhotspur.com/news/1272068/team-news-luca-available-latest-on-tosin-and-savio",
+          "sumber": "Tottenham Hotspur"
         }
       ]
     },
     {
-      "kata": "everton vs sunderland",
-      "volume": "2000+",
-      "tanggal": "2026-12-26T14:10:00.000Z",
+      "kata": "newcastle vs man city",
+      "volume": "1000+",
+      "tanggal": "2026-12-26T19:20:00.000Z",
       "berita": [
         {
-          "judul": "Everton 0-2 Sunderland: Toffees' problems mount with loss to Sunderland",
-          "url": "https://www.bbc.com/sport/football/live/cr5yy3dex763t",
-          "sumber": "BBC"
+          "judul": "Preview: Newcastle United vs Manchester City - prediction, team news, lineups",
+          "url": "https://www.sportsmole.co.uk/football/man-city/preview/newcastle-vs-man-city-prediction-team-news-lineups_611725.html",
+          "sumber": "Sports Mole"
         },
         {
-          "judul": "+$$%EPL Streams: Premier League Soccer Live Stream From Anywhere",
-          "url": "https://steady.page/en/livetv/posts/1de8131f-466b-4ccc-a579-fd12ca287250",
-          "sumber": "Steady"
+          "judul": "Latest. Matthias Jaissle's team news update: 'Big question mark' over Burn ahead of Boxing Day City visit",
+          "url": "https://www.newcastleunited.com/en/news/matthias-jaissles-team-news-update-big-question-mark-over-burn-ahead-of-boxing-day-city-visit",
+          "sumber": "Newcastle United"
         },
         {
-          "judul": "Who Won Everton vs Sunderland? Sunderland Beat Everton 2-0 as Angulo and Sadiki Score",
-          "url": "https://aroundprague.cz/en/news/sport/who-won-everton-vs-sunderland-sunderland-beat-everton-2-0-as-angulo-and-sadiki",
-          "sumber": "Around Prague"
+          "judul": "LIVE BLOG: Newcastle vs Manchester City | Premier League",
+          "url": "https://www.beinsports.com/en-us/soccer/premier-league/articles/live-blog-newcastle-vs-manchester-city-premier-league-2026-12-26",
+          "sumber": "beIN SPORTS"
         }
       ]
     },
@@ -97,25 +97,25 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-26T14:20:00.000Z",
       "berita": [
         {
-          "judul": "Hasil Liga Inggris: Brighton dan Spurs Perkasa di Boxing Day",
-          "url": "https://www.cnnindonesia.com/olahraga/20261226234510-142-1443231/hasil-liga-inggris-brighton-dan-spurs-perkasa-di-boxing-day",
-          "sumber": "CNN Indonesia"
+          "judul": "Spurs 1-0 Bournemouth, Everton 0-2 Sunderland, Fulham 0-4 Brighton: Boxing Day football – as it happened",
+          "url": "https://www.theguardian.com/football/live/2026/dec/26/tottenham-bournemouth-everton-sunderland-fulham-brighton-ipswich-brentford-boxing-day-football-live",
+          "sumber": "The Guardian"
         },
         {
-          "judul": "Fulham Vs Brighton: The Cottagers Terancam Gantikan MU Jadi Juru Kunci",
-          "url": "https://bola.kompas.com/read/2026/12/26/07064138/fulham-vs-brighton-the-cottagers-terancam-gantikan-mu-jadi-juru-kunci",
-          "sumber": "Kompas.com"
+          "judul": "Fulham 0-4 Brighton highlights",
+          "url": "https://www.skysports.com/football/live-blog/13626716/fulham-vs-brighton-live-premier-league-match-updates-team-news-and-score",
+          "sumber": "Sky Sports"
         },
         {
-          "judul": "Fulham vs Brighton: Tempat Menonton, Live Streaming, Saluran TV, dan Waktu Kick-off | Goal.com Indonesia",
-          "url": "https://www.goal.com/id/berita/tonton-fulham-vs-brighton-and-hove-albion-secara-langsung-hari-ini-siapa-yang-menyiarkan-laga-ini-di-tv-dan-melalui-streaming/bltac047ad66bcf2c9f",
-          "sumber": "Goal.com"
+          "judul": "Preview: Fulham vs. Brighton & Hove Albion - prediction, team news, lineups",
+          "url": "https://www.sportsmole.co.uk/football/fulham/relegation-battle/preview/fulham-vs-brighton-prediction-team-news-lineups_611716.html",
+          "sumber": "Sports Mole"
         }
       ]
     },
     {
       "kata": "liverpool",
-      "volume": "200+",
+      "volume": "500+",
       "tanggal": "2026-12-26T18:50:00.000Z",
       "berita": [
         {
@@ -129,31 +129,9 @@ window.BERITA_JATIM = {
           "sumber": "Goal.com"
         },
         {
-          "judul": "Hull City Vs Liverpool: Inkonsistensi The Reds Diuji Rekor Kandang The Tigers",
-          "url": "https://bola.kompas.com/read/2026/12/26/06420318/hull-city-vs-liverpool-inkonsistensi-the-reds-diuji-rekor-kandang-the-tigers?page=all",
+          "judul": "Hasil Hull City Vs Liverpool 1-1, The Reds Terpleset di Kandang Macan",
+          "url": "https://bola.kompas.com/read/2026/12/27/02344938/hasil-hull-city-vs-liverpool-1-1-the-reds-terpleset-di-kandang-macan",
           "sumber": "Kompas.com"
-        }
-      ]
-    },
-    {
-      "kata": "spurs vs bournemouth",
-      "volume": "200+",
-      "tanggal": "2026-12-26T15:10:00.000Z",
-      "berita": [
-        {
-          "judul": "Spurs 1-0 Bournemouth: James Maddison hits winner as Tottenham see off Cherries in Premier League clash",
-          "url": "https://www.skysports.com/football/news/13626800/spurs-1-0-bournemouth-james-maddison-hits-winner-as-tottenham-see-off-cherries-in-premier-league-clash",
-          "sumber": "Sky Sports"
-        },
-        {
-          "judul": "Tottenham vs Bournemouth: The tactics board - Roberto De Zerbi baiting the press as James Maddison finds the pockets",
-          "url": "https://www.goal.com/en-sa/news/tottenham-vs-bournemouth-tactics-board-roberto-de-zerbi-james-maddison/blt5637a2fecb5f5e01",
-          "sumber": "Goal.com"
-        },
-        {
-          "judul": "Team news | Luca available, latest on Tosin and Savio",
-          "url": "https://www.tottenhamhotspur.com/news/1272068/team-news-luca-available-latest-on-tosin-and-savio",
-          "sumber": "Tottenham Hotspur"
         }
       ]
     },
@@ -202,6 +180,28 @@ window.BERITA_JATIM = {
       ]
     },
     {
+      "kata": "tottenham",
+      "volume": "100+",
+      "tanggal": "2026-12-26T16:50:00.000Z",
+      "berita": [
+        {
+          "judul": "Tottenham Vs Bournemouth: Maddison Menangkan Spurs",
+          "url": "https://sport.detik.com/sepakbola/liga-inggris/d-8815053/tottenham-vs-bournemouth-maddison-menangkan-spurs",
+          "sumber": "detikSport"
+        },
+        {
+          "judul": "Saksikan Tottenham Hotspur vs AFC Bournemouth hari ini: Siapa yang menyiarkan pertandingan di TV dan lewat streaming langsung?",
+          "url": "https://www.goal.com/id/berita/saksikan-tottenham-hotspur-vs-afc-bournemouth-hari-ini-siapa-yang-menyiarkan-pertandingan-di-tv-dan-lewat-streaming-langsung/blt2292626925f5efb2",
+          "sumber": "Goal.com"
+        },
+        {
+          "judul": "Akhiri Tren Negatif, Tottenham Kalahkan Bournemouth 1-0",
+          "url": "https://www.beritasatu.com/sport/3051636/akhiri-tren-negatif-tottenham-kalahkan-bournemouth-1-0",
+          "sumber": "BeritaSatu.com"
+        }
+      ]
+    },
+    {
       "kata": "cardiff vs millwall",
       "volume": "100+",
       "tanggal": "2026-12-26T15:40:00.000Z",
@@ -212,14 +212,14 @@ window.BERITA_JATIM = {
           "sumber": "Sports Mole"
         },
         {
-          "judul": "【LIVESTREAMS】#West Ham United vs Norwich City LIVE fREE On EPL",
-          "url": "https://steady.page/en/c8a7d953-f5c5-4b98-8490-c382b976eecb/posts/37359de2-8b9f-492d-9d05-b8b555f559ed/",
-          "sumber": "Steady"
+          "judul": "Cardiff 0-1 Millwall: Mathis Servais nets early winner for Lions",
+          "url": "https://www.skysports.com/football/news/13627238/cardiff-0-1-millwall-mathis-servais-nets-early-winner-for-lions",
+          "sumber": "Sky Sports"
         },
         {
-          "judul": "Cardiff City Hosts Millwall in Championship Match",
-          "url": "https://cwibc.co.id/en/cardiff-millwall-championship-match",
-          "sumber": "cwibc.co.id"
+          "judul": "Millwall boss Alex Neil delighted to see attacking duo in tandem after long wait",
+          "url": "https://www.essexcountynews.co.uk/sport/national/26848262.millwall-boss-alex-neil-delighted-see-attacking-duo-tandem-long-wait/",
+          "sumber": "www.essexcountynews.co.uk"
         }
       ]
     }
@@ -726,6 +726,52 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
+      "topik": "Umum",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "Kompas.com",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOYmllZXVpb1R6dTN6djAycV8yWHY5Nmp3X2dFMFZFTHVXZHgzUld3d005QV83TmJjSFhaZktBaksxanlKcVQtZUpxd2U0UHFONTRtMWt3Wm5sOW40N3lBbzE3QW9lLTdyMXA3Y1dEQ1M4MGdOR2pORElwMzBzNENQSzhSRWUyME9RdkNnbXB3RWNzT3dnbGE4Q0xYTllJc2hZYzVYTFhNc0hzRVl0eXgwanhuQ0NwVERhYmpMM18ySkJmWjl3VWlJ?oc=5"
+        },
+        {
+          "sumber": "detikNews",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPdV85OWtUeF9OdzdrcFFROEFWNlFLc2tqa2EyYzVJS2J1ajdCSnJLR1J1Sk9NdU9kRzFrTHR4c2RsZThxRmhxU29nbWd1ZFVNcHo0YURVVktMSjltdzA2eHdZWGk5M0xzSDQ3bG4yaVZySkd1SXRBQUJaNnM2RXpfSThPRjZHQVluNXFQTURVSmNiLUhUZlVjbmh0Z0JyeG1mNVIyU3Zld0dFdWJqYTNuVEZGUURYaG1tZkHSAb8BQVVfeXFMTlpDTHF3cmtpVWc4MmhCVHUzV2pxMmxxaTBodzdZS1Juam0yY3hfSjlQeEJCak5faEV6em9xdDBqajdCem01bnpSU1J2dWRXSTdQak44c3ZRLUpKcTdjT3lreC1OYmJ3Z3ZJYmI1c0tWeHBJejRKbkVGZGdycjNLOXl3cjQtTHNyVDVpV2RTNlZ1Y1JFY1B2RlAxd1gwLW5Ed2VOaGxpMGZNOVBPc2ZPczdNSVpLRXM5X0ptcGtJLVk?oc=5"
+        },
+        {
+          "sumber": "detikFinance",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPN2xKWjZlaTdLakVBWE9CbmlQQnR2V1Yya0VKRE9tTUF2Wk1GTkFyeUZpTVFHTTJaWHRWblRUMkZoMEhkRl9PdW01c3ZMcW1JanEzQkRxdHB3alMtazVLZEdIZ1l2Y2RodGxkZjR6LURBMzF2VDlVX2VKS3NzV05TU0daampBS3UyZ1BOOFZBRnJwaHlGZXplUHk5cm5Tb1FOajlqUWQzZEgzNUk5aWc5a0lPNWozenJYM09RYUhmRDFCbzQxdUM0dkhn0gHPAUFVX3lxTE1fekFNOS0zdGczaXd2UXMzR01RZldIWXVqTi1CS3hWMkFacXk0bl93SjAwaC1sMkUtWDNKUUtBMXNuSjJ0MXNqaG5vM0ZGZ1dqdnVycHhCaGY2MWJmazFVT1llYkxBaWlpajhiV1NlZnNMNko0TjNMajI2TUQyclg5QUFZOTlJdDJWenVaMThrMVNCWVU3UGFzQzgtb3g4UWo0M0JwdWxNTS1Nam8zU2p4SWJaWmptc2k5cUFWU1ZDVnBxOUlvbHQ2VlktaGh3VQ?oc=5"
+        },
+        {
+          "sumber": "Kompas.id",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPd0ZxT1Q1bVp1dXowQ2gzSFV5dE5QQ2RoYTU0OGtOZDZPd2lpLThrVXUxX29yR3dDd3Jpd1hxcWdVZTh0M1FwelllUUJTWVpZa0RTTVQ2TGZuUzNRX3E2V1RXWUhxei1fRnJpeExXWDRRZE5ibFBMdTVvb2FCaUFsd21JTFpMV2puTWY4Zkxzd2hXTElldnJmRW0xSUFwNko1NzJGTVJvQWk5TUZH?oc=5"
+        },
+        {
+          "sumber": "20detik",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQUlh0eTV5cnZDWHBvTUFYV01rNlJGVzhZaWI5cUN4Y3JaRGh3V01Nd0h3V2JUbi12QzVWb01tRHpGZ25ybnFmMEQxUkpyWXhPMjFFMFNObzNXVUFnUkVsM2hpUWo0SHJ3eUtqUTR3X093aWE0eTNjWE5JcXRjcVU3M082T1FGdjBiOVg5c29uMVhYejUyTFB5emlLajZPcWVIRUp2N1cxZ0p2Mnp0M3BpV3d6ZVo2RUozZGtxMDdicGs4eEZwNmFlOUstWkNEd0lvUEE?oc=5"
+        },
+        {
+          "sumber": "Bicara Surabaya",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNLUxleUlyMHJXODhFVVhHLUJEQ1RLbjJZclU0WmtkRjUzOGRLUDRiNGwxdmw4MDhUTXB6dUZGYUFMOThpaExtMTRVNXdmRVRwN1pObkdzYjdNd3VxU09IbHRyV0xMZ3JSajJGQmdkRmVVVHVzajBhZ1UxWnpoc0h2X1lndDZHRUtNRlBaSFdfQThLVTdIU1NvdXpHYjZPT2FrTzJkUWp2MnpmeFd0d2djQjNCWQ?oc=5"
+        },
+        {
+          "sumber": "detikcom",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZ2tyTUhfWFN2U3BnR2t3dU5ab0tENGpoc1c0bmtaY0ZiUU91VDBLbkR2alBqZjFWVl9uaElWcWxuMDA0YlRudmpuZ085UTd5a2N3MTNhT2ZFNUIwTGxvMGw4WjN5WFBsTUs0N2ROaEg0NnBoSjlPdUhoQ1pQX3hxWEFlZ0VxRlJGS19WLXNlNGtwVXVDYm56dWN4MGFmS2NmSTdfWHNKQUpoUdIBrwFBVV95cUxOZVBUdFhVaUZKV0FObDZEcnJlWlE1Q0dNZktfMXpLbk5TaVptQ1kwOTNfVjN1b3dqaDV3Vm1VdHJraHZFT25uY2JfTUhrelRobDh6bHBueTR3WXVxSFZvZ2JEMjQ5M2ZnREVidV8tT3VYeFlXN1N6LWd3d1ktRDNyeF8yYTBZbnhiV0hZQUc5dDBiVnZPN0dXY2NrQ2Ntb2U1MjNDRUJiV2h6UFV2XzVr?oc=5"
+        },
+        {
+          "sumber": "Lamongan Network",
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxON2x3REpiRkZNNWJTaHVxYmREYWUySFRHM3lpV0pHV3dLM2YwRmhGOV9kU0xHbFpxSGduQ0l4QnBnektIYkc5dUNGMV9GZ0N5VlUwSk9QN09yRWJHM1ByVEQ2OEQyalQ0OEw4NHRoUnhJYkpob1J4VFNwUEpDQU9iWlVDSUNUa19QekNVcWdRbGxUQy1SRmNrRlMwdUU5dzNBUVoxYUlhazlBTElCdGEzUUZaMHJHQmliWHpwZFZRUEdjaGc0S3puVHR3SUFxZTQ3LU51RHVDc3RiZDZXcEHSAeMBQVVfeXFMTUJyZWNlbUR3a0ZSb19YZHZHbDBORUFBb2pyNUxycHhvYTI5WmxHU1gyYVc5N3VKWGlDY1FLX0R2S1c2d2lNSkxLUGx0aHN4ZHBReTlicmFkUDFxR1hiemloQ3RmVGlOZERIbTZKWG11LTFwN04yZHc5b3RGdm9COVFTWWZGU1JKNmZLb0tDNzBDUzBZaVlvTGo0ZXRLZUM0dEZiZ0ZFbnhsUldIaGh4NGptRGJGelVwSDRnSjR1Y1FicG9McGtMQ1AtUEZCaUJzbmxKNDBvTjlJX0Nkd0F5S0F3Mm8?oc=5"
+        }
+      ],
+      "dpc": [
+        "sby"
+      ],
+      "judul": "Muncul Asap di Kabin, Pelita Air Tujuan Jakarta Kembali ke Surabaya",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPSmNGZlF1OVFCVnRFYl9UNHZPY3ZTZXoyRzdHMERzSGhuZGt1Y1hwaDN3VmQxekNmTWExU2wxbU5jZU5ON3FBcVJubjBFUU9nYm9HTmZ0WkpZa1hnVUxMZHc1LWdleDVzM1cxYl96WHpRY19nOFJqeFR3UFlwRUotcG1abldIV25qWEtsOWJsZXBIREdLb3AwTE1Gblc2QjFXSGxVNE8zR2YxR0dBN2dvN1dna0JPak1aVU5sLVVvd1JiMmpkd2xSckd30gHPAUFVX3lxTE9WVk85ZkhpVzJMVlpfQW45OXdBV0ZmUWV4bDMzUTJlLXM1VFNzVG1ZelBuQm1hNFhPeldVeWZzRkZ2ZE4xR2ZnQmVFMjdEUDJYMjhKXzI3RU01Z2tYeE5MaTJDSFp5ZjRtNndGdmdzTHNxa3dnSFpTTGxsQWFZY1hGWTF1YURCU0NfNW56bEg1TjFpbW5lOEtzNjc3M2hTVU40Y3JvZ3VhbXFvekVPSldOS0F2YXo1d19wMENya09KLVNRdWNtT3Y1WjdvaGM5OA?oc=5",
+      "tanggal": "2026-12-24T01:59:46.000Z",
+      "sumber": "CNN Indonesia",
+      "hot": false
+    },
+    {
       "topik": "Ekonomi",
       "ringkasan": "",
       "lain": [
@@ -851,48 +897,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPOVFYZWdMS01sVXhkRHBlSjBPWm1UOGZycHhEN3dGbng4Zkh0UUZUYmlyMzVqSWhpMmJiOU4ycDhOcGRfY2pwZUZpNElYZmMyYzJyTjhzQThRQTNJZ2ZjaTc1UUpkSmllbVN6dG9Id2ZqLWtlYkh4SzZkWHdXdlBtaWkyVS12bHdLY2VvanVib2JXTzExOVk4WHlWVnZWWmtWd3l0ai05aHRyMlpMNkHSAbABQVVfeXFMTTJ3ek5BM25PT2FjY01vN1BieVJlSjhQbktWQzZGQm5Tb1huYVRnb0h4YzFFeEZhR0pKOG5kNG5mdmZFeFI5bTBRVV9yU0x3VUhMLU85emR1Rm44ekJaU2VOZEprNDB1TUtUdk5KSWJ4ODFBSzE4bzdJYnVKaU9NRUtwVVZFQk9ZRkl6MXBpdXNiRm5tYnQ1M2ZSbHpPTF9EdmlzWndYNVBWNlp1Ry0wVGY?oc=5",
       "tanggal": "2026-12-25T07:36:30.000Z",
       "sumber": "ANTARA News",
-      "hot": false
-    },
-    {
-      "topik": "Umum",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Kompas.com",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOYmllZXVpb1R6dTN6djAycV8yWHY5Nmp3X2dFMFZFTHVXZHgzUld3d005QV83TmJjSFhaZktBaksxanlKcVQtZUpxd2U0UHFONTRtMWt3Wm5sOW40N3lBbzE3QW9lLTdyMXA3Y1dEQ1M4MGdOR2pORElwMzBzNENQSzhSRWUyME9RdkNnbXB3RWNzT3dnbGE4Q0xYTllJc2hZYzVYTFhNc0hzRVl0eXgwanhuQ0NwVERhYmpMM18ySkJmWjl3VWlJ?oc=5"
-        },
-        {
-          "sumber": "detikNews",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPdV85OWtUeF9OdzdrcFFROEFWNlFLc2tqa2EyYzVJS2J1ajdCSnJLR1J1Sk9NdU9kRzFrTHR4c2RsZThxRmhxU29nbWd1ZFVNcHo0YURVVktMSjltdzA2eHdZWGk5M0xzSDQ3bG4yaVZySkd1SXRBQUJaNnM2RXpfSThPRjZHQVluNXFQTURVSmNiLUhUZlVjbmh0Z0JyeG1mNVIyU3Zld0dFdWJqYTNuVEZGUURYaG1tZkHSAb8BQVVfeXFMTlpDTHF3cmtpVWc4MmhCVHUzV2pxMmxxaTBodzdZS1Juam0yY3hfSjlQeEJCak5faEV6em9xdDBqajdCem01bnpSU1J2dWRXSTdQak44c3ZRLUpKcTdjT3lreC1OYmJ3Z3ZJYmI1c0tWeHBJejRKbkVGZGdycjNLOXl3cjQtTHNyVDVpV2RTNlZ1Y1JFY1B2RlAxd1gwLW5Ed2VOaGxpMGZNOVBPc2ZPczdNSVpLRXM5X0ptcGtJLVk?oc=5"
-        },
-        {
-          "sumber": "detikFinance",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPN2xKWjZlaTdLakVBWE9CbmlQQnR2V1Yya0VKRE9tTUF2Wk1GTkFyeUZpTVFHTTJaWHRWblRUMkZoMEhkRl9PdW01c3ZMcW1JanEzQkRxdHB3alMtazVLZEdIZ1l2Y2RodGxkZjR6LURBMzF2VDlVX2VKS3NzV05TU0daampBS3UyZ1BOOFZBRnJwaHlGZXplUHk5cm5Tb1FOajlqUWQzZEgzNUk5aWc5a0lPNWozenJYM09RYUhmRDFCbzQxdUM0dkhn0gHPAUFVX3lxTE1fekFNOS0zdGczaXd2UXMzR01RZldIWXVqTi1CS3hWMkFacXk0bl93SjAwaC1sMkUtWDNKUUtBMXNuSjJ0MXNqaG5vM0ZGZ1dqdnVycHhCaGY2MWJmazFVT1llYkxBaWlpajhiV1NlZnNMNko0TjNMajI2TUQyclg5QUFZOTlJdDJWenVaMThrMVNCWVU3UGFzQzgtb3g4UWo0M0JwdWxNTS1Nam8zU2p4SWJaWmptc2k5cUFWU1ZDVnBxOUlvbHQ2VlktaGh3VQ?oc=5"
-        },
-        {
-          "sumber": "Kompas.id",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPd0ZxT1Q1bVp1dXowQ2gzSFV5dE5QQ2RoYTU0OGtOZDZPd2lpLThrVXUxX29yR3dDd3Jpd1hxcWdVZTh0M1FwelllUUJTWVpZa0RTTVQ2TGZuUzNRX3E2V1RXWUhxei1fRnJpeExXWDRRZE5ibFBMdTVvb2FCaUFsd21JTFpMV2puTWY4Zkxzd2hXTElldnJmRW0xSUFwNko1NzJGTVJvQWk5TUZH?oc=5"
-        },
-        {
-          "sumber": "20detik",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQUlh0eTV5cnZDWHBvTUFYV01rNlJGVzhZaWI5cUN4Y3JaRGh3V01Nd0h3V2JUbi12QzVWb01tRHpGZ25ybnFmMEQxUkpyWXhPMjFFMFNObzNXVUFnUkVsM2hpUWo0SHJ3eUtqUTR3X093aWE0eTNjWE5JcXRjcVU3M082T1FGdjBiOVg5c29uMVhYejUyTFB5emlLajZPcWVIRUp2N1cxZ0p2Mnp0M3BpV3d6ZVo2RUozZGtxMDdicGs4eEZwNmFlOUstWkNEd0lvUEE?oc=5"
-        },
-        {
-          "sumber": "Bicara Surabaya",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNLUxleUlyMHJXODhFVVhHLUJEQ1RLbjJZclU0WmtkRjUzOGRLUDRiNGwxdmw4MDhUTXB6dUZGYUFMOThpaExtMTRVNXdmRVRwN1pObkdzYjdNd3VxU09IbHRyV0xMZ3JSajJGQmdkRmVVVHVzajBhZ1UxWnpoc0h2X1lndDZHRUtNRlBaSFdfQThLVTdIU1NvdXpHYjZPT2FrTzJkUWp2MnpmeFd0d2djQjNCWQ?oc=5"
-        },
-        {
-          "sumber": "detikcom",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZ2tyTUhfWFN2U3BnR2t3dU5ab0tENGpoc1c0bmtaY0ZiUU91VDBLbkR2alBqZjFWVl9uaElWcWxuMDA0YlRudmpuZ085UTd5a2N3MTNhT2ZFNUIwTGxvMGw4WjN5WFBsTUs0N2ROaEg0NnBoSjlPdUhoQ1pQX3hxWEFlZ0VxRlJGS19WLXNlNGtwVXVDYm56dWN4MGFmS2NmSTdfWHNKQUpoUdIBrwFBVV95cUxOZVBUdFhVaUZKV0FObDZEcnJlWlE1Q0dNZktfMXpLbk5TaVptQ1kwOTNfVjN1b3dqaDV3Vm1VdHJraHZFT25uY2JfTUhrelRobDh6bHBueTR3WXVxSFZvZ2JEMjQ5M2ZnREVidV8tT3VYeFlXN1N6LWd3d1ktRDNyeF8yYTBZbnhiV0hZQUc5dDBiVnZPN0dXY2NrQ2Ntb2U1MjNDRUJiV2h6UFV2XzVr?oc=5"
-        }
-      ],
-      "dpc": [
-        "sby"
-      ],
-      "judul": "Muncul Asap di Kabin, Pelita Air Tujuan Jakarta Kembali ke Surabaya",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPSmNGZlF1OVFCVnRFYl9UNHZPY3ZTZXoyRzdHMERzSGhuZGt1Y1hwaDN3VmQxekNmTWExU2wxbU5jZU5ON3FBcVJubjBFUU9nYm9HTmZ0WkpZa1hnVUxMZHc1LWdleDVzM1cxYl96WHpRY19nOFJqeFR3UFlwRUotcG1abldIV25qWEtsOWJsZXBIREdLb3AwTE1Gblc2QjFXSGxVNE8zR2YxR0dBN2dvN1dna0JPak1aVU5sLVVvd1JiMmpkd2xSckd30gHPAUFVX3lxTE9WVk85ZkhpVzJMVlpfQW45OXdBV0ZmUWV4bDMzUTJlLXM1VFNzVG1ZelBuQm1hNFhPeldVeWZzRkZ2ZE4xR2ZnQmVFMjdEUDJYMjhKXzI3RU01Z2tYeE5MaTJDSFp5ZjRtNndGdmdzTHNxa3dnSFpTTGxsQWFZY1hGWTF1YURCU0NfNW56bEg1TjFpbW5lOEtzNjc3M2hTVU40Y3JvZ3VhbXFvekVPSldOS0F2YXo1d19wMENya09KLVNRdWNtT3Y1WjdvaGM5OA?oc=5",
-      "tanggal": "2026-12-24T01:59:46.000Z",
-      "sumber": "CNN Indonesia",
       "hot": false
     },
     {
@@ -1285,44 +1289,6 @@ window.BERITA_JATIM = {
       "judul": "Gubernur Khofifah Serahkan 15 Item Alsintan ke Petani Jember",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPb1F3dy1vS05xQnVMQ0M3czVLWmFkQzl0N1B6TV9pcHkzYkd0czMwR2ZGNnRpWjlRbFprUERqY3pPTGY5Z01BckgzUVU3MXljLVc2QzZ6TWh6QmdxcVFRZzg4YzZQMWI2Rkx2bDB4SjRhajNSYTFiWXAzT0xVOGNQemdUWnJqOG90eHFtc3d3Nkx6eEpfMm9TdWRlLUlIcGp0cGJNZFJQZDPSAa4BQVVfeXFMUFl3d19xSWJXbUJMZ0tvTklhYy1EOFRoWHVRbXBIWWZDZU1RNG9sY3hTSFEtM3J6QVVNQTBOaFFQcmRfMWd5S1Rfa1dFTWo0NHY0Z0Y4Y3luRGVEZTV0VEk5bHU5UDZ0ZFVYYmdZRzBvbGR5UWJQNFVFeHFENWFiSjZXSHhrc0tyc2RlendHd0NmMkN6ZmdNMFZURjlUeUQ1Q2MxUm9jUU92WWZPeW93?oc=5",
       "tanggal": "2026-12-20T15:00:48.000Z",
-      "sumber": "detikcom",
-      "hot": false
-    },
-    {
-      "topik": "Bencana & cuaca",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Kompas.com",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOYlVjRlFZd3FBbzI5LXFrMUJIdWdEVUptSGktMHpsbGVNTWFDT2JnamVoSDdzNHJPYndqZDRfOEliZDBmVEgzUG4tNksxNjFQcUt2MWI2eGdyVGs1bkpYd09nUDhqQXJxRmJXQy1KbzZQVDZhNG5hY25SQ000TWdTQzc3VXBTZmlZVE9tMFZmM21rd1ZiZmNBRVMzU1MyMW1yQS15V2NBUXJMdXMwU1hYMDRQNUJnNU9icENnSzFIZHQyaXM?oc=5"
-        },
-        {
-          "sumber": "Memanggil.co",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQT3ZSNUZ2T1FFTnh1Q3czRGpjZ1BoYm16SHg2R2c3dWFJMXllU2FWU2I3RXdRZ3B0V2FRMGdwUzliX25idm9NNElFMzZuSTZhRlhoSm95UmlacFlWdjNVbmRvYlZ2NHFSN3pwc1pRN3JpMkR4U0lLZU1pTUZ4alJ3eUU5dE5NN0s1Y3BPcHlka3djV0FTNnkxUUVmdEZHak5lR2d4SElWZjVrQnExUDdJOWJqUnEyYTRidmxZRUhR0gHDAUFVX3lxTE53Rk9GVVd0QWlyNk1NYm96TDZhMnNBSzBnWjR1TTJfcU1WZ3c3MGptSm1DQnE3S2Z6Z2pncFJLYUJJZHYyN3JubGFCUVRLRERhSVdlR2FXTHNSQkp6RXBzWlE4UVNDY1BNNTJQeU9tSHJrSjRJYW1kSFpTakctZlFobVdqeVNqSVB4WHlrd3kwVHlKbHdvWXFhMHFzYU1mTUdHU01ZT2JQQjNaWWpEMlNfV2tsX010aGgzQW9TOWJuSzBSOA?oc=5"
-        },
-        {
-          "sumber": "BeritaBojonegoro.com",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQeEJidy1sSEZzYmx0bVdCLW10T0czYU1oWk5UQ2NEbDJnOFVEMWlETEwybHBwOHZiQjZCbDlVQl9tNEZWVU8tcGFObkhLNUp1ZURfWHpTZ0JCZUNFTzlBVF9MNkJJR2oyV1hmWGpoYkFrWWc5UEJSRm50dUJXRTRoOVVQcU1ZdE5aUkQ3RHhYcmFuZw?oc=5"
-        },
-        {
-          "sumber": "beritablora.com",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQUkktTG56TU92WEJseXA1ZDExaG5jV2ozcFZwQ0RDRVFrN21EdzdKa1hIVlJzMnpQbkI0Y0VfNEo4RF9FSXktUGJwRHYxcGtMQWY1NGFHQ0FLZmg2TW5MUU5UcVM4U0t2Mkg5WkJmTHU0R1RHQk1XVlVMM0JidlFvcEpoa2dmUExNSHJV?oc=5"
-        },
-        {
-          "sumber": "Suara Desa",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNX3h0T0hUbHh5NU4xa2x2dDlpbzFIeGNXZms5WWN1YVlFT2xwZmJlUS1nMWgzcm5QbVZ1VWp1Rkg2ek82dExIZ0pkWGRPb0VVd1BLVDdYd0luLTB2dzJQaEVjWXRCUVM0bFVReW0wTDE2N1hkbzZPU0R0Z2VPRnNPTXB0blRmbG8zVExMY1BRWkFxYnZYREVxclBoNnFCZlB1SW9BRG5zanRTUQ?oc=5"
-        },
-        {
-          "sumber": "HARIAN DISWAY",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPYnM2VHdiMk9IRkd6T2d6ZE5ZTkdpY29FYXczUUh3cE5CMnJkRUpPZnZUaGN3M3lWZ3JyMHVqZW1Oc2gtLU4yS0pWTmZ1NnpLZHdpUWJTd2F1LVM2Z3BpVTc5S0FEMzFLS1BtTkotdmZYNnNEYkU0Q2REQlVOUmNrN3RsTEtKZWZSLW9pbER0dFNQV2owQTdzaTVMenk1YjBHSmNBNVpLc2lxenRZUTkyekUwZmMzQdIBtAFBVV95cUxOWnFPUEpnTDN2MlV0UkVBNzZENFdwNVc5cXVxTXI0T2hSNE51MzkwNmZMZkRMZjNyYXJnLWs3c3gyZWd0LXlNclFTa01RczF2WEpQNGk2c2UtQmdzYjBUbHBtZ2ZUNzVaZmhNdm9XN1BQLTFnZVdKcEhqX29TazZUUHItVVA3bFA0RV9rSDhCd3U0RUwwTHhyR3MzSEZzWURBdG5aX3FEMGxnRGp1c3l1cXJVa3k?oc=5"
-        }
-      ],
-      "dpc": [
-        "sby"
-      ],
-      "judul": "Prakiraan Cuaca Surabaya dan Sekitarnya untuk 20 Desember 2026",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWWtBaXJjTG5tTy04eXA5VjVzODlic2RVMnVKd2NzNm5PTnZhdmhJd0ZXdGNWMDVpb0xfdHpUc20wNEFNSEJneWdpNFMydzNrc3lPY0tPTV84QWhBcC0wd3RPdzUwMkw0OXpVeXhwQmdsOHpNRF9SbXF5MldqdkE2Z21rRmI1eFJMYl9uc0UtUzdZeEMzQWNyR0V3TXRETGF1Ni0xYWQyWEVUWVnSAbABQVVfeXFMTUlWM3hpZjFweFk0dUVMdE1oMEdBMTk3ZkoteUJqMkd2UVJGS1lnYjN1Q3RBZmhnQU1JdU1XTnlsWXMxTXpROEoyUGlOejZZb2JFQUZTZFJDdkpaT1FvVXJTUDNzMzNtU241LWhVeTNVbTJOdUlmNVYxOHlDeG8wZHgtOHdVN0JCWE45RDVuaFYtNWd1VGpsSVJGeGRjSFhwbG9Rc29fVVZYUnBJbi1razg?oc=5",
-      "tanggal": "2026-12-19T20:00:08.000Z",
       "sumber": "detikcom",
       "hot": false
     },
@@ -3692,28 +3658,6 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
-      "topik": "Olahraga",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Sinergia Mediatama",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxONUcyWFdjcXp2Y0JRdEtzdk9PU3Y4MGRSeFhUSVF0ZjdJUzd2bHZ2eWUzbFFPRk1DS0k4ckoyLXc2ZXlxMlZfRnVqaHNDTm1ZeXBmVlBTRmE0a29NVHpXbko4T2N2Sk1mUWc0Tmgtd3VDWW1TMWw4dTcyTXRqYlRkZFBLZUN4aG1iMDdVNmtzVU5JUlhldndTUHI3VmtJUGxEckhCcmcxb3MxMlBpbUxxbkJNanFYWkRKdVZnSzg4TWctRHJDRTdyRFRhdw?oc=5"
-        },
-        {
-          "sumber": "Radar Madiun",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQOHlCaGJuNlQtNWRyTnlLNXdFQmcxRkhqa2Y5MWhQaWZrMl9VX2RwM3B2UGpNb1VyR283TDEyNjRuNkZmdzU0NWtaOHRweW4xNFc1R2JUSE45aUR1YUFCV2huYlJkWlJkQ19TY1J4SzMxb01jRGpuM3NWN2hWRmpFT3lweUNiWnlEX21GNU9wd2dTOGxVUFlmNVdqYzNicVYwYkFJNEYtVWZQRXpuM21jX3M5cHlDSHdBNDFvNGZadkZHX1N5aDhRSEY2N21vQ3UxZ0HSAdcBQVVfeXFMTkM1cUJnX2xvQWVOUDZwdDhRUE1ZWUlVYVlyMF94emNjUjlMU3pQR3BpQUExdXNsSmd1RUo0emRuUDJQUVRudW0yNk1Db0g0cjY0MkpNNTIyTmZUZVlmV2JBSXVkeEFKUjZqUWkwSVpHU28zXzVqengwcERFaEtHbEdNQnpocVFDRERxTm9tQzhFejZMZUFnS1ZzZkRTLXdiSExtMHNhcHRqZTE5a0p1MXRINWs2di1vQTlIbkdGeXdFbU10UHVGdWx3TS1xeFNWcWRrTTFIeXc?oc=5"
-        }
-      ],
-      "dpc": [
-        "pon"
-      ],
-      "judul": "Jembatan Garuda Merah Putih Ponorogo Hanyut, Perbaikan Pakai BTT 2027",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQaUxuVXF0ZzROU0YxMU9Oa3BSaWZsTW5pRkQ1NGxKWlBBM0lyeHp0MTdVcEYxazQ1M3dPRk9EMGt0ZnRlT0dqMmtfYTlOZlM3bzdiWm81aTRIei1meEFwSTVxS0NRS3VwSXExU0ZBV0x2ZFliYTBIdGQ5X3pmOXhZSmpGMTZWcHFPTkNhWTBYcmRidmpNRm1LR09mU2FhSFd0ZGJfS9IBqgFBVV95cUxOUHFRaUoyaW9xbERBa242YmY1Q0NhbEY0Zno0dGNxd0I4VzBwckxuMFhKbFRDcDE4dElFMFVINmhaSVlpZkd1ZzY0d0hSTFRicTB1WEF6Yks1dUVHZGNuUlAzWWlSRGItVjBmLWlJTzM3QnMwUG9vd0t1SjJjSTJOQ0dPSG56Szl2a0piZ2FTUVU0VjJwZ2lJcFcwSThZRzNKZ0ZJWTJTWjByUQ?oc=5",
-      "tanggal": "2026-12-19T19:30:00.000Z",
-      "sumber": "Espos.id",
-      "hot": false
-    },
-    {
       "topik": "Ekonomi",
       "ringkasan": "",
       "lain": [
@@ -4250,6 +4194,40 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPVUoxV1h3em4tU0dYOExVM0x4eEdPUlp4YmVhc0tfNS01bXhGanpZdElfbUZOa0dFUmJNSm5JSTJya0l1N2ZUX2ZwNmZLZnV5NkxHb3F4ODR2Rnc5M1RJQzlqMjZmZU1TMjlFd29LTE4yTXRrVy1tbzBoYjJJbUNTX29ZQkNnR19EbmZtckRyQktlMVF5YVRMSWVIeUNrcEI2ZnAyR21pc1hNUEsxUWVjVThSaC1ZT3BwamsycTh4VERXRzQySFd2RkNXbV9XX1A0dUlr?oc=5",
       "tanggal": "2026-12-25T04:16:00.000Z",
       "sumber": "Website Resmi Polri",
+      "hot": false
+    },
+    {
+      "topik": "Umum",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "DPD PDI Perjuangan Jawa Timur",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPeWt5a3VuR2VwVWl6aUZKcE9RRjZ3bzF1Q1dGejdVUjNyV1dKQzNkYzFILTMtUzB0T3BrLW1WdXFsOG1VOGJaRi1tZXpLbXBSUWtCMy14OHdxSDc3YUZaUkhTc21xWUU2bm13U0dMMWVGTUNjakdReUxwWUQwUFBqeHJwVnNmVTdiVVQ2Qnc1OGYwUWtGelc2aW1QWmFtZWM3LW1kQmZDNW50TDlYMXVNRTRsMklkdw?oc=5"
+        }
+      ],
+      "dpc": [
+        "sby"
+      ],
+      "judul": "Eri Cahyadi Ajak Warga Surabaya Jaga Persaudaraan di Tengah Perbedaan",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQT2I1MlNUX3F5SGVmOE5VeVRXVHkyMWlTZTczOUpqOVdEX1NkZ1M4eXJna2p6OFBvY3ZrS2QtWjZKWHlLbnhfV3gyQUxiaWhIVGpzVTN5cVRjMVVHQkFQWEVxTU12ZnVFVHh4V1p4X3hzeW9jUlpsRllyeVJNMVViZ0dOMEJSamRJVHZKbTd2U3BYOFZ5QjR2Q3JSSTB2bUJTbExVVnVSOG9MTFpJZHo4ekxOeHrSAboBQVVfeXFMTl8zWC1BU1JuTnkyclBFbl94NUgydHpoQXRUb0c1ZG9pQXFybmJZOHp1YThFY2t4OWFhSUVkYjFSeDlrcS1fWWN6c0JCU3NCeVdaOVd0b3FGWWVIcGpidlJIYzZ2OWg0Mkp2RndGdHpXVmZpWmhxNUROQ2RKMWZYczhhc1pSSnpQalVYTU1HWF9lM3ZZenI5cHQyQWVMSWJLcGs0UDVoT1pCQTNjZThBMmtqb2taNVNLTDdB?oc=5",
+      "tanggal": "2026-12-25T02:00:20.000Z",
+      "sumber": "detikcom",
+      "hot": false
+    },
+    {
+      "topik": "Pemerintahan",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "Akurat Jatim",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTTZEdW9wT1A3ZWFxOHA4TjZlNDJiMFZFaUlfT3lHektmYlZfc2wtX0h0QlRZV1BQUUJSQjhkNTVVTFlraGstSlJvLWpKREdUeFFtOTlZVkxiUldCUE9BRkVERjR5U0lEVWIxelMtalk4bDF1WUROejNDdEp4N1JrNFNVekwycUh4Uzd5R2VNS2NLaWRIbVpRalNONDlnM1J6cTU2VU16MGNaREZSVVI0?oc=5"
+        }
+      ],
+      "dpc": [],
+      "judul": "Tertabrak Bus, Brigpol Laila Eks Sekpri Gubernur Jatim Khofifah Meninggal Dunia",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPemVlSkl1dFlUMncwcW0tMmM3RWwtekN4LUZueTZ1LXpqU0pMcXJONWxpNHd4SE5jbVRyOG1rOE1DU2g1dHNpdVhKd3g3N1oyMnFGelFsNkpKOU1yT2hWVEFDTDcwZnlpejlzZGFFS3hKeHVSRUpBNXE0REhhazR0ZC0yRksxT0JWYjhHaEJGRVhld2pwTzhSWWIyTHNjTzBHcmhfMVJWbXQzcC02SWpB0gG0AUFVX3lxTE9VMUY5aHp2aHhVTUJTckhYMDZIajlKTjk1RXB2aVc3T0lPa0puVkJqMlpqYWd6dmdEN0RSS01aMFJabWNmVTVUeFAxSGlLeGt3Qi13cm5jdmk0Y2g0cGRyRHREdGhqOER5azZHVUsyXzQzMF8wX1k3QS1FeFg0UXBLUWoycVRNbEZxQjc3VEJlUnpsQTJtT2dxRU1vc3Qwcjk2SUFQZThPWjNyMmVkYXFzb0tKMw?oc=5",
+      "tanggal": "2026-12-25T00:00:00.000Z",
+      "sumber": "jatimnow.com",
       "hot": false
     }
   ]
