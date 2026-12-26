@@ -1,8 +1,19 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-26T11:30:46.222Z",
+  "diperbarui": "2026-12-26T12:35:11.573Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "WFA ASN Saat Nataru, Muhammad Khozin Tegaskan Pelayanan Publik Tak Boleh Berhenti",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQb2txT0FPbHpXRkRMc3VhczNhbHE5VVVwVXMzNlRGYm4xZy05cHg2eUdvNkV1Q2U1aWh3VTZrZVRhVklvdkVaRWpPTW8zOGFOSVFjVnFJdTJDaXJvVXBsdG9DOXY3Z2lFdDZBNVpKU1RwVUJjQVMwUTlLRThHaU1oblZxTTJsaUZ5aDFJdTRhTkU2RDRncGVDV0gwYVdUMWN6UHhvSg?oc=5",
+      "tanggal": "2026-12-26T12:10:57.000Z",
+      "sumber": "sudut kota"
+    },
     {
       "cakupan": "Jatim",
       "topik": "Ekonomi",
