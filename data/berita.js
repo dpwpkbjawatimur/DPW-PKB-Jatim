@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-26T10:59:25.242Z",
+  "diperbarui": "2026-12-26T11:30:46.222Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
@@ -48,6 +48,17 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVXktSnN2ZXZ5RzB3QnhPVFV0MlZFMFJDaXdnMXhodlJNSVZ3cmJ6dk9QNnA1LVZBS25EbkQ5LXJDa1hQbWVSN3pCd0MtZnpfQ3B3Vm1kUW5GeTl4VkhXcUh2MHVlcE9USUR3aWpJbEduR2lKRFhselk3RFpoY2V6NU40RHJmNDN4LTJnQ1llWXFTY3VTOUVYYkZuUElyWWRHMlRZbkRnQVdBd1RL?oc=5",
       "tanggal": "2026-12-26T05:44:00.000Z",
       "sumber": "RRI.co.id"
+    },
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Bagi Hasil Opsen PKB Pati, Masuk ke Desa Rp 13,94 M Lewat DBH",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOQ2hXT2xiM1ZSRzAwdjFJeG11VmNPYTc4bTdzZ0NrMnBhSkotaENvTG1HNXpNRnpReTlGdXVESDFYQklTLTdCZEZ5MU1EUFJqM3NfZUdPNXhxS2RDeWdGMmJ4UkRyM1EtdTBwQjdtNTNRbDlOREU2VWV6NGRkQ2tJdkxiTzg1dlpBdlZITS0tel9XRjhPczJ2MUVCMFg3WmhTdXlhRlJacVhUaENM?oc=5",
+      "tanggal": "2026-12-26T04:59:00.000Z",
+      "sumber": "murianews.com"
     },
     {
       "cakupan": "Jatim",
@@ -2545,33 +2556,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdTBjNmZweWRFVDBvVzdHeXBqMnRzbGVveHBQY2VOUXlIMHo3S2JTQjJkaV9nemJGbkp0b1RyS2FvcDRJVXA4eUx2N0hrYW9zcVpiN3E1LWJMTHh6QkczU0pkdFlIc1FXRGIxb0oxS2FkMG1NdEstRE13cHRmaWp6V0FxVVVUMGpzOWdGOGNNY0Z2aUNSYjdjaXF5WkhvdGZK?oc=5",
       "tanggal": "2026-12-19T12:49:35.000Z",
       "sumber": "TINTAHIJAU.com"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Legislasi",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Ketua Fraksi PKB MPR RI: Persatuan Adalah Kekuatan Utama Membangun Bangsa",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPV1B2SF94c1pYMGJ0OEJrTm5kck14ZXVUTGJrX3hxekxxMmdjc05aclpjU3VTUi1RUVRuQmxlcElMVEY1NGZwQ2lNdDlyWG95a25fLTVwclBRdUxfNjhwWTUzQW1NMEZyTDVNQWZpWVd3aUtZTmhCMVdWaVRTTFRldFVsRUt2UzFmRVB3UjVlZjlnRFUzeFVqamtvYUVzNTMyeEZr?oc=5",
-      "tanggal": "2026-12-19T11:21:00.000Z",
-      "sumber": "Harian Bhirawa"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Organisasi",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "WartaKepri.co.id",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZWpLRENfOFlVTk80MHphWWE5Z1VIS081TzFQa1Q0Rk1QaGhwbENqZFZYbGRYUkZtQWhIeVhIc1ZwSWJwT1JBRkhTVTdmdDBoT0FKR1dIMk1zQ19PN3V4UU5YVldEWlAtTGJ6T3UwRzBTdGE3d1ltVUkxT0JSdjdydXVQUGo0MHp5RjdjRHJ5MXlzV3hsM191Vk04ZENZV0E?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "Hadiri Pengukuhan Pengurus DPC PKB Gowa Periode 2026–2031",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNN05rMU5tMy1kTmd2dUVKdHNQcnh1SkVpTU8weFhFSnZ3ZEF6S2w3c1l6NUtEZGY4VGpMT2ZXUGRwYkR2Z2NaYU1CZGV0TkdQaGdWODZhT2czbDNrOGFpNHRUN3BLdXZMUnN1TWVrUERndkQzcmZXY1BzTy05bFc2c1htdDFja3dP?oc=5",
-      "tanggal": "2026-12-19T11:04:34.000Z",
-      "sumber": "PedomanRakyat.co.id"
     }
   ]
 };

@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita-jatim.mjs.
 window.BERITA_JATIM = {
-  "diperbarui": "2026-12-26T10:59:36.560Z",
+  "diperbarui": "2026-12-26T11:30:57.506Z",
   "metode": "Google News RSS + Google Trends (Jawa Timur) otomatis",
   "tren": [
     {
@@ -9,70 +9,26 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-26T07:40:00.000Z",
       "berita": [
         {
-          "judul": "Persebaya bidik \"happy ending\" melawan Bali United",
-          "url": "https://ambon.antaranews.com/berita/360770/persebaya-bidik-happy-ending-melawan-bali-united",
+          "judul": "Bali United – Persebaya Surabaya – live · stream · lineups | Liga 1 | All Football",
+          "url": "https://m.dongqiudi.com/en/live/4614480",
+          "sumber": "懂球帝"
+        },
+        {
+          "judul": "Bali United - Persebaya Surabaya prediction & tips 26.12.2026",
+          "url": "https://www.transfermarkt.com/betting/tips/bali-united-vs-persebaya-surabaya-prediction-26-12-2026/",
+          "sumber": "Transfermarkt"
+        },
+        {
+          "judul": "Bali United bidik kemenangan ketika jamu Persebaya Surabaya",
+          "url": "https://www.antaranews.com/berita/5937488/bali-united-bidik-kemenangan-ketika-jamu-persebaya-surabaya",
           "sumber": "ANTARA News"
-        },
-        {
-          "judul": "Hasil Bali United Vs Persebaya: 9 Pemain Bajul Ijo Kalah 4-0",
-          "url": "https://www.detik.com/jatim/sepakbola/d-8814717/hasil-bali-united-vs-persebaya-9-pemain-bajul-ijo-kalah-4-0",
-          "sumber": "detikcom"
-        },
-        {
-          "judul": "Jort Van der Sande Nikmati Peran Baru Bareng Bali United",
-          "url": "https://www.beritasatu.com/sport/3051542/jort-van-der-sande-nikmati-peran-baru-bareng-bali-united",
-          "sumber": "BeritaSatu.com"
         }
       ]
     },
     {
-      "kata": "malut united vs dewa united",
+      "kata": "pss vs persija jakarta",
       "volume": "10000+",
-      "tanggal": "2026-12-26T07:40:00.000Z",
-      "berita": [
-        {
-          "judul": "Hasil Java United Vs Dewa United 0-5, Banten Warriors Tutup Tahun dengan Sempurna",
-          "url": "https://bola.kompas.com/read/2026/12/26/17370168/hasil-java-united-vs-dewa-united-0-5-banten-warriors-tutup-tahun-dengan-sempurna?source=sorotan",
-          "sumber": "Kompas.com"
-        },
-        {
-          "judul": "Tantang Java United, Osmar Ingin Dewa United Tampil Konsisten",
-          "url": "https://www.beritasatu.com/sport/3051543/tantang-java-united-osmar-ingin-dewa-united-tampil-konsisten",
-          "sumber": "BeritaSatu.com"
-        },
-        {
-          "judul": "Alfharezzi Buffon Ingin Jaga Kepercayaan, Siap Bantu Dewa United Curi Poin di Jatidiri",
-          "url": "https://www.jawapos.com/sepak-bola-indonesia/2612260206/alfharezzi-buffon-ingin-jaga-kepercayaan-siap-bantu-dewa-united-curi-poin-di-jatidiri?page=all",
-          "sumber": "Jawa Pos"
-        }
-      ]
-    },
-    {
-      "kata": "klasemen liga 1",
-      "volume": "2000+",
-      "tanggal": "2026-12-26T10:20:00.000Z",
-      "berita": [
-        {
-          "judul": "Pengamat Prediksi Persija Juara Paruh Musim, Persaingan Gelar dengan Dewa United dan Persib",
-          "url": "https://bola.kompas.com/read/2026/12/26/13110658/pengamat-prediksi-persija-juara-paruh-musim-persaingan-gelar-dengan-dewa-united",
-          "sumber": "Kompas.com"
-        },
-        {
-          "judul": "Persaingan Papan Atas BRI Super League Kali Ini Benar-benar Ngeri!",
-          "url": "https://www.kompasiana.com/agussis/6b2f511fc925c41c9f097795/persaingan-papan-atas-bri-super-league-kali-ini-benar-benar-ngeri",
-          "sumber": "Kompasiana.com"
-        },
-        {
-          "judul": "Kenapa Persib tak Bisa Kejar Persija dan Dipastikan Gagal Juara Paruh Musim?",
-          "url": "https://www.inilah.com/kenapa-persib-tak-bisa-kejar-persija-dan-dipastikan-gagal-juara-paruh-musim",
-          "sumber": "Inilah.com"
-        }
-      ]
-    },
-    {
-      "kata": "jadwal liga 1",
-      "volume": "500+",
-      "tanggal": "2026-12-26T09:40:00.000Z",
+      "tanggal": "2026-12-26T11:10:00.000Z",
       "berita": [
         {
           "judul": "Persija targetkan kemenangan atas PSS untuk kunci juara paruh musim",
@@ -85,9 +41,31 @@ window.BERITA_JATIM = {
           "sumber": "detikSport"
         },
         {
-          "judul": "Prediksi PSS vs Persija: Head to Head, Susunan Pemain dan Perkiraan Skor",
-          "url": "https://www.medcom.id/olahraga/liga-indonesia/4KZQ8Mpk-prediksi-pss-vs-persija-head-to-head-susunan-pemain-dan-perkiraan-skor",
-          "sumber": "Medcom.id"
+          "judul": "Jam Tayang dan Jadwal Liga 1 Siaran Live Indosiar Hari ini Bali United vs Persebaya, PSS vs Persija",
+          "url": "https://banjarmasin.tribunnews.com/superball/1388891/jam-tayang-dan-jadwal-liga-1-siaran-live-indosiar-hari-ini-bali-united-vs-persebaya-pss-vs-persija",
+          "sumber": "Tribunnews.com"
+        }
+      ]
+    },
+    {
+      "kata": "malut united vs dewa united",
+      "volume": "5000+",
+      "tanggal": "2026-12-26T07:40:00.000Z",
+      "berita": [
+        {
+          "judul": "Hasil Super League: Dewa United dan Bali United Pesta Gol",
+          "url": "https://sport.detik.com/sepakbola/liga-indonesia/d-8814728/hasil-super-league-dewa-united-dan-bali-united-pesta-gol",
+          "sumber": "detikSport"
+        },
+        {
+          "judul": "Hasil Super League: Pesta 5 Gol Lawan Java, Dewa United Gusur Persija",
+          "url": "https://www.cnnindonesia.com/olahraga/20261226165622-142-1443155/hasil-super-league-pesta-5-gol-lawan-java-dewa-united-gusur-persija",
+          "sumber": "CNN Indonesia"
+        },
+        {
+          "judul": "Hasil Java United Vs Dewa United 0-5, Banten Warriors Tutup Tahun dengan Sempurna",
+          "url": "https://bola.kompas.com/read/2026/12/26/17370168/hasil-java-united-vs-dewa-united-0-5-banten-warriors-tutup-tahun-dengan-sempurna",
+          "sumber": "Kompas.com"
         }
       ]
     },
@@ -107,9 +85,9 @@ window.BERITA_JATIM = {
           "sumber": "Inilah.com"
         },
         {
-          "judul": "Jelang Reshuffle Besar-besaran, Anas Urbaningrum Tantang Prabowo Singkirkan Menteri Tak Berprestasi - Laman 2",
-          "url": "https://fajar.co.id/2026/12/24/jelang-reshuffle-besar-besaran-anas-urbaningrum-tantang-prabowo-singkirkan-menteri-tak-berprestasi/2/",
-          "sumber": "FAJAR"
+          "judul": "Untuk Penuhi Janji Kampanye, Anas Harap Reshuffle Meritokrasi Diterapkan Prabowo",
+          "url": "https://rm.id/baca-berita/nasional/340200/untuk-penuhi-janji-kampanye-anas-harap-reshuffle-meritokrasi-diterapkan-prabowo",
+          "sumber": "RM.ID"
         }
       ]
     },
@@ -136,24 +114,46 @@ window.BERITA_JATIM = {
       ]
     },
     {
+      "kata": "jadwal persebaya",
+      "volume": "200+",
+      "tanggal": "2026-12-26T08:50:00.000Z",
+      "berita": [
+        {
+          "judul": "Persebaya, Habis Terang Datanglah Gelap Halaman all",
+          "url": "https://www.kompasiana.com/yoserevela/6b2d46a934777c20a367ecce/persebaya-habis-terang-datanglah-gelap",
+          "sumber": "Kompasiana.com"
+        },
+        {
+          "judul": "Jaga Kekompakan dan Ketajaman, Persebaya Siap Hadapi Persik",
+          "url": "https://www.persebaya.id/r/4363/jaga-kekompakan-dan-ketajaman-persebaya-siap-hadapi-persik",
+          "sumber": "Persebaya.id"
+        },
+        {
+          "judul": "Persebaya Makin Terpuruk, Guru Besar Unesa Bongkar Masalah Mental Pemain, Bonek Bisa Makin Kecewa",
+          "url": "https://surabaya.inews.id/read/739621/persebaya-makin-terpuruk-guru-besar-unesa-bongkar-masalah-mental-pemain-bonek-bisa-makin-kecewa",
+          "sumber": "iNews.ID"
+        }
+      ]
+    },
+    {
       "kata": "investor",
       "volume": "200+",
       "tanggal": "2026-12-26T06:00:00.000Z",
       "berita": [
         {
-          "judul": "Foreign buy terus turun, outflow asing naik jadi Rp152,27 miliar",
-          "url": "https://www.idnfinancials.com/id/news/73697/foreign-buy-terus-turun-outflow-asing-naik-jadi-rp152-27-miliar",
-          "sumber": "IDNFinancials"
+          "judul": "Prahara Saham Bumi Resources (BUMI) - Halaman 2",
+          "url": "https://investor.id/market/467205/prahara-saham-bumi-resources-bumi/2",
+          "sumber": "investor.id"
         },
         {
-          "judul": "Saham-saham Ini Dilepas Investor Asing, Net Sell Tembus Rp490 M",
-          "url": "https://www.bloombergtechnoz.com/detail-news/131473/saham-saham-ini-dilepas-investor-asing-net-sell-tembus-rp490-m",
-          "sumber": "Bloomberg Technoz"
+          "judul": "Investor Asing Jual Bersih Saham BUMI Rp 9,9 Triliun",
+          "url": "https://cwibc.co.id/investor-asing-jual-saham-bumi",
+          "sumber": "cwibc.co.id"
         },
         {
-          "judul": "Modal Asing Rp728,95 Miliar Kabur dari Pasar Saham RI di Pekan Natal 2026",
-          "url": "https://akurat.co/keuangan/917857/modal-asing-rp728-95-miliar-kabur-dari-pasar-saham-ri-di-pekan-natal-2026",
-          "sumber": "Akurat.co"
+          "judul": "Saham BUMI Turun 1,53 Persen Saat Utang Naik",
+          "url": "https://demokratis.co.id/saham-bumi-turun-utang-naik",
+          "sumber": "Demokratis.co.id"
         }
       ]
     },
@@ -173,31 +173,31 @@ window.BERITA_JATIM = {
           "sumber": "Barca Blaugranes"
         },
         {
-          "judul": "Laporta to lead key Dubai meeting to decide Barcelona star's future",
-          "url": "https://www.goal.com/en/news/laporta-to-lead-key-dubai-meeting-to-decide-barcelona-star-s-future/blte5c6bfe2311dfb65",
-          "sumber": "Goal.com"
+          "judul": "What Andoni Iraola thinks about Alejandro Balde as Liverpool talks over transfer confirmed",
+          "url": "https://www.liverpool.com/liverpool-fc-news/transfer-news/andoni-iraola-alejandro-balde-talks-35105698",
+          "sumber": "Liverpool.com"
         }
       ]
     },
     {
-      "kata": "jadwal persebaya",
+      "kata": "penerima",
       "volume": "100+",
-      "tanggal": "2026-12-26T08:50:00.000Z",
+      "tanggal": "2026-12-26T10:00:00.000Z",
       "berita": [
         {
-          "judul": "Persebaya, Habis Terang Datanglah Gelap Halaman all",
-          "url": "https://www.kompasiana.com/yoserevela/6b2d46a934777c20a367ecce/persebaya-habis-terang-datanglah-gelap",
-          "sumber": "Kompasiana.com"
+          "judul": "56 penerima manfaat ikut program pemberdayaan pariwisata di Golo Mori",
+          "url": "https://kupang.tribunnews.com/regional-ntt/991546/56-penerima-manfaat-ikut-program-pemberdayaan-pariwisata-di-golo-mori",
+          "sumber": "Pos-kupang.com"
         },
         {
-          "judul": "Jaga Kekompakan dan Ketajaman, Persebaya Siap Hadapi Persik",
-          "url": "https://www.persebaya.id/r/4363/jaga-kekompakan-dan-ketajaman-persebaya-siap-hadapi-persik",
-          "sumber": "Persebaya.id"
+          "judul": "5 Bansos Cair Desember 2026: PKH, BPNT hingga BSU, Cek Besaran dan Penerimanya",
+          "url": "https://koma.id/5-bansos-cair-desember-2026-pkh-bpnt-hingga-bsu-cek-besaran-dan-penerimanya/",
+          "sumber": "Koma.id"
         },
         {
-          "judul": "Persebaya Makin Terpuruk, Guru Besar Unesa Bongkar Masalah Mental Pemain, Bonek Bisa Makin Kecewa",
-          "url": "https://surabaya.inews.id/read/739621/persebaya-makin-terpuruk-guru-besar-unesa-bongkar-masalah-mental-pemain-bonek-bisa-makin-kecewa",
-          "sumber": "iNews.ID"
+          "judul": "Mengenal Arti SPM, SI, Sukses Top-Up, dan Salur dalam Pencairan PKH",
+          "url": "https://www.beritasatu.com/ekonomi/3050397/mengenal-arti-spm-si-sukses-top-up-dan-salur-dalam-pencairan-pkh",
+          "sumber": "BeritaSatu.com"
         }
       ]
     },
@@ -2534,6 +2534,26 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
+      "topik": "Hukum & kriminal",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "ANTARA News",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZ3FNM05qUWRiOTBGbjJxeklWME9KamZFRnVleGk3RlBUSHhOUWN6UUFHT0NmazZBS05YM2lRU3IzWkJKQmVIa1hhRjNHOE1YRXdNUWlNcC04emloRnY2QWNtT1FoRFJYZ2w3X2VKVkkwSG4tQnZUWkROQmNFZEcyNWZhamhVWTVkbkNSdXlBalZ6TDDSAZYBQVVfeXFMTlJpUmhTamxEb1FBcVdZT3Z0Mlc0ejJkdVlkRkdUZUhSUXNXY1dwblFkM0pSbWFBeVM4UFY3OHp2ZVpUcWlodm9IZzdyQ3Y4S0ExX3ZFOVkyV2p4YUpfTmFVc1VRMDlZRlpaeC1UWGVVMEtXa3hkR3ZDQ3k3MGtzdkgwUGp0SjhjSHpLd2xnQnNRS3EyNVhn?oc=5"
+        },
+        {
+          "sumber": "iNews.ID",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNdHoyZkNvaG5RbVVEUkFoMDhRbXZJZlBBYVJPR3A5RmVxV280YkFPcGhLWEJJMTFUWVMtanktYWtTNFhiVU1EOWYzTzA0Ym9OMUdWa1l4cWxYcHRtMURpbE9TcnFNOFdzZ2pQS1F6cHI2ODgtaDh1NWxZS3QwQkl1WWZsRzdBdklBbEVrQlFYYldkYVJZUlVVNGtoZ256ZzVTX3BBeE5kVElzQktVTXNZM2gtM29xNmhoTFEydGgzdTdtZzROUGh3ZlBMMNIBygFBVV95cUxNV24yWU5BX0lDSy1YOEtSUElTaDFJNGVwaWxZRVhjMWQyZVNDWDJMQTNRRTVLRjY0UWM0RGVHem9iSjYzT3I1VGR3Z2ZPYTZFUE1CenVIUTV4MnRUejFNSXJuOTl3T2plZWM1aW8xejNmUTlHWlJJS01iZTNVUGlveUl6RGZnUVdhWFg4cEVnODk0Q1hGVG83Z01PRXRTblBLb0pkQTNnblpxOVRYdVVGY2FkY2V1cnB5QnR0ME9rYXZUZVFtb0Z5S0pR?oc=5"
+        }
+      ],
+      "dpc": [],
+      "judul": "Kapolda: Situasi Natal di Jawa Timur terkendali",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPam5ObmJ5TVkxSjRmNERIcVM5Y1dFTVpZUkUxN1JoLW1xSUR3WUUzZDFDWkowX3drWXBpbmdBT1UxdDNTUFVKY2N5cjFxcHJiNXpvRHlzSHluQXRIUXVISmxpWEdzWTREM1dXeGp4aU5ZcC1qTUtyd2V1cC1yUEQwbUVRY21ULUEyQ1RadFEzT2Z3VGlW0gGaAUFVX3lxTE5zbjEwdzZUN2k2Q0Z0dzFVVWl1WkJTMUpVbXRtaFBoVkp3Y2lhVFF4R1cwTUNmUlY1SWZFUTVNT25KV1NHdjNPMEh0YmJyS2VneWtueTN4NmN6WUhjeXEwTTQxY256UERab2UzMUs0aFEyZEt6alVmTnc5MVgwU0ZPVFo1R05VSDNYQTA3YnpuaDNQTHJ5WXpsbFE?oc=5",
+      "tanggal": "2026-12-26T04:20:12.000Z",
+      "sumber": "Antara News jatim",
+      "hot": false
+    },
+    {
       "topik": "Umum",
       "ringkasan": "",
       "lain": [
@@ -3701,22 +3721,6 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
-      "topik": "Hukum & kriminal",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "ANTARA News",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZ3FNM05qUWRiOTBGbjJxeklWME9KamZFRnVleGk3RlBUSHhOUWN6UUFHT0NmazZBS05YM2lRU3IzWkJKQmVIa1hhRjNHOE1YRXdNUWlNcC04emloRnY2QWNtT1FoRFJYZ2w3X2VKVkkwSG4tQnZUWkROQmNFZEcyNWZhamhVWTVkbkNSdXlBalZ6TDDSAZYBQVVfeXFMTlJpUmhTamxEb1FBcVdZT3Z0Mlc0ejJkdVlkRkdUZUhSUXNXY1dwblFkM0pSbWFBeVM4UFY3OHp2ZVpUcWlodm9IZzdyQ3Y4S0ExX3ZFOVkyV2p4YUpfTmFVc1VRMDlZRlpaeC1UWGVVMEtXa3hkR3ZDQ3k3MGtzdkgwUGp0SjhjSHpLd2xnQnNRS3EyNVhn?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "Kapolda: Situasi Natal di Jawa Timur terkendali",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPam5ObmJ5TVkxSjRmNERIcVM5Y1dFTVpZUkUxN1JoLW1xSUR3WUUzZDFDWkowX3drWXBpbmdBT1UxdDNTUFVKY2N5cjFxcHJiNXpvRHlzSHluQXRIUXVISmxpWEdzWTREM1dXeGp4aU5ZcC1qTUtyd2V1cC1yUEQwbUVRY21ULUEyQ1RadFEzT2Z3VGlW0gGaAUFVX3lxTE5zbjEwdzZUN2k2Q0Z0dzFVVWl1WkJTMUpVbXRtaFBoVkp3Y2lhVFF4R1cwTUNmUlY1SWZFUTVNT25KV1NHdjNPMEh0YmJyS2VneWtueTN4NmN6WUhjeXEwTTQxY256UERab2UzMUs0aFEyZEt6alVmTnc5MVgwU0ZPVFo1R05VSDNYQTA3YnpuaDNQTHJ5WXpsbFE?oc=5",
-      "tanggal": "2026-12-26T04:20:12.000Z",
-      "sumber": "Antara News jatim",
-      "hot": false
-    },
-    {
       "topik": "Olahraga",
       "ringkasan": "",
       "lain": [
@@ -3872,6 +3876,24 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNaUhWaGdkMHE1XzJxZTRGNThmTU5aT3VVb2JIWTUwbjNlTFQxYl91bkRtbHFSQ3RWMU5udnRjME1JSUhoZ194QzZvR2lCSDBua2hFSjNsc2tsc3lPenhRSXFJV3cxSi1CWndlbzVQNW14SUtMclJFSko1YWsya0tnU2NmeG9kNV9MbVV4R09TTnlFVFN5QkdObVE3SDZTUUhJcTdGc0dLa2ptVDItRlJz?oc=5",
       "tanggal": "2026-12-25T12:23:09.000Z",
       "sumber": "Suara Surabaya",
+      "hot": false
+    },
+    {
+      "topik": "Transportasi & infrastruktur",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "ANTARA News",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQR1dnSGl3amFibnhUcHBqajFESDdlWHhZYjRGcjdFVmdWWlZMWVBUR0pjVDNhVW01VXdrbHB3Ykk2c3N4S1Bfb0FsQnhsUFhZZ3BXU1F0THNTY0xQMmdWOFRPWUh5Sm5aYWF2RE9wV004cmVqT1N6SnAyM0Y5dUliODV0Tm1fSVdUU0EtVWZSbjNSZWFLRVRjdkRJa25aR2tyZDh3ZEphRVdqd0lQbHlMZUp30gG0AUFVX3lxTE0tVDlVUGRwUmZqRmZ4amJFNGFZdVFNcFpPN3dfMDN0djNtM1AwaVVXNXR2MU5GR1JJSGtrSGIzME5mYjNYVU9DUHV1TXBzSkZYLVAyT2U4bnF0dmpZUEZxQnBLRnVaSmNMT2N3ZktySk8wX09WRi1sZGhxOWxLc0JMY05WbmFpbkg4cVJzbnRUcmF6d3VVU0lTR3hrMkFzclhaZ3R4Szh1Zl9Cc253b21ydG9KWA?oc=5"
+        }
+      ],
+      "dpc": [
+        "jbr"
+      ],
+      "judul": "Libur Nataru, Okupansi Pesawat Jember-Bali Tembus 90 Persen",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUDR5LWVaM3pPcm5ZWjVtSmdPaHVaM2wyRFZHUGdwcXRCVGthWDNBdHRPaXlBb0NMSE1QVW9wZG0xaGhJZk1iSGtoUDRpdDE1V05XSS1MdkxQYzZpMXNMQnlrbEVTVWVRazlOQVZpT0xqMlVmc2J4V0hxbDl0M1dRdWsweGVDWlkzal9pNmRXVHg0SU5mUXBBYzlhMHNDVzVESnoxZFV30gGrAUFVX3lxTE5qSWFNeWd1WXVQQjl2RzZBQXRPVkRqTzg0WHhnM19hSkVUOW1oZ1E2LUFqdXFUMlgwUXlJdEZscmhRUGt3empKYzN3V05FZGJIV1ZVZ1JvTEFOcHo4N29lcjh5eGJyYy1VZ3JCMjRRTXFhRUQ2S0dBbUJLLTd3bGczeHdSTmRQUE5IZmlsRFRXX204NXdCVkJzME1LX1FUZTBIWTJLYnpMLVg2VQ?oc=5",
+      "tanggal": "2026-12-25T11:00:29.000Z",
+      "sumber": "detikcom",
       "hot": false
     },
     {
@@ -4189,22 +4211,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOMG9wcXYzZWIxX2xybERGVkRJNEJjU1BHZHgtQ25JMllyT0dfQzlVdE4yNkk5MHRKMDZoTlhDd2NCV2o4Y3hGdGJmZDZUTFFyc1RnaGJFTW11SEtzdEVyN3o4RkFqejZhM2FtNUhnZHVocU5UN2V6aFRRUk1CcEpyX19ocU04S2lzVnJRVllQRWx4UjNMWHpQcXUyR1lSWFA5amdMSXo5bjFJVGZqWGZjM1Z0R1Flc1RxRmtYSE9pOTdfQ0lxYjVzbHBPRzZ4Wlh2SERCOTd6cHk3QjNi?oc=5",
       "tanggal": "2026-12-24T15:39:00.000Z",
       "sumber": "Media Hub | POLRI",
-      "hot": false
-    },
-    {
-      "topik": "Hukum & kriminal",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "detikcom",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNeE5FVWM0VTZ2NVIwa1pZTzA1RXc3aHhMeFU4akpieThPMnZDazhWTVY3bXltZE9sLWZ4aDZfRjBrQTZ3SWRzUU1UMUhqaDFaOXZURnpwSFg1eE96ZXlaTktHOVBlVnN4Y1ktXzh5MXNTaWxVclU0YUhURktmb25WanhFamlEby15czgxa2FHS3pSeVNua2Vvcko3SnlnbzVOWmpDOHdTeWZDT21N0gGyAUFVX3lxTE0zcl9ualYzRzVuWERqQy1JSzBVdlBtOWE0Skx3MGtLLUJqYVMxNlFRVW5fREpBbkVXckVCNnRLRG1ZTDZaVzJyUFNHX29YZGFLVm43Z0xJS3M2UUlaMk1FLXE1djVFa0ZzelJMU2NpcFRON3pSdHNyN0RPNzgwRTV6RS02SVItMkQtbzR0czJ0cnU0a2pMMENWZUJGNWs4bGhsbW9GeXpfUmRHbWItM280RVE?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "Kapolda Pastikan Keamanan 885 Gereja di Jawa Timur yang Gelar Misa Natal Malam Ini",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNTjFNa2xlNW1TaGJYamFLVzlXdVg0MS1hWmdTN1RWMXhGX01UZWxsMFhzSXkzUl8zMmdISUw1MXBJQlBhOWdSQnRrWkdKdjRiQXk5SURDV0VZY2JjVl8wTDBtODhfZF8tYmozWjhvTVNZSExnS3ZLbURSdmVhSjJIZ3NLQjJCMEI4YlJhQnl5YVhvSzRGdFpQWE45cy1GYTNGd3JFcHBiQ2pDdXB5bVdyZ1FGUVQ0QTFTUDJ2bGxxSUpmMjBIc2Q0Uw?oc=5",
-      "tanggal": "2026-12-24T14:55:36.000Z",
-      "sumber": "Suara Surabaya",
       "hot": false
     }
   ]
