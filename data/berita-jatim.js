@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita-jatim.mjs.
 window.BERITA_JATIM = {
-  "diperbarui": "2026-12-26T23:27:45.984Z",
+  "diperbarui": "2026-12-26T23:58:17.388Z",
   "metode": "Google News RSS + Google Trends (Jawa Timur) otomatis",
   "tren": [
     {
@@ -36,14 +36,14 @@ window.BERITA_JATIM = {
           "sumber": "BBC"
         },
         {
+          "judul": "Newcastle vs Man City LIVE! Premier League score updates, news, prediction, line-ups and how to watch or stream",
+          "url": "https://www.skysports.com/football/live-blog/13626773/newcastle-vs-man-city-live-premier-league-score-updates-news-prediction-line-ups-and-how-to-watch-or-stream",
+          "sumber": "Sky Sports"
+        },
+        {
           "judul": "Newcastle United 1-2 Manchester City: Premier League – as it happened",
           "url": "https://www.theguardian.com/football/live/2026/dec/26/newcastle-united-v-manchester-city-premier-league-live",
           "sumber": "The Guardian"
-        },
-        {
-          "judul": "Latest. Matthias Jaissle's team news update: 'Big question mark' over Burn ahead of Boxing Day City visit",
-          "url": "https://www.newcastleunited.com/en/news/matthias-jaissles-team-news-update-big-question-mark-over-burn-ahead-of-boxing-day-city-visit",
-          "sumber": "Newcastle United"
         }
       ]
     },
@@ -97,19 +97,41 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-26T17:20:00.000Z",
       "berita": [
         {
-          "judul": "Ribuan ARMY Tak Kebagian Tiket Konser BTS Tetap Heboh di Luar GBK",
-          "url": "https://www.cnbcindonesia.com/lifestyle/20261226215906-34-797419/ribuan-army-tak-kebagian-tiket-konser-bts-tetap-heboh-di-luar-gbk",
+          "judul": "BTS Guncang GBK! ARMY Membludak, Jungkook Ngomong Bahasa Indonesia",
+          "url": "https://www.cnbcindonesia.com/lifestyle/20261226194550-34-797406/bts-guncang-gbk-army-membludak-jungkook-ngomong-bahasa-indonesia",
           "sumber": "CNBC Indonesia"
         },
         {
-          "judul": "Makeup Konser BTS Jadi Ladang Cuan, MUA Raup Omzet Rp 10 Juta",
-          "url": "https://megapolitan.kompas.com/read/2026/12/26/15303731/makeup-konser-bts-jadi-ladang-cuan-mua-raup-omzet-rp-10-juta",
+          "judul": "Meraup Cuan di Tengah Euforia Konser BTS",
+          "url": "https://megapolitan.kompas.com/read/2026/12/27/06441331/meraup-cuan-di-tengah-euforia-konser-bts",
           "sumber": "Kompas.com"
         },
         {
           "judul": "\"If I Ruled the World\" dan \"Save Me\" jadi lagu kejutan BTS hari ke-1",
           "url": "https://bali.antaranews.com/berita/422585/if-i-ruled-the-world-dan-save-me-jadi-lagu-kejutan-bts-hari-ke-1",
           "sumber": "ANTARA News Bali"
+        }
+      ]
+    },
+    {
+      "kata": "al-nassr fc",
+      "volume": "100+",
+      "tanggal": "2026-12-26T22:40:00.000Z",
+      "berita": [
+        {
+          "judul": "Inzaghi undergoes emergency surgery ahead of derby",
+          "url": "https://www.beinsports.com/en-nz/football/articles/inzaghi-undergoes-emergency-surgery-ahead-of-derby-2026-12-26",
+          "sumber": "beIN SPORTS"
+        },
+        {
+          "judul": "Hasn't led a team in 12 years: who is Inzaghi's replacement at Al-Hilal?",
+          "url": "https://www.goal.com/en-za/news/hasn-t-led-a-team-in-12-years-who-is-inzaghi-s-replacement-at-al-hilal/blt0698e147660513c3",
+          "sumber": "Goal.com"
+        },
+        {
+          "judul": "Al Hilal boss Simone Inzaghi undergoes emergency surgery ahead of Al Nassr clash",
+          "url": "https://www.espn.co.uk/football/story/_/id/50887234/simone-inzaghi-al-hilal",
+          "sumber": "ESPN"
         }
       ]
     },
@@ -141,14 +163,14 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-26T22:00:00.000Z",
       "berita": [
         {
-          "judul": "Krisis Energi Berlanjut, Kantor dan Pusat Layanan di Iran Tutup Total Besok",
-          "url": "https://news.detik.com/internasional/d-8808349/krisis-energi-berlanjut-kantor-dan-pusat-layanan-di-iran-tutup-total-besok",
-          "sumber": "detikNews"
-        },
-        {
           "judul": "Menkeu AS Ejek Iran Hemat Listrik & BBM: Selamat Libur Nasional",
           "url": "https://www.cnnindonesia.com/internasional/20261223105330-134-1442168/menkeu-as-ejek-iran-hemat-listrik-bbm-selamat-libur-nasional",
           "sumber": "CNN Indonesia"
+        },
+        {
+          "judul": "Krisis Energi Berlanjut, Kantor dan Pusat Layanan di Iran Tutup Total Besok",
+          "url": "https://news.detik.com/internasional/d-8808349/krisis-energi-berlanjut-kantor-dan-pusat-layanan-di-iran-tutup-total-besok",
+          "sumber": "detikNews"
         },
         {
           "judul": "Iran Tutup Kantor Pemerintahan Nasional untuk Menghemat Energi",
@@ -180,28 +202,6 @@ window.BERITA_JATIM = {
       ]
     },
     {
-      "kata": "liverpool f.c.",
-      "volume": "100+",
-      "tanggal": "2026-12-26T18:20:00.000Z",
-      "berita": [
-        {
-          "judul": "Andoni Iraola explains Barcola, Gakpo and Van Dijk absences at Hull City",
-          "url": "https://www.liverpoolfc.com/news/andoni-iraola-explains-barcola-gakpo-and-van-dijk-absences-at-hull-city",
-          "sumber": "Liverpool FC"
-        },
-        {
-          "judul": "Hull 1-1 Liverpool: How the players rated",
-          "url": "https://www.bbc.com/sport/football/articles/cm7886yxy2qpo",
-          "sumber": "BBC"
-        },
-        {
-          "judul": "Liverpool’s Iraola left fuming as Egan earns Hull point with controversial goal",
-          "url": "https://www.theguardian.com/football/2026/dec/26/hull-liverpool-premier-league-match-report",
-          "sumber": "The Guardian"
-        }
-      ]
-    },
-    {
       "kata": "celtic",
       "volume": "100+",
       "tanggal": "2026-12-26T16:50:00.000Z",
@@ -217,9 +217,9 @@ window.BERITA_JATIM = {
           "sumber": "Hackney Gazette"
         },
         {
-          "judul": "Celtic give Rangers a massive Christmas present as talisman fluffs his record-matching lines",
-          "url": "https://www.scotsman.com/sport/football/celtic/latest-celtic-news/celtic-give-rangers-a-massive-christmas-present-as-talisman-fluffs-his-record-matching-lines-9527832",
-          "sumber": "The Scotsman"
+          "judul": "Celtic Must Give Colby Donovan A Starting Chance",
+          "url": "https://vitalfootball.co.uk/celtic-colby-donovan-first-goal-starting-chance/",
+          "sumber": "Vital Football"
         }
       ]
     }

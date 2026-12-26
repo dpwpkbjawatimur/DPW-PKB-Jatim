@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-26T23:27:34.380Z",
+  "diperbarui": "2026-12-26T23:58:07.381Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
@@ -2481,22 +2481,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQb09faE5MNzRybS1qUlh2V0JYWWk5eHlRMHlyUkNDLXNJbXNqLVhDWnVUdEJDRmR4WV8wMFJMcTlERlptbk5QX3JOQXhKWlBUdFo3aGstZmtvMEdpa2RyVUJIMEtGX0JxSDVSNFBsSVlBOGl5R1c0RER6enZlZ1BvMEI4ZFdlaDlpZ0cyTklHQUxXRFJCRloySjF5YU9ZYlFGUUhuN3BRekhib19WazQwcEotRlY0Z0lFV1Q4?oc=5",
       "tanggal": "2026-12-20T00:32:50.000Z",
       "sumber": "BeritaTKP.Com"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Portal JTV",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRUloUE1iOV82Q1gyMmU3aDc2b1Q5QWRLSmVvS3EtSU1JeFZ1R1RDb0xNZEZ2a2dUTjBwcnMwYUMxOWJlSURJelVLbGFhTFd2a2c2S0xWTHdVVS1UV2RIWnB2Z3lmcjBqNDNaVlBibTZvLTE1SFJxWVcwSHF6Z3F0MjZVR1owUmtSQjltNkZXQkJESkF3V2I0SklGODFrNl9tMDRmZg?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "Navantara Institute: Gus Halim Kaya Pengalaman, Kandidat Kuat Gubernur Jawa Timur",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPYm9rMFZJQTN1dUlKMmd5MU1SRHVXRnl1TVZhYkN0Y3pFNWFIVVVJcVQwMm9YRThKb3dpNEZqMWUwTlM3RGtwclhEc2g4SU9JNHNRN29nYVYtS3NUV3hpczdSTU5Kc1RPbWl0OTFScTNmMmhReEw4ZDRqSlFtWElRcmNwV1g5VDRGRlpYaEY1ZE1MN0JYWWNrbE91SWJ4VzE0Qi1qMWZYTQ?oc=5",
-      "tanggal": "2026-12-19T23:57:13.000Z",
-      "sumber": "rmoljatim.id"
     }
   ]
 };
