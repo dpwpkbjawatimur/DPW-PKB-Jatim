@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-26T09:29:07.926Z",
+  "diperbarui": "2026-12-26T10:06:39.384Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
@@ -2535,6 +2535,17 @@ window.BERITA = {
     },
     {
       "cakupan": "Luar Jatim",
+      "topik": "Legislasi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Ketua Fraksi PKB MPR RI: Persatuan Adalah Kekuatan Utama Membangun Bangsa",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPV1B2SF94c1pYMGJ0OEJrTm5kck14ZXVUTGJrX3hxekxxMmdjc05aclpjU3VTUi1RUVRuQmxlcElMVEY1NGZwQ2lNdDlyWG95a25fLTVwclBRdUxfNjhwWTUzQW1NMEZyTDVNQWZpWVd3aUtZTmhCMVdWaVRTTFRldFVsRUt2UzFmRVB3UjVlZjlnRFUzeFVqamtvYUVzNTMyeEZr?oc=5",
+      "tanggal": "2026-12-19T11:21:00.000Z",
+      "sumber": "Harian Bhirawa"
+    },
+    {
+      "cakupan": "Luar Jatim",
       "topik": "Organisasi",
       "ringkasan": "",
       "lain": [
@@ -2548,49 +2559,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNN05rMU5tMy1kTmd2dUVKdHNQcnh1SkVpTU8weFhFSnZ3ZEF6S2w3c1l6NUtEZGY4VGpMT2ZXUGRwYkR2Z2NaYU1CZGV0TkdQaGdWODZhT2czbDNrOGFpNHRUN3BLdXZMUnN1TWVrUERndkQzcmZXY1BzTy05bFc2c1htdDFja3dP?oc=5",
       "tanggal": "2026-12-19T11:04:34.000Z",
       "sumber": "PedomanRakyat.co.id"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Pemilu",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Enewsindonesia.com",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8xclg2TERoNDBHQW9aXzI0WDJxY1ZxSDljSXEtMGlyM3RpRWRsM0RFN3piSlp3VXlZQzRaWURLR3l3MVl4VzZvckt0Qk80bFQtZVFiYmxCZThNWmhSVWRZSTFNZUNkdw?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "DPC PKB Gowa Pasang Target Tujuh Kursi Legislatif di Pemilu Mendatang",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxON2lvWDVEUjQ2OXdOSzZMRjBHTG8tdXdrNXBhR3hqSTdubTRnQUVfbmppV2RZNGY1SWVsTWFabVp6WF9pSnE4TjhGNkUtSGo0cU9PXzBBbTB3Q1pNZGxPa3pzRW9SRGRvazZKaExFSmpvaHVSUmJxckJTR0dTQmZQZUNhMUp0RnJrSXp3QXUzUEpLbDdXMHhrTURYNi1PQ3prQ2VIcFQzVHMxS1prYnQ4dU9BRQ?oc=5",
-      "tanggal": "2026-12-19T09:49:05.000Z",
-      "sumber": "Simpul Rakyat"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Organisasi",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "PKB Gowa Bidik 7 Kursi Legislatif, Datariansyah Siapkan Kekuatan Kader Muda",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWEVrczM4eXdfM0Q2OUJEOXQ5eHJ2ZGVyZEw5Z09KOWRfM25XaFM2TFBiYzBfajZ5R0k5d3RLaEppaS1nZUg5enVfOHZxb2pKRVNmY2h4aXNUeW03Qjc5ZGxyd0p5LVkzZllNTkxsdGNpbC1zYll6ZUdPbURiaFNRa1RYSGFzdnh4OFZ4ak9vdTVUX3A1cmFZYWtOdG1TZzhQRVRR?oc=5",
-      "tanggal": "2026-12-19T09:43:28.000Z",
-      "sumber": "Koran Makassar"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Legislasi",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Harian Bhirawa",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPV1B2SF94c1pYMGJ0OEJrTm5kck14ZXVUTGJrX3hxekxxMmdjc05aclpjU3VTUi1RUVRuQmxlcElMVEY1NGZwQ2lNdDlyWG95a25fLTVwclBRdUxfNjhwWTUzQW1NMEZyTDVNQWZpWVd3aUtZTmhCMVdWaVRTTFRldFVsRUt2UzFmRVB3UjVlZjlnRFUzeFVqamtvYUVzNTMyeEZr?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "Ketua Fraksi PKB MPR Neng Eem: Persatuan Kunci Kekuatan Utama Membangun Bangsa",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPd1YzR0pfeHpzaUJWcVJCa3B1S1VZSGpRS3BhcXZNWE9wQV9IQjdaMDV6MjhqaXNodEpwbnlzd1dSaHlKejVjeWwwMlgyNDZMQmZibWZmazdwQU9CU1NKendVclVGaF9DR0R2ZnA3ajZwY2FhcmN1S3U0aFZEdm5yRGQ4bFdVa1l5MnZxYTV6b1RnV3E0MlZtakdQZ3pNX2VsaFAxanNMSWdKNFBs?oc=5",
-      "tanggal": "2026-12-19T09:40:28.000Z",
-      "sumber": "Suara Investor"
     }
   ]
 };
