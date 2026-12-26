@@ -1,8 +1,19 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-26T01:50:32.759Z",
+  "diperbarui": "2026-12-26T02:39:09.241Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Libur Nataru, Arzeti Bilbina Minta Layanan JKN di Luar Domisili dan UGD Tetap Optimal",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNclZLOENiWk0yQ2Jtc3EzZ3lSTk53M202b2JsamlfTWgwcjVaelhiVGxfcl9JdGo2T3dJdHl3b19NeEFRX3RDMVNHaTRUNU1zdm51UkU2ZUtsVmptVDRPRzhudnEtVVJ3bUcwQnhKYUFZY1dCZ2pjSGtyVG1aQ01aNHJNY2pLVWZqOFQ5Tl9lN05ndTU4T2JEazRqOHhmWEJUMmp6aVFvT2t5VERPRlQ0b1hWSkJUa2s0Y0RfT1ZfOA?oc=5",
+      "tanggal": "2026-12-26T02:06:15.000Z",
+      "sumber": "FPKB DPR RI"
+    },
     {
       "cakupan": "Jatim",
       "topik": "Ekonomi",
@@ -1360,6 +1371,10 @@ window.BERITA = {
         {
           "sumber": "RRI.co.id",
           "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMllzRWpoeC03d3ctNUdONm01YWpQU2dWZWJUcWF3YlpfZWFJcHE1WEh0WnpMa1dqUEs3VHpzWmJPS1VIMHlfQWhzdmVMelJxdS1IZFpSbFRJZzY1a2pDbkQ2a0o5M0k2MU13bkZIZDlrVTV6MWI0U010RjM2M2ZCT0I5bnJGOHNzVVpTQUxieHNXVmtHLWZldmh1WTZwRDRCM3VHVmp2V0lQTWZaVmcxYlZ2RQ?oc=5"
+        },
+        {
+          "sumber": "Sekilas Media -",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPekNBZXl1ZFNYajZrQWM4UDgxZ1lOMlFHYnVncnVVYVJvQ1ZOamg5Sjh1eG9BLXJ1bGdNbm1RVHFpaEdhZXcxLWs2R2RJSTlmZ2M2SE80QVNBemlid04zaUFEMW9kSjQ2V0EzQ0w5c1JRbnp6emdDRGo2WHNVQlpuZ2tkM0lWWjVZVEdfZjFOd2xQWTZTM0NGdXlqVnhOVVhOZXNUYXVQdVhjTWZ1ZXg5VA?oc=5"
         }
       ],
       "dpc": [
@@ -2597,17 +2612,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTm0yNjk3MUU0ejI1ZUc5LVA4TmtJc08wSnE2MGM5RG1HWE5MOWNYbkJTVDNDSDFZV0ZLdXItaEtXVDdmUkJRaTdxM0IxbTE3dFVmV1hXTVdRSVM5UUpscklyeGRzaFI4elMzSDdPSUZCMVNTQTRkZVN0eDQ0LTJrTVJLR0VzbUhyaElXNHdFWk5hV3pmdTJoVHp2MVdUc3BJdmc?oc=5",
       "tanggal": "2026-12-19T03:55:00.000Z",
       "sumber": "RM.ID"
-    },
-    {
-      "cakupan": "Nasional",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "PKB Nilai Usulan Pilpres Hanya Pilih Presiden Masuk Akal, tapi Perlu Amandemen",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOSjVKTWNOV0ZuYkFlamlGVTVod082eE13eE5RdUZudnhTdjVfNFpZMUNONFJvdllEeGtIU09hUENfY185SzExbXhSaE9LeWFuckhRR2EyY00ybERjd05RT3ZPR0RPY244SjlIajZiY0drNjE2c2c0Qmk5X1E5bjVHWVU4d2R3Y1duV0N3UFEyb1JGZ3J2QUtUOUVKZGR3dDFmLVFSUXAxeW1vOTU0T01aU2hYX1F2Sy1s0gG-AUFVX3lxTE9VYWlCOHhvU1R1cVVSTTd1b01LbVR0cC1fNV9MQmlqbGp2LWNKMUw4TC1Cbmk2Ynh3dUN5UzQ3NHpQS2lEQm9IZ3I0RnZnRHk4ZVI1ZzRrUU1KUmd5Z01oNnI0c2dMX21DT0RCYXBJdnZ6UGREV1dNc0JhREdUcXpISDJ0b2Z3cWJpcGx4ajUtS1kwZVU5Z0xxNWhtTnNWUUNRYjBSZ2pJUENlMFFlbkdvZkxkRjZ2MWRuNzJ6Qnc?oc=5",
-      "tanggal": "2026-12-19T01:59:42.000Z",
-      "sumber": "detikNews"
     }
   ]
 };

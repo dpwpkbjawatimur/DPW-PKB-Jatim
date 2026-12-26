@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita-jatim.mjs.
 window.BERITA_JATIM = {
-  "diperbarui": "2026-12-26T01:50:43.176Z",
+  "diperbarui": "2026-12-26T02:39:19.412Z",
   "metode": "Google News RSS + Google Trends (Jawa Timur) otomatis",
   "tren": [
     {
@@ -22,28 +22,6 @@ window.BERITA_JATIM = {
           "judul": "WATCH Nuggets vs Warriors Live Free Score Updates, Stats and NBA Play-by-Play (Christmas Night, Dec 25, 2026)",
           "url": "https://steady.page/en/c8febe4e-a63b-4317-b328-0791eafd3126/posts/1314546b-bc0f-4182-be7a-c38104422a94",
           "sumber": "Steady"
-        }
-      ]
-    },
-    {
-      "kata": "cuaca hari ini",
-      "volume": "500+",
-      "tanggal": "2026-12-25T21:40:00.000Z",
-      "berita": [
-        {
-          "judul": "Prakiraan Cuaca Depok Sabtu 26 Desember 2026: Sebagian Hujan Ringan Siang Ini",
-          "url": "https://depok.tribunnews.com/news/54275/prakiraan-cuaca-depok-sabtu-26-desember-2026-sebagian-hujan-ringan-siang-ini",
-          "sumber": "Tribunnewsdepok.com"
-        },
-        {
-          "judul": "Update Cuaca Besok Di Depok Kamis (24/11), Info BMKG: Hujan Guyur 11 Kecamatan",
-          "url": "https://rm.id/baca-berita/nasional/340578/update-cuaca-besok-di-depok-kamis-2411-info-bmkg-hujan-guyur-11-kecamatan",
-          "sumber": "RM.ID"
-        },
-        {
-          "judul": "Malam Natal di Depok Basah, BMKG Prediksi Hujan Ringan Kamis 24 Desember 2026",
-          "url": "https://depok.tribunnews.com/news/54245/malam-natal-di-depok-basah-bmkg-prediksi-hujan-ringan-kamis-24-desember-2026",
-          "sumber": "Tribunnewsdepok.com"
         }
       ]
     },
@@ -85,9 +63,9 @@ window.BERITA_JATIM = {
           "sumber": "ANTARA News Sulteng"
         },
         {
-          "judul": "Harga Emas Galeri 24, UBS, Antam & Antam Retro Hari Ini, Cek Daftarnya",
-          "url": "https://www.cnbcindonesia.com/research/20261226074621-128-797281/harga-emas-galeri-24-ubs-antam-antam-retro-hari-ini-cek-daftarnya",
-          "sumber": "CNBC Indonesia"
+          "judul": "Harga Emas Hari Ini di Pegadaian 26 Desember 2026: Galeri 24-UBS",
+          "url": "https://money.kompas.com/read/2026/12/26/081941026/harga-emas-hari-ini-di-pegadaian-26-desember-2026-galeri-24-ubs",
+          "sumber": "Kompas.com"
         }
       ]
     },
@@ -107,9 +85,31 @@ window.BERITA_JATIM = {
           "sumber": "Peradaban.id"
         },
         {
-          "judul": "Cokelat SilverQueen Almond turun Rp11.500 dari Rp17.900 di Alfamart",
-          "url": "https://medan.tribunnews.com/tribun-medan-wiki/1825343/cokelat-silverqueen-almond-turun-rp11500-dari-rp17900-di-alfamart",
+          "judul": "Cokelat SilverQueen Almond turun Rp11.500 dari Rp17.900 di Alfamart - Halaman 2",
+          "url": "https://medan.tribunnews.com/tribun-medan-wiki/1825343/cokelat-silverqueen-almond-turun-rp11500-dari-rp17900-di-alfamart?page=2",
           "sumber": "Tribun-medan.com"
+        }
+      ]
+    },
+    {
+      "kata": "shio",
+      "volume": "100+",
+      "tanggal": "2026-12-25T23:50:00.000Z",
+      "berita": [
+        {
+          "judul": "3 Shio yang Diprediksi Beruntung pada 24 Desember 2026, Kamu Termasuk?",
+          "url": "https://lifestyle.kompas.com/read/2026/12/24/103000620/3-shio-yang-diprediksi-beruntung-pada-24-desember-2026-kamu-termasuk-",
+          "sumber": "Kompas.com"
+        },
+        {
+          "judul": "Ramalan 12 Shio 26 Desember 2026, Cek Peruntungan Hari Ini",
+          "url": "https://www.detik.com/jatim/berita/d-8814046/ramalan-12-shio-26-desember-2026-cek-peruntungan-hari-ini",
+          "sumber": "detikcom"
+        },
+        {
+          "judul": "Ramalan 12 Shio Kamis 24 Desember 2026: Naga Makin Beruntung, Harimau dan Babi Dihantui Tantangan",
+          "url": "https://www.viva.co.id/gaya-hidup/showbiz/1952677-ramalan-12-shio-kamis-24-desember-2026-naga-makin-beruntung-harimau-dan-babi-dihantui-tantangan",
+          "sumber": "VIVA.co.id"
         }
       ]
     },
@@ -119,11 +119,6 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-25T23:30:00.000Z",
       "berita": [
         {
-          "judul": "Mulai 1 Januari 2027, Marinir Tak Lagi Pakai Pakaian Dinas Motif Malvinas",
-          "url": "https://nasional.kompas.com/read/2026/12/25/15173811/mulai-1-januari-2027-marinir-tak-lagi-pakai-pakaian-dinas-motif-malvinas",
-          "sumber": "Kompas.com"
-        },
-        {
           "judul": "Korps Marinir Ganti Seragam, Terima 18 Tank Amfibi, dan Berduka di Filipina",
           "url": "https://www.inforiau.co/korps-marinir-ganti-seragam-terima-18-tank-amfibi-dan-berduka-di-filipina-41575",
           "sumber": "Inforiau"
@@ -132,6 +127,11 @@ window.BERITA_JATIM = {
           "judul": "PDL Malvinas Pensiun di Tubuh Marinir Mulai 2027, Ini Alasan Penggantiannya",
           "url": "https://indonesiadefense.com/pdl-malvinas-pensiun-di-tubuh-marinir-mulai-2027-ini-alasan-penggantiannya",
           "sumber": "Indonesia Defense"
+        },
+        {
+          "judul": "Marinir Ganti PDL Malvinas dengan PDL Prima pada 2027",
+          "url": "https://beritajejaring.co.id/marinir-ganti-pdl-malvinas-prima",
+          "sumber": "BeritaJejaring.co.id"
         }
       ]
     },
@@ -190,14 +190,14 @@ window.BERITA_JATIM = {
           "sumber": "beIN SPORTS"
         },
         {
-          "judul": "La joya más cara de River se quejó en Italia y Di Carlo está atento",
-          "url": "https://elintransigente.com/2026/12/24/real-madrid-joya-mas-cara-river-quejo-italia-di-carlo-esta-atento/",
-          "sumber": "El Intransigente"
-        },
-        {
           "judul": "Franco mastantuano en conflicto con Fiorentina por la falta de continuidad",
           "url": "https://www.noticiasdebariloche.com.ar/franco-mastantuano-en-conflicto-con-fiorentina-por-la-falta-de-continuidad/",
           "sumber": "Noticias de Bariloche"
+        },
+        {
+          "judul": "Real Madrid analiza cortar la cesión de Mastantuono y River tiene una postura: “Alternativa”",
+          "url": "https://soydelmillo.com/mercado-de-pases/2026/12/25/real-madrid-cortar-cesion-mastantuono-river/",
+          "sumber": "Soy del Millo"
         }
       ]
     },
@@ -2296,6 +2296,32 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
+      "topik": "Bencana & cuaca",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "Antara News jatim",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNeGZUSVdJaXlFQlJ6R0s3b0JPcm1BbmhVWFFscG1hYTd0eldaVW9OQTFlaVFSR3l1NDdmUDR3M1RZVGxGVWd4QkNpbEhZVVdLVFBKNjFkSllESFdHSW9zLVVIdy1raE1pd1hnRU9tYU5vcHl5M1JHcFhaeElhb3BPYm5FSkYtVkJYckVaSVlEZGthNmdIOVI1ZmtVQ254eGhrOWxkZkczXzJQekZNYkpv0gG0AUFVX3lxTFBNOHV1NDRWclZfWWF6WkFKT1pEWV9vb2RMYktBR05nNWRXbnlLdHhlTUNBZVlKMjAySUc0X1dYZjVSZnctSzYxRXFEZVJ0SDJWVFVNSU5ETkpJTkItdVVyWDBFcnhfcldfQXJPVHNMa1NvU0E2ampqUlZ3TnJRYVlCeFFERzBydE5EOGpIUjZFU19TVlB2SkM0VGljb0xzV0h2a2VKMDltdElhTXhsdzRlZC1QTg?oc=5"
+        },
+        {
+          "sumber": "SURYAKABAR.com",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNalBTbTNncnBDbEtIUENaQnR5ZFNXWjFYVFRsMkFRN2NvMS1HMDVjZllsYTV4STFFLXBjM004aUhzLTNSajI5R0pKdC1ZaDNoLVVVN3RQZmhCdnNaaW9jM3plQktwbi1fWEQxS25iblZORHVrRDhTSnZUc1JyWG1fc3V5bkZfbnUyUVZpaWU4Zl9KaVdvOHR2Tk9KM09maXowVkIxeGV3c2RibFFybU91OUN0UjQwUDBud3FmUGl1bnJkNi1Gdnc?oc=5"
+        },
+        {
+          "sumber": "realita.co",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTktTeDdob25xVlpRRTNJZGo1SGItUDFaS21LYW9JLVlGMDdldTEyWTI3NkRBcVZVRDE1cVVHYkZtSHNkNVlkNWgyYWRTckJnblRwMkVMMkhpYTVDVXZ4LXNZZURKV1pGVHNKeDhPM1VBN0VpbnJzUkphcWdpUTVyM2dYdHdzU1AyQmY3VFRva9IBlAFBVV95cUxQMThPZXVnM0JNVzFWTVlSbnQ5RjFqRWRwYTNfSGNyS0V6QTB5S2NlLTVHbmN0SHZsRmE1QTl1bmdmeDQxREpCT2djaUtIZUxCMkdITGNaWi15WDlRcnZrWC1KZ0hMUXpwSVJ5WGgzMnhiOFlhMzY0QUkxLTZYVjZVYk5BdThidHg0Wm5nYXNoOGZUZE50?oc=5"
+        }
+      ],
+      "dpc": [
+        "sda"
+      ],
+      "judul": "Subandi Temukan Bantaran Sungai Rusak saat Tinjau Banjir Sidoarjo, Pemkab Siapkan Penanganan",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPQXo2RkU1ckR3cXNZZ2lQR2RLR2I2alEtNkw3WWlpYjQwd0dkajJWNDVDMVJ4QXk0T3Bkc0hOSWxnbFBFS0FrLTVrZ3NpZDRzbXFUQlVHM05HQjJ0bXYzX2llaHB2SEhlNUVyRW02RGtaRHBNanBoc3FCN25uYUY5M01EUGtSTDlLdzJ6UFI3VGJJc05vd3V5dUdfb2g0djFXM0ZSU3ZRamRHMTk2SUtxRldNYURjMzlpcVducmN6SlFuV2U2Mk1OM0tRVzl3T0ZlTWhkdg?oc=5",
+      "tanggal": "2026-12-21T07:15:05.000Z",
+      "sumber": "Suara Surabaya",
+      "hot": false
+    },
+    {
       "topik": "Umum",
       "ringkasan": "",
       "lain": [
@@ -2552,32 +2578,6 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
-      "topik": "Hukum & kriminal",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Portal Banyuwangi",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQYUFZTnVIWjhWcTIxVTl3Q3FOMnRkZ213LXlVNTB3cjRCcklwUGpPVGFCTGw1VEVHREtQeEp5OW5wbTJONi11bXc1REhwZzNQNlRmNVhKdTRrekFqZ0c1WUNxaDdWVHNNU0gyVlhaeUpxQTdwdUhZYzJiLUl3MGdoLWdDSU1iemxpRGQ1RGhCLTd6MmNpM0REc2RUQVpLYk9nQlR4TEdhX29aamVsOElfczVRbG1BREdEQlhXczlKWWVmN21DVEdiNg?oc=5"
-        },
-        {
-          "sumber": "Kompas.com",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQaXc0RzluTGp1UllOSzNIbzNhQ3JqeFZqNVB3LUpfRVl4c3ZKLVZLRUJhSHl3VTFBQ0Mxa2Z4R3BkN0J0dGtpWmN2alJIeWJZY0MxcS10RDROVDZMMUhoUTY5TzZGZlJWd2VHR0RPZUpVWUtGUmlId3BQNmItcXlSY0pKVE9mOG1zRmJ5cjBXVWphU2p6NGJHZXBJcUtLa3p1S0Vjd3pqTWd5bEhCTV9EXzNxaV83ajVQZ1dpMkdIZ2o5TmFOYzZCWUJhSHkxa3oxU2c?oc=5"
-        },
-        {
-          "sumber": "republika.co.id",
-          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPbjlnWHFhczRCUEhfc1pneFM1Uzc4NHQxNVhNX3RqY2cxd09LRGJJMnFOUTdDZXZKVXV2akl2eGZKX3gxRzdTSUZJYm9DVURYU0Q1QkRybl92WHpMZ3ZPQVJBNzJrTGNtOHdrNVlic1ZmSklYOTFVV09iYmFiNW9YN3VtWkQtTnlORjc2ek5naGVIZ2pKQTh5THVkcXNPcDZ2YXgzRzI3Z19iRVJfekttYW16eThwY1pFWDlHaFRpVms3Mm94bzR5SlhWWk8wbTNqWGQ3MU9GRGYydw?oc=5"
-        }
-      ],
-      "dpc": [
-        "bwi"
-      ],
-      "judul": "Akhir Tragis Siswa Sekolah Rakyat Banyuwangi Tewas Tenggelam Saat Kabur",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOSzFsNlpzQTZvMHl0VDdfLTdtZXQtWkNzbzlxQTJWZGllS0hDXzZDUUtfMTd4eUo4ZlBOTTdfVVNwMTFBMHRzRTBuVGVRaFoyMFBNS3BQVnFsN25zd3JBUW04WjIxNHFvLTlaODdEbU0yYjAyUDhyaXZzdGpkWUYxejBtOEp6VFVRdGhHNGxqdGlHc0xlLU5MNmxfcmRaTlBROVM3U2FWQ2E0Ql83aG5xVjg1TGRYS0XSAbwBQVVfeXFMTllDeUxwX0ZlZTVQSjhiRkotOWZJYjZDaG1nbDJuMExqV2M1X2hUUE1TaFpuYVRORk8yRXlWOXozZjRaMU1ZaGhJSGtMeXBqT0FJSDJUY19nYkhxM1RRMVAwTS1Oc0NTZ3hwNG5zQVQ3UURCVmFQNV9nQzF6Y0t2V1ZjMmk3T1BadjYxRllDMHZSSDJjWTNxVV9Sc0h3VDRPTTBqbU9TeTR3R2NqOVpGUURRdzhVMUFJR1d1Wnk?oc=5",
-      "tanggal": "2026-12-19T02:00:13.000Z",
-      "sumber": "detikcom",
-      "hot": false
-    },
-    {
       "topik": "Umum",
       "ringkasan": "",
       "lain": [
@@ -2618,6 +2618,50 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOYm8tY3hMc0FuSURlOGR2NGdCb1VuTXRPVWt0QWJ1dDIzSU9RQ2pyTHl3YzVRTExmeGc5XzlINWpmc3ZfRGlWQjdhbFdYcjZSN0J2ZXJNb3A0alJ5SmlJVEFoWVBocl9OeGFJcE9LQlNpTFV6cHJ1eHJveWlFTloyV2tUb2lKdWI4S2YycFZ5WmtYeUZDSlA2LUl4WWZTYlg3dnBTazliemY5eGtU0gGyAUFVX3lxTE1tWjRsX2xWNmUxM3QzNUx2VUxRV2pYTXphVkRlWjB3Y0lVX2h3UVJYX0RCWUkyY0hmdS1yN0tEXzlFQnlMb1VvQ1NmN0NsUnVoRm9wVGl5ODYwbHBhVzNfckFPMzliNW54NGFOZWJYMk5XaUhyME8waVpDZGNkZ2plT3NmTzMtSVFCZ3dhd2RRZGM1eTNwX2JQaWhVT3hTcGVMM0dkZk5JT3JwbmpnZ01NRmc?oc=5",
       "tanggal": "2026-12-25T14:52:18.000Z",
       "sumber": "detikNews",
+      "hot": false
+    },
+    {
+      "topik": "Hukum & kriminal",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "detikcom",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNUV9zek5YQWFOdzUxampZRllkOUhyNnRpWWNJQ3VITjN0VjAwdU1hSFcxWmpEQlhuS0UzeV9yR1dLZklsXzZSUG5kQUN3V3JOLW9kZVFIY3AtMzNXNlRqSzB0SVR2LW1JMUpQbUN0VHh5MmM2eEYzeFFNTDQ2YmJnZzM4WTdaaUZKbWhITE5kdkJUbVRLdXRIaVRPbnhyQU1FM2UyTEZ5LWZWT1RvYWxwZld5eDk0QdIBuwFBVV95cUxNMVhsMHkwWjY4YVFlSGdrRVpFS0V3X0FrWm9jTlJSMXlzbGQyclZKV1RMSDROQ1I0Q0J3NUxpbUJfcUtQdUZ6Y0t1aGc1dTZxaXdVaHJrU19aaGg4eGtVeUVuVnpLaTdJQzNINURSMDBXVlM1OUFXTHFQNWNwemgyRTVnV0I1SGhiYV84RTNvN1cwQlhmYlg4dVY3a3hfX0F5Q2NySkxvaWtvdVVyNWNrYWIwbXlMXy1XQnlZ?oc=5"
+        },
+        {
+          "sumber": "CNN Indonesia",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQNk9abjhyZ0toYXpvdGtRT3NIa3V5cGM2WklodmpjMXUxakpVZnA0bGFsNmxNakplRVRLcklOdEpFZ1J6WVN4bVJqLTNiOThybzJ0QmlHN3k5TUxKaWlDY2VBT1JwSVhxMWxTRHNuVTJMa2hrcFF5bHkwN3pKS1FQTDY3RUVfNmFhc25pMExhOWZZcVUxZGFVcVNtdGtFX0wzTURtR191S3pUeFdIYWZJNFVEa2VmbHZQeHR0VjZKVVA3QXPSAcgBQVVfeXFMT3kzYVpKYXBUd1lVVlNjWjhfMVJtbFJBaFQxUkFnMU9BSzc1dFh3Tmlud0hMdWMzTFhab2pvTkRYMjVDWER6dFJ4WHZFUjN3X2NRM2JmRlZrZXN3R0VXYUV4eUF1VzVEYUZoZEY5NVF3V19fOUdmQkRpRl8yTkdGNUtYZ0NhU2RXTU84NHdpa2prVzl6d2hzWTk5d3RyM1NXUDBTWU1pNXhHMmx2VVZwX3JIZVhRQlRueFlwLWctYjg1ZjJ1SUEyOGc?oc=5"
+        }
+      ],
+      "dpc": [
+        "bwi"
+      ],
+      "judul": "Siswa Tewas Tenggelam, 13 Pendidik Sekolah Rakyat Banyuwangi Diberhentikan",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQaXc0RzluTGp1UllOSzNIbzNhQ3JqeFZqNVB3LUpfRVl4c3ZKLVZLRUJhSHl3VTFBQ0Mxa2Z4R3BkN0J0dGtpWmN2alJIeWJZY0MxcS10RDROVDZMMUhoUTY5TzZGZlJWd2VHR0RPZUpVWUtGUmlId3BQNmItcXlSY0pKVE9mOG1zRmJ5cjBXVWphU2p6NGJHZXBJcUtLa3p1S0Vjd3pqTWd5bEhCTV9EXzNxaV83ajVQZ1dpMkdIZ2o5TmFOYzZCWUJhSHkxa3oxU2c?oc=5",
+      "tanggal": "2026-12-25T14:01:00.000Z",
+      "sumber": "Kompas.com",
+      "hot": false
+    },
+    {
+      "topik": "Pendidikan & kesehatan",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "Penasultra",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPeldzLWVWdWlLZjBPMVZRZ3JTWnNqV1R3UkE4dzRjdVBwZFlPWHNMM2IzVUVnMl9fTUY1YUVWYnRhU1ktWGxSdHVqMjZXNUg2T0hHalZJUW44NFp5ZmZVNktZeUJRYWhieF9nVzA5X29veTBiUTMycmxKaEJvdHVNSQ?oc=5"
+        },
+        {
+          "sumber": "Portal Banyuwangi",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQYUFZTnVIWjhWcTIxVTl3Q3FOMnRkZ213LXlVNTB3cjRCcklwUGpPVGFCTGw1VEVHREtQeEp5OW5wbTJONi11bXc1REhwZzNQNlRmNVhKdTRrekFqZ0c1WUNxaDdWVHNNU0gyVlhaeUpxQTdwdUhZYzJiLUl3MGdoLWdDSU1iemxpRGQ1RGhCLTd6MmNpM0REc2RUQVpLYk9nQlR4TEdhX29aamVsOElfczVRbG1BREdEQlhXczlKWWVmN21DVEdiNg?oc=5"
+        }
+      ],
+      "dpc": [
+        "bwi"
+      ],
+      "judul": "Mensos Perkuat Pengawasan Sekolah Rakyat Banyuwangi",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOa3pCVmFSblFTZlhpczNtS180M3RmZl84OHo2dUQ3VWZEdW56NVM3ampyUURia0RpY2JUNjFGbkxTX09HWFRCZHdKd011akRkTldsQUI4VWZrZDZxWTBWMVNsNmtmWkFtYVFPbXZYTTI5Rk1ORXFXR1FYUnk1U2o1SU8xWUxhM083SE1CY1FyTHkzemNoT2JNd2JqUlpPQQ?oc=5",
+      "tanggal": "2026-12-25T11:00:09.000Z",
+      "sumber": "Bisnis.com - Foto",
       "hot": false
     },
     {
@@ -3533,28 +3577,6 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
-      "topik": "Bencana & cuaca",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Antara News jatim",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNeGZUSVdJaXlFQlJ6R0s3b0JPcm1BbmhVWFFscG1hYTd0eldaVW9OQTFlaVFSR3l1NDdmUDR3M1RZVGxGVWd4QkNpbEhZVVdLVFBKNjFkSllESFdHSW9zLVVIdy1raE1pd1hnRU9tYU5vcHl5M1JHcFhaeElhb3BPYm5FSkYtVkJYckVaSVlEZGthNmdIOVI1ZmtVQ254eGhrOWxkZkczXzJQekZNYkpv0gG0AUFVX3lxTFBNOHV1NDRWclZfWWF6WkFKT1pEWV9vb2RMYktBR05nNWRXbnlLdHhlTUNBZVlKMjAySUc0X1dYZjVSZnctSzYxRXFEZVJ0SDJWVFVNSU5ETkpJTkItdVVyWDBFcnhfcldfQXJPVHNMa1NvU0E2ampqUlZ3TnJRYVlCeFFERzBydE5EOGpIUjZFU19TVlB2SkM0VGljb0xzV0h2a2VKMDltdElhTXhsdzRlZC1QTg?oc=5"
-        },
-        {
-          "sumber": "SURYAKABAR.com",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNalBTbTNncnBDbEtIUENaQnR5ZFNXWjFYVFRsMkFRN2NvMS1HMDVjZllsYTV4STFFLXBjM004aUhzLTNSajI5R0pKdC1ZaDNoLVVVN3RQZmhCdnNaaW9jM3plQktwbi1fWEQxS25iblZORHVrRDhTSnZUc1JyWG1fc3V5bkZfbnUyUVZpaWU4Zl9KaVdvOHR2Tk9KM09maXowVkIxeGV3c2RibFFybU91OUN0UjQwUDBud3FmUGl1bnJkNi1Gdnc?oc=5"
-        }
-      ],
-      "dpc": [
-        "sda"
-      ],
-      "judul": "Subandi Temukan Bantaran Sungai Rusak saat Tinjau Banjir Sidoarjo, Pemkab Siapkan Penanganan",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPQXo2RkU1ckR3cXNZZ2lQR2RLR2I2alEtNkw3WWlpYjQwd0dkajJWNDVDMVJ4QXk0T3Bkc0hOSWxnbFBFS0FrLTVrZ3NpZDRzbXFUQlVHM05HQjJ0bXYzX2llaHB2SEhlNUVyRW02RGtaRHBNanBoc3FCN25uYUY5M01EUGtSTDlLdzJ6UFI3VGJJc05vd3V5dUdfb2g0djFXM0ZSU3ZRamRHMTk2SUtxRldNYURjMzlpcVducmN6SlFuV2U2Mk1OM0tRVzl3T0ZlTWhkdg?oc=5",
-      "tanggal": "2026-12-21T07:15:05.000Z",
-      "sumber": "Suara Surabaya",
-      "hot": false
-    },
-    {
       "topik": "Transportasi & infrastruktur",
       "ringkasan": "",
       "lain": [
@@ -3952,24 +3974,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaGUxSzlqMTBEcTliU1dDQXJNODR6Z1Fwd19rOWU2RmloV0NfMll2dm5la18tZ01CMVpMbW5yUVJHbTQ5RU1oem1wUUdBa2VDaTkzSEhCYlZydFg5aVBlSzMybXZlb0VLd2dPWW1LWlFqYU5LN1NtcWhtYUVJX3l1akJNVG1hZGJud0JfaUd4Uk9lRkNfQVkybjZHYkJhQ1I1ZmdzNDlUWjZGTGNJV193?oc=5",
       "tanggal": "2026-12-25T11:06:28.000Z",
       "sumber": "ANTARA News",
-      "hot": false
-    },
-    {
-      "topik": "Pendidikan & kesehatan",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Penasultra",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPeldzLWVWdWlLZjBPMVZRZ3JTWnNqV1R3UkE4dzRjdVBwZFlPWHNMM2IzVUVnMl9fTUY1YUVWYnRhU1ktWGxSdHVqMjZXNUg2T0hHalZJUW44NFp5ZmZVNktZeUJRYWhieF9nVzA5X29veTBiUTMycmxKaEJvdHVNSQ?oc=5"
-        }
-      ],
-      "dpc": [
-        "bwi"
-      ],
-      "judul": "Mensos Perkuat Pengawasan Sekolah Rakyat Banyuwangi",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOa3pCVmFSblFTZlhpczNtS180M3RmZl84OHo2dUQ3VWZEdW56NVM3ampyUURia0RpY2JUNjFGbkxTX09HWFRCZHdKd011akRkTldsQUI4VWZrZDZxWTBWMVNsNmtmWkFtYVFPbXZYTTI5Rk1ORXFXR1FYUnk1U2o1SU8xWUxhM083SE1CY1FyTHkzemNoT2JNd2JqUlpPQQ?oc=5",
-      "tanggal": "2026-12-25T11:00:09.000Z",
-      "sumber": "Bisnis.com - Foto",
       "hot": false
     },
     {
