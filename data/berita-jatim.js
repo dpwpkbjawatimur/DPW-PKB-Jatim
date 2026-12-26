@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita-jatim.mjs.
 window.BERITA_JATIM = {
-  "diperbarui": "2026-12-26T21:31:46.271Z",
+  "diperbarui": "2026-12-26T22:25:52.978Z",
   "metode": "Google News RSS + Google Trends (Jawa Timur) otomatis",
   "tren": [
     {
@@ -9,19 +9,19 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-26T19:20:00.000Z",
       "berita": [
         {
-          "judul": "Newcastle United vs Manchester City: Premier League preview, team news, stats & head-to-head",
+          "judul": "Newcastle 1-2 Man City: City win despite another Gianluigi Donnarumma error",
           "url": "https://www.bbc.com/sport/football/live/cm200679g4e5t",
           "sumber": "BBC"
+        },
+        {
+          "judul": "Newcastle United v Manchester City: Premier League – live",
+          "url": "https://www.theguardian.com/football/live/2026/dec/26/newcastle-united-v-manchester-city-premier-league-live",
+          "sumber": "The Guardian"
         },
         {
           "judul": "Latest. Matthias Jaissle's team news update: 'Big question mark' over Burn ahead of Boxing Day City visit",
           "url": "https://www.newcastleunited.com/en/news/matthias-jaissles-team-news-update-big-question-mark-over-burn-ahead-of-boxing-day-city-visit",
           "sumber": "Newcastle United"
-        },
-        {
-          "judul": "LIVE BLOG: Newcastle vs Manchester City | Premier League",
-          "url": "https://www.beinsports.com/en-us/soccer/premier-league/articles/live-blog-newcastle-vs-manchester-city-premier-league-2026-12-26",
-          "sumber": "beIN SPORTS"
         }
       ]
     },
@@ -53,97 +53,91 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-26T20:40:00.000Z",
       "berita": [
         {
-          "judul": "Premier League LIVE: Fulham vs Brighton, Tottenham vs Bournemouth, Everton vs Sunderland and Ipswich vs Brentford",
-          "url": "https://www.bbc.com/sport/football/live/cw33gzx0yv51t",
-          "sumber": "BBC"
-        },
-        {
           "judul": "Andoni Iraola explains Barcola, Gakpo and Van Dijk absences at Hull City",
           "url": "https://www.liverpoolfc.com/news/andoni-iraola-explains-barcola-gakpo-and-van-dijk-absences-at-hull-city",
           "sumber": "Liverpool FC"
         },
         {
-          "judul": "Hull City 1-1 Liverpool: Tigers extend unbeaten home run following controversial equaliser",
-          "url": "https://www.skysports.com/football/news/13626791/hull-city-x-x-liverpool",
-          "sumber": "Sky Sports"
-        }
-      ]
-    },
-    {
-      "kata": "ipswich vs brentford",
-      "volume": "1000+",
-      "tanggal": "2026-12-26T14:50:00.000Z",
-      "berita": [
-        {
-          "judul": "Ipswich Town 0-0 Brentford: Managerless hosts earn goalless draw to halt losing run",
-          "url": "https://www.bbc.com/sport/football/live/c62kkdjw0232t",
+          "judul": "Hull 1-1 Liverpool: How the players rated",
+          "url": "https://www.bbc.com/sport/football/articles/cm7886yxy2qpo",
           "sumber": "BBC"
         },
         {
-          "judul": "Managerless Ipswich digs in to earn vital point",
-          "url": "https://www.beinsports.com/en-nz/football/premier-league/articles/managerless-ipswich-digs-in-to-earn-vital-point-2026-12-26",
-          "sumber": "beIN SPORTS"
-        },
-        {
-          "judul": "How to watch Premier League Live Stream, TV Channel and Time for a EPL game on December 26, 2026",
-          "url": "https://steady.page/en/cca51888-8567-46a5-ada6-103c5a481ef4/posts/d8b4b64b-7ce2-4d53-8c7b-00c75185348a",
-          "sumber": "Steady"
+          "judul": "Liverpool left fuming as John Egan earns Hull point with controversial equaliser",
+          "url": "https://www.theguardian.com/football/2026/dec/26/hull-liverpool-premier-league-match-report",
+          "sumber": "The Guardian"
         }
       ]
     },
     {
       "kata": "jadwal salat",
-      "volume": "200+",
+      "volume": "500+",
       "tanggal": "2026-12-26T20:40:00.000Z",
       "berita": [
-        {
-          "judul": "Jadwal Salat Hari Ini 26 Desember 2026 untuk Pulau Dewata",
-          "url": "https://www.detik.com/bali/berita/d-8813539/jadwal-salat-hari-ini-26-desember-2026-untuk-pulau-dewata",
-          "sumber": "detikcom"
-        },
-        {
-          "judul": "JADWAL SALAT UNTUK DENPASAR DAN SEKITARNYA JUMAT (25/12/2026)",
-          "url": "https://radarbali.jawapos.com/bali/2612250002/jadwal-salat-untuk-denpasar-dan-sekitarnya-jumat-25122026",
-          "sumber": "Radar Bali"
-        },
         {
           "judul": "Jadwal Sholat dan Imsakiyah untuk Daerah Jakarta, Minggu 27 Desember 2026",
           "url": "https://wow.tribunnews.com/news/422735/jadwal-sholat-dan-imsakiyah-untuk-daerah-jakarta-minggu-27-desember-2026",
           "sumber": "TribunWow.com"
+        },
+        {
+          "judul": "Subuh Hari Ini Jam Berapa? Cek Jadwal di 7 Kota dan Batas Waktu Sholat",
+          "url": "https://aktualita.co/religi/subuh-hari-ini-27-desember-2026",
+          "sumber": "Aktualita.co"
+        },
+        {
+          "judul": "Jakarta Tetapkan Jadwal Salat dan Imsak 25 Desember 2026",
+          "url": "https://peradaban.id/jadwal-salat-jakarta-desember-2026",
+          "sumber": "Peradaban.id"
         }
       ]
     },
     {
-      "kata": "spurs vs bournemouth",
+      "kata": "klasemen newcastle vs man city",
       "volume": "200+",
-      "tanggal": "2026-12-26T15:10:00.000Z",
+      "tanggal": "2026-12-26T22:10:00.000Z",
       "berita": [
         {
-          "judul": "Spurs 1-0 Bournemouth: James Maddison hits winner as Tottenham see off Cherries in Premier League clash",
-          "url": "https://www.skysports.com/football/news/13626800/spurs-1-0-bournemouth-james-maddison-hits-winner-as-tottenham-see-off-cherries-in-premier-league-clash",
-          "sumber": "Sky Sports"
+          "judul": "Man City Menyambut Periode Sulit: Lebih Sering Tandang Sebulan ke Depan",
+          "url": "https://sport.detik.com/sepakbola/liga-inggris/d-8814511/man-city-menyambut-periode-sulit-lebih-sering-tandang-sebulan-ke-depan",
+          "sumber": "detikSport"
         },
         {
-          "judul": "Tottenham vs Bournemouth: The tactics board - Roberto De Zerbi baiting the press as James Maddison finds the pockets",
-          "url": "https://www.goal.com/en-sa/news/tottenham-vs-bournemouth-tactics-board-roberto-de-zerbi-james-maddison/blt5637a2fecb5f5e01",
-          "sumber": "Goal.com"
+          "judul": "Jadwal Liga Inggris Nanti Malam: Boxing Day Hull vs Liverpool dan Newcastle vs Man City",
+          "url": "https://www.medcom.id/olahraga/liga-inggris/ybDyxYmk-jadwal-liga-inggris-nanti-malam-boxing-day-hull-vs-liverpool-dan-newcastle-vs-man-city",
+          "sumber": "Medcom.id"
         },
         {
-          "judul": "Team news | Luca available, latest on Tosin and Savio",
-          "url": "https://www.tottenhamhotspur.com/news/1272068/team-news-luca-available-latest-on-tosin-and-savio",
-          "sumber": "Tottenham Hotspur"
+          "judul": "Sambangi Markas Newcastle, Maresca Menuntut Man City Terus Berkembang",
+          "url": "https://www.beritasatu.com/sport/3051540/sambangi-markas-newcastle-maresca-menuntut-man-city-terus-berkembang",
+          "sumber": "BeritaSatu.com"
         }
       ]
     },
     {
-      "kata": "subuh hari ini",
-      "volume": "100+",
-      "tanggal": "2026-12-26T20:40:00.000Z",
-      "berita": []
+      "kata": "krisis",
+      "volume": "200+",
+      "tanggal": "2026-12-26T22:00:00.000Z",
+      "berita": [
+        {
+          "judul": "Siap-Siap Dihantam Krisis, Warga Ramai-Ramai Borong Komputer",
+          "url": "https://www.cnbcindonesia.com/tech/20261223150904-37-796824/siap-siap-dihantam-krisis-warga-ramai-ramai-borong-komputer",
+          "sumber": "CNBC Indonesia"
+        },
+        {
+          "judul": "Kabar Baik Buat Perakit PC! Harga RAM & SSD Diprediksi Mulai \"Mendingan\" di Akhir 2027",
+          "url": "https://winpoin.com/kabar-baik-buat-perakit-pc-harga-ram-ssd-diprediksi-mulai-mendingan-di-akhir-2027/",
+          "sumber": "WinPoin"
+        },
+        {
+          "judul": "Harga Laptop 2026 Naik Imbas Krisis Memori AI, Beban Pelajar dan Pekerja Meningkat",
+          "url": "https://journalarta.com/news/2026/12/25/harga-laptop-2026-naik-imbas-krisis-memori-ai-beban-pelajar-dan-pekerja-meningkat/",
+          "sumber": "JournalArta"
+        }
+      ]
     },
     {
       "kata": "konser bts jakarta",
-      "volume": "100+",
+      "volume": "200+",
       "tanggal": "2026-12-26T17:20:00.000Z",
       "berita": [
         {
@@ -164,6 +158,28 @@ window.BERITA_JATIM = {
       ]
     },
     {
+      "kata": "klasemen everton vs sunderland",
+      "volume": "100+",
+      "tanggal": "2026-12-26T19:30:00.000Z",
+      "berita": [
+        {
+          "judul": "Peta Persaingan Liga Primer Inggris Berubah: Sunderland Kejar Everton, Tottenham Hentikan Tren Buruk",
+          "url": "https://www.goal.com/id/berita/peta-persaingan-liga-primer-inggris-berubah-sunderland-kejar-everton-tottenham-hentikan-tren-buruk/blt6322af002f30e788",
+          "sumber": "Goal.com"
+        },
+        {
+          "judul": "10 Pertemuan Everton dan Sunderland pada Boxing Day sebelum 2026",
+          "url": "https://www.idntimes.com/sport/soccer/pertemuan-everton-dan-sunderland-pada-boxing-day-sebelum-2026-c1c2-01-pzv4c-f15v4j",
+          "sumber": "IDN Times"
+        },
+        {
+          "judul": "Pratinjau dan Analisis Everton vs Sunderland: The Toffees Andalkan Catatan Kandang, Tamu Pincang",
+          "url": "https://radarjogja.jawapos.com/mainbola/2612260013/pratinjau-dan-analisis-everton-vs-sunderland-the-toffees-andalkan-catatan-kandang-tamu-pincang",
+          "sumber": "Radar Jogja"
+        }
+      ]
+    },
+    {
       "kata": "celtic",
       "volume": "100+",
       "tanggal": "2026-12-26T16:50:00.000Z",
@@ -174,14 +190,14 @@ window.BERITA_JATIM = {
           "sumber": "BBC"
         },
         {
-          "judul": "Colby Donovan: Post-match interview on CelticPlayer",
-          "url": "https://www.celticfc.com/news/2026/december/26/colby-donovan--post-match-reaction-on-celticplayer/",
-          "sumber": "Celtic FC"
-        },
-        {
           "judul": "Injuries and dropped points spell frustration for Martin O’Neill",
           "url": "https://www.irishnews.com/sport/soccer/injuries-and-dropped-points-spell-frustration-for-martin-oneill-2BJWENYGTNNF3EDKSHL3MFJ3DY/",
           "sumber": "The Irish News"
+        },
+        {
+          "judul": "Celtic give Rangers a massive Christmas present as talisman fluffs his record-matching lines",
+          "url": "https://www.scotsman.com/sport/football/celtic/latest-celtic-news/celtic-give-rangers-a-massive-christmas-present-as-talisman-fluffs-his-record-matching-lines-9527832",
+          "sumber": "The Scotsman"
         }
       ]
     },
@@ -710,6 +726,52 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
+      "topik": "Hukum & kriminal",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "detikcom",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNUV9zek5YQWFOdzUxampZRllkOUhyNnRpWWNJQ3VITjN0VjAwdU1hSFcxWmpEQlhuS0UzeV9yR1dLZklsXzZSUG5kQUN3V3JOLW9kZVFIY3AtMzNXNlRqSzB0SVR2LW1JMUpQbUN0VHh5MmM2eEYzeFFNTDQ2YmJnZzM4WTdaaUZKbWhITE5kdkJUbVRLdXRIaVRPbnhyQU1FM2UyTEZ5LWZWT1RvYWxwZld5eDk0QdIBuwFBVV95cUxNMVhsMHkwWjY4YVFlSGdrRVpFS0V3X0FrWm9jTlJSMXlzbGQyclZKV1RMSDROQ1I0Q0J3NUxpbUJfcUtQdUZ6Y0t1aGc1dTZxaXdVaHJrU19aaGg4eGtVeUVuVnpLaTdJQzNINURSMDBXVlM1OUFXTHFQNWNwemgyRTVnV0I1SGhiYV84RTNvN1cwQlhmYlg4dVY3a3hfX0F5Q2NySkxvaWtvdVVyNWNrYWIwbXlMXy1XQnlZ?oc=5"
+        },
+        {
+          "sumber": "CNN Indonesia",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQNk9abjhyZ0toYXpvdGtRT3NIa3V5cGM2WklodmpjMXUxakpVZnA0bGFsNmxNakplRVRLcklOdEpFZ1J6WVN4bVJqLTNiOThybzJ0QmlHN3k5TUxKaWlDY2VBT1JwSVhxMWxTRHNuVTJMa2hrcFF5bHkwN3pKS1FQTDY3RUVfNmFhc25pMExhOWZZcVUxZGFVcVNtdGtFX0wzTURtR191S3pUeFdIYWZJNFVEa2VmbHZQeHR0VjZKVVA3QXPSAcgBQVVfeXFMT3kzYVpKYXBUd1lVVlNjWjhfMVJtbFJBaFQxUkFnMU9BSzc1dFh3Tmlud0hMdWMzTFhab2pvTkRYMjVDWER6dFJ4WHZFUjN3X2NRM2JmRlZrZXN3R0VXYUV4eUF1VzVEYUZoZEY5NVF3V19fOUdmQkRpRl8yTkdGNUtYZ0NhU2RXTU84NHdpa2prVzl6d2hzWTk5d3RyM1NXUDBTWU1pNXhHMmx2VVZwX3JIZVhRQlRueFlwLWctYjg1ZjJ1SUEyOGc?oc=5"
+        },
+        {
+          "sumber": "Portal Banyuwangi",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQYUFZTnVIWjhWcTIxVTl3Q3FOMnRkZ213LXlVNTB3cjRCcklwUGpPVGFCTGw1VEVHREtQeEp5OW5wbTJONi11bXc1REhwZzNQNlRmNVhKdTRrekFqZ0c1WUNxaDdWVHNNU0gyVlhaeUpxQTdwdUhZYzJiLUl3MGdoLWdDSU1iemxpRGQ1RGhCLTd6MmNpM0REc2RUQVpLYk9nQlR4TEdhX29aamVsOElfczVRbG1BREdEQlhXczlKWWVmN21DVEdiNg?oc=5"
+        },
+        {
+          "sumber": "Aktual.com",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPdGFXRmpjVFVoVEN1N1oyTXVXY2hCdEt0Wk5NVE43Q1VUUFUxYVRuaGpzeVlyelRwb0R2STlGNHRrSFhHcnBYZnc1ZTc3WXpVTHNHbkVVQzdpQjljTU0xOXZ1TVNybFVVMXg5UXJERVBqX3lEdk1JLU1LX3c5cEF6ZmQ2SXBfUTJFSDU1YVRKSmIybV9YV0pnbUFiVnBtTmVrRXNzOHJJN2RhQ3liVVhIQg?oc=5"
+        },
+        {
+          "sumber": "republika.co.id",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPbjlnWHFhczRCUEhfc1pneFM1Uzc4NHQxNVhNX3RqY2cxd09LRGJJMnFOUTdDZXZKVXV2akl2eGZKX3gxRzdTSUZJYm9DVURYU0Q1QkRybl92WHpMZ3ZPQVJBNzJrTGNtOHdrNVlic1ZmSklYOTFVV09iYmFiNW9YN3VtWkQtTnlORjc2ek5naGVIZ2pKQTh5THVkcXNPcDZ2YXgzRzI3Z19iRVJfekttYW16eThwY1pFWDlHaFRpVms3Mm94bzR5SlhWWk8wbTNqWGQ3MU9GRGYydw?oc=5"
+        },
+        {
+          "sumber": "Suarajatim.id",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZFF4VUYtSTktUVBBR2JUZ3BmTjdPYmZnekNQRWR3Uno5LWsxNi1TUlE3TkxMQ2FzTkIxTmFTc0NLWXhrSkV4YmxqdjVlQU5JaHh3TTkyWmJoNWJZYk5tZXNMdDhuYkRaTHZDVGV3NXNSYmIzdmJBU21HUUNBOHJybmFTaU5UMTkxWDhYM2tJOHZtUEtOazdkWFUzcG5SZ1h6WGFUMV9ZVUsyNjMxZUpiME8yRnI2WGxiN2VyVDdKRVBWdXhGM3g0b9IBzgFBVV95cUxNNUtDTVZ5WW5GSVRKdXh0V2xvVHc0cDhOZ01QY0kzNzYzWjJSdUo5aVpZczcycElJRHp3cnhsejlQSUljZDlqODRyS3hFUW1uVy0tbG92Q09tWkZOLUl5aXVrUGIzdFV1X2VXYnAtVGZqQzFBdFVETlNZUWtjWjRHYzgwOGZ1M3dQZzN4dzhLanhBQXF0czJ3TWx6TlhOcEctZUJUNkRrSDlCeTktRXp3bm5ER2ROX29GdkthVkx6NWt5dnUwbUY5WmR0cGpXUQ?oc=5"
+        },
+        {
+          "sumber": "TIMES Indonesia",
+          "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOM1k1QzVCVDE3c3k1REhVaWNvSTF0ZkZQVmZGZ2ZoT0ZoVFRzbHN5WFNxbkdHb0g5T0M5M05QczAtQUsyc09KcUtvOUtULW9OY1Z0Z2ZCQVhLZ3hVQ2tPbGZfemxqZkNjOU4xVjRON0VIR1ZGRnNSQzJ5VWxyVF9HMFA3WjEwMVV2NjhXLWx3Mi1iQkRJeEVTNkZwclAtVWRCdzJ1Y0NKMWFPUDhubGlVaHNldDhJRURpamEtbEN5WWFzaXRiX21qNVVLMzVqcERTSVZ4UkRFMXVGRmQxcmIyeHdPNlRha0lDR3AwX3RMQUU?oc=5"
+        },
+        {
+          "sumber": "KilasJatim.com",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxObXVnYUNBR25fZUUtN09mTGV5el8xc2hISS0zZVFVRFhXQS0zNUJnQlp6UFlwdmlfYVpYVUFwMlRHLUI3Mkk4d2RGaVdsd2NNVGoxQzYzdm4xUGMtYnhONjU0RXB2c2hhNS1kSkFJUXZoTnpKYUpSZEtwWmpoNnFkZVRza0ZnQ0tkY0VUNElOMFdiR1BwaFJIZkdGMTVwNGdoMzRuRjFyZndRVmxSdi15ZzZMY0ttdlhHY2JwQjFpUklFLVI0V1F0Y2d4ejJkM0hrdmc?oc=5"
+        }
+      ],
+      "dpc": [
+        "bwi"
+      ],
+      "judul": "Siswa Tewas Tenggelam, 13 Pendidik Sekolah Rakyat Banyuwangi Diberhentikan",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQaXc0RzluTGp1UllOSzNIbzNhQ3JqeFZqNVB3LUpfRVl4c3ZKLVZLRUJhSHl3VTFBQ0Mxa2Z4R3BkN0J0dGtpWmN2alJIeWJZY0MxcS10RDROVDZMMUhoUTY5TzZGZlJWd2VHR0RPZUpVWUtGUmlId3BQNmItcXlSY0pKVE9mOG1zRmJ5cjBXVWphU2p6NGJHZXBJcUtLa3p1S0Vjd3pqTWd5bEhCTV9EXzNxaV83ajVQZ1dpMkdIZ2o5TmFOYzZCWUJhSHkxa3oxU2c?oc=5",
+      "tanggal": "2026-12-25T14:01:00.000Z",
+      "sumber": "Kompas.com",
+      "hot": false
+    },
+    {
       "topik": "Umum",
       "ringkasan": "",
       "lain": [
@@ -799,48 +861,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQS3VqeHROVVI0T0tuMjQxcDVxeTdmNmZ2bjNPcDROUWxWeWlfbGxuRjZJTFR5YUxqRl9hT1R2Q0h0ZFJueEc4LTRveVZBQXphbFVZV1h4MV84dU1NQ01OS05IOTBiMi1qV0FNUzREUFJ3X1FMT2Jla0hnMk1NNVhodndwVTRZd3l2b3pPdEhsVUxCQWxXYnNKSkhPVG84OW9kMUt3?oc=5",
       "tanggal": "2026-12-21T08:21:24.000Z",
       "sumber": "duta.co",
-      "hot": false
-    },
-    {
-      "topik": "Hukum & kriminal",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "detikcom",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNUV9zek5YQWFOdzUxampZRllkOUhyNnRpWWNJQ3VITjN0VjAwdU1hSFcxWmpEQlhuS0UzeV9yR1dLZklsXzZSUG5kQUN3V3JOLW9kZVFIY3AtMzNXNlRqSzB0SVR2LW1JMUpQbUN0VHh5MmM2eEYzeFFNTDQ2YmJnZzM4WTdaaUZKbWhITE5kdkJUbVRLdXRIaVRPbnhyQU1FM2UyTEZ5LWZWT1RvYWxwZld5eDk0QdIBuwFBVV95cUxNMVhsMHkwWjY4YVFlSGdrRVpFS0V3X0FrWm9jTlJSMXlzbGQyclZKV1RMSDROQ1I0Q0J3NUxpbUJfcUtQdUZ6Y0t1aGc1dTZxaXdVaHJrU19aaGg4eGtVeUVuVnpLaTdJQzNINURSMDBXVlM1OUFXTHFQNWNwemgyRTVnV0I1SGhiYV84RTNvN1cwQlhmYlg4dVY3a3hfX0F5Q2NySkxvaWtvdVVyNWNrYWIwbXlMXy1XQnlZ?oc=5"
-        },
-        {
-          "sumber": "CNN Indonesia",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQNk9abjhyZ0toYXpvdGtRT3NIa3V5cGM2WklodmpjMXUxakpVZnA0bGFsNmxNakplRVRLcklOdEpFZ1J6WVN4bVJqLTNiOThybzJ0QmlHN3k5TUxKaWlDY2VBT1JwSVhxMWxTRHNuVTJMa2hrcFF5bHkwN3pKS1FQTDY3RUVfNmFhc25pMExhOWZZcVUxZGFVcVNtdGtFX0wzTURtR191S3pUeFdIYWZJNFVEa2VmbHZQeHR0VjZKVVA3QXPSAcgBQVVfeXFMT3kzYVpKYXBUd1lVVlNjWjhfMVJtbFJBaFQxUkFnMU9BSzc1dFh3Tmlud0hMdWMzTFhab2pvTkRYMjVDWER6dFJ4WHZFUjN3X2NRM2JmRlZrZXN3R0VXYUV4eUF1VzVEYUZoZEY5NVF3V19fOUdmQkRpRl8yTkdGNUtYZ0NhU2RXTU84NHdpa2prVzl6d2hzWTk5d3RyM1NXUDBTWU1pNXhHMmx2VVZwX3JIZVhRQlRueFlwLWctYjg1ZjJ1SUEyOGc?oc=5"
-        },
-        {
-          "sumber": "Portal Banyuwangi",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQYUFZTnVIWjhWcTIxVTl3Q3FOMnRkZ213LXlVNTB3cjRCcklwUGpPVGFCTGw1VEVHREtQeEp5OW5wbTJONi11bXc1REhwZzNQNlRmNVhKdTRrekFqZ0c1WUNxaDdWVHNNU0gyVlhaeUpxQTdwdUhZYzJiLUl3MGdoLWdDSU1iemxpRGQ1RGhCLTd6MmNpM0REc2RUQVpLYk9nQlR4TEdhX29aamVsOElfczVRbG1BREdEQlhXczlKWWVmN21DVEdiNg?oc=5"
-        },
-        {
-          "sumber": "Aktual.com",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPdGFXRmpjVFVoVEN1N1oyTXVXY2hCdEt0Wk5NVE43Q1VUUFUxYVRuaGpzeVlyelRwb0R2STlGNHRrSFhHcnBYZnc1ZTc3WXpVTHNHbkVVQzdpQjljTU0xOXZ1TVNybFVVMXg5UXJERVBqX3lEdk1JLU1LX3c5cEF6ZmQ2SXBfUTJFSDU1YVRKSmIybV9YV0pnbUFiVnBtTmVrRXNzOHJJN2RhQ3liVVhIQg?oc=5"
-        },
-        {
-          "sumber": "republika.co.id",
-          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPbjlnWHFhczRCUEhfc1pneFM1Uzc4NHQxNVhNX3RqY2cxd09LRGJJMnFOUTdDZXZKVXV2akl2eGZKX3gxRzdTSUZJYm9DVURYU0Q1QkRybl92WHpMZ3ZPQVJBNzJrTGNtOHdrNVlic1ZmSklYOTFVV09iYmFiNW9YN3VtWkQtTnlORjc2ek5naGVIZ2pKQTh5THVkcXNPcDZ2YXgzRzI3Z19iRVJfekttYW16eThwY1pFWDlHaFRpVms3Mm94bzR5SlhWWk8wbTNqWGQ3MU9GRGYydw?oc=5"
-        },
-        {
-          "sumber": "Suarajatim.id",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZFF4VUYtSTktUVBBR2JUZ3BmTjdPYmZnekNQRWR3Uno5LWsxNi1TUlE3TkxMQ2FzTkIxTmFTc0NLWXhrSkV4YmxqdjVlQU5JaHh3TTkyWmJoNWJZYk5tZXNMdDhuYkRaTHZDVGV3NXNSYmIzdmJBU21HUUNBOHJybmFTaU5UMTkxWDhYM2tJOHZtUEtOazdkWFUzcG5SZ1h6WGFUMV9ZVUsyNjMxZUpiME8yRnI2WGxiN2VyVDdKRVBWdXhGM3g0b9IBzgFBVV95cUxNNUtDTVZ5WW5GSVRKdXh0V2xvVHc0cDhOZ01QY0kzNzYzWjJSdUo5aVpZczcycElJRHp3cnhsejlQSUljZDlqODRyS3hFUW1uVy0tbG92Q09tWkZOLUl5aXVrUGIzdFV1X2VXYnAtVGZqQzFBdFVETlNZUWtjWjRHYzgwOGZ1M3dQZzN4dzhLanhBQXF0czJ3TWx6TlhOcEctZUJUNkRrSDlCeTktRXp3bm5ER2ROX29GdkthVkx6NWt5dnUwbUY5WmR0cGpXUQ?oc=5"
-        },
-        {
-          "sumber": "TIMES Indonesia",
-          "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOM1k1QzVCVDE3c3k1REhVaWNvSTF0ZkZQVmZGZ2ZoT0ZoVFRzbHN5WFNxbkdHb0g5T0M5M05QczAtQUsyc09KcUtvOUtULW9OY1Z0Z2ZCQVhLZ3hVQ2tPbGZfemxqZkNjOU4xVjRON0VIR1ZGRnNSQzJ5VWxyVF9HMFA3WjEwMVV2NjhXLWx3Mi1iQkRJeEVTNkZwclAtVWRCdzJ1Y0NKMWFPUDhubGlVaHNldDhJRURpamEtbEN5WWFzaXRiX21qNVVLMzVqcERTSVZ4UkRFMXVGRmQxcmIyeHdPNlRha0lDR3AwX3RMQUU?oc=5"
-        }
-      ],
-      "dpc": [
-        "bwi"
-      ],
-      "judul": "Siswa Tewas Tenggelam, 13 Pendidik Sekolah Rakyat Banyuwangi Diberhentikan",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQaXc0RzluTGp1UllOSzNIbzNhQ3JqeFZqNVB3LUpfRVl4c3ZKLVZLRUJhSHl3VTFBQ0Mxa2Z4R3BkN0J0dGtpWmN2alJIeWJZY0MxcS10RDROVDZMMUhoUTY5TzZGZlJWd2VHR0RPZUpVWUtGUmlId3BQNmItcXlSY0pKVE9mOG1zRmJ5cjBXVWphU2p6NGJHZXBJcUtLa3p1S0Vjd3pqTWd5bEhCTV9EXzNxaV83ajVQZ1dpMkdIZ2o5TmFOYzZCWUJhSHkxa3oxU2c?oc=5",
-      "tanggal": "2026-12-25T14:01:00.000Z",
-      "sumber": "Kompas.com",
       "hot": false
     },
     {
@@ -3702,6 +3722,24 @@ window.BERITA_JATIM = {
       "ringkasan": "",
       "lain": [
         {
+          "sumber": "Koran Jakarta",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxON3JCT3RLb2hrRVIyMnlqQnpkUlpBdXRHZGdSTW5ZcFJrbVpQM2dhU1JZVkdTczhjTk1WemlydkVZRjhkMkJna29YcDRNTExGZGdRdTZ1SjVra0txRXk3MTR3MEJUdlA2dDhuM3oyWnVGSHFNMHZfaUc2ZmN5WDBZaUtKSl85RlJGOVpZUlkzT1dlZkpXU2ZNTmJPR0JWYUF5bm5sZNIBqgFBVV95cUxNclk5TjNZeW5DclR0UjRtMkRTTEp6TTgzTWxkMDB4WjRSaEFaZzJ5T1BwZUw1cXpuV3IxR3ZrMmRvc1NCTGo4RWxzWEpSMmRhOWxlbjNtR3oydlRTUjVBLXBoaFdXbTMyU1BvaUlVNERjWmNfbnFGejctX1gwREJvYTFHRU56MC1RcFZGd1FrLTdsU3RnalZDSmJDZkVVTVg1MHhtQnV2ZDBwZw?oc=5"
+        }
+      ],
+      "dpc": [
+        "bwi"
+      ],
+      "judul": "H-1 Natal, Bandara Banyuwangi Catat Lonjakan Penumpang Capai 619 Orang",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUVhlbE84bjFYVG1ERmV5Tlp2SDh5VUpfZ0tKUzQ0WTlDWjFsSXJ5bmh5ZDJrby1oYkVRcnh2Uzl3dkRZbEdVaGxsbm4yZlNEcW9mbndwMW0wbHVaY2dTSGYtWUJ0cVU5YzRzbDlkTTZiTnVkWGdNcTdEUlNWRW1NMEJoRmdpeFNCM3VPWDBLMGhDM1JodzJCeDVPVEhoMTBFdVlJWGd6MW1LNlJsMWlFUWRxN0tvSXY5aWc?oc=5",
+      "tanggal": "2026-12-26T17:15:12.000Z",
+      "sumber": "republika.co.id",
+      "hot": false
+    },
+    {
+      "topik": "Ekonomi",
+      "ringkasan": "",
+      "lain": [
+        {
           "sumber": "Antara News jatim",
           "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMVNZREdtQUdDOFp0b2F2TmJQN2hwTjBwVUhlZGdTbFkxTGpWTlRtQ2FNVlM2TzVldkZncmw2Y1FsbU1NT0F3cmo3WjVlU1d2aDBxMERYVVBhb285TmkwMHRha0dDRVpLUUxiTmxrV1RwZDVRLUpiMEFnZjZ2MUhMeThIOS14U0FUVVBLRFNJOFRpX0gtY3ZaV056Rm5SMDRkTUFQU3hqejdQdzNySFVDTDNOb9IBuAFBVV95cUxQWFZVQzRRMG1IZ3I3WGdVcVBzOFZTR1RaWFJYZjA3MGdURkRBcHlJUTFwUzduTjlwYnljdzl3ODZ3d0RKMkUyQldDLUd3NzB5Z0Q3QVVES05QSkdjcDhKX3YzcFhYS3JyS1dYRTFBMHV4bzlzSWQ4MVRkenhIT3ZqQW5FaXk2c2JvTFNjZElKZ3ZkMmN6T01GazQwallwNzRRLWdzaVdWSXRfWW1laUE2TngwWVRYT2Ff?oc=5"
         }
@@ -4214,24 +4252,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVGNucDFDbFJ2ZTB1RUFQQm5vdW1IMHVJeUpfeWxZdmcxdUNkMXptYkJGbDg1a29PaTBYclV5TmdaMWJ3Z2d5ZHZqV2tPd2oyRDZuVUtkRW9OWnJzQ2lSdmtzZEcwSWc2eTFfTkpWdG95X1ZZcnJDX0lQZUFleUxncXpGMXFBa0FuTXZqOXktazVuWUxUQzlYa09hVjR5YnVzcUF6TWhrR2zSAacBQVVfeXFMTWgzZzBrYkZBYndWbmJiTGp5V25OZUoxaWhKVTF3M1BoV0txdHZnV0FWblo4YWItN3hCRHBlWGxhN19hT1Z5aXRmdGpzWkN5S2Jvc1I4OUZiNXo2Z3Q4b0U0LU5WRV9hcGEwOVVycEQ4OW5OU0RqbmFTaURMaTdqdnR0U0gzb0VrTVZxTEJPZXNBUmJyNFVHc1JlbDhVVkl4Vy1IOU9XWGs?oc=5",
       "tanggal": "2026-12-25T03:27:22.000Z",
       "sumber": "iNews.ID",
-      "hot": false
-    },
-    {
-      "topik": "Umum",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "DPD PDI Perjuangan Jawa Timur",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPeWt5a3VuR2VwVWl6aUZKcE9RRjZ3bzF1Q1dGejdVUjNyV1dKQzNkYzFILTMtUzB0T3BrLW1WdXFsOG1VOGJaRi1tZXpLbXBSUWtCMy14OHdxSDc3YUZaUkhTc21xWUU2bm13U0dMMWVGTUNjakdReUxwWUQwUFBqeHJwVnNmVTdiVVQ2Qnc1OGYwUWtGelc2aW1QWmFtZWM3LW1kQmZDNW50TDlYMXVNRTRsMklkdw?oc=5"
-        }
-      ],
-      "dpc": [
-        "sby"
-      ],
-      "judul": "Eri Cahyadi Ajak Warga Surabaya Jaga Persaudaraan di Tengah Perbedaan",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQT2I1MlNUX3F5SGVmOE5VeVRXVHkyMWlTZTczOUpqOVdEX1NkZ1M4eXJna2p6OFBvY3ZrS2QtWjZKWHlLbnhfV3gyQUxiaWhIVGpzVTN5cVRjMVVHQkFQWEVxTU12ZnVFVHh4V1p4X3hzeW9jUlpsRllyeVJNMVViZ0dOMEJSamRJVHZKbTd2U3BYOFZ5QjR2Q3JSSTB2bUJTbExVVnVSOG9MTFpJZHo4ekxOeHrSAboBQVVfeXFMTl8zWC1BU1JuTnkyclBFbl94NUgydHpoQXRUb0c1ZG9pQXFybmJZOHp1YThFY2t4OWFhSUVkYjFSeDlrcS1fWWN6c0JCU3NCeVdaOVd0b3FGWWVIcGpidlJIYzZ2OWg0Mkp2RndGdHpXVmZpWmhxNUROQ2RKMWZYczhhc1pSSnpQalVYTU1HWF9lM3ZZenI5cHQyQWVMSWJLcGs0UDVoT1pCQTNjZThBMmtqb2taNVNLTDdB?oc=5",
-      "tanggal": "2026-12-25T02:00:20.000Z",
-      "sumber": "detikcom",
       "hot": false
     }
   ]
