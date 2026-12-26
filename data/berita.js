@@ -1,8 +1,19 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-26T05:33:36.121Z",
+  "diperbarui": "2026-12-26T06:38:47.140Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Organisasi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "PKB Bangka Kukuhkan Pengurus DPAC dan Perkuat Konsolidasi",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVXktSnN2ZXZ5RzB3QnhPVFV0MlZFMFJDaXdnMXhodlJNSVZ3cmJ6dk9QNnA1LVZBS25EbkQ5LXJDa1hQbWVSN3pCd0MtZnpfQ3B3Vm1kUW5GeTl4VkhXcUh2MHVlcE9USUR3aWpJbEduR2lKRFhselk3RFpoY2V6NU40RHJmNDN4LTJnQ1llWXFTY3VTOUVYYkZuUElyWWRHMlRZbkRnQVdBd1RL?oc=5",
+      "tanggal": "2026-12-26T05:44:00.000Z",
+      "sumber": "RRI.co.id"
+    },
     {
       "cakupan": "Jatim",
       "topik": "Politik",
@@ -2597,39 +2608,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPREdjNHhsT0RJU3Y5OF9BaGIzOUpsQ2VRa3lwdEdLNndQZFlzWkxoRlBXc1ZyYmtWVnJiUTVOZk8zMXI0d2FJNUlnQ1B1akJrUkdjZFFjY1lDbUk1Um1qTXR0OUlrQ3VINjdiTGFMNVZlV2NEWU54ZE5rWk9HMUtaX0UwYnpvR1l1U0dBeUJYaEZJbEtwSlM3V0xEVV9QZFFPV0xYVTg0UUVNaVNV?oc=5",
       "tanggal": "2026-12-19T06:55:00.000Z",
       "sumber": "NTVNews.id"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Pendidikan",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Serahkan Beasiswa PIP, Gus Hilman PKB: Jangan Ada Anak Putus Sekolah",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPemZhMnFxVFNXa19ZM2M2WXJLVm80YWt1NHlGSDdyNjdzN21vZzFOZUYwSnl0MEhNM2VVeEhuZTV5VmFSUDB0SmNnNEEzUERRZFFoV0FnRmdhM3lvYjc0MXNmT1AtaExzWXNoSEg5aTBWSlhpdDdGQ1RQVTJxT0NJcXk0UEt4amJwWVo3dkJ5cFo5cVkyS3ZGNlZ4WnlLLVJlaUpQTEJRbw?oc=5",
-      "tanggal": "2026-12-19T06:26:53.000Z",
-      "sumber": "FPKB DPR RI"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "PKB Kritik Usulan Jimly soal Wapres Dipilih MPR, Jazilul Fawaid Singgung Amandemen UUD - Pilihan indonesia",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOOGUxRUQ1dTJuaUl2YWZyVTFLVEtBRktoWC1OaVRpd0hzcG92UFg0b19iNzV0SVEyNXRMUTZWMFJDcVlxMzBZdS1lc0M1RXU5WTM1c2RFTm9HeHo4TDI0WXVJRTJ0UWZSWUJJdVFsVURFa0twX2l0V3kwQ0pCYl9uVlFtcE9BMWxyZFptVG9iekJOTDlTak5hdjVwVDBpdTU0dUZoTjJlbHlEdHdyUXFhZ0lGOWE4dE1UWWN6d25lNlBfbFN2SGlBS01oc0M1d2tmU25mOTBB0gHbAUFVX3lxTE9HZWhOQWhLQVNKV29tMmM1NGw4M29icDh6TzlQRnBRZm55WXgwMnRuSzR0RTlEeDRydU1ud1ZyYUtPVFhUSzVvZFEwQ1RJTHFhQ0ZkdGNDUWFSVDFDUXU0UVNkZ04zRm5LUlV4Z1ZIWW02X2t3LUljYkhfWkVsZmdaWjB5SXlaYXB2ekhPTndqRHZJR3h2ZkY0YkF5YVY4aWFFNU8zUDZQWlNqV2ZvQlA4OThZZ0o5VkFDT0k2Ukl6cWRKVk5DNlJkNWlkNjZyUDFzbDkyT2dpeEZGaw?oc=5",
-      "tanggal": "2026-12-19T06:05:00.000Z",
-      "sumber": "Pilihan Indonesia"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "PKB Sentil Gagasan Jimly soal Pilpres: Politik Uang Tak Hilang, Biaya Malah Bertambah",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWG1NWDNhdS1vNldiTmNRejhQTXg2dVJxWllrTGNvSmdPTHlrenhZSjdGSFZ5MXhmTmtTc2hVUTBRelBYcjBxRGdNSDkwWlNmODZGUmxIaF9nZjRQaTA3Z0tYenIxN2N1bXJ2N1Fna0JMT3M0RXlEUWNSS2dPU1ZEQWRZRGdVb0x5MkZlall6Yk1ZMGNyQVJSZVNEMTZDOGNlaGFHalRPWXVlUk0xMzlFaA?oc=5",
-      "tanggal": "2026-12-19T05:49:26.000Z",
-      "sumber": "Nusantaraterkini.co"
     }
   ]
 };
