@@ -1,8 +1,19 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-26T06:38:47.140Z",
+  "diperbarui": "2026-12-26T07:47:18.374Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Jatim",
+      "topik": "Ekonomi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Bersama Nasim Khan-BTN, Ratusan Pelaku UMKM Asembagus Hadiri Sosialisasi Kemitraan BUMN",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdXQ1RmVKQlZLR0FyTGlMYzIzS1h1R3VDMXJBdXE4RDI2dzZXOWdKTTVVTThVOEtfdEtYdVFxQk0wQmRJX1owdlhvX2lPWFZWVnZlaWRXNFVOZFo1YnhtU0dTRWJXb2FuWnBGZVFLWlBpcWhfX3dPNHRGUFJtWVpoX0M4QjZvbzI4cXdIU29FZjNpTXl0SnoxNGNQeXVoQndfQWtUVU4yX1FuNGVpbGc?oc=5",
+      "tanggal": "2026-12-26T06:52:00.000Z",
+      "sumber": "Pojokkiri"
+    },
     {
       "cakupan": "Luar Jatim",
       "topik": "Organisasi",
@@ -2597,17 +2608,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQMG1hMmdZUzVpaW95RGFBaElNY19hdGpxMTBVaTg0Qkc3WjBzZWhzM1dCRHJEcmNIVW5OUjBOb25tSVE1TkIzR28wTUphcXFLVDZ1cWU4QjhVcUZGVmFkMXJldGF3a0pNMEhUOUtKZUR5Yk8zZXQ2dmkxLTlnaTM0VVVVcHNzcmU3U1Q2TVNyMEhaOGhqemN0NFllMzl4cFpjeUJ1eUtCd29KQzlHYTdhdmJYcDdUTFNYVDV6NjhWZWJDVnhJbWfSAcsBQVVfeXFMUEs2UjY1MmxoMElKdlQ1Vy1sTmZZSTVZd3NjZ3Nma0sxRFQyU19DNm5lRXlGMml2a24xLU5ncUVmQmVQdlV1M0loRl9vT0lpTm1neDlTcnJqVHRXQ3dkbGc5eXU1djZFU284ZHNyUDlFRVNDaElZY19vX0tVTGVEdzhiWXZUNlBocFZQZkYyS2RvRnQxdnhvR0NEalhuTG8xOUxXVXZtcGVZaXZ1bDU0NHhoYUd6TWNVVExwalFPRnllN21SNVh4bkRWQVE?oc=5",
       "tanggal": "2026-12-19T08:10:00.000Z",
       "sumber": "Warta Ekonomi"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "PKB Serukan Bongkar Oligarki, Demokrasi Tak Boleh Dikuasai Pemilik Modal",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPREdjNHhsT0RJU3Y5OF9BaGIzOUpsQ2VRa3lwdEdLNndQZFlzWkxoRlBXc1ZyYmtWVnJiUTVOZk8zMXI0d2FJNUlnQ1B1akJrUkdjZFFjY1lDbUk1Um1qTXR0OUlrQ3VINjdiTGFMNVZlV2NEWU54ZE5rWk9HMUtaX0UwYnpvR1l1U0dBeUJYaEZJbEtwSlM3V0xEVV9QZFFPV0xYVTg0UUVNaVNV?oc=5",
-      "tanggal": "2026-12-19T06:55:00.000Z",
-      "sumber": "NTVNews.id"
     }
   ]
 };
