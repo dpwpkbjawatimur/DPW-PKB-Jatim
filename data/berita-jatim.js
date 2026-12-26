@@ -1,49 +1,27 @@
 // Ditulis otomatis oleh scripts/update-berita-jatim.mjs.
 window.BERITA_JATIM = {
-  "diperbarui": "2026-12-26T14:59:59.410Z",
+  "diperbarui": "2026-12-26T15:32:54.335Z",
   "metode": "Google News RSS + Google Trends (Jawa Timur) otomatis",
   "tren": [
     {
-      "kata": "pss vs persija jakarta",
+      "kata": "klasemen pss sleman vs persija jakarta",
       "volume": "20000+",
-      "tanggal": "2026-12-26T11:10:00.000Z",
+      "tanggal": "2026-12-26T13:50:00.000Z",
       "berita": [
         {
-          "judul": "Hasil HT PSS Vs Persija 0-1: Kwon Cetak Gol Lagi, Macan Unggul di Babak I",
-          "url": "https://bola.kompas.com/read/2026/12/26/19561498/hasil-ht-pss-vs-persija-0-1-kwon-cetak-gol-lagi-macan-unggul-di-babak-i",
-          "sumber": "Kompas.com"
-        },
-        {
-          "judul": "Hasil Super League: PSS Sleman Ditahan Tamunya Persija Jakarta 2-2",
-          "url": "https://www.detik.com/jogja/sepakbola/d-8814919/hasil-super-league-pss-sleman-ditahan-tamunya-persija-jakarta-2-2",
+          "judul": "Persija Unggul 1-0 atas PSS Sleman di Babak Pertama",
+          "url": "https://www.detik.com/jogja/sepakbola/d-8814855/persija-unggul-1-0-atas-pss-sleman-di-babak-pertama",
           "sumber": "detikcom"
         },
         {
           "judul": "Penalti Mamut Selamatkan Muka Persija di Kandang PSS",
           "url": "https://www.beritasatu.com/sport/3051619/penalti-mamut-selamatkan-muka-persija-di-kandang-pss",
           "sumber": "BeritaSatu.com"
-        }
-      ]
-    },
-    {
-      "kata": "klasemen liga 1",
-      "volume": "10000+",
-      "tanggal": "2026-12-26T10:20:00.000Z",
-      "berita": [
-        {
-          "judul": "Dewa United menang atas Java United",
-          "url": "https://www.antarafoto.com/id/view/2937521/dewa-united-menang-atas-java-united",
-          "sumber": "ANTARA Foto"
         },
         {
-          "judul": "Hasil Super League: Dewa United dan Bali United Pesta Gol",
-          "url": "https://sport.detik.com/sepakbola/liga-indonesia/d-8814728/hasil-super-league-dewa-united-dan-bali-united-pesta-gol",
-          "sumber": "detikSport"
-        },
-        {
-          "judul": "Dewa United Gilas Java United, Denilson Cetak Hat Trick",
-          "url": "https://www.beritasatu.com/sport/3051606/dewa-united-gilas-java-united-denilson-cetak-hat-trick",
-          "sumber": "BeritaSatu.com"
+          "judul": "Jadwal Bola Sabtu Minggu 26-27 Desember 2026 Live SCTV, Moji TV, Indosiar, RCTI Malam Hari",
+          "url": "https://banjarmasin.tribunnews.com/superball/1388955/jadwal-bola-sabtu-minggu-26-27-desember-2026-live-sctv-moji-tv-indosiar-rcti-malam-hari",
+          "sumber": "Tribunnews.com"
         }
       ]
     },
@@ -53,8 +31,8 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-26T11:40:00.000Z",
       "berita": [
         {
-          "judul": "Tottenham Hotspur vs Bournemouth: Premier League preview, team news, stats & head-to-head",
-          "url": "https://www.bbc.com/sport/football/live/cm3vvkx4l22xt",
+          "judul": "Match Summary",
+          "url": "https://www.bbc.com/sport/football/live/cw33gzx0yv51t",
           "sumber": "BBC"
         },
         {
@@ -70,30 +48,8 @@ window.BERITA_JATIM = {
       ]
     },
     {
-      "kata": "persijap vs psm makassar",
-      "volume": "2000+",
-      "tanggal": "2026-12-26T11:30:00.000Z",
-      "berita": [
-        {
-          "judul": "Susunan Pemain Persijap Vs PSM: Navarone Foor Starter",
-          "url": "https://www.detik.com/sulsel/sepakbola/d-8814758/susunan-pemain-persijap-vs-psm-navarone-foor-starter",
-          "sumber": "detikcom"
-        },
-        {
-          "judul": "Nasib Tragis Persijap Jepara, Terpuruk di Dasar Klasemen Super League hingga 4 Kali Ganti Pelatih",
-          "url": "https://semarang.inews.id/read/739894/nasib-tragis-persijap-jepara-terpuruk-di-dasar-klasemen-super-league-hingga-4-kali-ganti-pelatih",
-          "sumber": "iNews.ID"
-        },
-        {
-          "judul": "Persijap Bidik Kemenangan Pertama Saat Jamu PSM Makassar",
-          "url": "https://www.beritasatu.com/sport/3051472/persijap-bidik-kemenangan-pertama-saat-jamu-psm-makassar",
-          "sumber": "BeritaSatu.com"
-        }
-      ]
-    },
-    {
       "kata": "tottenham vs bournemouth",
-      "volume": "1000+",
+      "volume": "2000+",
       "tanggal": "2026-12-26T14:10:00.000Z",
       "berita": [
         {
@@ -114,30 +70,52 @@ window.BERITA_JATIM = {
       ]
     },
     {
+      "kata": "klasemen persijap vs psm makassar",
+      "volume": "2000+",
+      "tanggal": "2026-12-26T14:10:00.000Z",
+      "berita": [
+        {
+          "judul": "Susunan Pemain Persijap Vs PSM: Navarone Foor Starter",
+          "url": "https://www.detik.com/sulsel/sepakbola/d-8814758/susunan-pemain-persijap-vs-psm-navarone-foor-starter",
+          "sumber": "detikcom"
+        },
+        {
+          "judul": "Nasib Tragis Persijap Jepara, Terpuruk di Dasar Klasemen Super League hingga 4 Kali Ganti Pelatih",
+          "url": "https://semarang.inews.id/read/739894/nasib-tragis-persijap-jepara-terpuruk-di-dasar-klasemen-super-league-hingga-4-kali-ganti-pelatih",
+          "sumber": "iNews.ID"
+        },
+        {
+          "judul": "Persijap Bidik Kemenangan Pertama Saat Jamu PSM Makassar",
+          "url": "https://www.beritasatu.com/sport/3051472/persijap-bidik-kemenangan-pertama-saat-jamu-psm-makassar",
+          "sumber": "BeritaSatu.com"
+        }
+      ]
+    },
+    {
       "kata": "cek bansos",
       "volume": "1000+",
       "tanggal": "2026-12-26T11:30:00.000Z",
       "berita": [
         {
-          "judul": "Perlinsos Digital Ungkap Anomali Data Penerima Bansos",
-          "url": "https://news.detik.com/berita/d-8814399/perlinsos-digital-ungkap-anomali-data-penerima-bansos",
-          "sumber": "detikNews"
+          "judul": "5 Bansos Cair Desember 2026: PKH, BPNT hingga BSU, Cek Besaran dan Penerimanya",
+          "url": "https://koma.id/5-bansos-cair-desember-2026-pkh-bpnt-hingga-bsu-cek-besaran-dan-penerimanya/",
+          "sumber": "Koma.id"
         },
         {
-          "judul": "Pemerintah Perkuat Digitalisasi Bansos untuk 2027, Sinyal Kenaikan Harga BBM Bersubsidi?",
-          "url": "https://www.kompas.id/artikel/pemerintah-perkuat-digitalisasi-bansos-untuk-2027-sinyal-kenaikan-harga-bbm-bersubsidi",
-          "sumber": "Kompas.id"
+          "judul": "Cara Cek Bansos Cair Desember 2026 Secara Online Lewat HP Pakai NIK KTP",
+          "url": "https://sumsel.tribunnews.com/nasional/1039771/cara-cek-bansos-cair-desember-2026-secara-online-lewat-hp-pakai-nik-ktp?page=2",
+          "sumber": "Tribunsumsel.com"
         },
         {
-          "judul": "Gus Ipul Minta ASN Kepulauan Aru Bantu Percepat Perluasan Perlinsos Digital - kumparan.com",
-          "url": "https://kumparan.com/kumparannews/gus-ipul-minta-asn-kepulauan-aru-bantu-percepat-perluasan-perlinsos-digital-28pEOzTQSaY",
-          "sumber": "Kumparan.com"
+          "judul": "Mengenal Arti SPM, SI, Sukses Top-Up, dan Salur dalam Pencairan PKH",
+          "url": "https://www.beritasatu.com/ekonomi/3050397/mengenal-arti-spm-si-sukses-top-up-dan-salur-dalam-pencairan-pkh",
+          "sumber": "BeritaSatu.com"
         }
       ]
     },
     {
       "kata": "fulham vs brighton",
-      "volume": "200+",
+      "volume": "500+",
       "tanggal": "2026-12-26T14:20:00.000Z",
       "berita": [
         {
@@ -146,9 +124,9 @@ window.BERITA_JATIM = {
           "sumber": "Sports Mole"
         },
         {
-          "judul": "**** ##Redd𝚒t On+[LIVESTREAMs!TV]Fulham vs Brighton 𝐋𝐈𝐕𝐄 Ｆｒｅｅ 𝐒�",
-          "url": "https://steady.page/en/soccer-live/posts/a58ba73c-73cb-4be4-b04e-f986c7fe639b",
-          "sumber": "Steady"
+          "judul": "December 30, 2026: Estoril Praia vs FC Alverca Soccer Prediction Market",
+          "url": "https://robinhood.com/us/en/prediction-markets/soccer/events/e8370838-3d13-4be5-a776-a0198bfd752d/",
+          "sumber": "Robinhood"
         },
         {
           "judul": "Fulham v Brighton Odds",
@@ -159,7 +137,7 @@ window.BERITA_JATIM = {
     },
     {
       "kata": "everton vs sunderland",
-      "volume": "200+",
+      "volume": "500+",
       "tanggal": "2026-12-26T14:10:00.000Z",
       "berita": [
         {
@@ -180,46 +158,68 @@ window.BERITA_JATIM = {
       ]
     },
     {
-      "kata": "durian",
+      "kata": "ipswich vs brentford",
       "volume": "200+",
-      "tanggal": "2026-12-26T11:10:00.000Z",
+      "tanggal": "2026-12-26T14:50:00.000Z",
       "berita": [
         {
-          "judul": "Ribuan Orang Padati Festival Durian Gunungwungkal Pati, Harga Mulai Rp 10.000 per Kilogram",
-          "url": "https://regional.kompas.com/read/2026/12/25/160539978/ribuan-orang-padati-festival-durian-gunungwungkal-pati-harga-mulai-rp-10000?page=all",
-          "sumber": "Kompas.com"
+          "judul": "Ipswich vs Brentford LIVE! Premier League match updates, team news and score",
+          "url": "https://www.skysports.com/football/live-blog/13626718/ipswich-vs-brentford-live-premier-league-match-updates-team-news-and-score",
+          "sumber": "Sky Sports"
         },
         {
-          "judul": "Pemkab Pekalongan selenggarakan Festival dan Kontes Durian",
-          "url": "https://www.antaranews.com/berita/5935676/pemkab-pekalongan-selenggarakan-festival-dan-kontes-durian",
-          "sumber": "ANTARA News"
+          "judul": "OFFICIAL: African Coach To Manage Premier League Team",
+          "url": "https://www.soccerladuma.co.za/international/english-premier-league/sone-aluko-becomes-first-african-manager-in-premier-league",
+          "sumber": "Soccer Laduma"
         },
         {
-          "judul": "5 Agenda Menarik di Jateng Besok Minggu 27 Desember 2026, Ada Festival Durian hingga Wayang Potehi",
-          "url": "https://style.tribunnews.com/news/394962/5-agenda-menarik-di-jateng-besok-minggu-27-desember-2026-ada-festival-durian-hingga-wayang-potehi",
-          "sumber": "TribunStyle.com"
+          "judul": "How to watch Premier League Live Stream, TV Channel and Time for a EPL game on December 26, 2026",
+          "url": "https://steady.page/en/cca51888-8567-46a5-ada6-103c5a481ef4/posts/d8b4b64b-7ce2-4d53-8c7b-00c75185348a",
+          "sumber": "Steady"
         }
       ]
     },
     {
       "kata": "club brugge",
-      "volume": "100+",
+      "volume": "200+",
       "tanggal": "2026-12-26T14:00:00.000Z",
       "berita": [
         {
-          "judul": "LIVE (13u30). Wordt Jan Virgili na z’n assist tegen Union beloond met basisplaats? Dit zijn de vermoedelijke opstellingen voor Club-Charleroi",
-          "url": "https://www.hln.be/jupiler-pro-league/live-13u30-wordt-jan-virgili-na-zn-assist-tegen-union-beloond-met-basisplaats-dit-zijn-de-vermoedelijke-opstellingen-voor-club-charleroi~aec226ce/",
+          "judul": "LIVE (13u30). Potts en Virgili staan aan de aftrap, Diakhon niet in de selectie: dit is de opstelling van Club Brugge voor duel met Charleroi",
+          "url": "https://www.hln.be/jupiler-pro-league/live-13u30-potts-en-virgili-staan-aan-de-aftrap-diakhon-niet-in-de-selectie-dit-is-de-opstelling-van-club-brugge-voor-duel-met-charleroi~aec226ce/",
           "sumber": "HLN"
         },
         {
-          "judul": "{{KIJKEN}} Club Brugge - Charleroi Live op tv (Jupiler Pro League 26 December 2026)",
-          "url": "https://steady.page/en/sports-tv/posts/610985ff-a87b-4cd5-82eb-9c74647e6217",
-          "sumber": "Steady"
+          "judul": "Club Brugge wordt hard geconfronteerd met nieuwe realiteit in België",
+          "url": "https://www.vi.nl/nieuws/club-brugge-wordt-hard-geconfronteerd-met-nieuwe-realiteit-in-belgie",
+          "sumber": "Voetbal International"
         },
         {
-          "judul": "Club sluit 2027 af met ferme kater door straffe Zebra's",
-          "url": "https://www.voetbalnieuws.be/news/942910/club-sluit-2027-af-met-ferme-kater-door-straffe-zebras",
-          "sumber": "VoetbalNieuws.be"
+          "judul": "LIVE - Club speelt met vuur: Sommer houdt blauw-zwart meermaals recht, Charleroi jaagt op een doelpunt",
+          "url": "https://sporza.be/nl/matches/voetbal/jupiler-pro-league/2026-2027/regulier/16/club-brugge-charleroi-live-club-speelt-met-vuur-sommer-houdt-blauw-zwart-meermaals-recht-charleroi-jaagt-op-een-doelpunt~1781872329992/",
+          "sumber": "Sporza"
+        }
+      ]
+    },
+    {
+      "kata": "durian",
+      "volume": "200+",
+      "tanggal": "2026-12-26T11:10:00.000Z",
+      "berita": [
+        {
+          "judul": "Durian RI Bisa Diekspor Utuh ke China",
+          "url": "https://finance.detik.com/berita-ekonomi-bisnis/d-8814516/durian-ri-bisa-diekspor-utuh-ke-china",
+          "sumber": "detikFinance"
+        },
+        {
+          "judul": "Ekspor Durian ke China Akhirnya Utuh, tak Lagi Kirim Versi 'Beku'",
+          "url": "https://www.inilah.com/ekspor-durian-ke-china-akhirnya-utuh-tak-lagi-kirim-versi-beku",
+          "sumber": "Inilah.com"
+        },
+        {
+          "judul": "Barantin siapkan satgas buka akses ekspor lima buah tropis ke China",
+          "url": "https://www.antaranews.com/berita/5931512/barantin-siapkan-satgas-buka-akses-ekspor-lima-buah-tropis-ke-china",
+          "sumber": "ANTARA News"
         }
       ]
     }
@@ -2543,32 +2543,6 @@ window.BERITA_JATIM = {
       "ringkasan": "",
       "lain": [
         {
-          "sumber": "PWMU.CO",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNOHdMNGVOQ3VKanNoMHMtLXpCdVBtN2tlNjUtZEtZVGVOVTM1ZUxPeEsyVmNQQnlWcWJvTnJEZkh4V0hsT1lxNG5sSzlBeUNYQzcxa2UxY3RCM2tuZ244bVNoRkpYRzhoVVp1QmRwY2pXdFdfd3hpNmN4UEdqZ3lHTEFlWmlMODA?oc=5"
-        },
-        {
-          "sumber": "MediaMU",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNanBUOHhKUGx1cHVZajM3RkFJenVxODJ0Y3A4UnE2OG5MRGhfVVlCcG9ITlVzMHlXVVBaUl9MTm9mMUNqZkE2SVEyYkl4N05VZkdOc01CSnVDQTdNYjhZWktEbDVaMEk5dDlndjN4Y0lVN0lleEROc2RZYV9DcjYyakJyQkJUeUxZQmRqX1owN0NJWTZHRVVFVGtUMGUwZ1VPMjBUUTl4dWtqc1E0SUJxUkdn?oc=5"
-        },
-        {
-          "sumber": "Suara 'Aisyiyah",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNUDFBVWUxeGkzWXpjQW9VNVdiYnZZVEhLNHdXWmhuVDctX3I1RTZfZzVDanloWHc1dUJiQ2RpOUo5Q2hpTU9qVWJRdHhkalQwT3hqQjBPRXdWVUdBU3d0UDR2ekVqYnlhYXEwRGNTQ3NISzNHUEs2RGx4WF90VDdVVEgzOS1Wd2pyWFZQdnpkN1dkWG1UWG5mZkh0dnZWa2tZZW1YTS1zcTdndk9YcHBEbmNn?oc=5"
-        }
-      ],
-      "dpc": [
-        "sby"
-      ],
-      "judul": "Warga Lintas Agama Akan Deklarasikan Perdamaian dan Persatuan di Surabaya",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxObl91MlEzTHBZSnlqSWF2YUpWUDU2ZXF5b3hrYkNXRnpEV3Z2Nm0ycnVkOEI3dXRiUkc3ZHNVVFpJSzlPV2VCaW9zOTQ0MlJucVlwMGJ2NmFTY0RnZjU0WEJzLUliZ0k0MG4wUzhRRUsxTUJqMkxUY0NKUWtOUkRtNFpWWTg1d0ZqR0tmWS16WUtMemZTbWdCR1dTSjlDS3pWbEE0YnRCOVdaWTAtdUlEQTR6ODdsTnpqZ1RZOA?oc=5",
-      "tanggal": "2026-12-19T15:05:56.000Z",
-      "sumber": "Suara Surabaya",
-      "hot": false
-    },
-    {
-      "topik": "Umum",
-      "ringkasan": "",
-      "lain": [
-        {
           "sumber": "detikcom",
           "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdUdXVFBhYWszMFkxUlVTbDlKWTh5RXA1VWMtZWRLcFQ4MGQtMVZYeFgteTJTUFBsZFNPY1JuLTRQYjEzZHhONVRtczJFc1V3WUlld0gxT1FONVZBZ18tWXBOTkhwLUVyS1I4XzMteEIyN296Ry1SRzVxaS05N010NGFONVE4bVF4THY0bjdQQWpIVUcxZUNObVl4c0RCZXR2a3BB0gGoAUFVX3lxTFBTQk1UbVctLVoza2taVTNnSzR4eDhTWDlZeVlsZ2plUUtRRTdQSGdNVllwTzJWZkQ3VjdmMjJyaU45UVpFQW9rbFFmVVJRQ2hsSnZza01iTjBuUzBUWS1KbFA3bk4weDEzU2Q5a01wS3N6bTFHRDBWTnVXMW9YUHVwbmZUOUV5Ymxwb0JTRDQ5TW4xY0k4cWRwV2U3MGFyM3pObGRMTTVHVg?oc=5"
         },
@@ -3769,6 +3743,45 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
+      "topik": "Transportasi & infrastruktur",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "Antara News jatim",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQempnZTh0WDg0bTRmSFZISmlzcHRqMk45Q3Z3cHF4QzNwekljWHpudHNSdkZHZnlZS2JUeFZZX0xVR20zUE4zMmlrbWVjdnFBd3Z0b2J2ZGNHNWo1cmRCcEF2UkRxYkhGcDFqXzhYUmFLM1RDZlBzMEE3OTBnUlFnem95YVNhcWhQUjdBdmw0OVZQd2h3aWR5Qlo4a18zcC12dV9yRHp30gGrAUFVX3lxTE05cWpoMUJlWXlmQzBqSXE2TzNZME45NFRYVXNyeHJYbE1kQ0wyWnB4WjZ3QUNlVFdST3VZRkZfZmJfTHNvVm1mamxQYnc3Y2plLS1YeWRSak8xc0ZmdzMzTjRYX0J4WEs2ZXdybFdaYnNCSDk5N2xhZDRKUjJyZXY2c2lNWllDc19VbGhZS1NBbTNoUjFWRjk5VEtKd0h5MFlsMDVlTzZlMXRFTQ?oc=5"
+        }
+      ],
+      "dpc": [
+        "prb-k",
+        "prb"
+      ],
+      "judul": "Pastikan Bus Pariwisata Laik Jalan, Dishub Kabupaten Probolinggo Gelar Ramp Check",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTWdrdzdkU3pSWDktUFRaUHZsdEoxUXNhY0gtcm5URHVLdEwwUG52Y2dEWERJR2QzUnhNc1Rod3N0NHFXRUhZaVhoY3hHTUNLVk90STRwWmVWOE0xQmpWN0tDUXkzTTlfcDg2SnRZWTZmdnZOWVpNNHkwbXI4NXdNa28xWDUwMjRHaDhNUFdFM1FZVFhxM1ZITTV2Qmt5Y2h6RDI0QjJUUFdGRUhaeWFz?oc=5",
+      "tanggal": "2026-12-26T09:06:18.000Z",
+      "sumber": "Pemerintah Kabupaten Probolinggo",
+      "hot": false
+    },
+    {
+      "topik": "Bencana & cuaca",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "Limapagi",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9yUnhpMlBoSUJfRVhGNnNkRFA2UUs3MzRiZFJRY2gwcW9GYWcyRlY1aTdYcm9BTXN2OG05dmYxZnhBTVhVZHNCQnJUMEhXa1YwbEdEcjZPLVh6MEZ4Nk44QXd2NXh5UmJRb3Nhag?oc=5"
+        }
+      ],
+      "dpc": [
+        "tbn",
+        "lmg",
+        "bjn"
+      ],
+      "judul": "BMKG Keluarkan Peringatan Cuaca Ekstrem di Bojonegoro, Tuban, dan Lamongan hingga 28 Desember 2026",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNVkhrUTRkRk1Bck4yaGJ6dGkycEl1X2JQYkhZOTFzZzA2MnRxOXZzckkxamVFb1Z1MERaODJxNlE3MUl2TFlvckJJdzRLWTBERk1LS1ZzQm11WmFCaVF2TGNRVHMtOWNYZlBoMUhvMmRKRERmUlc3MThJMGNtcUpJTjllTzkxTHpsQXVNUVpjMHE1SENkYXVEN01ZRFpXUERieXl0T0pmWUstQUIyX3VtdDIyM25LUERjak1EQlUtSGphaFQ5N3Rsb3FFVjBPRXJ2VVHSAdABQVVfeXFMTUxqRGZudUg5RkZxRk5zQXNsV3RWQ1hRWFhBTU1MeDVYaXRFbjIxUHdxQ3VwYWVWZTJvcFpnNkg3cFRnUERSa1FMb3kyQllleWZ4WDg4N09LLUxURVJIa2Nrb3NzYzJaRy15LXZVRUdGMzFEbGp6MUtMaDd6X2dYQ01UbFRZREg1Ykh3eHNvS1NhZUFpUVNyRmdmbjVYV2VuLTJURHBTaC1HbEJtbWRyUXV4QUt0cEFid3BleDJ6a29mZEw0SEUtSVZtdlVCWHRlQg?oc=5",
+      "tanggal": "2026-12-26T05:27:55.000Z",
+      "sumber": "iNews.ID",
+      "hot": false
+    },
+    {
       "topik": "Bencana & cuaca",
       "ringkasan": "",
       "lain": [
@@ -4217,24 +4230,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVGNucDFDbFJ2ZTB1RUFQQm5vdW1IMHVJeUpfeWxZdmcxdUNkMXptYkJGbDg1a29PaTBYclV5TmdaMWJ3Z2d5ZHZqV2tPd2oyRDZuVUtkRW9OWnJzQ2lSdmtzZEcwSWc2eTFfTkpWdG95X1ZZcnJDX0lQZUFleUxncXpGMXFBa0FuTXZqOXktazVuWUxUQzlYa09hVjR5YnVzcUF6TWhrR2zSAacBQVVfeXFMTWgzZzBrYkZBYndWbmJiTGp5V25OZUoxaWhKVTF3M1BoV0txdHZnV0FWblo4YWItN3hCRHBlWGxhN19hT1Z5aXRmdGpzWkN5S2Jvc1I4OUZiNXo2Z3Q4b0U0LU5WRV9hcGEwOVVycEQ4OW5OU0RqbmFTaURMaTdqdnR0U0gzb0VrTVZxTEJPZXNBUmJyNFVHc1JlbDhVVkl4Vy1IOU9XWGs?oc=5",
       "tanggal": "2026-12-25T03:27:22.000Z",
       "sumber": "iNews.ID",
-      "hot": false
-    },
-    {
-      "topik": "Umum",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "DPD PDI Perjuangan Jawa Timur",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPeWt5a3VuR2VwVWl6aUZKcE9RRjZ3bzF1Q1dGejdVUjNyV1dKQzNkYzFILTMtUzB0T3BrLW1WdXFsOG1VOGJaRi1tZXpLbXBSUWtCMy14OHdxSDc3YUZaUkhTc21xWUU2bm13U0dMMWVGTUNjakdReUxwWUQwUFBqeHJwVnNmVTdiVVQ2Qnc1OGYwUWtGelc2aW1QWmFtZWM3LW1kQmZDNW50TDlYMXVNRTRsMklkdw?oc=5"
-        }
-      ],
-      "dpc": [
-        "sby"
-      ],
-      "judul": "Eri Cahyadi Ajak Warga Surabaya Jaga Persaudaraan di Tengah Perbedaan",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQT2I1MlNUX3F5SGVmOE5VeVRXVHkyMWlTZTczOUpqOVdEX1NkZ1M4eXJna2p6OFBvY3ZrS2QtWjZKWHlLbnhfV3gyQUxiaWhIVGpzVTN5cVRjMVVHQkFQWEVxTU12ZnVFVHh4V1p4X3hzeW9jUlpsRllyeVJNMVViZ0dOMEJSamRJVHZKbTd2U3BYOFZ5QjR2Q3JSSTB2bUJTbExVVnVSOG9MTFpJZHo4ekxOeHrSAboBQVVfeXFMTl8zWC1BU1JuTnkyclBFbl94NUgydHpoQXRUb0c1ZG9pQXFybmJZOHp1YThFY2t4OWFhSUVkYjFSeDlrcS1fWWN6c0JCU3NCeVdaOVd0b3FGWWVIcGpidlJIYzZ2OWg0Mkp2RndGdHpXVmZpWmhxNUROQ2RKMWZYczhhc1pSSnpQalVYTU1HWF9lM3ZZenI5cHQyQWVMSWJLcGs0UDVoT1pCQTNjZThBMmtqb2taNVNLTDdB?oc=5",
-      "tanggal": "2026-12-25T02:00:20.000Z",
-      "sumber": "detikcom",
       "hot": false
     }
   ]
