@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-26T20:59:54.936Z",
+  "diperbarui": "2026-12-26T21:31:34.613Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
@@ -2496,17 +2496,6 @@ window.BERITA = {
       "judul": "Navantara Institute: Gus Halim Kaya Pengalaman, Kandidat Kuat Gubernur Jawa Timur",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPYm9rMFZJQTN1dUlKMmd5MU1SRHVXRnl1TVZhYkN0Y3pFNWFIVVVJcVQwMm9YRThKb3dpNEZqMWUwTlM3RGtwclhEc2g4SU9JNHNRN29nYVYtS3NUV3hpczdSTU5Kc1RPbWl0OTFScTNmMmhReEw4ZDRqSlFtWElRcmNwV1g5VDRGRlpYaEY1ZE1MN0JYWWNrbE91SWJ4VzE0Qi1qMWZYTQ?oc=5",
       "tanggal": "2026-12-19T23:57:13.000Z",
-      "sumber": "rmoljatim.id"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "4. Punya Pengalaman Daerah hingga Pusat, Gus Halim Dinilai Layak Diperhitungkan di Bursa Cagub Jatim",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZFkxTm9PaXZJaVFQel9JVlBiM0xUNWlwc2FFdVUwV0ZlUVk5anhZQ3U5dGRkc1Z6WExCYjc5SVl5WmlwT3hZR1lWd0xZYUY0ZHpMS3hPWl9FelRSNHZJMUR0R0p6N2tIZmNGRXEyb3VaWUlLQ1lDZTltRldKX2MyMjFVeGdtVV9BeUhzN0ZFeEQtQWgteVJpREMwaXN1R0dvSkVCeGE3SXlqNWV1dFJyZGs0NTlLSWZYYXVkdEFySXM?oc=5",
-      "tanggal": "2026-12-19T21:01:57.000Z",
       "sumber": "rmoljatim.id"
     }
   ]

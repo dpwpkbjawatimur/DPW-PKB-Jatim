@@ -1,55 +1,11 @@
 // Ditulis otomatis oleh scripts/update-berita-jatim.mjs.
 window.BERITA_JATIM = {
-  "diperbarui": "2026-12-26T21:00:05.747Z",
+  "diperbarui": "2026-12-26T21:31:46.271Z",
   "metode": "Google News RSS + Google Trends (Jawa Timur) otomatis",
   "tren": [
     {
-      "kata": "hull city vs liverpool",
-      "volume": "5000+",
-      "tanggal": "2026-12-26T16:40:00.000Z",
-      "berita": [
-        {
-          "judul": "Premier League LIVE: Fulham vs Brighton, Tottenham vs Bournemouth, Everton vs Sunderland and Ipswich vs Brentford",
-          "url": "https://www.bbc.com/sport/football/live/cw33gzx0yv51t",
-          "sumber": "BBC"
-        },
-        {
-          "judul": "Andoni Iraola explains Barcola, Gakpo and Van Dijk absences at Hull City",
-          "url": "https://www.liverpoolfc.com/news/andoni-iraola-explains-barcola-gakpo-and-van-dijk-absences-at-hull-city",
-          "sumber": "Liverpool FC"
-        },
-        {
-          "judul": "Hull City 1-1 Liverpool: Player Ratings",
-          "url": "https://www.thisisanfield.com/2026/12/hull-city-1-1-liverpool-player-ratings/",
-          "sumber": "This Is Anfield"
-        }
-      ]
-    },
-    {
-      "kata": "tottenham vs bournemouth",
-      "volume": "5000+",
-      "tanggal": "2026-12-26T14:10:00.000Z",
-      "berita": [
-        {
-          "judul": "Tottenham Vs Bournemouth: Maddison Menangkan Spurs",
-          "url": "https://sport.detik.com/sepakbola/liga-inggris/d-8815053/tottenham-vs-bournemouth-maddison-menangkan-spurs",
-          "sumber": "detikSport"
-        },
-        {
-          "judul": "Saksikan Tottenham Hotspur vs AFC Bournemouth hari ini: Siapa yang menyiarkan pertandingan di TV dan lewat streaming langsung?",
-          "url": "https://www.goal.com/id/berita/saksikan-tottenham-hotspur-vs-afc-bournemouth-hari-ini-siapa-yang-menyiarkan-pertandingan-di-tv-dan-lewat-streaming-langsung/blt2292626925f5efb2",
-          "sumber": "Goal.com"
-        },
-        {
-          "judul": "Akhiri Tren Negatif, Tottenham Kalahkan Bournemouth 1-0",
-          "url": "https://www.beritasatu.com/sport/3051636/akhiri-tren-negatif-tottenham-kalahkan-bournemouth-1-0",
-          "sumber": "BeritaSatu.com"
-        }
-      ]
-    },
-    {
       "kata": "newcastle vs man city",
-      "volume": "2000+",
+      "volume": "5000+",
       "tanggal": "2026-12-26T19:20:00.000Z",
       "berita": [
         {
@@ -63,9 +19,53 @@ window.BERITA_JATIM = {
           "sumber": "Newcastle United"
         },
         {
-          "judul": "Maresca warns Man City must find consistency to catch Arsenal",
-          "url": "https://www.beinsports.com/en-us/soccer/premier-league/articles/maresca-warns-man-city-must-find-consistency-to-catch-arsenal-2026-12-26",
+          "judul": "LIVE BLOG: Newcastle vs Manchester City | Premier League",
+          "url": "https://www.beinsports.com/en-us/soccer/premier-league/articles/live-blog-newcastle-vs-manchester-city-premier-league-2026-12-26",
           "sumber": "beIN SPORTS"
+        }
+      ]
+    },
+    {
+      "kata": "hull city vs liverpool",
+      "volume": "5000+",
+      "tanggal": "2026-12-26T16:40:00.000Z",
+      "berita": [
+        {
+          "judul": "Hull Vs Liverpool: The Reds Diredam The Tigers",
+          "url": "https://sport.detik.com/sepakbola/liga-inggris/d-8815092/hull-vs-liverpool-the-reds-diredam-the-tigers",
+          "sumber": "detikSport"
+        },
+        {
+          "judul": "Saksikan Hull City vs Liverpool langsung hari ini: Siapa yang menayangkan laga di TV dan streaming?",
+          "url": "https://www.goal.com/id/berita/saksikan-hull-city-vs-liverpool-langsung-hari-ini-siapa-yang-menayangkan-laga-di-tv-dan-streaming/blt4fe75a625a99e542",
+          "sumber": "Goal.com"
+        },
+        {
+          "judul": "Hull City Vs Liverpool: Inkonsistensi The Reds Diuji Rekor Kandang The Tigers",
+          "url": "https://bola.kompas.com/read/2026/12/26/06420318/hull-city-vs-liverpool-inkonsistensi-the-reds-diuji-rekor-kandang-the-tigers?page=all",
+          "sumber": "Kompas.com"
+        }
+      ]
+    },
+    {
+      "kata": "man city",
+      "volume": "1000+",
+      "tanggal": "2026-12-26T20:40:00.000Z",
+      "berita": [
+        {
+          "judul": "Premier League LIVE: Fulham vs Brighton, Tottenham vs Bournemouth, Everton vs Sunderland and Ipswich vs Brentford",
+          "url": "https://www.bbc.com/sport/football/live/cw33gzx0yv51t",
+          "sumber": "BBC"
+        },
+        {
+          "judul": "Andoni Iraola explains Barcola, Gakpo and Van Dijk absences at Hull City",
+          "url": "https://www.liverpoolfc.com/news/andoni-iraola-explains-barcola-gakpo-and-van-dijk-absences-at-hull-city",
+          "sumber": "Liverpool FC"
+        },
+        {
+          "judul": "Hull City 1-1 Liverpool: Tigers extend unbeaten home run following controversial equaliser",
+          "url": "https://www.skysports.com/football/news/13626791/hull-city-x-x-liverpool",
+          "sumber": "Sky Sports"
         }
       ]
     },
@@ -92,24 +92,24 @@ window.BERITA_JATIM = {
       ]
     },
     {
-      "kata": "fulham vs brighton",
-      "volume": "1000+",
-      "tanggal": "2026-12-26T14:20:00.000Z",
+      "kata": "jadwal salat",
+      "volume": "200+",
+      "tanggal": "2026-12-26T20:40:00.000Z",
       "berita": [
         {
-          "judul": "Fulham 0-4 Brighton: Hinshelwood double helps Brighton move second in Premier League",
-          "url": "https://www.bbc.com/sport/football/live/cmx22kxzd1z9t",
-          "sumber": "BBC"
+          "judul": "Jadwal Salat Hari Ini 26 Desember 2026 untuk Pulau Dewata",
+          "url": "https://www.detik.com/bali/berita/d-8813539/jadwal-salat-hari-ini-26-desember-2026-untuk-pulau-dewata",
+          "sumber": "detikcom"
         },
         {
-          "judul": "Fulham 0-4 Brighton: Alvaro Arbeloa booed as Jack Hinshelwood scores twice in dominant Premier League win for Seagulls",
-          "url": "https://www.skysports.com/football/news/13626795/fulham-0-4-brighton-alvaro-arbeloa-booed-as-jack-hinshelwood-scores-twice-in-dominant-premier-league-win-for-seagulls",
-          "sumber": "Sky Sports"
+          "judul": "JADWAL SALAT UNTUK DENPASAR DAN SEKITARNYA JUMAT (25/12/2026)",
+          "url": "https://radarbali.jawapos.com/bali/2612250002/jadwal-salat-untuk-denpasar-dan-sekitarnya-jumat-25122026",
+          "sumber": "Radar Bali"
         },
         {
-          "judul": "Spurs 1-0 Bournemouth, Everton 0-2 Sunderland, Fulham 0-4 Brighton: Boxing Day football – as it happened",
-          "url": "https://www.theguardian.com/football/live/2026/dec/26/tottenham-bournemouth-everton-sunderland-fulham-brighton-ipswich-brentford-boxing-day-football-live",
-          "sumber": "The Guardian"
+          "judul": "Jadwal Sholat dan Imsakiyah untuk Daerah Jakarta, Minggu 27 Desember 2026",
+          "url": "https://wow.tribunnews.com/news/422735/jadwal-sholat-dan-imsakiyah-untuk-daerah-jakarta-minggu-27-desember-2026",
+          "sumber": "TribunWow.com"
         }
       ]
     },
@@ -174,9 +174,9 @@ window.BERITA_JATIM = {
           "sumber": "BBC"
         },
         {
-          "judul": "Preview: Celtic vs Motherwell - prediction, team news, lineups",
-          "url": "https://www.sportsmole.co.uk/football/celtic/preview/celtic-vs-motherwell-prediction-team-news-lineups_611759.html",
-          "sumber": "Sports Mole"
+          "judul": "Colby Donovan: Post-match interview on CelticPlayer",
+          "url": "https://www.celticfc.com/news/2026/december/26/colby-donovan--post-match-reaction-on-celticplayer/",
+          "sumber": "Celtic FC"
         },
         {
           "judul": "Injuries and dropped points spell frustration for Martin O’Neill",
@@ -196,14 +196,14 @@ window.BERITA_JATIM = {
           "sumber": "Sports Mole"
         },
         {
-          "judul": "Cardiff 0-1 Millwall: Mathis Servais nets early winner for Lions",
-          "url": "https://www.skysports.com/football/news/13627238/cardiff-0-1-millwall-mathis-servais-nets-early-winner-for-lions",
-          "sumber": "Sky Sports"
+          "judul": "EFL club doctor sends MANAGER home ahead of Boxing Day clash over fears he'll infect injury-ravaged squad",
+          "url": "https://www.thesun.co.uk/sport/41514358/efl-cardiff-millwall-championship-brian-barry-murphy/",
+          "sumber": "The Sun"
         },
         {
-          "judul": "【WATCH LIVE】Millwall vs Cardiff City Live Match – EFL Championship 2026",
-          "url": "https://steady.page/en/634bdbb7-36f0-4a64-942a-5ce36e5736e4/posts/c09105bf-2157-4d08-b196-c67fa058b28d",
-          "sumber": "Steady"
+          "judul": "Match Report | Cardiff City 0-1 Millwall",
+          "url": "https://www.cardiffcityfc.co.uk/news/match-report-cardiff-city-0-1-millwall-0",
+          "sumber": "Cardiff City"
         }
       ]
     }
@@ -1976,6 +1976,32 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
+      "topik": "Olahraga",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "ANTARA News Bali",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPUUVhUmVLTUp0M0w2enFMRW9OcDVwM2N5bi1sTEp6eXQ1V25yV3ZWWWFFVkVkcUt2RGJKeUZLVDloX1RiZXRTZnBjVlZnQ2lKR2twUXlzcE9mQ2ZoTGdOQjNFTkJ4VkRlZEptTHFYUFY0dlhWQ2pGdE1fRThWNnlnQmlBTnU4UksyNGM0RmdmWWlwVHZFMFBaU2IzZERXSUZ1?oc=5"
+        },
+        {
+          "sumber": "Forza Football",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQVTFxdUpwMUJMX3JkS3ZFdVFDWFFiZElJVGVPRjE5OHpROWl1eF9YVWQ4VF9jemFicEkzZGJ3X1B2NVVScDlyZTFNNDVlUlJLQklVdUpjU3hSYmxPa0dBSHdpNnNDZmJnaEpzMW9KcVBjWC1WTFlxekRGUHFfTkFhN19TTG8?oc=5"
+        },
+        {
+          "sumber": "Bewara",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPNkpoc3VNNWh2NWJ2bzFZaV8tdWYwdm8yQlpYWVBFM3VlVzQ5ako0alJreHFpQkJEZjR1a216M2ZJU1hVdGVCdjlGRklSSzRTbEEwUGVWRTUycnZLLTQ5ekJweFZoRV92bnd1MjJ6T24wRjNxYlNNMjNncEpNOUZTd1R5b1dxV25hcUp1X0gwdnB3eUphamhnc2tzTkNtaWNCcnVmaWNNS3JkaW1FZ196UU5GbUdMQVRtTENqeTR3RWQzNU52Q1FOWERBUVBXZw?oc=5"
+        }
+      ],
+      "dpc": [
+        "sby"
+      ],
+      "judul": "Bali United defeats Persebaya Surabaya",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOdG1NZnBVV3lKMDc5N0I1RDdKVGJ2d0NZNUtnanE5SXMxNmQ5cmtoYTIyVWVuNVBDcWxlNEJsMkxQSEtvUzRsc1llczFuVVhLeUVWU2dTTG9rU2pNTkdhMmxTRlpWZEVDUGZzalBEQ2VsQVh2QnhHRXZsUjEzOFVSM0wzSEp1emtPUHfSAYoBQVVfeXFMTnRtTWZwVVd5SjA3OTdCNUQ3SlRidndDWTVLZ2pxOUlzMTZkOXJraGEyMlVlbjVQQ3FsZTRCbDJMUEhLb1M0bHNZZXMxblVYS3lFVlNnU0xva1NqTU5HYTJsU0ZaVmRFQ1Bmc2pQRENlbEFYdkJ4R0V2bFIxMzhVUjNMM0hKdXprT1B3?oc=5",
+      "tanggal": "2026-12-26T12:03:00.000Z",
+      "sumber": "ANTARA Foto",
+      "hot": false
+    },
+    {
       "topik": "Bencana & cuaca",
       "ringkasan": "",
       "lain": [
@@ -2566,28 +2592,6 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
-      "topik": "Olahraga",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "ANTARA News Bali",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPUUVhUmVLTUp0M0w2enFMRW9OcDVwM2N5bi1sTEp6eXQ1V25yV3ZWWWFFVkVkcUt2RGJKeUZLVDloX1RiZXRTZnBjVlZnQ2lKR2twUXlzcE9mQ2ZoTGdOQjNFTkJ4VkRlZEptTHFYUFY0dlhWQ2pGdE1fRThWNnlnQmlBTnU4UksyNGM0RmdmWWlwVHZFMFBaU2IzZERXSUZ1?oc=5"
-        },
-        {
-          "sumber": "Forza Football",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQVTFxdUpwMUJMX3JkS3ZFdVFDWFFiZElJVGVPRjE5OHpROWl1eF9YVWQ4VF9jemFicEkzZGJ3X1B2NVVScDlyZTFNNDVlUlJLQklVdUpjU3hSYmxPa0dBSHdpNnNDZmJnaEpzMW9KcVBjWC1WTFlxekRGUHFfTkFhN19TTG8?oc=5"
-        }
-      ],
-      "dpc": [
-        "sby"
-      ],
-      "judul": "Bali United defeats Persebaya Surabaya",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOdG1NZnBVV3lKMDc5N0I1RDdKVGJ2d0NZNUtnanE5SXMxNmQ5cmtoYTIyVWVuNVBDcWxlNEJsMkxQSEtvUzRsc1llczFuVVhLeUVWU2dTTG9rU2pNTkdhMmxTRlpWZEVDUGZzalBEQ2VsQVh2QnhHRXZsUjEzOFVSM0wzSEp1emtPUHfSAYoBQVVfeXFMTnRtTWZwVVd5SjA3OTdCNUQ3SlRidndDWTVLZ2pxOUlzMTZkOXJraGEyMlVlbjVQQ3FsZTRCbDJMUEhLb1M0bHNZZXMxblVYS3lFVlNnU0xva1NqTU5HYTJsU0ZaVmRFQ1Bmc2pQRENlbEFYdkJ4R0V2bFIxMzhVUjNMM0hKdXprT1B3?oc=5",
-      "tanggal": "2026-12-26T12:03:00.000Z",
-      "sumber": "ANTARA Foto",
-      "hot": false
-    },
-    {
       "topik": "Umum",
       "ringkasan": "",
       "lain": [
@@ -2628,6 +2632,26 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOYm8tY3hMc0FuSURlOGR2NGdCb1VuTXRPVWt0QWJ1dDIzSU9RQ2pyTHl3YzVRTExmeGc5XzlINWpmc3ZfRGlWQjdhbFdYcjZSN0J2ZXJNb3A0alJ5SmlJVEFoWVBocl9OeGFJcE9LQlNpTFV6cHJ1eHJveWlFTloyV2tUb2lKdWI4S2YycFZ5WmtYeUZDSlA2LUl4WWZTYlg3dnBTazliemY5eGtU0gGyAUFVX3lxTE1tWjRsX2xWNmUxM3QzNUx2VUxRV2pYTXphVkRlWjB3Y0lVX2h3UVJYX0RCWUkyY0hmdS1yN0tEXzlFQnlMb1VvQ1NmN0NsUnVoRm9wVGl5ODYwbHBhVzNfckFPMzliNW54NGFOZWJYMk5XaUhyME8waVpDZGNkZ2plT3NmTzMtSVFCZ3dhd2RRZGM1eTNwX2JQaWhVT3hTcGVMM0dkZk5JT3JwbmpnZ01NRmc?oc=5",
       "tanggal": "2026-12-25T14:52:18.000Z",
       "sumber": "detikNews",
+      "hot": false
+    },
+    {
+      "topik": "Hukum & kriminal",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "Media Berita Bangsa",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOQktMcXNiQjlHclZ2c3h0Sl9YYS1LX3psU1JyT2lyeU1LSm1WTGtITi02emIyckJscm1wWTFZX2dXSUtvZUE2UjNhejZkdjFyaWtiQVpyQ2NfQ25aSjdQbUtSMngtR0p5RnNpdWl3V3ByT2lVaEtfdk10bm5TMGJlYml6c0g1Uk9IeWYtMWEzZWtPSF9UTHN6NmZJcU9VR2FjS3N6WnJiMERvNmkwN1VoMTNwVnhIdGhOXy10X04tc0R1Zw?oc=5"
+        },
+        {
+          "sumber": "Sabdanews",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNazBscjU1RzFJelNIc1AxMTVVLUNhTmlSRGI5OTBsQ2lFWFA5SEpMVEYyQWxiNWZUeTlCRVdpVlhlN2hrVjB4VThyeDhPY1Z3dHU2MWpwVWo0ODBnM3BzZGI3RlZxbDdiWVNuRVZrbkQzM2lWRWR2T2NibGh1UDg0MTFXbXNQeVc0UWY0WlJhU29tR3ZZMGxKR3RPeHU0ci04aFNJQzNqbGlVWTFNV21qdkVZRU1mMEtYY00zYXV4dw?oc=5"
+        }
+      ],
+      "dpc": [],
+      "judul": "Khofifah Apresiasi Program Poliran Ketahanan Pangan Polda Jatim",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPYlMwSGNMNEhYdnNGRVh0aXhNSTRRTUhsMlhpZXR3aHptV0s3VGRrMjdOUDZSdW5aSnN2ZG1aRmpXZFRyV040b2Exa2Rma1AzaGRIT2tEVThVWVRhTzN2VXVrR2NSeGg5SlN5Z2ExQTU3RHFjRTVUYXE2U3FOdDZCNTItWHJZNDZ5QjE2YklDZ3BwbjFDeHRjSWdXdUFIMFAyUVV2cm5UVlB2aHJ0Vzhla9IBtgFBVV95cUxNdXYtZXFxS09ld3pWZUZaVEJ1a1doUWUzdVR5dUp2XzJPenFWeXF6V1k3bFpmdkJ6NXoyRUtFdklRU3BiTFA5STY3NHpRLXc5a01mbUpxc0tFdDUxQWNNdTNRUl8wSjBMWC1GcFdYWDdZTGhrbHlleHZiYUZvOXU0SDZkY0RyMG5rSXN5Rl9Ma1RnTjEzMXE5SWlWUmR4UXBrXzF6cUJiTDROS1hUTUdaUEtNRXo2QQ?oc=5",
+      "tanggal": "2026-12-25T12:50:06.000Z",
+      "sumber": "detikcom",
       "hot": false
     },
     {
@@ -3938,22 +3962,6 @@ window.BERITA_JATIM = {
       "judul": "Jalan Protokol hingga Kantor Kelurahan Kota Pasuruan Terendam Banjir!",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQendxUF9NdE9XMVFPeGFuWWFub1Y4N0U3TVRaT2pudVFFRVpxNHJNcEptb1NJMjFsT29jRklGWEJwYkR3VVZ3TXp6OHl3RkZjMjExN2prWmR6T3NvVFQxZnlrcWt2ZVhlLVB2ZGNGQTlVVjlmNzdZWGs0MjdUd01xTHFZbXdiMGMwMWJaR3E2NWwzTkx2RE5WZlJzR1NHdjdiM1NCVUVtZlFTbWJLeVlVVEpXVdIBuAFBVV95cUxOb05fNmhwano1Tk9iTDhjRmNxVVk4SXJvN05QdFZIeEpTSnBnWmR1Mm5reWJQOXlMc0l3cXBNUFc4dzdFVEl3OUlyS2d1WVM5OGlPdVdIWTRra09vMWUyNVJwSG9KY0x1eVNSMHNfLXBQWkN2R3NMcG9RQ1U5dVZSa3hLUEc0LVp5VnVWZGdmejdSTkJsLUVDWHE4bkRlZWhMSVF5aTJaUVBsSjRkQXIySmtZeG5XSzJH?oc=5",
       "tanggal": "2026-12-25T13:58:45.000Z",
-      "sumber": "detikcom",
-      "hot": false
-    },
-    {
-      "topik": "Hukum & kriminal",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Media Berita Bangsa",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOQktMcXNiQjlHclZ2c3h0Sl9YYS1LX3psU1JyT2lyeU1LSm1WTGtITi02emIyckJscm1wWTFZX2dXSUtvZUE2UjNhejZkdjFyaWtiQVpyQ2NfQ25aSjdQbUtSMngtR0p5RnNpdWl3V3ByT2lVaEtfdk10bm5TMGJlYml6c0g1Uk9IeWYtMWEzZWtPSF9UTHN6NmZJcU9VR2FjS3N6WnJiMERvNmkwN1VoMTNwVnhIdGhOXy10X04tc0R1Zw?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "Khofifah Apresiasi Program Poliran Ketahanan Pangan Polda Jatim",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPYlMwSGNMNEhYdnNGRVh0aXhNSTRRTUhsMlhpZXR3aHptV0s3VGRrMjdOUDZSdW5aSnN2ZG1aRmpXZFRyV040b2Exa2Rma1AzaGRIT2tEVThVWVRhTzN2VXVrR2NSeGg5SlN5Z2ExQTU3RHFjRTVUYXE2U3FOdDZCNTItWHJZNDZ5QjE2YklDZ3BwbjFDeHRjSWdXdUFIMFAyUVV2cm5UVlB2aHJ0Vzhla9IBtgFBVV95cUxNdXYtZXFxS09ld3pWZUZaVEJ1a1doUWUzdVR5dUp2XzJPenFWeXF6V1k3bFpmdkJ6NXoyRUtFdklRU3BiTFA5STY3NHpRLXc5a01mbUpxc0tFdDUxQWNNdTNRUl8wSjBMWC1GcFdYWDdZTGhrbHlleHZiYUZvOXU0SDZkY0RyMG5rSXN5Rl9Ma1RnTjEzMXE5SWlWUmR4UXBrXzF6cUJiTDROS1hUTUdaUEtNRXo2QQ?oc=5",
-      "tanggal": "2026-12-25T12:50:06.000Z",
       "sumber": "detikcom",
       "hot": false
     },
