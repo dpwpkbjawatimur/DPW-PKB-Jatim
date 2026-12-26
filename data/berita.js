@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-26T13:38:34.250Z",
+  "diperbarui": "2026-12-26T14:26:11.278Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
@@ -141,7 +141,12 @@ window.BERITA = {
       "cakupan": "Jatim",
       "topik": "Kemanusiaan",
       "ringkasan": "",
-      "lain": [],
+      "lain": [
+        {
+          "sumber": "Panjinasional",
+          "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPWkZnWV9INUxiRFdCOTlCVTY3N01oYmxlbXBOVUxKSUxMNTJMeG12Vk12YUdqOEZ5T29nRGdYQnlQQVRPczlyZlhFTmRtUkpMaW1BaXhNdHFXMWQxLURWbmNpRDFhNzc5M2Z1WUhTdy15allxZF9jQ25YQ0ZidjhpUURmSmVKN1owVjRWV1FlNWVWWE5XWi1QMDhHaHc1WDRRSHdRSTBiMGp0djBiUEVuU0Z5Mm1RWXc3UWxWakR0OHNwWU12cWdFRjVJaE0yWnROdWEtRlV1al9IMzByVnhEdHJPQ3hCUnpGOFlGMnVMeHNmY284dGfSAfsBQVVfeXFMTkxWQUdLQkJxb3ZyVkRRUmZiMkdLV185dDlnVTBCMlktZ2tCNWpidko0WHM5cHh2blhLbXo5SFRXcnNlckR2dGJNWS1Fb0QtRnctZE92cUxDSlR3eEFka0l2ODBnUUM2aHBjZDZPZGh2eTBKcTNlUXhmV3hYZFMwYlV4WFVuNzBvUXhJT2JYeXdzNXE5T0hfalo4aDdsWFphdXVlRmJQRGtjckhKeVlKN2JTS3lnZklVSkZfWnlMT1A0R3VCVm1kWUNUeGRwNGd2aWdxYVVsQ1dVb293WkpUbXBZVkQ2RC00RHk0Q3RDcEJWRzFXVFdRVTV0QnM?oc=5"
+        }
+      ],
       "dpc": [],
       "judul": "Sriatun Subandi Sambangi Warga Terdampak Banjir, Empat Desa di Waru Terima Bantuan",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQV0JlVjNSZXJxZFNQUVBwWHFzNWlLdkRYUVhIRHNhSlpUMXRmSWVDS2U1c1lNbWtFQ0FVSklTNzlvQjBkZjZxaDZEaUNqOXBSRVc4bm82MHk3T21ZSW1HaFZKM2Rtb0NRYVNGN2F4SkVob2M2UnZwNW5GWU9yRmxsd1lTYVBtS1RaWVNtb3oycnFKV2JzR1k0b3dWSzc4V0g0eHVUUHNzME_SAbABQVVfeXFMUEtFSlppTUhST1pOWWNmVXVyUXRWeTFheTJqSHpfNTEwdnMwaF9vbG5yNzRFZnNHSDdMRGhZX2NBOWJXRlkxejZEanUwMTlwVnQ3bUVoY2JLMUw3ekp0dWVDUlIwc1M3MVB6dzZFT1JISGtCcU9nOXJJcFU1SVd4eGJsenhWSFNKQlpBSW9na1VCREg5dl9Da3pncUdJUjFhSklaQUo2cnFLMXNrNnpLVjc?oc=5",
@@ -2507,28 +2512,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBYNE41SDB3ZWU5M0xNLW5ya2FBVUs2dGJkUkpmS1c0QUJrRkZFWkwydUdTTnRVcldXOTVCNnpkNE5ENS0tN1dDV2l5RkhVd2NXMmpLeUdPVHlwUkl4MXJjX1ZWSHlaQQ?oc=5",
       "tanggal": "2026-12-19T16:07:39.000Z",
       "sumber": "IBTimes.ID"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Beras Oplosan Merek Ternama Beredar di Toko Online, Anik Maslachah Desak Pengawasan Rantai Pasok Diperketat",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPRkJHXzBnazVpQ0l4aTBJcW5CMkRHamgya2VmUV9hTlo5alFsN2NEVHZmU3pUQi1ieXRnei0yVXdUbWFIUlNvb1dlcDIxX3lVTUNVajhxckhWLTlQT2ctVGR6ZFFsTUVTaHlHVEw0YzlNdFNRS2dmaFp1ZXotWTRzMnpvNk9SWnBLT0dfd0tTX1VHYnhGVGtWamlTMEI2Ums2T1JXSmZXR01aNGZBOXotTVVPTG5YTmN5aDg2ZlN5Z0VyN0FMYXYtMw?oc=5",
-      "tanggal": "2026-12-19T13:50:55.000Z",
-      "sumber": "Sabdanews"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Amplified Nation Vol. II, Cara PKB Jabar Mendengar Aspirasi Masyarakat Lewat Musik - Ayo Bandung",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPdzVVZUNHT3FWa0V5ajZyWENQTXI1bUY3NlBDODgwM3I3VkJ1djBPUHJ1UUlzZGdoM21JZ1pxc3hzVHB3b3lsYVpwQWV0YVNUZjl5UXRkQUpvM1I5RDFEZTAxNG01YkNUWmpXNGVseEZ1NC1JRnl3YzJnbWlxMXVIdVlYeURmMF9LN04zM1lBM2JKS1k3V2hvcnFYbHJkWVBTLVlQUW5DZHdTNWRyd3FOQ2lyWEtNTWpKRGFYbXBuZ0nSAcYBQVVfeXFMT0xxQlp4b1VPdG5fX3QyakdvZUFxMlozM0s3OUJhUDJlRWQ0M0EteURyOGlWOXV3ZHBMUWZHZ1YyZGVyZ0pTNVRuR2dGRVRWSzYybWFPWjZYSDhTaTM0aThtdkFPSjRCYzROd1U0aHlzSVNKUW1jdEJfemNaUUZTUjhETmlaaThJMHdVWHRMR0FDZUU4RWxuOG0ybjBnQm9SZXlTVGpEaFQ0NGpoQmZPS21HbU5nX0hnTnVINnpkQmU4LW9PN1RB?oc=5",
-      "tanggal": "2026-12-19T13:40:03.000Z",
-      "sumber": "Ayo Bandung"
     }
   ]
 };
