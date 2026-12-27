@@ -1,8 +1,19 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-27T11:38:46.102Z",
+  "diperbarui": "2026-12-27T12:36:44.277Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Laili Abidah Soroti Persoalan Ibu dan Anak, Penguatan Keluarga Tak Cukup Sekadar Imbauan",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOMkVJUGZBM3UtaGk2Nkg2Mnk2LWtoY2Y5aEFFbUszYVpfYS1KTG5mbkYxZDF5cVFqc0FLVko4ZnRMNklyR3NaYXhKYUR5WmRDTUNyN0FuQk1WM2F1Ynp6Z1BWcHNDdF9JakdYSzM0WFhkQ1FzT0pEZHVEYlZQOWIxc29SM1VHOVp6aENIaWhhalJYMU42UUFjM0ZSR2dMUFJWQ0trTkNFaGVyS0NYNWtKczg1SC1mdDFsN2Zz?oc=5",
+      "tanggal": "2026-12-27T12:19:00.000Z",
+      "sumber": "Liputan Jatim"
+    },
     {
       "cakupan": "Luar Jatim",
       "topik": "Organisasi",
