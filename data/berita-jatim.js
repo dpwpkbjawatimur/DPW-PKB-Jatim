@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita-jatim.mjs.
 window.BERITA_JATIM = {
-  "diperbarui": "2026-12-27T19:30:31.551Z",
+  "diperbarui": "2026-12-27T20:03:52.318Z",
   "metode": "Google News RSS + Google Trends (Jawa Timur) otomatis",
   "tren": [
     {
@@ -9,41 +9,41 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-27T15:40:00.000Z",
       "berita": [
         {
-          "judul": "Manchester United 2-0 Nottingham Forest: Marcus Rashford on target in victory",
-          "url": "https://www.bbc.com/sport/football/live/cqkggn2yv8mgt",
+          "judul": "Rashford on target in vital Man Utd win - how they rated at Old Trafford",
+          "url": "https://www.bbc.com/sport/football/articles/cwyvv44ddpyqo",
           "sumber": "BBC"
+        },
+        {
+          "judul": "Man Utd 2-0 Nottingham Forest: Marcus Rashford comes to Mauricio Pochettino's aid as United move out of relegation zone",
+          "url": "https://www.skysports.com/football/news/13626810/man-utd-2-0-nottingham-forest-marcus-rashford-comes-to-mauricio-pochettinos-aid-as-united-move-out-of-relegation-zone",
+          "sumber": "Sky Sports"
         },
         {
           "judul": "Why Cunha is absent for the Forest game",
           "url": "https://www.manutd.com/en/news/why-matheus-cunha-is-absent-for-the-forest-game",
           "sumber": "Manchester United"
-        },
-        {
-          "judul": "Man Utd vs Nottingham Forest LIVE! Premier League score updates, news, prediction, line-ups and how to watch or stream",
-          "url": "https://www.skysports.com/football/live-blog/13626779/man-utd-vs-nottingham-forest-live-premier-league-score-updates-news-prediction-line-ups-and-how-to-watch-or-stream",
-          "sumber": "Sky Sports"
         }
       ]
     },
     {
-      "kata": "al-nassr vs al wasl",
-      "volume": "10000+",
-      "tanggal": "2026-12-27T15:10:00.000Z",
+      "kata": "crystal palace vs arsenal",
+      "volume": "5000+",
+      "tanggal": "2026-12-27T18:10:00.000Z",
       "berita": [
         {
-          "judul": "Al Nassr vs Al Wasl di ACL Elite, Ronaldo Makin Dekati 1.000 Gol?",
-          "url": "https://www.cnnindonesia.com/olahraga/20261226161347-142-1443144/al-nassr-vs-al-wasl-di-acl-elite-ronaldo-makin-dekati-1000-gol",
-          "sumber": "CNN Indonesia"
+          "judul": "Premier League LIVE: Crystal Palace vs Arsenal after wins for Man Utd and Chelsea",
+          "url": "https://www.bbc.com/sport/football/live/cmzx919g7xz3t",
+          "sumber": "BBC"
         },
         {
-          "judul": "Prediksi Skor Al-Nassr vs Al-Wasl di AFC Champions League Elite: Susunan Pemain dan Head to Head",
-          "url": "https://www.pikiran-rakyat.com/bola/pr-0110634603/prediksi-skor-al-nassr-vs-al-wasl-di-afc-champions-league-elite-susunan-pemain-dan-head-to-head",
-          "sumber": "Pikiran-Rakyat.com"
+          "judul": "Crystal Palace v Arsenal: Premier League – live",
+          "url": "https://www.theguardian.com/football/live/2026/dec/27/crystal-palace-v-arsenal-premier-league-live",
+          "sumber": "The Guardian"
         },
         {
-          "judul": "Saksikan Al Nassr FC vs Al-Wasl hari ini: Tayang di TV mana dan disiarkan langsung lewat apa?",
-          "url": "https://www.goal.com/id/berita/saksikan-al-nassr-fc-vs-al-wasl-hari-ini-tayang-di-tv-mana-dan-disiarkan-langsung-lewat-apa/blt0292df815fe7594a",
-          "sumber": "Goal.com"
+          "judul": "Preview: Crystal Palace v Arsenal",
+          "url": "https://www.arsenal.com/news/preview-crystal-palace-v-arsenal-aCR755K7hsl8",
+          "sumber": "Arsenal.com"
         }
       ]
     },
@@ -70,36 +70,14 @@ window.BERITA_JATIM = {
       ]
     },
     {
-      "kata": "crystal palace vs arsenal",
-      "volume": "2000+",
-      "tanggal": "2026-12-27T18:10:00.000Z",
-      "berita": [
-        {
-          "judul": "Premier League LIVE: Crystal Palace vs Arsenal after wins for Man Utd and Chelsea",
-          "url": "https://www.bbc.com/sport/football/live/cmzx919g7xz3t",
-          "sumber": "BBC"
-        },
-        {
-          "judul": "Boxing Day training snaps before trip to Palace",
-          "url": "https://www.arsenal.com/news/boxing-day-training-snaps-before-trip-to-palace-aG5PV0n7DbTB",
-          "sumber": "Arsenal.com"
-        },
-        {
-          "judul": "Mikel Arteta makes 'big alarm' admission as Arsenal boss warns of 'very dangerous' Crystal Palace threat",
-          "url": "https://www.goal.com/en-sa/news/mikel-arteta-arsenal-crystal-palace-thomas-frank/blt7509099778a843b4",
-          "sumber": "Goal.com"
-        }
-      ]
-    },
-    {
       "kata": "chelsea",
       "volume": "1000+",
       "tanggal": "2026-12-27T15:30:00.000Z",
       "berita": [
         {
-          "judul": "Coventry 1-3 Chelsea: Joao Pedro marks comeback from injury with a hat-trick",
-          "url": "https://www.bbc.com/sport/football/live/cwe99j48e2jdt",
-          "sumber": "BBC"
+          "judul": "Xabi Alonso on Joao Pedro fitness after hat-trick heroics at Coventry | News | Official Site",
+          "url": "https://www.chelseafc.com/en/news/article/xabi-alonso-on-joao-pedro-fitness-after-hat-trick-heroics-at-coventry",
+          "sumber": "Chelsea Football Club"
         },
         {
           "judul": "Coventry 1-3 Chelsea highlights",
@@ -107,9 +85,31 @@ window.BERITA_JATIM = {
           "sumber": "Sky Sports"
         },
         {
-          "judul": "Confirmed Chelsea line up vs Coventry City | News | Official Site",
-          "url": "https://www.chelseafc.com/en/news/article/confirmed-chelsea-line-up-vs-coventry-city-271226",
-          "sumber": "Chelsea Football Club"
+          "judul": "Joao Pedro 'one of the world's top strikers', says Alonso",
+          "url": "https://www.beinsports.com/en-us/soccer/premier-league/articles/joao-pedro-one-of-the-worlds-top-strikers-says-alonso-2026-12-27",
+          "sumber": "beIN SPORTS"
+        }
+      ]
+    },
+    {
+      "kata": "klasemen liga inggris",
+      "volume": "500+",
+      "tanggal": "2026-12-27T18:30:00.000Z",
+      "berita": [
+        {
+          "judul": "Klasemen Liga Inggris: Man City dan Brighton Tekan Arsenal",
+          "url": "https://www.cnnindonesia.com/olahraga/20261227052814-142-1443234/klasemen-liga-inggris-man-city-dan-brighton-tekan-arsenal",
+          "sumber": "CNN Indonesia"
+        },
+        {
+          "judul": "Arsenal Diuntungkan Jadwal Boxing Day, Punya Kans Perlebar Jarak di Puncak Premier League",
+          "url": "https://www.bola.com/inggris/read/8360364/arsenal-diuntungkan-jadwal-boxing-day-punya-kans-perlebar-jarak-di-puncak-premier-league",
+          "sumber": "Bola.com"
+        },
+        {
+          "judul": "Klasemen Liga Inggris: Man City Pangkas Jarak dengan Arsenal, Brighton Bikin Liverpool Waswas - Halaman 3",
+          "url": "https://m.tribunnews.com/superskor/7929809/klasemen-liga-inggris-man-city-pangkas-jarak-dengan-arsenal-brighton-bikin-liverpool-waswas?page=3",
+          "sumber": "Tribunnews.com"
         }
       ]
     },
@@ -141,19 +141,19 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-27T15:20:00.000Z",
       "berita": [
         {
+          "judul": "João Pedro sente o joelho após hat-trick contra o Coventry",
+          "url": "https://www.tufutbolero.com/pt/noticias/joao-pedro-sente-o-joelho-apos-hat-trick-contra-o-coventry-d358ee",
+          "sumber": "Tu Futbolero"
+        },
+        {
           "judul": "Opta: João Pedro é o primeiro do Chelsea a marcar dois hat-tricks fora de casa na Premier League",
           "url": "https://m.dongqiudi.com/pt/article/100107691",
           "sumber": "懂球帝"
         },
         {
-          "judul": "Xabi Alonso diz que João Pedro é um dos melhores artilheiros do mundo, diz técnico do Chelsea",
-          "url": "https://www.folhape.com.br/esportes/xabi-alonso-diz-que-joao-pedro-e-um-dos-melhores-artilheiros-do/531747/",
-          "sumber": "Folha PE"
-        },
-        {
-          "judul": "Esquecido por Ancelotti, atacante marca três gols em partida na Europa",
-          "url": "https://atarde.com.br/esportes/esquecido-por-ancelotti-atacante-marca-tres-gols-em-partida-na-europa-1414003",
-          "sumber": "A TARDE"
+          "judul": "Xabi Alonso diz que João Pedro é ‘um dos melhores artilheiros do mundo’",
+          "url": "https://www.leiaja.com/esportes/2026/12/27/xabi-alonso-diz-que-joao-pedro-e-um-dos-melhores-artilheiros-do-mundo/",
+          "sumber": "LeiaJá"
         }
       ]
     },
@@ -185,19 +185,19 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-27T18:20:00.000Z",
       "berita": [
         {
-          "judul": "Man Utd 2-0 Nottingham Forest: What Oliver Glasner said",
-          "url": "https://www.bbc.com/sport/football/articles/c3rrr077p80xo?xtor=AL-72-%5Bpartner%5D-%5Byahoo.north.america%5D-%5Bheadline%5D-%5Bsport%5D-%5Bbizdev%5D-%5Bisapi%5D",
+          "judul": "Ousmane Diomande dubbed the best of a very bad bunch vs Man United by Forest fans",
+          "url": "https://onefootball.com/en/news/ousmane-diomande-dubbed-the-best-of-a-very-bad-bunch-vs-man-united-by-forest-fans-44032729",
+          "sumber": "OneFootball"
+        },
+        {
+          "judul": "Rashford on target in vital Man Utd win - how they rated at Old Trafford",
+          "url": "https://www.bbc.com/sport/football/articles/cwyvv44ddpyqo",
           "sumber": "BBC"
         },
         {
-          "judul": "Oliver Glasner takes the blame for Forest's weak defeat to Man United",
-          "url": "https://www.nottinghamforest.news/2026/12/27/oliver-glasner-claims-he-hates-himself-and-is-to-blame-for-forests-limp-defeat-against-man-united/",
-          "sumber": "Nottingham Forest News"
-        },
-        {
-          "judul": "Man Utd 2-0 Nottingham Forest analysis: Oliver Glasner's gameplan backfires",
-          "url": "https://www.bbc.com/sport/football/articles/c65yy7828xvlo?xtor=AL-72-%5Bpartner%5D-%5Byahoo.north.america%5D-%5Bheadline%5D-%5Bsport%5D-%5Bbizdev%5D-%5Bisapi%5D",
-          "sumber": "BBC"
+          "judul": "Man Utd 2-0 Nottingham Forest: Marcus Rashford comes to Mauricio Pochettino's aid as United move out of relegation zone",
+          "url": "https://www.skysports.com/football/news/13626810/man-utd-2-0-nottingham-forest-marcus-rashford-comes-to-mauricio-pochettinos-aid-as-united-move-out-of-relegation-zone",
+          "sumber": "Sky Sports"
         }
       ]
     },
@@ -217,9 +217,9 @@ window.BERITA_JATIM = {
           "sumber": "Kompas.com"
         },
         {
-          "judul": "Ledi Bandar Narkoba Sumsel Dulunya Pilot Remix 'Sikok Bagi Duo'",
-          "url": "https://www.cnnindonesia.com/nasional/20261227165024-12-1443371/ledi-bandar-narkoba-sumsel-dulunya-pilot-remix-sikok-bagi-duo",
-          "sumber": "CNN Indonesia"
+          "judul": "Kapolri Janji Miskinkan Bandar Narkoba Ledi di Sumsel, Bidik Aset Miliaran Rupiah - kumparan.com",
+          "url": "https://kumparan.com/kumparannews/kapolri-janji-miskinkan-bandar-narkoba-ledi-di-sumsel-bidik-aset-miliaran-rupiah-28qfy9eyyWW",
+          "sumber": "Kumparan.com"
         }
       ]
     }
@@ -1281,6 +1281,42 @@ window.BERITA_JATIM = {
       "ringkasan": "",
       "lain": [
         {
+          "sumber": "Inforiau",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPWmFBZ1ZuZmh4NjJ2Z01Ca1BVQnNaUU9pS2pxaGIxaGVpLW9zRU9pZTlDc3E3dkoxZ0NQaHVRQjQzbXpWNHQxbmNWemRoSkloazFwOTBENFFKaklyUFZ0cG1KdENIdnlYUVFGSG9kaVo0dlB2ZWJKQ0t0XzdHekxYRnFvcDZFUmpmc1pjRzUwRUEzSGZRYVN0aXIzTzZ3MHpiRXgycDVIU20xTE5BeXNONlE0UWQ4ay10ODhnWjRjelJjeks4U3hDZ1hKckNaUQ?oc=5"
+        },
+        {
+          "sumber": "iNews.ID",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNZGpaZGkzU3FLTjU5Rm5RYzd0YlZvcXBxb3kyMk1JUURQM0RONjUzak4zd1BsX09UOVpWeUMxQzhCMno3aGpGYmNzVExuY1dPVUxPbWN3ZFBRUHVCa3Z3aWZGVl82Yk9MTjR2YmVMX3VkLWZMX1drcU44V1NQdVk3a0diSUVjbmVqdVhPTzBtZDctbjdoXzNBbnBrZ3Z1MWRRSTRsQTJJbGdwa3BtOEpTUlpiWVhxUVpUU3NrelVNZW5XUlRUVnNEVGNxRFA2YnBoS0HSAdABQVVfeXFMT3BSel9vZ2V0YkNLWHJjRmJ5YWNZR1ZXMWlMbExYMktBZWpEYTNrZmd1U1lVUEozN1NFdGJtWXIwd0VTY2hreFd6MlJXTHJKZWU5eVU4M3hyMzBpb0xzeWgwTjF0elpKTnNIR0xvSzMtT0tjb1o1UHhUZzFISjh2ZmVuakFTMGJtMjFwalA4WDdCbEVjbHc5Z3ZxdlBGQlFFMlA5ZGY3Zk0tTUxXRjhUZkNCa0Y2N1VQb1l1dmZfVlFiWU4zRVd5YnBCUzQwV0FkRw?oc=5"
+        },
+        {
+          "sumber": "Kompas.tv",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTFZqelBQMHdOYktDVjFJa19FVTBITHkxc3BqRjFSOU8zbVdLbzFwYnJqUGpRdlhwQnUxem5FQ3RBRWxfYkI5a3VRcU8zUWRTaHBPdFB0LXczS2R2QVJsbWRSM3BPby1PeWgzcDJhRmlMLThLZi1aai13UllYSHpzUEdJTjJicUdMYmREUlhKN0VnYUR5LVFENURxdmR0ZktLRVlUTHVlOGlrcmZQVnZMaVRna0pNSjd60gG-AUFVX3lxTE9XZjJrWDNhX1FhZGVNQURITi1CZmVxenJ6X0lIRkZSd3oyaWFiSURELVdkWU5mYktlNno0ZVd1cDMyNVVuNmdwclg2dWdhai1ldEF1eEwwZzJXZnF2M29oSS1XSFNfeHVSaEZQWGNTUEtiZ2xtZmFHSGJWM2p5RVBLMGYxTUJlcVI1TDk2amtLa3d1dGs4QmYwVDM4dWVxWGYwRzJKZTlDYlIxdFdpUG1FOHRLeDVZMzBvbFRDRlE?oc=5"
+        },
+        {
+          "sumber": "advokasi.co",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQa2F0clZQRkRWUE9pa0QwYXJodTFiQi14UXpJRzJ3MUNJREhFTFZQRnVfcWRUc1REaXlBS3NUNmZNeExHUF8zYXNPM1dvMDY1SHhjLXRCNk5YUWxpSVJUN2VKMnd6Uzh3aDVfQUVxQTBhcmdDMTBDdncwWGVuaEFHQ2NLLVLSAYoBQVVfeXFMTnh1Uy1aYTZjY0VPZkh3eHhicWVtXzJ1aUVBTy1GVWh6dlR4QUNXZVVoTElyY3JkbVR0djU4bV9RNlNIdlk1eGtXVUM4d3Rad05UNkZsWUdtRTVjajFpQWM1ckE3ZjlhT3F2ZnpvN1psVlprdURZVTI3V0s5N2FzREc0c3lNUnNIMlhB?oc=5"
+        },
+        {
+          "sumber": "Limapagi",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9yUnhpMlBoSUJfRVhGNnNkRFA2UUs3MzRiZFJRY2gwcW9GYWcyRlY1aTdYcm9BTXN2OG05dmYxZnhBTVhVZHNCQnJUMEhXa1YwbEdEcjZPLVh6MEZ4Nk44QXd2NXh5UmJRb3Nhag?oc=5"
+        },
+        {
+          "sumber": "MediaKompeten",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPSWlHSmlTZnUyczloNVBrcDVtRjJpdy1Mbnl0M2JMdTZ5NEgxLTNJYk5OakQteUFHZEFvWEh1ajhzOWdPRndWZGVfd0o5WjFuQ0h6c3lxYWtqenZFc3pGeDdnNl9GTXNpemk4YnEtQVNxc21sMXhlbDJsQW01dGlmLVBRRDNCVkpaRmhadXlpcXpiUktPdGlsdG9R?oc=5"
+        }
+      ],
+      "dpc": [],
+      "judul": "BMKG Peringatkan Cuaca Ekstrem di Jawa Timur hingga 4 Januari 2027",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNY3B4LUhZWnQwTmJPZGlDX1hZMEQ1Wno5ZjZFODM5THVyTWEtYlVDREFRQXZ6blFjSTR1SEJvNTVZY1dMaTYtc1ZGcDhhMFNMVTBQSFgzRGpGdHlLMWR6WU0yRDhjSlJQSlRwZXB0X1pWWENzVzhtSzVSaElibzNZcV9yOC1tNS1uOVdZbGVVVVk?oc=5",
+      "tanggal": "2026-12-27T10:42:53.000Z",
+      "sumber": "Peradaban.id",
+      "hot": false
+    },
+    {
+      "topik": "Bencana & cuaca",
+      "ringkasan": "",
+      "lain": [
+        {
           "sumber": "detikcom",
           "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSkJwdTJfbS0tM2p5WTlfSmxoNkdVM1gyYTZ4aVMzSGZsMmZwbC1Xa3U3WDdLSXJibWtyeXRObGxBMjBtcjdpRDl5LUtMUFoxeUlkSGNTckVfRk5WakxRelBUbTB2a2JzcWNDS1YyaEtpQmRGSUw2X1IzdkhqRmxqUXowX2djOF90Tlk5Ri1jd1pRZHBZRHkyRGoyWXAyanVxVUhKUENPWDM1YXY1cG1rUVVLYUZob0hX0gG-AUFVX3lxTE9QMHI4T2xER1FzSXNIczg0UExKQ29JVGVRT0FLdzRDRDFhUDVUME8yVDZLa1F6bHBMd09iU044SVFTXzBYcjRiZFJ0ZnlhTl9Gc3hXSERJZG44TmVqRDhsekZnZjdqZTdTOG5zT1BPenNSRWlPcmpYSmVaRS1WdUI5VENLaVdIcW51aGdrN21vUHBHcGJObnNaTk81YVpPREdSZWVVN3BuOWVpR2tmeWNEUHRXbFR6b2taSXU5Unc?oc=5"
         },
@@ -1726,34 +1762,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOa1RkbTUzdVZhcXhLQ2tNYWhnOTlaR2lIVm9LYTBRcXNTNXRtNURiZVNqQ1NFRXNyLTRUOUIwRkZVZGtMS2dKVHFaeEpQRW8waVREVmRlM2hlaVRCMUh3TkVGc2tWQ2dmNW9iUzB0alNuUFdTdFpOT3NEOFBiajRaR252cDF5UEMzNEhDLS1yUUhKVWRBTzZqdzRaY0Q4Y1lxTVc0YlVmanNkeVFyNUYxV1NLZnFHYWhQa3B3QkpBTEh1VnpPcWphYg?oc=5",
       "tanggal": "2026-12-21T06:01:11.000Z",
       "sumber": "Pemerintah Kota Surabaya",
-      "hot": false
-    },
-    {
-      "topik": "Bencana & cuaca",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Inforiau",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPWmFBZ1ZuZmh4NjJ2Z01Ca1BVQnNaUU9pS2pxaGIxaGVpLW9zRU9pZTlDc3E3dkoxZ0NQaHVRQjQzbXpWNHQxbmNWemRoSkloazFwOTBENFFKaklyUFZ0cG1KdENIdnlYUVFGSG9kaVo0dlB2ZWJKQ0t0XzdHekxYRnFvcDZFUmpmc1pjRzUwRUEzSGZRYVN0aXIzTzZ3MHpiRXgycDVIU20xTE5BeXNONlE0UWQ4ay10ODhnWjRjelJjeks4U3hDZ1hKckNaUQ?oc=5"
-        },
-        {
-          "sumber": "iNews.ID",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNZGpaZGkzU3FLTjU5Rm5RYzd0YlZvcXBxb3kyMk1JUURQM0RONjUzak4zd1BsX09UOVpWeUMxQzhCMno3aGpGYmNzVExuY1dPVUxPbWN3ZFBRUHVCa3Z3aWZGVl82Yk9MTjR2YmVMX3VkLWZMX1drcU44V1NQdVk3a0diSUVjbmVqdVhPTzBtZDctbjdoXzNBbnBrZ3Z1MWRRSTRsQTJJbGdwa3BtOEpTUlpiWVhxUVpUU3NrelVNZW5XUlRUVnNEVGNxRFA2YnBoS0HSAdABQVVfeXFMT3BSel9vZ2V0YkNLWHJjRmJ5YWNZR1ZXMWlMbExYMktBZWpEYTNrZmd1U1lVUEozN1NFdGJtWXIwd0VTY2hreFd6MlJXTHJKZWU5eVU4M3hyMzBpb0xzeWgwTjF0elpKTnNIR0xvSzMtT0tjb1o1UHhUZzFISjh2ZmVuakFTMGJtMjFwalA4WDdCbEVjbHc5Z3ZxdlBGQlFFMlA5ZGY3Zk0tTUxXRjhUZkNCa0Y2N1VQb1l1dmZfVlFiWU4zRVd5YnBCUzQwV0FkRw?oc=5"
-        },
-        {
-          "sumber": "Kompas.tv",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTFZqelBQMHdOYktDVjFJa19FVTBITHkxc3BqRjFSOU8zbVdLbzFwYnJqUGpRdlhwQnUxem5FQ3RBRWxfYkI5a3VRcU8zUWRTaHBPdFB0LXczS2R2QVJsbWRSM3BPby1PeWgzcDJhRmlMLThLZi1aai13UllYSHpzUEdJTjJicUdMYmREUlhKN0VnYUR5LVFENURxdmR0ZktLRVlUTHVlOGlrcmZQVnZMaVRna0pNSjd60gG-AUFVX3lxTE9XZjJrWDNhX1FhZGVNQURITi1CZmVxenJ6X0lIRkZSd3oyaWFiSURELVdkWU5mYktlNno0ZVd1cDMyNVVuNmdwclg2dWdhai1ldEF1eEwwZzJXZnF2M29oSS1XSFNfeHVSaEZQWGNTUEtiZ2xtZmFHSGJWM2p5RVBLMGYxTUJlcVI1TDk2amtLa3d1dGs4QmYwVDM4dWVxWGYwRzJKZTlDYlIxdFdpUG1FOHRLeDVZMzBvbFRDRlE?oc=5"
-        },
-        {
-          "sumber": "advokasi.co",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQa2F0clZQRkRWUE9pa0QwYXJodTFiQi14UXpJRzJ3MUNJREhFTFZQRnVfcWRUc1REaXlBS3NUNmZNeExHUF8zYXNPM1dvMDY1SHhjLXRCNk5YUWxpSVJUN2VKMnd6Uzh3aDVfQUVxQTBhcmdDMTBDdncwWGVuaEFHQ2NLLVLSAYoBQVVfeXFMTnh1Uy1aYTZjY0VPZkh3eHhicWVtXzJ1aUVBTy1GVWh6dlR4QUNXZVVoTElyY3JkbVR0djU4bV9RNlNIdlk1eGtXVUM4d3Rad05UNkZsWUdtRTVjajFpQWM1ckE3ZjlhT3F2ZnpvN1psVlprdURZVTI3V0s5N2FzREc0c3lNUnNIMlhB?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "BMKG Peringatkan Cuaca Ekstrem di Jawa Timur hingga 4 Januari 2027",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNY3B4LUhZWnQwTmJPZGlDX1hZMEQ1Wno5ZjZFODM5THVyTWEtYlVDREFRQXZ6blFjSTR1SEJvNTVZY1dMaTYtc1ZGcDhhMFNMVTBQSFgzRGpGdHlLMWR6WU0yRDhjSlJQSlRwZXB0X1pWWENzVzhtSzVSaElibzNZcV9yOC1tNS1uOVdZbGVVVVk?oc=5",
-      "tanggal": "2026-12-27T10:42:53.000Z",
-      "sumber": "Peradaban.id",
       "hot": false
     },
     {
@@ -2848,6 +2856,26 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTmZXWDl0RnJySHliNzJUTGVGQ2xXS1V2enM1dy15NXNOV3g1RXh2TVR2RWVSejRWeklMeUhfVVlJenQ1TWFNN0F3bEJxbVFtLXR6Z3ByNG5oaWZGU3RhVDZLbzIxcnF2eVktQjBaU1Npczl6REJKQnE4b2kzZ3J4YW0zSXNLTmFpX0Q5d2JoRkhXY2hHZG1RRkZyN0wtQlp0enlDQW9R?oc=5",
       "tanggal": "2026-12-27T03:38:15.000Z",
       "sumber": "Dinas Komunikasi dan Informatika Provinsi Jawa Timur",
+      "hot": false
+    },
+    {
+      "topik": "Umum",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "Memorandum.co.id",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPd3FSOWtRY1NzY1VWbVVkT1BWWVlyWGxWUl9lOFBmd25zdE1mWkJvWUhERVRTNXlkazlVM1EyMXJ3WU9MTS1YN0QzeXFXRTdtM25SdVBzNllhb1o4b21CRVplQktaaHM1b2QtT29sSUpQMVJCcFJ2WnFDMUZ4bTNoc0lPTjl3cjVQV0QwSU1xTHBzbEZ5alhpN1IxNURTM094YmN2OU45ZnVFeVFLSHVrOdIBpwFBVV95cUxOa3A4ZFFMYWpCaHA5YVZmQU1pOGdTUldGVlQwcHlPaDgtNVk5SXp2UnJtcDc1ZWJqeGZTd1pSSXY2OEpaLWE2dmo5QVV6RXNqSzR0eTVDMC1EU1BIdHpvV1V0NFotRXNnR3piMnhlMzBDZ3pSNk1XcEFWS3dCWS1kZWFXeEg1bnNhbTVMV2RYa1hMOXVWYzVkOWNHOU5XVnpYUE81WTVvcw?oc=5"
+        },
+        {
+          "sumber": "Sabdanews",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNODJ3MlFleTFKZlRLMWw3anVYRWV3MmNiendwWEF6OG1pSUs5T3lyLTdjZE1LaDgyUjBFeFVHdHBBMWdyYVRSeS1CWlZRSWJWZ3hMZ0hTejJsS3NqbTIzTldmTUw4Uk5mWVlGdGVqeDByMlpoS1E2dFZ3cndwZ2hDLVYzN2NSbzJHYkU3VHI3X1RQSTNoUklETGRkX2JBZWVnN3BFclF1THJBTE9UZjdLazVEWGxUZjlwRVNacg?oc=5"
+        }
+      ],
+      "dpc": [],
+      "judul": "Rapor Pembangunan Jatim 2026, Deni Wicaksono Soroti 3,7 Juta Warga Miskin dan 866 Ribu Pengangguran",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQWTJxb3dYVlc0UHpObFd3QW9EbTN2V0Vnck52NmpUeS12d0lTS1ZKN2JuQml5YlczVG9vRzhRUWdSY1pEd2U3Vjl0UFNkeHZoWHZfUnZhZUMwekZEdGdLRnVvOWo1dHoxclJfR21RdVBiM2xUVWlrUjlsbEFUZUJ3cHZlYnBJNDVHcjEwaXJFVXlLMG0tbEVmTV9QbWpBdHRXSXdKelBfZF95ZHVJdHNiVUF2S3YycWdYMHhpTC1kbFY?oc=5",
+      "tanggal": "2026-12-27T03:18:00.000Z",
+      "sumber": "Nusantara News",
       "hot": false
     },
     {
@@ -4185,6 +4213,24 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
+      "topik": "Olahraga",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "Gema Surya FM",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNblFld240NHp3ZnRZejFRb293RlJSRUs2MHZpOGxkMFBnX1JodDItaThDTEJCSVQ3aVVmR0Y5OVkzUkJjelBJc3JjR0RsQXY4NnJVQkUtVDlyMk9oR3ljMEl1U2c4Z0FjQkhYY0ZVX0NJMXl3MFlPa1ZTXzB5blM0TnhxYkV3bGl3b3RuNm5ZM3IycVEwSGE4SVdXRkJZcjdmcnpicVRucGZrWjQzaVNJc1lwbWVHQQ?oc=5"
+        }
+      ],
+      "dpc": [
+        "pon"
+      ],
+      "judul": "Jelang Tahun Baru, Wagub Jatim Cek Jalan Perbatasan Ponorogo-Wonogiri",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVEZjSTJuTWlrT1lieWlwekhoa2ZfMXF6dDdrTjl1QlhfeFNrLXVWN3NBTUJ4TFU3TTVEcFZnc1RIZlpIV19OVGFwcUtON1RDNjEtTEJTa3JLdTJXVUdZeVd0Mmk5ME9PeEJNMkZ4R1BPRHd5ejZ0N1NoTjNtOTFtd0phXzFYNmhoRE5kc3c3WTdSb2hSbFVN?oc=5",
+      "tanggal": "2026-12-27T09:54:00.000Z",
+      "sumber": "Jatimnesia.com",
+      "hot": false
+    },
+    {
       "topik": "Hukum & kriminal",
       "ringkasan": "",
       "lain": [
@@ -4338,38 +4384,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOd0U0V2NKaHZ2ZS1PQTlSblJxYmwzVVFwZDVDUkVyQ21UOHVOUU5ENk1SVVpmVU1nT0hicl9uUkd5NHExOGJQcFRSM0FTLXV4NjhkOVlKMjFlaFlQeTBwZHo1cHFYd050bDN2TUY3STlqU25naXNiYXNUbXBzdzRmcHppZ0FFcGhjSjQyNDVWakhkZkhWdi1sd1VCM0toVTZlNFYycHE3NkZPYWdmNzBDQWtaTkg3UQ?oc=5",
       "tanggal": "2026-12-27T03:19:38.000Z",
       "sumber": "beritajatim.com",
-      "hot": false
-    },
-    {
-      "topik": "Umum",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Memorandum.co.id",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPd3FSOWtRY1NzY1VWbVVkT1BWWVlyWGxWUl9lOFBmd25zdE1mWkJvWUhERVRTNXlkazlVM1EyMXJ3WU9MTS1YN0QzeXFXRTdtM25SdVBzNllhb1o4b21CRVplQktaaHM1b2QtT29sSUpQMVJCcFJ2WnFDMUZ4bTNoc0lPTjl3cjVQV0QwSU1xTHBzbEZ5alhpN1IxNURTM094YmN2OU45ZnVFeVFLSHVrOdIBpwFBVV95cUxOa3A4ZFFMYWpCaHA5YVZmQU1pOGdTUldGVlQwcHlPaDgtNVk5SXp2UnJtcDc1ZWJqeGZTd1pSSXY2OEpaLWE2dmo5QVV6RXNqSzR0eTVDMC1EU1BIdHpvV1V0NFotRXNnR3piMnhlMzBDZ3pSNk1XcEFWS3dCWS1kZWFXeEg1bnNhbTVMV2RYa1hMOXVWYzVkOWNHOU5XVnpYUE81WTVvcw?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "Rapor Pembangunan Jatim 2026, Deni Wicaksono Soroti 3,7 Juta Warga Miskin dan 866 Ribu Pengangguran",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQWTJxb3dYVlc0UHpObFd3QW9EbTN2V0Vnck52NmpUeS12d0lTS1ZKN2JuQml5YlczVG9vRzhRUWdSY1pEd2U3Vjl0UFNkeHZoWHZfUnZhZUMwekZEdGdLRnVvOWo1dHoxclJfR21RdVBiM2xUVWlrUjlsbEFUZUJ3cHZlYnBJNDVHcjEwaXJFVXlLMG0tbEVmTV9QbWpBdHRXSXdKelBfZF95ZHVJdHNiVUF2S3YycWdYMHhpTC1kbFY?oc=5",
-      "tanggal": "2026-12-27T03:18:00.000Z",
-      "sumber": "Nusantara News",
-      "hot": false
-    },
-    {
-      "topik": "Hukum & kriminal",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "detikcom",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZTAtYlZHeExPVnN2UFEwRkJBWTVxa0lmQWRpbmxoeDI4c1BUUS1aRkhNLVNydUl3Mng3VE9sN1RDVlRjdFl5NUg0V0lTel9xY1Eyb3JJd3V1aHZkN1dBYXdmMm5QQWV2dUFrR2lrMUp3aENfMXdia0tVbzJRcFQ2djRtNDExWXdiNk03QlBNX1lhOUhaZmVFWUJkZWJZSDlCWFpKX3ZPOVlMVEtaNTFXUmgzY3JWUdIBuwFBVV95cUxOVHZyVXp0VlJkNEF5Z1RRb3dqY1NjX3VzdGVtSTVDNkR4MDQxYzlmYkdtUEtUVVFYMlYxalQzLTlubUcxWTBKdDZvVUR1ZTY4bUM1aFJoYTJGR0RtRVBEeEtHcHBuUEVRcjRsR1VOZ09CdlhSa24xY0s1RFFiQzh3QUtncVZBTFg2X095ZG1wVnZPMmtVSU15S1QxZEVQUV9ORnc4dHFYTUQyTWY1QmM4RC12RzV4cjJ3YVJN?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "Legislator Puji Program 'Poliran' hingga Pengamanan Natal Polda Jatim",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZWdlei1nWlR3ajgxcms1RUJweTVkUUlTZUxGZS1vQnNyYURtZzlSRUNuMDNvX2pSZmlYR3dnbVZfT1VQQTRPYUxlMzdXZTVESFpVREZZVXQ5ejNrcHlLVTRWbEtFREVETWVJRlJtMGtoc1NpbXJvYkNqN19NbGVhdmZkeElNTGdPMUNxdFRZT0xETU1JVHlsT29HQTFWYlh4blNsVmFocFRiRFnSAbABQVVfeXFMTW9TTjNjWEVjUWdpc1dycXdoWXhXdVBEVGdKS0dwY0c0aGIyR1FaeTU5MGt6bVRFMVZ5RlRZMUU4LXhmeTJjT1AwWWJoMi1UM3k0VUxCX0x5MHJ2dlpNVllabVJxbkNlYWZNT3ZtVWE2YmdONnpkbFFVaDNIT2Q4c0lpTmM4bERGcjV3ZEtBeS1aS1JhUXlULWJmZTU4VzRycUhPc0lNd2tYdU5qek56VXk?oc=5",
-      "tanggal": "2026-12-27T02:39:55.000Z",
-      "sumber": "detikNews",
       "hot": false
     }
   ]
