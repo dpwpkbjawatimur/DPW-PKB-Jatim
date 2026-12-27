@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita-jatim.mjs.
 window.BERITA_JATIM = {
-  "diperbarui": "2026-12-27T20:03:52.318Z",
+  "diperbarui": "2026-12-27T21:00:54.446Z",
   "metode": "Google News RSS + Google Trends (Jawa Timur) otomatis",
   "tren": [
     {
@@ -9,19 +9,19 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-27T15:40:00.000Z",
       "berita": [
         {
+          "judul": "Why Cunha is absent for the Forest game",
+          "url": "https://www.manutd.com/en/news/why-matheus-cunha-is-absent-for-the-forest-game",
+          "sumber": "Manchester United"
+        },
+        {
           "judul": "Rashford on target in vital Man Utd win - how they rated at Old Trafford",
           "url": "https://www.bbc.com/sport/football/articles/cwyvv44ddpyqo",
           "sumber": "BBC"
         },
         {
-          "judul": "Man Utd 2-0 Nottingham Forest: Marcus Rashford comes to Mauricio Pochettino's aid as United move out of relegation zone",
-          "url": "https://www.skysports.com/football/news/13626810/man-utd-2-0-nottingham-forest-marcus-rashford-comes-to-mauricio-pochettinos-aid-as-united-move-out-of-relegation-zone",
+          "judul": "Man Utd vs Nottingham Forest LIVE! Premier League score updates, news, prediction, line-ups and how to watch or stream",
+          "url": "https://www.skysports.com/football/live-blog/13626779/man-utd-vs-nottingham-forest-live-premier-league-score-updates-news-prediction-line-ups-and-how-to-watch-or-stream",
           "sumber": "Sky Sports"
-        },
-        {
-          "judul": "Why Cunha is absent for the Forest game",
-          "url": "https://www.manutd.com/en/news/why-matheus-cunha-is-absent-for-the-forest-game",
-          "sumber": "Manchester United"
         }
       ]
     },
@@ -36,14 +36,14 @@ window.BERITA_JATIM = {
           "sumber": "BBC"
         },
         {
+          "judul": "Team news: Dowman one of four changes for Palace trip",
+          "url": "https://www.arsenal.com/news/team-news-dowman-one-of-four-changes-for-palace-trip-agjbH7m2SBqp",
+          "sumber": "Arsenal.com"
+        },
+        {
           "judul": "Crystal Palace v Arsenal: Premier League – live",
           "url": "https://www.theguardian.com/football/live/2026/dec/27/crystal-palace-v-arsenal-premier-league-live",
           "sumber": "The Guardian"
-        },
-        {
-          "judul": "Preview: Crystal Palace v Arsenal",
-          "url": "https://www.arsenal.com/news/preview-crystal-palace-v-arsenal-aCR755K7hsl8",
-          "sumber": "Arsenal.com"
         }
       ]
     },
@@ -70,30 +70,30 @@ window.BERITA_JATIM = {
       ]
     },
     {
-      "kata": "chelsea",
+      "kata": "palace vs arsenal",
       "volume": "1000+",
-      "tanggal": "2026-12-27T15:30:00.000Z",
+      "tanggal": "2026-12-27T19:10:00.000Z",
       "berita": [
         {
-          "judul": "Xabi Alonso on Joao Pedro fitness after hat-trick heroics at Coventry | News | Official Site",
-          "url": "https://www.chelseafc.com/en/news/article/xabi-alonso-on-joao-pedro-fitness-after-hat-trick-heroics-at-coventry",
-          "sumber": "Chelsea Football Club"
+          "judul": "Crystal Palace Vs Arsenal Masih Imbang di Babak Pertama",
+          "url": "https://sport.detik.com/sepakbola/liga-inggris/d-8816105/crystal-palace-vs-arsenal-masih-imbang-di-babak-pertama",
+          "sumber": "detikSport"
         },
         {
-          "judul": "Coventry 1-3 Chelsea highlights",
-          "url": "https://www.skysports.com/football/live-blog/13626782/coventry-vs-chelsea-live-premier-league-score-updates-news-prediction-line-ups-and-how-to-watch-or-stream",
-          "sumber": "Sky Sports"
+          "judul": "Jadwal Siaran Langsung Liga Inggris Malam Ini di SCTV, Ada Crystal Palace vs Arsenal, Cek Jam Tayang dan Live Streaming - Suara Merdeka",
+          "url": "https://www.suaramerdeka.com/bola/0418093713/jadwal-siaran-langsung-liga-inggris-malam-ini-di-sctv-ada-crystal-palace-vs-arsenal-cek-jam-tayang-dan-live-streaming?page=2",
+          "sumber": "Suara Merdeka"
         },
         {
-          "judul": "Joao Pedro 'one of the world's top strikers', says Alonso",
-          "url": "https://www.beinsports.com/en-us/soccer/premier-league/articles/joao-pedro-one-of-the-worlds-top-strikers-says-alonso-2026-12-27",
-          "sumber": "beIN SPORTS"
+          "judul": "Arteta Waspadai Kebangkitan Crystal Palace, Arsenal Dilarang Lengah",
+          "url": "https://www.medcom.id/olahraga/liga-inggris/wkBd5g4N-arteta-waspadai-kebangkitan-crystal-palace-arsenal-dilarang-lengah",
+          "sumber": "Medcom.id"
         }
       ]
     },
     {
       "kata": "klasemen liga inggris",
-      "volume": "500+",
+      "volume": "1000+",
       "tanggal": "2026-12-27T18:30:00.000Z",
       "berita": [
         {
@@ -114,9 +114,53 @@ window.BERITA_JATIM = {
       ]
     },
     {
-      "kata": "jadwal mu",
-      "volume": "500+",
-      "tanggal": "2026-12-27T15:50:00.000Z",
+      "kata": "chelsea",
+      "volume": "1000+",
+      "tanggal": "2026-12-27T15:30:00.000Z",
+      "berita": [
+        {
+          "judul": "Xabi Alonso on Joao Pedro fitness after hat-trick heroics at Coventry | News | Official Site",
+          "url": "https://www.chelseafc.com/en/news/article/xabi-alonso-on-joao-pedro-fitness-after-hat-trick-heroics-at-coventry",
+          "sumber": "Chelsea Football Club"
+        },
+        {
+          "judul": "Coventry 1-3 Chelsea highlights",
+          "url": "https://www.skysports.com/football/live-blog/13626782/coventry-vs-chelsea-live-premier-league-score-updates-news-prediction-line-ups-and-how-to-watch-or-stream",
+          "sumber": "Sky Sports"
+        },
+        {
+          "judul": "'Lethal' Joao Pedro returns in style - did Rogers predict it with FPL reveal?",
+          "url": "https://www.bbc.com/sport/football/articles/cwm221j3nvvjo",
+          "sumber": "BBC"
+        }
+      ]
+    },
+    {
+      "kata": "subuh hari ini",
+      "volume": "200+",
+      "tanggal": "2026-12-27T20:40:00.000Z",
+      "berita": [
+        {
+          "judul": "Waktu Sholat Bandung Jumat, 25 Desember 2026",
+          "url": "https://rri.co.id/bandung/berita-lain/3008119/waktu-sholat-bandung-jumat-25-desember-2026",
+          "sumber": "RRI.co.id"
+        },
+        {
+          "judul": "Kemenag Jadi Acuan Jadwal Salat Bandung 27 Desember 2026",
+          "url": "https://bsinews.id/jadwal-salat-bandung-desember-2026",
+          "sumber": "bsinews.id"
+        },
+        {
+          "judul": "Jadwal Adzan Bandung 15 dan 17 Desember 2026 Mengacu Data Kemenag",
+          "url": "https://www.inforiau.co/jadwal-adzan-bandung-15-dan-17-desember-2026-mengacu-data-kemenag-36801",
+          "sumber": "Inforiau"
+        }
+      ]
+    },
+    {
+      "kata": "pertandingan liga inggris",
+      "volume": "200+",
+      "tanggal": "2026-12-27T19:50:00.000Z",
       "berita": [
         {
           "judul": "Kado Natal Terburuk di ”Boxing Day” untuk Para Pelatih Liga Inggris",
@@ -136,30 +180,8 @@ window.BERITA_JATIM = {
       ]
     },
     {
-      "kata": "joão pedro",
-      "volume": "500+",
-      "tanggal": "2026-12-27T15:20:00.000Z",
-      "berita": [
-        {
-          "judul": "João Pedro sente o joelho após hat-trick contra o Coventry",
-          "url": "https://www.tufutbolero.com/pt/noticias/joao-pedro-sente-o-joelho-apos-hat-trick-contra-o-coventry-d358ee",
-          "sumber": "Tu Futbolero"
-        },
-        {
-          "judul": "Opta: João Pedro é o primeiro do Chelsea a marcar dois hat-tricks fora de casa na Premier League",
-          "url": "https://m.dongqiudi.com/pt/article/100107691",
-          "sumber": "懂球帝"
-        },
-        {
-          "judul": "Xabi Alonso diz que João Pedro é ‘um dos melhores artilheiros do mundo’",
-          "url": "https://www.leiaja.com/esportes/2026/12/27/xabi-alonso-diz-que-joao-pedro-e-um-dos-melhores-artilheiros-do-mundo/",
-          "sumber": "LeiaJá"
-        }
-      ]
-    },
-    {
       "kata": "hasil liga inggris",
-      "volume": "100+",
+      "volume": "200+",
       "tanggal": "2026-12-27T19:10:00.000Z",
       "berita": [
         {
@@ -176,28 +198,6 @@ window.BERITA_JATIM = {
           "judul": "Masa Depan Bek Barcelona Alejandro Balde Bakal Ditentukan di Dubai",
           "url": "https://bola.kompas.com/read/2026/12/26/13503498/masa-depan-bek-barcelona-alejandro-balde-bakal-ditentukan-di-dubai",
           "sumber": "Kompas.com"
-        }
-      ]
-    },
-    {
-      "kata": "ousmane diomande",
-      "volume": "100+",
-      "tanggal": "2026-12-27T18:20:00.000Z",
-      "berita": [
-        {
-          "judul": "Ousmane Diomande dubbed the best of a very bad bunch vs Man United by Forest fans",
-          "url": "https://onefootball.com/en/news/ousmane-diomande-dubbed-the-best-of-a-very-bad-bunch-vs-man-united-by-forest-fans-44032729",
-          "sumber": "OneFootball"
-        },
-        {
-          "judul": "Rashford on target in vital Man Utd win - how they rated at Old Trafford",
-          "url": "https://www.bbc.com/sport/football/articles/cwyvv44ddpyqo",
-          "sumber": "BBC"
-        },
-        {
-          "judul": "Man Utd 2-0 Nottingham Forest: Marcus Rashford comes to Mauricio Pochettino's aid as United move out of relegation zone",
-          "url": "https://www.skysports.com/football/news/13626810/man-utd-2-0-nottingham-forest-marcus-rashford-comes-to-mauricio-pochettinos-aid-as-united-move-out-of-relegation-zone",
-          "sumber": "Sky Sports"
         }
       ]
     },
@@ -1970,7 +1970,7 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZ2R6XzZaSjhLeE5MVHRBOU13cXAyV2p0bFhRTURVZ29KSkpVbVAyNC1BWnp3a1gtX3pRUVRoME0zRFVWdE40c1Y5VFRLX3BVcGEyOERDMnoyQTZVWWtjRE8za2NuWk85dnIzbzRCM0JQVHpSUVhFUFAwWGtwN2o0SW5fVEU0TDRUUUJPcm11ZTRGc1pHdHUyQklGYjR2TTFs?oc=5",
       "tanggal": "2026-12-23T06:31:00.000Z",
       "sumber": "TIMES Indonesia",
-      "hot": true
+      "hot": false
     },
     {
       "topik": "Olahraga",
@@ -2237,6 +2237,30 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQM1psNjZhNDNuWW5mVnJjb3JNNGl2N19KZlBQX2p6ZGx2dEpSYXdfa1VCeDhCU1hyR2M0dURuNWhSU3prLXdBRzBDSW1TNlhlOS00QzFUTVI3ekNyQTRnVHRkZk5XdVgwd2xKQ1d3MUE5dU5NM2EzSURGTzNCLWFja2hZakVETjhpektRYklMMF9za2s0V0tPTW1QN1Y0TThnQ3g2UVBDdDhsSmJMSGNGX1dsR1lWVWE3SVJ2R0F2ejNlUHZacGdYeC0wRXhzQQ?oc=5",
       "tanggal": "2026-12-27T04:20:00.000Z",
       "sumber": "Website Resmi Polri",
+      "hot": false
+    },
+    {
+      "topik": "Umum",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "Memorandum.co.id",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPd3FSOWtRY1NzY1VWbVVkT1BWWVlyWGxWUl9lOFBmd25zdE1mWkJvWUhERVRTNXlkazlVM1EyMXJ3WU9MTS1YN0QzeXFXRTdtM25SdVBzNllhb1o4b21CRVplQktaaHM1b2QtT29sSUpQMVJCcFJ2WnFDMUZ4bTNoc0lPTjl3cjVQV0QwSU1xTHBzbEZ5alhpN1IxNURTM094YmN2OU45ZnVFeVFLSHVrOdIBpwFBVV95cUxOa3A4ZFFMYWpCaHA5YVZmQU1pOGdTUldGVlQwcHlPaDgtNVk5SXp2UnJtcDc1ZWJqeGZTd1pSSXY2OEpaLWE2dmo5QVV6RXNqSzR0eTVDMC1EU1BIdHpvV1V0NFotRXNnR3piMnhlMzBDZ3pSNk1XcEFWS3dCWS1kZWFXeEg1bnNhbTVMV2RYa1hMOXVWYzVkOWNHOU5XVnpYUE81WTVvcw?oc=5"
+        },
+        {
+          "sumber": "Sabdanews",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNODJ3MlFleTFKZlRLMWw3anVYRWV3MmNiendwWEF6OG1pSUs5T3lyLTdjZE1LaDgyUjBFeFVHdHBBMWdyYVRSeS1CWlZRSWJWZ3hMZ0hTejJsS3NqbTIzTldmTUw4Uk5mWVlGdGVqeDByMlpoS1E2dFZ3cndwZ2hDLVYzN2NSbzJHYkU3VHI3X1RQSTNoUklETGRkX2JBZWVnN3BFclF1THJBTE9UZjdLazVEWGxUZjlwRVNacg?oc=5"
+        },
+        {
+          "sumber": "RRI.co.id",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdFNOb0RYc3dsZHhic3JIZk1GdFBhVzZCMV8xaml2cDliZWJwN2RiNXJpRjJiNGZrZ0lnTlo2V2p5ckdDS1Bma3VwcEhSRVYzN1BjYndnYV9KMEFidXhoakR6RnNtSmktdVJiS1Zxd29wOTZHdmdna3o4NU9CcG81bml2M3hWQ0Q5ZXZMWEJpdUpLLUFTMnluSUp6VEFsVTJmZFo1eFRIa0R3UWhRZnhsVnEwclVYSmJvUndz?oc=5"
+        }
+      ],
+      "dpc": [],
+      "judul": "Rapor Pembangunan Jatim 2026, Deni Wicaksono Soroti 3,7 Juta Warga Miskin dan 866 Ribu Pengangguran",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQWTJxb3dYVlc0UHpObFd3QW9EbTN2V0Vnck52NmpUeS12d0lTS1ZKN2JuQml5YlczVG9vRzhRUWdSY1pEd2U3Vjl0UFNkeHZoWHZfUnZhZUMwekZEdGdLRnVvOWo1dHoxclJfR21RdVBiM2xUVWlrUjlsbEFUZUJ3cHZlYnBJNDVHcjEwaXJFVXlLMG0tbEVmTV9QbWpBdHRXSXdKelBfZF95ZHVJdHNiVUF2S3YycWdYMHhpTC1kbFY?oc=5",
+      "tanggal": "2026-12-27T03:18:00.000Z",
+      "sumber": "Nusantara News",
       "hot": false
     },
     {
@@ -2856,26 +2880,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTmZXWDl0RnJySHliNzJUTGVGQ2xXS1V2enM1dy15NXNOV3g1RXh2TVR2RWVSejRWeklMeUhfVVlJenQ1TWFNN0F3bEJxbVFtLXR6Z3ByNG5oaWZGU3RhVDZLbzIxcnF2eVktQjBaU1Npczl6REJKQnE4b2kzZ3J4YW0zSXNLTmFpX0Q5d2JoRkhXY2hHZG1RRkZyN0wtQlp0enlDQW9R?oc=5",
       "tanggal": "2026-12-27T03:38:15.000Z",
       "sumber": "Dinas Komunikasi dan Informatika Provinsi Jawa Timur",
-      "hot": false
-    },
-    {
-      "topik": "Umum",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Memorandum.co.id",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPd3FSOWtRY1NzY1VWbVVkT1BWWVlyWGxWUl9lOFBmd25zdE1mWkJvWUhERVRTNXlkazlVM1EyMXJ3WU9MTS1YN0QzeXFXRTdtM25SdVBzNllhb1o4b21CRVplQktaaHM1b2QtT29sSUpQMVJCcFJ2WnFDMUZ4bTNoc0lPTjl3cjVQV0QwSU1xTHBzbEZ5alhpN1IxNURTM094YmN2OU45ZnVFeVFLSHVrOdIBpwFBVV95cUxOa3A4ZFFMYWpCaHA5YVZmQU1pOGdTUldGVlQwcHlPaDgtNVk5SXp2UnJtcDc1ZWJqeGZTd1pSSXY2OEpaLWE2dmo5QVV6RXNqSzR0eTVDMC1EU1BIdHpvV1V0NFotRXNnR3piMnhlMzBDZ3pSNk1XcEFWS3dCWS1kZWFXeEg1bnNhbTVMV2RYa1hMOXVWYzVkOWNHOU5XVnpYUE81WTVvcw?oc=5"
-        },
-        {
-          "sumber": "Sabdanews",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNODJ3MlFleTFKZlRLMWw3anVYRWV3MmNiendwWEF6OG1pSUs5T3lyLTdjZE1LaDgyUjBFeFVHdHBBMWdyYVRSeS1CWlZRSWJWZ3hMZ0hTejJsS3NqbTIzTldmTUw4Uk5mWVlGdGVqeDByMlpoS1E2dFZ3cndwZ2hDLVYzN2NSbzJHYkU3VHI3X1RQSTNoUklETGRkX2JBZWVnN3BFclF1THJBTE9UZjdLazVEWGxUZjlwRVNacg?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "Rapor Pembangunan Jatim 2026, Deni Wicaksono Soroti 3,7 Juta Warga Miskin dan 866 Ribu Pengangguran",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQWTJxb3dYVlc0UHpObFd3QW9EbTN2V0Vnck52NmpUeS12d0lTS1ZKN2JuQml5YlczVG9vRzhRUWdSY1pEd2U3Vjl0UFNkeHZoWHZfUnZhZUMwekZEdGdLRnVvOWo1dHoxclJfR21RdVBiM2xUVWlrUjlsbEFUZUJ3cHZlYnBJNDVHcjEwaXJFVXlLMG0tbEVmTV9QbWpBdHRXSXdKelBfZF95ZHVJdHNiVUF2S3YycWdYMHhpTC1kbFY?oc=5",
-      "tanggal": "2026-12-27T03:18:00.000Z",
-      "sumber": "Nusantara News",
       "hot": false
     },
     {
@@ -4065,6 +4069,24 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
+      "topik": "Bencana & cuaca",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "realita.co",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNaXNINk9BbVZ5WGRMTTF6cTU0b1djb3hqVU5vMmJyR2c1WVoyUnpXN2VvNXRrdG5rZnY4bUZiZGh5V3RFTUNWSzJXNnI3QXJzSTFmYUZ3azlvR0ZvaDlvVG0xSzk1LUV5NzZvTEFydEUyQTZsekF3aVd3cmNrY0w5UG5RTzAxd1NWc1HSAY8BQVVfeXFMTk5Pa0NnZjBqQlVWYnJXRkNnMENxZjVxdUdNZlpvMUpwVUtydHM1dEp6bFRqQ0lUcFB5eUhyLUFFaHNSTE5RdEdINXVtZzBLMzJVSjd3d1ZVaFJWMU8tcG5HSTdwZTFNTm0yVktzM25Hb19uTUVxQXcwanlubzdpQXpzeXJmd2gxMGZCY3RVdm8?oc=5"
+        }
+      ],
+      "dpc": [
+        "sda"
+      ],
+      "judul": "Dinkes Sidoarjo Layani 5.363 Warga Terdampak Banjir, Siagakan Empat Pos Kesehatan Nataru",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQUkFSVkUxOHJBZlN2Z3JlNF9qWnp4R0RaSHRtbl9tUzNzZkV3ZmpBQmlFbDFNbE5xdnRWYl9QOFhjVGxQRW9BeEtBZ19GUjluSTE1VldQZXN3WTltek5OU2RlQVd2TXhpeU1rN3BfWFplVklxN0NqRWEydkpPX0F0bzJBSDlmbDVVajRGbXhKOTZHckprY3FncGQ4SjJnZUdyOTNINmNXRGs3T0k1QWpyeUxQejU4VHJVbkJKNnAtZzZETTg?oc=5",
+      "tanggal": "2026-12-27T14:41:56.000Z",
+      "sumber": "bidiknasional.com",
+      "hot": false
+    },
+    {
       "topik": "Hukum & kriminal",
       "ringkasan": "",
       "lain": [
@@ -4082,6 +4104,22 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZkI0UHRNOV9ocUdYWDdmUVZrLUtHWUZaNFozaktuS1FlWmNLZXllbVdNRTh6TXF4WjdVaFNwd0ZIYmZPbXlSdFhWX0w1T3l1dWRkYnhnZjdsMUhwV1ZNSURsMVlLanFiNWx4QTBtNURkYmZhbmFXX3JFV1laRkZvTGpDZUhsbzdPaEtiS0JGd0I2VzJCb1drRTdkQndjVktFQzN1YlBBcFVOeFNlMTg4cnlsVWlXc1RUdWZ4aTIxeHI?oc=5",
       "tanggal": "2026-12-27T14:18:00.000Z",
       "sumber": "Tribratanews",
+      "hot": false
+    },
+    {
+      "topik": "Hukum & kriminal",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "jatimnow.com",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPemVlSkl1dFlUMncwcW0tMmM3RWwtekN4LUZueTZ1LXpqU0pMcXJONWxpNHd4SE5jbVRyOG1rOE1DU2g1dHNpdVhKd3g3N1oyMnFGelFsNkpKOU1yT2hWVEFDTDcwZnlpejlzZGFFS3hKeHVSRUpBNXE0REhhazR0ZC0yRksxT0JWYjhHaEJGRVhld2pwTzhSWWIyTHNjTzBHcmhfMVJWbXQzcC02SWpB0gG0AUFVX3lxTE9VMUY5aHp2aHhVTUJTckhYMDZIajlKTjk1RXB2aVc3T0lPa0puVkJqMlpqYWd6dmdEN0RSS01aMFJabWNmVTVUeFAxSGlLeGt3Qi13cm5jdmk0Y2g0cGRyRHREdGhqOER5azZHVUsyXzQzMF8wX1k3QS1FeFg0UXBLUWoycVRNbEZxQjc3VEJlUnpsQTJtT2dxRU1vc3Qwcjk2SUFQZThPWjNyMmVkYXFzb0tKMw?oc=5"
+        }
+      ],
+      "dpc": [],
+      "judul": "Bus Trans Jatim Tidak Terlibat Kecelakaan Sebabkan Eks Sekpri Khofifah Meninggal Dunia",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPd1habHpRYmVRekRjNlJRa3FzNmY3UldOdzRfMWp2SURpc1ZyWjlpNEFLVDJGbkhPM19yd21COGxhV3BTOTJ5cnQ4MjdScnd1WEtPdWpqcExRdzZCcUNRNWZfUV83UnVCNExfMTdtVGVKU04yN0dYRTExU1JPVG9nM2o1bVhnMERQUm43N2xhVW1vTzJRYlk0Q1RGQzJPUldPSzBYeEVBYTIyTmc4Zko2R3hwQjhUZnJjdGF2bUtNOA?oc=5",
+      "tanggal": "2026-12-27T14:00:22.000Z",
+      "sumber": "Akurat Jatim",
       "hot": false
     },
     {
@@ -4350,40 +4388,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZmIxMFlqQktraE5VSkpqQk9aVXFDUl9pZUhEUG1Ub3lrV1lrMUFJVUdUQ2I4bWFTMDYtMjUzN3BxZkN5d0xtaEZhZDh4ZzFfS2FKUENoLXRmbi1yZU1hZGI5SVdDSmdKcklYYl9DWmFxN2loTXJzRnBWV0NMX21sSXVWYXBQejd6R2pJOVZGdlJDZDRiRFJqZUR6b050WEdrQjdWZUJWUE0wQTl2RExObDNwb1c3V3Fr?oc=5",
       "tanggal": "2026-12-27T04:48:00.000Z",
       "sumber": "Kompas.com",
-      "hot": false
-    },
-    {
-      "topik": "Bencana & cuaca",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Suara Merdeka Jatim",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPMGlLaDJ3TmtELXY4MjhTSmw4b0wzbjNrVExhSVZXRThHMlZYeXJZdWdlY19wS2FZVExhcGVubUJNVEZuSmdnRG1aY1NnRWk4cnN5ZU9WejFVVUFlU19Sa0hsMWN0SmtHWkFMdE00Z3JVN3IwV1lqNUJlbWZHWjRxX01xcGRtUjh0RURrRWJtei1RdVR6c05WQnVxeE0wUmJXdEhTOF9yNmZMMVhtYVg0TmdfVWNQdDFzYVJ30gHAAUFVX3lxTE5OQ1ptODI1ZGZwVnppbmMxZ0JYMzhRX0Q3NkVseHp1UkJIVTNucWZ0Zjc0Q0VSMkxSaHRVN0YwTl9iQjZZZXlKdHFpSjM5MElHdVVwU2RiN25VOXBqNUlqdjdRenlNOTE1ODNYOUFaS2RQLVZ3R2JCQWxfTV9oeS1oZlhrZTQyaUl1OUFFQko3bXllOFFvN2dtNGhDbnBKY3NpakdOTGxJSkxNOVNDQ1ktRms4ZWxPaWNRN01veWpmcg?oc=5"
-        }
-      ],
-      "dpc": [
-        "sda"
-      ],
-      "judul": "2.502 Warga Korban Banjir Sidoarjo Terserang Penyakit Kulit",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQd25rRjYtbERvX0Mzbzlac0xwUWNHeWdaSk13VHloclV4SnBfdmVFVXFOOHpFMGdBY0x3R3Z5UGxGVkx4RXVxMzUwOEhKQlJUcXg2M3Z5Z3FpYkFBRnBCajNTQkhUWi1tMVhxazFvOW00bHMxWndIUGUxTVNJdURId1hVSnU2cG9nZWVlNi1SOU1sdDBFbmVoUWJVSk5ZUW53cFB1Y1VQVdIBrAFBVV95cUxQV2thenA3Wl9RMTBtcmhJSnRCejU0cHhSUXpnS1RhQlcwTUJCcGVEaTNFTFVvalVSYTdBeXJMZ2hvWXdHNlZFNEl6M0p6b2JpOTBELXpWOWhKNUoxaUJ6SFR3b1JQd0t0ZEplZC1DUlFIRXUzajBmTVFVUnVwRm5VaXN4b3lsSHlXWklGZ0dLdVhuMjdyWWZoUERuTlhTYURQb3NFV1R5eDBMc1dm?oc=5",
-      "tanggal": "2026-12-27T03:30:02.000Z",
-      "sumber": "detikcom",
-      "hot": false
-    },
-    {
-      "topik": "Pemerintahan",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "RRI.co.id",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdFNOb0RYc3dsZHhic3JIZk1GdFBhVzZCMV8xaml2cDliZWJwN2RiNXJpRjJiNGZrZ0lnTlo2V2p5ckdDS1Bma3VwcEhSRVYzN1BjYndnYV9KMEFidXhoakR6RnNtSmktdVJiS1Zxd29wOTZHdmdna3o4NU9CcG81bml2M3hWQ0Q5ZXZMWEJpdUpLLUFTMnluSUp6VEFsVTJmZFo1eFRIa0R3UWhRZnhsVnEwclVYSmJvUndz?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "Deni Wicaksono Ingatkan 3,7 Juta Warga Jatim Masih Miskin, APBD Harus Ciptakan Lapangan Kerja",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOd0U0V2NKaHZ2ZS1PQTlSblJxYmwzVVFwZDVDUkVyQ21UOHVOUU5ENk1SVVpmVU1nT0hicl9uUkd5NHExOGJQcFRSM0FTLXV4NjhkOVlKMjFlaFlQeTBwZHo1cHFYd050bDN2TUY3STlqU25naXNiYXNUbXBzdzRmcHppZ0FFcGhjSjQyNDVWakhkZkhWdi1sd1VCM0toVTZlNFYycHE3NkZPYWdmNzBDQWtaTkg3UQ?oc=5",
-      "tanggal": "2026-12-27T03:19:38.000Z",
-      "sumber": "beritajatim.com",
       "hot": false
     }
   ]
