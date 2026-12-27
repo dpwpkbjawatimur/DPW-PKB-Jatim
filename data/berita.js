@@ -1,8 +1,19 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-27T18:35:27.461Z",
+  "diperbarui": "2026-12-27T19:30:19.360Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Libur Nataru, PKB Ingatkan Hak Layanan Peserta JKN di Luar Kota Harus Tetap Dijamin",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSGlCUTJYaTYybmhXdkY3UnVZMW9QOFJibUsweGRtRklvR1FOZkpCLTVhQWVsMUF1NWlWazR5T0xTMlZtcVZaaHNUQ0ZhazdYQXAxVE1zODZHaDJiWmZzeUxTekFoR2pEODVzYmJZR0d2a1J5T21qVm45T3B0NHdtQS0xbktzMng5eHZrWVJwczFKYWVLX1ExcHJQQTdHNlpSUHdrRThHTV8?oc=5",
+      "tanggal": "2026-12-27T19:06:00.000Z",
+      "sumber": "Inilah.com"
+    },
     {
       "cakupan": "Luar Jatim",
       "topik": "Politik",
@@ -54,7 +65,12 @@ window.BERITA = {
       "cakupan": "Jatim",
       "topik": "Organisasi",
       "ringkasan": "",
-      "lain": [],
+      "lain": [
+        {
+          "sumber": "rmoljatim.id",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOY2pQTll6Ym10SFlPLW1CNl9VS05FTFVPUF8xMmk1cTRGZWlNUERTODZMY2FsbEtGakc3c3VScDVVaGpLendXNzhqczlFLXJQejBYd0J1LTFSM2RreXJ1anFFWFFMVzlDVVZzUVY3WnRaZnk2bGEyMEI2N0pwOWx4RGU3dU9ZamZhMGQwT29DNA?oc=5"
+        }
+      ],
       "dpc": [
         "bws"
       ],

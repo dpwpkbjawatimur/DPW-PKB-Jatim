@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita-jatim.mjs.
 window.BERITA_JATIM = {
-  "diperbarui": "2026-12-27T18:35:38.802Z",
+  "diperbarui": "2026-12-27T19:30:31.551Z",
   "metode": "Google News RSS + Google Trends (Jawa Timur) otomatis",
   "tren": [
     {
@@ -9,8 +9,8 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-27T15:40:00.000Z",
       "berita": [
         {
-          "judul": "Nottingham Forest",
-          "url": "https://www.bbc.com/sport/football/live/cmzx919g7xz3t",
+          "judul": "Manchester United 2-0 Nottingham Forest: Marcus Rashford on target in victory",
+          "url": "https://www.bbc.com/sport/football/live/cqkggn2yv8mgt",
           "sumber": "BBC"
         },
         {
@@ -26,24 +26,24 @@ window.BERITA_JATIM = {
       ]
     },
     {
-      "kata": "coventry city vs chelsea",
+      "kata": "al-nassr vs al wasl",
       "volume": "10000+",
-      "tanggal": "2026-12-27T13:10:00.000Z",
+      "tanggal": "2026-12-27T15:10:00.000Z",
       "berita": [
         {
-          "judul": "Chelsea Ungguli Coventry 1-0 di Babak Pertama",
-          "url": "https://sport.detik.com/sepakbola/liga-inggris/d-8816029/chelsea-ungguli-coventry-1-0-di-babak-pertama",
-          "sumber": "detikSport"
+          "judul": "Al Nassr vs Al Wasl di ACL Elite, Ronaldo Makin Dekati 1.000 Gol?",
+          "url": "https://www.cnnindonesia.com/olahraga/20261226161347-142-1443144/al-nassr-vs-al-wasl-di-acl-elite-ronaldo-makin-dekati-1000-gol",
+          "sumber": "CNN Indonesia"
         },
         {
-          "judul": "Boxing Day Jadi Momen Spesial Lampard, Coventry Tantang Chelsea",
-          "url": "https://batampos.jawapos.com/olahraga/2612270007/boxing-day-jadi-momen-spesial-lampard-coventry-tantang-chelsea",
-          "sumber": "Jawa Pos"
+          "judul": "Prediksi Skor Al-Nassr vs Al-Wasl di AFC Champions League Elite: Susunan Pemain dan Head to Head",
+          "url": "https://www.pikiran-rakyat.com/bola/pr-0110634603/prediksi-skor-al-nassr-vs-al-wasl-di-afc-champions-league-elite-susunan-pemain-dan-head-to-head",
+          "sumber": "Pikiran-Rakyat.com"
         },
         {
-          "judul": "Siaran Langsung Coventry City vs Chelsea Apakah Tayang di SCTV? Cek Jadwal Liga Inggris Malam Ini dan Link Live Streaming - Suara Merdeka",
-          "url": "https://www.suaramerdeka.com/bola/0418093044/siaran-langsung-coventry-city-vs-chelsea-apakah-tayang-di-sctv-cek-jadwal-liga-inggris-malam-ini-dan-link-live-streaming?page=2",
-          "sumber": "Suara Merdeka"
+          "judul": "Saksikan Al Nassr FC vs Al-Wasl hari ini: Tayang di TV mana dan disiarkan langsung lewat apa?",
+          "url": "https://www.goal.com/id/berita/saksikan-al-nassr-fc-vs-al-wasl-hari-ini-tayang-di-tv-mana-dan-disiarkan-langsung-lewat-apa/blt0292df815fe7594a",
+          "sumber": "Goal.com"
         }
       ]
     },
@@ -53,63 +53,41 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-27T17:10:00.000Z",
       "berita": [
         {
-          "judul": "Pancing Kekuatan Terbaik MU, Pochettino Beri Libur Natal",
-          "url": "https://www.cnnindonesia.com/olahraga/20261227080620-142-1443254/pancing-kekuatan-terbaik-mu-pochettino-beri-libur-natal",
-          "sumber": "CNN Indonesia"
-        },
-        {
-          "judul": "Man Utd Vs Nottingham Forest 0-0 di Babak Pertama",
-          "url": "https://sport.detik.com/sepakbola/liga-inggris/d-8816096/man-utd-vs-nottingham-forest-0-0-di-babak-pertama",
+          "judul": "Man Utd Vs Nottingham Forest: Menang 2-0, MU Keluar dari Zona Merah",
+          "url": "https://sport.detik.com/sepakbola/liga-inggris/d-8816103/man-utd-vs-nottingham-forest-menang-2-0-mu-keluar-dari-zona-merah",
           "sumber": "detikSport"
         },
         {
-          "judul": "Khawatirkan protes di Old Trafford, Manchester United ubah jadwal secara DRASTIS jelang laga melawan Nottingham Forest",
-          "url": "https://www.goal.com/id/berita/khawatirkan-protes-di-old-trafford-manchester-united-ubah-jadwal-secara-drastis-jelang-laga-melawan-nottingham-forest/bltca1fca385124c209",
-          "sumber": "Goal.com"
-        }
-      ]
-    },
-    {
-      "kata": "al-nassr vs al wasl",
-      "volume": "5000+",
-      "tanggal": "2026-12-27T15:10:00.000Z",
-      "berita": [
-        {
-          "judul": "Al Nassr vs Al Wasl di ACL Elite, Ronaldo Makin Dekati 1.000 Gol?",
-          "url": "https://www.cnnindonesia.com/olahraga/20261226161347-142-1443144/al-nassr-vs-al-wasl-di-acl-elite-ronaldo-makin-dekati-1000-gol",
-          "sumber": "CNN Indonesia"
+          "judul": "Bukan SCTV, MU vs Nottingham Forest Tayang di TV Mana? Cek Tempat Nonton Liga Inggris Malam Ini dan Live Streaming - Suara Merdeka",
+          "url": "https://www.suaramerdeka.com/bola/0418093199/bukan-sctv-mu-vs-nottingham-forest-tayang-di-tv-mana-cek-tempat-nonton-liga-inggris-malam-ini-dan-live-streaming?page=2",
+          "sumber": "Suara Merdeka"
         },
         {
-          "judul": "Ronaldo Absen, Al Nassr Kalah 1-2 Lawan Al Wasl",
-          "url": "https://sport.detik.com/sepakbola/bola-dunia/d-8816100/ronaldo-absen-al-nassr-kalah-1-2-lawan-al-wasl",
-          "sumber": "detikSport"
-        },
-        {
-          "judul": "Prediksi Skor Al-Nassr vs Al-Wasl di AFC Champions League Elite: Susunan Pemain dan Head to Head",
-          "url": "https://www.pikiran-rakyat.com/bola/pr-0110634603/prediksi-skor-al-nassr-vs-al-wasl-di-afc-champions-league-elite-susunan-pemain-dan-head-to-head",
-          "sumber": "Pikiran-Rakyat.com"
+          "judul": "Cara Nonton Live Manchester Uniteds vs Nottingham, Ada Link Gratis?",
+          "url": "https://www.beritasatu.com/sport/3051829/cara-nonton-live-manchester-uniteds-vs-nottingham-ada-link-gratis",
+          "sumber": "BeritaSatu.com"
         }
       ]
     },
     {
       "kata": "crystal palace vs arsenal",
-      "volume": "1000+",
+      "volume": "2000+",
       "tanggal": "2026-12-27T18:10:00.000Z",
       "berita": [
         {
-          "judul": "Prediksi Skor Crystal Palace vs Arsenal di Liga Inggris: Mateta Cedera, The Gunners Diunggulkan",
-          "url": "https://pontianakpost.jawapos.com/sepak-bola/2612270023/prediksi-skor-crystal-palace-vs-arsenal-di-liga-inggris-mateta-cedera-the-gunners-diunggulkan",
-          "sumber": "Pontianak Post"
+          "judul": "Premier League LIVE: Crystal Palace vs Arsenal after wins for Man Utd and Chelsea",
+          "url": "https://www.bbc.com/sport/football/live/cmzx919g7xz3t",
+          "sumber": "BBC"
         },
         {
-          "judul": "Jadwal Siaran Langsung Liga Inggris Malam Ini di SCTV, Ada Crystal Palace vs Arsenal, Cek Jam Tayang dan Live Streaming - Suara Merdeka",
-          "url": "https://www.suaramerdeka.com/bola/0418093713/jadwal-siaran-langsung-liga-inggris-malam-ini-di-sctv-ada-crystal-palace-vs-arsenal-cek-jam-tayang-dan-live-streaming?page=2",
-          "sumber": "Suara Merdeka"
+          "judul": "Boxing Day training snaps before trip to Palace",
+          "url": "https://www.arsenal.com/news/boxing-day-training-snaps-before-trip-to-palace-aG5PV0n7DbTB",
+          "sumber": "Arsenal.com"
         },
         {
-          "judul": "Arteta Waspadai Kebangkitan Crystal Palace, Arsenal Dilarang Lengah",
-          "url": "https://www.medcom.id/olahraga/liga-inggris/wkBd5g4N-arteta-waspadai-kebangkitan-crystal-palace-arsenal-dilarang-lengah",
-          "sumber": "Medcom.id"
+          "judul": "Mikel Arteta makes 'big alarm' admission as Arsenal boss warns of 'very dangerous' Crystal Palace threat",
+          "url": "https://www.goal.com/en-sa/news/mikel-arteta-arsenal-crystal-palace-thomas-frank/blt7509099778a843b4",
+          "sumber": "Goal.com"
         }
       ]
     },
@@ -136,46 +114,90 @@ window.BERITA_JATIM = {
       ]
     },
     {
-      "kata": "joão pedro",
-      "volume": "500+",
-      "tanggal": "2026-12-27T15:20:00.000Z",
-      "berita": [
-        {
-          "judul": "Emiliano Martínez é titular do Chelsea contra o Coventry fora",
-          "url": "https://jadwallive.com/pt/news/22061",
-          "sumber": "jadwallive.com"
-        },
-        {
-          "judul": "Seleção Brasileira: João Pedro marca hat-trick e deixa jogo com suspeita de lesão",
-          "url": "https://noataque.com.br/futebol/selecao-brasileira/noticia/2026/12/27/selecao-brasileira-joao-pedro-marca-hat-trick-e-deixa-jogo-com-suspeita-de-lesao/",
-          "sumber": "No Ataque"
-        },
-        {
-          "judul": "Golo na ansiada titularidade prova valor do craque do Chelsea 🔥",
-          "url": "https://onefootball.com/pt-br/noticias/golo-na-ansiada-titularidade-prova-valor-do-craque-do-chelsea-44031070",
-          "sumber": "OneFootball"
-        }
-      ]
-    },
-    {
       "kata": "jadwal mu",
-      "volume": "200+",
+      "volume": "500+",
       "tanggal": "2026-12-27T15:50:00.000Z",
       "berita": [
+        {
+          "judul": "Kado Natal Terburuk di ”Boxing Day” untuk Para Pelatih Liga Inggris",
+          "url": "https://www.kompas.id/artikel/kado-natal-terburuk-untuk-para-pelatih-di-boxing-day-liga-inggris",
+          "sumber": "Kompas.id"
+        },
         {
           "judul": "Tempat Nonton Premier League 2026/27 Pekan Ke-17: Laga Krusial Jelang Pergantian Tahun",
           "url": "https://www.vidio.com/blog/premier-league-2026-27-pekan-ke-17/",
           "sumber": "Vidio"
         },
         {
-          "judul": "Jadwal Liga Inggris Malam Ini: Chelsea, MU, Arsenal Main",
-          "url": "https://sport.detik.com/sepakbola/liga-inggris/d-8815298/jadwal-liga-inggris-malam-ini-chelsea-mu-arsenal-main",
+          "judul": "Jadwal Liga Inggris Malam Ini: Chelsea, MU, dan Arsenal Beraksi",
+          "url": "https://bola.kompas.com/read/2026/12/27/13292048/jadwal-liga-inggris-malam-ini-chelsea-mu-dan-arsenal-beraksi",
+          "sumber": "Kompas.com"
+        }
+      ]
+    },
+    {
+      "kata": "joão pedro",
+      "volume": "500+",
+      "tanggal": "2026-12-27T15:20:00.000Z",
+      "berita": [
+        {
+          "judul": "Opta: João Pedro é o primeiro do Chelsea a marcar dois hat-tricks fora de casa na Premier League",
+          "url": "https://m.dongqiudi.com/pt/article/100107691",
+          "sumber": "懂球帝"
+        },
+        {
+          "judul": "Xabi Alonso diz que João Pedro é um dos melhores artilheiros do mundo, diz técnico do Chelsea",
+          "url": "https://www.folhape.com.br/esportes/xabi-alonso-diz-que-joao-pedro-e-um-dos-melhores-artilheiros-do/531747/",
+          "sumber": "Folha PE"
+        },
+        {
+          "judul": "Esquecido por Ancelotti, atacante marca três gols em partida na Europa",
+          "url": "https://atarde.com.br/esportes/esquecido-por-ancelotti-atacante-marca-tres-gols-em-partida-na-europa-1414003",
+          "sumber": "A TARDE"
+        }
+      ]
+    },
+    {
+      "kata": "hasil liga inggris",
+      "volume": "100+",
+      "tanggal": "2026-12-27T19:10:00.000Z",
+      "berita": [
+        {
+          "judul": "Nada Bicara Flick Berubah: Bintang Barcelona Menangi Pertarungan untuk Bertahan",
+          "url": "https://www.goal.com/id/berita/nada-bicara-flick-berubah-bintang-barcelona-menangi-pertarungan-untuk-bertahan/bltaf46b5c04054794a",
+          "sumber": "Goal.com"
+        },
+        {
+          "judul": "Setelah Araujo, Liverpool Kini Incar Bek Barcelona Lainnya Lagi",
+          "url": "https://sport.detik.com/sepakbola/liga-inggris/d-8815745/setelah-araujo-liverpool-kini-incar-bek-barcelona-lainnya-lagi",
           "sumber": "detikSport"
         },
         {
-          "judul": "Jadwal Siaran Langsung Boxing Day Liga Inggris 2026, Catat Waktunya!",
-          "url": "https://www.beritasatu.com/sport/3051085/jadwal-siaran-langsung-boxing-day-liga-inggris-2026-catat-waktunya",
-          "sumber": "BeritaSatu.com"
+          "judul": "Masa Depan Bek Barcelona Alejandro Balde Bakal Ditentukan di Dubai",
+          "url": "https://bola.kompas.com/read/2026/12/26/13503498/masa-depan-bek-barcelona-alejandro-balde-bakal-ditentukan-di-dubai",
+          "sumber": "Kompas.com"
+        }
+      ]
+    },
+    {
+      "kata": "ousmane diomande",
+      "volume": "100+",
+      "tanggal": "2026-12-27T18:20:00.000Z",
+      "berita": [
+        {
+          "judul": "Man Utd 2-0 Nottingham Forest: What Oliver Glasner said",
+          "url": "https://www.bbc.com/sport/football/articles/c3rrr077p80xo?xtor=AL-72-%5Bpartner%5D-%5Byahoo.north.america%5D-%5Bheadline%5D-%5Bsport%5D-%5Bbizdev%5D-%5Bisapi%5D",
+          "sumber": "BBC"
+        },
+        {
+          "judul": "Oliver Glasner takes the blame for Forest's weak defeat to Man United",
+          "url": "https://www.nottinghamforest.news/2026/12/27/oliver-glasner-claims-he-hates-himself-and-is-to-blame-for-forests-limp-defeat-against-man-united/",
+          "sumber": "Nottingham Forest News"
+        },
+        {
+          "judul": "Man Utd 2-0 Nottingham Forest analysis: Oliver Glasner's gameplan backfires",
+          "url": "https://www.bbc.com/sport/football/articles/c65yy7828xvlo?xtor=AL-72-%5Bpartner%5D-%5Byahoo.north.america%5D-%5Bheadline%5D-%5Bsport%5D-%5Bbizdev%5D-%5Bisapi%5D",
+          "sumber": "BBC"
         }
       ]
     },
@@ -198,28 +220,6 @@ window.BERITA_JATIM = {
           "judul": "Ledi Bandar Narkoba Sumsel Dulunya Pilot Remix 'Sikok Bagi Duo'",
           "url": "https://www.cnnindonesia.com/nasional/20261227165024-12-1443371/ledi-bandar-narkoba-sumsel-dulunya-pilot-remix-sikok-bagi-duo",
           "sumber": "CNN Indonesia"
-        }
-      ]
-    },
-    {
-      "kata": "serie b",
-      "volume": "100+",
-      "tanggal": "2026-12-27T14:50:00.000Z",
-      "berita": [
-        {
-          "judul": "Il Cesena batte il Pisa e ritrova la vittoria all’Orogel Stadium",
-          "url": "https://www.cesenafc.com/teams/prima-squadra/news/il-cesena-batte-il-pisa-e-ritrova-la-vittoria-all-orogel-stadium-2026-12-27",
-          "sumber": "Cesena FC - sito ufficiale"
-        },
-        {
-          "judul": "Nocchiero Diamanti per il Cesena, \"Questa barca la portiamo in porto\"",
-          "url": "https://www.teleromagna.it/it/sport/2026/12/27/calcio-nocchiero-diamanti-per-il-cesena-questa-barca-la-portiamo-in-porto-video",
-          "sumber": "Teleromagna"
-        },
-        {
-          "judul": "L’ennesima giornata amara per i tifosi nerazzurri. A Cesena la quarta sconfitta in sei gare",
-          "url": "https://pisanews.net/lennesima-giornata-amara-per-i-tifosi-nerazzurri-a-cesena-la-quarta-sconfitta-in-sei-gare/",
-          "sumber": "Pisanews"
         }
       ]
     }
@@ -1729,6 +1729,34 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
+      "topik": "Bencana & cuaca",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "Inforiau",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPWmFBZ1ZuZmh4NjJ2Z01Ca1BVQnNaUU9pS2pxaGIxaGVpLW9zRU9pZTlDc3E3dkoxZ0NQaHVRQjQzbXpWNHQxbmNWemRoSkloazFwOTBENFFKaklyUFZ0cG1KdENIdnlYUVFGSG9kaVo0dlB2ZWJKQ0t0XzdHekxYRnFvcDZFUmpmc1pjRzUwRUEzSGZRYVN0aXIzTzZ3MHpiRXgycDVIU20xTE5BeXNONlE0UWQ4ay10ODhnWjRjelJjeks4U3hDZ1hKckNaUQ?oc=5"
+        },
+        {
+          "sumber": "iNews.ID",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNZGpaZGkzU3FLTjU5Rm5RYzd0YlZvcXBxb3kyMk1JUURQM0RONjUzak4zd1BsX09UOVpWeUMxQzhCMno3aGpGYmNzVExuY1dPVUxPbWN3ZFBRUHVCa3Z3aWZGVl82Yk9MTjR2YmVMX3VkLWZMX1drcU44V1NQdVk3a0diSUVjbmVqdVhPTzBtZDctbjdoXzNBbnBrZ3Z1MWRRSTRsQTJJbGdwa3BtOEpTUlpiWVhxUVpUU3NrelVNZW5XUlRUVnNEVGNxRFA2YnBoS0HSAdABQVVfeXFMT3BSel9vZ2V0YkNLWHJjRmJ5YWNZR1ZXMWlMbExYMktBZWpEYTNrZmd1U1lVUEozN1NFdGJtWXIwd0VTY2hreFd6MlJXTHJKZWU5eVU4M3hyMzBpb0xzeWgwTjF0elpKTnNIR0xvSzMtT0tjb1o1UHhUZzFISjh2ZmVuakFTMGJtMjFwalA4WDdCbEVjbHc5Z3ZxdlBGQlFFMlA5ZGY3Zk0tTUxXRjhUZkNCa0Y2N1VQb1l1dmZfVlFiWU4zRVd5YnBCUzQwV0FkRw?oc=5"
+        },
+        {
+          "sumber": "Kompas.tv",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTFZqelBQMHdOYktDVjFJa19FVTBITHkxc3BqRjFSOU8zbVdLbzFwYnJqUGpRdlhwQnUxem5FQ3RBRWxfYkI5a3VRcU8zUWRTaHBPdFB0LXczS2R2QVJsbWRSM3BPby1PeWgzcDJhRmlMLThLZi1aai13UllYSHpzUEdJTjJicUdMYmREUlhKN0VnYUR5LVFENURxdmR0ZktLRVlUTHVlOGlrcmZQVnZMaVRna0pNSjd60gG-AUFVX3lxTE9XZjJrWDNhX1FhZGVNQURITi1CZmVxenJ6X0lIRkZSd3oyaWFiSURELVdkWU5mYktlNno0ZVd1cDMyNVVuNmdwclg2dWdhai1ldEF1eEwwZzJXZnF2M29oSS1XSFNfeHVSaEZQWGNTUEtiZ2xtZmFHSGJWM2p5RVBLMGYxTUJlcVI1TDk2amtLa3d1dGs4QmYwVDM4dWVxWGYwRzJKZTlDYlIxdFdpUG1FOHRLeDVZMzBvbFRDRlE?oc=5"
+        },
+        {
+          "sumber": "advokasi.co",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQa2F0clZQRkRWUE9pa0QwYXJodTFiQi14UXpJRzJ3MUNJREhFTFZQRnVfcWRUc1REaXlBS3NUNmZNeExHUF8zYXNPM1dvMDY1SHhjLXRCNk5YUWxpSVJUN2VKMnd6Uzh3aDVfQUVxQTBhcmdDMTBDdncwWGVuaEFHQ2NLLVLSAYoBQVVfeXFMTnh1Uy1aYTZjY0VPZkh3eHhicWVtXzJ1aUVBTy1GVWh6dlR4QUNXZVVoTElyY3JkbVR0djU4bV9RNlNIdlk1eGtXVUM4d3Rad05UNkZsWUdtRTVjajFpQWM1ckE3ZjlhT3F2ZnpvN1psVlprdURZVTI3V0s5N2FzREc0c3lNUnNIMlhB?oc=5"
+        }
+      ],
+      "dpc": [],
+      "judul": "BMKG Peringatkan Cuaca Ekstrem di Jawa Timur hingga 4 Januari 2027",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNY3B4LUhZWnQwTmJPZGlDX1hZMEQ1Wno5ZjZFODM5THVyTWEtYlVDREFRQXZ6blFjSTR1SEJvNTVZY1dMaTYtc1ZGcDhhMFNMVTBQSFgzRGpGdHlLMWR6WU0yRDhjSlJQSlRwZXB0X1pWWENzVzhtSzVSaElibzNZcV9yOC1tNS1uOVdZbGVVVVk?oc=5",
+      "tanggal": "2026-12-27T10:42:53.000Z",
+      "sumber": "Peradaban.id",
+      "hot": false
+    },
+    {
       "topik": "Olahraga",
       "ringkasan": "",
       "lain": [
@@ -2173,30 +2201,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNSHVlUXNKejVtcmt1VW12SWVudG9QVGFNMVlISDlaWkVIN01qLVF4QXRxc2ZtelVQYTBsM1hNTkJxSEU5aE0xZ0hjVHl6QjhBS1pRMFpjNVQwVlBsZWtPYk1tQ1VacDR1RVR2czNiVzd2Q2kzSUR6X0dxSmVOaE5acWx2LUdUMkduOFRsazVuOHR5WWhFVnB1bENYZ3h5UQ?oc=5",
       "tanggal": "2026-12-27T11:34:55.000Z",
       "sumber": "Pemerintah Kabupaten Pasuruan",
-      "hot": false
-    },
-    {
-      "topik": "Bencana & cuaca",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Inforiau",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPWmFBZ1ZuZmh4NjJ2Z01Ca1BVQnNaUU9pS2pxaGIxaGVpLW9zRU9pZTlDc3E3dkoxZ0NQaHVRQjQzbXpWNHQxbmNWemRoSkloazFwOTBENFFKaklyUFZ0cG1KdENIdnlYUVFGSG9kaVo0dlB2ZWJKQ0t0XzdHekxYRnFvcDZFUmpmc1pjRzUwRUEzSGZRYVN0aXIzTzZ3MHpiRXgycDVIU20xTE5BeXNONlE0UWQ4ay10ODhnWjRjelJjeks4U3hDZ1hKckNaUQ?oc=5"
-        },
-        {
-          "sumber": "iNews.ID",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNZGpaZGkzU3FLTjU5Rm5RYzd0YlZvcXBxb3kyMk1JUURQM0RONjUzak4zd1BsX09UOVpWeUMxQzhCMno3aGpGYmNzVExuY1dPVUxPbWN3ZFBRUHVCa3Z3aWZGVl82Yk9MTjR2YmVMX3VkLWZMX1drcU44V1NQdVk3a0diSUVjbmVqdVhPTzBtZDctbjdoXzNBbnBrZ3Z1MWRRSTRsQTJJbGdwa3BtOEpTUlpiWVhxUVpUU3NrelVNZW5XUlRUVnNEVGNxRFA2YnBoS0HSAdABQVVfeXFMT3BSel9vZ2V0YkNLWHJjRmJ5YWNZR1ZXMWlMbExYMktBZWpEYTNrZmd1U1lVUEozN1NFdGJtWXIwd0VTY2hreFd6MlJXTHJKZWU5eVU4M3hyMzBpb0xzeWgwTjF0elpKTnNIR0xvSzMtT0tjb1o1UHhUZzFISjh2ZmVuakFTMGJtMjFwalA4WDdCbEVjbHc5Z3ZxdlBGQlFFMlA5ZGY3Zk0tTUxXRjhUZkNCa0Y2N1VQb1l1dmZfVlFiWU4zRVd5YnBCUzQwV0FkRw?oc=5"
-        },
-        {
-          "sumber": "Kompas.tv",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTFZqelBQMHdOYktDVjFJa19FVTBITHkxc3BqRjFSOU8zbVdLbzFwYnJqUGpRdlhwQnUxem5FQ3RBRWxfYkI5a3VRcU8zUWRTaHBPdFB0LXczS2R2QVJsbWRSM3BPby1PeWgzcDJhRmlMLThLZi1aai13UllYSHpzUEdJTjJicUdMYmREUlhKN0VnYUR5LVFENURxdmR0ZktLRVlUTHVlOGlrcmZQVnZMaVRna0pNSjd60gG-AUFVX3lxTE9XZjJrWDNhX1FhZGVNQURITi1CZmVxenJ6X0lIRkZSd3oyaWFiSURELVdkWU5mYktlNno0ZVd1cDMyNVVuNmdwclg2dWdhai1ldEF1eEwwZzJXZnF2M29oSS1XSFNfeHVSaEZQWGNTUEtiZ2xtZmFHSGJWM2p5RVBLMGYxTUJlcVI1TDk2amtLa3d1dGs4QmYwVDM4dWVxWGYwRzJKZTlDYlIxdFdpUG1FOHRLeDVZMzBvbFRDRlE?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "BMKG Peringatkan Cuaca Ekstrem di Jawa Timur hingga 4 Januari 2027",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNY3B4LUhZWnQwTmJPZGlDX1hZMEQ1Wno5ZjZFODM5THVyTWEtYlVDREFRQXZ6blFjSTR1SEJvNTVZY1dMaTYtc1ZGcDhhMFNMVTBQSFgzRGpGdHlLMWR6WU0yRDhjSlJQSlRwZXB0X1pWWENzVzhtSzVSaElibzNZcV9yOC1tNS1uOVdZbGVVVVk?oc=5",
-      "tanggal": "2026-12-27T10:42:53.000Z",
-      "sumber": "Peradaban.id",
       "hot": false
     },
     {
@@ -3562,6 +3566,28 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
+      "topik": "Ekonomi",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "info GRESIK",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxObWhMUm9vWUVFTEpvRDJuY3UyVC1PeWxRWTZNVWVDZ3o0cktTb2VOaF9tdWlxeEJjX2FWcS1HaFd0WmpxM2VqajZNb2NRT3lmZGRLa0FQbUlnTmZTakJsTDJPSWxtUm8xQ0stMkZQSWFfcVJibEtScENLbkJUbFc5cHIxNFJyQTNnZEp1OGprVjBXVWVoY0FneUZ2T2w5eFJUYU8yNGM1MWNPMUpSbVdlX3NtQkpqTlhUVEk3N1V6amFsaEZmMGh3ZFNR?oc=5"
+        },
+        {
+          "sumber": "detikcom",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPQ2NHVlpzTnZ0bHptYVIyUThQLUxTRXNmNEd3ZjgwbEJWNDNrTlBLZlRZMkZQekhieXA1VVNJdjdUYXhtQ28zSlc2cUdsRXJUY1BZcElMcHd2emFnc0JDdTF3VzlqeVNpMXRTODFjVHBhRlZMMXlPM2tDeXJEOXV6S01xdHJmRHhnbjhrZC0yMFAzVnA5cmQyZ0RVN3lMOWV0elRiNE1iQ2g0aDh0YTlZbTVQZHVzakHSAbwBQVVfeXFMUHRZUTAxWjloei1fYU1jNnhmWi0wTGxOTWFKdXEzbFhHS3hhSDY3UWNqU3RHaUo1Z2d0ME9TelB3bDhIVHpIelFFN2FkOFZ0dDVBTUJoUUlycHBlZmVjS0lwVHFnS1c3ZFF5SWRXS1dRQjFHa0lNQ2NWNnlOOUtuZmN5VEl5cjBuRnNzelR2Nmo2SVY5Z1RRdU1UTjllRjlFLUtsWVZWZHZUZVU3NjZnUVVlVklOUXJxWUZHeFk?oc=5"
+        }
+      ],
+      "dpc": [
+        "gsk"
+      ],
+      "judul": "Petrokimia Gresik terjunkan 45 agronom muda dampingi petani",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPX3d2SWtqeU12emVQWFJyRDhGZ2lnWWNLZ3p4Qkx5MnRRSkhNbHBpaWlJSnk2TC1vMlNaM1hxUnFDUExUeEZtYVJmX3RsWG12TWZYM3V5VzlxTktabG5fWnFJSXpLcXN6Y3FPZm9RdnJ1YTZmWGw3MTJOX2xVZWkxY1ZxUlNaWU1aZDhTSTVIenF1S0hueVFPUkFtSUl1dlhCbjV3TUdn0gGrAUFVX3lxTFBOUTgzQ0VFTEN1aHZCTEhIUFRyR25ibExPNkN0c2FFT3FkYmFLY0tkdjZGVlRMWFNxVjBqdEVzVkYwelg3WFg1RnRvMElpelF6Q2UzeEVzV0FsSHVqYkRkRU1KTjhZYWtSalYwTTZDcW1yZVA4SFRIWXA5QkxER3RCM3QwcW4tTWJaSjh1VmxwVmZRTmlvelAtTnNOcVNXZTZUY2htamQ5SkEybw?oc=5",
+      "tanggal": "2026-12-23T09:13:07.000Z",
+      "sumber": "Antara News jatim",
+      "hot": false
+    },
+    {
       "topik": "Olahraga",
       "ringkasan": "",
       "lain": [
@@ -4344,24 +4370,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZWdlei1nWlR3ajgxcms1RUJweTVkUUlTZUxGZS1vQnNyYURtZzlSRUNuMDNvX2pSZmlYR3dnbVZfT1VQQTRPYUxlMzdXZTVESFpVREZZVXQ5ejNrcHlLVTRWbEtFREVETWVJRlJtMGtoc1NpbXJvYkNqN19NbGVhdmZkeElNTGdPMUNxdFRZT0xETU1JVHlsT29HQTFWYlh4blNsVmFocFRiRFnSAbABQVVfeXFMTW9TTjNjWEVjUWdpc1dycXdoWXhXdVBEVGdKS0dwY0c0aGIyR1FaeTU5MGt6bVRFMVZ5RlRZMUU4LXhmeTJjT1AwWWJoMi1UM3k0VUxCX0x5MHJ2dlpNVllabVJxbkNlYWZNT3ZtVWE2YmdONnpkbFFVaDNIT2Q4c0lpTmM4bERGcjV3ZEtBeS1aS1JhUXlULWJmZTU4VzRycUhPc0lNd2tYdU5qek56VXk?oc=5",
       "tanggal": "2026-12-27T02:39:55.000Z",
       "sumber": "detikNews",
-      "hot": false
-    },
-    {
-      "topik": "Pemerintahan",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "bidiknasional.com",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9jYkhXc3c0ZGd5Z2wwVjE0b3RNWmNaVG9rWHYxb3VyU2J3Qm80c0FFWld2X1d0UVJFOTBfMk5vaDd0OTBxN0haZTAwSjQzS284RU1MU0ltSzczZGZVWkVmNk9VY1JyaFQ4VGVaZUVDX2RacjlkYVJOdUxn?oc=5"
-        }
-      ],
-      "dpc": [
-        "sda"
-      ],
-      "judul": "Bupati H. Subandi Bersama Forkopimda Pantau Kesiapan Pengamanan Natal 2026 Di Sejumlah Gereja Sidoarjo",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPdnc5a1VNUmZPQUw4czFMOTE3NUNzck5EZlZ6ZEE0ZGozVkJCT3lsQi00YTFMYzZVZWtBWURpTldzTHpFb0xHMzdDMS1JNEFuaXoyVHFhYThEanpZZnhSQ25pN2dHR0E5QXl1azBieUJneEVhX0NIMWVzVHU1aFdQbG1SbXVaVGl6b2ZlLWVGVVo5TjZqQWNKOG5GQ1p6ekRPVG9teFZRSWRtU0d2bU5pcUNUdGpFU3lEY01MZU1oY3lkdE5ORlRrV3Rn?oc=5",
-      "tanggal": "2026-12-27T02:19:00.000Z",
-      "sumber": "Brigade Pasopati",
       "hot": false
     }
   ]
