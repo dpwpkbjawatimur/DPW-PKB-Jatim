@@ -1,8 +1,21 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-27T14:27:34.094Z",
+  "diperbarui": "2026-12-27T15:01:06.314Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [
+        "bws"
+      ],
+      "judul": "Garda Mini Run Jadi Wadah Anak Muda Bondowoso Salurkan Hobi, Nasim Khan Dorong Jadi Agenda Rutin",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPbV9rQ2xBNnpmR2NGcF9GbTV3Wk9BdWZnajNTRTJhNHFVbExqcEFIanF2dXBwT0dhaDR6VFU5bW5tSGwyWlAxNkVrb1N4azhDT0dfb1lqMUQ5aDVpaUhZMXJSeUNfVUNMT3VRWmh5VE9vTnZtSVNpcUZkUk1Qa1p2azVncVRheGl2R3M3elAxdjdUUElZa3pQUDhid0VjMVZPZ1lkdXJPOXZ0Q2NKVGt3NEpFc0R1N0VNLUE?oc=5",
+      "tanggal": "2026-12-27T14:21:00.000Z",
+      "sumber": "KABAR RAKYAT"
+    },
     {
       "cakupan": "Luar Jatim",
       "topik": "Politik",
@@ -2430,17 +2443,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQMWVqbXhtT2tUcnlDbUMwSmZNdFlNTHVaWWR1T3ljREJIZ25CWlVpbno5eERTOWdXX0k4Y05KZklDS0pvMUFlR2NCcEkxN1VZQ09GYVNocVJ1OXB4M3BHdzhnOWd0V3NROWEwdkZqUFRkeXBySEpMRXJGdlZnV195NGZvWVIwUU9mcXV4ODNwUEZNU0s0QjFXMHgxSjFhcUhFNEpwRjlidEtRRU44VGlSRzJsQkhLNTJJLXNTbXM5ZHp6emtTWGxxXy1jSC1VamRW?oc=5",
       "tanggal": "2026-12-20T15:55:57.000Z",
       "sumber": "Media Purna Polri"
-    },
-    {
-      "cakupan": "Nasional",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "[HOAKS] Cak Imin Sodorkan Nama Anies Baswedan sebagai Menteri",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPYm12VEtuVi1aMVdibWRuN3lUUFFVYlhGY01sVXpIZVJ3YmM4MjBTQkJtNjRvOUQxcTU4UjhTNmgxVElmWVp0WVQ3SGVoSnV1S05CMjJnRi1GOGcyWWVvQ3lNUVZDY1A3UEZZWW1nOW1USW03WGRabVZmU0lPN0pZLTlBTnI1U2dSMWtLMzN4M1FmQlhta2JfM1NDa3JTUmNnQ3c?oc=5",
-      "tanggal": "2026-12-20T14:30:00.000Z",
-      "sumber": "Tribratanews"
     }
   ]
 };
