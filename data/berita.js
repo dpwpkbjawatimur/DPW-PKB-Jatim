@@ -1,8 +1,30 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-27T13:40:28.910Z",
+  "diperbarui": "2026-12-27T14:27:34.094Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Usai Dilantik, PKB Makassar Siap Kawal Program Pembangunan Wali Kota Appi",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNSV9tSXJFMEtzemRGcTRuYVRyeFlLY1BJajBQcHZiWTVabU9wRlk2eUhOSVY5OHpacUh4UVkyVURJOWpidDFHeno4MjJPRWJuWFNhendhRGcweXRjUG5VOUFhLTdkZkNxdEltS3JBNGhpV1RqM2Y0aDlHTHlzeGc1bXI2WGE5VXFlajNCc3FDT3dxa3VOOHdvZm13?oc=5",
+      "tanggal": "2026-12-27T14:18:45.000Z",
+      "sumber": "Netral"
+    },
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Legislasi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Fauzi Wawo Siapkan PKB Makassar Rebut Posisi Pimpinan DPRD",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUUhZZkg5N21kOHA4V0d3aFNUUktrc2pLa3J2eHFJMEVPazZfSGxKT0RKak1jY3RfbnV6YlZzNVNmT1ZKOFA4WkRPN2lSMU42TEwxeUs5ZnppandBMjFad044SG50UUkxVWdoN1JDR2piOWptVDRwNkJKeTZKNkFpTFJIMDdFSUNwejlkMmRHZ1Q3NEJycFNCeA?oc=5",
+      "tanggal": "2026-12-27T13:42:20.000Z",
+      "sumber": "LintasKabar"
+    },
     {
       "cakupan": "Luar Jatim",
       "topik": "Politik",
