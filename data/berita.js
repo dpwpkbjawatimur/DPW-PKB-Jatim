@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-27T21:33:38.627Z",
+  "diperbarui": "2026-12-27T22:27:42.541Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
@@ -2513,22 +2513,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNb3RiT2t4T2IyYVowTWtpVW00QXBmWlRqTlhETGk5SHNlSUk3UHBMb29vWXlpMjZfRW42eW9JaWFtLXFJRVdiWWZITk5XUjlRTnVOOHRLQlhsTWQ5WnlWZ2NMYmJoVWRRV0tMUzUtUWIweDY1VzR3UnBRb0RkWW1wd09R?oc=5",
       "tanggal": "2026-12-21T00:32:07.000Z",
       "sumber": "Fokus Jabar"
-    },
-    {
-      "cakupan": "Nasional",
-      "topik": "Organisasi",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Sudut Kalteng",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZ0llLXNma3pNTjBRM1pUZmhscXV2emxybG90SlFUenhKMXZiWHRxVUJtTEdHTk14S2pJNUdaa2dYTl9HWnFiTlFTMlVwRUZPUEpCVmgtMENUQjBqVUtDRWJqaWxPcEhDOFBjcUhnRXNoQk94NE8ydXBIR2kwMmtOaENBS282YldSaUE0czdPWXZpb3BwVXBvQ1FZT3p2RXJr?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "Rahmanto Kukuhkan Pengurus DPC Partai Kebangkitan Bangsa Murung Raya Periode Baru",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBnRzFlM3c1U2hqQjBQZzVaODVTTHh6c1BKbTBLRkJmQ3U5enY2dkU5WU8waUwweEdyeVh5cmFnVDBZUzNvcGpoLWdBVHFFWS11N0JWYWFEcElJblAyYnNjRDN2YllZc0g5?oc=5",
-      "tanggal": "2026-12-20T22:15:12.000Z",
-      "sumber": "NOBARTV.CO.ID"
     }
   ]
 };

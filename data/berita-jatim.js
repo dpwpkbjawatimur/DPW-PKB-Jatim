@@ -1,56 +1,12 @@
 // Ditulis otomatis oleh scripts/update-berita-jatim.mjs.
 window.BERITA_JATIM = {
-  "diperbarui": "2026-12-27T21:33:49.901Z",
+  "diperbarui": "2026-12-27T22:27:54.393Z",
   "metode": "Google News RSS + Google Trends (Jawa Timur) otomatis",
   "tren": [
     {
       "kata": "crystal palace vs arsenal",
-      "volume": "5000+",
+      "volume": "10000+",
       "tanggal": "2026-12-27T18:10:00.000Z",
-      "berita": [
-        {
-          "judul": "Premier League LIVE: Crystal Palace vs Arsenal after wins for Man Utd and Chelsea",
-          "url": "https://www.bbc.com/sport/football/live/cmzx919g7xz3t",
-          "sumber": "BBC"
-        },
-        {
-          "judul": "Team news: Dowman one of four changes for Palace trip",
-          "url": "https://www.arsenal.com/news/team-news-dowman-one-of-four-changes-for-palace-trip-agjbH7m2SBqp",
-          "sumber": "Arsenal.com"
-        },
-        {
-          "judul": "Crystal Palace vs Arsenal LIVE! Premier League score updates, news, prediction, line-ups and how to watch or stream",
-          "url": "https://www.skysports.com/football/live-blog/13626778/crystal-palace-vs-arsenal-live-premier-league-score-updates-news-prediction-line-ups-and-how-to-watch-or-stream",
-          "sumber": "Sky Sports"
-        }
-      ]
-    },
-    {
-      "kata": "manchester united f.c. vs nottingham forest",
-      "volume": "2000+",
-      "tanggal": "2026-12-27T18:50:00.000Z",
-      "berita": [
-        {
-          "judul": "Manchester United 2-0 Nottingham Forest: Marcus Rashford on target in victory",
-          "url": "https://www.bbc.com/sport/football/live/cqkggn2yv8mgt",
-          "sumber": "BBC"
-        },
-        {
-          "judul": "Why Cunha is absent for the Forest game",
-          "url": "https://www.manutd.com/en/news/why-matheus-cunha-is-absent-for-the-forest-game",
-          "sumber": "Manchester United"
-        },
-        {
-          "judul": "Man Utd vs Nottingham Forest LIVE! Premier League score updates, news, prediction, line-ups and how to watch or stream",
-          "url": "https://www.skysports.com/football/live-blog/13626779/man-utd-vs-nottingham-forest-live-premier-league-score-updates-news-prediction-line-ups-and-how-to-watch-or-stream",
-          "sumber": "Sky Sports"
-        }
-      ]
-    },
-    {
-      "kata": "klasemen crystal palace vs arsenal",
-      "volume": "1000+",
-      "tanggal": "2026-12-27T21:10:00.000Z",
       "berita": [
         {
           "judul": "Crystal Palace Vs Arsenal Tuntas 1-1",
@@ -58,14 +14,102 @@ window.BERITA_JATIM = {
           "sumber": "detikSport"
         },
         {
+          "judul": "Hasil Crystal Palace Vs Arsenal 1-1: The Gunners Gagal Amankan Kemenangan",
+          "url": "https://bola.kompas.com/read/2026/12/28/04333068/hasil-crystal-palace-vs-arsenal-1-1-the-gunners-gagal-amankan-kemenangan",
+          "sumber": "Kompas.com"
+        },
+        {
           "judul": "Jadwal Siaran Langsung Liga Inggris Malam Ini di SCTV, Ada Crystal Palace vs Arsenal, Cek Jam Tayang dan Live Streaming - Suara Merdeka",
           "url": "https://www.suaramerdeka.com/bola/0418093713/jadwal-siaran-langsung-liga-inggris-malam-ini-di-sctv-ada-crystal-palace-vs-arsenal-cek-jam-tayang-dan-live-streaming?page=2",
           "sumber": "Suara Merdeka"
+        }
+      ]
+    },
+    {
+      "kata": "manchester united",
+      "volume": "2000+",
+      "tanggal": "2026-12-27T17:10:00.000Z",
+      "berita": [
+        {
+          "judul": "Hore! Marcus Rashford Akhiri Puasa Gol 2 Tahun di MU",
+          "url": "https://sport.detik.com/sepakbola/liga-inggris/d-8816111/hore-marcus-rashford-akhiri-puasa-gol-2-tahun-di-mu",
+          "sumber": "detikSport"
         },
         {
-          "judul": "Arteta Waspadai Kebangkitan Crystal Palace, Arsenal Dilarang Lengah",
-          "url": "https://www.medcom.id/olahraga/liga-inggris/wkBd5g4N-arteta-waspadai-kebangkitan-crystal-palace-arsenal-dilarang-lengah",
-          "sumber": "Medcom.id"
+          "judul": "Pochettino berharap Rashford tetap bertahan di Manchester United",
+          "url": "https://www.antaranews.com/berita/5939141/pochettino-berharap-rashford-tetap-bertahan-di-manchester-united",
+          "sumber": "ANTARA News"
+        },
+        {
+          "judul": "Manchester United Menang atas Nottingham Forest, Rashford Cetak Gol",
+          "url": "https://memonesia.com/manchester-united-menang-atas-nottingham-forest-rashford-cetak-gol/",
+          "sumber": "Memonesia.com"
+        }
+      ]
+    },
+    {
+      "kata": "coventry city fc vs chelsea f.c. standings",
+      "volume": "1000+",
+      "tanggal": "2026-12-27T21:20:00.000Z",
+      "berita": [
+        {
+          "judul": "Xabi Alonso on Joao Pedro fitness after hat-trick heroics at Coventry | News | Official Site",
+          "url": "https://www.chelseafc.com/en/news/article/xabi-alonso-on-joao-pedro-fitness-after-hat-trick-heroics-at-coventry",
+          "sumber": "Chelsea Football Club"
+        },
+        {
+          "judul": "Coventry 1-3 Chelsea highlights",
+          "url": "https://www.skysports.com/football/live-blog/13626782/coventry-vs-chelsea-live-premier-league-score-updates-news-prediction-line-ups-and-how-to-watch-or-stream",
+          "sumber": "Sky Sports"
+        },
+        {
+          "judul": "'Lethal' Joao Pedro returns in style - did Rogers predict it with FPL reveal?",
+          "url": "https://www.bbc.com/sport/football/articles/cwm221j3nvvjo",
+          "sumber": "BBC"
+        }
+      ]
+    },
+    {
+      "kata": "jadwal sholat",
+      "volume": "1000+",
+      "tanggal": "2026-12-27T20:50:00.000Z",
+      "berita": [
+        {
+          "judul": "Jadwal Sholat di Cirebon Hari Ini, Senin 28 Desember 2026",
+          "url": "https://www.detik.com/jabar/cirebon-raya/d-8815197/jadwal-sholat-di-cirebon-hari-ini-senin-28-desember-2026",
+          "sumber": "detikcom"
+        },
+        {
+          "judul": "Jadwal Salat Banyumas Minggu 27 Desember 2026, Subuh Pukul 04.04 WIB dan Magrib 18.04 WIB - Suara Merdeka Banyumas",
+          "url": "https://banyumas.suaramerdeka.com/banyumas/0918092385/jadwal-salat-banyumas-minggu-27-desember-2026-subuh-pukul-0404-wib-dan-magrib-1804-wib",
+          "sumber": "Suara Merdeka Banyumas"
+        },
+        {
+          "judul": "Kemenag Rilis Jadwal Salat Denpasar dan Surabaya 28 Desember",
+          "url": "https://peradaban.id/jadwal-salat-dua-kota-28-desember",
+          "sumber": "Peradaban.id"
+        }
+      ]
+    },
+    {
+      "kata": "palace vs arsenal",
+      "volume": "1000+",
+      "tanggal": "2026-12-27T19:10:00.000Z",
+      "berita": [
+        {
+          "judul": "Premier League LIVE: Crystal Palace vs Arsenal after wins for Man Utd and Chelsea",
+          "url": "https://www.bbc.com/sport/football/live/cmzx919g7xz3t",
+          "sumber": "BBC"
+        },
+        {
+          "judul": "Crystal Palace 1-1 Arsenal: Premier League – as it happened",
+          "url": "https://www.theguardian.com/football/live/2026/dec/27/crystal-palace-v-arsenal-premier-league-live",
+          "sumber": "The Guardian"
+        },
+        {
+          "judul": "Team news: Dowman one of four changes for Palace trip",
+          "url": "https://www.arsenal.com/news/team-news-dowman-one-of-four-changes-for-palace-trip-agjbH7m2SBqp",
+          "sumber": "Arsenal.com"
         }
       ]
     },
@@ -85,9 +129,9 @@ window.BERITA_JATIM = {
           "sumber": "Bola.com"
         },
         {
-          "judul": "Klasemen Liga Inggris: Man City Pangkas Jarak dengan Arsenal, Brighton Bikin Liverpool Waswas - Halaman 3",
-          "url": "https://m.tribunnews.com/superskor/7929809/klasemen-liga-inggris-man-city-pangkas-jarak-dengan-arsenal-brighton-bikin-liverpool-waswas?page=3",
-          "sumber": "Tribunnews.com"
+          "judul": "Liga Utama Inggris Memanas, Arsenal Dijagokan Juara dan Manchester United Terpuruk di Dasar Klasemen",
+          "url": "https://penasultra.com/liga-utama-inggris-memanas-arsenal-dan-man-utd/",
+          "sumber": "Penasultra"
         }
       ]
     },
@@ -114,28 +158,6 @@ window.BERITA_JATIM = {
       ]
     },
     {
-      "kata": "jadwal sholat",
-      "volume": "200+",
-      "tanggal": "2026-12-27T20:50:00.000Z",
-      "berita": [
-        {
-          "judul": "Jadwal Sholat Palembang Hari Ini Minggu, 27 Desember 2026",
-          "url": "https://www.detik.com/sumbagsel/berita/d-8814622/jadwal-sholat-palembang-hari-ini-minggu-27-desember-2026",
-          "sumber": "detikcom"
-        },
-        {
-          "judul": "Kemenag Tetapkan Waktu Sholat Palembang Berdasarkan Astronomi",
-          "url": "https://peradaban.id/jadwal-sholat-palembang-desember-2026",
-          "sumber": "Peradaban.id"
-        },
-        {
-          "judul": "Jadwal Sholat Hari Ini di Palembang dan Sekitarnya (Selasa, 22 Desember 2026)",
-          "url": "https://dataindonesia.id/varia/detail/jadwal-sholat-hari-ini-di-palembang-dan-sekitarnya-selasa-22-desember-2026",
-          "sumber": "Data Indonesia.id"
-        }
-      ]
-    },
-    {
       "kata": "subuh hari ini",
       "volume": "200+",
       "tanggal": "2026-12-27T20:40:00.000Z",
@@ -158,28 +180,6 @@ window.BERITA_JATIM = {
       ]
     },
     {
-      "kata": "m",
-      "volume": "100+",
-      "tanggal": "2026-12-27T21:20:00.000Z",
-      "berita": [
-        {
-          "judul": "‘Avengers: Doomsday’ fights off newcomers ‘Jumanji’ and ‘Werwulf’ at the box office",
-          "url": "https://apnews.com/article/avengers-doomsday-box-office-7b9788518b04a9642e8fc959bfa364e9",
-          "sumber": "AP News"
-        },
-        {
-          "judul": "'Avengers: Doomsday' Holds Back 'Werwulf' and 'Jumanji'",
-          "url": "https://gizmodo.com/doomsday-rules-the-holidays-as-jumanji-and-werwulf-enter-the-ring-2000856807",
-          "sumber": "Gizmodo"
-        },
-        {
-          "judul": "‘Doomsday’ Rises To $1.5B; ‘Dune 3’ Worms Way To Near $400M; ‘Jumanji: Open World’ $114M Bow – Global Box Office",
-          "url": "https://deadline.com/2026/12/box-office-global-doomsday-dune-3-jumanji-1237259034/",
-          "sumber": "Deadline"
-        }
-      ]
-    },
-    {
       "kata": "subuh",
       "volume": "100+",
       "tanggal": "2026-12-27T20:50:00.000Z",
@@ -195,31 +195,31 @@ window.BERITA_JATIM = {
           "sumber": "detikcom"
         },
         {
-          "judul": "Kemenag Terbitkan Jadwal Salat Surabaya 22 Desember 2026",
-          "url": "https://peradaban.id/kemenag-terbitkan-jadwal-salat-surabaya-22-desember-2026",
+          "judul": "Kemenag Rilis Jadwal Salat Denpasar dan Surabaya 28 Desember",
+          "url": "https://peradaban.id/jadwal-salat-dua-kota-28-desember",
           "sumber": "Peradaban.id"
         }
       ]
     },
     {
-      "kata": "ousmane diomande",
+      "kata": "marcus rashford",
       "volume": "100+",
-      "tanggal": "2026-12-27T18:20:00.000Z",
+      "tanggal": "2026-12-27T18:40:00.000Z",
       "berita": [
         {
-          "judul": "Ousmane Diomande dubbed the best of a very bad bunch vs Man United by Forest fans",
-          "url": "https://onefootball.com/en/news/ousmane-diomande-dubbed-the-best-of-a-very-bad-bunch-vs-man-united-by-forest-fans-44032729",
-          "sumber": "OneFootball"
+          "judul": "Bayern Munich weighing up move for Marcus Rashford from Manchester United",
+          "url": "https://www.nytimes.com/athletic/7889129/2026/12/26/marcus-rashford-bayern-munich-manchester-united/",
+          "sumber": "The New York Times"
         },
         {
-          "judul": "Manchester United 2-0 Nottingham Forest: Marcus Rashford on target in victory",
-          "url": "https://www.bbc.com/sport/football/live/cqkggn2yv8mgt",
-          "sumber": "BBC"
+          "judul": "Ornstein: Bayern Munich are actually desperate enough to consider Marcus Rashford",
+          "url": "https://www.bavarianfootballworks.com/bayern-munich-transfer-rumors-news/298912/ornstein-bayern-munich-desperate-enough-marcus-rashford-transfer-manchester-united",
+          "sumber": "Bavarian Football Works"
         },
         {
-          "judul": "Why Cunha is absent for the Forest game",
-          "url": "https://www.manutd.com/en/news/why-matheus-cunha-is-absent-for-the-forest-game",
-          "sumber": "Manchester United"
+          "judul": "Bayern Munich consider former Barcelona star as Kane replacement",
+          "url": "https://www.goal.com/en/news/bayern-munich-consider-former-barcelona-star-as-kane-replacement/blt457427c732a88127",
+          "sumber": "Goal.com"
         }
       ]
     }
@@ -1353,6 +1353,45 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
+      "topik": "Ekonomi",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "Antara News jatim",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPOF9CS1FJSnc4cGtfNzRNNUo2ZnN4Q1Ytb0p6MDhqcmxrRTVHenUwTzVHcnJGTmZKMkUtcWJPSUFXWVp4bnNCUnNRRjZIT1FzR29fanJjR2wxeFRORGdLMUsxejhzcUM1ajVHSndwOVR0UlJIaUV5YVliZFdoNTdRUzE0c2gwV2RROGRpZDU1WQ?oc=5"
+        },
+        {
+          "sumber": "Persada Blitar",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOQ0trM1N5Z1V2cTVtOWdKU0Y0Q0RYdVZzcnU0aVRQZXQ1N1BMOF9rbXRwV1dMTFNhWXhiX3JJem9sZEc5QnpEWEp0WFpDTTIyUU9MMzdVQUVaaEJpSEtTVlU2X1M1ZlhFLWppRXpHaXFSV0tOeXVjbFo0SGdoVzdVTFFCd3FPdkZ6dU9DSjFONUw4VTZNNTdZbDhwXzdMY1Y0VjkxdzNDTjBSbG9ja1ZWdmQzZE1LT1Vqd3haaWd4QVRfSjA0TktPdQ?oc=5"
+        },
+        {
+          "sumber": "FaktualNews.co",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNS3VvQXRJQm9jaE9OdnU1ZHFQUVRMejJNSGNIeU0tamFhb1FFeXlFa1VsVmpVT3FVaUMwclJXRDBxd2JMa2RRT0hab3lOcTJCUmRob29ZaW9RZkxlUlBjbTdNZnNySUJtZE94cEVWT1lDT2tfWWtvQzJPcU41aFpLV3VuakN6NlRTNkV0Y0hBX0JoVWxxZ2JyYmpxTW5LeTdtYm5DLUQ1Wml2TjdwQkE?oc=5"
+        },
+        {
+          "sumber": "Pemerintah Kabupaten Blitar",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOYTZ6VmFUNGdoSldPQWwzOHp3UDNXYjBNVGZoQ0szRjdTS1FDUnJjZDlYSmlfMk1ISmlFcWNDU0pia1dIWWNudS1BUWp2a0ZQR24wZ29lMDlVcW9ITkFfa19qa0k5MGR0ME82VlFUdFRwNWU2Q0lCOERseGhmSHhxcGpuS2N2ZDZubnNNTE1JWUlKQnNSWTdwTW5ZdnUyME1fUGI3bERkVjlvdk1Q?oc=5"
+        },
+        {
+          "sumber": "Sekilas Media -",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPenVqODZ1Wk1JZFFPY05sTVhuaXpwNFV6SVdsdUxXMERPOUYzYVhpc0hqZWdoOWZKeFN6UVI2bHByVFdHM2N1U0QzanJNeFQxZ2ZWTTR2Mm12bGNqeERkOU1BSmUtOWtmZWwzbEVPeVZQZTE4MmpCZHdKZk43eVVkQnE4SzNBNnNYVXpjZ1FWZ29JUG1vR012VjR5cG1wZEEzNXI0MDFZRUlwTWhxWGlwYlItQjh0Q1dnbUZUVzV0cmNGZ05oQ043ak1RUExBTlR3R21qZTRtUkdQXzg4ZWQ3bg?oc=5"
+        },
+        {
+          "sumber": "Cyrustimes.com",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNb0MzZnZMRGFEcVlaMmJqOTZPQ0I0Vktad3BxU25DZWFoTzZVazlzYVhYVUF6Z2RUVHhFVWxHblFLX01uSTBnbFNNYlZhcEdzT2FSYTBtd3Y1WE5IQ24zYmEtYmVma203dUZOZXBsUF9CRVZ2S3o5cjVQcGhIdGRTcEJBWWxsRVMyeTlSZw?oc=5"
+        }
+      ],
+      "dpc": [
+        "blt-k",
+        "blt"
+      ],
+      "judul": "Program sapa nelayan Pemprov Jatim di Blitar",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUzJLREVISzBSdWxqdXZMeDczd3ZfZmRqenFld2xuc1hZby1xQnhYOVdDTm1GMDh0bWN0aGtSbjdCTHZvVzZyYkhzMGtDVjhlSWs0bS1HcHBVeTBBOS1ObU5FeVJ5dFBBd21TTEEyeENBcGY0VXVKWTVQUjJzNjNsUGJ1NloyeDFfdklHUGpKNUPSAZYBQVVfeXFMUGk1ZHFUUUtqRzF5N0NaZ3N4elFOS1RPaHNRMkpHZ2xXcU5oNTU0eVdrNXZ5bEFxOXd4dk9ULXJkRHdoRkQ5RDZIUFBocktCbEpCcjlPQmdIVGkzZjlWbEt1WW1iZTlyLS1CMk50WDdWR3p3SC1ZaU82RTNmSnRjNFgtZm5TU3ltX0sxbE5TWVo3dDNWczFR?oc=5",
+      "tanggal": "2026-12-26T10:49:00.000Z",
+      "sumber": "ANTARA Foto",
+      "hot": false
+    },
+    {
       "topik": "Bencana & cuaca",
       "ringkasan": "",
       "lain": [
@@ -1423,41 +1462,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNjhmNWtqMXJhWDkydzhuSE0xV05MX1N1WXllemdYNkZiLWl3YVNwVzlPRGFEZDBHbWprc01STC1qTlVZdEpqYzNMbUgtVnIwSWcybTE0bVNSWVVLMklUM0QxMkNBV3FURTNnSzBMQjZILXJic0JsQXp5NEs3RFNEMGpKRmpXckRfb2hhLWFFemRsYnZEWlB5TE1FelotaHlwV216U2NmX3bSAa4BQVVfeXFMTWlXdzhZaHFtMDA1azhDM1RtQTgtNjZLN2JaY3RkeDVRRGpOS3ExWkwyUlAtX2kzYUJVbVVMWHAyek00eVA2RVctUWhzb2V6Qy1ucFRXSngzTC1aSVAyVWZmTVBUWGczYmlTczF1QUNBZm1yVl9JcE5TLTZ2dG51eDhGbVRFNVNEdVJSTEYwMWR5c3NLSEl1QWZULXpBM3pNbjhEMktIQU82ekRHSkNn?oc=5",
       "tanggal": "2026-12-27T04:16:48.000Z",
       "sumber": "Antara News jatim",
-      "hot": false
-    },
-    {
-      "topik": "Ekonomi",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Antara News jatim",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPOF9CS1FJSnc4cGtfNzRNNUo2ZnN4Q1Ytb0p6MDhqcmxrRTVHenUwTzVHcnJGTmZKMkUtcWJPSUFXWVp4bnNCUnNRRjZIT1FzR29fanJjR2wxeFRORGdLMUsxejhzcUM1ajVHSndwOVR0UlJIaUV5YVliZFdoNTdRUzE0c2gwV2RROGRpZDU1WQ?oc=5"
-        },
-        {
-          "sumber": "Persada Blitar",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOQ0trM1N5Z1V2cTVtOWdKU0Y0Q0RYdVZzcnU0aVRQZXQ1N1BMOF9rbXRwV1dMTFNhWXhiX3JJem9sZEc5QnpEWEp0WFpDTTIyUU9MMzdVQUVaaEJpSEtTVlU2X1M1ZlhFLWppRXpHaXFSV0tOeXVjbFo0SGdoVzdVTFFCd3FPdkZ6dU9DSjFONUw4VTZNNTdZbDhwXzdMY1Y0VjkxdzNDTjBSbG9ja1ZWdmQzZE1LT1Vqd3haaWd4QVRfSjA0TktPdQ?oc=5"
-        },
-        {
-          "sumber": "FaktualNews.co",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNS3VvQXRJQm9jaE9OdnU1ZHFQUVRMejJNSGNIeU0tamFhb1FFeXlFa1VsVmpVT3FVaUMwclJXRDBxd2JMa2RRT0hab3lOcTJCUmRob29ZaW9RZkxlUlBjbTdNZnNySUJtZE94cEVWT1lDT2tfWWtvQzJPcU41aFpLV3VuakN6NlRTNkV0Y0hBX0JoVWxxZ2JyYmpxTW5LeTdtYm5DLUQ1Wml2TjdwQkE?oc=5"
-        },
-        {
-          "sumber": "Pemerintah Kabupaten Blitar",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOYTZ6VmFUNGdoSldPQWwzOHp3UDNXYjBNVGZoQ0szRjdTS1FDUnJjZDlYSmlfMk1ISmlFcWNDU0pia1dIWWNudS1BUWp2a0ZQR24wZ29lMDlVcW9ITkFfa19qa0k5MGR0ME82VlFUdFRwNWU2Q0lCOERseGhmSHhxcGpuS2N2ZDZubnNNTE1JWUlKQnNSWTdwTW5ZdnUyME1fUGI3bERkVjlvdk1Q?oc=5"
-        },
-        {
-          "sumber": "Sekilas Media -",
-          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPenVqODZ1Wk1JZFFPY05sTVhuaXpwNFV6SVdsdUxXMERPOUYzYVhpc0hqZWdoOWZKeFN6UVI2bHByVFdHM2N1U0QzanJNeFQxZ2ZWTTR2Mm12bGNqeERkOU1BSmUtOWtmZWwzbEVPeVZQZTE4MmpCZHdKZk43eVVkQnE4SzNBNnNYVXpjZ1FWZ29JUG1vR012VjR5cG1wZEEzNXI0MDFZRUlwTWhxWGlwYlItQjh0Q1dnbUZUVzV0cmNGZ05oQ043ak1RUExBTlR3R21qZTRtUkdQXzg4ZWQ3bg?oc=5"
-        }
-      ],
-      "dpc": [
-        "blt-k",
-        "blt"
-      ],
-      "judul": "Program sapa nelayan Pemprov Jatim di Blitar",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUzJLREVISzBSdWxqdXZMeDczd3ZfZmRqenFld2xuc1hZby1xQnhYOVdDTm1GMDh0bWN0aGtSbjdCTHZvVzZyYkhzMGtDVjhlSWs0bS1HcHBVeTBBOS1ObU5FeVJ5dFBBd21TTEEyeENBcGY0VXVKWTVQUjJzNjNsUGJ1NloyeDFfdklHUGpKNUPSAZYBQVVfeXFMUGk1ZHFUUUtqRzF5N0NaZ3N4elFOS1RPaHNRMkpHZ2xXcU5oNTU0eVdrNXZ5bEFxOXd4dk9ULXJkRHdoRkQ5RDZIUFBocktCbEpCcjlPQmdIVGkzZjlWbEt1WW1iZTlyLS1CMk50WDdWR3p3SC1ZaU82RTNmSnRjNFgtZm5TU3ltX0sxbE5TWVo3dDNWczFR?oc=5",
-      "tanggal": "2026-12-26T10:49:00.000Z",
-      "sumber": "ANTARA Foto",
       "hot": false
     },
     {
@@ -2369,6 +2373,32 @@ window.BERITA_JATIM = {
       "ringkasan": "",
       "lain": [
         {
+          "sumber": "Peradaban.id",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBxaXQzVXM2d1lscjVLN1hmVmcybDlKRV9HSmRaWjhVVk9KMEM1ckw0dURRX0JJR0FCaGFzaVY1d21yRHRDOFhra2tLbUttSktDR2EzZzdRNFZGYjdscVdCcFQ3dnVVbkVKMHdyeWNhdG4?oc=5"
+        },
+        {
+          "sumber": "VISI.NEWS",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPeGVwTGpjRy13UlFtbHdtT2FUWmVSeHRXSjdNaTVCbW9MRXdLc0xCQzZfVzJoZ2NxTE9EdGRtTzlzMUphbTJNSXgwOTdwa1dRWkN2emV4bVM1SkRWU2ZkUVdtQVgxOUh6STd6dkFYM1U1NHA1c01XVGRYbHl1VkhVaFc4N2ItQ3hxMkh6R2tEaFY2dy1DODA0VUMzcTRrUU5heUxGbGdiV0R3TFE?oc=5"
+        },
+        {
+          "sumber": "Demokratis.co.id",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBfOHRNTzBDSUxwTjRCU3lHSkw4dE1BdVMwdjJkVnNRNVV4UVNUM2t0TzFNeVNKOWRsU2pxYkpTQ21uMGFmNUJIaWR1aFhEZ1ZnUm5VU1MyaDZGSVp0cWVTNmtZbGxhMW9Ydm1ZQWN5b3lFNjY3U3c?oc=5"
+        }
+      ],
+      "dpc": [
+        "sda"
+      ],
+      "judul": "Banjir Sidoarjo, Pemprov Jatim Kerahkan 8 Ekskavator untuk Normalisasi Sungai",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQQkpkTWZ3bHU0eG9nZGx6X1hlalFaZGl0alJYcThqTWt3VUtzU2YzdW5oMHQtMlVHNjN1NzlwbUlONTZSelE3b0FhYmxCRXBpTXNkRTNteGw1Y21VQ2dTRzEzNlpORWVJLVVrbHpjNHpKeW8xZGlsbzljSVB1SmhkZ084TW5jTXkyeDhSN0NOVHJ2QnU0MzNHSl9Xd3FXSEpibWEzbmlyR0Z5THpNZW5NT3ZzZGR1MUtWd0RtaU5ZeTI?oc=5",
+      "tanggal": "2026-12-24T09:54:00.000Z",
+      "sumber": "Kompas.com",
+      "hot": false
+    },
+    {
+      "topik": "Bencana & cuaca",
+      "ringkasan": "",
+      "lain": [
+        {
           "sumber": "Inforiau",
           "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNYkkzNjhTNkhXQUd5YVRXcGh5V2FCVFpabDJvMDhLN3dUd0ExbkdBdUk0U2tENF8tV1lmN2RDVWNqem8xSFE0R19GczBlTkpnbWtzUWxpdE9YcnZMazN6THY3VXJoRl9xVUV4WWI0dlJKSEtjWExMUEwxREdiYXRQVEdRLUhqQ29SWUlBTDM3UmwxREFRa25jS3R3eU52d3pZbDQyT1hR?oc=5"
         },
@@ -2434,6 +2464,32 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPRk1wWEFHVXhVMkZ2UFlMMWJBdDBWSFRiQTZKQjdpT1l3b3F3Z01YU2REUDB2UU53SU9ocDBrRENoUVJHdDFhQWhRY2xtcmd0bDFxc2d3dXFaSG9XT3JSdmpQLVMyUlpuUE9nLUtpa2tvajFET2VCNTJBdWJlRHdaa2EzMWxia3JpcXRMMFRyQVJDRTZSNlk4Z3FtY0fSAaIBQVVfeXFMTUFLaFpaNEtadG1uWU1RdGJoQnF4MlViczY4a0dpc1pvQkkxZ0w0aGVnZlR0NzdiZ0t0bWVHZkZJemJMVWFRMHBCMDBjQnlCTmtqTUp3djVTWEs5dV9QeFF6amsxaGlPWWFKd3FuS3NLa2REUkc2VElhQzdKeVFpdmg4dlpRbHEydnJoWDBOQ19UVGNGVjA4ZjdLWGZBaTU1Tm1B?oc=5",
       "tanggal": "2026-12-24T06:35:17.000Z",
       "sumber": "Antara News jatim",
+      "hot": false
+    },
+    {
+      "topik": "Pemerintahan",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "https://www.suaralandak.co.id/",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBBc1RUeHBqSmdwS3ZXZnZfajY5NUNLRE0wRGt6WGlMMEFXVllBVmZTLWFaUjRXaUR6QTlubWhVeGwweWxFYnJ0YTZzdi1FTHZDZU1OUmtwU3FIc29Uc05CQmRjWHJuTGRXaE9vd1BFMDJYbVVndmFR?oc=5"
+        },
+        {
+          "sumber": "Limapagi",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBYd182VS1aSWF0OWE0Z1puY2o1RU9jeThCQ1pHMWZOWlY4d0FJMVF5ZzgyTERrTGN0VThuS0VzUERrMVhWTlNiMjQ1eno2dW9QeUswbWlsWHdFWkZmOGQ1WWhYemRxZmxaeFpwRE5YejNVdw?oc=5"
+        },
+        {
+          "sumber": "cwibc.co.id",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE8zNnNfVjl6UWo3azhOUG5wNjR2V3gxZ2plUHNBQmxSalNQU0VOMzM3SDFiTWlOdHVYendETVZrRmlCRmJHdXcxYzFqLVVxcGRMWGE0U3M0OUJ4aUk2SzFvQXFWaw?oc=5"
+        }
+      ],
+      "dpc": [
+        "sda"
+      ],
+      "judul": "Pemprov Jatim, Pemkab Sidoarjo dan BBWS Kebut Pengerjaan Normalisasi Kali Buntung Sepanjang 50 Km",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNQV9NMkloMG9uVTg0RVdScEk2WUFDQlRJTWtZQUszS28wYjNEdkJqdzloaXVENW51SmJ1a0tqUndWUGlhYVJuYnp1SEFqbzdscU95VmlGMG93V2lFZnZtTDVjeXgycW5XSklnV3YtWGZMWVp0bjVhM19tRTdKaXlsc0w3eXRZaFNLVUF0MHdDNFFySXZDTy1wRldmN3lqUEZoZ3J5ekoxZE9Dc1k0Zlc4ZXZicXdpRE9USXhobE1nQUpCZFY3TGNzSWtuRWVaTHJSQ2l0S2R0Z1NWOG8?oc=5",
+      "tanggal": "2026-12-24T05:24:41.000Z",
+      "sumber": "Suara Surabaya",
       "hot": false
     },
     {
@@ -3349,28 +3405,6 @@ window.BERITA_JATIM = {
       "ringkasan": "",
       "lain": [
         {
-          "sumber": "Peradaban.id",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBxaXQzVXM2d1lscjVLN1hmVmcybDlKRV9HSmRaWjhVVk9KMEM1ckw0dURRX0JJR0FCaGFzaVY1d21yRHRDOFhra2tLbUttSktDR2EzZzdRNFZGYjdscVdCcFQ3dnVVbkVKMHdyeWNhdG4?oc=5"
-        },
-        {
-          "sumber": "VISI.NEWS",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPeGVwTGpjRy13UlFtbHdtT2FUWmVSeHRXSjdNaTVCbW9MRXdLc0xCQzZfVzJoZ2NxTE9EdGRtTzlzMUphbTJNSXgwOTdwa1dRWkN2emV4bVM1SkRWU2ZkUVdtQVgxOUh6STd6dkFYM1U1NHA1c01XVGRYbHl1VkhVaFc4N2ItQ3hxMkh6R2tEaFY2dy1DODA0VUMzcTRrUU5heUxGbGdiV0R3TFE?oc=5"
-        }
-      ],
-      "dpc": [
-        "sda"
-      ],
-      "judul": "Banjir Sidoarjo, Pemprov Jatim Kerahkan 8 Ekskavator untuk Normalisasi Sungai",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQQkpkTWZ3bHU0eG9nZGx6X1hlalFaZGl0alJYcThqTWt3VUtzU2YzdW5oMHQtMlVHNjN1NzlwbUlONTZSelE3b0FhYmxCRXBpTXNkRTNteGw1Y21VQ2dTRzEzNlpORWVJLVVrbHpjNHpKeW8xZGlsbzljSVB1SmhkZ084TW5jTXkyeDhSN0NOVHJ2QnU0MzNHSl9Xd3FXSEpibWEzbmlyR0Z5THpNZW5NT3ZzZGR1MUtWd0RtaU5ZeTI?oc=5",
-      "tanggal": "2026-12-24T09:54:00.000Z",
-      "sumber": "Kompas.com",
-      "hot": false
-    },
-    {
-      "topik": "Bencana & cuaca",
-      "ringkasan": "",
-      "lain": [
-        {
           "sumber": "iNews.ID",
           "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZFhIOWxhVTVnLXNvdzNYRnBzaXdIalZFNE1IUmV1VXR4WnNPdE5OMGVqZE5CMWs1bmpzTE9SUzVQZE9FLVpjaTNRSEF1VE83c3pmWmt6TXVnNE9wMjRFN2tQQWpONEVRdmRBbEJ4R2xCTk1JTXItQnROMzFMMjJGZlpOdy1VRFJjN2k2bm9TNU5HOV9INzd0UThpYTlKTVVCWUFBdXRrWUs2aThFVWViUE82Z9IBsgFBVV95cUxOM0dpdGtIMmxxQXFnT29TTFRTYmlnZVNRb0J5dnhpeURJd0ludFI4TFZsTjFsT21LOE5kZ19iR1B2dm45UzE2ZDVBVS15ekp6elZHcmxjR2hUWmlMaHltajBOa3hTak15LU9jTHlpOU82amFpa2RpYmxYbkhxZU9nTnhXY0tGa2pIN3o2YlBqWTc2Sy1mdXdHa3BjSThodTBNcVJHUTFtT0hfRk5rOFY3ZmV3?oc=5"
         },
@@ -3431,28 +3465,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQaWtfcjhzMVJDNVB0MWpHdTZ1NmRjMkMxazNfNlkteTFqaDJrdFVSdUgzLXc1cXRpTlVSSHFvZGRZdWM5VDBnYTdwblFLbDZMS1Y5TU1CNVBwcktqQlFKNVRucjduMUpNcndwaWRmWmExR1Q0eGM5RW5DMDZiSmJfbE1fQWNKZC1taFE2MVlueTUwU25VZVg2NkRUZ1lwVFJf0gGmAUFVX3lxTFBXRjBGZmtIQWM0MkV1RVhhWHV2c3R1OFBjTm1nZGNLQUc4R0FQVG01QXQtNUxoWWJwWVYwTUF6aUZpaDJoamFqbldLdWt3UHpZZzhUMTY4czczM0ZzcWZaVUZvRlJVcUd6SUZtT0VOTmxsOHRfQVFmc2FkTGU3azFGUUZpS1pOU2hpNXd1WDU5ZmxTTnpSVHNMNVYzRHBiT3Q0dFJBVlE?oc=5",
       "tanggal": "2026-12-24T07:17:00.000Z",
       "sumber": "Kompas.tv",
-      "hot": false
-    },
-    {
-      "topik": "Pemerintahan",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "https://www.suaralandak.co.id/",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBBc1RUeHBqSmdwS3ZXZnZfajY5NUNLRE0wRGt6WGlMMEFXVllBVmZTLWFaUjRXaUR6QTlubWhVeGwweWxFYnJ0YTZzdi1FTHZDZU1OUmtwU3FIc29Uc05CQmRjWHJuTGRXaE9vd1BFMDJYbVVndmFR?oc=5"
-        },
-        {
-          "sumber": "Limapagi",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBYd182VS1aSWF0OWE0Z1puY2o1RU9jeThCQ1pHMWZOWlY4d0FJMVF5ZzgyTERrTGN0VThuS0VzUERrMVhWTlNiMjQ1eno2dW9QeUswbWlsWHdFWkZmOGQ1WWhYemRxZmxaeFpwRE5YejNVdw?oc=5"
-        }
-      ],
-      "dpc": [
-        "sda"
-      ],
-      "judul": "Pemprov Jatim, Pemkab Sidoarjo dan BBWS Kebut Pengerjaan Normalisasi Kali Buntung Sepanjang 50 Km",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNQV9NMkloMG9uVTg0RVdScEk2WUFDQlRJTWtZQUszS28wYjNEdkJqdzloaXVENW51SmJ1a0tqUndWUGlhYVJuYnp1SEFqbzdscU95VmlGMG93V2lFZnZtTDVjeXgycW5XSklnV3YtWGZMWVp0bjVhM19tRTdKaXlsc0w3eXRZaFNLVUF0MHdDNFFySXZDTy1wRldmN3lqUEZoZ3J5ekoxZE9Dc1k0Zlc4ZXZicXdpRE9USXhobE1nQUpCZFY3TGNzSWtuRWVaTHJSQ2l0S2R0Z1NWOG8?oc=5",
-      "tanggal": "2026-12-24T05:24:41.000Z",
-      "sumber": "Suara Surabaya",
       "hot": false
     },
     {
