@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="utf-8">
+<title>Buku tamu Ozim & Nabilah</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#03402f">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23045c43'/%3E%3Cpath d='M8 27V15c0-5 5-6 8-11 3 5 8 6 8 11v12z' fill='%23f3d58a'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Italiana&family=Outfit:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="gaya.css">
+</head><body class="kunci">
+<aside id="sampul"><svg id="gapura" viewBox="0 0 600 800" preserveAspectRatio="xMidYMid slice" aria-hidden="true"></svg>
+ <div class="judul"><h1>Ozim <i>&amp;</i> Nabilah</h1><p>Minggu, 28 Maret 2027<br>Auditorium UINSA</p></div></aside>
+<main>
+ <section id="v-kunci"><h2>Buku tamu</h2><p>Halaman ini untuk petugas penerima tamu. Masukkan kode petugas, cukup sekali di perangkat ini.</p>
+  <form id="f-kunci"><label for="kode">Kode petugas</label><input id="kode" autocomplete="off" autocapitalize="none" spellcheck="false"><p class="salah" id="k-salah" role="alert" hidden></p><button class="utama">Buka buku tamu</button></form></section>
+
+ <div id="kerja" hidden>
+ <nav aria-label="Halaman"><button type="button" data-v="catat" aria-current="page">Catat tamu</button><button type="button" data-v="daftar">Daftar hadir</button><button type="button" data-v="atur">Pengaturan</button><span id="status" role="status"></span></nav>
+
+ <section id="v-catat">
+  <div id="langkah1"><h2><label for="cari">Nama tamu</label></h2>
+   <input id="cari" class="besar" type="search" autocomplete="off" placeholder="Ketik nama tamu" role="combobox" aria-expanded="false" aria-controls="hasil" aria-autocomplete="list">
+   <div id="hasil" role="listbox" aria-label="Hasil pencarian"></div>
+   <div id="ringkas"><div class="angka"><div><b id="n-orang">0</b>orang hadir</div><div><b id="n-tamu">0</b>nama tercatat</div><div><b id="n-belum">0</b>undangan belum datang</div></div>
+    <h3>Baru saja datang</h3><ul id="baru"></ul><p id="baru-kosong" class="redup">Belum ada tamu yang dicatat.</p></div></div>
+  <form id="langkah2" hidden autocomplete="off"><button type="button" class="tipis" id="kembali">Kembali ke pencarian</button>
+   <div id="b-nama"><p class="redup" id="asalnama"></p><h2 id="t-nama"></h2></div>
+   <div id="b-manual"><label for="m-nama">Nama tamu</label><input id="m-nama" maxlength="100"><p class="redup">Nama ini tidak ada di daftar undangan.</p></div>
+   <p class="catatan" id="ingat" hidden></p>
+   <fieldset><legend>Kategori</legend><div class="pil" id="kat"></div><input id="kat-lain" maxlength="40" aria-label="Kategori lain" placeholder="Tulis kategori" hidden><p class="salah" id="kat-salah" role="alert" hidden></p></fieldset>
+   <fieldset><legend>Jumlah hadir</legend><div class="jumlah"><button type="button" id="kurang" aria-label="Kurangi satu orang">−</button><output id="jml" aria-live="polite">1</output><button type="button" id="tambah" aria-label="Tambah satu orang">+</button><span>orang</span></div></fieldset>
+   <button class="utama lebar" id="simpan">Catat kehadiran</button></form>
+ </section>
+
+ <section id="v-daftar" hidden><div class="baris"><h2>Daftar hadir</h2><button type="button" class="utama" id="unduh">Unduh untuk Excel</button></div>
+  <div class="saring"><div class="pil" id="tab"><label><input type="radio" name="tab" value="hadir" checked><span>Sudah hadir</span></label><label><input type="radio" name="tab" value="belum"><span>Belum hadir</span></label></div>
+  <div><label for="d-cari">Cari</label><input id="d-cari" type="search" placeholder="Nama tamu"></div><div><label for="d-kat">Kategori</label><select id="d-kat"></select></div></div>
+  <p class="redup" id="d-jml" role="status"></p><ul id="daftar"></ul><button type="button" class="tipis" id="d-lagi" hidden>Tampilkan lebih banyak</button></section>
+
+ <section id="v-atur" hidden><h2>Pengaturan</h2>
+  <h3>Pakai di beberapa perangkat</h3><p id="s-info"></p>
+  <form id="f-sambung"><label for="s-url">Tautan aplikasi web Google Sheets</label><input id="s-url" type="url" placeholder="https://script.google.com/macros/s/…/exec" autocomplete="off"><p class="salah" id="s-salah" role="alert" hidden></p><div class="baris kiri"><button class="utama">Sambungkan</button><button type="button" class="tipis" id="s-putus" hidden>Putuskan</button></div></form>
+  <details><summary>Cara menyiapkan Google Sheets (sekali saja, sekitar 5 menit)</summary><ol>
+   <li>Buka <a href="https://sheets.new" target="_blank" rel="noopener">sheets.new</a> untuk membuat spreadsheet baru, lalu beri nama.</li>
+   <li>Pilih menu Ekstensi, lalu Apps Script. Hapus isi yang ada.</li>
+   <li><button type="button" class="tipis" id="salin-kode">Salin kode</button> lalu tempel di sana dan simpan.</li>
+   <li>Klik Terapkan (Deploy), Deployment baru, jenis Aplikasi web. Jalankan sebagai: Saya. Yang memiliki akses: Siapa saja.</li>
+   <li>Izinkan akses saat diminta, salin URL aplikasi web, lalu tempel di kolom di atas.</li></ol></details>
+  <h3>Tautan untuk petugas lain</h3><p>Tautan ini langsung membuka buku tamu tanpa mengetik kode. Kirim hanya kepada petugas.</p><button type="button" class="utama" id="salin-tautan">Salin tautan petugas</button>
+  <h3>Setelah selesai uji coba</h3><p>Hapus semua catatan kehadiran. Daftar undangan tetap ada.</p><button type="button" class="tipis bahaya" id="kosongkan">Kosongkan catatan kehadiran</button>
+ </section></div>
+</main>
+<dialog id="dlg" aria-labelledby="dlg-j"><form id="f-ubah"><h2 id="dlg-j">Ubah catatan</h2><label for="u-nama">Nama tamu</label><input id="u-nama" maxlength="100" required><label for="u-kat">Kategori</label><input id="u-kat" maxlength="40" list="dk" required><datalist id="dk"></datalist><label for="u-jml">Jumlah hadir</label><input id="u-jml" type="number" min="1" max="99" required><div class="baris kiri"><button class="utama">Simpan</button><button type="button" class="tipis" id="u-batal">Batal</button></div></form></dialog>
+<div id="kabar" role="status" hidden><span></span><button type="button">Urungkan</button></div>
+<script src="data.js"></script><script src="app.js"></script>
+</body></html>
