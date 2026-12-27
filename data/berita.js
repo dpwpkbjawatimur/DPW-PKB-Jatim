@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-27T10:59:52.462Z",
+  "diperbarui": "2026-12-27T11:38:46.102Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
@@ -402,7 +402,12 @@ window.BERITA = {
       "cakupan": "Nasional",
       "topik": "Legislasi",
       "ringkasan": "",
-      "lain": [],
+      "lain": [
+        {
+          "sumber": "Liputan Jatim",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPN3Rnd2pJMWxJZlNfRVQtalNWRXZULUJiMHotamRiUjFJWHI0NHJoYll6WjR6WEVQYWlmdnRqNktPOENfUmhFX3V5cXhaYjhOaUtNSTM0TjNMelppUzlXZ0JhR2ZTdjFjVUZxdUU2VUNBdl9HWGpuSlpWM1VuRGU2TWswS3QtMnhLcnh3cTF5djJ1NjctSXJjU1J0ZS0tRS1rR1ItX3llc1dUOUF1?oc=5"
+        }
+      ],
       "dpc": [],
       "judul": "Fraksi PKB DPRD Kabupaten Pekalongan Gelar Gerakan Nadi Kota, Bersihkan Saluran Drainase di Wilayah Kedungwun - radarpekalongan.disway.id",
       "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOcHRUaXFTUHNRSzVwU2VJWlppakIyQjR3TVItTEJqcXZGOE1nM2hhdXhhUjJLV3RaaUNvZHRLcC1iNUhwREoxay1YeWVmOVRHYnhQenVYSUxTUVUzTTJlNTY2bjFPV3JlQk1lSVZqZXlnT0xLS2xwZEpiaW9uRF9NeWpIam15Uk91ODBaa2djdmQxSWt3SkVhWWZvenBVM0QzT0Y0YVJqcTJJakdUSTN5UnNmTG9JYzAzRWJCNEdfVXJVQ2dhcXZtcGg5bjRFT2ZmTGZTcVJ0eWgwYnlLWWs0anRVUTZDUmQ10gHoAUFVX3lxTE5wdFRpcVNQc1FLNXBTZUlaWmlqQjJCNHdNUi1MQmpxdkY4TWczaGF1eGFSMktXdFppQ29kdEtwLWI1SHBESjFrLVh5ZWY5VEdieFB6dVhJTFNRVTNNMmU1NjZuMU9XcmVCTWVJVmpleWdPTEtLbHBkSmJpb25EX015akhqbXlST3U4MFprZ2N2ZDFJa3dKRWFZZm96cFUzRDNPRjRhUmpxMklqR1RJM3lSc2ZMb0ljMDNFYkI0R19VclVDZ2Fxdm1waDluNEVPZmZMZlNxUnR5aDBieUtZazRqdFVRNkNSZDU?oc=5",
@@ -2424,28 +2429,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQTm5GdW1VeUhoU0x1OEZVNXZmc0JscWxfemV6Wm1YMDY3X0xMWUZTY2xVbzl0NXZ5dDNEclBrcW5DenphcF83X19iZjhpQkJsQk1keU1GX0U5Y0tQYmFrcHpSWDVVTmdCYUs3YVE4MTI0MHl1a0xGMEZFYV9oNW95QlIyQ0R2SEZkWkJ3S08tTl92enhjV19HMjZsMWVVa3ZJRkI2Y1czeDE5RWRLY3RSSk4zdzBpNm5BWDN4LWtJR2k0MWkwTC1xVEdENTYzUVk?oc=5",
       "tanggal": "2026-12-20T12:47:22.000Z",
       "sumber": "Media Purna Polri"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Organisasi",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Ini Pesan Ketua DPW PKB Kalteng saat Kukuhkan Pengurus DPC PKB Mura",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOU05ITXlscUU5Q094dk5sOXU1UGdWby1TN0pTdkEwdE1LVkU4OGhvSlVXcXk3LWZxNEV1bFY2MjBNNThEX0ppdjhBVGJqQTExSVJHQjdOZGtON1dublp6dG1jc3k2RjJpUFRzdS12dHJoN0l2dDdBaF9iTjN3blV3S19maGdxWldDSEhGZDdXSWpKd2R0VzlJQ08zTWNjTFE?oc=5",
-      "tanggal": "2026-12-20T11:25:41.000Z",
-      "sumber": "Rakyat Kalteng"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Organisasi",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "PKB Murung Raya fokus tiga agenda perkuat konsolidasi internal",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOYld0d2hTTXNBaW9USFZudnI1dUdwd2hzdGNZZXZORVppaVdCSXVxYk50T1FhUnI0ekRXM0QyVUp1Uy1jT2s5WTZLTW1jTldYVlptbTd4M0FKYXVGNGdaVVhyLXZCcEdQQUlKOWhfT3Y5a2JHblFJTENNbTdhZ2RfSHZ4dDhFTGMtODNCdTRtUW4zR2l1eWxHcGk3MEZOdkZUWFg1aWl4Z21oY1U?oc=5",
-      "tanggal": "2026-12-20T11:09:11.000Z",
-      "sumber": "ANTARA News Kalteng"
     }
   ]
 };
