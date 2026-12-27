@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-27T04:41:47.600Z",
+  "diperbarui": "2026-12-27T05:37:18.656Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
@@ -2433,44 +2433,6 @@ window.BERITA = {
       "judul": "Syafrinaldi: Kepedulian Harus Diikuti Tindakan Nyata, Fraksi PKB Keruk Saluran Banda Manggopoh - Liputan7.id",
       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQc1pTb3ZWT2t1YnJKTDZDOVhvVWlkSWhwVkdidXQ0enppWUgwSzdpNHJGRllkc053ekhSTlRLX3dKaWJrXzNsX1hMaTJDdW51OGZYSWRkN3dhbW1mMTFqMnNFaHBVNzZheF9BeG1qUHNGNGktT01sR3pwd1FmRURSQ1VJQWNCU3B2WmJGM3FzNjZ2OUJsejRkaUozU3FQbTFNLUtkNEJTaDJjeHN3dzdiVnlOOTIwd0x5YlJ1azk5RW5mcVFFSEpSZHJkSVRoMlHSAdQBQVVfeXFMUDJEWEpBci1RVWxyUTRkbGRLX25GemI3eUt3OWNuQlVHbGVQVG5mVEV4azZQeEozRFVwOTdtSXBySUZVNFdBVEs4cEVsNFdrSzhMaUsySkVIRTRheV82Vy1TU3hwQm9CUTFHdVZYT1hza0VYNHdyMDZkQlk1YTY4M2ZCYjVDeEU2eDZWamFUTU8zZTBkWDVOWFlmVTdNWmd4RGhxcnN4WFp4dXNrb256S0ppTkxGaXdybU9UeVFQaEREZVphLTl3Tmw0b1lydlJFU2Jaalo?oc=5",
       "tanggal": "2026-12-20T05:39:59.000Z",
-      "sumber": "Liputan7.id"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Organisasi",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Menuju 2029, PKB Sleman Gembleng Ratusan Kader Muda Loyalis - | Jujur - Kontruktif - Beretika",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSFdUTW4yS2NMU2U0UHhVejItWEtzZW95UnJwVEQtLVBncFBwaHJZcEhMTGlOSlpxMks5TVk1LUxGcXVmV00ydHBLSVRWNzQ3cFVXZVNGR3FYZlRrWEVXNEhNY3JiV01ZQWpPbWI0cFBzUnhLYlktMUQ2ZFFuS290ZjlOMldSakdK?oc=5",
-      "tanggal": "2026-12-20T05:27:00.000Z",
-      "sumber": "Koran Bernas"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Organisasi",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Sudut Kalteng",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZ0llLXNma3pNTjBRM1pUZmhscXV2emxybG90SlFUenhKMXZiWHRxVUJtTEdHTk14S2pJNUdaa2dYTl9HWnFiTlFTMlVwRUZPUEpCVmgtMENUQjBqVUtDRWJqaWxPcEhDOFBjcUhnRXNoQk94NE8ydXBIR2kwMmtOaENBS282YldSaUE0czdPWXZpb3BwVXBvQ1FZT3p2RXJr?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "DPC PKB Murung Raya Dikukuhkan, Rahmanto Muhidin Ingatkan Pentingnya Konsolidasi dan Kerja Nyata",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQYkJxRzZoN0l3NE01cjJJRjFaMUxteF9rSk92dkhFYUpMSlNoaC1QZDROcGdPQlhlVlZNYkZkVzQ4WVhmMThIMGplNG14Zm9FU1QxZ3BUTzNsRWk0d0YwM05oOXdyWklVeGUtZ0RWTUZPV19sQ2kyd2lUTjdJMUtsY3ZjVG5qVmQzcWpSaUlkNTFsXzZORVc4REQ0WktJcXVrNXo3c0NtQTJ5azFDOG1RM0RIdVBWMTROZW1rS05hQWZkWlcy?oc=5",
-      "tanggal": "2026-12-20T05:24:51.000Z",
-      "sumber": "Lentera Kalimantan"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Kemanusiaan",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Fraksi PKB Padang Pariaman Gerak Cepat Keruk Saluran Banda, Warga Manggopoh Berharap Banjir Tak Lagi Datang - Liputan7.id",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPcWVBUy1KN1BhUXJZc1I4MG5xenR5QjRBRjhGWEQzc0VIdE9WWDdKRVNXTDZQS2VmbHo5YTJEQkNJcnFfOEZuaXdnejdLZlIwSHlrSFUxVm1BM3hBRnZxeVk1bkYtaU80RkZuNmwtSGItT1VGNXoxMjN2SEFEanZoYkhXVHcwaTZzSEZmM3RtZncwWnVCT3FJYkZweDB4MW5zZXpvelViVWFvU05BeFIwQVR5bDlJTmxqd3JERERpTmxxSFRkbDFKTk9ST18zVDM5LWVISjJpMXA4MUJrSDQ2TG9B0gHnAUFVX3lxTE04VEdNeXZKUy1sZ0k5MGNncGJoVEFlVHNHNWp2SXc3MXVNOVFETWU4VGJ4ZUdGZndsQ2dCX0tmcTNCU3pGNlRTZnFWTTdUbXRxb01VTE56X1htTkI2eWZ1TnlyU29iWnRVRTc3RGRuaTZ3YlViLWNiUjA4bEFhVDBMOXktT045cFVhLU53T2stSUxtaUdNaThpOElMWHhzcGpyZ0c5eGU1QkdsNXkxT0toNllzUkRYUElWQTR5WVRpM2hRRXVqTDN2dFJRTGlQUkNnY3FzTGdpWDd4eFFjNXZna0pHdkhuSQ?oc=5",
-      "tanggal": "2026-12-20T05:01:24.000Z",
       "sumber": "Liputan7.id"
     }
   ]
