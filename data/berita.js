@@ -1,8 +1,19 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-27T12:36:44.277Z",
+  "diperbarui": "2026-12-27T13:40:28.910Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Munafri Ajak PKB Makassar Perkuat Persahabatan dan Kolaborasi Politik",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNcUYxY2NkbndwMDl5QVVEb3MzNHZqSUxzenRwUUcwMDExOVpoQWdkeWdhVEFrUG43ZHRIbFo4QUtrdVNFUk95eTIybUxTaENYZ2dOcmZGN1hLeXFXUzZQZUhXak12cVF0OC1wM1pRcTBWWm04VldIQnNRc1MzMjY5dE0xSFBKZG81WVFYcFNYVEJnaDZ2U3dpQ2dwQTN0QUEyRzBHaEJhVQ?oc=5",
+      "tanggal": "2026-12-27T13:30:50.000Z",
+      "sumber": "LintasKabar"
+    },
     {
       "cakupan": "Jatim",
       "topik": "Politik",
@@ -2408,38 +2419,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPYm12VEtuVi1aMVdibWRuN3lUUFFVYlhGY01sVXpIZVJ3YmM4MjBTQkJtNjRvOUQxcTU4UjhTNmgxVElmWVp0WVQ3SGVoSnV1S05CMjJnRi1GOGcyWWVvQ3lNUVZDY1A3UEZZWW1nOW1USW03WGRabVZmU0lPN0pZLTlBTnI1U2dSMWtLMzN4M1FmQlhta2JfM1NDa3JTUmNnQ3c?oc=5",
       "tanggal": "2026-12-20T14:30:00.000Z",
       "sumber": "Tribratanews"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Legislasi",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Maklumat ID",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxObWxWT3JRRW41NzBOYUtWWXZHbTFNU2hmYWdhYUpJRWN2TjJIU294NnBUd2lLVlg3YUxxTTdXMlZBZHJEWldrQ2RWUTFHWHR4czdCQXJ1a2UySGQ1SGU1TkRJc1BoYmYxWThjRzhaNmlKME5EbnBWTDhWODJHSEQxOFJwM3V4UHdTeVZZbTZHN2FqUzE4eklsRkZOUWdpd2ZX?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "Fraksi PKB Dorong Perda Reforma Agraria di Jatim untuk Perjuangkan Kepastian Hukum Bagi Warga",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQVkxOcFJuOEFENVBUdjd6ZmVWUnJrVnprdVdpZV90ekZHVHEwMVVrUmhBZHdDUXlBdXpaeUJ2cHRRcDFoZ05JT2NKZVY3WTlscEJJeFlZYW9pUTN3bUlzZGtMX2syZWhUS0FrZHhQSEtxRGFBTm1wR3ZFcHMteFp0c1FIVVBBU2VMNUNTRU45NzBMUUZOMWRtUlRBZVo5TTVtcFlPOGFXZWZHV0JJU1NvTGxtNUVwZ24xcjlJU0hPdTdYN1ZsUTJQMGtjTzdja3Jma0hEQQ?oc=5",
-      "tanggal": "2026-12-20T13:19:00.000Z",
-      "sumber": "Tribunjatim.com"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Organisasi",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "BeritaKalteng.Com",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSmNUZkItY1pwekh6RWxPVTJIX3N4LTJrSUJLV25oWXZjVTZkTUVzQWlhbnRQeWI4T3F5YmliR091QVdtLVVBWlp4c3lrZnQwTU5kZndVQVdydk9vMm5GM2kyU1g1TG1ZYVZ3S0J4X2NSMXJrMDRtYVo4cktRc1FCWGdLQzJtemZwT3oxN3Z2clI3NDNSdWJJSWk5WU1VUQ?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "PKB Murung Raya Gelar Muskercab, Konsolidasi Internal Jadi Modal Hadapi Kontestasi Politik 2029",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQTm5GdW1VeUhoU0x1OEZVNXZmc0JscWxfemV6Wm1YMDY3X0xMWUZTY2xVbzl0NXZ5dDNEclBrcW5DenphcF83X19iZjhpQkJsQk1keU1GX0U5Y0tQYmFrcHpSWDVVTmdCYUs3YVE4MTI0MHl1a0xGMEZFYV9oNW95QlIyQ0R2SEZkWkJ3S08tTl92enhjV19HMjZsMWVVa3ZJRkI2Y1czeDE5RWRLY3RSSk4zdzBpNm5BWDN4LWtJR2k0MWkwTC1xVEdENTYzUVk?oc=5",
-      "tanggal": "2026-12-20T12:47:22.000Z",
-      "sumber": "Media Purna Polri"
     }
   ]
 };
