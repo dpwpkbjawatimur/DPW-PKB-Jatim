@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita-jatim.mjs.
 window.BERITA_JATIM = {
-  "diperbarui": "2026-12-27T00:47:46.941Z",
+  "diperbarui": "2026-12-27T01:49:12.721Z",
   "metode": "Google News RSS + Google Trends (Jawa Timur) otomatis",
   "tren": [
     {
@@ -9,8 +9,52 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-26T19:20:00.000Z",
       "berita": [
         {
-          "judul": "Newcastle 1-2 Man City: City win despite another Gianluigi Donnarumma error",
-          "url": "https://www.bbc.com/sport/football/live/cm200679g4e5t",
+          "judul": "Donnarumma blunder saat Manchester City taklukkan Newcastle",
+          "url": "https://sulteng.antaranews.com/berita/405665/donnarumma-blunder-saat-manchester-city-taklukkan-newcastle",
+          "sumber": "ANTARA News Sulteng"
+        },
+        {
+          "judul": "Newcastle vs Man City, Riwayat Buruk Laga Natal Bayangi The Magpies",
+          "url": "https://www.beritasatu.com/sport/3051638/newcastle-vs-man-city-riwayat-buruk-laga-natal-bayangi-the-magpies",
+          "sumber": "BeritaSatu.com"
+        },
+        {
+          "judul": "Prediksi Skor Newcastle vs Man City: The Citizens Incar Kemenangan Ketiga Beruntun - harian.disway.id",
+          "url": "https://harian.disway.id/read/986575/prediksi-skor-newcastle-vs-man-city-the-citizens-incar-kemenangan-ketiga-beruntun/30",
+          "sumber": "HARIAN DISWAY"
+        }
+      ]
+    },
+    {
+      "kata": "jadwal salat",
+      "volume": "500+",
+      "tanggal": "2026-12-26T20:40:00.000Z",
+      "berita": [
+        {
+          "judul": "Jadwal Sholat dan Imsakiyah untuk Daerah Jakarta, Minggu 27 Desember 2026",
+          "url": "https://wow.tribunnews.com/news/422735/jadwal-sholat-dan-imsakiyah-untuk-daerah-jakarta-minggu-27-desember-2026",
+          "sumber": "TribunWow.com"
+        },
+        {
+          "judul": "Subuh Hari Ini Jam Berapa? Cek Jadwal di 7 Kota dan Batas Waktu Sholat",
+          "url": "https://aktualita.co/religi/subuh-hari-ini-27-desember-2026",
+          "sumber": "Aktualita.co"
+        },
+        {
+          "judul": "Jakarta Tetapkan Jadwal Salat dan Imsak 25 Desember 2026",
+          "url": "https://peradaban.id/jadwal-salat-jakarta-desember-2026",
+          "sumber": "Peradaban.id"
+        }
+      ]
+    },
+    {
+      "kata": "newcastle united f.c. vs man city standings",
+      "volume": "200+",
+      "tanggal": "2026-12-26T23:30:00.000Z",
+      "berita": [
+        {
+          "judul": "Newcastle 1-2 Man City: How the players rated",
+          "url": "https://www.bbc.com/sport/football/articles/cmzxxd5jvzkxo",
           "sumber": "BBC"
         },
         {
@@ -26,28 +70,6 @@ window.BERITA_JATIM = {
       ]
     },
     {
-      "kata": "klasemen newcastle vs man city",
-      "volume": "5000+",
-      "tanggal": "2026-12-26T22:10:00.000Z",
-      "berita": [
-        {
-          "judul": "Newcastle Vs Man City: The Citizens Menang 2-1, Donnarumma Blunder Lagi",
-          "url": "https://sport.detik.com/sepakbola/liga-inggris/d-8815116/newcastle-vs-man-city-the-citizens-menang-2-1-donnarumma-blunder-lagi",
-          "sumber": "detikSport"
-        },
-        {
-          "judul": "Hasil Liga Inggris: Manchester City Bungkam Newcastle United 2-1",
-          "url": "https://www.beritasatu.com/sport/3051662/hasil-liga-inggris-manchester-city-bungkam-newcastle-united-2-1",
-          "sumber": "BeritaSatu.com"
-        },
-        {
-          "judul": "Prediksi Skor Newcastle vs Man City: The Citizens Incar Kemenangan Ketiga Beruntun - harian.disway.id",
-          "url": "https://harian.disway.id/read/986575/prediksi-skor-newcastle-vs-man-city-the-citizens-incar-kemenangan-ketiga-beruntun/30",
-          "sumber": "HARIAN DISWAY"
-        }
-      ]
-    },
-    {
       "kata": "korupsi",
       "volume": "200+",
       "tanggal": "2026-12-26T23:30:00.000Z",
@@ -58,14 +80,14 @@ window.BERITA_JATIM = {
           "sumber": "CNBC Indonesia"
         },
         {
+          "judul": "Jaksa Hongaria Usut Dugaan Penyelewengan Aset Rp14,72 Triliun",
+          "url": "https://medialokal.co/news/detail/66852/jaksa-hongaria-usut-dugaan-penyelewengan-aset-rp1472-triliun",
+          "sumber": "Medialokal.co"
+        },
+        {
           "judul": "Gyorgy Matolcsy Ditahan dalam Kasus Dana Yayasan Rp14,72 Triliun",
           "url": "https://gadget.qoo10.co.id/nasional/gyorgy-matolcsy-ditahan-kasus-dana-yayasan-rp14-72-triliun/",
           "sumber": "gadget.qoo10.co.id"
-        },
-        {
-          "judul": "KPK Temukan LHKPN Kepala Daerah Terindikasi Korupsi, Harta Naik Tak Wajar",
-          "url": "https://news.detik.com/berita/d-8811573/kpk-temukan-lhkpn-kepala-daerah-terindikasi-korupsi-harta-naik-tak-wajar",
-          "sumber": "detikNews"
         }
       ]
     },
@@ -81,7 +103,7 @@ window.BERITA_JATIM = {
         },
         {
           "judul": "Penders commits future to Chelsea with new contract extension",
-          "url": "https://www.beinsports.com/en-au/football/premier-league/articles/penders-commits-future-to-chelsea-with-new-contract-extension-2026-12-24",
+          "url": "https://www.beinsports.com/en-nz/football/premier-league/articles/penders-commits-future-to-chelsea-with-new-contract-extension-2026-12-24",
           "sumber": "beIN SPORTS"
         },
         {
@@ -114,24 +136,24 @@ window.BERITA_JATIM = {
       ]
     },
     {
-      "kata": "jadwal salat",
+      "kata": "kebangkrutan",
       "volume": "200+",
-      "tanggal": "2026-12-26T20:40:00.000Z",
+      "tanggal": "2026-12-26T21:30:00.000Z",
       "berita": [
         {
-          "judul": "Jadwal Sholat dan Imsakiyah untuk Daerah Jakarta, Minggu 27 Desember 2026",
-          "url": "https://wow.tribunnews.com/news/422735/jadwal-sholat-dan-imsakiyah-untuk-daerah-jakarta-minggu-27-desember-2026",
-          "sumber": "TribunWow.com"
+          "judul": "Usai Ajukan Bangkrut, Badai PHK Hantam Perusahaan Motor Listrik Ini",
+          "url": "https://oto.detik.com/motor-listrik/d-8814729/usai-ajukan-bangkrut-badai-phk-hantam-perusahaan-motor-listrik-ini",
+          "sumber": "detikOto"
         },
         {
-          "judul": "Subuh Hari Ini Jam Berapa? Cek Jadwal di 7 Kota dan Batas Waktu Sholat",
-          "url": "https://aktualita.co/religi/subuh-hari-ini-27-desember-2026",
-          "sumber": "Aktualita.co"
+          "judul": "LiveWire Pangkas 56 Karyawan Usai Ajukan Kebangkrutan",
+          "url": "https://cwibc.co.id/livewire-pangkas-karyawan-kebangkrutan",
+          "sumber": "cwibc.co.id"
         },
         {
-          "judul": "Jakarta Tetapkan Jadwal Salat dan Imsak 25 Desember 2026",
-          "url": "https://peradaban.id/jadwal-salat-jakarta-desember-2026",
-          "sumber": "Peradaban.id"
+          "judul": "LiveWire Melepas Hak Peninjauan Penghapusan Pencatatan saat NYSE Bersiap Menangguhkan Perdagangan Saham",
+          "url": "https://www.securities.io/id/livewire-waives-delisting-review-as-nyse-moves-to-suspend-shares/",
+          "sumber": "Securities.io"
         }
       ]
     },
@@ -151,9 +173,31 @@ window.BERITA_JATIM = {
           "sumber": "Medcom.id"
         },
         {
-          "judul": "10 Pertemuan Everton dan Sunderland pada Boxing Day sebelum 2026",
-          "url": "https://www.idntimes.com/sport/soccer/pertemuan-everton-dan-sunderland-pada-boxing-day-sebelum-2026-c1c2-01-pzv4c-f15v4j",
-          "sumber": "IDN Times"
+          "judul": "Everton vs Sunderland: The Toffees Diunggulkan, The Black Cats Tak Bisa Diremehkan",
+          "url": "https://radarsitubondo.jawapos.com/sport/2612250004/everton-vs-sunderland-the-toffees-diunggulkan-the-black-cats-tak-bisa-diremehkan",
+          "sumber": "Radar Situbondo"
+        }
+      ]
+    },
+    {
+      "kata": "jorge jesus",
+      "volume": "100+",
+      "tanggal": "2026-12-27T00:40:00.000Z",
+      "berita": [
+        {
+          "judul": "Diogo Costa fala sobre a Seleção Nacional e aborda situação da saída de Cristiano Ronaldo: «Dava para sentir que a energia não estava boa»",
+          "url": "https://bolanarede.pt/especial-bola-na-rede/atualidade/diogo-costa-fala-sobre-a-selecao-nacional-e-aborda-situacao-da-saida-de-cristiano-ronaldo-dava-para-sentir-que-a-energia-nao-estava-boa/",
+          "sumber": "Bola na Rede"
+        },
+        {
+          "judul": "Goleiro de Portugal sobre saída de CR7: \"Impensável dizer que ficamos melhores\"",
+          "url": "https://www.cnnbrasil.com.br/esportes/futebol/futebol-internacional/goleiro-de-portugal-sobre-saida-de-cr7-impensavel-dizer-que-ficamos-melhores/",
+          "sumber": "CNN Brasil"
+        },
+        {
+          "judul": "“O clima estava pesado”: Diogo Costa revela atrito entre Cristiano Ronaldo e Jorge Jesus antes da aposentadoria surpreendente do ídolo de Manchester United e Real Madrid",
+          "url": "https://www.goal.com/br/not%C3%ADcias/o-clima-estava-pesado-diogo-costa-revela-atrito-entre-cristiano-ronaldo-e-jorge-jesus-antes-da-aposentadoria-surpreendente-do-idolo-de-manchester-united-e-real-madrid/blt8e3864b85cefdb2c",
+          "sumber": "Goal.com"
         }
       ]
     },
@@ -176,50 +220,6 @@ window.BERITA_JATIM = {
           "judul": "Ange Postecoglu Panggil 10 Pemain Muda Latihan Bersama Tim Utama Al Nassr",
           "url": "https://sumbawanews.com/berita/olah-raga/ange-postecoglu-panggil-10-pemain-muda-latihan-bersama-tim-utama-al-nassr/",
           "sumber": "Sumbawanews"
-        }
-      ]
-    },
-    {
-      "kata": "kebangkrutan",
-      "volume": "100+",
-      "tanggal": "2026-12-26T21:30:00.000Z",
-      "berita": [
-        {
-          "judul": "Usai Ajukan Bangkrut, Badai PHK Hantam Perusahaan Motor Listrik Ini",
-          "url": "https://oto.detik.com/motor-listrik/d-8814729/usai-ajukan-bangkrut-badai-phk-hantam-perusahaan-motor-listrik-ini",
-          "sumber": "detikOto"
-        },
-        {
-          "judul": "LiveWire Pangkas 56 Karyawan Usai Ajukan Kebangkrutan",
-          "url": "https://cwibc.co.id/livewire-pangkas-karyawan-kebangkrutan",
-          "sumber": "cwibc.co.id"
-        },
-        {
-          "judul": "LiveWire Bangkrut, Saham Harley-Davidson Malah Meroket!",
-          "url": "https://www.beritasatu.com/ototekno/3050087/livewire-bangkrut-saham-harley-davidson-malah-meroket",
-          "sumber": "BeritaSatu.com"
-        }
-      ]
-    },
-    {
-      "kata": "subuh hari ini",
-      "volume": "100+",
-      "tanggal": "2026-12-26T20:40:00.000Z",
-      "berita": [
-        {
-          "judul": "Jadwal Sholat di Bandung Hari Ini, Minggu 27 Desember 2026",
-          "url": "https://www.detik.com/jabar/jabar-gaskeun/d-8814142/jadwal-sholat-di-bandung-hari-ini-minggu-27-desember-2026",
-          "sumber": "detikcom"
-        },
-        {
-          "judul": "Kemenag Jadi Acuan Jadwal Salat Bandung 27 Desember 2026",
-          "url": "https://bsinews.id/jadwal-salat-bandung-desember-2026",
-          "sumber": "bsinews.id"
-        },
-        {
-          "judul": "Waktu Sholat Bandung Jumat, 25 Desember 2026",
-          "url": "https://rri.co.id/bandung/berita-lain/3008119/waktu-sholat-bandung-jumat-25-desember-2026",
-          "sumber": "RRI.co.id"
         }
       ]
     }
@@ -284,6 +284,10 @@ window.BERITA_JATIM = {
         {
           "sumber": "jatimupdate.id",
           "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9DNG1FRGIxcXIwaHotQTVQalN0eUNFal8xZm5jUTg2aXRrdjBiYXg2N0h0S0FJNG4xUXkwZ2dDX1VQVllvUWVNYWNSZk9Rcm1xc1ZJV3BwcmhsSTlWaEROUXBWRi1pbHpXbkE?oc=5"
+        },
+        {
+          "sumber": "Suara Merdeka Pekalongan",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNOG9MaldUTGVoN1hMbU40a0I0WWlqc0dLYjB0d1dBU2Y4VkVBNzkxMnJad29iSWNzQWxBVFdEQjBPZTRyd1JfWl9FMEdFUjkzOWJNLVM4Y1J2bDkzc19yNjBweVpDdTB6dFFyVTd6VV8tUVQ2dUQ4Q0ItMFFSbDBNN2xsQXBJLVBDRjg2RzA0dzA2MjFfaXYySGI3ZTU0Qm9FcS1CN0NiekZqcDZNQzJ0NjBmYjc4RGRUb25nUDYzaUY3YzkxRkFtZjJ0UjBieDJ3UUY40gHYAUFVX3lxTE1vRVRKb3pOcGZfb3lBbV96aDdsc3BwVmFpQUc4cHJpalJ4VkROOXlEeExWTkxmaTZURDN3OGVqaG42S240cjRQNTFfZGltRHJFUWplcFMtcnEyR0NHZTU1VzI1YURfenFHOFVNaExZMkxKX1RCakZzMTk5REduRUh6a0tTVmRnNmJ1cW5mRkFmYWJpbm1SX2ludHZmRUFOU1A2WVpESm8tX2pLejVKYjZqcTZmdUtLNFVqaU51U2RydU1sZnV0SGp5VGF3MWtxNlRNMEdBa19lNQ?oc=5"
         }
       ],
       "dpc": [

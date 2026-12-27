@@ -1,8 +1,21 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-27T00:47:34.866Z",
+  "diperbarui": "2026-12-27T01:49:01.437Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [
+        "tgl"
+      ],
+      "judul": "Peringati Hari Ibu 2026, DPC PKB Trenggalek Ajak Ratusan Peserta Senam Sehat dan Bagi Hadiah",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOaFlSVjd3WWRyODZmOFp4a0ZEQmhmWXJyVmxkcFd2bkRRcFhhVjJyNkNrLUhqS2tDQkF1UkhIZkNYNkxydzBMRDhjSzBnZFZVbU5QRnRkN2JxWFZfTlRya2pqaERpUHQ1eGV1RmxuMU1rclNqTzk5d2o2aFZ4S1dKLXNNME5jSmxqUXlXWlhuUm90V3JJYUhlbVJQSmlQd3p6MXNLRFYyNE5wdV9nMEs5Um1pQTM0Q03SAbMBQVVfeXFMUFJUZm9FSVFmZElJdzFRYXhTazgxMUJUM2lucG1RSmx2RzVGbFlpbkRfaGFXOGxPSm83NzNhX3FGTnhBQmxVc2tURjY0am00UUdHdWhKX2VmVjMyWVJTUVhzbU1nMVRZS0pkLWpuMU9VX3BSYkdQaXVSUkRKX0lEOXpEZkFrWWlqNDQ1S2g5MlFVcFJxcEtsbDRYRmh2RXB0R2Y0dHhUUkZrSDJYc2hRZHo2S00?oc=5",
+      "tanggal": "2026-12-27T01:30:00.000Z",
+      "sumber": "Ketik"
+    },
     {
       "cakupan": "Jatim",
       "topik": "Politik",
