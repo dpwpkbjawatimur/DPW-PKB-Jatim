@@ -1,8 +1,33 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-27T15:01:06.314Z",
+  "diperbarui": "2026-12-27T15:59:40.143Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Organisasi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "78 Anak Muda Ikuti Sekolah Kader Perubahan PKB, Disiapkan Jadi Agen Perubahan",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQRGNMZTQ3SVQ2bzQ1bmRXclRpUl9YX3QyT3BTbkx1OHdmWG13YnFyY2NsdmtLSUNOZHM1ZU4wd2Z6UHI5S1dHRzktUTZxX3V4YkdWVXdiUU9weGdBTjBRbmt6WGlFNHNiek9FUmJjMnVpdHZSTmdkQ040cUVqdVp0X3ZNN1ZWSkNWcTkxUVZ0YXBQQzI4OXpFb1ZJcGNFeUF5SXE1dFpETzVoak1Hd1B3dHdVQ0FjVTBIS3liWk9qRUtUbUVW?oc=5",
+      "tanggal": "2026-12-27T15:22:42.000Z",
+      "sumber": "tribunjatim-timur.com"
+    },
+    {
+      "cakupan": "Jatim",
+      "topik": "Organisasi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [
+        "psr-k",
+        "psr"
+      ],
+      "judul": "78 Pemuda Ikuti Sekolah Kader Perubahan PKB Tahun 2026 di Pasuruan",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQamg3YWEwRi1seWhYMUdnRUU4d25nTkxqbVRrNlRKZi01Q3JwVHpySFhEZkxyQUxfUjBxSzJpTHIwem0xdHowb2xYUnpLSXlfSUpoNzJkMG13LVFkcnRMckt6T0VWeEdBaVVMVkNtVXU0ZC1nbDItMmtqQ3BuWFQyWlltaVluZy1GbV84RWdvZmQ0ZHF4Mm5nS2w4RzVVUGpTRWhEcWo1SkRXQThfZklsR2QyWXZXdUdB?oc=5",
+      "tanggal": "2026-12-27T15:14:20.000Z",
+      "sumber": "Surya.co.id"
+    },
     {
       "cakupan": "Jatim",
       "topik": "Politik",
@@ -2432,17 +2457,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBnRzFlM3c1U2hqQjBQZzVaODVTTHh6c1BKbTBLRkJmQ3U5enY2dkU5WU8waUwweEdyeVh5cmFnVDBZUzNvcGpoLWdBVHFFWS11N0JWYWFEcElJblAyYnNjRDN2YllZc0g5?oc=5",
       "tanggal": "2026-12-20T22:15:12.000Z",
       "sumber": "NOBARTV.CO.ID"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Organisasi",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "“Jangan Tutup Pintu Kepada Siapa Pun!” Pesan Mendalam Rahmanto Untuk Pengurus Baru PKB Murung Raya",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQMWVqbXhtT2tUcnlDbUMwSmZNdFlNTHVaWWR1T3ljREJIZ25CWlVpbno5eERTOWdXX0k4Y05KZklDS0pvMUFlR2NCcEkxN1VZQ09GYVNocVJ1OXB4M3BHdzhnOWd0V3NROWEwdkZqUFRkeXBySEpMRXJGdlZnV195NGZvWVIwUU9mcXV4ODNwUEZNU0s0QjFXMHgxSjFhcUhFNEpwRjlidEtRRU44VGlSRzJsQkhLNTJJLXNTbXM5ZHp6emtTWGxxXy1jSC1VamRW?oc=5",
-      "tanggal": "2026-12-20T15:55:57.000Z",
-      "sumber": "Media Purna Polri"
     }
   ]
 };

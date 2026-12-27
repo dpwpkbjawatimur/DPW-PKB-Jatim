@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita-jatim.mjs.
 window.BERITA_JATIM = {
-  "diperbarui": "2026-12-27T15:01:18.168Z",
+  "diperbarui": "2026-12-27T15:59:51.673Z",
   "metode": "Google News RSS + Google Trends (Jawa Timur) otomatis",
   "tren": [
     {
@@ -9,14 +9,14 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-27T11:10:00.000Z",
       "berita": [
         {
-          "judul": "Hasil Persib vs PSIM: Maung Bandung Ditahan Laskar Mataram 0-0",
-          "url": "https://sport.detik.com/sepakbola/liga-indonesia/d-8815996/hasil-persib-vs-psim-maung-bandung-ditahan-laskar-mataram-0-0",
-          "sumber": "detikSport"
-        },
-        {
           "judul": "Klasemen Super League usai PSIM Tahan Persib: Maung Naik 1 Tangga",
           "url": "https://www.cnnindonesia.com/olahraga/20261227211816-142-1443440/klasemen-super-league-usai-psim-tahan-persib-maung-naik-1-tangga",
           "sumber": "CNN Indonesia"
+        },
+        {
+          "judul": "Persib Kembali Gagal Menang di GBLA",
+          "url": "https://www.detik.com/jabar/sepakbola/d-8815997/persib-kembali-gagal-menang-di-gbla",
+          "sumber": "detikcom"
         },
         {
           "judul": "Starting Line Up Persib Vs PSIM, Thom Haye Kembali Jadi Starter",
@@ -26,30 +26,8 @@ window.BERITA_JATIM = {
       ]
     },
     {
-      "kata": "bhayangkara fc vs persik",
-      "volume": "10000+",
-      "tanggal": "2026-12-27T08:00:00.000Z",
-      "berita": [
-        {
-          "judul": "Hasil Bhayangkara FC Vs Persik 2-0, Dwigol Jefferson Brenes Antar The Guardians Amankan 3 Poin",
-          "url": "https://bola.kompas.com/read/2026/12/27/18180068/hasil-bhayangkara-fc-vs-persik-2-0-dwigol-jefferson-brenes-antar-the-guardians",
-          "sumber": "Kompas.com"
-        },
-        {
-          "judul": "Laga Bhayangkara FC Vs Persik Kediri Ditunda, Ini Penyebabnya",
-          "url": "https://www.detik.com/jatim/sepakbola/d-8815650/laga-bhayangkara-fc-vs-persik-kediri-ditunda-ini-penyebabnya",
-          "sumber": "detikcom"
-        },
-        {
-          "judul": "​Hasil Bhayangkara Vs Persik: Brace Jefferson Bawa The Guardian Tundukkan Macan Putih",
-          "url": "https://www.medcom.id/olahraga/liga-indonesia/Gbm0289N-hasil-bhayangkara-vs-persik-brace-jefferson-bawa-the-guardian-tundukkan-macan-putih",
-          "sumber": "Medcom.id"
-        }
-      ]
-    },
-    {
       "kata": "coventry city vs chelsea",
-      "volume": "5000+",
+      "volume": "10000+",
       "tanggal": "2026-12-27T13:10:00.000Z",
       "berita": [
         {
@@ -70,24 +48,46 @@ window.BERITA_JATIM = {
       ]
     },
     {
-      "kata": "cek bansos kemensos go id 2026",
+      "kata": "al-nassr vs al wasl",
       "volume": "2000+",
-      "tanggal": "2026-12-27T07:30:00.000Z",
+      "tanggal": "2026-12-27T15:10:00.000Z",
       "berita": [
         {
-          "judul": "Cara Cek Bansos Cair Desember 2026 Secara Online Lewat HP Pakai NIK KTP",
-          "url": "https://sumsel.tribunnews.com/nasional/1039771/cara-cek-bansos-cair-desember-2026-secara-online-lewat-hp-pakai-nik-ktp?page=2",
-          "sumber": "Tribunsumsel.com"
+          "judul": "Cristiano Ronaldo Bikin Al Nassr Terpukul Jelang Laga Kontra Al Wasl di Asia",
+          "url": "https://www.goal.com/id/berita/cristiano-ronaldo-bikin-al-nassr-terpukul-jelang-laga-kontra-al-wasl-di-asia/bltd550edae40a1128b",
+          "sumber": "Goal.com"
         },
         {
-          "judul": "Kemensos Salurkan PKH dan BPNT Tahap 4 hingga Desember 2026",
-          "url": "https://beritajejaring.co.id/kemensos-salurkan-pkh-bpnt-tahap-empat",
-          "sumber": "BeritaJejaring.co.id"
+          "judul": "Prediksi Skor Al-Nassr vs Al-Wasl di AFC Champions League Elite: Susunan Pemain dan Head to Head",
+          "url": "https://www.pikiran-rakyat.com/bola/pr-0110634603/prediksi-skor-al-nassr-vs-al-wasl-di-afc-champions-league-elite-susunan-pemain-dan-head-to-head",
+          "sumber": "Pikiran-Rakyat.com"
         },
         {
-          "judul": "Mengenal Arti SPM, SI, Sukses Top-Up, dan Salur dalam Pencairan PKH",
-          "url": "https://www.beritasatu.com/ekonomi/3050397/mengenal-arti-spm-si-sukses-top-up-dan-salur-dalam-pencairan-pkh",
-          "sumber": "BeritaSatu.com"
+          "judul": "Al-Nassr Hadapi Al-Wasl dengan Ronaldo dan Regenerasi Pemain Muda",
+          "url": "https://bsinews.id/al-nassr-hadapi-al-wasl-ronaldo",
+          "sumber": "bsinews.id"
+        }
+      ]
+    },
+    {
+      "kata": "man utd vs nottingham forest",
+      "volume": "1000+",
+      "tanggal": "2026-12-27T15:40:00.000Z",
+      "berita": [
+        {
+          "judul": "Tempat Nonton Manchester United vs Nottingham Forest – Premier League 2026/27: Forest Siap Gempur Old Trafford",
+          "url": "https://www.vidio.com/blog/manchester-united-vs-nottingham-forest-di-vidio/",
+          "sumber": "Vidio"
+        },
+        {
+          "judul": "Peluang Besar Man United Lepas dari Zona Merah Malam Ini",
+          "url": "https://sport.detik.com/sepakbola/liga-inggris/d-8815792/peluang-besar-man-united-lepas-dari-zona-merah-malam-ini",
+          "sumber": "detikSport"
+        },
+        {
+          "judul": "Polisi perketat keamanan Old Trafford saat suporter Manchester United rencanakan protes baru jelang laga kontra Nottingham Forest usai penghadangan bus di Carrington",
+          "url": "https://www.goal.com/id/berita/polisi-perketat-keamanan-old-trafford-saat-suporter-manchester-united-rencanakan-protes-baru-jelang-laga-kontra-nottingham-forest-usai-penghadangan-bus-di-carrington/blt4f6b1795b5e9b69e",
+          "sumber": "Goal.com"
         }
       ]
     },
@@ -97,19 +97,19 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-27T11:10:00.000Z",
       "berita": [
         {
-          "judul": "China uji terbang pesawat penumpang listrik berawak",
-          "url": "https://www.idnfinancials.com/id/news/73780/china-uji-terbang-pesawat-penumpang-listrik-berawak",
-          "sumber": "IDNFinancials"
+          "judul": "Alutsista: Rafale Indonesia, Mengapa Hanggar dan Teknisi Sama Pentingnya dengan Pesawat?",
+          "url": "https://www.merdeka.com/peristiwa/read/8360797/alutsista-rafale-indonesia-mengapa-hanggar-dan-teknisi-sama-pentingnya-dengan-pesawat",
+          "sumber": "Merdeka"
         },
         {
-          "judul": "COMAC Uji Terbang Pesawat Listrik CE-25A Berkapasitas 19 Penumpang",
-          "url": "https://www.suaralandak.co.id/comac-uji-terbang-pesawat-listrik-ce25a",
-          "sumber": "www.suaralandak.co.id"
+          "judul": "Salah Belok Berujung Kecelakaan Maut Pesawat Jatuh",
+          "url": "https://news.detik.com/berita/d-8815450/salah-belok-berujung-kecelakaan-maut-pesawat-jatuh",
+          "sumber": "detikNews"
         },
         {
-          "judul": "Muat 19 Penumpang, Pesawat Listrik Buatan China Resmi Lolos Uji Coba Berawak",
-          "url": "https://www.suara.com/tekno/2026/12/27/204556/muat-19-penumpang-pesawat-listrik-buatan-china-resmi-lolos-uji-coba-berawak",
-          "sumber": "Suara.com"
+          "judul": "Kesalahan Pilot Picu Kecelakaan Fatal Aero Flight 311 di Finlandia",
+          "url": "https://lensahukum.co.id/kecelakaan-aero-flight-311-finlandia",
+          "sumber": "Lensa Hukum"
         }
       ]
     },
@@ -119,19 +119,41 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-27T10:50:00.000Z",
       "berita": [
         {
-          "judul": "Jadwal Sholat Surabaya Minggu 27 Desember 2026, Cek Waktu Subuh-Isya",
-          "url": "https://www.detik.com/jatim/berita/d-8814425/jadwal-sholat-surabaya-minggu-27-desember-2026-cek-waktu-subuh-isya",
+          "judul": "Jadwal Sholat Kota Cirebon Hari Ini, Minggu 27 Desember 2026",
+          "url": "https://www.detik.com/jabar/jabar-gaskeun/d-8814143/jadwal-sholat-kota-cirebon-hari-ini-minggu-27-desember-2026",
           "sumber": "detikcom"
         },
         {
-          "judul": "Jadwal Imsakiyah Kota Semarang Minggu 27 Desember 2026: Dilengkapi Waktu Salat Fardhu & Niat Puasa",
-          "url": "https://wow.tribunnews.com/superball/422673/jadwal-imsakiyah-kota-semarang-minggu-27-desember-2026-dilengkapi-waktu-salat-fardhu-niat-puasa",
-          "sumber": "TribunWow.com"
+          "judul": "Jadwal Salat Banyumas Minggu 27 Desember 2026, Subuh Pukul 04.04 WIB dan Magrib 18.04 WIB - Suara Merdeka Banyumas",
+          "url": "https://banyumas.suaramerdeka.com/banyumas/0918092385/jadwal-salat-banyumas-minggu-27-desember-2026-subuh-pukul-0404-wib-dan-magrib-1804-wib",
+          "sumber": "Suara Merdeka Banyumas"
         },
         {
-          "judul": "Jadwal Sholat 5 Waktu Selasa 22 Desember 2026: Blora, Rembang, Grobogan, Pati, Kudus dan Jepara",
-          "url": "https://memanggil.co/news-34603-jadwal-sholat-5-waktu-selasa-22-desember-2026-blora-rembang-grobogan-pati-kudus-dan-jepara",
-          "sumber": "Memanggil.co"
+          "judul": "Jadwal Salat Surabaya 27 Desember 2026, Isya Kota 19.06 WIB dan Bulak 19.05 WIB",
+          "url": "https://gadget.qoo10.co.id/berita-utama/jadwal-salat-surabaya-27-desember-2026-isya/",
+          "sumber": "gadget.qoo10.co.id"
+        }
+      ]
+    },
+    {
+      "kata": "joão pedro",
+      "volume": "200+",
+      "tanggal": "2026-12-27T15:20:00.000Z",
+      "berita": [
+        {
+          "judul": "Chelsea recupera João Pedro e Lacroix para enfrentar o Coventry",
+          "url": "https://www.tufutbolero.com/pt/noticias/chelsea-recupera-joao-pedro-e-lacroix-para-enfrentar-o-396fb5",
+          "sumber": "Tu Futbolero"
+        },
+        {
+          "judul": "Opta: João Pedro é o primeiro do Chelsea a marcar dois hat-tricks fora de casa na Premier League",
+          "url": "https://m.dongqiudi.com/pt/article/100107691",
+          "sumber": "懂球帝"
+        },
+        {
+          "judul": "Golo na ansiada titularidade prova valor do craque do Chelsea 🔥",
+          "url": "https://onefootball.com/pt-br/noticias/golo-na-ansiada-titularidade-prova-valor-do-craque-do-chelsea-44031070",
+          "sumber": "OneFootball"
         }
       ]
     },
@@ -146,14 +168,14 @@ window.BERITA_JATIM = {
           "sumber": "247Sports"
         },
         {
+          "judul": "Virginia Tech prepares to play Army in the Military Bowl",
+          "url": "https://sports.yahoo.com/college-football/articles/virginia-tech-prepares-play-army-054309371.html",
+          "sumber": "Yahoo Sports"
+        },
+        {
           "judul": "Virginia Tech Hokies News: More football portal losses, Mike Young's growing concern",
           "url": "https://fightinggobbler.com/virginia-tech-hokies-news-more-football-portal-losses-mike-young-s-growing-concern",
           "sumber": "Fighting Gobbler"
-        },
-        {
-          "judul": "Army senior & LCA grad Dillon Stowers prepares to play Virginia Tech in the Military Bowl",
-          "url": "https://www.wavy.com/sports/virginia-sports/army-senior-lca-grad-dillon-stowers-prepares-to-play-virginia-tech-in-the-military-bowl/",
-          "sumber": "WAVY.com"
         }
       ]
     },
@@ -198,28 +220,6 @@ window.BERITA_JATIM = {
           "judul": "Buruh Sejahtera, Negara Merdeka",
           "url": "https://spkep-spsi.org/buruh-sejahtera-negara-merdeka/",
           "sumber": "FSP KEP SPSI"
-        }
-      ]
-    },
-    {
-      "kata": "bmkg juanda",
-      "volume": "100+",
-      "tanggal": "2026-12-27T09:40:00.000Z",
-      "berita": [
-        {
-          "judul": "Malam Ini Jawa Timur Berpotensi Hujan Lebat Disertai Petir, BMKG Terbitkan Peringatan Dini, Mulai Pukul 21.20 WIB",
-          "url": "https://databoks.katadata.co.id/lingkungan/statistik/45aa616c03f77cd/malam-ini-jawa-timur-berpotensi-hujan-lebat-disertai-petir-bmkg-terbitkan-peringatan-dini-mulai-pukul-21-20-wib",
-          "sumber": "Databoks"
-        },
-        {
-          "judul": "Waspada Potensi Cuaca Ekstrem hingga 4 Januari di Jatim, Termasuk Surabaya",
-          "url": "https://www.suarasurabaya.net/kelanakota/2026/waspada-potensi-cuaca-ekstrem-hingga-4-januari-di-jatim-termasuk-surabaya/",
-          "sumber": "Suara Surabaya"
-        },
-        {
-          "judul": "BMKG Keluarkan Peringatan Cuaca Ekstrem di Bojonegoro, Tuban, dan Lamongan hingga 28 Desember 2026",
-          "url": "https://bojonegoro.inews.id/read/739844/bmkg-keluarkan-peringatan-cuaca-ekstrem-di-bojonegoro-tuban-dan-lamongan-hingga-28-desember-2026",
-          "sumber": "iNews.ID"
         }
       ]
     }
@@ -1277,6 +1277,46 @@ window.BERITA_JATIM = {
       "ringkasan": "",
       "lain": [
         {
+          "sumber": "detikcom",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSkJwdTJfbS0tM2p5WTlfSmxoNkdVM1gyYTZ4aVMzSGZsMmZwbC1Xa3U3WDdLSXJibWtyeXRObGxBMjBtcjdpRDl5LUtMUFoxeUlkSGNTckVfRk5WakxRelBUbTB2a2JzcWNDS1YyaEtpQmRGSUw2X1IzdkhqRmxqUXowX2djOF90Tlk5Ri1jd1pRZHBZRHkyRGoyWXAyanVxVUhKUENPWDM1YXY1cG1rUVVLYUZob0hX0gG-AUFVX3lxTE9QMHI4T2xER1FzSXNIczg0UExKQ29JVGVRT0FLdzRDRDFhUDVUME8yVDZLa1F6bHBMd09iU044SVFTXzBYcjRiZFJ0ZnlhTl9Gc3hXSERJZG44TmVqRDhsekZnZjdqZTdTOG5zT1BPenNSRWlPcmpYSmVaRS1WdUI5VENLaVdIcW51aGdrN21vUHBHcGJObnNaTk81YVpPREdSZWVVN3BuOWVpR2tmeWNEUHRXbFR6b2taSXU5Unc?oc=5"
+        },
+        {
+          "sumber": "Radar Malang",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNR3hRNlNVelluRUxBSkhFdW4xMGRBdWs4ZGIyRk1la0lETkpnZ3VpQ3FfUFdPRjRuMEtNUmY4MGN6ZFRQNjhCVWZrZFlSXzhDWFlBSV9TNGpscW03YjR4cDc5V1dnc09NbDJzMV9jUmZPYTQ2ZnRhUkNiMzVfY0l3RUdEbGIzSmFZUmg1SWRCU19ncmNMZTRGVE45Ni0wZFVBTjFPMEY4bFdxT2RQU01Ld3d6V3ZwdEhDY1JwX0RUaWJmaUVUNWVTeS1DdWtxdmx1cldHY2pkNWFTNU9GTFJF0gHkAUFVX3lxTE1LcmN6bzcxeWJFSS13MkxudHRjbkNtc1l0cFFPVVc1MUxjYVJCSFEzbmVZVTh4N19QdktPRDlHc0ttS1VZd3FLLUtDWWJUM09scTV1dzR4LWRwU2FPeG80SkFwZXdmbkhmN0JsLUx1TXhYajBpN1g5MFRrU2tmMTBXUk5tRVZWWnNJQTRWS0FOWGpyTDhmYjI2NE0tYjVrdFJLei0wQUFITE5xX2UwZzdjc3VHNXB1X1lOT0dodW1kdExIc0dsSGtwd1BGcmdZYXlMTll2TUU5M25UVUhTN2RiSXJSZw?oc=5"
+        },
+        {
+          "sumber": "VIVA Jatim",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPNHEyYkRVR2NydF9ZUjQzdUwzTXppZ1dNbWFCQm9rSWp0SXJZRnRPYUlvWF9NcTg5Y2F2SVkzQnNWT1ZxdEtyNmMyX2xEaWdRTm9HRkcxb0lHbjVlbTQxOUh3QURrOExsVmlWVGtVT3RyVmhra0dQR3ZvMTRCMGdMc2xGSWdwOERNdUpNMTNLX2dqUEtRaWpIcS1oSUtENEFlcVhKWVJPaHUyMW4w0gGyAUFVX3lxTE5nRkl6eFJKTDJkS3ZTa0NPYUhXWXZmQ292cDdpWW9Nc0I5YlczNHl4VjgyTzNEYk51V1VxblNnbXdnTlRFbGZuYnJnRDJLNG9zM1o0bUJRMGpBUTN0RXY0WldOckpNLVJhN3l0ZTh6UnhFdDZPMTRiZEd4Z2Nva1dkeVg0bGl6S251eC03YVVRTVAza1FZTXZDeE8xSVlTZ21vWUpNWmZfSlIyajh1LXdWWkE?oc=5"
+        },
+        {
+          "sumber": "beritablora.com",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxORkJWQktFbTFJTENHQlplS0R6SHBjdVJvNUY0UnRGQjVqRmNhcFdQS0w5QWVUaGRGTFRWSjU1NDBqM0JBNklhWDVNb25LMmtwcUFDMFVTQjBVNDRUcG1wdEFQZWNFRnY2OFRTcUpJRVNQaDhYemhoczZMdl9kTXoyLVRVOFgxbUxYZEc4?oc=5"
+        },
+        {
+          "sumber": "Dinas Komunikasi dan Informatika Provinsi Jawa Timur",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxORUYtbXRsSUM2elphR2hjSU93ZnhyX2wyVV9kc0luR3FJQWpHbWZObEozaGFqM1NDUXJ1RFd6Q1FJSTdNNU1YZDVta3pVVnVFTVpBV21vZWZpWEJ3RHpTeklsYkdpb1NKNkZvYng2UW5lcGpuR2RrdE4zVGNDRGFuUDhmRWNSYkZwczcwVFZRSGl4eG9xQ2FtUW13?oc=5"
+        },
+        {
+          "sumber": "Suara Desa",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPakI2WEhBNHBrRHRGXzVocF9mOFJXd0ttZVVjc1FDdk5ZMGdieUgzbkFrNjZxbFRrU2w5dXMxYUxXcVVpTV9wbVVMbjZQTk5GbVZWT0ZqN090bmU1S3RZaXBjal9sVmMzT1MyOURWZEpTTTFNZ0xIZkJfWUtuZmJGdFdFbXQ0ellu?oc=5"
+        }
+      ],
+      "dpc": [
+        "mlg-k",
+        "mlg",
+        "btu"
+      ],
+      "judul": "Prakiraan Cuaca Malang Raya Minggu 27 Desember 2026: Seluruh Wilayah Berpotensi Hujan, Kota Batu Berkabut",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQQnU4N1lQby1yd2w1dmdrTTg5WU54QUM2MWtaazFKQVJTYUg1d1N0YVJRN0duWGc5UjNkeGNEN2xtaDVVTzB0Ql9iQzdMbzJ1RjFFTHBETVl5Rl80M0dkQjhFdHdvTUxEcUhxckE5YmZtNTA2Z0R2T0dlWUlMNy13U3E0RllJTS1TUlZvUnB3QnNsVGpLbTZjbU91Z1plU1hWYi1TR1FzOG0zYVNo?oc=5",
+      "tanggal": "2026-12-27T02:16:05.000Z",
+      "sumber": "malang-post.com",
+      "hot": false
+    },
+    {
+      "topik": "Bencana & cuaca",
+      "ringkasan": "",
+      "lain": [
+        {
           "sumber": "Lentera.co",
           "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxONkw5ZDhnTGN5TE1HT0JVRW5kOUg2OXR6TlRZVV9yRXhqVTNXRzhCVFV5MGwtdjloUjc5a0N6YU5DajVpb3h0RHFuSVhTcjU2SVJBTndrSjFXNWJNZ0dOVVl6RmZfREVzQVYyem8yVkY2SlVmVmk2UHdzczBNdUV2ZHpNUXBZcXF4M2RSd1NLNkM0d3ExNDFTV3l3cWVTQkNOeU5yd3QxSUg2VnhlZm9jTjBSQVpJdW9LQkpYMg?oc=5"
         },
@@ -1343,42 +1383,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNjhmNWtqMXJhWDkydzhuSE0xV05MX1N1WXllemdYNkZiLWl3YVNwVzlPRGFEZDBHbWprc01STC1qTlVZdEpqYzNMbUgtVnIwSWcybTE0bVNSWVVLMklUM0QxMkNBV3FURTNnSzBMQjZILXJic0JsQXp5NEs3RFNEMGpKRmpXckRfb2hhLWFFemRsYnZEWlB5TE1FelotaHlwV216U2NmX3bSAa4BQVVfeXFMTWlXdzhZaHFtMDA1azhDM1RtQTgtNjZLN2JaY3RkeDVRRGpOS3ExWkwyUlAtX2kzYUJVbVVMWHAyek00eVA2RVctUWhzb2V6Qy1ucFRXSngzTC1aSVAyVWZmTVBUWGczYmlTczF1QUNBZm1yVl9JcE5TLTZ2dG51eDhGbVRFNVNEdVJSTEYwMWR5c3NLSEl1QWZULXpBM3pNbjhEMktIQU82ekRHSkNn?oc=5",
       "tanggal": "2026-12-27T04:16:48.000Z",
       "sumber": "Antara News jatim",
-      "hot": false
-    },
-    {
-      "topik": "Bencana & cuaca",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "detikcom",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSkJwdTJfbS0tM2p5WTlfSmxoNkdVM1gyYTZ4aVMzSGZsMmZwbC1Xa3U3WDdLSXJibWtyeXRObGxBMjBtcjdpRDl5LUtMUFoxeUlkSGNTckVfRk5WakxRelBUbTB2a2JzcWNDS1YyaEtpQmRGSUw2X1IzdkhqRmxqUXowX2djOF90Tlk5Ri1jd1pRZHBZRHkyRGoyWXAyanVxVUhKUENPWDM1YXY1cG1rUVVLYUZob0hX0gG-AUFVX3lxTE9QMHI4T2xER1FzSXNIczg0UExKQ29JVGVRT0FLdzRDRDFhUDVUME8yVDZLa1F6bHBMd09iU044SVFTXzBYcjRiZFJ0ZnlhTl9Gc3hXSERJZG44TmVqRDhsekZnZjdqZTdTOG5zT1BPenNSRWlPcmpYSmVaRS1WdUI5VENLaVdIcW51aGdrN21vUHBHcGJObnNaTk81YVpPREdSZWVVN3BuOWVpR2tmeWNEUHRXbFR6b2taSXU5Unc?oc=5"
-        },
-        {
-          "sumber": "Radar Malang",
-          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNR3hRNlNVelluRUxBSkhFdW4xMGRBdWs4ZGIyRk1la0lETkpnZ3VpQ3FfUFdPRjRuMEtNUmY4MGN6ZFRQNjhCVWZrZFlSXzhDWFlBSV9TNGpscW03YjR4cDc5V1dnc09NbDJzMV9jUmZPYTQ2ZnRhUkNiMzVfY0l3RUdEbGIzSmFZUmg1SWRCU19ncmNMZTRGVE45Ni0wZFVBTjFPMEY4bFdxT2RQU01Ld3d6V3ZwdEhDY1JwX0RUaWJmaUVUNWVTeS1DdWtxdmx1cldHY2pkNWFTNU9GTFJF0gHkAUFVX3lxTE1LcmN6bzcxeWJFSS13MkxudHRjbkNtc1l0cFFPVVc1MUxjYVJCSFEzbmVZVTh4N19QdktPRDlHc0ttS1VZd3FLLUtDWWJUM09scTV1dzR4LWRwU2FPeG80SkFwZXdmbkhmN0JsLUx1TXhYajBpN1g5MFRrU2tmMTBXUk5tRVZWWnNJQTRWS0FOWGpyTDhmYjI2NE0tYjVrdFJLei0wQUFITE5xX2UwZzdjc3VHNXB1X1lOT0dodW1kdExIc0dsSGtwd1BGcmdZYXlMTll2TUU5M25UVUhTN2RiSXJSZw?oc=5"
-        },
-        {
-          "sumber": "VIVA Jatim",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPNHEyYkRVR2NydF9ZUjQzdUwzTXppZ1dNbWFCQm9rSWp0SXJZRnRPYUlvWF9NcTg5Y2F2SVkzQnNWT1ZxdEtyNmMyX2xEaWdRTm9HRkcxb0lHbjVlbTQxOUh3QURrOExsVmlWVGtVT3RyVmhra0dQR3ZvMTRCMGdMc2xGSWdwOERNdUpNMTNLX2dqUEtRaWpIcS1oSUtENEFlcVhKWVJPaHUyMW4w0gGyAUFVX3lxTE5nRkl6eFJKTDJkS3ZTa0NPYUhXWXZmQ292cDdpWW9Nc0I5YlczNHl4VjgyTzNEYk51V1VxblNnbXdnTlRFbGZuYnJnRDJLNG9zM1o0bUJRMGpBUTN0RXY0WldOckpNLVJhN3l0ZTh6UnhFdDZPMTRiZEd4Z2Nva1dkeVg0bGl6S251eC03YVVRTVAza1FZTXZDeE8xSVlTZ21vWUpNWmZfSlIyajh1LXdWWkE?oc=5"
-        },
-        {
-          "sumber": "beritablora.com",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxORkJWQktFbTFJTENHQlplS0R6SHBjdVJvNUY0UnRGQjVqRmNhcFdQS0w5QWVUaGRGTFRWSjU1NDBqM0JBNklhWDVNb25LMmtwcUFDMFVTQjBVNDRUcG1wdEFQZWNFRnY2OFRTcUpJRVNQaDhYemhoczZMdl9kTXoyLVRVOFgxbUxYZEc4?oc=5"
-        },
-        {
-          "sumber": "Dinas Komunikasi dan Informatika Provinsi Jawa Timur",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxORUYtbXRsSUM2elphR2hjSU93ZnhyX2wyVV9kc0luR3FJQWpHbWZObEozaGFqM1NDUXJ1RFd6Q1FJSTdNNU1YZDVta3pVVnVFTVpBV21vZWZpWEJ3RHpTeklsYkdpb1NKNkZvYng2UW5lcGpuR2RrdE4zVGNDRGFuUDhmRWNSYkZwczcwVFZRSGl4eG9xQ2FtUW13?oc=5"
-        }
-      ],
-      "dpc": [
-        "mlg-k",
-        "mlg",
-        "btu"
-      ],
-      "judul": "Prakiraan Cuaca Malang Raya Minggu 27 Desember 2026: Seluruh Wilayah Berpotensi Hujan, Kota Batu Berkabut",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQQnU4N1lQby1yd2w1dmdrTTg5WU54QUM2MWtaazFKQVJTYUg1d1N0YVJRN0duWGc5UjNkeGNEN2xtaDVVTzB0Ql9iQzdMbzJ1RjFFTHBETVl5Rl80M0dkQjhFdHdvTUxEcUhxckE5YmZtNTA2Z0R2T0dlWUlMNy13U3E0RllJTS1TUlZvUnB3QnNsVGpLbTZjbU91Z1plU1hWYi1TR1FzOG0zYVNo?oc=5",
-      "tanggal": "2026-12-27T02:16:05.000Z",
-      "sumber": "malang-post.com",
       "hot": false
     },
     {
@@ -3983,6 +3987,24 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
+      "topik": "Olahraga",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "TIMES Indonesia",
+          "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQUFlVeWYxVFI0c3gzXzI5bHVreTdKb19KQklkSk1lWlZkWnVycHB1dW9vVnpxcm5DNnl4MUtjV2JQTUU5TnhMZWNtMmNRZk5ZNXk0RnYwNDhhY24wRDFPTlRMNm9kbWU3ZXMwTm5mc0hSQ2U0bzlJSkFUcWV3REcwdkF1a05Mb3hwYlEzejhKVHNFNjdyODg3d2UzUGROTEtrSXhPOENVZkdYLVFDQmVVWnQ4LWlzVDVwYnpOVDRrMmFRVmRxZkwxZUhEbjBVR0J2eGZraXZfRnF1X25rNWpjaWRUUkdYTFNad05YOF83TDlFWHZFdEs0MDV4R0pEZ2R1YU5z?oc=5"
+        }
+      ],
+      "dpc": [
+        "pon"
+      ],
+      "judul": "Wagub Jatim minta perbaikan jalan Ponorogo-Purwantoro disempurnakan",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNUlVqY2V1RmMzbmxVSUpaMkJhc1JtaUVtbnpZd21NWktBT0x6LTNpMG5VTmExbDlobURCUk5YV2x5a3VnaWtTY2ZnVXBGT2xIa3FBUW9HWW5YN21Gbzhlck5xVm0wTl8wdG5iOFpFUm4xV3ZINktTQlVmSUNnUm1DcVBVdUcweWtmd1M4cllHNXFOQ3pCSlJOaW1aU2JrNUplT1FnamlkZ0dlbFRoWUE?oc=5",
+      "tanggal": "2026-12-27T14:42:41.000Z",
+      "sumber": "ANTARA News",
+      "hot": false
+    },
+    {
       "topik": "Hukum & kriminal",
       "ringkasan": "",
       "lain": [
@@ -4000,6 +4022,42 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZkI0UHRNOV9ocUdYWDdmUVZrLUtHWUZaNFozaktuS1FlWmNLZXllbVdNRTh6TXF4WjdVaFNwd0ZIYmZPbXlSdFhWX0w1T3l1dWRkYnhnZjdsMUhwV1ZNSURsMVlLanFiNWx4QTBtNURkYmZhbmFXX3JFV1laRkZvTGpDZUhsbzdPaEtiS0JGd0I2VzJCb1drRTdkQndjVktFQzN1YlBBcFVOeFNlMTg4cnlsVWlXc1RUdWZ4aTIxeHI?oc=5",
       "tanggal": "2026-12-27T14:18:00.000Z",
       "sumber": "Tribratanews",
+      "hot": false
+    },
+    {
+      "topik": "Bencana & cuaca",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "realita.co",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPMml4elNqQmF2ZlA5RXBFX3ZnbzI5NFJtLXpfSjdacExodGpiZldPWTRBcWIzaDRrc3U2d2pUMkRtSFVKVkUyQllxR0FRbUYyOHp0VWViOXZUMGFTdnE4Zk5DQWEzbm82cTFPRlN0Z3dMLWtJR3N1Y3FhLUV0dURpcFpJS3hzcm0xMFZmVl9uONIBlAFBVV95cUxNM3NmNFhfeHpQOF9Zb2JfOG56dFBmbklQNDNsX3NuUnhnZjJNa25Bd1puNDBVMC1uZTY5dGVYU25vX0VmRnVOVTlIMGFxaEpmRm9uSTNLbk1EZEdxd3ZtWURBcldqOWNjSU0xLVlUU2ZmMTRaVHhhbXllaXM3aF9PT2F0TzRlV3VjbXFDckc2eXVvS182?oc=5"
+        }
+      ],
+      "dpc": [
+        "sda"
+      ],
+      "judul": "Cuaca Ekstrem, BPBD Sidoarjo Tangani 16 Kejadian Pohon Tumbang",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQaTdjMEpZclpKU2ZZb3BtNC1DTmNIdUpuZjFCYWwzYVlKVDZuaWVkV0pwRlRZWXJGQUdYb1FUQzNyM24tcll3d0piNTJQb3RHR2JIdVlhNDNqZ2tvOEFSYlJwa3VGUkVUNVJkMEdOLW5RRlpaTlRNa3JkaDNsS2t0N3FTMEhRNDZKQ1R4dnhpX0VaQUZnYnpIOTU5VDA5dnNON25tamZB?oc=5",
+      "tanggal": "2026-12-27T13:51:30.000Z",
+      "sumber": "Lentera Today",
+      "hot": false
+    },
+    {
+      "topik": "Bencana & cuaca",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "detikcom",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNc1dkX3Z5VFlHYUcydlpLMzk2el93ZVRDRUkwLUtfU2pSODV0aHVEcjgyMEZvNFRlUm8wVjNRYUV3WWctMjZsbnRsM3FNTXRFaXFURm8zVEdmUXM3bEZaVEY4NlUzNlA3MnkyTWRSeUpMSU1TOWlSVHFUUFo5M0JJWGNIWGY4bzBpX1HSAY8BQVVfeXFMTi1ELUttbUgweTh0T1ZtaW8xMGdHMzhsakZoUDRuaGd1dno1bzhVajhGaXM4Y0lVaW4tbDRBR1E2Zm1pX1ZGeG5NWGMxeFhHSmp0dGItWjlOREpRMGh1d1ctUkhveFZIRGU4eGJDWjBzODctNzNJRW9HTE9hX0cyVDFtekh1WEhHX3pLMVdockk?oc=5"
+        }
+      ],
+      "dpc": [
+        "sby"
+      ],
+      "judul": "Sejumlah Wilayah di Surabaya Banjir Malam Ini, Tinggi Air 40 Cm",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNY0Z6TVh5dDIwajV5SEwweDlnVER4NmdOZFYwQ2U1eWdnZDFRb2YteHBSSDQ1WmNjRWhYdEVUSmNhQ1d6RjlaaU5WWkN1WUtsdVZTRHBrNV9EUW42MFRsZzZTTnZiWlNWbTNSNl9POE9fM241WFBObDFmQVRmWHJQMnhKMloxN3I2QWtFSmF0cUFIZ2cxWWdtajVCMW9URVBCWWNoMdIBqgFBVV95cUxOVVRjS2JzY0hEdXBRTG1jX3lYYzdFcWxmUi1LUVR3c1o3b1JjeFlmS0NyYjNFekRPakhCUmc0X21JNlhrbkJjdWVmeVlNZmFNYTdDeURiOGxtT0M4Q3J2NnQ1dHpiTkgzRjRXYUg4amxKeDZGc1NrNEZzQUtHaTZwMk9LblQwQ2lBbk9NV2dnUEx1RWtZeEhVT0c2VEZ4MU42clNnUnVWQmZXZw?oc=5",
+      "tanggal": "2026-12-27T13:40:08.000Z",
+      "sumber": "detikNews",
       "hot": false
     },
     {
@@ -4299,58 +4357,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQMHNqN0dQSHlWa3BjRDBORERUei1FUVBjV3Y0S09FdGxka0xaSV9ZMXNRSEhra19GaWw4ZVVVV0ZKVGN2cS00anBXSGR1eE03ZVd3ME5lVm5TejB1YUFZZVNnOHFqTTdmd0hfaU0wSUVWeTlveEs2SDNQUTNkZWM4ajg3RjQ1bThPS2RwUkI0d2tsM2V5bFHSAZsBQVVfeXFMTzVMS05iYXJVQi1xMF9pSmc2Ti16NFVFY0dMaEhyQURyRDBKdFYyOTdIV0FOTmMwRGh1WlhsOHM2Ym16NFBFZjM5Sk5KTXJiYl9fUHZIVXpuWEJNamJzNFk2V0Q1MEhNcmFla3BfblpjTlZLX0JhX19WUUcxdlk3SHpCMXVqQ05vT2loTVloRmxQZG1UeHZ0QlUwZUk?oc=5",
       "tanggal": "2026-12-26T22:30:24.000Z",
       "sumber": "detikcom",
-      "hot": false
-    },
-    {
-      "topik": "Umum",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Jatimnet.com",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPU0NlT1hzc0V4YTlMLXdiWG0tLTBkX2lLS0dvWkNmZTdPdU5ocERlNWRSM1Y5V0FGRVRISVVxREhQeWRfWlpiMlp6NkZTRGdENFo3X1NqTXlrRHlPckVWaEFDZFV2ZUpraFI4Y0JySzNZOEpxSE53bS1CRF9jNHpDVHU4NmJFc0stcmNBZXVrMEF3RlJreldzOWc5cElFY1ZHY2R1UTdyR0E?oc=5"
-        }
-      ],
-      "dpc": [
-        "jbr"
-      ],
-      "judul": "Jasad Bayi Laki-laki Ditemukan Mengambang di Sungai Ledokombo Jember",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNaEwwd08wbDhTWDF5LUYwQUZoRXVQLVJtTk9ydjkwZjdOelFGQmU5cjJzU0c2LURRWlFZNDlDVzV3b1JTdjVqOG9NZHh6aUxReUpxRk1JMjVJMTZlbERrU3NadlpOenNHM3o0U2pyV2l1a3FVcjNwSDBUS1l4bXJmSlRwNmVGNTROTmQyNnVpTUVzRmVHdGp4elp0U2g4VzNlWmRteDZiNXhLTEVaLU5QX21zSmQ2MHRBQnUxeGNrVWRQYVHSAcgBQVVfeXFMTWtBaGh5ay1VWDd6eFFwU0c0a3pfTkk5MTR2OG1yaDBTTm9fbFRzTGlQVnk2cDdjMWhYWU12RWowYU0zTFQ2ZmtYWjJpWWdyMGNFU1dLaHlMZVBnSll1S3FwN3lGQ3JRZEVueXE2Qk14cmh1MHlpaHRhU29lMEdkY3lTbUJZMkx5bTlKUVZ2N2JKMDJ3UXpBUnFPcm5rbl9fV3BMWXhERE1tbEY0dE5VZjR6MVhyYnQ3V0U1bVQ4VTctNUxWTUdVSUI?oc=5",
-      "tanggal": "2026-12-26T12:50:57.000Z",
-      "sumber": "detikcom",
-      "hot": false
-    },
-    {
-      "topik": "Hukum & kriminal",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "detikcom",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQTEFsXzh0aGlMQWw1aW1iUUdIbFR4bDRhN2IwTzNWd0o5ZGUwT1B2alZlSllYMXpOZkxoNUNTNHRjZDNtaVgwSXVkSkZvTVNoSWRmZWNkWEM4ajJScGlXQkZnZFB2djBtOGlXTDhkU1R6MFRmeWs0cXRlLW5OT1JnenRlWnVyX0JmMTFpUEltTVVNVVI4QWJOZEwwallGMnNz0gGmAUFVX3lxTE5PTjh4bUZKRVNVZFFnQlp6cmxMNTMyS2tkbS1nN29kSHNHa3JCdVBJMF9mZHQ1MW0wZFpYc3RZUkJLVExoVHkzXzJ0Q05DMHNROHJ3VmI1QThfcUJKRnRKZ25FeVM3YkctdGxpVDdtajZ1N3phbHdtVDNvdEhLTUYzalRVc1JxYUFxM2I2ZWRFMjZyejkzZmlzM3FzdjJLTVJTYjJzTkE?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "Libur Nataru, Polda Jatim Catat 595 Ribu Kendaraan Melintas dalam Tiga Hari",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPOFBUNTlJamxNaUZVNXNEYVA0VlJxYW9vbVJDUUxaOU5oWGw3QkdYSjRiU2F0T1N1RW4xVmpEaHo3LXg3RHBMOExuRFhiMHpyVU13TzNLLTdSbU40MVpFVlJRT2g2YkJZV1RnWEF6SUFNM0ttMXd1U1J0SGJSTTdEbl9YdUZBVWlVMjNZc2FGTVVIUHBFTmN4emVTN00yMVg4QWluTE1JUDlSZkVZNGk0MTJuSU5ORlB3eDRoUV93?oc=5",
-      "tanggal": "2026-12-26T12:00:52.000Z",
-      "sumber": "Suara Surabaya",
-      "hot": false
-    },
-    {
-      "topik": "Umum",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "jatimnow.com",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQXzhPbDdoMVZWX1poMEF0bXlFSHJiaUVDVU5BV0JuTmxCbEpOZnU4QV9GTHlpaUdVdFZ2empqNzBvRl9JcUZEXzYtbHBYUnh5ZUpoY0lVWXJjMFh0R0UxZnh2XzFVeTF5c25aY1J1SkF2UnM2Zk1Md0cwaEgyeGdCYkVUVXRab0NJeXhBd0lESGJtejJSaHRfWHBtU29wSFHSAaQBQVVfeXFMTWFoWFdRWHRNSU0ySFBVUGNlakNFVHVmY1pJOEFhMFJKY0w4ZHkwcFdidERkT0xjaE9MQ3p4dnA2LUZIS0RoYzB4YmcxQ0N5NUVYaXQzZS1udHhEY1NVWWhVUjJJVmJuN3hjc0FoMU1ZRjNrYTdVRno2VkF4MVhJaVRURER2eGxDdXlUTzh3bWoxZjdDQzhqbzdzbm4yMzU1WmZPZm0?oc=5"
-        }
-      ],
-      "dpc": [
-        "jbr"
-      ],
-      "judul": "TFBPP Jember Soroti Kerentanan Pekerja Digital hingga Ancaman TPPO",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPSHpERXBicURsMDFkbXFhZllxOWVqby1LTDRYOXVuUDR4ZURSaktVMTBJYXBfeklxUllaQUxmUmhFRFZzR1NmTGVieWZOanRiNlFjM21LQWtXVXpsUWhuY1llTWlrdE5IaE5oYjFrMmRueW9JanNNQkFmTHAwektUTlhXcjVYTjRsR2RHQmFzRXhnemQ0NHMzeGdtaUpINGR2U3c?oc=5",
-      "tanggal": "2026-12-26T11:33:00.000Z",
-      "sumber": "jatimupdate.id",
       "hot": false
     }
   ]
