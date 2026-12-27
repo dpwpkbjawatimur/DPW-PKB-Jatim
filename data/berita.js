@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-26T23:58:07.381Z",
+  "diperbarui": "2026-12-27T00:47:34.866Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
@@ -2470,17 +2470,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQVWNqa2xvTU1YLVYtSVZZTU1YdGpiM1BZQnJxak1SOGlmb0JmLXcxY2I4VUNxc3RYUm56SnhGeXFRTEt0YlhPS1lsWVlPeUtxQ09jQUVJLTRXZ004cElTcmF0UG5vOEdXUkt2ZmpWcVJGWS1ZVWx4X05OMmNXZThISVdGMW9tYWoyZFJlZXJrM1l5ZVFQdF9TeWdwRVctV25FMnZKM3pkdWdaRl8y?oc=5",
       "tanggal": "2026-12-20T02:19:34.000Z",
       "sumber": "Tribunpontianak.co.id"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Legislasi",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Ketua DPRD Sebut Komisi III Awasi Proyek Bukir, Aris Ubaidillah Akui Belum Turun Lapangan",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQb09faE5MNzRybS1qUlh2V0JYWWk5eHlRMHlyUkNDLXNJbXNqLVhDWnVUdEJDRmR4WV8wMFJMcTlERlptbk5QX3JOQXhKWlBUdFo3aGstZmtvMEdpa2RyVUJIMEtGX0JxSDVSNFBsSVlBOGl5R1c0RER6enZlZ1BvMEI4ZFdlaDlpZ0cyTklHQUxXRFJCRloySjF5YU9ZYlFGUUhuN3BRekhib19WazQwcEotRlY0Z0lFV1Q4?oc=5",
-      "tanggal": "2026-12-20T00:32:50.000Z",
-      "sumber": "BeritaTKP.Com"
     }
   ]
 };

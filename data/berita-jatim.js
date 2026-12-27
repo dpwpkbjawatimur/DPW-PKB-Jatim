@@ -1,8 +1,30 @@
 // Ditulis otomatis oleh scripts/update-berita-jatim.mjs.
 window.BERITA_JATIM = {
-  "diperbarui": "2026-12-26T23:58:17.388Z",
+  "diperbarui": "2026-12-27T00:47:46.941Z",
   "metode": "Google News RSS + Google Trends (Jawa Timur) otomatis",
   "tren": [
+    {
+      "kata": "newcastle vs man city",
+      "volume": "10000+",
+      "tanggal": "2026-12-26T19:20:00.000Z",
+      "berita": [
+        {
+          "judul": "Newcastle 1-2 Man City: City win despite another Gianluigi Donnarumma error",
+          "url": "https://www.bbc.com/sport/football/live/cm200679g4e5t",
+          "sumber": "BBC"
+        },
+        {
+          "judul": "Doku earns Manchester City win at Newcastle after another Donnarumma howler",
+          "url": "https://www.theguardian.com/football/2026/dec/26/newcastle-manchester-city-premier-league-match-report",
+          "sumber": "The Guardian"
+        },
+        {
+          "judul": "Newcastle vs Man City LIVE! Premier League score updates, news, prediction, line-ups and how to watch or stream",
+          "url": "https://www.skysports.com/football/live-blog/13626773/newcastle-vs-man-city-live-premier-league-score-updates-news-prediction-line-ups-and-how-to-watch-or-stream",
+          "sumber": "Sky Sports"
+        }
+      ]
+    },
     {
       "kata": "klasemen newcastle vs man city",
       "volume": "5000+",
@@ -14,36 +36,80 @@ window.BERITA_JATIM = {
           "sumber": "detikSport"
         },
         {
-          "judul": "Newcastle vs Man City, Riwayat Buruk Laga Natal Bayangi The Magpies",
-          "url": "https://www.beritasatu.com/sport/3051638/newcastle-vs-man-city-riwayat-buruk-laga-natal-bayangi-the-magpies",
+          "judul": "Hasil Liga Inggris: Manchester City Bungkam Newcastle United 2-1",
+          "url": "https://www.beritasatu.com/sport/3051662/hasil-liga-inggris-manchester-city-bungkam-newcastle-united-2-1",
           "sumber": "BeritaSatu.com"
         },
         {
-          "judul": "Jadwal Liga Inggris Malam Ini: Liverpool dan Manchester City, Main, Cek Jam Kick Off - Suara Merdeka",
-          "url": "https://www.suaramerdeka.com/bola/0418090945/jadwal-liga-inggris-malam-ini-liverpool-dan-manchester-city-main-cek-jam-kick-off",
-          "sumber": "Suara Merdeka"
+          "judul": "Prediksi Skor Newcastle vs Man City: The Citizens Incar Kemenangan Ketiga Beruntun - harian.disway.id",
+          "url": "https://harian.disway.id/read/986575/prediksi-skor-newcastle-vs-man-city-the-citizens-incar-kemenangan-ketiga-beruntun/30",
+          "sumber": "HARIAN DISWAY"
         }
       ]
     },
     {
-      "kata": "newcastle vs man city",
-      "volume": "5000+",
-      "tanggal": "2026-12-26T19:20:00.000Z",
+      "kata": "korupsi",
+      "volume": "200+",
+      "tanggal": "2026-12-26T23:30:00.000Z",
       "berita": [
         {
-          "judul": "Newcastle 1-2 Man City: City win despite another Gianluigi Donnarumma error",
-          "url": "https://www.bbc.com/sport/football/live/cm200679g4e5t",
-          "sumber": "BBC"
+          "judul": "Mantan Gubernur Bank Sentral Ditahan Kejaksaan, Diduga Korupsi Rp14 T",
+          "url": "https://www.cnbcindonesia.com/news/20261226053927-4-797267/mantan-gubernur-bank-sentral-ditahan-kejaksaan-diduga-korupsi-rp14-t",
+          "sumber": "CNBC Indonesia"
         },
         {
-          "judul": "Newcastle vs Man City LIVE! Premier League score updates, news, prediction, line-ups and how to watch or stream",
-          "url": "https://www.skysports.com/football/live-blog/13626773/newcastle-vs-man-city-live-premier-league-score-updates-news-prediction-line-ups-and-how-to-watch-or-stream",
-          "sumber": "Sky Sports"
+          "judul": "Gyorgy Matolcsy Ditahan dalam Kasus Dana Yayasan Rp14,72 Triliun",
+          "url": "https://gadget.qoo10.co.id/nasional/gyorgy-matolcsy-ditahan-kasus-dana-yayasan-rp14-72-triliun/",
+          "sumber": "gadget.qoo10.co.id"
         },
         {
-          "judul": "Newcastle United 1-2 Manchester City: Premier League – as it happened",
-          "url": "https://www.theguardian.com/football/live/2026/dec/26/newcastle-united-v-manchester-city-premier-league-live",
-          "sumber": "The Guardian"
+          "judul": "KPK Temukan LHKPN Kepala Daerah Terindikasi Korupsi, Harta Naik Tak Wajar",
+          "url": "https://news.detik.com/berita/d-8811573/kpk-temukan-lhkpn-kepala-daerah-terindikasi-korupsi-harta-naik-tak-wajar",
+          "sumber": "detikNews"
+        }
+      ]
+    },
+    {
+      "kata": "chelsea f.c.",
+      "volume": "200+",
+      "tanggal": "2026-12-26T22:10:00.000Z",
+      "berita": [
+        {
+          "judul": "Mike Penders signs new Chelsea contract! | News | Official Site",
+          "url": "https://www.chelseafc.com/en/news/article/mike-penders-signs-new-chelsea-contract",
+          "sumber": "Chelsea Football Club"
+        },
+        {
+          "judul": "Penders commits future to Chelsea with new contract extension",
+          "url": "https://www.beinsports.com/en-au/football/premier-league/articles/penders-commits-future-to-chelsea-with-new-contract-extension-2026-12-24",
+          "sumber": "beIN SPORTS"
+        },
+        {
+          "judul": "\"Sabah\" extends contract with Belgian goalkeeper",
+          "url": "https://operativmedia.az/en/post/152548/sabah-extends-contract-with-belgian-goalkeeper",
+          "sumber": "Operativ Media"
+        }
+      ]
+    },
+    {
+      "kata": "krisis",
+      "volume": "200+",
+      "tanggal": "2026-12-26T22:00:00.000Z",
+      "berita": [
+        {
+          "judul": "Siap-Siap Dihantam Krisis, Warga Ramai-Ramai Borong Komputer",
+          "url": "https://www.cnbcindonesia.com/tech/20261223150904-37-796824/siap-siap-dihantam-krisis-warga-ramai-ramai-borong-komputer",
+          "sumber": "CNBC Indonesia"
+        },
+        {
+          "judul": "Kabar Baik Buat Perakit PC! Harga RAM & SSD Diprediksi Mulai \"Mendingan\" di Akhir 2027",
+          "url": "https://winpoin.com/kabar-baik-buat-perakit-pc-harga-ram-ssd-diprediksi-mulai-mendingan-di-akhir-2027/",
+          "sumber": "WinPoin"
+        },
+        {
+          "judul": "Harga Laptop 2026 Naik Imbas Krisis Memori AI, Beban Pelajar dan Pekerja Meningkat",
+          "url": "https://journalarta.com/news/2026/12/25/harga-laptop-2026-naik-imbas-krisis-memori-ai-beban-pelajar-dan-pekerja-meningkat/",
+          "sumber": "JournalArta"
         }
       ]
     },
@@ -80,36 +146,14 @@ window.BERITA_JATIM = {
           "sumber": "Goal.com"
         },
         {
+          "judul": "Hasil Everton vs Sunderland: The Toffees Makin Terpuruk dan Disoraki Suporter",
+          "url": "https://www.medcom.id/olahraga/liga-inggris/0kpqjARK-hasil-everton-vs-sunderland-the-toffees-makin-terpuruk-dan-disoraki-suporter",
+          "sumber": "Medcom.id"
+        },
+        {
           "judul": "10 Pertemuan Everton dan Sunderland pada Boxing Day sebelum 2026",
           "url": "https://www.idntimes.com/sport/soccer/pertemuan-everton-dan-sunderland-pada-boxing-day-sebelum-2026-c1c2-01-pzv4c-f15v4j",
           "sumber": "IDN Times"
-        },
-        {
-          "judul": "Pratinjau dan Analisis Everton vs Sunderland: The Toffees Andalkan Catatan Kandang, Tamu Pincang",
-          "url": "https://radarjogja.jawapos.com/mainbola/2612260013/pratinjau-dan-analisis-everton-vs-sunderland-the-toffees-andalkan-catatan-kandang-tamu-pincang",
-          "sumber": "Radar Jogja"
-        }
-      ]
-    },
-    {
-      "kata": "konser bts jakarta",
-      "volume": "200+",
-      "tanggal": "2026-12-26T17:20:00.000Z",
-      "berita": [
-        {
-          "judul": "BTS Guncang GBK! ARMY Membludak, Jungkook Ngomong Bahasa Indonesia",
-          "url": "https://www.cnbcindonesia.com/lifestyle/20261226194550-34-797406/bts-guncang-gbk-army-membludak-jungkook-ngomong-bahasa-indonesia",
-          "sumber": "CNBC Indonesia"
-        },
-        {
-          "judul": "Meraup Cuan di Tengah Euforia Konser BTS",
-          "url": "https://megapolitan.kompas.com/read/2026/12/27/06441331/meraup-cuan-di-tengah-euforia-konser-bts",
-          "sumber": "Kompas.com"
-        },
-        {
-          "judul": "\"If I Ruled the World\" dan \"Save Me\" jadi lagu kejutan BTS hari ke-1",
-          "url": "https://bali.antaranews.com/berita/422585/if-i-ruled-the-world-dan-save-me-jadi-lagu-kejutan-bts-hari-ke-1",
-          "sumber": "ANTARA News Bali"
         }
       ]
     },
@@ -119,62 +163,40 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-26T22:40:00.000Z",
       "berita": [
         {
-          "judul": "Inzaghi undergoes emergency surgery ahead of derby",
-          "url": "https://www.beinsports.com/en-nz/football/articles/inzaghi-undergoes-emergency-surgery-ahead-of-derby-2026-12-26",
-          "sumber": "beIN SPORTS"
-        },
-        {
-          "judul": "Hasn't led a team in 12 years: who is Inzaghi's replacement at Al-Hilal?",
-          "url": "https://www.goal.com/en-za/news/hasn-t-led-a-team-in-12-years-who-is-inzaghi-s-replacement-at-al-hilal/blt0698e147660513c3",
+          "judul": "Cristiano Ronaldo Bikin Al Nassr Terpukul Jelang Laga Kontra Al Wasl di Asia",
+          "url": "https://www.goal.com/id/berita/cristiano-ronaldo-bikin-al-nassr-terpukul-jelang-laga-kontra-al-wasl-di-asia/bltd550edae40a1128b",
           "sumber": "Goal.com"
         },
         {
-          "judul": "Al Hilal boss Simone Inzaghi undergoes emergency surgery ahead of Al Nassr clash",
-          "url": "https://www.espn.co.uk/football/story/_/id/50887234/simone-inzaghi-al-hilal",
-          "sumber": "ESPN"
-        }
-      ]
-    },
-    {
-      "kata": "chelsea f.c.",
-      "volume": "100+",
-      "tanggal": "2026-12-26T22:10:00.000Z",
-      "berita": [
-        {
-          "judul": "Xabi Alonso confirms Chelsea team news for Coventry | News | Official Site",
-          "url": "https://www.chelseafc.com/en/news/article/xabi-alonso-confirms-chelsea-team-news-for-coventry",
-          "sumber": "Chelsea Football Club"
-        },
-        {
-          "judul": "Xabi Alonso gives update on Joao Pedro as Chelsea fans pray striker can start against Coventry",
-          "url": "https://www.talkchelsea.net/news/xabi-alonso-joao-pedro-injury-update/",
-          "sumber": "Talk Chelsea"
-        },
-        {
-          "judul": "Chelsea Team News at Coventry City: Reece James, Jorrel Hato, Levi Colwill, Jamie Gittens",
-          "url": "https://www.thesportsbank.net/football/chelsea/james-hato-colwill/",
-          "sumber": "The Sports Bank"
-        }
-      ]
-    },
-    {
-      "kata": "krisis",
-      "volume": "100+",
-      "tanggal": "2026-12-26T22:00:00.000Z",
-      "berita": [
-        {
-          "judul": "Menkeu AS Ejek Iran Hemat Listrik & BBM: Selamat Libur Nasional",
-          "url": "https://www.cnnindonesia.com/internasional/20261223105330-134-1442168/menkeu-as-ejek-iran-hemat-listrik-bbm-selamat-libur-nasional",
+          "judul": "Al Nassr vs Al Wasl di ACL Elite, Ronaldo Makin Dekati 1.000 Gol?",
+          "url": "https://www.cnnindonesia.com/olahraga/20261226161347-142-1443144/al-nassr-vs-al-wasl-di-acl-elite-ronaldo-makin-dekati-1000-gol",
           "sumber": "CNN Indonesia"
         },
         {
-          "judul": "Krisis Energi Berlanjut, Kantor dan Pusat Layanan di Iran Tutup Total Besok",
-          "url": "https://news.detik.com/internasional/d-8808349/krisis-energi-berlanjut-kantor-dan-pusat-layanan-di-iran-tutup-total-besok",
-          "sumber": "detikNews"
+          "judul": "Ange Postecoglu Panggil 10 Pemain Muda Latihan Bersama Tim Utama Al Nassr",
+          "url": "https://sumbawanews.com/berita/olah-raga/ange-postecoglu-panggil-10-pemain-muda-latihan-bersama-tim-utama-al-nassr/",
+          "sumber": "Sumbawanews"
+        }
+      ]
+    },
+    {
+      "kata": "kebangkrutan",
+      "volume": "100+",
+      "tanggal": "2026-12-26T21:30:00.000Z",
+      "berita": [
+        {
+          "judul": "Usai Ajukan Bangkrut, Badai PHK Hantam Perusahaan Motor Listrik Ini",
+          "url": "https://oto.detik.com/motor-listrik/d-8814729/usai-ajukan-bangkrut-badai-phk-hantam-perusahaan-motor-listrik-ini",
+          "sumber": "detikOto"
         },
         {
-          "judul": "Iran Tutup Kantor Pemerintahan Nasional untuk Menghemat Energi",
-          "url": "https://www.beritasatu.com/internasional/3050229/iran-tutup-kantor-pemerintahan-nasional-untuk-menghemat-energi",
+          "judul": "LiveWire Pangkas 56 Karyawan Usai Ajukan Kebangkrutan",
+          "url": "https://cwibc.co.id/livewire-pangkas-karyawan-kebangkrutan",
+          "sumber": "cwibc.co.id"
+        },
+        {
+          "judul": "LiveWire Bangkrut, Saham Harley-Davidson Malah Meroket!",
+          "url": "https://www.beritasatu.com/ototekno/3050087/livewire-bangkrut-saham-harley-davidson-malah-meroket",
           "sumber": "BeritaSatu.com"
         }
       ]
@@ -198,28 +220,6 @@ window.BERITA_JATIM = {
           "judul": "Waktu Sholat Bandung Jumat, 25 Desember 2026",
           "url": "https://rri.co.id/bandung/berita-lain/3008119/waktu-sholat-bandung-jumat-25-desember-2026",
           "sumber": "RRI.co.id"
-        }
-      ]
-    },
-    {
-      "kata": "celtic",
-      "volume": "100+",
-      "tanggal": "2026-12-26T16:50:00.000Z",
-      "berita": [
-        {
-          "judul": "Celtic vs Motherwell: Scottish Premiership radio commentary, updates & report",
-          "url": "https://www.bbc.com/sport/football/live/cx622r4mje7yt",
-          "sumber": "BBC"
-        },
-        {
-          "judul": "Injuries and dropped points spell frustration for Martin O’Neill",
-          "url": "https://www.hackneygazette.co.uk/sport/national/26848226.injuries-dropped-points-spell-frustration-martin-oneill/",
-          "sumber": "Hackney Gazette"
-        },
-        {
-          "judul": "Celtic Must Give Colby Donovan A Starting Chance",
-          "url": "https://vitalfootball.co.uk/celtic-colby-donovan-first-goal-starting-chance/",
-          "sumber": "Vital Football"
         }
       ]
     }
@@ -2612,6 +2612,28 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
+      "topik": "Ekonomi",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "Koran Jakarta",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxON3JCT3RLb2hrRVIyMnlqQnpkUlpBdXRHZGdSTW5ZcFJrbVpQM2dhU1JZVkdTczhjTk1WemlydkVZRjhkMkJna29YcDRNTExGZGdRdTZ1SjVra0txRXk3MTR3MEJUdlA2dDhuM3oyWnVGSHFNMHZfaUc2ZmN5WDBZaUtKSl85RlJGOVpZUlkzT1dlZkpXU2ZNTmJPR0JWYUF5bm5sZNIBqgFBVV95cUxNclk5TjNZeW5DclR0UjRtMkRTTEp6TTgzTWxkMDB4WjRSaEFaZzJ5T1BwZUw1cXpuV3IxR3ZrMmRvc1NCTGo4RWxzWEpSMmRhOWxlbjNtR3oydlRTUjVBLXBoaFdXbTMyU1BvaUlVNERjWmNfbnFGejctX1gwREJvYTFHRU56MC1RcFZGd1FrLTdsU3RnalZDSmJDZkVVTVg1MHhtQnV2ZDBwZw?oc=5"
+        },
+        {
+          "sumber": "Antara News jatim",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcC1iaXo1dW1ER29vU3VQZDhDRUwtcWo5Zm00a0pjcWFZTEM3Z3NmYm1NUFBObzJ5Rjhka1VpcjdMT0diY2ZLaHoybzhzbFlCb05tTU9DT1lPMGdDa2N3RkdmNmlKc3N5VlF5S0pqb2lvMGZ3bGpidGdLbzMzUFlEcnF2QTlvNGEyR0dhZDJ3ekdMaUZ6UWRiUGlVeG42bGl4THFOenMySjNINFJ1SmfSAbMBQVVfeXFMTzg4b21ONnJsUXZZY1FfT0RvZzdON2JjN1JteDFrRzJCVWF3UlpwLTYydmlJX3B6UFkzVy1Cd012cWJucGhsWkNqMFNVV21vV3VFY3U0Z19SenZjcnJaVWZVNk9pNGdsOG5aNHpQc3JIMVdnWlFlc0tOa0JTSGVOOWdVdDNlVlRuT3dUZXRydXR2S29UOUhKZV9sdDlhMlBJbURGRXpuSnkzQzY5X3BKWFNLUGc?oc=5"
+        }
+      ],
+      "dpc": [
+        "bwi"
+      ],
+      "judul": "H-1 Natal, Bandara Banyuwangi Catat Lonjakan Penumpang Capai 619 Orang",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUVhlbE84bjFYVG1ERmV5Tlp2SDh5VUpfZ0tKUzQ0WTlDWjFsSXJ5bmh5ZDJrby1oYkVRcnh2Uzl3dkRZbEdVaGxsbm4yZlNEcW9mbndwMW0wbHVaY2dTSGYtWUJ0cVU5YzRzbDlkTTZiTnVkWGdNcTdEUlNWRW1NMEJoRmdpeFNCM3VPWDBLMGhDM1JodzJCeDVPVEhoMTBFdVlJWGd6MW1LNlJsMWlFUWRxN0tvSXY5aWc?oc=5",
+      "tanggal": "2026-12-26T17:15:12.000Z",
+      "sumber": "republika.co.id",
+      "hot": false
+    },
+    {
       "topik": "Umum",
       "ringkasan": "",
       "lain": [
@@ -3088,7 +3110,7 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQM280dFN1aDJNQ2ZNQkFhTGlCWjdNdmhqcnlieDNtTFEtZUQxSHlucXlkbXJPZEttY1IwLXJ1VUNuNjhQcWpDZXd3dE5iY2pZQlRrZ2lmdmtwUXlFXzhQQ3U1d1dPMFkyUktCX05HSGg5Z2JrYkpVU3RtbGpTZGVjalZ2YnVpWlRnenBIcm90dHdhcjJyR183RU1HZ25VQnJWM1NBSHF1Sm5jOFk0RXdNSWNwanFmZk5o?oc=5",
       "tanggal": "2026-12-23T13:34:00.000Z",
       "sumber": "Jatimnet.com",
-      "hot": false
+      "hot": true
     },
     {
       "topik": "Olahraga",
@@ -3693,7 +3715,7 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOQm1mU3hVM0F3OTZndFk5YkR1d0VMQk8wZ3pYWDRqZ2JKZlYxRWVXa2lIMmhjUUFYWUtnd3BGRWdfRnh3LUxoeXYzU1BLT1BoTXBZTDVLN2V3RmxmTGtuOGtMMjNybmlQSEZrUWpTcmY5LWstQzlMc0V6bzNWOFNKWkgxLXVxZ2RzMXJzU3BzbUR0ZEtBOXZPdFpudDNsWHlCTjA3SlRyUENiRDdfdHYwWktWaGltQVJBS2lJYVVsd2ZYckhYeWltMTZ5Yw?oc=5",
       "tanggal": "2026-12-20T08:00:00.000Z",
       "sumber": "Suara Gresik",
-      "hot": false
+      "hot": true
     },
     {
       "topik": "Ekonomi",
@@ -3718,6 +3740,25 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
+      "topik": "Transportasi & infrastruktur",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "FaktualNews.co",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPM29QVlNXbHc4SVBSRWtjamxRNnJ5UUM1cEEtMzc2Wk9hZjFWaE5lLUZoekROYzVDSndyVEhhN0NiSmthWGZnVXRqZlc1NlpQanR3LXdjXzRzb3NtTXh4RHRXRnZjSVkyMk1lSnRzd0NOMmxmaHdNTUtQdjBjTVBvY1ZkbjJRcUtHaUJsNk0yanlEdmdHbnhJRXFkVkJYeDhrOFhnOTRRT1lxbHBjMERBaUczYw?oc=5"
+        }
+      ],
+      "dpc": [
+        "kdr-k",
+        "kdr"
+      ],
+      "judul": "Lalu Lintas Simpang Mengkreng Kediri Meningkat 15% Selama Nataru",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQMHNqN0dQSHlWa3BjRDBORERUei1FUVBjV3Y0S09FdGxka0xaSV9ZMXNRSEhra19GaWw4ZVVVV0ZKVGN2cS00anBXSGR1eE03ZVd3ME5lVm5TejB1YUFZZVNnOHFqTTdmd0hfaU0wSUVWeTlveEs2SDNQUTNkZWM4ajg3RjQ1bThPS2RwUkI0d2tsM2V5bFHSAZsBQVVfeXFMTzVMS05iYXJVQi1xMF9pSmc2Ti16NFVFY0dMaEhyQURyRDBKdFYyOTdIV0FOTmMwRGh1WlhsOHM2Ym16NFBFZjM5Sk5KTXJiYl9fUHZIVXpuWEJNamJzNFk2V0Q1MEhNcmFla3BfblpjTlZLX0JhX19WUUcxdlk3SHpCMXVqQ05vT2loTVloRmxQZG1UeHZ0QlUwZUk?oc=5",
+      "tanggal": "2026-12-26T22:30:24.000Z",
+      "sumber": "detikcom",
+      "hot": false
+    },
+    {
       "topik": "Bencana & cuaca",
       "ringkasan": "",
       "lain": [
@@ -3731,24 +3772,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQOGt3MTZSTC1QQWpsVU5RRGVkQmNOUWNXSXlDck9FZ1ptQXVXczVvUXBUYkU0SGUybktDZG9mZDdDMjZpOW15Zl9yakJVOVhfZTN2clJyUVY1OW5wcVdxdkJpZS1FS3BROVNfTnFFc0prLTEwRFAwRVROUml3d2hLUXE5aF9neHU3Q3BHelFDSm5tdDRYYThaTzR2U0J2cTFpbUZtX25zVjRDOUs3THRQcm5fcF96NktGYWFDNDNfdGExQdIBxwFBVV95cUxNUU9rQmo3Y3NTYWh4YXB1TG0tS002Z0MtT29FY01nXzZQZ0xNaTc0bndOTExsYTk1ZENKako0bS1zX3VkUTZnNjdTeXpYSE01UXkzVUEwZjhmZHp6elVadGtSdlo3Wk5jTThyRndmblpjWDJrNVYwNjcwY0ZzeFI2TEZGVm9pWkExUlEyZllBN0dUV3I0Nk5qLWZRNjNDQnUyMWNMSmd5YjB3UmxrVGhuYWRHUXVVeDVKVkFUQjhaT0Y5aDVzT29V?oc=5",
       "tanggal": "2026-12-26T22:07:00.000Z",
       "sumber": "KlikJatim",
-      "hot": false
-    },
-    {
-      "topik": "Ekonomi",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Koran Jakarta",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxON3JCT3RLb2hrRVIyMnlqQnpkUlpBdXRHZGdSTW5ZcFJrbVpQM2dhU1JZVkdTczhjTk1WemlydkVZRjhkMkJna29YcDRNTExGZGdRdTZ1SjVra0txRXk3MTR3MEJUdlA2dDhuM3oyWnVGSHFNMHZfaUc2ZmN5WDBZaUtKSl85RlJGOVpZUlkzT1dlZkpXU2ZNTmJPR0JWYUF5bm5sZNIBqgFBVV95cUxNclk5TjNZeW5DclR0UjRtMkRTTEp6TTgzTWxkMDB4WjRSaEFaZzJ5T1BwZUw1cXpuV3IxR3ZrMmRvc1NCTGo4RWxzWEpSMmRhOWxlbjNtR3oydlRTUjVBLXBoaFdXbTMyU1BvaUlVNERjWmNfbnFGejctX1gwREJvYTFHRU56MC1RcFZGd1FrLTdsU3RnalZDSmJDZkVVTVg1MHhtQnV2ZDBwZw?oc=5"
-        }
-      ],
-      "dpc": [
-        "bwi"
-      ],
-      "judul": "H-1 Natal, Bandara Banyuwangi Catat Lonjakan Penumpang Capai 619 Orang",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUVhlbE84bjFYVG1ERmV5Tlp2SDh5VUpfZ0tKUzQ0WTlDWjFsSXJ5bmh5ZDJrby1oYkVRcnh2Uzl3dkRZbEdVaGxsbm4yZlNEcW9mbndwMW0wbHVaY2dTSGYtWUJ0cVU5YzRzbDlkTTZiTnVkWGdNcTdEUlNWRW1NMEJoRmdpeFNCM3VPWDBLMGhDM1JodzJCeDVPVEhoMTBFdVlJWGd6MW1LNlJsMWlFUWRxN0tvSXY5aWc?oc=5",
-      "tanggal": "2026-12-26T17:15:12.000Z",
-      "sumber": "republika.co.id",
       "hot": false
     },
     {
@@ -3871,6 +3894,25 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPeFpoLVlrRlRHM3d0WTZKcWZ3ZXl5OG96MXRfVGtSUjNrQVBhVWdiT3FsRWd2a1hIZnpOUGhSSUgyb01RSW85TGZyekN0d3FvVkZQVGVFZjlucWtWdnFNUTZ3aUhvamdXblZoak1DYWxSMUV1WFYwV3p2X3pJT25hYndLcEVzTngwcF9TNjVkSHVQUUVzSUlOb3JFTFpjT241V1UwaTNNblFhWTIzWWRsWnA2RlN0Z9IBuwFBVV95cUxOT2FiLXNNTkxNaFc2RHFFbHhPZ0NiQi1YWHdoWUVPbFFuZy1HRnBRaXdtSkNjV2VPWXdjdWlqT3MwZzFpQUkwcGVyc2c5VG1NNHg4TjNZcGtkVV9WRkpteGtWQjI3cHpVTUJPc3Y2V0U3bkd5bXdoMGhKdVV2cms5RTdkaDlHTjVDb2xWOVQ2aWRWU2tJZXZzYXdzWldzLU1KZUZ4bXdEMG12X3N3VXZ2THBWenllT3Y4MHVV?oc=5",
       "tanggal": "2026-12-26T07:49:00.000Z",
       "sumber": "jatimnow.com",
+      "hot": false
+    },
+    {
+      "topik": "Umum",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "iNews.ID",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPWGNUSkFXUnRmbmxDTkNDZzJoRXd4M0xCaHFtaXNqanZGOGdDMm5BLUU5MG53SHZLMldCTWJ3S0x4dXp2VFowQnRZUDhObkNPUmxGbUtiMFBoNFNzR3VqNExQa09mZVNZS21weDRLTHZGS2VQazRaTWs3LV9VSXI5bW8wQzJUcndiZVJYNXRuVkJCREtjLTN1eGd0QUpOYnRGLWNnVlBURERJaGFKSnZodEZOSnByNThEa2RRcjNZa9IBvgFBVV95cUxPUnJlQzdaZnZVRVNBVkFGMGJBUF9udkhRYlJWOWxfRnl3OUlXWVExMFVRSl9xUWxQLWN2Z3ZibUVKQXZkQktUcjVVSkhVTWpPVjdSNWhKMVJweGhKUEhEb2FZMjRtZUMxN0xBeHRBbDE4UkZONnRXTFhrVXJJZExYbldIRXRqc3Bab0E5SEE3Mmt2ajlGeTdSTVNabW93eUd3aDFYWUdERW9vSGt0X21KcDlBMkx2ZC1HTjljaXhB?oc=5"
+        }
+      ],
+      "dpc": [
+        "mlg-k",
+        "mlg"
+      ],
+      "judul": "Seorang Anak Perempuan Meninggal Tenggelam di Kubangan Sedalam 6 Meter di Malang",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQa1lnZENiMEY4djB2S1YweldEVTdpczU3a255Z1ZiclVNNTgyTndjTk1ldVJ5aU00cEFEdVRfMGxkTV8yM3pDdTMtQkhIaGItdjBYMF9PX2xfZGs0QlAwRTBwSE4tYVhCYTdDaW1oSGdkcWlxSkJab0VaRjBsQ1JBQ1pxYnlYeEtBUTJhQkppTDV6Yzl4eF9YNzZZSXVaZnlEbWtwdV96U3JKVEhlVmpsQzhPVkFrdy10YzZmY1FjNGs0cjBBb2c?oc=5",
+      "tanggal": "2026-12-26T06:12:02.000Z",
+      "sumber": "Suara Surabaya",
       "hot": false
     },
     {
@@ -4214,44 +4256,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxONllBUlVuUXlNTzdRMEVNUzl2SWZjZ2UxZHFYQV82N1h0M1dLTU90dDJkMmxNV1puc055UzUxTnpwOERleWxOblRkUk5QcXU4d0RMYjBuaHFuVm5tZ2JCODZtM1dqdTlCQU9pS2trR0dtOC1DQlhwTFZUYTZydnFLQWNXNy1aWXQ4SDdSUWVzRk0xOXhWWFFPZURvc0RLZk1qdmZlWXdyVEZVYmVJY2M2WllUM3pkUmxEbVpqag?oc=5",
       "tanggal": "2026-12-25T05:54:23.000Z",
       "sumber": "Sinergia Mediatama",
-      "hot": false
-    },
-    {
-      "topik": "Umum",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Website Resmi Polri",
-          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOeVo5bEw3OFNGaU9sa0ZhWTZwUHVhTEdTR09ueGZ4WEZ1YU9xUVBhX3ZzZGNLcGNoakhyeFY4djlQeVpUbk5RRjVVdXBKNnNmX1EtRnhKZUYwZ3I0WjM4S1RkV2ZXUC1MZm5vdEh1djhTVFZ2NUFxNkhRMXdrMk9POG12emZFcWo1WWZOX19PQ3pUT3E5ZVdEbWFDSWhmNDBTaHFEamJaUTdHb0lSSmpCTHFhN1ZEandGODY3dWtaaTlqV012X2NfMGFLZ0JOMzZYXy1XWE14VlR1RmpfVlg3WnNqcVg4eWh3X25EUQ?oc=5"
-        }
-      ],
-      "dpc": [
-        "kdr-k",
-        "kdr"
-      ],
-      "judul": "Amankan Perayaan Natal, Polsek Kediri Kota Bagikan Snack",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNzdZbkF0cG8xYXgwYVg1ekRZNEZPdmlxVlNQSmQ3VkJrcmVGSW9OdHlqVmtYa0d4NlVpV3RXV2dGMnVNZ1MyMnFCN25PQ0pGRm1SRVNpZnQzZmE4aHNxRDhRN1RJS18tTWVsUVRsVGlhamd5bndIbEM3WVh6XzJOT0stUU1IbThiNEhfbXNZeTFCSEluTUd4RmhsdF80cV9U?oc=5",
-      "tanggal": "2026-12-25T05:26:00.000Z",
-      "sumber": "FaktualNews.co",
-      "hot": false
-    },
-    {
-      "topik": "Bencana & cuaca",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Tribratanews Polres Ponorogo",
-          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOblVaOEJTbnFvM3ZEWEoyeXNYS3Z0blZzRlphdXU4eG15RDdnZGxTQy15ZG1MQVNtWjl2VnhvVUh2cXItaEpGX3Y5dnozUjBlZm5UZnRtb2NfdFZDS0NXNm02SlVUOUNtSktFNEpnTm1Fa2M4SXd5MWQwZ1RrLW5MNFhoNVMyNW04S0NjSWpKd1RqTmY4ZWViYnRkbzkzLWpQQ2NOSW5YLXVST0FOUGs1VUY3X1hsTm5Wb19EYVlFNkhSUE1NU3VsaHBET3RTeUkxdmRnZUlkdGpKMDMzWnRRQm5nSQ?oc=5"
-        }
-      ],
-      "dpc": [
-        "mdn-k",
-        "mdn"
-      ],
-      "judul": "Operasi Lilin Semeru, Polres Madiun Gelar Tes Urine Sopir Bus Pastikan Keselamatan Penumpang Nataru",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPVUoxV1h3em4tU0dYOExVM0x4eEdPUlp4YmVhc0tfNS01bXhGanpZdElfbUZOa0dFUmJNSm5JSTJya0l1N2ZUX2ZwNmZLZnV5NkxHb3F4ODR2Rnc5M1RJQzlqMjZmZU1TMjlFd29LTE4yTXRrVy1tbzBoYjJJbUNTX29ZQkNnR19EbmZtckRyQktlMVF5YVRMSWVIeUNrcEI2ZnAyR21pc1hNUEsxUWVjVThSaC1ZT3BwamsycTh4VERXRzQySFd2RkNXbV9XX1A0dUlr?oc=5",
-      "tanggal": "2026-12-25T04:16:00.000Z",
-      "sumber": "Website Resmi Polri",
       "hot": false
     }
   ]
