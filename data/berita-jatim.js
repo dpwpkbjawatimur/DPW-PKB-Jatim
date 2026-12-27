@@ -1,11 +1,11 @@
 // Ditulis otomatis oleh scripts/update-berita-jatim.mjs.
 window.BERITA_JATIM = {
-  "diperbarui": "2026-12-27T10:10:51.381Z",
+  "diperbarui": "2026-12-27T11:00:03.108Z",
   "metode": "Google News RSS + Google Trends (Jawa Timur) otomatis",
   "tren": [
     {
       "kata": "bhayangkara fc vs persik",
-      "volume": "5000+",
+      "volume": "10000+",
       "tanggal": "2026-12-27T08:00:00.000Z",
       "berita": [
         {
@@ -14,8 +14,8 @@ window.BERITA_JATIM = {
           "sumber": "detikcom"
         },
         {
-          "judul": "Hadapi Persik Tanpa Kevin Sibille, Bhayangkara FC Yakin Tampil Solid",
-          "url": "https://www.beritasatu.com/sport/3051745/hadapi-persik-tanpa-kevin-sibille-bhayangkara-fc-yakin-tampil-solid",
+          "judul": "Bhayangkara FC Bidik Kemenangan Akhir Tahun Saat Lawan Persik",
+          "url": "https://www.beritasatu.com/sport/3051646/bhayangkara-fc-bidik-kemenangan-akhir-tahun-saat-lawan-persik",
           "sumber": "BeritaSatu.com"
         },
         {
@@ -26,46 +26,24 @@ window.BERITA_JATIM = {
       ]
     },
     {
-      "kata": "cek bansos kemensos go id 2026",
-      "volume": "1000+",
-      "tanggal": "2026-12-27T07:30:00.000Z",
-      "berita": [
-        {
-          "judul": "Cek Bansos Hari Ini, Penerima Susulan PKH dan BPNT Berbatas Transaksi 27 Desember 2026",
-          "url": "https://nwonline.or.id/cek-bansos-hari-ini-penerima-susulan-pkh-dan-bpnt-berbatas-transaksi-27-desember-2026/",
-          "sumber": "Nahdlatul Wathan Online"
-        },
-        {
-          "judul": "Cara Cek Bansos Cair Desember 2026 Secara Online Lewat HP Pakai NIK KTP",
-          "url": "https://sumsel.tribunnews.com/nasional/1039771/cara-cek-bansos-cair-desember-2026-secara-online-lewat-hp-pakai-nik-ktp?page=2",
-          "sumber": "Tribunsumsel.com"
-        },
-        {
-          "judul": "Mengenal Arti SPM, SI, Sukses Top-Up, dan Salur dalam Pencairan PKH",
-          "url": "https://www.beritasatu.com/ekonomi/3050397/mengenal-arti-spm-si-sukses-top-up-dan-salur-dalam-pencairan-pkh",
-          "sumber": "BeritaSatu.com"
-        }
-      ]
-    },
-    {
       "kata": "subsidi",
       "volume": "500+",
       "tanggal": "2026-12-27T06:40:00.000Z",
       "berita": [
         {
-          "judul": "Lawan Rentenir! Gebrakan Prabowo Bangun Rumah Subsidi dan Rusun untuk Rakyat",
-          "url": "https://video.kompas.com/watch/1976218/lawan-rentenir-gebrakan-prabowo-bangun-rumah-subsidi-dan-rusun-untuk-rakyat",
-          "sumber": "Kompas.com"
+          "judul": "Anggaran Subsidi 2027 Dibayangi Kekhawatiran Lonjakan Harga Pertalite-Solar",
+          "url": "https://premium.bisnis.com/read/20261225/658/2032054/anggaran-subsidi-2027-dibayangi-kekhawatiran-lonjakan-harga-pertalite-solar",
+          "sumber": "Bisnis Indonesia Premium"
         },
         {
-          "judul": "Presiden Prabowo Bangga Jadi Presiden: Banyak yang Iri dan Ingin Rampok Kekayaan Indonesia",
-          "url": "https://www.kompas.tv/nasional/709924/presiden-prabowo-bangga-jadi-presiden-banyak-yang-iri-dan-ingin-rampok-kekayaan-indonesia",
-          "sumber": "Kompas.tv"
+          "judul": "Bisakah Motor Listrik Menjadi Alternatif Jika Harga BBM Naik",
+          "url": "https://www.tempo.co/ekonomi/motor-listrik-menjadi-alternatif-jika-harga-bbm-naik-2311767",
+          "sumber": "Tempo.co"
         },
         {
-          "judul": "Tukang sampah hingga pedagang telur gulung miliki rumah berkat subsidi",
-          "url": "https://www.antaranews.com/berita/5935763/tukang-sampah-hingga-pedagang-telur-gulung-miliki-rumah-berkat-subsidi",
-          "sumber": "ANTARA News"
+          "judul": "Poll: Perlukah Kenaikan BBM Subsidi Diputuskan Sekarang?",
+          "url": "https://www.idntimes.com/polls/perlukah-kenaikan-bbm-subsidi-diputuskan-sekarang-poll-00-9rgjk-qnwn91",
+          "sumber": "IDN Times"
         }
       ]
     },
@@ -75,19 +53,19 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-27T06:50:00.000Z",
       "berita": [
         {
-          "judul": "Danantara Beri Jaminan Utang Bank ADHI Rp 1 T",
-          "url": "https://finance.detik.com/bursa-dan-valas/d-8814808/danantara-beri-jaminan-utang-bank-adhi-rp-1-t",
-          "sumber": "detikFinance"
+          "judul": "Adhi Karya Kibarkan Bendera Putih, Bank Mega Siaga 1",
+          "url": "https://emitennews.com/news/adhi-karya-kibarkan-bendera-putih-bank-mega-siaga-1",
+          "sumber": "Emitennews.com"
         },
         {
-          "judul": "Danantara Beri Jaminan Rp 1 Triliun untuk Adhi Karya (ADHI), Ini Tujuannya",
-          "url": "https://money.kompas.com/read/2026/12/25/174000626/danantara-beri-jaminan-rp-1-triliun-untuk-adhi-karya-adhi-ini-tujuannya",
-          "sumber": "Kompas.com"
+          "judul": "ADHI Gagal Bayar Kupon Rp60,82 Miliar — Wali Amanat Siaga",
+          "url": "https://feedberry.com/artikel/adhi-gagal-bayar-kupon-rp6082-miliar-wali-amanat-siaga",
+          "sumber": "https://feedberry.com/"
         },
         {
-          "judul": "Adhi Karya (ADHI) Gelar RUPSLB, Agendakan Perubahan Pengurus",
-          "url": "https://market.bisnis.com/read/20261223/192/2031656/adhi-karya-adhi-gelar-rupslb-agendakan-perubahan-pengurus",
-          "sumber": "Bisnis.com - Market"
+          "judul": "Bank Mega Nyatakan Adhi Karya Lalai Bayar Bunga Obligasi Rp60,82 Miliar",
+          "url": "https://journalarta.com/news/2026/12/27/bank-mega-nyatakan-adhi-karya-lalai-bayar-bunga-obligasi-rp6082-miliar/",
+          "sumber": "JournalArta"
         }
       ]
     },
@@ -136,10 +114,48 @@ window.BERITA_JATIM = {
       ]
     },
     {
+      "kata": "investor",
+      "volume": "200+",
+      "tanggal": "2026-12-27T01:50:00.000Z",
+      "berita": [
+        {
+          "judul": "5 Proyek Tol Baru Ditawarkan ke Investor, Ini Daftarnya",
+          "url": "https://finance.detik.com/infrastruktur/d-8815507/5-proyek-tol-baru-ditawarkan-ke-investor-ini-daftarnya",
+          "sumber": "detikFinance"
+        },
+        {
+          "judul": "Proyek Tol Pejagan-Cilacap Cuma Sampai Ajibarang? Ini Kata PU",
+          "url": "https://www.cnbcindonesia.com/news/20261226133111-4-797315/proyek-tol-pejagan-cilacap-cuma-sampai-ajibarang-ini-kata-pu",
+          "sumber": "CNBC Indonesia"
+        },
+        {
+          "judul": "Kementerian PU Tawarkan 5 Proyek Tol ke Investor, Ini Daftarnya",
+          "url": "https://www.cnnindonesia.com/ekonomi/20261227164327-92-1443368/kementerian-pu-tawarkan-5-proyek-tol-ke-investor-ini-daftarnya",
+          "sumber": "CNN Indonesia"
+        }
+      ]
+    },
+    {
       "kata": "bmkg juanda",
       "volume": "100+",
       "tanggal": "2026-12-27T09:40:00.000Z",
-      "berita": []
+      "berita": [
+        {
+          "judul": "Peringatan BMKG: Kabupaten Kediri, Kabupaten Sidoarjo, Kabupaten Pasuruan, dan Sekitarnya Berpotensi Diguyur Hujan Lebat Disertai Petir Sore Ini, Mulai Pukul 16.00 WIB",
+          "url": "https://databoks.katadata.co.id/datapublish/2026/12/27/peringatan-bmkg-kabupaten-kediri-kabupaten-sidoarjo-kabupaten-pasuruan-dan-sekitarnya-berpotensi-diguyur-hujan-lebat-disertai-petir-sore-ini-mulai-pukul-16-00-wib",
+          "sumber": "Databoks"
+        },
+        {
+          "judul": "Penyebab Cuaca Ekstrem Intai Jatim Saat Malam Tahun Baru",
+          "url": "https://www.detik.com/jatim/berita/d-8815506/penyebab-cuaca-ekstrem-intai-jatim-saat-malam-tahun-baru",
+          "sumber": "detikcom"
+        },
+        {
+          "judul": "Prakiraan Cuaca Surabaya Hari Ini, Panas Terik Berlanjut Hujan Petir",
+          "url": "https://jatimnow.com/baca-90032-prakiraan-cuaca-surabaya-hari-ini-panas-terik-berlanjut-hujan-petir",
+          "sumber": "jatimnow.com"
+        }
+      ]
     },
     {
       "kata": "live sydney",
@@ -196,14 +212,14 @@ window.BERITA_JATIM = {
           "sumber": "MARCA"
         },
         {
+          "judul": "«Si no has tomado la decisión...»: Rodri revela el secreto mental de su dominio del centro del campo",
+          "url": "https://es-us.noticias.yahoo.com/deportes/has-tomado-decisi%C3%B3n-rodri-revela-082938465.html",
+          "sumber": "Yahoo"
+        },
+        {
           "judul": "El impacto de la pausa",
           "url": "https://www.latribunadecuenca.es/noticia/z301489d3-0745-48dd-a3160098c977be0f/202612/el-impacto-de-la-pausa",
           "sumber": "La Tribuna de Cuenca"
-        },
-        {
-          "judul": "Rodri Hernández transforma al Barcelona de Hansi Flick en candidato europeo",
-          "url": "https://www.mundiario.com/deportes/rodrigo-ha-convertido-fc-barcelona-flick-maquina-futbol-total/20261225104106460580.html",
-          "sumber": "MUNDIARIO"
         }
       ]
     }
@@ -2555,6 +2571,32 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
+      "topik": "Transportasi & infrastruktur",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "detikcom",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQcVV0c01lLU1QVFhoMF9kaWpQR3lBQm1leGxtQkJWbGxhVVB0NU51R3J1Z29YbndwTXQ4RElaa08xRXEwZm9PNFBfeUU3TldTY1JGSjFXSFlwZlV3QjRKMnRtUXhjLVZRaFZhQkNCWWlIN2FFT21kREZjMUxHUjM3RTFOSkw2dEg2d1pTTm1DcE1DNkRYWHRPSXRISFVFRmdzZkJBcmFFMTQwMWdkdmN5dlZxS2p3TlnSAbwBQVVfeXFMTVNsZnpreFAycTlXT2ZWTm1hNkFXUG5zbXJ1dGhMYTdSc29wZTZWdnFpbHV1Vlc0dU5yOUpvQTZ5a2FVbFNfMklDYzhnek50SVZBbk9LSTI3LVR1WVhqRGo2RU1NNjdiSlhxZHZrcTFCU1ZmT1JIXzJuQW5yMnJ3UTRRcU5XMmtRZ1ZQLTVOZTVBbE83SnBWYXhQRFdKUlQ3UmIxWGt5VTNWSG81My1wT3MyMVdkam9XQXc0T2g?oc=5"
+        },
+        {
+          "sumber": "KilasJatim.com",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNd2lZT3JnLW05WWNVZU5lVjFjeHNvOTJYVFNxb0ZGS2d2QUwweTJIaHUwdDZ3S3VFRWVCTlBIR0hxd2owMTBMMWhDdFFQa1U2MU9keDVmbzBCTkNWcE9lTk1rLWpzbUdkbFlIUVhtMEZWZE9qVzVlRmVfUjhVUlJmZERLbkYtSFo3OHBkRWRBdHVDUkRLS3pNRS1TOHFQTGFuQWNOOENmS1VNOWgyd2VTX3psVmpzbUljNkMxRmc5RFVOWDF2NG9waVJaYTJMdw?oc=5"
+        },
+        {
+          "sumber": "bidiknasional.com",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQVkJPTWlUU0QxNFIzOWE5UVJiUWRURTFySE9fQ1FYQkJqWk5mQjFmcFFHcWxlSGpUNGlGR1dKdmdpaVFDMVlEUEp6b1JMR1Bhb3VYemgzN0NmV0c2TzRGN3QtSjVNaGowT2JwQWQ0NTM4eGRJSk55U1liY3EwaTJSc0g3U0xmN1VhMm4wT3dPT0wzRm1Pb3hSZEVxMDhfemxVOUZjQkltbFdnUDJWbmdJNHF4OHA3VXRELUhLT2dMWEs2aFk3RU1WNjRzeWdqZw?oc=5"
+        }
+      ],
+      "dpc": [
+        "bwi"
+      ],
+      "judul": "Banyuwangi Kerahkan 597 Personel Amankan Nataru, Penyeberangan Ketapang-Gilimanuk Jadi Prioritas",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQVmVXVHM5MUxQd0tQZmYyX1lUYnNxYWxaZEM2TGxCdXNBT2JpNWtRaHFQOE82LVp1OGhlNVZPVDFCM3RKX2laY2NrcWR3MGt1MVVtNWtudzQybHZ6cXZlQUZMZHJxSjZYVFVCMzJsN2lJNEU3S014S3M2M3otU0JsV2JvbHlwcVhVVEdEekFZcDR5MUFQWlRwSmstdnJ3enFiQjlBSGZfRWx4Rm8tSFVYNmI1aHExUUVYb1pLUGZKdlBpakFSa0pZQ3B3?oc=5",
+      "tanggal": "2026-12-22T07:05:57.000Z",
+      "sumber": "Portal Banyuwangi",
+      "hot": false
+    },
+    {
       "topik": "Pemerintahan",
       "ringkasan": "",
       "lain": [
@@ -2730,6 +2772,26 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUjVFc3ZpQUxlR2dzZjAybTRGcjFQaDRSbk1ZeXh2VjM2NUduTFVzV2dZWVI0RGh4VVFwaEF4VFhMMDA1c2MyZXItS2FsazdFbkJXZ1Q0aXFyVkFqNHIwTU5ROWFoNXNHLUlPQzlXSkpFVTBwVzlabXFJRTktT1dZOVVZTlpseVdLc19iRm5YOTk5eDh4Wk5QaWUzQS1SRjUwSHZ1QkhvbWluZk5ZeURZ?oc=5",
       "tanggal": "2026-12-20T13:20:51.000Z",
       "sumber": "1minute.id",
+      "hot": false
+    },
+    {
+      "topik": "Bencana & cuaca",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "HARIAN DISWAY",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPSm5ZVFVsOExLa29ENzBGMG5Uc1dUM0ExSzZnZ2gwOEhYUzJaR0xoSHV3aVRCTG9TMVhtU1NCWm9idHNDM3JxYXJPQ1I4QWh2ZVZvdFVMRFg1Wkp4cjhIQlM2czhzT2hFWUFvb2w4dXhSNEw0WWt1czN2S0NJQUhNX2VEb2FhLTBlNzcxT1dxZUlsSjTSAZIBQVVfeXFMTjlaQVF2bUJuQ2VPZDdaQkFXcHB5QmpyV0tEVlZtdkVUNVhYN19HZUJXcG9uMnVPajFuRmdRWHNvcWRMM1FabWpxOFFaT2Rfd1ZYU0hpZGR4YkxmSDQ3NjItWjV6UGk4ZUtOUEZNd0d1eGZrRXVTcWVnRHpjT2tLX3hpdTNuMUpvdHlfbXRlS3BMcnc?oc=5"
+        },
+        {
+          "sumber": "infonews.id",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQeDRUQlgyU2pMREZsVVpZc08zSGltYVktUkZxQjdqbHFoanNlS2hFVklVeE9Jbm13N2x1T0p3VFJUSjdlSFJycE83LWR5ZlgtVEcyOXVJTXFTcTlDVUhNcy1OT1pEVTIxSXBXR0ZkUkY3QlhsaklvcDZFaVpESFpjQ055Z3A5SUpoUWtxVnNYTmlCcENRbENoanhNbnBSdV9ZUzNXUjBRdm1MZnp5WFlBTFQzUTZrYzFoLUk0N0E2NTBqZkhaNHU2NDlUelpLZThZ0gHWAUFVX3lxTE1HWnl1bVI3NGlRWUxPTWR4Mkw0NVFBOEZweEdzNVFwblU5LTJ4a21EbWd0RlF5cnZnT0JoSUo2MFgyV21MZU5TU2o1eDM2b3IwTlRtM0VvcE16Q0VjTFRQR0hPNDNva1JTaHo1MVBGZHVvVi1jMkxnU1BQWVo4S2pwS0lTUVVNX0JqQ1pBNW45Q2lKd2Y2U3psSjhCeTNzVHRTMFRybjRwRnZFOS02SHJldERlZWRXQ3U5WWRJbUNjbkk2aDA1LUpnWExyMC12UjdYdmdkRkE?oc=5"
+        }
+      ],
+      "dpc": [],
+      "judul": "Tinjau Dapur Umum Banjir Trosobo, Gubernur Khofifah Pastikan Makanan Warga Layak dan Bergizi",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQOGt3MTZSTC1QQWpsVU5RRGVkQmNOUWNXSXlDck9FZ1ptQXVXczVvUXBUYkU0SGUybktDZG9mZDdDMjZpOW15Zl9yakJVOVhfZTN2clJyUVY1OW5wcVdxdkJpZS1FS3BROVNfTnFFc0prLTEwRFAwRVROUml3d2hLUXE5aF9neHU3Q3BHelFDSm5tdDRYYThaTzR2U0J2cTFpbUZtX25zVjRDOUs3THRQcm5fcF96NktGYWFDNDNfdGExQdIBxwFBVV95cUxNUU9rQmo3Y3NTYWh4YXB1TG0tS002Z0MtT29FY01nXzZQZ0xNaTc0bndOTExsYTk1ZENKako0bS1zX3VkUTZnNjdTeXpYSE01UXkzVUEwZjhmZHp6elVadGtSdlo3Wk5jTThyRndmblpjWDJrNVYwNjcwY0ZzeFI2TEZGVm9pWkExUlEyZllBN0dUV3I0Nk5qLWZRNjNDQnUyMWNMSmd5YjB3UmxrVGhuYWRHUXVVeDVKVkFUQjhaT0Y5aDVzT29V?oc=5",
+      "tanggal": "2026-12-26T22:07:00.000Z",
+      "sumber": "KlikJatim",
       "hot": false
     },
     {
@@ -3665,28 +3727,6 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
-      "topik": "Transportasi & infrastruktur",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "detikcom",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQcVV0c01lLU1QVFhoMF9kaWpQR3lBQm1leGxtQkJWbGxhVVB0NU51R3J1Z29YbndwTXQ4RElaa08xRXEwZm9PNFBfeUU3TldTY1JGSjFXSFlwZlV3QjRKMnRtUXhjLVZRaFZhQkNCWWlIN2FFT21kREZjMUxHUjM3RTFOSkw2dEg2d1pTTm1DcE1DNkRYWHRPSXRISFVFRmdzZkJBcmFFMTQwMWdkdmN5dlZxS2p3TlnSAbwBQVVfeXFMTVNsZnpreFAycTlXT2ZWTm1hNkFXUG5zbXJ1dGhMYTdSc29wZTZWdnFpbHV1Vlc0dU5yOUpvQTZ5a2FVbFNfMklDYzhnek50SVZBbk9LSTI3LVR1WVhqRGo2RU1NNjdiSlhxZHZrcTFCU1ZmT1JIXzJuQW5yMnJ3UTRRcU5XMmtRZ1ZQLTVOZTVBbE83SnBWYXhQRFdKUlQ3UmIxWGt5VTNWSG81My1wT3MyMVdkam9XQXc0T2g?oc=5"
-        },
-        {
-          "sumber": "KilasJatim.com",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNd2lZT3JnLW05WWNVZU5lVjFjeHNvOTJYVFNxb0ZGS2d2QUwweTJIaHUwdDZ3S3VFRWVCTlBIR0hxd2owMTBMMWhDdFFQa1U2MU9keDVmbzBCTkNWcE9lTk1rLWpzbUdkbFlIUVhtMEZWZE9qVzVlRmVfUjhVUlJmZERLbkYtSFo3OHBkRWRBdHVDUkRLS3pNRS1TOHFQTGFuQWNOOENmS1VNOWgyd2VTX3psVmpzbUljNkMxRmc5RFVOWDF2NG9waVJaYTJMdw?oc=5"
-        }
-      ],
-      "dpc": [
-        "bwi"
-      ],
-      "judul": "Banyuwangi Kerahkan 597 Personel Amankan Nataru, Penyeberangan Ketapang-Gilimanuk Jadi Prioritas",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQVmVXVHM5MUxQd0tQZmYyX1lUYnNxYWxaZEM2TGxCdXNBT2JpNWtRaHFQOE82LVp1OGhlNVZPVDFCM3RKX2laY2NrcWR3MGt1MVVtNWtudzQybHZ6cXZlQUZMZHJxSjZYVFVCMzJsN2lJNEU3S014S3M2M3otU0JsV2JvbHlwcVhVVEdEekFZcDR5MUFQWlRwSmstdnJ3enFiQjlBSGZfRWx4Rm8tSFVYNmI1aHExUUVYb1pLUGZKdlBpakFSa0pZQ3B3?oc=5",
-      "tanggal": "2026-12-22T07:05:57.000Z",
-      "sumber": "Portal Banyuwangi",
-      "hot": false
-    },
-    {
       "topik": "Pemerintahan",
       "ringkasan": "",
       "lain": [
@@ -4016,22 +4056,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQMHNqN0dQSHlWa3BjRDBORERUei1FUVBjV3Y0S09FdGxka0xaSV9ZMXNRSEhra19GaWw4ZVVVV0ZKVGN2cS00anBXSGR1eE03ZVd3ME5lVm5TejB1YUFZZVNnOHFqTTdmd0hfaU0wSUVWeTlveEs2SDNQUTNkZWM4ajg3RjQ1bThPS2RwUkI0d2tsM2V5bFHSAZsBQVVfeXFMTzVMS05iYXJVQi1xMF9pSmc2Ti16NFVFY0dMaEhyQURyRDBKdFYyOTdIV0FOTmMwRGh1WlhsOHM2Ym16NFBFZjM5Sk5KTXJiYl9fUHZIVXpuWEJNamJzNFk2V0Q1MEhNcmFla3BfblpjTlZLX0JhX19WUUcxdlk3SHpCMXVqQ05vT2loTVloRmxQZG1UeHZ0QlUwZUk?oc=5",
       "tanggal": "2026-12-26T22:30:24.000Z",
       "sumber": "detikcom",
-      "hot": false
-    },
-    {
-      "topik": "Bencana & cuaca",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "HARIAN DISWAY",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPSm5ZVFVsOExLa29ENzBGMG5Uc1dUM0ExSzZnZ2gwOEhYUzJaR0xoSHV3aVRCTG9TMVhtU1NCWm9idHNDM3JxYXJPQ1I4QWh2ZVZvdFVMRFg1Wkp4cjhIQlM2czhzT2hFWUFvb2w4dXhSNEw0WWt1czN2S0NJQUhNX2VEb2FhLTBlNzcxT1dxZUlsSjTSAZIBQVVfeXFMTjlaQVF2bUJuQ2VPZDdaQkFXcHB5QmpyV0tEVlZtdkVUNVhYN19HZUJXcG9uMnVPajFuRmdRWHNvcWRMM1FabWpxOFFaT2Rfd1ZYU0hpZGR4YkxmSDQ3NjItWjV6UGk4ZUtOUEZNd0d1eGZrRXVTcWVnRHpjT2tLX3hpdTNuMUpvdHlfbXRlS3BMcnc?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "Tinjau Dapur Umum Banjir Trosobo, Gubernur Khofifah Pastikan Makanan Warga Layak dan Bergizi",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQOGt3MTZSTC1QQWpsVU5RRGVkQmNOUWNXSXlDck9FZ1ptQXVXczVvUXBUYkU0SGUybktDZG9mZDdDMjZpOW15Zl9yakJVOVhfZTN2clJyUVY1OW5wcVdxdkJpZS1FS3BROVNfTnFFc0prLTEwRFAwRVROUml3d2hLUXE5aF9neHU3Q3BHelFDSm5tdDRYYThaTzR2U0J2cTFpbUZtX25zVjRDOUs3THRQcm5fcF96NktGYWFDNDNfdGExQdIBxwFBVV95cUxNUU9rQmo3Y3NTYWh4YXB1TG0tS002Z0MtT29FY01nXzZQZ0xNaTc0bndOTExsYTk1ZENKako0bS1zX3VkUTZnNjdTeXpYSE01UXkzVUEwZjhmZHp6elVadGtSdlo3Wk5jTThyRndmblpjWDJrNVYwNjcwY0ZzeFI2TEZGVm9pWkExUlEyZllBN0dUV3I0Nk5qLWZRNjNDQnUyMWNMSmd5YjB3UmxrVGhuYWRHUXVVeDVKVkFUQjhaT0Y5aDVzT29V?oc=5",
-      "tanggal": "2026-12-26T22:07:00.000Z",
-      "sumber": "KlikJatim",
       "hot": false
     },
     {

@@ -1,8 +1,19 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-27T10:10:41.336Z",
+  "diperbarui": "2026-12-27T10:59:52.462Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Organisasi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Dorong Asas Kebermanfaatan, Pengurus DPC PKB Makassar Dibawah Nakhoda Fauzi Andi Wawo Resmi Dikukuhkan",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNM0dfV0NuV2pFN1JKZWowZWFIUEVlYnZGTm53NXI5alI2aUMteVZsLWJ4bjE3d19mY2VmU1pMdEJES3lMcC1uLTlNNHVLQXBfWWpORWp2ZE4wRFlISngtMW9kazZxSU1PQXpkdWZFOXpvc2ZpREVaWVhfX2UxdGlOMDNkaE5OMU5fZXhXemRGT0drWDUzelktYnYtNzc5WnlxdFBQclJQNXBmUldqUVVIRFlzUzFab3lHWmxMZE5MWEYyc0t4OWx1Nw?oc=5",
+      "tanggal": "2026-12-27T10:32:47.000Z",
+      "sumber": "Republiknews.co.id"
+    },
     {
       "cakupan": "Jatim",
       "topik": "Politik",
@@ -386,6 +397,17 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSXR0Zzc0MURQTERiM1lxU2pQOFpMNDBudnRZUEk4RXRCZlF3ZUd1d2NrcnQxTzRDeVYzckgyNnFaR1JMcElCdFZ3RjZSYzVzdl9KaHNXTFgzNjV1SXM4bnBLQ2F1cHlqMEl2cDhXMWdxX0NRX0kzMUpqMmZ4QlptUTNVRVZmbUpVdUFVMUliRnJHa0pIamJFUVFFR21SUDQ5cU5GMnJ3a2pwcjBZQjJDYVBOMC0?oc=5",
       "tanggal": "2026-12-24T23:32:38.000Z",
       "sumber": "Berita Nasional - Media Pencerah Bangsa"
+    },
+    {
+      "cakupan": "Nasional",
+      "topik": "Legislasi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Fraksi PKB DPRD Kabupaten Pekalongan Gelar Gerakan Nadi Kota, Bersihkan Saluran Drainase di Wilayah Kedungwun - radarpekalongan.disway.id",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOcHRUaXFTUHNRSzVwU2VJWlppakIyQjR3TVItTEJqcXZGOE1nM2hhdXhhUjJLV3RaaUNvZHRLcC1iNUhwREoxay1YeWVmOVRHYnhQenVYSUxTUVUzTTJlNTY2bjFPV3JlQk1lSVZqZXlnT0xLS2xwZEpiaW9uRF9NeWpIam15Uk91ODBaa2djdmQxSWt3SkVhWWZvenBVM0QzT0Y0YVJqcTJJakdUSTN5UnNmTG9JYzAzRWJCNEdfVXJVQ2dhcXZtcGg5bjRFT2ZmTGZTcVJ0eWgwYnlLWWs0anRVUTZDUmQ10gHoAUFVX3lxTE5wdFRpcVNQc1FLNXBTZUlaWmlqQjJCNHdNUi1MQmpxdkY4TWczaGF1eGFSMktXdFppQ29kdEtwLWI1SHBESjFrLVh5ZWY5VEdieFB6dVhJTFNRVTNNMmU1NjZuMU9XcmVCTWVJVmpleWdPTEtLbHBkSmJpb25EX015akhqbXlST3U4MFprZ2N2ZDFJa3dKRWFZZm96cFUzRDNPRjRhUmpxMklqR1RJM3lSc2ZMb0ljMDNFYkI0R19VclVDZ2Fxdm1waDluNEVPZmZMZlNxUnR5aDBieUtZazRqdFVRNkNSZDU?oc=5",
+      "tanggal": "2026-12-24T13:53:00.000Z",
+      "sumber": "Radar Pekalongan"
     },
     {
       "cakupan": "Luar Jatim",
@@ -2424,33 +2446,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOYld0d2hTTXNBaW9USFZudnI1dUdwd2hzdGNZZXZORVppaVdCSXVxYk50T1FhUnI0ekRXM0QyVUp1Uy1jT2s5WTZLTW1jTldYVlptbTd4M0FKYXVGNGdaVVhyLXZCcEdQQUlKOWhfT3Y5a2JHblFJTENNbTdhZ2RfSHZ4dDhFTGMtODNCdTRtUW4zR2l1eWxHcGk3MEZOdkZUWFg1aWl4Z21oY1U?oc=5",
       "tanggal": "2026-12-20T11:09:11.000Z",
       "sumber": "ANTARA News Kalteng"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "PKB Tabalong Turun Tangan, Drainase Kota Dibersihkan!",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTy05aGF0QU1GVV8yNHVaNE9GbEN2WVhjR3A0bTRzazJlWks0d1haVHJCcmtOQVhSQlpHeFVGcm1kVjZQLUhjSlF4NE5SSlNaeHJTODdQMm1PblBFVVBfemdaMmRwNmxhWDlSMG80Q0pyLTl1X05qMlFEQmJycFhiOW5wUV92QWNwdDFFZUNyZkZ0Qkljb3YwTmFkQXFEbjVwamZnQUtWd9IBrAFBVV95cUxPMEQxb3dia0lWd1ZTZ1l1NTMzaEtUb24zVUVfWmVvY3FKVEJiLUJKN3RHNXdCakpxTFNJR25DMi11MlJhQmRZY0lFbXVZTDdOTVRIYnJFV0tuWTUwdldna1M2Nnh3TER5X0pFd3hnUDRkTXFkOUNwcEt0OF9lSmRVdUZHNGtjRXk3eUVjTzFrcFVsM042bFdiLUJnTG9MaldtbGpHcnRiRHF5ZlJN?oc=5",
-      "tanggal": "2026-12-20T10:39:54.000Z",
-      "sumber": "Metro7.co.id"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Legislasi",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Radar Pekalongan",
-          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOcHRUaXFTUHNRSzVwU2VJWlppakIyQjR3TVItTEJqcXZGOE1nM2hhdXhhUjJLV3RaaUNvZHRLcC1iNUhwREoxay1YeWVmOVRHYnhQenVYSUxTUVUzTTJlNTY2bjFPV3JlQk1lSVZqZXlnT0xLS2xwZEpiaW9uRF9NeWpIam15Uk91ODBaa2djdmQxSWt3SkVhWWZvenBVM0QzT0Y0YVJqcTJJakdUSTN5UnNmTG9JYzAzRWJCNEdfVXJVQ2dhcXZtcGg5bjRFT2ZmTGZTcVJ0eWgwYnlLWWs0anRVUTZDUmQ10gHoAUFVX3lxTE5wdFRpcVNQc1FLNXBTZUlaWmlqQjJCNHdNUi1MQmpxdkY4TWczaGF1eGFSMktXdFppQ29kdEtwLWI1SHBESjFrLVh5ZWY5VEdieFB6dVhJTFNRVTNNMmU1NjZuMU9XcmVCTWVJVmpleWdPTEtLbHBkSmJpb25EX015akhqbXlST3U4MFprZ2N2ZDFJa3dKRWFZZm96cFUzRDNPRjRhUmpxMklqR1RJM3lSc2ZMb0ljMDNFYkI0R19VclVDZ2Fxdm1waDluNEVPZmZMZlNxUnR5aDBieUtZazRqdFVRNkNSZDU?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "Fraksi PKB Tabalong Bersihkan Drainase Laksanakan Project Nadi Kota",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPQmw1V0NzaV9UeE1nZDBzMjJ6WGJSUHFLTnlCOXdrS0JoTXZzTlNrRXFNR09QeVo4UnJFd0NZTndzYjRtTi1HbHVUN3UyYzU0dUpLZnRuOG5DMDVzTTFWN0ZuaUgzSHFLRDQtYU5ZZ1d1VTlZLU5OS2tHdGtJd2R5dzBvb25RZmxWVzdOaDloUkRkckhyaC1raE1sN21Xb19URDBj0gGiAUFVX3lxTE93SVVXaDVKMlpMTlpjS1lPalhrQW0xcWtyZXFlY0FIVE1QeDFWYUFSSTZLTUg1N0ROYk5faUF6UWk2R2M1bjR5NGRDUWtzZndPZzB3bDgtY3M3MC1XQjI1RnA2cTRhYzFTWTBNcExMR0lCeDNmMVdxOEQwSUx1OHhJLVhEM3lMMDZHY1FiTlgtMy1SUVQwZloySFJ4UkNEZzNQUQ?oc=5",
-      "tanggal": "2026-12-20T10:35:00.000Z",
-      "sumber": "Bakabar.com"
     }
   ]
 };
