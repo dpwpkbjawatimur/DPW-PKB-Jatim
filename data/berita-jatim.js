@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita-jatim.mjs.
 window.BERITA_JATIM = {
-  "diperbarui": "2026-12-27T17:58:06.819Z",
+  "diperbarui": "2026-12-27T18:35:38.802Z",
   "metode": "Google News RSS + Google Trends (Jawa Timur) otomatis",
   "tren": [
     {
@@ -26,37 +26,10 @@ window.BERITA_JATIM = {
       ]
     },
     {
-      "kata": "persib bandung vs psim",
-      "volume": "20000+",
-      "tanggal": "2026-12-27T11:10:00.000Z",
-      "berita": [
-        {
-          "judul": "Klasemen Super League usai PSIM Tahan Persib: Maung Naik 1 Tangga",
-          "url": "https://www.cnnindonesia.com/olahraga/20261227211816-142-1443440/klasemen-super-league-usai-psim-tahan-persib-maung-naik-1-tangga",
-          "sumber": "CNN Indonesia"
-        },
-        {
-          "judul": "Persib Kembali Gagal Menang di GBLA",
-          "url": "https://www.detik.com/jabar/sepakbola/d-8815997/persib-kembali-gagal-menang-di-gbla",
-          "sumber": "detikcom"
-        },
-        {
-          "judul": "Starting Line Up Persib Vs PSIM, Thom Haye Kembali Jadi Starter",
-          "url": "https://bola.kompas.com/read/2026/12/27/18122368/starting-line-up-persib-vs-psim-thom-haye-kembali-jadi-starter",
-          "sumber": "Kompas.com"
-        }
-      ]
-    },
-    {
       "kata": "coventry city vs chelsea",
       "volume": "10000+",
       "tanggal": "2026-12-27T13:10:00.000Z",
       "berita": [
-        {
-          "judul": "Malam Penuh Rekor Berubah Jadi Mimpi Buruk: Apa yang Terjadi pada Joao Pedro?",
-          "url": "https://www.goal.com/id/berita/malam-penuh-rekor-berubah-jadi-mimpi-buruk-apa-yang-terjadi-pada-joao-pedro/bltae9d390de3698320",
-          "sumber": "Goal.com"
-        },
         {
           "judul": "Chelsea Ungguli Coventry 1-0 di Babak Pertama",
           "url": "https://sport.detik.com/sepakbola/liga-inggris/d-8816029/chelsea-ungguli-coventry-1-0-di-babak-pertama",
@@ -66,6 +39,33 @@ window.BERITA_JATIM = {
           "judul": "Boxing Day Jadi Momen Spesial Lampard, Coventry Tantang Chelsea",
           "url": "https://batampos.jawapos.com/olahraga/2612270007/boxing-day-jadi-momen-spesial-lampard-coventry-tantang-chelsea",
           "sumber": "Jawa Pos"
+        },
+        {
+          "judul": "Siaran Langsung Coventry City vs Chelsea Apakah Tayang di SCTV? Cek Jadwal Liga Inggris Malam Ini dan Link Live Streaming - Suara Merdeka",
+          "url": "https://www.suaramerdeka.com/bola/0418093044/siaran-langsung-coventry-city-vs-chelsea-apakah-tayang-di-sctv-cek-jadwal-liga-inggris-malam-ini-dan-link-live-streaming?page=2",
+          "sumber": "Suara Merdeka"
+        }
+      ]
+    },
+    {
+      "kata": "mu",
+      "volume": "5000+",
+      "tanggal": "2026-12-27T17:10:00.000Z",
+      "berita": [
+        {
+          "judul": "Pancing Kekuatan Terbaik MU, Pochettino Beri Libur Natal",
+          "url": "https://www.cnnindonesia.com/olahraga/20261227080620-142-1443254/pancing-kekuatan-terbaik-mu-pochettino-beri-libur-natal",
+          "sumber": "CNN Indonesia"
+        },
+        {
+          "judul": "Man Utd Vs Nottingham Forest 0-0 di Babak Pertama",
+          "url": "https://sport.detik.com/sepakbola/liga-inggris/d-8816096/man-utd-vs-nottingham-forest-0-0-di-babak-pertama",
+          "sumber": "detikSport"
+        },
+        {
+          "judul": "Khawatirkan protes di Old Trafford, Manchester United ubah jadwal secara DRASTIS jelang laga melawan Nottingham Forest",
+          "url": "https://www.goal.com/id/berita/khawatirkan-protes-di-old-trafford-manchester-united-ubah-jadwal-secara-drastis-jelang-laga-melawan-nottingham-forest/bltca1fca385124c209",
+          "sumber": "Goal.com"
         }
       ]
     },
@@ -80,58 +80,80 @@ window.BERITA_JATIM = {
           "sumber": "CNN Indonesia"
         },
         {
-          "judul": "Prediksi Skor Al-Nassr vs Al-Wasl di AFC Champions League Elite: Susunan Pemain dan Head to Head",
-          "url": "https://www.pikiran-rakyat.com/bola/pr-0110634603/prediksi-skor-al-nassr-vs-al-wasl-di-afc-champions-league-elite-susunan-pemain-dan-head-to-head",
-          "sumber": "Pikiran-Rakyat.com"
-        },
-        {
-          "judul": "Saksikan Al Nassr FC vs Al-Wasl hari ini: Tayang di TV mana dan disiarkan langsung lewat apa?",
-          "url": "https://www.goal.com/id/berita/saksikan-al-nassr-fc-vs-al-wasl-hari-ini-tayang-di-tv-mana-dan-disiarkan-langsung-lewat-apa/blt0292df815fe7594a",
-          "sumber": "Goal.com"
-        }
-      ]
-    },
-    {
-      "kata": "mu",
-      "volume": "2000+",
-      "tanggal": "2026-12-27T17:10:00.000Z",
-      "berita": [
-        {
-          "judul": "Peluang Besar Man United Lepas dari Zona Merah Malam Ini",
-          "url": "https://sport.detik.com/sepakbola/liga-inggris/d-8815792/peluang-besar-man-united-lepas-dari-zona-merah-malam-ini",
+          "judul": "Ronaldo Absen, Al Nassr Kalah 1-2 Lawan Al Wasl",
+          "url": "https://sport.detik.com/sepakbola/bola-dunia/d-8816100/ronaldo-absen-al-nassr-kalah-1-2-lawan-al-wasl",
           "sumber": "detikSport"
         },
         {
-          "judul": "Polisi perketat keamanan Old Trafford saat suporter Manchester United rencanakan protes baru jelang laga kontra Nottingham Forest usai penghadangan bus di Carrington",
-          "url": "https://www.goal.com/id/berita/polisi-perketat-keamanan-old-trafford-saat-suporter-manchester-united-rencanakan-protes-baru-jelang-laga-kontra-nottingham-forest-usai-penghadangan-bus-di-carrington/blt4f6b1795b5e9b69e",
-          "sumber": "Goal.com"
-        },
-        {
-          "judul": "Malam Ini MU vs Nottingham Forest, Pochettino Tegaskan Laga Wajib Menang",
-          "url": "https://www.kompas.tv/olahraga/710005/malam-ini-mu-vs-nottingham-forest-pochettino-tegaskan-laga-wajib-menang",
-          "sumber": "Kompas.tv"
+          "judul": "Prediksi Skor Al-Nassr vs Al-Wasl di AFC Champions League Elite: Susunan Pemain dan Head to Head",
+          "url": "https://www.pikiran-rakyat.com/bola/pr-0110634603/prediksi-skor-al-nassr-vs-al-wasl-di-afc-champions-league-elite-susunan-pemain-dan-head-to-head",
+          "sumber": "Pikiran-Rakyat.com"
         }
       ]
     },
     {
-      "kata": "pesawat terbang",
-      "volume": "500+",
-      "tanggal": "2026-12-27T11:10:00.000Z",
+      "kata": "crystal palace vs arsenal",
+      "volume": "1000+",
+      "tanggal": "2026-12-27T18:10:00.000Z",
       "berita": [
         {
-          "judul": "Salah Belok Berujung Kecelakaan Maut Pesawat Jatuh",
-          "url": "https://news.detik.com/berita/d-8815450/salah-belok-berujung-kecelakaan-maut-pesawat-jatuh",
-          "sumber": "detikNews"
+          "judul": "Prediksi Skor Crystal Palace vs Arsenal di Liga Inggris: Mateta Cedera, The Gunners Diunggulkan",
+          "url": "https://pontianakpost.jawapos.com/sepak-bola/2612270023/prediksi-skor-crystal-palace-vs-arsenal-di-liga-inggris-mateta-cedera-the-gunners-diunggulkan",
+          "sumber": "Pontianak Post"
         },
         {
-          "judul": "Kesalahan Pilot Picu Kecelakaan Fatal Aero Flight 311 di Finlandia",
-          "url": "https://lensahukum.co.id/kecelakaan-aero-flight-311-finlandia",
-          "sumber": "Lensa Hukum"
+          "judul": "Jadwal Siaran Langsung Liga Inggris Malam Ini di SCTV, Ada Crystal Palace vs Arsenal, Cek Jam Tayang dan Live Streaming - Suara Merdeka",
+          "url": "https://www.suaramerdeka.com/bola/0418093713/jadwal-siaran-langsung-liga-inggris-malam-ini-di-sctv-ada-crystal-palace-vs-arsenal-cek-jam-tayang-dan-live-streaming?page=2",
+          "sumber": "Suara Merdeka"
         },
         {
-          "judul": "Kesalahan Manuver Pilot Jatuhkan Pesawat DC-3 di Finlandia",
-          "url": "https://cwibc.co.id/kecelakaan-pesawat-dc3-finlandia",
-          "sumber": "cwibc.co.id"
+          "judul": "Arteta Waspadai Kebangkitan Crystal Palace, Arsenal Dilarang Lengah",
+          "url": "https://www.medcom.id/olahraga/liga-inggris/wkBd5g4N-arteta-waspadai-kebangkitan-crystal-palace-arsenal-dilarang-lengah",
+          "sumber": "Medcom.id"
+        }
+      ]
+    },
+    {
+      "kata": "chelsea",
+      "volume": "1000+",
+      "tanggal": "2026-12-27T15:30:00.000Z",
+      "berita": [
+        {
+          "judul": "Coventry 1-3 Chelsea: Joao Pedro marks comeback from injury with a hat-trick",
+          "url": "https://www.bbc.com/sport/football/live/cwe99j48e2jdt",
+          "sumber": "BBC"
+        },
+        {
+          "judul": "Coventry 1-3 Chelsea highlights",
+          "url": "https://www.skysports.com/football/live-blog/13626782/coventry-vs-chelsea-live-premier-league-score-updates-news-prediction-line-ups-and-how-to-watch-or-stream",
+          "sumber": "Sky Sports"
+        },
+        {
+          "judul": "Confirmed Chelsea line up vs Coventry City | News | Official Site",
+          "url": "https://www.chelseafc.com/en/news/article/confirmed-chelsea-line-up-vs-coventry-city-271226",
+          "sumber": "Chelsea Football Club"
+        }
+      ]
+    },
+    {
+      "kata": "joão pedro",
+      "volume": "500+",
+      "tanggal": "2026-12-27T15:20:00.000Z",
+      "berita": [
+        {
+          "judul": "Emiliano Martínez é titular do Chelsea contra o Coventry fora",
+          "url": "https://jadwallive.com/pt/news/22061",
+          "sumber": "jadwallive.com"
+        },
+        {
+          "judul": "Seleção Brasileira: João Pedro marca hat-trick e deixa jogo com suspeita de lesão",
+          "url": "https://noataque.com.br/futebol/selecao-brasileira/noticia/2026/12/27/selecao-brasileira-joao-pedro-marca-hat-trick-e-deixa-jogo-com-suspeita-de-lesao/",
+          "sumber": "No Ataque"
+        },
+        {
+          "judul": "Golo na ansiada titularidade prova valor do craque do Chelsea 🔥",
+          "url": "https://onefootball.com/pt-br/noticias/golo-na-ansiada-titularidade-prova-valor-do-craque-do-chelsea-44031070",
+          "sumber": "OneFootball"
         }
       ]
     },
@@ -154,28 +176,6 @@ window.BERITA_JATIM = {
           "judul": "Jadwal Siaran Langsung Boxing Day Liga Inggris 2026, Catat Waktunya!",
           "url": "https://www.beritasatu.com/sport/3051085/jadwal-siaran-langsung-boxing-day-liga-inggris-2026-catat-waktunya",
           "sumber": "BeritaSatu.com"
-        }
-      ]
-    },
-    {
-      "kata": "joão pedro",
-      "volume": "200+",
-      "tanggal": "2026-12-27T15:20:00.000Z",
-      "berita": [
-        {
-          "judul": "Emiliano Martínez é titular do Chelsea contra o Coventry fora",
-          "url": "https://jadwallive.com/pt/news/22061",
-          "sumber": "jadwallive.com"
-        },
-        {
-          "judul": "Seleção Brasileira: João Pedro marca hat-trick e deixa jogo com suspeita de lesão",
-          "url": "https://noataque.com.br/futebol/selecao-brasileira/noticia/2026/12/27/selecao-brasileira-joao-pedro-marca-hat-trick-e-deixa-jogo-com-suspeita-de-lesao/",
-          "sumber": "No Ataque"
-        },
-        {
-          "judul": "Golo na ansiada titularidade prova valor do craque do Chelsea 🔥",
-          "url": "https://onefootball.com/pt-br/noticias/golo-na-ansiada-titularidade-prova-valor-do-craque-do-chelsea-44031070",
-          "sumber": "OneFootball"
         }
       ]
     },
@@ -207,19 +207,19 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-27T14:50:00.000Z",
       "berita": [
         {
-          "judul": "Federico Barba: il Palermo primo a metà campionato, nulla è fatto",
-          "url": "https://www.tufutbolero.com/it/notizie/federico-barba-il-palermo-primo-a-meta-campionato-nulla-e-933d92",
-          "sumber": "Tu Futbolero"
+          "judul": "Il Cesena batte il Pisa e ritrova la vittoria all’Orogel Stadium",
+          "url": "https://www.cesenafc.com/teams/prima-squadra/news/il-cesena-batte-il-pisa-e-ritrova-la-vittoria-all-orogel-stadium-2026-12-27",
+          "sumber": "Cesena FC - sito ufficiale"
         },
         {
-          "judul": "Modena, i tifosi: “Un pareggio dolce amaro”. VIDEO",
-          "url": "https://trcmodena.it/modena-i-tifosi-un-pareggio-dolce-amaro",
-          "sumber": "TRC Modena"
+          "judul": "Nocchiero Diamanti per il Cesena, \"Questa barca la portiamo in porto\"",
+          "url": "https://www.teleromagna.it/it/sport/2026/12/27/calcio-nocchiero-diamanti-per-il-cesena-questa-barca-la-portiamo-in-porto-video",
+          "sumber": "Teleromagna"
         },
         {
-          "judul": "Calcio, Serie B: Montevago risponde a Vavassori, finisce 1-1 il big match tra Modena e Palermo",
-          "url": "https://www.sulpanaro.net/2026/12/calcio-serie-b-montevago-risponde-a-vavassori-finisce-1-1-il-big-match-tra-modena-e-palermo/",
-          "sumber": "Sul Panaro news"
+          "judul": "L’ennesima giornata amara per i tifosi nerazzurri. A Cesena la quarta sconfitta in sei gare",
+          "url": "https://pisanews.net/lennesima-giornata-amara-per-i-tifosi-nerazzurri-a-cesena-la-quarta-sconfitta-in-sei-gare/",
+          "sumber": "Pisanews"
         }
       ]
     }

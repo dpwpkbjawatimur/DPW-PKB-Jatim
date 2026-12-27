@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-27T17:57:54.963Z",
+  "diperbarui": "2026-12-27T18:35:27.461Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
@@ -49,6 +49,19 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQamg3YWEwRi1seWhYMUdnRUU4d25nTkxqbVRrNlRKZi01Q3JwVHpySFhEZkxyQUxfUjBxSzJpTHIwem0xdHowb2xYUnpLSXlfSUpoNzJkMG13LVFkcnRMckt6T0VWeEdBaVVMVkNtVXU0ZC1nbDItMmtqQ3BuWFQyWlltaVluZy1GbV84RWdvZmQ0ZHF4Mm5nS2w4RzVVUGpTRWhEcWo1SkRXQThfZklsR2QyWXZXdUdB?oc=5",
       "tanggal": "2026-12-27T15:14:20.000Z",
       "sumber": "Surya.co.id"
+    },
+    {
+      "cakupan": "Jatim",
+      "topik": "Organisasi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [
+        "bws"
+      ],
+      "judul": "Garda Mini Run, Cara Garda Bangsa Bondowoso Wadahi Anak Muda Hobi Lari - Bondowoso Network",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQbFhMa1c5TTRBRkRUT3FaM3FTWDAxOFRzQ3BuTndNREExdWYwWDdGSnZuQU1TMmZYVXBGdWVfaVJxQ3lXNG5vUTJra0xmYm94bF9rUU9sWjRQcnpmT2d6SE1lWXYwYW42OWNhZ2hmekFfQTVUMjFOUTIzdEJERnlDTVpJZVhuQ096dDlmWVFDVW5hTWxlaG5xb0dvczExWUZzVTVocW1lSmFqOFQ0V0RaN1hjeUZUcEMxTVFlbXNDeGlTV0Fp0gHKAUFVX3lxTE1RZldEbGRBZU8xZ1E2ci1SVlRhQUpQMjFRaE94aXhGM0hZZ19JWGVBM2F1RkFNdnRMSFAzVDRBVGVUOTlyMVNtM3A5X01Sd0FHNkxsMmpPNnFsd2VvcG9vSWJYVk1EbEpsSEVqUktET3FNZzZGZGlvcTZpYmdidmh4eV9NQTNCU1pxUzR2UVBGSkdXZkxpWkpMUlQwSWlLREN3R2xwcXNERVF6NXB3Z0t2VmZmWHB3Q2E2M2hXSjR3V1Zyc0R5X1VncFE?oc=5",
+      "tanggal": "2026-12-27T14:29:04.000Z",
+      "sumber": "Bondowoso Network"
     },
     {
       "cakupan": "Jatim",
