@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita-jatim.mjs.
 window.BERITA_JATIM = {
-  "diperbarui": "2026-12-27T15:59:51.673Z",
+  "diperbarui": "2026-12-27T16:35:20.296Z",
   "metode": "Google News RSS + Google Trends (Jawa Timur) otomatis",
   "tren": [
     {
@@ -8,11 +8,6 @@ window.BERITA_JATIM = {
       "volume": "20000+",
       "tanggal": "2026-12-27T11:10:00.000Z",
       "berita": [
-        {
-          "judul": "Klasemen Super League usai PSIM Tahan Persib: Maung Naik 1 Tangga",
-          "url": "https://www.cnnindonesia.com/olahraga/20261227211816-142-1443440/klasemen-super-league-usai-psim-tahan-persib-maung-naik-1-tangga",
-          "sumber": "CNN Indonesia"
-        },
         {
           "judul": "Persib Kembali Gagal Menang di GBLA",
           "url": "https://www.detik.com/jabar/sepakbola/d-8815997/persib-kembali-gagal-menang-di-gbla",
@@ -22,6 +17,11 @@ window.BERITA_JATIM = {
           "judul": "Starting Line Up Persib Vs PSIM, Thom Haye Kembali Jadi Starter",
           "url": "https://bola.kompas.com/read/2026/12/27/18122368/starting-line-up-persib-vs-psim-thom-haye-kembali-jadi-starter",
           "sumber": "Kompas.com"
+        },
+        {
+          "judul": "BRI Super League: Persib Tersandung Lagi, Cahya Supriadi Bikin Maung Bandung Gigit Jari",
+          "url": "https://www.liputan6.com/bola/read/8360790/bri-super-league-persib-tersandung-lagi-cahya-supriadi-bikin-maung-bandung-gigit-jari",
+          "sumber": "Liputan6.com"
         }
       ]
     },
@@ -31,47 +31,25 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-27T13:10:00.000Z",
       "berita": [
         {
-          "judul": "13 Tahun Main di Chelsea, Lampard Tak Nyaman Lawan The Blues",
-          "url": "https://sport.detik.com/sepakbola/liga-inggris/d-8814193/13-tahun-main-di-chelsea-lampard-tak-nyaman-lawan-the-blues",
+          "judul": "Coventry City Vs Chelsea: The Blues Menang 3-1, Joao Pedro Hat-trick",
+          "url": "https://sport.detik.com/sepakbola/liga-inggris/d-8816075/coventry-city-vs-chelsea-the-blues-menang-3-1-joao-pedro-hat-trick",
           "sumber": "detikSport"
+        },
+        {
+          "judul": "Boxing Day Jadi Momen Spesial Lampard, Coventry Tantang Chelsea",
+          "url": "https://batampos.jawapos.com/olahraga/2612270007/boxing-day-jadi-momen-spesial-lampard-coventry-tantang-chelsea",
+          "sumber": "Jawa Pos"
         },
         {
           "judul": "Siaran Langsung Coventry City vs Chelsea Apakah Tayang di SCTV? Cek Jadwal Liga Inggris Malam Ini dan Link Live Streaming - Suara Merdeka",
           "url": "https://www.suaramerdeka.com/bola/0418093044/siaran-langsung-coventry-city-vs-chelsea-apakah-tayang-di-sctv-cek-jadwal-liga-inggris-malam-ini-dan-link-live-streaming?page=2",
           "sumber": "Suara Merdeka"
-        },
-        {
-          "judul": "Frank Lampard Pernah Patahkan Pergelangan Kaki Xabi Alonso, Kini Keduanya Adu Taktik",
-          "url": "https://www.bola.com/inggris/read/8360648/frank-lampard-pernah-patahkan-pergelangan-kaki-xabi-alonso-kini-keduanya-adu-taktik",
-          "sumber": "Bola.com"
-        }
-      ]
-    },
-    {
-      "kata": "al-nassr vs al wasl",
-      "volume": "2000+",
-      "tanggal": "2026-12-27T15:10:00.000Z",
-      "berita": [
-        {
-          "judul": "Cristiano Ronaldo Bikin Al Nassr Terpukul Jelang Laga Kontra Al Wasl di Asia",
-          "url": "https://www.goal.com/id/berita/cristiano-ronaldo-bikin-al-nassr-terpukul-jelang-laga-kontra-al-wasl-di-asia/bltd550edae40a1128b",
-          "sumber": "Goal.com"
-        },
-        {
-          "judul": "Prediksi Skor Al-Nassr vs Al-Wasl di AFC Champions League Elite: Susunan Pemain dan Head to Head",
-          "url": "https://www.pikiran-rakyat.com/bola/pr-0110634603/prediksi-skor-al-nassr-vs-al-wasl-di-afc-champions-league-elite-susunan-pemain-dan-head-to-head",
-          "sumber": "Pikiran-Rakyat.com"
-        },
-        {
-          "judul": "Al-Nassr Hadapi Al-Wasl dengan Ronaldo dan Regenerasi Pemain Muda",
-          "url": "https://bsinews.id/al-nassr-hadapi-al-wasl-ronaldo",
-          "sumber": "bsinews.id"
         }
       ]
     },
     {
       "kata": "man utd vs nottingham forest",
-      "volume": "1000+",
+      "volume": "5000+",
       "tanggal": "2026-12-27T15:40:00.000Z",
       "berita": [
         {
@@ -92,15 +70,54 @@ window.BERITA_JATIM = {
       ]
     },
     {
+      "kata": "al-nassr vs al wasl",
+      "volume": "2000+",
+      "tanggal": "2026-12-27T15:10:00.000Z",
+      "berita": [
+        {
+          "judul": "Saksikan Al Nassr FC vs Al-Wasl hari ini: Tayang di TV mana dan disiarkan langsung lewat apa?",
+          "url": "https://www.goal.com/id/berita/saksikan-al-nassr-fc-vs-al-wasl-hari-ini-tayang-di-tv-mana-dan-disiarkan-langsung-lewat-apa/blt0292df815fe7594a",
+          "sumber": "Goal.com"
+        },
+        {
+          "judul": "Prediksi Skor Al-Nassr vs Al-Wasl di AFC Champions League Elite: Susunan Pemain dan Head to Head",
+          "url": "https://www.pikiran-rakyat.com/bola/pr-0110634603/prediksi-skor-al-nassr-vs-al-wasl-di-afc-champions-league-elite-susunan-pemain-dan-head-to-head",
+          "sumber": "Pikiran-Rakyat.com"
+        },
+        {
+          "judul": "Al-Nassr Hadapi Al-Wasl dengan Ronaldo dan Regenerasi Pemain Muda",
+          "url": "https://bsinews.id/al-nassr-hadapi-al-wasl-ronaldo",
+          "sumber": "bsinews.id"
+        }
+      ]
+    },
+    {
+      "kata": "man utd vs nottm forest",
+      "volume": "1000+",
+      "tanggal": "2026-12-27T15:50:00.000Z",
+      "berita": [
+        {
+          "judul": "Manchester United vs Nottingham Forest: Premier League preview, team news, stats & head-to-head",
+          "url": "https://www.bbc.com/sport/football/live/cqkggn2yv8mgt",
+          "sumber": "BBC"
+        },
+        {
+          "judul": "Pochettino names team to face Forest",
+          "url": "https://www.manutd.com/en/news/mauricio-pochettino-names-team-to-face-forest",
+          "sumber": "Manchester United"
+        },
+        {
+          "judul": "Man Utd vs Nottingham Forest LIVE! Premier League score updates, news, prediction, line-ups and how to watch or stream",
+          "url": "https://www.skysports.com/football/live-blog/13626779/man-utd-vs-nottingham-forest-live-premier-league-score-updates-news-prediction-line-ups-and-how-to-watch-or-stream",
+          "sumber": "Sky Sports"
+        }
+      ]
+    },
+    {
       "kata": "pesawat terbang",
       "volume": "500+",
       "tanggal": "2026-12-27T11:10:00.000Z",
       "berita": [
-        {
-          "judul": "Alutsista: Rafale Indonesia, Mengapa Hanggar dan Teknisi Sama Pentingnya dengan Pesawat?",
-          "url": "https://www.merdeka.com/peristiwa/read/8360797/alutsista-rafale-indonesia-mengapa-hanggar-dan-teknisi-sama-pentingnya-dengan-pesawat",
-          "sumber": "Merdeka"
-        },
         {
           "judul": "Salah Belok Berujung Kecelakaan Maut Pesawat Jatuh",
           "url": "https://news.detik.com/berita/d-8815450/salah-belok-berujung-kecelakaan-maut-pesawat-jatuh",
@@ -110,28 +127,11 @@ window.BERITA_JATIM = {
           "judul": "Kesalahan Pilot Picu Kecelakaan Fatal Aero Flight 311 di Finlandia",
           "url": "https://lensahukum.co.id/kecelakaan-aero-flight-311-finlandia",
           "sumber": "Lensa Hukum"
-        }
-      ]
-    },
-    {
-      "kata": "jadwal sholat surabaya",
-      "volume": "500+",
-      "tanggal": "2026-12-27T10:50:00.000Z",
-      "berita": [
-        {
-          "judul": "Jadwal Sholat Kota Cirebon Hari Ini, Minggu 27 Desember 2026",
-          "url": "https://www.detik.com/jabar/jabar-gaskeun/d-8814143/jadwal-sholat-kota-cirebon-hari-ini-minggu-27-desember-2026",
-          "sumber": "detikcom"
         },
         {
-          "judul": "Jadwal Salat Banyumas Minggu 27 Desember 2026, Subuh Pukul 04.04 WIB dan Magrib 18.04 WIB - Suara Merdeka Banyumas",
-          "url": "https://banyumas.suaramerdeka.com/banyumas/0918092385/jadwal-salat-banyumas-minggu-27-desember-2026-subuh-pukul-0404-wib-dan-magrib-1804-wib",
-          "sumber": "Suara Merdeka Banyumas"
-        },
-        {
-          "judul": "Jadwal Salat Surabaya 27 Desember 2026, Isya Kota 19.06 WIB dan Bulak 19.05 WIB",
-          "url": "https://gadget.qoo10.co.id/berita-utama/jadwal-salat-surabaya-27-desember-2026-isya/",
-          "sumber": "gadget.qoo10.co.id"
+          "judul": "Kesalahan Manuver Pilot Jatuhkan Pesawat DC-3 di Finlandia",
+          "url": "https://cwibc.co.id/kecelakaan-pesawat-dc3-finlandia",
+          "sumber": "cwibc.co.id"
         }
       ]
     },
@@ -141,41 +141,63 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-27T15:20:00.000Z",
       "berita": [
         {
-          "judul": "Chelsea recupera João Pedro e Lacroix para enfrentar o Coventry",
-          "url": "https://www.tufutbolero.com/pt/noticias/chelsea-recupera-joao-pedro-e-lacroix-para-enfrentar-o-396fb5",
-          "sumber": "Tu Futbolero"
-        },
-        {
-          "judul": "Opta: João Pedro é o primeiro do Chelsea a marcar dois hat-tricks fora de casa na Premier League",
-          "url": "https://m.dongqiudi.com/pt/article/100107691",
+          "judul": "Premier League: Chelsea tem novo susto com lesão de João Pedro, que sai mancando após hat-trick",
+          "url": "https://m.dongqiudi.com/pt/article/100107717",
           "sumber": "懂球帝"
         },
         {
-          "judul": "Golo na ansiada titularidade prova valor do craque do Chelsea 🔥",
-          "url": "https://onefootball.com/pt-br/noticias/golo-na-ansiada-titularidade-prova-valor-do-craque-do-chelsea-44031070",
-          "sumber": "OneFootball"
+          "judul": "Chelsea e Arsenal entram em campo neste domingo (27)",
+          "url": "https://www.spacemoney.com.br/esportes/jogos-futebol-domingo-27-12-horarios/",
+          "sumber": "SpaceMoney"
+        },
+        {
+          "judul": "Coventry-Chelsea, domingo: o Chelsea chega com seis desfalques",
+          "url": "https://www.tufutbolero.com/pt/noticias/coventry-chelsea-domingo-o-chelsea-chega-com-seis-desfalques-207951",
+          "sumber": "Tu Futbolero"
         }
       ]
     },
     {
-      "kata": "lca",
-      "volume": "200+",
-      "tanggal": "2026-12-27T10:40:00.000Z",
+      "kata": "jadwal mu",
+      "volume": "100+",
+      "tanggal": "2026-12-27T15:50:00.000Z",
       "berita": [
         {
-          "judul": "Game Predictions: Virginia Tech vs. Army - 2026 Military Bowl",
-          "url": "https://247sports.com/college/virginia-tech/article/game-predictions-virginia-tech-army-military-bowl-294846365/",
-          "sumber": "247Sports"
+          "judul": "Tempat Nonton Premier League 2026/27 Pekan Ke-17: Laga Krusial Jelang Pergantian Tahun",
+          "url": "https://www.vidio.com/blog/premier-league-2026-27-pekan-ke-17/",
+          "sumber": "Vidio"
         },
         {
-          "judul": "Virginia Tech prepares to play Army in the Military Bowl",
-          "url": "https://sports.yahoo.com/college-football/articles/virginia-tech-prepares-play-army-054309371.html",
-          "sumber": "Yahoo Sports"
+          "judul": "Jadwal Liga Inggris Malam Ini: Chelsea, MU, dan Arsenal Beraksi",
+          "url": "https://bola.kompas.com/read/2026/12/27/13292048/jadwal-liga-inggris-malam-ini-chelsea-mu-dan-arsenal-beraksi",
+          "sumber": "Kompas.com"
         },
         {
-          "judul": "Virginia Tech Hokies News: More football portal losses, Mike Young's growing concern",
-          "url": "https://fightinggobbler.com/virginia-tech-hokies-news-more-football-portal-losses-mike-young-s-growing-concern",
-          "sumber": "Fighting Gobbler"
+          "judul": "Jadwal Siaran Langsung Boxing Day Liga Inggris 2026, Catat Waktunya!",
+          "url": "https://www.beritasatu.com/sport/3051085/jadwal-siaran-langsung-boxing-day-liga-inggris-2026-catat-waktunya",
+          "sumber": "BeritaSatu.com"
+        }
+      ]
+    },
+    {
+      "kata": "serie b",
+      "volume": "100+",
+      "tanggal": "2026-12-27T14:50:00.000Z",
+      "berita": [
+        {
+          "judul": "Entella-Benevento, annullato il gol del raddoppio di Cuppone: il motivo",
+          "url": "https://www.gianlucadimarzio.com/news-calcio/entella-benevento-annullato-gol-cuppone-motivo-501184",
+          "sumber": "Gianluca Di Marzio"
+        },
+        {
+          "judul": "Calcio, Serie B: Ultima gara di questo 2026 per il Benevento che sarà impegnato nello scontro diretto salvezza contro la Virtus Entella",
+          "url": "https://gazzettabenevento.it/it/calcio-serie-b-ultima-gara-di-questo-2026-il-benevento-che-sara-impegnato-nello-scontro-diretto",
+          "sumber": "Gazzetta di Benevento"
+        },
+        {
+          "judul": "SERIE BKT 2026-2027: VIRTUS ENTELLA-BENEVENTO LE FORMAZIONI UFFICIALI",
+          "url": "https://www.beneventocalcio.club/news/notizie/7803/serie-bkt-2026-2027-virtus-entella-benevento-le-formazioni-ufficiali.shtml",
+          "sumber": "Benevento Calcio"
         }
       ]
     },
@@ -185,41 +207,19 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-27T11:10:00.000Z",
       "berita": [
         {
-          "judul": "Polri Minta Pemudik Cek Cuaca BMKG Sebelum Menyeberang dari Pelabuhan Merak",
-          "url": "https://tribratanews.polri.go.id/article/polri-minta-pemudik-cek-cuaca-bmkg-sebelum-menyeberang-dari-pelabuhan-merak",
-          "sumber": "Tribratanews"
+          "judul": "Potensi Awan Cumulonimbus 28 Desember-3 Januari, BMKG: 3 Wilayah Masuk Kategori Frequent",
+          "url": "https://www.kompas.tv/info-publik/710043/potensi-awan-cumulonimbus-28-desember-3-januari-bmkg-3-wilayah-masuk-kategori-frequent?page=all",
+          "sumber": "Kompas.tv"
         },
         {
-          "judul": "BMKG Peringatkan Gelombang Tinggi di Pelabuhan Bakauheni",
-          "url": "https://www.detik.com/sumbagsel/berita/d-8812765/bmkg-peringatkan-gelombang-tinggi-di-pelabuhan-bakauheni",
+          "judul": "Awan Tebal di Langit Kalteng Bisa Ganggu Penerbangan, BMKG Minta Waspada",
+          "url": "https://www.detik.com/kalimantan/berita/d-8815262/awan-tebal-di-langit-kalteng-bisa-ganggu-penerbangan-bmkg-minta-waspada",
           "sumber": "detikcom"
         },
         {
-          "judul": "Cuaca Buruk Ancam Penyeberangan Merak-Bakauheni Saat Libur Nataru 2026",
-          "url": "https://www.beritasatu.com/banten/3050062/cuaca-buruk-ancam-penyeberangan-merak-bakauheni-saat-libur-nataru-2026",
-          "sumber": "BeritaSatu.com"
-        }
-      ]
-    },
-    {
-      "kata": "pesangon",
-      "volume": "100+",
-      "tanggal": "2026-12-27T10:20:00.000Z",
-      "berita": [
-        {
-          "judul": "UU Pelindungan Ketenagakerjaan Terbit, Aturan Pesangon-PHK Berubah",
-          "url": "https://www.cnbcindonesia.com/news/20261226174351-4-797383/uu-pelindungan-ketenagakerjaan-terbit-aturan-pesangon-phk-berubah",
-          "sumber": "CNBC Indonesia"
-        },
-        {
-          "judul": "Aturan Lengkap Mogok Kerja di UU 27 Tahun 2026, Pekerja Tetap Dapat Gaji",
-          "url": "https://batam.tribunnews.com/bisnis/703377/aturan-lengkap-mogok-kerja-di-uu-27-tahun-2026-pekerja-tetap-dapat-gaji",
-          "sumber": "Tribunbatam.id"
-        },
-        {
-          "judul": "Buruh Sejahtera, Negara Merdeka",
-          "url": "https://spkep-spsi.org/buruh-sejahtera-negara-merdeka/",
-          "sumber": "FSP KEP SPSI"
+          "judul": "Penerbangan Kalteng Diingatkan Waspada Kumulonimbus",
+          "url": "https://borneonews.co.id/berita/10007611-penerbangan-kalteng-diingatkan-waspada-kumulonimbus",
+          "sumber": "borneonews"
         }
       ]
     }
@@ -1930,7 +1930,7 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZ2R6XzZaSjhLeE5MVHRBOU13cXAyV2p0bFhRTURVZ29KSkpVbVAyNC1BWnp3a1gtX3pRUVRoME0zRFVWdE40c1Y5VFRLX3BVcGEyOERDMnoyQTZVWWtjRE8za2NuWk85dnIzbzRCM0JQVHpSUVhFUFAwWGtwN2o0SW5fVEU0TDRUUUJPcm11ZTRGc1pHdHUyQklGYjR2TTFs?oc=5",
       "tanggal": "2026-12-23T06:31:00.000Z",
       "sumber": "TIMES Indonesia",
-      "hot": false
+      "hot": true
     },
     {
       "topik": "Olahraga",
@@ -2727,30 +2727,6 @@ window.BERITA_JATIM = {
       "judul": "Destinasi liburan Natal Jawa Timur",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQdWZVa1JQMm8yNFJHcWVueWZmbGZ0T0pjRjZ6MlFwM0lxTzJiSVg2SUxma1NIc3RqRVhNQ1g4bHlWTzNzQXFPNFhORU9UM3o2ZjI3OG0tYlE1eUQyd1dOWWI0Q05JaGRnVFhkdzB0TVdKSmlBcVNJSlAzbHRzZ01iZ29KbUV3U19yYl9kbnZ0NDF2V0E?oc=5",
       "tanggal": "2026-12-21T04:08:56.000Z",
-      "sumber": "Antara News jatim",
-      "hot": false
-    },
-    {
-      "topik": "Pemerintahan",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "VIVA Jatim",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQU3otcmF4X0V3ZC04VXd2QUtzMGxycjZXeEZMaEZFQVRPMmJqdGlRRFVFNXhNMXJBbmpkWHpjaXdEZWdaQUxLdG13MVdtTVZ5TWFMcWhucGgwUDR1a1J6R0lhUUdQdGxQNFBPdWF6aFV0MUc0ZVRnazhxaVdxUTZrN1BWd0Z2STJQZFJHb2dMOEVhV1VZR2NlQ3ZIOG91MTZZSklKc2xxRG5xaWptTXNnU3Raek1hN3V1TGo4dmpsYW1SWUNJamloTTA2c9IB0AFBVV95cUxPUHU4R0dEUDNJdW5YSmhuOFVUWDBRblZ3U0tUX0RQUkFadzlTTS04UVkzY3NzNDkxdUxSUzlTanFxZW1qeHZBaHV4WTdBVlZzSzl1TDdITU12V2RSSV9XX2FteENsdGJsSDhvdGpYT0hzZVp3RG5IUmRFMHNmTEt0Y3ZTMmJuNE1DMC1lcVdTb2cyQzg4eDByMWhYQ0pOdHVOUVd4X1BjZzdZeHZzcE9ybmlNS3NEQWxWTjB6WVUwVFRlVm1LZTFwWEJHczIyTS1C?oc=5"
-        },
-        {
-          "sumber": "Koran Jakarta",
-          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPTno5YmlZb1pwY1Bob3AweWtGVmFvMjdOTHRlb0VmUzMzY3NueXZqeG05YzV6c3Jla0Zsbk0wMVN2R3FBQmozaDRyLUxlLTE0NmUwLXVDQXhZUE9ZOEtOTWtpaGE1ODh1LXp2WTgyemYtZ2tHal8wTC0wNHhpczdYVUdOOHB2c1ZDRDNUSjJYNUVFLWdWWlpVWUdvYlhiN1FfTnRRbmpHU0RMSlMycjNyb3FLSUpxakxXRGpvYzRGUDJCaVl5aGhHX1pFMmZtXzJ4cm5WSFNvUi1iQjRXSTRHaDNMN1h0QdIB6wFBVV95cUxNZk5fWmhkdm1yRGRsc3JtVEdydUg4WkFrNGxLU3pYZGQtZ19Kb3cya1E3OGJvbkRVTzk4RFMyaXlJTDd4MmJKZWEzem9iV25SR29EMk9ocEJuS19xMERmc1pyNXVHVC1EOHlsWkJiSzFfN1drTzRvbk1RWmZOdk5WWWp3dlJyMTY1UDRyYmdLYkc5Nk51TE03ZTYzRmhqVTkxMnNUeE10cWRNZmVuVENFM25EUWljQVpCUFhlYlRwMFcxYWNQYU1LZ0xMS1FrMWVfa3p2Z2N0T0JEbmNhZUtUMzhOTVJGYkpvMGc4?oc=5"
-        },
-        {
-          "sumber": "Detak.co",
-          "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxOamZ2Vk1Wemh4Q0RQckQtZjg1WW9WUWM0d3Q2QXUzZnRzTjFtNnk2V2JIZXRWQmU2cFhjVk9GM3M0VXNBTG1nNkVmUWJjVmZRYXVLVDI5WmhtX19aVmI4bjhjY2YtdzhrX0FDdG9QQk1VbGNFUEgtN1Y5LXNRV3JocTBKekg5b3ZVWDF2cFFKZzFFeGlNRC00Z3BJZEZpb0ZzcEVmVkFPM0h2UExZNzV6WUdUVkJqSmZjaW1hSFpiNlEzM1NsdzJINm4wRXdPUU4zM0t5Zjg0bnFmQ2lUVUxyVkNhSTVJV2Y4dGJMQ3ZLS0F0QUE2OFBxa3dqZWdJTXRwY2dsOXFDUUZ4MjZQN0d6VWlOeVl6N1E?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "Pemprov Jatim bantu sewakan rumah warga terdampak semburan api",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTlJJczl4QWJaa0lhRzdwYTNYT3M2VEs2aG9OY0t0YXNoVTFNMDFqYTZNNWxfTlBXUlRfYWMxamVkQnRfMmhsSlpRaEZ6R1RsR1I2WUZxWVJBdGlyWjZpQWRCRHNwQ21jdDlid2MwaUlHQmpxQ2x2dE95dTBZNXg5ZmlHNmFZcENiZUdhSnVleFE2MFZiSDdGVzdoTVVUbUQ3dGhhWG5pdVRaUdIBrwFBVV95cUxOZVhZa0xsdlFrTDV3MzhoT240STlua0FGRmQ3cEVyck5YNWxKUXNXdjBkTHFYYk1GSGl3amN5SDdEdGQxOXJhX3lqelZSMWtfQmNreFpBLVVValBpVDJ6MDJLZ0hJXy1hcUNwZG83Q3lyZzJaNDd2Rkpfc2hCbmJ0VW9qRWVpOWs1RWpQQXlVT3hqV2tjSGJSb2NrQVhMWTJPaU9nX1lEQ25QRWJmOEtN?oc=5",
-      "tanggal": "2026-12-20T16:00:52.000Z",
       "sumber": "Antara News jatim",
       "hot": false
     },
@@ -4356,6 +4332,24 @@ window.BERITA_JATIM = {
       "judul": "Lalu Lintas Simpang Mengkreng Kediri Meningkat 15% Selama Nataru",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQMHNqN0dQSHlWa3BjRDBORERUei1FUVBjV3Y0S09FdGxka0xaSV9ZMXNRSEhra19GaWw4ZVVVV0ZKVGN2cS00anBXSGR1eE03ZVd3ME5lVm5TejB1YUFZZVNnOHFqTTdmd0hfaU0wSUVWeTlveEs2SDNQUTNkZWM4ajg3RjQ1bThPS2RwUkI0d2tsM2V5bFHSAZsBQVVfeXFMTzVMS05iYXJVQi1xMF9pSmc2Ti16NFVFY0dMaEhyQURyRDBKdFYyOTdIV0FOTmMwRGh1WlhsOHM2Ym16NFBFZjM5Sk5KTXJiYl9fUHZIVXpuWEJNamJzNFk2V0Q1MEhNcmFla3BfblpjTlZLX0JhX19WUUcxdlk3SHpCMXVqQ05vT2loTVloRmxQZG1UeHZ0QlUwZUk?oc=5",
       "tanggal": "2026-12-26T22:30:24.000Z",
+      "sumber": "detikcom",
+      "hot": false
+    },
+    {
+      "topik": "Umum",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "Jatimnet.com",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPU0NlT1hzc0V4YTlMLXdiWG0tLTBkX2lLS0dvWkNmZTdPdU5ocERlNWRSM1Y5V0FGRVRISVVxREhQeWRfWlpiMlp6NkZTRGdENFo3X1NqTXlrRHlPckVWaEFDZFV2ZUpraFI4Y0JySzNZOEpxSE53bS1CRF9jNHpDVHU4NmJFc0stcmNBZXVrMEF3RlJreldzOWc5cElFY1ZHY2R1UTdyR0E?oc=5"
+        }
+      ],
+      "dpc": [
+        "jbr"
+      ],
+      "judul": "Jasad Bayi Laki-laki Ditemukan Mengambang di Sungai Ledokombo Jember",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNaEwwd08wbDhTWDF5LUYwQUZoRXVQLVJtTk9ydjkwZjdOelFGQmU5cjJzU0c2LURRWlFZNDlDVzV3b1JTdjVqOG9NZHh6aUxReUpxRk1JMjVJMTZlbERrU3NadlpOenNHM3o0U2pyV2l1a3FVcjNwSDBUS1l4bXJmSlRwNmVGNTROTmQyNnVpTUVzRmVHdGp4elp0U2g4VzNlWmRteDZiNXhLTEVaLU5QX21zSmQ2MHRBQnUxeGNrVWRQYVHSAcgBQVVfeXFMTWtBaGh5ay1VWDd6eFFwU0c0a3pfTkk5MTR2OG1yaDBTTm9fbFRzTGlQVnk2cDdjMWhYWU12RWowYU0zTFQ2ZmtYWjJpWWdyMGNFU1dLaHlMZVBnSll1S3FwN3lGQ3JRZEVueXE2Qk14cmh1MHlpaHRhU29lMEdkY3lTbUJZMkx5bTlKUVZ2N2JKMDJ3UXpBUnFPcm5rbl9fV3BMWXhERE1tbEY0dE5VZjR6MVhyYnQ3V0U1bVQ4VTctNUxWTUdVSUI?oc=5",
+      "tanggal": "2026-12-26T12:50:57.000Z",
       "sumber": "detikcom",
       "hot": false
     }

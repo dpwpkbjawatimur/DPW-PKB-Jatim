@@ -1,8 +1,19 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-27T15:59:40.143Z",
+  "diperbarui": "2026-12-27T16:35:10.362Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Organisasi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Gelar Kaderisasi Loyalis, 1.200 Kader PKB se-Dapil 5 Kabupaten Cirebon Dibaiat",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMjRWM1VQZW8zT0kzbG01cWlzYTBTMWhEYURHbkxhS3RVYWVEVVRkQUtGeXZxaEEyQXRCQldhWkhyUGlDVTlaUF9nTkdmS0Zxd3Nlb0lEUTl1ZUJJMDNrbkJPeHhQM0U3ckNzVGN4VkE5a3dSWmZxMjZpc05LbG85dXNnaWtkTHIxaDFxcjRhUDRKb05CNVdLNHM5YXU2RlhTcktn?oc=5",
+      "tanggal": "2026-12-27T16:32:25.000Z",
+      "sumber": "rmoljabar.id"
+    },
     {
       "cakupan": "Luar Jatim",
       "topik": "Organisasi",
@@ -73,6 +84,17 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNcUYxY2NkbndwMDl5QVVEb3MzNHZqSUxzenRwUUcwMDExOVpoQWdkeWdhVEFrUG43ZHRIbFo4QUtrdVNFUk95eTIybUxTaENYZ2dOcmZGN1hLeXFXUzZQZUhXak12cVF0OC1wM1pRcTBWWm04VldIQnNRc1MzMjY5dE0xSFBKZG81WVFYcFNYVEJnaDZ2U3dpQ2dwQTN0QUEyRzBHaEJhVQ?oc=5",
       "tanggal": "2026-12-27T13:30:50.000Z",
       "sumber": "LintasKabar"
+    },
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Pemilu",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Hadiri Pengukuhan DPC PKB Makassar, Appi Bicara Kemenangan Pilkada dan Harmoni Pemerintahan",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNT0lEYmJLdF84MUdYR0ZWM3FnRkM3QzVLLWxxZnpabUZqSkNrZDd6eXhuZ3BjdVZnTlQ4OFBncE83b0FWQ2ZEOHduOEZycGQyUGt3emx3WmYwcHZzZlJKVmRhZmN6Y2hvWEpTa2pWclpwMDNpZktxNVpVdkFSR1g4S2VfTkxZaEFwNDdPMjZMV3Zub3RhZHh0UGY1ZUw2LThyUGtmQ29jWUU5XzVNSEMyNC1NSVQ5WVhvWmlWXzhvY2F5Z9IBxwFBVV95cUxPM2c3Q0JLSklsVVBSMk9pRlo2bjJvc0pxeUNmakFYbGFtOEEtTExCdC1vdUZBd3dlTm43UC1FeFpFWmlKU3hXaXA2MnZtUmtWNVZmZGVHQWY0T194V1hfQU1xb1pPZmYyc2VrNVJJNGFCSF9hTEtpREotQlNGYWw5QUxDczBvdHYzbm1wcDM5SUZYemkweV9ESzlDUlQ3cU8yQzBrODU1ME9yQ194RVZ0ZHptaHNzeFNTcHpPNlhQallGWDJQWXo4?oc=5",
+      "tanggal": "2026-12-27T13:01:42.000Z",
+      "sumber": "Jejakfakta.com"
     },
     {
       "cakupan": "Jatim",
