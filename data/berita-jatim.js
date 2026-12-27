@@ -1,71 +1,27 @@
 // Ditulis otomatis oleh scripts/update-berita-jatim.mjs.
 window.BERITA_JATIM = {
-  "diperbarui": "2026-12-27T06:40:42.678Z",
+  "diperbarui": "2026-12-27T07:46:26.558Z",
   "metode": "Google News RSS + Google Trends (Jawa Timur) otomatis",
   "tren": [
-    {
-      "kata": "krisis",
-      "volume": "500+",
-      "tanggal": "2026-12-26T22:00:00.000Z",
-      "berita": [
-        {
-          "judul": "Siap-Siap Dihantam Krisis, Warga Ramai-Ramai Borong Komputer",
-          "url": "https://www.cnbcindonesia.com/tech/20261223150904-37-796824/siap-siap-dihantam-krisis-warga-ramai-ramai-borong-komputer",
-          "sumber": "CNBC Indonesia"
-        },
-        {
-          "judul": "IDC Laporkan Pengapalan PC di Indonesia Untuk Q3 2026 Turun Signifikan, Brand Lokal Terlihat Bertahan",
-          "url": "https://gadgetren.com/2026/12/24/idc-laporkan-pengapalan-pc-di-indonesia-untuk-q3-2026-turun-343873/",
-          "sumber": "Gadgetren"
-        },
-        {
-          "judul": "GPU naik 91% dalam setahun, sementara memori DDR5 naik 78%",
-          "url": "https://mobidevices.com/id/gpu-and-memory-prices-increased-2026",
-          "sumber": "mobidevices.com"
-        }
-      ]
-    },
-    {
-      "kata": "kebangkrutan",
-      "volume": "500+",
-      "tanggal": "2026-12-26T21:30:00.000Z",
-      "berita": [
-        {
-          "judul": "Usai Ajukan Bangkrut, Badai PHK Hantam Perusahaan Motor Listrik Ini",
-          "url": "https://oto.detik.com/motor-listrik/d-8814729/usai-ajukan-bangkrut-badai-phk-hantam-perusahaan-motor-listrik-ini",
-          "sumber": "detikOto"
-        },
-        {
-          "judul": "LiveWire Pangkas 56 Karyawan Usai Ajukan Kebangkrutan",
-          "url": "https://cwibc.co.id/livewire-pangkas-karyawan-kebangkrutan",
-          "sumber": "cwibc.co.id"
-        },
-        {
-          "judul": "LiveWire Melepas Hak Peninjauan Penghapusan Pencatatan saat NYSE Bersiap Menangguhkan Perdagangan Saham",
-          "url": "https://www.securities.io/id/livewire-waives-delisting-review-as-nyse-moves-to-suspend-shares/",
-          "sumber": "Securities.io"
-        }
-      ]
-    },
     {
       "kata": "kashiwa reysol vs gamba",
       "volume": "200+",
       "tanggal": "2026-12-27T05:30:00.000Z",
       "berita": [
         {
-          "judul": "Kashiwa Reysol Tantang Gamba Osaka di Semifinal Piala Kaisar",
-          "url": "https://centralbatam.co.id/kashiwa-reysol-tantang-gamba-osaka",
-          "sumber": "CentralBatam"
-        },
-        {
           "judul": "Kashiwa Reysol vs Gamba Osaka: Prediksi Skor, Head-to-Head, dan Susunan Pemain",
           "url": "https://netiz.id/berita/baca/kashiwa-reysol-vs-gamba-osaka-prediksi-skor-head-to-head-dan-susunan-pemain/",
           "sumber": "NETIZ.ID"
         },
         {
-          "judul": "Live Streaming Kashiwa Reysol vs Gamba Osaka – Link Nonton Bola Piala Kaisar Gratis HD | All Football",
-          "url": "https://m.dongqiudi.com/id/live/4684226",
-          "sumber": "懂球帝"
+          "judul": "Kashiwa Reysol Hadapi Gamba Osaka di Semifinal Piala Kaisar",
+          "url": "https://beritajejaring.co.id/kashiwa-reysol-gamba-osaka-semifinal",
+          "sumber": "BeritaJejaring.co.id"
+        },
+        {
+          "judul": "Dua Gol Hümmet Bawa Gamba Osaka Kalahkan Kashiwa Reysol 3–1 dan Lolos ke Final Emperor’s Cup",
+          "url": "https://gadget.qoo10.co.id/berita-utama/dua-gol-hummet-bawa-gamba-osaka-kalahkan-kashiwa-reysol-3-1-dan-lolos-ke-final-emperors-cup/",
+          "sumber": "gadget.qoo10.co.id"
         }
       ]
     },
@@ -75,19 +31,19 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-27T01:50:00.000Z",
       "berita": [
         {
-          "judul": "Indonesia Sees 76 Pct Surge in Capital Market Investors",
-          "url": "https://en.tempo.co/read/2126301/indonesia-sees-76-pct-surge-in-capital-market-investors",
-          "sumber": "Tempo.co English"
+          "judul": "Prahara Saham Bumi Resources (BUMI) - Halaman 2",
+          "url": "https://investor.id/market/467205/prahara-saham-bumi-resources-bumi/2",
+          "sumber": "investor.id"
         },
         {
-          "judul": "Indonesia’s Stock Market Warning: What Emerging Economies Must Learn -By Kresna Kusumawijaya and Rif’an Hanum",
-          "url": "https://www.opinionnigeria.com/indonesias-stock-market-warning-what-emerging-economies-must-learn-by-kresna-kusumawijaya-and-rifan-hanum/",
-          "sumber": "Opinion Nigeria"
+          "judul": "Bumi Resources Minerals Turun 1,69% ke Rp232 di Dasar Setahun",
+          "url": "https://journalarta.com/news/2026/12/27/bumi-resources-minerals-turun-169-ke-rp232-di-dasar-setahun/",
+          "sumber": "JournalArta"
         },
         {
-          "judul": "IDX and KSEI Release Data to Boost Shareholder Transparency",
-          "url": "https://www.thailand-business-news.com/asean/indonesia/346811-idx-and-ksei-release-data-to-boost-shareholder-transparency",
-          "sumber": "Thailand Business News"
+          "judul": "Investor Asing Jual Saham BUMI Rp9,9 Triliun pada 2026",
+          "url": "https://beritajejaring.co.id/investor-asing-jual-saham-bumi",
+          "sumber": "BeritaJejaring.co.id"
         }
       ]
     },
@@ -119,6 +75,11 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-26T23:30:00.000Z",
       "berita": [
         {
+          "judul": "Sorot Pemberian Remisi Eks Wamenaker Noel, IM57: Berdampak pada Efek Jera",
+          "url": "https://nasional.kompas.com/read/2026/12/27/13350241/sorot-pemberian-remisi-eks-wamenaker-noel-im57-berdampak-pada-efek-jera",
+          "sumber": "Kompas.com"
+        },
+        {
           "judul": "Immanuel Ebenezer, Johnny G Plate, hingga Rafael Alun Terima Remisi Natal",
           "url": "https://www.kompas.id/artikel/sebanyak-16236-napi-dapat-remisi-natal-2026-siapa-saja-napi-koruptor-yang-dapat-obral-hukuman",
           "sumber": "Kompas.id"
@@ -127,55 +88,116 @@ window.BERITA_JATIM = {
           "judul": "94 Warga Binaan Lapas Saumlaki Terima Remisi Khusus Hari Raya Natal 2026",
           "url": "https://www.kompasiana.com/lapassaumlaki/6b2f6c0f34777c2ccd605cba/94-warga-binaan-lapas-saumlaki-terima-remisi-khusus-hari-raya-natal-2026",
           "sumber": "Kompasiana.com"
-        },
-        {
-          "judul": "Sembilan Warga Binaan Lapas Narkotika Pangkalpinang Terima Remisi Natal 2026",
-          "url": "https://babel.tribunnews.com/lokal/21730/sembilan-warga-binaan-lapas-narkotika-pangkalpinang-terima-remisi-natal-2026",
-          "sumber": "Tribunnews.com"
         }
       ]
     },
     {
-      "kata": "newcastle united f.c. vs man city standings",
-      "volume": "200+",
-      "tanggal": "2026-12-26T23:30:00.000Z",
+      "kata": "live sydney",
+      "volume": "100+",
+      "tanggal": "2026-12-27T07:10:00.000Z",
       "berita": [
         {
-          "judul": "Newcastle 1-2 Man City: How the players rated",
-          "url": "https://www.bbc.com/sport/football/articles/cmzxxd5jvzkxo",
-          "sumber": "BBC"
+          "judul": "InfoTrack closes gap on Tribeca Loyal in Sydney Hobart Yacht Race",
+          "url": "https://www.abc.net.au/news/2026-12-27/sydney-hobart-day-two-tribeca-loyal/107538624",
+          "sumber": "ABC News & Headlines – Australian Broadcasting Corporation"
         },
         {
-          "judul": "Doku earns Manchester City win at Newcastle after another Donnarumma howler",
-          "url": "https://www.theguardian.com/football/2026/dec/26/newcastle-manchester-city-premier-league-match-report",
-          "sumber": "The Guardian"
+          "judul": "Video: Watch the latest sailing video",
+          "url": "https://www.livesaildie.com/video-watch-the-latest-from-live-sail-die",
+          "sumber": "Live Sail Die"
         },
         {
-          "judul": "Newcastle 1-2 Man City (Dec 26, 2026) Game Analysis",
-          "url": "https://www.espn.com/soccer/report/_/gameId/401878732",
-          "sumber": "ESPN"
+          "judul": "Sydney Hobart day two: Tribeca LOYAL leads on the water and on handicap",
+          "url": "https://www.boatingnz.co.nz/2026/12/sydney-hobart-day-two-tribeca-loyal-leads-on-the-water-and-on-handicap/",
+          "sumber": "Boating New Zealand"
         }
       ]
     },
     {
-      "kata": "chelsea f.c.",
-      "volume": "200+",
-      "tanggal": "2026-12-26T22:10:00.000Z",
+      "kata": "adhi karya",
+      "volume": "100+",
+      "tanggal": "2026-12-27T06:50:00.000Z",
       "berita": [
         {
-          "judul": "Preview: Coventry City vs. Chelsea - prediction, team news, lineups",
-          "url": "https://www.sportsmole.co.uk/football/coventry-city/relegation-battle/preview/coventry-vs-chelsea-prediction-team-news-lineups_611808.html",
-          "sumber": "Sports Mole"
+          "judul": "Danantara Beri Jaminan Utang Bank ADHI Rp 1 T",
+          "url": "https://finance.detik.com/bursa-dan-valas/d-8814808/danantara-beri-jaminan-utang-bank-adhi-rp-1-t",
+          "sumber": "detikFinance"
         },
         {
-          "judul": "Sky Blues vs Blues! Lampard says Chelsea fame cuts both ways as dugout toll hits",
-          "url": "https://www.goal.com/en-om/news/frank-lampard-chelsea-legend-status-management-scrutiny/blte3eb0e2d8708d162",
-          "sumber": "Goal.com"
+          "judul": "Danantara Beri Jaminan Rp 1 Triliun untuk Adhi Karya (ADHI), Ini Tujuannya",
+          "url": "https://money.kompas.com/read/2026/12/25/174000626/danantara-beri-jaminan-rp-1-triliun-untuk-adhi-karya-adhi-ini-tujuannya",
+          "sumber": "Kompas.com"
         },
         {
-          "judul": "Coventry-Chelsea, Sunday: Chelsea arrive with six absentees",
-          "url": "https://www.tufutbolero.com/en/news/coventry-chelsea-sunday-chelsea-arrive-with-six-absentees-207951",
-          "sumber": "Tu Futbolero"
+          "judul": "Danantara Suntik Dana Rp 1 Triliun ke Adhi Karya",
+          "url": "https://www.liputan6.com/bisnis/read/8360286/danantara-suntik-dana-rp-1-triliun-ke-adhi-karya",
+          "sumber": "Liputan6.com"
+        }
+      ]
+    },
+    {
+      "kata": "subsidi",
+      "volume": "100+",
+      "tanggal": "2026-12-27T06:40:00.000Z",
+      "berita": [
+        {
+          "judul": "Anggaran Subsidi 2027 Dibayangi Kekhawatiran Lonjakan Harga Pertalite-Solar",
+          "url": "https://premium.bisnis.com/read/20261225/658/2032054/anggaran-subsidi-2027-dibayangi-kekhawatiran-lonjakan-harga-pertalite-solar",
+          "sumber": "Bisnis Indonesia Premium"
+        },
+        {
+          "judul": "Bisakah Motor Listrik Menjadi Alternatif Jika Harga BBM Naik",
+          "url": "https://www.tempo.co/ekonomi/motor-listrik-menjadi-alternatif-jika-harga-bbm-naik-2311767",
+          "sumber": "Tempo.co"
+        },
+        {
+          "judul": "Subsidi Bengkak, DEN Usul Harga BBM Subsidi Naik Sekitar Rp1.000/Liter",
+          "url": "https://www.cnbcindonesia.com/news/20261223172750-4-796895/subsidi-bengkak-den-usul-harga-bbm-subsidi-naik-sekitar-rp1000-liter",
+          "sumber": "CNBC Indonesia"
+        }
+      ]
+    },
+    {
+      "kata": "purbaya yudhi sadewa",
+      "volume": "100+",
+      "tanggal": "2026-12-27T06:30:00.000Z",
+      "berita": [
+        {
+          "judul": "Purbaya Dicopot Usai Rombak Pejabat Kemenkeu",
+          "url": "https://finance.detik.com/berita-ekonomi-bisnis/d-8814987/purbaya-dicopot-usai-rombak-pejabat-kemenkeu",
+          "sumber": "detikFinance"
+        },
+        {
+          "judul": "2 Menteri Keuangan RI di 2026: Purbaya Lengser, Suahasil Naik",
+          "url": "https://www.cnbcindonesia.com/news/20261225071346-4-797136/2-menteri-keuangan-ri-di-2026-purbaya-lengser-suahasil-naik",
+          "sumber": "CNBC Indonesia"
+        },
+        {
+          "judul": "Prabowo Ganti Purbaya dengan Suahasil Usai Mutasi Kemenkeu",
+          "url": "https://www.limapagi.id/prabowo-ganti-purbaya-suahasil-kemenkeu",
+          "sumber": "Limapagi"
+        }
+      ]
+    },
+    {
+      "kata": "rodri",
+      "volume": "100+",
+      "tanggal": "2026-12-27T04:40:00.000Z",
+      "berita": [
+        {
+          "judul": "Rodri, más que un fichaje de éxito",
+          "url": "https://www.marca.com/futbol/barcelona/2026/12/26/rodri-fichaje-exito.html",
+          "sumber": "MARCA"
+        },
+        {
+          "judul": "El impacto de la pausa",
+          "url": "https://www.latribunadecuenca.es/noticia/z301489d3-0745-48dd-a3160098c977be0f/202612/el-impacto-de-la-pausa",
+          "sumber": "La Tribuna de Cuenca"
+        },
+        {
+          "judul": "Rodri Hernández transforma al Barcelona de Hansi Flick en candidato europeo",
+          "url": "https://www.mundiario.com/deportes/rodrigo-ha-convertido-fc-barcelona-flick-maquina-futbol-total/20261225104106460580.html",
+          "sumber": "MUNDIARIO"
         }
       ]
     },
@@ -185,8 +207,8 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-27T03:40:00.000Z",
       "berita": [
         {
-          "judul": "SBY Ingatkan TNI-Polri Tidak Tergoda Kekuasaan Politik: Tempuh Jalan yang Benar",
-          "url": "https://nasional.kompas.com/read/2026/12/26/20070331/sby-ingatkan-tni-polri-tidak-tergoda-kekuasaan-politik-tempuh-jalan-yang",
+          "judul": "Ingatkan TNI-Polri Tidak Tergoda Kekuasaan Politik, SBY: Tempuh Jalan yang Benar!",
+          "url": "https://video.kompas.com/watch/1976381/ingatkan-tni-polri-tidak-tergoda-kekuasaan-politik-sby-tempuh-jalan-yang-benar",
           "sumber": "Kompas.com"
         },
         {
@@ -198,28 +220,6 @@ window.BERITA_JATIM = {
           "judul": "SBY: Demokrasi Bisa Ditinggalkan jika Tak Mampu Sejahterakan Rakyat",
           "url": "https://www.merdeka.com/politik/read/8360556/sby-demokrasi-bisa-ditinggalkan-jika-tak-mampu-sejahterakan-rakyat",
           "sumber": "Merdeka"
-        }
-      ]
-    },
-    {
-      "kata": "al-nassr fc",
-      "volume": "100+",
-      "tanggal": "2026-12-26T22:40:00.000Z",
-      "berita": [
-        {
-          "judul": "Dipimpin Cristiano Junior, Postecoglou Panggil \"Skuad Muda\" Jelang Laga Asia",
-          "url": "https://www.goal.com/id/berita/dipimpin-cristiano-junior-postecoglou-panggil-skuad-muda-jelang-laga-asia/bltd8bd26b039489f3d",
-          "sumber": "Goal.com"
-        },
-        {
-          "judul": "Prediksi Skor Al-Nassr vs Al-Wasl di AFC Champions League Elite: Tim Ronaldo Lelah Usai Angkat Trofi",
-          "url": "https://pontianakpost.jawapos.com/sepak-bola/2612270027/prediksi-skor-al-nassr-vs-al-wasl-di-afc-champions-league-elite-tim-ronaldo-lelah-usai-angkat-trofi",
-          "sumber": "Pontianak Post"
-        },
-        {
-          "judul": "Al-Nassr Hadapi Al-Wasl dengan Ronaldo dan Regenerasi Pemain Muda",
-          "url": "https://bsinews.id/al-nassr-hadapi-al-wasl-ronaldo",
-          "sumber": "bsinews.id"
         }
       ]
     }
@@ -368,7 +368,7 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUW91NE4ySGxqV2poazhzU2c4OUZMVk12NTFhR2ZmalI1aHVsQ3FIWURpWENGRVVhU09pdkxuTW5vQlBvLWJPd0RRNmhQbUY5UVNYNDBCVzFRdlRYWTJIY29HRmtWN2lVQU9GVWNxOEl4UExoVll0ejBlZ3dGbHhEOEFRSVlGSjJ1UEF0cV9CUzI2N1Zra3VpRjNpaXFMSmJodHVR0gGoAUFVX3lxTE9XcXdfQWpQUnk4Qlp2SWFsZUJmNURfcnk5OE1xS2hxOFk2MHJaWHh5WHpNWXYzek5nTHJaTXNSSXFOSTVIQ0IzWjZYRzhqVDZlWDBwVzlBNzI4SXNySGNtazB0RzN1eTZUWEw5SEtZTWtJR1FxWkowZEdtajdnLXZudlB3SThuc25XSkhVMjItSDZkbklEZDNtazJwZ1BUMkswWlkyU3dGZA?oc=5",
       "tanggal": "2026-12-23T04:00:29.000Z",
       "sumber": "detikNews",
-      "hot": false
+      "hot": true
     },
     {
       "topik": "Olahraga",
@@ -2085,6 +2085,61 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
+      "topik": "Ekonomi",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "HARIAN DISWAY",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVkJMQ1l1WV9sRmVldmoweW9qUmd5WWdKbGs2bk0zZzl3b1Rqc0NfRS01X2F5VTVod0hlVVFaTFNvWU9SNVRhX1hCQUFSM2xRV3U5bG9aS0hyQl9oODhCWERMM3dsdFd1NXZGQ1laSlltYW5HTDlVTUIwX2FwTWVyQ1NqM0l6ZEtlVjJGMWFUaVl3eEx6cHN4MkFrYUtxbktOUlVzNG1WdWhCeEVfeVlGd1dNT03SAbMBQVVfeXFMUE1ZZHU5NWxocFJhRDJVX0hjdzJhRXNEbWhWTXVOTThReDJkMjVuNi1hZ3MzdFpTZ09Fcm4tbmhkd3kxNjNKNWRocm5WZU9qcmJJd2FLb0pwbkc2NHYtdjE1QUV5cFVmelR6dEc1M3VDNUdCZlZkQzl5MnEteTlCVGtjQVlXRUo5VzVoazRhSHpJMEw2dkpJVnppVGQ4dWZMSk00a3VTdVhSMnA5Y2RuNnFrZUE?oc=5"
+        },
+        {
+          "sumber": "prudensi",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQanU4RzlLZS1QRF9hTXNJOFNsdVNKclVtYzFBTUdVazdzUzBHcFBpSWw5Zlg3a05DSU1uNHVsaTJRd3FBQXBCdko1bkxERWh3eHNwa3JaTzJHQ1NERl9GRVdLX3hpR3VZYXNJX0k3U19VNFFqNWlKRDdSdzNOc2otdkd5c3huTzhIcm9oVGNNUEkza2Y4bEhMT0pxRFMxdw?oc=5"
+        },
+        {
+          "sumber": "Kabar Nusantara",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNeFFFaDkwVU9JNmtDeDl5S1laUm8tMzJXQXQ3WE5aQ0xsMkMxS2VzSVFXVGcxZUluZ1EwVmM3U1U0TEVTOXpKekZGZThUbVh2bGFzMG9ib2RONVFHS0xJbUx0eWFIb2Z2OWJ4TEZkNWhhenU3Mm1GdjVjZ2tuTHEyY0ppSnRDaXBJSXdFZw?oc=5"
+        }
+      ],
+      "dpc": [
+        "blt-k",
+        "blt"
+      ],
+      "judul": "Pemprov gelar pasar murah di Blitar jaga daya beli masyarakat",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNjhmNWtqMXJhWDkydzhuSE0xV05MX1N1WXllemdYNkZiLWl3YVNwVzlPRGFEZDBHbWprc01STC1qTlVZdEpqYzNMbUgtVnIwSWcybTE0bVNSWVVLMklUM0QxMkNBV3FURTNnSzBMQjZILXJic0JsQXp5NEs3RFNEMGpKRmpXckRfb2hhLWFFemRsYnZEWlB5TE1FelotaHlwV216U2NmX3bSAa4BQVVfeXFMTWlXdzhZaHFtMDA1azhDM1RtQTgtNjZLN2JaY3RkeDVRRGpOS3ExWkwyUlAtX2kzYUJVbVVMWHAyek00eVA2RVctUWhzb2V6Qy1ucFRXSngzTC1aSVAyVWZmTVBUWGczYmlTczF1QUNBZm1yVl9JcE5TLTZ2dG51eDhGbVRFNVNEdVJSTEYwMWR5c3NLSEl1QWZULXpBM3pNbjhEMktIQU82ekRHSkNn?oc=5",
+      "tanggal": "2026-12-27T04:16:48.000Z",
+      "sumber": "Antara News jatim",
+      "hot": false
+    },
+    {
+      "topik": "Bencana & cuaca",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "detikcom",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSkJwdTJfbS0tM2p5WTlfSmxoNkdVM1gyYTZ4aVMzSGZsMmZwbC1Xa3U3WDdLSXJibWtyeXRObGxBMjBtcjdpRDl5LUtMUFoxeUlkSGNTckVfRk5WakxRelBUbTB2a2JzcWNDS1YyaEtpQmRGSUw2X1IzdkhqRmxqUXowX2djOF90Tlk5Ri1jd1pRZHBZRHkyRGoyWXAyanVxVUhKUENPWDM1YXY1cG1rUVVLYUZob0hX0gG-AUFVX3lxTE9QMHI4T2xER1FzSXNIczg0UExKQ29JVGVRT0FLdzRDRDFhUDVUME8yVDZLa1F6bHBMd09iU044SVFTXzBYcjRiZFJ0ZnlhTl9Gc3hXSERJZG44TmVqRDhsekZnZjdqZTdTOG5zT1BPenNSRWlPcmpYSmVaRS1WdUI5VENLaVdIcW51aGdrN21vUHBHcGJObnNaTk81YVpPREdSZWVVN3BuOWVpR2tmeWNEUHRXbFR6b2taSXU5Unc?oc=5"
+        },
+        {
+          "sumber": "Radar Malang",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNR3hRNlNVelluRUxBSkhFdW4xMGRBdWs4ZGIyRk1la0lETkpnZ3VpQ3FfUFdPRjRuMEtNUmY4MGN6ZFRQNjhCVWZrZFlSXzhDWFlBSV9TNGpscW03YjR4cDc5V1dnc09NbDJzMV9jUmZPYTQ2ZnRhUkNiMzVfY0l3RUdEbGIzSmFZUmg1SWRCU19ncmNMZTRGVE45Ni0wZFVBTjFPMEY4bFdxT2RQU01Ld3d6V3ZwdEhDY1JwX0RUaWJmaUVUNWVTeS1DdWtxdmx1cldHY2pkNWFTNU9GTFJF0gHkAUFVX3lxTE1LcmN6bzcxeWJFSS13MkxudHRjbkNtc1l0cFFPVVc1MUxjYVJCSFEzbmVZVTh4N19QdktPRDlHc0ttS1VZd3FLLUtDWWJUM09scTV1dzR4LWRwU2FPeG80SkFwZXdmbkhmN0JsLUx1TXhYajBpN1g5MFRrU2tmMTBXUk5tRVZWWnNJQTRWS0FOWGpyTDhmYjI2NE0tYjVrdFJLei0wQUFITE5xX2UwZzdjc3VHNXB1X1lOT0dodW1kdExIc0dsSGtwd1BGcmdZYXlMTll2TUU5M25UVUhTN2RiSXJSZw?oc=5"
+        },
+        {
+          "sumber": "VIVA Jatim",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPNHEyYkRVR2NydF9ZUjQzdUwzTXppZ1dNbWFCQm9rSWp0SXJZRnRPYUlvWF9NcTg5Y2F2SVkzQnNWT1ZxdEtyNmMyX2xEaWdRTm9HRkcxb0lHbjVlbTQxOUh3QURrOExsVmlWVGtVT3RyVmhra0dQR3ZvMTRCMGdMc2xGSWdwOERNdUpNMTNLX2dqUEtRaWpIcS1oSUtENEFlcVhKWVJPaHUyMW4w0gGyAUFVX3lxTE5nRkl6eFJKTDJkS3ZTa0NPYUhXWXZmQ292cDdpWW9Nc0I5YlczNHl4VjgyTzNEYk51V1VxblNnbXdnTlRFbGZuYnJnRDJLNG9zM1o0bUJRMGpBUTN0RXY0WldOckpNLVJhN3l0ZTh6UnhFdDZPMTRiZEd4Z2Nva1dkeVg0bGl6S251eC03YVVRTVAza1FZTXZDeE8xSVlTZ21vWUpNWmZfSlIyajh1LXdWWkE?oc=5"
+        }
+      ],
+      "dpc": [
+        "mlg-k",
+        "mlg",
+        "btu"
+      ],
+      "judul": "Prakiraan Cuaca Malang Raya Minggu 27 Desember 2026: Seluruh Wilayah Berpotensi Hujan, Kota Batu Berkabut",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQQnU4N1lQby1yd2w1dmdrTTg5WU54QUM2MWtaazFKQVJTYUg1d1N0YVJRN0duWGc5UjNkeGNEN2xtaDVVTzB0Ql9iQzdMbzJ1RjFFTHBETVl5Rl80M0dkQjhFdHdvTUxEcUhxckE5YmZtNTA2Z0R2T0dlWUlMNy13U3E0RllJTS1TUlZvUnB3QnNsVGpLbTZjbU91Z1plU1hWYi1TR1FzOG0zYVNo?oc=5",
+      "tanggal": "2026-12-27T02:16:05.000Z",
+      "sumber": "malang-post.com",
+      "hot": false
+    },
+    {
       "topik": "Bencana & cuaca",
       "ringkasan": "",
       "lain": [
@@ -2596,27 +2651,27 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
-      "topik": "Bencana & cuaca",
+      "topik": "Hukum & kriminal",
       "ringkasan": "",
       "lain": [
         {
-          "sumber": "detikcom",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSkJwdTJfbS0tM2p5WTlfSmxoNkdVM1gyYTZ4aVMzSGZsMmZwbC1Xa3U3WDdLSXJibWtyeXRObGxBMjBtcjdpRDl5LUtMUFoxeUlkSGNTckVfRk5WakxRelBUbTB2a2JzcWNDS1YyaEtpQmRGSUw2X1IzdkhqRmxqUXowX2djOF90Tlk5Ri1jd1pRZHBZRHkyRGoyWXAyanVxVUhKUENPWDM1YXY1cG1rUVVLYUZob0hX0gG-AUFVX3lxTE9QMHI4T2xER1FzSXNIczg0UExKQ29JVGVRT0FLdzRDRDFhUDVUME8yVDZLa1F6bHBMd09iU044SVFTXzBYcjRiZFJ0ZnlhTl9Gc3hXSERJZG44TmVqRDhsekZnZjdqZTdTOG5zT1BPenNSRWlPcmpYSmVaRS1WdUI5VENLaVdIcW51aGdrN21vUHBHcGJObnNaTk81YVpPREdSZWVVN3BuOWVpR2tmeWNEUHRXbFR6b2taSXU5Unc?oc=5"
+          "sumber": "iNews.ID",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPTW5TTl9BNkNVaGE4N2MtZlpsMFZKRFJnUDJmaENNRnZKVWEyZVZmaHJqOEZHcmNrWFBpZlRhR0tGVEZma1Vpbk1VVVM3LThUVktNbWtsMUhIenNKSUthLWk3OXRJcUlPc3FwN284X0o4WHZqOWZ0ZmFqLUc2WnBRSE5SamdiRkhnTkF5RzVCbDgzQ2tMRUtxNkxMWk9URm1QS1pPbjFDYjQ2UjJkaTlnalJkUWp3QkRnVFAwQkw0dnUycGJ2clpiWExXSdIBygFBVV95cUxOamQtM05CT09LNVNLOFZ1LXBGbkJvSTJXLXJ0NnVEeHZ6STkxdFBCRE5pS3JUeGZxckxGWExaSHRRY3Rlc2JXSmdoOThGanBiZWVGMW9KUk9iSEk5UnpMNUZKY2xYcVNCY3RKSjFQcV9fYUVOTmtsRzY0TEFjVmdNRm5qWWZiVkdMcjhfZkhYbmdkRXRLUUdjajRvLUtjNjV3YlNybE9jUlRSQ0Z6TE1NSUZJbnhBOFgtODIzNlkyWEtkS1hsamdTeWpR?oc=5"
         },
         {
-          "sumber": "Radar Malang",
-          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNR3hRNlNVelluRUxBSkhFdW4xMGRBdWs4ZGIyRk1la0lETkpnZ3VpQ3FfUFdPRjRuMEtNUmY4MGN6ZFRQNjhCVWZrZFlSXzhDWFlBSV9TNGpscW03YjR4cDc5V1dnc09NbDJzMV9jUmZPYTQ2ZnRhUkNiMzVfY0l3RUdEbGIzSmFZUmg1SWRCU19ncmNMZTRGVE45Ni0wZFVBTjFPMEY4bFdxT2RQU01Ld3d6V3ZwdEhDY1JwX0RUaWJmaUVUNWVTeS1DdWtxdmx1cldHY2pkNWFTNU9GTFJF0gHkAUFVX3lxTE1LcmN6bzcxeWJFSS13MkxudHRjbkNtc1l0cFFPVVc1MUxjYVJCSFEzbmVZVTh4N19QdktPRDlHc0ttS1VZd3FLLUtDWWJUM09scTV1dzR4LWRwU2FPeG80SkFwZXdmbkhmN0JsLUx1TXhYajBpN1g5MFRrU2tmMTBXUk5tRVZWWnNJQTRWS0FOWGpyTDhmYjI2NE0tYjVrdFJLei0wQUFITE5xX2UwZzdjc3VHNXB1X1lOT0dodW1kdExIc0dsSGtwd1BGcmdZYXlMTll2TUU5M25UVUhTN2RiSXJSZw?oc=5"
+          "sumber": "Tribratanews Polres Batu",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQdW5jM2RmbU94Q1l2LWdIRm11aUJka1VuREloUFE0MG5XLUNLUnhaZWs4ZE1PRFVEVmdGNkxRblVhazhKdGRLeHNrY3g0eFZMbDNfUnlEMmppR3VyQ1FEbHl5YWhRTVUwN1poLTlDZ2JxTDlVN2tGQXMyUF9tV1ZDZFhocXBKLTBzSV9rMjAyRlp3Z1VIMU9PRDNjeUx5QzM5UHFWRlR6TFQtTTFrQU12eFRlYXVRZ3BhOWJnMk13YUZfZy1IU2Fydk1VZDdYRXFxTi1TY1IxMnE?oc=5"
         }
       ],
       "dpc": [
-        "mlg-k",
-        "mlg",
-        "btu"
+        "btu",
+        "psr-k",
+        "psr"
       ],
-      "judul": "Prakiraan Cuaca Malang Raya Minggu 27 Desember 2026: Seluruh Wilayah Berpotensi Hujan, Kota Batu Berkabut",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQQnU4N1lQby1yd2w1dmdrTTg5WU54QUM2MWtaazFKQVJTYUg1d1N0YVJRN0duWGc5UjNkeGNEN2xtaDVVTzB0Ql9iQzdMbzJ1RjFFTHBETVl5Rl80M0dkQjhFdHdvTUxEcUhxckE5YmZtNTA2Z0R2T0dlWUlMNy13U3E0RllJTS1TUlZvUnB3QnNsVGpLbTZjbU91Z1plU1hWYi1TR1FzOG0zYVNo?oc=5",
-      "tanggal": "2026-12-27T02:16:05.000Z",
-      "sumber": "malang-post.com",
+      "judul": "Polda Jatim Kirim Satgas Ops Lilin ke Pasuruan dan Batu, Perkuat Pengamanan Jalur Wisata Nataru",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQM1psNjZhNDNuWW5mVnJjb3JNNGl2N19KZlBQX2p6ZGx2dEpSYXdfa1VCeDhCU1hyR2M0dURuNWhSU3prLXdBRzBDSW1TNlhlOS00QzFUTVI3ekNyQTRnVHRkZk5XdVgwd2xKQ1d3MUE5dU5NM2EzSURGTzNCLWFja2hZakVETjhpektRYklMMF9za2s0V0tPTW1QN1Y0TThnQ3g2UVBDdDhsSmJMSGNGX1dsR1lWVWE3SVJ2R0F2ejNlUHZacGdYeC0wRXhzQQ?oc=5",
+      "tanggal": "2026-12-27T04:20:00.000Z",
+      "sumber": "Website Resmi Polri",
       "hot": false
     },
     {
@@ -3768,23 +3823,35 @@ window.BERITA_JATIM = {
       "hot": true
     },
     {
+      "topik": "Transportasi & infrastruktur",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "detikNews",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQY0RQVFZEUHlMU1c0aUd1RGU0TFVvLXA1MUdYMHlzdkNkcWM5ZUtTUzNtMDdnaHg0eWh1dEJmYngtRnhPQTdNQ1pJTHJVZ2JYd25MQ0JqQlRSOUhrWkZLNm5TZ3VXVm5aYTIwOVhwY1dkY3ZYRUtBcWJvRGNfZFZ0bzN0ZDU1T3ZVcm1TMllBTlZLc29NX0hyTngzaDVWVF9hUjVwcGxvSURtVmZ5UGfSAbMBQVVfeXFMUER1VXU1N2NfSTN5ZlpOVl9PUWFBTkxvM21taDlxRnliUkhvVEtpUUdFV3VXOGNDbV9OQ2x5ZTBIekxvdG9wV0FOMVJ2UTZfVlJTMGxvN3RTNDRIREVlcWw0SW1kaXZ4Y1d0LXpkV3lmeFpHNzVpVjByem5ma3RoMkp3Q3kzRU5MRGtQTXRGTC1SVFpQTUhvTEFZSlVMOW1sSjNWN3dyQmZNWktLV1BQQ244RVk?oc=5"
+        }
+      ],
+      "dpc": [],
+      "judul": "Said Abdullah: DPD PDI-P Jatim Kawal Komika Daerah Tembus Panggung Nasional",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNQ2lDeUwtSVI0cDVYWVdmQ2I2T3drRXZGWGZTV2llUjZmVW05RHZ2X05rWHVULXRNd3NjNFZZQlRhd2E4MDFtVTNnN1phTkV4TkhranpYRUVwUFJUdFE2Y0M3VEVzLXBicEZKR2ptZ2hoNEJjcXl0TzNxa2JzVVRRTGhvMUoxUkxaUWpKMTlKZjVRSmhkNTJVS3ZJZzlpLWNBaU92UWVvNjI0a2YwUE5wOURkN1V5X2Q4SG9TSm1DUHJ5dElMMEE?oc=5",
+      "tanggal": "2026-12-27T06:54:00.000Z",
+      "sumber": "Kompas.com",
+      "hot": false
+    },
+    {
       "topik": "Hukum & kriminal",
       "ringkasan": "",
       "lain": [
         {
-          "sumber": "iNews.ID",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPTW5TTl9BNkNVaGE4N2MtZlpsMFZKRFJnUDJmaENNRnZKVWEyZVZmaHJqOEZHcmNrWFBpZlRhR0tGVEZma1Vpbk1VVVM3LThUVktNbWtsMUhIenNKSUthLWk3OXRJcUlPc3FwN284X0o4WHZqOWZ0ZmFqLUc2WnBRSE5SamdiRkhnTkF5RzVCbDgzQ2tMRUtxNkxMWk9URm1QS1pPbjFDYjQ2UjJkaTlnalJkUWp3QkRnVFAwQkw0dnUycGJ2clpiWExXSdIBygFBVV95cUxOamQtM05CT09LNVNLOFZ1LXBGbkJvSTJXLXJ0NnVEeHZ6STkxdFBCRE5pS3JUeGZxckxGWExaSHRRY3Rlc2JXSmdoOThGanBiZWVGMW9KUk9iSEk5UnpMNUZKY2xYcVNCY3RKSjFQcV9fYUVOTmtsRzY0TEFjVmdNRm5qWWZiVkdMcjhfZkhYbmdkRXRLUUdjajRvLUtjNjV3YlNybE9jUlRSQ0Z6TE1NSUZJbnhBOFgtODIzNlkyWEtkS1hsamdTeWpR?oc=5"
+          "sumber": "Nusantara Abadi News",
+          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOblhKNENtamJyT002NmFQc2gydzdoU3pPUTJIaFNSd3RsdXA2TkZ1OVZoWnVBTUU2d1ZNQnVmRFVEeTQ2UWdqQ19VcGNuZUFIclI1bkl0UUZ0REtWMWJXU0N6UzU2SWtPZHhtX2t3TUUzVFpZMFFHQU5lbE56ZDRpWmx4NE9UdDNEWElDa1huOGxndUVZam9TQ2t6dTM0Yjk3WEpHM0hLOW5tdTdKZkNQRHZNMlAwblVjcGZad0lLeHJRY042NHUyRHRYeEN1cFpvNzZBMEtyUVNmODI3NHBQNEpIQzlvRzRxV0EzR0R3?oc=5"
         }
       ],
-      "dpc": [
-        "btu",
-        "psr-k",
-        "psr"
-      ],
-      "judul": "Polda Jatim Kirim Satgas Ops Lilin ke Pasuruan dan Batu, Perkuat Pengamanan Jalur Wisata Nataru",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQM1psNjZhNDNuWW5mVnJjb3JNNGl2N19KZlBQX2p6ZGx2dEpSYXdfa1VCeDhCU1hyR2M0dURuNWhSU3prLXdBRzBDSW1TNlhlOS00QzFUTVI3ekNyQTRnVHRkZk5XdVgwd2xKQ1d3MUE5dU5NM2EzSURGTzNCLWFja2hZakVETjhpektRYklMMF9za2s0V0tPTW1QN1Y0TThnQ3g2UVBDdDhsSmJMSGNGX1dsR1lWVWE3SVJ2R0F2ejNlUHZacGdYeC0wRXhzQQ?oc=5",
-      "tanggal": "2026-12-27T04:20:00.000Z",
-      "sumber": "Website Resmi Polri",
+      "dpc": [],
+      "judul": "Mobilitas Libur Nataru Tembus 783 Ribu Orang, Polda Jatim Pertebal Personel di Simpul Transportasi dan Jalur Wisata",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPM2JWUXI0bk0tRTBNRmpEM0FyOGNLVGFmdU1XVlNCX194bnY0di1hSkxSU0R2cVUwSWxBWWpjUVdDODY1QnBFZ1N3QUxWSm1HREQweWRrOEw2clEtWG93OGhncWI2TWN6Y1UtZGQ0dFV2YmZETFpxOE96SlJhaE9EUDlvTU5hcDlGRks4ZGVOeXcxNkZ3ZnY1aDdDeF9BUnNEajB1Q1hvX0RQTFgxaloxRkdMMEhQWktuclRPVlFuRmRjVHRWc0ZsSFpCdkRJRFVfam13SFpZdnhkWWxMZFBIUW0yOWxKcTRvVWsxWlZsMjhKdmc?oc=5",
+      "tanggal": "2026-12-27T06:53:00.000Z",
+      "sumber": "Tribratanews Polres Batu",
       "hot": false
     },
     {
@@ -3792,18 +3859,18 @@ window.BERITA_JATIM = {
       "ringkasan": "",
       "lain": [
         {
-          "sumber": "HARIAN DISWAY",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVkJMQ1l1WV9sRmVldmoweW9qUmd5WWdKbGs2bk0zZzl3b1Rqc0NfRS01X2F5VTVod0hlVVFaTFNvWU9SNVRhX1hCQUFSM2xRV3U5bG9aS0hyQl9oODhCWERMM3dsdFd1NXZGQ1laSlltYW5HTDlVTUIwX2FwTWVyQ1NqM0l6ZEtlVjJGMWFUaVl3eEx6cHN4MkFrYUtxbktOUlVzNG1WdWhCeEVfeVlGd1dNT03SAbMBQVVfeXFMUE1ZZHU5NWxocFJhRDJVX0hjdzJhRXNEbWhWTXVOTThReDJkMjVuNi1hZ3MzdFpTZ09Fcm4tbmhkd3kxNjNKNWRocm5WZU9qcmJJd2FLb0pwbkc2NHYtdjE1QUV5cFVmelR6dEc1M3VDNUdCZlZkQzl5MnEteTlCVGtjQVlXRUo5VzVoazRhSHpJMEw2dkpJVnppVGQ4dWZMSk00a3VTdVhSMnA5Y2RuNnFrZUE?oc=5"
+          "sumber": "Deliknews.com",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQWW1PQzYybWlHYldaTWtibGw4NzVTYW05cTRDV2hQRU5OazJsRDNOaXN4N2Y2WF92OXhERlBGa0h4YzRTbTdVdmxrd2Y0M1VMSHRxcEZveUFBbjM5LVlGb1VvblNldURkTHZmMm5IYVEzdEQxQXpWMEhZbXB0OVV0d1lTU0JsamhjaU1LVjhiT3FXdnU1?oc=5"
         }
       ],
       "dpc": [
         "blt-k",
         "blt"
       ],
-      "judul": "Pemprov gelar pasar murah di Blitar jaga daya beli masyarakat",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNjhmNWtqMXJhWDkydzhuSE0xV05MX1N1WXllemdYNkZiLWl3YVNwVzlPRGFEZDBHbWprc01STC1qTlVZdEpqYzNMbUgtVnIwSWcybTE0bVNSWVVLMklUM0QxMkNBV3FURTNnSzBMQjZILXJic0JsQXp5NEs3RFNEMGpKRmpXckRfb2hhLWFFemRsYnZEWlB5TE1FelotaHlwV216U2NmX3bSAa4BQVVfeXFMTWlXdzhZaHFtMDA1azhDM1RtQTgtNjZLN2JaY3RkeDVRRGpOS3ExWkwyUlAtX2kzYUJVbVVMWHAyek00eVA2RVctUWhzb2V6Qy1ucFRXSngzTC1aSVAyVWZmTVBUWGczYmlTczF1QUNBZm1yVl9JcE5TLTZ2dG51eDhGbVRFNVNEdVJSTEYwMWR5c3NLSEl1QWZULXpBM3pNbjhEMktIQU82ekRHSkNn?oc=5",
-      "tanggal": "2026-12-27T04:16:48.000Z",
-      "sumber": "Antara News jatim",
+      "judul": "Pasar Murah Pemprov Jatim di Blitar Catat Transaksi Rp77,16 Juta",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTmZXWDl0RnJySHliNzJUTGVGQ2xXS1V2enM1dy15NXNOV3g1RXh2TVR2RWVSejRWeklMeUhfVVlJenQ1TWFNN0F3bEJxbVFtLXR6Z3ByNG5oaWZGU3RhVDZLbzIxcnF2eVktQjBaU1Npczl6REJKQnE4b2kzZ3J4YW0zSXNLTmFpX0Q5d2JoRkhXY2hHZG1RRkZyN0wtQlp0enlDQW9R?oc=5",
+      "tanggal": "2026-12-27T03:38:15.000Z",
+      "sumber": "Dinas Komunikasi dan Informatika Provinsi Jawa Timur",
       "hot": false
     },
     {
@@ -4228,58 +4295,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTTE4RFFNaE5MLU03cVpNMExVR1VOTDBBV2hxdFh0a3BGZTdod05zbjMwOHEwNVJ0VXVxNWZodDlmTVY3RlFIYU9GRkVOeHhoY20wZTFIUWI3THlfZDJoRlJTV1lReFFNSDdjRU1GM2JiUDRvd1o3TEN1ZkpFSC1qOU5fTS03RU5hQzhIZnF3Mlk3MXcwbkpfWm9jQ1FNUU0tR0M4RWdIVdIBrAFBVV95cUxPeEhfRUktMXVIZVpaM3k1amFDR01kTG8xMTZJejFKRTk5VVc1UkZ5U1VTVzhWdUJrZlNfdU05MGZrVHNETGQwOUpHZVVpQ0NzdzVJSXZhVGYxSDI3NzhYZ2stcEl0YTd3VWM5dHpkVWFxcFRTUkhyMERkRnNmYXl0Tnp3blAwWHRxYWdTTktvb3FkalFOQ0lTSWJfMjdlTzMzNWRIUVhsV01YcmVR?oc=5",
       "tanggal": "2026-12-25T12:35:00.000Z",
       "sumber": "jatimnow.com",
-      "hot": false
-    },
-    {
-      "topik": "Umum",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Suara Desa",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNVXM4ckc3MDNxUkJ6THFkUnB6RFU4NGU1WDFtbWN1Smp3czdGdWVfX0x5Rl9JVks0QXpxb1dvb2pJUEtaQ3ZpNUh0VkdFRkxWNDMtS0NuN2QwSWdGTGdwU0U1NWp0aGJCQ1VvUGlYTzdwTWZJVDYwdDBoTE5ydlBDcXVKQXhwNURmZjlNdzNvT3JDQzl2S1E5TjZFZXlTNGVHQmVRVlA4Q08yYXJOX2xxcFdIblYyajRtY1dkNXUyWWVfZw?oc=5"
-        }
-      ],
-      "dpc": [
-        "sby"
-      ],
-      "judul": "20 Ribu Jemaat Rayakan Natal di Gereja Bethany Nginden Surabaya",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNaUhWaGdkMHE1XzJxZTRGNThmTU5aT3VVb2JIWTUwbjNlTFQxYl91bkRtbHFSQ3RWMU5udnRjME1JSUhoZ194QzZvR2lCSDBua2hFSjNsc2tsc3lPenhRSXFJV3cxSi1CWndlbzVQNW14SUtMclJFSko1YWsya0tnU2NmeG9kNV9MbVV4R09TTnlFVFN5QkdObVE3SDZTUUhJcTdGc0dLa2ptVDItRlJz?oc=5",
-      "tanggal": "2026-12-25T12:23:09.000Z",
-      "sumber": "Suara Surabaya",
-      "hot": false
-    },
-    {
-      "topik": "Transportasi & infrastruktur",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "ANTARA News",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQR1dnSGl3amFibnhUcHBqajFESDdlWHhZYjRGcjdFVmdWWlZMWVBUR0pjVDNhVW01VXdrbHB3Ykk2c3N4S1Bfb0FsQnhsUFhZZ3BXU1F0THNTY0xQMmdWOFRPWUh5Sm5aYWF2RE9wV004cmVqT1N6SnAyM0Y5dUliODV0Tm1fSVdUU0EtVWZSbjNSZWFLRVRjdkRJa25aR2tyZDh3ZEphRVdqd0lQbHlMZUp30gG0AUFVX3lxTE0tVDlVUGRwUmZqRmZ4amJFNGFZdVFNcFpPN3dfMDN0djNtM1AwaVVXNXR2MU5GR1JJSGtrSGIzME5mYjNYVU9DUHV1TXBzSkZYLVAyT2U4bnF0dmpZUEZxQnBLRnVaSmNMT2N3ZktySk8wX09WRi1sZGhxOWxLc0JMY05WbmFpbkg4cVJzbnRUcmF6d3VVU0lTR3hrMkFzclhaZ3R4Szh1Zl9Cc253b21ydG9KWA?oc=5"
-        }
-      ],
-      "dpc": [
-        "jbr"
-      ],
-      "judul": "Libur Nataru, Okupansi Pesawat Jember-Bali Tembus 90 Persen",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUDR5LWVaM3pPcm5ZWjVtSmdPaHVaM2wyRFZHUGdwcXRCVGthWDNBdHRPaXlBb0NMSE1QVW9wZG0xaGhJZk1iSGtoUDRpdDE1V05XSS1MdkxQYzZpMXNMQnlrbEVTVWVRazlOQVZpT0xqMlVmc2J4V0hxbDl0M1dRdWsweGVDWlkzal9pNmRXVHg0SU5mUXBBYzlhMHNDVzVESnoxZFV30gGrAUFVX3lxTE5qSWFNeWd1WXVQQjl2RzZBQXRPVkRqTzg0WHhnM19hSkVUOW1oZ1E2LUFqdXFUMlgwUXlJdEZscmhRUGt3empKYzN3V05FZGJIV1ZVZ1JvTEFOcHo4N29lcjh5eGJyYy1VZ3JCMjRRTXFhRUQ2S0dBbUJLLTd3bGczeHdSTmRQUE5IZmlsRFRXX204NXdCVkJzME1LX1FUZTBIWTJLYnpMLVg2VQ?oc=5",
-      "tanggal": "2026-12-25T11:00:29.000Z",
-      "sumber": "detikcom",
-      "hot": false
-    },
-    {
-      "topik": "Umum",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Kompasiana.com",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNWVRQajh4aEhneFVlb3BIbWw0MHdRX05kdDZjdVh6YUh1TlVIVVRrbmI5NDVPQU0yZGY4TTdJTEdUV19qZlF4eHE4aFBDQjd6dlNNRXdJMjF3a1E1SW5BNFdSSVA4WDRiOTlkaVF1LU9iVlpTblJtVi1rdkM3NmU4dm9GYjFlNFlUME1DRUk1Y3ZiRVJfT3VsRFFlSHB3UG84R2lKT2FONENvRWtPbnNFS2FwTGE5UWZ1MVhiNmt2MjhoeFhialFBZFc5ZEh3MVhpMFE?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "Ditjenpas Jatim berikan remisi Natal kepada 397 warga binaan",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQVNPU0VhVUtybHlac1ZPcy16NkJfU01NNmNEZlJsUEluNXJBOG01VHNnOFhTcDZpMzZKSnBHWVQyTjdfTE1ibEMtcFZlcS1hc0lHcElFUTdQaThIMWZHWDNCRnNmekJFTUtjNDJWMWFldkFFWWtwcW5yTmU2aGlqdl9PZEVFb18xanAtQ2RIZWNYdmQ1cFFFaWQ5VzRuRHg1bW15aV9JMNIBrAFBVV95cUxNYmJGRzlmcjdoR1FmNWYzc1dXU2NGOWtjLWFsMkRVMXlsM0Juc1lZVEtxcHVpbjgzWl9acWdLU1RVNG5HNmIyNURCVDlQWDE2UUFaQXNlZDZLdDdVT3RsR1JEZFFFbnZ0bmRfU3FjVVZFcExKTl9nMjVLVWRROF9FN28yMkkweVlPTjROOENTSDBDWVpsMWF6aW52NUNwempZWC0yQU5VcUVNdEJL?oc=5",
-      "tanggal": "2026-12-25T10:22:09.000Z",
-      "sumber": "Antara News jatim",
       "hot": false
     }
   ]
