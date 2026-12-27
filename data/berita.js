@@ -1,8 +1,19 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-27T22:27:42.541Z",
+  "diperbarui": "2026-12-27T23:02:14.953Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Organisasi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Wali Kota Appi Ajak Pengurus DPC PKB, Hadir Memberi Manfaat bagi Masyarakat Makassar",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNVkdVNUFKQkdYNWJfWGJ0UFoyZnloR1JheWJqWU0wT2NCOEcwS0w3TzhWalRjNjVxSUZ1bnM5SktoNV9lY2xEU0ZHWldPM3hOUUhWRVlvS2tMc2N0RlRkd0tIVVg3WG5ULUhRWlNfX1lrd01DMk5TUHUyYlJOZl9BQk1sdVdJZjZsMERscGRMcTFEYlRXWk4tbUp0aWw3VmR6aDliazBqbDhqamszbXQ5Wm1BTFZ2VUdkMkdDWXJEUQ?oc=5",
+      "tanggal": "2026-12-27T22:33:23.000Z",
+      "sumber": "publikasionline.id"
+    },
     {
       "cakupan": "Luar Jatim",
       "topik": "Politik",
@@ -117,7 +128,12 @@ window.BERITA = {
       "cakupan": "Luar Jatim",
       "topik": "Legislasi",
       "ringkasan": "",
-      "lain": [],
+      "lain": [
+        {
+          "sumber": "Sulselsatu",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOdGROMWpGYlpucWJhNXNhUzdjbHFBaEtzUXlGZUJ4OHJyQWhZbHprb09aR01LbHlqV3JCRWFzOFZCUGQ1cWwyUlZGTzRNSC1PSXhLVDRDNDQ2anpkQVNJLTlFcjB3b2QxX3J5cU0zQ0pXdW50cWFMWUVmWFE0OWFxLVVPLWNiUVU2X2lJRW1NNzFiTzc3Z1dkVlUxbEdXUFB3MXBBZmhrc3JCSlJ5RkRmbTFTcGxlakpzTDJ4dkJ2aklfVkU10gHKAUFVX3lxTE5EeFNvejl1eTYyd0oyQU1kS0w1Sm93cUlQWGFBaEc5U0ZFS0MwRnAxMDFqaUVfYi1qYkZ2SmpzeVc5Q0RPQ0dDeVIzTEVOSWVRMmhDam83eFlwZE1LeERlUnl6aklDSTdpSGhRNElCYm9ILUtWcTdNTDdTM0dnWUlRakZTdmhDV2FESW5PdGFuam1HMi1HanBJWktGX2pVRkp2ei1BZ2V4SkRlVXAxTU12OHUyMjg4Y1JybjBBTE1FVlN5dXVvMG52bFE?oc=5"
+        }
+      ],
       "dpc": [],
       "judul": "Fauzi Wawo Siapkan PKB Makassar Rebut Posisi Pimpinan DPRD",
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUUhZZkg5N21kOHA4V0d3aFNUUktrc2pLa3J2eHFJMEVPazZfSGxKT0RKak1jY3RfbnV6YlZzNVNmT1ZKOFA4WkRPN2lSMU42TEwxeUs5ZnppandBMjFad044SG50UUkxVWdoN1JDR2piOWptVDRwNkJKeTZKNkFpTFJIMDdFSUNwejlkMmRHZ1Q3NEJycFNCeA?oc=5",
@@ -156,6 +172,17 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOMkVJUGZBM3UtaGk2Nkg2Mnk2LWtoY2Y5aEFFbUszYVpfYS1KTG5mbkYxZDF5cVFqc0FLVko4ZnRMNklyR3NaYXhKYUR5WmRDTUNyN0FuQk1WM2F1Ynp6Z1BWcHNDdF9JakdYSzM0WFhkQ1FzT0pEZHVEYlZQOWIxc29SM1VHOVp6aENIaWhhalJYMU42UUFjM0ZSR2dMUFJWQ0trTkNFaGVyS0NYNWtKczg1SC1mdDFsN2Zz?oc=5",
       "tanggal": "2026-12-27T12:19:00.000Z",
       "sumber": "Liputan Jatim"
+    },
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Kembali Nahkodai PKB Makassar, Fauzi Andi Wawo Tegaskan Komitmen Besarkan Partai",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOa3gwbENEYW5ZbUxuVVpnLVl6c3M5aHViNGFlT2t4SkNWT3EtemNhVjZFZVBjd1JTbm92aDIzbGRHOEVDVXRrX1dRdWp3cWo1UTI1cENYcnp1NnpienVuaTZBWnB1UldWX05UUU5BWFQ4Z3BHbnJaTE5ONlkwTkg5VHJNS0VPZXhUNDIya1I0U2IteWNxRFREa3BKbjBELTBuVGVfekdQRV9GUdIB_gJBVV95cUxQdGZKNWhGUjU1cjRxYVZWQ0RBNGdXOTU2bVBFNEJVS2U1Z2d0YzJjUFFYNDVqV2g5V3RuenNDMlN3VTBvSnFDa09XZHc1Q2RlX0xmY2ZXemt5N0hCUDhtQkhHLWRUV2VKczRZcnRLX1dZNm52RmpjNWgwckgzdUNJLVZoaW5MaTdTM2lxUV9SbTRaN3Y5VmliUU1tcjVfcDZHWDhpdFVVa2xHb0lIRTlpZFhZNGJidzZITHJHN2RXVHMxSFdfbUdyQ3NSeS1XdzlmSkMwT0c5ZmxGX19TQi1nWXR1RFV2WkhNV1ZUbXBBZFZ5eEVYMzF6NDdva3hnOGRFR095MWNCUjNOVHRYTExsNl9paGVFd25uUUNpRjlHbDhiWnNNbDlkZTlTOFNVUk9WUTlTM0xDWE1CYzRCa1pfX2M4SE13eEhOZDRMOUhzRXNOWlNvdUlaSVRkcjU3Rk55N0ExRVlXNjgyZ3BTSEVMZHNxNllrbXVESGJxLXBB?oc=5",
+      "tanggal": "2026-12-27T11:30:00.000Z",
+      "sumber": "Pedomanrakyat.com"
     },
     {
       "cakupan": "Luar Jatim",

@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita-jatim.mjs.
 window.BERITA_JATIM = {
-  "diperbarui": "2026-12-27T22:27:54.393Z",
+  "diperbarui": "2026-12-27T23:02:25.697Z",
   "metode": "Google News RSS + Google Trends (Jawa Timur) otomatis",
   "tren": [
     {
@@ -14,58 +14,36 @@ window.BERITA_JATIM = {
           "sumber": "detikSport"
         },
         {
-          "judul": "Hasil Crystal Palace Vs Arsenal 1-1: The Gunners Gagal Amankan Kemenangan",
-          "url": "https://bola.kompas.com/read/2026/12/28/04333068/hasil-crystal-palace-vs-arsenal-1-1-the-gunners-gagal-amankan-kemenangan",
+          "judul": "Arteta stres tak bisa kalahkan Crystal Palace",
+          "url": "https://makassar.antaranews.com/berita/647858/arteta-stres-tak-bisa-kalahkan-crystal-palace",
+          "sumber": "ANTARA News Makassar"
+        },
+        {
+          "judul": "Hasil dan Klasemen Liga Inggris: Arsenal Gagal Menang, Man United ke Zona Hijau",
+          "url": "https://bola.kompas.com/read/2026/12/28/04524598/hasil-dan-klasemen-liga-inggris-arsenal-gagal-menang-man-united-ke-zona-hijau",
           "sumber": "Kompas.com"
-        },
-        {
-          "judul": "Jadwal Siaran Langsung Liga Inggris Malam Ini di SCTV, Ada Crystal Palace vs Arsenal, Cek Jam Tayang dan Live Streaming - Suara Merdeka",
-          "url": "https://www.suaramerdeka.com/bola/0418093713/jadwal-siaran-langsung-liga-inggris-malam-ini-di-sctv-ada-crystal-palace-vs-arsenal-cek-jam-tayang-dan-live-streaming?page=2",
-          "sumber": "Suara Merdeka"
         }
       ]
     },
     {
-      "kata": "manchester united",
+      "kata": "klasemen liga inggris",
       "volume": "2000+",
-      "tanggal": "2026-12-27T17:10:00.000Z",
+      "tanggal": "2026-12-27T18:30:00.000Z",
       "berita": [
         {
-          "judul": "Hore! Marcus Rashford Akhiri Puasa Gol 2 Tahun di MU",
-          "url": "https://sport.detik.com/sepakbola/liga-inggris/d-8816111/hore-marcus-rashford-akhiri-puasa-gol-2-tahun-di-mu",
-          "sumber": "detikSport"
+          "judul": "Klasemen Liga Inggris usai MU Menang dan Arsenal Imbang",
+          "url": "https://www.cnnindonesia.com/olahraga/20261228052410-142-1443455/klasemen-liga-inggris-usai-mu-menang-dan-arsenal-imbang",
+          "sumber": "CNN Indonesia"
         },
         {
-          "judul": "Pochettino berharap Rashford tetap bertahan di Manchester United",
-          "url": "https://www.antaranews.com/berita/5939141/pochettino-berharap-rashford-tetap-bertahan-di-manchester-united",
-          "sumber": "ANTARA News"
+          "judul": "Man City Pepet Arsenal, Jarak 3 Poin! Brighton Ikut Panaskan Papan Atas Liga Inggris",
+          "url": "https://padek.jawapos.com/olahraga/2612270010/man-city-pepet-arsenal-jarak-3-poin-brighton-ikut-panaskan-papan-atas-liga-inggris",
+          "sumber": "Padang Ekspres"
         },
         {
-          "judul": "Manchester United Menang atas Nottingham Forest, Rashford Cetak Gol",
-          "url": "https://memonesia.com/manchester-united-menang-atas-nottingham-forest-rashford-cetak-gol/",
-          "sumber": "Memonesia.com"
-        }
-      ]
-    },
-    {
-      "kata": "coventry city fc vs chelsea f.c. standings",
-      "volume": "1000+",
-      "tanggal": "2026-12-27T21:20:00.000Z",
-      "berita": [
-        {
-          "judul": "Xabi Alonso on Joao Pedro fitness after hat-trick heroics at Coventry | News | Official Site",
-          "url": "https://www.chelseafc.com/en/news/article/xabi-alonso-on-joao-pedro-fitness-after-hat-trick-heroics-at-coventry",
-          "sumber": "Chelsea Football Club"
-        },
-        {
-          "judul": "Coventry 1-3 Chelsea highlights",
-          "url": "https://www.skysports.com/football/live-blog/13626782/coventry-vs-chelsea-live-premier-league-score-updates-news-prediction-line-ups-and-how-to-watch-or-stream",
-          "sumber": "Sky Sports"
-        },
-        {
-          "judul": "'Lethal' Joao Pedro returns in style - did Rogers predict it with FPL reveal?",
-          "url": "https://www.bbc.com/sport/football/articles/cwm221j3nvvjo",
-          "sumber": "BBC"
+          "judul": "Arsenal Diuntungkan Jadwal Boxing Day, Punya Kans Perlebar Jarak di Puncak Premier League",
+          "url": "https://www.bola.com/inggris/read/8360364/arsenal-diuntungkan-jadwal-boxing-day-punya-kans-perlebar-jarak-di-puncak-premier-league",
+          "sumber": "Bola.com"
         }
       ]
     },
@@ -92,9 +70,31 @@ window.BERITA_JATIM = {
       ]
     },
     {
-      "kata": "palace vs arsenal",
+      "kata": "manchester united f.c. vs nottingham forest standings",
       "volume": "1000+",
       "tanggal": "2026-12-27T19:10:00.000Z",
+      "berita": [
+        {
+          "judul": "Manchester United 2-0 Nottingham Forest: Marcus Rashford on target in victory",
+          "url": "https://www.bbc.com/sport/football/live/cqkggn2yv8mgt",
+          "sumber": "BBC"
+        },
+        {
+          "judul": "Manchester United 2-0 Nottingham Forest: Premier League – as it happened",
+          "url": "https://www.aljazeera.com/sports/liveblog/2026/12/27/manchester-united-vs-nottingham-forest-live-premier-league",
+          "sumber": "Al Jazeera"
+        },
+        {
+          "judul": "Man Utd vs Nottingham Forest LIVE! Premier League score updates, news, prediction, line-ups and how to watch or stream",
+          "url": "https://www.skysports.com/football/live-blog/13626779/man-utd-vs-nottingham-forest-live-premier-league-score-updates-news-prediction-line-ups-and-how-to-watch-or-stream",
+          "sumber": "Sky Sports"
+        }
+      ]
+    },
+    {
+      "kata": "premier league",
+      "volume": "1000+",
+      "tanggal": "2026-12-27T18:20:00.000Z",
       "berita": [
         {
           "judul": "Premier League LIVE: Crystal Palace vs Arsenal after wins for Man Utd and Chelsea",
@@ -102,8 +102,8 @@ window.BERITA_JATIM = {
           "sumber": "BBC"
         },
         {
-          "judul": "Crystal Palace 1-1 Arsenal: Premier League – as it happened",
-          "url": "https://www.theguardian.com/football/live/2026/dec/27/crystal-palace-v-arsenal-premier-league-live",
+          "judul": "Disasi rescues point for Crystal Palace against Arsenal after Havertz’s controversial opener",
+          "url": "https://www.theguardian.com/football/2026/dec/27/crystal-palace-arsenal-premier-league-match-report",
           "sumber": "The Guardian"
         },
         {
@@ -114,31 +114,31 @@ window.BERITA_JATIM = {
       ]
     },
     {
-      "kata": "klasemen liga inggris",
-      "volume": "1000+",
-      "tanggal": "2026-12-27T18:30:00.000Z",
+      "kata": "manchester united f.c.",
+      "volume": "500+",
+      "tanggal": "2026-12-27T17:00:00.000Z",
       "berita": [
         {
-          "judul": "Klasemen Liga Inggris: Man City dan Brighton Tekan Arsenal",
-          "url": "https://www.cnnindonesia.com/olahraga/20261227052814-142-1443234/klasemen-liga-inggris-man-city-dan-brighton-tekan-arsenal",
-          "sumber": "CNN Indonesia"
+          "judul": "Premier League LIVE: Crystal Palace vs Arsenal after wins for Man Utd and Chelsea",
+          "url": "https://www.bbc.com/sport/football/live/cmzx919g7xz3t",
+          "sumber": "BBC"
         },
         {
-          "judul": "Arsenal Diuntungkan Jadwal Boxing Day, Punya Kans Perlebar Jarak di Puncak Premier League",
-          "url": "https://www.bola.com/inggris/read/8360364/arsenal-diuntungkan-jadwal-boxing-day-punya-kans-perlebar-jarak-di-puncak-premier-league",
-          "sumber": "Bola.com"
+          "judul": "Crystal Palace vs Bournemouth Premier League Match Centre",
+          "url": "https://dave.sport/football/premier-league/2026-27/match/crystal-palace-vs-bournemouth/",
+          "sumber": "Dave.Sport"
         },
         {
-          "judul": "Liga Utama Inggris Memanas, Arsenal Dijagokan Juara dan Manchester United Terpuruk di Dasar Klasemen",
-          "url": "https://penasultra.com/liga-utama-inggris-memanas-arsenal-dan-man-utd/",
-          "sumber": "Penasultra"
+          "judul": "Crystal Palace v Arsenal Bet Builder Stats & Player Hit Rates",
+          "url": "https://andysbetclub.co.uk/football-fixtures/crystal-palace-v-arsenal-20261227/bet-builder/",
+          "sumber": "Andy's Bet Club"
         }
       ]
     },
     {
-      "kata": "pertandingan liga inggris",
+      "kata": "jadwal mu",
       "volume": "500+",
-      "tanggal": "2026-12-27T19:50:00.000Z",
+      "tanggal": "2026-12-27T15:50:00.000Z",
       "berita": [
         {
           "judul": "Kado Natal Terburuk di ”Boxing Day” untuk Para Pelatih Liga Inggris",
@@ -212,14 +212,14 @@ window.BERITA_JATIM = {
           "sumber": "The New York Times"
         },
         {
-          "judul": "Ornstein: Bayern Munich are actually desperate enough to consider Marcus Rashford",
-          "url": "https://www.bavarianfootballworks.com/bayern-munich-transfer-rumors-news/298912/ornstein-bayern-munich-desperate-enough-marcus-rashford-transfer-manchester-united",
-          "sumber": "Bavarian Football Works"
-        },
-        {
           "judul": "Bayern Munich consider former Barcelona star as Kane replacement",
           "url": "https://www.goal.com/en/news/bayern-munich-consider-former-barcelona-star-as-kane-replacement/blt457427c732a88127",
           "sumber": "Goal.com"
+        },
+        {
+          "judul": "Ornstein: Bayern Munich are actually desperate enough to consider Marcus Rashford",
+          "url": "https://www.bavarianfootballworks.com/bayern-munich-transfer-rumors-news/298912/ornstein-bayern-munich-desperate-enough-marcus-rashford-transfer-manchester-united",
+          "sumber": "Bavarian Football Works"
         }
       ]
     }
@@ -1917,6 +1917,36 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
+      "topik": "Bencana & cuaca",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "Peradaban.id",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBxaXQzVXM2d1lscjVLN1hmVmcybDlKRV9HSmRaWjhVVk9KMEM1ckw0dURRX0JJR0FCaGFzaVY1d21yRHRDOFhra2tLbUttSktDR2EzZzdRNFZGYjdscVdCcFQ3dnVVbkVKMHdyeWNhdG4?oc=5"
+        },
+        {
+          "sumber": "VISI.NEWS",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPeGVwTGpjRy13UlFtbHdtT2FUWmVSeHRXSjdNaTVCbW9MRXdLc0xCQzZfVzJoZ2NxTE9EdGRtTzlzMUphbTJNSXgwOTdwa1dRWkN2emV4bVM1SkRWU2ZkUVdtQVgxOUh6STd6dkFYM1U1NHA1c01XVGRYbHl1VkhVaFc4N2ItQ3hxMkh6R2tEaFY2dy1DODA0VUMzcTRrUU5heUxGbGdiV0R3TFE?oc=5"
+        },
+        {
+          "sumber": "Demokratis.co.id",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBfOHRNTzBDSUxwTjRCU3lHSkw4dE1BdVMwdjJkVnNRNVV4UVNUM2t0TzFNeVNKOWRsU2pxYkpTQ21uMGFmNUJIaWR1aFhEZ1ZnUm5VU1MyaDZGSVp0cWVTNmtZbGxhMW9Ydm1ZQWN5b3lFNjY3U3c?oc=5"
+        },
+        {
+          "sumber": "detikcom",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPUXgxNmhjWktRdkpFUzc2Z1lYOVBLLU5NdFlTa2hyMHpkczNhSWNpcWVrSnZWaG1wMjlIQV9iMHJuelNzaHZhMGV4M1k5a3VRYzVoWVV0RVJYU3duSGFmSTZ1QkdCaWNZeDVfSHJvc0FqNkdRdjl6M1N5R0ZUdzZpTFpXS2dHLU8tck93b2xENXdqelNNYmfSAZsBQVVfeXFMT0NVQU9ERTRySXkyalpfc0NIODl2WDBybkd3TFdSdVdqcWFicVd2bVVxcUNqbjFxRTlpemFyQTM5VmdMVVNHeGV0dk5DOFZ6T08zXzl5RUR2OThCRnNlUTh2elRXOEJzdlY5VU9TWjdrMGxmRDZtM3FiYXVMZHpPd2pIZHV0TWMzZ3hWVk9fUlZaOWgxMnlLOWF1aFU?oc=5"
+        }
+      ],
+      "dpc": [
+        "sda"
+      ],
+      "judul": "Banjir Sidoarjo, Pemprov Jatim Kerahkan 8 Ekskavator untuk Normalisasi Sungai",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQQkpkTWZ3bHU0eG9nZGx6X1hlalFaZGl0alJYcThqTWt3VUtzU2YzdW5oMHQtMlVHNjN1NzlwbUlONTZSelE3b0FhYmxCRXBpTXNkRTNteGw1Y21VQ2dTRzEzNlpORWVJLVVrbHpjNHpKeW8xZGlsbzljSVB1SmhkZ084TW5jTXkyeDhSN0NOVHJ2QnU0MzNHSl9Xd3FXSEpibWEzbmlyR0Z5THpNZW5NT3ZzZGR1MUtWd0RtaU5ZeTI?oc=5",
+      "tanggal": "2026-12-24T09:54:00.000Z",
+      "sumber": "Kompas.com",
+      "hot": false
+    },
+    {
       "topik": "Transportasi & infrastruktur",
       "ringkasan": "",
       "lain": [
@@ -1974,7 +2004,7 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZ2R6XzZaSjhLeE5MVHRBOU13cXAyV2p0bFhRTURVZ29KSkpVbVAyNC1BWnp3a1gtX3pRUVRoME0zRFVWdE40c1Y5VFRLX3BVcGEyOERDMnoyQTZVWWtjRE8za2NuWk85dnIzbzRCM0JQVHpSUVhFUFAwWGtwN2o0SW5fVEU0TDRUUUJPcm11ZTRGc1pHdHUyQklGYjR2TTFs?oc=5",
       "tanggal": "2026-12-23T06:31:00.000Z",
       "sumber": "TIMES Indonesia",
-      "hot": false
+      "hot": true
     },
     {
       "topik": "Olahraga",
@@ -2366,32 +2396,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQWHlSSThGcUpvRUYyQ0VUQ0NlbmtNeXNWTUFzV05KN3dxdTEtWDZCbVVzV0pkWkxCbjh6YkM3d0haZW1MM2FYT0xOUzJCTDJ1cUtSeXVTWUpZU3hiUG9abE52a0NqTHR6YjB2WVBkNXgwM3k3Wk9GdEN2Z3BlSlFDaFZGVDZDQ2t3TnhBWlhpcmZ4UzMyNS1YdnV4NkpxdkJncXfSAacBQVVfeXFMUDYyaF93M3owRXRvZlE4N25aZlQ4enlFczRHeXVzRlh6TmQ5MEtUTXZmWWVhY29RaDAtcEJmT0dRODVaaXV6bXdLemlVcTVLOWNiMnAxczJ4dENEQTZSektBVmE5VzY3UVVhc29oWXFlQm9BVFlUaEhxTUJQVEN2SDFodUtFQ3pYNW92WUEzLUZ6RHQ2SGVlSC0zbWl4b1h0d3htVHoyTVk?oc=5",
       "tanggal": "2026-12-24T13:33:42.000Z",
       "sumber": "detikcom",
-      "hot": false
-    },
-    {
-      "topik": "Bencana & cuaca",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Peradaban.id",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBxaXQzVXM2d1lscjVLN1hmVmcybDlKRV9HSmRaWjhVVk9KMEM1ckw0dURRX0JJR0FCaGFzaVY1d21yRHRDOFhra2tLbUttSktDR2EzZzdRNFZGYjdscVdCcFQ3dnVVbkVKMHdyeWNhdG4?oc=5"
-        },
-        {
-          "sumber": "VISI.NEWS",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPeGVwTGpjRy13UlFtbHdtT2FUWmVSeHRXSjdNaTVCbW9MRXdLc0xCQzZfVzJoZ2NxTE9EdGRtTzlzMUphbTJNSXgwOTdwa1dRWkN2emV4bVM1SkRWU2ZkUVdtQVgxOUh6STd6dkFYM1U1NHA1c01XVGRYbHl1VkhVaFc4N2ItQ3hxMkh6R2tEaFY2dy1DODA0VUMzcTRrUU5heUxGbGdiV0R3TFE?oc=5"
-        },
-        {
-          "sumber": "Demokratis.co.id",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBfOHRNTzBDSUxwTjRCU3lHSkw4dE1BdVMwdjJkVnNRNVV4UVNUM2t0TzFNeVNKOWRsU2pxYkpTQ21uMGFmNUJIaWR1aFhEZ1ZnUm5VU1MyaDZGSVp0cWVTNmtZbGxhMW9Ydm1ZQWN5b3lFNjY3U3c?oc=5"
-        }
-      ],
-      "dpc": [
-        "sda"
-      ],
-      "judul": "Banjir Sidoarjo, Pemprov Jatim Kerahkan 8 Ekskavator untuk Normalisasi Sungai",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQQkpkTWZ3bHU0eG9nZGx6X1hlalFaZGl0alJYcThqTWt3VUtzU2YzdW5oMHQtMlVHNjN1NzlwbUlONTZSelE3b0FhYmxCRXBpTXNkRTNteGw1Y21VQ2dTRzEzNlpORWVJLVVrbHpjNHpKeW8xZGlsbzljSVB1SmhkZ084TW5jTXkyeDhSN0NOVHJ2QnU0MzNHSl9Xd3FXSEpibWEzbmlyR0Z5THpNZW5NT3ZzZGR1MUtWd0RtaU5ZeTI?oc=5",
-      "tanggal": "2026-12-24T09:54:00.000Z",
-      "sumber": "Kompas.com",
       "hot": false
     },
     {
@@ -2897,6 +2901,30 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbjFuaHp5QTlNWmhOcE9XWW5JRTVBLU9yVnNOMm9pVm1nTEhjcWlUV3VMbDRHQ0t4bnpZR0l3dUpWdUtkODAwU3JfRnlpTHhxQk9aOXV4M1FTSlB6b2Fsc3M0bElLeE9sVjVkV1RjVUotU2xtendvbU1oaG1uWWlxeU1scTBnZ01kYjVfa3BVRFE2VW53a2d3M1l3c05jMnZ2RWZvVGdRTUxDRnE0SDFUR3p1cHpCNFltUDRSTDRpSmc?oc=5",
       "tanggal": "2026-12-27T13:00:49.000Z",
       "sumber": "Suara Surabaya",
+      "hot": false
+    },
+    {
+      "topik": "Olahraga",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "Seblang.com",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOR1hOa3AyNEI2Y1hoLXEwQXZsUVM2cExOX3BISkd5Z2lRS01XUDNtNjhYWnJwVExIUk52c295WGpCZWRvQW5SWnA3REoxeWtrSklITmI0MV9keFpuYUJZX2sydk9VNzFweWk4SUFsQm1nUGhIbGpDZnhleWpxZmUtVzUteFhUUmFucXZfRzgxZnJWZ0Jhc0VNenlYRWowWWE4SFV5R3hlMEJOX3dBZXN4Xw?oc=5"
+        },
+        {
+          "sumber": "Koran Memo",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQcVVKSmFQSGRnNC1ERGZGUjI3bUNLRFVtRGpRdnAtYnlLNVAteElHQVhlSEJiU0YtVE5iYU1Jam1HYU9yaE5pWGxUYXp4dFExVi14OEZfTmRwZ0Q3U2NVd0xidEI3OHhScy1nWGFiNVBZUVI5OENfMDZaR3dZYmR1cUd6Rklhamk1TTBraVRfQ05YTWdXb2FvTFJpbzBlellabnNNUkp2eVh2Vm9IdzNmcEItY2VtNGs2bUYxbElpZEFqUnVnX2d5VDFEelhSR0RBLUJDd3hjLUFrQdIB3wFBVV95cUxNOUVicHNSenNCem9vcjQwdm52d1Y0SXAzYzJkLVpZWm9Cbl9md0xyZ2RYN3h6OUdQeHVQLXlVbnRVbE4wWXBlRWtZMkpxVkFrNHhubVVHdmpLOW1BZ1V4V3NScTlJaGMtR01QWmtka0NiQ3lsSlh4YTBSUE1aVUlwR0dFT0dDVUotSGFhbkRsRHl5engxaW80T2VYUE5uRkNVN2ktUEVyanJsR1M0cXU0RENGaTA3Rzg4TWtNd2lnNTY2MmZKMzlnbFc2R3hDS1czNVNJVU9zUmRObE13TlBj?oc=5"
+        }
+      ],
+      "dpc": [
+        "mdn-k",
+        "mdn",
+        "pon"
+      ],
+      "judul": "Pulang dari BRB Ponorogo, Rombongan Pesilat Bentrok di Madiun",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNaW1IdDNaRWpYaUtwTV9tNEdVMFlWbE0wcV9FbWRPZktHQTNPMUljY0Exd2E5ZjEySzhBakIwV0RuWGVxbG1IcjNHT3RNbVZ3NUZjLS1GRWljQTJDZlc5LURVdWJHRW9oTUtNSzctTDVLWE1XMEVWbmd6NUpDb2R2QnZ6ampUV1pDUmJsNXRTLW94VWgxQ1F5ZUdDdzlTQ2FScVNfRGN1WjJJTC1fekVQMmxuaGZlcmc5WThZeTFWSzBWMWxLY2530gHMAUFVX3lxTFA1WThMRnBqZERDcTlsdFBGb1BpMGFTRFdLQThjUF9FX1JKeUQ3cXRKQTNzME1CWmlOaWlSSXJwUXBlU3U3TlZ4Ni1HSlBXdGhya0tvdlVPbjh1d3dnTTMwTEsxR2dkUTJqd0JGT1ROV204RHdWeWpCOE1wVG9kTm1MOWZIRXV2ejNvRHNPRlNGbnBXWkxWVG9oRDNYVGg4OVJWUWRfb1dBVWtCbzh5dDBvYjJWUmxqOUZ1YjdOa0dCMnFWa28yMHo1UFdZaw?oc=5",
+      "tanggal": "2026-12-27T10:44:12.000Z",
+      "sumber": "IDN Times Jatim",
       "hot": false
     },
     {
@@ -4226,26 +4254,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObTdXNzRkbm1vMHY0VEVzM1VaU0VJdkNFT3h3QkZpQmdZZ3pBT1g2UTZ0WWZMaVI4TzRhdVZOeVRtRG1Uc1VBMlRqYmFSM1EtZXU4bExaN0dITGhjMUVaRm5RcHBaVndOaVp6dy1TdXJZYjhSNzl4ZmtkSUV3ZlZBM2dDWDNPaGdjdWowdEZaU3dCSlp1V3lLQ2RKMkFzYjRhU3JkNkQ4R0dwMUluOURaMG1OY9IBuAFBVV95cUxPOXZZVGJkeXRmNzFJSkJMTG1uWUp2b1RZLWVFNVpHNG5EbURldzNSUVpGLUtGU0lBM2w3V0xWRnJ3WFBfNXFMZWFRWE14OWt4SHVYcDUya0JRVXdJWkV6dldIUzVuQ0pwYTJTbWdnRG1iVHJzcHBJSzI2Y2ZRRGNwSk15RUNQZnF0MFlPOFpLd3B4TjUtUEJJUm1ZTDJEbE9uZ1JselpKX2t3VFRvejlISkZtVFpfazB6?oc=5",
       "tanggal": "2026-12-27T11:37:23.000Z",
       "sumber": "Antara News jatim",
-      "hot": false
-    },
-    {
-      "topik": "Olahraga",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Seblang.com",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOR1hOa3AyNEI2Y1hoLXEwQXZsUVM2cExOX3BISkd5Z2lRS01XUDNtNjhYWnJwVExIUk52c295WGpCZWRvQW5SWnA3REoxeWtrSklITmI0MV9keFpuYUJZX2sydk9VNzFweWk4SUFsQm1nUGhIbGpDZnhleWpxZmUtVzUteFhUUmFucXZfRzgxZnJWZ0Jhc0VNenlYRWowWWE4SFV5R3hlMEJOX3dBZXN4Xw?oc=5"
-        }
-      ],
-      "dpc": [
-        "mdn-k",
-        "mdn",
-        "pon"
-      ],
-      "judul": "Pulang dari BRB Ponorogo, Rombongan Pesilat Bentrok di Madiun",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNaW1IdDNaRWpYaUtwTV9tNEdVMFlWbE0wcV9FbWRPZktHQTNPMUljY0Exd2E5ZjEySzhBakIwV0RuWGVxbG1IcjNHT3RNbVZ3NUZjLS1GRWljQTJDZlc5LURVdWJHRW9oTUtNSzctTDVLWE1XMEVWbmd6NUpDb2R2QnZ6ampUV1pDUmJsNXRTLW94VWgxQ1F5ZUdDdzlTQ2FScVNfRGN1WjJJTC1fekVQMmxuaGZlcmc5WThZeTFWSzBWMWxLY2530gHMAUFVX3lxTFA1WThMRnBqZERDcTlsdFBGb1BpMGFTRFdLQThjUF9FX1JKeUQ3cXRKQTNzME1CWmlOaWlSSXJwUXBlU3U3TlZ4Ni1HSlBXdGhya0tvdlVPbjh1d3dnTTMwTEsxR2dkUTJqd0JGT1ROV204RHdWeWpCOE1wVG9kTm1MOWZIRXV2ejNvRHNPRlNGbnBXWkxWVG9oRDNYVGg4OVJWUWRfb1dBVWtCbzh5dDBvYjJWUmxqOUZ1YjdOa0dCMnFWa28yMHo1UFdZaw?oc=5",
-      "tanggal": "2026-12-27T10:44:12.000Z",
-      "sumber": "IDN Times Jatim",
       "hot": false
     },
     {
