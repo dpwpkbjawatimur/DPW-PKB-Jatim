@@ -1,8 +1,19 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-27T08:37:01.953Z",
+  "diperbarui": "2026-12-27T09:29:51.419Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Nasional",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Cak Imin: Perang dan Kerusakan Alam Bukti Krisis Peradaban akibat Kapitalisme",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQR2ZSaDNOTlh2N3BrTklNM0ZWYWxjTHpvUmNjekMxRXNUMDhSN0xRdkgzdFBTQlJOYWcwdVR0TmViUzNLa3I5cDd4TE5iMUpxZ2VlWGEySlI2MHlGTnVWeGlEWVpGblF6Zk1IMXhGSkpma2pzS0s3Z2xNbkhDVGVaNEF2MURQcy1obDlKNGxJel9BTFFEeHdWaWhpcXpURURwWERsOGNGQ0IydWJBVGJneVF4OGxENG1Bb0FlXw?oc=5",
+      "tanggal": "2026-12-27T09:05:00.000Z",
+      "sumber": "Tribunnews.com"
+    },
     {
       "cakupan": "Nasional",
       "topik": "Pendidikan",
@@ -2426,22 +2437,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPQmw1V0NzaV9UeE1nZDBzMjJ6WGJSUHFLTnlCOXdrS0JoTXZzTlNrRXFNR09QeVo4UnJFd0NZTndzYjRtTi1HbHVUN3UyYzU0dUpLZnRuOG5DMDVzTTFWN0ZuaUgzSHFLRDQtYU5ZZ1d1VTlZLU5OS2tHdGtJd2R5dzBvb25RZmxWVzdOaDloUkRkckhyaC1raE1sN21Xb19URDBj0gGiAUFVX3lxTE93SVVXaDVKMlpMTlpjS1lPalhrQW0xcWtyZXFlY0FIVE1QeDFWYUFSSTZLTUg1N0ROYk5faUF6UWk2R2M1bjR5NGRDUWtzZndPZzB3bDgtY3M3MC1XQjI1RnA2cTRhYzFTWTBNcExMR0lCeDNmMVdxOEQwSUx1OHhJLVhEM3lMMDZHY1FiTlgtMy1SUVQwZloySFJ4UkNEZzNQUQ?oc=5",
       "tanggal": "2026-12-20T10:35:00.000Z",
       "sumber": "Bakabar.com"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Legislasi",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Padang Media",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNcnpzeG1NWjlKRjZjbzhoZTE1YjFNcmMyUVRHOVRXRVlXNjJZTVNLTjhmTFZJUWlCNGoySlpPTHpKNWE1T0pKZDBQWXJHRFVybHo5UHlFOHh5VzBmTHNVLWlrSzlIRkdNeEJ4XzFrbFRONEVEV0dhVmVFZUQ3Smp2cW8zNzY3WHBwZldwNEdCVWo1aURWQ1RSdGp0U3VLNXNVVVE?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "Ketua DPRD Pessel, Ketua DPC PKB Pesisir Selatan dan Jajaran Turun ke Taman Spora, Gelar Aksi Kebersihan NADI KOTA",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOWW5yY0h2M1I3RkcxU3hHZUFCaWk3VHZFWjBvelNxeHRLa3M1eVJCQkk1N05JS25MYUxaeEJOZ0ozZzJQNTZXRVZDaWlxY1I3QWFobW42QWRuT0pUVk5mVHZEa1kyTl9ib2hnTUJHYlN3cUlGNjFWM3RHWktRVERsZ2k1Rl9CbDhlc0tFYXNaRmtMWUMyVFdLY1l2RXgySGx1MmZRVEppMU96UnFpeHpaOFRwRUM4NUJaLXFOS1p3dmNKODlWTGRzUzFRY3RGWTEt?oc=5",
-      "tanggal": "2026-12-20T08:38:07.000Z",
-      "sumber": "Khazminang.id"
     }
   ]
 };
