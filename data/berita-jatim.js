@@ -1,71 +1,27 @@
 // Ditulis otomatis oleh scripts/update-berita-jatim.mjs.
 window.BERITA_JATIM = {
-  "diperbarui": "2026-12-27T01:49:12.721Z",
+  "diperbarui": "2026-12-27T02:40:36.542Z",
   "metode": "Google News RSS + Google Trends (Jawa Timur) otomatis",
   "tren": [
     {
-      "kata": "newcastle vs man city",
-      "volume": "10000+",
-      "tanggal": "2026-12-26T19:20:00.000Z",
-      "berita": [
-        {
-          "judul": "Donnarumma blunder saat Manchester City taklukkan Newcastle",
-          "url": "https://sulteng.antaranews.com/berita/405665/donnarumma-blunder-saat-manchester-city-taklukkan-newcastle",
-          "sumber": "ANTARA News Sulteng"
-        },
-        {
-          "judul": "Newcastle vs Man City, Riwayat Buruk Laga Natal Bayangi The Magpies",
-          "url": "https://www.beritasatu.com/sport/3051638/newcastle-vs-man-city-riwayat-buruk-laga-natal-bayangi-the-magpies",
-          "sumber": "BeritaSatu.com"
-        },
-        {
-          "judul": "Prediksi Skor Newcastle vs Man City: The Citizens Incar Kemenangan Ketiga Beruntun - harian.disway.id",
-          "url": "https://harian.disway.id/read/986575/prediksi-skor-newcastle-vs-man-city-the-citizens-incar-kemenangan-ketiga-beruntun/30",
-          "sumber": "HARIAN DISWAY"
-        }
-      ]
-    },
-    {
-      "kata": "jadwal salat",
-      "volume": "500+",
-      "tanggal": "2026-12-26T20:40:00.000Z",
-      "berita": [
-        {
-          "judul": "Jadwal Sholat dan Imsakiyah untuk Daerah Jakarta, Minggu 27 Desember 2026",
-          "url": "https://wow.tribunnews.com/news/422735/jadwal-sholat-dan-imsakiyah-untuk-daerah-jakarta-minggu-27-desember-2026",
-          "sumber": "TribunWow.com"
-        },
-        {
-          "judul": "Subuh Hari Ini Jam Berapa? Cek Jadwal di 7 Kota dan Batas Waktu Sholat",
-          "url": "https://aktualita.co/religi/subuh-hari-ini-27-desember-2026",
-          "sumber": "Aktualita.co"
-        },
-        {
-          "judul": "Jakarta Tetapkan Jadwal Salat dan Imsak 25 Desember 2026",
-          "url": "https://peradaban.id/jadwal-salat-jakarta-desember-2026",
-          "sumber": "Peradaban.id"
-        }
-      ]
-    },
-    {
-      "kata": "newcastle united f.c. vs man city standings",
+      "kata": "jorge jesus",
       "volume": "200+",
-      "tanggal": "2026-12-26T23:30:00.000Z",
+      "tanggal": "2026-12-27T00:40:00.000Z",
       "berita": [
         {
-          "judul": "Newcastle 1-2 Man City: How the players rated",
-          "url": "https://www.bbc.com/sport/football/articles/cmzxxd5jvzkxo",
-          "sumber": "BBC"
+          "judul": "Diogo Costa fala sobre a Seleção Nacional e aborda situação da saída de Cristiano Ronaldo: «Dava para sentir que a energia não estava boa»",
+          "url": "https://bolanarede.pt/especial-bola-na-rede/atualidade/diogo-costa-fala-sobre-a-selecao-nacional-e-aborda-situacao-da-saida-de-cristiano-ronaldo-dava-para-sentir-que-a-energia-nao-estava-boa/",
+          "sumber": "Bola na Rede"
         },
         {
-          "judul": "Doku earns Manchester City win at Newcastle after another Donnarumma howler",
-          "url": "https://www.theguardian.com/football/2026/dec/26/newcastle-manchester-city-premier-league-match-report",
-          "sumber": "The Guardian"
+          "judul": "Goleiro de Portugal é sincero sobre saída de Cristiano: 'Dava para sentir'",
+          "url": "https://www.otempo.com.br/sports/futebol-internacional/2026/12/26/goleiro-de-portugal-e-sincero-sobre-saida-de-cristiano-dava-para-sentir",
+          "sumber": "O Tempo"
         },
         {
-          "judul": "Newcastle vs Man City LIVE! Premier League score updates, news, prediction, line-ups and how to watch or stream",
-          "url": "https://www.skysports.com/football/live-blog/13626773/newcastle-vs-man-city-live-premier-league-score-updates-news-prediction-line-ups-and-how-to-watch-or-stream",
-          "sumber": "Sky Sports"
+          "judul": "DIOGO COSTA SOBRE RONALDO E JESUS: \"A ENERGIA NÃO ESTAVA BOA\" (VÍDEO)",
+          "url": "https://24horas.pt/noticia/diogo-costa-sobre-ronaldo-e-jesus-a-energia-nao-estava-boa-video",
+          "sumber": "24Horas.pt"
         }
       ]
     },
@@ -80,14 +36,36 @@ window.BERITA_JATIM = {
           "sumber": "CNBC Indonesia"
         },
         {
-          "judul": "Jaksa Hongaria Usut Dugaan Penyelewengan Aset Rp14,72 Triliun",
-          "url": "https://medialokal.co/news/detail/66852/jaksa-hongaria-usut-dugaan-penyelewengan-aset-rp1472-triliun",
-          "sumber": "Medialokal.co"
-        },
-        {
           "judul": "Gyorgy Matolcsy Ditahan dalam Kasus Dana Yayasan Rp14,72 Triliun",
           "url": "https://gadget.qoo10.co.id/nasional/gyorgy-matolcsy-ditahan-kasus-dana-yayasan-rp14-72-triliun/",
           "sumber": "gadget.qoo10.co.id"
+        },
+        {
+          "judul": "KPK Temukan LHKPN Kepala Daerah Terindikasi Korupsi, Harta Naik Tak Wajar",
+          "url": "https://news.detik.com/berita/d-8811573/kpk-temukan-lhkpn-kepala-daerah-terindikasi-korupsi-harta-naik-tak-wajar",
+          "sumber": "detikNews"
+        }
+      ]
+    },
+    {
+      "kata": "newcastle united f.c. vs man city standings",
+      "volume": "200+",
+      "tanggal": "2026-12-26T23:30:00.000Z",
+      "berita": [
+        {
+          "judul": "Newcastle 1-2 Man City (Dec 26, 2026) Game Analysis",
+          "url": "https://www.espn.com/soccer/report/_/gameId/401878732",
+          "sumber": "ESPN"
+        },
+        {
+          "judul": "Newcastle United 1-2 Manchester City: Premier League – as it happened",
+          "url": "https://www.theguardian.com/football/live/2026/dec/26/newcastle-united-v-manchester-city-premier-league-live",
+          "sumber": "The Guardian"
+        },
+        {
+          "judul": "Newcastle 1-2 Man City: How the players rated",
+          "url": "https://www.bbc.com/sport/football/articles/cmzxxd5jvzkxo",
+          "sumber": "BBC"
         }
       ]
     },
@@ -158,6 +136,28 @@ window.BERITA_JATIM = {
       ]
     },
     {
+      "kata": "jadwal salat",
+      "volume": "200+",
+      "tanggal": "2026-12-26T20:40:00.000Z",
+      "berita": [
+        {
+          "judul": "Jadwal Sholat dan Imsakiyah untuk Daerah Jakarta, Minggu 27 Desember 2026",
+          "url": "https://wow.tribunnews.com/news/422735/jadwal-sholat-dan-imsakiyah-untuk-daerah-jakarta-minggu-27-desember-2026",
+          "sumber": "TribunWow.com"
+        },
+        {
+          "judul": "Subuh Hari Ini Jam Berapa? Cek Jadwal di 7 Kota dan Batas Waktu Sholat",
+          "url": "https://aktualita.co/religi/subuh-hari-ini-27-desember-2026",
+          "sumber": "Aktualita.co"
+        },
+        {
+          "judul": "Jakarta Tetapkan Jadwal Salat dan Imsak 25 Desember 2026",
+          "url": "https://peradaban.id/jadwal-salat-jakarta-desember-2026",
+          "sumber": "Peradaban.id"
+        }
+      ]
+    },
+    {
       "kata": "klasemen everton vs sunderland",
       "volume": "200+",
       "tanggal": "2026-12-26T19:30:00.000Z",
@@ -180,28 +180,6 @@ window.BERITA_JATIM = {
       ]
     },
     {
-      "kata": "jorge jesus",
-      "volume": "100+",
-      "tanggal": "2026-12-27T00:40:00.000Z",
-      "berita": [
-        {
-          "judul": "Diogo Costa fala sobre a Seleção Nacional e aborda situação da saída de Cristiano Ronaldo: «Dava para sentir que a energia não estava boa»",
-          "url": "https://bolanarede.pt/especial-bola-na-rede/atualidade/diogo-costa-fala-sobre-a-selecao-nacional-e-aborda-situacao-da-saida-de-cristiano-ronaldo-dava-para-sentir-que-a-energia-nao-estava-boa/",
-          "sumber": "Bola na Rede"
-        },
-        {
-          "judul": "Goleiro de Portugal sobre saída de CR7: \"Impensável dizer que ficamos melhores\"",
-          "url": "https://www.cnnbrasil.com.br/esportes/futebol/futebol-internacional/goleiro-de-portugal-sobre-saida-de-cr7-impensavel-dizer-que-ficamos-melhores/",
-          "sumber": "CNN Brasil"
-        },
-        {
-          "judul": "“O clima estava pesado”: Diogo Costa revela atrito entre Cristiano Ronaldo e Jorge Jesus antes da aposentadoria surpreendente do ídolo de Manchester United e Real Madrid",
-          "url": "https://www.goal.com/br/not%C3%ADcias/o-clima-estava-pesado-diogo-costa-revela-atrito-entre-cristiano-ronaldo-e-jorge-jesus-antes-da-aposentadoria-surpreendente-do-idolo-de-manchester-united-e-real-madrid/blt8e3864b85cefdb2c",
-          "sumber": "Goal.com"
-        }
-      ]
-    },
-    {
       "kata": "al-nassr fc",
       "volume": "100+",
       "tanggal": "2026-12-26T22:40:00.000Z",
@@ -217,9 +195,31 @@ window.BERITA_JATIM = {
           "sumber": "CNN Indonesia"
         },
         {
-          "judul": "Ange Postecoglu Panggil 10 Pemain Muda Latihan Bersama Tim Utama Al Nassr",
-          "url": "https://sumbawanews.com/berita/olah-raga/ange-postecoglu-panggil-10-pemain-muda-latihan-bersama-tim-utama-al-nassr/",
-          "sumber": "Sumbawanews"
+          "judul": "Postecoglou Panggil 10 Pemain Muda Al Nassr Jelang Laga Al Wasl",
+          "url": "https://gadget.qoo10.co.id/olahraga/postecoglou-panggil-10-pemain-muda-al-nassr-jelang-al-wasl/",
+          "sumber": "gadget.qoo10.co.id"
+        }
+      ]
+    },
+    {
+      "kata": "subuh hari ini",
+      "volume": "100+",
+      "tanggal": "2026-12-26T20:40:00.000Z",
+      "berita": [
+        {
+          "judul": "Jadwal Sholat di Bandung Hari Ini, Minggu 27 Desember 2026",
+          "url": "https://www.detik.com/jabar/jabar-gaskeun/d-8814142/jadwal-sholat-di-bandung-hari-ini-minggu-27-desember-2026",
+          "sumber": "detikcom"
+        },
+        {
+          "judul": "Kemenag Jadi Acuan Jadwal Salat Bandung 27 Desember 2026",
+          "url": "https://bsinews.id/jadwal-salat-bandung-desember-2026",
+          "sumber": "bsinews.id"
+        },
+        {
+          "judul": "Waktu Sholat Bandung Jumat, 25 Desember 2026",
+          "url": "https://rri.co.id/bandung/berita-lain/3008119/waktu-sholat-bandung-jumat-25-desember-2026",
+          "sumber": "RRI.co.id"
         }
       ]
     }
@@ -3744,6 +3744,26 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
+      "topik": "Bencana & cuaca",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "detikcom",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSkJwdTJfbS0tM2p5WTlfSmxoNkdVM1gyYTZ4aVMzSGZsMmZwbC1Xa3U3WDdLSXJibWtyeXRObGxBMjBtcjdpRDl5LUtMUFoxeUlkSGNTckVfRk5WakxRelBUbTB2a2JzcWNDS1YyaEtpQmRGSUw2X1IzdkhqRmxqUXowX2djOF90Tlk5Ri1jd1pRZHBZRHkyRGoyWXAyanVxVUhKUENPWDM1YXY1cG1rUVVLYUZob0hX0gG-AUFVX3lxTE9QMHI4T2xER1FzSXNIczg0UExKQ29JVGVRT0FLdzRDRDFhUDVUME8yVDZLa1F6bHBMd09iU044SVFTXzBYcjRiZFJ0ZnlhTl9Gc3hXSERJZG44TmVqRDhsekZnZjdqZTdTOG5zT1BPenNSRWlPcmpYSmVaRS1WdUI5VENLaVdIcW51aGdrN21vUHBHcGJObnNaTk81YVpPREdSZWVVN3BuOWVpR2tmeWNEUHRXbFR6b2taSXU5Unc?oc=5"
+        }
+      ],
+      "dpc": [
+        "mlg-k",
+        "mlg",
+        "btu"
+      ],
+      "judul": "Prakiraan Cuaca Malang Raya Minggu 27 Desember 2026: Seluruh Wilayah Berpotensi Hujan, Kota Batu Berkabut",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQQnU4N1lQby1yd2w1dmdrTTg5WU54QUM2MWtaazFKQVJTYUg1d1N0YVJRN0duWGc5UjNkeGNEN2xtaDVVTzB0Ql9iQzdMbzJ1RjFFTHBETVl5Rl80M0dkQjhFdHdvTUxEcUhxckE5YmZtNTA2Z0R2T0dlWUlMNy13U3E0RllJTS1TUlZvUnB3QnNsVGpLbTZjbU91Z1plU1hWYi1TR1FzOG0zYVNo?oc=5",
+      "tanggal": "2026-12-27T02:16:05.000Z",
+      "sumber": "malang-post.com",
+      "hot": false
+    },
+    {
       "topik": "Transportasi & infrastruktur",
       "ringkasan": "",
       "lain": [
@@ -3776,6 +3796,22 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQOGt3MTZSTC1QQWpsVU5RRGVkQmNOUWNXSXlDck9FZ1ptQXVXczVvUXBUYkU0SGUybktDZG9mZDdDMjZpOW15Zl9yakJVOVhfZTN2clJyUVY1OW5wcVdxdkJpZS1FS3BROVNfTnFFc0prLTEwRFAwRVROUml3d2hLUXE5aF9neHU3Q3BHelFDSm5tdDRYYThaTzR2U0J2cTFpbUZtX25zVjRDOUs3THRQcm5fcF96NktGYWFDNDNfdGExQdIBxwFBVV95cUxNUU9rQmo3Y3NTYWh4YXB1TG0tS002Z0MtT29FY01nXzZQZ0xNaTc0bndOTExsYTk1ZENKako0bS1zX3VkUTZnNjdTeXpYSE01UXkzVUEwZjhmZHp6elVadGtSdlo3Wk5jTThyRndmblpjWDJrNVYwNjcwY0ZzeFI2TEZGVm9pWkExUlEyZllBN0dUV3I0Nk5qLWZRNjNDQnUyMWNMSmd5YjB3UmxrVGhuYWRHUXVVeDVKVkFUQjhaT0Y5aDVzT29V?oc=5",
       "tanggal": "2026-12-26T22:07:00.000Z",
       "sumber": "KlikJatim",
+      "hot": false
+    },
+    {
+      "topik": "Umum",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "rmoljatim.id",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQNThhYUt5YmhNRFBtR21IeTlrV0pjX0k3djJsVFdNNjVNdGxrcF9wcVJPUmVMRUpiRHNraUh4Vm9rb3FhSHh0Ql9BSXhnMy1nZHdmUXFSR1ZlWUxtODdXa0k5UWkyS2IyaWVVZzVlSWtlUGVKSVJrbEpSWlBBZ3Q0amxkTDhnX3ZaYXQ4NkRDNG1Fdy1JZUwtQ2pJd19MM3ljTWpxU1pZa2FKbDBWcTAw?oc=5"
+        }
+      ],
+      "dpc": [],
+      "judul": "Menatap 2027, Blegur Prijanggono Bongkar Kunci agar BUMD Jatim Jadi Mesin Pencetak PAD",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPQnVRbzlsNTd6bU1KaUJvVUR5cGJSSl9DdEZrZ1hGOEVZWkV2ak9xTUFsTGZ0WHNHZl9hU3FUMVRtV0pOZFhlVjVPYmZQLTlRMUc5YjkwVkJPSXJnQTJ3TXRwMVFYX25Hb2NSUG04VEc4bkxHUC1KODI2YlFIUzUtR1lDTlZvY3NrenUxWGo5MF9tdXlySmMyR3hjMEU2RVFhWkhfNDV4Qmt1T051OXMw?oc=5",
+      "tanggal": "2026-12-26T14:55:00.000Z",
+      "sumber": "Nusantara News",
       "hot": false
     },
     {
@@ -4222,44 +4258,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPMkNEaXFWTFN0SktRZ0RERnd0VGlhUWtwUjNYZjktbDVMVEtHTVRlRTd2eEh4RWc3ajdySms1eEZrT0NOb0t3WEhhcEtqa2FNMzA5MXltTFNnSGt3eE1ScHh2aW53UjFmRWZvSzVXVWlDOFJOUk9mMTRjbVNVVl9yUkFIM2RnbVNzRjlmaF9iSVJtT3hPQ0tpTUNLcXRqVWpzNHFaMURrME5CUFBpZ3NBSk5mQWE2U3JfT0psRw?oc=5",
       "tanggal": "2026-12-25T06:39:47.000Z",
       "sumber": "beritasurabayaonline.net",
-      "hot": false
-    },
-    {
-      "topik": "Hukum & kriminal",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "detikcom",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYm80Z1lBLVJsdkZ3YzVzS2ZiZ2pyTEZkUXB1dlRMU205SGwxN2h3VDRhNnJ3MkpzRE5pY0Ixd2owcUdUMHpZQVNCaVg0NV9ZUVd3UVZfbkdYdHlQWWtkY2JObzBxZEliOEV1NXpLNkNzU1h4OVNJbkhaTVo5ZGpiRFdXY3dMNGg1VWFWVV9Tc0xfR3dHb19BMkRSN3Z0VXRXdk14OHd6WWlEMUhRMExNcHF30gG3AUFVX3lxTFBkQkg3d0VIUzU5S2Nfb29lMVlVYzFTX2NHSmlfRF9fM05hcUdJTWVHaEtfTF9GV2ZkdTdwYU9rNmlyLVl1VURqc3hud290djdkS1FHV2FRckQ4bnQzcDI0dEhGSV9FR3l0MFpFelVwRU5BbEh5ano4M2FiQnRaeE9aZjBXWU5vc1VpMHJWVlM1bkFLNVpTR3hTazd1RXR0N0VuOTlpdy1NamItdlVRaFowSWZGMXhySQ?oc=5"
-        }
-      ],
-      "dpc": [
-        "btu",
-        "psr-k",
-        "psr"
-      ],
-      "judul": "Bocah SD Asal Pasuruan Tewas Tenggelam di Kolam Renang Hotel Kota Batu",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZWppTVlXQnBmTzNUUXUzNGxhdFhMV21iMUNKVjBrZHd1STFkSjVHU3VvWkoxNnZCNlV0VENiZFZuazI4aU04YXFTSklSUDQ0N2ZrdS1nTlNiandvOGpZYXJNYnVXRThzcjJ4aktnOFR3Mk1GQ2JhT1pKekdsRTZRUUV5c0VHRWMxdzRyNV85TDl2NW1sTE0wV2hvcWs3ZlRlQXBIa1FMMEljUQ?oc=5",
-      "tanggal": "2026-12-25T06:00:43.000Z",
-      "sumber": "malang-post.com",
-      "hot": false
-    },
-    {
-      "topik": "Olahraga",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "RRI.co.id",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOUFJPSjBrbndCckdCUHo2dkR5dHhJWkIzMXBoOE9UeVAyMlJKdlF5Q2pqa1Zoc0pEV1RybkVjVG5LdGJIdm1KcmROQjBJNWQzZUc1YWxLV3RDUVVLRVlMbzJVUXBxaFhWYXZGc1l1cUZxTUxGbEJPT3g4QnBJZXBSSVpHaDlWNm1kZmpVSEdKcnFoZExKaGFDNFExY3AydmctOHZlcHBDelBueDN0Qy1Jcw?oc=5"
-        }
-      ],
-      "dpc": [
-        "pon"
-      ],
-      "judul": "Forkopimda Ponorogo Pantau Gereja Jelang Natal, Santa Claus Bagikan Hadiah untuk Anak-anak",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxONllBUlVuUXlNTzdRMEVNUzl2SWZjZ2UxZHFYQV82N1h0M1dLTU90dDJkMmxNV1puc055UzUxTnpwOERleWxOblRkUk5QcXU4d0RMYjBuaHFuVm5tZ2JCODZtM1dqdTlCQU9pS2trR0dtOC1DQlhwTFZUYTZydnFLQWNXNy1aWXQ4SDdSUWVzRk0xOXhWWFFPZURvc0RLZk1qdmZlWXdyVEZVYmVJY2M2WllUM3pkUmxEbVpqag?oc=5",
-      "tanggal": "2026-12-25T05:54:23.000Z",
-      "sumber": "Sinergia Mediatama",
       "hot": false
     }
   ]

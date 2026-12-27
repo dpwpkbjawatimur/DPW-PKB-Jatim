@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-27T01:49:01.437Z",
+  "diperbarui": "2026-12-27T02:40:25.912Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
@@ -2472,17 +2472,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUzZEMVloOTlSbHdRNlpxSlhWVGM5Z3pTODJfdGFPM3NDQkhvOWpxbGZTN1N3RG54d0NtSEpmYU1xWTFVU2NnX2F3VWRjOGlWVzV5d0ZFR1JISEJGa2g3cm1KQUJNc3lrQmNhOHJZMGZxZmtZcHAzOFdqaUpMSDA1N1JxS1RkY1BFbEVUOXY4d3h0YXpIckd0VmcyNDZ5V0dsWlZ6cGlNV2EyQXZCLURJ0gGvAUFVX3lxTE5TNkQxWWg5OVJsd1E2WnFKWFZUYzlnelM4Ml90YU8zc0NCSG85anFsZlM3U3dEbnh3Q21ISmZhTXFZMVVTY2dfYXdVZGM4aVZXNXl3RkVHUkhIQkZraDdybUpBQk1zeWtCY2E4clkwZnFma1lwcDM4V2ppSkxIMDU3UnFLVGRjUEVsRVQ5djh3eHRhekhyR3RWZzI0NnlXR2xaVnpwaU1XYTJBdkItREk?oc=5",
       "tanggal": "2026-12-20T03:31:00.000Z",
       "sumber": "Radar Tanggamus"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "DPC PKB Mempawah Gelar Aksi Bersih-bersih Drainase 300 Meter",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQVWNqa2xvTU1YLVYtSVZZTU1YdGpiM1BZQnJxak1SOGlmb0JmLXcxY2I4VUNxc3RYUm56SnhGeXFRTEt0YlhPS1lsWVlPeUtxQ09jQUVJLTRXZ004cElTcmF0UG5vOEdXUkt2ZmpWcVJGWS1ZVWx4X05OMmNXZThISVdGMW9tYWoyZFJlZXJrM1l5ZVFQdF9TeWdwRVctV25FMnZKM3pkdWdaRl8y?oc=5",
-      "tanggal": "2026-12-20T02:19:34.000Z",
-      "sumber": "Tribunpontianak.co.id"
     }
   ]
 };
