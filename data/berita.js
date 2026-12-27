@@ -1,8 +1,19 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-27T16:35:10.362Z",
+  "diperbarui": "2026-12-27T17:25:11.829Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Kopiah PKB Di Kepala Appi, Simbol Persahabatan Atau Sinyal Pendekatan Politik?",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQ1FOXy1NQVIxdmladWZVaHB0cFVKS0RpeTN3TVdXZkREanctdERsc0FNd3lpbV9ySHA4Tllud3gyeTc2Mi1peGhwbFVyV1lrZEJaTTlKb29LQVE3WUhhNE5WTF9QSU1OdERtZnZHcFNjZ21STnVEZVlubno2by1XSkM0eWdKcW9XeWdXNkdMemkxTXBJRXFWREJaZ1FhSHdGb2FJU1EtUFNWdkU?oc=5",
+      "tanggal": "2026-12-27T17:16:03.000Z",
+      "sumber": "Trotoar.id"
+    },
     {
       "cakupan": "Luar Jatim",
       "topik": "Organisasi",
@@ -43,7 +54,12 @@ window.BERITA = {
       "cakupan": "Jatim",
       "topik": "Politik",
       "ringkasan": "",
-      "lain": [],
+      "lain": [
+        {
+          "sumber": "rmoljatim.id",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOY2pQTll6Ym10SFlPLW1CNl9VS05FTFVPUF8xMmk1cTRGZWlNUERTODZMY2FsbEtGakc3c3VScDVVaGpLendXNzhqczlFLXJQejBYd0J1LTFSM2RreXJ1anFFWFFMVzlDVVZzUVY3WnRaZnk2bGEyMEI2N0pwOWx4RGU3dU9ZamZhMGQwT29DNA?oc=5"
+        }
+      ],
       "dpc": [
         "bws"
       ],
@@ -56,7 +72,12 @@ window.BERITA = {
       "cakupan": "Luar Jatim",
       "topik": "Politik",
       "ringkasan": "",
-      "lain": [],
+      "lain": [
+        {
+          "sumber": "harian fajar",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNMkMxQzNyU1ViNjkyd2R3a29Bb0xCbF8xcmlueWZXbVY1UVBBVTBmQ0VmenJsUFVwSWtQSlJJRFBWRFlwTzJCUXFTRjZVckYzcmZIZlo1Z2VFUnlVM3Q4WjdRNUYtN2VicXF5b3dyNFVyYk8wOWZTUzJnWGJQVnFxSFZ3T0w?oc=5"
+        }
+      ],
       "dpc": [],
       "judul": "Usai Dilantik, PKB Makassar Siap Kawal Program Pembangunan Wali Kota Appi",
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNSV9tSXJFMEtzemRGcTRuYVRyeFlLY1BJajBQcHZiWTVabU9wRlk2eUhOSVY5OHpacUh4UVkyVURJOWpidDFHeno4MjJPRWJuWFNhendhRGcweXRjUG5VOUFhLTdkZkNxdEltS3JBNGhpV1RqM2Y0aDlHTHlzeGc1bXI2WGE5VXFlajNCc3FDT3dxa3VOOHdvZm13?oc=5",

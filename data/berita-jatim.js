@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita-jatim.mjs.
 window.BERITA_JATIM = {
-  "diperbarui": "2026-12-27T16:35:20.296Z",
+  "diperbarui": "2026-12-27T17:25:23.068Z",
   "metode": "Google News RSS + Google Trends (Jawa Timur) otomatis",
   "tren": [
     {
@@ -9,9 +9,9 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-27T11:10:00.000Z",
       "berita": [
         {
-          "judul": "Persib Kembali Gagal Menang di GBLA",
-          "url": "https://www.detik.com/jabar/sepakbola/d-8815997/persib-kembali-gagal-menang-di-gbla",
-          "sumber": "detikcom"
+          "judul": "Klasemen Super League usai PSIM Tahan Persib: Maung Naik 1 Tangga",
+          "url": "https://www.cnnindonesia.com/olahraga/20261227211816-142-1443440/klasemen-super-league-usai-psim-tahan-persib-maung-naik-1-tangga",
+          "sumber": "CNN Indonesia"
         },
         {
           "judul": "Starting Line Up Persib Vs PSIM, Thom Haye Kembali Jadi Starter",
@@ -26,52 +26,52 @@ window.BERITA_JATIM = {
       ]
     },
     {
+      "kata": "man utd vs nottingham forest",
+      "volume": "10000+",
+      "tanggal": "2026-12-27T15:40:00.000Z",
+      "berita": [
+        {
+          "judul": "Premier League: Bottom side Man Utd on top but still goalless with Nottm Forest",
+          "url": "https://www.bbc.com/sport/football/live/cmzx919g7xz3t",
+          "sumber": "BBC"
+        },
+        {
+          "judul": "Why Cunha is absent for the Forest game",
+          "url": "https://www.manutd.com/en/news/why-matheus-cunha-is-absent-for-the-forest-game",
+          "sumber": "Manchester United"
+        },
+        {
+          "judul": "Man Utd vs Nottingham Forest LIVE! Premier League score updates, news, prediction, line-ups and how to watch or stream",
+          "url": "https://www.skysports.com/football/live-blog/13626779/man-utd-vs-nottingham-forest-live-premier-league-score-updates-news-prediction-line-ups-and-how-to-watch-or-stream",
+          "sumber": "Sky Sports"
+        }
+      ]
+    },
+    {
       "kata": "coventry city vs chelsea",
       "volume": "10000+",
       "tanggal": "2026-12-27T13:10:00.000Z",
       "berita": [
         {
-          "judul": "Coventry City Vs Chelsea: The Blues Menang 3-1, Joao Pedro Hat-trick",
-          "url": "https://sport.detik.com/sepakbola/liga-inggris/d-8816075/coventry-city-vs-chelsea-the-blues-menang-3-1-joao-pedro-hat-trick",
+          "judul": "13 Tahun Main di Chelsea, Lampard Tak Nyaman Lawan The Blues",
+          "url": "https://sport.detik.com/sepakbola/liga-inggris/d-8814193/13-tahun-main-di-chelsea-lampard-tak-nyaman-lawan-the-blues",
           "sumber": "detikSport"
-        },
-        {
-          "judul": "Boxing Day Jadi Momen Spesial Lampard, Coventry Tantang Chelsea",
-          "url": "https://batampos.jawapos.com/olahraga/2612270007/boxing-day-jadi-momen-spesial-lampard-coventry-tantang-chelsea",
-          "sumber": "Jawa Pos"
         },
         {
           "judul": "Siaran Langsung Coventry City vs Chelsea Apakah Tayang di SCTV? Cek Jadwal Liga Inggris Malam Ini dan Link Live Streaming - Suara Merdeka",
           "url": "https://www.suaramerdeka.com/bola/0418093044/siaran-langsung-coventry-city-vs-chelsea-apakah-tayang-di-sctv-cek-jadwal-liga-inggris-malam-ini-dan-link-live-streaming?page=2",
           "sumber": "Suara Merdeka"
-        }
-      ]
-    },
-    {
-      "kata": "man utd vs nottingham forest",
-      "volume": "5000+",
-      "tanggal": "2026-12-27T15:40:00.000Z",
-      "berita": [
-        {
-          "judul": "Tempat Nonton Manchester United vs Nottingham Forest – Premier League 2026/27: Forest Siap Gempur Old Trafford",
-          "url": "https://www.vidio.com/blog/manchester-united-vs-nottingham-forest-di-vidio/",
-          "sumber": "Vidio"
         },
         {
-          "judul": "Peluang Besar Man United Lepas dari Zona Merah Malam Ini",
-          "url": "https://sport.detik.com/sepakbola/liga-inggris/d-8815792/peluang-besar-man-united-lepas-dari-zona-merah-malam-ini",
-          "sumber": "detikSport"
-        },
-        {
-          "judul": "Polisi perketat keamanan Old Trafford saat suporter Manchester United rencanakan protes baru jelang laga kontra Nottingham Forest usai penghadangan bus di Carrington",
-          "url": "https://www.goal.com/id/berita/polisi-perketat-keamanan-old-trafford-saat-suporter-manchester-united-rencanakan-protes-baru-jelang-laga-kontra-nottingham-forest-usai-penghadangan-bus-di-carrington/blt4f6b1795b5e9b69e",
-          "sumber": "Goal.com"
+          "judul": "Hat Trick Joao Pedro Pastikan Chelsea Bawa 3 Poin dari Markas Coventry",
+          "url": "https://www.beritasatu.com/sport/3051853/hat-trick-joao-pedro-pastikan-chelsea-bawa-3-poin-dari-markas-coventry",
+          "sumber": "BeritaSatu.com"
         }
       ]
     },
     {
       "kata": "al-nassr vs al wasl",
-      "volume": "2000+",
+      "volume": "5000+",
       "tanggal": "2026-12-27T15:10:00.000Z",
       "berita": [
         {
@@ -85,81 +85,59 @@ window.BERITA_JATIM = {
           "sumber": "Pikiran-Rakyat.com"
         },
         {
-          "judul": "Al-Nassr Hadapi Al-Wasl dengan Ronaldo dan Regenerasi Pemain Muda",
-          "url": "https://bsinews.id/al-nassr-hadapi-al-wasl-ronaldo",
-          "sumber": "bsinews.id"
+          "judul": "Ange Postecoglou Murka dengan Jadwal Al Nassr vs Al Wasl, Baru Juara Langsung Dipaksa Main Lagi",
+          "url": "https://www.tribunnews.com/superskor/7929803/ange-postecoglou-murka-dengan-jadwal-al-nassr-vs-al-wasl-baru-juara-langsung-dipaksa-main-lagi",
+          "sumber": "Tribunnews.com"
         }
       ]
     },
     {
-      "kata": "man utd vs nottm forest",
-      "volume": "1000+",
-      "tanggal": "2026-12-27T15:50:00.000Z",
+      "kata": "mu",
+      "volume": "2000+",
+      "tanggal": "2026-12-27T17:10:00.000Z",
       "berita": [
         {
-          "judul": "Manchester United vs Nottingham Forest: Premier League preview, team news, stats & head-to-head",
-          "url": "https://www.bbc.com/sport/football/live/cqkggn2yv8mgt",
+          "judul": "Peluang Besar Man United Lepas dari Zona Merah Malam Ini",
+          "url": "https://sport.detik.com/sepakbola/liga-inggris/d-8815792/peluang-besar-man-united-lepas-dari-zona-merah-malam-ini",
+          "sumber": "detikSport"
+        },
+        {
+          "judul": "Polisi perketat keamanan Old Trafford saat suporter Manchester United rencanakan protes baru jelang laga kontra Nottingham Forest usai penghadangan bus di Carrington",
+          "url": "https://www.goal.com/id/berita/polisi-perketat-keamanan-old-trafford-saat-suporter-manchester-united-rencanakan-protes-baru-jelang-laga-kontra-nottingham-forest-usai-penghadangan-bus-di-carrington/blt4f6b1795b5e9b69e",
+          "sumber": "Goal.com"
+        },
+        {
+          "judul": "Malam Ini MU vs Nottingham Forest, Pochettino Tegaskan Laga Wajib Menang",
+          "url": "https://www.kompas.tv/olahraga/710005/malam-ini-mu-vs-nottingham-forest-pochettino-tegaskan-laga-wajib-menang",
+          "sumber": "Kompas.tv"
+        }
+      ]
+    },
+    {
+      "kata": "chelsea",
+      "volume": "1000+",
+      "tanggal": "2026-12-27T15:30:00.000Z",
+      "berita": [
+        {
+          "judul": "Coventry 1-3 Chelsea: Joao Pedro marks comeback from injury with a hat-trick",
+          "url": "https://www.bbc.com/sport/football/live/cwe99j48e2jdt",
           "sumber": "BBC"
         },
         {
-          "judul": "Pochettino names team to face Forest",
-          "url": "https://www.manutd.com/en/news/mauricio-pochettino-names-team-to-face-forest",
-          "sumber": "Manchester United"
-        },
-        {
-          "judul": "Man Utd vs Nottingham Forest LIVE! Premier League score updates, news, prediction, line-ups and how to watch or stream",
-          "url": "https://www.skysports.com/football/live-blog/13626779/man-utd-vs-nottingham-forest-live-premier-league-score-updates-news-prediction-line-ups-and-how-to-watch-or-stream",
+          "judul": "Coventry 1-3 Chelsea highlights",
+          "url": "https://www.skysports.com/football/live-blog/13626782/coventry-vs-chelsea-live-premier-league-score-updates-news-prediction-line-ups-and-how-to-watch-or-stream",
           "sumber": "Sky Sports"
-        }
-      ]
-    },
-    {
-      "kata": "pesawat terbang",
-      "volume": "500+",
-      "tanggal": "2026-12-27T11:10:00.000Z",
-      "berita": [
-        {
-          "judul": "Salah Belok Berujung Kecelakaan Maut Pesawat Jatuh",
-          "url": "https://news.detik.com/berita/d-8815450/salah-belok-berujung-kecelakaan-maut-pesawat-jatuh",
-          "sumber": "detikNews"
         },
         {
-          "judul": "Kesalahan Pilot Picu Kecelakaan Fatal Aero Flight 311 di Finlandia",
-          "url": "https://lensahukum.co.id/kecelakaan-aero-flight-311-finlandia",
-          "sumber": "Lensa Hukum"
-        },
-        {
-          "judul": "Kesalahan Manuver Pilot Jatuhkan Pesawat DC-3 di Finlandia",
-          "url": "https://cwibc.co.id/kecelakaan-pesawat-dc3-finlandia",
-          "sumber": "cwibc.co.id"
-        }
-      ]
-    },
-    {
-      "kata": "joão pedro",
-      "volume": "200+",
-      "tanggal": "2026-12-27T15:20:00.000Z",
-      "berita": [
-        {
-          "judul": "Premier League: Chelsea tem novo susto com lesão de João Pedro, que sai mancando após hat-trick",
-          "url": "https://m.dongqiudi.com/pt/article/100107717",
-          "sumber": "懂球帝"
-        },
-        {
-          "judul": "Chelsea e Arsenal entram em campo neste domingo (27)",
-          "url": "https://www.spacemoney.com.br/esportes/jogos-futebol-domingo-27-12-horarios/",
-          "sumber": "SpaceMoney"
-        },
-        {
-          "judul": "Coventry-Chelsea, domingo: o Chelsea chega com seis desfalques",
-          "url": "https://www.tufutbolero.com/pt/noticias/coventry-chelsea-domingo-o-chelsea-chega-com-seis-desfalques-207951",
-          "sumber": "Tu Futbolero"
+          "judul": "Confirmed Chelsea line up vs Coventry City | News | Official Site",
+          "url": "https://www.chelseafc.com/en/news/article/confirmed-chelsea-line-up-vs-coventry-city-271226",
+          "sumber": "Chelsea Football Club"
         }
       ]
     },
     {
       "kata": "jadwal mu",
-      "volume": "100+",
+      "volume": "200+",
       "tanggal": "2026-12-27T15:50:00.000Z",
       "berita": [
         {
@@ -168,9 +146,9 @@ window.BERITA_JATIM = {
           "sumber": "Vidio"
         },
         {
-          "judul": "Jadwal Liga Inggris Malam Ini: Chelsea, MU, dan Arsenal Beraksi",
-          "url": "https://bola.kompas.com/read/2026/12/27/13292048/jadwal-liga-inggris-malam-ini-chelsea-mu-dan-arsenal-beraksi",
-          "sumber": "Kompas.com"
+          "judul": "Jadwal Liga Inggris Malam Ini: Chelsea, MU, Arsenal Main",
+          "url": "https://sport.detik.com/sepakbola/liga-inggris/d-8815298/jadwal-liga-inggris-malam-ini-chelsea-mu-arsenal-main",
+          "sumber": "detikSport"
         },
         {
           "judul": "Jadwal Siaran Langsung Boxing Day Liga Inggris 2026, Catat Waktunya!",
@@ -180,46 +158,68 @@ window.BERITA_JATIM = {
       ]
     },
     {
+      "kata": "joão pedro",
+      "volume": "200+",
+      "tanggal": "2026-12-27T15:20:00.000Z",
+      "berita": [
+        {
+          "judul": "Emiliano Martínez é titular do Chelsea contra o Coventry fora",
+          "url": "https://jadwallive.com/pt/news/22061",
+          "sumber": "jadwallive.com"
+        },
+        {
+          "judul": "Seleção Brasileira: João Pedro marca hat-trick e deixa jogo com suspeita de lesão",
+          "url": "https://noataque.com.br/futebol/selecao-brasileira/noticia/2026/12/27/selecao-brasileira-joao-pedro-marca-hat-trick-e-deixa-jogo-com-suspeita-de-lesao/",
+          "sumber": "No Ataque"
+        },
+        {
+          "judul": "Golo na ansiada titularidade prova valor do craque do Chelsea 🔥",
+          "url": "https://onefootball.com/pt-br/noticias/golo-na-ansiada-titularidade-prova-valor-do-craque-do-chelsea-44031070",
+          "sumber": "OneFootball"
+        }
+      ]
+    },
+    {
+      "kata": "bandar narkoba palembang",
+      "volume": "100+",
+      "tanggal": "2026-12-27T15:40:00.000Z",
+      "berita": [
+        {
+          "judul": "Ledi Jadikan Narkoba Bisnis Keluarga, Ayah hingga Adik Kebagian Peran",
+          "url": "https://news.detik.com/berita/d-8815703/ledi-jadikan-narkoba-bisnis-keluarga-ayah-hingga-adik-kebagian-peran",
+          "sumber": "detikNews"
+        },
+        {
+          "judul": "Terjun Langsung! Kapolri Suyudi Bongkar Jaringan Narkoba di Sumsel",
+          "url": "https://video.kompas.com/watch/1976423/terjun-langsung-kapolri-suyudi-bongkar-jaringan-narkoba-di-sumsel",
+          "sumber": "Kompas.com"
+        },
+        {
+          "judul": "Ledi Bandar Narkoba Sumsel Dulunya Pilot Remix 'Sikok Bagi Duo'",
+          "url": "https://www.cnnindonesia.com/nasional/20261227165024-12-1443371/ledi-bandar-narkoba-sumsel-dulunya-pilot-remix-sikok-bagi-duo",
+          "sumber": "CNN Indonesia"
+        }
+      ]
+    },
+    {
       "kata": "serie b",
       "volume": "100+",
       "tanggal": "2026-12-27T14:50:00.000Z",
       "berita": [
         {
-          "judul": "Entella-Benevento, annullato il gol del raddoppio di Cuppone: il motivo",
-          "url": "https://www.gianlucadimarzio.com/news-calcio/entella-benevento-annullato-gol-cuppone-motivo-501184",
-          "sumber": "Gianluca Di Marzio"
+          "judul": "Federico Barba: il Palermo primo a metà campionato, nulla è fatto",
+          "url": "https://www.tufutbolero.com/it/notizie/federico-barba-il-palermo-primo-a-meta-campionato-nulla-e-933d92",
+          "sumber": "Tu Futbolero"
         },
         {
-          "judul": "Calcio, Serie B: Ultima gara di questo 2026 per il Benevento che sarà impegnato nello scontro diretto salvezza contro la Virtus Entella",
-          "url": "https://gazzettabenevento.it/it/calcio-serie-b-ultima-gara-di-questo-2026-il-benevento-che-sara-impegnato-nello-scontro-diretto",
-          "sumber": "Gazzetta di Benevento"
+          "judul": "Modena, i tifosi: “Un pareggio dolce amaro”. VIDEO",
+          "url": "https://trcmodena.it/modena-i-tifosi-un-pareggio-dolce-amaro",
+          "sumber": "TRC Modena"
         },
         {
-          "judul": "SERIE BKT 2026-2027: VIRTUS ENTELLA-BENEVENTO LE FORMAZIONI UFFICIALI",
-          "url": "https://www.beneventocalcio.club/news/notizie/7803/serie-bkt-2026-2027-virtus-entella-benevento-le-formazioni-ufficiali.shtml",
-          "sumber": "Benevento Calcio"
-        }
-      ]
-    },
-    {
-      "kata": "bmkg",
-      "volume": "100+",
-      "tanggal": "2026-12-27T11:10:00.000Z",
-      "berita": [
-        {
-          "judul": "Potensi Awan Cumulonimbus 28 Desember-3 Januari, BMKG: 3 Wilayah Masuk Kategori Frequent",
-          "url": "https://www.kompas.tv/info-publik/710043/potensi-awan-cumulonimbus-28-desember-3-januari-bmkg-3-wilayah-masuk-kategori-frequent?page=all",
-          "sumber": "Kompas.tv"
-        },
-        {
-          "judul": "Awan Tebal di Langit Kalteng Bisa Ganggu Penerbangan, BMKG Minta Waspada",
-          "url": "https://www.detik.com/kalimantan/berita/d-8815262/awan-tebal-di-langit-kalteng-bisa-ganggu-penerbangan-bmkg-minta-waspada",
-          "sumber": "detikcom"
-        },
-        {
-          "judul": "Penerbangan Kalteng Diingatkan Waspada Kumulonimbus",
-          "url": "https://borneonews.co.id/berita/10007611-penerbangan-kalteng-diingatkan-waspada-kumulonimbus",
-          "sumber": "borneonews"
+          "judul": "Calcio, Serie B: Montevago risponde a Vavassori, finisce 1-1 il big match tra Modena e Palermo",
+          "url": "https://www.sulpanaro.net/2026/12/calcio-serie-b-montevago-risponde-a-vavassori-finisce-1-1-il-big-match-tra-modena-e-palermo/",
+          "sumber": "Sul Panaro news"
         }
       ]
     }
@@ -1784,7 +1784,7 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNVkhrUTRkRk1Bck4yaGJ6dGkycEl1X2JQYkhZOTFzZzA2MnRxOXZzckkxamVFb1Z1MERaODJxNlE3MUl2TFlvckJJdzRLWTBERk1LS1ZzQm11WmFCaVF2TGNRVHMtOWNYZlBoMUhvMmRKRERmUlc3MThJMGNtcUpJTjllTzkxTHpsQXVNUVpjMHE1SENkYXVEN01ZRFpXUERieXl0T0pmWUstQUIyX3VtdDIyM25LUERjak1EQlUtSGphaFQ5N3Rsb3FFVjBPRXJ2VVHSAdABQVVfeXFMTUxqRGZudUg5RkZxRk5zQXNsV3RWQ1hRWFhBTU1MeDVYaXRFbjIxUHdxQ3VwYWVWZTJvcFpnNkg3cFRnUERSa1FMb3kyQllleWZ4WDg4N09LLUxURVJIa2Nrb3NzYzJaRy15LXZVRUdGMzFEbGp6MUtMaDd6X2dYQ01UbFRZREg1Ykh3eHNvS1NhZUFpUVNyRmdmbjVYV2VuLTJURHBTaC1HbEJtbWRyUXV4QUt0cEFid3BleDJ6a29mZEw0SEUtSVZtdlVCWHRlQg?oc=5",
       "tanggal": "2026-12-26T05:27:55.000Z",
       "sumber": "iNews.ID",
-      "hot": true
+      "hot": false
     },
     {
       "topik": "Pendidikan & kesehatan",
@@ -2322,7 +2322,7 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPUFRFdGVEa3BmbTg3UGFmUnNodmRhZG1RLTM5MS1YUmNRa0VNSERnbzRkZ0NCU1pib01DY0dyNUNUaWE2dXNGaXpBZUNUcDN6aUJnV3ZmUXlpU3hEWEdRcHAyeEVRY0wzV0I2NmpqWU1qRHoxM2pkUmY5emMtWkRodkdEZTJyWERKaUZ5ejVXME10ZUlNclhiMEx6aVN0T2dYd1h3V0R3aWplR2RqQmgxZXhrREk4emRCVUdBVXZHMUo0NV9OaTA1cWMtOENJVVRDWUVBRk1LONIB0AFBVV95cUxPVVRVN08zZnJibUJyODlnV0RJXzMydmFYRTByUW51bXRuUW9ua1dOSmdSS3ZuLTA3Q3RMeFVieWxGbjRzd0xWREV3ZkhIdl90TFlWbE1CdEJ2QUZJZ3RUNVdRUnQ3cVNmcGVfOG95QVpZWWI1MHhHc2ZMM1F0OUdDdUJBUGFmSnd3RWtzNlRiRl90WmllTGplV3VoRklfRWtmbVFHempud2dBU1ZKbDFBZXg4WUtRSFVxdFpQcV9kb1FCSDZvaFUzbXZFeHBSdkpX?oc=5",
       "tanggal": "2026-12-24T08:51:00.000Z",
       "sumber": "Kompas.tv",
-      "hot": true
+      "hot": false
     },
     {
       "topik": "Hukum & kriminal",
@@ -2748,7 +2748,7 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNY3B4LUhZWnQwTmJPZGlDX1hZMEQ1Wno5ZjZFODM5THVyTWEtYlVDREFRQXZ6blFjSTR1SEJvNTVZY1dMaTYtc1ZGcDhhMFNMVTBQSFgzRGpGdHlLMWR6WU0yRDhjSlJQSlRwZXB0X1pWWENzVzhtSzVSaElibzNZcV9yOC1tNS1uOVdZbGVVVVk?oc=5",
       "tanggal": "2026-12-27T10:42:53.000Z",
       "sumber": "Peradaban.id",
-      "hot": true
+      "hot": false
     },
     {
       "topik": "Hukum & kriminal",
@@ -3138,7 +3138,7 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxNMEZKLXBFOU15XzhKZjhmZEg5cDNjX0ZMbXgzX05FRGtNUW9xY3RueGdWQkZ5OWpJS2d6YTVyaHY5U3VGblVRU2Vwc0VTdVd4bjRPNlVQM3hqbTBJblBDR0p2akJiSVRSdk9FN1NJbkJxVWhtOGt3WXpBWExKREVIMUtoX0NOYXRfV3VmSTNHbHFScWFEWlRqd2w4UXhXdXZ1SWgtS1c5VWlYTDhhLWNGZXZmTjhMM0JjN0ZUWkNFU2FVaExGZHZwTFEwY3drUTFSc0ZFS19IckVCWC00a0lDU2NfaVpJYldxZGZXTUU4cFJpZklYUm9kSTE5RzNmdXhTVWhoMVRubDZqbjlyYlNfU2p5M19mOGxFQmFadnFncTFpbzk1dFd3aGZNOHFOLWRfWTFvdW9FVFVyV0djRGVfMHFnc1NGLUE2WVYxeHNjaHNWNVFHWGhxaFFBSFgySlRkTDdpNXdWYUR5VkpN?oc=5",
       "tanggal": "2026-12-24T22:27:17.000Z",
       "sumber": "Databoks",
-      "hot": true
+      "hot": false
     },
     {
       "topik": "Bencana & cuaca",
