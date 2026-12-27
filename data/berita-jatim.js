@@ -1,8 +1,30 @@
 // Ditulis otomatis oleh scripts/update-berita-jatim.mjs.
 window.BERITA_JATIM = {
-  "diperbarui": "2026-12-27T02:40:36.542Z",
+  "diperbarui": "2026-12-27T03:42:35.600Z",
   "metode": "Google News RSS + Google Trends (Jawa Timur) otomatis",
   "tren": [
+    {
+      "kata": "krisis",
+      "volume": "500+",
+      "tanggal": "2026-12-26T22:00:00.000Z",
+      "berita": [
+        {
+          "judul": "Siap-Siap Dihantam Krisis, Warga Ramai-Ramai Borong Komputer",
+          "url": "https://www.cnbcindonesia.com/tech/20261223150904-37-796824/siap-siap-dihantam-krisis-warga-ramai-ramai-borong-komputer",
+          "sumber": "CNBC Indonesia"
+        },
+        {
+          "judul": "Kabar Baik Buat Perakit PC! Harga RAM & SSD Diprediksi Mulai \"Mendingan\" di Akhir 2027",
+          "url": "https://winpoin.com/kabar-baik-buat-perakit-pc-harga-ram-ssd-diprediksi-mulai-mendingan-di-akhir-2027/",
+          "sumber": "WinPoin"
+        },
+        {
+          "judul": "Harga Laptop 2026 Naik Imbas Krisis Memori AI, Beban Pelajar dan Pekerja Meningkat",
+          "url": "https://journalarta.com/news/2026/12/25/harga-laptop-2026-naik-imbas-krisis-memori-ai-beban-pelajar-dan-pekerja-meningkat/",
+          "sumber": "JournalArta"
+        }
+      ]
+    },
     {
       "kata": "jorge jesus",
       "volume": "200+",
@@ -53,19 +75,19 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-26T23:30:00.000Z",
       "berita": [
         {
+          "judul": "Newcastle 1-2 Man City: How the players rated",
+          "url": "https://www.bbc.com/sport/football/articles/cmzxxd5jvzkxo",
+          "sumber": "BBC"
+        },
+        {
           "judul": "Newcastle 1-2 Man City (Dec 26, 2026) Game Analysis",
           "url": "https://www.espn.com/soccer/report/_/gameId/401878732",
           "sumber": "ESPN"
         },
         {
-          "judul": "Newcastle United 1-2 Manchester City: Premier League – as it happened",
-          "url": "https://www.theguardian.com/football/live/2026/dec/26/newcastle-united-v-manchester-city-premier-league-live",
-          "sumber": "The Guardian"
-        },
-        {
-          "judul": "Newcastle 1-2 Man City: How the players rated",
-          "url": "https://www.bbc.com/sport/football/articles/cmzxxd5jvzkxo",
-          "sumber": "BBC"
+          "judul": "Newcastle vs Man City LIVE! Premier League score updates, news, prediction, line-ups and how to watch or stream",
+          "url": "https://www.skysports.com/football/live-blog/13626773/newcastle-vs-man-city-live-premier-league-score-updates-news-prediction-line-ups-and-how-to-watch-or-stream",
+          "sumber": "Sky Sports"
         }
       ]
     },
@@ -81,35 +103,13 @@ window.BERITA_JATIM = {
         },
         {
           "judul": "Penders commits future to Chelsea with new contract extension",
-          "url": "https://www.beinsports.com/en-nz/football/premier-league/articles/penders-commits-future-to-chelsea-with-new-contract-extension-2026-12-24",
+          "url": "https://www.beinsports.com/en-au/football/premier-league/articles/penders-commits-future-to-chelsea-with-new-contract-extension-2026-12-24",
           "sumber": "beIN SPORTS"
         },
         {
           "judul": "\"Sabah\" extends contract with Belgian goalkeeper",
           "url": "https://operativmedia.az/en/post/152548/sabah-extends-contract-with-belgian-goalkeeper",
           "sumber": "Operativ Media"
-        }
-      ]
-    },
-    {
-      "kata": "krisis",
-      "volume": "200+",
-      "tanggal": "2026-12-26T22:00:00.000Z",
-      "berita": [
-        {
-          "judul": "Siap-Siap Dihantam Krisis, Warga Ramai-Ramai Borong Komputer",
-          "url": "https://www.cnbcindonesia.com/tech/20261223150904-37-796824/siap-siap-dihantam-krisis-warga-ramai-ramai-borong-komputer",
-          "sumber": "CNBC Indonesia"
-        },
-        {
-          "judul": "Kabar Baik Buat Perakit PC! Harga RAM & SSD Diprediksi Mulai \"Mendingan\" di Akhir 2027",
-          "url": "https://winpoin.com/kabar-baik-buat-perakit-pc-harga-ram-ssd-diprediksi-mulai-mendingan-di-akhir-2027/",
-          "sumber": "WinPoin"
-        },
-        {
-          "judul": "Harga Laptop 2026 Naik Imbas Krisis Memori AI, Beban Pelajar dan Pekerja Meningkat",
-          "url": "https://journalarta.com/news/2026/12/25/harga-laptop-2026-naik-imbas-krisis-memori-ai-beban-pelajar-dan-pekerja-meningkat/",
-          "sumber": "JournalArta"
         }
       ]
     },
@@ -146,36 +146,36 @@ window.BERITA_JATIM = {
           "sumber": "TribunWow.com"
         },
         {
+          "judul": "Jadwal Imsak dan Salat Jakarta Berlaku 25 Desember 2026",
+          "url": "https://lensahukum.co.id/jadwal-imsak-salat-jakarta",
+          "sumber": "Lensa Hukum"
+        },
+        {
           "judul": "Subuh Hari Ini Jam Berapa? Cek Jadwal di 7 Kota dan Batas Waktu Sholat",
           "url": "https://aktualita.co/religi/subuh-hari-ini-27-desember-2026",
           "sumber": "Aktualita.co"
-        },
-        {
-          "judul": "Jakarta Tetapkan Jadwal Salat dan Imsak 25 Desember 2026",
-          "url": "https://peradaban.id/jadwal-salat-jakarta-desember-2026",
-          "sumber": "Peradaban.id"
         }
       ]
     },
     {
-      "kata": "klasemen everton vs sunderland",
-      "volume": "200+",
-      "tanggal": "2026-12-26T19:30:00.000Z",
+      "kata": "investor",
+      "volume": "100+",
+      "tanggal": "2026-12-27T01:50:00.000Z",
       "berita": [
         {
-          "judul": "Peta Persaingan Liga Primer Inggris Berubah: Sunderland Kejar Everton, Tottenham Hentikan Tren Buruk",
-          "url": "https://www.goal.com/id/berita/peta-persaingan-liga-primer-inggris-berubah-sunderland-kejar-everton-tottenham-hentikan-tren-buruk/blt6322af002f30e788",
-          "sumber": "Goal.com"
+          "judul": "Prahara Saham Bumi Resources (BUMI) - Halaman 2",
+          "url": "https://investor.id/market/467205/prahara-saham-bumi-resources-bumi/2",
+          "sumber": "investor.id"
         },
         {
-          "judul": "Hasil Everton vs Sunderland: The Toffees Makin Terpuruk dan Disoraki Suporter",
-          "url": "https://www.medcom.id/olahraga/liga-inggris/0kpqjARK-hasil-everton-vs-sunderland-the-toffees-makin-terpuruk-dan-disoraki-suporter",
-          "sumber": "Medcom.id"
+          "judul": "IDX BRMS Ditutup Turun 1,69% ke Rp232, Sentuh Dasar Setahun",
+          "url": "https://journalarta.com/news/2026/12/27/bumi-resources-minerals-turun-169-ke-rp232-di-dasar-setahun/",
+          "sumber": "JournalArta"
         },
         {
-          "judul": "Everton vs Sunderland: The Toffees Diunggulkan, The Black Cats Tak Bisa Diremehkan",
-          "url": "https://radarsitubondo.jawapos.com/sport/2612250004/everton-vs-sunderland-the-toffees-diunggulkan-the-black-cats-tak-bisa-diremehkan",
-          "sumber": "Radar Situbondo"
+          "judul": "Investor Asing Jual Saham BUMI Rp9,9 Triliun pada 2026",
+          "url": "https://beritajejaring.co.id/investor-asing-jual-saham-bumi",
+          "sumber": "BeritaJejaring.co.id"
         }
       ]
     },
@@ -190,9 +190,9 @@ window.BERITA_JATIM = {
           "sumber": "Goal.com"
         },
         {
-          "judul": "Al Nassr vs Al Wasl di ACL Elite, Ronaldo Makin Dekati 1.000 Gol?",
-          "url": "https://www.cnnindonesia.com/olahraga/20261226161347-142-1443144/al-nassr-vs-al-wasl-di-acl-elite-ronaldo-makin-dekati-1000-gol",
-          "sumber": "CNN Indonesia"
+          "judul": "Prediksi Skor Al-Nassr vs Al-Wasl di AFC Champions League Elite: Tim Ronaldo Lelah Usai Angkat Trofi",
+          "url": "https://pontianakpost.jawapos.com/sepak-bola/2612270027/prediksi-skor-al-nassr-vs-al-wasl-di-afc-champions-league-elite-tim-ronaldo-lelah-usai-angkat-trofi",
+          "sumber": "Pontianak Post"
         },
         {
           "judul": "Postecoglou Panggil 10 Pemain Muda Al Nassr Jelang Laga Al Wasl",
@@ -2000,6 +2000,37 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
+      "topik": "Umum",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "Akurat Jatim",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPcVZ4cjZmR3psSkh5VzM1N3pHdWhoV0dTUFYwWG1nRC1ZZXJSclVVV2lIR2k5ZC1nZWRGNl82c2ZuWEhta2ladGlnTGNjb2RxSERFTDhidW5UUV92blNsRjlqMWVQcmFkcGdWZTBPSkVZMk9RNHVXMzlpZERuZFh2bmpIWXk3b1EtTFR6cms4WXJ2UQ?oc=5"
+        },
+        {
+          "sumber": "Kompas.com",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPVDhXYnNZUlNIcW14YlkyNDNzd0UyYUp2M3N2ZXpESWlvb2RNVmlPaXdHU0d6Y0tPUEpGNU1zQWpSUE1aSTNFUFFfa01fdEZoZDRocndDbjNUUzVvazFzZGRFVEF6TjZQSGV6YUZPMm9kZ2s0SlZmSmhhY1U5Rnp4Y1loQTBfWC1FYlRrQzRxWV8yMXZLNGxMMXVTZ2JRZm5URHU1ek5wTGVSVUdhMnZLQWNqUDNNRDZJWXRqaUxIQjVvTWpBRnc?oc=5"
+        },
+        {
+          "sumber": "PANTURA7.com",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPUGtMYlpfOXpzZlZLVDJrVTRoZXVxeVhxRkVNM1ZfdnNxQUVweVRvQVJ3SUdjaW5iSlB3bm5uakJ6WGxINmZ1TnExVm13cjl5OWsyYm1YNGFaSDdzcTRMdy1VSWdiMVZpSnRWdTZQblNETHVUbmNiZmRqSUZjUHp1NUJ0a2VoOWhQM0ZNZQ?oc=5"
+        },
+        {
+          "sumber": "Radar Bromo",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQS3FYRGdCcDMzRGN3U2Q0clZKRTAwWUV4aVdIeHRkSV83c0Q3VG5LRWdLdDdoR1VELS02NlFfLVIxQ1VEQmZWajBLa0VBMnpxN3NrdDZ6dkx0YkJTM0hOb1pqSUdWaXZNMnVDUEZGNV8xV2xKalFaRnhCR3NTUlBLWUlBSlg2TnFvU3V0YkJTZ3ZYZzVqTXlQQ0JibHdpRzFWdEJzMHFKRGlobUZ1ZmdxaDBFX3l4Q2ZaeEt3aVcyRnbSAcYBQVVfeXFMTkNkSnM2eWFXdmpxMFJTUHVMc2JrbjVncm1mSEtZdVc4YVk1bjFWLXliQXoyX19OVWhySWdnaGs1ZkVYX3BPSkc2OGMyaDdGdDZyaGd1MEJlYlBUaElpVVlENHZYMzhIYWotVjAzb1NXMWdncUZUMFdIWjV1UE12UEdxdHN3QjNpa3hNcDNmYlFxTnliYzJxUUotNzdEOTNRVkxWV0JFZmVtazhraThKMHRjQXFleVdCeVRlT1NFOGxCd25GUmZR?oc=5"
+        }
+      ],
+      "dpc": [
+        "psr-k",
+        "psr"
+      ],
+      "judul": "Asrama Putri MAN 1 Pasuruan Terbakar Hebat, Lantai 3 Ludes Dilalap Api",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQYW9Eb2tTZ3BtTXRsR0wzRXNlZ3FxcDdYSHoyb0M3dEhCX1k4TDVNZldMUWJoMGNFdXZXOU1nLTdIVjh3SXk1b1YtdnpHb0FZdG9QSGRmTnBOT01PMkZlSG8yclNQeTlmQ2pMenJ6ZzJybldNR0tOenBWcllDNGw0MFF0aTR6NHRTb0ZfcDBxTlBER29lMmVJQVBpN1kwQ1lyS094a3ljRFo4SG9iYk4tQWIwVkfSAboBQVVfeXFMT2QwSm5XeXFreFl1Ym84TzF6WDFhRlBZRVNoaWtxc1EyMEpTLTIyZ2hpbUZReGZxcEw2MWo1WERJazk1cEROeUFhenFDOGtOMnZVWGdzSmg2TXltdkxZTzhhal9wMjhqbkpMRFlIV0w1UWViVzN6UG9mdEtjcUdCOVA0S3lRemxZY254UUttSEozVFd5OVFadWtycFdENGRyRGxWMDN6RHVIbEczMjRvMWVVTENnMnFmZjhR?oc=5",
+      "tanggal": "2026-12-20T11:10:23.000Z",
+      "sumber": "detikcom",
+      "hot": false
+    },
+    {
       "topik": "Olahraga",
       "ringkasan": "",
       "lain": [
@@ -2541,33 +2572,6 @@ window.BERITA_JATIM = {
       "ringkasan": "",
       "lain": [
         {
-          "sumber": "Akurat Jatim",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPcVZ4cjZmR3psSkh5VzM1N3pHdWhoV0dTUFYwWG1nRC1ZZXJSclVVV2lIR2k5ZC1nZWRGNl82c2ZuWEhta2ladGlnTGNjb2RxSERFTDhidW5UUV92blNsRjlqMWVQcmFkcGdWZTBPSkVZMk9RNHVXMzlpZERuZFh2bmpIWXk3b1EtTFR6cms4WXJ2UQ?oc=5"
-        },
-        {
-          "sumber": "Kompas.com",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPVDhXYnNZUlNIcW14YlkyNDNzd0UyYUp2M3N2ZXpESWlvb2RNVmlPaXdHU0d6Y0tPUEpGNU1zQWpSUE1aSTNFUFFfa01fdEZoZDRocndDbjNUUzVvazFzZGRFVEF6TjZQSGV6YUZPMm9kZ2s0SlZmSmhhY1U5Rnp4Y1loQTBfWC1FYlRrQzRxWV8yMXZLNGxMMXVTZ2JRZm5URHU1ek5wTGVSVUdhMnZLQWNqUDNNRDZJWXRqaUxIQjVvTWpBRnc?oc=5"
-        },
-        {
-          "sumber": "PANTURA7.com",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPUGtMYlpfOXpzZlZLVDJrVTRoZXVxeVhxRkVNM1ZfdnNxQUVweVRvQVJ3SUdjaW5iSlB3bm5uakJ6WGxINmZ1TnExVm13cjl5OWsyYm1YNGFaSDdzcTRMdy1VSWdiMVZpSnRWdTZQblNETHVUbmNiZmRqSUZjUHp1NUJ0a2VoOWhQM0ZNZQ?oc=5"
-        }
-      ],
-      "dpc": [
-        "psr-k",
-        "psr"
-      ],
-      "judul": "Asrama Putri MAN 1 Pasuruan Terbakar Hebat, Lantai 3 Ludes Dilalap Api",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQYW9Eb2tTZ3BtTXRsR0wzRXNlZ3FxcDdYSHoyb0M3dEhCX1k4TDVNZldMUWJoMGNFdXZXOU1nLTdIVjh3SXk1b1YtdnpHb0FZdG9QSGRmTnBOT01PMkZlSG8yclNQeTlmQ2pMenJ6ZzJybldNR0tOenBWcllDNGw0MFF0aTR6NHRTb0ZfcDBxTlBER29lMmVJQVBpN1kwQ1lyS094a3ljRFo4SG9iYk4tQWIwVkfSAboBQVVfeXFMT2QwSm5XeXFreFl1Ym84TzF6WDFhRlBZRVNoaWtxc1EyMEpTLTIyZ2hpbUZReGZxcEw2MWo1WERJazk1cEROeUFhenFDOGtOMnZVWGdzSmg2TXltdkxZTzhhal9wMjhqbkpMRFlIV0w1UWViVzN6UG9mdEtjcUdCOVA0S3lRemxZY254UUttSEozVFd5OVFadWtycFdENGRyRGxWMDN6RHVIbEczMjRvMWVVTENnMnFmZjhR?oc=5",
-      "tanggal": "2026-12-20T11:10:23.000Z",
-      "sumber": "detikcom",
-      "hot": false
-    },
-    {
-      "topik": "Umum",
-      "ringkasan": "",
-      "lain": [
-        {
           "sumber": "Ngopibareng.id",
           "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTVU2U01VeWR0anVLMWFBbXo1cWUtRFY2YlhBWlBVWmtKWHpCelZzOG0xcjczTWFlb1lKaDNrQy1qY2xPN0hZR2hoZ09tTzg2U0hVTU5BcC1TVXFxSnBQUUNOU1NFVjVaWGhiVGdUSk9DdnlJRGFQNndEdGRlQllNaV9NelN3ZzNhR2xqWVVqbkt2aEdFX0pkXzlQQms2Q2prMXloQ1Iwbw?oc=5"
         },
@@ -2590,29 +2594,27 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
-      "topik": "Ekonomi",
+      "topik": "Bencana & cuaca",
       "ringkasan": "",
       "lain": [
         {
-          "sumber": "Antara News jatim",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNLVV1ekVRWkNNUC1fN01FOGR6cU1lUzNLb1JDMDJDWkE4UVMwNUtHelhZN3c4azVtamFTbUd3ZmhMU3pjdkZPVkFpaDQ5NzdpekNGR200OTNiOEJlWFhaWjFLSU5GbjFQMFJQOElDNGVMRW1sSXFHYy0yTU90bG1hTGM2RGE1R0R5NGhpc1k1aW5YUHdNVUFfTVVkUVdvR05sNDAyYTdCWdIBrAFBVV95cUxORjZ5ckdRVkgtX1hMaHJrdUR1Ynh4T216ZzZOLXZEOVROZmh4Tk5HY3RYdFgtU0hLbDkwbTNZM0ZyQmRqc1ZUQU1RLUNWRmdqTkpxOHowUTh3N29WZmhySUkwY3VrUWVXVXZDRjN2ZDZBMTgzdDZFd2ZiVDZzYjZGeUJ1YVc5cTlrbE9IbmN1QV91dGZlVUVPMEdOdENKS0FfRkdjMTFITmVxUGx5?oc=5"
-        },
-        {
           "sumber": "detikcom",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdExzRWxBV0loSHJ2ZUdReHBFMGlHLW1SV3RNVVFTeXpIaEdUbmYwX0h2a05vRzdrVHctT09QTkdpbjVHV1Rsbl9GSmgtaWpnSldZU1BWUjdOeWhpejVIeXJIcHMzZjRYYlUwZjJtZDhsdG02WmF0TjB3enA4YkkzZ29QLTNIcVBxczdjRTBLblZDZUc0RHltdmtZMEVYcVl10gGmAUFVX3lxTFBLYWVfODY4WHhtWG1iTW5EV1NfN2stQWpxRU9UaE12NGFoN00xZ1VJcGZUWW5MckprSVY4ZTU0Q3VUUzhjaEhJVDFWU3N2Sk9VeFprR0JCSnF3YUh5QkVaWG16NGF0N1E2SWMzWVpFSmxqOWxjZkhDcVZYQjBNZEs4Smh1bTNYSExHTmk3X2E0eWdjQmo1YU80cmNqUUFrQkJMaTdCa3c?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSkJwdTJfbS0tM2p5WTlfSmxoNkdVM1gyYTZ4aVMzSGZsMmZwbC1Xa3U3WDdLSXJibWtyeXRObGxBMjBtcjdpRDl5LUtMUFoxeUlkSGNTckVfRk5WakxRelBUbTB2a2JzcWNDS1YyaEtpQmRGSUw2X1IzdkhqRmxqUXowX2djOF90Tlk5Ri1jd1pRZHBZRHkyRGoyWXAyanVxVUhKUENPWDM1YXY1cG1rUVVLYUZob0hX0gG-AUFVX3lxTE9QMHI4T2xER1FzSXNIczg0UExKQ29JVGVRT0FLdzRDRDFhUDVUME8yVDZLa1F6bHBMd09iU044SVFTXzBYcjRiZFJ0ZnlhTl9Gc3hXSERJZG44TmVqRDhsekZnZjdqZTdTOG5zT1BPenNSRWlPcmpYSmVaRS1WdUI5VENLaVdIcW51aGdrN21vUHBHcGJObnNaTk81YVpPREdSZWVVN3BuOWVpR2tmeWNEUHRXbFR6b2taSXU5Unc?oc=5"
         },
         {
-          "sumber": "Kumparan.com",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVGRnUTNleGJ0MnI2UXZpNndzSVo2UGhOVlBvcjZJMmpSTkhlMEZ3VkpTdGJxU18tQjRuRGxrV09KVXExZVRPa0FnQjdrZVR0RkhLcmNleThpOEhMOW5XOURpTTBFZjR3aGM1a19obnlNQkhvN0xybkdVLTFnNDJfZV9mNGJfQUFqRlVlRnVHQzRvbFBiZHFUNUJpLVljTzZnTmdlS3lxd0IyVE5sQzRiRUpjMTZiYnV0TFHSAcIBQVVfeXFMUHFFRzFlcC1FY3M4MXhjcXhmcTYyWHp6QjE0Nk5yM2s3emFHZ0hsZGZTbm50N3I1bTlzTmhGUUpqeXdCdnRxYVpvWjFtMVJaSW01NFFKdUNvS0d5ajFDMFpMWVNWSzZ6ei1DVzJHdFdlejk0cXhXaWN0RkFGZEFMNVBpUEV4cVF6VHdpWWlXcEJBTnpSUnROZ3RSaXI4bHltcmMxN1B1elJpQ1dsTFo5amlMWHlJYmhneHJGR3E0ZVEyNmc?oc=5"
+          "sumber": "Radar Malang",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNR3hRNlNVelluRUxBSkhFdW4xMGRBdWs4ZGIyRk1la0lETkpnZ3VpQ3FfUFdPRjRuMEtNUmY4MGN6ZFRQNjhCVWZrZFlSXzhDWFlBSV9TNGpscW03YjR4cDc5V1dnc09NbDJzMV9jUmZPYTQ2ZnRhUkNiMzVfY0l3RUdEbGIzSmFZUmg1SWRCU19ncmNMZTRGVE45Ni0wZFVBTjFPMEY4bFdxT2RQU01Ld3d6V3ZwdEhDY1JwX0RUaWJmaUVUNWVTeS1DdWtxdmx1cldHY2pkNWFTNU9GTFJF0gHkAUFVX3lxTE1LcmN6bzcxeWJFSS13MkxudHRjbkNtc1l0cFFPVVc1MUxjYVJCSFEzbmVZVTh4N19QdktPRDlHc0ttS1VZd3FLLUtDWWJUM09scTV1dzR4LWRwU2FPeG80SkFwZXdmbkhmN0JsLUx1TXhYajBpN1g5MFRrU2tmMTBXUk5tRVZWWnNJQTRWS0FOWGpyTDhmYjI2NE0tYjVrdFJLei0wQUFITE5xX2UwZzdjc3VHNXB1X1lOT0dodW1kdExIc0dsSGtwd1BGcmdZYXlMTll2TUU5M25UVUhTN2RiSXJSZw?oc=5"
         }
       ],
       "dpc": [
-        "jbr"
+        "mlg-k",
+        "mlg",
+        "btu"
       ],
-      "judul": "Nelayan Hilang akibat Kapal Terbalik di Puger Jember Ditemukan Meninggal Dunia",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZHVWbnA1MWxnUm0zTzlRd2VIZzAzV3BIZEo4QlVpa1lNU3ZvRmlidzlEOVZOZlc4VXp0VkJjT0tzSkt1NHFMNVZiMDNoS3RuazYybGZOQUsxUDQ3Qy1aaXVXc3RjSG5tTkhOZ0tTaTc5T3Zqcm9YcU81TnUxX0l4RG9XU0JSOGRkV0lXSlE1T0lSR0ptSi0ySkd3WWtMQzJJ?oc=5",
-      "tanggal": "2026-12-20T03:20:00.000Z",
-      "sumber": "Jatimnet.com",
+      "judul": "Prakiraan Cuaca Malang Raya Minggu 27 Desember 2026: Seluruh Wilayah Berpotensi Hujan, Kota Batu Berkabut",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQQnU4N1lQby1yd2w1dmdrTTg5WU54QUM2MWtaazFKQVJTYUg1d1N0YVJRN0duWGc5UjNkeGNEN2xtaDVVTzB0Ql9iQzdMbzJ1RjFFTHBETVl5Rl80M0dkQjhFdHdvTUxEcUhxckE5YmZtNTA2Z0R2T0dlWUlMNy13U3E0RllJTS1TUlZvUnB3QnNsVGpLbTZjbU91Z1plU1hWYi1TR1FzOG0zYVNo?oc=5",
+      "tanggal": "2026-12-27T02:16:05.000Z",
+      "sumber": "malang-post.com",
       "hot": false
     },
     {
@@ -3744,23 +3746,19 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
-      "topik": "Bencana & cuaca",
+      "topik": "Hukum & kriminal",
       "ringkasan": "",
       "lain": [
         {
           "sumber": "detikcom",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSkJwdTJfbS0tM2p5WTlfSmxoNkdVM1gyYTZ4aVMzSGZsMmZwbC1Xa3U3WDdLSXJibWtyeXRObGxBMjBtcjdpRDl5LUtMUFoxeUlkSGNTckVfRk5WakxRelBUbTB2a2JzcWNDS1YyaEtpQmRGSUw2X1IzdkhqRmxqUXowX2djOF90Tlk5Ri1jd1pRZHBZRHkyRGoyWXAyanVxVUhKUENPWDM1YXY1cG1rUVVLYUZob0hX0gG-AUFVX3lxTE9QMHI4T2xER1FzSXNIczg0UExKQ29JVGVRT0FLdzRDRDFhUDVUME8yVDZLa1F6bHBMd09iU044SVFTXzBYcjRiZFJ0ZnlhTl9Gc3hXSERJZG44TmVqRDhsekZnZjdqZTdTOG5zT1BPenNSRWlPcmpYSmVaRS1WdUI5VENLaVdIcW51aGdrN21vUHBHcGJObnNaTk81YVpPREdSZWVVN3BuOWVpR2tmeWNEUHRXbFR6b2taSXU5Unc?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZTAtYlZHeExPVnN2UFEwRkJBWTVxa0lmQWRpbmxoeDI4c1BUUS1aRkhNLVNydUl3Mng3VE9sN1RDVlRjdFl5NUg0V0lTel9xY1Eyb3JJd3V1aHZkN1dBYXdmMm5QQWV2dUFrR2lrMUp3aENfMXdia0tVbzJRcFQ2djRtNDExWXdiNk03QlBNX1lhOUhaZmVFWUJkZWJZSDlCWFpKX3ZPOVlMVEtaNTFXUmgzY3JWUdIBuwFBVV95cUxOVHZyVXp0VlJkNEF5Z1RRb3dqY1NjX3VzdGVtSTVDNkR4MDQxYzlmYkdtUEtUVVFYMlYxalQzLTlubUcxWTBKdDZvVUR1ZTY4bUM1aFJoYTJGR0RtRVBEeEtHcHBuUEVRcjRsR1VOZ09CdlhSa24xY0s1RFFiQzh3QUtncVZBTFg2X095ZG1wVnZPMmtVSU15S1QxZEVQUV9ORnc4dHFYTUQyTWY1QmM4RC12RzV4cjJ3YVJN?oc=5"
         }
       ],
-      "dpc": [
-        "mlg-k",
-        "mlg",
-        "btu"
-      ],
-      "judul": "Prakiraan Cuaca Malang Raya Minggu 27 Desember 2026: Seluruh Wilayah Berpotensi Hujan, Kota Batu Berkabut",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQQnU4N1lQby1yd2w1dmdrTTg5WU54QUM2MWtaazFKQVJTYUg1d1N0YVJRN0duWGc5UjNkeGNEN2xtaDVVTzB0Ql9iQzdMbzJ1RjFFTHBETVl5Rl80M0dkQjhFdHdvTUxEcUhxckE5YmZtNTA2Z0R2T0dlWUlMNy13U3E0RllJTS1TUlZvUnB3QnNsVGpLbTZjbU91Z1plU1hWYi1TR1FzOG0zYVNo?oc=5",
-      "tanggal": "2026-12-27T02:16:05.000Z",
-      "sumber": "malang-post.com",
+      "dpc": [],
+      "judul": "Legislator Puji Program 'Poliran' hingga Pengamanan Natal Polda Jatim",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZWdlei1nWlR3ajgxcms1RUJweTVkUUlTZUxGZS1vQnNyYURtZzlSRUNuMDNvX2pSZmlYR3dnbVZfT1VQQTRPYUxlMzdXZTVESFpVREZZVXQ5ejNrcHlLVTRWbEtFREVETWVJRlJtMGtoc1NpbXJvYkNqN19NbGVhdmZkeElNTGdPMUNxdFRZT0xETU1JVHlsT29HQTFWYlh4blNsVmFocFRiRFnSAbABQVVfeXFMTW9TTjNjWEVjUWdpc1dycXdoWXhXdVBEVGdKS0dwY0c0aGIyR1FaeTU5MGt6bVRFMVZ5RlRZMUU4LXhmeTJjT1AwWWJoMi1UM3k0VUxCX0x5MHJ2dlpNVllabVJxbkNlYWZNT3ZtVWE2YmdONnpkbFFVaDNIT2Q4c0lpTmM4bERGcjV3ZEtBeS1aS1JhUXlULWJmZTU4VzRycUhPc0lNd2tYdU5qek56VXk?oc=5",
+      "tanggal": "2026-12-27T02:39:55.000Z",
+      "sumber": "detikNews",
       "hot": false
     },
     {

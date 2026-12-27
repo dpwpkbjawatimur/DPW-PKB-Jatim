@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-27T02:40:25.912Z",
+  "diperbarui": "2026-12-27T03:42:23.587Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
@@ -2461,17 +2461,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPcWVBUy1KN1BhUXJZc1I4MG5xenR5QjRBRjhGWEQzc0VIdE9WWDdKRVNXTDZQS2VmbHo5YTJEQkNJcnFfOEZuaXdnejdLZlIwSHlrSFUxVm1BM3hBRnZxeVk1bkYtaU80RkZuNmwtSGItT1VGNXoxMjN2SEFEanZoYkhXVHcwaTZzSEZmM3RtZncwWnVCT3FJYkZweDB4MW5zZXpvelViVWFvU05BeFIwQVR5bDlJTmxqd3JERERpTmxxSFRkbDFKTk9ST18zVDM5LWVISjJpMXA4MUJrSDQ2TG9B0gHnAUFVX3lxTE04VEdNeXZKUy1sZ0k5MGNncGJoVEFlVHNHNWp2SXc3MXVNOVFETWU4VGJ4ZUdGZndsQ2dCX0tmcTNCU3pGNlRTZnFWTTdUbXRxb01VTE56X1htTkI2eWZ1TnlyU29iWnRVRTc3RGRuaTZ3YlViLWNiUjA4bEFhVDBMOXktT045cFVhLU53T2stSUxtaUdNaThpOElMWHhzcGpyZ0c5eGU1QkdsNXkxT0toNllzUkRYUElWQTR5WVRpM2hRRXVqTDN2dFJRTGlQUkNnY3FzTGdpWDd4eFFjNXZna0pHdkhuSQ?oc=5",
       "tanggal": "2026-12-20T05:01:24.000Z",
       "sumber": "Liputan7.id"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Legislasi",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Enam Anggota DPRD Tanggamus Fraksi PKB Bersihkan Drainase Kotaagung - radartanggamus.disway.id",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUzZEMVloOTlSbHdRNlpxSlhWVGM5Z3pTODJfdGFPM3NDQkhvOWpxbGZTN1N3RG54d0NtSEpmYU1xWTFVU2NnX2F3VWRjOGlWVzV5d0ZFR1JISEJGa2g3cm1KQUJNc3lrQmNhOHJZMGZxZmtZcHAzOFdqaUpMSDA1N1JxS1RkY1BFbEVUOXY4d3h0YXpIckd0VmcyNDZ5V0dsWlZ6cGlNV2EyQXZCLURJ0gGvAUFVX3lxTE5TNkQxWWg5OVJsd1E2WnFKWFZUYzlnelM4Ml90YU8zc0NCSG85anFsZlM3U3dEbnh3Q21ISmZhTXFZMVVTY2dfYXdVZGM4aVZXNXl3RkVHUkhIQkZraDdybUpBQk1zeWtCY2E4clkwZnFma1lwcDM4V2ppSkxIMDU3UnFLVGRjUEVsRVQ5djh3eHRhekhyR3RWZzI0NnlXR2xaVnpwaU1XYTJBdkItREk?oc=5",
-      "tanggal": "2026-12-20T03:31:00.000Z",
-      "sumber": "Radar Tanggamus"
     }
   ]
 };
