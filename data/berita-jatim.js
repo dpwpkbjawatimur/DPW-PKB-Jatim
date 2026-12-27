@@ -1,30 +1,8 @@
 // Ditulis otomatis oleh scripts/update-berita-jatim.mjs.
 window.BERITA_JATIM = {
-  "diperbarui": "2026-12-27T21:00:54.446Z",
+  "diperbarui": "2026-12-27T21:33:49.901Z",
   "metode": "Google News RSS + Google Trends (Jawa Timur) otomatis",
   "tren": [
-    {
-      "kata": "man utd vs nottingham forest",
-      "volume": "20000+",
-      "tanggal": "2026-12-27T15:40:00.000Z",
-      "berita": [
-        {
-          "judul": "Why Cunha is absent for the Forest game",
-          "url": "https://www.manutd.com/en/news/why-matheus-cunha-is-absent-for-the-forest-game",
-          "sumber": "Manchester United"
-        },
-        {
-          "judul": "Rashford on target in vital Man Utd win - how they rated at Old Trafford",
-          "url": "https://www.bbc.com/sport/football/articles/cwyvv44ddpyqo",
-          "sumber": "BBC"
-        },
-        {
-          "judul": "Man Utd vs Nottingham Forest LIVE! Premier League score updates, news, prediction, line-ups and how to watch or stream",
-          "url": "https://www.skysports.com/football/live-blog/13626779/man-utd-vs-nottingham-forest-live-premier-league-score-updates-news-prediction-line-ups-and-how-to-watch-or-stream",
-          "sumber": "Sky Sports"
-        }
-      ]
-    },
     {
       "kata": "crystal palace vs arsenal",
       "volume": "5000+",
@@ -41,42 +19,42 @@ window.BERITA_JATIM = {
           "sumber": "Arsenal.com"
         },
         {
-          "judul": "Crystal Palace v Arsenal: Premier League – live",
-          "url": "https://www.theguardian.com/football/live/2026/dec/27/crystal-palace-v-arsenal-premier-league-live",
-          "sumber": "The Guardian"
+          "judul": "Crystal Palace vs Arsenal LIVE! Premier League score updates, news, prediction, line-ups and how to watch or stream",
+          "url": "https://www.skysports.com/football/live-blog/13626778/crystal-palace-vs-arsenal-live-premier-league-score-updates-news-prediction-line-ups-and-how-to-watch-or-stream",
+          "sumber": "Sky Sports"
         }
       ]
     },
     {
-      "kata": "mu",
-      "volume": "5000+",
-      "tanggal": "2026-12-27T17:10:00.000Z",
+      "kata": "manchester united f.c. vs nottingham forest",
+      "volume": "2000+",
+      "tanggal": "2026-12-27T18:50:00.000Z",
       "berita": [
         {
-          "judul": "Man Utd Vs Nottingham Forest: Menang 2-0, MU Keluar dari Zona Merah",
-          "url": "https://sport.detik.com/sepakbola/liga-inggris/d-8816103/man-utd-vs-nottingham-forest-menang-2-0-mu-keluar-dari-zona-merah",
-          "sumber": "detikSport"
+          "judul": "Manchester United 2-0 Nottingham Forest: Marcus Rashford on target in victory",
+          "url": "https://www.bbc.com/sport/football/live/cqkggn2yv8mgt",
+          "sumber": "BBC"
         },
         {
-          "judul": "Bukan SCTV, MU vs Nottingham Forest Tayang di TV Mana? Cek Tempat Nonton Liga Inggris Malam Ini dan Live Streaming - Suara Merdeka",
-          "url": "https://www.suaramerdeka.com/bola/0418093199/bukan-sctv-mu-vs-nottingham-forest-tayang-di-tv-mana-cek-tempat-nonton-liga-inggris-malam-ini-dan-live-streaming?page=2",
-          "sumber": "Suara Merdeka"
+          "judul": "Why Cunha is absent for the Forest game",
+          "url": "https://www.manutd.com/en/news/why-matheus-cunha-is-absent-for-the-forest-game",
+          "sumber": "Manchester United"
         },
         {
-          "judul": "Cara Nonton Live Manchester Uniteds vs Nottingham, Ada Link Gratis?",
-          "url": "https://www.beritasatu.com/sport/3051829/cara-nonton-live-manchester-uniteds-vs-nottingham-ada-link-gratis",
-          "sumber": "BeritaSatu.com"
+          "judul": "Man Utd vs Nottingham Forest LIVE! Premier League score updates, news, prediction, line-ups and how to watch or stream",
+          "url": "https://www.skysports.com/football/live-blog/13626779/man-utd-vs-nottingham-forest-live-premier-league-score-updates-news-prediction-line-ups-and-how-to-watch-or-stream",
+          "sumber": "Sky Sports"
         }
       ]
     },
     {
-      "kata": "palace vs arsenal",
+      "kata": "klasemen crystal palace vs arsenal",
       "volume": "1000+",
-      "tanggal": "2026-12-27T19:10:00.000Z",
+      "tanggal": "2026-12-27T21:10:00.000Z",
       "berita": [
         {
-          "judul": "Crystal Palace Vs Arsenal Masih Imbang di Babak Pertama",
-          "url": "https://sport.detik.com/sepakbola/liga-inggris/d-8816105/crystal-palace-vs-arsenal-masih-imbang-di-babak-pertama",
+          "judul": "Crystal Palace Vs Arsenal Tuntas 1-1",
+          "url": "https://sport.detik.com/sepakbola/liga-inggris/d-8816109/crystal-palace-vs-arsenal-tuntas-1-1",
           "sumber": "detikSport"
         },
         {
@@ -114,24 +92,46 @@ window.BERITA_JATIM = {
       ]
     },
     {
-      "kata": "chelsea",
-      "volume": "1000+",
-      "tanggal": "2026-12-27T15:30:00.000Z",
+      "kata": "pertandingan liga inggris",
+      "volume": "500+",
+      "tanggal": "2026-12-27T19:50:00.000Z",
       "berita": [
         {
-          "judul": "Xabi Alonso on Joao Pedro fitness after hat-trick heroics at Coventry | News | Official Site",
-          "url": "https://www.chelseafc.com/en/news/article/xabi-alonso-on-joao-pedro-fitness-after-hat-trick-heroics-at-coventry",
-          "sumber": "Chelsea Football Club"
+          "judul": "Kado Natal Terburuk di ”Boxing Day” untuk Para Pelatih Liga Inggris",
+          "url": "https://www.kompas.id/artikel/kado-natal-terburuk-untuk-para-pelatih-di-boxing-day-liga-inggris",
+          "sumber": "Kompas.id"
         },
         {
-          "judul": "Coventry 1-3 Chelsea highlights",
-          "url": "https://www.skysports.com/football/live-blog/13626782/coventry-vs-chelsea-live-premier-league-score-updates-news-prediction-line-ups-and-how-to-watch-or-stream",
-          "sumber": "Sky Sports"
+          "judul": "Tempat Nonton Premier League 2026/27 Pekan Ke-17: Laga Krusial Jelang Pergantian Tahun",
+          "url": "https://www.vidio.com/blog/premier-league-2026-27-pekan-ke-17/",
+          "sumber": "Vidio"
         },
         {
-          "judul": "'Lethal' Joao Pedro returns in style - did Rogers predict it with FPL reveal?",
-          "url": "https://www.bbc.com/sport/football/articles/cwm221j3nvvjo",
-          "sumber": "BBC"
+          "judul": "Jadwal Liga Inggris Malam Ini: Chelsea, MU, dan Arsenal Beraksi",
+          "url": "https://bola.kompas.com/read/2026/12/27/13292048/jadwal-liga-inggris-malam-ini-chelsea-mu-dan-arsenal-beraksi",
+          "sumber": "Kompas.com"
+        }
+      ]
+    },
+    {
+      "kata": "jadwal sholat",
+      "volume": "200+",
+      "tanggal": "2026-12-27T20:50:00.000Z",
+      "berita": [
+        {
+          "judul": "Jadwal Sholat Palembang Hari Ini Minggu, 27 Desember 2026",
+          "url": "https://www.detik.com/sumbagsel/berita/d-8814622/jadwal-sholat-palembang-hari-ini-minggu-27-desember-2026",
+          "sumber": "detikcom"
+        },
+        {
+          "judul": "Kemenag Tetapkan Waktu Sholat Palembang Berdasarkan Astronomi",
+          "url": "https://peradaban.id/jadwal-sholat-palembang-desember-2026",
+          "sumber": "Peradaban.id"
+        },
+        {
+          "judul": "Jadwal Sholat Hari Ini di Palembang dan Sekitarnya (Selasa, 22 Desember 2026)",
+          "url": "https://dataindonesia.id/varia/detail/jadwal-sholat-hari-ini-di-palembang-dan-sekitarnya-selasa-22-desember-2026",
+          "sumber": "Data Indonesia.id"
         }
       ]
     },
@@ -158,68 +158,68 @@ window.BERITA_JATIM = {
       ]
     },
     {
-      "kata": "pertandingan liga inggris",
-      "volume": "200+",
-      "tanggal": "2026-12-27T19:50:00.000Z",
-      "berita": [
-        {
-          "judul": "Kado Natal Terburuk di ”Boxing Day” untuk Para Pelatih Liga Inggris",
-          "url": "https://www.kompas.id/artikel/kado-natal-terburuk-untuk-para-pelatih-di-boxing-day-liga-inggris",
-          "sumber": "Kompas.id"
-        },
-        {
-          "judul": "Tempat Nonton Premier League 2026/27 Pekan Ke-17: Laga Krusial Jelang Pergantian Tahun",
-          "url": "https://www.vidio.com/blog/premier-league-2026-27-pekan-ke-17/",
-          "sumber": "Vidio"
-        },
-        {
-          "judul": "Jadwal Liga Inggris Malam Ini: Chelsea, MU, dan Arsenal Beraksi",
-          "url": "https://bola.kompas.com/read/2026/12/27/13292048/jadwal-liga-inggris-malam-ini-chelsea-mu-dan-arsenal-beraksi",
-          "sumber": "Kompas.com"
-        }
-      ]
-    },
-    {
-      "kata": "hasil liga inggris",
-      "volume": "200+",
-      "tanggal": "2026-12-27T19:10:00.000Z",
-      "berita": [
-        {
-          "judul": "Nada Bicara Flick Berubah: Bintang Barcelona Menangi Pertarungan untuk Bertahan",
-          "url": "https://www.goal.com/id/berita/nada-bicara-flick-berubah-bintang-barcelona-menangi-pertarungan-untuk-bertahan/bltaf46b5c04054794a",
-          "sumber": "Goal.com"
-        },
-        {
-          "judul": "Setelah Araujo, Liverpool Kini Incar Bek Barcelona Lainnya Lagi",
-          "url": "https://sport.detik.com/sepakbola/liga-inggris/d-8815745/setelah-araujo-liverpool-kini-incar-bek-barcelona-lainnya-lagi",
-          "sumber": "detikSport"
-        },
-        {
-          "judul": "Masa Depan Bek Barcelona Alejandro Balde Bakal Ditentukan di Dubai",
-          "url": "https://bola.kompas.com/read/2026/12/26/13503498/masa-depan-bek-barcelona-alejandro-balde-bakal-ditentukan-di-dubai",
-          "sumber": "Kompas.com"
-        }
-      ]
-    },
-    {
-      "kata": "bandar narkoba palembang",
+      "kata": "m",
       "volume": "100+",
-      "tanggal": "2026-12-27T15:40:00.000Z",
+      "tanggal": "2026-12-27T21:20:00.000Z",
       "berita": [
         {
-          "judul": "Ledi Jadikan Narkoba Bisnis Keluarga, Ayah hingga Adik Kebagian Peran",
-          "url": "https://news.detik.com/berita/d-8815703/ledi-jadikan-narkoba-bisnis-keluarga-ayah-hingga-adik-kebagian-peran",
-          "sumber": "detikNews"
+          "judul": "‘Avengers: Doomsday’ fights off newcomers ‘Jumanji’ and ‘Werwulf’ at the box office",
+          "url": "https://apnews.com/article/avengers-doomsday-box-office-7b9788518b04a9642e8fc959bfa364e9",
+          "sumber": "AP News"
         },
         {
-          "judul": "Terjun Langsung! Kapolri Suyudi Bongkar Jaringan Narkoba di Sumsel",
-          "url": "https://video.kompas.com/watch/1976423/terjun-langsung-kapolri-suyudi-bongkar-jaringan-narkoba-di-sumsel",
-          "sumber": "Kompas.com"
+          "judul": "'Avengers: Doomsday' Holds Back 'Werwulf' and 'Jumanji'",
+          "url": "https://gizmodo.com/doomsday-rules-the-holidays-as-jumanji-and-werwulf-enter-the-ring-2000856807",
+          "sumber": "Gizmodo"
         },
         {
-          "judul": "Kapolri Janji Miskinkan Bandar Narkoba Ledi di Sumsel, Bidik Aset Miliaran Rupiah - kumparan.com",
-          "url": "https://kumparan.com/kumparannews/kapolri-janji-miskinkan-bandar-narkoba-ledi-di-sumsel-bidik-aset-miliaran-rupiah-28qfy9eyyWW",
-          "sumber": "Kumparan.com"
+          "judul": "‘Doomsday’ Rises To $1.5B; ‘Dune 3’ Worms Way To Near $400M; ‘Jumanji: Open World’ $114M Bow – Global Box Office",
+          "url": "https://deadline.com/2026/12/box-office-global-doomsday-dune-3-jumanji-1237259034/",
+          "sumber": "Deadline"
+        }
+      ]
+    },
+    {
+      "kata": "subuh",
+      "volume": "100+",
+      "tanggal": "2026-12-27T20:50:00.000Z",
+      "berita": [
+        {
+          "judul": "Cara Mengganti Salat Subuh Jika Kesiangan",
+          "url": "https://www.detik.com/hikmah/infografis/d-8813706/cara-mengganti-salat-subuh-jika-kesiangan",
+          "sumber": "detikcom"
+        },
+        {
+          "judul": "Jadwal Sholat di Cirebon Hari Ini, Senin 28 Desember 2026",
+          "url": "https://www.detik.com/jabar/cirebon-raya/d-8815197/jadwal-sholat-di-cirebon-hari-ini-senin-28-desember-2026",
+          "sumber": "detikcom"
+        },
+        {
+          "judul": "Kemenag Terbitkan Jadwal Salat Surabaya 22 Desember 2026",
+          "url": "https://peradaban.id/kemenag-terbitkan-jadwal-salat-surabaya-22-desember-2026",
+          "sumber": "Peradaban.id"
+        }
+      ]
+    },
+    {
+      "kata": "ousmane diomande",
+      "volume": "100+",
+      "tanggal": "2026-12-27T18:20:00.000Z",
+      "berita": [
+        {
+          "judul": "Ousmane Diomande dubbed the best of a very bad bunch vs Man United by Forest fans",
+          "url": "https://onefootball.com/en/news/ousmane-diomande-dubbed-the-best-of-a-very-bad-bunch-vs-man-united-by-forest-fans-44032729",
+          "sumber": "OneFootball"
+        },
+        {
+          "judul": "Manchester United 2-0 Nottingham Forest: Marcus Rashford on target in victory",
+          "url": "https://www.bbc.com/sport/football/live/cqkggn2yv8mgt",
+          "sumber": "BBC"
+        },
+        {
+          "judul": "Why Cunha is absent for the Forest game",
+          "url": "https://www.manutd.com/en/news/why-matheus-cunha-is-absent-for-the-forest-game",
+          "sumber": "Manchester United"
         }
       ]
     }
@@ -2745,6 +2745,33 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
+      "topik": "Hukum & kriminal",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "Website Resmi Polri",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOWmxVVTJOT2NLN3NJcXV2NE1MaW5fYWlFZWxtX3ZiRWROMFBPclFxQjBWZl9Jd3A3RGE4OEV2Yi10QmM2NGRyTktxTUZtT0hRU2dBN3NvSE5WcEd6YlFvaHowU3RzSHZrTWF3R2NjWVJDallmd1gwS29qQmpoWXlCdEJzRVhlYXJPbl9DaXRtQ1lmS2F3dXF0aVJQX2RvcWVQbjF1THVRWFo3X2l5cXdmYW9Ecm1La09wUTdiRFV2SzRacFloN3ZPLVE3MTltNzhxTmpfVw?oc=5"
+        },
+        {
+          "sumber": "Jatimnet.com",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOdEhzOWxOY21JbzRlN19wb0J0cHFKOTVQaEtleEVJZlNiWjJYXzdMV2p6empNRERUT3Zra1o0SXJyRVg0RHZIRXhYMWZ4RjRvTFJ5bVFsWWdkYmJYNmh4bXNFeHZPTEtDbzFTVzE0cThObmJkWlVMQ1I0NUZudFVOOVllOGQ2UVN2NFpiVTQxTnUyem1iaWR6MA?oc=5"
+        },
+        {
+          "sumber": "Radar Gresik",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOZllZcGdTaVY1SzMxcXptYUdpU0RVUUpFbVhIZk9lcWVuUjllTExWUmJVWlhNemtoWTZMZERUODJRQWE4amxjaENKREV0LVNVWHBkN0xfeUhrdllKUVpEMTB2YnFzVm5UckRXaHRKdWZUZzNkNFFLZml6NXFCTF9oY080QTdoM1ZzOFdjMnllQUlGeFpHYkNtUTUwSDhnbVkxS1NfSzRNTnEwS0taQnlmczVyaDVkeUFoU3Bwa0h0RWZqWnRXMTRORE0yc9IB0AFBVV95cUxNeU9EemhNbzcxX3hmYmJHUi1kbDhkenpxUDR5cUpIRXV3NmNaTko3ZFAzWXFTODktS2pfdU5LcUhKeEoxNmppVkp1ckRJZmY5dTRVbmZZaTZFeE9DLXBueDBfMnI5bFBFRFBPLTlPelpvc2xuYkFFTl9lNzh1ZHg3Zkc4aUNCNElsc1c2SklnN1hxU3pneHlJR3lFNU9yRWFpcW9qY3BzNDdWRXNlRjhuRTViMlRQX0RxZjlBdlJzenAxblFab3dfRDhCUFFxSDR4?oc=5"
+        }
+      ],
+      "dpc": [
+        "kdr-k",
+        "kdr"
+      ],
+      "judul": "Kapolres Kediri Ramp Check dan Tes Urine Sopir Bus Jelang Nataru",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQW91eVpEbmJwNE1BQlBDVm9vdHhKYUJmcW1LSXpCS3duRlpSdU9SeUZwdHRoUWdkREdxWkpLNmlmNFRSZjhkU1dUVnNSRWpoRGdBczVfRUtyb1FRMHVhNVRYZ0dKbnFzMU9PMVF2TnBVaktkX3l5aXNPUVhGUGdneDVSQlM3WWJMWTg0eUpIQldDd201UmtyZF85dXJYWU4tYzJQR2x1TEFCQmYzeVF1SmVB0gG3AUFVX3lxTE1VVXJ0U2FKeXlQU0dlY3g0b3hLcHc2VnBicHJTdl8teV9sZWZKUURPOFJBZG1zaGgwb3RJVDZmRER2UWc4T05FSWRnYksxeV92R2haTEdmc0plRXZrLVdlN1FFOXRwZ09TREJQeWcxd1A1V0l3Z0IzazlKbGlKaW5GTjhaUFpHX2RseXhpODVWNlZXS3hveUJfbzcxTnJZVUt0Y1FnWnVCWEw0d2hIckdWXzBFVHY3OA?oc=5",
+      "tanggal": "2026-12-21T10:35:56.000Z",
+      "sumber": "detikcom",
+      "hot": false
+    },
+    {
       "topik": "Bencana & cuaca",
       "ringkasan": "",
       "lain": [
@@ -3982,29 +4009,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQcGx3RUhRZXkwWGZCWTNpYkkzYmY1aFByYXh5ZS1mVzJFZW0yTmI3WXp0Q3Jwc3hJY3RfemJodVVWRDFfZVFuYjA0ODJ2LU5wdlA1N1RtSnB5czM5YWhmWmVVdlRQck45UlNqTjdHRURyNlBhcEpEaEVIbkVSMEl5N2NuQVhpbF9CWERmNXhBalp6Q21FVy1mbUR2OVJweVM2UzBZd0YtalZCWUtCdjJTcXAwUGtiQ19faU9TbEdCOXVvR1AwS2dUSkpwTWw0UGdwLTFB?oc=5",
       "tanggal": "2026-12-21T12:40:27.000Z",
       "sumber": "Suara Surabaya",
-      "hot": false
-    },
-    {
-      "topik": "Hukum & kriminal",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Website Resmi Polri",
-          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOWmxVVTJOT2NLN3NJcXV2NE1MaW5fYWlFZWxtX3ZiRWROMFBPclFxQjBWZl9Jd3A3RGE4OEV2Yi10QmM2NGRyTktxTUZtT0hRU2dBN3NvSE5WcEd6YlFvaHowU3RzSHZrTWF3R2NjWVJDallmd1gwS29qQmpoWXlCdEJzRVhlYXJPbl9DaXRtQ1lmS2F3dXF0aVJQX2RvcWVQbjF1THVRWFo3X2l5cXdmYW9Ecm1La09wUTdiRFV2SzRacFloN3ZPLVE3MTltNzhxTmpfVw?oc=5"
-        },
-        {
-          "sumber": "Jatimnet.com",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOdEhzOWxOY21JbzRlN19wb0J0cHFKOTVQaEtleEVJZlNiWjJYXzdMV2p6empNRERUT3Zra1o0SXJyRVg0RHZIRXhYMWZ4RjRvTFJ5bVFsWWdkYmJYNmh4bXNFeHZPTEtDbzFTVzE0cThObmJkWlVMQ1I0NUZudFVOOVllOGQ2UVN2NFpiVTQxTnUyem1iaWR6MA?oc=5"
-        }
-      ],
-      "dpc": [
-        "kdr-k",
-        "kdr"
-      ],
-      "judul": "Kapolres Kediri Ramp Check dan Tes Urine Sopir Bus Jelang Nataru",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQW91eVpEbmJwNE1BQlBDVm9vdHhKYUJmcW1LSXpCS3duRlpSdU9SeUZwdHRoUWdkREdxWkpLNmlmNFRSZjhkU1dUVnNSRWpoRGdBczVfRUtyb1FRMHVhNVRYZ0dKbnFzMU9PMVF2TnBVaktkX3l5aXNPUVhGUGdneDVSQlM3WWJMWTg0eUpIQldDd201UmtyZF85dXJYWU4tYzJQR2x1TEFCQmYzeVF1SmVB0gG3AUFVX3lxTE1VVXJ0U2FKeXlQU0dlY3g0b3hLcHc2VnBicHJTdl8teV9sZWZKUURPOFJBZG1zaGgwb3RJVDZmRER2UWc4T05FSWRnYksxeV92R2haTEdmc0plRXZrLVdlN1FFOXRwZ09TREJQeWcxd1A1V0l3Z0IzazlKbGlKaW5GTjhaUFpHX2RseXhpODVWNlZXS3hveUJfbzcxTnJZVUt0Y1FnWnVCWEw0d2hIckdWXzBFVHY3OA?oc=5",
-      "tanggal": "2026-12-21T10:35:56.000Z",
-      "sumber": "detikcom",
       "hot": false
     },
     {
