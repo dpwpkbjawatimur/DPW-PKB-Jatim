@@ -1,8 +1,22 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-27T09:29:51.419Z",
+  "diperbarui": "2026-12-27T10:10:41.336Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [
+        "psr-k",
+        "psr"
+      ],
+      "judul": "Hidupkan Semangat Gotong Royong, PKB Pasuruan Siap Keliling Bersihkan Lingkungan",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQQUI2di1hTU5BWjh4QnAtM0R0RGtDN3dzN3RVWDlNTHZUaGRZYzRJeWdIbGxqazlzU0ZXODZ4VFl5Y0lqbnJEejVxOTV1a045TXRLdU1GYUZOb1ppaWNQemE0N2hRV2lmYWhmV09nSDZhN3l1UDUtOEU5S3NPUW0wMkNNb05zY3pTSUFiN3ljSDB0Uy14X19yY1gzcnp1X3lXUG9sYWNmU2ZuOFRZVTNSUll3MExNbXlvQzY0czYyN1VuWlBBVDZGRw?oc=5",
+      "tanggal": "2026-12-27T09:59:01.000Z",
+      "sumber": "tribunjatim-timur.com"
+    },
     {
       "cakupan": "Nasional",
       "topik": "Politik",
