@@ -1,8 +1,32 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-27T05:37:18.656Z",
+  "diperbarui": "2026-12-27T06:40:32.153Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Nasional",
+      "topik": "Pendidikan",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "ANTARA News",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQWmxqNG9DWmlySnpnalkyRmVHRTFubDVjYmdlYTJHb1NNYTl4aWIxN3ZiR3pYaVNTZzZhOUhtQnZuaGpfVG53LU5iaGZhakpaS2pLdmlFcGdTejNXdlpQb29SQ3BQeVZ1dHl6S3dGRUp2dFNaX3lzN0ljM0N3MWtlVnVvV3RCakM0cUJzOWtkdHBQeDVmaUlnemtFYlhWbl9mOUE1XzBoSlVPZW1P0gGvAUFVX3lxTFBPMGZ5T2l1akJ6LW1GTmVSampYbzhBOFVWcWw4OGRoeHRELTg1c1RVRy1MTkhTN0pscjVRS1hESFlfV3JjUkxLSXZKODBfNkhMMFVBSmgyNUJNa3pnSXkxUjBBbDlBVU9DWHUwNE00eVJkNG8wUWZJWHIzZENhWjYwdXBfUDYwT3VVYWNoenpiN3dmS2RCX21ReWpXNEtvVTdyNG5tTUUyOU1pZDVhOHc?oc=5"
+        },
+        {
+          "sumber": "Head Topics",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQcFZ5QktPTDN1VlZDY3Mtc0hoNnlOZ18yMVdGM2hEZVcxQ3diV0ZKX2JZc3R4MjE5UGRIRDhnaGc2MHRkTF9ITmN5US1QVmF3S1hOM1VpcHZVVXFucnhHSGdpdWZmdmViQUR4RDRydGREOGJEWk1YWnN0eFMzeFRIRXIyQkpQVG9UbV96UFVYRVJrbEJPT2NtT0hqN1NjQQ?oc=5"
+        },
+        {
+          "sumber": "Antara News jatim",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWnhHNC1iRmNFWnE4M3phSUs2ajBTeWwtaEc4ZS1xdVJNRU5OWTJqa1JtcU5kVDJqYXZWd1Rqd2pEYVR2S3lsamNLMHpyckpweWtrZkpuSENXMWYxemV5emMwdTd2aEpKZFdDUER1TXBub2M1QUNObWtkT2NHSlBWbzJoYzFaLWg4SnVFbDB0LXFqa1p3Mkx3aUlHNXF5bnpXOE5saEM1U1Fmc1RTUnow0gG0AUFVX3lxTE84QnRvOFEyNzMwZjExRzFDN2JaVHZwMmJKSkpoaGlZdGFDX2NoZWFYZDhSZ04xLWZVTmtWWHlfSUphc1c4N0xUcy1HRjhBOHg3WURrNm1WUUNZMWJnTUxnTEN2c19wX0ZGd1lhOFdpMGlXNU1vbmFsWVpVb3N3Ni1EcmFHTHNiaUxNYWxpSmZRYnBleUMzcWJPdTNXVjcwek9CaXlOaTl2Y2RPRjhTN1h6dzZqMA?oc=5"
+        }
+      ],
+      "dpc": [],
+      "judul": "Cak Imin Dorong Pesantren Tebuireng Jadi Pusat Ilmu Al-Qur’an",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMWxCNjdlQ0hOa1RCVWNvek9ZT2pCaVlkV29VU3BJNGpwRU9vdE5fV0h6WVg5a2NNZHNENnBQbFluMVZ2dlRkV1dOeG9ydXNwTVAzVXBDZTh2RXpsLW15MjBpcXZDVm9mRGYxSUQ1SnRRTGE3OTVnZm96NGtMOGtPTHgzYmg3eHZLLU0xQzBSTHlSdUgwb0c2czdXczhLd1Z1VHpIeg?oc=5",
+      "tanggal": "2026-12-27T06:20:00.000Z",
+      "sumber": "borneonews"
+    },
     {
       "cakupan": "Nasional",
       "topik": "Politik",
@@ -2399,41 +2423,14 @@ window.BERITA = {
     },
     {
       "cakupan": "Luar Jatim",
-      "topik": "Organisasi",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "DPC PKB Bantaeng Gelar Orientasi Politik Ciptakan Kader Solid dan Responsif",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNN01rQmVaNkxXQXNKNVFhVE9HUjZ5dEhDSjR4Q0sxdlFjNWNzejZaa3VMa01aVDFqSko2RWlKcEFMRVZlVkhiWHF2UGRqdjhLeHFUbkx2ZzY5VVM5Q1IzVHBsZWpXYThkVllSQ296bFgxWHVPOVJKZ3pveDdEazh3cVUyandjSGxrMV8tbDJkSTVYaERPendoZHJxTzBMVHo0Y3ZkWFdUWHV0ZXBlb3Q4TkJuMDdnRzFLRU5TTw?oc=5",
-      "tanggal": "2026-12-20T06:13:31.000Z",
-      "sumber": "Rakyat Sulsel"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Pemilu",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Koran Bernas",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSFdUTW4yS2NMU2U0UHhVejItWEtzZW95UnJwVEQtLVBncFBwaHJZcEhMTGlOSlpxMks5TVk1LUxGcXVmV00ydHBLSVRWNzQ3cFVXZVNGR3FYZlRrWEVXNEhNY3JiV01ZQWpPbWI0cFBzUnhLYlktMUQ2ZFFuS290ZjlOMldSakdK?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "PKB Sleman Bidik Generasi Muda, Lebih dari 200 Kader Disiapkan Menuju Pemilu 2029 - Krjogja",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOYm1HaDdRcFlaQmlBcDNuMUJYSjAtZnl2MERtQ2ZTcjh4eFZYalB0ZUp5MkZOU3I5ZE80Nnp4cXpEQ3RGclh1RFB6bU9TSzZoRDlHeDU2bG1BRXczekY3TThoLWU3eFZQSmduVl9VT3gxbWJXdG1sOGYxZTUtaFpKT25GemczT0IzRnpaRVpCMnJ3OTA1N1lIUlRJa3k2dWNPT2ZZOGRGNllUSXRwZ2dXOXRnUjdLSldkaGpzaTh0QdIBxAFBVV95cUxObWJBUGxHU2dMV1BfdXFSMlBuSnBNU3BkVVFLNGc2LW9QVGNfVkRoVWtRbE4yd1F2ZlJ5T0xQZjRqY0QtYWtrdTVYNFlhOXJMdjhQT0dQbUpEczZtdXgzS2pvbkhST25JYzhjZEk2Q2t0cjRUd0t5OEsta0lvaS1reTZEYkJLNXNJcnZQV2M4LS1OT2NpekZEeWphMzhXWnRqdWZnaHNLb1VKbVUzS0drLUhueTZxWjVKcWdsVzRQcGZESFNU?oc=5",
-      "tanggal": "2026-12-20T05:40:00.000Z",
-      "sumber": "Kr Jogja"
-    },
-    {
-      "cakupan": "Luar Jatim",
       "topik": "Legislasi",
       "ringkasan": "",
       "lain": [],
       "dpc": [],
-      "judul": "Syafrinaldi: Kepedulian Harus Diikuti Tindakan Nyata, Fraksi PKB Keruk Saluran Banda Manggopoh - Liputan7.id",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQc1pTb3ZWT2t1YnJKTDZDOVhvVWlkSWhwVkdidXQ0enppWUgwSzdpNHJGRllkc053ekhSTlRLX3dKaWJrXzNsX1hMaTJDdW51OGZYSWRkN3dhbW1mMTFqMnNFaHBVNzZheF9BeG1qUHNGNGktT01sR3pwd1FmRURSQ1VJQWNCU3B2WmJGM3FzNjZ2OUJsejRkaUozU3FQbTFNLUtkNEJTaDJjeHN3dzdiVnlOOTIwd0x5YlJ1azk5RW5mcVFFSEpSZHJkSVRoMlHSAdQBQVVfeXFMUDJEWEpBci1RVWxyUTRkbGRLX25GemI3eUt3OWNuQlVHbGVQVG5mVEV4azZQeEozRFVwOTdtSXBySUZVNFdBVEs4cEVsNFdrSzhMaUsySkVIRTRheV82Vy1TU3hwQm9CUTFHdVZYT1hza0VYNHdyMDZkQlk1YTY4M2ZCYjVDeEU2eDZWamFUTU8zZTBkWDVOWFlmVTdNWmd4RGhxcnN4WFp4dXNrb256S0ppTkxGaXdybU9UeVFQaEREZVphLTl3Tmw0b1lydlJFU2Jaalo?oc=5",
-      "tanggal": "2026-12-20T05:39:59.000Z",
-      "sumber": "Liputan7.id"
+      "judul": "Gandeng Relawan, Fraksi PKB Majalengka Bersihkan dan Tata Drainase",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdTBjNmZweWRFVDBvVzdHeXBqMnRzbGVveHBQY2VOUXlIMHo3S2JTQjJkaV9nemJGbkp0b1RyS2FvcDRJVXA4eUx2N0hrYW9zcVpiN3E1LWJMTHh6QkczU0pkdFlIc1FXRGIxb0oxS2FkMG1NdEstRE13cHRmaWp6V0FxVVVUMGpzOWdGOGNNY0Z2aUNSYjdjaXF5WkhvdGZK?oc=5",
+      "tanggal": "2026-12-20T08:00:00.000Z",
+      "sumber": "TINTAHIJAU.com"
     }
   ]
 };
