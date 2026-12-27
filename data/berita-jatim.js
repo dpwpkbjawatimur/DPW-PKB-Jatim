@@ -1,8 +1,30 @@
 // Ditulis otomatis oleh scripts/update-berita-jatim.mjs.
 window.BERITA_JATIM = {
-  "diperbarui": "2026-12-27T03:42:35.600Z",
+  "diperbarui": "2026-12-27T04:41:58.252Z",
   "metode": "Google News RSS + Google Trends (Jawa Timur) otomatis",
   "tren": [
+    {
+      "kata": "klasemen newcastle vs man city",
+      "volume": "10000+",
+      "tanggal": "2026-12-26T22:10:00.000Z",
+      "berita": [
+        {
+          "judul": "Donnarumma blunder saat Manchester City taklukkan Newcastle",
+          "url": "https://sulteng.antaranews.com/berita/405665/donnarumma-blunder-saat-manchester-city-taklukkan-newcastle",
+          "sumber": "ANTARA News Sulteng"
+        },
+        {
+          "judul": "Manchester City Pangkas Jarak ke Arsenal di Puncak Klasemen Liga Premier Inggris 2026/2027",
+          "url": "https://www.tagar.id/manchester-city-pangkas-jarak-ke-arsenal-di-puncak-klasemen-liga-premier-inggris-2026-2027",
+          "sumber": "Tagar News"
+        },
+        {
+          "judul": "FOTO: Manchester City Raih Kemenangan Penting di Markas Newcastle",
+          "url": "https://www.cnnindonesia.com/olahraga/20261227074522-144-1443243/foto-manchester-city-raih-kemenangan-penting-di-markas-newcastle",
+          "sumber": "CNN Indonesia"
+        }
+      ]
+    },
     {
       "kata": "krisis",
       "volume": "500+",
@@ -26,19 +48,41 @@ window.BERITA_JATIM = {
       ]
     },
     {
+      "kata": "kebangkrutan",
+      "volume": "500+",
+      "tanggal": "2026-12-26T21:30:00.000Z",
+      "berita": [
+        {
+          "judul": "Usai Ajukan Bangkrut, Badai PHK Hantam Perusahaan Motor Listrik Ini",
+          "url": "https://oto.detik.com/motor-listrik/d-8814729/usai-ajukan-bangkrut-badai-phk-hantam-perusahaan-motor-listrik-ini",
+          "sumber": "detikOto"
+        },
+        {
+          "judul": "LiveWire Pangkas 56 Karyawan Usai Ajukan Kebangkrutan",
+          "url": "https://cwibc.co.id/livewire-pangkas-karyawan-kebangkrutan",
+          "sumber": "cwibc.co.id"
+        },
+        {
+          "judul": "LiveWire Melepas Hak Peninjauan Penghapusan Pencatatan saat NYSE Bersiap Menangguhkan Perdagangan Saham",
+          "url": "https://www.securities.io/id/livewire-waives-delisting-review-as-nyse-moves-to-suspend-shares/",
+          "sumber": "Securities.io"
+        }
+      ]
+    },
+    {
       "kata": "jorge jesus",
       "volume": "200+",
       "tanggal": "2026-12-27T00:40:00.000Z",
       "berita": [
         {
-          "judul": "Diogo Costa fala sobre a Seleção Nacional e aborda situação da saída de Cristiano Ronaldo: «Dava para sentir que a energia não estava boa»",
-          "url": "https://bolanarede.pt/especial-bola-na-rede/atualidade/diogo-costa-fala-sobre-a-selecao-nacional-e-aborda-situacao-da-saida-de-cristiano-ronaldo-dava-para-sentir-que-a-energia-nao-estava-boa/",
-          "sumber": "Bola na Rede"
+          "judul": "Goleiro de Portugal lamenta saída de Cristiano Ronaldo: \"Impensável dizer que ficamos melhores\"",
+          "url": "https://ge.globo.com/futebol/futebol-internacional/noticia/2026/12/26/goleiro-da-selecao-portuguesa-lamenta-saida-de-cristiano-ronaldo-impensavel-dizer-que-ficamos-melhores.ghtml",
+          "sumber": "ge"
         },
         {
-          "judul": "Goleiro de Portugal é sincero sobre saída de Cristiano: 'Dava para sentir'",
-          "url": "https://www.otempo.com.br/sports/futebol-internacional/2026/12/26/goleiro-de-portugal-e-sincero-sobre-saida-de-cristiano-dava-para-sentir",
-          "sumber": "O Tempo"
+          "judul": "Diogo Costa lamenta aposentadoria de CR7 de Portugal: ‘Delicado’",
+          "url": "https://odia.ig.com.br/esporte/2026/12/7334901-diogo-costa-lamenta-aposentadoria-de-cr7-de-portugal-delicado.html",
+          "sumber": "O Dia"
         },
         {
           "judul": "DIOGO COSTA SOBRE RONALDO E JESUS: \"A ENERGIA NÃO ESTAVA BOA\" (VÍDEO)",
@@ -53,19 +97,19 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-26T23:30:00.000Z",
       "berita": [
         {
-          "judul": "Mantan Gubernur Bank Sentral Ditahan Kejaksaan, Diduga Korupsi Rp14 T",
-          "url": "https://www.cnbcindonesia.com/news/20261226053927-4-797267/mantan-gubernur-bank-sentral-ditahan-kejaksaan-diduga-korupsi-rp14-t",
-          "sumber": "CNBC Indonesia"
+          "judul": "BRI Perkuat Pengawasan Antikorupsi dan Kejahatan Keuangan",
+          "url": "https://cwibc.co.id/bri-perkuat-pengawasan-antikorupsi",
+          "sumber": "cwibc.co.id"
         },
         {
-          "judul": "Gyorgy Matolcsy Ditahan dalam Kasus Dana Yayasan Rp14,72 Triliun",
-          "url": "https://gadget.qoo10.co.id/nasional/gyorgy-matolcsy-ditahan-kasus-dana-yayasan-rp14-72-triliun/",
-          "sumber": "gadget.qoo10.co.id"
+          "judul": "Tingkatkan Kapabilitas Pekerja, BRI Perkuat Pencegahan Korupsi dan Kejahatan Keuangan di Sektor Perbankan",
+          "url": "https://sultengraya.com/read/226043/tingkatkan-kapabilitas-pekerja-bri-perkuat-pencegahan-korupsi-dan-kejahatan-keuangan-di-sektor-perbankan/",
+          "sumber": "Sulteng Raya"
         },
         {
-          "judul": "KPK Temukan LHKPN Kepala Daerah Terindikasi Korupsi, Harta Naik Tak Wajar",
-          "url": "https://news.detik.com/berita/d-8811573/kpk-temukan-lhkpn-kepala-daerah-terindikasi-korupsi-harta-naik-tak-wajar",
-          "sumber": "detikNews"
+          "judul": "Perkuat Budaya Antikorupsi, BRI Kukuhkan Penyuluh Antikorupsi dan Tingkatkan Kapabilitas Pekerja",
+          "url": "https://tangselxpress.com/2026/12/27/perkuat-budaya-antikorupsi-bri-kukuhkan-penyuluh-antikorupsi-dan-tingkatkan-kapabilitas-pekerja/",
+          "sumber": "tangselxpress.com"
         }
       ]
     },
@@ -103,35 +147,13 @@ window.BERITA_JATIM = {
         },
         {
           "judul": "Penders commits future to Chelsea with new contract extension",
-          "url": "https://www.beinsports.com/en-au/football/premier-league/articles/penders-commits-future-to-chelsea-with-new-contract-extension-2026-12-24",
+          "url": "https://www.beinsports.com/en-nz/football/premier-league/articles/penders-commits-future-to-chelsea-with-new-contract-extension-2026-12-24",
           "sumber": "beIN SPORTS"
         },
         {
           "judul": "\"Sabah\" extends contract with Belgian goalkeeper",
           "url": "https://operativmedia.az/en/post/152548/sabah-extends-contract-with-belgian-goalkeeper",
           "sumber": "Operativ Media"
-        }
-      ]
-    },
-    {
-      "kata": "kebangkrutan",
-      "volume": "200+",
-      "tanggal": "2026-12-26T21:30:00.000Z",
-      "berita": [
-        {
-          "judul": "Usai Ajukan Bangkrut, Badai PHK Hantam Perusahaan Motor Listrik Ini",
-          "url": "https://oto.detik.com/motor-listrik/d-8814729/usai-ajukan-bangkrut-badai-phk-hantam-perusahaan-motor-listrik-ini",
-          "sumber": "detikOto"
-        },
-        {
-          "judul": "LiveWire Pangkas 56 Karyawan Usai Ajukan Kebangkrutan",
-          "url": "https://cwibc.co.id/livewire-pangkas-karyawan-kebangkrutan",
-          "sumber": "cwibc.co.id"
-        },
-        {
-          "judul": "LiveWire Melepas Hak Peninjauan Penghapusan Pencatatan saat NYSE Bersiap Menangguhkan Perdagangan Saham",
-          "url": "https://www.securities.io/id/livewire-waives-delisting-review-as-nyse-moves-to-suspend-shares/",
-          "sumber": "Securities.io"
         }
       ]
     },
@@ -185,41 +207,19 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-26T22:40:00.000Z",
       "berita": [
         {
-          "judul": "Cristiano Ronaldo Bikin Al Nassr Terpukul Jelang Laga Kontra Al Wasl di Asia",
-          "url": "https://www.goal.com/id/berita/cristiano-ronaldo-bikin-al-nassr-terpukul-jelang-laga-kontra-al-wasl-di-asia/bltd550edae40a1128b",
+          "judul": "Preview: Al Nassr Club (KSA) v Al Wasl FC (UAE)",
+          "url": "https://www.the-afc.com/en/club/afc_champions_league_elite.html/news/preview-al-nassr-club-ksa-v-al-wasl-fc-uae-1",
+          "sumber": "The AFC"
+        },
+        {
+          "judul": "Cristiano Ronaldo hands Al-Nassr a blow before Asian clash with Al-Wasl",
+          "url": "https://www.goal.com/en/news/cristiano-ronaldo-hands-al-nassr-a-blow-before-asian-clash-with-al-wasl/bltd550edae40a1128b",
           "sumber": "Goal.com"
         },
         {
-          "judul": "Prediksi Skor Al-Nassr vs Al-Wasl di AFC Champions League Elite: Tim Ronaldo Lelah Usai Angkat Trofi",
-          "url": "https://pontianakpost.jawapos.com/sepak-bola/2612270027/prediksi-skor-al-nassr-vs-al-wasl-di-afc-champions-league-elite-tim-ronaldo-lelah-usai-angkat-trofi",
-          "sumber": "Pontianak Post"
-        },
-        {
-          "judul": "Postecoglou Panggil 10 Pemain Muda Al Nassr Jelang Laga Al Wasl",
-          "url": "https://gadget.qoo10.co.id/olahraga/postecoglou-panggil-10-pemain-muda-al-nassr-jelang-al-wasl/",
-          "sumber": "gadget.qoo10.co.id"
-        }
-      ]
-    },
-    {
-      "kata": "subuh hari ini",
-      "volume": "100+",
-      "tanggal": "2026-12-26T20:40:00.000Z",
-      "berita": [
-        {
-          "judul": "Jadwal Sholat di Bandung Hari Ini, Minggu 27 Desember 2026",
-          "url": "https://www.detik.com/jabar/jabar-gaskeun/d-8814142/jadwal-sholat-di-bandung-hari-ini-minggu-27-desember-2026",
-          "sumber": "detikcom"
-        },
-        {
-          "judul": "Kemenag Jadi Acuan Jadwal Salat Bandung 27 Desember 2026",
-          "url": "https://bsinews.id/jadwal-salat-bandung-desember-2026",
-          "sumber": "bsinews.id"
-        },
-        {
-          "judul": "Waktu Sholat Bandung Jumat, 25 Desember 2026",
-          "url": "https://rri.co.id/bandung/berita-lain/3008119/waktu-sholat-bandung-jumat-25-desember-2026",
-          "sumber": "RRI.co.id"
+          "judul": "Cristiano Ronaldo might not play again until 2027 with Ange Postecoglou’s plan for Al Nassr star revealed",
+          "url": "https://bolavip.com/en/soccer/cristiano-ronaldo-might-not-play-again-until-2027-with-ange-postecoglous-plan-for-al-nassr-star-revealed",
+          "sumber": "Bolavip US"
         }
       ]
     }
@@ -520,6 +520,10 @@ window.BERITA_JATIM = {
         {
           "sumber": "iNews.ID",
           "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPcDREZ05uVW5nSG1oSXVPTERraVJ4M1NGZi1tdTFrQVhybThlMlRKY2FRbmZrOFgwbmVzZEJYaVBHZ1JYbGJEWmxxSmJjZUg0amwyTlJyOUR2eldoYTJPODRKTzMtaTVNSS1USzlaaWJEdExZNm1Na3Fxc2luelZsWHlnaFVCOE5lODhCSGgtanE2Vnh0MFNNTmd4SlFMX2Z1Yk1qNHRMNmFVZXRYekJWMUF4QdIBsgFBVV95cUxNY2lUUnM4TklvcU0zZ1FqUFBhbUl4SXVaRjhCX0REdG5VOFFfTndSNFc3UGNOalpTYTB5bGRiZkN3RExLeWxTMG5DMjh0OEp2ekxkbGVDeVBaaXJ1cXdxT0pxcDBja1d6cnJ1blBpc3JvWktESEdhRU9fT180WVNhVlk2TER4dGppUGgtZ1J3aHo1UldwSEpZZ25aRTViT0FDMjh5OVJZbTMzTjlsejE2cEN3?oc=5"
+        },
+        {
+          "sumber": "Radar Malang",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNYkJ5QkQwTWRGTS15dzY0OXR2aVNKaVhuS3ZBdmxsVXZEd29DMnRDRUhycUhRV29BYzhuaHItWWh0Nk5PRk10cjdHZmQ2T1paOVN5YkMzcHI2YTNNc1QweEZvc05VQk8zdmFLMHl5MGtQcDUtZ2hiQmNRZDdGcGpob2gtcElGMXlQM1ZfbHJOc1JHaHVSWngyeXhham9SWTRMN3VqQ2pSam9MTjBLbGl5X0J5QTRaZ9IBuwFBVV95cUxPSU5fdkZERUxsM2VYU0cyTC03ZmxzQkJ5WjlpYjNwVV9UaDBZQlRrb0VEeFFVYi0tQjRDM0tQTlFjR1BxT29OLVBqQ3lELUJ5WEwzT055ZnNhWjFUTUpGWGxmUWkzUUVsWGhqcXB5dGMxVWNWeV9obWIwcDZTd1Q3RVNEbGNvQWxhVkN6QUVRX0NOS3BWaUpYS3k2V1VRcThtUXdEZEZET2NNSFR2eTdmZmJDZ3I1ZUxXVVFj?oc=5"
         }
       ],
       "dpc": [
@@ -2640,6 +2644,26 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
+      "topik": "Hukum & kriminal",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "TIMES Indonesia",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNemZpY2d2cGRpSTA4dE5seEhEelNva3hVV1J4c1hiUGUwczNzODkzRWpqRXRSdUo3OTlMcTlWeWJ2WkNadm9zbk85ZUNQMy1uSXltMXNqQXRyVzU5T0dvMmpoSk9YQWF5ZGlGWWVJVmp1RTFRVFBSSTF1RXZTbmhzQ21WWUEzYzRFMmMtQ3lnandaT1NzZW8yZzUwdm5YVEhmdEJ4NFcwOU9sSHg2UmxkNWsxOGRxU04wUjNRb1p3bXJsOUxOc096bVVxN2w3MXhHaWNJdno4cFU?oc=5"
+        },
+        {
+          "sumber": "majalahnurani.com",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQcVFxUUUxQi1ENlptUV8zOTlWWkpzdXhlY2gyYm1IR05RbGtkYml1NXZPV01TbUUtYm1uVFF3NlQxc0xqWXhRNHBFTEpiVWstV0V6bHBPLVM4LW53aDQxZW1MWUN0bUlpTV9hSkJObERLT3NZamtkTGdRcExJZElBUG1uUFpRWV9FeEc3dkJ3a1VvbW1tMVRnQ1FxLVNkSnVEWXF1bDBtQVdGY2UwcUFLUF9oQnFWbFJHRGZDeTkyM01QNG8?oc=5"
+        }
+      ],
+      "dpc": [],
+      "judul": "Dishub Pastikan Bus Trans Jatim Tak Terlibat Kecelakaan di Bungurasih",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQR2Nibjlad0lsbGJkTnVSODRzNFh0ZGJQSU80aGtJYmh1OE1KQU5aY28yNnpXcm5jTlpWc1BVZkhwY3NIcUpYRFVtMEVvUnpmNkplRzVoRmtYbWM4TWZKdEpvRTd6NDBESVZqTW5uRWNPRkpyVzhlbWsyNGp0NEhiZkxBSmdybUUwdjJycUFtUWwzeU8xV3dXa19LV3VCQlVURU40OXZYd1pvX2xrMFdUVHU0aVNoUzA?oc=5",
+      "tanggal": "2026-12-26T13:00:52.000Z",
+      "sumber": "Suara Surabaya",
+      "hot": false
+    },
+    {
       "topik": "Umum",
       "ringkasan": "",
       "lain": [
@@ -3750,6 +3774,45 @@ window.BERITA_JATIM = {
       "ringkasan": "",
       "lain": [
         {
+          "sumber": "iNews.ID",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPTW5TTl9BNkNVaGE4N2MtZlpsMFZKRFJnUDJmaENNRnZKVWEyZVZmaHJqOEZHcmNrWFBpZlRhR0tGVEZma1Vpbk1VVVM3LThUVktNbWtsMUhIenNKSUthLWk3OXRJcUlPc3FwN284X0o4WHZqOWZ0ZmFqLUc2WnBRSE5SamdiRkhnTkF5RzVCbDgzQ2tMRUtxNkxMWk9URm1QS1pPbjFDYjQ2UjJkaTlnalJkUWp3QkRnVFAwQkw0dnUycGJ2clpiWExXSdIBygFBVV95cUxOamQtM05CT09LNVNLOFZ1LXBGbkJvSTJXLXJ0NnVEeHZ6STkxdFBCRE5pS3JUeGZxckxGWExaSHRRY3Rlc2JXSmdoOThGanBiZWVGMW9KUk9iSEk5UnpMNUZKY2xYcVNCY3RKSjFQcV9fYUVOTmtsRzY0TEFjVmdNRm5qWWZiVkdMcjhfZkhYbmdkRXRLUUdjajRvLUtjNjV3YlNybE9jUlRSQ0Z6TE1NSUZJbnhBOFgtODIzNlkyWEtkS1hsamdTeWpR?oc=5"
+        }
+      ],
+      "dpc": [
+        "btu",
+        "psr-k",
+        "psr"
+      ],
+      "judul": "Polda Jatim Kirim Satgas Ops Lilin ke Pasuruan dan Batu, Perkuat Pengamanan Jalur Wisata Nataru",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQM1psNjZhNDNuWW5mVnJjb3JNNGl2N19KZlBQX2p6ZGx2dEpSYXdfa1VCeDhCU1hyR2M0dURuNWhSU3prLXdBRzBDSW1TNlhlOS00QzFUTVI3ekNyQTRnVHRkZk5XdVgwd2xKQ1d3MUE5dU5NM2EzSURGTzNCLWFja2hZakVETjhpektRYklMMF9za2s0V0tPTW1QN1Y0TThnQ3g2UVBDdDhsSmJMSGNGX1dsR1lWVWE3SVJ2R0F2ejNlUHZacGdYeC0wRXhzQQ?oc=5",
+      "tanggal": "2026-12-27T04:20:00.000Z",
+      "sumber": "Website Resmi Polri",
+      "hot": false
+    },
+    {
+      "topik": "Ekonomi",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "HARIAN DISWAY",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVkJMQ1l1WV9sRmVldmoweW9qUmd5WWdKbGs2bk0zZzl3b1Rqc0NfRS01X2F5VTVod0hlVVFaTFNvWU9SNVRhX1hCQUFSM2xRV3U5bG9aS0hyQl9oODhCWERMM3dsdFd1NXZGQ1laSlltYW5HTDlVTUIwX2FwTWVyQ1NqM0l6ZEtlVjJGMWFUaVl3eEx6cHN4MkFrYUtxbktOUlVzNG1WdWhCeEVfeVlGd1dNT03SAbMBQVVfeXFMUE1ZZHU5NWxocFJhRDJVX0hjdzJhRXNEbWhWTXVOTThReDJkMjVuNi1hZ3MzdFpTZ09Fcm4tbmhkd3kxNjNKNWRocm5WZU9qcmJJd2FLb0pwbkc2NHYtdjE1QUV5cFVmelR6dEc1M3VDNUdCZlZkQzl5MnEteTlCVGtjQVlXRUo5VzVoazRhSHpJMEw2dkpJVnppVGQ4dWZMSk00a3VTdVhSMnA5Y2RuNnFrZUE?oc=5"
+        }
+      ],
+      "dpc": [
+        "blt-k",
+        "blt"
+      ],
+      "judul": "Pemprov gelar pasar murah di Blitar jaga daya beli masyarakat",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNjhmNWtqMXJhWDkydzhuSE0xV05MX1N1WXllemdYNkZiLWl3YVNwVzlPRGFEZDBHbWprc01STC1qTlVZdEpqYzNMbUgtVnIwSWcybTE0bVNSWVVLMklUM0QxMkNBV3FURTNnSzBMQjZILXJic0JsQXp5NEs3RFNEMGpKRmpXckRfb2hhLWFFemRsYnZEWlB5TE1FelotaHlwV216U2NmX3bSAa4BQVVfeXFMTWlXdzhZaHFtMDA1azhDM1RtQTgtNjZLN2JaY3RkeDVRRGpOS3ExWkwyUlAtX2kzYUJVbVVMWHAyek00eVA2RVctUWhzb2V6Qy1ucFRXSngzTC1aSVAyVWZmTVBUWGczYmlTczF1QUNBZm1yVl9JcE5TLTZ2dG51eDhGbVRFNVNEdVJSTEYwMWR5c3NLSEl1QWZULXpBM3pNbjhEMktIQU82ekRHSkNn?oc=5",
+      "tanggal": "2026-12-27T04:16:48.000Z",
+      "sumber": "Antara News jatim",
+      "hot": false
+    },
+    {
+      "topik": "Hukum & kriminal",
+      "ringkasan": "",
+      "lain": [
+        {
           "sumber": "detikcom",
           "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZTAtYlZHeExPVnN2UFEwRkJBWTVxa0lmQWRpbmxoeDI4c1BUUS1aRkhNLVNydUl3Mng3VE9sN1RDVlRjdFl5NUg0V0lTel9xY1Eyb3JJd3V1aHZkN1dBYXdmMm5QQWV2dUFrR2lrMUp3aENfMXdia0tVbzJRcFQ2djRtNDExWXdiNk03QlBNX1lhOUhaZmVFWUJkZWJZSDlCWFpKX3ZPOVlMVEtaNTFXUmgzY3JWUdIBuwFBVV95cUxOVHZyVXp0VlJkNEF5Z1RRb3dqY1NjX3VzdGVtSTVDNkR4MDQxYzlmYkdtUEtUVVFYMlYxalQzLTlubUcxWTBKdDZvVUR1ZTY4bUM1aFJoYTJGR0RtRVBEeEtHcHBuUEVRcjRsR1VOZ09CdlhSa24xY0s1RFFiQzh3QUtncVZBTFg2X095ZG1wVnZPMmtVSU15S1QxZEVQUV9ORnc4dHFYTUQyTWY1QmM4RC12RzV4cjJ3YVJN?oc=5"
         }
@@ -3832,22 +3895,6 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
-      "topik": "Hukum & kriminal",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "TIMES Indonesia",
-          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNemZpY2d2cGRpSTA4dE5seEhEelNva3hVV1J4c1hiUGUwczNzODkzRWpqRXRSdUo3OTlMcTlWeWJ2WkNadm9zbk85ZUNQMy1uSXltMXNqQXRyVzU5T0dvMmpoSk9YQWF5ZGlGWWVJVmp1RTFRVFBSSTF1RXZTbmhzQ21WWUEzYzRFMmMtQ3lnandaT1NzZW8yZzUwdm5YVEhmdEJ4NFcwOU9sSHg2UmxkNWsxOGRxU04wUjNRb1p3bXJsOUxOc096bVVxN2w3MXhHaWNJdno4cFU?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "Dishub Pastikan Bus Trans Jatim Tak Terlibat Kecelakaan di Bungurasih",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQR2Nibjlad0lsbGJkTnVSODRzNFh0ZGJQSU80aGtJYmh1OE1KQU5aY28yNnpXcm5jTlpWc1BVZkhwY3NIcUpYRFVtMEVvUnpmNkplRzVoRmtYbWM4TWZKdEpvRTd6NDBESVZqTW5uRWNPRkpyVzhlbWsyNGp0NEhiZkxBSmdybUUwdjJycUFtUWwzeU8xV3dXa19LV3VCQlVURU40OXZYd1pvX2xrMFdUVHU0aVNoUzA?oc=5",
-      "tanggal": "2026-12-26T13:00:52.000Z",
-      "sumber": "Suara Surabaya",
-      "hot": false
-    },
-    {
       "topik": "Umum",
       "ringkasan": "",
       "lain": [
@@ -3863,6 +3910,24 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNaEwwd08wbDhTWDF5LUYwQUZoRXVQLVJtTk9ydjkwZjdOelFGQmU5cjJzU0c2LURRWlFZNDlDVzV3b1JTdjVqOG9NZHh6aUxReUpxRk1JMjVJMTZlbERrU3NadlpOenNHM3o0U2pyV2l1a3FVcjNwSDBUS1l4bXJmSlRwNmVGNTROTmQyNnVpTUVzRmVHdGp4elp0U2g4VzNlWmRteDZiNXhLTEVaLU5QX21zSmQ2MHRBQnUxeGNrVWRQYVHSAcgBQVVfeXFMTWtBaGh5ay1VWDd6eFFwU0c0a3pfTkk5MTR2OG1yaDBTTm9fbFRzTGlQVnk2cDdjMWhYWU12RWowYU0zTFQ2ZmtYWjJpWWdyMGNFU1dLaHlMZVBnSll1S3FwN3lGQ3JRZEVueXE2Qk14cmh1MHlpaHRhU29lMEdkY3lTbUJZMkx5bTlKUVZ2N2JKMDJ3UXpBUnFPcm5rbl9fV3BMWXhERE1tbEY0dE5VZjR6MVhyYnQ3V0U1bVQ4VTctNUxWTUdVSUI?oc=5",
       "tanggal": "2026-12-26T12:50:57.000Z",
       "sumber": "detikcom",
+      "hot": false
+    },
+    {
+      "topik": "Umum",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "jatimnow.com",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQXzhPbDdoMVZWX1poMEF0bXlFSHJiaUVDVU5BV0JuTmxCbEpOZnU4QV9GTHlpaUdVdFZ2empqNzBvRl9JcUZEXzYtbHBYUnh5ZUpoY0lVWXJjMFh0R0UxZnh2XzFVeTF5c25aY1J1SkF2UnM2Zk1Md0cwaEgyeGdCYkVUVXRab0NJeXhBd0lESGJtejJSaHRfWHBtU29wSFHSAaQBQVVfeXFMTWFoWFdRWHRNSU0ySFBVUGNlakNFVHVmY1pJOEFhMFJKY0w4ZHkwcFdidERkT0xjaE9MQ3p4dnA2LUZIS0RoYzB4YmcxQ0N5NUVYaXQzZS1udHhEY1NVWWhVUjJJVmJuN3hjc0FoMU1ZRjNrYTdVRno2VkF4MVhJaVRURER2eGxDdXlUTzh3bWoxZjdDQzhqbzdzbm4yMzU1WmZPZm0?oc=5"
+        }
+      ],
+      "dpc": [
+        "jbr"
+      ],
+      "judul": "TFBPP Jember Soroti Kerentanan Pekerja Digital hingga Ancaman TPPO",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPSHpERXBicURsMDFkbXFhZllxOWVqby1LTDRYOXVuUDR4ZURSaktVMTBJYXBfeklxUllaQUxmUmhFRFZzR1NmTGVieWZOanRiNlFjM21LQWtXVXpsUWhuY1llTWlrdE5IaE5oYjFrMmRueW9JanNNQkFmTHAwektUTlhXcjVYTjRsR2RHQmFzRXhnemQ0NHMzeGdtaUpINGR2U3c?oc=5",
+      "tanggal": "2026-12-26T11:33:00.000Z",
+      "sumber": "jatimupdate.id",
       "hot": false
     },
     {
@@ -4202,60 +4267,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZUN5WVFuTXVmTHEtWU9GQXRRYUJENGY1R0lNNXctNldnZGZMa1kzNkhLbU9lQzkwYkFYQWF3Qks5a1VDN1Q4NUhYYXR0RU1rUUtTT3JhT3BDbHhrV2xoMUtES3ZKbTFsTlp5Q3VuQTJWNlBRRmdOTVhiSG55SjV0YngtU3EzWkpMN01nbkM5WEtmQ0dqRVpWRVNCV2fSAaIBQVVfeXFMTTVLQ1dUMzhSTERYaEdoUFU1Wk81dmtJYTdTVWxUYUh1VnA4bm1JWXMtcktBSjFZRGVMMVpzWFJIQzFHVGFXUkVSTzhSUmtXdnBoeWJTX09FdmowVTM3TFJad0ZVTmlEMXEzN1ZNaUdUcW1tZ3dQMmVrdFpqRjRCbHVkQTBTRXhWZlZPYU9USTZmRmttekd3X1A3RzRvUEtwLXNB?oc=5",
       "tanggal": "2026-12-25T08:56:16.000Z",
       "sumber": "detikcom",
-      "hot": false
-    },
-    {
-      "topik": "Ekonomi",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Radar Bangsa",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPTnFXbVVpdEl5bjVsOWlHX3kxWlJnRWZGVWdLN1dLMEZiU29pNFpZZTRNOEhYek54NUt2cVBIN01SZUNralJ0bVZLRDI4N2gya2RaX3NqZEZaLUQtUENpaWtmR21CaEcyS3VuVVlYdjNocUREaXJESW8wdXdDMnJubkk1V19mYzEyOVFwMHlmcnVCY2Vsb0tN?oc=5"
-        }
-      ],
-      "dpc": [
-        "sda"
-      ],
-      "judul": "Khofifah Gelar Pasar Murah di Sidoarjo, Beras Dijual Rp 11 Ribu",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPclVDWC1NLXZOZjQ2TmM1MWRJYUw5NFNjYkdZT09jcl9GeHlFMGpHOE9ET3NuTFpBY0FZeF9zR1pycUlxMWVaUlFxcWQ4N0RmVy0teUE4aGtjS2diZ3FkNnVtUkViMmM4bmZleWRKSm1DNnVhLTh4dzJyRVEzZUJxMGpWc2J1OUNMdjBtQ3IwZmhwV2tJenpxQVlkRnc0NHNsZ20zWVpXOWhaNEXSAbABQVVfeXFMTWlLdDMyNVpkOEg0RU8wdTJOZXQyekRLMkp2ZUVPdGRSSG9OYUZuY29hZGhsYTNicU9acjR4c1NDNTFQRHdOeG5aMnpLRUdVd2xYSzNjZ1pQSUVuWFBSWmlPRGlQY1NLam1kYWtYRHdoQkk2eDhWamNxb190cnowVEIza3ZybXpiOW94cmtKOFdzZ3dsQ0FORjhfRVdLR09YR0hELVlhTUprSE1saTdYN0U?oc=5",
-      "tanggal": "2026-12-25T08:20:25.000Z",
-      "sumber": "detikcom",
-      "hot": false
-    },
-    {
-      "topik": "Bencana & cuaca",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Tribratanews Polres Batu",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxObjF2Q2U2OG9XXzRuRXR3Qmw4aDNMSXpiZllsMHJ1dEhzNlh2Szh0S01PUjNWUXI2ZFBTZjQxbTZrN185U0ZLRkplQ2MwYmw1cDJCaEg5ZWZRdC0yU2RLYTVyOWpEZndJYXpraGR1SUtmbVQ0OXYtTWswc1RSRjgtQTlYaGtudG1za2ROUzE5MGN5MVotZDAzSDJvcXJZWUNBelFWTDBLTUJ6Q0VOazVhVWFHOVAwYnl3WVV3?oc=5"
-        }
-      ],
-      "dpc": [
-        "jbr"
-      ],
-      "judul": "Polres Jember Kawal Kelancaran Arus Nataru di Jalur Gumitir Pascalongsor",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQbVpEdTg5MGtkVWxJdC1abHIzS3dEVUJ2MlBkSnRFcFVKb2R6Yi1wVFRxc0pueElCTE4xUHNKNHhFZmUyMGcxdGROM2RRUmFPLWhKVlltVnEza0k0ZG5Vamh6S3lIX2tTSEhzYWhmM2lnd3hEdVBITEY4ajQzY3BfLW5PZWFhSThDOWNzeTJCbXE0SmtJQXY3V1dTbTNLVXVNb3FoazJ3Umg1NllsSHRraw?oc=5",
-      "tanggal": "2026-12-25T06:53:00.000Z",
-      "sumber": "Website Resmi Polri",
-      "hot": false
-    },
-    {
-      "topik": "Transportasi & infrastruktur",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "DPD PDI Perjuangan Jawa Timur",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQOWVpYkRiYy1HRXZUTGcxeWZQWTJmMDhvS2FIV0I4Y0hLcE9nUVNwcjZicFl0MnZKWWNlblV4NzNHdTJYeWJtR3RvMnRVR202NVRhZ0ROY2pIaFFlMk5BQ3pPNXZWWHNCckN2UmhWQUZPMG51YWJHRXJUSDZEYV9BdWp3NTBIbjZMdms5QUQ3YXRhTUZpLUZtaG1OLWR2RG5ybklJZGh2SWZ5d1o1YkdvcWxB?oc=5"
-        }
-      ],
-      "dpc": [
-        "sby"
-      ],
-      "judul": "Natal 2026 di Surabaya Berlangsung Kondusif, Armuji Ajak Warga Terus Jaga Toleransi",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPMkNEaXFWTFN0SktRZ0RERnd0VGlhUWtwUjNYZjktbDVMVEtHTVRlRTd2eEh4RWc3ajdySms1eEZrT0NOb0t3WEhhcEtqa2FNMzA5MXltTFNnSGt3eE1ScHh2aW53UjFmRWZvSzVXVWlDOFJOUk9mMTRjbVNVVl9yUkFIM2RnbVNzRjlmaF9iSVJtT3hPQ0tpTUNLcXRqVWpzNHFaMURrME5CUFBpZ3NBSk5mQWE2U3JfT0psRw?oc=5",
-      "tanggal": "2026-12-25T06:39:47.000Z",
-      "sumber": "beritasurabayaonline.net",
       "hot": false
     }
   ]

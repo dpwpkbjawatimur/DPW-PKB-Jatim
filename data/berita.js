@@ -1,8 +1,19 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-27T03:42:23.587Z",
+  "diperbarui": "2026-12-27T04:41:47.600Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Nasional",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Wisuda Hafiz MQ Tebuireng, Gus Muhaimin: Al-Qur’an Harus Jadi Kekuatan Mengubah Peradaban",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPY1RLemVSRWRwV05rX0d5MTNxSHNvUERxSFhZaVJvU3p3RHZCS2twTW1HVllKWDhySlNxY29HN0J4ektGWVpWbEE1M2c3UV82a3FIc2NEUUJBQmU1eS1uNGVjVHRaendRUDE0SmJJSGNHMkx5SGpWY2s0V0lRckVyWjVpUzRnc2FLQ1p6cUdTNndqWnlRaXBYWTVfa1ZIdFBuR0tvcU9WNGk5ZTBMcjNVNXJEX3hoTDN1N3FrUGVZMEZIT3paN3RERlN6by11WDhjTkw2WmlpNWxjNkNI0gHiAUFVX3lxTFB3Q3BGRUtsb1hyX3pOV21HRGNIaUhkemJPVlcyVDVMZE9uMXJqQ1lkSGJGVmRTdUZ5akVOMzVSVnFZbWplMkN5bXZHcGthaUQ5WlFpajRWYVMxSm9TUV8wYlpoRXlNODAxLXh1XzdrTDFQcFRQSmY5MHdsdGFvNllnRlVmaGlyOGVGVEZjb0R1VFZHcG1qSmVKblIxN1R6X3A0T0IwQ09jejZ3LVVzcGh0UDlyTFBmTHp1Yko3U2FlYzY0dWpKWlFYOWhBMmRMTDBCamNYenVKWnBwZldia0NXbFE?oc=5",
+      "tanggal": "2026-12-27T04:22:46.000Z",
+      "sumber": "SINDOnews Nasional"
+    },
     {
       "cakupan": "Jatim",
       "topik": "Politik",
