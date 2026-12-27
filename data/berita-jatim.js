@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita-jatim.mjs.
 window.BERITA_JATIM = {
-  "diperbarui": "2026-12-27T23:02:25.697Z",
+  "diperbarui": "2026-12-27T23:58:34.178Z",
   "metode": "Google News RSS + Google Trends (Jawa Timur) otomatis",
   "tren": [
     {
@@ -9,14 +9,14 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-27T18:10:00.000Z",
       "berita": [
         {
-          "judul": "Crystal Palace Vs Arsenal Tuntas 1-1",
-          "url": "https://sport.detik.com/sepakbola/liga-inggris/d-8816109/crystal-palace-vs-arsenal-tuntas-1-1",
-          "sumber": "detikSport"
+          "judul": "Hasil Liga Inggris: Diwarnai Kontroversi, Arsenal Gagal Tekuk Palace",
+          "url": "https://www.cnnindonesia.com/olahraga/20261228045551-142-1443454/hasil-liga-inggris-diwarnai-kontroversi-arsenal-gagal-tekuk-palace",
+          "sumber": "CNN Indonesia"
         },
         {
-          "judul": "Arteta stres tak bisa kalahkan Crystal Palace",
-          "url": "https://makassar.antaranews.com/berita/647858/arteta-stres-tak-bisa-kalahkan-crystal-palace",
-          "sumber": "ANTARA News Makassar"
+          "judul": "Mikel Arteta frustrasi Arsenal tidak bisa kalahkan Crystal Palace",
+          "url": "https://ambon.antaranews.com/berita/360905/mikel-arteta-frustrasi-arsenal-tidak-bisa-kalahkan-crystal-palace",
+          "sumber": "ANTARA News"
         },
         {
           "judul": "Hasil dan Klasemen Liga Inggris: Arsenal Gagal Menang, Man United ke Zona Hijau",
@@ -80,14 +80,14 @@ window.BERITA_JATIM = {
           "sumber": "BBC"
         },
         {
+          "judul": "Relegation fears remain, but Man United's big win bodes well for survival",
+          "url": "https://www.espn.com/soccer/story/_/id/50891838/man-united-premier-league-survival-relegation",
+          "sumber": "ESPN"
+        },
+        {
           "judul": "Manchester United 2-0 Nottingham Forest: Premier League – as it happened",
           "url": "https://www.aljazeera.com/sports/liveblog/2026/12/27/manchester-united-vs-nottingham-forest-live-premier-league",
           "sumber": "Al Jazeera"
-        },
-        {
-          "judul": "Man Utd vs Nottingham Forest LIVE! Premier League score updates, news, prediction, line-ups and how to watch or stream",
-          "url": "https://www.skysports.com/football/live-blog/13626779/man-utd-vs-nottingham-forest-live-premier-league-score-updates-news-prediction-line-ups-and-how-to-watch-or-stream",
-          "sumber": "Sky Sports"
         }
       ]
     },
@@ -97,8 +97,8 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-27T18:20:00.000Z",
       "berita": [
         {
-          "judul": "Premier League LIVE: Crystal Palace vs Arsenal after wins for Man Utd and Chelsea",
-          "url": "https://www.bbc.com/sport/football/live/cmzx919g7xz3t",
+          "judul": "Crystal Palace 1-1 Arsenal: How the players rated",
+          "url": "https://www.bbc.com/sport/football/articles/cr744enppxeeo",
           "sumber": "BBC"
         },
         {
@@ -114,31 +114,9 @@ window.BERITA_JATIM = {
       ]
     },
     {
-      "kata": "manchester united f.c.",
+      "kata": "pertandingan liga inggris",
       "volume": "500+",
-      "tanggal": "2026-12-27T17:00:00.000Z",
-      "berita": [
-        {
-          "judul": "Premier League LIVE: Crystal Palace vs Arsenal after wins for Man Utd and Chelsea",
-          "url": "https://www.bbc.com/sport/football/live/cmzx919g7xz3t",
-          "sumber": "BBC"
-        },
-        {
-          "judul": "Crystal Palace vs Bournemouth Premier League Match Centre",
-          "url": "https://dave.sport/football/premier-league/2026-27/match/crystal-palace-vs-bournemouth/",
-          "sumber": "Dave.Sport"
-        },
-        {
-          "judul": "Crystal Palace v Arsenal Bet Builder Stats & Player Hit Rates",
-          "url": "https://andysbetclub.co.uk/football-fixtures/crystal-palace-v-arsenal-20261227/bet-builder/",
-          "sumber": "Andy's Bet Club"
-        }
-      ]
-    },
-    {
-      "kata": "jadwal mu",
-      "volume": "500+",
-      "tanggal": "2026-12-27T15:50:00.000Z",
+      "tanggal": "2026-12-27T19:50:00.000Z",
       "berita": [
         {
           "judul": "Kado Natal Terburuk di ”Boxing Day” untuk Para Pelatih Liga Inggris",
@@ -207,19 +185,36 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-27T18:40:00.000Z",
       "berita": [
         {
-          "judul": "Bayern Munich weighing up move for Marcus Rashford from Manchester United",
-          "url": "https://www.nytimes.com/athletic/7889129/2026/12/26/marcus-rashford-bayern-munich-manchester-united/",
-          "sumber": "The New York Times"
+          "judul": "Hore! Marcus Rashford Akhiri Puasa Gol 2 Tahun di MU",
+          "url": "https://sport.detik.com/sepakbola/liga-inggris/d-8816111/hore-marcus-rashford-akhiri-puasa-gol-2-tahun-di-mu",
+          "sumber": "detikSport"
         },
         {
-          "judul": "Bayern Munich consider former Barcelona star as Kane replacement",
-          "url": "https://www.goal.com/en/news/bayern-munich-consider-former-barcelona-star-as-kane-replacement/blt457427c732a88127",
-          "sumber": "Goal.com"
+          "judul": "Bruno Fernandes dan Rashford Pecahkan Rekor Baru Manchester United",
+          "url": "https://www.beritasatu.com/sport/3051869/bruno-fernandes-dan-rashford-pecahkan-rekor-baru-manchester-united",
+          "sumber": "BeritaSatu.com"
         },
         {
-          "judul": "Ornstein: Bayern Munich are actually desperate enough to consider Marcus Rashford",
-          "url": "https://www.bavarianfootballworks.com/bayern-munich-transfer-rumors-news/298912/ornstein-bayern-munich-desperate-enough-marcus-rashford-transfer-manchester-united",
-          "sumber": "Bavarian Football Works"
+          "judul": "Roy Keane Kecam Rashford Usai Kunjungi Klub Malam",
+          "url": "https://cwibc.co.id/roy-keane-kecam-marcus-rashford",
+          "sumber": "cwibc.co.id"
+        }
+      ]
+    },
+    {
+      "kata": "ousmane diomande",
+      "volume": "100+",
+      "tanggal": "2026-12-27T18:20:00.000Z",
+      "berita": [
+        {
+          "judul": "Ousmane Diomande dubbed the best of a very bad bunch vs Man United by Forest fans",
+          "url": "https://onefootball.com/en/news/ousmane-diomande-dubbed-the-best-of-a-very-bad-bunch-vs-man-united-by-forest-fans-44032729",
+          "sumber": "OneFootball"
+        },
+        {
+          "judul": "Harry Maguire sparks mass brawl as Man Utd star clashes with Nottingham Forest rival in heated scenes",
+          "url": "https://www.thesun.co.uk/sport/41527931/harry-maguire-mass-brawl-man-utd-nottingham-forest/",
+          "sumber": "The Sun"
         }
       ]
     }
@@ -2004,7 +1999,7 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZ2R6XzZaSjhLeE5MVHRBOU13cXAyV2p0bFhRTURVZ29KSkpVbVAyNC1BWnp3a1gtX3pRUVRoME0zRFVWdE40c1Y5VFRLX3BVcGEyOERDMnoyQTZVWWtjRE8za2NuWk85dnIzbzRCM0JQVHpSUVhFUFAwWGtwN2o0SW5fVEU0TDRUUUJPcm11ZTRGc1pHdHUyQklGYjR2TTFs?oc=5",
       "tanggal": "2026-12-23T06:31:00.000Z",
       "sumber": "TIMES Indonesia",
-      "hot": true
+      "hot": false
     },
     {
       "topik": "Olahraga",
@@ -4095,6 +4090,44 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
+      "topik": "Pendidikan & kesehatan",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "BeritaSatu.com",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPOEoxSWFreWVWZGdGMFJ1LWdCMzdyNDdRQnd6YTFsOUcwWmw2UVQ2ZVF5T3lDVW44NDBCN3hRTUo4QnFZNmxPNlBjaVFPLVdrVUR0QmkxcHVDcURWaklCTFdkM0lGaTZKVHRrQXFndlA5REhnNWVzV0lFNUxOYWpQeG5fZ2pPb2RoT3pPSVU4dEVTaGoyQnY5UGRucnZiUQ?oc=5"
+        }
+      ],
+      "dpc": [
+        "kdr-k",
+        "kdr"
+      ],
+      "judul": "Pilu Bocah SD Kediri Diduga Meninggal Akibat Kekerasan di Sekolah",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUm52YUtHdV9NQVcxSUh1SHZ5WTdnaTlmNUZweXBBX2hiWGF1cVd4ZlliY0dua3NWT0c0MXBkUVBNZzM0MW1aX3A0b215eGJXQ3dKS01wbXFYM25ZaEs2cmxkYm82UEl6T0ktbnhnNFZLR3NVTHN4YmVOTkkwVE5lUGFoWjFlZHpnSm9aOXlISWtNbkVaNXdpc2d3cmFRMnlidGxmRGRMM0ZrZFBicXo0?oc=5",
+      "tanggal": "2026-12-27T23:00:38.000Z",
+      "sumber": "detikcom",
+      "hot": false
+    },
+    {
+      "topik": "Hukum & kriminal",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "Koran Jakarta",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNSjk0cDdFdjFRUnpYM1Zid18yMG5qT0p4X0hEOXBnMUdxWVBxcVEwTkFDTHRuNGF2dzRkeXdBc0N4RmFkbWVjcUdHRXB4dlVrWGFMVFUySWFiWjlXZUFyN0lkUElnc2gwN3g0enE4eEU4cmg4cEtwTzFVU0lTM3g1Q3FjNXZlTlBfeE5IREVuN2J5WW5XRHFiTE1TeG1xa3g0MENINm1yeVF4T3pnWE5hV3ZuMmhCM1BfNnp6UG92SGQwdUthRHZLVtIBzgFBVV95cUxQbkR6NGpQQUI0TmNUVkxHZkdIWHdadVFnQThwc0E1QnNmNzRQRDR6aVVSYk9SN18xZVFWbTNSUWVUVTkxVVZUNnlLMUpHNXJIN3c2aUMwTU5Bdlc0UkR5aGk0UGFUbFB0bzdnQTU4ZkdDZmtiUUR6SVlzYnRfbGRRZ0NyYkx5dlpDWGlKRm5VWFY0NzFaSVlIMlYtcUMydk9mS2t4bC1VVWQ4aEtuVXA5UnQ1T19LY0luSklHQUx5QklYemtzNnRkY2laTnVrUQ?oc=5"
+        }
+      ],
+      "dpc": [
+        "kdr-k",
+        "kdr"
+      ],
+      "judul": "Polisi Selidiki Dugaan Perundungan Siswa SD di Kediri yang Meninggal Dunia",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOOFJ3MEpzd29ya0V6TmFYdTNFVDdzNWdGc21GMlp1ck1tcDdPMk1vNmRjYUt1QkQ4LXhYSmZqUmhVX0UzZDQtZy1pWXRya2U5SmF6TWZ4LVotcDlWX0FCY3VNUnJwNFktUGVteWxtRFNtRGt0V1RxNThGLUJsVl9GZFotOVlydDNqYTJGTVFpU2JwMlA4czBiWm9VYWZkbnJabWo1dTVrT0Y0cjB4OHc?oc=5",
+      "tanggal": "2026-12-27T15:48:39.000Z",
+      "sumber": "kabarpublik",
+      "hot": false
+    },
+    {
       "topik": "Olahraga",
       "ringkasan": "",
       "lain": [
@@ -4261,6 +4294,24 @@ window.BERITA_JATIM = {
       "ringkasan": "",
       "lain": [
         {
+          "sumber": "KilasJatim.com",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQangtTm9EaUNsYWtkWFNuMldQSTlXMmdBSHFjckIyeHRCUldVb3hJdGxRR2lYUWJBVEJNOFJQNFVFQm56WWZnRGdRalJFOWlhZTVuXzd4a04tV3VJX3YxTENNX2k5eHZ0NEhud3ltemtsRXJ3dDBncGhyQkhQbElLOElHLWxKLTdvUFRKanBUSUpYVWJ0dWRqTXRycFlzb0VpMWVJR19NQ1VTamJQUlR4dnh4S2I3NkRPc204RWVhcw?oc=5"
+        }
+      ],
+      "dpc": [
+        "bwi"
+      ],
+      "judul": "Uniknya Banyuwangi Run 2026, Pelari Disambut Barongsai hingga Pijat Gratis",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQNkZlVWVQNVhJRlRwSS1sM3RNeW9JZVpDcmE0QTFZSVpLa3JYczVNbl9ZdmxMNWJwdFd2dzdkSFhMdVJrQ0M5QjkzZ2xhaFgwb0R6TGptLU93UFZCTWRfdVg3VXN0c3ZfZC1SOVRvemhxMFRrQWZnRzd0SlRDMjhPNFVTcF81eVFUZjN3dWtRcjhRS2JjMlE0WWo0aGxVX2hVcjdNYmd6VUpyVF9XZDd6aGdxbVViSXNBNUh5dmNWSQ?oc=5",
+      "tanggal": "2026-12-27T10:49:00.000Z",
+      "sumber": "InfoPublik",
+      "hot": false
+    },
+    {
+      "topik": "Umum",
+      "ringkasan": "",
+      "lain": [
+        {
           "sumber": "republika.co.id",
           "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPR05KejNrUExSZHZ6a0J5VXg3MWVJU09nSV9ZZ0J3bGE0R1NZNi1jOGdLM04xclkzWXdZVGVjU2tEZmFUNmtkZm9oYUR4RXpFZW5XR1VnMVRLQ3N2MzFRSTlyWERfbThHcjNYX3VMbmZTMmJYVjkzdzFWM0RQdE1RUWtaQms1VlRXVlktb0t6RkRVXzhEd000SGhaTjFqems1ZzdfR2RSLVc4RVdFc2tIOUtvVG5xSVU?oc=5"
         }
@@ -4290,6 +4341,24 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVEZjSTJuTWlrT1lieWlwekhoa2ZfMXF6dDdrTjl1QlhfeFNrLXVWN3NBTUJ4TFU3TTVEcFZnc1RIZlpIV19OVGFwcUtON1RDNjEtTEJTa3JLdTJXVUdZeVd0Mmk5ME9PeEJNMkZ4R1BPRHd5ejZ0N1NoTjNtOTFtd0phXzFYNmhoRE5kc3c3WTdSb2hSbFVN?oc=5",
       "tanggal": "2026-12-27T09:54:00.000Z",
       "sumber": "Jatimnesia.com",
+      "hot": false
+    },
+    {
+      "topik": "Bencana & cuaca",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "realita.co",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOaXA3Z3BuZ3NHVUJrVU1HR0t5LWRXM3h6MEtjZVl4WlVDd0FOY3dKMjROeDFVWnU0NmRiUk1NLUVQcm9KTVJVWEZqYzdZV1U0bEtrTklFMVo4RlBkMmRQRzhiVG81OVNNaVNUQmFKck1xLXZRZmtnbHVONWVZYzVxODhHR3FTVTAxT3U4Zjg5c2p6QmY0QnNr0gGcAUFVX3lxTE1ROHNKRk1reDdIRDVZLTY2dzVPcko1Vy05amExa1o2bzZrem9ENWZpaVdnUDMyLW56YWtlSU5EVm5lYjNnc0hBOTBlaVVBUDNuRG1UcGxwWmpHVVNHRHduVFdZaWp2Yk5yQWYxVjRDbjBLMHo1NFdpYmdvSWllMlZISUk1U2lOSFdIajBHUXhsQVFXMmZ1QWJ3YXpISg?oc=5"
+        }
+      ],
+      "dpc": [
+        "sda"
+      ],
+      "judul": "Banjir di 12 Kecamatan, Pemkab Sidoarjo Salurkan 8.541 Paket Sembako",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQYU9LN0NBcW4taFp4cmF3dFBjbDFlbzk4QVVfR0Zsel9IZjBBU1A1Z0lSVEF0TERBc2pRaUZpUVZJSXdHeXNvVjJibFY0bllRZHR5R1BpNy1oRXhVUmMtMGNLRWlBQS1xcjNFeGhwYktkV0tMbHp6Z2JjN1J5TmwxZjJ0cjA4NkVlallxU3BVaThXMG4zSi1iUFl1bFQyQ2RxTVNxcFhoVEt0Q1NyNUNHek5BZFV3VWwzTjBuQzNoa9IBxAFBVV95cUxNV1FWNXN5d25ENnJIakdnRnJNQVV4WVpnRm1IS29tY3Q4dFE4OG1vQlEwbEdRanctc3otZ0RCYWdzeFlTV2J6VHREeDlvbDRLVUtzY3M4bEFoa3R1TG9KZ0IxMjNydkM5SDd2YTQyYVlQZHh6bmtWQ0NfWmRsZ3c0bFAwTnBzdmxQWEVIT3VvMWgtdmNfQ0VnOHlaQzlJc3I3akNRU01FTmJ4QjQzN3doWlRIWVo1MUc0dXF1dEp3OFhrQm14?oc=5",
+      "tanggal": "2026-12-27T09:13:10.000Z",
+      "sumber": "Radar Sidoarjo",
       "hot": false
     },
     {
@@ -4340,78 +4409,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPLUdxNUZQYl9xdmtEUFlGd2tISEtHaXVXZTF6UWlfODBrblU5eGhFQ3hkLVc2ZnI4MEs2S3RPR2U3OXVOVnFEckdMWmxjQVJFVWV0bnl5QVlmT24yWExtVFJxS0tCdGs4ZDkySmNBdEFSYjQtQlpQV1p0U0FxWkFZaFJaaGVDazFkdmdsVElQLU1ONV9hWWZJSk5fYXZZNUF0Q1lxR3Z3bkxUb0FUUDBjN0E3eU4xSHPSAbwBQVVfeXFMT2dYbXNlRmZLV1E5UklaTGZYbkNmUFdaZ2J4dHQwRk1CM2xvRUZxWm9mcFIyUG4yQ2Z3RFlxcnhwRVVkVzF3bTFJR01UeTlyb0NfNFR0Rk41VW9SZG4tT3ZEN0JiY1p5bC1uTTFxVDZYTmMtN1diM3V5d3F1RW1xa2dXR25NVDJ4Uk4xVDZTYWZQbGlDQzFPSHJSY3NjWXRVcnRSOG1oOHA2bDA1Y2VieFFQTjJubVFXWV9LVDU?oc=5",
       "tanggal": "2026-12-27T06:58:16.000Z",
       "sumber": "detikcom",
-      "hot": false
-    },
-    {
-      "topik": "Pendidikan & kesehatan",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Jatimnet.com",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdzhsY3BRU1p5NUU2ZHVwQ3pyZm1sSHRzUzNrZjN4QjlIdGkxYmFUdjM2NFA5NkJpTFJMbzdVY2VOdGg5eU5pSXZxZ0NmQlFQZ253YTRyQ3BlUG83VXVoaFJUUWZCcTJfb24tY2JBejg4WWNsV25ObnFoR0ZJZnJUb2ZWNDA5dklnOHR5ZjVsWkI?oc=5"
-        }
-      ],
-      "dpc": [
-        "jbr"
-      ],
-      "judul": "Mensos Buka Peluang Penambahan Sekolah Rakyat di Jember, Ijazah Siswa Tertahan Ikut Jadi Perhatian",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOZThjckVUeHBRTlJFYUVhNEtCdmJ0SHZyRm1GU3ctX081eGlZSjdFNmVsaFpFMFVCTVQyeEx5SFZJT3RPUWpyTGtQTzFJOXZSYzJ0cFRWd3BWUkNqdnBTTk53TlNvYnA4YUZZWHZYaHhhVEZYTGFFekhSeTBObnRzUE1UUHR5cksxVV8yakNXQnUyb1B1cWdrWFlLWjFUQ0ZFbVhva01qd0kzUjZuTjYwbktkT0JNbDgyNFZRMWQ2QkxrNnVGckJTYkRB0gHPAUFVX3lxTE05TG43TURlZXZmWmwxOWdRMWZtRFB1cXZ4NFE1akt0dDkzZ1lhMUVXRlFsamJtZU5USGZvWkF6OW84cFlTcVNHUlZrQXp3TVk0LXNMT1AybUpVMWZUd1E1RE1qWW5Ma3djNVNzZzlfbVlISzZJOWxyZ1ZXMUc4M2NEcl84dnZDNVg4NTlTWWtSWmU0aTBOME91LVRlLWh3TVR3TGdnUnA4cTB6WDZPUGRoU0pEN1JZYWRxMzBGQUJ3bkdHYXR4WkVvTS1la19icw?oc=5",
-      "tanggal": "2026-12-27T06:25:00.000Z",
-      "sumber": "KlikJatim",
-      "hot": false
-    },
-    {
-      "topik": "Hukum & kriminal",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "detikcom",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMzRSM0toRHFoZDJWQUtiQ1VFNkE2WEktSWdVQjZaT2NKQUV0YnJTTDZRNFBpU3dMcWgwTV9Udi1xRDgtZE1JU0o4SThVeE1ZWENpZFhUZVh5MWtzT0VMNVpOWjB6U2lDdU5OaDhkWWRqN2N1TEZzQkN1a3I4VVJUelpiUk4xVi1RSkJGTkdjWWltd0xjeUwzRExOQ2o2YjgzcWxPZGlxeGtCRmdq0gGyAUFVX3lxTE9yWjJhLTZXcDYtU0ktNzNGRkV1eFpZenZnSDFWdElDNklnUldJRkg1NnVOWUlSOWtBNU9JaWNELXNMYThvbGh6a1JpaFhqVUFLZzRtVXpXOEloQlgyMGV5X0R6Z2h3ZXhobE9LN2VrNnRpU2otd2hIdnV3OVg5WGxUX2lOVXVhRW92OUg3X1hOeXJOdldkcjJHU1lINDdBQUdHZGE1ZFhRLThURUFWVkhDZ2c?oc=5"
-        }
-      ],
-      "dpc": [
-        "sby"
-      ],
-      "judul": "Polrestabes Surabaya akan Lakukan Penyekatan Keluar-Masuk Kota Pada Malam Tahun Baru",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPeUEyWDF6Rm5yS3pzbXBwbmFqMGw1V3o2LTFiNlpnbmNNVy1XWDZuLXNhbzllQlc2XzhsRmhFTjVNdk4xZE90N0FsRE1COFd3NDhHQnlDM1VBeTE1SHNFRzVvX0RHM1M1SjY5Z1Y1LWpMVzRieFBQN2lPaXNCb051SWxLUlhCZGFtNk1jM2dCUEZucEdwTlU0NDlaa3VWcENQN3Vma0VEWVBTVFhpaF8wZ1I1NmtTTmY2UU04VktNX1phNDNGbXhHdEsxSQ?oc=5",
-      "tanggal": "2026-12-27T05:30:54.000Z",
-      "sumber": "Suara Surabaya",
-      "hot": false
-    },
-    {
-      "topik": "Umum",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Antara News jatim",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTFJrckRrMVpPa0xsMktOYkttdXhHeFdpY2plc1VhNER5aEtWWnc0R05iRTF6cjhyNHlJaXNwY21PcVZoeU9UT3hWd1FYeEVmeGROMTRIQ0owdGZEMTZWU2dzQkpUbDdKQmd6RS1zLWlOUXEwTVY1MUJObFZoZWY5QjZSOGs4THJVWnZaRXM1UmZMN0FPbXVBTmNlWkV2aURSTXMwYmJhdUZRX1pJTVHSAbMBQVVfeXFMT0VFZVNrejM3NnJNTDZ4MUV5bjg1RTBFY1huby0yd2lxV3EwZDd2YWJuWFZVbElhNUFfNDh5Z0xSQUZTTkxOV3A1YzZTY2JfWFNFNlgybTBrU0ZDUUQ5b2RrS1QzSGdoRHgySXpjSXp3RXl2VERTYnRZbzlERGJSY2lOc1N3bGNCYzluVS1McllwRUJFc0dHeXc2aFh2QVRfUUFSdHJ1V0I1Rmt1MklOLVpTMUE?oc=5"
-        }
-      ],
-      "dpc": [
-        "jbr"
-      ],
-      "judul": "Mensos Targetkan Registrasi Perlinsos Digital di Jember 50% dalam Sepekan",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNMWtyRU1tdUlHMEtZZXZ1aVFnYThJNVFJN25mQllCbnpydHFqS3pWcEpVTC1uQzR1MmNBUkN6dHphVG01eEFqb3Q2SlpMdl9ZQVB1ZDV2UE5raTNEXy1TWk9ocHdOQTEzdHllQTlTejF4TGxRTVhTSDBfdW9teElVMndVRm5SVmgzR2VVWWlzNFM4cnZZd21DZ1NJdVBJc0FyZkhTSlRUVGZ5dDIwaDlEQ3BR0gG3AUFVX3lxTE41eDJ0Q3lpdWt2THJOUTdLVHRSV3Q0UHFZeC1UcTNLaWJ5c0E3QWVMLUgwbm1UMDVRcXJkM1NTb3JuNVNvM3R2elRLT2JTdzE5YW9PV0xaWmFiOFFPRUVtU3ZDZGg3a3N1WEFQX2JyeEp2M3pYWmYyc1IwangyeFdYd1lDb0loQ1d0dlVYRFNPTHNWT20xMGhzQk9YbzQ4U2RVeFZoTm5yd0hxLWhfNEJVRlBMQmtnSQ?oc=5",
-      "tanggal": "2026-12-27T05:19:33.000Z",
-      "sumber": "detikNews",
-      "hot": false
-    },
-    {
-      "topik": "Umum",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "disway Mojokerto",
-          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPelcydmZhWi13Um5qNzFuWVNwbGh2SXRpOE5hVFFaNFZCMmpmY0t2dGlNRWVtZXQyZjJjS01GSnE0cllpUFA3VmhXS1lDdVBkUkYzMnJ2NnkxWHg3NUtTVENsMjZHTzVyU3hpZENnUWRJM2ZZbUcwN0FiaVJsd0FDVkxpNWp0SE50UmxnWmR2eEdkZUduMEo5TW44cmJHM3laNGVjbG9YcVlDeldxekxCQzdSSXpILW1yVU10MWFnbWxwbU1lb3pyQk1CSlRrVzhialV3Z0x4RdIBtAFBVV95cUxNMGh6NzhiUS1xa0hmNGU3LTJzaEN5MllFZXhUemdSdl9pYy1hU3k1a1llcWZ6TVluRGtKNXhSVFZkLVlKWWJhN2g1dFRjbzZ2Skh0dlZkY1VGN29Eb2dULWRqaTBhckttQmVwclN4S1RMTGZzODFKbHBCWlNOakFDSW1PVF9sc0ZPU2hSWVU3cE1Lb1NMNnVUMkE2QWJGc3JZTkJFVzMxcE51WWx4TUdjZGVoeTU?oc=5"
-        }
-      ],
-      "dpc": [
-        "jbr"
-      ],
-      "judul": "Gus Ipul Minta Registrasi Perlinsos Digital di Jember Dipercepat",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZmIxMFlqQktraE5VSkpqQk9aVXFDUl9pZUhEUG1Ub3lrV1lrMUFJVUdUQ2I4bWFTMDYtMjUzN3BxZkN5d0xtaEZhZDh4ZzFfS2FKUENoLXRmbi1yZU1hZGI5SVdDSmdKcklYYl9DWmFxN2loTXJzRnBWV0NMX21sSXVWYXBQejd6R2pJOVZGdlJDZDRiRFJqZUR6b050WEdrQjdWZUJWUE0wQTl2RExObDNwb1c3V3Fr?oc=5",
-      "tanggal": "2026-12-27T04:48:00.000Z",
-      "sumber": "Kompas.com",
       "hot": false
     }
   ]
