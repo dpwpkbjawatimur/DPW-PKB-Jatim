@@ -1,8 +1,30 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-27T07:46:17.441Z",
+  "diperbarui": "2026-12-27T08:37:01.953Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Nasional",
+      "topik": "Pendidikan",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Ingatkan Santri Perang Terjadi di mana-mana, Cak Imin: Alquran Jangan Sekadar Dihafal",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPYk9TVUtGVDJ5ZXgtVVpPVGpSSEdRaXd2cVZGeG9kU3hsTW9wbGdYTHdjUHBxaHlpX3hOMXBKenkzejFfVUhfSGc1RlNtc1NHSUMtVGZWVlNOMEVsbmstSjRHb1Z1WWc1bnFycElxYjB2eFU2TTRiNDI5X1AyLXJMZVZ3aHdBcXM3aU9IWW1BNGV5X1pKX3F1VnRkeVNEYzFvX09TcUdzVFFpVGdtVTZ4NlN4Rko5Skl3emdkZi1FeUtuV29KdDg4bHRuSmY?oc=5",
+      "tanggal": "2026-12-27T07:58:34.000Z",
+      "sumber": "Jawa Pos"
+    },
+    {
+      "cakupan": "Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Gubernur Khofifah, Wagub Emil dan Belasan Ribu Masyarakat Gelar Doa Akhir Tahun Bersama Habib Syech bin Abdul Qodir Assegaf, Ajak Syukuri Capaian Jatim Tahun 2026 dan Perkuat Optimisme Sambut 2027",
+      "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxPY19EV3BuRFluZHlTZmNXS0s0RjNpQUdkdFVVOHRrVWNqdFhkZ0JKVmwtYlNHQ2JONUg0Rm1xcFdhcE9YMXd4dEE2T291SzBJLXF1cFZXWGcxaWVqWU5ZUThKWkgxblJIdmNFQVZ5ZmtPSFVhcHgtY3A2Qy1lazY4Q1pzN0ZPNHI2d0pMRF9IY2JnSjBMdmFZQ09tODJUU2FkMnNaemtvaUpBal9jZzVmV2FqN2xNY3VtZXlLUEJ1S3R4OFlkTENUZDF4YTNES2JxRDBVU3l4OFN2QlN6QW5PMDdvUm9LWktyQnBzWXFnWE1TamtnUGwyaWxZZkVlaHBtazFTUHJPMkxVWHlncVFySzFuUEZ0M295dVlfUEE3NXRFTmRIQnpQUlVzQldaaWtqeDFOeXYzRkVrNWJqd052Wg?oc=5",
+      "tanggal": "2026-12-27T07:03:50.000Z",
+      "sumber": "rmoljatim.id"
+    },
     {
       "cakupan": "Nasional",
       "topik": "Pendidikan",
@@ -2420,17 +2442,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOWW5yY0h2M1I3RkcxU3hHZUFCaWk3VHZFWjBvelNxeHRLa3M1eVJCQkk1N05JS25MYUxaeEJOZ0ozZzJQNTZXRVZDaWlxY1I3QWFobW42QWRuT0pUVk5mVHZEa1kyTl9ib2hnTUJHYlN3cUlGNjFWM3RHWktRVERsZ2k1Rl9CbDhlc0tFYXNaRmtMWUMyVFdLY1l2RXgySGx1MmZRVEppMU96UnFpeHpaOFRwRUM4NUJaLXFOS1p3dmNKODlWTGRzUzFRY3RGWTEt?oc=5",
       "tanggal": "2026-12-20T08:38:07.000Z",
       "sumber": "Khazminang.id"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Legislasi",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Gandeng Relawan, Fraksi PKB Majalengka Bersihkan dan Tata Drainase",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdTBjNmZweWRFVDBvVzdHeXBqMnRzbGVveHBQY2VOUXlIMHo3S2JTQjJkaV9nemJGbkp0b1RyS2FvcDRJVXA4eUx2N0hrYW9zcVpiN3E1LWJMTHh6QkczU0pkdFlIc1FXRGIxb0oxS2FkMG1NdEstRE13cHRmaWp6V0FxVVVUMGpzOWdGOGNNY0Z2aUNSYjdjaXF5WkhvdGZK?oc=5",
-      "tanggal": "2026-12-20T08:00:00.000Z",
-      "sumber": "TINTAHIJAU.com"
     }
   ]
 };
