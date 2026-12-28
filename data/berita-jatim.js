@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita-jatim.mjs.
 window.BERITA_JATIM = {
-  "diperbarui": "2026-12-28T22:13:31.783Z",
+  "diperbarui": "2026-12-28T23:08:49.084Z",
   "metode": "Google News RSS + Google Trends (Jawa Timur) otomatis",
   "tren": [
     {
@@ -19,31 +19,9 @@ window.BERITA_JATIM = {
           "sumber": "Medcom.id"
         },
         {
-          "judul": "Hasil Super League: Borneo FC Libas Madura United 2-0",
-          "url": "https://sport.detik.com/sepakbola/liga-indonesia/d-8817537/hasil-super-league-borneo-fc-libas-madura-united-2-0",
-          "sumber": "detikSport"
-        }
-      ]
-    },
-    {
-      "kata": "klasemen liga 1",
-      "volume": "2000+",
-      "tanggal": "2026-12-28T10:30:00.000Z",
-      "berita": [
-        {
-          "judul": "Rekap Laga Persela Lamongan dan Update Klasemen Liga 2: Berjuang Geser Posisi Tornado, Barito Putera dan RANS",
-          "url": "https://radarsolo.jawapos.com/sepak-bola/2612280017/rekap-laga-persela-lamongan-dan-update-klasemen-liga-2-berjuang-geser-posisi-tornado-barito-putera-dan-rans",
-          "sumber": "Radar Solo"
-        },
-        {
-          "judul": "Sulthan Zaky Razak Dirumorkan Diincar Persela Lamongan, Begini Kata Presiden PSMS Medan - Halaman 2",
-          "url": "https://medan.tribunnews.com/superball/1825497/sulthan-zaky-razak-dirumorkan-diincar-persela-lamongan-begini-kata-presiden-psms-medan?page=2",
-          "sumber": "Tribun-medan.com"
-        },
-        {
-          "judul": "Jeda Kompetisi Nataru, Persela Evaluasi Tim sebelum Kembali Berlaga",
-          "url": "https://rri.co.id/tuban/sepak-bola/3012017/jeda-kompetisi-nataru-persela-evaluasi-tim-sebelum-kembali-berlaga",
-          "sumber": "RRI.co.id"
+          "judul": "FOTO-FOTO: Gol Cepat Juan Villa dan Aksi Varanda Jadi Pembeda di Laga Borneo FC vs Madura United",
+          "url": "https://kaltim.tribunnews.com/superball/1179473/foto-foto-gol-cepat-juan-villa-dan-aksi-varanda-jadi-pembeda-di-laga-borneo-fc-vs-madura-united",
+          "sumber": "Tribunkaltim.co"
         }
       ]
     },
@@ -53,19 +31,19 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-28T11:00:00.000Z",
       "berita": [
         {
-          "judul": "Sebuah Pesan dari Kepergian Ari Cahyono, Pentingnya Jaminan Sosial bagi Wartawan",
-          "url": "https://rri.co.id/kediri/features/3014337/sebuah-pesan-dari-kepergian-ari-cahyono-pentingnya-jaminan-sosial-bagi-wartawan",
-          "sumber": "RRI.co.id"
+          "judul": "Cara Cek Saldo JHT BPJS Ketenagakerjaan Lewat JMO",
+          "url": "https://cwibc.co.id/cara-cek-saldo-jht-aplikasi-jmo",
+          "sumber": "cwibc.co.id"
         },
         {
-          "judul": "BPJS Ketenagakerjaan: Siapa Penjamin Kecelakaan Pulang Kerja dan Cara Klaim Rp42 Juta",
-          "url": "https://www.inforiau.co/bpjs-ketenagakerjaan-siapa-penjamin-kecelakaan-pulang-kerja-dan-cara-klaim-rp42-juta-43193",
-          "sumber": "Inforiau"
+          "judul": "Cara Cek Saldo JHT BPJS Ketenagakerjaan Lewat Aplikasi JMO",
+          "url": "https://www.liputan6.com/bisnis/read/8361012/cara-cek-saldo-jht-bpjs-ketenagakerjaan-lewat-aplikasi-jmo",
+          "sumber": "Liputan6.com"
         },
         {
-          "judul": "Anggota PWI Kediri Raya Meninggal, Ahli Waris Terima Santunan Rp42 Juta",
-          "url": "https://jatimnet.com/anggota-pwi-kediri-raya-meninggal-ahli-waris-terima-santunan-rp42-juta",
-          "sumber": "Jatimnet.com"
+          "judul": "Peserta Lansia Jadi Sasaran Calo JHT, Arzeti Minta BPJS Perkuat Pendampingan Langsung",
+          "url": "https://sudutkota.id/peserta-lansia-jadi-sasaran-calo-jht-arzeti-minta-bpjs-perkuat-pendampingan-langsung/",
+          "sumber": "sudut kota"
         }
       ]
     },
@@ -75,19 +53,19 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-28T21:20:00.000Z",
       "berita": [
         {
-          "judul": "Prediksi Skor Porto vs Nacional, Head to Head Statistik Liga Portugal",
-          "url": "https://jambi.tribunnews.com/superball/1214285/prediksi-skor-porto-vs-nacional-head-to-head-statistik-liga-portugal",
-          "sumber": "Tribunjambi.com"
+          "judul": "Preview: Porto vs Nacional - prediction, team news, lineups",
+          "url": "https://www.sportsmole.co.uk/football/porto/preview/porto-vs-nacional-prediction-team-news-lineups_611836.html",
+          "sumber": "Sports Mole"
         },
         {
-          "judul": "Porto vs Nacional Senin ini: Porto menang 4 dari 5 duel terakhir",
-          "url": "https://www.tufutbolero.com/id/berita/porto-vs-nacional-senin-ini-porto-menang-4-dari-5-duel-c925c0",
+          "judul": "Porto-Nacional on Monday: Porto have won 4 of the last 5 meetings",
+          "url": "https://www.tufutbolero.com/en/news/porto-nacional-on-monday-porto-have-won-4-of-the-last-5-c925c0",
           "sumber": "Tu Futbolero"
         },
         {
-          "judul": "Klasemen Liga Portugal, Porto Tak Terkalahkan di Puncak",
-          "url": "https://journalarta.com/news/2026/12/29/klasemen-liga-portugal-terbaru-porto-benfica/",
-          "sumber": "JournalArta"
+          "judul": "Licensable picture: Liga Portugal 2026/27 Matchday 16 FC Porto X CD Nacional",
+          "url": "https://www.reutersconnect.com/item/liga-portugal-202627-matchday-16-fc-porto-x-cd-nacional/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVpVTUEwMDBTUlNMVzY",
+          "sumber": "Reuters Connect"
         }
       ]
     },
@@ -97,19 +75,19 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-28T20:40:00.000Z",
       "berita": [
         {
-          "judul": "William Gomes e a receção ao Nacional: «Tratamos todos os jogos como uma final e vamos entrar para ganhar»",
-          "url": "https://sapo.pt/artigo/william-gomes-e-a-rececao-ao-nacional-tratamos-todos-os-jogos-como-uma-final-e-vamos-entrar-para-ganhar-6b32c474a27590ca0e207af6",
+          "judul": "EM DIRETO: Francesco Farioli faz o rescaldo do FC Porto-Nacional",
+          "url": "https://sapo.pt/artigo/em-direto-francesco-farioli-faz-o-rescaldo-do-fc-porto-nacional-6b32e741425707e5ab0dd97d",
           "sumber": "SAPO Mag"
         },
         {
-          "judul": "Njoya Abdel empatou para o Nacional e jogadores do FC Porto protestaram",
-          "url": "https://www.noticiasaominuto.com/desporto/3105989/njoya-abdel-empatou-para-o-nacional-e-jogadores-do-fc-porto-protestaram",
-          "sumber": "Notícias ao Minuto"
+          "judul": "Samu de pé a ferver inaugura marcador no Dragão (vídeo)",
+          "url": "https://www.abola.pt/noticias/samu-de-pe-a-ferver-inaugura-marcador-no-dragao-video-2026122821274769167",
+          "sumber": "A Bola"
         },
         {
-          "judul": "João Henriques apresenta duas novidades no Dragão",
-          "url": "https://www.jm-madeira.pt/not%C3%ADcias/desporto/30012128/joao-henriques-apresenta-duas-novidades-no-dragao.html",
-          "sumber": "JM Madeira"
+          "judul": "A versão espanhola do House of Cards para um ás que é eterno (a crónica do FC Porto-Nacional)",
+          "url": "https://observador.pt/2026/12/28/a-versao-espanhola-do-house-of-cards-para-um-as-que-e-eterno-a-cronica-do-fc-porto-nacional/",
+          "sumber": "Observador"
         }
       ]
     },
@@ -124,14 +102,14 @@ window.BERITA_JATIM = {
           "sumber": "detikNews"
         },
         {
+          "judul": "11 Update AS Bom Kuba: Respons Rusia & Komunis Dunia ke Dolar Perkasa",
+          "url": "https://www.cnbcindonesia.com/news/20261228170618-4-797846/11-update-as-bom-kuba-respons-rusia-komunis-dunia-ke-dolar-perkasa",
+          "sumber": "CNBC Indonesia"
+        },
+        {
           "judul": "AS Serang Kuba, Ini Reaksi Militer China",
           "url": "https://www.cnnindonesia.com/internasional/20261228202143-134-1443847/as-serang-kuba-ini-reaksi-militer-china",
           "sumber": "CNN Indonesia"
-        },
-        {
-          "judul": "Negaranya Diserang AS, Wamenlu Kuba: Tanah Air atau Kematian, Kita Akan Menang!",
-          "url": "https://video.kompas.com/watch/1976630/negaranya-diserang-as-wamenlu-kuba-tanah-air-atau-kematian-kita-akan-menang",
-          "sumber": "Kompas.com"
         }
       ]
     },
@@ -141,19 +119,41 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-28T10:40:00.000Z",
       "berita": [
         {
-          "judul": "'We may go all the way': Trump urges Cuba to come up with 'right answers' after US strikes",
-          "url": "https://www.bbc.com/news/live/c3y0xv8jlpgwt",
-          "sumber": "BBC"
-        },
-        {
           "judul": "Cuba latest: Trump warns Cuba that US may go ‘all the way’ following overnight strikes",
           "url": "https://www.cnn.com/2026/12/28/politics/live-news/us-cuba-trump-strike-intl-hnk",
           "sumber": "CNN"
         },
         {
-          "judul": "U.S.-Cuba Live Updates: Trump Says Havana Strike Is ‘Phase One’",
-          "url": "https://www.wsj.com/livecoverage/us-cuba-conflict-latest-news",
-          "sumber": "WSJ"
+          "judul": "Trump says U.S. launched a ‘precision strike’ against Cuba",
+          "url": "https://www.cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html",
+          "sumber": "CNBC"
+        },
+        {
+          "judul": "Opinion | Trump’s attack on Cuba all comes back to one desire",
+          "url": "https://www.ms.now/opinion/trump-cuba-attack-why",
+          "sumber": "MS NOW"
+        }
+      ]
+    },
+    {
+      "kata": "harga emas hari ini",
+      "volume": "100+",
+      "tanggal": "2026-12-28T22:30:00.000Z",
+      "berita": [
+        {
+          "judul": "Harga Emas Antam (28/12) Tetap Rp 2.442.000, Simak Selisihnya dengan Buyback",
+          "url": "https://pusatdata.kontan.co.id/news/harga-emas-antam-2812-tetap-rp-2442000-simak-selisihnya-dengan-buyback",
+          "sumber": "Pusat Data Kontan"
+        },
+        {
+          "judul": "Senin ini harga emas tiga jenama di Pegadaian tetap stabil",
+          "url": "https://sulteng.antaranews.com/berita/405788/senin-ini-harga-emas-tiga-jenama-di-pegadaian-tetap-stabil",
+          "sumber": "ANTARA News Sulteng"
+        },
+        {
+          "judul": "Harga Emas Antam Stagnan, Masih di Rp 2,44 Juta",
+          "url": "https://finance.detik.com/berita-ekonomi-bisnis/d-8816298/harga-emas-antam-stagnan-masih-di-rp-2-44-juta",
+          "sumber": "detikFinance"
         }
       ]
     },
@@ -163,11 +163,6 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-28T20:30:00.000Z",
       "berita": [
         {
-          "judul": "Cara Mengganti Salat Subuh Jika Kesiangan",
-          "url": "https://www.detik.com/hikmah/infografis/d-8813706/cara-mengganti-salat-subuh-jika-kesiangan",
-          "sumber": "detikcom"
-        },
-        {
           "judul": "MPI Kepri Ajak Warga Batam Awali 2027 dengan Salat Subuh Berjamaah Bersama Wamenhaj",
           "url": "https://batamtoday.com/news/mpi-kepri-ajak-warga-batam-awali-2027-dengan-salat-subuh-berjamaah-bersama-wamenhaj",
           "sumber": "Batamtoday.com"
@@ -176,6 +171,11 @@ window.BERITA_JATIM = {
           "judul": "MPI Kepri Gelar Salat Subuh Bersama Wamenhaj di Batam",
           "url": "https://beritajejaring.co.id/mpi-kepri-salat-subuh-wamenhaj-batam",
           "sumber": "BeritaJejaring.co.id"
+        },
+        {
+          "judul": "MPI Kepri Gelar Salat Subuh Bersama Wamenhaj di Batam",
+          "url": "https://www.limapagi.id/mpi-kepri-salat-subuh-batam",
+          "sumber": "Limapagi"
         }
       ]
     },
@@ -185,19 +185,19 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-28T14:50:00.000Z",
       "berita": [
         {
+          "judul": "LDII Buka Suara Usai Dicap Sesat oleh MUI",
+          "url": "https://news.detik.com/berita/d-8817315/ldii-buka-suara-usai-dicap-sesat-oleh-mui",
+          "sumber": "detikNews"
+        },
+        {
           "judul": "Surat Keputusan MUI tentang LDII, Berikut Poin Lengkapnya | MUI - Majelis Ulama Indonesia",
           "url": "https://mui.or.id/baca/berita/surat-keputusan-mui-tentang-ldii-berikut-poin-lengkapnya",
           "sumber": "MUI - Majelis Ulama Indonesia"
         },
         {
-          "judul": "Komisi VIII DPR Imbau Warga Tak Main Hakim Sendiri Usai LDII Dicap Sesat",
-          "url": "https://news.detik.com/berita/d-8817583/komisi-viii-dpr-imbau-warga-tak-main-hakim-sendiri-usai-ldii-dicap-sesat",
-          "sumber": "detikNews"
-        },
-        {
-          "judul": "MUI Tetapkan Fatwa LDII, DPP Bantah Masih Ajarkan Islam Jamaah",
-          "url": "https://mozaik.inilah.com/news/mui-tetapkan-fatwa-ldii-dpp-bantah-masih-ajarkan-islam-jamaah",
-          "sumber": "Mozaik Islam"
+          "judul": "DPP LDII Tegaskan Diri Inklusif dan Tolak Stigma Sesat MUI",
+          "url": "https://www.ldii.or.id/dpp-ldii-tegaskan-diri-inklusif-dan-tolak-stigma-sesat-mui/",
+          "sumber": "Lembaga Dakwah Islam Indonesia"
         }
       ]
     },

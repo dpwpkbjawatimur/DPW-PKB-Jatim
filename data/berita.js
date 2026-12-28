@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-28T22:13:20.442Z",
+  "diperbarui": "2026-12-28T23:08:38.119Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
@@ -2670,17 +2670,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQNTlvZk9xOWlxM0tLMUtYRkhHY2pLTDdqdUt0T3NfN0drXzZTeGxzVEtYQlhlM0s5SDNqTk5hSFluU3N0aEp6cFdxUzc2RmQ4eWtaVnNDcEhwMXk5UHJ2V3dsc24xWHV3RzZ5R3RLUGFMeC1VQ3p6WHpxWkdWWjdGMlFXelFza3hXMWFfRWkzYVIzRG5nWjZ6MUlDTUZjVGkwZktfd01QaE1pOHpQSllNYnFzVC14RmJST2tBbVhoY3dabjhhdWZrWkRMclFPakJfc2c?oc=5",
       "tanggal": "2026-12-22T00:25:00.000Z",
       "sumber": "BukaMata.Co"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Organisasi",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "PKB KBB Panaskan Mesin Partai, Kader Diingatkan Tak Terjebak Politik Elektoral",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTkJsNzFxNUZNSjhzdFVmTUt2T1VpZjIwQ3A1bGE1eWV2aU1KR3BUZGxCd3NmQ2JyeUIySUlWczlxX2pZX3A5czF5Mnl1bmthQUtDQUZ4VFplektlWFI2REpYS25WYzgzank2TU1PbVQ5VXlRMUNpakw4aFRzWmlHQzQ5WjBjUGM3STNHejQ4b2VOYmlncXdnOXFzeEFoYmkxaDM4Qg?oc=5",
-      "tanggal": "2026-12-21T22:16:33.000Z",
-      "sumber": "rmoljabar.id"
     }
   ]
 };
