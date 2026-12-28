@@ -1,8 +1,30 @@
 // Ditulis otomatis oleh scripts/update-berita-jatim.mjs.
 window.BERITA_JATIM = {
-  "diperbarui": "2026-12-28T17:40:05.647Z",
+  "diperbarui": "2026-12-28T18:40:09.402Z",
   "metode": "Google News RSS + Google Trends (Jawa Timur) otomatis",
   "tren": [
+    {
+      "kata": "klasemen arema fc vs persita",
+      "volume": "20000+",
+      "tanggal": "2026-12-28T10:30:00.000Z",
+      "berita": [
+        {
+          "judul": "Arema menang atas Persita Tangerang",
+          "url": "https://www.antarafoto.com/id/view/2938292/arema-menang-atas-persita-tangerang",
+          "sumber": "ANTARA Foto"
+        },
+        {
+          "judul": "Kata Mauricio Souza Usai Arema Putus Tren Negatif Kalahkan Persita",
+          "url": "https://www.detik.com/jatim/sepakbola/d-8817568/kata-mauricio-souza-usai-arema-putus-tren-negatif-kalahkan-persita",
+          "sumber": "detikcom"
+        },
+        {
+          "judul": "BRI Super League 2026/2027: Arema Akhiri 4 Kekalahan Beruntun, Bekuk Persita",
+          "url": "https://www.liputan6.com/bola/read/8361269/bri-super-league-20262027-arema-akhiri-4-kekalahan-beruntun-bekuk-persita",
+          "sumber": "Liputan6.com"
+        }
+      ]
+    },
     {
       "kata": "borneo fc vs madura united",
       "volume": "10000+",
@@ -44,28 +66,6 @@ window.BERITA_JATIM = {
           "judul": "Jeda Kompetisi Nataru, Persela Evaluasi Tim sebelum Kembali Berlaga",
           "url": "https://rri.co.id/tuban/sepak-bola/3012017/jeda-kompetisi-nataru-persela-evaluasi-tim-sebelum-kembali-berlaga",
           "sumber": "RRI.co.id"
-        }
-      ]
-    },
-    {
-      "kata": "premier league manchester united",
-      "volume": "1000+",
-      "tanggal": "2026-12-28T16:30:00.000Z",
-      "berita": [
-        {
-          "judul": "Manchester United 2-0 Nottingham Forest: Marcus Rashford on target in victory",
-          "url": "https://www.bbc.com/sport/football/live/cqkggn2yv8mgt",
-          "sumber": "BBC"
-        },
-        {
-          "judul": "Freedom and desire: Pochettino instils new belief in Manchester United attack | Will Unwin",
-          "url": "https://www.theguardian.com/football/2026/dec/27/freedom-and-desire-pochettino-instills-new-belief-in-manchester-united-attack",
-          "sumber": "The Guardian"
-        },
-        {
-          "judul": "Relegation fears remain, but Man United's big win bodes well for survival",
-          "url": "https://www.espn.com/soccer/story/_/id/50891838/man-united-premier-league-survival-relegation",
-          "sumber": "ESPN"
         }
       ]
     },
@@ -119,19 +119,19 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-28T10:40:00.000Z",
       "berita": [
         {
-          "judul": "Cuba Live Updates: U.S. Launches Military Strikes Targeting Drones and Missiles, Trump Says",
+          "judul": "Live Updates: Trump Claims Cuba Poses ‘Direct’ Threat as He Seeks to Justify Attack",
           "url": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
           "sumber": "The New York Times"
         },
         {
-          "judul": "Trump is talking about Cuba like he talked about Iran",
-          "url": "https://www.axios.com/2026/12/28/trump-cuba-strikes-iran-war-rhetoric",
-          "sumber": "Axios"
+          "judul": "5 takeaways on Cuba strikes as Trump says ‘we’re not finished’",
+          "url": "https://thehill.com/policy/defense/6304518-cuba-attack-trump-bomb-havana-dod/",
+          "sumber": "The Hill"
         },
         {
-          "judul": "Why Did Trump Strike Cuba Now?",
-          "url": "https://www.theatlantic.com/ideas/2026/12/five-explanations-what-trump-just-did-cuba/689983/",
-          "sumber": "The Atlantic"
+          "judul": "Here’s what to know about the US military strikes on Cuba",
+          "url": "https://apnews.com/article/us-cuba-attack-trump-what-to-know",
+          "sumber": "AP News"
         }
       ]
     },
@@ -168,14 +168,14 @@ window.BERITA_JATIM = {
           "sumber": "detikcom"
         },
         {
-          "judul": "Disoraki \"Pembunuh\", 4 ABH Kasus Pembunuhan Silva Tampil Beda Kali Ini",
-          "url": "https://regional.kompas.com/read/2026/12/28/211020878/disoraki-pembunuh-4-abh-kasus-pembunuhan-silva-tampil-beda-kali-ini",
+          "judul": "Kejagung Sebut Kehadiran Dasco di Sidang Kasus Silva Bukan Intervensi",
+          "url": "https://nasional.kompas.com/read/2026/12/28/18435541/kejagung-sebut-kehadiran-dasco-di-sidang-kasus-silva-bukan-intervensi",
           "sumber": "Kompas.com"
         },
         {
-          "judul": "Hotman Paris Sebut ABH di Kasus Silva Aniaya 6 Korban Lain: Itu Perbuatan Anak atau Orang Dewasa?",
-          "url": "https://www.kompas.tv/nasional/710153/hotman-paris-sebut-abh-di-kasus-silva-aniaya-6-korban-lain-itu-perbuatan-anak-atau-orang-dewasa",
-          "sumber": "Kompas.tv"
+          "judul": "Enam Korban Bongkar Jejak Terdakwa Pembunuhan Silva",
+          "url": "https://www.liputan6.com/regional/read/8361364/enam-korban-bongkar-jejak-terdakwa-pembunuhan-silva",
+          "sumber": "Liputan6.com"
         }
       ]
     },
@@ -3201,6 +3201,26 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
+      "topik": "Olahraga",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "Bola.com",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOR1JPYVlmVWE4OGpvLTAyVkZEUk5iZ2g4ODIzSXdVMkJNeXpDblZEUm5xdF9EYi0tRXZvYldqV1ZDT290dHkwMHo1bGVzQU1hdmthSU1vdlJJS3NHdWpQbnRveTVxU3ItMElocUYzOFdOSTN3VVdLWVNWMDBOQ1JfVTlnSnBEcG9NTF9qZ2d5V0taZTkxaHFLYlBVbmxVdnBtTk5pckdXZTYwUkFqeHBOcTR4N0w2UGpvXy1QYl9UVnBvbEhkTEd1ellub3c4ZkJLY0traXR30gHHAUFVX3lxTE5ZUUJYcjl5SjdQQkJ2azVxLVhGeHBucHF4ZHAtYlgtRERibVhoZmd1Q21HN2tEbTF6RHJQWGxhOWJNYzZTT0lxc0l5LWswc3VEa3JtUVpqN1V2YTRnalA2RHNFMkswcF94bzNjVWZIcHZYMUxuOTVqWVgyN2F5a0o0aW9IRmN0anB5aDFyZy1XOW9maWtsXzZhYXhSNGI1SXk0VElBNEtzZjhzc2xSMTFRbDBrSFNNdVFBWXlNcVV5Z3JVbzhjcUE?oc=5"
+        },
+        {
+          "sumber": "iNews.ID",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQODFON2ZPcHB3QWxWREN6MEJfMWQ1cTgzZzlRQ0xFcWRjZU1BMEljX2FZLUM1eld6T1pGY1hnVnhCa0VjN29uMzBEVXRXaHBQRVhEOExQZmZzR0YydVRpQWFEd0M0aDlMZG9NQTVJZWhRb3hPSE1UZTE4cHNiaFRTVTFlT0pPN0Z3dVB2Qk9RdzJESkQ2bHR2a251ckhwVmh3Y19sbdIBqgFBVV95cUxQellhdmxTeVlHUlo0am9UbkI5cWRtbnV2MGZqdHJBUm81LTAyR0NaUUtWN2E5emtiRWhjM3FiUThqdGtVaVdVeVNDZlJ2V0RNZDhoQW15b0NnRGpKSVRvLXhLYzVxQjBJN3c3SnRTdDBNaE96alJGcmR0M0J0aTdlaGRvZlhUVlNKbFUtYjJkLUdNNXJ6YlVzaGZVZWhZYTY0SFRrR3hHd3YzZw?oc=5"
+        }
+      ],
+      "dpc": [],
+      "judul": "Hasil Super League: Menang 2-0, Borneo FC Kudeta Posisi Madura United",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQZG85X094NTJ2cXVMV09EYU5Wc2lLSjZqRTNQUjNkNzlRRWpaVjNvUkhFdEF3WTNpNTJCelIxWTJfQVF3ZUFLV2RaRDRkZUplTEJwV0phQWJKYmkyUkNCMHFZVmI0dEhZYlRQcWFVcVRJVC1wWjl0Ym1qQ1FBcVVkTUsxVnVzXzRLVEdveFpjZ0hmZGp3ZUFjT3pGVHBad3NnMGxYSE1lT2VnT2FrVUxtbmxDV0x3NzAtZEp2MmdiX1JwUm9TQVZaclQ5VTHSAdIBQVVfeXFMUDNDSTZ6Y1pMZnRjSU9HajRZZUJJODllYjRWRWdKeTZSbzdsQXlCbWtTX2lXczc5R0FXUFlrWC1hWUdvWG9YMjdlV3M4TEhZYWdnQXVaMjEyOFdWS0Vwc09PQURpTi1xeDJ4eE1hTEFydGNTVnJLOWxJcFg4cW9tYzVDR2FyNFJlMzFOdDNuZkVWT1VUTlBkQU80NnVpOEF6NHlRbTYzOWt6UkhuVHg5YnlkMWNnYUNMcWpSclZNczVPb19UWGJyS0tseFVKSlFHdDlR?oc=5",
+      "tanggal": "2026-12-28T13:53:49.000Z",
+      "sumber": "CNN Indonesia",
+      "hot": true
+    },
+    {
       "topik": "Pemerintahan",
       "ringkasan": "",
       "lain": [
@@ -4468,29 +4488,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNHllZVlBa2xrcnoyQkZmRTZ4eVE2SVhwMVp3RElBVkpacFFYbEh4bVJCSllOWl95RXRHYUhNWW5xcFc4eW9oMzVMb2tYS1VnSklCYmRoUmhnb2lWMTBNSnFaN1lSOGUtSjRxeVhSTEtWLXRfM0NuZE1EcnpyTHRVcHF6RGZGTVY2ckMwZmpueGZNSl9NR0Jsd3VmRERkdVpVQ25BVG1CV2VkclNYa0ZZ0gG0AUFVX3lxTE13c0pnLWJrSlNSRHRoOE9lLXVyaEdTWENWdWRsLUlMa3BrcnFnSkI0MERQVEh4Rm80Q2xraXFDQ0xmQkIyMFhGZWxvbGVRMzF0Zk5VeFI2OUwwa2RwSnlNZlNHdDFnSzdfT1J3aS11Y1dCYWJGOUlvNVpkdV9Wb2M5TUpqMy1IZTZSaFV0emM1WjVYQXh2VGFRbjdPbEhGLW5WVVdlRGY4ZE81ODFOcU9jLU55Wg?oc=5",
       "tanggal": "2026-12-22T08:13:11.000Z",
       "sumber": "Antara News jatim",
-      "hot": false
-    },
-    {
-      "topik": "Pemerintahan",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "SEKRETARIAT DAERAH Kabupaten Malang",
-          "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNMGVzbU1hX21EQmNYOWFYcDFHN2dmNDg2Q2dhc2FqZXdmSkxiS2FYYVFlc0lwdklCY3c2TzFONUYyc3ZwOEZ3Y1RxLUh0SzhreFdnci1Ma212VDY4ZzFaODhZcER1OGY4ZDZzVlg0ZXhwaVgzQ0NBa3VtWjc0M3RCeGVVSzdIYmZVY3J6OHllLTdrSHpsbGJNVUREdnFWS1IzS2M5UkVpNXVjQnRjQUppSHZhYWhFYmZ0QnM0WUUyZmpGNllnbG1QeHBxM1lmNGt6eTRpbE8xMm80bVhibDZhc2dKMnRmMmh3VWp4U3BoRmd1UGlDUlQ4?oc=5"
-        },
-        {
-          "sumber": "Malangkab",
-          "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOUGVlb25aX01WNFZiYm5BUndwbWd5S0g4bnB2Q3FKaVV1UWEycm5ieWpnVTlQSDI1Q25oSENINGNKUV9FbDZLT2ZSbWlCOWswc3FmTUpjNmVpSmxpWDVaSG91emNjaC0xOW9Va2lGdnA2QU4wUmhualdUcUQwMjdnYmVGbnFUM0xBZFdjWjB2MUgtRTJqOG5MLWN0LThPT1pVSGl6bk1CdU5OR180MTUyS0w2bHpKVFZhMTM0S3BsdlV5UFBUNTlVLWVOTlVyei1tcWdGYjRxNlFsN1hUeEFwLXM3RUdQdEdzcVlWbGoyb2ZtWHZycXViclRGbzk?oc=5"
-        }
-      ],
-      "dpc": [
-        "mlg-k",
-        "mlg"
-      ],
-      "judul": "Wabup Malang Hadiri Penandatanganan Perjanjian Pemanfaatan Barang Milik Daerah antara Gubernur Jawa Timur dan Menteri Sosial RI - Bagian Umum",
-      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPcU1pV2hzVnR5UE5HNUtKUmw4NXNHNmY5VjFZV0l0ZjZyNHN3Y1dSOWhNdG95WU5JaURCMTZaRkxoS1Z5NzNiaGotb191Z2NtR0VDVEh6MG1BNkVENGtXVktUQzJJMDJrcHFMZWpHTnB6bUpGNWRMYmdPbHZfQnJpZFhtZkNEMndnakZVSlNWTEVuSWFKa0IxdW9DR3ljUXFDNWc3NmZOcEVtM3JqTnpDYThnWHd4MGhZU3hPTmk4U0t3V3EydWN2WnRtWWU0SXcySWhEZWNLWFZCRlN1Y3ZpeHNNYTFON2xCZDNycWF3SU01Q2cxTXU2STBWaw?oc=5",
-      "tanggal": "2026-12-21T17:50:38.000Z",
-      "sumber": "Bagian Umum Kabupaten Malang",
       "hot": false
     },
     {
