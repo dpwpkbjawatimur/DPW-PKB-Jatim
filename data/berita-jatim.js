@@ -1,39 +1,17 @@
 // Ditulis otomatis oleh scripts/update-berita-jatim.mjs.
 window.BERITA_JATIM = {
-  "diperbarui": "2026-12-28T21:30:50.144Z",
+  "diperbarui": "2026-12-28T22:13:31.783Z",
   "metode": "Google News RSS + Google Trends (Jawa Timur) otomatis",
   "tren": [
-    {
-      "kata": "klasemen arema fc vs persita",
-      "volume": "20000+",
-      "tanggal": "2026-12-28T10:30:00.000Z",
-      "berita": [
-        {
-          "judul": "Arema menang atas Persita Tangerang",
-          "url": "https://www.antarafoto.com/id/view/2938292/arema-menang-atas-persita-tangerang",
-          "sumber": "ANTARA Foto"
-        },
-        {
-          "judul": "Kata Mauricio Souza Usai Arema Putus Tren Negatif Kalahkan Persita",
-          "url": "https://www.detik.com/jatim/sepakbola/d-8817568/kata-mauricio-souza-usai-arema-putus-tren-negatif-kalahkan-persita",
-          "sumber": "detikcom"
-        },
-        {
-          "judul": "BRI Super League 2026/2027: Arema Akhiri 4 Kekalahan Beruntun, Bekuk Persita",
-          "url": "https://www.liputan6.com/bola/read/8361269/bri-super-league-20262027-arema-akhiri-4-kekalahan-beruntun-bekuk-persita",
-          "sumber": "Liputan6.com"
-        }
-      ]
-    },
     {
       "kata": "borneo fc vs madura united",
       "volume": "10000+",
       "tanggal": "2026-12-28T11:10:00.000Z",
       "berita": [
         {
-          "judul": "Hasil Super League: Borneo FC Libas Madura United 2-0",
-          "url": "https://sport.detik.com/sepakbola/liga-indonesia/d-8817537/hasil-super-league-borneo-fc-libas-madura-united-2-0",
-          "sumber": "detikSport"
+          "judul": "Hasil Borneo FC Vs Madura United 2-0: Pesut Etam Jaga Tren Positif",
+          "url": "https://bola.kompas.com/read/2026/12/28/20583108/hasil-borneo-fc-vs-madura-united-2-0-pesut-etam-jaga-tren-positif",
+          "sumber": "Kompas.com"
         },
         {
           "judul": "Borneo FC Bidik Kemenangan atas Madura United demi Tembus Enam Besar",
@@ -41,31 +19,31 @@ window.BERITA_JATIM = {
           "sumber": "Medcom.id"
         },
         {
-          "judul": "Prediksi Skor Borneo FC vs Madura United di BRI Super League: Head to Head, Susunan Pemain dan Daftar Cedera",
-          "url": "https://www.pikiran-rakyat.com/bola/pr-0110636042/prediksi-skor-borneofc-vs-madura-united-di-bri-super-league-head-to-head-susunan-pemain-dan-daftar-cedera",
-          "sumber": "Pikiran-Rakyat.com"
+          "judul": "Hasil Super League: Borneo FC Libas Madura United 2-0",
+          "url": "https://sport.detik.com/sepakbola/liga-indonesia/d-8817537/hasil-super-league-borneo-fc-libas-madura-united-2-0",
+          "sumber": "detikSport"
         }
       ]
     },
     {
-      "kata": "donald trump serang kuba",
-      "volume": "1000+",
-      "tanggal": "2026-12-28T15:50:00.000Z",
+      "kata": "klasemen liga 1",
+      "volume": "2000+",
+      "tanggal": "2026-12-28T10:30:00.000Z",
       "berita": [
         {
-          "judul": "Trump Sebut Serangan ke Kuba Keberhasilan, Tak Khawatir Hukum Internasional",
-          "url": "https://news.detik.com/internasional/d-8817668/trump-sebut-serangan-ke-kuba-keberhasilan-tak-khawatir-hukum-internasional",
-          "sumber": "detikNews"
+          "judul": "Rekap Laga Persela Lamongan dan Update Klasemen Liga 2: Berjuang Geser Posisi Tornado, Barito Putera dan RANS",
+          "url": "https://radarsolo.jawapos.com/sepak-bola/2612280017/rekap-laga-persela-lamongan-dan-update-klasemen-liga-2-berjuang-geser-posisi-tornado-barito-putera-dan-rans",
+          "sumber": "Radar Solo"
         },
         {
-          "judul": "AS Serang Kuba, Ini Reaksi Militer China",
-          "url": "https://www.cnnindonesia.com/internasional/20261228202143-134-1443847/as-serang-kuba-ini-reaksi-militer-china",
-          "sumber": "CNN Indonesia"
+          "judul": "Sulthan Zaky Razak Dirumorkan Diincar Persela Lamongan, Begini Kata Presiden PSMS Medan - Halaman 2",
+          "url": "https://medan.tribunnews.com/superball/1825497/sulthan-zaky-razak-dirumorkan-diincar-persela-lamongan-begini-kata-presiden-psms-medan?page=2",
+          "sumber": "Tribun-medan.com"
         },
         {
-          "judul": "11 Update AS Bom Kuba: Respons Rusia & Komunis Dunia ke Dolar Perkasa",
-          "url": "https://www.cnbcindonesia.com/news/20261228170618-4-797846/11-update-as-bom-kuba-respons-rusia-komunis-dunia-ke-dolar-perkasa",
-          "sumber": "CNBC Indonesia"
+          "judul": "Jeda Kompetisi Nataru, Persela Evaluasi Tim sebelum Kembali Berlaga",
+          "url": "https://rri.co.id/tuban/sepak-bola/3012017/jeda-kompetisi-nataru-persela-evaluasi-tim-sebelum-kembali-berlaga",
+          "sumber": "RRI.co.id"
         }
       ]
     },
@@ -92,52 +70,8 @@ window.BERITA_JATIM = {
       ]
     },
     {
-      "kata": "porto",
-      "volume": "200+",
-      "tanggal": "2026-12-28T20:40:00.000Z",
-      "berita": [
-        {
-          "judul": "William Gomes e a receção ao Nacional: «Tratamos todos os jogos como uma final e vamos entrar para ganhar»",
-          "url": "https://sapo.pt/artigo/william-gomes-e-a-rececao-ao-nacional-tratamos-todos-os-jogos-como-uma-final-e-vamos-entrar-para-ganhar-6b32c474a27590ca0e207af6",
-          "sumber": "SAPO Mag"
-        },
-        {
-          "judul": "Vídeo - 16ª JORNADA - Golo! FC Porto [1] - 0 CD Nacional 12'",
-          "url": "https://www.sporttv.pt/videos/1/mais-recentes/video/1_prawfag7/golo-fc-porto-1-0-cd-nacional-12",
-          "sumber": "Sport TV"
-        },
-        {
-          "judul": "Gigante português pode terminar o ano ainda mais isolado na liderança",
-          "url": "https://www.dgabc.com.br/Noticia/4376673/gigante-portugues-pode-terminar-o-ano-ainda-mais-isolado-na-lideranca",
-          "sumber": "Diário do Grande ABC"
-        }
-      ]
-    },
-    {
-      "kata": "cuba",
-      "volume": "200+",
-      "tanggal": "2026-12-28T10:40:00.000Z",
-      "berita": [
-        {
-          "judul": "Live Updates: Trump Says Cuba Poses ‘Direct’ Threat to U.S. as He Seeks to Justify Strikes",
-          "url": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
-          "sumber": "The New York Times"
-        },
-        {
-          "judul": "Trump’s One Moment of Inadvertent Candor",
-          "url": "https://www.theatlantic.com/ideas/2026/12/trump-cuba-press-conference/689985/",
-          "sumber": "The Atlantic"
-        },
-        {
-          "judul": "Cuban Americans in Miami hail Trump and celebrate US strikes on the island",
-          "url": "https://www.theguardian.com/us-news/2026/dec/28/cuban-americans-miami-strike-reaction",
-          "sumber": "The Guardian"
-        }
-      ]
-    },
-    {
       "kata": "porto vs c.d. nacional",
-      "volume": "100+",
+      "volume": "200+",
       "tanggal": "2026-12-28T21:20:00.000Z",
       "berita": [
         {
@@ -151,9 +85,75 @@ window.BERITA_JATIM = {
           "sumber": "Tu Futbolero"
         },
         {
-          "judul": "Live Streaming Porto vs Nacional da Madeira – Jadwal Kick-off, Susunan Pemain & Skor (Liga Portugal · 29 Des, 03.45)",
-          "url": "https://m.dongqiudi.com/id/live/porto-vs-nacional-da-madeira/50001446-50001449",
-          "sumber": "懂球帝"
+          "judul": "Klasemen Liga Portugal, Porto Tak Terkalahkan di Puncak",
+          "url": "https://journalarta.com/news/2026/12/29/klasemen-liga-portugal-terbaru-porto-benfica/",
+          "sumber": "JournalArta"
+        }
+      ]
+    },
+    {
+      "kata": "porto",
+      "volume": "200+",
+      "tanggal": "2026-12-28T20:40:00.000Z",
+      "berita": [
+        {
+          "judul": "William Gomes e a receção ao Nacional: «Tratamos todos os jogos como uma final e vamos entrar para ganhar»",
+          "url": "https://sapo.pt/artigo/william-gomes-e-a-rececao-ao-nacional-tratamos-todos-os-jogos-como-uma-final-e-vamos-entrar-para-ganhar-6b32c474a27590ca0e207af6",
+          "sumber": "SAPO Mag"
+        },
+        {
+          "judul": "Njoya Abdel empatou para o Nacional e jogadores do FC Porto protestaram",
+          "url": "https://www.noticiasaominuto.com/desporto/3105989/njoya-abdel-empatou-para-o-nacional-e-jogadores-do-fc-porto-protestaram",
+          "sumber": "Notícias ao Minuto"
+        },
+        {
+          "judul": "João Henriques apresenta duas novidades no Dragão",
+          "url": "https://www.jm-madeira.pt/not%C3%ADcias/desporto/30012128/joao-henriques-apresenta-duas-novidades-no-dragao.html",
+          "sumber": "JM Madeira"
+        }
+      ]
+    },
+    {
+      "kata": "donald trump serang kuba",
+      "volume": "200+",
+      "tanggal": "2026-12-28T15:50:00.000Z",
+      "berita": [
+        {
+          "judul": "Presiden Diaz-Canel Sebut Trump Kejam: AS Ingin Musnahkan Rakyat Kuba!",
+          "url": "https://news.detik.com/internasional/d-8817675/presiden-diaz-canel-sebut-trump-kejam-as-ingin-musnahkan-rakyat-kuba",
+          "sumber": "detikNews"
+        },
+        {
+          "judul": "AS Serang Kuba, Ini Reaksi Militer China",
+          "url": "https://www.cnnindonesia.com/internasional/20261228202143-134-1443847/as-serang-kuba-ini-reaksi-militer-china",
+          "sumber": "CNN Indonesia"
+        },
+        {
+          "judul": "Negaranya Diserang AS, Wamenlu Kuba: Tanah Air atau Kematian, Kita Akan Menang!",
+          "url": "https://video.kompas.com/watch/1976630/negaranya-diserang-as-wamenlu-kuba-tanah-air-atau-kematian-kita-akan-menang",
+          "sumber": "Kompas.com"
+        }
+      ]
+    },
+    {
+      "kata": "cuba",
+      "volume": "200+",
+      "tanggal": "2026-12-28T10:40:00.000Z",
+      "berita": [
+        {
+          "judul": "'We may go all the way': Trump urges Cuba to come up with 'right answers' after US strikes",
+          "url": "https://www.bbc.com/news/live/c3y0xv8jlpgwt",
+          "sumber": "BBC"
+        },
+        {
+          "judul": "Cuba latest: Trump warns Cuba that US may go ‘all the way’ following overnight strikes",
+          "url": "https://www.cnn.com/2026/12/28/politics/live-news/us-cuba-trump-strike-intl-hnk",
+          "sumber": "CNN"
+        },
+        {
+          "judul": "U.S.-Cuba Live Updates: Trump Says Havana Strike Is ‘Phase One’",
+          "url": "https://www.wsj.com/livecoverage/us-cuba-conflict-latest-news",
+          "sumber": "WSJ"
         }
       ]
     },
@@ -173,9 +173,9 @@ window.BERITA_JATIM = {
           "sumber": "Batamtoday.com"
         },
         {
-          "judul": "Dari Judi Online hingga Tawuran Remaja, Ini Pesan Kapolres Tangsel kepada Warga Pondok Aren",
-          "url": "https://semartara.news/dari-judi-online-hingga-tawuran-remaja-ini-pesan-kapolres-tangsel-kepada-warga-pondok-aren/",
-          "sumber": "Semartara.news"
+          "judul": "MPI Kepri Gelar Salat Subuh Bersama Wamenhaj di Batam",
+          "url": "https://beritajejaring.co.id/mpi-kepri-salat-subuh-wamenhaj-batam",
+          "sumber": "BeritaJejaring.co.id"
         }
       ]
     },
@@ -190,8 +190,8 @@ window.BERITA_JATIM = {
           "sumber": "MUI - Majelis Ulama Indonesia"
         },
         {
-          "judul": "LDII Buka Suara Usai Dicap Sesat oleh MUI",
-          "url": "https://news.detik.com/berita/d-8817315/ldii-buka-suara-usai-dicap-sesat-oleh-mui",
+          "judul": "Komisi VIII DPR Imbau Warga Tak Main Hakim Sendiri Usai LDII Dicap Sesat",
+          "url": "https://news.detik.com/berita/d-8817583/komisi-viii-dpr-imbau-warga-tak-main-hakim-sendiri-usai-ldii-dicap-sesat",
           "sumber": "detikNews"
         },
         {
@@ -212,9 +212,9 @@ window.BERITA_JATIM = {
           "sumber": "Media Hub | POLRI"
         },
         {
-          "judul": "Polisi Buka Posko Pengaduan, ARMY Kena Tipu Konser BTS Bisa Lapor",
-          "url": "https://news.detik.com/berita/d-8816578/polisi-buka-posko-pengaduan-army-kena-tipu-konser-bts-bisa-lapor",
-          "sumber": "detikNews"
+          "judul": "ARMY Asal Bali Rugi Rp 12 Juta Ditipu Jastip Tiket Konser BTS, Berharap Uang Kembali",
+          "url": "https://megapolitan.kompas.com/read/2026/12/28/23513661/army-asal-bali-rugi-rp-12-juta-ditipu-jastip-tiket-konser-bts-berharap",
+          "sumber": "Kompas.com"
         },
         {
           "judul": "Banyak Penipuan Saat Konser BTS di RI, Menko Airlangga Buka Suara!",
@@ -3336,6 +3336,26 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
+      "topik": "Olahraga",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "ANTARA News",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVTNKUEY3YUdjQ3lYcEFRTXJDMEZRSXN3M1Z0eUpOdGdNd09MMzluN2g1TVNTT3FCS1pmTnVXcGtSWHliZjJDU0tGcUJhcDNHNFpYUzBYem5pOHdxOHJRem9sMFN1M2NUMFJnRGlWeEY1bTM5aGYzVWVnRU9FM2RzVXFFamd1ZGFVM1RDRzNsUXJPYmdEYTdFTTJfbkNXX2U5VjNKdlozYTJ2QdIBqgFBVV95cUxNVTNKUEY3YUdjQ3lYcEFRTXJDMEZRSXN3M1Z0eUpOdGdNd09MMzluN2g1TVNTT3FCS1pmTnVXcGtSWHliZjJDU0tGcUJhcDNHNFpYUzBYem5pOHdxOHJRem9sMFN1M2NUMFJnRGlWeEY1bTM5aGYzVWVnRU9FM2RzVXFFamd1ZGFVM1RDRzNsUXJPYmdEYTdFTTJfbkNXX2U5VjNKdlozYTJ2QQ?oc=5"
+        },
+        {
+          "sumber": "BeritaKaltim.Co",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxORlJaVmVNeHcxQjJuVWdPbTFUNFRvd2QzUkQ0dXpVakVZU0xwY1E1YlJsWDZXLW5VVmYyb3lBU3psSlgxOGtDelZPdElUb0NlVWVtUl93VnBLaHJFbjlYcXBEa2hBcE1iRFQ3ck81aEVNby1BYU1RaUxFY09JMTZGODQ2T1FIejd1WElkUk9ESmVWSTk2RkdCZU9udTNEeDA?oc=5"
+        }
+      ],
+      "dpc": [],
+      "judul": "Jadwal Borneo FC Vs Madura United: Kejar Kemenangan di Penutup Putaran Pertama",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNc3FNX3YtRVdYOVhQR3pNMXM4Ny1JUGRRRGkteW5ha1RETmNySGVJQ09MaVZ5ZU56RmFmOS1Tbk9rRmVGakFNdkJVN255UGhOQXBnSXBxcUUzQjJONVZPNERJUW5mbURwWWxDaW5HNjU0RnZLdnB3NnBGcmY4S2hTUU1ZS1NFUlJUNHJQSUZMTkZsaEJNeXg5UlRFVm5iaHozcjVEcXhTdXlndnZ1eXlIQW1KUTc3MU5HZXNVZG8zWW00b3FGYmNNTUFB0gHPAUFVX3lxTE41SzhPTG1xRUlGQzZyYURpLTlhc1FlSTBLSzVtZVROR09GLVlwUU5qODBMLTVub2dRXzhVSDdyNzExWkFNOFlrdnlrcWJScUVIcFRHak52Vk9HTTBUd2lhMC1mQmlhNHNjSFB6dFhQQVk1ZzAwdzV0MjZaQi01c3VUM0N6V09hVTNRcVBlNkYxQ3BWWXN6eXBQT1VTWmV5aVZaNGhCVzFEVllsZDA2MlVJcUFCTHktVmtIS2lHWTNjRDFNU3hVNjZwcTRJdkZqZw?oc=5",
+      "tanggal": "2026-12-28T02:30:12.000Z",
+      "sumber": "detikcom",
+      "hot": true
+    },
+    {
       "topik": "Bencana & cuaca",
       "ringkasan": "",
       "lain": [
@@ -4556,22 +4576,6 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-28T15:06:43.000Z",
       "sumber": "detikNews",
       "hot": false
-    },
-    {
-      "topik": "Olahraga",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "AFU.id",
-          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNOHN4MHQxaXVSUUh4Rlc4alBNQ0stUG1yUUI1SmkweF8wSE1UM3Z2VUhtRDFPN0tBUkVQQnN3WEFkVmhtcW1EUW82U0FVMTNBVWl0RDZHSExtSHNWTjVDU08zNG1vMElhTGpkQURua2hzdTBlZUNzLWdQMU5aSk9qR0RadGp6V3BWajlJbEV3TG5qNVlDMXBrMk5ZcXQtNi1JdHJ0M1lLR0VpMExEWEM5ME1tQ290SHp6bjdKekJ5RFQ3MW1XTVZlUlBGU1FubXliMElXUDVQN0twV1Q1OGpEMDhVcVU0WXVEOXo3Qg?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "Borneo FC Kalahkan Madura United 2-0, Pesut Etam Naik ke Peringkat Ketujuh",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRzhmMmJTdEdZVUphZ1Z0NUh2NzhyZ0FBVU5NS0pBMk9YWDlWaWYxYmpTWTk2SENKa1VlOVJ2Rjg2bjVfcHpITUVIYkh1a200WDZBQkw5YjQ3NG9Mb0FmcmxpN25mSzRWSGJhdkhtbFN5czVxYXlqX0NxSU1ydlczWW1YX3c1ZjE0c3VMeV9qRF91ZXVtS056S1pwd3hfSHA3MkpMdkxHWEtDLWdE?oc=5",
-      "tanggal": "2026-12-28T14:45:13.000Z",
-      "sumber": "kabarpublik",
-      "hot": true
     }
   ]
 };

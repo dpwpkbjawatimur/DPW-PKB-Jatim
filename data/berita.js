@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-28T21:30:38.868Z",
+  "diperbarui": "2026-12-28T22:13:20.442Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
@@ -336,6 +336,10 @@ window.BERITA = {
         {
           "sumber": "Rakyat Sulsel",
           "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNeHgzbWlsN2VGWUpadktZa0p0Tm1CMVVhd09GZXQ1VmFpLWdyV2EwQnZQRTB1c0NSQ3dwOEc2b2NzZFppdExZblk1bnczSnVQWUJuLUo5c253QTZESGhUc1hRRlFwZW9mbnJmaEs0R0ppNlZ3WDZUMVhKeGFCREloQnAyWUtFZVNFNXpZMExYTzZPQ1JKaEJ1SG9TaWJfdl9CTVliZC1vMHBSdENzM1NYalEtblJvX2FtVUxyLW1LN1VyUnJXWFBr?oc=5"
+        },
+        {
+          "sumber": "Pedomanrakyat.com",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQN08zcEY5ejY2NFNlT1Z1MUdBRVJTc1lHdWt4blh5emhhZ2ozdDdyanVaVHp3WG16S0JoSTNSTDVhbHk1QlZmdGZlYmtRQXVqZUl6eGZmSlo4UHd6dEh3MlhPM053dGpVVnlac0h5QlJVZXp1alJsM2UwSG90bzNYa3M1QUQ3b1ItdTJFQ25KaFA5ZFo4eFRFWm92THZuSlBJdTEwTlF1d01oSENMNHEw0gG0AUFVX3lxTE9kcWJYYlFJaW85Z2xjdDdaYWZSRnlIYjh5NUVyTmQ0dUd6eFJaUmdNVHhoZkdKX3NXRzlMQmlIamlaclkxTGlqc3dJVzU5UUJyRDZUbUtNMmo3YnJzdXBVTkxWR085bTBZNTJ1bGNFREpILXl3MHFfTl9OMWEtRkhwaG11YUtiSU9wLUxfVHZpSmhnZmduVk9ob21JajExNERRNXpWcElEX0dCWGtpa2I2WHhQSw?oc=5"
         }
       ],
       "dpc": [],
@@ -2346,6 +2350,10 @@ window.BERITA = {
         {
           "sumber": "Sekilas Media -",
           "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPekNBZXl1ZFNYajZrQWM4UDgxZ1lOMlFHYnVncnVVYVJvQ1ZOamg5Sjh1eG9BLXJ1bGdNbm1RVHFpaEdhZXcxLWs2R2RJSTlmZ2M2SE80QVNBemlid04zaUFEMW9kSjQ2V0EzQ0w5c1JRbnp6emdDRGo2WHNVQlpuZ2tkM0lWWjVZVEdfZjFOd2xQWTZTM0NGdXlqVnhOVVhOZXNUYXVQdVhjTWZ1ZXg5VA?oc=5"
+        },
+        {
+          "sumber": "times.co.id",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOalNVenpvekRjeDNoWElYSXZfeW1yRDJQR1J1UHdLWUhyeVY4aDh4QVVxcFVaOUVSdEVIc01wT3hIMmliMllwa21FdGg0cUVQcTFVRVhmTFEzX0VEZlZGLTJCdTFsN2gtV2xlRlRCZzZBbUhJOEREb21iVzI5YmRhTGxvUmp0bENEdzNyOXpmcU9aQlg1VGhad3pB?oc=5"
         }
       ],
       "dpc": [
