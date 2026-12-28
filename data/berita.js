@@ -1,8 +1,32 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-28T10:46:01.372Z",
+  "diperbarui": "2026-12-28T11:40:54.663Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Jatim",
+      "topik": "Organisasi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [
+        "bkl"
+      ],
+      "judul": "Perkuat Konsolidasi dan Militansi, LKK DPC PKB Bangkalan Gelar PKP Kader Loyalis",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNd0MzRUV2QkdSM1IxUmZ2d2JaOUNLdzlDRGpPOXQ1VzBqMVpQbV8td3hlRkl4clRJMGFDT0ctZTBkRW9kZUNFRW9TWFBaRUFackRkREJCZ1RGLWp6aWgyRlBsX2VZZWFVRDUtUG5GcXA2YUtnWjZxUklZUFRmNFlpSV9FRFNOMVVrY3hNU0dUanQ5eTRtVTg2WU0wUWJ4MXZFclRvWldxWVpjT29iRkFxUkpTUVNVbGNpNFNPNTBSaw?oc=5",
+      "tanggal": "2026-12-28T11:32:00.000Z",
+      "sumber": "BANGSAONLINE.com"
+    },
+    {
+      "cakupan": "Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Siti Mukiyarti Sentil Pemprov Jatim: Jangan Bangga Fasilitasi Ribuan Ijazah, Benahi Akar Masalahnya!",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNN01PLTlVWVJNd3NWZEU2d1dsZ0FFRlNFbmFtTTRZZGFGM3haYzJuNlFoUnoxZU5UaUVUMzRZT2VDWG9yaHRKanh5Q2ZFZXd3Y3BteUZhamdVZC0zblB5OXBxVXh1S1FKb1ljcURyUmJzaW1ieXE2dEZCTzRVWGZyODFieGNkQUZqbEdDa0VqR0EyZHloRFRUdFRjNDlteWVqT191OC16RUVaMzg2VVNHeHVaU2xWZ2VaQ1pBaG1vYV95RUJlN2dYMA?oc=5",
+      "tanggal": "2026-12-28T10:49:00.000Z",
+      "sumber": "Liputan Jatim"
+    },
     {
       "cakupan": "Jatim",
       "topik": "Legislasi",
@@ -2433,7 +2457,12 @@ window.BERITA = {
       "cakupan": "Luar Jatim",
       "topik": "Pemilu",
       "ringkasan": "",
-      "lain": [],
+      "lain": [
+        {
+          "sumber": "Radar Banjarmasin",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNSFBNNWhUdTVWUkF1OFVRaG15Z0RSQmc1VTUxMnVNSk85ZXBROFpUb296ZUF3T2NBMC1NSHJBVFZucGxYV3B2bll6bkNEeUwzc2hIU1hLdEVuc1dId3gyRW12RG9kMFRZNFB6U2NETDhjdWFSRW42eVcyMkVYbGhneXluejdEdWowUWNBSFhwYzg3V2ZaMm01a0dTMHhBM2ZCUVJENDhhY3F3T0xpR25SaktZWG42b0I3YTJzenFJMXPSAcYBQVVfeXFMTnMtaE94WEdjUXJKNmVvYWdsWGJZcnR4aFhNbkZrX1BYVlR5Y2pqckd0UE45b0JCMC1yNXJUZWVBNXJmaUY5VzV1OHBHRG1RMGx0dGoxbHpxUU5pNTN4REw5MFE2RXRHa0pNeUw3eFJ4VkgwOTltVmtwazRfakF5Z2NMaXJsazdodE9NLUIxZkZCeXBwYjlYVEJib2NVMXV1U2M3MDVXVEg1akl2Tzh6cTRfVXJmYmNnb1BfMVQwb0FyMDl6dWpB?oc=5"
+        }
+      ],
       "dpc": [],
       "judul": "PKB Tolak Syarat Caleg Wajib S1, Ini Alasannya",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOemptYVR6T3R0SXZ0S0FSYXRXNVVMdTVLNlJ2N2pacFVXSDF1eVQ1dncyUGE1dVBuRGxlNS05T0dTQzJPdEV1WDhqeG95N05pRVowMUpfOThhNjVBbmY0NjlDQlc5SmUxSHotSU43SVVIV3k0Ql9xNUVXY2d3UWVldmFwWjktcnd4Z1dFbVJKQ041Z9IBigFBVV95cUxPUlFlRFN6c2ZIa25STW8ybi1VX3B1a2hwMEZpaE5hb1Z1anZhbHpIUThwRkdsMGRTMmplUGxFbmV5R19GeVpMdUxFQnhSNzZfVnpwOTR5NVFaOWc0RDVLSkxDZjEzYjlZck5qc1Biajh2bFNJeF9QWkhrQjZia3lsNW1ZMFkxd1c5WkE?oc=5",
