@@ -1,52 +1,8 @@
 // Ditulis otomatis oleh scripts/update-berita-jatim.mjs.
 window.BERITA_JATIM = {
-  "diperbarui": "2026-12-28T02:50:16.748Z",
+  "diperbarui": "2026-12-28T03:51:14.929Z",
   "metode": "Google News RSS + Google Trends (Jawa Timur) otomatis",
   "tren": [
-    {
-      "kata": "klasemen manchester united f.c. vs nottingham forest",
-      "volume": "50000+",
-      "tanggal": "2026-12-27T18:40:00.000Z",
-      "berita": [
-        {
-          "judul": "MU Akhirnya Clean Sheet Juga",
-          "url": "https://sport.detik.com/sepakbola/liga-inggris/d-8816142/mu-akhirnya-clean-sheet-juga",
-          "sumber": "detikSport"
-        },
-        {
-          "judul": "Hasil Man United Vs Forest 2-0: Setan Merah Keluar dari Zona Degradasi",
-          "url": "https://bola.kompas.com/read/2026/12/28/01432108/hasil-man-united-vs-forest-2-0-setan-merah-keluar-dari-zona-degradasi",
-          "sumber": "Kompas.com"
-        },
-        {
-          "judul": "Momen MU Keluar dari Zona Degradasi Usai Babat Nottingham Forest 2-0",
-          "url": "https://www.cnbcindonesia.com/lifestyle/20261228071149-34-797566/momen-mu-keluar-dari-zona-degradasi-usai-babat-nottingham-forest-2-0",
-          "sumber": "CNBC Indonesia"
-        }
-      ]
-    },
-    {
-      "kata": "crystal palace vs arsenal",
-      "volume": "20000+",
-      "tanggal": "2026-12-27T18:10:00.000Z",
-      "berita": [
-        {
-          "judul": "Arsenal Ditahan Crystal Palace, Arteta dan Merino Dihujat Warganet",
-          "url": "https://inet.detik.com/cyberlife/d-8816145/arsenal-ditahan-crystal-palace-arteta-dan-merino-dihujat-warganet",
-          "sumber": "detikInet"
-        },
-        {
-          "judul": "Mikel Arteta frustrasi Arsenal tidak bisa kalahkan Crystal Palace",
-          "url": "https://sulteng.antaranews.com/berita/405764/mikel-arteta-frustrasi-arsenal-tidak-bisa-kalahkan-crystal-palace",
-          "sumber": "ANTARA News Sulteng"
-        },
-        {
-          "judul": "Hasil Liga Inggris: Diwarnai Kontroversi, Arsenal Gagal Tekuk Palace",
-          "url": "https://www.cnnindonesia.com/olahraga/20261228045551-142-1443454/hasil-liga-inggris-diwarnai-kontroversi-arsenal-gagal-tekuk-palace",
-          "sumber": "CNN Indonesia"
-        }
-      ]
-    },
     {
       "kata": "manchester united f.c. vs nottingham forest standings",
       "volume": "2000+",
@@ -58,109 +14,21 @@ window.BERITA_JATIM = {
           "sumber": "BBC"
         },
         {
-          "judul": "Why Cunha is absent for the Forest game",
-          "url": "https://www.manutd.com/en/news/why-matheus-cunha-is-absent-for-the-forest-game",
-          "sumber": "Manchester United"
-        },
-        {
           "judul": "Relegation fears remain, but Man United's big win bodes well for survival",
           "url": "https://www.espn.com/soccer/story/_/id/50891838/man-united-premier-league-survival-relegation",
           "sumber": "ESPN"
+        },
+        {
+          "judul": "Why Cunha is absent for the Forest game",
+          "url": "https://www.manutd.com/en/news/why-matheus-cunha-is-absent-for-the-forest-game",
+          "sumber": "Manchester United"
         }
       ]
     },
     {
-      "kata": "emas",
-      "volume": "200+",
-      "tanggal": "2026-12-27T23:00:00.000Z",
-      "berita": [
-        {
-          "judul": "Grafik Harga Emas Antam Batangan Hari Ini (28/12), Naik atau Turun?",
-          "url": "https://pusatdata.kontan.co.id/news/grafik-harga-emas-antam-batangan-hari-ini-2812-naik-atau-turun",
-          "sumber": "Pusat Data Kontan"
-        },
-        {
-          "judul": "Harga Emas Galeri 24, UBS, Antam & Antam Retro Hari Ini Membeku",
-          "url": "https://www.cnbcindonesia.com/research/20261227074452-128-797459/harga-emas-galeri-24-ubs-antam-antam-retro-hari-ini-membeku",
-          "sumber": "CNBC Indonesia"
-        },
-        {
-          "judul": "Harga Emas Antam Rontok Dalam Sepekan, Begini Pergerakannya",
-          "url": "https://finance.detik.com/berita-ekonomi-bisnis/d-8815249/harga-emas-antam-rontok-dalam-sepekan-begini-pergerakannya",
-          "sumber": "detikFinance"
-        }
-      ]
-    },
-    {
-      "kata": "subuh hari ini",
-      "volume": "200+",
-      "tanggal": "2026-12-27T20:40:00.000Z",
-      "berita": [
-        {
-          "judul": "Jadwal Sholat dan Imsakiyah untuk Daerah Jakarta, Minggu 27 Desember 2026",
-          "url": "https://wow.tribunnews.com/news/422735/jadwal-sholat-dan-imsakiyah-untuk-daerah-jakarta-minggu-27-desember-2026",
-          "sumber": "TribunWow.com"
-        },
-        {
-          "judul": "Jakarta Tetapkan Jadwal Imsak dan Salat Jumat 25 Desember 2026",
-          "url": "https://bsinews.id/jadwal-imsak-salat-jakarta-desember",
-          "sumber": "bsinews.id"
-        },
-        {
-          "judul": "Mengetahui Jadwal Magrib Jakarta Akhir Desember 2026",
-          "url": "https://www.rakyatpos.id/2026/12/mengetahui-jadwal-magrib-jakarta-akhir-desember-2026.html",
-          "sumber": "https://www.rakyatpos.id/"
-        }
-      ]
-    },
-    {
-      "kata": "kepala staf",
-      "volume": "100+",
-      "tanggal": "2026-12-28T01:20:00.000Z",
-      "berita": [
-        {
-          "judul": "Wacana Perubahan Kepala Staf Jadi Panglima Angkatan, TB Hasanuddin Ingatkan Pasal 14 UU TNI",
-          "url": "https://www.kompas.tv/nasional/710058/wacana-perubahan-kepala-staf-jadi-panglima-angkatan-tb-hasanuddin-ingatkan-pasal-14-uu-tni",
-          "sumber": "Kompas.tv"
-        },
-        {
-          "judul": "Kabar Jabatan Kepala Staf Angkatan Dihapus, TB Hasanuddin: Revisi UU TNI Dulu",
-          "url": "https://news.republika.co.id/berita/tqq9ca484/kabar-jabatan-kepala-staf-angkatan-dihapus-tb-hasanuddin-revisi-uu-tni-dulu",
-          "sumber": "republika.co.id"
-        },
-        {
-          "judul": "Kursi Jenderal Berguncang, Struktur TNI Dirombak!",
-          "url": "https://www.kompasiana.com/devaseptana8369/6b31abadc925c415544ebd43/kursi-jenderal-berguncang-struktur-tni-dirombak",
-          "sumber": "Kompasiana.com"
-        }
-      ]
-    },
-    {
-      "kata": "subuh",
-      "volume": "100+",
-      "tanggal": "2026-12-27T20:50:00.000Z",
-      "berita": [
-        {
-          "judul": "Cara Mengganti Salat Subuh Jika Kesiangan",
-          "url": "https://www.detik.com/hikmah/infografis/d-8813706/cara-mengganti-salat-subuh-jika-kesiangan",
-          "sumber": "detikcom"
-        },
-        {
-          "judul": "Catat Jadwal Salat Surabaya dan Sekitarnya Senin 28 Desember 2026",
-          "url": "https://www.detik.com/jatim/berita/d-8815799/catat-jadwal-salat-surabaya-dan-sekitarnya-senin-28-desember-2026",
-          "sumber": "detikcom"
-        },
-        {
-          "judul": "Kemenag Rilis Jadwal Sholat Cirebon 24 Desember 2026",
-          "url": "https://centralbatam.co.id/jadwal-sholat-cirebon-24-desember-2026",
-          "sumber": "CentralBatam"
-        }
-      ]
-    },
-    {
-      "kata": "arsenal f.c.",
-      "volume": "100+",
-      "tanggal": "2026-12-27T20:00:00.000Z",
+      "kata": "premier league",
+      "volume": "1000+",
+      "tanggal": "2026-12-27T18:20:00.000Z",
       "berita": [
         {
           "judul": "Mikel Arteta says Arsenal ‘need to look in the mirror’ after Crystal Palace draw",
@@ -180,41 +48,178 @@ window.BERITA_JATIM = {
       ]
     },
     {
-      "kata": "marcus rashford",
-      "volume": "100+",
-      "tanggal": "2026-12-27T18:40:00.000Z",
+      "kata": "asn digital",
+      "volume": "500+",
+      "tanggal": "2026-12-28T00:30:00.000Z",
       "berita": [
         {
-          "judul": "Man United Bangkit! Rashford Akhiri Puasa Gol 2 Tahun, Warganet Heboh",
-          "url": "https://inet.detik.com/cyberlife/d-8816132/man-united-bangkit-rashford-akhiri-puasa-gol-2-tahun-warganet-heboh",
-          "sumber": "detikInet"
+          "judul": "Dinsos Kabupaten Probolinggo Ajak ASN Jadi Agen Perlindungan Sosial Digital",
+          "url": "https://probolinggokab.go.id/dinsos-kabupaten-probolinggo-ajak-asn-jadi-agen-perlindungan-sosial-digital/",
+          "sumber": "Pemerintah Kabupaten Probolinggo"
         },
         {
-          "judul": "Pochettino: Rashford Pemain Spesial, Sosok Penting Buat MU",
-          "url": "https://www.cnnindonesia.com/olahraga/20261228085830-142-1443493/pochettino-rashford-pemain-spesial-sosok-penting-buat-mu",
-          "sumber": "CNN Indonesia"
+          "judul": "BKPSDM Sumenep Perkuat Inovasi Digital dan Manajemen Talenta ASN",
+          "url": "https://rri.co.id/sumenep/regional/3012881/bkpsdm-sumenep-perkuat-inovasi-digital-dan-manajemen-talenta-asn",
+          "sumber": "RRI.co.id"
         },
         {
-          "judul": "Statistik MU vs Nottingham: Gol Rashford, Lepas dari Zona Merah",
-          "url": "https://tirto.id/statistik-mu-vs-nottingham-gol-rashford-lepas-dari-zona-merah-ie9P",
-          "sumber": "Tirto.id"
+          "judul": "Faruk Hanafi Diganjar Penghargaan Penyelenggara Event Terbanyak Di Madura",
+          "url": "https://pekaaksara.com/17469/faruk-hanafi-diganjar-penghargaan-penyelenggara-event-terbanyak-di-madura/",
+          "sumber": "Peka Aksara"
         }
       ]
     },
     {
-      "kata": "ousmane diomande",
-      "volume": "100+",
-      "tanggal": "2026-12-27T18:20:00.000Z",
+      "kata": "kepala staf",
+      "volume": "200+",
+      "tanggal": "2026-12-28T01:20:00.000Z",
       "berita": [
         {
-          "judul": "Ousmane Diomande dubbed the best of a very bad bunch vs Man United by Forest fans",
-          "url": "https://onefootball.com/en/news/ousmane-diomande-dubbed-the-best-of-a-very-bad-bunch-vs-man-united-by-forest-fans-44032729",
-          "sumber": "OneFootball"
+          "judul": "Kabar Jabatan Kepala Staf Angkatan Dihapus, TB Hasanuddin: Revisi UU TNI Dulu",
+          "url": "https://news.republika.co.id/berita/tqq9ca484/kabar-jabatan-kepala-staf-angkatan-dihapus-tb-hasanuddin-revisi-uu-tni-dulu",
+          "sumber": "republika.co.id"
         },
         {
-          "judul": "Harry Maguire sparks mass brawl as Man Utd star clashes with Nottingham Forest rival in heated scenes",
-          "url": "https://www.thesun.co.uk/sport/41527931/harry-maguire-mass-brawl-man-utd-nottingham-forest/",
-          "sumber": "The Sun"
+          "judul": "Wacana Perubahan Kepala Staf Jadi Panglima Angkatan, TB Hasanuddin Ingatkan Pasal 14 UU TNI",
+          "url": "https://www.kompas.tv/nasional/710058/wacana-perubahan-kepala-staf-jadi-panglima-angkatan-tb-hasanuddin-ingatkan-pasal-14-uu-tni",
+          "sumber": "Kompas.tv"
+        },
+        {
+          "judul": "Kursi Jenderal Berguncang, Struktur TNI Dirombak!",
+          "url": "https://www.kompasiana.com/devaseptana8369/6b31abadc925c415544ebd43/kursi-jenderal-berguncang-struktur-tni-dirombak",
+          "sumber": "Kompasiana.com"
+        }
+      ]
+    },
+    {
+      "kata": "emas",
+      "volume": "200+",
+      "tanggal": "2026-12-27T23:00:00.000Z",
+      "berita": [
+        {
+          "judul": "Grafik Harga Emas Antam Batangan Hari Ini (28/12), Naik atau Turun?",
+          "url": "https://pusatdata.kontan.co.id/news/grafik-harga-emas-antam-batangan-hari-ini-2812-naik-atau-turun",
+          "sumber": "Pusat Data Kontan"
+        },
+        {
+          "judul": "Membeku Lagi! Harga Emas Galeri 24, UBS, Antam & Antam Retro Hari Ini",
+          "url": "https://www.cnbcindonesia.com/research/20261228074019-128-797575/membeku-lagi-harga-emas-galeri-24-ubs-antam-antam-retro-hari-ini",
+          "sumber": "CNBC Indonesia"
+        },
+        {
+          "judul": "Harga Emas Antam Rontok Dalam Sepekan, Begini Pergerakannya",
+          "url": "https://finance.detik.com/berita-ekonomi-bisnis/d-8815249/harga-emas-antam-rontok-dalam-sepekan-begini-pergerakannya",
+          "sumber": "detikFinance"
+        }
+      ]
+    },
+    {
+      "kata": "subuh hari ini",
+      "volume": "200+",
+      "tanggal": "2026-12-27T20:40:00.000Z",
+      "berita": [
+        {
+          "judul": "Jadwal Sholat di Cirebon Hari Ini, Jumat 25 Desember 2026",
+          "url": "https://www.detik.com/jabar/cirebon-raya/d-8812142/jadwal-sholat-di-cirebon-hari-ini-jumat-25-desember-2026",
+          "sumber": "detikcom"
+        },
+        {
+          "judul": "Kemenag Jadi Acuan Jadwal Salat Bandung 27 Desember 2026",
+          "url": "https://bsinews.id/jadwal-salat-bandung-desember-2026",
+          "sumber": "bsinews.id"
+        },
+        {
+          "judul": "Jadwal Adzan Bandung 15 dan 17 Desember 2026 Mengacu Data Kemenag",
+          "url": "https://www.inforiau.co/jadwal-adzan-bandung-15-dan-17-desember-2026-mengacu-data-kemenag-36801",
+          "sumber": "Inforiau"
+        }
+      ]
+    },
+    {
+      "kata": "lakers vs grizzlies",
+      "volume": "100+",
+      "tanggal": "2026-12-28T03:40:00.000Z",
+      "berita": [
+        {
+          "judul": "Lakers Face Grizzlies Without Doncic After Two Losses",
+          "url": "https://cwibc.co.id/en/lakers-grizzlies-doncic-injury",
+          "sumber": "cwibc.co.id"
+        },
+        {
+          "judul": "Austin Reaves (illness) questionable Sunday",
+          "url": "https://www.fantasypros.com/nba/news/629518/austin-reaves-illness-questionable-sunday.php",
+          "sumber": "FantasyPros"
+        },
+        {
+          "judul": "Los Angeles and Memphis face off in conference matchup",
+          "url": "https://www.foxsports.com/articles/nba/los-angeles-and-memphis-face-off-in-conference-matchup",
+          "sumber": "FOX Sports"
+        }
+      ]
+    },
+    {
+      "kata": "warriors vs timberwolves",
+      "volume": "100+",
+      "tanggal": "2026-12-28T02:50:00.000Z",
+      "berita": [
+        {
+          "judul": "Live: Jonathan Kuminga injured as Wolves try to rebound from Christmas Day loss",
+          "url": "https://www.startribune.com/minnesota-timberwolves-golden-state-warrio-score-today-nba-western-conference-lamelo-ball-stats/601946211",
+          "sumber": "Star Tribune"
+        },
+        {
+          "judul": "Wolves' Jonathan Kuminga exits vs. former team with shoulder injury",
+          "url": "https://www.espn.com/nba/story/_/id/50897619/wolves-kuminga-exits-vs-former-team-shoulder-injury",
+          "sumber": "ESPN"
+        },
+        {
+          "judul": "Jonathan Kuminga (foot) ruled out Friday",
+          "url": "https://www.fantasypros.com/nba/news/629090/jonathan-kuminga-foot-ruled-out-friday.php",
+          "sumber": "FantasyPros"
+        }
+      ]
+    },
+    {
+      "kata": "subuh",
+      "volume": "100+",
+      "tanggal": "2026-12-27T20:50:00.000Z",
+      "berita": [
+        {
+          "judul": "Cara Mengganti Salat Subuh Jika Kesiangan",
+          "url": "https://www.detik.com/hikmah/infografis/d-8813706/cara-mengganti-salat-subuh-jika-kesiangan",
+          "sumber": "detikcom"
+        },
+        {
+          "judul": "Catat Jadwal Salat Surabaya dan Sekitarnya Senin 28 Desember 2026",
+          "url": "https://www.detik.com/jatim/berita/d-8815799/catat-jadwal-salat-surabaya-dan-sekitarnya-senin-28-desember-2026",
+          "sumber": "detikcom"
+        },
+        {
+          "judul": "Kemenag Rilis Jadwal Sholat Cirebon 28 Desember 2026",
+          "url": "https://www.limapagi.id/jadwal-sholat-cirebon-desember",
+          "sumber": "Limapagi"
+        }
+      ]
+    },
+    {
+      "kata": "arsenal f.c.",
+      "volume": "100+",
+      "tanggal": "2026-12-27T20:00:00.000Z",
+      "berita": [
+        {
+          "judul": "Premier League LIVE: Crystal Palace vs Arsenal after wins for Man Utd and Chelsea",
+          "url": "https://www.bbc.com/sport/football/live/cmzx919g7xz3t",
+          "sumber": "BBC"
+        },
+        {
+          "judul": "Crystal Palace: Fan heaps praise on Anan Khalaili",
+          "url": "https://www.bbc.com/sport/videos/c8755z165701o",
+          "sumber": "BBC"
+        },
+        {
+          "judul": "Crystal Palace vs Arsenal: live info and stats | Premier League 2026/2027",
+          "url": "https://en.as.com/resultados/futbol/inglaterra/2026_2027/directo/regular_a_17_6a38cde94572219/estadisticas/",
+          "sumber": "Diario AS"
         }
       ]
     }
@@ -1433,6 +1438,41 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
+      "topik": "Hukum & kriminal",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "Koran Jakarta",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNSjk0cDdFdjFRUnpYM1Zid18yMG5qT0p4X0hEOXBnMUdxWVBxcVEwTkFDTHRuNGF2dzRkeXdBc0N4RmFkbWVjcUdHRXB4dlVrWGFMVFUySWFiWjlXZUFyN0lkUElnc2gwN3g0enE4eEU4cmg4cEtwTzFVU0lTM3g1Q3FjNXZlTlBfeE5IREVuN2J5WW5XRHFiTE1TeG1xa3g0MENINm1yeVF4T3pnWE5hV3ZuMmhCM1BfNnp6UG92SGQwdUthRHZLVtIBzgFBVV95cUxQbkR6NGpQQUI0TmNUVkxHZkdIWHdadVFnQThwc0E1QnNmNzRQRDR6aVVSYk9SN18xZVFWbTNSUWVUVTkxVVZUNnlLMUpHNXJIN3c2aUMwTU5Bdlc0UkR5aGk0UGFUbFB0bzdnQTU4ZkdDZmtiUUR6SVlzYnRfbGRRZ0NyYkx5dlpDWGlKRm5VWFY0NzFaSVlIMlYtcUMydk9mS2t4bC1VVWQ4aEtuVXA5UnQ1T19LY0luSklHQUx5QklYemtzNnRkY2laTnVrUQ?oc=5"
+        },
+        {
+          "sumber": "Kompas.tv",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOWjNQUW5paW85UkdzamNiWW5uM3VMZUIwSk5admV1LVlCemN3RFBCN3d2bGV2Q2steWo2cTlva2NHWTVXclJpQ1BYWmNCRDFDd1RhLVY4NHBDeUdsRWRaY1AwYkE1Vzh6bXFiT2RPSk92SS1SeWxHc2VRdGtuRURPT2FuQUZJNEN1NVR2cnl0Z1JCemZBMFlXbkxCSHJQU0EyTnd1cHZuYmV4TU960gGyAUFVX3lxTE9iU0VZVXBGVE9tZHhjSTdPR21LQTBKX3ZTSFBwOHZkYzBnUk9iWFFCYm0tRzQzLTFYRF9qS1hUeTFNYy1CTXZlUVZ4NldrWHc4UnRldmRxZkVVZjBHOU9OSVdGQXkwQ0ZvVjZNdUJTUW50azQ0VDAtWGdmV19zLWpONFZ3MWRBVzFEREJPZmxoc1c1YkdicEdGN29GbURmVEJNSFZtOWFsX0VQMUZnRTRSb0E?oc=5"
+        },
+        {
+          "sumber": "Jatimnet.com",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPY1BIWktyR0d0V3gzMkt6N0hQcFNYUzQ4bVlmNDZiUllXMjEwd2l1bDZUdV9kRDhjS09JR3I4NThJWkstRlFDOUxwV0NOTkE3T2NtQ3RIdTlmSWMyNDRFb0hIcEhyX2tEcm1ESEFiR1lqa2QwQ3JiRi1yam9MTHJlUEZaRE5meURpRXlCUG4tT1hOM05uNEE?oc=5"
+        },
+        {
+          "sumber": "JPNN.com",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOS1kwb0VKWW1vUV9yMnFRa2dMSWRJWnoxYWJWc2FjOXA5MVI4aFBrcGtVeGRnbDFSTXUxVTA4Q1VhLTFnZE5CVG5icXFMMzhaRW1rejZtSVltOVgzR2YyeEVPYi0xTmdnRDhyZGwzRjRJeHJRZmYwQjExZVl0dDE0TXlCUF9td2FmZ3ZqY2dyQUJLODU3cm9lRURsX3F3R21zNWh5bkpHb9IBpwFBVV95cUxOS1kwb0VKWW1vUV9yMnFRa2dMSWRJWnoxYWJWc2FjOXA5MVI4aFBrcGtVeGRnbDFSTXUxVTA4Q1VhLTFnZE5CVG5icXFMMzhaRW1rejZtSVltOVgzR2YyeEVPYi0xTmdnRDhyZGwzRjRJeHJRZmYwQjExZVl0dDE0TXlCUF9td2FmZ3ZqY2dyQUJLODU3cm9lRURsX3F3R21zNWh5bkpHbw?oc=5"
+        },
+        {
+          "sumber": "bidiknasional.com",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQY08yMU5OaEJSY3cteldRNjg3YV9CenNyN0hJczJMRktYRFU3clZiZmQ3cmRfeWg0RzRUUEE4YkprMUR0RTA0VEhOcFZzYlNKQWNVX2RCMHlHN29jX29BRm5oZUQwSHZVUzVzcHlUaGxWM0hZcW05Wmh1OUx0M2YxSnA2a01UV2xNd1JmVUg2VGZMYXlKei10SG5sbzljOWxoR2FsZUtZWG1EeEwyd1o5ODlqSFdqenN6Y2FwSA?oc=5"
+        }
+      ],
+      "dpc": [
+        "kdr-k",
+        "kdr"
+      ],
+      "judul": "Polisi Selidiki Dugaan Perundungan Siswa SD di Kediri yang Meninggal Dunia",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOOFJ3MEpzd29ya0V6TmFYdTNFVDdzNWdGc21GMlp1ck1tcDdPMk1vNmRjYUt1QkQ4LXhYSmZqUmhVX0UzZDQtZy1pWXRya2U5SmF6TWZ4LVotcDlWX0FCY3VNUnJwNFktUGVteWxtRFNtRGt0V1RxNThGLUJsVl9GZFotOVlydDNqYTJGTVFpU2JwMlA4czBiWm9VYWZkbnJabWo1dTVrT0Y0cjB4OHc?oc=5",
+      "tanggal": "2026-12-27T15:48:39.000Z",
+      "sumber": "kabarpublik",
+      "hot": false
+    },
+    {
       "topik": "Ekonomi",
       "ringkasan": "",
       "lain": [
@@ -2420,33 +2460,6 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
-      "topik": "Hukum & kriminal",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Koran Jakarta",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNSjk0cDdFdjFRUnpYM1Zid18yMG5qT0p4X0hEOXBnMUdxWVBxcVEwTkFDTHRuNGF2dzRkeXdBc0N4RmFkbWVjcUdHRXB4dlVrWGFMVFUySWFiWjlXZUFyN0lkUElnc2gwN3g0enE4eEU4cmg4cEtwTzFVU0lTM3g1Q3FjNXZlTlBfeE5IREVuN2J5WW5XRHFiTE1TeG1xa3g0MENINm1yeVF4T3pnWE5hV3ZuMmhCM1BfNnp6UG92SGQwdUthRHZLVtIBzgFBVV95cUxQbkR6NGpQQUI0TmNUVkxHZkdIWHdadVFnQThwc0E1QnNmNzRQRDR6aVVSYk9SN18xZVFWbTNSUWVUVTkxVVZUNnlLMUpHNXJIN3c2aUMwTU5Bdlc0UkR5aGk0UGFUbFB0bzdnQTU4ZkdDZmtiUUR6SVlzYnRfbGRRZ0NyYkx5dlpDWGlKRm5VWFY0NzFaSVlIMlYtcUMydk9mS2t4bC1VVWQ4aEtuVXA5UnQ1T19LY0luSklHQUx5QklYemtzNnRkY2laTnVrUQ?oc=5"
-        },
-        {
-          "sumber": "Kompas.tv",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOWjNQUW5paW85UkdzamNiWW5uM3VMZUIwSk5admV1LVlCemN3RFBCN3d2bGV2Q2steWo2cTlva2NHWTVXclJpQ1BYWmNCRDFDd1RhLVY4NHBDeUdsRWRaY1AwYkE1Vzh6bXFiT2RPSk92SS1SeWxHc2VRdGtuRURPT2FuQUZJNEN1NVR2cnl0Z1JCemZBMFlXbkxCSHJQU0EyTnd1cHZuYmV4TU960gGyAUFVX3lxTE9iU0VZVXBGVE9tZHhjSTdPR21LQTBKX3ZTSFBwOHZkYzBnUk9iWFFCYm0tRzQzLTFYRF9qS1hUeTFNYy1CTXZlUVZ4NldrWHc4UnRldmRxZkVVZjBHOU9OSVdGQXkwQ0ZvVjZNdUJTUW50azQ0VDAtWGdmV19zLWpONFZ3MWRBVzFEREJPZmxoc1c1YkdicEdGN29GbURmVEJNSFZtOWFsX0VQMUZnRTRSb0E?oc=5"
-        },
-        {
-          "sumber": "Jatimnet.com",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPY1BIWktyR0d0V3gzMkt6N0hQcFNYUzQ4bVlmNDZiUllXMjEwd2l1bDZUdV9kRDhjS09JR3I4NThJWkstRlFDOUxwV0NOTkE3T2NtQ3RIdTlmSWMyNDRFb0hIcEhyX2tEcm1ESEFiR1lqa2QwQ3JiRi1yam9MTHJlUEZaRE5meURpRXlCUG4tT1hOM05uNEE?oc=5"
-        }
-      ],
-      "dpc": [
-        "kdr-k",
-        "kdr"
-      ],
-      "judul": "Polisi Selidiki Dugaan Perundungan Siswa SD di Kediri yang Meninggal Dunia",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOOFJ3MEpzd29ya0V6TmFYdTNFVDdzNWdGc21GMlp1ck1tcDdPMk1vNmRjYUt1QkQ4LXhYSmZqUmhVX0UzZDQtZy1pWXRya2U5SmF6TWZ4LVotcDlWX0FCY3VNUnJwNFktUGVteWxtRFNtRGt0V1RxNThGLUJsVl9GZFotOVlydDNqYTJGTVFpU2JwMlA4czBiWm9VYWZkbnJabWo1dTVrT0Y0cjB4OHc?oc=5",
-      "tanggal": "2026-12-27T15:48:39.000Z",
-      "sumber": "kabarpublik",
-      "hot": false
-    },
-    {
       "topik": "Bencana & cuaca",
       "ringkasan": "",
       "lain": [
@@ -3197,6 +3210,26 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbjFuaHp5QTlNWmhOcE9XWW5JRTVBLU9yVnNOMm9pVm1nTEhjcWlUV3VMbDRHQ0t4bnpZR0l3dUpWdUtkODAwU3JfRnlpTHhxQk9aOXV4M1FTSlB6b2Fsc3M0bElLeE9sVjVkV1RjVUotU2xtendvbU1oaG1uWWlxeU1scTBnZ01kYjVfa3BVRFE2VW53a2d3M1l3c05jMnZ2RWZvVGdRTUxDRnE0SDFUR3p1cHpCNFltUDRSTDRpSmc?oc=5",
       "tanggal": "2026-12-27T13:00:49.000Z",
       "sumber": "Suara Surabaya",
+      "hot": false
+    },
+    {
+      "topik": "Umum",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "cakrawalanews.co",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOVHdmQ1NqMWs0ZjVGajZ4THBQSXgzOXlNT1J0QWdSYlNWSEkzTWhEejNLMEpHTkU3NFBZSS16WTlIeU9NQlZITERYSHpHOFBJTkVXWmNfOHJvM2tJLWVUYWctdlo5TDFWN2lSdEx4VEdha0JMMDNlSmdUNWd4OFNheFlIOFJrYWZQVUNjQUxxVjNQSVEtd0oxRkMtY0hQOHlKeHExbGREeVJSZ01ETGdPQ1F2ZHJaNDlGdE95S0ZKWTJTa3VabkZWY2dOOWlVMkEyekF2cFZR?oc=5"
+        },
+        {
+          "sumber": "JATIM POS online",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPLVNzbDljQ2RST3VFc1kwYnBsekoyZUphVFhDMGx4ZGZYeVFBVjRNYmxPa0ZlNGlpTXQ3ZGdUYzNBX1pPV3BOZGxVU1c3aTVFa0tvVXBjc3BBOE5NSU9GLVZ6U3JHVE5MS1JrRnNsYUtWV00xbDI5Ukg4YkplVW5kZHBUZ2lNcjQ2eGVocTl5MG84NUZYWk9JbjdLWDBxRjNiaGhuZG5yNXNpOTc1SEpNd0FvaW1hZTc4SVg1R05pU1NLUQ?oc=5"
+        }
+      ],
+      "dpc": [],
+      "judul": "Rapor pembangunan Jatim 2026, kemiskinan dan pengangguran masih tinggi",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObTdXNzRkbm1vMHY0VEVzM1VaU0VJdkNFT3h3QkZpQmdZZ3pBT1g2UTZ0WWZMaVI4TzRhdVZOeVRtRG1Uc1VBMlRqYmFSM1EtZXU4bExaN0dITGhjMUVaRm5RcHBaVndOaVp6dy1TdXJZYjhSNzl4ZmtkSUV3ZlZBM2dDWDNPaGdjdWowdEZaU3dCSlp1V3lLQ2RKMkFzYjRhU3JkNkQ4R0dwMUluOURaMG1OY9IBuAFBVV95cUxPOXZZVGJkeXRmNzFJSkJMTG1uWUp2b1RZLWVFNVpHNG5EbURldzNSUVpGLUtGU0lBM2w3V0xWRnJ3WFBfNXFMZWFRWE14OWt4SHVYcDUya0JRVXdJWkV6dldIUzVuQ0pwYTJTbWdnRG1iVHJzcHBJSzI2Y2ZRRGNwSk15RUNQZnF0MFlPOFpLd3B4TjUtUEJJUm1ZTDJEbE9uZ1JselpKX2t3VFRvejlISkZtVFpfazB6?oc=5",
+      "tanggal": "2026-12-27T11:37:23.000Z",
+      "sumber": "Antara News jatim",
       "hot": false
     },
     {
@@ -4370,6 +4403,22 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
+      "topik": "Ekonomi",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "Radar Bangsa",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSm5rM0RHaHpJM0d1VmZMVzUwLXd2YWkzLTBwWWUtRFpfZ2R6Z1ZrcmFXTHpKYWFROHZjMjVTTEJGVVVlUUZMVzIzZEZXNEpncm1ENG5GaXRhRGxMTUJ0ZUhYM2ZYU2V2WVUtZTBzUW1iajlDWTFMcEotaE9uNEJ6Yng0TVZnbGw1M3BuSDhuMWhwMlBTUFFKMjVxeGlOcklUOW04?oc=5"
+        }
+      ],
+      "dpc": [],
+      "judul": "Pemprov Jatim Raih Tiga Penghargaan Pembina BUMD Terbaik dari Kemendagri 2026",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNQVM1MzRJVnktUWVVcUotYnpRLVVHRWdIWlRsNVZ5RHdhb0hXWmg4aFZQWlFJR29EQnZGWmlZM3pmLWx2RlVfdkFqd0stZFhFTmFJRDN1SG1CM05PeF81cklkU1lLMllMZDQ2TmxlS1dwajJrSC1rQWE1ZllyQjVKOHNLS0FfNGxBbVNYR0ZNekppZ19HMWNYdUlhS3hIUEh3OHFyS2EzX2FSbENkaTgzSEV3?oc=5",
+      "tanggal": "2026-12-28T03:01:19.000Z",
+      "sumber": "KilasJatim.com",
+      "hot": false
+    },
+    {
       "topik": "Umum",
       "ringkasan": "",
       "lain": [
@@ -4476,44 +4525,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNdE1lQmhCSmlIeS1DTUc4Y1ZoV1NDeFh1QU5DNmdXR3lsOTVISXV2Vm5yT1publJOdUNZb0V1RzkxMjVDbXIwSTlMZ3kxY3BvTm5INTVUelM1RDlTQXFRMXRjSmx5QVBoZm1PRUZfYXVuNC1DbS1iYl8xTEdrQnVQa0V5S3hIeENCMnBkbE9ZNDFvOFBXTEtIQ2FCcHZDdTBlTjljaWUzT3FKd3F0SnEtYWl5QllPNkphVTl4SA?oc=5",
       "tanggal": "2026-12-27T13:18:00.000Z",
       "sumber": "FaktualNews.co",
-      "hot": false
-    },
-    {
-      "topik": "Hukum & kriminal",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "detikcom",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNX1RfdVIwRHU1SWduQ0RHV3ZrS1hpTkIwSF9NVDZmcWhWU3JmZTBEenM3d0pnUjJ5bHpLaWJySklUdkY5cXlKN0xjN1VxZVJfSFc1Z0dGY3JjdE9JMVJ3VFkxd0swU3FOQWlpWm1CNE96NmJHRkU5SVZLMkJiNUhvMnN3NVd4ZWt0eTZ1ZjdvX2NNbXVDdzRvZDc5dEVYeG53aHgwSDZnbnd1UU8w0gGyAUFVX3lxTE9mNUF1Y3NxNVRobzk0WXpQTkxKS2J1Y1gzTks4RzZXaEZuT21Gb213b3lUQ0lvaEpJQlM3STM1LWhkaXVuRFoxLWJlOXN3aGFaaEtRZVh2ZU54YU1nbWpWb1dJd2p1dVBPMEFmNjRfcGZGRFB6VkpraUlINHY0WTBYazJQR2F6aE1XZHFfV1g0QmtMckJYOWJhLXU4V216ZnIyUi1DQ0NyWGlqek55Y2xXcnc?oc=5"
-        }
-      ],
-      "dpc": [
-        "prb-k",
-        "prb"
-      ],
-      "judul": "Liburan Berujung Duka, Pengunjung Pantai Kum-Kum Probolinggo Ditemukan Tewas",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNbG5ac1VMZms3eEdRdXlzMGJqVmoydmNzLUxHYTZObUNzbXVoek05Z25iMnZFTTM4SUtvczVmT0lURnFpakxVelBfYjF1TnFySy1rVWRYaHFJMU1mV25hRzVPOGpqdFpmY0NkeG9OWjh0dFRBUzl6S0dCQzRlWXVtMEhlYnVBQWxzLWwxUEMtMGo5MUVfTDRnb2ZWR2Z4TnAwNkQ0SHhoUWJzNE9peHF2ZDNlNndOaDhDM1BsUmdpQdIBxAFBVV95cUxNYkN4VDFkcnRwRmdIT0ltSl9aRHktcF9zcXd4N3ZyRGhHeWx2UG5HSHVhZld1T0JMNnpKTXZQTVBUd2dINW5lbGRyc3RJTVdzWFNmbVRnNnNpZGlETlhFa2JyUlNDajREUnU3dVB2a2hwLTQtNVp1cVlva2k0bzBPdXE2R0RmZXo3dEdoQWhwTXNoRTdyeWM1eGRXU052QkVFaDcxUHExVEFIc0tYQ01ZcEFRUGx1cEZzT1lhUGtmVzU0dXNV?oc=5",
-      "tanggal": "2026-12-27T12:11:25.000Z",
-      "sumber": "detikTravel",
-      "hot": false
-    },
-    {
-      "topik": "Bencana & cuaca",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Akurat Jatim",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMHBHbTlod2pfM2VYTG9sNzhVQ2R3ckM1SjVDcWxvYUZVQmJjemQ5WEFfRURUUGV2ei1JRkdrSmY1QWFZVTlFVm9sVjVnZ2xPcWVtMnlWM29iVHExRlRsWWtYb0JHYmFOOWd3TWJISHFpVDh5SWxFbnJqX3dXbjZ1WTNsckZ3QjhIZFFlWUJQY2dpTTNNR2hjcWRSc1A0dGVvMDY0?oc=5"
-        }
-      ],
-      "dpc": [
-        "psr-k",
-        "psr"
-      ],
-      "judul": "Catat! Ini 6 Titik Jalan Rawan Banjir di Pasuruan Saat Libur Tahun Baru",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUlh3LXZEcC02SWJiN2RfWE1VeWh5LW1SQVR6TVZOdHpYcmt6d3hOMl9HR1FUUXNhN3RRZzU1QS1FdDRsdjc1YVZ6SWZuc0VqZVdaQnp0bXdUdkQ0X3dhNWZJUmV0Wm9iUy0zUnFUdFBWY1ZGUzNRalVRNGZMUGZOZDNOU3I5VXhHcmNxaGh3VElNUUFkYzhsZnh5b3FxeWFDX2JzX3NsWTVZYzhJM2dORm9JWGt3d9IBuwFBVV95cUxPcUlxZWRHOFRZejh4bzhxc0VhbWNoTHE5V2staUVPZmMzQVVYZXl0QS1CeHQwbFNVZ1plM1BtR3lfMmc1cGNzVUNYVXVmYWs1bDVIYWUxX2liZlVFQ0QydFdMc2Nab1NCNDV5bDg1bzlzUk9xRThwZWlLRXI1bHM2VmFXMURfcTNzX09pZzRiOHVuLV9WQThUeWdESmt2bmItTkROU29kX0RxNWtjZDJDN1hseU1nLTk5YTA4?oc=5",
-      "tanggal": "2026-12-27T11:40:02.000Z",
-      "sumber": "detikcom",
       "hot": false
     }
   ]

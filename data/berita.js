@@ -1,8 +1,19 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-28T02:50:05.921Z",
+  "diperbarui": "2026-12-28T03:51:02.347Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Organisasi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Persiapkan Kader Penerus Perjuangan , PKB Laksanakan Sekolah Kader Perubahan",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQQk5wQXlGU09BS1V6MTlGUVdrSzFWRWNLc3hQTkNPR0lHdmEwdTN4R2tGcFFOZF8yd2hvaHBQX2dUeUVpZTVQcXEyT1E2eWx4TkVlLVYyLUl5ZFo0QW0tSktoQ3VpQ09mVWU3d1VYQVJsMHc0bmNwREs5b1BPSFdzTndZYU1sc19wT05uVjUtVzM4NUphSjJQQmQtaTJicUlZb0dMOFgtdnU?oc=5",
+      "tanggal": "2026-12-28T02:50:14.000Z",
+      "sumber": "Harian Merdeka Post"
+    },
     {
       "cakupan": "Luar Jatim",
       "topik": "Legislasi",
@@ -1760,7 +1771,12 @@ window.BERITA = {
       "cakupan": "Jatim",
       "topik": "Kemanusiaan",
       "ringkasan": "",
-      "lain": [],
+      "lain": [
+        {
+          "sumber": "Suara Merdeka Pantura",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNdGF2VVphTjhJb0RlV3hCUURTTHJiX0lzdjhFN3lBOFdNQlhnMlVUcnR5TnpRVDZRby1YODlicGQ3SW1tWTlPNFhlUmdvSFVvaHY3VkFFYzNLZkRpSkZBUlh5VUFBVHllVUZYTzRCZ0hPelk4c2Y2ZnIyNVdpQjZjWVNTdk1RRVE2S0NpUVpVUjBtZHVzaDVONDdURENOa3Q2a2JBT05rbDVVWk1zUTR0dlU4cUZvejRyRFNZVG9MdlJSdmp5S3FpQlo5OXQ5WXZGYTZtMHNtZ242WEHSAeABQVVfeXFMUGNac2JSNmI3YjVNQUdwTHFIOVIxMVNVMEotVFZwR1hPeXhGcG5ReXd2YmE3dV9LNFBmYXhtdXRuUmZ5VWM0UUVJR09NWlZiczE5T3NwSDJ5UnIxZUxCUTlhbjNVc1JUT3B2SWZNSkNZb3BOQnFsNWVuQnItM18wZDhkaVVBRldsSERZV1dQdW5YMlhyOG51aEQzRTBGN09vNElmUHlETlQ4V1lTaENDdFNLV0kwM0NxcTZNNzNsVENkSFdrQTRJaGdxYlVObEZGaTNNaGRZeXZlbkM1S0pfMmI?oc=5"
+        }
+      ],
       "dpc": [
         "psr-k",
         "psr"
@@ -2563,28 +2579,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVnBfZW5LMk1xX21jWVJVSmhmVWlZOW8yZXpuOWtwV1hPZzFqNjZDWk5oTWpZaHNQZnhaQXRzc1F2UWxkT2FOMzNqdFNuT3BSeEFIQ2J3ei1td2NadUNGdzg5V09Kd0dSSWlrR0J1WHFHdS1IcmQ3Q0lJcVRCSXdmWE5oVm5BbE12cVJZWHZCemFTTXo3em0xX05US2M3M1BSblRJZ0tya2VuZW9QYk1wckJnckd4aERHc2FwdU5ucm5ZeFpD?oc=5",
       "tanggal": "2026-12-21T04:17:54.000Z",
       "sumber": "Sudut Kalteng"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Berita Tim KiBee Project PKB Bersihkan Dua Gampong di Abdya",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQdGlqZkc1NHoyQUgwWERoWGNQcE1nRHNPNnVQVzdKV1hDbnhhUTlnOWg5N1Q5LWFRMzNUMjh5eEc3RVoyeWhGdHhVTkxvOGR4bzBkcml5SUhqOWVKanBEXzZNYUdUaFFxNjRTcjZoUV9fMEQ3cHozaEVRNnNaSHVHNkIzOThkS3B6M1Z2eV9fTjZRMjZnZERWQjUwbkdNMFMwckN5NHFHSkRwNDk4eDllSm14TG5QdFF3VTQ0bXdvd2wyOTZIVWttTjBTM1p3UQ?oc=5",
-      "tanggal": "2026-12-21T03:44:24.000Z",
-      "sumber": "pemerintah Kabupaten Aceh Barat Daya"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Komisi I Iman Sukri Dorong Kemlu Percepat Pemulangan WNI yang Jadi Tentara Rusia",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNTmZzcWhINmJIbks1SzNsSjBNRFQ4WnBPYWY5ZDN0eEQ2WEk1MG5iTU5kNUpJVU5vZUFBb3k0YjZ0cFFxNUZZTjhnMkNReEFQLVliNFA0N3BJZlh1b21yaGVKTWJwT1lmWlhOWUpaNE1sXzN4T2REY0w2djhLVnVCOXpQOGxRNDYzVkZyZXgzS2djZmVJTmxFcXAyX1pXcGYtNURuWGpVd2V3TWV2YkRJeE5FRW1xaDFqeUE?oc=5",
-      "tanggal": "2026-12-21T03:15:55.000Z",
-      "sumber": "FPKB DPR RI"
     }
   ]
 };
