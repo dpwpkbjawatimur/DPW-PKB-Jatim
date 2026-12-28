@@ -1,8 +1,30 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-28T01:58:44.856Z",
+  "diperbarui": "2026-12-28T02:50:05.921Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Legislasi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Ketua Fraksi PKB Romli Desak Penanganan Jalan Putus Banjaratu–Banjar Sakti Masuk Anggaran 2027",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOd2NjRm5Lb255SWxCbzAyRE43bU81WU1DTmFsQmd4V19oWFJaZ2Y3bHZYVGpFckl4WXdac2VrNml5cnQzVkxIczNlcHlyTmVYcE5EVmxaeFR4eS1oX0tCTW1NWUE5Z1l0M2FsUXVMUlYzeDFTVUZ5QXFoVDhyT0pUbjRnUU9FQnlmTjVSRnluNlhscU5tZWZiT092OHJvN1l1Q0c1Nkl6ZFVGVlVGTE1MUWJCVER1NS1EbWI1UTZUcGxyVWw2NHNzQ0ZoUWxjWER5enhPbW1vbXVCX1Bf?oc=5",
+      "tanggal": "2026-12-28T02:41:37.000Z",
+      "sumber": "Teropong Indonesia News"
+    },
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "PKB Makassar Tegaskan Berada di Barisan Pendukung Wali Kota Munafri",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUjVnSnU1T3lQdkdBX2dhUU5uNG13RkUwclkxTkZhSEVzQ1E1RUdmQi1Ia2QyN1RKdWtHanJuU0ctckF3c1Naemk1UktzZVpXaHZ3Mlg3cmpaQWF6T2NwSWoxbEMyU0dzX05oSjhRaFlDWFg5UW5ZZ3oxaUdUcGpuRWNPV0duMEt3cVZqay1Ncm01encySl9qcWp2U21mcDRkdWwtNy1BRQ?oc=5",
+      "tanggal": "2026-12-28T02:34:03.000Z",
+      "sumber": "Herald Sulsel"
+    },
     {
       "cakupan": "Luar Jatim",
       "topik": "Politik",
@@ -18,6 +40,17 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNeFJjM1VOU2dxX2ptVEt3UnVHY2NyaWxzVEVmTnlWVmJrV3oxUVBiZk1nQVRQUUd6UmpqWHBNVTVPU3ozVkJHXzVsbXBiN0dCX0ltTTBTTnFmSnJRYkxKemJHaUVIZFo4N01Ta2hfUlo4bmx5aHp2SS1wVzZCVXl1M0REX2V4dTNfbk11TVNlbmxUdmRyLS1OdkMxUHZqZW1GbGhsYnh2cHjSAa4BQVVfeXFMTXkzQnNET0MzX3piQmpHSGNxOV9BcUw5N2tVRnJrV0RkdjVpWjlpc09KYmc0dHUwWHZUbTVtRm9JSUNKSjEtb1dCd0ZQS3FXRk53cGUybWx1eHplaDNrNXBNQnM0emd5VnJGWjc1TlZ5OXN2eVJRZEV2T3V3STFmR1Q1RmVXekZPcWtEN2tsekRzaEMzd3VWa1pqOEIweTYzbXExQzNIZkl6dGJWejJn?oc=5",
       "tanggal": "2026-12-27T23:30:00.000Z",
       "sumber": "Koran Jakarta"
+    },
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Hadiri Pengukuhan DPC PKB, Munafri Tekankan Kolaborasi Eksekutif-Legislatif",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNR1lRQ3o4eGpIWGpybEdhU1hCeWpneVd2ZXZvMkV4dnFpNWx2b0RVbE1yS1NvUnpLNU82bjhOa1JfWHlBbElKdjJueVl0bktIVXNoaS1ySjJLOHF6Wi1NX3BVcTFjX1oySUJGYUlHbjFuV1FfWUNWNVVhcmhUZWt3LWszbk55VTd5aVVTWnRDdWZxa0U2UG5rLXhzM0tTaF84SFJxdVNqVk9FQTBRQ2tDbTdQMFVoWTBOZk1kYzZxQW8ySlVsZmpHV9IBzwFBVV95cUxNd25GMEcyVG5nbjJZcWdGSkJOZmlGTmlNQ0UtVDdBb3pVbVpYeUhCaFFIWTNuMnhSbkRfVTRRaG9sNGljdmNFWVpvc2lzaHp4NDg4cGtZc1lMOWVqc2FGa2R2ZmtYUEZKTHB2RWJZR0tETHNrVUVJVU8wWkpBRHJUajA0YTVmcGM4X3ZLLW93c3ZwMlFRRXp4ZUUwS00za05vREl1bG1GNGZkRFRuS2N0UGU5R3A4Um9ueFVvZkxIUzFfOU9MYnY2dVVSSU4wZzA?oc=5",
+      "tanggal": "2026-12-27T23:20:57.000Z",
+      "sumber": "SINDOmakassar"
     },
     {
       "cakupan": "Luar Jatim",
@@ -148,6 +181,10 @@ window.BERITA = {
         {
           "sumber": "Sulselsatu",
           "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOdGROMWpGYlpucWJhNXNhUzdjbHFBaEtzUXlGZUJ4OHJyQWhZbHprb09aR01LbHlqV3JCRWFzOFZCUGQ1cWwyUlZGTzRNSC1PSXhLVDRDNDQ2anpkQVNJLTlFcjB3b2QxX3J5cU0zQ0pXdW50cWFMWUVmWFE0OWFxLVVPLWNiUVU2X2lJRW1NNzFiTzc3Z1dkVlUxbEdXUFB3MXBBZmhrc3JCSlJ5RkRmbTFTcGxlakpzTDJ4dkJ2aklfVkU10gHKAUFVX3lxTE5EeFNvejl1eTYyd0oyQU1kS0w1Sm93cUlQWGFBaEc5U0ZFS0MwRnAxMDFqaUVfYi1qYkZ2SmpzeVc5Q0RPQ0dDeVIzTEVOSWVRMmhDam83eFlwZE1LeERlUnl6aklDSTdpSGhRNElCYm9ILUtWcTdNTDdTM0dnWUlRakZTdmhDV2FESW5PdGFuam1HMi1HanBJWktGX2pVRkp2ei1BZ2V4SkRlVXAxTU12OHUyMjg4Y1JybjBBTE1FVlN5dXVvMG52bFE?oc=5"
+        },
+        {
+          "sumber": "Menit Indonesia",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQkQxWHZEV012Z3llRUFKT3ZpNW15Y3EtY0toa3MyOEtXRDlOblRUU05tSkxZSXhYZ09ycmJlZEJxMU5GYkJibDE3cTNhcDBEVGV1RW8tQWdqU3VuQ1V1eE9fakRjSTEzdWV4S1BOeTB6MjFVdE12dGVsZVhCRGJqSkZaWjdwTDBZclRLbGUwcW1yT3VldHc5T3lfZFpXNWJ2Y2VWbGdrSE0?oc=5"
         }
       ],
       "dpc": [],
@@ -160,7 +197,12 @@ window.BERITA = {
       "cakupan": "Luar Jatim",
       "topik": "Politik",
       "ringkasan": "",
-      "lain": [],
+      "lain": [
+        {
+          "sumber": "Menit Indonesia",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPQlU0TFRCODB3aTRWa2cxcE1DdUtJaDZxWXotN1A1d3BmMlVZUHFlcDVub1p1akR1b3podnFpV3JXeDdEU21UV0w5NWhhM19nRjVIbDZRNUlSdHVDSjVQMWFkNTBQbEt4QWR0ZHBTeVBwSTRTOTN5Y2JfdTN6ZHFDeGdsZXVpbi1MU2FKa2lrYXRzSEt3bk1uTEQtdjZLckM1V21MMVFjVjBsVDN0cDhuWUFOVlgwX0xXeEZCbnZmOXB6RUNjZ2lLQg?oc=5"
+        }
+      ],
       "dpc": [],
       "judul": "Munafri Ajak PKB Makassar Perkuat Persahabatan dan Kolaborasi Politik",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNcUYxY2NkbndwMDl5QVVEb3MzNHZqSUxzenRwUUcwMDExOVpoQWdkeWdhVEFrUG43ZHRIbFo4QUtrdVNFUk95eTIybUxTaENYZ2dOcmZGN1hLeXFXUzZQZUhXak12cVF0OC1wM1pRcTBWWm04VldIQnNRc1MzMjY5dE0xSFBKZG81WVFYcFNYVEJnaDZ2U3dpQ2dwQTN0QUEyRzBHaEJhVQ?oc=5",
@@ -188,6 +230,19 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOMkVJUGZBM3UtaGk2Nkg2Mnk2LWtoY2Y5aEFFbUszYVpfYS1KTG5mbkYxZDF5cVFqc0FLVko4ZnRMNklyR3NaYXhKYUR5WmRDTUNyN0FuQk1WM2F1Ynp6Z1BWcHNDdF9JakdYSzM0WFhkQ1FzT0pEZHVEYlZQOWIxc29SM1VHOVp6aENIaWhhalJYMU42UUFjM0ZSR2dMUFJWQ0trTkNFaGVyS0NYNWtKczg1SC1mdDFsN2Zz?oc=5",
       "tanggal": "2026-12-27T12:19:00.000Z",
       "sumber": "Liputan Jatim"
+    },
+    {
+      "cakupan": "Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [
+        "smp"
+      ],
+      "judul": "Wabup Tak Kunjung Sehat, PKB Sumenep Diminta Segera Siapkan Suksesi",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQOEFVOXZ1MVpfMDNGQ1E2N3YzaHM2S3FqRXZfMUt1cmNlR3QzVURxdzZNNFNvZTBlZDN0SUhyYTN3R3U1bkVrZVEyazB1SXRlM0ZHbDlqTE10dHR1M1ZJc3p6elIyLUNzektGdVRmeThpMXlEaGlKRnI4NUJTOUVOV3locEp4N2JsNDdkVjRsdzR5ZnhsUTBqSDY0eFJUd2tGQXlZ?oc=5",
+      "tanggal": "2026-12-27T12:06:00.000Z",
+      "sumber": "Suara Madura"
     },
     {
       "cakupan": "Luar Jatim",
@@ -2530,33 +2585,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNTmZzcWhINmJIbks1SzNsSjBNRFQ4WnBPYWY5ZDN0eEQ2WEk1MG5iTU5kNUpJVU5vZUFBb3k0YjZ0cFFxNUZZTjhnMkNReEFQLVliNFA0N3BJZlh1b21yaGVKTWJwT1lmWlhOWUpaNE1sXzN4T2REY0w2djhLVnVCOXpQOGxRNDYzVkZyZXgzS2djZmVJTmxFcXAyX1pXcGYtNURuWGpVd2V3TWV2YkRJeE5FRW1xaDFqeUE?oc=5",
       "tanggal": "2026-12-21T03:15:55.000Z",
       "sumber": "FPKB DPR RI"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "PKB Buka Peluang Tampung Hasbi Jayabaya yang Mundur dari PDIP",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcExfdkRMdFo1akluc0ZQRC15bS1GOWFVQzhrN3A4VHd4X3lEeHNnS2tLUm5OQkNoaEZzQkxNVGY4YXJkLUhNdzRvRDQ4aE9qVlBjQ1c3Y2U1S19nZ1czUGRrZVBUbXhPaUhkY1FZdGhUSFFZNmJ1MVFXSm9zeHFEZWNNVHUyNHBnYUNwaVVxbEpNSFI5cTk1Qlg5a3ZoXzVMMGwzOXE3SDI?oc=5",
-      "tanggal": "2026-12-21T02:42:17.000Z",
-      "sumber": "BeritaSatu.com"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Organisasi",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Koran Bernas",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSFdUTW4yS2NMU2U0UHhVejItWEtzZW95UnJwVEQtLVBncFBwaHJZcEhMTGlOSlpxMks5TVk1LUxGcXVmV00ydHBLSVRWNzQ3cFVXZVNGR3FYZlRrWEVXNEhNY3JiV01ZQWpPbWI0cFBzUnhLYlktMUQ2ZFFuS290ZjlOMldSakdK?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "PKB Sleman Gembleng Ratusan Kader Muda Loyalis, Umaruddin: Aktivitas di Partai seperti Kenduren",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNMV9RSGdsUEZWQXh5YXl2WTNvNmVxSDF5ZUJ5Z0V3dUZxWjduOFBnZUxrSUN3TnUxNTI5N3pfeWRjaTVCRDNoVE9kUVRpSk1ZeHh2R2JHSG52R1cwVU5aMTU1azIwV0RDUFF2dHc5TzFmTE9WaEU5Wlcwcm1uazhxVndmQVRPajc4eE55RWdjXzBOdjJfOG9ueU5aSnhoTTVIUGcxYk41azh3YXptOWVGQzZNekh5UERNcGlLTU5PMUxpUEZuYzJZRVBzMmM0Q0ZYWEJMRmIxVkRFcDjSAeABQVVfeXFMTklvVjE5ZUFUMnNEaDBlSC1RQjI4SzNza0tSeE44d043c01LOExfQndheUdEUTA5NWtRdXhyRTFBTGc4amlsZDZXc2VnbEw1SVdodGhNU0tMSC02WVNWeUJMclJBTjllb0NvQ2puZDY1TzRRcmRvRmh4SGQtdEpuQXZMQW9GNVlJVmZ0M3A4WXdoUWF0NHNGZkZIZGhreEFWazF2LWJJbVQtVDk2eUxhMzZUUDJiOWJsbWZJbnRudnZjekNvRGx1QU81VzVBU0MxNFUzekUtV3VEb2l3UWlKczM?oc=5",
-      "tanggal": "2026-12-21T02:20:15.000Z",
-      "sumber": "Radar Jogja"
     }
   ]
 };
