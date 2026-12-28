@@ -1,13 +1,18 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-28T00:52:37.540Z",
+  "diperbarui": "2026-12-28T01:58:44.856Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
       "cakupan": "Luar Jatim",
       "topik": "Politik",
       "ringkasan": "",
-      "lain": [],
+      "lain": [
+        {
+          "sumber": "BeritaSatu.com",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQdlVpcFNaSENPUGc0REdYMDFRQVMxSU5Vb1NSWDNHX1pCUFhiV0hoTC1lWGFja2pLMGE3QUNQdm5NaWlZNWJzeXlSc2IxNXlqRWduOHdBWVR4NzFVMWZnQ1QyWUhucUliN09HcS01SkYyZU4wREg2aVl6TjFLcXYwQlBRZ0NQWjNGcTRNcUV4eGNVdVpYbWlnNzJFeEJUSnBy?oc=5"
+        }
+      ],
       "dpc": [],
       "judul": "Sangat Percaya Diri, PKB Makassar Targetkan Kursi Pimpinan Pileg 2029",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNeFJjM1VOU2dxX2ptVEt3UnVHY2NyaWxzVEVmTnlWVmJrV3oxUVBiZk1nQVRQUUd6UmpqWHBNVTVPU3ozVkJHXzVsbXBiN0dCX0ltTTBTTnFmSnJRYkxKemJHaUVIZFo4N01Ta2hfUlo4bmx5aHp2SS1wVzZCVXl1M0REX2V4dTNfbk11TVNlbmxUdmRyLS1OdkMxUHZqZW1GbGhsYnh2cHjSAa4BQVVfeXFMTXkzQnNET0MzX3piQmpHSGNxOV9BcUw5N2tVRnJrV0RkdjVpWjlpc09KYmc0dHUwWHZUbTVtRm9JSUNKSjEtb1dCd0ZQS3FXRk53cGUybWx1eHplaDNrNXBNQnM0emd5VnJGWjc1TlZ5OXN2eVJRZEV2T3V3STFmR1Q1RmVXekZPcWtEN2tsekRzaEMzd3VWa1pqOEIweTYzbXExQzNIZkl6dGJWejJn?oc=5",
@@ -276,6 +281,10 @@ window.BERITA = {
         },
         {
           "sumber": "Kompas.com",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQZWh2ZXI2bU9ONFBqa3hac2JqaHJrTEMzWmNUbThUQ2FyUlZrU3F1UnBzTXZWTFFVc295a1JXUjBIaDh2MEVMTDgwSV95TzJkUHVzTEhELXEzVncydHJJem1ndk03S2xHT2lhVUtnanYtWGZfX3dIYzBNLVYyTkRMbWVadTl6RUdHRTFTbTY1bEtQUFNLZ2dadldnbHVvTzZzTHFMb08ydDAxaE9zeDJLMmh2d0hTeDRj?oc=5"
+        },
+        {
+          "sumber": "Cahaya Kompas",
           "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQZWh2ZXI2bU9ONFBqa3hac2JqaHJrTEMzWmNUbThUQ2FyUlZrU3F1UnBzTXZWTFFVc295a1JXUjBIaDh2MEVMTDgwSV95TzJkUHVzTEhELXEzVncydHJJem1ndk03S2xHT2lhVUtnanYtWGZfX3dIYzBNLVYyTkRMbWVadTl6RUdHRTFTbTY1bEtQUFNLZ2dadldnbHVvTzZzTHFMb08ydDAxaE9zeDJLMmh2d0hTeDRj?oc=5"
         }
       ],
