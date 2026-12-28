@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-28T13:57:02.730Z",
+  "diperbarui": "2026-12-28T14:49:09.473Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
@@ -185,7 +185,12 @@ window.BERITA = {
       "cakupan": "Jatim",
       "topik": "Legislasi",
       "ringkasan": "",
-      "lain": [],
+      "lain": [
+        {
+          "sumber": "jatimnow.com",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbFRmWWY2X0F3cmVqRmJZaHdITGVENTVSSzk4Q295QmxNbldFY0cxeldpcFZEQnlpMjEzYl9rSG16LVFmamQ4ZGFSRjBWU2Z4T2tuLVB0dWFOeVBVM2JjbmJGZEZpYXBFcElOU04taWFmYV9HeEVvUWhXNDZNOWo0TWlSTjI1QUJOR1NVTndEM1l1QkJhTjVaWDQyMWlCUUNB0gGmAUFVX3lxTE1SSEI2akdkWmpKVFNjY0dYaHhLaFZLeTdSbHYyWWRDUWJKNkhXVU51ai12VkNyY2k5bmd6d01NQmUzT2pPWVFsLWUtUUlnYmR0OFg4RXBNS25USUxyVDBkOGFEa1AybndkdTBnUjg0N3VESGRRNWJoM3pndGFySlluWmNjRlhWczZLVWl1aTFXREZ1TTByc25pckxwS0xvTlVlOHRxNVE?oc=5"
+        }
+      ],
       "dpc": [
         "jbr"
       ],
@@ -2602,6 +2607,17 @@ window.BERITA = {
     },
     {
       "cakupan": "Luar Jatim",
+      "topik": "Kemanusiaan",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "PKB Kuansing Hadir di Tengah Bencana, Cak Mus Pimpin Langsung Penyaluran Bantuan untuk Korban Banjir",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQNTlvZk9xOWlxM0tLMUtYRkhHY2pLTDdqdUt0T3NfN0drXzZTeGxzVEtYQlhlM0s5SDNqTk5hSFluU3N0aEp6cFdxUzc2RmQ4eWtaVnNDcEhwMXk5UHJ2V3dsc24xWHV3RzZ5R3RLUGFMeC1VQ3p6WHpxWkdWWjdGMlFXelFza3hXMWFfRWkzYVIzRG5nWjZ6MUlDTUZjVGkwZktfd01QaE1pOHpQSllNYnFzVC14RmJST2tBbVhoY3dabjhhdWZrWkRMclFPakJfc2c?oc=5",
+      "tanggal": "2026-12-22T00:25:00.000Z",
+      "sumber": "BukaMata.Co"
+    },
+    {
+      "cakupan": "Luar Jatim",
       "topik": "Organisasi",
       "ringkasan": "",
       "lain": [],
@@ -2623,57 +2639,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPdGN3aS1maklxTld4aExjSkxzQ3N2UU5CT2RHZjdRdzFRd1k0MzdwMzlsUjF1dW9kVmxTbUxheURub2ZJbHNPT1l4cWs1TW5LSXFRMGpJTkxhMHI3MU1RNzZ6b2VtdmxORW1JRmNfY3lUZVFROHROZFdjeUdwOGpwU0tKNlE2MEl6T0Q4Vlh1MW5JeWJHWUJvTHBLQUpDSEc4WFdHVEt2RUpHSDlhd3VUczlPeE5nbE1yRGR6b3YwWnRubUhieGxsZFd5TTRYUlowY3BEeG5adE96XzhyT1gyd19Law?oc=5",
       "tanggal": "2026-12-21T18:56:49.000Z",
       "sumber": "GOnews.id"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Kemanusiaan",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "BukaMata.Co",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQNTlvZk9xOWlxM0tLMUtYRkhHY2pLTDdqdUt0T3NfN0drXzZTeGxzVEtYQlhlM0s5SDNqTk5hSFluU3N0aEp6cFdxUzc2RmQ4eWtaVnNDcEhwMXk5UHJ2V3dsc24xWHV3RzZ5R3RLUGFMeC1VQ3p6WHpxWkdWWjdGMlFXelFza3hXMWFfRWkzYVIzRG5nWjZ6MUlDTUZjVGkwZktfd01QaE1pOHpQSllNYnFzVC14RmJST2tBbVhoY3dabjhhdWZrWkRMclFPakJfc2c?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "PKB Kuansing Salurkan Bantuan untuk Korban Banjir di Empat Desa",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSWg5ZFppZUxRSUxicmt3MUxMendzY2hZcnRWSmZoMlVxb3NzZW5QLXVnaUpPN3BhYVJiNmZpUkU2Zkp5anFYRTlpR3VqTFFGNTBKLVpXRGx6UmhmdHBZSkMtRGQ3ZXQ5VEpiU0JwcFpiSHJxMld4UHlCMVNOYlVhYjV4Ykc0TVNfcEhTbW1EUFJnb1ZNaEhCaHVHYm5fSmNHYkUtdUY5UkRHVmRibTBEREhJZ09JVkhiblNv?oc=5",
-      "tanggal": "2026-12-21T14:44:00.000Z",
-      "sumber": "CAKAPLAH.com"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Legislasi",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Ketua DPC PKB Kuansing H Musliadi Boyong Seluruh Anggota Fraksi PKB Turun Langsung",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQYkpiSWtNYWpmal9ScGc5SEhRWFJ0M3RUNTkwWEtvQXQwS1p0ZzBaU1hSM3Q4azl0RmM0bjJHWGdTcW5pV2x1ZjE2M2ptNThramszd2I1VEhJelZManNudU44WjVlaEZFcnVCaWl0Sktqc1FUMmJyOHB6TU0xSTNBekU1TnVENWlSN2g1VkJzRVhjYWRGQ1M3N29BUnczcENWbHJ1aGRwcV9HX2xGNlNOVFc1ellybHgzMUtNLUxPRnRCQdIBwAFBVV95cUxOZjJJa3U2RVprVlRNQkhTTkFPaWQxSEd2RV9USmE5N0daa0o0NFRFcW8xX1lRN2MtZjdaMVdPUGh4bHNIMVNRRldWd1FDSUNNaWJNVEQxQkdRLWh0UWVRcVRaTnpTTXpqUndZVDFMb1FyNjhuemxQa2Y5dERBTVY2YlJabFNLSXZoYnBCdmVKQTFmOGlPSGJpcmNmM0xQVFdBek15UHR3OFM4YUJvUW1jSEdhTDBJZ2RxeS1nQlMxdkw?oc=5",
-      "tanggal": "2026-12-21T14:37:15.000Z",
-      "sumber": "RiauTribune.com"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [
-        "tag"
-      ],
-      "judul": "PKB Minta Plt Bupati Tulungagung Tinjau Ulang Pemangkasan 30 Persen Dana Hibah Ormas 2027",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOalpSbnZRSlAwSTVKZTNzeUFJbFZaanRmb2picVRvVFRHa19FUFF0OWZ6eEc2TVZzb2Vhb2c2dTNTby1TX3ppd3Q0Uk5UakU3aHJkcXRTYWhzZGpsNnF3NFZUbzFiRkgzZDhZSi02OUZkaDFpbmd5RGF4UERqY05YQlQwcmV6dHcwVEhVVGdPTDhDT01QSExITWtXSXlTMW5XV0FlVFdPNl9vdzVHUjFZUnhtdDIwdw?oc=5",
-      "tanggal": "2026-12-21T14:13:03.000Z",
-      "sumber": "KPK-Sigap.com"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Pemilu",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Wacana Caleg Minimal S1, PKB Singgung Kesempatan Sama di Pemerintahan",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcTJtYWRCVWN3cW5fQWlNSWxCQV81WVZqclpQd3puUXVfMURweVUxMXFBMnpERS1uVDFEd2ZhTXpEelZNeU5ZeF9mdzlhMWRBOHRDdnJ4QnZkQmlVeVhpbkZwc05ndHRYRDdHSGQ5QjM3VmpPcV9kZEZFSzZCZjl1ZE5pUldXMlFRMldnM1ZJXzVmRUwyS3hYUm1aR0gzSGEtblFOSEZENFdudWJD0gGyAUFVX3lxTE9mMmxzZmR1TzBtOEZzcUlTb3RIRGwtb3FjbWVnakJaYW9hcDA0Sl9hOFVyWkRwdXgwd0ZxUThCeTlsWV9UMVNGWWhIcWJJN0cxWnVXeDdKOUQ0anZQWnhtNTNPRDFidmtvTVFLNTB4QTdKQk5SWkdGTFBvT1RWeWYtbWlOUzBoLXFPbjIwMndSaWhJUEdjWlIwNm51NWY5WGxuRkhfSW14UzdCWVJUN2taUmc?oc=5",
-      "tanggal": "2026-12-21T13:59:26.000Z",
-      "sumber": "detikNews"
     }
   ]
 };
