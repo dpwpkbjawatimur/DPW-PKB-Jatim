@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-28T18:39:57.901Z",
+  "diperbarui": "2026-12-28T19:41:35.584Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
@@ -2657,19 +2657,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTkJsNzFxNUZNSjhzdFVmTUt2T1VpZjIwQ3A1bGE1eWV2aU1KR3BUZGxCd3NmQ2JyeUIySUlWczlxX2pZX3A5czF5Mnl1bmthQUtDQUZ4VFplektlWFI2REpYS25WYzgzank2TU1PbVQ5VXlRMUNpakw4aFRzWmlHQzQ5WjBjUGM3STNHejQ4b2VOYmlncXdnOXFzeEFoYmkxaDM4Qg?oc=5",
       "tanggal": "2026-12-21T22:16:33.000Z",
       "sumber": "rmoljabar.id"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [
-        "jbr"
-      ],
-      "judul": "Reforma Agraria Jadi Sorotan di Jember, Muhammad Khozin Dorong Transparansi Data HGU dan Percepatan Penyelesaian Sengketa Tanah",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPdGN3aS1maklxTld4aExjSkxzQ3N2UU5CT2RHZjdRdzFRd1k0MzdwMzlsUjF1dW9kVmxTbUxheURub2ZJbHNPT1l4cWs1TW5LSXFRMGpJTkxhMHI3MU1RNzZ6b2VtdmxORW1JRmNfY3lUZVFROHROZFdjeUdwOGpwU0tKNlE2MEl6T0Q4Vlh1MW5JeWJHWUJvTHBLQUpDSEc4WFdHVEt2RUpHSDlhd3VUczlPeE5nbE1yRGR6b3YwWnRubUhieGxsZFd5TTRYUlowY3BEeG5adE96XzhyT1gyd19Law?oc=5",
-      "tanggal": "2026-12-21T18:56:49.000Z",
-      "sumber": "GOnews.id"
     }
   ]
 };
