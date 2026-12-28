@@ -1,8 +1,19 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-28T15:41:33.216Z",
+  "diperbarui": "2026-12-28T16:42:33.985Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Bapenda Banten Siapkan Sanksi Blokir dan Wajib Balik Nama bagi Penunggak PKB",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPa3JwMjBoQnBjTzZscEt5aFhNVGpnazJQWEJBMS1DN1phQXVBMGZubUlmUWlJRV94WGpWdTRJOS1lR3RtOGVVSDNtYnNoRjB4SWV5TGlZaWs2V2t6ZUU4M0Jnc0RrQ3BBZ3dmOVhKeXJsdk56TmRQWWlRZFdfR0lOZTZpOE9ZeGVLdl9DcjNQNHFUek03VUxOdVdrSmh3SWhUQzZrc0s5VGpDR0paREVJWkNncDZSWmNmSGRPTzNNZ0ttcjRLbE1tQ2lHUEcydzlS?oc=5",
+      "tanggal": "2026-12-28T16:34:26.000Z",
+      "sumber": "Media Kampung"
+    },
     {
       "cakupan": "Jatim",
       "topik": "Politik",
