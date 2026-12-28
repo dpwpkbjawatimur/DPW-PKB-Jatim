@@ -1,8 +1,30 @@
 // Ditulis otomatis oleh scripts/update-berita-jatim.mjs.
 window.BERITA_JATIM = {
-  "diperbarui": "2026-12-28T20:31:04.332Z",
+  "diperbarui": "2026-12-28T21:30:50.144Z",
   "metode": "Google News RSS + Google Trends (Jawa Timur) otomatis",
   "tren": [
+    {
+      "kata": "klasemen arema fc vs persita",
+      "volume": "20000+",
+      "tanggal": "2026-12-28T10:30:00.000Z",
+      "berita": [
+        {
+          "judul": "Arema menang atas Persita Tangerang",
+          "url": "https://www.antarafoto.com/id/view/2938292/arema-menang-atas-persita-tangerang",
+          "sumber": "ANTARA Foto"
+        },
+        {
+          "judul": "Kata Mauricio Souza Usai Arema Putus Tren Negatif Kalahkan Persita",
+          "url": "https://www.detik.com/jatim/sepakbola/d-8817568/kata-mauricio-souza-usai-arema-putus-tren-negatif-kalahkan-persita",
+          "sumber": "detikcom"
+        },
+        {
+          "judul": "BRI Super League 2026/2027: Arema Akhiri 4 Kekalahan Beruntun, Bekuk Persita",
+          "url": "https://www.liputan6.com/bola/read/8361269/bri-super-league-20262027-arema-akhiri-4-kekalahan-beruntun-bekuk-persita",
+          "sumber": "Liputan6.com"
+        }
+      ]
+    },
     {
       "kata": "borneo fc vs madura united",
       "volume": "10000+",
@@ -22,28 +44,6 @@ window.BERITA_JATIM = {
           "judul": "Prediksi Skor Borneo FC vs Madura United di BRI Super League: Head to Head, Susunan Pemain dan Daftar Cedera",
           "url": "https://www.pikiran-rakyat.com/bola/pr-0110636042/prediksi-skor-borneofc-vs-madura-united-di-bri-super-league-head-to-head-susunan-pemain-dan-daftar-cedera",
           "sumber": "Pikiran-Rakyat.com"
-        }
-      ]
-    },
-    {
-      "kata": "klasemen liga 1",
-      "volume": "2000+",
-      "tanggal": "2026-12-28T10:30:00.000Z",
-      "berita": [
-        {
-          "judul": "Rekap Laga Persela Lamongan dan Update Klasemen Liga 2: Berjuang Geser Posisi Tornado, Barito Putera dan RANS",
-          "url": "https://radarsolo.jawapos.com/sepak-bola/2612280017/rekap-laga-persela-lamongan-dan-update-klasemen-liga-2-berjuang-geser-posisi-tornado-barito-putera-dan-rans",
-          "sumber": "Radar Solo"
-        },
-        {
-          "judul": "Sulthan Zaky Razak Dirumorkan Diincar Persela Lamongan, Begini Kata Presiden PSMS Medan - Halaman 2",
-          "url": "https://medan.tribunnews.com/superball/1825497/sulthan-zaky-razak-dirumorkan-diincar-persela-lamongan-begini-kata-presiden-psms-medan?page=2",
-          "sumber": "Tribun-medan.com"
-        },
-        {
-          "judul": "Jeda Kompetisi Nataru, Persela Evaluasi Tim sebelum Kembali Berlaga",
-          "url": "https://rri.co.id/tuban/sepak-bola/3012017/jeda-kompetisi-nataru-persela-evaluasi-tim-sebelum-kembali-berlaga",
-          "sumber": "RRI.co.id"
         }
       ]
     },
@@ -75,19 +75,41 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-28T11:00:00.000Z",
       "berita": [
         {
-          "judul": "Perkuat Perlindungan Sosial Pekerja, Capaian UCJ Ditargetkan 51 Persen - radarutara.disway.id",
-          "url": "https://radarutara.disway.id/kota-bengkulu/read/686321/perkuat-perlindungan-sosial-pekerja-capaian-ucj-ditargetkan-51-persen",
-          "sumber": "Disway"
-        },
-        {
-          "judul": "Pemprov Bengkulu Naikkan Target Peserta BPJS Ketenagakerjaan Jadi 51 Persen",
-          "url": "https://beritajejaring.co.id/pemprov-bengkulu-target-bpjs-ketenagakerjaan",
-          "sumber": "BeritaJejaring.co.id"
-        },
-        {
-          "judul": "Disnakertrans Kaur Gelar Sosialisasi BPU dan Serahkan Kartu Pekerja Rentan",
-          "url": "https://rri.co.id/bintuhan/regional/2997068/disnakertrans-kaur-gelar-sosialisasi-bpu-dan-serahkan-kartu-pekerja-rentan",
+          "judul": "Sebuah Pesan dari Kepergian Ari Cahyono, Pentingnya Jaminan Sosial bagi Wartawan",
+          "url": "https://rri.co.id/kediri/features/3014337/sebuah-pesan-dari-kepergian-ari-cahyono-pentingnya-jaminan-sosial-bagi-wartawan",
           "sumber": "RRI.co.id"
+        },
+        {
+          "judul": "BPJS Ketenagakerjaan: Siapa Penjamin Kecelakaan Pulang Kerja dan Cara Klaim Rp42 Juta",
+          "url": "https://www.inforiau.co/bpjs-ketenagakerjaan-siapa-penjamin-kecelakaan-pulang-kerja-dan-cara-klaim-rp42-juta-43193",
+          "sumber": "Inforiau"
+        },
+        {
+          "judul": "Anggota PWI Kediri Raya Meninggal, Ahli Waris Terima Santunan Rp42 Juta",
+          "url": "https://jatimnet.com/anggota-pwi-kediri-raya-meninggal-ahli-waris-terima-santunan-rp42-juta",
+          "sumber": "Jatimnet.com"
+        }
+      ]
+    },
+    {
+      "kata": "porto",
+      "volume": "200+",
+      "tanggal": "2026-12-28T20:40:00.000Z",
+      "berita": [
+        {
+          "judul": "William Gomes e a receção ao Nacional: «Tratamos todos os jogos como uma final e vamos entrar para ganhar»",
+          "url": "https://sapo.pt/artigo/william-gomes-e-a-rececao-ao-nacional-tratamos-todos-os-jogos-como-uma-final-e-vamos-entrar-para-ganhar-6b32c474a27590ca0e207af6",
+          "sumber": "SAPO Mag"
+        },
+        {
+          "judul": "Vídeo - 16ª JORNADA - Golo! FC Porto [1] - 0 CD Nacional 12'",
+          "url": "https://www.sporttv.pt/videos/1/mais-recentes/video/1_prawfag7/golo-fc-porto-1-0-cd-nacional-12",
+          "sumber": "Sport TV"
+        },
+        {
+          "judul": "Gigante português pode terminar o ano ainda mais isolado na liderança",
+          "url": "https://www.dgabc.com.br/Noticia/4376673/gigante-portugues-pode-terminar-o-ano-ainda-mais-isolado-na-lideranca",
+          "sumber": "Diário do Grande ABC"
         }
       ]
     },
@@ -102,80 +124,58 @@ window.BERITA_JATIM = {
           "sumber": "The New York Times"
         },
         {
-          "judul": "Trump invokes the Monroe Doctrine to justify attacking Cuba. Here's its history",
-          "url": "https://www.npr.org/2026/12/28/nx-s1-6094127/trump-cuba-monroe-doctrine",
-          "sumber": "NPR"
+          "judul": "Trump’s One Moment of Inadvertent Candor",
+          "url": "https://www.theatlantic.com/ideas/2026/12/trump-cuba-press-conference/689985/",
+          "sumber": "The Atlantic"
         },
         {
-          "judul": "Soviet era missiles, short-range drones: Experts describe Cuba’s military prowess as ‘limited’",
-          "url": "https://www.cnn.com/2026/12/28/americas/cubas-drone-missile-programs-what-we-know-intl",
-          "sumber": "CNN"
+          "judul": "Cuban Americans in Miami hail Trump and celebrate US strikes on the island",
+          "url": "https://www.theguardian.com/us-news/2026/dec/28/cuban-americans-miami-strike-reaction",
+          "sumber": "The Guardian"
         }
       ]
     },
     {
-      "kata": "indeks harga saham gabungan",
-      "volume": "200+",
-      "tanggal": "2026-12-28T10:20:00.000Z",
-      "berita": [
-        {
-          "judul": "IHSG Turun ke 5.173 Hari Ini (28/12), Ada Net Buy Asing Rp 593 Miliar",
-          "url": "https://pusatdata.kontan.co.id/news/ihsg-turun-ke-5173-hari-ini-2812-ada-net-buy-asing-rp-593-miliar",
-          "sumber": "Pusat Data Kontan"
-        },
-        {
-          "judul": "Menanti \"Window Dressing\" Akhir Tahun, 3 Saham Ini Layak Dicermati",
-          "url": "https://money.kompas.com/read/2026/12/28/095621126/menanti-window-dressing-akhir-tahun-3-saham-ini-layak-dicermati",
-          "sumber": "Kompas.com"
-        },
-        {
-          "judul": "IHSG menguat terbatas di tengah pelemahan bursa Asia pascalibur Natal",
-          "url": "https://ambon.antaranews.com/berita/360926/ihsg-menguat-terbatas-di-tengah-pelemahan-bursa-asia-pascalibur-natal",
-          "sumber": "ANTARA News"
-        }
-      ]
-    },
-    {
-      "kata": "sidang kasus silva",
-      "volume": "200+",
-      "tanggal": "2026-12-28T09:00:00.000Z",
-      "berita": [
-        {
-          "judul": "Kala Sidang Silva Dihadiri Pimpinan DPR RI",
-          "url": "https://news.detik.com/berita/d-8817484/kala-sidang-silva-dihadiri-pimpinan-dpr-ri",
-          "sumber": "detikNews"
-        },
-        {
-          "judul": "Kejagung Sebut Kehadiran Dasco di Sidang Kasus Silva Bukan Intervensi",
-          "url": "https://nasional.kompas.com/read/2026/12/28/18435541/kejagung-sebut-kehadiran-dasco-di-sidang-kasus-silva-bukan-intervensi",
-          "sumber": "Kompas.com"
-        },
-        {
-          "judul": "Hotman Paris Sebut ABH di Kasus Silva Aniaya 6 Korban Lain: Itu Perbuatan Anak atau Orang Dewasa?",
-          "url": "https://www.kompas.tv/nasional/710153/hotman-paris-sebut-abh-di-kasus-silva-aniaya-6-korban-lain-itu-perbuatan-anak-atau-orang-dewasa",
-          "sumber": "Kompas.tv"
-        }
-      ]
-    },
-    {
-      "kata": "liga portugal",
+      "kata": "porto vs c.d. nacional",
       "volume": "100+",
-      "tanggal": "2026-12-28T18:20:00.000Z",
+      "tanggal": "2026-12-28T21:20:00.000Z",
       "berita": [
         {
-          "judul": "🔴 Veja o relato em direto do FC Porto - Nacional",
-          "url": "https://rr.pt/bola-branca/especial/porto/2026/12/28/veja-o-relato-em-direto-do-fc-porto-nacional/499119/",
-          "sumber": "Renascença"
+          "judul": "Prediksi Skor Porto vs Nacional, Head to Head Statistik Liga Portugal",
+          "url": "https://jambi.tribunnews.com/superball/1214285/prediksi-skor-porto-vs-nacional-head-to-head-statistik-liga-portugal",
+          "sumber": "Tribunjambi.com"
         },
         {
-          "judul": "“Foi demonstrado o ano passado com o AVS que não há impossíveis” (áudio)",
-          "url": "https://madeira.rtp.pt/desporto/foi-demonstrado-o-ano-passado-com-o-avs-que-nao-impossiveis-audio/",
-          "sumber": "RTP Madeira"
+          "judul": "Porto vs Nacional Senin ini: Porto menang 4 dari 5 duel terakhir",
+          "url": "https://www.tufutbolero.com/id/berita/porto-vs-nacional-senin-ini-porto-menang-4-dari-5-duel-c925c0",
+          "sumber": "Tu Futbolero"
         },
         {
-          "judul": "Nacional em foco e mudanças na carteira em 2027",
-          "url": "https://sapo.pt/artigo/nacional-em-foco-e-mudancas-na-carteira-em-2027-6b321e494ecad1b7e5b567ea",
-          "sumber": "LUSA"
+          "judul": "Live Streaming Porto vs Nacional da Madeira – Jadwal Kick-off, Susunan Pemain & Skor (Liga Portugal · 29 Des, 03.45)",
+          "url": "https://m.dongqiudi.com/id/live/porto-vs-nacional-da-madeira/50001446-50001449",
+          "sumber": "懂球帝"
+        }
+      ]
+    },
+    {
+      "kata": "subuh",
+      "volume": "100+",
+      "tanggal": "2026-12-28T20:30:00.000Z",
+      "berita": [
+        {
+          "judul": "Cara Mengganti Salat Subuh Jika Kesiangan",
+          "url": "https://www.detik.com/hikmah/infografis/d-8813706/cara-mengganti-salat-subuh-jika-kesiangan",
+          "sumber": "detikcom"
+        },
+        {
+          "judul": "MPI Kepri Ajak Warga Batam Awali 2027 dengan Salat Subuh Berjamaah Bersama Wamenhaj",
+          "url": "https://batamtoday.com/news/mpi-kepri-ajak-warga-batam-awali-2027-dengan-salat-subuh-berjamaah-bersama-wamenhaj",
+          "sumber": "Batamtoday.com"
+        },
+        {
+          "judul": "Dari Judi Online hingga Tawuran Remaja, Ini Pesan Kapolres Tangsel kepada Warga Pondok Aren",
+          "url": "https://semartara.news/dari-judi-online-hingga-tawuran-remaja-ini-pesan-kapolres-tangsel-kepada-warga-pondok-aren/",
+          "sumber": "Semartara.news"
         }
       ]
     },
@@ -1909,7 +1909,7 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxObE5ySUxtcldmNjNENG5EeHM1ak9PdEVRNzViSTFwWnl5SUpkSXdPcjRKbmczZk42Q29NNUhpTDlLd0VVYlRaeDduNURFWDVxR1EycUMtREI3OUpLUjdJT0FtQnBEdklFM3BSVVA1TUdUTVV3Zkg2dnpsWkZnOXZRci1hemViY21lS0RVNEtvendUTkFfaWhKWFc5MEM2X1VWTkg3NU14aHByb1NNdDM4aXVPUnF0emNBQmh2ZE9n?oc=5",
       "tanggal": "2026-12-22T02:38:00.000Z",
       "sumber": "Bicara Surabaya",
-      "hot": true
+      "hot": false
     },
     {
       "topik": "Pemerintahan",
@@ -3310,7 +3310,7 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNS0hYdnRUZ1NRTXQ5TkZHTU40cHAwSjlhNy04N1JTREFERUloV001Ymx6YmozdEgyam1KeS0wa09kMlZXTHI3SFhIY01RdGMtZDNRUXI2ZnhTMC1VZWRadGxhQkUxYlFJODAxWk9yUkpaWnFKY1NlVFlrZ2hHYkZFcENhRDZvYlZhRkhVQnlTTDJwMEJvdTFrem1rREl1TVRzLVlscU9nbUUyN1NTRHk2bmVkM1M5R0g1?oc=5",
       "tanggal": "2026-12-28T09:30:05.000Z",
       "sumber": "Suara Surabaya",
-      "hot": true
+      "hot": false
     },
     {
       "topik": "Bencana & cuaca",
@@ -3813,7 +3813,7 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQT0J4N2gzMjhJM09FaVRJYzdZS1IxMjhqZXdYVWh5ZGVfaDIzbkZlZklaWFN3TV82c1R6TXFjeDU3S3JLSGgwaG1ES1o5S0ZoYzV4NVVXVDBMbTRTZE1MelhPZzRTV1NkcVp6YXBmdU1TZjBibEJrY3ZfY2pYQWNsa1JnTjRId3ZBcUk3alBpUWRBQjl2THB6aGpnYUtFcVhTOUgtVW43WUVPeGtqUVJ2d0ZMMlNLcG42dDFDOGdKdw?oc=5",
       "tanggal": "2026-12-26T01:01:58.000Z",
       "sumber": "Memo Indonesia",
-      "hot": true
+      "hot": false
     },
     {
       "topik": "Hukum & kriminal",
@@ -4558,23 +4558,20 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
-      "topik": "Pendidikan & kesehatan",
+      "topik": "Olahraga",
       "ringkasan": "",
       "lain": [
         {
-          "sumber": "Kompas.com",
-          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQNGtyamtVUHhIZHBHXzJhWGtVcGJSXzZwWDUxVmVOSEZ5WWhlX0Q3bm54akFZeGJ5MWdtNnJSV2l2SElzRzVuenFUbUFOdzQ5UEJWVXFMbTA5RklnMjVjTE02T29VcXJCMDY4ZUNaUU92VDl5di0zRzFYVEdOLXROUnBiMDVqcUhYNEtLeGMzMXJTLW5hdXFvQ0Q5eHhBV1BOWXl3ZEFCQXJtTVp2dWYxZmI1YzBhRXdNZE9iaU01UTFjVjBlXzkyVnJxTFR0b2hQdzVV?oc=5"
+          "sumber": "AFU.id",
+          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNOHN4MHQxaXVSUUh4Rlc4alBNQ0stUG1yUUI1SmkweF8wSE1UM3Z2VUhtRDFPN0tBUkVQQnN3WEFkVmhtcW1EUW82U0FVMTNBVWl0RDZHSExtSHNWTjVDU08zNG1vMElhTGpkQURua2hzdTBlZUNzLWdQMU5aSk9qR0RadGp6V3BWajlJbEV3TG5qNVlDMXBrMk5ZcXQtNi1JdHJ0M1lLR0VpMExEWEM5ME1tQ290SHp6bjdKekJ5RFQ3MW1XTVZlUlBGU1FubXliMElXUDVQN0twV1Q1OGpEMDhVcVU0WXVEOXo3Qg?oc=5"
         }
       ],
-      "dpc": [
-        "kdr-k",
-        "kdr"
-      ],
-      "judul": "Pengakuan Siswa SD di Kediri ke Ibunya Sebelum Meninggal Diduga Dibully",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPaXhsZHV5VEV6N2dPd09UdndFallkQ2tacGhBQWw0U0N0VkNsODlOV0gxX0hNMUpfVENDcXVhWUdWcEIyb0NVTEY5VDhVaTFBbTR5em9iRWUtOUwteHBEaVRLUV9NOGZ2bjFPdHQ2cFI2OXl5X2hmcnljdXJOTl9tRVRqa1Z5WjNxOUN1YnFLMHduRm5jZ0I4dWNIaWNCYmJkTWR3VHFtRHlHRURDYTB5eFhiQ1A3VGRMNkE3ZDJqOUtxdjdKSDRv0gHMAUFVX3lxTE1fRnlrUHF6VFlpcEJXRUx6MWNURmZNZmdVLTBJOFNPWTdHSENVajFabVgyb1JEV0xpZFFXb3hYaW1heGF6bXY1OGVpbVBiRG85MFRMeUVGMjk2eV9ETDg0R3htTFRidEJlU3lpb3BoSUIyUlR2ZVRMT2hhSHZxUWNLb2FHUlRjbS1LZGZ5QXlpVzNpV2xNTEFsZ3RNZVhIOTc4WXJYMV90Mks3SkRqYzRsdFpPVmFnX1NIV1BFazFjTTlPd1NGMXE5Q3FvWA?oc=5",
-      "tanggal": "2026-12-28T14:20:34.000Z",
-      "sumber": "detikcom",
-      "hot": false
+      "dpc": [],
+      "judul": "Borneo FC Kalahkan Madura United 2-0, Pesut Etam Naik ke Peringkat Ketujuh",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRzhmMmJTdEdZVUphZ1Z0NUh2NzhyZ0FBVU5NS0pBMk9YWDlWaWYxYmpTWTk2SENKa1VlOVJ2Rjg2bjVfcHpITUVIYkh1a200WDZBQkw5YjQ3NG9Mb0FmcmxpN25mSzRWSGJhdkhtbFN5czVxYXlqX0NxSU1ydlczWW1YX3c1ZjE0c3VMeV9qRF91ZXVtS056S1pwd3hfSHA3MkpMdkxHWEtDLWdE?oc=5",
+      "tanggal": "2026-12-28T14:45:13.000Z",
+      "sumber": "kabarpublik",
+      "hot": true
     }
   ]
 };
