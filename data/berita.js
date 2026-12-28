@@ -1,8 +1,49 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-28T03:51:02.347Z",
+  "diperbarui": "2026-12-28T04:58:46.738Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Jatim",
+      "topik": "Kemanusiaan",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [
+        "sda"
+      ],
+      "judul": "Ribuan Warga Sidoarjo Berobat Pascabanjir, Arzeti PKB: Perkuat Layanan Kesehatan",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNd1pVaU96ZnZsTXZ3bmpxaUVhdEVqNTM3NmxjdTFhanpSd2FOV0JCWDlnTjByQTlwUkJUR1J4UXpYMnJaa19Fb082MWcya0tGdDRET0xzckpFWGRNdURxWnFNZUx3RzFFSFFuYno4MmxBV1BFRXUtWTQtcVMxX2hhRlY1NlVSaWtxY3FqamJTRlBIRVZkYTFCVmlUVEwtTlZLZzAwaUV5TnRSU2N4UWp0bDBRUW9TaGs?oc=5",
+      "tanggal": "2026-12-28T04:33:50.000Z",
+      "sumber": "FPKB DPR RI"
+    },
+    {
+      "cakupan": "Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [
+        "psr-k",
+        "psr"
+      ],
+      "judul": "Samsul Hidayat Siapkan 78 Pemuda Pasuruan Jadi Agen Perubahan Lewat SKP PKB",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQOVdyU1R2M0I3MlZRUmN2Wnltc3VuYWxqd3k0R00tMEVhRFNZZnNNbEFxc3VSZi1ReExSdkxyblRCcU14N3ktOEtkMGlGTlpGOXlkZVYxMjdmcFpRU1R0U20taFU2RmN3ZzFDUHdzU3J5M3hDYlVTZkgzLWhZeWY3dlRxN3FSQTEzRDJTbkNudmphejlhaTEyYm94ZlVHNlNiQjYxaQ?oc=5",
+      "tanggal": "2026-12-28T04:05:16.000Z",
+      "sumber": "Radar Bangsa"
+    },
+    {
+      "cakupan": "Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [
+        "prb-k",
+        "prb"
+      ],
+      "judul": "Neng Luluk Terpilih Pimpin Perempuan Bangsa PKB Kota Probolinggo",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONGZIcXZLem90b2VyVVVyU18tZEt4MWY3a0RJOXhNV3UxRGRRQkp0M29YVnQ1N0FTenRkd2ljazZKSDJVYzJsNzNHM0Vkd003NDFONldYWTM0dm9zak1lZlpxTWJicXJHa3VwQjlyeFlqNEZCc25heTRWaWZXYnh0VmVlWHpmUGdQNHlRTVdvT2JBb0VmOWt1QUVMOTcyYUk?oc=5",
+      "tanggal": "2026-12-28T03:04:26.000Z",
+      "sumber": "News Satu"
+    },
     {
       "cakupan": "Luar Jatim",
       "topik": "Organisasi",
@@ -212,6 +253,14 @@ window.BERITA = {
         {
           "sumber": "Menit Indonesia",
           "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPQlU0TFRCODB3aTRWa2cxcE1DdUtJaDZxWXotN1A1d3BmMlVZUHFlcDVub1p1akR1b3podnFpV3JXeDdEU21UV0w5NWhhM19nRjVIbDZRNUlSdHVDSjVQMWFkNTBQbEt4QWR0ZHBTeVBwSTRTOTN5Y2JfdTN6ZHFDeGdsZXVpbi1MU2FKa2lrYXRzSEt3bk1uTEQtdjZLckM1V21MMVFjVjBsVDN0cDhuWUFOVlgwX0xXeEZCbnZmOXB6RUNjZ2lLQg?oc=5"
+        },
+        {
+          "sumber": "Bukamatanews.id",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNaS1PTkxubTIzdXJVR25Ec3kzNVdCLXF0c0N2R3l4eHVuN1JwWWl4amlUUjRxMHJQLVlXWjBSU0JBYlIzU09oQkgweXJGU2FQSHdfR3FoNzdsLU9TV3pVVmF1Y1pqaHF6ajN1dHpTSjRlcWc1UGpIVklKMjUyX0RSUUFsR01UYUdfN2tvSTM2UEd2RjYzUFVLUkRGc2pvNG1oU0c5YVd2aUt0LWtxVmNtSk1wVF9vOUVwYktmTFdNT2MtWUNDTWxz0gHMAUFVX3lxTE5iYlFSZHF1eXV1YUIxeW1Tc1Z0ZnNWYjAzS1NqUHNWRmpyc2k0MEdmZXJIM1FuVGI5YU1sLXFWS1Z2dTdBMXNwMGNGZzVQM3hqVVdYMFJFQ0JZc3ZmaU5XSWoycWpiUFdzT0N6MFBNSjFzSnFFVXYzdzQwMU13dU5LQmcyVUdzWUF4WTFRWElWZTNLRWRuUTZiWGlCODkyUUlMS19takF2UUxUbFBQS3E5QUVscFFLcjQ4Um1yRVVVVzhrdDBnd2FoMUl4RA?oc=5"
+        },
+        {
+          "sumber": "RRI.co.id",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOLW1KMjJGQUU0SXNEY0ZBVTJoaW9SblctVFdVTHk3LWlFNnJqWWlJWWFJc1IwTmRiYnBkZVU0cU00aUI2NTdUOXBzSGFKZFh3dEowSEY0dm52VW1wUld1RVgxNXVQOUpIeGVpc0dwLThSajljV3p0cXgyT01pYzkwV1B2bTRHcUpNbi1kR3haRy1meXpLdGJGNmMybVFwY1pSelJKSXVDVWFlb0FpNGNmT2lPY2lfTlptY3N2aHF0bw?oc=5"
         }
       ],
       "dpc": [],
@@ -2541,44 +2590,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQeUVjamM2ZUNycFFUMk5yTFBEUkF6UXEtQ3BNMlJXY1FseHF3NmZLeUdOLVpjdmx5NHFWbHRscm1oSkVJS1BWbGFlZ3VYc3I4MU5LLTdKcmF3NW1jeTlxNXdRTnFfZi1xV2p0WUUtQ0xrYTRvNmNTcjlRQkRzQTA3Ui05dE5oM1NDRjcxd0VqZWlfLUctM3BqaHJJclhaT2pWMUVoVC1ITjdrQVV6eXpGTVFWX0VxS0pXX01n?oc=5",
       "tanggal": "2026-12-21T05:16:16.000Z",
       "sumber": "Surya.co.id"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Radarbangsa.com",
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPMTZ2WmdENl9Jc1ZzMkt4QXM1b2FLR0NkVkJWTEJGQ2t5YmdpNTB4SlZycjh6Z1dFR0YyVHlUMmpfX3hwRWZHZWFON2cwYVFDdGctV2J6RGZyRW14cXh3NHZJZktXa1hGc3o2QlhGRV9DZXpnSjdtUTg2Nm80X2phWmc2Mk9fd2lGVXZBRExWQjNaQjBDdDFSa0owZzNubWFHaEhrOEVvekdhLUduaDdTc1dJWHNnY3dkN2ZycnczZnJXU25NS1ltdVhib29RbDBT?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "Calo JHT Minta Potongan hingga 50 Persen, Arzeti Bilbina Desak Pendampingan Langsung bagi Pekerja",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQQnFRZWFyNEVWOHBISGg0MERDVGZKbHQwMmtyTGFRRHVpZnFNM1hiRy00ZU5ZVHFycTdta0ljbnVhNWxwZE8td2pIREtfNXIxUUY3bXZVcXBHQ2RqMThCWER3Z2VndTBadlM4N0Z1b1UxWkpPX0Y0UDdKM01pQTVHTGFwWlo1dnJjdW1yMnhKS09wX3VvWGRYamp4WEo2T2Y0VE1udHRWNGdaUnlzc2h3WTE2R2doTGNlTUllN3ZrdUJPYkhEQzdpWDhjVGxZbzg?oc=5",
-      "tanggal": "2026-12-21T04:46:17.000Z",
-      "sumber": "FPKB DPR RI"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Jaga Ruang Fiskal dan Hak Warga Miskin, Ratna Juwita Sari Dorong Penataan Ulang Subsidi Energi Tepat Sasaran",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQZE13bDQ4cDFBZENrQ3plOW0yclNhVldsUjN1YzYtVEUzR2lkdFJLVTlrR0xLVHVYWkdaOFViVHZvR19KcnlMUXRvdHJzWlFXTmZIZ0tmaXZpY3phZU1LOFFLMWUzUXJJa0ZIXzFnOWtEWWxRNGIwNzdkSG9jVU13MVVwbFFFaW1Id0tTTzA3Z2hGMTFEMjkxYkdvbk5vaHdfSXE5ZXo4dHVWczQtRnRld2NnR2x3dXpMeFI4ZzNpOGJzSElCY3pzMHlSRzBMY3FSVkR4aXVJa0pGTktSRmc?oc=5",
-      "tanggal": "2026-12-21T04:31:15.000Z",
-      "sumber": "FPKB DPR RI"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "PKB Barito Utara Nyalakan Aksi Gotong Royong Bersihkan Sampah Bersama Masyarakat",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVnBfZW5LMk1xX21jWVJVSmhmVWlZOW8yZXpuOWtwV1hPZzFqNjZDWk5oTWpZaHNQZnhaQXRzc1F2UWxkT2FOMzNqdFNuT3BSeEFIQ2J3ei1td2NadUNGdzg5V09Kd0dSSWlrR0J1WHFHdS1IcmQ3Q0lJcVRCSXdmWE5oVm5BbE12cVJZWHZCemFTTXo3em0xX05US2M3M1BSblRJZ0tya2VuZW9QYk1wckJnckd4aERHc2FwdU5ucm5ZeFpD?oc=5",
-      "tanggal": "2026-12-21T04:17:54.000Z",
-      "sumber": "Sudut Kalteng"
     }
   ]
 };
