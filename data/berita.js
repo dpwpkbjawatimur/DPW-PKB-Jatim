@@ -1,8 +1,19 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-28T04:58:46.738Z",
+  "diperbarui": "2026-12-28T05:57:54.135Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "DPC PKB KAMPAR LAKSANAKAN PEKAN NADI KOTA",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNNjB1cmE3OF9sVUw0T29jVzFqc09POW1UY1djV0JMNjctSS1QdC1fZ0M0aGFmMzZnZXNmTUxRRlpNMGlvUGZMMEF1djZla1NOVmd2WkZVUWg4U2xPY2t5bWp1aERUdzJCeDlmWnJfSHFOOU1wVVU5WWJJUGtROUg3U0xvcXZSSUNycUE?oc=5",
+      "tanggal": "2026-12-28T05:35:00.000Z",
+      "sumber": "Riau televisi"
+    },
     {
       "cakupan": "Jatim",
       "topik": "Kemanusiaan",
@@ -461,6 +472,17 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQb2txT0FPbHpXRkRMc3VhczNhbHE5VVVwVXMzNlRGYm4xZy05cHg2eUdvNkV1Q2U1aWh3VTZrZVRhVklvdkVaRWpPTW8zOGFOSVFjVnFJdTJDaXJvVXBsdG9DOXY3Z2lFdDZBNVpKU1RwVUJjQVMwUTlLRThHaU1oblZxTTJsaUZ5aDFJdTRhTkU2RDRncGVDV0gwYVdUMWN6UHhvSg?oc=5",
       "tanggal": "2026-12-26T12:10:57.000Z",
       "sumber": "sudut kota"
+    },
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Kemanusiaan",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "PKB Salurkan Bantuan Kepada Warga Terdampak Banjir di Padangsidimpuan dan Mandailing Natal",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPUnNUSWFfbDV4aEVWcVRzOVNhcDZEd2dabU4xaTBsdE5rSWI4bGh3OEh2eTFKbzFBSHhRUkdISzRIM1BXaExmMXVaSlVoUzlWVVdHU2RkMkMtckNjM0x6M3FXM3J0VlpPMGFvZ05wTXF6SkZnQjJmb3M5czIwRzZsWjRZT1QxaDU4bXYzV1dkWXR4am1lNW43VGpVX1JZM25PMGIySlQtcjZZMFVfREtTcEhiTGQyMkhtUjdvYkFVeHlqUGFQQzRR0gHHAUFVX3lxTFBqYTFFUEtRQjB5dzJtemk5WUVDdVBhQ2owRjcyRWhsRjBMTVpWLUxHNHFnN24wc1VoM2RoaVBmRFhodWRfSDNIMi1DYzQybTdNaVpSWk51Szlxb2lKMmtuVmtrODBpcDgwWnhRcmUtbHFTNzVMOHFCZkFlbXFpY0V2Y1ZkOUhzazZNRlhaclJqSEJ1MVA5bi1ldzctWjUwTUZRbkg4ejk0TG9mMUNkSDEwM2ZKN0FqZTNqaENZUXRnUFJrcW9ldzA?oc=5",
+      "tanggal": "2026-12-26T11:29:00.000Z",
+      "sumber": "digtara.com"
     },
     {
       "cakupan": "Jatim",
@@ -1082,6 +1104,17 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQM3k3dUhBRkhWQTNNUS0zZWtQVjhuQ3hHaEkyN2FvYUVtMzdvUFJ2dG1lWUJPdHUzVHJBTXlwcWxybWNFMUhxOWQ4TFkyMGtFRnhDOWxFUG91WnpSemEzQVRzdjJmQzY0dXRUX29UdTdzTjB2VVRORjhyd1JfREI1R2lsdE5jb1J6cFA1bWIzMGJPQkI0X1JnMThvN0tDYWx6cjdNMmVWalhhb04tLWw00gGvAUFVX3lxTFAzeTd1SEFGSFZBM01RLTNla1BWOG5DeEdoSTI3YW9hRW0zN29QUnZ0bWVZQk90dTNUckFNeXBxbHJtY0UxSHE5ZDhMWTIwa0VGeEM5bEVQb3VaelJ6YTNBVHN2MmZDNjR1dFRfb1R1N3NOMHZVVE5GOHJ3Ul9EQjVHaWx0TmNvUnpwUDVtYjMwYk9CQjRfUmcxOG83S0NhbHpyN00yZVZqWGFvTi0tbDQ?oc=5",
       "tanggal": "2026-12-23T15:35:52.000Z",
       "sumber": "ANTARA News"
+    },
+    {
+      "cakupan": "Jatim",
+      "topik": "Ekonomi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Stok Beras Bulog Tembus 4,1 Juta Ton, Nasim Khan Minta Penyerapan Petani 2027 Dimaksimalkan",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNS2NPaDlqZTNOVGpWOHNXVGV4LXNRQlFmTVRPUXRsWjlhcVVWQVFIaUdDNDN1bUhYYzhCVEZSYzM5OFZ5TlZQUG02YWlSdkRucS0yQlZKUEZlWGQyRjE5V3Q1bFNnSnM3dDEyZTF1WW90eXgtWllRbkNCRzRHN1BibzNxU0JiYnNtOE1oSlpyQmdJOVZzRjY2bVl3VzZjNkR2Vzg3QkZxcXF1QXJQNHlfTjY5UE9USDVRVnY3UFhB?oc=5",
+      "tanggal": "2026-12-23T14:34:47.000Z",
+      "sumber": "Liputan Jatim"
     },
     {
       "cakupan": "Jatim",
@@ -2423,6 +2456,17 @@ window.BERITA = {
       "sumber": "Kompas.com"
     },
     {
+      "cakupan": "Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Calo JHT Minta Potongan hingga 50 Persen, Arzeti Bilbina Desak Pendampingan Langsung bagi Pekerja",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPMTZ2WmdENl9Jc1ZzMkt4QXM1b2FLR0NkVkJWTEJGQ2t5YmdpNTB4SlZycjh6Z1dFR0YyVHlUMmpfX3hwRWZHZWFON2cwYVFDdGctV2J6RGZyRW14cXh3NHZJZktXa1hGc3o2QlhGRV9DZXpnSjdtUTg2Nm80X2phWmc2Mk9fd2lGVXZBRExWQjNaQjBDdDFSa0owZzNubWFHaEhrOEVvekdhLUduaDdTc1dJWHNnY3dkN2ZycnczZnJXU25NS1ltdVhib29RbDBT?oc=5",
+      "tanggal": "2026-12-21T09:02:00.000Z",
+      "sumber": "Radarbangsa.com"
+    },
+    {
       "cakupan": "Luar Jatim",
       "topik": "Politik",
       "ringkasan": "",
@@ -2516,80 +2560,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPMzVuSndVN1hPZXZocFNzdk9XdUV4S2dzdVdQMVhkZFAtbVBZZ0xHdV9jcXg3UXVxNFJoV0s2N05hTzZJUEV4MDRoV1dpSTRBQjFONUQyclJmV2VRV0UwbkVTelh2emhkX3p2cURiRUhxVUFINXZJOHhKRi1PNlJvS1R3QkNQSS01UFhRSFM0UE9WbUpWTXNnSXFuMnRIcy1BS1JQWTVNZjVLbWFBaGtaRjNzSmJIaXZEWS1HdNIBwgFBVV95cUxOQlJ2RVJaTk1KUVU1QmZra1phV2tyZmF6OWxOWmdMSnd2aXRrY0hIR3pjR3hmdWd3M1BlSFAxZzdwdjNiRnVQRzBmYU4wM3ZfZDhXT2xhVFVGdkxXa3FmM0E0Nk9PMFpyRnRjZC0zbi1qcmlfZVJFX19iQXZjdk1icXdnQ2J6UVJyeUpYbmdYVUp3Uk5wcU4wcEwxaWloeXFheTZwRmZad1RkUlUtNUxJZEVib0lmZ1RHMHJuUEdXbUVwUQ?oc=5",
       "tanggal": "2026-12-21T05:59:41.000Z",
       "sumber": "Inilahnews"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Ekonomi",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Stok Melimpah Tak Cukup, Nasim Khan Minta Bulog Pastikan Harga Gabah Petani Tetap Aman pada 2027",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZFZkQ1U5T1NpWUp3VTNVVDhBX21VdXpHVEp2d3dTdjBpRVRJdDJ5WFRpV2F2U0dVdjY2TlprWmEzVXdhTF9leWlYci1WRW9iTW9sWl9kRDFVeHNTMTRXUVM0YTVFN3UwdzNRbk9GdmhFb2RadkQtQ1lnYkpqaVBjOU1rS243OXFaT3l6bHdWYmZEckN6OXIySTViLXBkTzJmZkUzdThuT0tyTTl2MmVTLWFubm05bERl?oc=5",
-      "tanggal": "2026-12-21T05:47:00.000Z",
-      "sumber": "Afederasi"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Sopir Truk Protes Pengalihan Rute, Anggia Erma Rini Ingatkan Ancaman Biaya Logistik",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNT2tLZEJMdWtZWUd2TkJkendpMGFwclRlYm9aOHQ4Z1N4NDBFYmhlVnZiRW5uTVJaQU5XXzJfT0VGa0dLQ1NDZ3lKRXZQbmdKd1BJTUFIZGVlU01FeVlhVkE0TjBFcTVxQy1NTVlIRW10ZXV2dE5qUUJBSDBHYWZaMVQ3RUhCT2pEc3BWMFY1WGJzc3dVLXVTaXV3R01MNS1CcHB2anI4NHpJLUpzOHR4bkNpMHBVNG9qcS1uQ3NwM3diZ0lTdkE4YlVPUF9LTTlZb1ExNGVDLU80b1hiZDYyNHlabVh5QQ?oc=5",
-      "tanggal": "2026-12-21T05:17:22.000Z",
-      "sumber": "Monitor Indonesia"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Ekonomi",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Liputan Jatim",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNS2NPaDlqZTNOVGpWOHNXVGV4LXNRQlFmTVRPUXRsWjlhcVVWQVFIaUdDNDN1bUhYYzhCVEZSYzM5OFZ5TlZQUG02YWlSdkRucS0yQlZKUEZlWGQyRjE5V3Q1bFNnSnM3dDEyZTF1WW90eXgtWllRbkNCRzRHN1BibzNxU0JiYnNtOE1oSlpyQmdJOVZzRjY2bVl3VzZjNkR2Vzg3QkZxcXF1QXJQNHlfTjY5UE9USDVRVnY3UFhB?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "Stok Beras 4,1 Juta Ton, Nasim Khan: Bulog Harus Pastikan Serapan Petani Optimal",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNTy1DcmxuUl9QN0Y3a0hrWE5SSGtjcUdKdHZrdVhmRG5kMGtWT0d1Z0dRMkFaT1dJbVRuRnFYYlRjOUxuMG00ZjBSR3htR2VLOHpLbHQ3Wmd5VEJRR05VaVJ4RU92YUhwNHlFUjFyM3VIVi1MTEJScGdHa1JFR1lWUTN2YVBFMGE3Qnh5c2U2Vm1MSVV0bzBIQ3Rzd0txV2lTM28tNGJYNWhscGVvd1NOSXZVSGowQQ?oc=5",
-      "tanggal": "2026-12-21T05:16:22.000Z",
-      "sumber": "FPKB DPR RI"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Legislasi",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Antara News jatim",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQVU5MkhhUy16WHRMd2R3YzVBWnpkUlhmZzFKQ2plVGx0cTF4OU5tUFlQYWZoYnpXOHU2bzl5Vk1WRF83cGIzMzdtcThBMGc1bG9Dd2k4WlhfZjZLR2laSHRDNHg2UGMzcF9tdzJaTDNPUWdob0dya2dsQVprTUhReUU0QUdLaUg4akFTLXNMeEE2NXBCQ2p1MnZHRmE3RTVFT0xTTU9hbmtpZ9IBrwFBVV95cUxOVlRpWlYwOWpLSWt2ZlpaTkl5WHBPQzZGRW93andIRUVoeUNBTmNSWXpnc2tFcXgtNTUxbjVjTF9SazFEb2F5YXFyTzhDZk9qaXFBMThIN0VhR2lmaDA1MWNGQkJnbDBxVjhZeG9vVVRKVkp3N3padlBvRXMtWUlhemR1bHJ0UUZ4eEQ4d2dzclpSUk9yQUhzWEpqMlhlVGkweC04eVhPcHN4VDlaV3hR?oc=5"
-        },
-        {
-          "sumber": "jatimupdate.id",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOLWI5R2NzR2s4SURuN09tak5yOG9DVkFOVllfQmF3ODF1MXNxRzhESXNacnl5Yk9tamRTSmlBRmtTa2FFSGE4cFozTHZKenl5Z3U3S1dNRXJBdDF3RHFFb25SMVlWbXpzZ2pxQnd2ZmRhQjJxMV9ZbkQ3dUlzVy1qOWRhZHpUeEIwMjBjbmNvVUhuZmFEdU5KdGFuMHpLSWRVSGtSUUIwcjQwYy0zUjk0al9ZYW1nZVB6S25YQnNQNVk?oc=5"
-        },
-        {
-          "sumber": "Memorandum.co.id",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVEZBWWtvdlF0UEM2LVZNOXUtNk1MakRiSDBhVjNTNEtxeHZiU3BJcjZPQ0NSRS1QTWZpZnl5QnB0T1F2YXZWV2Q4VUJjMHhSZmgyYVpsT0F5Y2J4MWt5R1pCR0s5LW5EeEg1UllTOEEydENxRFJyNEt3XzhNTVVYcHRWZlY5RGkwdkFvQ3NiRUlRYUtrSS1kUzVtQi1NbF91N0EtN1VVcmIxTlZ2eVZvQVNB0gGyAUFVX3lxTFBURkFZa292UXRQQzYtVk05dS02TUxqRGJIMGFWM1M0S3F4dmJTcElyNk9DQ1JFLVBNZmlmeXlCcHRPUXZhdlZXZDhVQmMweFJmaDJhWmxPQXljYngxa3lHWkJHSzktbkR4SDVSWVM4QTJ0Q3FEUnI0S3dfOE1NVVhwdFZmVjlEaTB2QW9Dc2JFSVFhS2tJLWRTNW1CLU1sX3U3QS03VVVyYjFOVnZ5Vm9BU0E?oc=5"
-        },
-        {
-          "sumber": "BANGSAONLINE.com",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOaDlvRUNUaXpFX0dKeGVkTm9zTzZNNkhWTEtwQXZJY1gzbDU3UWFvendaN2lfTFduZzJocTFHdFI3RDRyTWdoN2RFTWRsNEVlc2FmbVRfSi0zTXdJX2tNdmxUamxSVGhtOGg4elBFTHVmbThic3ZKQjQ3VTczcDNwTzM3dGZNa1RvMHBqU1c3ejNMWVJUOE1OYXVvNnd0YnlDOTBieG5MVEpGei1hdWQtalBYa1pFbHBjV0dOT2JCM2pPV1FQWWc?oc=5"
-        },
-        {
-          "sumber": "rmoljatim.id",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNczRaTGpRLWVxN0Zxc25ZeW45anlibG5zWWxPMWpUT1BoR2hZaDJkcXBObklIZWdwN214SmozTkJLSUItQkNOT0JDQzZSc01Pc3RkUjNhNjRUQUdORFlGUkxRd2dzUS1WLWJMc2dLeHV5WU9jODM0ZXBfQVl5NzgxNTFPd0VNblVfNkxNYXdPemkwQ3hoa3NwOEdWZTBZOFhTT2ZXb01LZlBlMGtS?oc=5"
-        },
-        {
-          "sumber": "Harian Bhirawa",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZ1pKSVZKMlljUHA5MXpHOUtlWDlmOE12RGtaYm9TQUlRMnlDR1JLU2hVM3NlX3pUd2FHMldQdkx5dWhwcnhJZzFEd1lWZEsxcUo2aDIxRFpHVkp1MWUtM1VraGRPdkdWUFY2LWRQc1dkd1JLQl90WVQzdmdkc0JVc2drOG9HSDd1YUx3S0c4ZlI5ZjJoQUlJOGVNaDZBanFDSmM5RFRhX0NtbUpRYS10SDk5TQ?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "Fraksi PKB DPRD Jatim Kaji Perda Reforma Agraria untuk Atasi Konflik Tanah",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQeUVjamM2ZUNycFFUMk5yTFBEUkF6UXEtQ3BNMlJXY1FseHF3NmZLeUdOLVpjdmx5NHFWbHRscm1oSkVJS1BWbGFlZ3VYc3I4MU5LLTdKcmF3NW1jeTlxNXdRTnFfZi1xV2p0WUUtQ0xrYTRvNmNTcjlRQkRzQTA3Ui05dE5oM1NDRjcxd0VqZWlfLUctM3BqaHJJclhaT2pWMUVoVC1ITjdrQVV6eXpGTVFWX0VxS0pXX01n?oc=5",
-      "tanggal": "2026-12-21T05:16:16.000Z",
-      "sumber": "Surya.co.id"
     }
   ]
 };
