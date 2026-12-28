@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-28T08:41:46.791Z",
+  "diperbarui": "2026-12-28T09:51:30.642Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
@@ -18,7 +18,12 @@ window.BERITA = {
       "cakupan": "Luar Jatim",
       "topik": "Kemanusiaan",
       "ringkasan": "",
-      "lain": [],
+      "lain": [
+        {
+          "sumber": "Suara Merdeka Pantura",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNdGF2VVphTjhJb0RlV3hCUURTTHJiX0lzdjhFN3lBOFdNQlhnMlVUcnR5TnpRVDZRby1YODlicGQ3SW1tWTlPNFhlUmdvSFVvaHY3VkFFYzNLZkRpSkZBUlh5VUFBVHllVUZYTzRCZ0hPelk4c2Y2ZnIyNVdpQjZjWVNTdk1RRVE2S0NpUVpVUjBtZHVzaDVONDdURENOa3Q2a2JBT05rbDVVWk1zUTR0dlU4cUZvejRyRFNZVG9MdlJSdmp5S3FpQlo5OXQ5WXZGYTZtMHNtZ242WEHSAeABQVVfeXFMUGNac2JSNmI3YjVNQUdwTHFIOVIxMVNVMEotVFZwR1hPeXhGcG5ReXd2YmE3dV9LNFBmYXhtdXRuUmZ5VWM0UUVJR09NWlZiczE5T3NwSDJ5UnIxZUxCUTlhbjNVc1JUT3B2SWZNSkNZb3BOQnFsNWVuQnItM18wZDhkaVVBRldsSERZV1dQdW5YMlhyOG51aEQzRTBGN09vNElmUHlETlQ4V1lTaENDdFNLV0kwM0NxcTZNNzNsVENkSFdrQTRJaGdxYlVObEZGaTNNaGRZeXZlbkM1S0pfMmI?oc=5"
+        }
+      ],
       "dpc": [],
       "judul": "Gerakan NADI KOTA Bergerak, PKB dan Warga Gotong Royong Selamatkan Palembang dari Banjir",
       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNaDF3Zno0RHhlU24tNndmSHZLVWlhTjJ4UEh6TTFLeEhkQjBzWWxDWTdjSnhka0p0Wld1ajlxTUZZMDJzWEpNeDEzT00zbUh0RXJkcWZmQnhUcDhWMVdzRW5vLTVZTTJqQkJOV0FWektKTlNkY2hmOXA1NEZkMjV1OXptY08wWnBTSHBpWkl2b2ZEVm9ZWVNyWGc5Nk0wcmU5alEzbzFTUWYtS21UbVJSdFNJcy1yUlB6SlR6ZXI4SEQ2T2hKc2dkWWZjQ2N2RUU?oc=5",
@@ -316,6 +321,10 @@ window.BERITA = {
         {
           "sumber": "rmoljatim.id",
           "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOY2pQTll6Ym10SFlPLW1CNl9VS05FTFVPUF8xMmk1cTRGZWlNUERTODZMY2FsbEtGakc3c3VScDVVaGpLendXNzhqczlFLXJQejBYd0J1LTFSM2RreXJ1anFFWFFMVzlDVVZzUVY3WnRaZnk2bGEyMEI2N0pwOWx4RGU3dU9ZamZhMGQwT29DNA?oc=5"
+        },
+        {
+          "sumber": "Bondowoso Network",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOSFJ5U2pJNExHZFJfSmlwQkowSk53ejgzTlpqNkQyYl9qWUxHNHRGeTRpVnpZOHE3TU9wWlNRV0Zucm5tY1FqMVNwNlQ0ZktKeHM4RTR3ZldWN25iQk9oYk45emlCVVdKYUNPd05XU2lYaVB3TzBCdGw2ekJQY0steG9wSWYwZ29fdWRDZzZQUVc0MFF1MDdKY0stUXdfUDVidmxXUjRUYTlZa281bEFudVdFUlJHc1c2M3g3Y0xNSHhzYzNEUEIzNlM1OGowSEx3ZWdv0gHYAUFVX3lxTFBRQkRnbUpqbExPTXFUU2VCMEM5QXlBSFpSUGdWQV8tcXp3MjBoR0xKMkFRbHdYdS1MeV81SnFQRzNRc1o4WFBGeUZDRTcydW8yZFZfT2ZtNVFmUWl3Sms4dDNpSEh2OEwxUllJcDREV3ZJMlRJam5ic09SaS0tR21SeEVkWms2VUtLVmx1OGYwbEQtb2VhUUFBRVN0d19BMjNiX21iMHR3djZpeHVITnlHb3FaTVZDUzNVR1FRRjhKZFBpQWMyWXVCWlBkRkE3MmZUenVvTHk3bQ?oc=5"
         }
       ],
       "dpc": [
@@ -2564,39 +2573,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTkJsNzFxNUZNSjhzdFVmTUt2T1VpZjIwQ3A1bGE1eWV2aU1KR3BUZGxCd3NmQ2JyeUIySUlWczlxX2pZX3A5czF5Mnl1bmthQUtDQUZ4VFplektlWFI2REpYS25WYzgzank2TU1PbVQ5VXlRMUNpakw4aFRzWmlHQzQ5WjBjUGM3STNHejQ4b2VOYmlncXdnOXFzeEFoYmkxaDM4Qg?oc=5",
       "tanggal": "2026-12-21T10:16:31.000Z",
       "sumber": "rmoljabar.id"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Mundur dari PDI Perjuangan, PKB Buka Pintu Untuk Bupati Lebak",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQMTE4WnZGcHJCZ04xeFB0VTJNNUZFQ19QUUNZOEo2Ml9icWxhblM2UHdIbjJFbEFiX3VEZ0ZtOUVIZ1NYS3p2ajRUSkFDZnoxaG5yT1FFNkZEVHUzZVVGRUwyY1hlNUJFaWtneVVWeG5KMWtzMkR4RmNETzR6bkFxREhsOERrYWxFbWtweGNyZDJCMUlOWTdIS0ctcnM?oc=5",
-      "tanggal": "2026-12-21T09:51:00.000Z",
-      "sumber": "Satelit News"
-    },
-    {
-      "cakupan": "Nasional",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Foto : [HOAKS] Yusril dan Muhaimin Dicopot dari Jabatan Menteri pada Desember 2026",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOWDVPRTdSZ0RvWVRuRldlMXR0SW5tTEtDb2RIazZTOXpTeG5mcGY1QVhYMUFMaXZIUU9SZkFnTmN1NFVLY29HSFFtZF94LWliek1UYnZVYnRobWpVT190U1NKU0haUlRzZmVZMDBSd3NXaXlRX3V1aHAtX0VsMC1jQ2VNdzJQQnpvNkY5OTloNzZwZVM4UVotRVNYVDU1aGVnUWdJU2NqSTVuZnZ2UFNwTHVVWTBZTHdZMkJJYWY4N2lNQk1UaS1r?oc=5",
-      "tanggal": "2026-12-21T09:28:17.000Z",
-      "sumber": "Kompas.com"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Calo JHT Minta Potongan hingga 50 Persen, Arzeti Bilbina Desak Pendampingan Langsung bagi Pekerja",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPMTZ2WmdENl9Jc1ZzMkt4QXM1b2FLR0NkVkJWTEJGQ2t5YmdpNTB4SlZycjh6Z1dFR0YyVHlUMmpfX3hwRWZHZWFON2cwYVFDdGctV2J6RGZyRW14cXh3NHZJZktXa1hGc3o2QlhGRV9DZXpnSjdtUTg2Nm80X2phWmc2Mk9fd2lGVXZBRExWQjNaQjBDdDFSa0owZzNubWFHaEhrOEVvekdhLUduaDdTc1dJWHNnY3dkN2ZycnczZnJXU25NS1ltdVhib29RbDBT?oc=5",
-      "tanggal": "2026-12-21T09:02:00.000Z",
-      "sumber": "Radarbangsa.com"
     }
   ]
 };
