@@ -1,8 +1,21 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-28T09:51:30.642Z",
+  "diperbarui": "2026-12-28T10:46:01.372Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Jatim",
+      "topik": "Legislasi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [
+        "gsk"
+      ],
+      "judul": "Hasil Reses Fraksi PKB, Tujuh Keluhan Masyarakat Gresik Jadi Sorotan Prioritas",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPb1ZDT0VLQWdHQTZRT0JUbE5KTXhKZkduWFhtTnFlODR6WjNtbXhLMTNieFZILXhnLVVYUHRqOHlRalVYOUJxWlZOYXRYZnJhcWV1MmFTaFFGYzQzbmlzajBLQ0FwUDBMT1N5UEs4bThTbGF4a0NQOHhodHByMy1zVVlmcmQxTXZWTEpzYV9pZnV1ai1jbjNsNEx5X05DbG96T1Zuek9WMHNxQQ?oc=5",
+      "tanggal": "2026-12-28T10:07:26.000Z",
+      "sumber": "Harian Bhirawa"
+    },
     {
       "cakupan": "Luar Jatim",
       "topik": "Politik",
@@ -125,6 +138,17 @@ window.BERITA = {
       "sumber": "FPKB DPR RI"
     },
     {
+      "cakupan": "Luar Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Munafri Sentil Masa Lalu di Hadapan PKB: Dulu Salah Pilih, Sekarang Jangan Terulang",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPUDhielNzTGdpQTc1MHBEc1lEemFOa21UX0Q4RHY1NXBnVzgwd1Z1c2I0cHFsRTZiZTNtQTlBcU5nVjd2QW5vcnRiOWw0bmdmQ0lxaDlPbERscExnTWNTYjY3S0FZRnlwazNzY043d0QzSG9zeVRNSmJ2UTZxNnBqQ3FpQ0Q?oc=5",
+      "tanggal": "2026-12-28T04:06:06.000Z",
+      "sumber": "detiksatu.com"
+    },
+    {
       "cakupan": "Jatim",
       "topik": "Politik",
       "ringkasan": "",
@@ -220,6 +244,17 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNR1lRQ3o4eGpIWGpybEdhU1hCeWpneVd2ZXZvMkV4dnFpNWx2b0RVbE1yS1NvUnpLNU82bjhOa1JfWHlBbElKdjJueVl0bktIVXNoaS1ySjJLOHF6Wi1NX3BVcTFjX1oySUJGYUlHbjFuV1FfWUNWNVVhcmhUZWt3LWszbk55VTd5aVVTWnRDdWZxa0U2UG5rLXhzM0tTaF84SFJxdVNqVk9FQTBRQ2tDbTdQMFVoWTBOZk1kYzZxQW8ySlVsZmpHV9IBzwFBVV95cUxNd25GMEcyVG5nbjJZcWdGSkJOZmlGTmlNQ0UtVDdBb3pVbVpYeUhCaFFIWTNuMnhSbkRfVTRRaG9sNGljdmNFWVpvc2lzaHp4NDg4cGtZc1lMOWVqc2FGa2R2ZmtYUEZKTHB2RWJZR0tETHNrVUVJVU8wWkpBRHJUajA0YTVmcGM4X3ZLLW93c3ZwMlFRRXp4ZUUwS00za05vREl1bG1GNGZkRFRuS2N0UGU5R3A4Um9ueFVvZkxIUzFfOU9MYnY2dVVSSU4wZzA?oc=5",
       "tanggal": "2026-12-27T23:20:57.000Z",
       "sumber": "SINDOmakassar"
+    },
+    {
+      "cakupan": "Jatim",
+      "topik": "Ekonomi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Bangkitkan Ekonomi Warga, Wamenperin Faisol Riza: Bukti Negara Salurkan Bantuan Mesin bagi 397 Industri Kecil di Sumut - Suara Karya",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPT0JmS1d1NXVaMjc4aFBjSzJDSW5fa2I1bmlqcHhpRkNxTGx5S0VkREFUbE1USFVvdUwxbE01dW9HSmF6VXdjZkhTbUpPekt5UERGMGQzRXRXZzdkSEk2MThIN0s1VENXVkVYSzhOMDJxX0M1eU5pVUFaLWVLVHYtMUNvbzAyTnptS211QTYzN0J0bEUxUVpZcko2Y19WdmVuNHE2dTlhWE9ESDkzc2FLM3NGVWYtb00yOHV0Q1hrSjlscXkxb0djbkJFYlg3c1cxX1k4X1B3SGFuQVdSb0E5WFBLNXFnbE9oVDJKRG5oVUUtNGpJ0gH6AUFVX3lxTE1TcUZhX185aFRZSnZzTVdkUGlSa0NQUFRxZGxWRzdRdVZNU0x4NWdLNS1LTnprQ19vRVg5RFJvZ0h1X2dkUGlNQmdNM0tJc3RVQ3NmNWc3dTFtamJBa1BjOGZQcC1SczFHS3NYV0Zrei1iSDNnbzBsQk54TDVDOEk2Qmc0SmlkTm1yYTZKMkRTUnBfN0RpM1dOMnhIR0xHdUhuZVFCeWdKejR0NzFMZzN5eHVicjNUSTJYQTkzeDdNc3FkamFwOGJHWjFvTDh3VEVKS3ZMTmJEY0hNM2RYaEZvUlZTQnM5b3lJY1QwRi1WYUlZQ3JFcjlhMEE?oc=5",
+      "tanggal": "2026-12-27T22:36:15.000Z",
+      "sumber": "Suara Karya"
     },
     {
       "cakupan": "Luar Jatim",
@@ -2462,6 +2497,17 @@ window.BERITA = {
       "sumber": "Monitor Indonesia"
     },
     {
+      "cakupan": "Luar Jatim",
+      "topik": "Organisasi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "PKB KBB Panaskan Mesin Partai, Kader Diingatkan Tak Terjebak Politik Elektoral",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTkJsNzFxNUZNSjhzdFVmTUt2T1VpZjIwQ3A1bGE1eWV2aU1KR3BUZGxCd3NmQ2JyeUIySUlWczlxX2pZX3A5czF5Mnl1bmthQUtDQUZ4VFplektlWFI2REpYS25WYzgzank2TU1PbVQ5VXlRMUNpakw4aFRzWmlHQzQ5WjBjUGM3STNHejQ4b2VOYmlncXdnOXFzeEFoYmkxaDM4Qg?oc=5",
+      "tanggal": "2026-12-21T22:16:33.000Z",
+      "sumber": "rmoljabar.id"
+    },
+    {
       "cakupan": "Jatim",
       "topik": "Politik",
       "ringkasan": "",
@@ -2539,39 +2585,6 @@ window.BERITA = {
       "judul": "Hadapi 2029, PKB Cirebon Targetkan 14 Kursi DPRD",
       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1pWTl0NVdXU0NMWUxwLV9UUDBfMWRILVczWHdSSnNBVUdPZmV3ak1PdWVXY1o0WTBGLUtuMUpleFgzenRXQ25sM0pKQWZrRkpsN1RBV3Ywd3kwSzNZR0tIV19uOVl0N3pjMlA3aXUxN1dsM0ZkYTc5QmRnSks?oc=5",
       "tanggal": "2026-12-21T11:41:12.000Z",
-      "sumber": "rmoljabar.id"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Organisasi",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Harapan Wakil Bupati Kepada Pengurus DPC PKB Lingga 2026-2031",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZWpLRENfOFlVTk80MHphWWE5Z1VIS081TzFQa1Q0Rk1QaGhwbENqZFZYbGRYUkZtQWhIeVhIc1ZwSWJwT1JBRkhTVTdmdDBoT0FKR1dIMk1zQ19PN3V4UU5YVldEWlAtTGJ6T3UwRzBTdGE3d1ltVUkxT0JSdjdydXVQUGo0MHp5RjdjRHJ5MXlzV3hsM191Vk04ZENZV0E?oc=5",
-      "tanggal": "2026-12-21T10:40:10.000Z",
-      "sumber": "WartaKepri.co.id"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Organisasi",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "PKB KBB Tuntaskan Konsolidasi hingga Desa, Kader Diminta Aktif Selesaikan Persoalan Warga",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPYkZzdm9JTW9Ib01pTVRVb3pmOExOM0pFVkZRbVVyeGJ1SlNqMm1WUl8xdEo4VXdqVUplSDlRbmpJcjZPSTluVWVFdHpMV0UtV0NqdHBfaTFYSWREdDg2aUpJb21qRHVzMG1WYy04cXBzSjZqWVJiaG5tYlBGR2NaQnVsN2ZPQk1uNWpsRkg2bzJIYVNvbktrVEFHR1g3T05yNC1NUmdkQ0wzc3pOSTVOWmlqX2FMdUh3XzE1aVkwQjZLWU0?oc=5",
-      "tanggal": "2026-12-21T10:18:03.000Z",
-      "sumber": "Satumedia.id"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Organisasi",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "PKB KBB Panaskan Mesin Partai, Kader Diingatkan Tak Terjebak Politik Elektoral",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTkJsNzFxNUZNSjhzdFVmTUt2T1VpZjIwQ3A1bGE1eWV2aU1KR3BUZGxCd3NmQ2JyeUIySUlWczlxX2pZX3A5czF5Mnl1bmthQUtDQUZ4VFplektlWFI2REpYS25WYzgzank2TU1PbVQ5VXlRMUNpakw4aFRzWmlHQzQ5WjBjUGM3STNHejQ4b2VOYmlncXdnOXFzeEFoYmkxaDM4Qg?oc=5",
-      "tanggal": "2026-12-21T10:16:31.000Z",
       "sumber": "rmoljabar.id"
     }
   ]

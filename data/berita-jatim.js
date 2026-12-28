@@ -1,11 +1,11 @@
 // Ditulis otomatis oleh scripts/update-berita-jatim.mjs.
 window.BERITA_JATIM = {
-  "diperbarui": "2026-12-28T09:51:41.906Z",
+  "diperbarui": "2026-12-28T10:46:11.376Z",
   "metode": "Google News RSS + Google Trends (Jawa Timur) otomatis",
   "tren": [
     {
       "kata": "arema fc vs persita",
-      "volume": "10000+",
+      "volume": "20000+",
       "tanggal": "2026-12-28T07:50:00.000Z",
       "berita": [
         {
@@ -26,46 +26,68 @@ window.BERITA_JATIM = {
       ]
     },
     {
+      "kata": "klasemen liga 1",
+      "volume": "1000+",
+      "tanggal": "2026-12-28T10:30:00.000Z",
+      "berita": [
+        {
+          "judul": "Klasemen Liga 2 2026/2027 Makin Panas: Persipura, PSMS Medan, Persis Solo, PSPS dan PSIS Semarang Beda Nasib",
+          "url": "https://radarsolo.jawapos.com/sepak-bola/2612260041/klasemen-liga-2-20262027-makin-panas-persipura-psms-medan-persis-solo-psps-dan-psis-semarang-beda-nasib",
+          "sumber": "Radar Solo"
+        },
+        {
+          "judul": "Jadwal Pekan Ke-15 Championship 2026/27: Semen Padang vs Persiku dan PSMS Medan vs PSPS",
+          "url": "https://www.rakyatpos.id/2026/12/jadwal-pekan-ke-15-championship-2026-27-semen-padang-vs-persiku-dan-psms-medan-vs-psps.html",
+          "sumber": "https://www.rakyatpos.id/"
+        },
+        {
+          "judul": "Update Klasemen Liga 2 Grup A: PSPS Pekanbaru, PSMS Medan, PSIS Semarang, Semen Padang dan Persiku Beda Nasib",
+          "url": "https://radarsolo.jawapos.com/sepak-bola/2612230063/update-klasemen-liga-2-grup-a-psps-pekanbaru-psms-medan-psis-semarang-semen-padang-dan-persiku-beda-nasib",
+          "sumber": "Radar Solo"
+        }
+      ]
+    },
+    {
       "kata": "2027",
       "volume": "500+",
       "tanggal": "2026-12-28T05:20:00.000Z",
       "berita": [
         {
-          "judul": "The 45 Most Anticipated TV Shows of 2027",
-          "url": "https://time.com/article/2026/12/27/the-most-anticipated-tv-shows-of-2027/",
-          "sumber": "Time Magazine"
+          "judul": "6 Can’t-Miss 2027 Women’s Sports Events",
+          "url": "https://www.nytimes.com/2026/12/28/travel/womens-sports-events-2027.html",
+          "sumber": "The New York Times"
         },
         {
-          "judul": "11 TV Shows Coming in January 2027 You Can’t Miss — From ‘The Pitt’ to ‘Baywatch’",
-          "url": "https://parade.com/tv/tv-premieres-january-2027",
-          "sumber": "Parade Magazine"
+          "judul": "Ilana Kloss: Building the Future of Women’s Sports",
+          "url": "https://sports.yahoo.com/general/videos/ilana-kloss-building-future-women-063232858.html",
+          "sumber": "Yahoo Sports"
         },
         {
-          "judul": "All The TV Shows We're Looking Forward To In 2027",
-          "url": "https://www.huffpost.com/entry/tv-shows-to-watch-2027_n_6b0dfaeae4b0d91a1803e648",
-          "sumber": "HuffPost"
+          "judul": "From historic WNBA pay to Olympic gold: Inside a banner year for women’s sports",
+          "url": "https://www.nbcnews.com/sports/sports/women-sports-2026-biggest-moments-rcna612432",
+          "sumber": "NBC News"
         }
       ]
     },
     {
-      "kata": "asn digital",
-      "volume": "500+",
-      "tanggal": "2026-12-28T00:30:00.000Z",
+      "kata": "sidang kasus silva",
+      "volume": "200+",
+      "tanggal": "2026-12-28T09:00:00.000Z",
       "berita": [
         {
-          "judul": "Dinsos Kabupaten Probolinggo Ajak ASN Jadi Agen Perlindungan Sosial Digital",
-          "url": "https://probolinggokab.go.id/dinsos-kabupaten-probolinggo-ajak-asn-jadi-agen-perlindungan-sosial-digital/",
-          "sumber": "Pemerintah Kabupaten Probolinggo"
+          "judul": "6 Korban Bullying CAN dkk Jadi Saksi Sidang Pembunuhan Silva",
+          "url": "https://news.detik.com/berita/d-8816686/6-korban-bullying-can-dkk-jadi-saksi-sidang-pembunuhan-silva",
+          "sumber": "detikNews"
         },
         {
-          "judul": "BKPSDM Sumenep Perkuat Inovasi Digital dan Manajemen Talenta ASN",
-          "url": "https://rri.co.id/sumenep/regional/3012881/bkpsdm-sumenep-perkuat-inovasi-digital-dan-manajemen-talenta-asn",
-          "sumber": "RRI.co.id"
+          "judul": "Hadiri Sidang Pembunuhan Silva Malang, Dasco: Agar Prosesnya Lancar, Obyektif dan Adil",
+          "url": "https://nasional.kompas.com/read/2026/12/28/17184321/hadiri-sidang-pembunuhan-silva-malang-dasco-agar-prosesnya-lancar-obyektif",
+          "sumber": "Kompas.com"
         },
         {
-          "judul": "Faruk Hanafi Diganjar Penghargaan Penyelenggara Event Terbanyak Di Madura",
-          "url": "https://pekaaksara.com/17469/faruk-hanafi-diganjar-penghargaan-penyelenggara-event-terbanyak-di-madura/",
-          "sumber": "Peka Aksara"
+          "judul": "Ketegangan Terjadi di Sidang Silva Hari Ketiga, Hotman Sempat Diadang Tak Boleh Masuk",
+          "url": "https://www.suarasurabaya.net/kelanakota/2026/ketegangan-terjadi-di-sidang-silva-hari-ketiga-hotman-sempat-diadang-tak-boleh-masuk/",
+          "sumber": "Suara Surabaya"
         }
       ]
     },
@@ -124,80 +146,58 @@ window.BERITA_JATIM = {
           "sumber": "Silver Screen and Roll"
         },
         {
-          "judul": "Memphis Grizzlies vs LA Lakers Prediction, Picks & Odds | NBA Sunday",
-          "url": "https://www.sportsgambler.com/betting-tips/basketball/memphis-grizzlies-vs-la-lakers-prediction-odds-6020031/",
-          "sumber": "Sportsgambler"
-        },
-        {
           "judul": "Austin Reaves deflects MVP talk to Doncic: “The MVP is sitting”",
           "url": "https://www.eurohoops.net/en/nba-news/2056418/austin-reaves-talks-luka-doncic-mvp-los-angeles-lakers-nba/",
           "sumber": "Eurohoops"
+        },
+        {
+          "judul": "Los Angeles Lakers vs. Memphis Grizzlies - 3rd Quarter Highlights",
+          "url": "https://www.nba.com/watch/video/los-angeles-lakers-vs-memphis-grizzlies-3rd-quarter-highlights-3",
+          "sumber": "NBA.com"
         }
       ]
     },
     {
-      "kata": "warriors vs timberwolves",
-      "volume": "200+",
-      "tanggal": "2026-12-28T02:50:00.000Z",
-      "berita": [
-        {
-          "judul": "NBA roundup: Stephen Curry injured in Warriors’ tight win over Wolves",
-          "url": "https://www.thesportsleader.com/2026/12/27/nba-roundup-stephen-curry-injured-in-warriors-tight-win-over-wolves/",
-          "sumber": "KNBR"
-        },
-        {
-          "judul": "New Stephen Curry knee injury: Best and worst-case scenarios revealed",
-          "url": "https://basketnews.com/news-261995-stephen-curry-knee-injury-best-and-worst-case-scenarios-revealed.html",
-          "sumber": "BasketNews.com"
-        },
-        {
-          "judul": "Warriors have plenty of questions, but Yaxel Lendeborg may be one answer",
-          "url": "https://hoopswire.com/warriors-have-plenty-of-questions-but-yaxel-lendeborg-may-be-one-answer/",
-          "sumber": "Hoops Wire"
-        }
-      ]
-    },
-    {
-      "kata": "kepala staf",
-      "volume": "200+",
-      "tanggal": "2026-12-28T01:20:00.000Z",
-      "berita": [
-        {
-          "judul": "TNI soal Kabar Kepala Staf Jadi Panglima Angkatan: Tunggu Keputusan Resmi",
-          "url": "https://news.detik.com/berita/d-8816770/tni-soal-kabar-kepala-staf-jadi-panglima-angkatan-tunggu-keputusan-resmi",
-          "sumber": "detikNews"
-        },
-        {
-          "judul": "Kabar Ubah Nomenklatur Kepala Staf Jadi Panglima Angkatan, TNI: Tunggu Keputusan Resmi",
-          "url": "https://nasional.kompas.com/read/2026/12/28/16140491/kabar-ubah-nomenklatur-kepala-staf-jadi-panglima-angkatan-tni-tunggu",
-          "sumber": "Kompas.com"
-        },
-        {
-          "judul": "Kabar Jabatan Kepala Staf Angkatan Dihapus, TB Hasanuddin: Revisi UU TNI Dulu",
-          "url": "https://news.republika.co.id/berita/tqq9ca484/kabar-jabatan-kepala-staf-angkatan-dihapus-tb-hasanuddin-revisi-uu-tni-dulu",
-          "sumber": "republika.co.id"
-        }
-      ]
-    },
-    {
-      "kata": "sidang kasus silva",
+      "kata": "indeks harga saham gabungan",
       "volume": "100+",
-      "tanggal": "2026-12-28T09:00:00.000Z",
+      "tanggal": "2026-12-28T10:20:00.000Z",
       "berita": [
         {
-          "judul": "6 Korban Bullying CAN dkk Jadi Saksi Sidang Pembunuhan Silva",
-          "url": "https://news.detik.com/berita/d-8816686/6-korban-bullying-can-dkk-jadi-saksi-sidang-pembunuhan-silva",
-          "sumber": "detikNews"
+          "judul": "IHSG Loyo di Sesi I, Asing Malah Serok 10 Saham Ini",
+          "url": "https://www.cnbcindonesia.com/market/20261228130807-17-797723/ihsg-loyo-di-sesi-i-asing-malah-serok-10-saham-ini",
+          "sumber": "CNBC Indonesia"
         },
         {
-          "judul": "Selain Raffi Ahmad, Dasco Juga Hadiri Sidang Kasus Kematian Silva",
-          "url": "https://www.cnnindonesia.com/nasional/20261228130729-12-1443609/selain-raffi-ahmad-dasco-juga-hadiri-sidang-kasus-kematian-silva",
+          "judul": "IHSG menguat terbatas di tengah pelemahan bursa Asia pascalibur Natal",
+          "url": "https://ambon.antaranews.com/berita/360926/ihsg-menguat-terbatas-di-tengah-pelemahan-bursa-asia-pascalibur-natal",
+          "sumber": "ANTARA News"
+        },
+        {
+          "judul": "IHSG Melemah ke 5.173 Awali Pekan Terakhir 2026",
+          "url": "https://www.cnnindonesia.com/ekonomi/20261228161217-92-1443708/ihsg-melemah-ke-5173-awali-pekan-terakhir-2026",
           "sumber": "CNN Indonesia"
+        }
+      ]
+    },
+    {
+      "kata": "sydney fc",
+      "volume": "100+",
+      "tanggal": "2026-12-28T09:30:00.000Z",
+      "berita": [
+        {
+          "judul": "Sydney Faces Macarthur in A-League Men Clash",
+          "url": "https://cwibc.co.id/en/sydney-macarthur-league-clash",
+          "sumber": "cwibc.co.id"
         },
         {
-          "judul": "Ketegangan Terjadi di Sidang Silva Hari Ketiga, Hotman Sempat Diadang Tak Boleh Masuk",
-          "url": "https://www.suarasurabaya.net/kelanakota/2026/ketegangan-terjadi-di-sidang-silva-hari-ketiga-hotman-sempat-diadang-tak-boleh-masuk/",
-          "sumber": "Suara Surabaya"
+          "judul": "Sky Blues fall short of ALM comeback in Bulls draw",
+          "url": "https://www.canberratimes.com.au/story/9414740/sky-blues-fall-short-of-alm-comeback-in-bulls-draw/",
+          "sumber": "The Canberra Times"
+        },
+        {
+          "judul": "Lack of execution ends Sydney FC’s hopes of top spot after draw",
+          "url": "https://www.theaustralian.com.au/sport/football/aleague-round-10-western-sydney-wanderers-defeat-newcastle-jets/news-story/275e7867a8ef37d4eb745dcfd7982a7f",
+          "sumber": "The Australian"
         }
       ]
     },
@@ -1798,6 +1798,36 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
+      "topik": "Bencana & cuaca",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "realita.co",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPMml4elNqQmF2ZlA5RXBFX3ZnbzI5NFJtLXpfSjdacExodGpiZldPWTRBcWIzaDRrc3U2d2pUMkRtSFVKVkUyQllxR0FRbUYyOHp0VWViOXZUMGFTdnE4Zk5DQWEzbm82cTFPRlN0Z3dMLWtJR3N1Y3FhLUV0dURpcFpJS3hzcm0xMFZmVl9uONIBlAFBVV95cUxNM3NmNFhfeHpQOF9Zb2JfOG56dFBmbklQNDNsX3NuUnhnZjJNa25Bd1puNDBVMC1uZTY5dGVYU25vX0VmRnVOVTlIMGFxaEpmRm9uSTNLbk1EZEdxd3ZtWURBcldqOWNjSU0xLVlUU2ZmMTRaVHhhbXllaXM3aF9PT2F0TzRlV3VjbXFDckc2eXVvS182?oc=5"
+        },
+        {
+          "sumber": "KilasJatim.com",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNakRTMFZwbW15Z0c1bDN1NHIxdzNHaVpvcGNFUmJHYUwwR2xaY2dvYXU2TTZNT01NajRHNzJLRlUzbUszRGctc0dabXRXOFJkaEhrb0ZEN3c4V2haZ2tyVkZDNlMta3hINHdaUE9WQWs0SzNVMmw4VGswa1hqLVlZT3dFQ1NjSTdFa0tQaktMTHZsbXFqdEM1dVgtQk0xai1RcTdjY0NqT0QtVTFiVnd6c0dmN25GaUk?oc=5"
+        },
+        {
+          "sumber": "Brigade Pasopati",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQM0RoT1NyNmVSWU5YTlRaQjFYSTh2VGxQV3JqTjd1RWtyUHdXUVo1UlEyZzdZZ2JxT3RyMDZoVkp5TFJlUEl4czZ6NUFPclVJSDBWdHE5TllJMEdxa3FiOTNJUmpjRGZvSFhXZ25PSnJRcUszMTdOendsWGc5aU5rd0haX0Jvcm1uYTBSUkFUMVFLMWRMNVVqcnBNWUdFZkxYVm1fOUdMNThTVUpBdzBxdVB0NlJlTFA3Wi1YOVBSdENFSGVub05yR0t1UXQtbjlOUllLa0NINmJodw?oc=5"
+        },
+        {
+          "sumber": "Pemerintah Kota Surabaya",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNYVJuNXU3ZnNReWpweGM1ZXJxTDBXdW1IajhVOUh3Y0RTMVFQdm9ZWmhlMU5TclRJLWN5ZnFRcUUxcDlWWHZHbnVHZFB1NzNIb2Jfay1fMXQwSE5VeTg1aEJublF1dVN3RUhBZERleGQ3U1l5REJ4b2ZSZk9zdmg5RWpKZ1dCaE5nX0NKd1BiMDR4WXdzbF9WZnBMMlFHd18wQUo2aGxPdjJ6RlpTLWVmRUpTWl92RmFBS3NqZ1JvWGFNdEE?oc=5"
+        }
+      ],
+      "dpc": [
+        "sda"
+      ],
+      "judul": "Cuaca Ekstrem, BPBD Sidoarjo Tangani 16 Kejadian Pohon Tumbang",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQaTdjMEpZclpKU2ZZb3BtNC1DTmNIdUpuZjFCYWwzYVlKVDZuaWVkV0pwRlRZWXJGQUdYb1FUQzNyM24tcll3d0piNTJQb3RHR2JIdVlhNDNqZ2tvOEFSYlJwa3VGUkVUNVJkMEdOLW5RRlpaTlRNa3JkaDNsS2t0N3FTMEhRNDZKQ1R4dnhpX0VaQUZnYnpIOTU5VDA5dnNON25tamZB?oc=5",
+      "tanggal": "2026-12-27T13:51:30.000Z",
+      "sumber": "Lentera Today",
+      "hot": false
+    },
+    {
       "topik": "Olahraga",
       "ringkasan": "",
       "lain": [
@@ -2296,32 +2326,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWlFzbldERnlFVmJlMFREcXVUV29ZNm85a0RTOHA5UWRmWFg5b2ZqMHR4dEJKbi1EUWlMMTZUa1dOMFhkZjZUY2VIczNVb3ZhVHk1UVJIZVdHWkFEV0FSZVREbTducDRtNlN1X0hqaTZOeTVDTGtJY0Mwd3ZFX2tnVGxFVWQ4bzlmT2s0VVZFRGNrTmVuM1lpOGFZU0FOaVkySkNOVU5VLVhMdw?oc=5",
       "tanggal": "2026-12-27T23:55:24.000Z",
       "sumber": "ANTARA News",
-      "hot": false
-    },
-    {
-      "topik": "Bencana & cuaca",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "realita.co",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPMml4elNqQmF2ZlA5RXBFX3ZnbzI5NFJtLXpfSjdacExodGpiZldPWTRBcWIzaDRrc3U2d2pUMkRtSFVKVkUyQllxR0FRbUYyOHp0VWViOXZUMGFTdnE4Zk5DQWEzbm82cTFPRlN0Z3dMLWtJR3N1Y3FhLUV0dURpcFpJS3hzcm0xMFZmVl9uONIBlAFBVV95cUxNM3NmNFhfeHpQOF9Zb2JfOG56dFBmbklQNDNsX3NuUnhnZjJNa25Bd1puNDBVMC1uZTY5dGVYU25vX0VmRnVOVTlIMGFxaEpmRm9uSTNLbk1EZEdxd3ZtWURBcldqOWNjSU0xLVlUU2ZmMTRaVHhhbXllaXM3aF9PT2F0TzRlV3VjbXFDckc2eXVvS182?oc=5"
-        },
-        {
-          "sumber": "KilasJatim.com",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNakRTMFZwbW15Z0c1bDN1NHIxdzNHaVpvcGNFUmJHYUwwR2xaY2dvYXU2TTZNT01NajRHNzJLRlUzbUszRGctc0dabXRXOFJkaEhrb0ZEN3c4V2haZ2tyVkZDNlMta3hINHdaUE9WQWs0SzNVMmw4VGswa1hqLVlZT3dFQ1NjSTdFa0tQaktMTHZsbXFqdEM1dVgtQk0xai1RcTdjY0NqT0QtVTFiVnd6c0dmN25GaUk?oc=5"
-        },
-        {
-          "sumber": "Brigade Pasopati",
-          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQM0RoT1NyNmVSWU5YTlRaQjFYSTh2VGxQV3JqTjd1RWtyUHdXUVo1UlEyZzdZZ2JxT3RyMDZoVkp5TFJlUEl4czZ6NUFPclVJSDBWdHE5TllJMEdxa3FiOTNJUmpjRGZvSFhXZ25PSnJRcUszMTdOendsWGc5aU5rd0haX0Jvcm1uYTBSUkFUMVFLMWRMNVVqcnBNWUdFZkxYVm1fOUdMNThTVUpBdzBxdVB0NlJlTFA3Wi1YOVBSdENFSGVub05yR0t1UXQtbjlOUllLa0NINmJodw?oc=5"
-        }
-      ],
-      "dpc": [
-        "sda"
-      ],
-      "judul": "Cuaca Ekstrem, BPBD Sidoarjo Tangani 16 Kejadian Pohon Tumbang",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQaTdjMEpZclpKU2ZZb3BtNC1DTmNIdUpuZjFCYWwzYVlKVDZuaWVkV0pwRlRZWXJGQUdYb1FUQzNyM24tcll3d0piNTJQb3RHR2JIdVlhNDNqZ2tvOEFSYlJwa3VGUkVUNVJkMEdOLW5RRlpaTlRNa3JkaDNsS2t0N3FTMEhRNDZKQ1R4dnhpX0VaQUZnYnpIOTU5VDA5dnNON25tamZB?oc=5",
-      "tanggal": "2026-12-27T13:51:30.000Z",
-      "sumber": "Lentera Today",
       "hot": false
     },
     {
@@ -2959,33 +2963,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSkY3ZWotWkVqRlYyZnZYLS1ZRXh3bF9oM0Jrcjk2RGZ2SWRNTnc4dFlCcTlBd1cxTkJCd2QzT0RSOThRU19iTUJaSTE0UWMtNjZKVDJHMjhybjVNZXlKZzFmY0dVTFdmZ2w4aWt0VzdIUXg1Zmh0VXkzdmUxNmdvdE9kU3dGZ3plQVFSSzJqV3ZJQzIxckp5Y2JTNE5tZFVoWEU5TEln0gGrAUFVX3lxTE5CMEQwbmFISHlHSWFMT3NNWWF6aWFsZFRMb0pPZktBVDZTRk5oeU5Xcy1jaG1YVXk5Z0FuZVpHMFRybmZfdWZCMnJVdWNETXlBVWlTMko3cmhoTGVUTXJ3XzdfRjdicmMyTUVvaHZFNzdFem5kOGNmTW9JMHBtQmphT0lsVmlySk9QREJLOWVPb1BPWEZETUdncGY2S0xzVWNXUjRZZ01DcWJZcw?oc=5",
       "tanggal": "2026-12-21T12:48:43.000Z",
       "sumber": "Emosi Jiwaku",
-      "hot": false
-    },
-    {
-      "topik": "Hukum & kriminal",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Website Resmi Polri",
-          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOWmxVVTJOT2NLN3NJcXV2NE1MaW5fYWlFZWxtX3ZiRWROMFBPclFxQjBWZl9Jd3A3RGE4OEV2Yi10QmM2NGRyTktxTUZtT0hRU2dBN3NvSE5WcEd6YlFvaHowU3RzSHZrTWF3R2NjWVJDallmd1gwS29qQmpoWXlCdEJzRVhlYXJPbl9DaXRtQ1lmS2F3dXF0aVJQX2RvcWVQbjF1THVRWFo3X2l5cXdmYW9Ecm1La09wUTdiRFV2SzRacFloN3ZPLVE3MTltNzhxTmpfVw?oc=5"
-        },
-        {
-          "sumber": "Jatimnet.com",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOdEhzOWxOY21JbzRlN19wb0J0cHFKOTVQaEtleEVJZlNiWjJYXzdMV2p6empNRERUT3Zra1o0SXJyRVg0RHZIRXhYMWZ4RjRvTFJ5bVFsWWdkYmJYNmh4bXNFeHZPTEtDbzFTVzE0cThObmJkWlVMQ1I0NUZudFVOOVllOGQ2UVN2NFpiVTQxTnUyem1iaWR6MA?oc=5"
-        },
-        {
-          "sumber": "Radar Gresik",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOZllZcGdTaVY1SzMxcXptYUdpU0RVUUpFbVhIZk9lcWVuUjllTExWUmJVWlhNemtoWTZMZERUODJRQWE4amxjaENKREV0LVNVWHBkN0xfeUhrdllKUVpEMTB2YnFzVm5UckRXaHRKdWZUZzNkNFFLZml6NXFCTF9oY080QTdoM1ZzOFdjMnllQUlGeFpHYkNtUTUwSDhnbVkxS1NfSzRNTnEwS0taQnlmczVyaDVkeUFoU3Bwa0h0RWZqWnRXMTRORE0yc9IB0AFBVV95cUxNeU9EemhNbzcxX3hmYmJHUi1kbDhkenpxUDR5cUpIRXV3NmNaTko3ZFAzWXFTODktS2pfdU5LcUhKeEoxNmppVkp1ckRJZmY5dTRVbmZZaTZFeE9DLXBueDBfMnI5bFBFRFBPLTlPelpvc2xuYkFFTl9lNzh1ZHg3Zkc4aUNCNElsc1c2SklnN1hxU3pneHlJR3lFNU9yRWFpcW9qY3BzNDdWRXNlRjhuRTViMlRQX0RxZjlBdlJzenAxblFab3dfRDhCUFFxSDR4?oc=5"
-        }
-      ],
-      "dpc": [
-        "kdr-k",
-        "kdr"
-      ],
-      "judul": "Kapolres Kediri Ramp Check dan Tes Urine Sopir Bus Jelang Nataru",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQW91eVpEbmJwNE1BQlBDVm9vdHhKYUJmcW1LSXpCS3duRlpSdU9SeUZwdHRoUWdkREdxWkpLNmlmNFRSZjhkU1dUVnNSRWpoRGdBczVfRUtyb1FRMHVhNVRYZ0dKbnFzMU9PMVF2TnBVaktkX3l5aXNPUVhGUGdneDVSQlM3WWJMWTg0eUpIQldDd201UmtyZF85dXJYWU4tYzJQR2x1TEFCQmYzeVF1SmVB0gG3AUFVX3lxTE1VVXJ0U2FKeXlQU0dlY3g0b3hLcHc2VnBicHJTdl8teV9sZWZKUURPOFJBZG1zaGgwb3RJVDZmRER2UWc4T05FSWRnYksxeV92R2haTEdmc0plRXZrLVdlN1FFOXRwZ09TREJQeWcxd1A1V0l3Z0IzazlKbGlKaW5GTjhaUFpHX2RseXhpODVWNlZXS3hveUJfbzcxTnJZVUt0Y1FnWnVCWEw0d2hIckdWXzBFVHY3OA?oc=5",
-      "tanggal": "2026-12-21T10:35:56.000Z",
-      "sumber": "detikcom",
       "hot": false
     },
     {
@@ -4464,6 +4441,25 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOV0dlWlRGaEJkVDI5NXlzYTBsbmVWLVQ3ZnBBRWNTTzFzLTk5RkRyeTRMOGVMUnQ1RV9EeGh4b3JLczA0MFpteWtlUG5id3hGZlRoMEJyUmhkNjF1RFNLVDg5XzQwYXZRVkx5eVpvMEp2a3MxUk0xVXN1U2RiUVQ2QnVaVENOZWhvSXNxcXlpLVBCZjNLalMyOVdoMXIxeVFmSWRkVGRDSGhYaTlnaTI4TGtZVHI5SFBJNklmdmpxemZiTFhacHRfdWw0NWFqTjB1?oc=5",
       "tanggal": "2026-12-28T04:17:19.000Z",
       "sumber": "KilasJatim.com",
+      "hot": false
+    },
+    {
+      "topik": "Hukum & kriminal",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "Akurat Jatim",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPOHplMXd6WVFYRDU1WkI0YUZZamxVR0NNZVQ3MkpRZWVyaEpJbFpiTmpGSF9rU1dLUUJYM0dkcFI4RWp6Wk1iUks3RGhvM05WcGczQ3ZaODJfY1FmODhEQjBJVm1kQ2M3TTFrX1RwazFvWDRWQlFOdmhjc2dWN1V1UVp4TlFNOGNHVHN3ZGhUUko0V1BEMnFKRWhONm1hS2w1T24tT205UDRZTlhC?oc=5"
+        }
+      ],
+      "dpc": [
+        "psr-k",
+        "psr"
+      ],
+      "judul": "Awas! Ini Titik Rawan Macet-Kecelakaan di Pasuruan Saat Libur Akhir Tahun",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNYjBUTy1EN3VLYVJFSk5FbWkxZld3dmRhWVdOOE5JMjIyX1M3QW1UUzh4MnhBY0hyYWhDWUhHYzhwOTN1TmZnWm1CQjZDRmVmZ2xJT01YZzNoTy1mY1ViZnNQZzJPb3pZWWlWM2tKTzJMOWh2aWhSalpJWWFCWVhuLXczaXhlVTB2MkpmRFhTdHZjd1VXUFFpMjZ3MWc4OUtFLWhYZzlYd0xqcWNXNXZ1bW9uV1M1Vm520gG-AUFVX3lxTFAxUXptRGt3MUw4QWlMYndVRktfV2JtTGJ6MzVhOEZ4dUpBSmVoTm5CVXh2ZGZfSzM1dmZtRllrMjE5NjJWM1pnOV9hTFJqUU9mZDJFYjE4NkFrd3EzRWZSWnFybjV4SkM0c09ZemdHa0xLSGs3RF91T3psY2ZnajZMOGpqVEtpZlUtZFJQS2VDZDFIb1pJRTlGT1Q2RWVMS2V4ZVNQU0IyZmY1cXlSQ0k2MXVaWEFGUWFZTVUzTlE?oc=5",
+      "tanggal": "2026-12-28T00:40:48.000Z",
+      "sumber": "detikcom",
       "hot": false
     }
   ]
