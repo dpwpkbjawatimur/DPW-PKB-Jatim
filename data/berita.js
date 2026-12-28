@@ -1,8 +1,67 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-28T12:51:54.846Z",
+  "diperbarui": "2026-12-28T13:57:02.730Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "DPW PPP Jateng Ambil Langkah Tegas, Ketua DPC PPP Pekalongan Diberhentikan, Nur Faizin Ditunjuk Jadi Plt",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOcnUxRk50eG5LWmtyV2o1RG1ydTZHVkt1NzhVWUlBa204YXBFaXpobktPVHQ2QXczampld2ZnM192MFcxUE8wSENrS0pnMG9fLURZcFQwejB2V3dEZ05qcWJ2dDkxS0FzX0ZtUXF3dXpTbVlyVm9IdFB5WTlSRVk3b3NsM3B4bS1VRzQwMmYtS2kyT1RURjR4eUJpbDV4MHAxMUl6Vml5MkIyZHZ3RFA3RDdnQnNuaWc1QWw5bWZzWHJYWG5vQ3p5SE1rQmozMVBNejVjb0VXc3I?oc=5",
+      "tanggal": "2026-12-28T13:00:06.000Z",
+      "sumber": "Tipikorinvestigasinews"
+    },
+    {
+      "cakupan": "Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [
+        "bkl"
+      ],
+      "judul": "Gen Z Bangkalan Diajak Pahami Empat Pilar Kebangsaan, Haji Syafiuddin Singgung Ancaman Proxy War",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOblhZOFNlakg0cHdjd0NVZFlXUHc1SWxjVW1iTV8zc2M4TW9lNFNYQXhHOUI5ZGtjbkZjdmdDUG11VkFCeUVIZmRYX1hueU1lZW4tRllnX1FDVi1CYUExUFIxZGhTWU1fMU5kaWQ5YVA1aXpkcGh4NGFXY3FYLXVzNTRhTVN1OEh1enFzQ2lvem8yZTRyeGdUY0FlbXpjZVF6ZXR1c24wYklDN1JzdE41ZXRBcWFKMlppcVZOWUxlemVxa2xxdU5zZndfeXJJTER2NHNhX3hB?oc=5",
+      "tanggal": "2026-12-28T12:44:01.000Z",
+      "sumber": "Tribunmadura.com"
+    },
+    {
+      "cakupan": "Jatim",
+      "topik": "Kemanusiaan",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Ribuan Warga Terdampak Banjir, Arzeti Bilbina Minta Puskesmas Jangan Kehabisan Obat",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMDFNbHVCaTU1MmhyRjlIdld0WklwUmpWYk1CSGFqRXJiYnQza2JUNEliR3d0bnRhdjZJLVgzWlJlSUt1dUFrT2ozcG0xT2NUNS1tcXpPdXQ4NV9ZUldQTE1aa1NudE5uSF9jcGNNY29TbF9xem1sb1dsMFZPamY4YzVwYTR5ZldsYW43YkwxSTgzRWpEX3hHektKYnlvbnlTZmdfUGJtRQ?oc=5",
+      "tanggal": "2026-12-28T12:18:53.000Z",
+      "sumber": "sudut kota"
+    },
+    {
+      "cakupan": "Jatim",
+      "topik": "Legislasi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [
+        "tag"
+      ],
+      "judul": "Jelang Tahun Baru 2027, MUI dan Fraksi PKB Desak Pemkab Tulungagung Tuntaskan Kasus Incast Hotel dan Perketat Pengawasan Miras",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOWW9ZLWhIRmZ5THBvQzVQMnIxeXRBOEtWc1dIY1dPQktfenRVR1JHdHVZanIzbkRXbzRGMDhJbl9KRFF5bHNYazZ4Sk5pX3hBY2s2UDhoUWNReEJWNldGSXdlMl9BUUNkNTlmMTFVWEdkQjIwMmUtQTF1eFZoWm1wV1JpWm9ObG1TbmZwTThnSk1fSEk4ZnRIc21mWk5NN3hRMEJNOFVfVjRIbjhVLWN4UXpROHJIVURFTExNczdTUldvd0JqRkp0RE5ENFRycDNzdVVaNm4weEhHU0hRT0tEcnlyQlI4WElFaWJyMEZibkttbUJ20gHgAUFVX3lxTE8yQ19Lc2JXNVpTc1BPSHR0U3R0QjBzQ3RWWnNnTDQ0anhMbVFzQ1FSLUdwWUY5cjZPZFRESEFHM0hXUGdwNHZmUXpWeGV1VDExTkVfSUVnWDBsWHFTSjQ4ajZOX1BYaHItZGFiMU96UFlONzRiajNZdk9RWnVoQVZDNzREMFNCVnd1dFNlcGNXeHFOTXpyZ3BSaXdUUjVPbmgxel9mbTkybXdsQzM4VXU3WUZuN1VERGdQLVl0MXRuV3o3RWlNcHlvWDJKREM2T210R1NZVGl2dzdSSnkyRGRp?oc=5",
+      "tanggal": "2026-12-28T12:18:00.000Z",
+      "sumber": "Ketik"
+    },
+    {
+      "cakupan": "Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Nihayatul Wafiroh Apresiasi Presiden Prabowo Resmikan RSUP Jayapura: Mantap!",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNOUEtTG84Si1namdudGljeE1HSEpWTTh3QU0waGJveUxQSlNpN202ZWtIbzlBcWw0ejVscU1DQW0wOWlrZ0owM0llUnFiY1Q2THlVNmd0bHdWZkJXUzByT1NzRWEtZzdUR1Fxd1RSUGdKSjkwTUhqNWwwbWtqZGFxQXdYNlU3THAzUFVsTHMzeTZBakRmVEttVHJjNVhaR1hIdXRV?oc=5",
+      "tanggal": "2026-12-28T11:41:00.000Z",
+      "sumber": "PKB.ID"
+    },
     {
       "cakupan": "Jatim",
       "topik": "Organisasi",
@@ -39,6 +98,17 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPb1ZDT0VLQWdHQTZRT0JUbE5KTXhKZkduWFhtTnFlODR6WjNtbXhLMTNieFZILXhnLVVYUHRqOHlRalVYOUJxWlZOYXRYZnJhcWV1MmFTaFFGYzQzbmlzajBLQ0FwUDBMT1N5UEs4bThTbGF4a0NQOHhodHByMy1zVVlmcmQxTXZWTEpzYV9pZnV1ai1jbjNsNEx5X05DbG96T1Zuek9WMHNxQQ?oc=5",
       "tanggal": "2026-12-28T10:07:26.000Z",
       "sumber": "Harian Bhirawa"
+    },
+    {
+      "cakupan": "Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Sosialisasi 4 Pilar Kebangsaan, Syafiuddin Asmoro: Jangan Mudah Terprovokasi",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOaEt2SVdlc1pXMkV2eU13RWtJT2kxQk9rbUFqNUxTdkhlTWdYU0JyN2pXak9reDlOdUp5N1RBODA0OTdjaEF6bHJ5VW11Q2hIbEdHLU5MbXRTbDR0QUJia0ljY3lBRjhpWmhFYnFWbmZDYjdtLVRUNFl3NmtSZThYQ0hVcTRySWFYNHQ5N3JEalZBRUV4WWY0VWxabjA0RFdPQWJLMGIxbkNUQVVjMnc?oc=5",
+      "tanggal": "2026-12-28T09:08:00.000Z",
+      "sumber": "Detektif Jatim"
     },
     {
       "cakupan": "Luar Jatim",
@@ -300,7 +370,12 @@ window.BERITA = {
       "cakupan": "Luar Jatim",
       "topik": "Politik",
       "ringkasan": "",
-      "lain": [],
+      "lain": [
+        {
+          "sumber": "RRI.co.id",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPb0Y0YXlEcWdDUHJBdWxQM0R5MVRTbmlMa21vaURPeHZvYUxfSUYxNy1NczZGS3I4dHpWell4Sm5aLTAxSjNlZTNYb2lhLThaZmctUkExRkhxdzJ4UXFySE5rbmNwdTdaR2ktb2gzLWliNmRISjFlN2hnY2p4S1BNNEtjekhaeUdUSnBRT19tWGZLUkVFbGxmb0U1VEdBNXFlcUxHWjAtQWpSMzdra3c?oc=5"
+        }
+      ],
       "dpc": [],
       "judul": "Libur Nataru, PKB Ingatkan Hak Layanan Peserta JKN di Luar Kota Harus Tetap Dijamin",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSGlCUTJYaTYybmhXdkY3UnVZMW9QOFJibUsweGRtRklvR1FOZkpCLTVhQWVsMUF1NWlWazR5T0xTMlZtcVZaaHNUQ0ZhazdYQXAxVE1zODZHaDJiWmZzeUxTekFoR2pEODVzYmJZR0d2a1J5T21qVm45T3B0NHdtQS0xbktzMng5eHZrWVJwczFKYWVLX1ExcHJQQTdHNlpSUHdrRThHTV8?oc=5",
