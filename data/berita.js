@@ -1,8 +1,19 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-28T19:41:35.584Z",
+  "diperbarui": "2026-12-28T20:30:51.968Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Nasional",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Keputusan MUI soal LDII Tuai Respons, Cak Imin Bicara Kerukunan hingga DPP LDII Ajukan Keberatan",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQZE1LZ0RlTElyOWdGTnFWeEhJRVlxRzNfVS1WbER3WElqLWFsS25pUWJrWk4yMFJpLTdjb0IzSkNKNmdUOGRFXzc1R0I5RjByYm9KTkN6enVzYlcxaG5XMmpybDdZOVBILVBPUmRSdW5GT1Z0bXlaRDBBcHdReGZBeHRqa3hBbVV5SUd6V183WjNrZXhmekt5TDhmVi02TmxkVDZTQ05aNVB2cHVhOUhWRVlFQ0dqeXgzdEhmZUo4TEg2SzBtWmFiNzlmd2t3dnpsdmV6REtB?oc=5",
+      "tanggal": "2026-12-28T17:01:41.000Z",
+      "sumber": "Tribunnews.com"
+    },
     {
       "cakupan": "Luar Jatim",
       "topik": "Politik",
@@ -1516,7 +1527,12 @@ window.BERITA = {
       "cakupan": "Luar Jatim",
       "topik": "Politik",
       "ringkasan": "",
-      "lain": [],
+      "lain": [
+        {
+          "sumber": "Disway Sulsel",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQLTFwVTdCUHphZEMzWk5Gc19IdC1pYlFKR0JKMTZSbmFPSGw5NVhxM1RGWS1QdGNWdTVJbXRPd29CMWxwWWJZbHkzbE92bXVVMzlGUWE5LTdibWIxVkJKMmdZU2JwU3BTNTc4NENvd0tPQmJIYzJoLXRUZU9leXhIRHRiWDN3N281eHJBdGZOS0psX1pBYWxybVdvaUdRV1ozaHZ1azlnVjVFSzlPcUdoS1Y2WGfSAasBQVVfeXFMTVBfbHdZdXhlTmlFdWNqZHA3U0tZLUZZUFFBQUNKTDBjS1JkWlJCSnJUZ2cwNmpTSzdRZ2tGcjJEeGstckx1Zk1LS0g1WFhUVUtNMjZGRVRuakVsekZpdzJhby1TTkRRNUxRenJUcGI2VTU4ZjBOY2VXOG5hYXRnMDRuM2x1dGZjWHBlcTZWbFV3ZEtVWEFtS2hDMmpZODN1MERrTW45VXFtdzRR?oc=5"
+        }
+      ],
       "dpc": [],
       "judul": "Saefuddin Zuhri Ajak PKB Perkuat Sinergi Bangun Samarinda",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPdUFnUmU3T1JGNGo3WXhlOWNSTjlfTEtwV09lVlphN3BpSG81VUdUVVJPSjFHNVYtTmlFUm1GSmZSSmFJaEYtRlJwWG1wSG01OHlWR3dhckRlejVTaXgtdVZCT3plR09CY28zOVdQY1RkMmpwZU03b2dFWUVnVm1Qdkh2Yw?oc=5",

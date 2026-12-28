@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita-jatim.mjs.
 window.BERITA_JATIM = {
-  "diperbarui": "2026-12-28T19:41:46.894Z",
+  "diperbarui": "2026-12-28T20:31:04.332Z",
   "metode": "Google News RSS + Google Trends (Jawa Timur) otomatis",
   "tren": [
     {
@@ -58,14 +58,14 @@ window.BERITA_JATIM = {
           "sumber": "detikNews"
         },
         {
-          "judul": "Kenapa AS Serang Kuba? Ini Ambisi Trump di Baliknya",
-          "url": "https://internasional.kompas.com/read/2026/12/28/154938270/kenapa-as-serang-kuba-ini-ambisi-trump-di-baliknya?page=all",
-          "sumber": "Kompas.com"
-        },
-        {
           "judul": "AS Serang Kuba, Ini Reaksi Militer China",
           "url": "https://www.cnnindonesia.com/internasional/20261228202143-134-1443847/as-serang-kuba-ini-reaksi-militer-china",
           "sumber": "CNN Indonesia"
+        },
+        {
+          "judul": "11 Update AS Bom Kuba: Respons Rusia & Komunis Dunia ke Dolar Perkasa",
+          "url": "https://www.cnbcindonesia.com/news/20261228170618-4-797846/11-update-as-bom-kuba-respons-rusia-komunis-dunia-ke-dolar-perkasa",
+          "sumber": "CNBC Indonesia"
         }
       ]
     },
@@ -75,41 +75,19 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-28T11:00:00.000Z",
       "berita": [
         {
-          "judul": "Cara Cek Saldo JHT BPJS Ketenagakerjaan Lewat JMO",
-          "url": "https://cwibc.co.id/cara-cek-saldo-jht-aplikasi-jmo",
-          "sumber": "cwibc.co.id"
+          "judul": "Perkuat Perlindungan Sosial Pekerja, Capaian UCJ Ditargetkan 51 Persen - radarutara.disway.id",
+          "url": "https://radarutara.disway.id/kota-bengkulu/read/686321/perkuat-perlindungan-sosial-pekerja-capaian-ucj-ditargetkan-51-persen",
+          "sumber": "Disway"
         },
         {
-          "judul": "Cara Cek Saldo JHT BPJS Ketenagakerjaan Lewat Aplikasi JMO",
-          "url": "https://www.liputan6.com/bisnis/read/8361012/cara-cek-saldo-jht-bpjs-ketenagakerjaan-lewat-aplikasi-jmo",
-          "sumber": "Liputan6.com"
+          "judul": "Pemprov Bengkulu Naikkan Target Peserta BPJS Ketenagakerjaan Jadi 51 Persen",
+          "url": "https://beritajejaring.co.id/pemprov-bengkulu-target-bpjs-ketenagakerjaan",
+          "sumber": "BeritaJejaring.co.id"
         },
         {
-          "judul": "Peserta Lansia Jadi Sasaran Calo JHT, Arzeti Minta BPJS Perkuat Pendampingan Langsung",
-          "url": "https://sudutkota.id/peserta-lansia-jadi-sasaran-calo-jht-arzeti-minta-bpjs-perkuat-pendampingan-langsung/",
-          "sumber": "sudut kota"
-        }
-      ]
-    },
-    {
-      "kata": "sydney fc vs macarthur fc",
-      "volume": "500+",
-      "tanggal": "2026-12-28T08:20:00.000Z",
-      "berita": [
-        {
-          "judul": "Aksi Brilian Luke Vickery Bawa Macarthur FC Imbangi Sydney FC",
-          "url": "https://www.cnnindonesia.com/olahraga/20261228201934-142-1443846/aksi-brilian-luke-vickery-bawa-macarthur-fc-imbangi-sydney-fc",
-          "sumber": "CNN Indonesia"
-        },
-        {
-          "judul": "Kisah Luke Vickery: Nyaris ke AS, Kini Mulai Bersaing di Macarthur",
-          "url": "https://sport.detik.com/sepakbola/liga-indonesia/d-8808611/kisah-luke-vickery-nyaris-ke-as-kini-mulai-bersaing-di-macarthur",
-          "sumber": "detikSport"
-        },
-        {
-          "judul": "Sydney FC Jamu Macarthur dengan Dua Penyerang yang Sama-Sama Mengoleksi Empat Gol",
-          "url": "https://gadget.qoo10.co.id/berita-utama/sydney-fc-jamu-macarthur-dengan-dua-penyerang-yang-sama-sama-mengoleksi-empat-gol/",
-          "sumber": "gadget.qoo10.co.id"
+          "judul": "Disnakertrans Kaur Gelar Sosialisasi BPU dan Serahkan Kartu Pekerja Rentan",
+          "url": "https://rri.co.id/bintuhan/regional/2997068/disnakertrans-kaur-gelar-sosialisasi-bpu-dan-serahkan-kartu-pekerja-rentan",
+          "sumber": "RRI.co.id"
         }
       ]
     },
@@ -119,14 +97,14 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-28T10:40:00.000Z",
       "berita": [
         {
-          "judul": "Live updates: Trump calls Cuba ‘a direct threat’ in effort to justify US strikes",
-          "url": "https://apnews.com/live/trump-says-us-has-launched-strikes-on-cuba-12-28-2026",
-          "sumber": "AP News"
+          "judul": "Live Updates: Trump Says Cuba Poses ‘Direct’ Threat to U.S. as He Seeks to Justify Strikes",
+          "url": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
+          "sumber": "The New York Times"
         },
         {
-          "judul": "‘Here We Go Again’: Anger After a U.S. Attack on Cuba",
-          "url": "https://www.nytimes.com/2026/12/28/opinion/letters/anger-after-us-attack-on-cuba.html",
-          "sumber": "The New York Times"
+          "judul": "Trump invokes the Monroe Doctrine to justify attacking Cuba. Here's its history",
+          "url": "https://www.npr.org/2026/12/28/nx-s1-6094127/trump-cuba-monroe-doctrine",
+          "sumber": "NPR"
         },
         {
           "judul": "Soviet era missiles, short-range drones: Experts describe Cuba’s military prowess as ‘limited’",
@@ -168,14 +146,36 @@ window.BERITA_JATIM = {
           "sumber": "detikNews"
         },
         {
-          "judul": "Disoraki \"Pembunuh\", 4 ABH Kasus Pembunuhan Silva Tampil Beda Kali Ini",
-          "url": "https://regional.kompas.com/read/2026/12/28/211020878/disoraki-pembunuh-4-abh-kasus-pembunuhan-silva-tampil-beda-kali-ini",
+          "judul": "Kejagung Sebut Kehadiran Dasco di Sidang Kasus Silva Bukan Intervensi",
+          "url": "https://nasional.kompas.com/read/2026/12/28/18435541/kejagung-sebut-kehadiran-dasco-di-sidang-kasus-silva-bukan-intervensi",
           "sumber": "Kompas.com"
         },
         {
           "judul": "Hotman Paris Sebut ABH di Kasus Silva Aniaya 6 Korban Lain: Itu Perbuatan Anak atau Orang Dewasa?",
           "url": "https://www.kompas.tv/nasional/710153/hotman-paris-sebut-abh-di-kasus-silva-aniaya-6-korban-lain-itu-perbuatan-anak-atau-orang-dewasa",
           "sumber": "Kompas.tv"
+        }
+      ]
+    },
+    {
+      "kata": "liga portugal",
+      "volume": "100+",
+      "tanggal": "2026-12-28T18:20:00.000Z",
+      "berita": [
+        {
+          "judul": "🔴 Veja o relato em direto do FC Porto - Nacional",
+          "url": "https://rr.pt/bola-branca/especial/porto/2026/12/28/veja-o-relato-em-direto-do-fc-porto-nacional/499119/",
+          "sumber": "Renascença"
+        },
+        {
+          "judul": "“Foi demonstrado o ano passado com o AVS que não há impossíveis” (áudio)",
+          "url": "https://madeira.rtp.pt/desporto/foi-demonstrado-o-ano-passado-com-o-avs-que-nao-impossiveis-audio/",
+          "sumber": "RTP Madeira"
+        },
+        {
+          "judul": "Nacional em foco e mudanças na carteira em 2027",
+          "url": "https://sapo.pt/artigo/nacional-em-foco-e-mudancas-na-carteira-em-2027-6b321e494ecad1b7e5b567ea",
+          "sumber": "LUSA"
         }
       ]
     },
@@ -207,9 +207,9 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-28T11:40:00.000Z",
       "berita": [
         {
-          "judul": "Pelaku Penipuan Tiket BTS Terancam Penjara dan Kewajiban Bayar Rp 858 Juta",
-          "url": "https://megapolitan.kompas.com/read/2026/12/28/15005281/pelaku-penipuan-tiket-bts-terancam-penjara-dan-kewajiban-bayar-rp-858",
-          "sumber": "Kompas.com"
+          "judul": "Polda Metro Jaya Buka Posko Pengaduan Korban Penipuan Tiket BTS, Layanan 24 Jam",
+          "url": "https://mediahub.polri.go.id/image/detail/646431-polda-metro-jaya-buka-posko-pengaduan-korban-penipuan-tiket-bts-layanan-24-jam",
+          "sumber": "Media Hub | POLRI"
         },
         {
           "judul": "Polisi Buka Posko Pengaduan, ARMY Kena Tipu Konser BTS Bisa Lapor",
@@ -2523,6 +2523,32 @@ window.BERITA_JATIM = {
       "ringkasan": "",
       "lain": [
         {
+          "sumber": "detikcom",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMzRSM0toRHFoZDJWQUtiQ1VFNkE2WEktSWdVQjZaT2NKQUV0YnJTTDZRNFBpU3dMcWgwTV9Udi1xRDgtZE1JU0o4SThVeE1ZWENpZFhUZVh5MWtzT0VMNVpOWjB6U2lDdU5OaDhkWWRqN2N1TEZzQkN1a3I4VVJUelpiUk4xVi1RSkJGTkdjWWltd0xjeUwzRExOQ2o2YjgzcWxPZGlxeGtCRmdq0gGyAUFVX3lxTE9yWjJhLTZXcDYtU0ktNzNGRkV1eFpZenZnSDFWdElDNklnUldJRkg1NnVOWUlSOWtBNU9JaWNELXNMYThvbGh6a1JpaFhqVUFLZzRtVXpXOEloQlgyMGV5X0R6Z2h3ZXhobE9LN2VrNnRpU2otd2hIdnV3OVg5WGxUX2lOVXVhRW92OUg3X1hOeXJOdldkcjJHU1lINDdBQUdHZGE1ZFhRLThURUFWVkhDZ2c?oc=5"
+        },
+        {
+          "sumber": "Kompas.com",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPbEZ4RW8ySFpHY2FVOHNDUVdlNWRYMmE2UDdVLS0yNUZOSFFPNGhKUWpvcEpHdEdON1dRTFlzS2x6VWVDOFdfYXVfU3h0bVdqMkVwT2swS1pMZ3NSQjNKYnYxYXFfQndlSXctVUE3VEJxcWNWY0pIb3ZrSkdRTkc1YlA1cWNBeUtKYVZIVFJULVU1NFNDNlhfNXdGVExXamhuekNvTGloamZrN3BfR3MwUGZydE9UMkJyRDVnaTVQMDdOUQ?oc=5"
+        },
+        {
+          "sumber": "majalahnurani.com",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQVllocE1DTjZfTnBUa0Y1ZnZlUmFJS0EyNm9UZlBWNE5rS1Btd0FuWEdSM0NVSzBsc1ZFejBJbTZ1TXBXbzg0M002RFNDWHVzR0VheHNXVzl1aGdGNlo3UUQzMU5WTm52QVJtOEhPTUFBbTRXTlBTVWRfNURnT09sVzZnVTJjS2FnVTF1cGJZVVFvUmN0Ymg1QjZtb0FYUWhEdndnUQ?oc=5"
+        }
+      ],
+      "dpc": [
+        "sby"
+      ],
+      "judul": "Polrestabes Surabaya akan Lakukan Penyekatan Keluar-Masuk Kota Pada Malam Tahun Baru",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPeUEyWDF6Rm5yS3pzbXBwbmFqMGw1V3o2LTFiNlpnbmNNVy1XWDZuLXNhbzllQlc2XzhsRmhFTjVNdk4xZE90N0FsRE1COFd3NDhHQnlDM1VBeTE1SHNFRzVvX0RHM1M1SjY5Z1Y1LWpMVzRieFBQN2lPaXNCb051SWxLUlhCZGFtNk1jM2dCUEZucEdwTlU0NDlaa3VWcENQN3Vma0VEWVBTVFhpaF8wZ1I1NmtTTmY2UU04VktNX1phNDNGbXhHdEsxSQ?oc=5",
+      "tanggal": "2026-12-27T05:30:54.000Z",
+      "sumber": "Suara Surabaya",
+      "hot": false
+    },
+    {
+      "topik": "Hukum & kriminal",
+      "ringkasan": "",
+      "lain": [
+        {
           "sumber": "iNews.ID",
           "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPTW5TTl9BNkNVaGE4N2MtZlpsMFZKRFJnUDJmaENNRnZKVWEyZVZmaHJqOEZHcmNrWFBpZlRhR0tGVEZma1Vpbk1VVVM3LThUVktNbWtsMUhIenNKSUthLWk3OXRJcUlPc3FwN284X0o4WHZqOWZ0ZmFqLUc2WnBRSE5SamdiRkhnTkF5RzVCbDgzQ2tMRUtxNkxMWk9URm1QS1pPbjFDYjQ2UjJkaTlnalJkUWp3QkRnVFAwQkw0dnUycGJ2clpiWExXSdIBygFBVV95cUxOamQtM05CT09LNVNLOFZ1LXBGbkJvSTJXLXJ0NnVEeHZ6STkxdFBCRE5pS3JUeGZxckxGWExaSHRRY3Rlc2JXSmdoOThGanBiZWVGMW9KUk9iSEk5UnpMNUZKY2xYcVNCY3RKSjFQcV9fYUVOTmtsRzY0TEFjVmdNRm5qWWZiVkdMcjhfZkhYbmdkRXRLUUdjajRvLUtjNjV3YlNybE9jUlRSQ0Z6TE1NSUZJbnhBOFgtODIzNlkyWEtkS1hsamdTeWpR?oc=5"
         },
@@ -3595,28 +3621,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNQ2lDeUwtSVI0cDVYWVdmQ2I2T3drRXZGWGZTV2llUjZmVW05RHZ2X05rWHVULXRNd3NjNFZZQlRhd2E4MDFtVTNnN1phTkV4TkhranpYRUVwUFJUdFE2Y0M3VEVzLXBicEZKR2ptZ2hoNEJjcXl0TzNxa2JzVVRRTGhvMUoxUkxaUWpKMTlKZjVRSmhkNTJVS3ZJZzlpLWNBaU92UWVvNjI0a2YwUE5wOURkN1V5X2Q4SG9TSm1DUHJ5dElMMEE?oc=5",
       "tanggal": "2026-12-27T06:54:00.000Z",
       "sumber": "Kompas.com",
-      "hot": false
-    },
-    {
-      "topik": "Hukum & kriminal",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "detikcom",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMzRSM0toRHFoZDJWQUtiQ1VFNkE2WEktSWdVQjZaT2NKQUV0YnJTTDZRNFBpU3dMcWgwTV9Udi1xRDgtZE1JU0o4SThVeE1ZWENpZFhUZVh5MWtzT0VMNVpOWjB6U2lDdU5OaDhkWWRqN2N1TEZzQkN1a3I4VVJUelpiUk4xVi1RSkJGTkdjWWltd0xjeUwzRExOQ2o2YjgzcWxPZGlxeGtCRmdq0gGyAUFVX3lxTE9yWjJhLTZXcDYtU0ktNzNGRkV1eFpZenZnSDFWdElDNklnUldJRkg1NnVOWUlSOWtBNU9JaWNELXNMYThvbGh6a1JpaFhqVUFLZzRtVXpXOEloQlgyMGV5X0R6Z2h3ZXhobE9LN2VrNnRpU2otd2hIdnV3OVg5WGxUX2lOVXVhRW92OUg3X1hOeXJOdldkcjJHU1lINDdBQUdHZGE1ZFhRLThURUFWVkhDZ2c?oc=5"
-        },
-        {
-          "sumber": "Kompas.com",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPbEZ4RW8ySFpHY2FVOHNDUVdlNWRYMmE2UDdVLS0yNUZOSFFPNGhKUWpvcEpHdEdON1dRTFlzS2x6VWVDOFdfYXVfU3h0bVdqMkVwT2swS1pMZ3NSQjNKYnYxYXFfQndlSXctVUE3VEJxcWNWY0pIb3ZrSkdRTkc1YlA1cWNBeUtKYVZIVFJULVU1NFNDNlhfNXdGVExXamhuekNvTGloamZrN3BfR3MwUGZydE9UMkJyRDVnaTVQMDdOUQ?oc=5"
-        }
-      ],
-      "dpc": [
-        "sby"
-      ],
-      "judul": "Polrestabes Surabaya akan Lakukan Penyekatan Keluar-Masuk Kota Pada Malam Tahun Baru",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPeUEyWDF6Rm5yS3pzbXBwbmFqMGw1V3o2LTFiNlpnbmNNVy1XWDZuLXNhbzllQlc2XzhsRmhFTjVNdk4xZE90N0FsRE1COFd3NDhHQnlDM1VBeTE1SHNFRzVvX0RHM1M1SjY5Z1Y1LWpMVzRieFBQN2lPaXNCb051SWxLUlhCZGFtNk1jM2dCUEZucEdwTlU0NDlaa3VWcENQN3Vma0VEWVBTVFhpaF8wZ1I1NmtTTmY2UU04VktNX1phNDNGbXhHdEsxSQ?oc=5",
-      "tanggal": "2026-12-27T05:30:54.000Z",
-      "sumber": "Suara Surabaya",
       "hot": false
     },
     {
