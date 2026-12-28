@@ -1,8 +1,52 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-28T07:14:19.548Z",
+  "diperbarui": "2026-12-28T08:41:46.791Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "PKB dan Golkar Tahan Sikap soal Hak Angket Kasus Alkes Kaltim",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1RXzRqQy1xLUxFdjI2aG1WOXYzRHBIa3draGN6amRTazRGVnctN2Y0QWp0blBLS0Jrd3BWeDdZSXlnOXFNOWpjSmZtWl8zbEd2Zkp0NUE0eHFmc1E5cUFUb1VQUEdXWGxkbWtEMjJoUVYzYzRC?oc=5",
+      "tanggal": "2026-12-28T08:13:05.000Z",
+      "sumber": "MediaKompeten"
+    },
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Kemanusiaan",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Gerakan NADI KOTA Bergerak, PKB dan Warga Gotong Royong Selamatkan Palembang dari Banjir",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNaDF3Zno0RHhlU24tNndmSHZLVWlhTjJ4UEh6TTFLeEhkQjBzWWxDWTdjSnhka0p0Wld1ajlxTUZZMDJzWEpNeDEzT00zbUh0RXJkcWZmQnhUcDhWMVdzRW5vLTVZTTJqQkJOV0FWektKTlNkY2hmOXA1NEZkMjV1OXptY08wWnBTSHBpWkl2b2ZEVm9ZWVNyWGc5Nk0wcmU5alEzbzFTUWYtS21UbVJSdFNJcy1yUlB6SlR6ZXI4SEQ2T2hKc2dkWWZjQ2N2RUU?oc=5",
+      "tanggal": "2026-12-28T08:12:31.000Z",
+      "sumber": "Sripoku.com"
+    },
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Organisasi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Kukuhkan Pengurus 2026–2031, PKB Makassar Pasang Target Tembus Unsur Pimpinan DPRD",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNUm5lQ3pfRDBtVjlPN0hxcjNWRDNTSWpqOTlLOFJtUGFxRnctVlVheklHd3JGeS0xOVp3NlF5TFhIVDJ0WTF1c0hNWVNYNXlqN0ZpRGVWemh3Vkh4WDJpZFFIOWRpQVdqN05xWk0zX0xLbXlOanBuNXVxckVHOVBLa3RWd1l5aVgzUkRuWFBSUmRlN3FfeHdCSklQMkI2WlY5TWZIMWJmQjhNMWZVY0U3dFdfZw?oc=5",
+      "tanggal": "2026-12-28T08:05:32.000Z",
+      "sumber": "Tebaran.com"
+    },
+    {
+      "cakupan": "Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Bois Jadi Nois, Abdul Qodir Kritik Penanganan Longsor TPA Supit Urang yang Rugikan Warga Jedong",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQaUNaTmFBR1NnT2F0dXQtNUpMSWd3Z2FlSG0yeTNXZHhDSHU5cUtRZjRlVDl2WlZBZkt0OFpna0k1cUkxMWJpZmY5bnNqMF9LZUxKeWZYdzZocVUzejIyU1BUemNNXzZiVy13emZFNnpRcnZuR0FqcjR2R3FVSGlFYUw2MXVoVHAzMEV6ZF85YUxYd2VNbHhLcEJiSk1zY3dmQUcwcGxnalB5TFVROTdVUWViMGlvbmRyV0dmY19UTlNJV1JKVm1DVVBzNEJURno1TllkMw?oc=5",
+      "tanggal": "2026-12-28T07:49:00.000Z",
+      "sumber": "TIMES Indonesia"
+    },
     {
       "cakupan": "Luar Jatim",
       "topik": "Politik",
@@ -176,7 +220,12 @@ window.BERITA = {
       "cakupan": "Luar Jatim",
       "topik": "Organisasi",
       "ringkasan": "",
-      "lain": [],
+      "lain": [
+        {
+          "sumber": "RRI.co.id",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPbEozNWdjNndzOXJtSzdBaHZQMnRHMXNHUWJQMVhINWw4c2dMRkRXb19sdzZBUlBWUEZTS18xVDBiVFpwVFdCLWszWU5uZUdJYzNkY0RnNXpRNmpSWENqLTJlNDh4aGY1Qm1LZlctVHlvX3Y1c2tXc1NINnNHdHJNR1ViSGFORldQMDJrdnhUUF9NUGRjTXlQQWpWT0dYZG8yY1QwQnpTT1FUWGRQSTdoTDlWcGU2Ukt6?oc=5"
+        }
+      ],
       "dpc": [],
       "judul": "Wali Kota Appi Ajak Pengurus DPC PKB, Hadir Memberi Manfaat bagi Masyarakat Makassar",
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNVkdVNUFKQkdYNWJfWGJ0UFoyZnloR1JheWJqWU0wT2NCOEcwS0w3TzhWalRjNjVxSUZ1bnM5SktoNV9lY2xEU0ZHWldPM3hOUUhWRVlvS2tMc2N0RlRkd0tIVVg3WG5ULUhRWlNfX1lrd01DMk5TUHUyYlJOZl9BQk1sdVdJZjZsMERscGRMcTFEYlRXWk4tbUp0aWw3VmR6aDliazBqbDhqamszbXQ5Wm1BTFZ2VUdkMkdDWXJEUQ?oc=5",
@@ -641,6 +690,10 @@ window.BERITA = {
         {
           "sumber": "Radarbangsa.com",
           "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPMi12MWszWjZPQnkyQ0plbHdtWU1Ib3dSSGg3MHRRUG9MUjE1LVVnYUhuamFJQWVLYjh4UkxZblR2LVozeFBNRFJZQUdVajgzbkZfVFcycllFRHpMVzM4djhhYzNQRWl2cV9venNxRU1JcmdLM1NINmVtclpNellHdW5ydW5DSEZRZUdIc0d4dFREc1c2eHVuYjVZWUtmUk05Uk0yWHVzS1VqSXJMZDFZYmdRMmFaSUc0MDNqeGhn?oc=5"
+        },
+        {
+          "sumber": "DPR RI",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPcXdMSFFQZXlscl9KYV9WR1ZmSGJTZ1hVMzRSUGU0ajVmN1pnak5ZUmpsUUpjZ19rRkc1WnNuc3VGMnV4UXFEWkVXZVh1eWlWd29wMjFjZlRkS1E3b2pyUGwtY1hmRE5VMDd1VHRjdVFuUTBfcVBGOVBYY2NBemdyQnVuR3kyLUZWdWNWaF9wblV4bFdhdnRBOHEyMnpBQzc0V1ljcWNHblh6dC05R0NkUjhvN0Q?oc=5"
         }
       ],
       "dpc": [],
@@ -2544,17 +2597,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPMTZ2WmdENl9Jc1ZzMkt4QXM1b2FLR0NkVkJWTEJGQ2t5YmdpNTB4SlZycjh6Z1dFR0YyVHlUMmpfX3hwRWZHZWFON2cwYVFDdGctV2J6RGZyRW14cXh3NHZJZktXa1hGc3o2QlhGRV9DZXpnSjdtUTg2Nm80X2phWmc2Mk9fd2lGVXZBRExWQjNaQjBDdDFSa0owZzNubWFHaEhrOEVvekdhLUduaDdTc1dJWHNnY3dkN2ZycnczZnJXU25NS1ltdVhib29RbDBT?oc=5",
       "tanggal": "2026-12-21T09:02:00.000Z",
       "sumber": "Radarbangsa.com"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Lewat Kibe Lestari Project, PKB Halsel Ajak Warga Bangun Budaya Peduli Lingkungan",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOX2VhU0pqeWJGdWxYN1k0bDJuM2MyYUVUZVJWd29qTUdWT21ndGFSc3l2UnlPaWNsc3EtdnZ3aUJOYWxkSFFvX0tqY2RxZ2lyVlN2TWFKWU13SzRGOGE0OFFnTWJyRFlBUDRGRnk2QW83MTBOcUJKSUJKTFFERUdFWmJpZTVTc1ZPVUdmeUZsS3NsSWdnRnlaQlBiNmdSWG9ndVJ3NFpn?oc=5",
-      "tanggal": "2026-12-21T08:13:18.000Z",
-      "sumber": "JarumSATU.com"
     }
   ]
 };
