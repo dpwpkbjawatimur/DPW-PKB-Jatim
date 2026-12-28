@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-28T16:42:33.985Z",
+  "diperbarui": "2026-12-28T17:39:54.331Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
@@ -953,6 +953,17 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOMzNlekN0VmhsUGtWalNuU3lRNlhhQmExWlhxb1ZXeWd6TjRvWERvWXhuNDcteWFRX2tvN3dOQlA1X055cHVWNEo1a0psN0h1bDZGUWdtY1FRSHR5YXZRSHJIdEp2Yl9ZNzhRb2xZUFluTkpLZy1PNmZNNVNBMFUzNkh3YS1za0R5SkJCYVJONm96S0xaWFlvUzVzb2lPQUs5RHVlTQ?oc=5",
       "tanggal": "2026-12-25T10:32:11.000Z",
       "sumber": "infodesanews"
+    },
+    {
+      "cakupan": "Jatim",
+      "topik": "Legislasi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Anggota DPR Rivqy Abdul Halim Dorong Kebijakan Biaya Ekspor DSI Cakup Seluruh Komoditas dan Pertimbangkan Skala Usaha",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOLW1sS1NOXzhvWlFHVGUxbG9wUlpyZVVlbmlzU2kyMnRxeTZkYWowQXQyQ2VPQVJXQW81cDNtNGU5bnBMcnhLWGNhQU9KT3ByaDhHa1M1QWdVcVU2NzU5UExPdlJPX2VTMGZWeXpwemVIUVM4NU9nb0dDbXVuQXZVaXVSRTBHYXFMM2JNNnBjVENGRGJrVHJwa1hVYUp6bk5wU0FIQmdkclRDLUF1cEw4bFhObUNpWGhHcEFyZUVCUHB1WHptWUNLOFRhZjBOY011U21ZUkhUcXZSVXNRMnNEWEU2Q0FyWkE5R2hkaw?oc=5",
+      "tanggal": "2026-12-25T10:00:00.000Z",
+      "sumber": "pantau.com"
     },
     {
       "cakupan": "Luar Jatim",
