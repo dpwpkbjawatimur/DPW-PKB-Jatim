@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-28T11:40:54.663Z",
+  "diperbarui": "2026-12-28T12:51:54.846Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
@@ -2599,22 +2599,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcTJtYWRCVWN3cW5fQWlNSWxCQV81WVZqclpQd3puUXVfMURweVUxMXFBMnpERS1uVDFEd2ZhTXpEelZNeU5ZeF9mdzlhMWRBOHRDdnJ4QnZkQmlVeVhpbkZwc05ndHRYRDdHSGQ5QjM3VmpPcV9kZEZFSzZCZjl1ZE5pUldXMlFRMldnM1ZJXzVmRUwyS3hYUm1aR0gzSGEtblFOSEZENFdudWJD0gGyAUFVX3lxTE9mMmxzZmR1TzBtOEZzcUlTb3RIRGwtb3FjbWVnakJaYW9hcDA0Sl9hOFVyWkRwdXgwd0ZxUThCeTlsWV9UMVNGWWhIcWJJN0cxWnVXeDdKOUQ0anZQWnhtNTNPRDFidmtvTVFLNTB4QTdKQk5SWkdGTFBvT1RWeWYtbWlOUzBoLXFPbjIwMndSaWhJUEdjWlIwNm51NWY5WGxuRkhfSW14UzdCWVJUN2taUmc?oc=5",
       "tanggal": "2026-12-21T13:59:26.000Z",
       "sumber": "detikNews"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Legislasi",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Enewsindonesia.com",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8xclg2TERoNDBHQW9aXzI0WDJxY1ZxSDljSXEtMGlyM3RpRWRsM0RFN3piSlp3VXlZQzRaWURLR3l3MVl4VzZvckt0Qk80bFQtZVFiYmxCZThNWmhSVWRZSTFNZUNkdw?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "Hadapi 2029, PKB Cirebon Targetkan 14 Kursi DPRD",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1pWTl0NVdXU0NMWUxwLV9UUDBfMWRILVczWHdSSnNBVUdPZmV3ak1PdWVXY1o0WTBGLUtuMUpleFgzenRXQ25sM0pKQWZrRkpsN1RBV3Ywd3kwSzNZR0tIV19uOVl0N3pjMlA3aXUxN1dsM0ZkYTc5QmRnSks?oc=5",
-      "tanggal": "2026-12-21T11:41:12.000Z",
-      "sumber": "rmoljabar.id"
     }
   ]
 };

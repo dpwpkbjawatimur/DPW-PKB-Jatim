@@ -1,12 +1,12 @@
 // Ditulis otomatis oleh scripts/update-berita-jatim.mjs.
 window.BERITA_JATIM = {
-  "diperbarui": "2026-12-28T11:41:06.045Z",
+  "diperbarui": "2026-12-28T12:54:16.581Z",
   "metode": "Google News RSS + Google Trends (Jawa Timur) otomatis",
   "tren": [
     {
-      "kata": "klasemen arema fc vs persita",
+      "kata": "arema fc vs persita",
       "volume": "20000+",
-      "tanggal": "2026-12-28T10:30:00.000Z",
+      "tanggal": "2026-12-28T07:50:00.000Z",
       "berita": [
         {
           "judul": "Hasil Super League: Arema FC Takukkan Persita 1-0",
@@ -19,20 +19,20 @@ window.BERITA_JATIM = {
           "sumber": "Liputan6.com"
         },
         {
-          "judul": "Persita Datang ke Kanjuruhan, Misi 3 Poin Jadi Harga Mati",
-          "url": "https://www.beritasatu.com/sport/3051989/persita-datang-ke-kanjuruhan-misi-3-poin-jadi-harga-mati",
+          "judul": "Akhiri Tren Negatif, Arema FC Taklukkan Persita di Kanjuruhan",
+          "url": "https://www.beritasatu.com/sport/3052085/akhiri-tren-negatif-arema-fc-taklukkan-persita-di-kanjuruhan",
           "sumber": "BeritaSatu.com"
         }
       ]
     },
     {
       "kata": "borneo fc vs madura united",
-      "volume": "2000+",
+      "volume": "5000+",
       "tanggal": "2026-12-28T11:10:00.000Z",
       "berita": [
         {
-          "judul": "Usai Bantai Arema 4-0, Asgal Ingin Borneo FC Jaga Konsistensi",
-          "url": "https://www.detik.com/kalimantan/sepakbola/d-8815907/usai-bantai-arema-4-0-asgal-ingin-borneo-fc-jaga-konsistensi",
+          "judul": "Borneo FC Vs Madura United: Jam Berapa dan Tayang di Mana?",
+          "url": "https://www.detik.com/jatim/sepakbola/d-8817107/borneo-fc-vs-madura-united-jam-berapa-dan-tayang-di-mana",
           "sumber": "detikcom"
         },
         {
@@ -41,53 +41,53 @@ window.BERITA_JATIM = {
           "sumber": "Kompas.tv"
         },
         {
-          "judul": "Prediksi Skor Borneo FC vs Madura United di BRI Super League: Head to Head, Susunan Pemain dan Daftar Cedera",
-          "url": "https://www.pikiran-rakyat.com/bola/pr-0110636042/prediksi-skor-borneofc-vs-madura-united-di-bri-super-league-head-to-head-susunan-pemain-dan-daftar-cedera",
-          "sumber": "Pikiran-Rakyat.com"
-        }
-      ]
-    },
-    {
-      "kata": "2027",
-      "volume": "500+",
-      "tanggal": "2026-12-28T05:20:00.000Z",
-      "berita": [
-        {
-          "judul": "The Best \"Magnificent Seven\" Stocks to Buy With $1,000 Right Now",
-          "url": "https://www.fool.com/investing/2026/12/27/the-best-magnificent-seven-stocks-to-buy-with-1000-right-now/",
-          "sumber": "The Motley Fool"
-        },
-        {
-          "judul": "Best Stocks To Buy In 2027 As Money Managers Look Beyond Big Tech",
-          "url": "https://www.forbes.com/sites/brandonkochkodin/2026/12/28/10-great-stocks-for-2027-and-only-one-is-a-mag-seven/",
-          "sumber": "Forbes"
-        },
-        {
-          "judul": "John Dorfman: Magnificent Seven look better to me now",
-          "url": "https://triblive.com/business/john-dorfman-magnificent-seven-look-better-to-me-now/",
-          "sumber": "TribLIVE.com"
+          "judul": "Borneo FC Punya Peluang Geser Madura United dari 6 Besar",
+          "url": "https://www.beritasatu.com/sport/3052023/borneo-fc-punya-peluang-geser-madura-united-dari-6-besar",
+          "sumber": "BeritaSatu.com"
         }
       ]
     },
     {
       "kata": "bpjs ketenagakerjaan",
-      "volume": "200+",
+      "volume": "500+",
       "tanggal": "2026-12-28T11:00:00.000Z",
       "berita": [
         {
-          "judul": "Pemprov Bengkulu Targetkan BPJS Ketenagakerjaan 51 Persen pada 2027",
-          "url": "https://www.teropongpublik.co.id/pemprov-bengkulu-targetkan-bpjs-ketenagakerjaan-51-persen-pada-2027",
-          "sumber": "Teropong Publik"
+          "judul": "Sebuah Pesan dari Kepergian Ari Cahyono, Pentingnya Jaminan Sosial bagi Wartawan",
+          "url": "https://rri.co.id/kediri/features/3014337/sebuah-pesan-dari-kepergian-ari-cahyono-pentingnya-jaminan-sosial-bagi-wartawan",
+          "sumber": "RRI.co.id"
         },
         {
-          "judul": "Pemprov Bengkulu Naikkan Target Peserta BPJS Ketenagakerjaan Jadi 51 Persen",
-          "url": "https://beritajejaring.co.id/pemprov-bengkulu-target-bpjs-ketenagakerjaan",
-          "sumber": "BeritaJejaring.co.id"
+          "judul": "BPJS Ketenagakerjaan: Siapa Penjamin Kecelakaan Pulang Kerja dan Cara Klaim Rp42 Juta",
+          "url": "https://www.inforiau.co/bpjs-ketenagakerjaan-siapa-penjamin-kecelakaan-pulang-kerja-dan-cara-klaim-rp42-juta-43193",
+          "sumber": "Inforiau"
         },
         {
-          "judul": "Pemprov Bengkulu Naikkan Target Kepesertaan BPJS Ketenagakerjaan",
-          "url": "https://peradaban.id/pemprov-bengkulu-target-bpjs-ketenagakerjaan",
-          "sumber": "Peradaban.id"
+          "judul": "Anggota PWI Kediri Raya Meninggal, Ahli Waris Terima Santunan Rp42 Juta",
+          "url": "https://jatimnet.com/anggota-pwi-kediri-raya-meninggal-ahli-waris-terima-santunan-rp42-juta",
+          "sumber": "Jatimnet.com"
+        }
+      ]
+    },
+    {
+      "kata": "cuba",
+      "volume": "200+",
+      "tanggal": "2026-12-28T10:40:00.000Z",
+      "berita": [
+        {
+          "judul": "Latest Updates: U.S. Attacks Cuba, Says It Targeted Drone and Missile Programs",
+          "url": "https://www.wsj.com/livecoverage/us-cuba-conflict-latest-news",
+          "sumber": "WSJ"
+        },
+        {
+          "judul": "China, Russia condemn U.S. strikes on Cuba, pledge support for Havana",
+          "url": "https://www.axios.com/2026/12/28/china-russia-cuba-us-strikes",
+          "sumber": "Axios"
+        },
+        {
+          "judul": "Live updates: US launches airstrikes on Cuba after threatening the island for months",
+          "url": "https://apnews.com/live/trump-says-us-has-launched-strikes-on-cuba-12-28-2026",
+          "sumber": "AP News"
         }
       ]
     },
@@ -97,19 +97,19 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-28T10:20:00.000Z",
       "berita": [
         {
-          "judul": "IHSG Senin ditutup melemah di tengah ketegangan serangan AS ke Kuba",
-          "url": "https://kl.antaranews.com/berita/50444/ihsg-senin-ditutup-melemah-di-tengah-ketegangan-serangan-as-ke-kuba",
-          "sumber": "ANTARA News"
+          "judul": "IHSG Turun ke 5.173 Hari Ini (28/12), Ada Net Buy Asing Rp 593 Miliar",
+          "url": "https://pusatdata.kontan.co.id/news/ihsg-turun-ke-5173-hari-ini-2812-ada-net-buy-asing-rp-593-miliar",
+          "sumber": "Pusat Data Kontan"
         },
         {
           "judul": "Menanti \"Window Dressing\" Akhir Tahun, 3 Saham Ini Layak Dicermati",
-          "url": "https://money.kompas.com/read/2026/12/28/095621126/menanti-window-dressing-akhir-tahun-3-saham-ini-layak-dicermati?page=all",
+          "url": "https://money.kompas.com/read/2026/12/28/095621126/menanti-window-dressing-akhir-tahun-3-saham-ini-layak-dicermati",
           "sumber": "Kompas.com"
         },
         {
-          "judul": "Bursa Asia Terkoreksi, IHSG Justru Dibuka Menguat",
-          "url": "https://ekonomi.republika.co.id/berita/tqqkwe416/bursa-asia-terkoreksi-ihsg-justru-dibuka-menguat",
-          "sumber": "republika.co.id"
+          "judul": "IHSG menguat terbatas di tengah pelemahan bursa Asia pascalibur Natal",
+          "url": "https://ambon.antaranews.com/berita/360926/ihsg-menguat-terbatas-di-tengah-pelemahan-bursa-asia-pascalibur-natal",
+          "sumber": "ANTARA News"
         }
       ]
     },
@@ -119,19 +119,19 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-28T09:00:00.000Z",
       "berita": [
         {
-          "judul": "6 Korban Bullying CAN dkk Jadi Saksi Sidang Pembunuhan Silva",
-          "url": "https://news.detik.com/berita/d-8816686/6-korban-bullying-can-dkk-jadi-saksi-sidang-pembunuhan-silva",
-          "sumber": "detikNews"
+          "judul": "Video: Update Terkini Persidangan Ketiga Kasus Pembunuhan Silva",
+          "url": "https://20.detik.com/detik-sore/20261228-261228052/video-update-terkini-persidangan-ketiga-kasus-pembunuhan-silva",
+          "sumber": "20detik"
         },
         {
-          "judul": "Raffi Ahmad Masuk Sidang Tertutup Kasus Silva, PN Surabaya Beri Penjelasan",
-          "url": "https://surabaya.kompas.com/read/2026/12/28/180057178/raffi-ahmad-masuk-sidang-tertutup-kasus-silva-pn-surabaya-beri-penjelasan",
+          "judul": "Hadiri Sidang Pembunuhan Silva Malang, Dasco: Agar Prosesnya Lancar, Obyektif dan Adil",
+          "url": "https://nasional.kompas.com/read/2026/12/28/17184321/hadiri-sidang-pembunuhan-silva-malang-dasco-agar-prosesnya-lancar-obyektif",
           "sumber": "Kompas.com"
         },
         {
-          "judul": "Ketegangan Terjadi di Sidang Silva Hari Ketiga, Hotman Sempat Diadang Tak Boleh Masuk",
-          "url": "https://www.suarasurabaya.net/kelanakota/2026/ketegangan-terjadi-di-sidang-silva-hari-ketiga-hotman-sempat-diadang-tak-boleh-masuk/",
-          "sumber": "Suara Surabaya"
+          "judul": "Hotman Paris Sorot Hoodie Seragam 4 Terdakwa Kasus Silva: Siapa yang Mendanai?",
+          "url": "https://www.liputan6.com/regional/read/8361109/hotman-paris-sorot-hoodie-seragam-4-terdakwa-kasus-silva-siapa-yang-mendanai",
+          "sumber": "Liputan6.com"
         }
       ]
     },
@@ -180,24 +180,24 @@ window.BERITA_JATIM = {
       ]
     },
     {
-      "kata": "lakers vs grizzlies",
-      "volume": "200+",
-      "tanggal": "2026-12-28T03:40:00.000Z",
+      "kata": "tersangka",
+      "volume": "100+",
+      "tanggal": "2026-12-28T11:40:00.000Z",
       "berita": [
         {
-          "judul": "Lakers vs. Grizzlies Player Grades: A hillbilly flu game",
-          "url": "https://www.silverscreenandroll.com/lakers-analysis/130724/lakers-grizzlies-stats-box-score-recap-austin-reaves-walker-kessler",
-          "sumber": "Silver Screen and Roll"
+          "judul": "118 Orang Diduga Tertipu Penjualan Tiket Konser BTS, Kerugian Capai Rp1,52 Miliar",
+          "url": "https://mediahub.polri.go.id/image/detail/646464-118-orang-diduga-tertipu-penjualan-tiket-konser-bts-kerugian-capai-rp152-miliar",
+          "sumber": "Media Hub | POLRI"
         },
         {
-          "judul": "Austin Reaves deflects MVP talk to Doncic: “The MVP is sitting”",
-          "url": "https://www.eurohoops.net/en/nba-news/2056418/austin-reaves-talks-luka-doncic-mvp-los-angeles-lakers-nba/",
-          "sumber": "Eurohoops"
+          "judul": "Pelaku Penipuan Tiket BTS Terancam Penjara dan Kewajiban Bayar Rp 858 Juta",
+          "url": "https://megapolitan.kompas.com/read/2026/12/28/15005281/pelaku-penipuan-tiket-bts-terancam-penjara-dan-kewajiban-bayar-rp-858",
+          "sumber": "Kompas.com"
         },
         {
-          "judul": "Los Angeles Lakers vs. Memphis Grizzlies - 3rd Quarter Highlights",
-          "url": "https://www.nba.com/watch/video/los-angeles-lakers-vs-memphis-grizzlies-3rd-quarter-highlights-3",
-          "sumber": "NBA.com"
+          "judul": "Polisi Buka Posko Pengaduan, ARMY Kena Tipu Konser BTS Bisa Lapor",
+          "url": "https://news.detik.com/berita/d-8816578/polisi-buka-posko-pengaduan-army-kena-tipu-konser-bts-bisa-lapor",
+          "sumber": "detikNews"
         }
       ]
     },
@@ -207,19 +207,19 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-28T09:30:00.000Z",
       "berita": [
         {
-          "judul": "Melbourne City Crush Sydney FC 5-0 as Prakash Shines",
-          "url": "https://cwibc.co.id/en/melbourne-city-crush-sydney-fc",
+          "judul": "Sydney Faces Macarthur in A-League Men Clash",
+          "url": "https://cwibc.co.id/en/sydney-macarthur-league-clash",
           "sumber": "cwibc.co.id"
         },
         {
-          "judul": "City’s high press turns Sydney’s Sky Blue dark",
-          "url": "https://impetusfootball.org/2026/12/27/citys-high-press-turns-sydneys-sky-blue-dark/",
-          "sumber": "Impetus Football"
+          "judul": "Sky Blues fall short of ALM comeback in Bulls draw",
+          "url": "https://www.canberratimes.com.au/story/9414740/sky-blues-fall-short-of-alm-comeback-in-bulls-draw/",
+          "sumber": "The Canberra Times"
         },
         {
-          "judul": "Sydney FC fall to City at AAMI Park",
-          "url": "https://sydneyfc.com/news/melbourne-city-sydney-fc-ninja-a-league-2627-mw9/",
-          "sumber": "Sydney FC"
+          "judul": "Lack of execution ends Sydney FC’s hopes of top spot after draw",
+          "url": "https://www.theaustralian.com.au/sport/football/aleague-round-10-western-sydney-wanderers-defeat-newcastle-jets/news-story/275e7867a8ef37d4eb745dcfd7982a7f",
+          "sumber": "The Australian"
         }
       ]
     }
@@ -779,7 +779,7 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNY3B4LUhZWnQwTmJPZGlDX1hZMEQ1Wno5ZjZFODM5THVyTWEtYlVDREFRQXZ6blFjSTR1SEJvNTVZY1dMaTYtc1ZGcDhhMFNMVTBQSFgzRGpGdHlLMWR6WU0yRDhjSlJQSlRwZXB0X1pWWENzVzhtSzVSaElibzNZcV9yOC1tNS1uOVdZbGVVVVk?oc=5",
       "tanggal": "2026-12-27T10:42:53.000Z",
       "sumber": "Peradaban.id",
-      "hot": true
+      "hot": false
     },
     {
       "topik": "Hukum & kriminal",
@@ -867,7 +867,7 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPcTh4MVVHWDFmVmhGeUlkRFB0RHMybEpOYmNlcTdzTkhGNjJGVV8xdmM3T3Z1N1lxN2sydUt2dGJTaXFINWNaR01GNEkxcGhMNjIwZXg2YUhacVNzeDZ4RjZoN0xZaU0tUERqbkRhOU44YnRtaTFTYWJhZjFaak5hWVZFOWk3bVVfUzJHdUM5OUdPVml1RVFXV25iN3lVRk9jSlgzVm1keFQ0bkxBNHBYNkZUSmhuVnFWTUo4Tm9vakJNaEtoMmx3cHV2a3VpdUVqN2c?oc=5",
       "tanggal": "2026-12-26T02:28:13.000Z",
       "sumber": "Lentera Today",
-      "hot": true
+      "hot": false
     },
     {
       "topik": "Hukum & kriminal",
@@ -1042,7 +1042,7 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNQVM4UEJKY2xWd3hnclZuM0FKVXFDNFhsOGtGZXpLX3pPS2xFakVyX29LOEJaQ3BpYUJJczdVdDlOQ0dJbmpKc3VXTTJFTXJwSWFZWGh0WUZmUTNhcHFMSnY5VWxTbGZEWWlweFdEVFBuWk56ZXJBZTlFS0w4RFRwM0dsdTJNRVUweHVwcXZiY3dLYVNLQUZvdlVNZGR1YkNJRnRzb084MDE5eFBMam94WWNBaFhoUzRaM2c2bVBDekp4VmdoUmV5bVI1S0Y?oc=5",
       "tanggal": "2026-12-26T01:40:42.000Z",
       "sumber": "Suara Surabaya",
-      "hot": true
+      "hot": false
     },
     {
       "topik": "Umum",
@@ -2195,7 +2195,7 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOaUtrNnl0eEh3S19aRUVINDgtMEZHekhXUm5iV3FuRTZvZXBxYWppYmItc0lNcXpKeDZXcUVFVElfZzNodWswQ2VDMEgwYnBwMFR0b2FkQTJoVzNuWmQxMGt1ZWtqVDNlVFpzRFlIY0VVMWNSMVllTzEzN3FnNk84TUtKZDhjS1NCVkJENG1qVDJxTW9pbGpWaVpVMXNPa0FodTB6TVprYnRSZlVicWxodHR1V0hkdklWX2VWTWlJZV8yNVZDbUtJcEtkalljVy1kMVlsazhSWQ?oc=5",
       "tanggal": "2026-12-22T04:47:00.000Z",
       "sumber": "Pemerintah Kabupaten Pasuruan",
-      "hot": true
+      "hot": false
     },
     {
       "topik": "Pemerintahan",
@@ -2990,33 +2990,6 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
-      "topik": "Olahraga",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "detikcom",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNclNiRi1UUGJ1dnVJU1BRZFJiOXo0UVUtZVc1dXhpdG5GTTJTQi01dWtVb3BEUE94dnRwVkdwTG9rYmNWb1lpTENqUFZJUlN5cURoRUVGcjc0ZzRqSXVKQkxlZ1ptX2FKQVJRSFdFNUktT1RDZEE2d21fcktkZDl6QW42aE5GZ0pmaEoyQmNvNDVLSUo5MldtZ1hGSGgxRmx3dkxj0gGoAUFVX3lxTFBqSG83b2dueW1sTFNrclpDeDVjZE94Z2EwUVY1VDZ2bTFQblo3NzVJM3hUOWNUNHU0MWRJT3NfZUcza0xrdG00OXF0SG05LWdsRUFFeEx2SFVkVDNaQVh1NnQyemN2ZFQ5bWJPTzlzSGhyRF9BTk8xZEVieVpBRlo1UnVGck9VaGxhcjRuQmdmNnZ1UmNIUHhBa3Rza3gwRlVGOFRJdTFjag?oc=5"
-        },
-        {
-          "sumber": "Radar Surabaya",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNOWk4NzJqT1FGMU1HV29vTFlBb0xGVXdwbXQzUGNrTTlNRDg1ZnlGaVRHUUlUMlVaMkh6RTVYMDEyWlJNMHM5MlFWOFRJNnZveW9hNWY0OHJGdkRQdkNZdE9MSDRNcGlZM3lDOHFUMGhSblJhcllRQ29rWnFsdUJZSWExd3JVdVFDcnU1US05MEkxb0RJYVRKdFVGX0F2bk10NC1UbXM2ekRiV2hseUh6SERqZmFuZklLZDFxWVh0bldsdUVhVmfSAcsBQVVfeXFMTXNKRFV6SlJiaWRrQ3BZQm9IT29IdkFZeHQ3bXB4UlRHS1hiZXR1R1l4NHVrWVNReVVPRlJ4c095UXJLZV92Vlk3SVNTcVE5ZVU3YkJFTzdtNU1PN3hzQzFid2dwX1MzeFZ0eUpCN0g2QWVwb1JFQmctM21pN3c4c3RyWi1VMXFOYm50Y2twMnBfLXVLRjMtNERrejdMeU1uSjlHWWM1R1NvOFFJaXNsQ3c4VVJLU0xTSDlndlM0MFhmWFdUNmJfZ1hjVEE?oc=5"
-        },
-        {
-          "sumber": "ANTARA Foto",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNcFJqUDZtUHBXMUxaYzJkbVU1Q2NiZTRqa0pIbGFPa0g3bUEtRFctLWRvVnRsUUZ2ZjhFTW9pbUxPUkUxbUY0VXlJbGVHcTk3SEFEcGJjTXdlNDZiLUk4S1g3eVp6QXZIZ051XzdIcFV1MGFidkdhU01ObHdTUjlSeEJKYWVNRmt5UUVnNdIBkgFBVV95cUxPMDlwYnc4N2xBU2dHbW9qeE5MRGEyOGlyUmNycWd0VjBoRkZMcVpwaGRwRzQtTVpOVnFfZVNVSzNSeDZHZ2I1blZOZ0xkTndnWHlTOXRqS1BTdzl3cWNZYkdUMTN3dlZDOXBfTmRqOU9NaUhjRjY2UmotWnUtRTVPN2RDQzJ0MnJ6eFVRa2dleEVPdw?oc=5"
-        }
-      ],
-      "dpc": [
-        "kdr-k",
-        "kdr"
-      ],
-      "judul": "Reza Arya Tegaskan Target Persebaya: Wajib Menang atas Persik Kediri",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSkY3ZWotWkVqRlYyZnZYLS1ZRXh3bF9oM0Jrcjk2RGZ2SWRNTnc4dFlCcTlBd1cxTkJCd2QzT0RSOThRU19iTUJaSTE0UWMtNjZKVDJHMjhybjVNZXlKZzFmY0dVTFdmZ2w4aWt0VzdIUXg1Zmh0VXkzdmUxNmdvdE9kU3dGZ3plQVFSSzJqV3ZJQzIxckp5Y2JTNE5tZFVoWEU5TEln0gGrAUFVX3lxTE5CMEQwbmFISHlHSWFMT3NNWWF6aWFsZFRMb0pPZktBVDZTRk5oeU5Xcy1jaG1YVXk5Z0FuZVpHMFRybmZfdWZCMnJVdWNETXlBVWlTMko3cmhoTGVUTXJ3XzdfRjdicmMyTUVvaHZFNzdFem5kOGNmTW9JMHBtQmphT0lsVmlySk9QREJLOWVPb1BPWEZETUdncGY2S0xzVWNXUjRZZ01DcWJZcw?oc=5",
-      "tanggal": "2026-12-21T12:48:43.000Z",
-      "sumber": "Emosi Jiwaku",
-      "hot": false
-    },
-    {
       "topik": "Bencana & cuaca",
       "ringkasan": "",
       "lain": [
@@ -3432,7 +3405,7 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPQnVRbzlsNTd6bU1KaUJvVUR5cGJSSl9DdEZrZ1hGOEVZWkV2ak9xTUFsTGZ0WHNHZl9hU3FUMVRtV0pOZFhlVjVPYmZQLTlRMUc5YjkwVkJPSXJnQTJ3TXRwMVFYX25Hb2NSUG04VEc4bkxHUC1KODI2YlFIUzUtR1lDTlZvY3NrenUxWGo5MF9tdXlySmMyR3hjMEU2RVFhWkhfNDV4Qmt1T051OXMw?oc=5",
       "tanggal": "2026-12-26T14:55:00.000Z",
       "sumber": "Nusantara News",
-      "hot": true
+      "hot": false
     },
     {
       "topik": "Ekonomi",
@@ -3765,7 +3738,7 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPemw3SENWSkJEd25aWGl2c3BxZXFoT2xtc1Q3VUVZR2Q1cXFsZ252ZDlSc2diQ2lDa3JpbWlRVjJGVjFpTUVaV2VTcmFhWko5OV91ZjQ4WGpxYkw3WndBd2lLcGRheGRYR2FWRE5VdmZ1RmdYaDlqVm93aGtuNlJXRmI2NURmZmNqWlhtQXNYcUFJQldCYmkzS2tpclNKUGJBOWFnUG9sMFMxZ25uQ0Z5cUxB0gG3AUFVX3lxTE5nOTNqRVhZcmJUNmktd2VpN2d5dDRLNThMUW1qbjFqWldNM2dkd1diWFpKN3QyM0Etd3RQdEpXUTJmcHZnVWZic01vOEY3Y2pEVE83eWJRNkFvWmVvNFVlenlSdExaSXI5dVhoMmF3LTcwMDdKUzFrZ3M5T1RKQTRvbU9zZmhUeXZSeml1dFlpT05CMG9FTGpWWmtmWkIwbmVqQ3QwT3dselk5VEV5LVlPNV9relpNYw?oc=5",
       "tanggal": "2026-12-24T11:52:23.000Z",
       "sumber": "detikcom",
-      "hot": true
+      "hot": false
     },
     {
       "topik": "Pemerintahan",
@@ -4330,28 +4303,6 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
-      "topik": "Bencana & cuaca",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "detikcom",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZUZXcDEyVGpkUTdtRHpRMHpUTmRKaEFhUXVtcWI4akJWZDhCa3FyenZWMUktbWZzNUN4Y3hFMWxMQnRWTVJXQS1fNUswNXY1ajU5T29heW5XODZzbVFleWluSjEwTWRGeXZGM0cta2RObjA1YVB3VUxZb3JfMnBTRDNwN0xseTJIcXg1ZjA1RVRNa3p20gGaAUFVX3lxTE1CQjBqT1J2dUp5M1U0QWE1aHBZeGJEZTNSeHdQc19mX3RXY0dVTjQ2TkI0Yi1QN3R5VjhkREhNeUJUOGF6N0pzU0s0SUNsSUU4RUgzOV9YRXhzNEhqT2RYSEMzYllUMXVYdzVYVXp1dERfT2hweGtPeEVrYVY4S3dRWFZ4SjYtX0VCYXZqc1B1OFNGYjlHSjktX1E?oc=5"
-        },
-        {
-          "sumber": "Radar Bromo",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQbk9kRC03SGhuSjRvWWtvdHBQYXJPbmlnd3ZpdktLaFY2cWNONWM3LXl4eXVzSjhBcmsyN1YxTmRuR0xYNTNubWNIdFIyczBQZEFZcjh6N3N5dDRjbk5MRFBLc0VKYnNidHNsT2Fpd2V5ZTRDY2V5NTlNdXFldkZyek5yaXlPNk5GTUlEb0VTdDlOXy05UjZLUzJFamtXZ9IBowFBVV95cUxQWTBkS0QtLXZfa3NJVi0wZl9pRWxUMGpvQzZaSFk2S0g0dlhzc2dLRXlMNjdubnFQMDVKUUxwRzFMd2gwTkpNLU9WZ1NQT1NGWDFheWJPRUtmTlVXUGpxUDBoRklDWkExVTQ0N0ZlVXZfd0pxZ0lfY19FV1VnTzc1Vlk2MnZLQnBYNEFzT0YxNXJ6SlRXQmNhaHpGOU9nQUVCRDRn?oc=5"
-        }
-      ],
-      "dpc": [
-        "sda"
-      ],
-      "judul": "Banjir Rendam Sejumlah Wilayah Sidoarjo, Pompa Air dan Alat Berat Dikerahkan di Titik Rawan",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQcGx3RUhRZXkwWGZCWTNpYkkzYmY1aFByYXh5ZS1mVzJFZW0yTmI3WXp0Q3Jwc3hJY3RfemJodVVWRDFfZVFuYjA0ODJ2LU5wdlA1N1RtSnB5czM5YWhmWmVVdlRQck45UlNqTjdHRURyNlBhcEpEaEVIbkVSMEl5N2NuQVhpbF9CWERmNXhBalp6Q21FVy1mbUR2OVJweVM2UzBZd0YtalZCWUtCdjJTcXAwUGtiQ19faU9TbEdCOXVvR1AwS2dUSkpwTWw0UGdwLTFB?oc=5",
-      "tanggal": "2026-12-21T12:40:27.000Z",
-      "sumber": "Suara Surabaya",
-      "hot": false
-    },
-    {
       "topik": "Pemerintahan",
       "ringkasan": "",
       "lain": [
@@ -4452,7 +4403,7 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQa1R0X0VKYmpEbm1Hck1pMkVvVkxHdWRyb1VlWVF0c3VtdEQ3Wmp5ZGpDOWNMN3R2T0ZwdktkdWpBNHJXb1hyNFoyOVJhdGdXdVJRaG9sTnl2cE81alZ6cUtqQnh1UWhiNWpZeTBPbEJvQ1hiTWtvb1ptemg0eEhfdm00SDZWVUxVVzcwRlJvcEJzY2Q1WEEtWFFNckhib3gxQmd2ZnRsb1lHdw?oc=5",
       "tanggal": "2026-12-28T04:26:22.000Z",
       "sumber": "JATIM POS online",
-      "hot": true
+      "hot": false
     },
     {
       "topik": "Umum",
