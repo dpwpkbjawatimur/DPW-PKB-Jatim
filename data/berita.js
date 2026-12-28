@@ -1,8 +1,56 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-28T05:57:54.135Z",
+  "diperbarui": "2026-12-28T07:14:19.548Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Fatwa MUI soal LDII Sesat Kembali Berlaku, Gus Muhaimin: Jangan Ada Persekusi!",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVUI0c0JHMzhocHo3Nl9lalVvSGk5RGF3ZF9IZVJPcjR5X0FFSnRYWmUxTU50UGNxNnc2VWlJWHpUMzdweVJtaHVUNDlCSFZobmY5UHdmOG5vSTJadmp0TEtPZEJTMWN5cXhBcnhQd3F4aHZDX09JUHRObWdzd09Xc0pCeXdNcUYwOE16WTZnXzJ0d0k4X040WHFTaVZoWDRTTS1QemZkZjVxeFU?oc=5",
+      "tanggal": "2026-12-28T07:03:00.000Z",
+      "sumber": "Liputan Jatim"
+    },
+    {
+      "cakupan": "Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Hampir Satu Hektare Lahan Warga Desa Jedong Terdampak Longsor TPA Supiturang, Abdul Qodir Sindir Slogan Mbois Berkelas",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZlNqbWptZzRxREI0aENZZnBvMjFfdVRVaUVkMUJjNjQtdkNCclFQRDItUnVwUzVSYzdSMVdUaXFhbjg0bTl3cTA4VFFqOXRlNkw1Z0hBWjg0bllFSHh5NEtzLTFWVEE1TUFsZWVMcGh3X24tcmZseER4WXQxNS1ZdUFvYWp5Uzk0dnJMdWN2SlNmWUh2ZHpZWkQ3SXN3NmNlMFlmTGJicDlUS3JzNzQ5SXAxNkJoMWxXbFJj?oc=5",
+      "tanggal": "2026-12-28T06:40:37.000Z",
+      "sumber": "malang-post.com"
+    },
+    {
+      "cakupan": "Jatim",
+      "topik": "Legislasi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [
+        "jbr"
+      ],
+      "judul": "PKB Jember Apresiasi Capaian Bupati, tapi Desak Evaluasi OPD yang Lambat Serap Anggaran",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNeGpoZVFPMzhmc3VINTV3Q3cteFlwUTRCZFBvS2ZKdHNrelRVbE1aa19GN2tZcUtxWEJQMG1ueVplUnZKZDdZemJoU05mTWhrRFJseE56OGJKYmw2Vl9EenNtbXJQeXljY1VKVG9oSDRycXpJUURNRFNFUURpU004WmM5dXphQ0xDenI3UHR5VmRBeTJRQThCT253VUdHTkI0NUNjY0tqWDNJdXkz?oc=5",
+      "tanggal": "2026-12-28T06:26:03.000Z",
+      "sumber": "kabarbaik.co"
+    },
+    {
+      "cakupan": "Jatim",
+      "topik": "Legislasi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [
+        "jbr"
+      ],
+      "judul": "Soroti Kinerja OPD dan Minimnya Serapan Anggaran, PKB Jember Minta Program Bupati Jalan Sejak Awal 2027",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQRnJJLUhfZTNycW5NWFI3UGRBY09ZV042M3BPVWlwaGJ6R2hCQndKUGV4V2JhQ2tucVRWbDhGb1V0S2x5eEJHaENSMG1iUE5tN2RzMFRRTGd3bi1nNWVZNTg4aUxQU2pzY3lseFI5a2RfdXF2aWNOclQ2Qk5rRVJ5YTc0SUtDaWtPeGVjYWR4bzJ3aXc5bHZCaXBNTFpkMW8wbXR0U0xHNF9UMFpUOUdtSFIxQkw1TU1NbHVENzdkT3ZtckozM0swTQ?oc=5",
+      "tanggal": "2026-12-28T06:03:00.000Z",
+      "sumber": "Pojoksatu"
+    },
     {
       "cakupan": "Luar Jatim",
       "topik": "Politik",
@@ -81,7 +129,12 @@ window.BERITA = {
       "cakupan": "Luar Jatim",
       "topik": "Politik",
       "ringkasan": "",
-      "lain": [],
+      "lain": [
+        {
+          "sumber": "Rakyat Sulsel",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNeHgzbWlsN2VGWUpadktZa0p0Tm1CMVVhd09GZXQ1VmFpLWdyV2EwQnZQRTB1c0NSQ3dwOEc2b2NzZFppdExZblk1bnczSnVQWUJuLUo5c253QTZESGhUc1hRRlFwZW9mbnJmaEs0R0ppNlZ3WDZUMVhKeGFCREloQnAyWUtFZVNFNXpZMExYTzZPQ1JKaEJ1SG9TaWJfdl9CTVliZC1vMHBSdENzM1NYalEtblJvX2FtVUxyLW1LN1VyUnJXWFBr?oc=5"
+        }
+      ],
       "dpc": [],
       "judul": "PKB Makassar Tegaskan Berada di Barisan Pendukung Wali Kota Munafri",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUjVnSnU1T3lQdkdBX2dhUU5uNG13RkUwclkxTkZhSEVzQ1E1RUdmQi1Ia2QyN1RKdWtHanJuU0ctckF3c1Naemk1UktzZVpXaHZ3Mlg3cmpaQWF6T2NwSWoxbEMyU0dzX05oSjhRaFlDWFg5UW5ZZ3oxaUdUcGpuRWNPV0duMEt3cVZqay1Ncm01encySl9qcWp2U21mcDRkdWwtNy1BRQ?oc=5",
@@ -96,6 +149,10 @@ window.BERITA = {
         {
           "sumber": "BeritaSatu.com",
           "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQdlVpcFNaSENPUGc0REdYMDFRQVMxSU5Vb1NSWDNHX1pCUFhiV0hoTC1lWGFja2pLMGE3QUNQdm5NaWlZNWJzeXlSc2IxNXlqRWduOHdBWVR4NzFVMWZnQ1QyWUhucUliN09HcS01SkYyZU4wREg2aVl6TjFLcXYwQlBRZ0NQWjNGcTRNcUV4eGNVdVpYbWlnNzJFeEJUSnBy?oc=5"
+        },
+        {
+          "sumber": "ANTARA News Makassar",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOdEE3QkV2T3NLYVo5U0UtaFFOaEpJTXlaWmwtZ0xwbEF2ZmFnWWVOekFhNXdhUDVNOWJUZ1o5Qjk2N09JWHpOa1hORFkyNHVEWFhORUxZaFVJbHZMa0xwdVBuX0x0QzFYS2xyZXhWMEEwWS1jVldVYl9sMkU2eW9paWxHWWJpcnc3YW9kT091Q1dwN0dHOE0teHRtMXo?oc=5"
         }
       ],
       "dpc": [],
@@ -279,6 +336,17 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNcUYxY2NkbndwMDl5QVVEb3MzNHZqSUxzenRwUUcwMDExOVpoQWdkeWdhVEFrUG43ZHRIbFo4QUtrdVNFUk95eTIybUxTaENYZ2dOcmZGN1hLeXFXUzZQZUhXak12cVF0OC1wM1pRcTBWWm04VldIQnNRc1MzMjY5dE0xSFBKZG81WVFYcFNYVEJnaDZ2U3dpQ2dwQTN0QUEyRzBHaEJhVQ?oc=5",
       "tanggal": "2026-12-27T13:30:50.000Z",
       "sumber": "LintasKabar"
+    },
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Pemilu",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Dua Pesan Appi ke PKB Makassar, Menang Pilkada dan Wujudkan Pemerintah Kota Bahagia",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOYkhBd29nQVVzLThHbGFqWV9RcFFBWkxqWTM2TGptcmpCOUQtS3hLaTBHNVdkZEtOVjVUNjhYVEZZQlY2bHJocnoxVS1QMTBzd0pLOUNsbll2Wjg5cFJWYlRFT1FaSDA4UWNTX2xJSmZURk5ET1hvMWlPY1hUeC1wU1JEbGNrZGt3OVU3UVhOdDdiQmFtTlJRQm1xMW5EakVENk9RcG1ab24yOHl5RUFic3VlbEdxeXI2dWZYU3ZIdHkydWhRcmc?oc=5",
+      "tanggal": "2026-12-27T13:02:00.000Z",
+      "sumber": "Rakyat Sulsel"
     },
     {
       "cakupan": "Luar Jatim",
@@ -2361,6 +2429,17 @@ window.BERITA = {
       "sumber": "CAKAPLAH.com"
     },
     {
+      "cakupan": "Luar Jatim",
+      "topik": "Legislasi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Ketua DPC PKB Kuansing H Musliadi Boyong Seluruh Anggota Fraksi PKB Turun Langsung",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQYkpiSWtNYWpmal9ScGc5SEhRWFJ0M3RUNTkwWEtvQXQwS1p0ZzBaU1hSM3Q4azl0RmM0bjJHWGdTcW5pV2x1ZjE2M2ptNThramszd2I1VEhJelZManNudU44WjVlaEZFcnVCaWl0Sktqc1FUMmJyOHB6TU0xSTNBekU1TnVENWlSN2g1VkJzRVhjYWRGQ1M3N29BUnczcENWbHJ1aGRwcV9HX2xGNlNOVFc1ellybHgzMUtNLUxPRnRCQdIBwAFBVV95cUxOZjJJa3U2RVprVlRNQkhTTkFPaWQxSEd2RV9USmE5N0daa0o0NFRFcW8xX1lRN2MtZjdaMVdPUGh4bHNIMVNRRldWd1FDSUNNaWJNVEQxQkdRLWh0UWVRcVRaTnpTTXpqUndZVDFMb1FyNjhuemxQa2Y5dERBTVY2YlJabFNLSXZoYnBCdmVKQTFmOGlPSGJpcmNmM0xQVFdBek15UHR3OFM4YUJvUW1jSEdhTDBJZ2RxeS1nQlMxdkw?oc=5",
+      "tanggal": "2026-12-21T14:37:15.000Z",
+      "sumber": "RiauTribune.com"
+    },
+    {
       "cakupan": "Jatim",
       "topik": "Politik",
       "ringkasan": "",
@@ -2476,90 +2555,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOX2VhU0pqeWJGdWxYN1k0bDJuM2MyYUVUZVJWd29qTUdWT21ndGFSc3l2UnlPaWNsc3EtdnZ3aUJOYWxkSFFvX0tqY2RxZ2lyVlN2TWFKWU13SzRGOGE0OFFnTWJyRFlBUDRGRnk2QW83MTBOcUJKSUJKTFFERUdFWmJpZTVTc1ZPVUdmeUZsS3NsSWdnRnlaQlBiNmdSWG9ndVJ3NFpn?oc=5",
       "tanggal": "2026-12-21T08:13:18.000Z",
       "sumber": "JarumSATU.com"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Legislator PKB Desak Pemerintah Tata Ulang Subsidi Energi, Soroti Beban APBN",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZFZoODN4Mm5xNGgtYlAtSjVNOXBtZkxOLUVGbTNFdkZ5QkhtaUh6dnl2djZKN0xFZXc5ZzFFN0I0dkJycFFLV3l0NHVJRV95VFo1aTgwMExVdnk0NUhNZllxU2Q3dGwtdG9nNFRXV2lsclB5QzM0UGRlYnZBWWJMU1R0YkJFcHdRN0NHZzVqc3Y0cDRObVUtcXBGNWgzd0tj?oc=5",
-      "tanggal": "2026-12-21T07:05:15.000Z",
-      "sumber": "beritajatim.com"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Pengganti Wawan Mattaliu Segera Ditentukan, PKB Maros Tak Akan Dipimpin Plt",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQdUNoTUZKZlhTd0c2N1U4QlZZcWJpd043b21DMEMxY3JJMTRTS2IzdDQ5MzhWYzZPTWRTajBybU5Jd3FKUDhHQ2IwSDlTRmlJVzlOWFIxaE02WWlQOERIcXR4NWVVa0prOERUVzNjeTlMeVJwNUdfRGVSVnJqUXVQakRzRDczQUUzaFFyLUhlY3drOEZQcmlvSGNzTElkdzc1RTZzYUxpZmt6SUFEQjM2a1FTb2p1eHUzMlhQcThBc00?oc=5",
-      "tanggal": "2026-12-21T07:00:37.000Z",
-      "sumber": "Tribun-timur.com"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Legislasi",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Ketua DPC PKB Kuansing H Musliadi Boyong Seluruh Anggota Fraksi PKB Turun Langsung",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQYkpiSWtNYWpmal9ScGc5SEhRWFJ0M3RUNTkwWEtvQXQwS1p0ZzBaU1hSM3Q4azl0RmM0bjJHWGdTcW5pV2x1ZjE2M2ptNThramszd2I1VEhJelZManNudU44WjVlaEZFcnVCaWl0Sktqc1FUMmJyOHB6TU0xSTNBekU1TnVENWlSN2g1VkJzRVhjYWRGQ1M3N29BUnczcENWbHJ1aGRwcV9HX2xGNlNOVFc1ellybHgzMUtNLUxPRnRCQdIBwAFBVV95cUxOZjJJa3U2RVprVlRNQkhTTkFPaWQxSEd2RV9USmE5N0daa0o0NFRFcW8xX1lRN2MtZjdaMVdPUGh4bHNIMVNRRldWd1FDSUNNaWJNVEQxQkdRLWh0UWVRcVRaTnpTTXpqUndZVDFMb1FyNjhuemxQa2Y5dERBTVY2YlJabFNLSXZoYnBCdmVKQTFmOGlPSGJpcmNmM0xQVFdBek15UHR3OFM4YUJvUW1jSEdhTDBJZ2RxeS1nQlMxdkw?oc=5",
-      "tanggal": "2026-12-21T06:53:35.000Z",
-      "sumber": "RiauTribune.com"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Legislasi",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [
-        "bwi"
-      ],
-      "judul": "Tinjau Bandara Banyuwangi Jelang Nataru, Anggota DPR RI Nasim Khan Dorong Pembukaan Rute Internasional",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNWUZVbk1CM19xbzNkMU04MGJ6YVZsVXk4OXJidEpydktUZWI4UHZoZnRpSEQtTXpWX0ZYdnVwNDVkYkJVLXRNYVNhWG5IYUxtTHZsMnpuc2UzU0RxYVNlSFVPZVJQRGNCSUV0V3BCWnU3eld1SUhBdy1HdFVCWkhBZ2xyS3p6S2JSSkVodEh4bHhhRUo3enVCTTAtYmV5YmxPZDFPVHpqVDVvdGMzNW5QSktkX1JZSWhIQVJoY19LMHFFUQ?oc=5",
-      "tanggal": "2026-12-21T06:41:06.000Z",
-      "sumber": "BWI24JAM"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Organisasi",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "PKB KBB Rampungkan Konsolidasi hingga Tingkat Bawah, Sandi Tekankan Politik Pelayanan",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSFUzc1o4V3gwUmFXVFY2TGVuVlJTcEZ0eF9XMlBjeVN1em0zMm1KYlBWbUNZOW1fY2JYSGxGNUxNZVpPYnJodDdRVFQ2RXliRm96amFSLXZRS0MzeTRmUXdxemRlSGtMOWVMLXllVndZQTZmOG52S0J2d3AzaUk0VVJsYUR6aEQxMi1QN05zNGJoQnpWaUtIdVlRa2hoeWtGejk3cTVnRDFZbGJvYTlKcA?oc=5",
-      "tanggal": "2026-12-21T06:30:49.000Z",
-      "sumber": "Inilahkoran.id"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Kontras X",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOaTNZQ0xlRjdiTDAxVU55ay0wWUN2dGozUFJvVlh6YmhlRHBYSWY3UEFyZXVkZWZ1X1I3ZkpvV0htVTk1dWhjNWk5RGw5RkhBUS1URk9YWnl1dUxKMjZWdnpiQjZQeDlwY2ptX3RUalZId0pTTDlPdENnWWdpdFhrZEFCemQ2dmZheUNGaUREZnpFSmk3dXYxXw?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "PKB Pidie Jaya Gelar Aksi Bersih Sampah, Wujudkan Kepedulian terhadap Lingkungan",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPYi1zOTR3SlhWRVF3THlrb0h6cGZ2cHQzdTBlc1dHUDlYSllWR01yS09zVzZwOXBmdHUtRTg1QXNoUXMzREgwbE9tZlMxbjZpTjFscmhSM2pqVENMRjZ1LVVKTmRhYWR0akNyUlJIb21jVU1RVWtYemg5S1pxOVVrWVVJWk9IeXZlRTBMLWdIRW1PcE5BX1BHTnM0QXU5X3BoaHJ0Z0FsTFFjaW5BUXc?oc=5",
-      "tanggal": "2026-12-21T06:07:14.000Z",
-      "sumber": "Waspada.id"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Kemanusiaan",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Cuaca Ekstrem Hantui Jatim, Khofidah Warning Pemprov Siaga Banjir dan Bencana - Inilahnews",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPMzVuSndVN1hPZXZocFNzdk9XdUV4S2dzdVdQMVhkZFAtbVBZZ0xHdV9jcXg3UXVxNFJoV0s2N05hTzZJUEV4MDRoV1dpSTRBQjFONUQyclJmV2VRV0UwbkVTelh2emhkX3p2cURiRUhxVUFINXZJOHhKRi1PNlJvS1R3QkNQSS01UFhRSFM0UE9WbUpWTXNnSXFuMnRIcy1BS1JQWTVNZjVLbWFBaGtaRjNzSmJIaXZEWS1HdNIBwgFBVV95cUxOQlJ2RVJaTk1KUVU1QmZra1phV2tyZmF6OWxOWmdMSnd2aXRrY0hIR3pjR3hmdWd3M1BlSFAxZzdwdjNiRnVQRzBmYU4wM3ZfZDhXT2xhVFVGdkxXa3FmM0E0Nk9PMFpyRnRjZC0zbi1qcmlfZVJFX19iQXZjdk1icXdnQ2J6UVJyeUpYbmdYVUp3Uk5wcU4wcEwxaWloeXFheTZwRmZad1RkUlUtNUxJZEVib0lmZ1RHMHJuUEdXbUVwUQ?oc=5",
-      "tanggal": "2026-12-21T05:59:41.000Z",
-      "sumber": "Inilahnews"
     }
   ]
 };
