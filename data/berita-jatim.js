@@ -1,11 +1,11 @@
 // Ditulis otomatis oleh scripts/update-berita-jatim.mjs.
 window.BERITA_JATIM = {
-  "diperbarui": "2026-12-27T23:58:34.178Z",
+  "diperbarui": "2026-12-28T00:52:48.576Z",
   "metode": "Google News RSS + Google Trends (Jawa Timur) otomatis",
   "tren": [
     {
       "kata": "crystal palace vs arsenal",
-      "volume": "10000+",
+      "volume": "20000+",
       "tanggal": "2026-12-27T18:10:00.000Z",
       "berita": [
         {
@@ -14,8 +14,8 @@ window.BERITA_JATIM = {
           "sumber": "CNN Indonesia"
         },
         {
-          "judul": "Mikel Arteta frustrasi Arsenal tidak bisa kalahkan Crystal Palace",
-          "url": "https://ambon.antaranews.com/berita/360905/mikel-arteta-frustrasi-arsenal-tidak-bisa-kalahkan-crystal-palace",
+          "judul": "Mikel Arteta frustrasi Arsenal tak bisa kalahkan Crystal Palace",
+          "url": "https://kupang.antaranews.com/berita/210707/mikel-arteta-frustrasi-arsenal-tak-bisa-kalahkan-crystal-palace",
           "sumber": "ANTARA News"
         },
         {
@@ -27,7 +27,7 @@ window.BERITA_JATIM = {
     },
     {
       "kata": "klasemen liga inggris",
-      "volume": "2000+",
+      "volume": "5000+",
       "tanggal": "2026-12-27T18:30:00.000Z",
       "berita": [
         {
@@ -36,36 +36,14 @@ window.BERITA_JATIM = {
           "sumber": "CNN Indonesia"
         },
         {
+          "judul": "Klasemen Liga Inggris: MU Keluar dari Zona Degradasi, Arsenal Gagal Menang",
+          "url": "https://distori.id/2026/12/28/klasemen-liga-inggris-mu-keluar-dari-zona-degradasi-arsenal-gagal-menang/",
+          "sumber": "https://distori.id/"
+        },
+        {
           "judul": "Man City Pepet Arsenal, Jarak 3 Poin! Brighton Ikut Panaskan Papan Atas Liga Inggris",
           "url": "https://padek.jawapos.com/olahraga/2612270010/man-city-pepet-arsenal-jarak-3-poin-brighton-ikut-panaskan-papan-atas-liga-inggris",
           "sumber": "Padang Ekspres"
-        },
-        {
-          "judul": "Arsenal Diuntungkan Jadwal Boxing Day, Punya Kans Perlebar Jarak di Puncak Premier League",
-          "url": "https://www.bola.com/inggris/read/8360364/arsenal-diuntungkan-jadwal-boxing-day-punya-kans-perlebar-jarak-di-puncak-premier-league",
-          "sumber": "Bola.com"
-        }
-      ]
-    },
-    {
-      "kata": "jadwal sholat",
-      "volume": "1000+",
-      "tanggal": "2026-12-27T20:50:00.000Z",
-      "berita": [
-        {
-          "judul": "Jadwal Sholat di Cirebon Hari Ini, Senin 28 Desember 2026",
-          "url": "https://www.detik.com/jabar/cirebon-raya/d-8815197/jadwal-sholat-di-cirebon-hari-ini-senin-28-desember-2026",
-          "sumber": "detikcom"
-        },
-        {
-          "judul": "Jadwal Salat Banyumas Minggu 27 Desember 2026, Subuh Pukul 04.04 WIB dan Magrib 18.04 WIB - Suara Merdeka Banyumas",
-          "url": "https://banyumas.suaramerdeka.com/banyumas/0918092385/jadwal-salat-banyumas-minggu-27-desember-2026-subuh-pukul-0404-wib-dan-magrib-1804-wib",
-          "sumber": "Suara Merdeka Banyumas"
-        },
-        {
-          "judul": "Kemenag Rilis Jadwal Salat Denpasar dan Surabaya 28 Desember",
-          "url": "https://peradaban.id/jadwal-salat-dua-kota-28-desember",
-          "sumber": "Peradaban.id"
         }
       ]
     },
@@ -75,19 +53,19 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-27T19:10:00.000Z",
       "berita": [
         {
-          "judul": "Manchester United 2-0 Nottingham Forest: Marcus Rashford on target in victory",
-          "url": "https://www.bbc.com/sport/football/live/cqkggn2yv8mgt",
+          "judul": "Man Utd 2-0 Nottingham Forest: Marcus Rashford shines with goal in victory",
+          "url": "https://www.bbc.com/sport/football/articles/cqn44m149vjro",
           "sumber": "BBC"
+        },
+        {
+          "judul": "Why Cunha is absent for the Forest game",
+          "url": "https://www.manutd.com/en/news/why-matheus-cunha-is-absent-for-the-forest-game",
+          "sumber": "Manchester United"
         },
         {
           "judul": "Relegation fears remain, but Man United's big win bodes well for survival",
           "url": "https://www.espn.com/soccer/story/_/id/50891838/man-united-premier-league-survival-relegation",
           "sumber": "ESPN"
-        },
-        {
-          "judul": "Manchester United 2-0 Nottingham Forest: Premier League – as it happened",
-          "url": "https://www.aljazeera.com/sports/liveblog/2026/12/27/manchester-united-vs-nottingham-forest-live-premier-league",
-          "sumber": "Al Jazeera"
         }
       ]
     },
@@ -97,41 +75,19 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-27T18:20:00.000Z",
       "berita": [
         {
+          "judul": "Crystal Palace 1-1 Arsenal: Leaders frustrated as Axel Disasi cancels out Kai Havertz goal in draw",
+          "url": "https://www.skysports.com/football/news/13626812/crystal-palace-1-1-arsenal-leaders-frustrated-as-axel-disasi-cancels-out-kai-havertz-goal-in-draw",
+          "sumber": "Sky Sports"
+        },
+        {
           "judul": "Crystal Palace 1-1 Arsenal: How the players rated",
           "url": "https://www.bbc.com/sport/football/articles/cr744enppxeeo",
           "sumber": "BBC"
         },
         {
-          "judul": "Disasi rescues point for Crystal Palace against Arsenal after Havertz’s controversial opener",
-          "url": "https://www.theguardian.com/football/2026/dec/27/crystal-palace-arsenal-premier-league-match-report",
-          "sumber": "The Guardian"
-        },
-        {
           "judul": "Team news: Dowman one of four changes for Palace trip",
           "url": "https://www.arsenal.com/news/team-news-dowman-one-of-four-changes-for-palace-trip-agjbH7m2SBqp",
           "sumber": "Arsenal.com"
-        }
-      ]
-    },
-    {
-      "kata": "pertandingan liga inggris",
-      "volume": "500+",
-      "tanggal": "2026-12-27T19:50:00.000Z",
-      "berita": [
-        {
-          "judul": "Kado Natal Terburuk di ”Boxing Day” untuk Para Pelatih Liga Inggris",
-          "url": "https://www.kompas.id/artikel/kado-natal-terburuk-untuk-para-pelatih-di-boxing-day-liga-inggris",
-          "sumber": "Kompas.id"
-        },
-        {
-          "judul": "Tempat Nonton Premier League 2026/27 Pekan Ke-17: Laga Krusial Jelang Pergantian Tahun",
-          "url": "https://www.vidio.com/blog/premier-league-2026-27-pekan-ke-17/",
-          "sumber": "Vidio"
-        },
-        {
-          "judul": "Jadwal Liga Inggris Malam Ini: Chelsea, MU, dan Arsenal Beraksi",
-          "url": "https://bola.kompas.com/read/2026/12/27/13292048/jadwal-liga-inggris-malam-ini-chelsea-mu-dan-arsenal-beraksi",
-          "sumber": "Kompas.com"
         }
       ]
     },
@@ -154,6 +110,50 @@ window.BERITA_JATIM = {
           "judul": "Jadwal Adzan Bandung 15 dan 17 Desember 2026 Mengacu Data Kemenag",
           "url": "https://www.inforiau.co/jadwal-adzan-bandung-15-dan-17-desember-2026-mengacu-data-kemenag-36801",
           "sumber": "Inforiau"
+        }
+      ]
+    },
+    {
+      "kata": "jadwal mu",
+      "volume": "200+",
+      "tanggal": "2026-12-27T15:50:00.000Z",
+      "berita": [
+        {
+          "judul": "Tempat Nonton Premier League 2026/27 Pekan Ke-17: Laga Krusial Jelang Pergantian Tahun",
+          "url": "https://www.vidio.com/blog/premier-league-2026-27-pekan-ke-17/",
+          "sumber": "Vidio"
+        },
+        {
+          "judul": "Jadwal Liga Inggris Malam Ini: Chelsea, MU, Arsenal Main",
+          "url": "https://sport.detik.com/sepakbola/liga-inggris/d-8815298/jadwal-liga-inggris-malam-ini-chelsea-mu-arsenal-main",
+          "sumber": "detikSport"
+        },
+        {
+          "judul": "Jadwal Siaran Langsung Boxing Day Liga Inggris 2026, Catat Waktunya!",
+          "url": "https://www.beritasatu.com/sport/3051085/jadwal-siaran-langsung-boxing-day-liga-inggris-2026-catat-waktunya",
+          "sumber": "BeritaSatu.com"
+        }
+      ]
+    },
+    {
+      "kata": "emas",
+      "volume": "100+",
+      "tanggal": "2026-12-27T23:00:00.000Z",
+      "berita": [
+        {
+          "judul": "Harga Emas Antam (27/12) Tetap Rp 2.442.000, Simak Selisihnya dengan Buyback",
+          "url": "https://pusatdata.kontan.co.id/news/harga-emas-antam-2712-tetap-rp-2442000-simak-selisihnya-dengan-buyback",
+          "sumber": "Pusat Data Kontan"
+        },
+        {
+          "judul": "Harga Emas Galeri 24, UBS, Antam & Antam Retro Hari Ini Membeku",
+          "url": "https://www.cnbcindonesia.com/research/20261227074452-128-797459/harga-emas-galeri-24-ubs-antam-antam-retro-hari-ini-membeku",
+          "sumber": "CNBC Indonesia"
+        },
+        {
+          "judul": "Harga Emas Antam Rontok Dalam Sepekan, Begini Pergerakannya",
+          "url": "https://finance.detik.com/berita-ekonomi-bisnis/d-8815249/harga-emas-antam-rontok-dalam-sepekan-begini-pergerakannya",
+          "sumber": "detikFinance"
         }
       ]
     },
@@ -185,19 +185,19 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-27T18:40:00.000Z",
       "berita": [
         {
-          "judul": "Hore! Marcus Rashford Akhiri Puasa Gol 2 Tahun di MU",
-          "url": "https://sport.detik.com/sepakbola/liga-inggris/d-8816111/hore-marcus-rashford-akhiri-puasa-gol-2-tahun-di-mu",
-          "sumber": "detikSport"
+          "judul": "Man United Bangkit! Rashford Akhiri Puasa Gol 2 Tahun, Warganet Heboh",
+          "url": "https://inet.detik.com/cyberlife/d-8816132/man-united-bangkit-rashford-akhiri-puasa-gol-2-tahun-warganet-heboh",
+          "sumber": "detikInet"
+        },
+        {
+          "judul": "Akhir Penantian 756 Hari Marcus Rashford Bersama Manchester United",
+          "url": "https://www.liputan6.com/bola/read/8360855/akhir-penantian-756-hari-marcus-rashford-bersama-manchester-united",
+          "sumber": "Liputan6.com"
         },
         {
           "judul": "Bruno Fernandes dan Rashford Pecahkan Rekor Baru Manchester United",
           "url": "https://www.beritasatu.com/sport/3051869/bruno-fernandes-dan-rashford-pecahkan-rekor-baru-manchester-united",
           "sumber": "BeritaSatu.com"
-        },
-        {
-          "judul": "Roy Keane Kecam Rashford Usai Kunjungi Klub Malam",
-          "url": "https://cwibc.co.id/roy-keane-kecam-marcus-rashford",
-          "sumber": "cwibc.co.id"
         }
       ]
     },
@@ -1942,6 +1942,34 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
+      "topik": "Bencana & cuaca",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "Inforiau",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNYkkzNjhTNkhXQUd5YVRXcGh5V2FCVFpabDJvMDhLN3dUd0ExbkdBdUk0U2tENF8tV1lmN2RDVWNqem8xSFE0R19GczBlTkpnbWtzUWxpdE9YcnZMazN6THY3VXJoRl9xVUV4WWI0dlJKSEtjWExMUEwxREdiYXRQVEdRLUhqQ29SWUlBTDM3UmwxREFRa25jS3R3eU52d3pZbDQyT1hR?oc=5"
+        },
+        {
+          "sumber": "BeritaJejaring.co.id",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBkbHRGQU8tRkxfNFdObWh0QlVSamwwLW9YbmNOVWVfTkhDUnFhSEw0aHlVbEZPZjBzQlctU0ZaTmotMkhiLTF3T2VuZU9VU2hGR0FzenVsWWJpMUc1TVE1ZWtQWjZRWUotcTdrZ1FPT0RwN09DaHl3?oc=5"
+        },
+        {
+          "sumber": "detikcom",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcjBQMGYxTENYWnB0enZ4UWlzVjF2cHRUdktYMjlKNktVTVppTHJfeXBNOXJucllwRTdfV19rS3RvMG1oMDV1bHJDNFJ3U2NGVW1EUGZnM1Zfd0JicjQtdVdSNFVUclp0a3dCelVDcFlUMWVCZzh4cXEzMlpyUUM5ODhOQnlSYlR0ZkQwbzdiTTdfQTE4S1Ezci1DYlVaWG56OGxrNtIBqgFBVV95cUxQOFJKOTVERnhrZXlNSnVaNUpqZEhyWVVQT1ZQZWdtenBGOVB5RXAwSldqSjY1TV9nT2xCWm9IMFFfR19ib05lWUJsSEZ6Q0IySnY3eXNDanVza3Y4NU9OYm5CNzF0M0VFNXBMcWkxMDJHSlFQRXVESWdQUkJZRzJPM2s3TG90S2ZJU2hxN3lKMlJXRUlQWTIzZEhyNTJYeVBLQ2lLbllkOFpEdw?oc=5"
+        },
+        {
+          "sumber": "Antara News jatim",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPeUNkMUt0T05kNDItSnB4S184dDhsS3Vkd1U2ckRLZEFTUUVaZ0FBem1OQWx5b0h2c2NpYXpBMV9MWTU0b1hqUGZadVY3QS1Wa0JSNzhhbDFscm9TaWxwRTZaT2ZydFRyc2FYYVowc2RxcTBPejNWLTJFX25uSm5raEZlWVZ4T0NmR3hXU0FvbWRMZmJTTU5CQTZnOHZpX0xFdF8tNVA3OUl5ejBoSnfSAbMBQVVfeXFMT0dTeDc3ekhYa0lMYVUxYzBpa0ZrcVhWd1VtNjdoX0ZSUndPSnFPZVBaYlRjdFJFdElWNUk1UHVZaEFfeGUwMm41S01yRjJuTHJxNnRFNVhnXzlnenl6YUR5Z2JQb3pTN0RTdUVNaVh0RWhUWG10T09IQ3B4aG9BOS1Lck1tXzJmZUl1NWtMczN5WGZOZkZSbHMzM1gzMm9Nb04yVVEtU3FjdlFnbnZidVpEVWc?oc=5"
+        }
+      ],
+      "dpc": [],
+      "judul": "Jawa Timur Berpotensi Hujan Lebat hingga 26 Desember 2026, BMKG Ingatkan 38 Wilayah Waspada",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPUFRFdGVEa3BmbTg3UGFmUnNodmRhZG1RLTM5MS1YUmNRa0VNSERnbzRkZ0NCU1pib01DY0dyNUNUaWE2dXNGaXpBZUNUcDN6aUJnV3ZmUXlpU3hEWEdRcHAyeEVRY0wzV0I2NmpqWU1qRHoxM2pkUmY5emMtWkRodkdEZTJyWERKaUZ5ejVXME10ZUlNclhiMEx6aVN0T2dYd1h3V0R3aWplR2RqQmgxZXhrREk4emRCVUdBVXZHMUo0NV9OaTA1cWMtOENJVVRDWUVBRk1LONIB0AFBVV95cUxPVVRVN08zZnJibUJyODlnV0RJXzMydmFYRTByUW51bXRuUW9ua1dOSmdSS3ZuLTA3Q3RMeFVieWxGbjRzd0xWREV3ZkhIdl90TFlWbE1CdEJ2QUZJZ3RUNVdRUnQ3cVNmcGVfOG95QVpZWWI1MHhHc2ZMM1F0OUdDdUJBUGFmSnd3RWtzNlRiRl90WmllTGplV3VoRklfRWtmbVFHempud2dBU1ZKbDFBZXg4WUtRSFVxdFpQcV9kb1FCSDZvaFUzbXZFeHBSdkpX?oc=5",
+      "tanggal": "2026-12-24T08:51:00.000Z",
+      "sumber": "Kompas.tv",
+      "hot": false
+    },
+    {
       "topik": "Transportasi & infrastruktur",
       "ringkasan": "",
       "lain": [
@@ -1999,7 +2027,7 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZ2R6XzZaSjhLeE5MVHRBOU13cXAyV2p0bFhRTURVZ29KSkpVbVAyNC1BWnp3a1gtX3pRUVRoME0zRFVWdE40c1Y5VFRLX3BVcGEyOERDMnoyQTZVWWtjRE8za2NuWk85dnIzbzRCM0JQVHpSUVhFUFAwWGtwN2o0SW5fVEU0TDRUUUJPcm11ZTRGc1pHdHUyQklGYjR2TTFs?oc=5",
       "tanggal": "2026-12-23T06:31:00.000Z",
       "sumber": "TIMES Indonesia",
-      "hot": false
+      "hot": true
     },
     {
       "topik": "Olahraga",
@@ -2120,7 +2148,7 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOWWpNWm5SUm9IdElXd0w4SlBiTGk2XzVXUUJXb0dLQjNiWEF1aTZMdFJqSXFtXzg0YXpUTXM2ejNiWFAtMkkyNnR4SFY0a096TE9DS0RUeEx0azhQcFdTVEVwUE5TYVk3VG1lSlhjVGxYY1RLZzYwaUZ6Z2lSV2k1QVhUVjR1VTVBaHRoN2RiZW9xbTYwYTRCV2Nfdk55RmZWNDFOaHVHVlZTakUzQmloRE5NdXpIalhEZ21OSkEyYjNtTnZSLTJPaWc3WW9Nc1VDbmfSAdABQVVfeXFMTWhla0VEekZXX1d2Nlk2b1ZYdGp0Qk8xNl9pZGZPMkdDUnQ0OXFJUXlqNjB6TFZXOWc1ZmN4b2FQYUJRb3VmVVdFLWhsRXVTU1VseHo1ekJDRkNVLVdCbThkbGZVem5QdUdrYnR4elcxUXFOSUpwRE4xZ1BNclNWdldoLUNld3ctR1VwdVFJQlYzSjgxM1Z1X0ktbEdfemtmOWxhTVF0WnlXM2lzMWRwZXZXdDJXVWRDcm51WEVlbjZnN3pjS3RNSURCb1NDcU1lcA?oc=5",
       "tanggal": "2026-12-22T02:00:00.000Z",
       "sumber": "HARIAN DISWAY",
-      "hot": false
+      "hot": true
     },
     {
       "topik": "Olahraga",
@@ -2394,30 +2422,6 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
-      "topik": "Bencana & cuaca",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Inforiau",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNYkkzNjhTNkhXQUd5YVRXcGh5V2FCVFpabDJvMDhLN3dUd0ExbkdBdUk0U2tENF8tV1lmN2RDVWNqem8xSFE0R19GczBlTkpnbWtzUWxpdE9YcnZMazN6THY3VXJoRl9xVUV4WWI0dlJKSEtjWExMUEwxREdiYXRQVEdRLUhqQ29SWUlBTDM3UmwxREFRa25jS3R3eU52d3pZbDQyT1hR?oc=5"
-        },
-        {
-          "sumber": "BeritaJejaring.co.id",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBkbHRGQU8tRkxfNFdObWh0QlVSamwwLW9YbmNOVWVfTkhDUnFhSEw0aHlVbEZPZjBzQlctU0ZaTmotMkhiLTF3T2VuZU9VU2hGR0FzenVsWWJpMUc1TVE1ZWtQWjZRWUotcTdrZ1FPT0RwN09DaHl3?oc=5"
-        },
-        {
-          "sumber": "detikcom",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcjBQMGYxTENYWnB0enZ4UWlzVjF2cHRUdktYMjlKNktVTVppTHJfeXBNOXJucllwRTdfV19rS3RvMG1oMDV1bHJDNFJ3U2NGVW1EUGZnM1Zfd0JicjQtdVdSNFVUclp0a3dCelVDcFlUMWVCZzh4cXEzMlpyUUM5ODhOQnlSYlR0ZkQwbzdiTTdfQTE4S1Ezci1DYlVaWG56OGxrNtIBqgFBVV95cUxQOFJKOTVERnhrZXlNSnVaNUpqZEhyWVVQT1ZQZWdtenBGOVB5RXAwSldqSjY1TV9nT2xCWm9IMFFfR19ib05lWUJsSEZ6Q0IySnY3eXNDanVza3Y4NU9OYm5CNzF0M0VFNXBMcWkxMDJHSlFQRXVESWdQUkJZRzJPM2s3TG90S2ZJU2hxN3lKMlJXRUlQWTIzZEhyNTJYeVBLQ2lLbllkOFpEdw?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "Jawa Timur Berpotensi Hujan Lebat hingga 26 Desember 2026, BMKG Ingatkan 38 Wilayah Waspada",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPUFRFdGVEa3BmbTg3UGFmUnNodmRhZG1RLTM5MS1YUmNRa0VNSERnbzRkZ0NCU1pib01DY0dyNUNUaWE2dXNGaXpBZUNUcDN6aUJnV3ZmUXlpU3hEWEdRcHAyeEVRY0wzV0I2NmpqWU1qRHoxM2pkUmY5emMtWkRodkdEZTJyWERKaUZ5ejVXME10ZUlNclhiMEx6aVN0T2dYd1h3V0R3aWplR2RqQmgxZXhrREk4emRCVUdBVXZHMUo0NV9OaTA1cWMtOENJVVRDWUVBRk1LONIB0AFBVV95cUxPVVRVN08zZnJibUJyODlnV0RJXzMydmFYRTByUW51bXRuUW9ua1dOSmdSS3ZuLTA3Q3RMeFVieWxGbjRzd0xWREV3ZkhIdl90TFlWbE1CdEJ2QUZJZ3RUNVdRUnQ3cVNmcGVfOG95QVpZWWI1MHhHc2ZMM1F0OUdDdUJBUGFmSnd3RWtzNlRiRl90WmllTGplV3VoRklfRWtmbVFHempud2dBU1ZKbDFBZXg4WUtRSFVxdFpQcV9kb1FCSDZvaFUzbXZFeHBSdkpX?oc=5",
-      "tanggal": "2026-12-24T08:51:00.000Z",
-      "sumber": "Kompas.tv",
-      "hot": false
-    },
-    {
       "topik": "Hukum & kriminal",
       "ringkasan": "",
       "lain": [
@@ -2515,6 +2519,30 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVDVXVjFPZUxvRENlMFNpWDRfdzQwcWdUMVRBVkszald4dlpOeUM2SkZLNHVLZExpT3lxS0Y0YzJTdU9ENnljY0otNnM2cEFvdFlIaUllbWkwOUJXZ1FJbEVQLTJPNFFuZEhReDVNdjNzbEo5ajRxTFhvejZHai1hYlgwTDdWdUJkUVdraG4zQ2wtalBiTzhSYVI4LWtYVUVsZzZiemNyZHdmVDFWSVpDOE90TnZHTDFydU1udnJB?oc=5",
       "tanggal": "2026-12-24T00:51:14.000Z",
       "sumber": "Suara Surabaya",
+      "hot": false
+    },
+    {
+      "topik": "Pemerintahan",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "TurnBackHoax",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNc2RXdDFUbEhtR1d5Q0g0enZnaGtyOHFnc2o5Wmp0WHFUTTFlUnVUbzhGLUJZYlhYVlFvdVAtZzVVazkyc2E1N0xDWXBVWG8zd1FFU0kwWmlIS3dJZERSUmQtamNzNzFLMm92OXRGcmFLdnRXdEJSUmJhUXFFcFJRVENuTUFFSUFpY0otMWZtMFZaeTNEc3N3MWJpd0hFekpRUm1JWnlFMXhaeHJhb3c?oc=5"
+        },
+        {
+          "sumber": "InfoPublik",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOUzJodDA5YnI3QzlxLXFpand3M0tZWkp1Z1BPOWpHd2ZxN00tanFUSjV6T2gzSmk3d3FWb0RRWS0yRDBLblpUbU1tRnhmWkZNTkJaMDUwdlZVV2hiNkUxSGpZWTQ5Vm5feC02cU1zOEd1LVA4UDlCTWthZFVzYnN6X1JPaC0wbnpPTS1LaXl5MWp6OUtBNW5zeThxN0VYc2cta2lrdlVvUHJHYlIzTEYxWHRTRlFjX1E?oc=5"
+        },
+        {
+          "sumber": "Tribratanews",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSlFkdVNkSkpCbktwb3pHampPRzROa0wwcEVPaGUtSy1qWXhEVDgwd1Y1Y1FWWmhHSFNpUDctb1lGYVF3UHlqSVBMcjdJeVhGX0RubHBJSlRWeW5ZS3U3dkd5UHMyTW03Tk9oQmxCWnhySTZwRHVmYzVZTGwzckhnTG1oQUxrUE1Yb2xmWWE0M243MmJseHdrSQ?oc=5"
+        }
+      ],
+      "dpc": [],
+      "judul": "[HOAKS] Video Gubernur Jawa Timur Khofifah Berbagi Hadiah di Facebook",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQYTRYYU9pNEtkSEE1VWgyR0hjeFkyY3o2bW9teThCNEU0b0JqRDdZNXREUVVfODU2ZnVGNGZOT2FlX1c1Q1ZMOEF4NjlnSHNTNGdwWVFuY21iNFRfRUJwRDRDek9ZNFJjMjA5bVNOdDBoazNSUXdtMzBkd0pPbEdpN2RpQjdaRGRSQ3NMVnRoSE8zYXp4RlRyNmJyWmd0djRDX29ZOVNpT05CX053YlVnUDJnV0ppRnRxU0RXRg?oc=5",
+      "tanggal": "2026-12-23T16:01:00.000Z",
+      "sumber": "Kementerian Komunikasi dan Digital",
       "hot": false
     },
     {
@@ -2874,6 +2902,29 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQdWZVa1JQMm8yNFJHcWVueWZmbGZ0T0pjRjZ6MlFwM0lxTzJiSVg2SUxma1NIc3RqRVhNQ1g4bHlWTzNzQXFPNFhORU9UM3o2ZjI3OG0tYlE1eUQyd1dOWWI0Q05JaGRnVFhkdzB0TVdKSmlBcVNJSlAzbHRzZ01iZ29KbUV3U19yYl9kbnZ0NDF2V0E?oc=5",
       "tanggal": "2026-12-21T04:08:56.000Z",
       "sumber": "Antara News jatim",
+      "hot": false
+    },
+    {
+      "topik": "Pendidikan & kesehatan",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "BeritaSatu.com",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPOEoxSWFreWVWZGdGMFJ1LWdCMzdyNDdRQnd6YTFsOUcwWmw2UVQ2ZVF5T3lDVW44NDBCN3hRTUo4QnFZNmxPNlBjaVFPLVdrVUR0QmkxcHVDcURWaklCTFdkM0lGaTZKVHRrQXFndlA5REhnNWVzV0lFNUxOYWpQeG5fZ2pPb2RoT3pPSVU4dEVTaGoyQnY5UGRucnZiUQ?oc=5"
+        },
+        {
+          "sumber": "JPNN.com",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOa29LOWV5cDF1WkM5bnZLc2wzYmZRMmtaVUJzbzA3RFA0aUVadjVFSHBha1lWblhxaV9lbmZKd2FYbTBfdU9IWnRjTkhWSkVhUHBaMUVpMDFrdklQaVNWOXR5QlZYSFhaTkpzYzJ4N2hrNURUMjBNaTVsdmdvcERVbzZUaGpybkHSAYoBQVVfeXFMT19oMl9KX0xZai1iYjhqZjllb2N0N0JHblJlTFl5V0lUY19NZ3lSLVRfTlc5RV9ZdG93alpmRmNleUdWSHFMNkRZQndVcTNlRUpEaUZfMGFfdUVwQnFrVzBaRUl3eTBFZjZUS21LQS1KS2Jhdk9iaG5pZkVjdy0wa3A2WlRYa2p1alNn?oc=5"
+        }
+      ],
+      "dpc": [
+        "kdr-k",
+        "kdr"
+      ],
+      "judul": "Pilu Bocah SD Kediri Diduga Meninggal Akibat Kekerasan di Sekolah",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUm52YUtHdV9NQVcxSUh1SHZ5WTdnaTlmNUZweXBBX2hiWGF1cVd4ZlliY0dua3NWT0c0MXBkUVBNZzM0MW1aX3A0b215eGJXQ3dKS01wbXFYM25ZaEs2cmxkYm82UEl6T0ktbnhnNFZLR3NVTHN4YmVOTkkwVE5lUGFoWjFlZHpnSm9aOXlISWtNbkVaNXdpc2d3cmFRMnlidGxmRGRMM0ZrZFBicXo0?oc=5",
+      "tanggal": "2026-12-27T23:00:38.000Z",
+      "sumber": "detikcom",
       "hot": false
     },
     {
@@ -3555,26 +3606,6 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
-      "topik": "Pemerintahan",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "TurnBackHoax",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNc2RXdDFUbEhtR1d5Q0g0enZnaGtyOHFnc2o5Wmp0WHFUTTFlUnVUbzhGLUJZYlhYVlFvdVAtZzVVazkyc2E1N0xDWXBVWG8zd1FFU0kwWmlIS3dJZERSUmQtamNzNzFLMm92OXRGcmFLdnRXdEJSUmJhUXFFcFJRVENuTUFFSUFpY0otMWZtMFZaeTNEc3N3MWJpd0hFekpRUm1JWnlFMXhaeHJhb3c?oc=5"
-        },
-        {
-          "sumber": "InfoPublik",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOUzJodDA5YnI3QzlxLXFpand3M0tZWkp1Z1BPOWpHd2ZxN00tanFUSjV6T2gzSmk3d3FWb0RRWS0yRDBLblpUbU1tRnhmWkZNTkJaMDUwdlZVV2hiNkUxSGpZWTQ5Vm5feC02cU1zOEd1LVA4UDlCTWthZFVzYnN6X1JPaC0wbnpPTS1LaXl5MWp6OUtBNW5zeThxN0VYc2cta2lrdlVvUHJHYlIzTEYxWHRTRlFjX1E?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "[HOAKS] Video Gubernur Jawa Timur Khofifah Berbagi Hadiah di Facebook",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQYTRYYU9pNEtkSEE1VWgyR0hjeFkyY3o2bW9teThCNEU0b0JqRDdZNXREUVVfODU2ZnVGNGZOT2FlX1c1Q1ZMOEF4NjlnSHNTNGdwWVFuY21iNFRfRUJwRDRDek9ZNFJjMjA5bVNOdDBoazNSUXdtMzBkd0pPbEdpN2RpQjdaRGRSQ3NMVnRoSE8zYXp4RlRyNmJyWmd0djRDX29ZOVNpT05CX053YlVnUDJnV0ppRnRxU0RXRg?oc=5",
-      "tanggal": "2026-12-23T16:01:00.000Z",
-      "sumber": "Kementerian Komunikasi dan Digital",
-      "hot": false
-    },
-    {
       "topik": "Umum",
       "ringkasan": "",
       "lain": [
@@ -4090,22 +4121,22 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
-      "topik": "Pendidikan & kesehatan",
+      "topik": "Umum",
       "ringkasan": "",
       "lain": [
         {
-          "sumber": "BeritaSatu.com",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPOEoxSWFreWVWZGdGMFJ1LWdCMzdyNDdRQnd6YTFsOUcwWmw2UVQ2ZVF5T3lDVW44NDBCN3hRTUo4QnFZNmxPNlBjaVFPLVdrVUR0QmkxcHVDcURWaklCTFdkM0lGaTZKVHRrQXFndlA5REhnNWVzV0lFNUxOYWpQeG5fZ2pPb2RoT3pPSVU4dEVTaGoyQnY5UGRucnZiUQ?oc=5"
+          "sumber": "bidiknasional.com",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPb09KNGh0Wk5oZDZaOHVsTjQ0Q09zYzhLaVd4UjkwQnZUQ0JMMEM2TERiMGdjTlVKYWJmX3J4NlNsazhIbldCcHFwcTA4UHpGeV9lNEtORGpqR3o4alprdW8wYUdWT2hpaVVOSmtRZ2FfZmllWUhLWTdqWEdtbDREWWVaRzZhM3pCTHFIQ1JHU1ZVUTA?oc=5"
         }
       ],
       "dpc": [
-        "kdr-k",
-        "kdr"
+        "mlg-k",
+        "mlg"
       ],
-      "judul": "Pilu Bocah SD Kediri Diduga Meninggal Akibat Kekerasan di Sekolah",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUm52YUtHdV9NQVcxSUh1SHZ5WTdnaTlmNUZweXBBX2hiWGF1cVd4ZlliY0dua3NWT0c0MXBkUVBNZzM0MW1aX3A0b215eGJXQ3dKS01wbXFYM25ZaEs2cmxkYm82UEl6T0ktbnhnNFZLR3NVTHN4YmVOTkkwVE5lUGFoWjFlZHpnSm9aOXlISWtNbkVaNXdpc2d3cmFRMnlidGxmRGRMM0ZrZFBicXo0?oc=5",
-      "tanggal": "2026-12-27T23:00:38.000Z",
-      "sumber": "detikcom",
+      "judul": "malang-post.com -",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNRTN1QzJUeHdnQU5YM2FhZUljTXJhZ3NhN2t1am4zNFNRVXh2ZXpvTUQtMEZVNnJxT2NQaFE3UUVtOTVQenZZM1FOV1FJQjhtVUgyNG5mSE9iOU5TcDExNmcxaldWcGdYcXZQYmJkeTlINV94eUFvWm5UeThfeGpHaUVhb3JoX2ZCWWlrcUFRUFktU08zbi1qVXVyNkZtZzBteE5sWWt1QzEybERSQ3MtNVpObHh6Vm9aYU1qSlhZY1VITkVpN3ZENFJ3?oc=5",
+      "tanggal": "2026-12-28T00:34:08.000Z",
+      "sumber": "malang-post.com",
       "hot": false
     },
     {
@@ -4393,22 +4424,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQRmxtLUl5OGNZLXJaclNaeG9hUlVlNHZfdmRnYUp4X1FIMk16UlV5OEhGbHE5Z3laUGdrcUpDdzNFaEg0V3Z2SU9jRjA4RzRvR0hBNnExdmVIOUhvOExFTWoxbmQtYWNMeGVZMmM4U1RTOWlnMFZhM29aQi1kSEtpWERtQUhsRjhMcVRET00wNGlrZw?oc=5",
       "tanggal": "2026-12-27T09:00:00.000Z",
       "sumber": "Jatimnet.com",
-      "hot": false
-    },
-    {
-      "topik": "Olahraga",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "BusamID",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNQ1dvUzRxM0ptbG9oR1QydXFVclE1b2lrUEJJTUNoMGlsbkdtdEpaVVliN3BRSlJwUUF2d2pYZFhJN29CRDZMQVFjVHM5V3pWQ1VDY3hlZ3FaQTNTaFpyZjZQamgxOXFsemVvcEl4bjBwOXg4TmQ3d05PcG43am51dWtxMll2SFk?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "Borneo FC Incar Kemenangan Lawan Madura United di Penutup Tahun",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPLUdxNUZQYl9xdmtEUFlGd2tISEtHaXVXZTF6UWlfODBrblU5eGhFQ3hkLVc2ZnI4MEs2S3RPR2U3OXVOVnFEckdMWmxjQVJFVWV0bnl5QVlmT24yWExtVFJxS0tCdGs4ZDkySmNBdEFSYjQtQlpQV1p0U0FxWkFZaFJaaGVDazFkdmdsVElQLU1ONV9hWWZJSk5fYXZZNUF0Q1lxR3Z3bkxUb0FUUDBjN0E3eU4xSHPSAbwBQVVfeXFMT2dYbXNlRmZLV1E5UklaTGZYbkNmUFdaZ2J4dHQwRk1CM2xvRUZxWm9mcFIyUG4yQ2Z3RFlxcnhwRVVkVzF3bTFJR01UeTlyb0NfNFR0Rk41VW9SZG4tT3ZEN0JiY1p5bC1uTTFxVDZYTmMtN1diM3V5d3F1RW1xa2dXR25NVDJ4Uk4xVDZTYWZQbGlDQzFPSHJSY3NjWXRVcnRSOG1oOHA2bDA1Y2VieFFQTjJubVFXWV9LVDU?oc=5",
-      "tanggal": "2026-12-27T06:58:16.000Z",
-      "sumber": "detikcom",
       "hot": false
     }
   ]

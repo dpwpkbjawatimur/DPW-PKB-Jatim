@@ -1,8 +1,19 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-27T23:58:23.414Z",
+  "diperbarui": "2026-12-28T00:52:37.540Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Sangat Percaya Diri, PKB Makassar Targetkan Kursi Pimpinan Pileg 2029",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNeFJjM1VOU2dxX2ptVEt3UnVHY2NyaWxzVEVmTnlWVmJrV3oxUVBiZk1nQVRQUUd6UmpqWHBNVTVPU3ozVkJHXzVsbXBiN0dCX0ltTTBTTnFmSnJRYkxKemJHaUVIZFo4N01Ta2hfUlo4bmx5aHp2SS1wVzZCVXl1M0REX2V4dTNfbk11TVNlbmxUdmRyLS1OdkMxUHZqZW1GbGhsYnh2cHjSAa4BQVVfeXFMTXkzQnNET0MzX3piQmpHSGNxOV9BcUw5N2tVRnJrV0RkdjVpWjlpc09KYmc0dHUwWHZUbTVtRm9JSUNKSjEtb1dCd0ZQS3FXRk53cGUybWx1eHplaDNrNXBNQnM0emd5VnJGWjc1TlZ5OXN2eVJRZEV2T3V3STFmR1Q1RmVXekZPcWtEN2tsekRzaEMzd3VWa1pqOEIweTYzbXExQzNIZkl6dGJWejJn?oc=5",
+      "tanggal": "2026-12-27T23:30:00.000Z",
+      "sumber": "Koran Jakarta"
+    },
     {
       "cakupan": "Luar Jatim",
       "topik": "Organisasi",
@@ -258,6 +269,14 @@ window.BERITA = {
         {
           "sumber": "Antara News jatim",
           "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWnhHNC1iRmNFWnE4M3phSUs2ajBTeWwtaEc4ZS1xdVJNRU5OWTJqa1JtcU5kVDJqYXZWd1Rqd2pEYVR2S3lsamNLMHpyckpweWtrZkpuSENXMWYxemV5emMwdTd2aEpKZFdDUER1TXBub2M1QUNObWtkT2NHSlBWbzJoYzFaLWg4SnVFbDB0LXFqa1p3Mkx3aUlHNXF5bnpXOE5saEM1U1Fmc1RTUnow0gG0AUFVX3lxTE84QnRvOFEyNzMwZjExRzFDN2JaVHZwMmJKSkpoaGlZdGFDX2NoZWFYZDhSZ04xLWZVTmtWWHlfSUphc1c4N0xUcy1HRjhBOHg3WURrNm1WUUNZMWJnTUxnTEN2c19wX0ZGd1lhOFdpMGlXNU1vbmFsWVpVb3N3Ni1EcmFHTHNiaUxNYWxpSmZRYnBleUMzcWJPdTNXVjcwek9CaXlOaTl2Y2RPRjhTN1h6dzZqMA?oc=5"
+        },
+        {
+          "sumber": "MediaKompeten",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9kSC01ZURTLXdfeVNxM3dSSzBxcXpuX1c0RjdqeTA3WFdjalNZSXZNamxPY242Z05iLUZmNWVBWVpESGd1dVh0QV82NGFrZE02Wmh6LVN1NWRQYUZPcUsyOG51WU9sUHF6bV91alRwOTl4VnZaNnlYdUpyRQ?oc=5"
+        },
+        {
+          "sumber": "Kompas.com",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQZWh2ZXI2bU9ONFBqa3hac2JqaHJrTEMzWmNUbThUQ2FyUlZrU3F1UnBzTXZWTFFVc295a1JXUjBIaDh2MEVMTDgwSV95TzJkUHVzTEhELXEzVncydHJJem1ndk03S2xHT2lhVUtnanYtWGZfX3dIYzBNLVYyTkRMbWVadTl6RUdHRTFTbTY1bEtQUFNLZ2dadldnbHVvTzZzTHFMb08ydDAxaE9zeDJLMmh2d0hTeDRj?oc=5"
         }
       ],
       "dpc": [],
@@ -2529,17 +2548,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNMV9RSGdsUEZWQXh5YXl2WTNvNmVxSDF5ZUJ5Z0V3dUZxWjduOFBnZUxrSUN3TnUxNTI5N3pfeWRjaTVCRDNoVE9kUVRpSk1ZeHh2R2JHSG52R1cwVU5aMTU1azIwV0RDUFF2dHc5TzFmTE9WaEU5Wlcwcm1uazhxVndmQVRPajc4eE55RWdjXzBOdjJfOG9ueU5aSnhoTTVIUGcxYk41azh3YXptOWVGQzZNekh5UERNcGlLTU5PMUxpUEZuYzJZRVBzMmM0Q0ZYWEJMRmIxVkRFcDjSAeABQVVfeXFMTklvVjE5ZUFUMnNEaDBlSC1RQjI4SzNza0tSeE44d043c01LOExfQndheUdEUTA5NWtRdXhyRTFBTGc4amlsZDZXc2VnbEw1SVdodGhNU0tMSC02WVNWeUJMclJBTjllb0NvQ2puZDY1TzRRcmRvRmh4SGQtdEpuQXZMQW9GNVlJVmZ0M3A4WXdoUWF0NHNGZkZIZGhreEFWazF2LWJJbVQtVDk2eUxhMzZUUDJiOWJsbWZJbnRudnZjekNvRGx1QU81VzVBU0MxNFUzekUtV3VEb2l3UWlKczM?oc=5",
       "tanggal": "2026-12-21T02:20:15.000Z",
       "sumber": "Radar Jogja"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Legislasi",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "DPC-Fraksi PKB Kota Tasikmalaya Genjot PKP",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNb3RiT2t4T2IyYVowTWtpVW00QXBmWlRqTlhETGk5SHNlSUk3UHBMb29vWXlpMjZfRW42eW9JaWFtLXFJRVdiWWZITk5XUjlRTnVOOHRLQlhsTWQ5WnlWZ2NMYmJoVWRRV0tMUzUtUWIweDY1VzR3UnBRb0RkWW1wd09R?oc=5",
-      "tanggal": "2026-12-21T00:32:07.000Z",
-      "sumber": "Fokus Jabar"
     }
   ]
 };
