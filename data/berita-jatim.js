@@ -1,49 +1,27 @@
 // Ditulis otomatis oleh scripts/update-berita-jatim.mjs.
 window.BERITA_JATIM = {
-  "diperbarui": "2026-12-29T18:41:47.216Z",
+  "diperbarui": "2026-12-29T19:44:03.385Z",
   "metode": "Google News RSS + Google Trends (Jawa Timur) otomatis",
   "tren": [
     {
-      "kata": "melbourne victory vs wellington phoenix",
-      "volume": "2000+",
-      "tanggal": "2026-12-29T08:10:00.000Z",
+      "kata": "tottenham vs brighton",
+      "volume": "500+",
+      "tanggal": "2026-12-29T18:40:00.000Z",
       "berita": [
         {
-          "judul": "Melbourne Victory vs Wellington Phoenix: Main 10 Orang, Tamu Menang",
-          "url": "https://jabar.antaranews.com/berita/727385/melbourne-victory-vs-wellington-phoenix-main-10-orang-tamu-menang",
-          "sumber": "ANTARA News Jawa Barat"
+          "judul": "Bagaimana Nasib Marmoush? Enam Perubahan di Susunan Pemain Tottenham Lawan Brighton",
+          "url": "https://www.goal.com/id/berita/bagaimana-nasib-marmoush-enam-perubahan-di-susunan-pemain-tottenham-lawan-brighton/blt6fa180b36f77b35a",
+          "sumber": "Goal.com"
         },
         {
-          "judul": "Melbourne Victory vs Wellington Phoenix, Tom Lockyer Kembali ke Skuad",
-          "url": "https://gadget.qoo10.co.id/berita-utama/melbourne-victory-vs-wellington-phoenix-tom-lockyer-kembali-ke-skuad/",
-          "sumber": "gadget.qoo10.co.id"
+          "judul": "Omar Marmoush Kembali Masuk Skuad Tottenham usai Dikritik De Zerbi",
+          "url": "https://sport.detik.com/sepakbola/liga-inggris/d-8818966/omar-marmoush-kembali-masuk-skuad-tottenham-usai-dikritik-de-zerbi",
+          "sumber": "detikSport"
         },
         {
-          "judul": "Prediksi Skor Melbourne Victory vs Wellington Phoenix, Heat to Head Statistik A-League",
-          "url": "https://jambi.tribunnews.com/superball/1214337/prediksi-skor-melbourne-victory-vs-wellington-phoenix-heat-to-head-statistik-a-league",
-          "sumber": "Tribunjambi.com"
-        }
-      ]
-    },
-    {
-      "kata": "harga bahan bakar minyak di indonesia",
-      "volume": "2000+",
-      "tanggal": "2026-12-29T05:50:00.000Z",
-      "berita": [
-        {
-          "judul": "Video: Isu BBM Naik 2027, Apa Dampaknya ke Kepuasan Kinerja Presiden?",
-          "url": "https://20.detik.com/detik-sore/20261229-261229051/video-isu-bbm-naik-2027-apa-dampaknya-ke-kepuasan-kinerja-presiden",
-          "sumber": "20detik"
-        },
-        {
-          "judul": "Airlangga tegaskan belum ada pembahasan kenaikan harga Pertalite",
-          "url": "https://sulteng.antaranews.com/berita/405962/airlangga-tegaskan-belum-ada-pembahasan-kenaikan-harga-pertalite",
-          "sumber": "ANTARA News Sulteng"
-        },
-        {
-          "judul": "Timang-timang Harga BBM Subsidi 2027 Ala Menkeu Suahasil dan Menko Airlangga",
-          "url": "https://money.kompas.com/read/2026/12/29/090200126/timang-timang-harga-bbm-subsidi-2027-ala-menkeu-suahasil-dan-menko-airlangga?page=all",
-          "sumber": "Kompas.com"
+          "judul": "Prediksi Tottenham vs Brighton: The Seagulls Punya Peluang Curi Poin di London",
+          "url": "https://batampos.jawapos.com/olahraga/2612290022/prediksi-tottenham-vs-brighton-the-seagulls-punya-peluang-curi-poin-di-london",
+          "sumber": "Jawa Pos"
         }
       ]
     },
@@ -76,46 +54,46 @@ window.BERITA_JATIM = {
       "berita": []
     },
     {
-      "kata": "suns vs warriors",
-      "volume": "500+",
-      "tanggal": "2026-12-29T02:30:00.000Z",
+      "kata": "everton vs man city",
+      "volume": "200+",
+      "tanggal": "2026-12-29T19:30:00.000Z",
       "berita": [
         {
-          "judul": "Warriors vs Suns: Prediction, Team News and Stephen Curry's Knee Injury",
-          "url": "https://www.squawka.com/ca/news/nba/warriors-vs-suns-prediction-team-news/",
-          "sumber": "Squawka"
+          "judul": "Everton vs Man City: Momen The Citizens Kembali Tekan Arsenal",
+          "url": "https://www.cnnindonesia.com/olahraga/20261229081839-178-1443908/everton-vs-man-city-momen-the-citizens-kembali-tekan-arsenal",
+          "sumber": "CNN Indonesia"
         },
         {
-          "judul": "Georges Niang reveals new nickname for Brandon Williams after career-high 34 points in Warriors loss",
-          "url": "https://www.hitc.com/georges-niang-reveals-new-nickname-for-brandon-williams-after-career-high-34-points-in-warriors-loss/",
-          "sumber": "HITC"
+          "judul": "Prediksi Everton Vs Man City: The Citizens Favorit, Haaland Bidik Rekor",
+          "url": "https://sport.detik.com/sepakbola/liga-inggris/d-8818090/prediksi-everton-vs-man-city-the-citizens-favorit-haaland-bidik-rekor",
+          "sumber": "detikSport"
         },
         {
-          "judul": "Devin Booker News: Drops 32 points in victory",
-          "url": "https://www.rotowire.com/basketball/headlines/devin-booker-news-drops-32-points-in-victory-546071",
-          "sumber": "RotoWire"
+          "judul": "Prediksi Skor Everton vs Manchester City di Liga Inggris: Dilema Blunder Donnarumma",
+          "url": "https://pontianakpost.jawapos.com/sepak-bola/2612290013/prediksi-skor-everton-vs-manchester-city-di-liga-inggris-dilema-blunder-donnarumma",
+          "sumber": "Pontianak Post"
         }
       ]
     },
     {
-      "kata": "paolo maldini",
-      "volume": "500+",
-      "tanggal": "2026-12-29T02:00:00.000Z",
+      "kata": "hull city vs leeds",
+      "volume": "200+",
+      "tanggal": "2026-12-29T18:40:00.000Z",
       "berita": [
         {
-          "judul": "Paolo Maldini incontra Alex Del Piero a Dubai e lo abbraccia: \"Scusami Ale. Mi dispiace parlarne davanti a te\"",
-          "url": "https://www.fanpage.it/sport/calcio/paolo-maldini-incontra-alex-del-piero-a-dubai-e-lo-abbraccia-scusami-ale-mi-dispiace-parlarne-davanti-a-te/",
-          "sumber": "Fanpage"
+          "judul": "Premier League predictions & Jones Knows' best bets: Manchester United vs Sunderland, Aston Villa vs Liverpool and more!",
+          "url": "https://www.skysports.com/football/news/13627892/premier-league-predictions-and-jones-knows-best-bets-manchester-united-vs-sunderland-aston-villa-vs-liverpool-and-more",
+          "sumber": "Sky Sports"
         },
         {
-          "judul": "VIDEO / La famiglia Zanetti è in Argentina: Tomas si tiene in forma, il papà lo riprende",
-          "url": "https://www.fcinter1908.it/video/video-la-famiglia-zanetti-e-in-argentina-tomas-si-tiene-in-forma-il-papa-lo-riprende/",
-          "sumber": "FC Inter 1908"
+          "judul": "Farke gives updates on Ampadu, Okafor & Gudmundsson ahead of Hull trip",
+          "url": "https://www.leedsunited.com/en/news/farke-gives-updates-on-ampadu-okafor-and-gudmundsson-ahead-of-hull-trip",
+          "sumber": "Leeds United | Official Website"
         },
         {
-          "judul": "Maldini: «La fedeltà è diventata una rarità nel calcio di oggi»",
-          "url": "https://www.elbotola.com/it/article/2026-12-29-12-31-553.html",
-          "sumber": "Elbotola"
+          "judul": "Hull City vs Leeds United Prediction, Betting Tips, Odds & Lineups (29 Dec 2026)",
+          "url": "https://footballpredictions.com/footballpredictions/premierleaguepredictions/hull-city-vs-leeds-united-prediction-29-12-2026/",
+          "sumber": "FootballPredictions.com"
         }
       ]
     },
@@ -125,14 +103,14 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-29T15:10:00.000Z",
       "berita": [
         {
-          "judul": "Legislator Ungkap Usulan Penambahan Jumlah Anggota KPU dan Bawaslu",
-          "url": "https://news.detik.com/berita/d-8818781/legislator-ungkap-usulan-penambahan-jumlah-anggota-kpu-dan-bawaslu",
-          "sumber": "detikNews"
-        },
-        {
           "judul": "Timsel KPU-Bawaslu Persilakan Komisioner Kena Sanksi DKPP Ikut Seleksi Lagi - kumparan.com",
           "url": "https://kumparan.com/kumparannews/timsel-kpu-bawaslu-persilakan-komisioner-kena-sanksi-dkpp-ikut-seleksi-lagi-28rNQVV1n5o",
           "sumber": "Kumparan.com"
+        },
+        {
+          "judul": "Pendaftaran calon anggota KPU dan Bawaslu dibuka 31 Desember",
+          "url": "https://jambi.antaranews.com/video/5941862/pendaftaran-calon-anggota-kpu-dan-bawaslu-dibuka-31-desember",
+          "sumber": "ANTARA News Jambi"
         },
         {
           "judul": "KISP Dorong Timsel KPU dan Bawaslu Harus Bebas Titipan",
@@ -174,14 +152,14 @@ window.BERITA_JATIM = {
           "sumber": "BBC"
         },
         {
+          "judul": "Putin Telepon Presiden Kuba, Kecam Serangan AS ke Havana",
+          "url": "https://news.detik.com/internasional/d-8819241/putin-telepon-presiden-kuba-kecam-serangan-as-ke-havana",
+          "sumber": "detikNews"
+        },
+        {
           "judul": "Trump, Kuba, dan The Fed",
           "url": "https://www.kompas.id/artikel/trump-kuba-dan-the-fed",
           "sumber": "Kompas.id"
-        },
-        {
-          "judul": "FOTO: Fasilitas Militer Kuba Rusak Usai Digempur Serangan Udara AS",
-          "url": "https://www.cnnindonesia.com/internasional/20261229115219-136-1443972/foto-fasilitas-militer-kuba-rusak-usai-digempur-serangan-udara-as",
-          "sumber": "CNN Indonesia"
         }
       ]
     },
@@ -204,6 +182,28 @@ window.BERITA_JATIM = {
           "judul": "Daftar 12 Film Hollywood yang Tayang di TV Jelang Tahun Baru 2027",
           "url": "https://www.beritasatu.com/lifestyle/3052383/daftar-12-film-hollywood-yang-tayang-di-tv-jelang-tahun-baru-2027",
           "sumber": "BeritaSatu.com"
+        }
+      ]
+    },
+    {
+      "kata": "harga emas hari ini",
+      "volume": "100+",
+      "tanggal": "2026-12-29T19:20:00.000Z",
+      "berita": [
+        {
+          "judul": "Tabel Harga Emas Antam (29 Desember 2026), Cek Semua Ukuran",
+          "url": "https://pusatdata.kontan.co.id/news/tabel-harga-emas-antam-29-desember-2026-cek-semua-ukuran",
+          "sumber": "Pusat Data Kontan"
+        },
+        {
+          "judul": "Selasa ini harga emas tiga jenama di Pegadaian masih stabil",
+          "url": "https://kalbar.antaranews.com/berita/729710/selasa-ini-harga-emas-tiga-jenama-di-pegadaian-masih-stabil",
+          "sumber": "ANTARA News kalbar"
+        },
+        {
+          "judul": "Harga Emas Antam Hari Ini 29 Desember 2026 Anjlok, Ini Rinciannya",
+          "url": "https://money.kompas.com/read/2026/12/29/105432126/harga-emas-antam-hari-ini-29-desember-2026-anjlok-ini-rinciannya?source=terkini_artikel",
+          "sumber": "Kompas.com"
         }
       ]
     }
@@ -1270,6 +1270,42 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
+      "topik": "Hukum & kriminal",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "Suara Surabaya",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZi10MGV5TUFSQ3ZwWl9nZFNJZVFtNnR2Yy1BekdmakpRUGl6Zk13bWJnSHI0OWtoZk0wVnNSU2U3a1hzbV9KMXhqaWNWY241Z21XTmNuWlY5RG1lVzdaYjd6NnNpYWdtandwMEhxNG0wVFBveXYtUFdFaTdmaDRhcnJ2UnZqZ05DR1hwaXNsYTVTZFVrX0dEWndMMndBQ2NrZXFjVGF0Zmh4dThyb29Ydk5vLXpMa1k?oc=5"
+        },
+        {
+          "sumber": "KilasJatim.com",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcmRMd052RGl3SHh3ZEtzRTA4SkwzeTJ1cG0wbUNxWWZ4Y2JYNFZjT2ExdThabjhCbUxOWkY0ZE5sZTVrN1h3RVBQSDBLLWUteTZaNE1xR2U0aWdqZVAzN1Y2aFBtTG5Wd2VqeVp2OXhYRTFkenFYSHQtdGduUzZVVXhSRkZfLXphN2NULUUtazBmSzcxUlR3SE5rU05uZnF0ZzQ3eg?oc=5"
+        },
+        {
+          "sumber": "FaktualNews.co",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQdjFldDJuM1RFanI5ZUF2eHAtR2Z6LXJSVW5UMWcwY3MzR2s5YnlvQmpQZ3VKbmFSRk9uQXh2c3hzRFdKdHFoeWJReW9HU0JoSi1KX2pObmlsRU9GUkViVXZYcTF0U1VVcFFOeVR0RkFXT0FkVkNsU1hNSHNyY09YbGhnOE9Udw?oc=5"
+        },
+        {
+          "sumber": "HARIAN DISWAY",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQYlNhcFlPR0NhbVFSUllFbEZjSERzWXNYR1lsY1ZUazM3YV9vRGFteFlfekh0TzlMbFdBdjNMR29UUHMxLTNyaHRvU0Zxc2djQWhXSllrNDVCMWFJNjYzQmFFc1c1YU5kdnppUUVCelJtYVpNbnpEczJLVDQwZnYxUlhlVzVGTkY0enFGdnIza20zb1N0RHBJQk9pNVFoMG5JZTB0SHZvakhVdkVuUmRsTDU1THFETUJLdmZaeDBreWrSAb8BQVVfeXFMT0swNmt4OEg4S0pJOWFhOVk1NmxkNHBUWDdDeTZVQnprR0ptUVh1RFVlcWpNeUxJVmN6LUgtSjJGak1ULXJrdGVvRENyNmFrcnpuVDFTVnFGenVGVWhEQkxaOTRHeldRUzkybFJlaVFpUU05LTVTS3JYWk9sWDlzSUtmR1liTDduWGNXRjR1UTl6N1lkRWhHazk0UHQ3eklTQ2tTQVltVkM4eUJPR0RRVEhPVFM2T3o0MGI4T3IwQms?oc=5"
+        },
+        {
+          "sumber": "SIGAP88",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSEp4S2RpbS1CUEZmR1c4UVBaWXpXaWpNeEp4MWx4SWtWSEVQYTZlSzRFNjJaS0FpVVlxOGxKcTljN0o3d0RtUzQzRG1Vb193T1BUQXhsUHBYWXNvRmJXNjZ2RW5QdXVRZmJWS1F0STg5d21ELVJhX3RGZGtZQzFUczhKUXBnSnhvREJmdlZtVk9fUkk4N0ZMcVE1TWk?oc=5"
+        },
+        {
+          "sumber": "d-onenews.com",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQSDBueE5NRXlmUjFLMGlLeldrX1FMR1Y4WXFwVmgySlgzWW9yVDJBTnFsLVh0OXpnSG9hcThicjZGd0I1Yms4ZDFXaFV1bzAxc3dqUGxrSk5DaFVFaGVUenpsaGxxVWdESFpUVV9RSzlUdldRb1ZlUnBmT284VUxvZkQ3MlVvMGluRzlaZVB3cw?oc=5"
+        }
+      ],
+      "dpc": [],
+      "judul": "42 Anggota Polda Jatim Dipecat Sepanjang 2026, Ini Pelanggarannya",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNOF9mZlFhMUdyRlV3RHRNT3FNMmRaS2xzQkxzRnR6bmN0XzJaRUdTeUNmZXVIcUhnV1A2V1ZKTDFHcWN1TXdPM2J6cWNmYzRKNUxZZHdFYVM5S01KU0N1b3VSLWJhMXN0UG5yX25UQm8xSi14bHp6MzVjWXFnZExSaXgyc3BkTHgwSlRpWlBDa1hOMzQ5RFo4ckhSRlFUeDBDN0F0cTBLMm1uT1NuOVE?oc=5",
+      "tanggal": "2026-12-29T07:05:00.000Z",
+      "sumber": "Bicara Surabaya",
+      "hot": false
+    },
+    {
       "topik": "Umum",
       "ringkasan": "",
       "lain": [
@@ -1380,38 +1416,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNY0RwWGZQN0VJbkFqM08wN0I1bnZRMWlzZFY3MGdNRmxXb04tWFNvZGJLeFhpMklFTjlEMF9pUlpNTVVXR05NUmR4VWExNUtxeWpRczZvOTk1WE9uMWtFZGNDRm42LUFwWHhDYzBCbUQzTzJSSFBSRlBtdUFzcnRpeHRxWVUtcWJrX1A0dFJNMlpZUG9EdDkxTmstSFhMT2FaNXR4dWpQQUdDakt6ODZzNnBmeElvN3PSAbwBQVVfeXFMTm40SEt6S3EwMXZKUjdJd3BSYTJxODBudWdwMXUwa0R3LVhoeW9STHBUTTJqOXZ5QTZoSTlWN0JobGlCeFNJMjJlcUhsbkxQY3JJZmpMc2FyNUxhUHpZQ1lUb2FHVE9qajVveThqV3lqOWItMkdNd09Wd3Q5WkNUOVUtMjhYbnZrODZ4Rm5ja0tmWW1IZm44aU5FWVNxUmpnVGlvX0VMcDFYcW1icm9rUDM1RU5FaEd6WTY2anQ?oc=5",
       "tanggal": "2026-12-29T08:25:32.000Z",
       "sumber": "Radar Sidoarjo",
-      "hot": false
-    },
-    {
-      "topik": "Hukum & kriminal",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Suara Surabaya",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZi10MGV5TUFSQ3ZwWl9nZFNJZVFtNnR2Yy1BekdmakpRUGl6Zk13bWJnSHI0OWtoZk0wVnNSU2U3a1hzbV9KMXhqaWNWY241Z21XTmNuWlY5RG1lVzdaYjd6NnNpYWdtandwMEhxNG0wVFBveXYtUFdFaTdmaDRhcnJ2UnZqZ05DR1hwaXNsYTVTZFVrX0dEWndMMndBQ2NrZXFjVGF0Zmh4dThyb29Ydk5vLXpMa1k?oc=5"
-        },
-        {
-          "sumber": "KilasJatim.com",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcmRMd052RGl3SHh3ZEtzRTA4SkwzeTJ1cG0wbUNxWWZ4Y2JYNFZjT2ExdThabjhCbUxOWkY0ZE5sZTVrN1h3RVBQSDBLLWUteTZaNE1xR2U0aWdqZVAzN1Y2aFBtTG5Wd2VqeVp2OXhYRTFkenFYSHQtdGduUzZVVXhSRkZfLXphN2NULUUtazBmSzcxUlR3SE5rU05uZnF0ZzQ3eg?oc=5"
-        },
-        {
-          "sumber": "FaktualNews.co",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQdjFldDJuM1RFanI5ZUF2eHAtR2Z6LXJSVW5UMWcwY3MzR2s5YnlvQmpQZ3VKbmFSRk9uQXh2c3hzRFdKdHFoeWJReW9HU0JoSi1KX2pObmlsRU9GUkViVXZYcTF0U1VVcFFOeVR0RkFXT0FkVkNsU1hNSHNyY09YbGhnOE9Udw?oc=5"
-        },
-        {
-          "sumber": "HARIAN DISWAY",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQYlNhcFlPR0NhbVFSUllFbEZjSERzWXNYR1lsY1ZUazM3YV9vRGFteFlfekh0TzlMbFdBdjNMR29UUHMxLTNyaHRvU0Zxc2djQWhXSllrNDVCMWFJNjYzQmFFc1c1YU5kdnppUUVCelJtYVpNbnpEczJLVDQwZnYxUlhlVzVGTkY0enFGdnIza20zb1N0RHBJQk9pNVFoMG5JZTB0SHZvakhVdkVuUmRsTDU1THFETUJLdmZaeDBreWrSAb8BQVVfeXFMT0swNmt4OEg4S0pJOWFhOVk1NmxkNHBUWDdDeTZVQnprR0ptUVh1RFVlcWpNeUxJVmN6LUgtSjJGak1ULXJrdGVvRENyNmFrcnpuVDFTVnFGenVGVWhEQkxaOTRHeldRUzkybFJlaVFpUU05LTVTS3JYWk9sWDlzSUtmR1liTDduWGNXRjR1UTl6N1lkRWhHazk0UHQ3eklTQ2tTQVltVkM4eUJPR0RRVEhPVFM2T3o0MGI4T3IwQms?oc=5"
-        },
-        {
-          "sumber": "SIGAP88",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSEp4S2RpbS1CUEZmR1c4UVBaWXpXaWpNeEp4MWx4SWtWSEVQYTZlSzRFNjJaS0FpVVlxOGxKcTljN0o3d0RtUzQzRG1Vb193T1BUQXhsUHBYWXNvRmJXNjZ2RW5QdXVRZmJWS1F0STg5d21ELVJhX3RGZGtZQzFUczhKUXBnSnhvREJmdlZtVk9fUkk4N0ZMcVE1TWk?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "42 Anggota Polda Jatim Dipecat Sepanjang 2026, Ini Pelanggarannya",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNOF9mZlFhMUdyRlV3RHRNT3FNMmRaS2xzQkxzRnR6bmN0XzJaRUdTeUNmZXVIcUhnV1A2V1ZKTDFHcWN1TXdPM2J6cWNmYzRKNUxZZHdFYVM5S01KU0N1b3VSLWJhMXN0UG5yX25UQm8xSi14bHp6MzVjWXFnZExSaXgyc3BkTHgwSlRpWlBDa1hOMzQ5RFo4ckhSRlFUeDBDN0F0cTBLMm1uT1NuOVE?oc=5",
-      "tanggal": "2026-12-29T07:05:00.000Z",
-      "sumber": "Bicara Surabaya",
       "hot": false
     },
     {

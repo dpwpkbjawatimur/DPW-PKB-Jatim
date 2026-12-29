@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-29T18:41:36.642Z",
+  "diperbarui": "2026-12-29T19:43:52.081Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
@@ -55,6 +55,17 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPMHp2d2dUQkJqZlJtOFFkZEk2eEVTTTFSdHhtNDdFa2g5Umg4N1dXSFVoNndldllwLW5OQV9VN2FRNTd6OGltRWUyZ2MwTzFybVRSOC1CUTIxSE1YaTJIMU5yY2c5OFNhNXUwTVg4OWJmcGRucU5xM1NISkFyNl80aEd0UUpRVUVraS1JNkh6cFIxTi1qbGFmY1VOWFBoR2Z4a09XaXRwRXM5eFVfYW9RbVBFekRHV2FTaXJFMFZSOA?oc=5",
       "tanggal": "2026-12-29T13:32:25.000Z",
       "sumber": "FPKB DPR RI"
+    },
+    {
+      "cakupan": "Jatim",
+      "topik": "Legislasi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Desil Carut Marut, Fraksi PKB DPRD Jatim: Kalau Sistem Belum Siap ya Ditunda!",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSW5ZaTdtVGdDTGJiSmdpeTdQNkRJMzZXbDdDYVAxUzV3Z1g3VjVNNUU2SUNwd2QyS0hycUttMXZZdXBVNW81TW1OZ2IxcU9UUGNPRXJabi1RVU1obVMxNS03bmd3akZocHREUkUyQ1d3R0xIanZjWFZ4RTV6SHpOSGRqdmh0dXRsN0paUFJibXUxUm1hcU0zZEJOZUJuUm9Mcks2bURmUFVXblRaWDBiN9IBtgFBVV95cUxPblRHTU5iMUdra1VXcUJ1NFBSRXpzaDFPZVk1SEgtNU9ZaXFoQUt4OWZsU0wycFNveVc3dmJYR1hWZVNWb29janoxWTNZVHRLeXlkM3dwdXc0cVRZeV9YcV9OV0NRNFo0bk9wMEpUdWV5cFhDMnlmTHk2YzlQZFRxTGNfUW1PVmFfZlJ0dmM1WEhSM3RveGtaQzNBNWxVVml6OTJuU1FvTERzVktBcUV4ZkVPNU5FQQ?oc=5",
+      "tanggal": "2026-12-29T12:28:00.000Z",
+      "sumber": "VIVA Jatim"
     },
     {
       "cakupan": "Luar Jatim",
