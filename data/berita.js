@@ -1,13 +1,34 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-29T12:46:06.699Z",
+  "diperbarui": "2026-12-29T13:53:18.185Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
       "cakupan": "Luar Jatim",
       "topik": "Politik",
       "ringkasan": "",
-      "lain": [],
+      "lain": [
+        {
+          "sumber": "Radarbangsa.com",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOLUhfUkVxSkdOVVdWTHFUeF9sdDRkNmRWQmNIU0MzZGdFYUhnemFGUVd4d1Q3b3Z0TUdSOVBPTkFXem4ySU5BUHNneWlmYm5MU1FTZnllYW9SbFZJczlYVF81LVVtUmtwalA1bnlJaDJkM1VJVkx4ZGE5X3hIVFVHa2pLVXFIX01ILWlVS1pvV1B5S3NybG1mZmttSEJjU0F4V1IxOENnTWR2QW9EdHNkTWJQdW9rUHFWUnZrOG1LMG0?oc=5"
+        }
+      ],
+      "dpc": [],
+      "judul": "Dukcapil Diserang Ransomware, Gus Halim Sentil Komdigi-BSSN: Jangan Abaikan Peringatan!",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPMHp2d2dUQkJqZlJtOFFkZEk2eEVTTTFSdHhtNDdFa2g5Umg4N1dXSFVoNndldllwLW5OQV9VN2FRNTd6OGltRWUyZ2MwTzFybVRSOC1CUTIxSE1YaTJIMU5yY2c5OFNhNXUwTVg4OWJmcGRucU5xM1NISkFyNl80aEd0UUpRVUVraS1JNkh6cFIxTi1qbGFmY1VOWFBoR2Z4a09XaXRwRXM5eFVfYW9RbVBFekRHV2FTaXJFMFZSOA?oc=5",
+      "tanggal": "2026-12-29T13:32:25.000Z",
+      "sumber": "FPKB DPR RI"
+    },
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "PKB.ID",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPcnJYT3BHdmR3YmtMZ0dMbG4zekhtbWl1NE40QVVPRzhIeGloRFFMVVVfbVVYNWZFZGpSUjdjc2VaOUd2M1Nqb0NYMWI2dzQ0UFJ2SXF0T0k2RGxSZklGdnlEUU1RMTRxUWtIX09DM0dWeXhzME16dzlRN1VzV0J6WUx1THpBZHhORkgyQnE1UC1Rb0pZZm9HMWZwT0d6RkE?oc=5"
+        }
+      ],
       "dpc": [],
       "judul": "Usai Serangan Ransomware, Gus Halim Minta Komdigi dan BSSN Kawal Pemulihan Layanan Dukcapil",
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNbk91dlhwSnlVaEEyZElnbWsxZkpoRnhlSTR5QWRLY0NBSFBRbFNSdWYwZ25pemxQMmMwcWVDZmMtZkI1MF9uVC1iZmdfQTFSTXhRLTkxaUFER3A4VmpCYnk3ZHFJZG1lT21EZXJ5SFRfdW9wRERTMElmbWpESmlIMENsWE1IU0s0R0VaejRpb1ZKREUyTkFBYjV3Wkk3V21OVGg2LWs4TWVtSF94S243djRKdWlXRWNYcm4yamxwWQ?oc=5",
@@ -73,6 +94,17 @@ window.BERITA = {
       "sumber": "JATIM POS online"
     },
     {
+      "cakupan": "Luar Jatim",
+      "topik": "Organisasi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Ketua DPW PKB Bengkulu Tekankan Penguatan Struktur Partai dan Kaderisasi hingga Tingkat Ranting",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZExQWS1pbUpJdWl3ek95TVFZdE5ka3BFaHRvTFpOYXdXODVjM1hYTjNScm5WOG51SjNBc1B3RkRuWkU1M3kySDBKa3RXNzFvYmZoWkRWYWp1SDhUbG9sUkk2WWRwN3pDZXhVdFF3NTlMUnZydy1RRGUwb0pfSUpOa3pwNHduX1c4V1hkUHRtQTk4MTBnU0NaVTVJSGMwWXNZQlJjZDlBcmJRMFBjSWh1eEtYVmVvUkxhSGVyNnoxUkE?oc=5",
+      "tanggal": "2026-12-29T07:12:27.000Z",
+      "sumber": "Viral Publik"
+    },
+    {
       "cakupan": "Jatim",
       "topik": "Politik",
       "ringkasan": "",
@@ -80,6 +112,10 @@ window.BERITA = {
         {
           "sumber": "PKB.ID",
           "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNblpQdjIxUWxrUHpfYUVPZFdCY0lueU9zVk5MZFhoTEZnV3lIbUdlenduanJkbVhDSG8tTHIyelJGUkZ2a0h6RkNETXlqRkRLcWo3NFAzR0FlRlZ5d0hodW53WjYxb0x4ME85dnhoN3RFaW1Jb2ZWN2lWaUY1MUpFX0NPQTJmRmg4a0JFWUNPMjVDUlFBOEFZcU5ZaVpVQQ?oc=5"
+        },
+        {
+          "sumber": "Radarbangsa.com",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdWNBQ0hZZDJ2Q2RlVFlTUkV3alhVdE1aNzdqN2VsaFM0Rmlta2F4SmJjRUFBY1JfQUxBRjcwWTZuQXYycERoeW9fb3ZDZ2tRQ0VFczZvem5GR2dCc2R2V0FibmpZdGVGblE0dnVWR1MtMTFZT3RLT1dRTy1yRXNwZjRGamRVX0YtRE1DMU1wUF9PYkNxVElwM3dEeEhRcHZhQXo2d0pORWVjMUxCVVE?oc=5"
         }
       ],
       "dpc": [],
@@ -1713,6 +1749,17 @@ window.BERITA = {
     },
     {
       "cakupan": "Luar Jatim",
+      "topik": "Organisasi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "PKB Ajak Masyarakat Peduli Lingkungan Lewat Gerakan Nadi Kota, Kader Bersihkan Sungai di Tenggilis",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPR0xyLURHYWM4YXhrZXFjWVBnQk40XzFxMlU4Nmhva25ybi1VZ2NEWVNsNldJeDlxa1VqQUg5RTdoTnZ6V3hmamJhV1pxano0bjhMYXU5SUhZdGVyZGxCdE84SUZuQ2JINUUwNGFiTVg5eEdsQ1lqQlk1UkZfcDdISDE1RlNWYnBXYjROcTlrWFVObUJFOVpuRElLS29WTDRlYW80aFZwRmowRWtCQk1uYVhmTE1zUEFPUDJIWW5hRWt0MzExWHZfTExlMXpScU9vaFhWa2VDa2p6QQ?oc=5",
+      "tanggal": "2026-12-23T09:14:59.000Z",
+      "sumber": "Tribunjatim.com"
+    },
+    {
+      "cakupan": "Luar Jatim",
       "topik": "Politik",
       "ringkasan": "",
       "lain": [
@@ -1985,6 +2032,17 @@ window.BERITA = {
       "cakupan": "Jatim",
       "topik": "Politik",
       "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Abdul Qodir Desak Impor Udang Ekuador Dihentikan, Pemprov Jatim Diminta Perkuat Kualitas Benih",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPRlZmTnJCSS1XeWNkRlB1aENlUWhhRThPdE1wYlhHRm5IWDhVRlZnNVU5QmJnMXc5VkttOG94aElBMG1kZ0l4aExIemdoZ0R0YlF2dlFUWHlfTUpnUFA3SHp6V3p5Q2JhV3FBVHZ5X3c4bmJyY2pPMkhnWU8zZTJCOXJSN1JJUVZzaDNzTWQ3eXc3NDRCN2s1bkxwWk9mNjRJTWh1WHNuY21fSFJ2cTR4YmxZRlZONkJDeHBOWk1HNG01Vkk?oc=5",
+      "tanggal": "2026-12-23T01:51:32.000Z",
+      "sumber": "Liputan Jatim"
+    },
+    {
+      "cakupan": "Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
       "lain": [
         {
           "sumber": "Liputan Jatim",
@@ -2111,70 +2169,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQSXhKTnAyMF9Vazhqc3o1THJGY3M0OXZHa1A1VDB4SlJ5WWduaVQwLXhnb0pKb2daUFlXN1lrOFE0cWpIRUozdHUyaFlpTjdEa2QxVGRacVlfazczbGdHRWxuR1B5RVRZM1VfOEh3QzllUHFVTmE1Q3FUZFB1b2hDc2ZKMnp4U3Itc0tmaS1tZmNKQ3ZRZXVESVdPS1ctMDZ5ZDJmVkRwRzhqc0VQUDZyWUl0eGN3dEsxMlNLTWtvLW45N1ZsV0xJ?oc=5",
       "tanggal": "2026-12-22T14:26:58.000Z",
       "sumber": "Bioz TV"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [
-        "tgl"
-      ],
-      "judul": "Relawan Cak Imin Bersama Masyarakat Trenggalek Gelar Aksi Bersih Lingkungan",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQY1Ezcl9QbnpKemJvVDF0SmYtM1gzZEh6M2VZMC01X1RZd1hwZEszYVdJMjJvOFZhSVExSFR4b2pKT01xbkd4UDBhRGplREFNRDZWZ3ZpYkt1cmFyTENpcl9hUlRhZjJWaEF1eEFqYmx1UFY4dWNacl91VjlpM193amMtblJZWTZPaEZmUnNpaGp3MXZTV0J3RTJjeHpBVUZQUTFSRmVrSzZjUHcwWlJ6ddIBngFBVV95cUxNRXQ3RFBDZDJfdGNZWVpVajV1VFVDY3QzdEViV1BfTWRsTVlCZGFoZmZtQlE0cTBEU0pCRk9qQ3V5T3N5bl96VWhncUJ6X1ljaXljR0FFcmtuR2o1aW9FSTRsNVlvS052OFgyNFB4Yzh4dkhxZkJpOHN1VEMzSVBUbkhKS25aVExiWXJCSnotenN0ZDlfb0lsbUE1SFN6Zw?oc=5",
-      "tanggal": "2026-12-22T13:48:00.000Z",
-      "sumber": "Ketik"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Tribunjatim.com",
-          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPR0xyLURHYWM4YXhrZXFjWVBnQk40XzFxMlU4Nmhva25ybi1VZ2NEWVNsNldJeDlxa1VqQUg5RTdoTnZ6V3hmamJhV1pxano0bjhMYXU5SUhZdGVyZGxCdE84SUZuQ2JINUUwNGFiTVg5eEdsQ1lqQlk1UkZfcDdISDE1RlNWYnBXYjROcTlrWFVObUJFOVpuRElLS29WTDRlYW80aFZwRmowRWtCQk1uYVhmTE1zUEFPUDJIWW5hRWt0MzExWHZfTExlMXpScU9vaFhWa2VDa2p6QQ?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "Lewat Pekan Nadi Kota, PKB Ajak Masyarakat Peduli Lingkungan",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWUM4S1phN0NsUXBSMjFqSWN0T0Z0X1dTR2VUY3lQQ3FLODYxaG5HU3JBOUx5NnZEZURBMW0zNkRVY1J3bWlTdnJqMWRLVS1xTkFVQWZWQ29wNVlTckplLVhRdzEzOXRfbWZqWTdFR3l1dmpQM1BEMFBleFc4U253UzVuRDhFc0dwUVpKZEp0cktFZ0o3RzMzUDlB?oc=5",
-      "tanggal": "2026-12-22T13:46:28.000Z",
-      "sumber": "KilasJatim.com"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Abdul Qodir Desak Impor Udang Ekuador Dihentikan, Pemprov Jatim Diminta Perkuat Kualitas Benih",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPRlZmTnJCSS1XeWNkRlB1aENlUWhhRThPdE1wYlhHRm5IWDhVRlZnNVU5QmJnMXc5VkttOG94aElBMG1kZ0l4aExIemdoZ0R0YlF2dlFUWHlfTUpnUFA3SHp6V3p5Q2JhV3FBVHZ5X3c4bmJyY2pPMkhnWU8zZTJCOXJSN1JJUVZzaDNzTWQ3eXc3NDRCN2s1bkxwWk9mNjRJTWh1WHNuY21fSFJ2cTR4YmxZRlZONkJDeHBOWk1HNG01Vkk?oc=5",
-      "tanggal": "2026-12-22T13:45:00.000Z",
-      "sumber": "Liputan Jatim"
-    },
-    {
-      "cakupan": "Nasional",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Aksi NADI KOTA KiBee Project Cak Imin Bersihkan Drainase Kawasan Pabrik Gudang Garam",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOY3I3cnRFdFAtWUJTcGZpNDIwcFFxUHNKcFVSdW5kRUwyZzV0T0xucWxFNUZWMjlpU2dXY0EwNkZnMzFrZ2NPcEs5NjZpeDFmM0RlVWFXQmI5YTlJYW5lLXA2ZzRuLVNSQ1pCTExVY0I0dVJzUDBYdENuMXkxZ25rMmJjYm9rUEkxYVdDMzJqbWtBVVpoSjI3aFJFTWRiOEhrN016d01DRFphTXJV?oc=5",
-      "tanggal": "2026-12-22T13:03:38.000Z",
-      "sumber": "beritajatim.com"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [
-        "smp"
-      ],
-      "judul": "Peduli Lingkungan Bersih, PKB Sumenep Kompak Kerja Bakti Bersihkan Saluran Air",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOOG1NV29yR2NJa3JncnU2R1FlQjd5VThIeGEyM2tZUEgyZGR5TTA2NlBEM3lPaGRsaHR0Mzh2Vmk1SnNndW15T2otbndJVWZWQWtNbmY0TTMxTjdnaXllREp2Q0I0a3ZlSjhwQlh5YktCUWVXM2hOb3YtQW5FOGY4UzhFdDhPX0w1MUtWeHFwUXJDVEJZQmNidzBoWndhYWRfbTNackEzVEdsa3VwRjA4QVdQZ2lhbHc?oc=5",
-      "tanggal": "2026-12-22T12:47:00.000Z",
-      "sumber": "Lensajatim.id"
     }
   ]
 };
