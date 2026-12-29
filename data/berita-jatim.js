@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita-jatim.mjs.
 window.BERITA_JATIM = {
-  "diperbarui": "2026-12-29T15:41:23.378Z",
+  "diperbarui": "2026-12-29T16:41:05.323Z",
   "metode": "Google News RSS + Google Trends (Jawa Timur) otomatis",
   "tren": [
     {
@@ -48,50 +48,6 @@ window.BERITA_JATIM = {
       ]
     },
     {
-      "kata": "snpmb",
-      "volume": "2000+",
-      "tanggal": "2026-12-29T01:00:00.000Z",
-      "berita": [
-        {
-          "judul": "Cara Cek Pengumuman Kuota Sekolah SNBP 2027 Lengkap Panduan Sanggah",
-          "url": "https://www.detik.com/sumbagsel/berita/d-8818030/cara-cek-pengumuman-kuota-sekolah-snbp-2027-lengkap-panduan-sanggah",
-          "sumber": "detikcom"
-        },
-        {
-          "judul": "Siswa Eligible SNBP 2027: Pengertian, Syarat, dan Cara Penentuannya",
-          "url": "https://www.medcom.id/pendidikan/news-pendidikan/aNr1mP1K-siswa-eligible-snbp-2027-pengertian-syarat-dan-cara-penentuannya",
-          "sumber": "Medcom.id"
-        },
-        {
-          "judul": "5 Kesalahan Nilai TKA yang Bisa Menggagalkan Peluang Lolos SNBP 2027",
-          "url": "https://www.beritasatu.com/nasional/3052221/5-kesalahan-nilai-tka-yang-bisa-menggagalkan-peluang-lolos-snbp-2027",
-          "sumber": "BeritaSatu.com"
-        }
-      ]
-    },
-    {
-      "kata": "indonesia",
-      "volume": "1000+",
-      "tanggal": "2026-12-29T12:50:00.000Z",
-      "berita": [
-        {
-          "judul": "PM Australia Prihatin Kuba Diserang AS: Kami Tak Ingin Lihat Perang Lagi",
-          "url": "https://news.detik.com/internasional/d-8819115/pm-australia-prihatin-kuba-diserang-as-kami-tak-ingin-lihat-perang-lagi",
-          "sumber": "detikNews"
-        },
-        {
-          "judul": "AS-Kuba: 'Saya merasa seperti berada dalam film' – Kisah warga Kuba yang menyaksikan serangan AS di Havana",
-          "url": "https://www.bbc.com/indonesia/articles/cq7889dg49x3o",
-          "sumber": "BBC"
-        },
-        {
-          "judul": "Trump, Kuba, dan The Fed",
-          "url": "https://www.kompas.id/artikel/trump-kuba-dan-the-fed",
-          "sumber": "Kompas.id"
-        }
-      ]
-    },
-    {
       "kata": "magrib hari ini",
       "volume": "500+",
       "tanggal": "2026-12-29T10:50:00.000Z",
@@ -103,19 +59,19 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-29T02:30:00.000Z",
       "berita": [
         {
-          "judul": "Jordan Goodwin's Defensive Effort Propels Suns Past Warriors on Dec 28",
-          "url": "https://knup.com/sports/nba/player-news/performance/jordan-goodwin-performance-12-28-2026-738527/",
-          "sumber": "knup.com"
+          "judul": "Warriors vs Suns: Prediction, Team News and Stephen Curry's Knee Injury",
+          "url": "https://www.squawka.com/ca/news/nba/warriors-vs-suns-prediction-team-news/",
+          "sumber": "Squawka"
         },
         {
-          "judul": "Devin Booker Went Off Early, Then Needed Two Free Throws To Beat A Golden State Warriors' Team Missing Its Stars",
-          "url": "https://sports.ndtv.com/us/nba/devin-booker-went-off-early-then-needed-two-free-throws-to-beat-a-golden-state-warriors-team-missing-its-stars-12524678",
-          "sumber": "NDTV Sports"
+          "judul": "Georges Niang reveals new nickname for Brandon Williams after career-high 34 points in Warriors loss",
+          "url": "https://www.hitc.com/georges-niang-reveals-new-nickname-for-brandon-williams-after-career-high-34-points-in-warriors-loss/",
+          "sumber": "HITC"
         },
         {
-          "judul": "Phoenix Suns Survive Shorthanded Golden State Warriors One Hundred Ten to One Hundred Seven",
-          "url": "https://www.fanatik.com.tr/en/phoenix-suns-survive-shorthanded-golden-state-warriors-one-hundred-ten-to-one-hundred-seven-2650044",
-          "sumber": "Fanatik"
+          "judul": "Devin Booker News: Drops 32 points in victory",
+          "url": "https://www.rotowire.com/basketball/headlines/devin-booker-news-drops-32-points-in-victory-546071",
+          "sumber": "RotoWire"
         }
       ]
     },
@@ -138,6 +94,28 @@ window.BERITA_JATIM = {
           "judul": "Maldini: \"Da dirigente è come in famiglia, a volte devi essere duro. L'algoritmo non basta\"",
           "url": "https://www.gazzetta.it/Calcio/28-12-2026/paolo-maldini-a-dubai-la-leadership-di-baresi-il-ruolo-di-dirigente-e-la-top-11.shtml",
           "sumber": "La Gazzetta dello Sport"
+        }
+      ]
+    },
+    {
+      "kata": "indonesia",
+      "volume": "200+",
+      "tanggal": "2026-12-29T12:50:00.000Z",
+      "berita": [
+        {
+          "judul": "AS-Kuba: 'Saya merasa seperti berada dalam film' – Kisah warga Kuba yang menyaksikan serangan AS di Havana",
+          "url": "https://www.bbc.com/indonesia/articles/cq7889dg49x3o",
+          "sumber": "BBC"
+        },
+        {
+          "judul": "Trump, Kuba, dan The Fed",
+          "url": "https://www.kompas.id/artikel/trump-kuba-dan-the-fed",
+          "sumber": "Kompas.id"
+        },
+        {
+          "judul": "FOTO: Fasilitas Militer Kuba Rusak Usai Digempur Serangan Udara AS",
+          "url": "https://www.cnnindonesia.com/internasional/20261229115219-136-1443972/foto-fasilitas-militer-kuba-rusak-usai-digempur-serangan-udara-as",
+          "sumber": "CNN Indonesia"
         }
       ]
     },
@@ -182,6 +160,28 @@ window.BERITA_JATIM = {
           "judul": "Daftar 12 Film Hollywood yang Tayang di TV Jelang Tahun Baru 2027",
           "url": "https://www.beritasatu.com/lifestyle/3052383/daftar-12-film-hollywood-yang-tayang-di-tv-jelang-tahun-baru-2027",
           "sumber": "BeritaSatu.com"
+        }
+      ]
+    },
+    {
+      "kata": "timsel kpu bawaslu",
+      "volume": "100+",
+      "tanggal": "2026-12-29T15:10:00.000Z",
+      "berita": [
+        {
+          "judul": "Legislator Ungkap Usulan Penambahan Jumlah Anggota KPU dan Bawaslu",
+          "url": "https://news.detik.com/berita/d-8818781/legislator-ungkap-usulan-penambahan-jumlah-anggota-kpu-dan-bawaslu",
+          "sumber": "detikNews"
+        },
+        {
+          "judul": "Timsel KPU-Bawaslu Persilakan Komisioner Kena Sanksi DKPP Ikut Seleksi Lagi - kumparan.com",
+          "url": "https://kumparan.com/kumparannews/timsel-kpu-bawaslu-persilakan-komisioner-kena-sanksi-dkpp-ikut-seleksi-lagi-28rNQVV1n5o",
+          "sumber": "Kumparan.com"
+        },
+        {
+          "judul": "KISP Dorong Timsel KPU dan Bawaslu Harus Bebas Titipan",
+          "url": "https://news.republika.co.id/berita/tqszsq484/kisp-dorong-timsel-kpu-dan-bawaslu-harus-bebas-titipan",
+          "sumber": "republika.co.id"
         }
       ]
     },
@@ -1349,6 +1349,40 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
+      "topik": "Umum",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "KlikJatim",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQck0zTk9jWERJN2tMUzB1eXVRT3ZfWEJuY0sxRE1ucWZzQXJRWHNtVHczZHR4aDhRdEJTWnEwSl9CdjV5Y3VEM0p6XzZmdFk5UVBSdGljV3VwM0s1MXJPWjJYdXlUWjktbi13MEhoV2xSelV6U0Nvekx2Q2NzUk9VUktyQWxkY3dfR0JfMlQ4UVdrR0VlT3VWZEVaTGVQSTdBM0V1ZXV4ZEJnZ9IBrwFBVV95cUxNdVZQUkltYzQ4TkRWdWdXS1F3NGxFS1lOS2U0LTRER2hyaUVTXy1ma3JpckcycXRabF8xNFpuWFRfRTNOUlZ0VmlLc0JsbXBoT25raTlhNm5GcndUXzFIVVZvTGx3YXJORGpobThONUhjbDNIRUE3eFU0WlBBMlpKTmd2RjVWSGluMjh2OVBPRExQcm9nZlpQMl9haGR1VDdTMURMWERJS0dzbW1zZEJr?oc=5"
+        },
+        {
+          "sumber": "Memorandum.co.id",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOOEtJMy0xVXVsczd2MFRRVUtUNGdwemVITXYzTlRoUm12RmF1dk1paVlYbEZkY1pORVNEeWdyak5lYzFtQjhMaG5WRUZyczlueUZtRlhTc29mQkY3R3BYcnA2Y1JKMmZOY1Q0ckgtSVNxXzNhaXlqY2FlUlpvenR1RVBaVDdBZWh2TnJSVjJ1M2RLMFR1dWR2al83bTRPZ2tnMnVCMTl3cWg2Y2FscHNrZnBDaFRlYTA0eF9mbGhqT3dVelhrdHNRVtIBrwFBVV95cUxPWWxuWjZQdlhFN19aVThFazBOWHgtZGFwODdfZnEwVGt1R2NoOTFGWU5veFNIZzJoVm5kRjRlNkVpeFFIYkxpaU8tamNFNUh3ejRDSGd3RDZKal93YXNJa0FVZXBMMVhGWm1jYXE0RDl1ZnZvQ0dFaGdtUmI5cWt3Z0dLa25TWWR4dGxyc2oyQzFGLXNFUXNEcnBUd0tRMTB3LVhuSlVobGxDc3dIalEw?oc=5"
+        },
+        {
+          "sumber": "Antara News jatim",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxObHZwMUtJa3F2S2R4QzVGWXdRVHlQaDJmNnFyc2YzUUh5ZTVxYnk2TW1xY1ZhdEE1ZUY0UTR1eVkzbmY3b2ZrS0tzYXduQjhuNUtGcHpaQlkxaE9waWIxZklfMThlSjd3YndxeDVMbWhtV0Z3eTlvVVphdDROZWJleFhfdWExNFJtN2Q2V012eWZpWVdacS1EUXRaRdIBoAFBVV95cUxQUTBuR3NlS0pLR2cwUU1yZnlTa0w2eHRGZjRXRlhkWVZiWjlBRF9NMDliaVZWWG43enN5QllERDdkdjFkWS12NzJ6TXc2dWpHd3NPTXAtUGgxa3ktMUhVcF94aDI3bjdlazJ5WkhrWDJ4Z0IwVEpjM052ZXk2MHVzZkNKWXFURmE0QXBXMElLTkdpRTRkdDFoQ2lJNnBrWkZG?oc=5"
+        },
+        {
+          "sumber": "detikcom",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQVc1MGdfLXdfVUNTVnRLSm9Ud3BsUlhvTGN1VjN1NlNXU19HTjV3dThQWnZWZlJoZmRwRVZYLVpENnJ5RzU4M0QwSlZRY192VVNXelRTTTdyZTg3MHFOcEd0YVpqUjU2eVUwRmRzSnotbjZsTGNKVGtGR1NvbDYxM0pzb0VOUjkxeDY2X19aOVoyUGN3LVppVzlKd3JWTHpQRUtVbFJqNW5vRU51R1HSAbMBQVVfeXFMTXJadjN6N0VxYkxOa0hRNXZ3ejlIY0tVckxJRzFVSS1nQ1NvWk9TR3dOLW1FaHp6dUg5ODctZDZULTV3bHdWbloyM28zTnlRSHhCR0YyWkozZVl4bGl0MlpmV0c1VmxxUVhLOE1lSE41QjlVOEJ2S1F0eWhCWlFTbkdjZEtYS2tHSFQtRVZ5V3BfWlNUOWtoSjd1dDdUOXp0aDBhMzB3elJ4bUhvYXpjNU1UTnc?oc=5"
+        },
+        {
+          "sumber": "Radar Gresik",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOM1ZoWHhiclVDVEhQQ1NVTGlJRkNxV2h6ZjZVazB2VkpFWE1QeFhkR2M2T1c4enBDNHRMa19Vc0lERGdJaDlGRmhkSWZpSTJuak9SSlJCc214R19qZ0FQM3hXOU44dVotaHd2WnFOUGpacUtLZ3FYZEJSbU9nRGlUVlFrYXVFTVhPVDZOdTA1aWo4Y2NmNlk0ZF9NLUdfdWZ1R3Y1bzJzYUpkTXFtR3RLRENValpoYV90dEJVQTV5Wnk2bm1HMy1DRU51a2c2M2FHaVNrMWpBS2dKd9IB3wFBVV95cUxPWWdheXY3VmJiSmFlNlkxSHAwVFEwRWUwcFNJMUhBNzBCcG9FVkFEWmVtUzg1TVk4N096cHFHQ3RhVWEzdFNaaXdZc3cxR3dFZTdlWHg4YXNDVWVZcVBleHNOOElPV2RSOVlaaGM3UkpTNE1NMUg2STNqWDl2cUExMWc4SjkxTGJPNnlsdkR1cktpLXpOUUw0QW44N1YtZm1FcThnNFotZUZhQnpHdXlNQXlfcTJPdy03RmJyT0ItUHVQUHhTbHlMdjQ0OUZabUZpOXRZS1ZiVXRqRlUyNDJv?oc=5"
+        }
+      ],
+      "dpc": [
+        "sda"
+      ],
+      "judul": "Kriminalitas di Sidoarjo Turun 20,5 Persen Sepanjang 2026",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNY0RwWGZQN0VJbkFqM08wN0I1bnZRMWlzZFY3MGdNRmxXb04tWFNvZGJLeFhpMklFTjlEMF9pUlpNTVVXR05NUmR4VWExNUtxeWpRczZvOTk1WE9uMWtFZGNDRm42LUFwWHhDYzBCbUQzTzJSSFBSRlBtdUFzcnRpeHRxWVUtcWJrX1A0dFJNMlpZUG9EdDkxTmstSFhMT2FaNXR4dWpQQUdDakt6ODZzNnBmeElvN3PSAbwBQVVfeXFMTm40SEt6S3EwMXZKUjdJd3BSYTJxODBudWdwMXUwa0R3LVhoeW9STHBUTTJqOXZ5QTZoSTlWN0JobGlCeFNJMjJlcUhsbkxQY3JJZmpMc2FyNUxhUHpZQ1lUb2FHVE9qajVveThqV3lqOWItMkdNd09Wd3Q5WkNUOVUtMjhYbnZrODZ4Rm5ja0tmWW1IZm44aU5FWVNxUmpnVGlvX0VMcDFYcW1icm9rUDM1RU5FaEd6WTY2anQ?oc=5",
+      "tanggal": "2026-12-29T08:25:32.000Z",
+      "sumber": "Radar Sidoarjo",
+      "hot": false
+    },
+    {
       "topik": "Hukum & kriminal",
       "ringkasan": "",
       "lain": [
@@ -1838,36 +1872,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQYzVhNTlsMWU1SUJlT2I2QnpuTWwzc1VVdjVmWXNCSVZSbnZBeGJNSmR2TnNFNFRBMEY5T0xmczF6YS0yR0E1WEJPRkJsRFg1amVfbnUyV1lIMmJXZ3BFU1ZxWlpsZG85cEVWTkEyYVZoRzNGT0lVZlhpdThlNW5WYl9wOHdSbmw4SzVDMXprQl9SaUZLT3RPRnFMWUphY0RkaWVmdlRn0gGrAUFVX3lxTE0wekJRSGUyTzN5ZmxzaDJsei1TTjFRZ3pYc2o5X0tVY2hqLTNuV3d0V1A2MGhqRFlFNUlpS2k5cU5GSmxWb2hoR1FvalpIcGpfb0pCNmwtdlNVM09QT2xweVlMOUdaT0l1cGZzTnQtVzdaOG5lajdHYlNyQWU4c184REFKVXd3bmEteThuaUptLUR3UHpHT3dHY2FTUWRJUVVNRzNGVDlpTVRLYw?oc=5",
       "tanggal": "2026-12-29T11:00:21.000Z",
       "sumber": "Antara News jatim",
-      "hot": false
-    },
-    {
-      "topik": "Umum",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "KlikJatim",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQck0zTk9jWERJN2tMUzB1eXVRT3ZfWEJuY0sxRE1ucWZzQXJRWHNtVHczZHR4aDhRdEJTWnEwSl9CdjV5Y3VEM0p6XzZmdFk5UVBSdGljV3VwM0s1MXJPWjJYdXlUWjktbi13MEhoV2xSelV6U0Nvekx2Q2NzUk9VUktyQWxkY3dfR0JfMlQ4UVdrR0VlT3VWZEVaTGVQSTdBM0V1ZXV4ZEJnZ9IBrwFBVV95cUxNdVZQUkltYzQ4TkRWdWdXS1F3NGxFS1lOS2U0LTRER2hyaUVTXy1ma3JpckcycXRabF8xNFpuWFRfRTNOUlZ0VmlLc0JsbXBoT25raTlhNm5GcndUXzFIVVZvTGx3YXJORGpobThONUhjbDNIRUE3eFU0WlBBMlpKTmd2RjVWSGluMjh2OVBPRExQcm9nZlpQMl9haGR1VDdTMURMWERJS0dzbW1zZEJr?oc=5"
-        },
-        {
-          "sumber": "Memorandum.co.id",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOOEtJMy0xVXVsczd2MFRRVUtUNGdwemVITXYzTlRoUm12RmF1dk1paVlYbEZkY1pORVNEeWdyak5lYzFtQjhMaG5WRUZyczlueUZtRlhTc29mQkY3R3BYcnA2Y1JKMmZOY1Q0ckgtSVNxXzNhaXlqY2FlUlpvenR1RVBaVDdBZWh2TnJSVjJ1M2RLMFR1dWR2al83bTRPZ2tnMnVCMTl3cWg2Y2FscHNrZnBDaFRlYTA0eF9mbGhqT3dVelhrdHNRVtIBrwFBVV95cUxPWWxuWjZQdlhFN19aVThFazBOWHgtZGFwODdfZnEwVGt1R2NoOTFGWU5veFNIZzJoVm5kRjRlNkVpeFFIYkxpaU8tamNFNUh3ejRDSGd3RDZKal93YXNJa0FVZXBMMVhGWm1jYXE0RDl1ZnZvQ0dFaGdtUmI5cWt3Z0dLa25TWWR4dGxyc2oyQzFGLXNFUXNEcnBUd0tRMTB3LVhuSlVobGxDc3dIalEw?oc=5"
-        },
-        {
-          "sumber": "Antara News jatim",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxObHZwMUtJa3F2S2R4QzVGWXdRVHlQaDJmNnFyc2YzUUh5ZTVxYnk2TW1xY1ZhdEE1ZUY0UTR1eVkzbmY3b2ZrS0tzYXduQjhuNUtGcHpaQlkxaE9waWIxZklfMThlSjd3YndxeDVMbWhtV0Z3eTlvVVphdDROZWJleFhfdWExNFJtN2Q2V012eWZpWVdacS1EUXRaRdIBoAFBVV95cUxQUTBuR3NlS0pLR2cwUU1yZnlTa0w2eHRGZjRXRlhkWVZiWjlBRF9NMDliaVZWWG43enN5QllERDdkdjFkWS12NzJ6TXc2dWpHd3NPTXAtUGgxa3ktMUhVcF94aDI3bjdlazJ5WkhrWDJ4Z0IwVEpjM052ZXk2MHVzZkNKWXFURmE0QXBXMElLTkdpRTRkdDFoQ2lJNnBrWkZG?oc=5"
-        },
-        {
-          "sumber": "detikcom",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQVc1MGdfLXdfVUNTVnRLSm9Ud3BsUlhvTGN1VjN1NlNXU19HTjV3dThQWnZWZlJoZmRwRVZYLVpENnJ5RzU4M0QwSlZRY192VVNXelRTTTdyZTg3MHFOcEd0YVpqUjU2eVUwRmRzSnotbjZsTGNKVGtGR1NvbDYxM0pzb0VOUjkxeDY2X19aOVoyUGN3LVppVzlKd3JWTHpQRUtVbFJqNW5vRU51R1HSAbMBQVVfeXFMTXJadjN6N0VxYkxOa0hRNXZ3ejlIY0tVckxJRzFVSS1nQ1NvWk9TR3dOLW1FaHp6dUg5ODctZDZULTV3bHdWbloyM28zTnlRSHhCR0YyWkozZVl4bGl0MlpmV0c1VmxxUVhLOE1lSE41QjlVOEJ2S1F0eWhCWlFTbkdjZEtYS2tHSFQtRVZ5V3BfWlNUOWtoSjd1dDdUOXp0aDBhMzB3elJ4bUhvYXpjNU1UTnc?oc=5"
-        }
-      ],
-      "dpc": [
-        "sda"
-      ],
-      "judul": "Kriminalitas di Sidoarjo Turun 20,5 Persen Sepanjang 2026",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNY0RwWGZQN0VJbkFqM08wN0I1bnZRMWlzZFY3MGdNRmxXb04tWFNvZGJLeFhpMklFTjlEMF9pUlpNTVVXR05NUmR4VWExNUtxeWpRczZvOTk1WE9uMWtFZGNDRm42LUFwWHhDYzBCbUQzTzJSSFBSRlBtdUFzcnRpeHRxWVUtcWJrX1A0dFJNMlpZUG9EdDkxTmstSFhMT2FaNXR4dWpQQUdDakt6ODZzNnBmeElvN3PSAbwBQVVfeXFMTm40SEt6S3EwMXZKUjdJd3BSYTJxODBudWdwMXUwa0R3LVhoeW9STHBUTTJqOXZ5QTZoSTlWN0JobGlCeFNJMjJlcUhsbkxQY3JJZmpMc2FyNUxhUHpZQ1lUb2FHVE9qajVveThqV3lqOWItMkdNd09Wd3Q5WkNUOVUtMjhYbnZrODZ4Rm5ja0tmWW1IZm44aU5FWVNxUmpnVGlvX0VMcDFYcW1icm9rUDM1RU5FaEd6WTY2anQ?oc=5",
-      "tanggal": "2026-12-29T08:25:32.000Z",
-      "sumber": "Radar Sidoarjo",
       "hot": false
     },
     {
