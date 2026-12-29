@@ -1,8 +1,19 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-29T04:41:34.888Z",
+  "diperbarui": "2026-12-29T06:18:53.622Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Layanan Adminduk Terganggu Ransomware, Arzeti PKB: Hak Jaminan Kesehatan Warga Tak Boleh Ikut Tertunda",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNcEViQTI1TFhlT0NRTWVfLW5FZl9saGZfSDc1LVdnS1hOWk1TSXlNeXhiN29GNG8yNTZodldaUVpCZFV4MUxSRGRLS3ZiVTFGMjFScVRrd1BQLVIyeXVvLVNpMVRpbmJjQWlfX3oyb0Y3YU9IRFYwQXBYdlhjN0tYN2I3WWhZUndOZGdLV0ZhSXUtc1JNazlwMEk2LTF4el9zQ3NDWWI2bnl6Z2N3MFN2c2ZKM0s1SElOaHd1ZUtqRUxaRno2RXBoRXJxOXBZUGd2dk5PMg?oc=5",
+      "tanggal": "2026-12-29T05:52:57.000Z",
+      "sumber": "FPKB DPR RI"
+    },
     {
       "cakupan": "Jatim",
       "topik": "Politik",
@@ -712,7 +723,12 @@ window.BERITA = {
       "cakupan": "Jatim",
       "topik": "Politik",
       "ringkasan": "",
-      "lain": [],
+      "lain": [
+        {
+          "sumber": "Surabaya Today",
+          "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPUjI2S291N0VldjRZWElEMEVleFNZYVc3Y0oyeGZ6Rm94bFFuakxweTBRRGZVR1IxcmhyN05FcVhueFkycUxlUVlZd2lBRGZkd3lYbWxKcFljUjAyckVtQ2RVVXAxNTBPejJqNHhfNmVWWXQ0VFZHT2pMejgtUG9iakphclJ5bTNQd3BGOFQ1WFY0NWc4akg0cHN5c3JuM3l0OFJ4MlYzV25pN3JSYnZ0MW9uMDZ4YjRWZHdWUVo3aGFVeHBBNDBIUHNUSE1POGpWQkN3WGNRYTgzTjFtcmI5dDRVRV9MQ2NydUpuUDZJT1ZVcmZ2Z2c?oc=5"
+        }
+      ],
       "dpc": [],
       "judul": "Gubernur Khofifah, Wagub Emil dan Belasan Ribu Masyarakat Gelar Doa Akhir Tahun Bersama Habib Syech bin Abdul Qodir Assegaf, Ajak Syukuri Capaian Jatim Tahun 2026 dan Perkuat Optimisme Sambut 2027",
       "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxPY19EV3BuRFluZHlTZmNXS0s0RjNpQUdkdFVVOHRrVWNqdFhkZ0JKVmwtYlNHQ2JONUg0Rm1xcFdhcE9YMXd4dEE2T291SzBJLXF1cFZXWGcxaWVqWU5ZUThKWkgxblJIdmNFQVZ5ZmtPSFVhcHgtY3A2Qy1lazY4Q1pzN0ZPNHI2d0pMRF9IY2JnSjBMdmFZQ09tODJUU2FkMnNaemtvaUpBal9jZzVmV2FqN2xNY3VtZXlLUEJ1S3R4OFlkTENUZDF4YTNES2JxRDBVU3l4OFN2QlN6QW5PMDdvUm9LWktyQnBzWXFnWE1TamtnUGwyaWxZZkVlaHBtazFTUHJPMkxVWHlncVFySzFuUEZ0M295dVlfUEE3NXRFTmRIQnpQUlVzQldaaWtqeDFOeXYzRkVrNWJqd052Wg?oc=5",
@@ -1939,6 +1955,19 @@ window.BERITA = {
       "sumber": "Bioz TV"
     },
     {
+      "cakupan": "Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [
+        "tgl"
+      ],
+      "judul": "Relawan Cak Imin Bersama Masyarakat Trenggalek Gelar Aksi Bersih Lingkungan",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQY1Ezcl9QbnpKemJvVDF0SmYtM1gzZEh6M2VZMC01X1RZd1hwZEszYVdJMjJvOFZhSVExSFR4b2pKT01xbkd4UDBhRGplREFNRDZWZ3ZpYkt1cmFyTENpcl9hUlRhZjJWaEF1eEFqYmx1UFY4dWNacl91VjlpM193amMtblJZWTZPaEZmUnNpaGp3MXZTV0J3RTJjeHpBVUZQUTFSRmVrSzZjUHcwWlJ6ddIBngFBVV95cUxNRXQ3RFBDZDJfdGNZWVpVajV1VFVDY3QzdEViV1BfTWRsTVlCZGFoZmZtQlE0cTBEU0pCRk9qQ3V5T3N5bl96VWhncUJ6X1ljaXljR0FFcmtuR2o1aW9FSTRsNVlvS052OFgyNFB4Yzh4dkhxZkJpOHN1VEMzSVBUbkhKS25aVExiWXJCSnotenN0ZDlfb0lsbUE1SFN6Zw?oc=5",
+      "tanggal": "2026-12-22T13:48:00.000Z",
+      "sumber": "Ketik"
+    },
+    {
       "cakupan": "Luar Jatim",
       "topik": "Politik",
       "ringkasan": "",
@@ -2070,6 +2099,25 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPMkcxSWNpYXVVdDN1NE8zR3pkNkwyVnpVMnBHcDJuVFNXUi1QbWJsUXJTeUNHODB3RTFFcUlSWUJVZWMyb0FZVkNITmlCSzV4VnhENGg0UDRXT1FGalZvc2xJelNCQmwyN3ZjMzJaaDNsejdyd0toMmJPSy00U01jSGRfZFpRTmttSjFILV9Ucnd4TzdkcUxTTjM2QlJUa2paOVlob25rUjlIejNJNVN1dlk0ekFmVzhfTV9n?oc=5",
       "tanggal": "2026-12-22T11:37:00.000Z",
       "sumber": "Liputan Jatim"
+    },
+    {
+      "cakupan": "Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "beritajatim.com",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQXFrUG91SW01UWdkRUN6RmJwenRXWS1BZnRYWTUzZ1N4WXZpQVZITWpjQkt2dkdDSUhycFpPTUtTLUpYalE3QjYzT0FDVVpZdFU2cEwzcFd4cTNJYklxSkhGd0VaM3pfZDNNdGZfMTVUUUhkOTVNX2dJaGZ5LUZpRktKTnRubGJKT19zQkE0VWo5UThRcmNGLWVDelp4cUd2TVNr?oc=5"
+        }
+      ],
+      "dpc": [
+        "psr-k",
+        "psr"
+      ],
+      "judul": "PKB Pasuruan Bersihkan Saluran Air di Gempol, Targetkan Gerakan Serentak se-Kabupaten",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWlNjclMzTjcycVJrdFRZU3Z0NnRFSXpBR09jOEN4Sjl4Rmp2ajJ5SjJtMkZ5dVMwb3lqVm9ORDhYLTkxSU52VUU0WWhfNXB1X1FTNjR4QXl2c3J1YU1vb1RRcERwNGhNOEprN0pmdUhEaVlHY29nSGp1eXBDQWZnV0l0WE85YUlWOHJmV1BLOUtrc2pQYmRrU2NzSkp2aTd4c2wzMWhwaF9jZEw1U1lqTQ?oc=5",
+      "tanggal": "2026-12-22T11:35:56.000Z",
+      "sumber": "Radar Bangsa"
     },
     {
       "cakupan": "Luar Jatim",
@@ -2322,170 +2370,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQaGtMT1JrTVpUOHR0aFNrRThwUW9UUkhsQk1rbS1ocFBkQXBfTkFTcHlseUdZVzMxaG1LTUo4TnBpN3E4WU44NWJhSEo2N1ppcE5BbFd1X0E3c3lEQWRfdkFTeUk2dENRYlotYU1CM1ZBRmQxVnpiT09zS0hucGxHWmV2eFpWSnJNOFRlN2R4N09qRjY4dENn?oc=5",
       "tanggal": "2026-12-22T06:36:35.000Z",
       "sumber": "beritajatim.com"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Pemilu",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "PKB Kritisi Usul Syarat Capres hingga Caleg Harus Sarjana",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQRy14aTF1SlFNamJyeVZlQnpHWnB4N3RjaXlnQjJBWTNsaVNaWjMyd0lYazVnS2FpTVlEVjBrLXVtbFB4QXZoQ292bjE4UDg2ZlF2b09ZakVxQ0o1cEs3RGZLUk51d3NRUFdGQXpTa09pYkJrcEtlaUlmMXozX0N5dzJDbU0xWWRjOTdiam5lTGNMaDhoR1VTd1N6cUlxWm1yWG5SWHJxcV80dWZwT045cHpPZHRvTnJ0OUZfV0J30gHDAUFVX3lxTE9QQmJhZm1yclI3emlxV3pkakdhOG54QkQ5RDRmY1BpT0x4Ykp0OWZqbUo0TTdyRWV5Nm4tekFhOVE1d3AwcmlmM19ySjdVVWVFNmpGSVVyMmJsT3BXc250YVNlUnV3UUxXdjEwNy1xY1BzYnZxUnYtVG9aUUtHdE41dW9iNjhwdVlBbW92bWNtWXEyRTdldnd4bW1NbFNKTGNMQUFrU01OYU1Nc0R1enlJVWdMdXUzeXl3dGhONVdDbnJnMA?oc=5",
-      "tanggal": "2026-12-22T06:07:57.000Z",
-      "sumber": "CNN Indonesia"
-    },
-    {
-      "cakupan": "Nasional",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "ketik.com",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNMmJ4UndEc3VqWHZTbmlpVFhtT1JqVGd5MUl1M3ljUVVrd1p1V0FZa3R6ZzRUUUFrVDFNTnBKR1JOVVI3YTN2d0cxUk9zNTYxNGVjX0Q2Z1d5aEVEeklEd2x0SUFQa25KY0V3OGRTdVIzYkVTRTh3aDdzanpmdXhCeG9yYTYzYjlzYmI0UlFsMnZqWkpEMlcwcGVpdV9sUFlRZWc?oc=5"
-        },
-        {
-          "sumber": "Ketik",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQY1Ezcl9QbnpKemJvVDF0SmYtM1gzZEh6M2VZMC01X1RZd1hwZEszYVdJMjJvOFZhSVExSFR4b2pKT01xbkd4UDBhRGplREFNRDZWZ3ZpYkt1cmFyTENpcl9hUlRhZjJWaEF1eEFqYmx1UFY4dWNacl91VjlpM193amMtblJZWTZPaEZmUnNpaGp3MXZTV0J3RTJjeHpBVUZQUTFSRmVrSzZjUHcwWlJ6ddIBngFBVV95cUxNRXQ3RFBDZDJfdGNZWVpVajV1VFVDY3QzdEViV1BfTWRsTVlCZGFoZmZtQlE0cTBEU0pCRk9qQ3V5T3N5bl96VWhncUJ6X1ljaXljR0FFcmtuR2o1aW9FSTRsNVlvS052OFgyNFB4Yzh4dkhxZkJpOHN1VEMzSVBUbkhKS25aVExiWXJCSnotenN0ZDlfb0lsbUE1SFN6Zw?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "Relawan Cak Imin Kibee Project Gelar Aksi Bersih Lingkungan - memorandum.disway.id",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPS0pfZkptS2JBSTF5ck52V0hnMEdaM3FjYnZuNE9pc0dPbDc1QnFneEhxYmNCSEl3ZW9aMDhYakJ1R0VGNHEtaVVteVBFMEVvU1d2akQ4Tk5GeEZISmlxbzJsUnkxYUMtRVBMYWdmS1p1TWxsajFZSW1Sal82Mm5uNW9jZFRZZ2p6SEQyR2VGYWNzOGZGTDJBWlFMcDZxdFZQUVFweUJFdi1PRkxk0gGgAUFVX3lxTE5sSmVET2EzU2liWS1oRWlUQk5CVnczWVBCbWZ5bFIwdnprN00yQUMxU0FheEVrekxQcXVmenhmV1loYVd4NVRaLUs5WGhrVnV1WDc0NHRhbXJQWDRydXptdmhKeG83bmZDbDVHY0VUQTdTZmhrNXFUSXNZVHZkN0R2OGRrWk02RlVuWW5CZjNocUxjMjhMNHF2TjBaQ3BEZW0?oc=5",
-      "tanggal": "2026-12-22T06:02:00.000Z",
-      "sumber": "Memorandum.co.id"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Organisasi",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Konsolidasi DPC Partai PKB Taput Dan Pengurus PAC Sukses",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOeFpEOEd1RTk3MWRTVnhfVzJISEZESUdGX0prX24yTGduSW5xR25mT05PTXVBZjRCeFFLdXJFdWNVOVNFaExlWGtYTmwxRVhSZ3kzYmswWENYOU9GQjBnQm5EbXMwdDBUaVZTWW9GSU5aQ0FnZk5PRXVYV01scTVMT1J0YUpBWjYxRXNR?oc=5",
-      "tanggal": "2026-12-22T06:01:57.000Z",
-      "sumber": "Newscorner.id"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Kemanusiaan",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "TIMES Indonesia",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxONlh4elJHbDI3X2ZOLW0yWXBaZnREVm14RXVJckJzWXo5U3RsWHBzeVU3alA3SGVKQm5aMVdCNmlCb2NDTkNIMUh0UE9LRGJuNVdiMDZzY2NZQndmc0JXd3ppcW8taGxSQ1A1N0ViN1hKc0U3TnZsallUcFFaS3RRYmlsWGtvdnplZmhCYzJUaXhMWEJvb21JOG9oN2xSd1RibGZzVm4ydlF3WWMxd3h5V29aZF9sOW5ubGlWeHcyQWFjdy1neEE?oc=5"
-        },
-        {
-          "sumber": "TIMES Network AI",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOalNVenpvekRjeDNoWElYSXZfeW1yRDJQR1J1UHdLWUhyeVY4aDh4QVVxcFVaOUVSdEVIc01wT3hIMmliMllwa21FdGg0cUVQcTFVRVhmTFEzX0VEZlZGLTJCdTFsN2gtV2xlRlRCZzZBbUhJOEREb21iVzI5YmRhTGxvUmp0bENEdzNyOXpmcU9aQlg1VGhad3pB?oc=5"
-        },
-        {
-          "sumber": "RRI.co.id",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMllzRWpoeC03d3ctNUdONm01YWpQU2dWZWJUcWF3YlpfZWFJcHE1WEh0WnpMa1dqUEs3VHpzWmJPS1VIMHlfQWhzdmVMelJxdS1IZFpSbFRJZzY1a2pDbkQ2a0o5M0k2MU13bkZIZDlrVTV6MWI0U010RjM2M2ZCT0I5bnJGOHNzVVpTQUxieHNXVmtHLWZldmh1WTZwRDRCM3VHVmp2V0lQTWZaVmcxYlZ2RQ?oc=5"
-        },
-        {
-          "sumber": "Sekilas Media -",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPekNBZXl1ZFNYajZrQWM4UDgxZ1lOMlFHYnVncnVVYVJvQ1ZOamg5Sjh1eG9BLXJ1bGdNbm1RVHFpaEdhZXcxLWs2R2RJSTlmZ2M2SE80QVNBemlid04zaUFEMW9kSjQ2V0EzQ0w5c1JRbnp6emdDRGo2WHNVQlpuZ2tkM0lWWjVZVEdfZjFOd2xQWTZTM0NGdXlqVnhOVVhOZXNUYXVQdVhjTWZ1ZXg5VA?oc=5"
-        },
-        {
-          "sumber": "times.co.id",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOalNVenpvekRjeDNoWElYSXZfeW1yRDJQR1J1UHdLWUhyeVY4aDh4QVVxcFVaOUVSdEVIc01wT3hIMmliMllwa21FdGg0cUVQcTFVRVhmTFEzX0VEZlZGLTJCdTFsN2gtV2xlRlRCZzZBbUhJOEREb21iVzI5YmRhTGxvUmp0bENEdzNyOXpmcU9aQlg1VGhad3pB?oc=5"
-        }
-      ],
-      "dpc": [
-        "mlg-k",
-        "mlg"
-      ],
-      "judul": "Cegah Banjir dan DBD, Relawan Cak Imin Bersama Warga Bersihkan Drainase Desa Kedok Kabupaten Malang ‎",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNYWQxTmMzd3JlRU0zUVRxUDV5SzNkeDU0aW5GOExSTDRoTnJPZUVyY2hsY1dUbUN6Wng5TTk2aE1PVnRHVkhOOWpXcHNQVDcwb3VQejRkSElfYXcyNm5RRXBWMVpoY1V6dnlGSTRzUUs0QkJEVTlIS2hmT1Zub2F6UTdlSDJ4SjZOLXpiR1I0emFIcFNsdkVuWndHSDJUdjUyZG0xR1JrbkY5VEVHWllrUmQzWjUwTG5mTk9uOFNWclJwX0JWN0NxRTZ30gG8AUFVX3lxTE5QanNMUDVhQVVNSHlUUXd3YkRuQzRhY0F6Z1hCOUgyZ21UR2MycjY4WVVFZlJPQmVXOWQxYndFTk5YVkVIby1MM3J2X2NGczZHeU1NamdLSFhYZlRoMXlhdlVMMVVmOU44akxIS2xXZFZ5dWhiTWZpRl9WOTlxZm9vNEdfcXZjbGpCMGIwRGgzc1ZTTGY2X01QRUlLMVVjMmZxem55R0xIb0pSRFFMcndxelBQQmdFU2xXR2VI?oc=5",
-      "tanggal": "2026-12-22T05:35:00.000Z",
-      "sumber": "Ketik"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Pendidikan",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "DPC PKB Bagikan 1.000 Paket Seragam Sekolah SD dan SMP, Siti Farida Rosmawati Dorong Siswa Miliki Mimpi Besar - radarcirebon.disway.id",
-      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPMGQycnFyOG1zUzQzd05UQWJPcFFYVHdVZk5tam11ZEVGc3JVNlRUZEs0SS1GNTdkNm9tVFJXcXAxOXBUc0xtN0ptUVJvSDJzVFBHblNrSW5PZnA4bnhpcDd3bXU1VS04M3NnSk1LbEVUZ2FDZVp4OF9VY0cyaEtUSDlwTlZJRVJ1bUJJNlBwYVlxOWl4T1YtU2VKaTZhX1phTnlDLXdLbkhiQjE5WndYNzdQQ21NajZFLVl5eUNnSWpMOUVGU3NKanZsX3lWRVhvTV9EZTI0a1ZYVVEtNzF0SUJSQTZ3M3EwWnd0MjNBTGNwaHpIX0HSAeMBQVVfeXFMTVF5V2RMcWF4LUhOZDNnalFYUmMtcXAxNHo0eXRuUUkteG1KdmYyYWZCNjYwUVpadl9XZW9iT3lNOWRrMlM4NU9VOGQ2NTRtNHRGaVZxLS0tbEtBRkt6OHRVTjIxUkdhNEZCRUpPeWFXdm1yV2tSZ3VDWmZlUjUyM010S1NnZHJHWExoNXo4WG1kT2ZPQTFqV2lfQm5DWGVaYXd4ZmRLaGktTXJ0RkVmcHJzUW5fczBWaEU2Vjc0RG03V0tMTTJ6OXhhU1J4UE9kTlJyZFF6Y0k4UTc5MFFvREZTOEE?oc=5",
-      "tanggal": "2026-12-22T05:30:00.000Z",
-      "sumber": "Radar Cirebon"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [
-        "psr-k",
-        "psr"
-      ],
-      "judul": "PKB Pasuruan Perluas Aksi Bersih Sungai, Tingkatkan Kesadaran Lingkungan Warga",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNbVprZGJ2RDFXbUVtenM2QjFvYkdXU3I0VUduN3BwcHJHRF9aSHM0QjNuRnFLWlNldW9vM2tDUzNaWWtnLWs1OTNHZXlwTDZlYjI0Z0tGalNraWV2a1U0azlfZVRUWDAtZ2c0Q0RNakhuZTRBTHhFX01Ccjd3SGxONEJrbk5ob1JJdnlsMnREOXdSYTR2NUNUQm14NmQxOWp6WUpNaC1tZVB1cHA4bzdsUElGcy1YVzdkLWo2QV9xajNoMVBuUUhZ?oc=5",
-      "tanggal": "2026-12-22T05:16:08.000Z",
-      "sumber": "Surya.co.id"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [
-        "mlg-k",
-        "mlg"
-      ],
-      "judul": "Cegah Genangan Musim Hujan, Relawan Cak Imin Malang dan Warga Kedok Turen Kerja Bakti di Jalan Jagalan",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOcmtGLUpKQnRrTmZpM056R1hzU3V6NzdCRHdRR18tQVJ2MmlmZENUQl9HMnpSSmpId2ttbkNzNGNCRFJrNHlfTHJ2elBuUzkxdzNmZEFGT1ZQdVVuWG02XzNQaEV1bVJ1ZVZjZWNXQUZUTXRvWjNOV01vNjViRWpCWlRVUVYwdkFLdDRDMDN4SDJTSGx1aktfN3hsZF82VW5DdklMRl9wNHUxMEZtVjhYWFpZZzFtR1lsVXFNS01IbVpNU20xeVlMbmcxVnlGX1JodzAxZ0Q1MEtVZENCMlBvSmU5eTYyRGVHTGc?oc=5",
-      "tanggal": "2026-12-22T05:12:46.000Z",
-      "sumber": "suara indonesia"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "beritajatim.com",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQXFrUG91SW01UWdkRUN6RmJwenRXWS1BZnRYWTUzZ1N4WXZpQVZITWpjQkt2dkdDSUhycFpPTUtTLUpYalE3QjYzT0FDVVpZdFU2cEwzcFd4cTNJYklxSkhGd0VaM3pfZDNNdGZfMTVUUUhkOTVNX2dJaGZ5LUZpRktKTnRubGJKT19zQkE0VWo5UThRcmNGLWVDelp4cUd2TVNr?oc=5"
-        },
-        {
-          "sumber": "Radar Bangsa",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWlNjclMzTjcycVJrdFRZU3Z0NnRFSXpBR09jOEN4Sjl4Rmp2ajJ5SjJtMkZ5dVMwb3lqVm9ORDhYLTkxSU52VUU0WWhfNXB1X1FTNjR4QXl2c3J1YU1vb1RRcERwNGhNOEprN0pmdUhEaVlHY29nSGp1eXBDQWZnV0l0WE85YUlWOHJmV1BLOUtrc2pQYmRrU2NzSkp2aTd4c2wzMWhwaF9jZEw1U1lqTQ?oc=5"
-        }
-      ],
-      "dpc": [
-        "psr-k",
-        "psr"
-      ],
-      "judul": "PKB Pasuruan Turun Bersihkan Selokan di Gempol",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOVGtFdzFKRG1KWHV1d0dZOXNGVFJpSEtwU1p1XzJzNUdsTUplNWNwSkk5SG9Wa0xWN191VGRBTjBjZEZQNlRvWVQtcjYyTENnOXR0SE9oeVUySGQtRVhpWkUxMlJRaUpHSDJqREJpRFpCSm9PODFSeXJGN0s0TDlTb2pjdTljZW8?oc=5",
-      "tanggal": "2026-12-22T04:52:48.000Z",
-      "sumber": "Tretan News"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Kemanusiaan",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [
-        "psr-k",
-        "psr"
-      ],
-      "judul": "Peduli Tanpa Batas! PKB Kabupaten Pasuruan Bersama Rakyat Bersih Sungai \"Dalam Rangka Rangka Cegah Dini Banjir\"",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOdnlYVW81Rkd3UGVkdjc1Sk4zWDdnSkE2X1k2eHRNXzBCUm1ZajliVnhTUDZMUHdtZ0YwTmhvTWNJQ05nYmNfYlpIRW1NSUpWY2JKZFJOQmMtZXlCanU2U3d3ODdYTldaVHFkM2ZHRFAtQTZZM1JwQ3BleFo1bGQ1UFA4VFZWM2Q3T0YyYzVNRFE2SGstWWxrVlVwYTFjUHJnZnJ0bzdVVFZtcUFvTjJBaV9HWlkzSHNNUGtOSnZ5TUoxaDZlQXBoU2FzZFlLLXVkM0J2U0l3?oc=5",
-      "tanggal": "2026-12-22T04:48:34.000Z",
-      "sumber": "Harian Merdeka Post"
-    },
-    {
-      "cakupan": "Nasional",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Menko Muhaimin Dorong JKP bagi Pekerja Informal",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZFNlVlJVZ25SSkZHZldaTHhzSmkwVG1KMlFIdGkxa1k2a2hDUUE1VFdNaXBJbWJLdm4ycDk5WWhNWlZGdEpyQ0NxVV9xdXU1Y0wxeXFuS01Lc2t2N1dRVHpfVWtaUEZtLXRmNmN4ZnIzSDZvUXVxdXU0M01IeklfVHlJQ2tSNjhVMHdtZUMtQTNuSWt5UzFnc0NMSld0TmdkX3pzXzNTSEdkc3hoVDNVQmlKTVF5S2c?oc=5",
-      "tanggal": "2026-12-22T04:48:00.000Z",
-      "sumber": "Kompas.com"
     }
   ]
 };
