@@ -1,8 +1,19 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-29T17:38:10.817Z",
+  "diperbarui": "2026-12-29T18:41:36.642Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Muhammad Khozin Tuntut Pemerintah Sampaikan Progres Peralihan Status PPPK Paruh Waktu",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUTBZVGpFY1IwNmJaQXoyWnJsWVNUTVpISEVrSFY1LWstR29oSS1KdDZDYWhHUlFyOGhmN3Fvd3o1QUhVMzFzZVYtSjBES2MxQ2ltYVYtTUYtMlJlR21HWHVQNUZaYzJLSEptUm1tRXdKWmFkRWxBeDVZX1BLMV9RdExidVpjei0wbW1Pb3lPLWZscjRoTkttZ2o5RzFjRm5rb00zMFF5QnBsVUE3NTVFUWNPeXdpbGtSVy1sSDhsRUI?oc=5",
+      "tanggal": "2026-12-29T16:40:10.000Z",
+      "sumber": "Akurat.co"
+    },
     {
       "cakupan": "Nasional",
       "topik": "Politik",

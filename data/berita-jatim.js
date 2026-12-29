@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita-jatim.mjs.
 window.BERITA_JATIM = {
-  "diperbarui": "2026-12-29T17:38:23.402Z",
+  "diperbarui": "2026-12-29T18:41:47.216Z",
   "metode": "Google News RSS + Google Trends (Jawa Timur) otomatis",
   "tren": [
     {
@@ -108,14 +108,36 @@ window.BERITA_JATIM = {
           "sumber": "Fanpage"
         },
         {
+          "judul": "VIDEO / La famiglia Zanetti è in Argentina: Tomas si tiene in forma, il papà lo riprende",
+          "url": "https://www.fcinter1908.it/video/video-la-famiglia-zanetti-e-in-argentina-tomas-si-tiene-in-forma-il-papa-lo-riprende/",
+          "sumber": "FC Inter 1908"
+        },
+        {
           "judul": "Maldini: «La fedeltà è diventata una rarità nel calcio di oggi»",
           "url": "https://www.elbotola.com/it/article/2026-12-29-12-31-553.html",
           "sumber": "Elbotola"
+        }
+      ]
+    },
+    {
+      "kata": "timsel kpu bawaslu",
+      "volume": "200+",
+      "tanggal": "2026-12-29T15:10:00.000Z",
+      "berita": [
+        {
+          "judul": "Legislator Ungkap Usulan Penambahan Jumlah Anggota KPU dan Bawaslu",
+          "url": "https://news.detik.com/berita/d-8818781/legislator-ungkap-usulan-penambahan-jumlah-anggota-kpu-dan-bawaslu",
+          "sumber": "detikNews"
         },
         {
-          "judul": "Milan Evening News (29 dic): Maldini, \"Mai affrontato Messi\"",
-          "url": "https://m.dongqiudi.com/it/article/100110359",
-          "sumber": "懂球帝"
+          "judul": "Timsel KPU-Bawaslu Persilakan Komisioner Kena Sanksi DKPP Ikut Seleksi Lagi - kumparan.com",
+          "url": "https://kumparan.com/kumparannews/timsel-kpu-bawaslu-persilakan-komisioner-kena-sanksi-dkpp-ikut-seleksi-lagi-28rNQVV1n5o",
+          "sumber": "Kumparan.com"
+        },
+        {
+          "judul": "KISP Dorong Timsel KPU dan Bawaslu Harus Bebas Titipan",
+          "url": "https://news.republika.co.id/berita/tqszsq484/kisp-dorong-timsel-kpu-dan-bawaslu-harus-bebas-titipan",
+          "sumber": "republika.co.id"
         }
       ]
     },
@@ -182,28 +204,6 @@ window.BERITA_JATIM = {
           "judul": "Daftar 12 Film Hollywood yang Tayang di TV Jelang Tahun Baru 2027",
           "url": "https://www.beritasatu.com/lifestyle/3052383/daftar-12-film-hollywood-yang-tayang-di-tv-jelang-tahun-baru-2027",
           "sumber": "BeritaSatu.com"
-        }
-      ]
-    },
-    {
-      "kata": "timsel kpu bawaslu",
-      "volume": "100+",
-      "tanggal": "2026-12-29T15:10:00.000Z",
-      "berita": [
-        {
-          "judul": "Profesionalitas Timsel KPU-Bawaslu Jadi Kunci",
-          "url": "https://epaper.mediaindonesia.com/detail/profesionalitas-timsel-kpu-bawaslu-jadi-kunci",
-          "sumber": "Epaper Media Indonesia"
-        },
-        {
-          "judul": "Timsel KPU-Bawaslu Persilakan Komisioner Kena Sanksi DKPP Ikut Seleksi Lagi - kumparan.com",
-          "url": "https://kumparan.com/kumparannews/timsel-kpu-bawaslu-persilakan-komisioner-kena-sanksi-dkpp-ikut-seleksi-lagi-28rNQVV1n5o",
-          "sumber": "Kumparan.com"
-        },
-        {
-          "judul": "Legislator Ungkap Usulan Penambahan Jumlah Anggota KPU dan Bawaslu",
-          "url": "https://news.detik.com/berita/d-8818781/legislator-ungkap-usulan-penambahan-jumlah-anggota-kpu-dan-bawaslu",
-          "sumber": "detikNews"
         }
       ]
     }
@@ -1903,6 +1903,37 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
+      "topik": "Hukum & kriminal",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "Kabarpas",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNWEhZNU9QZm13N19FZ2l6dDJIUU52UlBwS09XVHhRSkJyUVN3SlVVMFZvdHBNaG9rOGRXbnJmRm5FVGFqNncyUVZkN255TGxKMnJneHVXS2M5TTJLaG5nSmdTeHVQXzg1XzVOWlQzejVwd3Jram84Y2pVYnVrZ1IzR25GUVNiTkY1dXg0NGZ6cDhlb2E1bFNfczNjVFg2U1NkTFQ0dDRIZ1ZYbFFr?oc=5"
+        },
+        {
+          "sumber": "Antara News jatim",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxObHZwMUtJa3F2S2R4QzVGWXdRVHlQaDJmNnFyc2YzUUh5ZTVxYnk2TW1xY1ZhdEE1ZUY0UTR1eVkzbmY3b2ZrS0tzYXduQjhuNUtGcHpaQlkxaE9waWIxZklfMThlSjd3YndxeDVMbWhtV0Z3eTlvVVphdDROZWJleFhfdWExNFJtN2Q2V012eWZpWVdacS1EUXRaRdIBoAFBVV95cUxQUTBuR3NlS0pLR2cwUU1yZnlTa0w2eHRGZjRXRlhkWVZiWjlBRF9NMDliaVZWWG43enN5QllERDdkdjFkWS12NzJ6TXc2dWpHd3NPTXAtUGgxa3ktMUhVcF94aDI3bjdlazJ5WkhrWDJ4Z0IwVEpjM052ZXk2MHVzZkNKWXFURmE0QXBXMElLTkdpRTRkdDFoQ2lJNnBrWkZG?oc=5"
+        },
+        {
+          "sumber": "Kompas.com",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNTUx2d1lUbmRIN3BFbHE3aEJXMERKZ1dtZlJ5cG52Z1Q1LW5GUTBDbWVoR0Q1dlZLeGwxZkJzS3ZzRVdoMURMeGFHZ0xvYUoxM0Q3V1R6MTI4WXVDamVlODhwc0k2aUFURGNSSGE2MmN0WE5GeHlaS2h4NnlvQXU4Qk15RlVFRlVMZzhLcXpJWkJDekJtbWI0MnIwWGRGRnBiTTVsZzE1c2Z4NDJsYXc4MmtFM3ZVSmpWTGhNT1FVVQ?oc=5"
+        },
+        {
+          "sumber": "Ngopibareng.id",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQTmxYTWx5ME9Lcm1RZXg1bmdOanJVeXdGS3Q3WUo1a24xbEtieGQ4SGdhQ3QzeHFJRXhwS3FQVHUxMnAtRHVPb3dRUG5jQzdRd3ZsUERQMlVmOHJjQjRoN296UkRlYUxpd0ZlVC1wc0VnMGRYbVVpamxTRXJ6VzhiMU5LTHE2QXJnOUI5LVFpMThvd2pvQUEyemloUEd0UQ?oc=5"
+        }
+      ],
+      "dpc": [
+        "mlg-k",
+        "mlg"
+      ],
+      "judul": "Kriminalitas dan Kecelakaan di Kota Malang Meningkat Sepanjang 2026",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOM0ZTLXd0eWpPb2JJT3F2aXRnT3ZtOV82TzUtWXNIMVNLYUFTX3Q0ZWlyLTNJanZpQmR5WHliSFBTcHhLeUhBYWY5aWNkU1ZncEFhbEFVVHY4Rmo4WGprUTFtQUVyS0hndWs1UDFMTTRfRURpUVdDeGQ5Z2pWTmhnTmd5MVRBNGVpREJGR2pUVVlNdWJvUHhpUmV6UDd2VnB2UXVYQ21WbTBraVhBMU1BX1VKU1VrQkRwM2NlZ0tqWVg?oc=5",
+      "tanggal": "2026-12-29T06:53:00.000Z",
+      "sumber": "MalangTIMES",
+      "hot": false
+    },
+    {
       "topik": "Pemerintahan",
       "ringkasan": "",
       "lain": [
@@ -2313,33 +2344,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbE9YRHpTWDBSVHJhMExXamk2aXNKcktPeW9Cd1FxMk9vRW5PY09WdGxOMWxPLUdmdzN5UWREU0JKWGQyN0JZcldzTk5ZMUpTM191UF93Y2pHMlhSeVZNaEZWS2x6Y2ZjY0pEamN5NS1UOTc0ZHVPcmctdElTX2ctNVNwYzJEclRyZEJ1VnRkd1g1N25MaXo1MWp2T1RhX0NVSXQwc2hjdnFPeTg?oc=5",
       "tanggal": "2026-12-23T09:27:00.000Z",
       "sumber": "rmbanten.com",
-      "hot": false
-    },
-    {
-      "topik": "Hukum & kriminal",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Kabarpas",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNWEhZNU9QZm13N19FZ2l6dDJIUU52UlBwS09XVHhRSkJyUVN3SlVVMFZvdHBNaG9rOGRXbnJmRm5FVGFqNncyUVZkN255TGxKMnJneHVXS2M5TTJLaG5nSmdTeHVQXzg1XzVOWlQzejVwd3Jram84Y2pVYnVrZ1IzR25GUVNiTkY1dXg0NGZ6cDhlb2E1bFNfczNjVFg2U1NkTFQ0dDRIZ1ZYbFFr?oc=5"
-        },
-        {
-          "sumber": "Antara News jatim",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxObHZwMUtJa3F2S2R4QzVGWXdRVHlQaDJmNnFyc2YzUUh5ZTVxYnk2TW1xY1ZhdEE1ZUY0UTR1eVkzbmY3b2ZrS0tzYXduQjhuNUtGcHpaQlkxaE9waWIxZklfMThlSjd3YndxeDVMbWhtV0Z3eTlvVVphdDROZWJleFhfdWExNFJtN2Q2V012eWZpWVdacS1EUXRaRdIBoAFBVV95cUxQUTBuR3NlS0pLR2cwUU1yZnlTa0w2eHRGZjRXRlhkWVZiWjlBRF9NMDliaVZWWG43enN5QllERDdkdjFkWS12NzJ6TXc2dWpHd3NPTXAtUGgxa3ktMUhVcF94aDI3bjdlazJ5WkhrWDJ4Z0IwVEpjM052ZXk2MHVzZkNKWXFURmE0QXBXMElLTkdpRTRkdDFoQ2lJNnBrWkZG?oc=5"
-        },
-        {
-          "sumber": "Kompas.com",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNTUx2d1lUbmRIN3BFbHE3aEJXMERKZ1dtZlJ5cG52Z1Q1LW5GUTBDbWVoR0Q1dlZLeGwxZkJzS3ZzRVdoMURMeGFHZ0xvYUoxM0Q3V1R6MTI4WXVDamVlODhwc0k2aUFURGNSSGE2MmN0WE5GeHlaS2h4NnlvQXU4Qk15RlVFRlVMZzhLcXpJWkJDekJtbWI0MnIwWGRGRnBiTTVsZzE1c2Z4NDJsYXc4MmtFM3ZVSmpWTGhNT1FVVQ?oc=5"
-        }
-      ],
-      "dpc": [
-        "mlg-k",
-        "mlg"
-      ],
-      "judul": "Kriminalitas dan Kecelakaan di Kota Malang Meningkat Sepanjang 2026",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOM0ZTLXd0eWpPb2JJT3F2aXRnT3ZtOV82TzUtWXNIMVNLYUFTX3Q0ZWlyLTNJanZpQmR5WHliSFBTcHhLeUhBYWY5aWNkU1ZncEFhbEFVVHY4Rmo4WGprUTFtQUVyS0hndWs1UDFMTTRfRURpUVdDeGQ5Z2pWTmhnTmd5MVRBNGVpREJGR2pUVVlNdWJvUHhpUmV6UDd2VnB2UXVYQ21WbTBraVhBMU1BX1VKU1VrQkRwM2NlZ0tqWVg?oc=5",
-      "tanggal": "2026-12-29T06:53:00.000Z",
-      "sumber": "MalangTIMES",
       "hot": false
     },
     {
@@ -3159,6 +3163,28 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQNThQc1N3cHNSUVVHSjNieGZySExfdGdEcFozYzNpMDN6VnFsWXpoN2l4VWs4dTh0bUJKQm1nbWFZdU9ueF8zajhnQzF1MzNKaTJBc3lSNnVZZWZVbU1CMU9tRHZSdEdnMEFZYUR2Q3p6T2wwOFQ4dWtIOTBNOTJJZUNGMjFNMENaOWp1UWVrQ2RDWFRNYW5mVHVrTjVheFNUYWQ4TnNyZElSVUIxRkRlb2Rsb9IBuAFBVV95cUxQVWJiSzdfejA3SkU3QzVHdzZHSDAwWnNyUEVvc0hKVVk2TzJIaEpsSlBtcjF6TkVSalE5QWpaOVpiLU9OZXRvNnpzZUYweDRDakJ0M2J4dWJoT1FfU2J2NksyOEVPNjJOaURSTFZ0UWZlLUxhcHlNcHFTVkxjUHptbFZwaEZlNHV2OEpmQUpQYlk3TktHTUUzNTh1UkFRSHp6ZVR5S3hEYzBLenFFMFduUzNHeVBPb01B?oc=5",
       "tanggal": "2026-12-23T06:15:34.000Z",
       "sumber": "Detik Sumsel",
+      "hot": false
+    },
+    {
+      "topik": "Umum",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "Alinea.ID",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxObTdtUnlrOTlLaXpXaUVTUUJrZzV6cHRHVGxweWJsMnVPd3pPYTRBcHVSdVpVNnV1ZmpfNzVQSVNnRTJYY084UHpGVzdjZTQ5Wk9ZbFdfMWpvUXdKQ3pUUklIcjk2Qm43NURRSktJUWQ5U0FLazV1SndFVHV2ZHRqZkczZU1XSTNLMFlSZ3VB?oc=5"
+        },
+        {
+          "sumber": "Antara News jatim",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWVdMUGo0dHcxcUJVYkVxU0Ewa3ZDNzNYYVBvNWc1THZXVHBPMDZxNHhPaldnd1ZwbldVb1JKX2tGQndUemE0X1NQQnRoNjhTdVhlcXpaS3h1U3lWdVJJVlp3U2tjY2h3ampLeHpzcVFSZENKQmZzWDVxM3dWdEdpTHBkZVlqWGJTZzJ4VE5XNDYyeWt4RVpfZWdLVVlQVW8xM0xVdERmNy1ic3dHaWhUcEJ30gG3AUFVX3lxTFBNcEJMYWltTDg1QU9UU1NScTI1YV81eUZOZE12c0lfMmtWQnJkRVM3cDMtcXpndDRsMGtQSWxnQWRxU0VWQU1WOC1mVnV2bFFvNHhHa0JwM3Rna1VvMDJoaWZtSWx6NUJZWEk3dDI4RFNrT2xBTkZLcmxfdi1hQ1phY3F4a3NjR0llbkdvNkp3WkNzUThCT1lnQ3BWY3NjQ3NLSkw3eVdwOEQxM2dHN0RTYTczTTdTQQ?oc=5"
+        }
+      ],
+      "dpc": [
+        "sby"
+      ],
+      "judul": "Surabaya tak izinkan ormas ikuti sidang perkara perundungan Silva",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSHFGZVVIWnZlV0tRWnQtRms3NXdDYVVCTV9INkZPZjBMeURKeDYydTlfX0VKbnpWZmY2aEZEck56dHcxMGpOY1M1UzB0MGo2NFN4blhQVEZfaENqT0JaNEx6SEJlNTk4ZDVxcWJlcndPX1Q1ZG0xcHlGWXNCelZiUEZJZ2hreE5vejhoeWwzZGNwbGxLcDB2MjM1N2Z0T0xMWW9EMkNvMzYtc0JPeVE?oc=5",
+      "tanggal": "2026-12-29T07:28:18.000Z",
+      "sumber": "ANTARA News",
       "hot": false
     },
     {
@@ -4472,6 +4498,24 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
+      "topik": "Umum",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "Radar Sidoarjo",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNWGlNV0NEbV9zSlBwUmExR3piTTN5UFhTU1dTMlJ1QTNoWS1HYzlsRWRJQ0p3NWdMaF90ZGowbWkySW14QXhON2t1am1lTkNwMk91N3IxQnl3aTJIc2RtQTk2REd1eDNFU0RmR09nLTVSdWI2WmhKSUh3OEdjanNNZlNyalN2OFJBQllTVi1YZVQ4Nl9zVzZTWnZ6WnQtSEF2X2JEX3dZYnl5U1QxaER4empzcWx6d2JyOWlBaFZkcGR2ei12MVJobGU0eHFPWVBFYVhvNUJZc9IB3AFBVV95cUxQaWxDSHExSUFrc2hjS2RJWnZDQlZMcWM5M2JtZUZBaE5vZ3JuaThXbzNKd3ctVnBvLXJlSDBCV0psbVBmdnRGRXMxaklnNXU3cTNtZVhyTi14X3BOc1l6VU9CRUVlaG1uMUtFUUJYaVlkZWJTc2pqRTRkelNBVlhaSnRJZnpCd05FZUt6Y0huXzFfclNxTEgzbUhCYnFFN3RrSXdvYmxtX3pZQXNOdk9vTHFIM05qZ0I2LWxtT29vNDZ6VkIwdDlQYVkzd2RjWmtMYlIxOTJjVTY3anRF?oc=5"
+        }
+      ],
+      "dpc": [
+        "sda"
+      ],
+      "judul": "Smamda Sidoarjo Raih Education Award dari Radar Sidoarjo",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBfYXNDZWtpRjgwYWdWeTFlMTdUZERkczNKX1M5TTlSSnNzbTk3ZVc3eW9iVE5SSnp0VVg2RFVhQTNFd0JIWkRPSlMzb3NGQ2ppc2M3QXdpbHBpR0x3bVVxU1p2cnpDd1J6bnljZEUxTjFwTGViMll2c3hCODNXUQ?oc=5",
+      "tanggal": "2026-12-29T17:48:12.000Z",
+      "sumber": "PWMU.CO",
+      "hot": false
+    },
+    {
       "topik": "Hukum & kriminal",
       "ringkasan": "",
       "lain": [
@@ -4488,43 +4532,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNT3E4empuVW5tOWR0a0VoNGxELVJfMl8xTVZiUm1KUWsweHZHU1NuY3ltSHBxY3hheUdZMjRnbmhtX0pYdHlMTTRWb3RlZy1BcHFIYUU2bWdYQUJTNUxxUVRfckxDRm1aWFhEc012X3JJNEs4YWVORjZjZE1Dc2F6Q2pLVDR5VlFDRExGSmlTTGZsZVJWMzFzcWliVk1TT0Q4a3FRcG5QWVB3TVVkRzlDcTcwUWfSAboBQVVfeXFMT0dUWk5YaXVkYlRRWUFTWkFBcUN0OTlrNWNib2prZ1dFUHE3dVhYT1QyS29LZ29aR3NrZXNWQ3hQWWdTQkRzMGVmOTZNMVZxMkRvaGdVeG5LSC1zOWZuYXVPLUtHT19qRzVHbkNTVWdKV3l1YVVkYlBacXFEcFJsX3hPM0NqaUVnYmEweng1M3BpMVlfb1pkMG45RVlabTM3cFNzWTFNemkxNHo2amtGRzZFVzV2U3FIMUNB?oc=5",
       "tanggal": "2026-12-29T15:30:56.000Z",
       "sumber": "detikcom",
-      "hot": false
-    },
-    {
-      "topik": "Umum",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Metara News",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQWpCWlNEYXBkY181TDhEYzBXeGlqdm1HdjRwODJhTXBoc2xtZjBmampodHB0RHlGYUZsanN2U21uT1lUb2cxdXlBcXZEbG9TazdSbUpXV1pxMm1pMzZtX0RrWlRDX3JINGU0ZnlRbGJNU1lFTk9LeEJRcEhTU2ZHM0lJSDBMNXBs?oc=5"
-        }
-      ],
-      "dpc": [
-        "kdr-k",
-        "kdr"
-      ],
-      "judul": "Kasus Kriminalitas di Kediri Diklaim Turun 26,8 Persen",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNSGM2TWg0QU1YQm5XUVIwSV9qSk1CUTg2U2FLdURCUVJkaUI2YWlMSW1EdWJtWmxteTZEb1c0bkxGbDhGX00tTnVqbFhjaGt4SVpLN0VJRjU2UUNqamMxdFEtZjh2Z0w5Wll2WDhVZ2NkUUJneUVEOVVTQW4zY3lHRTFaNzVuWVdtZTZSeVBoYw?oc=5",
-      "tanggal": "2026-12-29T13:46:43.000Z",
-      "sumber": "Jurnal Jatim",
-      "hot": false
-    },
-    {
-      "topik": "Hukum & kriminal",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Jatimnet.com",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMUN5SlA5bUhFdVlKaWdyWEhEemt1YXhiTWp6SUZFSGw3bno5WUU0bDJjNm1OMl91ai14Y2FySGFzZGhFV090dFJnUVJ4YTVEQTZ2WGhrbWFTcnhGV3Bsdkt2SS1oQTgya3lpQlB2czVmNFpMOUp2OXItOV81V1RLLTU2ck1BOFR1?oc=5"
-        }
-      ],
-      "dpc": [
-        "bwi"
-      ],
-      "judul": "Sepanjang 2026, Polresta Banyuwangi Tangani 227 Perkara Kekerasan Perempuan dan Anak",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOWmRQZzlkVVNXd2JtM1dfYXNLYzRxN04xY3pab3JqT1ZzZ19tdXNHQk1YQVJMRlk2ZnktMUNwTkdDeWlqdnNQZkhRakNqZldMS0IyUXYtcWZlejg5ejdtWUkwNmo1S3ZOWFFXUVd4R3dFbHNfLVN3Wl90U24tNnVjTFhOa2h5R2FMZkFwcmxrZW9pb0dtazVTUVZzbmNGVk9fVHAxTjRRMW9GWkZOcjlmdkx3Zm13bmVibm52ZXlTZHdYODZiWGtlejc0cU0tb28?oc=5",
-      "tanggal": "2026-12-29T13:09:00.000Z",
-      "sumber": "TIMES Indonesia",
       "hot": false
     }
   ]
