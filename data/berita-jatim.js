@@ -1,44 +1,44 @@
 // Ditulis otomatis oleh scripts/update-berita-jatim.mjs.
 window.BERITA_JATIM = {
-  "diperbarui": "2026-12-29T22:28:13.911Z",
+  "diperbarui": "2026-12-29T23:02:33.163Z",
   "metode": "Google News RSS + Google Trends (Jawa Timur) otomatis",
   "tren": [
     {
       "kata": "everton vs man city",
-      "volume": "5000+",
+      "volume": "10000+",
       "tanggal": "2026-12-29T19:30:00.000Z",
       "berita": [
         {
-          "judul": "Premier League LIVE: Match stats, reaction & live text commentary from across the Premier League",
-          "url": "https://www.bbc.com/sport/football/live/c6n90j2req39t",
-          "sumber": "BBC"
+          "judul": "Rulli Geser Donnarumma, Everton Vs Man City Berakhir Imbang",
+          "url": "https://sport.detik.com/sepakbola/liga-inggris/d-8819257/rulli-geser-donnarumma-everton-vs-man-city-berakhir-imbang",
+          "sumber": "detikSport"
         },
         {
-          "judul": "Everton v Manchester City: Premier League – live",
-          "url": "https://www.theguardian.com/football/live/2026/dec/29/everton-v-manchester-city-premier-league-live",
-          "sumber": "The Guardian"
+          "judul": "Everton vs Man City: Momen Sempurna The Citizens Ancam Arsenal",
+          "url": "https://www.cnnindonesia.com/olahraga/20261229141303-142-1444046/everton-vs-man-city-momen-sempurna-the-citizens-ancam-arsenal",
+          "sumber": "CNN Indonesia"
         },
         {
-          "judul": "Preview: Everton vs. Manchester City - prediction, team news, lineups",
-          "url": "https://www.sportsmole.co.uk/football/everton/title-race/preview/everton-vs-man-city-prediction-team-news-lineups_611903.html",
-          "sumber": "Sports Mole"
+          "judul": "Liga Inggris: Haaland Mandul, Man City Ditahan Imbang Everton",
+          "url": "https://www.beritasatu.com/sport/3052456/liga-inggris-haaland-mandul-man-city-ditahan-imbang-everton",
+          "sumber": "BeritaSatu.com"
         }
       ]
     },
     {
       "kata": "tottenham vs brighton",
-      "volume": "5000+",
+      "volume": "2000+",
       "tanggal": "2026-12-29T18:40:00.000Z",
       "berita": [
+        {
+          "judul": "Marmoush Samai Rekor Zidan, Salah Melesat Jauh di Puncak",
+          "url": "https://www.goal.com/id/berita/marmoush-samai-rekor-zidan-salah-melesat-jauh-di-puncak/bltb0cb7af97163f898",
+          "sumber": "Goal.com"
+        },
         {
           "judul": "Tottenham Vs Brighton Selesai 1-1",
           "url": "https://sport.detik.com/sepakbola/liga-inggris/d-8819253/tottenham-vs-brighton-selesai-1-1",
           "sumber": "detikSport"
-        },
-        {
-          "judul": "Tottenham: Tim De Zerbi Kebobolan dengan Cara Tak Masuk Akal",
-          "url": "https://www.goal.com/id/berita/tottenham-tim-de-zerbi-kebobolan-dengan-cara-tak-masuk-akal/bltb1de28ec98d47bc4",
-          "sumber": "Goal.com"
         },
         {
           "judul": "Prediksi Tottenham vs Brighton: The Seagulls Punya Peluang Curi Poin di London",
@@ -48,46 +48,46 @@ window.BERITA_JATIM = {
       ]
     },
     {
-      "kata": "klasemen hull city vs leeds",
+      "kata": "premier league",
       "volume": "500+",
-      "tanggal": "2026-12-29T21:50:00.000Z",
+      "tanggal": "2026-12-29T21:00:00.000Z",
       "berita": [
         {
-          "judul": "Hasil Liga Inggris: Leeds Pesta 5 Gol, Brighton Dibendung Spurs 1-1",
-          "url": "https://www.cnnindonesia.com/olahraga/20261230043613-142-1444259/hasil-liga-inggris-leeds-pesta-5-gol-brighton-dibendung-spurs-1-1",
-          "sumber": "CNN Indonesia"
+          "judul": "Everton earn hard-fought draw against Man City",
+          "url": "https://www.bbc.com/sport/football/live/cm6224946ln6t",
+          "sumber": "BBC"
         },
         {
-          "judul": "Tonton Hull City vs Leeds United secara langsung hari ini: Siapa yang menyiarkan laga ini di TV dan melalui streaming?",
-          "url": "https://www.goal.com/id/berita/tonton-hull-city-vs-leeds-united-secara-langsung-hari-ini-siapa-yang-menyiarkan-laga-ini-di-tv-dan-melalui-streaming/blt3dcfa9565d7b0adf",
+          "judul": "Manchester City drop Donnarumma then two points at improved Everton",
+          "url": "https://www.theguardian.com/football/2026/dec/29/everton-manchester-city-premire-league-match-report",
+          "sumber": "The Guardian"
+        },
+        {
+          "judul": "Man City player ratings vs Everton: Marc Guehi stars but Erling Haaland frustrated in stalemate",
+          "url": "https://www.goal.com/en-sa/news/man-city-player-ratings-vs-everton-marc-guehi-shines-erling-haaland-frustrated/blt30979bcce54d39f3",
           "sumber": "Goal.com"
-        },
-        {
-          "judul": "Prediksi Skor Hull City vs Leeds United di Liga Inggris: Benteng The Tigers Diuji di Derby Yorkshire",
-          "url": "https://pontianakpost.jawapos.com/sepak-bola/2612290011/prediksi-skor-hull-city-vs-leeds-united-di-liga-inggris-benteng-the-tigers-diuji-di-derby-yorkshire",
-          "sumber": "Pontianak Post"
         }
       ]
     },
     {
-      "kata": "klasemen tottenham vs brighton & hove albion f.c.",
-      "volume": "500+",
-      "tanggal": "2026-12-29T21:40:00.000Z",
+      "kata": "klasemen liga inggris",
+      "volume": "200+",
+      "tanggal": "2026-12-29T22:40:00.000Z",
       "berita": [
         {
-          "judul": "Marmoush strikes but Brighton fightback denies Spurs",
-          "url": "https://www.bbc.com/sport/football/live/c9144l1lke20t",
-          "sumber": "BBC"
+          "judul": "Mengapa Brighton Jadi Ancaman Terbesar Arsenal dalam Perebutan Gelar?",
+          "url": "https://www.kompas.id/artikel/mengapa-brighton-jadi-ancaman-terbesar-arsenal-dalam-perebutan-gelar",
+          "sumber": "Kompas.id"
         },
         {
-          "judul": "Spurs 1-1 Brighton (Dec 29, 2026) Game Analysis",
-          "url": "https://www.espn.com/soccer/report/_/gameId/401879186",
-          "sumber": "ESPN"
+          "judul": "Klasemen Liga Inggris Jelang Laga Penutup Tahun 2026",
+          "url": "https://sport.detik.com/sepakbola/liga-inggris/d-8818008/klasemen-liga-inggris-jelang-laga-penutup-tahun-2026",
+          "sumber": "detikSport"
         },
         {
-          "judul": "Kostoulas earns point for Brighton at Tottenham after Marmoush’s fast start",
-          "url": "https://www.theguardian.com/football/2026/dec/29/tottenham-brighton-premier-league-match-report",
-          "sumber": "The Guardian"
+          "judul": "Persaingan Liga Inggris Makin Panas, Arsenal Dapat Tekanan dari Manchester City",
+          "url": "https://rri.co.id/lhokseumawe/sepak-bola/3013633/persaingan-liga-inggris-makin-panas-arsenal-dapat-tekanan-dari-manchester-city",
+          "sumber": "RRI.co.id"
         }
       ]
     },
@@ -97,19 +97,41 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-29T21:30:00.000Z",
       "berita": [
         {
-          "judul": "Prediksi Skor Benfica vs Sporting Lisbon di Liga Portugal: Derby Panas Dua Raksasa Lisboa",
-          "url": "https://pontianakpost.jawapos.com/sepak-bola/2612290018/prediksi-skor-benfica-vs-sporting-lisbon-di-liga-portugal-derby-panas-dua-raksasa-lisboa",
-          "sumber": "Pontianak Post"
+          "judul": "How to watch Benfica vs Sporting: Live streams, TV channels & kick-off time for Primeira Liga 2026/27 fixture",
+          "url": "https://www.techradar.com/entertainment/football/watch-benfica-vs-sporting-primeira-liga-2026-27-free",
+          "sumber": "TechRadar"
         },
         {
-          "judul": "Silva dan Fonseca Tegaskan Strategi Jelang Derby Lisbon",
-          "url": "https://peradaban.id/silva-fonseca-derby-lisbon",
-          "sumber": "Peradaban.id"
+          "judul": "Benfica-Sporting CP: Benfica arrive with five straight wins",
+          "url": "https://www.tufutbolero.com/en/news/benfica-sporting-cp-benfica-arrive-with-five-straight-wins-bd66aa",
+          "sumber": "Tu Futbolero"
         },
         {
-          "judul": "Sporting Ubah Susunan Pemain Hadapi Benfica di Liga Portugal",
-          "url": "https://www.limapagi.id/sporting-benfica-susunan-pemain",
-          "sumber": "Limapagi"
+          "judul": "【MATCH PREVIEW】++ Benfica vs Sporting CP: Everything to Know About the Lisbon Derby",
+          "url": "https://steady.page/en/live-football/posts/ffea5bc7-cec0-4636-828b-7878c1b6ac4b",
+          "sumber": "Steady"
+        }
+      ]
+    },
+    {
+      "kata": "epl",
+      "volume": "200+",
+      "tanggal": "2026-12-29T21:20:00.000Z",
+      "berita": [
+        {
+          "judul": "Hull City 0-5 Leeds United: Daniel Farke's side brush aside Hull to move into top four",
+          "url": "https://www.bbc.com/sport/football/live/ckreez4znq0jt",
+          "sumber": "BBC"
+        },
+        {
+          "judul": "Premier League predictions & Jones Knows' best bets: Manchester United vs Sunderland, Aston Villa vs Liverpool and more!",
+          "url": "https://www.skysports.com/football/news/13627892/premier-league-predictions-and-jones-knows-best-bets-manchester-united-vs-sunderland-aston-villa-vs-liverpool-and-more",
+          "sumber": "Sky Sports"
+        },
+        {
+          "judul": "Farke gives updates on Ampadu, Okafor & Gudmundsson ahead of Hull trip",
+          "url": "https://www.leedsunited.com/en/news/farke-gives-updates-on-ampadu-okafor-and-gudmundsson-ahead-of-hull-trip",
+          "sumber": "Leeds United | Official Website"
         }
       ]
     },
@@ -119,19 +141,19 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-29T21:00:00.000Z",
       "berita": [
         {
-          "judul": "+>[[EM-DIRECTO!!]] Sporting x Benfica Ao Vivo ver y Em Directo| 29 Dezembro 2026",
-          "url": "https://steady.page/en/eplnow/posts/f12119ed-9e68-4cbe-bdb7-dd29cb6bc1e7?iga",
-          "sumber": "Steady"
+          "judul": "Maxi Araújo e Doumbia de início no Sporting, Benfica... à Benfica",
+          "url": "https://sapo.pt/artigo/maxi-araujo-e-doumbia-de-inicio-no-sporting-benfica-a-benfica-6b3419bea27590ca0e39ea7d",
+          "sumber": "sapo.pt"
         },
         {
-          "judul": "Ambiente antes do dérbi!",
-          "url": "https://www.abola.pt/video/ambiente-antes-do-derbi-2026122919151811590",
-          "sumber": "A Bola"
-        },
-        {
-          "judul": "Milhares de cartolinhas e uma águia gigante: a coreografia na Luz antes do dérbi",
-          "url": "https://maisfutebol.iol.pt/videos/6b341eed0cf26fcef58ba17c/milhares-de-cartolinhas-e-uma-aguia-gigante-a-coreografia-na-luz-antes-do-derbi",
+          "judul": "VÍDEO: Zalazar \"gela\" Estádio da Luz com um golaço",
+          "url": "https://maisfutebol.iol.pt/liga/benfica/video-zalazar-gela-o-estadio-da-luz-com-um-golaco",
           "sumber": "Maisfutebol"
+        },
+        {
+          "judul": "Quem mais podia ser? Foi desta forma que Pavlidis fez 'explodir' a Luz",
+          "url": "https://www.noticiasaominuto.com/desporto/3106485/quem-mais-podia-ser-foi-desta-forma-que-pavlidis-fez-explodir-a-luz",
+          "sumber": "Notícias ao Minuto"
         }
       ]
     },
@@ -158,36 +180,14 @@ window.BERITA_JATIM = {
       ]
     },
     {
-      "kata": "liga championship",
-      "volume": "100+",
-      "tanggal": "2026-12-29T20:30:00.000Z",
-      "berita": [
-        {
-          "judul": "Ben Brereton Díaz sundulan bawa Sheffield United kalahkan Middlesbrough 1-0",
-          "url": "https://www.tufutbolero.com/id/berita/ben-brereton-diaz-sundulan-bawa-sheffield-united-kalahkan-3bf510",
-          "sumber": "Tu Futbolero"
-        },
-        {
-          "judul": "Liga Championship Memanas, Middlesbrough di Puncak!",
-          "url": "https://journalarta.com/news/2026/12/30/liga-championship-klasemen-middlesbrough-teratas/",
-          "sumber": "JournalArta"
-        },
-        {
-          "judul": "Prediksi Skor Sheffield United vs Middlesbrough: Pemuncak Klasemen Waspadai Ancaman di Bramall Lane",
-          "url": "https://www.jawapos.com/sepak-bola-dunia/2612260349/prediksi-skor-sheffield-united-vs-middlesbrough-pemuncak-klasemen-waspadai-ancaman-di-bramall-lane?page=all",
-          "sumber": "Jawa Pos"
-        }
-      ]
-    },
-    {
       "kata": "hull city",
-      "volume": "100+",
+      "volume": "200+",
       "tanggal": "2026-12-29T19:40:00.000Z",
       "berita": [
         {
-          "judul": "Hull City yılın son maçında Premier Lig'de bir ilk yaşadı",
-          "url": "https://www.ntvspor.net/futbol/galeri-hull-city-yilin-son-macinda-premier-ligde-bir-ilk-yasadi-435591",
-          "sumber": "NTVSpor"
+          "judul": "Hull City evinde 5 golle dağıldı! Kusursuz seri sona erdi",
+          "url": "https://www.hurriyet.com.tr/sporarena/hull-city-evinde-5-golle-dagildi-kusursuz-seri-sona-erdi-43431287",
+          "sumber": "Hürriyet"
         },
         {
           "judul": "Acun Ilıcalı şoku yaşadı: Kimse bu skoru beklemiyordu",
@@ -202,24 +202,24 @@ window.BERITA_JATIM = {
       ]
     },
     {
-      "kata": "harga emas hari ini",
+      "kata": "liga championship",
       "volume": "100+",
-      "tanggal": "2026-12-29T19:20:00.000Z",
+      "tanggal": "2026-12-29T20:30:00.000Z",
       "berita": [
         {
-          "judul": "Harga Emas Antam (29/12) Turun ke Rp 2.424.000, Simak Selisih dengan Buyback",
-          "url": "https://pusatdata.kontan.co.id/news/harga-emas-antam-2912-turun-ke-rp-2424000-simak-selisih-dengan-buyback",
-          "sumber": "Pusat Data Kontan"
+          "judul": "Ben Brereton Díaz sundulan bawa Sheffield United kalahkan Middlesbrough 1-0",
+          "url": "https://www.tufutbolero.com/id/berita/ben-brereton-diaz-sundulan-bawa-sheffield-united-kalahkan-3bf510",
+          "sumber": "Tu Futbolero"
         },
         {
-          "judul": "Selasa ini harga emas tiga jenama di Pegadaian masih stabil",
-          "url": "https://kalbar.antaranews.com/berita/729710/selasa-ini-harga-emas-tiga-jenama-di-pegadaian-masih-stabil",
-          "sumber": "ANTARA News kalbar"
+          "judul": "Prediksi Skor Sheffield United vs Middlesbrough di Championship: Susunan Pemain dan Head to Head",
+          "url": "https://www.pikiran-rakyat.com/bola/pr-0110631661/prediksi-skor-sheffield-united-vs-middlesbroughdi-championship-susunan-pemain-dan-head-to-head?page=all",
+          "sumber": "Pikiran-Rakyat.com"
         },
         {
-          "judul": "Harga Emas Antam Hari Ini 29 Desember 2026 Anjlok, Ini Rinciannya",
-          "url": "https://money.kompas.com/read/2026/12/29/105432126/harga-emas-antam-hari-ini-29-desember-2026-anjlok-ini-rinciannya?source=terkini_artikel",
-          "sumber": "Kompas.com"
+          "judul": "Liga Championship Memanas, Middlesbrough di Puncak!",
+          "url": "https://journalarta.com/news/2026/12/30/liga-championship-klasemen-middlesbrough-teratas/",
+          "sumber": "JournalArta"
         }
       ]
     }
@@ -594,58 +594,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOekZkRjVlbG1fUXZnR2hxUXBIYlVVU3Z2VXdqc01URGhuaVk0ZndTdVd2eld3QjdNRmhlZEhneHhWTmEwUmpBZlNzZUZDU2xSTWxpd2tIMVdmeDFMTHU1UGRGOGJxS0xneGNQa3JKNEVzZDBLeFB2RGZuLV9obzZRTmN0VWl0QlNJUER3VWZJbThTbUpMa0NfdFdnTXdTbG1KMDVrb3hObE5KVk9Rdnc?oc=5",
       "tanggal": "2026-12-23T09:30:34.000Z",
       "sumber": "Sabdanews",
-      "hot": false
-    },
-    {
-      "topik": "Olahraga",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "detikcom",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSEU3alM1TFgzcUdNT1ZnVFFtT1lJVnUyWGFTaEZxZ1RBczh3UUdfQW13TGVQdzVPOWI1R2VsaFBkQmdpcEtQV3B4Qk01cWxHNXBLLXJ0NEtBa2g0cGlWVzJBQy1KZEhoM0NHc3RHeTlNSFhVUmZfUjJGVmZhaDhsX2tiSjJGdnBtRVZsLXdpSlg3c0Y1UUFHQmRXa1dyMi1QQkpMdtIBqgFBVV95cUxQNllxZTBRR3R5elg1Ym5HQ1l3X3J6RmJoOENwYXdnSXlucHR3NmlSTXdoU2J4bmxqeVhkUjhLak5OVmZHakxpMjQtYUVtT2d0SUV5dTYxZFVWdkpaZ1ZVczdrdi1pQzJIT1ZLZllhcmdGSGdXMDY1Q29zeXAybjZhcTVaZFdSUjlEVXhleFBkaGVDajNQR2NkRlVxZFQyMGs2aFVlMS13SWZUQQ?oc=5"
-        },
-        {
-          "sumber": "Gowapos",
-          "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNMkl6MDJROUxlWkt0MVNfVndGUnU4Tzg5OWdEeF9XbXdjSGpib1VtRUxUdjUtQXZRUXBkNjJRQjJ6Y2x2Z3RvcUFIcGM3T2hYRHMxV2hYRjVXSmNxU2JQX0pETzB3c0xfVTZwQXo0YUVvb1JIUmlqbEZ5bTRodHotR2FXb3pXcHJwd3B1TkJwcVdhZUViSndTUUpWUk43bWRPYjdOb3RVaXVnM3NQa2hGeVVEZnNHOFNKZEhscWxPTU1OQkxjMy1TY0ZHZGlJdjdmdHhraF95VFVhbDBkUll4b1hyVV83Vkx6bDZkdHJaUm0wZkla?oc=5"
-        },
-        {
-          "sumber": "ANTARA News",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQUE1PWFJ6VFVLUWR3cllzblFWMW1LVmh3MlFSZEl2cXFZYm9kRXRMVVV5LWVfRUs3eURGMDkwRmJXSDQ4MnlGbUswaUc4bkFMY0hERElQZkZ1bU9RZXJtR3c1MGNyQ1k4NWRvM1pVY25IcHVaZ0pRRDhrdXRoWnZFZDBNUU1sZ3JiU09yejRvcnh2WWMy0gGXAUFVX3lxTE1UOUR2QzUtbUxadHA1XzJOMHp3LWgtWFZWbWtGSF9LV0d3ekxwenZUSG9uV3ZMTUx3Y2N6VGtYYkFvWC1Qc1Y4TGhkUThNamV2TzJOY3BCa3BNU3l6Wk1sakVmbEwzYlU3MlA5MENkRkd3ek12YnU2T2R0cHBhRDU2c0t5Tzh3clM0Y2FWV09fWVJwTmtSYkE?oc=5"
-        },
-        {
-          "sumber": "Vidio",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQT2VmdkVleDgxQ2xRUmZYTlhlVUgzcFJ5dlluM0VQYUhabTEwMTlJbHdoMlZlSWg2Q0dhZnV3cHhTbkhZOWl5TGtYazhRemUtMTdSSERkbFg3b2tzSlAwajBJNnZha0MwM2ZTVGpMYXNSekdfQ0JsbzZrRHlGX2NZb0x3TWgwVjZNM0pUOFN2ZkZON05EZy1MbUVNcG9qMlU?oc=5"
-        },
-        {
-          "sumber": "detikSport",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQY0hLYTdIM2Z5QkJqLXZjWDRDZzVIMlBneVloakJpMTFWeThiU2xaamgyMzRSMGt4STltVk9pMWpyRkktYzhMM256NGw2Z3pobERxM0tJS1ZOTTcta1FZMEVIelJmUzlMdlNlSVpqVDlmbUI1ZTctbDNQam1SODZrY0FJbm9NNThsZnN0S0twXzJsdEZ1QU90QlVR0gGfAUFVX3lxTE54M2VRWG9qaGh4a0pVdThUSjd6RjBfQzBuckVMQUxkbkdvV1hyTXd6LUVqdXl1Tk1OT2VfSFhEZ2xWYXJTSmltc3NXWFB3NUtjMEhKTWJBd3B2d0xpUkF3Wm40bU5JY1ZRUk9EdG45TldkWkg1QW51RkhLM0E2ZFBNYTduUjZPQ2hUZGVSOTBqUklLNko3UlN6SHJBRmRMSQ?oc=5"
-        },
-        {
-          "sumber": "ANTARA Foto",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOTldlbXZnckZyblZFckJfTHAyQnFTaFFXQzdOZU10d2lMWTdPVEJpRE9OMTV6b3U5RV83Z3Y1OUZFbUNfdmd5bFJyUnc1Y0dTV0VhQXBYMzhMNDY3eUJrMGs0MjV6RDlsdUVMNTZ2aU1MV1pmU25WaGlzVFJ3NDNQWmJnTXAyT01ybUx0ay1MZ3nSAZYBQVVfeXFMUGZFU0x4NWR0enhFV1NJTjRjaXk1cHVVNjNzeFB4X0tNS2pmcjZxTVEyQ3F1N0FWV1kwLTRkT2FnV19mM0s0LVZoMmVIUGZUcFVNalgwcTdPaU50S1E4aklPU3Q2TENEem4wMmtiLVp5dUtzZDRyMkZLUjcxMUF5aVR3eTBpYjZJbEFCOWlsLVJJejVwZXl3?oc=5"
-        },
-        {
-          "sumber": "ANTARA News Kalsel",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSzVPbGtZTVoyMmhOMDhteHNkZl9OVEF3U19vRkdSSjIyaHdxWjBsdmc0ZWFFWi1XTzdzWVo3eTdEQXoySC1zN1ZyWW1oTGZQcjNsY3hPQmQ2OHBRaDFxeGtnVTkzU2I1MkdVSkpKTXdxaE5PZldFTkRMYmc5TWlJTXZzWTlseXNHUUd1QjdIYWRHZ1JfOFV4bS16MTVYRWPSAaMBQVVfeXFMUDBLZl9aUC1jcVJXaW1iRVE2QkRETExmdFJUUGhuYmdLYVROdEZfRmEtVElDdC03NkRydW9NSzA5ZERoaEZNNjV1OGMxb1BNNEVfLS1vcFpRU3VzNldyQWtuQ0Rxd0g4VXNiOW95UUtaTjBLZGpZQ2NIUXpqdmpkc0xZd2s2UUtSdFhLNEQzT2tLYzRKckJDY1Z3T2dTcjYzSTNETQ?oc=5"
-        },
-        {
-          "sumber": "ANTARA News Kepri",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQSFZmbU9lZnJDQlpiaExsTndBTTB4LTFOVTlCSHFjNVJ3dExsMGt2R0xHdjJhZTlVTmxjLTl4a0VMczJBM21YcGhzMG9lMnZmY0ZPZGdmb0kzTWhlV0VJQ3JKd1FkVnJCT2IzTTBydHZUOVpmYjJtbGZYdHRldHlGVDlxOUpzLVJXamUxZDF6bmw?oc=5"
-        },
-        {
-          "sumber": "borneonews",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNUFBlSWxJZjdnZm9NLVVfS2NKUjVLeGF2SUxybDlKa2NleWlUanI4NDN1bVFkS1NNWTVTbVhGYWI3SVBvM09EdEN2b1I5Y2RfUUhsZ3cybkc4eW1qUllrUVRScVZaR1d4OG10SWxCb1RlTGFIQ3E1YmgxS1dnUnVocHZfamdkY2diaWY3dF9B?oc=5"
-        },
-        {
-          "sumber": "Ngopibareng.id",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNV2lKZFVXR1V4VFFkTk9XdWl3SEZoaHhnRUZJeUhlY2M5aVVmeHQ4N0Y4QnFaWFFYNDllY2JDa290SEJMVmpwaTNUSUkxNlVRaEZ1ek1YVEJNS0MwemVCRkFFTzRQTlRKMmZkYXJRRGVfU3dhOXJ6NU5lQ09Rck00Tm9RSTJxemoxSEFlWW5jQndGZHF0ZmZ3d2RlaWJOZFAtQnUzekk1ZzFkQQ?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "Prediksi Madura United Vs Persita Tangerang di BRI Super League: Ambisi Berbeda, Target Sama",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOcnhfLVUzMTNINjRLSG55NWJWbnZvdFllUWFGTUg5aFBoRnF5cFpIUGNCREdjaUc4U3lCVXRHX3pUOW5iQkxJQzlERmVRRkVFRlpwenpsaDZSa0ZDUEMxaDFmaU5TM3pERWoyd3NWSjRMMnlhdjk2ekVxclRtVlY4dzE4TU9iZ2hUbmlBRGx4SDhaTGxyQjNfRTctWW5iUF9HQkFDYmd2cUxpdnNRdmU3cExlUnNvcUxKVDBneGM0WnFVeFBjZVhkazBlZ3hJNjTSAcABQVVfeXFMT204djdpTFRERkU2RHhJakE5N2FXRFA0V0VDMGZOR2s2VFN6NVlXT29OVXRYOGRWS0l0ek90NGU4d0l2NXdaWnFzU19QM0VCTHViWkduenJLZU1IT01CU3FPcnV0WmN0c2VQRGFmZldzTnR0MFNrUm9VQVRqYnhSdnphN2tuU2VPRUFRQXlnVEhyb0lWcGk1bDFmNUpoSzlMeEpTc2ZxM2x2eW03Z1AtY2tTUjJOWXY5bDdxeUZFRTAx?oc=5",
-      "tanggal": "2026-12-22T23:00:28.000Z",
-      "sumber": "Bola.com",
       "hot": false
     },
     {
@@ -1447,6 +1395,42 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
+      "topik": "Olahraga",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "CNN Indonesia",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOb25DeTBtTHBZYUw2eEt4RlVyaEQzb0ZZVEU5ZDhpTlBOeU9WU1dyQUdYT1NteWxCVjBoM1pXWl92SXFLQjBvWGdhVFBzR3BjNUNBZ1pQbTByQnFCUnEyRUJ0SHhiekFkMEk5X2xWakFXZWNweE0tVUFYUDJ5UzZERTFQMzVEd2N6Sy1zNXdiZDFEbXhJclhFWkhicVB5QVRSNzV5QS1pQ2ktUXpqdmNCZ1ZyNXFFZU5qLWNRaV9sUzBpbDNDWkU3SkN30gHPAUFVX3lxTE1peE11cE1PWGdadVdGMkE5Y3pwYzAxUHp4dmF3UHU3SXcwc2UzcXhvc3RKZ29kT1JyNk1OOFd1Uy1VY3RGQ3lmNktKMVFyUW5IcTVkWEdDUC0wc3lUSGlZTDV6cGdXcC1uV3plZ1lyMFB6UmZ0T3U3aDBwTGF1bHNRMlZwYWhEOTFiVVpqU0I3OWRxc3JBaklWYXdVSzcyREJHTW0wSDNnajFGXzNMUjczNk11bmhxTlJNUWJOcFBURDZHUGdQYXZkZ1BpODFNSQ?oc=5"
+        },
+        {
+          "sumber": "detikSport",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUVBkY2RzdTMyV2dKTW5sMkR4NW1GNmdvZlZRR1NGOE9VdHh0Zzctd3BVczRveDNIck02cThyLTJVdFVzZXlzU2ZBMmxhYmNjLXd1MlNWNEJ4dlB5eHluQjJ4ZTJBOGdkNTFKaXVUS2FEV1FHWnZNUGhxMkRONjlIOHBmQjB4U3BTX3RHOWEyanpIUTRHWk00YUg5SExRNEs3SFFvTEhLWGVTenBDSHc?oc=5"
+        },
+        {
+          "sumber": "detikcom",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOMV9TY1BOcFBldTlYN3pfTW5GYnA0WmNLMXllRVhpVHFZdnVwZmVOa2drSHBPcjdibG9GcnZSbmtFX01PMWgtTTFHT0hBdXZJZ2pabjRqay1jTXRIaTQ4OXVPUEZ2SVNsbjlEazBMaDAxUmRrQVJNUmN5b1R4S0JVWjJQeVc3TzdZUlRFdDgxemhmczN6MVdGSWk2andfV05UR2FldzRB0gGrAUFVX3lxTE9BaWt5V0k0cmNadzV4V3BZbl9IZS1mdDBUcTR1VXN6V3FDbXB2U2lHWXZWSzJNTnZBQkNITUJyTzlJazM5U2dSSE94Yzl6V180VVVHVHhPRzJhMmtzREJsUUdsQXktLTZaNU5kOE5FaDNmQVgwMUVNLUJ1RFVQd1pZNjRCc2c0ZEQ5NHprZl9jMzVYQm5ILXhvZjFSdlJLS1ZFbXdFLWRRLUV5bw?oc=5"
+        },
+        {
+          "sumber": "Forza Football",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5RNV9hTG0wQWZqRGg5U0huOHQtWFhPMDNPbDJ4SnltcWdMczE4LVdMUThvNzJqMUhXelJ0cml4VEpvM1FvWWlDYk5LQXBaRldlbzRmTDlrTnZpbmgzRXZUc2VURGtBdHhIb05LLVNteEpmWlg3?oc=5"
+        },
+        {
+          "sumber": "Vidio",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZ284R2E5MHQ3QUtQM18wdVRhTTNXdjVBb2h1WUVoX3Q4X3BHWVVMakZma1pWemEtTERSRnNPNXEwZTBqZ25YVTJhajJEX3JXZWFvYnZfMDlBZ2VnQjRjZkhtUWZRd0R4UEF6QTgxTXZFazJaVkotRm9YMFVxSl8yMVR0aThmalU3YnQ2eEhpUE05b1BvYTNoMGNyWEVoR3JwOWd3RU9ZZ1NFUWhYQ1pJ?oc=5"
+        },
+        {
+          "sumber": "ANTARA News Kalsel",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOdUhqWkQyOGE0MnFWdVRseGFtWVhTQmxqRG9sZjMyNUVQTmpiNWRUaHp1NGR5YVJibHpNNzZfYjFjTVhLNTAtSjdEVmZQVUJfaXdTenJYY3NmdHVDRmlqSk9MUEtJNndxNjZyakRycDY0QVpHN2tyY0NWZ1I0Uk1VSWVZanYySU9DdUNEXzl4SE9reDlFMHl6RzJnQUJEd9IBowFBVV95cUxQMEtmX1pQLWNxUldpbWJFUTZCRERMTGZ0UlRQaG5iZ0thVE50Rl9GYS1USUN0LTc2RHJ1b01LMDlkRGhoRk02NXU4YzFvUE00RV8tLW9wWlFTdXM2V3JBa25DRHF3SDhVc2I5b3lRS1pOMEtkallDY0hRemp2amRzTFl3azZRS1J0WEs0RDNPa0tjNEpyQkNjVndPZ1NyNjNJM0RN?oc=5"
+        }
+      ],
+      "dpc": [],
+      "judul": "Statistik Hasil Pertandingan Lengkap BRI SUPER LEAGUE 2026-27, MADURA UNITED FC vs PERSITA",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPN0ZaWFhndW1LUjBBaG1jT0QzczBmenZvUWFLQWloNVQ1TFc3eW9zRjN3ODlTd3hrUkVfSEVaRWdJdkhVMHJlZWk5UzFMeXZuUGp0T1dCV21odF9KelNhYmlKbUgyLTVBengwTEM5aFRqODI2WWktTmQwSTFNSkRwTi1ITVVNNU5xTkI4dFJvVXA2NWFUaDc5cQ?oc=5",
+      "tanggal": "2026-12-23T08:00:00.000Z",
+      "sumber": "ILeague",
+      "hot": false
+    },
+    {
       "topik": "Pemerintahan",
       "ringkasan": "",
       "lain": [
@@ -1508,6 +1492,38 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQa1NOUHlKMjhLRTRuaVNkVWZvMDJ1V1JJYl9TWFdURnc5MkJTMGlNZWhraGx1c3Z6SGxLcVJEMU9scUU0UUtZRGlRNk8xNTRLOUw5bGpFM19oQl94OUxiQVlNemZNNkM0TGdCSnF4T0twZDhGNHMwYWkxcEI3OTU5cGhtTjRNM3phcW9EOEVheVRQNVE0V2FCb3NWWEwwX1lHdkFyRnJBeFp1aEJfYjZFNllreGJSU0R4blpSMDN2TXRTUQ?oc=5",
       "tanggal": "2026-12-29T02:16:08.000Z",
       "sumber": "Lentera.co",
+      "hot": false
+    },
+    {
+      "topik": "Olahraga",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "IDN Times Kaltim",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTU5lZF95ZmxOdHJSM1paclJhY3R2R0k3WEVLVTA3dW44TS1URFl0aWsxdVg4Um1NTkQ3T1pQUlRKNzB0cUVjd0tDZnB2ajh4RFg4QUZPQmp4TjFaV0t6ZlVuUWVTdXFDak1JeU4zZGVpRF9OdWRwZFQ5X2NJTDJHNzlLQW9kUEh1bEltc3NmR0R1cVZucTJ0elhDMl9OWTQ0U0ZFcm96bnpYSE9XaFBhaUpwU0RlZ1UyMnFnT1BxT3JqZjc2?oc=5"
+        },
+        {
+          "sumber": "ANTARA News Kepri",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQd29FR2dYMDdhMUhLMmtleG5uNFF3Z3BBNW50b09KcndxNWJWYVZuN1MxYWtZd0p6MlRCUExVNWw5c2hlb0dRdjNhSmpNMEs2R2tmMVBFRTlUNG0wcE5kZ0x5ejJuamREVUxoeDRPSlRiRW1Tcl9CaXhDZlY5N0w1S3BZcW1ndlVNN283Sk1QZUR6Y2hZSWFUZEFHeVZQMVZiQ0M4?oc=5"
+        },
+        {
+          "sumber": "Medcom.id",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOaHl3a3hMSkx5eC1CWC1PR2k4M3BxUGdpdkduZzJJUnFvUUV3ZnNFcEQ3VGQ1S0pCTjBBUlRPZ0RsX1VTbV9uejE0X0ZiZUhELTA2NGd3X3FaNExkaERrNTBOdEhBUjR6bkg1ZjN2TWNJZktmUElQT0JtcWpIa3ZvVUNYci1vRjY0enBVMEpxRG1BcnAydTd2ZkhQbkg5blVBaGd5YnljRmhqcTM3M1VpbUdGR2tGdFVFTjhhZTdDNkVCUWFUbDQ4WmNn?oc=5"
+        },
+        {
+          "sumber": "Prokal",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOMk4zXzFEbE01Rk8tX09ueDJGeC1rdFQzQjRpQ1plQWZOaVItSEwtdGsxbDVkdExBZG9MS3dlb2wwZWtKWHY2THlLUHc4YjQtRFpiTkFJb1NTOV96Q1dqV3otRGo2REZ5cEVwbHZGYmExcVp4NUhUREhveHlIclUwYkROUi1oN1pGeGxSSUg1ajc2M0ptZlJUMEZXckRnYktXMDJQM29rM2Nhazg5Wk9qZ2JjX2s5eUZCZW1lX0JOWWZQa1N2eGxV0gHMAUFVX3lxTE4wMWxFLUlJbzdiU0kyLXFtZGwzWWVTTHo2M2VlWTU2VENNZXFJRHlrUkhNY2tuajZ0R3FOM18zRkkzUEVnN3VUQ3Z5MzJJeXNSbTVFT1BzVExTTzlseFhDd1hvVElLUjJxYXVkSjFGcnY4SlBFR2dBQ3g2UkE3bmh6cHpBMzNqR0lDX1hhaUtfdGpXVlZOYXkyc0FFQ2QwN25mODU1NVBSX2tTWU9SRjdJcERSdkhKRmN6Ri1ySGVNbU9WcENvakN6OEpqaw?oc=5"
+        },
+        {
+          "sumber": "Kaltim Faktual",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUVZLaTF4S0xQNElzSTA4LUw1UG5kUmJFdExhZ1JjeGwtSnl5bFVCcVp3NU9hSFd0ZFZ6MVJJNjZ5UFFwSDlWS3JZTDBJS2I3TEpnanBsTzktekN1VmU4Yi00bzNzSl96VXVwR2pmN3NkQ1BJWGpiczJZMHVJTG5acDR2TjduQXpxMGgw?oc=5"
+        }
+      ],
+      "dpc": [],
+      "judul": "Borneo FC Taklukkan Madura United 2-0, Pesut Etam Kudeta Posisi Laskar Sape Kerrab - rajamedia.co",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE84QzFaMUpDSFg2OGlFWmY4dGhtdDBoSXZ3alFnU0hIS1MtRGVrOU9zZTdyWVFtVHlxek5J?oc=5",
+      "tanggal": "2026-12-28T14:10:00.000Z",
+      "sumber": "Howl.Link",
       "hot": false
     },
     {
@@ -1813,38 +1829,6 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
-      "topik": "Olahraga",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "CNN Indonesia",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOb25DeTBtTHBZYUw2eEt4RlVyaEQzb0ZZVEU5ZDhpTlBOeU9WU1dyQUdYT1NteWxCVjBoM1pXWl92SXFLQjBvWGdhVFBzR3BjNUNBZ1pQbTByQnFCUnEyRUJ0SHhiekFkMEk5X2xWakFXZWNweE0tVUFYUDJ5UzZERTFQMzVEd2N6Sy1zNXdiZDFEbXhJclhFWkhicVB5QVRSNzV5QS1pQ2ktUXpqdmNCZ1ZyNXFFZU5qLWNRaV9sUzBpbDNDWkU3SkN30gHPAUFVX3lxTE1peE11cE1PWGdadVdGMkE5Y3pwYzAxUHp4dmF3UHU3SXcwc2UzcXhvc3RKZ29kT1JyNk1OOFd1Uy1VY3RGQ3lmNktKMVFyUW5IcTVkWEdDUC0wc3lUSGlZTDV6cGdXcC1uV3plZ1lyMFB6UmZ0T3U3aDBwTGF1bHNRMlZwYWhEOTFiVVpqU0I3OWRxc3JBaklWYXdVSzcyREJHTW0wSDNnajFGXzNMUjczNk11bmhxTlJNUWJOcFBURDZHUGdQYXZkZ1BpODFNSQ?oc=5"
-        },
-        {
-          "sumber": "detikSport",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUVBkY2RzdTMyV2dKTW5sMkR4NW1GNmdvZlZRR1NGOE9VdHh0Zzctd3BVczRveDNIck02cThyLTJVdFVzZXlzU2ZBMmxhYmNjLXd1MlNWNEJ4dlB5eHluQjJ4ZTJBOGdkNTFKaXVUS2FEV1FHWnZNUGhxMkRONjlIOHBmQjB4U3BTX3RHOWEyanpIUTRHWk00YUg5SExRNEs3SFFvTEhLWGVTenBDSHc?oc=5"
-        },
-        {
-          "sumber": "detikcom",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOMV9TY1BOcFBldTlYN3pfTW5GYnA0WmNLMXllRVhpVHFZdnVwZmVOa2drSHBPcjdibG9GcnZSbmtFX01PMWgtTTFHT0hBdXZJZ2pabjRqay1jTXRIaTQ4OXVPUEZ2SVNsbjlEazBMaDAxUmRrQVJNUmN5b1R4S0JVWjJQeVc3TzdZUlRFdDgxemhmczN6MVdGSWk2andfV05UR2FldzRB0gGrAUFVX3lxTE9BaWt5V0k0cmNadzV4V3BZbl9IZS1mdDBUcTR1VXN6V3FDbXB2U2lHWXZWSzJNTnZBQkNITUJyTzlJazM5U2dSSE94Yzl6V180VVVHVHhPRzJhMmtzREJsUUdsQXktLTZaNU5kOE5FaDNmQVgwMUVNLUJ1RFVQd1pZNjRCc2c0ZEQ5NHprZl9jMzVYQm5ILXhvZjFSdlJLS1ZFbXdFLWRRLUV5bw?oc=5"
-        },
-        {
-          "sumber": "Forza Football",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5RNV9hTG0wQWZqRGg5U0huOHQtWFhPMDNPbDJ4SnltcWdMczE4LVdMUThvNzJqMUhXelJ0cml4VEpvM1FvWWlDYk5LQXBaRldlbzRmTDlrTnZpbmgzRXZUc2VURGtBdHhIb05LLVNteEpmWlg3?oc=5"
-        },
-        {
-          "sumber": "Vidio",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZ284R2E5MHQ3QUtQM18wdVRhTTNXdjVBb2h1WUVoX3Q4X3BHWVVMakZma1pWemEtTERSRnNPNXEwZTBqZ25YVTJhajJEX3JXZWFvYnZfMDlBZ2VnQjRjZkhtUWZRd0R4UEF6QTgxTXZFazJaVkotRm9YMFVxSl8yMVR0aThmalU3YnQ2eEhpUE05b1BvYTNoMGNyWEVoR3JwOWd3RU9ZZ1NFUWhYQ1pJ?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "Statistik Hasil Pertandingan Lengkap BRI SUPER LEAGUE 2026-27, MADURA UNITED FC vs PERSITA",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPN0ZaWFhndW1LUjBBaG1jT0QzczBmenZvUWFLQWloNVQ1TFc3eW9zRjN3ODlTd3hrUkVfSEVaRWdJdkhVMHJlZWk5UzFMeXZuUGp0T1dCV21odF9KelNhYmlKbUgyLTVBengwTEM5aFRqODI2WWktTmQwSTFNSkRwTi1ITVVNNU5xTkI4dFJvVXA2NWFUaDc5cQ?oc=5",
-      "tanggal": "2026-12-23T08:00:00.000Z",
-      "sumber": "ILeague",
-      "hot": false
-    },
-    {
       "topik": "Umum",
       "ringkasan": "",
       "lain": [
@@ -1998,34 +1982,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOajhwMS1OR0FEaE1KNlBsNjRpZkVjbENTSGlsejNRdnM4Uzg0ZUM2MjIzYWpHRnRwZU9pOVZDdDhKTU9fcUtDVFVPM1dTTFBqYzh1RVcyYjZSQ0hKc2dRM3pOTTBQWEhfM19zVHd1dzNGYi1EVjRXZjBXOS1DUUtwalYyQ0dGRlRGbUw1cDd4UXhKNlhGY25MZGQzc0ttcG8xNG9aa2hkcXBSdw?oc=5",
       "tanggal": "2026-12-28T14:35:21.000Z",
       "sumber": "Deliknews.com",
-      "hot": false
-    },
-    {
-      "topik": "Olahraga",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "IDN Times Kaltim",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTU5lZF95ZmxOdHJSM1paclJhY3R2R0k3WEVLVTA3dW44TS1URFl0aWsxdVg4Um1NTkQ3T1pQUlRKNzB0cUVjd0tDZnB2ajh4RFg4QUZPQmp4TjFaV0t6ZlVuUWVTdXFDak1JeU4zZGVpRF9OdWRwZFQ5X2NJTDJHNzlLQW9kUEh1bEltc3NmR0R1cVZucTJ0elhDMl9OWTQ0U0ZFcm96bnpYSE9XaFBhaUpwU0RlZ1UyMnFnT1BxT3JqZjc2?oc=5"
-        },
-        {
-          "sumber": "ANTARA News Kepri",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQd29FR2dYMDdhMUhLMmtleG5uNFF3Z3BBNW50b09KcndxNWJWYVZuN1MxYWtZd0p6MlRCUExVNWw5c2hlb0dRdjNhSmpNMEs2R2tmMVBFRTlUNG0wcE5kZ0x5ejJuamREVUxoeDRPSlRiRW1Tcl9CaXhDZlY5N0w1S3BZcW1ndlVNN283Sk1QZUR6Y2hZSWFUZEFHeVZQMVZiQ0M4?oc=5"
-        },
-        {
-          "sumber": "Medcom.id",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOaHl3a3hMSkx5eC1CWC1PR2k4M3BxUGdpdkduZzJJUnFvUUV3ZnNFcEQ3VGQ1S0pCTjBBUlRPZ0RsX1VTbV9uejE0X0ZiZUhELTA2NGd3X3FaNExkaERrNTBOdEhBUjR6bkg1ZjN2TWNJZktmUElQT0JtcWpIa3ZvVUNYci1vRjY0enBVMEpxRG1BcnAydTd2ZkhQbkg5blVBaGd5YnljRmhqcTM3M1VpbUdGR2tGdFVFTjhhZTdDNkVCUWFUbDQ4WmNn?oc=5"
-        },
-        {
-          "sumber": "Prokal",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOMk4zXzFEbE01Rk8tX09ueDJGeC1rdFQzQjRpQ1plQWZOaVItSEwtdGsxbDVkdExBZG9MS3dlb2wwZWtKWHY2THlLUHc4YjQtRFpiTkFJb1NTOV96Q1dqV3otRGo2REZ5cEVwbHZGYmExcVp4NUhUREhveHlIclUwYkROUi1oN1pGeGxSSUg1ajc2M0ptZlJUMEZXckRnYktXMDJQM29rM2Nhazg5Wk9qZ2JjX2s5eUZCZW1lX0JOWWZQa1N2eGxV0gHMAUFVX3lxTE4wMWxFLUlJbzdiU0kyLXFtZGwzWWVTTHo2M2VlWTU2VENNZXFJRHlrUkhNY2tuajZ0R3FOM18zRkkzUEVnN3VUQ3Z5MzJJeXNSbTVFT1BzVExTTzlseFhDd1hvVElLUjJxYXVkSjFGcnY4SlBFR2dBQ3g2UkE3bmh6cHpBMzNqR0lDX1hhaUtfdGpXVlZOYXkyc0FFQ2QwN25mODU1NVBSX2tTWU9SRjdJcERSdkhKRmN6Ri1ySGVNbU9WcENvakN6OEpqaw?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "Borneo FC Taklukkan Madura United 2-0, Pesut Etam Kudeta Posisi Laskar Sape Kerrab - rajamedia.co",
-      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE84QzFaMUpDSFg2OGlFWmY4dGhtdDBoSXZ3alFnU0hIS1MtRGVrOU9zZTdyWVFtVHlxek5J?oc=5",
-      "tanggal": "2026-12-28T14:10:00.000Z",
-      "sumber": "Howl.Link",
       "hot": false
     },
     {
@@ -2380,6 +2336,34 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNQzhPcGt1MjBud3hBdnRCWVpqOXpzelVuVEFGODZpYXJLN2xJTFNuQktVU2JweW82WllmUmJuQzV0eWtrUU5IczVKU0dCU2JCUWxvWXBOZ3RvYXo2aUxpclo4WHRFajRMVE5BSmZnRFpLX0FfWF9jejJNWDRsNlpNYU9Fa2ZCMUU1bjVsUWhsQVZzd3p6N1YtS3pyVXFYMW1DWEREY3hVWllLcFlVY0Ywbk5rcGl1NnZHQlpZ0gHAAUFVX3lxTFBWVHlvY1hXZUZreGFkWGljUGFUTl9UeTdZNWpwOEZ0M21BM2NZdjhyeWdWbTRUbXZrYjZJUkpDdEdvUE1QUHE3MG9iWlpkbGgwWmFDZnRhc0YyTVliVDN1YlA0T3c3X2xHcTczanpSX1QtVEs1WWd1ZkRzNHhsYldrbVVZTlJGczRQR2dhQm02M1ZxclF5RDJFWnJKRG9SRG1aVEhhck5wTmJadzlZcUpiMFdSVlB1WmxGUmdVRjFVRA?oc=5",
       "tanggal": "2026-12-23T14:52:45.000Z",
       "sumber": "detikcom",
+      "hot": false
+    },
+    {
+      "topik": "Olahraga",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "MetroTVNews.com",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPeEhKMXVvZnZ3WUpMNDB0TmZ6SjJBM0lCZWRyNW03dWxmenVIZjRsV1RvX0RWcnNWOXhVenZaX1hPYjB6d0J4RzBjSldPdzZDTkdRZTFLMnpMZ1hwVW94Znl4SXFxZm02TUpNdWFmZ3J3Z0ZfZW5OcFJNRXcwTEpfTHdsdzZycjRnRXJVd1FkWkZZUGV6U3FFamxYTkNZR1I3dDVuR1NWLXRobGZSQk9RdlpJelZwLWdJT3dv?oc=5"
+        },
+        {
+          "sumber": "Radar Situbondo",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxORlk0UE11QWUyYzRrRnlWNWhiUTFuSkRfWnhQLThnLUItU3lEY0c2UmlmbE9jQ0VXWnBmV011S0RjcVo4aFpxU3FhTkdxdkQ5TWdJM2NLRllJRXRkdUVHN1ZoREh3eGZhYUFjN2dTTVd1cUNHbjBaQXFCTVRQWjZNUHNvUTNXVjJOWDhabVFvS1poUjQwNzZCSlp1RVJyQmFvZnp4QkxFMmxiR3pZQ1MyZzMwcm9xMGkxR2ZEaV90bHg1cWc4NVJFM0tETkFkaE0t0gHWAUFVX3lxTFBBUXFZcHRUbWR6YTU5UzZabmpkOVk4b3RENVQ5TzM5dGlHMi15V3hIMVUxakM4NFFPbDVNZUQwUXJFcFpvOW9UNWV5ZnUtaFpGWlh0SlpxVTVrYTkteldycFNiM3pPVm1XOXE3ZkNQTmNOeE4wVE5kLUt3RmVpV0t1TnJHUlBIcnJaWmJHWi1vckZLVWhyQi10YlR1MkE1SzBEczhHRFJSaENQZ1RRQTZBUk9XaWV4QThzZm1jZTVnRm9YemlNYV9Vd3lTM2NXTnhWN1dnZ1E?oc=5"
+        },
+        {
+          "sumber": "Peradaban.id",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE95R0luM1FHMjVXcXdISHp4b3NmaUZHTkFjeGNLY0syaHpVRHZBTU5aZ1lQWDE4cm80VDVsaWJhSy1SM1dqS1FkelFjTkVqeWZIUGk5N0JLMU9xaHRlRENZZkVWckhhNHliRXpz?oc=5"
+        },
+        {
+          "sumber": "ANTARA Foto",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOTldlbXZnckZyblZFckJfTHAyQnFTaFFXQzdOZU10d2lMWTdPVEJpRE9OMTV6b3U5RV83Z3Y1OUZFbUNfdmd5bFJyUnc1Y0dTV0VhQXBYMzhMNDY3eUJrMGs0MjV6RDlsdUVMNTZ2aU1MV1pmU25WaGlzVFJ3NDNQWmJnTXAyT01ybUx0ay1MZ3nSAZYBQVVfeXFMUGZFU0x4NWR0enhFV1NJTjRjaXk1cHVVNjNzeFB4X0tNS2pmcjZxTVEyQ3F1N0FWV1kwLTRkT2FnV19mM0s0LVZoMmVIUGZUcFVNalgwcTdPaU50S1E4aklPU3Q2TENEem4wMmtiLVp5dUtzZDRyMkZLUjcxMUF5aVR3eTBpYjZJbEFCOWlsLVJJejVwZXl3?oc=5"
+        }
+      ],
+      "dpc": [],
+      "judul": "Persita Tangerang tahan imbang tuan rumah Madura United 1-1",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOZjNpOWNFVlNBWEQ4YkNsbDVocmpZM3Q2a0tIdnZvdi1RdUpwOHJlejA5U1ZBRzVyMlVLYVc5UUVBa3l4VHdQOVBPOVJTSVgxQjk2SGNkMFFSdUQwWWR1N0hQVks5NWdSUUNzYll2Zjl4ajEtTDkzNU1DNDNTNkNiSHlMX1ltSmwtVEpYWUFrdDdlaUpabms1WG1iZHo0RUNWVzZyS0VKTFlmd2I4bDZreERUZ25oXzBrc0gxbkJkU1RTTzlX0gGrAUFVX3lxTE4yQjViaXpIVUZBX0ZuVUJvU0pTbFU2cVBGeEU4QmtnV200N0lsZDJTeVJWZGtkLVFuUlRwRVBRUTJWLWRYRURLYldvbkRLWmM5RVFfeUxyc05iODFXeTNvWlpjUHZTWHhtZzNKampuSjFOTEJ2Ylc0T2F4MWROOFZvZHJDNzVUNnVma0cyaEJDWXNiS011a09UQWF6NFJxcG9hS2I0VkFKYzFkbw?oc=5",
+      "tanggal": "2026-12-23T13:21:22.000Z",
+      "sumber": "ANTARA News Banten",
       "hot": false
     },
     {
@@ -3079,30 +3063,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQM280dFN1aDJNQ2ZNQkFhTGlCWjdNdmhqcnlieDNtTFEtZUQxSHlucXlkbXJPZEttY1IwLXJ1VUNuNjhQcWpDZXd3dE5iY2pZQlRrZ2lmdmtwUXlFXzhQQ3U1d1dPMFkyUktCX05HSGg5Z2JrYkpVU3RtbGpTZGVjalZ2YnVpWlRnenBIcm90dHdhcjJyR183RU1HZ25VQnJWM1NBSHF1Sm5jOFk0RXdNSWNwanFmZk5o?oc=5",
       "tanggal": "2026-12-23T13:34:00.000Z",
       "sumber": "Jatimnet.com",
-      "hot": false
-    },
-    {
-      "topik": "Olahraga",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "MetroTVNews.com",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPeEhKMXVvZnZ3WUpMNDB0TmZ6SjJBM0lCZWRyNW03dWxmenVIZjRsV1RvX0RWcnNWOXhVenZaX1hPYjB6d0J4RzBjSldPdzZDTkdRZTFLMnpMZ1hwVW94Znl4SXFxZm02TUpNdWFmZ3J3Z0ZfZW5OcFJNRXcwTEpfTHdsdzZycjRnRXJVd1FkWkZZUGV6U3FFamxYTkNZR1I3dDVuR1NWLXRobGZSQk9RdlpJelZwLWdJT3dv?oc=5"
-        },
-        {
-          "sumber": "Radar Situbondo",
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxORlk0UE11QWUyYzRrRnlWNWhiUTFuSkRfWnhQLThnLUItU3lEY0c2UmlmbE9jQ0VXWnBmV011S0RjcVo4aFpxU3FhTkdxdkQ5TWdJM2NLRllJRXRkdUVHN1ZoREh3eGZhYUFjN2dTTVd1cUNHbjBaQXFCTVRQWjZNUHNvUTNXVjJOWDhabVFvS1poUjQwNzZCSlp1RVJyQmFvZnp4QkxFMmxiR3pZQ1MyZzMwcm9xMGkxR2ZEaV90bHg1cWc4NVJFM0tETkFkaE0t0gHWAUFVX3lxTFBBUXFZcHRUbWR6YTU5UzZabmpkOVk4b3RENVQ5TzM5dGlHMi15V3hIMVUxakM4NFFPbDVNZUQwUXJFcFpvOW9UNWV5ZnUtaFpGWlh0SlpxVTVrYTkteldycFNiM3pPVm1XOXE3ZkNQTmNOeE4wVE5kLUt3RmVpV0t1TnJHUlBIcnJaWmJHWi1vckZLVWhyQi10YlR1MkE1SzBEczhHRFJSaENQZ1RRQTZBUk9XaWV4QThzZm1jZTVnRm9YemlNYV9Vd3lTM2NXTnhWN1dnZ1E?oc=5"
-        },
-        {
-          "sumber": "Peradaban.id",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE95R0luM1FHMjVXcXdISHp4b3NmaUZHTkFjeGNLY0syaHpVRHZBTU5aZ1lQWDE4cm80VDVsaWJhSy1SM1dqS1FkelFjTkVqeWZIUGk5N0JLMU9xaHRlRENZZkVWckhhNHliRXpz?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "Persita Tangerang tahan imbang tuan rumah Madura United 1-1",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOZjNpOWNFVlNBWEQ4YkNsbDVocmpZM3Q2a0tIdnZvdi1RdUpwOHJlejA5U1ZBRzVyMlVLYVc5UUVBa3l4VHdQOVBPOVJTSVgxQjk2SGNkMFFSdUQwWWR1N0hQVks5NWdSUUNzYll2Zjl4ajEtTDkzNU1DNDNTNkNiSHlMX1ltSmwtVEpYWUFrdDdlaUpabms1WG1iZHo0RUNWVzZyS0VKTFlmd2I4bDZreERUZ25oXzBrc0gxbkJkU1RTTzlX0gGrAUFVX3lxTE4yQjViaXpIVUZBX0ZuVUJvU0pTbFU2cVBGeEU4QmtnV200N0lsZDJTeVJWZGtkLVFuUlRwRVBRUTJWLWRYRURLYldvbkRLWmM5RVFfeUxyc05iODFXeTNvWlpjUHZTWHhtZzNKampuSjFOTEJ2Ylc0T2F4MWROOFZvZHJDNzVUNnVma0cyaEJDWXNiS011a09UQWF6NFJxcG9hS2I0VkFKYzFkbw?oc=5",
-      "tanggal": "2026-12-23T13:21:22.000Z",
-      "sumber": "ANTARA News Banten",
       "hot": false
     },
     {
@@ -4576,6 +4536,24 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBfYXNDZWtpRjgwYWdWeTFlMTdUZERkczNKX1M5TTlSSnNzbTk3ZVc3eW9iVE5SSnp0VVg2RFVhQTNFd0JIWkRPSlMzb3NGQ2ppc2M3QXdpbHBpR0x3bVVxU1p2cnpDd1J6bnljZEUxTjFwTGViMll2c3hCODNXUQ?oc=5",
       "tanggal": "2026-12-29T17:48:12.000Z",
       "sumber": "PWMU.CO",
+      "hot": false
+    },
+    {
+      "topik": "Umum",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "Memontum",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxONmJEbzJfV3E0aEdFMGdXWlBqXzlSWUNWUWEwTUl0OTBvcXV5RWlmT0MwZm5DeVUySFFjMkpmcE0zYk5admVfMVZIYzA5bHZ3c0xMeXRiSTg2LV9lejBEdW1kb1duczZ6dDJlTHJ4UTNCdUI2WHBUY0xRaUJGVzU4T0dfTTF1MFZvNFNsTlBUb211dy1STE93YXNlQQ?oc=5"
+        }
+      ],
+      "dpc": [
+        "bwi"
+      ],
+      "judul": "Pariwisata Banyuwangi Bergeliat, 136.583 Wisatawan Berkunjung saat Libur Natal",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNVTNHU3BnQ2liMXJkMGdsMjEyTmpaQlVNUVc4SHRUelZEdEVuTzNDRkt4d09TSER4a2R4UmNTVUJ5X2RDUTBXeW93NWFmM21aWUdZbkdfRkRhemtnMlRNVFBsTTRuT3VPTFVUVDAwVlMwc09xLTh4b2FYRnUxeTRUV0J1NTNGNTM0X182Sm03ZGVtdkNsZmJPM1VHUEJGVENma2ZILTFiR3cwT1JYeDM3bFNNSy1CNHltREpGcHhIUy0zcmM?oc=5",
+      "tanggal": "2026-12-29T17:29:00.000Z",
+      "sumber": "InfoPublik",
       "hot": false
     }
   ]

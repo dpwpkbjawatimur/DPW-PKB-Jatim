@@ -1,8 +1,19 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-29T22:28:03.015Z",
+  "diperbarui": "2026-12-29T23:02:23.143Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Pemilu",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Neng Eem PKB: Evaluasi Sistem Demokrasi Indonesia, Pemilu Harus Lebih Baik",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQbThZUFV1S2I2NERLX2tWSEpkY2tBeTJVZWJiV091R2tWV1RtYU5VRGZqYW1hTERma00yZEVQT0ZLU21iVFFHcjRrSE81cTJpSE5qa0lJdjF0NVNGTDNpVzhZbDN1eHVyaVM0d2NEZkVkRGhFblprTUw1NTZ5V1JfeXF3bkZTQ2RHTmVrOTVvcFZJdjlnTGlWUVBaZ3lyYV94SGtYUC02LTEzR1ZIU0VV?oc=5",
+      "tanggal": "2026-12-29T22:39:31.000Z",
+      "sumber": "FPKB DPR RI"
+    },
     {
       "cakupan": "Jatim",
       "topik": "Politik",
