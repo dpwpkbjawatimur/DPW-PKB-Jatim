@@ -1,8 +1,19 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-29T06:18:53.622Z",
+  "diperbarui": "2026-12-29T07:48:51.560Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "AS Bombardir Kuba, Iman Sukri Ingatkan Ancaman Efek Domino ke Indonesia",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOWDdhQ2NIWWNRSE5tVTl3bWVoWE00VkFfQmNfQjh0T0xydVZ4ekhLZDFlYVpmMXFMalJVR3pJZEVpODh5a3pCLTY1N0U0d18zU3VUYnZjVHdLTXU2b3l5cjlmNDl3eF80bVFVTE8tM3pHSGZDVE9JYlcxREVvQXQwQ21pTlZBTm1VRGFHOWpMb0lSX1lOdDhHbmN2QzdQYmZrVEE1dkpURjYzbW13?oc=5",
+      "tanggal": "2026-12-29T07:12:22.000Z",
+      "sumber": "FPKB DPR RI"
+    },
     {
       "cakupan": "Luar Jatim",
       "topik": "Politik",
@@ -19,6 +30,35 @@ window.BERITA = {
       "topik": "Politik",
       "ringkasan": "",
       "lain": [],
+      "dpc": [],
+      "judul": "Nur Faizin Ambil Alih Kemudi PPP Pekalongan, Beberkan Alasan Pencopotan Mirza Kholik - jateng.disway.id",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNa3J5S2RrY21CTDlzWm9SXzdwbVFkSEQyekxnTTRtMzdkWlZCQzFQV2NFNVZhM0RpLXoyMnpwQ0NiUHZ1TUlTaExZQ2ZkU2NzenJZVWtMYXREdHNZRWlhanVvLWJxQzFwV3VkTFVuSHhKTEJsSFFMelpaTUxrSkdxMDRyU0dycVlLN2dCSmpPenNXenV3NlZwR3NkTURyZFRDNGVCUTVhaEx5NG5jbTcwYU1GUnVrUmU0S2xfS3dfNnBKRHk5SFRaMnY1VEQ4VzMxRlUwYtIBuwFBVV95cUxQQ2REbzRuZGhoa21WcDZOTDZaTF9WY3VCby1vS09zUnVFWmpaSjJDQnVtQ0VLQ1ZJWFIybU1BbF8wWHV6X3ZReHhKYXd0Q0xYTy1ZMzR2eHFvbmpvTk1Uc1VVc2pGWEhKYkhUZkJnSnZDekNSWVpBVGJ3SHhCVmFtNXFBNjFFeEw4emY0T1dHZjRxc1JIcVlJOWk5bElfcU9jWldyOGoyMm85dDkwU3RHOThZcFljZlJ5WXpR?oc=5",
+      "tanggal": "2026-12-29T05:36:00.000Z",
+      "sumber": "Disway"
+    },
+    {
+      "cakupan": "Jatim",
+      "topik": "Legislasi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [
+        "gsk"
+      ],
+      "judul": "Kawal Tujuh Aspirasi Reses, Fraksi PKB DPRD Gresik Prioritaskan Perbaikan Jalan dan Drainase",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPUlh6YlpYY1JJTzhLTUtZelVRN2M2SDhXeWkzcUpNVWc5U3lIQ1J2Y1BWUzZ2c1FaSUp6c3EwWmtxaUllUzdoTHdaZU8tN0cwbVBuMXF0SW4zUmtxcEVCeHcyYldUUlZrS1pzc2RxN1djUlR6M3NxMWJpRnN3LVU0MU1Oek1NU1h3NHAybnByb0hnaHVHQW45eXlNTjM5REVrQ2M2V0RXNm1ObFZIMFVFLW8tWTd6WjBsekVvenpTeHRITndFZkx0UTBXUXVOYU9MZUNmcXJHanFYWHd6T1dFTlltOVZGdVRSV1VDY09HWnTSAfYBQVVfeXFMUGU0c2d3VGtMdHR5NzU2eVdMVVBHdUN3LWhPS0VYT2pXTHFEaTNzd1FhZDA0TWZDUnUwZEk4THprekxVMWRDYUt0NjhyOXA0MGU2ZFdsbUlsa1VVbHluY2lNcnZDQk1QdEZwUlJxbWRlS2FRWUdTNE5uVW5zSlhIdk02c1V1c3k1NUViYzRTYUFOUkRIYWUtNXNQa0dSR1JDMnZGdmRlQlpLOTdHbktnX3R1SGdsSkY2SjRfWU8xdjFoNGVfWlNpXzk5UWZUSWY2TGNiMTFNcWhJOFFfZ3NncHZBMGw2RVNXTUtKbEZma2tVeUVzQTBR?oc=5",
+      "tanggal": "2026-12-29T02:08:27.000Z",
+      "sumber": "Radar Gresik"
+    },
+    {
+      "cakupan": "Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "PKB.ID",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNU1hHekNnZkdxWkgwdWZCZml0VHlqckJ3QWwzRHNTdTlYQlhjcjNLdm11dzVUc3psaEtFeklVUGRxNjA1SGdUVkd0UUtaeWpiRjNScUk2WmVDMWJ3VjMyQ0RQQlBXaHhPV2cxbjU3d3dYZE95WGhYdVZTSnlxbEtXcF85ejE1R19JWjM4VExLM3BIMlpuRHVRTGZpV280YW1IT2tSMzYydEZjdw?oc=5"
+        }
+      ],
       "dpc": [],
       "judul": "Kelangkaan Gula Jadi Sorotan, Anggia Erma Rini : Tindak Tegas Jika Ada Mafia Gula",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxORXNFNFRsdURIWDNlTFRGQTVmSFB5UllQQW9xX0xFQTNBdXBjTGtKbFpQMGhyRkxfc2l4ZWtEWXVYWWFQT3dLMmo3Zjhvd19yZktZR1Byc0JLQ3FYQjlzT3lSM0pVRG5tWVBqdUdMTkRvUE9DQjBRZnZHTzhtUTY4M2FSUnZWRENsalk5Z3Q4NnViMFo3NHJPcTNRQWNkNUVGbE5LTXFxVTRSbF9MSUFGYVpraEZZMVd4Umc?oc=5",
@@ -1229,6 +1269,17 @@ window.BERITA = {
       "ringkasan": "",
       "lain": [],
       "dpc": [],
+      "judul": "Jangan Biarkan PKB Tertinggal dari Perubahan Regulasi, Dorong Evaluasi dan Adendum PKB Pasca UU 27/2026",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPUlAtNFo3dkNhUkt3ZXJRelVDY3NzeHpZbVJ4dEtYdXBGZVBETElZbHhDLUh1NkdqR1k2SDNNWGQxX0ZQa0I0NlFaY2hOcG0wMHpXRXVwUHN5cHc2dkFmeVBkc2xIQkpvaWFiN3ktc00wS052d0JJTHRUX1BDa2ZkUlJ3UGVSd1VKLUxranVQTld2bVp2NkMtcjBYeHkyTmJEbV9zTWxqZWhXMUR2dFhMTW95Y0I3d2Q1bXN4THZtLU54YzIx?oc=5",
+      "tanggal": "2026-12-24T09:29:16.000Z",
+      "sumber": "FSP KEP SPSI"
+    },
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
       "judul": "UP PKB Kedaung Angke Siapkan 3 Titik Pengecekan Ramp Chek, Pastikan Pemudik Aman",
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPMEkzNUh4QnJBa1BhZXZ2NTlHb0tCSzNlYlNBMXp0c1FhUG5rQThKZ0ptUnE3RmNtMzZYOWZleE1mdE1BaHhiemdjYmNEeXhXTThoMnpMTDBUbjQ1LWhzMUo3RkhsbWgtTVgwcDBtZl9IX0NYQTZZMG1PSGNPWThqRFBhLTEyUQ?oc=5",
       "tanggal": "2026-12-24T08:59:00.000Z",
@@ -2209,6 +2260,17 @@ window.BERITA = {
       "cakupan": "Jatim",
       "topik": "Politik",
       "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Iman Sukri: Pemulihan Gangguan Jaringan Seluler Nataru Harus Terukur",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUGxodEszeU9UcXdsMThBdktFZGtJSE92cHYxekgzY0xfZTg5Z0t6cEEzQ2hub25QMUl2djJGakdFUXo4ek5qQkc3c0hCRDdlLXM4ZzM5VGx3V3gzM3pGRDg3b2gxWlJOVUkzSlZEUnZVOFhUNHdjZnNuLTFmcENyTnZ1dUxKZEFxQ0ZrUDJTNE9uYjlUWFZrMDJqcERqN0lrMWl3MVZoQkExdw?oc=5",
+      "tanggal": "2026-12-22T09:02:00.000Z",
+      "sumber": "Radarbangsa.com"
+    },
+    {
+      "cakupan": "Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
       "lain": [
         {
           "sumber": "Nusra Inside",
@@ -2323,53 +2385,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPc0Vob3d5Q1pWbGN5UFFHc0JHSVVjSXRyUEE1Vi1EMlliamRrbTMzTkh1WGZKWXp0Wkg0ZTN5ekRKNGVYMzJvc2lvOXBzVmJ6U24xbEhpWkpFcjI3V2trY0o1VXRMY25WelllcnZBRzBKMVZvSEtWY2dxN0Fqa2FqMG5Ta0F1UGQ1OHlZUm5WaXFac3NDaWhWZENqdWhLS3FfVm1NYm5WLU1NY3NoV3NKZUltWk1wbkxLNzROdzhSeS1kaDFkMW1NUi1WSi1yZWs?oc=5",
       "tanggal": "2026-12-22T08:07:44.000Z",
       "sumber": "Sinergia Mediatama"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Kemanusiaan",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [
-        "pon"
-      ],
-      "judul": "Antisipasi Banjir Saat Musim Hujan, PKB Gelar Gerakan Nadi Kota di Ponorogo",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUXFfLWpXMTB4UGpEX09WSGNVWlpycHFncGdaTWR1VUJOVmgwU3kzM21Wd25zcDV3LUVRdHYtbXZhUHRUWEM2cjV1Y2Iyd1hIaXJ3X2hzeV9yRTJUaEtMRExOMldlMEc5S2FNYTliRkU2R3J2R3IzX0JFdDJCMjkwVlRvLXJKRzcwaFdtVHdocTVUWVNBbjVkZXpfRE16N1dyOVZSdmxwNTRsaVBpZVNzRm130gGwAUFVX3lxTE5pa0xNUEh5aDlrQTEyYWxmYmhGaGhPQUo0M0NhWmFtN29PRm13SFQwQktBMGx5Vk1RejBJYWpwRGd0U3VMNm45TmZGcFBRVXh5N3N2dFRDU3hwUWttZXlpTGxsNHE2MkVsLVdFZkpUYTdXNjVBNmlRZC10alV1RDlrWmZjQ3lkOGdfZ1RmY2xPaHFZQ056aWV4d3E0QXdwbUE4c25NTkJKVzZQa041ZldJ?oc=5",
-      "tanggal": "2026-12-22T07:35:14.000Z",
-      "sumber": "iNews.ID"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Radarbangsa.com",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUGxodEszeU9UcXdsMThBdktFZGtJSE92cHYxekgzY0xfZTg5Z0t6cEEzQ2hub25QMUl2djJGakdFUXo4ek5qQkc3c0hCRDdlLXM4ZzM5VGx3V3gzM3pGRDg3b2gxWlJOVUkzSlZEUnZVOFhUNHdjZnNuLTFmcENyTnZ1dUxKZEFxQ0ZrUDJTNE9uYjlUWFZrMDJqcERqN0lrMWl3MVZoQkExdw?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "Iman Sukri: Pemulihan Gangguan Jaringan Seluler Nataru Harus Terukur",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQLU01ems0MnlaMTdDakRqR0lsYXVNdjRqYkJQQ3Z5T0NjcVJhTmg3Rk4yUjhPUlhMck5kNkNudWFROEdQVUs4eUxhMDJJeGdGYnVVandZeXA4ZU5Fblg4Ulp0S09EVHVlMWJuMzBOZ3ZiR01SM0syLVlrU0hMN19sdkZ4N2k0RV9kY09iZVdwYVJmNk55N2ZuaFA2em00RFgwc2RyTlpzS2E?oc=5",
-      "tanggal": "2026-12-22T07:09:05.000Z",
-      "sumber": "FPKB DPR RI"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Kemanusiaan",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Kelumajang",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNaDFxTi1ZbTBjMFN1M0haS3JndXNNTTAwNWFFbzFMNDVxV2taTDl4a05fTzBiYXhQUnJLT2hCak02V3Awa0JQNWxCTmIxUDZLeVNjT0RVRzd5LUpZMXZCODNXRFVzekxrV2NPdzRYYUpPdG5EVGpFd3pSWnBISi1JNmVVaTdkT1hYQ2NBQnN1TlJHUkpsLVYyaUc5UDcwYnBlbG9OeDh5UFkyNGpBOVc5NEVMM1dZRnowNVZZWdIBwgFBVV95cUxNRXJxcVlvdXJCbkRFVmt1Z0ozV1pCTTZPZU5BenBUbExXNnZVLVFnQ3J1VlV1U3MyVzJRWTlZcW82RkktMmlYd1ViOWZ3ZG1oMnVNelYyN2l5SDk5SG5MbWNhc0d6eHhHQ1dHQ0dIeVRrQUM5VXdiX05Yb1I2ZVBuOXdDOVRtSkVtb0xyLUJjYmJZTm5RNms4Ymh5Nl9CV3dRM3E1djlLcVRkdGx1aTJDMDdYekl4ZWVBa2ZLOFduTGcwUQ?oc=5"
-        }
-      ],
-      "dpc": [
-        "lmj"
-      ],
-      "judul": "Antisipasi Banjir Jelang Musim Hujan, PKB Lumajang Bersihkan Drainase",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQaGtMT1JrTVpUOHR0aFNrRThwUW9UUkhsQk1rbS1ocFBkQXBfTkFTcHlseUdZVzMxaG1LTUo4TnBpN3E4WU44NWJhSEo2N1ppcE5BbFd1X0E3c3lEQWRfdkFTeUk2dENRYlotYU1CM1ZBRmQxVnpiT09zS0hucGxHWmV2eFpWSnJNOFRlN2R4N09qRjY4dENn?oc=5",
-      "tanggal": "2026-12-22T06:36:35.000Z",
-      "sumber": "beritajatim.com"
     }
   ]
 };
