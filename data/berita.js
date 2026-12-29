@@ -1,8 +1,33 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-29T11:40:24.083Z",
+  "diperbarui": "2026-12-29T12:46:06.699Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Usai Serangan Ransomware, Gus Halim Minta Komdigi dan BSSN Kawal Pemulihan Layanan Dukcapil",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNbk91dlhwSnlVaEEyZElnbWsxZkpoRnhlSTR5QWRLY0NBSFBRbFNSdWYwZ25pemxQMmMwcWVDZmMtZkI1MF9uVC1iZmdfQTFSTXhRLTkxaUFER3A4VmpCYnk3ZHFJZG1lT21EZXJ5SFRfdW9wRERTMElmbWpESmlIMENsWE1IU0s0R0VaejRpb1ZKREUyTkFBYjV3Wkk3V21OVGg2LWs4TWVtSF94S243djRKdWlXRWNYcm4yamxwWQ?oc=5",
+      "tanggal": "2026-12-29T12:12:21.000Z",
+      "sumber": "Liputan Jatim"
+    },
+    {
+      "cakupan": "Jatim",
+      "topik": "Legislasi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [
+        "prb-k",
+        "prb"
+      ],
+      "judul": "Sambut Tahun Baru 2027, Ketua Fraksi PKB DPRD Kabupaten Probolinggo Muchlis Tekankan Sinergi dan Pembangunan Berkeadilan",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQMWRCWG5SMDE2WlZTUEp4QTR6VVB1d25kOTA3c28zb0xUVVVFMUs4NE83cHJXa2I2VmtQUVAzcG00SkFLOElDOFpBdjgyUGhVWlB5TnFKTzE2R1I5OVV6elIwbk0tMDVENVozRDg5RTlhRDd1ZmNfZ3pBai1VSzlRamdFb01sV3BNREFZSm5sSHNuY0k2SXlLNnRLNndNZDJMVGo3R2pkQ0RRZFBCbGdRVjdOdnh4VkZGLVNsajV6MzBhc29qRENsS09feC1OdnJ0Ym5KOS1mbUg?oc=5",
+      "tanggal": "2026-12-29T11:46:12.000Z",
+      "sumber": "prudensi"
+    },
     {
       "cakupan": "Jatim",
       "topik": "Kemanusiaan",
@@ -51,7 +76,12 @@ window.BERITA = {
       "cakupan": "Jatim",
       "topik": "Politik",
       "ringkasan": "",
-      "lain": [],
+      "lain": [
+        {
+          "sumber": "PKB.ID",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNblpQdjIxUWxrUHpfYUVPZFdCY0lueU9zVk5MZFhoTEZnV3lIbUdlenduanJkbVhDSG8tTHIyelJGUkZ2a0h6RkNETXlqRkRLcWo3NFAzR0FlRlZ5d0hodW53WjYxb0x4ME85dnhoN3RFaW1Jb2ZWN2lWaUY1MUpFX0NPQTJmRmg4a0JFWUNPMjVDUlFBOEFZcU5ZaVpVQQ?oc=5"
+        }
+      ],
       "dpc": [],
       "judul": "AS Bombardir Kuba, Iman Sukri Ingatkan Ancaman Efek Domino ke Indonesia",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOWDdhQ2NIWWNRSE5tVTl3bWVoWE00VkFfQmNfQjh0T0xydVZ4ekhLZDFlYVpmMXFMalJVR3pJZEVpODh5a3pCLTY1N0U0d18zU3VUYnZjVHdLTXU2b3l5cjlmNDl3eF80bVFVTE8tM3pHSGZDVE9JYlcxREVvQXQwQ21pTlZBTm1VRGFHOWpMb0lSX1lOdDhHbmN2QzdQYmZrVEE1dkpURjYzbW13?oc=5",
@@ -101,6 +131,10 @@ window.BERITA = {
         {
           "sumber": "PKB.ID",
           "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNU1hHekNnZkdxWkgwdWZCZml0VHlqckJ3QWwzRHNTdTlYQlhjcjNLdm11dzVUc3psaEtFeklVUGRxNjA1SGdUVkd0UUtaeWpiRjNScUk2WmVDMWJ3VjMyQ0RQQlBXaHhPV2cxbjU3d3dYZE95WGhYdVZTSnlxbEtXcF85ejE1R19JWjM4VExLM3BIMlpuRHVRTGZpV280YW1IT2tSMzYydEZjdw?oc=5"
+        },
+        {
+          "sumber": "Suara Investor",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQclNwQU5GVllOMGoySTFnVDFlVlVZUkc3LXdGS05zWU1YbmtFUGdYaHR3bWlNdDlmVGNDT3psaU85dU0zanlaOGpjUlI4N0tMUlZXTTdBX0hndTdsWW1pZjYtTVdIY1JZUEVpWjBQdHFhY3F0T2Y5VnRuVnpRMVNrbTZ0VW1SYmFTLXZZNDVZMUs1NzZOMXk2SzdXdXpya1FFdUZsVkhOaUVwSE0?oc=5"
         }
       ],
       "dpc": [],
@@ -2141,75 +2175,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOOG1NV29yR2NJa3JncnU2R1FlQjd5VThIeGEyM2tZUEgyZGR5TTA2NlBEM3lPaGRsaHR0Mzh2Vmk1SnNndW15T2otbndJVWZWQWtNbmY0TTMxTjdnaXllREp2Q0I0a3ZlSjhwQlh5YktCUWVXM2hOb3YtQW5FOGY4UzhFdDhPX0w1MUtWeHFwUXJDVEJZQmNidzBoWndhYWRfbTNackEzVEdsa3VwRjA4QVdQZ2lhbHc?oc=5",
       "tanggal": "2026-12-22T12:47:00.000Z",
       "sumber": "Lensajatim.id"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Diinisiasi Arzeti Bilbina, Relawan dan Warga Wonokromo Bersihkan Drainase Tersumbat",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOYmVralV5T013QzFaelJoVUFGQW4zVFozbkZVcmRnd3daT2RacTU2SklyS2poTHJHZjJGNGY2YWhpdm94Ynp6UXp1WWg1Y1pBcnA4YnNadzF4RV80d05FMENWaUtud3pPa2ttVU54Zl9RNFZ6S015eWFXeVl1REdVMnFNTXpZU2cwclNwMVpsUkNnZExaZkQzd2xqX0VJelJpRWY2cmtnVW55QQ?oc=5",
-      "tanggal": "2026-12-22T12:34:00.000Z",
-      "sumber": "Beritalima.com"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [
-        "sby"
-      ],
-      "judul": "Arzeti Bilbina Ajak Warga Bersihkan Saluran Air di Wonokromo Surabaya - Suara Karya",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPdjNrcXlTQkp6S3lUODBIMWpMMnNFbTMxNU4wZVVDV1I2dDN1M0NyLTVqbDk4WHJibFc3dk0teHZSQzFfdlllS3J5OVFTcm9OOXcycjNQYzU4bW0tTlRGNENucVlud2RjcGxnbXhqdGZRQ0syX3o2MGZuNVlsZ0ZpbHEtbVJaU1daQjlHQjUxUlRmcFRUY3lrMzlzWGxXdmF4dl8tNDk3eUk1R2lrQ09udTQ1UXpnUjTSAbwBQVVfeXFMUDBPU2VhaEpYOXUxRjk4T3U2NEdFNTVPekFQb1NZNXhrbk5kZnhtQi11eV9SQlhCcXNmcWotSFZoajZveVRNVV9KN2NMVE9OVzRpMEZVYmJRbFdNYzZaaGFXREpmd1B3X0dnZndNVThYdEZqMy1ndmt1Zk9DT1IxMEdGWUxsZVpUZi1NdzZmY2J0X2I4UjdWTjN4aHV0Zm1YMzlhSXRnaWRCS0toLWZGOWhWeDhBRWUxTUJjWHg?oc=5",
-      "tanggal": "2026-12-22T12:30:02.000Z",
-      "sumber": "Suara Karya"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Legislasi",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Kritik Wacana Minimal Sarjana, Legislator PKB Ingatkan Kompetensi Anggota DPR Tak Cukup Diukur dari Ijazah",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSHVNMWpZelBzcWg1TEZZcVRkNXZLVm8wOWY4YUxkZG9aejhObG1HOXI5cGxxemdQS3FVdzdhNkt4b2dndzI4U1N6bllIcWpmN2VMbkY4aFM5b2tpQlZxeS1DX3BCaXRENS16MVVEdkZwTUpXamlYYllScU96TzBnVUJKOFFVQ1JoNjNObHZJenlJRmVkNlNEY21TdXAxRVk?oc=5",
-      "tanggal": "2026-12-22T12:08:00.000Z",
-      "sumber": "Inilah.com"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Kemanusiaan",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "FPKB DPR RI",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxObXhyTFZTQ2o3eHR2dVJtdk9RdUFWR1hjbVdLOEhGOGxzVWE0SjNfcWFQOHhWME4yLWVwTm05WDFqZmsySzhKVERQR2habDYtdXkxck5SWVNvUnZwZndERDMzajVLQncwdHRZeDU3Zm5qd3JMVWN3NnZYbm5BSEFUYXl2SEZIRW51TG9uNFRsSTVrbmFJNFAxMkhZYkNUcGMyZnJPYl9SNmFRa2kxU24yZzRBVGZ6TmlVSWtydTJuYw?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "Posko Sahabat Rakyat PKB Nilai Sukawangi Layak Jadi Lokasi Prioritas Reforma Agraria",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPXzNpSnRyb0R0NjE3MGNDS1ZKc2x6VUU4RWFaZGhoR2tzOFdRMzVILUJDQVYzbXY2MXkwMmJnaGowbVdxZDRYQmFBRFdQRzJIZHVITUVEaDhjZDByckN6RDJYZzZZUnFHTU9KQ3NRck1FV1VYNUlraGx0dUlkdHQ1Mm9DUGxVd2lETEpNUjVjTjE0WWwyQ0w2TDFIMEw1c2FCZENwS1hhVDdfQlRBTVN0WGVIU3lXOTdWc3NYQjZUVmM5NzZTMnpaMjRn?oc=5",
-      "tanggal": "2026-12-22T12:04:48.000Z",
-      "sumber": "republika.co.id"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Organisasi",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Liputan Jatim",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPN3Rnd2pJMWxJZlNfRVQtalNWRXZULUJiMHotamRiUjFJWHI0NHJoYll6WjR6WEVQYWlmdnRqNktPOENfUmhFX3V5cXhaYjhOaUtNSTM0TjNMelppUzlXZ0JhR2ZTdjFjVUZxdUU2VUNBdl9HWGpuSlpWM1VuRGU2TWswS3QtMnhLcnh3cTF5djJ1NjctSXJjU1J0ZS0tRS1rR1ItX3llc1dUOUF1?oc=5"
-        }
-      ],
-      "dpc": [
-        "sby"
-      ],
-      "judul": "PKB Jatim Gerakkan Nadi Kota, Kader Turun Bersihkan Sungai di Surabaya",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPM210Z2VzQ21wZXZWMURUQl8tNDljNUplWTBLOThJZHZNc1IxREgyb29qM3VhUk9tbExsQV8zaUxxZGQ2YmlCdXdBZWlyYlFqSkdsSlBPZXBwa054dnJSY0ZUTkdMYkV3QmJ4b1Q2ODBCUXJGV0dRSHAzOXl1dThtNXZ3aDduNjB4ZDVDb3dKMnkxWUlxV0tIeHlvRG1kcWxLTFFmT0ZVS3pPamY4ci12N1lxMDVkTlBnM3JaNNIBwgFBVV95cUxQTlJQU0pBci1QdXhxaU9WS3RVMFlkWWJlSXdNa3laSm5RMjR1Q2lhYjNkdE5oaE9KWlEtT2tiNXhqN01tQjhDbjBMQmlfQXRsSjBCM1labkN6Q1k4RmRPOEJPTUVVblR5UE85ODZ1QVV6TmZEWnQ5M3I1WHl6M1lWWmxBc25kb1V1bVJ2SFdycWx2ZXM3dlBSTTh0dGVUWnRCd2R4UXNBV05yZ3N2N25vSF9WNEstcnRIVWhSc0tQOF9EQQ?oc=5",
-      "tanggal": "2026-12-22T11:41:33.000Z",
-      "sumber": "Radar Surabaya"
     }
   ]
 };
