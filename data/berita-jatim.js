@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita-jatim.mjs.
 window.BERITA_JATIM = {
-  "diperbarui": "2026-12-28T23:08:49.084Z",
+  "diperbarui": "2026-12-29T00:04:18.122Z",
   "metode": "Google News RSS + Google Trends (Jawa Timur) otomatis",
   "tren": [
     {
@@ -14,80 +14,80 @@ window.BERITA_JATIM = {
           "sumber": "Kompas.com"
         },
         {
+          "judul": "Borneo FC tutup tahun dengan kemenangan 2-0 atas Madura United",
+          "url": "https://jogja.antaranews.com/berita/877922/borneo-fc-tutup-tahun-dengan-kemenangan-2-0-atas-madura-united",
+          "sumber": "ANTARA News Yogyakarta"
+        },
+        {
           "judul": "Borneo FC Bidik Kemenangan atas Madura United demi Tembus Enam Besar",
           "url": "https://www.medcom.id/olahraga/liga-indonesia/ObzRlw7b-borneo-fc-bidik-kemenangan-atas-madura-united-demi-tembus-enam-besar",
           "sumber": "Medcom.id"
-        },
-        {
-          "judul": "FOTO-FOTO: Gol Cepat Juan Villa dan Aksi Varanda Jadi Pembeda di Laga Borneo FC vs Madura United",
-          "url": "https://kaltim.tribunnews.com/superball/1179473/foto-foto-gol-cepat-juan-villa-dan-aksi-varanda-jadi-pembeda-di-laga-borneo-fc-vs-madura-united",
-          "sumber": "Tribunkaltim.co"
         }
       ]
     },
     {
       "kata": "bpjs ketenagakerjaan",
-      "volume": "1000+",
+      "volume": "2000+",
       "tanggal": "2026-12-28T11:00:00.000Z",
       "berita": [
         {
-          "judul": "Cara Cek Saldo JHT BPJS Ketenagakerjaan Lewat JMO",
-          "url": "https://cwibc.co.id/cara-cek-saldo-jht-aplikasi-jmo",
-          "sumber": "cwibc.co.id"
+          "judul": "Sebuah Pesan dari Kepergian Ari Cahyono, Pentingnya Jaminan Sosial bagi Wartawan",
+          "url": "https://rri.co.id/kediri/features/3014337/sebuah-pesan-dari-kepergian-ari-cahyono-pentingnya-jaminan-sosial-bagi-wartawan",
+          "sumber": "RRI.co.id"
         },
         {
-          "judul": "Cara Cek Saldo JHT BPJS Ketenagakerjaan Lewat Aplikasi JMO",
-          "url": "https://www.liputan6.com/bisnis/read/8361012/cara-cek-saldo-jht-bpjs-ketenagakerjaan-lewat-aplikasi-jmo",
-          "sumber": "Liputan6.com"
+          "judul": "BPJS Ketenagakerjaan: Siapa Penjamin Kecelakaan Pulang Kerja dan Cara Klaim Rp42 Juta",
+          "url": "https://www.inforiau.co/bpjs-ketenagakerjaan-siapa-penjamin-kecelakaan-pulang-kerja-dan-cara-klaim-rp42-juta-43193",
+          "sumber": "Inforiau"
         },
         {
-          "judul": "Peserta Lansia Jadi Sasaran Calo JHT, Arzeti Minta BPJS Perkuat Pendampingan Langsung",
-          "url": "https://sudutkota.id/peserta-lansia-jadi-sasaran-calo-jht-arzeti-minta-bpjs-perkuat-pendampingan-langsung/",
-          "sumber": "sudut kota"
+          "judul": "Anggota PWI Kediri Raya Meninggal, Ahli Waris Terima Santunan Rp42 Juta",
+          "url": "https://jatimnet.com/anggota-pwi-kediri-raya-meninggal-ahli-waris-terima-santunan-rp42-juta",
+          "sumber": "Jatimnet.com"
         }
       ]
     },
     {
       "kata": "porto vs c.d. nacional",
-      "volume": "200+",
+      "volume": "500+",
       "tanggal": "2026-12-28T21:20:00.000Z",
       "berita": [
         {
-          "judul": "Preview: Porto vs Nacional - prediction, team news, lineups",
-          "url": "https://www.sportsmole.co.uk/football/porto/preview/porto-vs-nacional-prediction-team-news-lineups_611836.html",
-          "sumber": "Sports Mole"
+          "judul": "Prediksi Skor Porto vs Nacional, Head to Head Statistik Liga Portugal",
+          "url": "https://jambi.tribunnews.com/superball/1214285/prediksi-skor-porto-vs-nacional-head-to-head-statistik-liga-portugal",
+          "sumber": "Tribunjambi.com"
         },
         {
-          "judul": "Porto-Nacional on Monday: Porto have won 4 of the last 5 meetings",
-          "url": "https://www.tufutbolero.com/en/news/porto-nacional-on-monday-porto-have-won-4-of-the-last-5-c925c0",
+          "judul": "FC Porto Menang 3-1 atas Nacional, Gol Samu, Borja Sainz dan Bednarek",
+          "url": "https://www.tufutbolero.com/id/berita/fc-porto-menang-3-1-atas-nacional-gol-samu-borja-sainz-dan-2d42d5",
           "sumber": "Tu Futbolero"
         },
         {
-          "judul": "Licensable picture: Liga Portugal 2026/27 Matchday 16 FC Porto X CD Nacional",
-          "url": "https://www.reutersconnect.com/item/liga-portugal-202627-matchday-16-fc-porto-x-cd-nacional/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVpVTUEwMDBTUlNMVzY",
-          "sumber": "Reuters Connect"
+          "judul": "João Henriques Ubah Susunan Nacional Hadapi FC Porto",
+          "url": "https://peradaban.id/henriques-ubah-susunan-nacional",
+          "sumber": "Peradaban.id"
         }
       ]
     },
     {
-      "kata": "porto",
+      "kata": "liga portugal",
       "volume": "200+",
-      "tanggal": "2026-12-28T20:40:00.000Z",
+      "tanggal": "2026-12-28T18:20:00.000Z",
       "berita": [
         {
-          "judul": "EM DIRETO: Francesco Farioli faz o rescaldo do FC Porto-Nacional",
-          "url": "https://sapo.pt/artigo/em-direto-francesco-farioli-faz-o-rescaldo-do-fc-porto-nacional-6b32e741425707e5ab0dd97d",
-          "sumber": "SAPO Mag"
+          "judul": "William Gomes: tratamos cada jogo como uma final e Porto vence 3-1",
+          "url": "https://jadwallive.com/pt/news/22592",
+          "sumber": "jadwallive.com"
         },
         {
-          "judul": "Samu de pé a ferver inaugura marcador no Dragão (vídeo)",
-          "url": "https://www.abola.pt/noticias/samu-de-pe-a-ferver-inaugura-marcador-no-dragao-video-2026122821274769167",
+          "judul": "Ainda se tentou exibir melhor Njoya (os destaques do Nacional)",
+          "url": "https://www.abola.pt/noticias/ainda-se-tentou-exibir-melhor-njoya-os-destaques-do-nacional-2026122822453995779",
           "sumber": "A Bola"
         },
         {
-          "judul": "A versão espanhola do House of Cards para um ás que é eterno (a crónica do FC Porto-Nacional)",
-          "url": "https://observador.pt/2026/12/28/a-versao-espanhola-do-house-of-cards-para-um-as-que-e-eterno-a-cronica-do-fc-porto-nacional/",
-          "sumber": "Observador"
+          "judul": "\"A vitória desta noite fecha um capítulo\"",
+          "url": "https://cnnportugal.iol.pt/videos/a-vitoria-desta-noite-fecha-um-capitulo/6b32f35e0cf2c0fc744bb4d6",
+          "sumber": "CNN Portugal"
         }
       ]
     },
@@ -97,9 +97,9 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-28T15:50:00.000Z",
       "berita": [
         {
-          "judul": "Presiden Diaz-Canel Sebut Trump Kejam: AS Ingin Musnahkan Rakyat Kuba!",
-          "url": "https://news.detik.com/internasional/d-8817675/presiden-diaz-canel-sebut-trump-kejam-as-ingin-musnahkan-rakyat-kuba",
-          "sumber": "detikNews"
+          "judul": "AS Serang Kuba, Pesawat Dilarang Terbang di Langit Kuba",
+          "url": "https://travel.detik.com/travel-news/d-8817694/as-serang-kuba-pesawat-dilarang-terbang-di-langit-kuba",
+          "sumber": "detikTravel"
         },
         {
           "judul": "11 Update AS Bom Kuba: Respons Rusia & Komunis Dunia ke Dolar Perkasa",
@@ -107,31 +107,9 @@ window.BERITA_JATIM = {
           "sumber": "CNBC Indonesia"
         },
         {
-          "judul": "AS Serang Kuba, Ini Reaksi Militer China",
-          "url": "https://www.cnnindonesia.com/internasional/20261228202143-134-1443847/as-serang-kuba-ini-reaksi-militer-china",
-          "sumber": "CNN Indonesia"
-        }
-      ]
-    },
-    {
-      "kata": "cuba",
-      "volume": "200+",
-      "tanggal": "2026-12-28T10:40:00.000Z",
-      "berita": [
-        {
-          "judul": "Cuba latest: Trump warns Cuba that US may go ‘all the way’ following overnight strikes",
-          "url": "https://www.cnn.com/2026/12/28/politics/live-news/us-cuba-trump-strike-intl-hnk",
-          "sumber": "CNN"
-        },
-        {
-          "judul": "Trump says U.S. launched a ‘precision strike’ against Cuba",
-          "url": "https://www.cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html",
-          "sumber": "CNBC"
-        },
-        {
-          "judul": "Opinion | Trump’s attack on Cuba all comes back to one desire",
-          "url": "https://www.ms.now/opinion/trump-cuba-attack-why",
-          "sumber": "MS NOW"
+          "judul": "Reaksi Kuba Setelah Diserang AS, Putus Hubungan dengan Washington dan Siap Tempur Penuh",
+          "url": "https://video.kompas.com/watch/1976660/reaksi-kuba-setelah-diserang-as-putus-hubungan-dengan-washington-dan-siap-tempur-penuh",
+          "sumber": "Kompas.com"
         }
       ]
     },
@@ -154,6 +132,28 @@ window.BERITA_JATIM = {
           "judul": "Harga Emas Antam Stagnan, Masih di Rp 2,44 Juta",
           "url": "https://finance.detik.com/berita-ekonomi-bisnis/d-8816298/harga-emas-antam-stagnan-masih-di-rp-2-44-juta",
           "sumber": "detikFinance"
+        }
+      ]
+    },
+    {
+      "kata": "jose mourinho",
+      "volume": "100+",
+      "tanggal": "2026-12-28T21:10:00.000Z",
+      "berita": [
+        {
+          "judul": "Kesepakatan Tercapai: Mourinho Ubah Sikap dan Izinkan Bintang Real Madrid Pergi",
+          "url": "https://www.goal.com/id/berita/kesepakatan-tercapai-mourinho-ubah-sikap-dan-izinkan-bintang-real-madrid-pergi/bltefe6917ca8d2d07a",
+          "sumber": "Goal.com"
+        },
+        {
+          "judul": "Thiago Pitarch, Korban dari Melimpahnya Bintang di Lini Tengah Real Madrid",
+          "url": "https://www.bola.net/spanyol/thiago-pitarch-korban-dari-melimpahnya-bintang-di-lini-tengah-real-madrid-e99e6d.html",
+          "sumber": "Bola.net"
+        },
+        {
+          "judul": "Jose Mourinho Cuma Izinkan Satu Pemain Real Madrid yang Hengkang pada Januari 2027",
+          "url": "https://www.tribunnews.com/superskor/7930022/jose-mourinho-cuma-izinkan-satu-pemain-real-madrid-yang-hengkang-pada-januari-2027",
+          "sumber": "Tribunnews.com"
         }
       ]
     },
@@ -207,19 +207,19 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-28T11:40:00.000Z",
       "berita": [
         {
-          "judul": "Polda Metro Jaya Buka Posko Pengaduan Korban Penipuan Tiket BTS, Layanan 24 Jam",
-          "url": "https://mediahub.polri.go.id/image/detail/646431-polda-metro-jaya-buka-posko-pengaduan-korban-penipuan-tiket-bts-layanan-24-jam",
-          "sumber": "Media Hub | POLRI"
-        },
-        {
-          "judul": "ARMY Asal Bali Rugi Rp 12 Juta Ditipu Jastip Tiket Konser BTS, Berharap Uang Kembali",
-          "url": "https://megapolitan.kompas.com/read/2026/12/28/23513661/army-asal-bali-rugi-rp-12-juta-ditipu-jastip-tiket-konser-bts-berharap",
+          "judul": "Kejari Ungkap Dugaan Laporan Fiktif dalam Korupsi Proyek Bandara Dewadaru Karimunjawa",
+          "url": "https://regional.kompas.com/read/2026/12/28/213307378/kejari-ungkap-dugaan-laporan-fiktif-dalam-korupsi-proyek-bandara-dewadaru",
           "sumber": "Kompas.com"
         },
         {
-          "judul": "Banyak Penipuan Saat Konser BTS di RI, Menko Airlangga Buka Suara!",
-          "url": "https://www.cnbcindonesia.com/lifestyle/20261228175446-33-797865/banyak-penipuan-saat-konser-bts-di-ri-menko-airlangga-buka-suara",
-          "sumber": "CNBC Indonesia"
+          "judul": "Kejari Jepara tetapkan dua tersangka kasus korupsi Bandara Dewadaru",
+          "url": "https://www.antaranews.com/berita/5940305/kejari-jepara-tetapkan-dua-tersangka-kasus-korupsi-bandara-dewadaru",
+          "sumber": "ANTARA News"
+        },
+        {
+          "judul": "Konstruksi Korupsi Bandara Karimunjawa, 2 Orang Jadi Tersangka",
+          "url": "https://www.liputan6.com/regional/read/8361391/konstruksi-korupsi-bandara-karimunjawa-2-orang-jadi-tersangka",
+          "sumber": "Liputan6.com"
         }
       ]
     }
@@ -4541,6 +4541,22 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
+      "topik": "Olahraga",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "AFU.id",
+          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNOHN4MHQxaXVSUUh4Rlc4alBNQ0stUG1yUUI1SmkweF8wSE1UM3Z2VUhtRDFPN0tBUkVQQnN3WEFkVmhtcW1EUW82U0FVMTNBVWl0RDZHSExtSHNWTjVDU08zNG1vMElhTGpkQURua2hzdTBlZUNzLWdQMU5aSk9qR0RadGp6V3BWajlJbEV3TG5qNVlDMXBrMk5ZcXQtNi1JdHJ0M1lLR0VpMExEWEM5ME1tQ290SHp6bjdKekJ5RFQ3MW1XTVZlUlBGU1FubXliMElXUDVQN0twV1Q1OGpEMDhVcVU0WXVEOXo3Qg?oc=5"
+        }
+      ],
+      "dpc": [],
+      "judul": "Magis Hugo Samir Antar Borneo FC Kalahkan Madura United",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPTTBNUWxNMFRXWThRemI0OThoQV9rMW54bnFacl9TLWUza2dGM29aOUFWX3Fyekd4OFVJYlA3V1UxRUlpTUVNRWNyRE9EMnhRQWtURTVKZHZCUERfZllsTlRBRGE1OHB4OTh6Y2llWllIbklqZ0t2TXlPeVNpa2YzTFFKN1Zra2VmVXRJU3lRNUZCUzR4OVNBUmdfTlV0NU0?oc=5",
+      "tanggal": "2026-12-29T00:00:44.000Z",
+      "sumber": "EKSPOSKALTIM",
+      "hot": true
+    },
+    {
       "topik": "Transportasi & infrastruktur",
       "ringkasan": "",
       "lain": [
@@ -4556,25 +4572,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNUhUSDczUEU2SHhYRDRkdFlBQjYzY213TmVpeDVyM0pJVVRlTDd3TFVCX0RpZjdjVldENFgyYTZqQmhlVmFIb2VuZjF2V29vemZZakw5aFJfaWpNdVhURy1yMFlUNnk4Y2NtdXhvdHJTSDNXczFDeUVSU3A3Vm0xNEFsaktkT2o3LXRfb3E1ZXJSLXlQamdzOW80NlJZQU9MaGFiQWhjT3ZlRXN1MEZKRDJIWVc3QU5ZR2ptSjlhVVY?oc=5",
       "tanggal": "2026-12-28T17:55:00.000Z",
       "sumber": "InfoPublik",
-      "hot": false
-    },
-    {
-      "topik": "Transportasi & infrastruktur",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Suara Merdeka Surabaya",
-          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOdjV6bTZEcGlWZmlYYjVLYkhpaUJqb0hLamtuZFBuTko0ZVVHSUpLSVhESGFrQXFYSXgxY2JqZE1GWHFQb2FzR2xYMnotVTVseFl1dW9tM21FUE1EUWhDaWxmQkp3WUhqUkpoNHA3RnEwbVhkdGRxMlZwdHN1NXFfTS1rOVcyVVl5YWtYUndHVDFDcVZFN1dueXR1SEJIOE1aZ3A5WVFIdXViMHFoaG5CWm01UXJhckR1aUVCUGdqeGxKV1hYZlM3UC1Dd21BcWM0Y1JneWJtRGg4elgwMUNuUVBn0gHnAUFVX3lxTFB2RXRVTzJDLWN0Qk1uLVc3SUVELUwtc1FOWHJNNl9pdjFmUWJZNUdwelgxZ3drcGNRbXB5bk9aN01xbEk0RVhwb2VlWnNvMExaRmVSbWtoNWcwWTlkNi1PeU90NHF3Wk1XaFozc3lpMV9MZVp5THRGY1ZpUG9Pdk1ta0l6VWZnN0NfUG1UdjBJYnc2cXZLNVdrRkp0U2gzcDY5U2VTNUF5R0hTRTAtNG95VEJ1N2RUNlRtZWRfSXIya0ltaVRwM0F1eVByNVlrUzNUUVlTOUFfTUJjVk5KMElQU3JqQnNpRQ?oc=5"
-        }
-      ],
-      "dpc": [
-        "kdr-k",
-        "kdr"
-      ],
-      "judul": "BRAN Redistribusi 658,3 Hektare Tanah untuk Masyarakat 3 Desa di Kediri",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQUThCN3dyUHZZSEs1TTVnamJybDFERFpLWEFtM0Q4eHlzeElzNXEzR2RadDV1V1JzYWhGWUk4UGF4V3NQRGY1Mjh0c2J3cEFlRDI1RWRBRnRERWVabTFneVBjOXNhQ2k1Vm9NZk9yT3k4Z2hpZDNILTc1WHBGMGhUeU1ncmNtSEtIN0lWSDBvaXNyR1V2T1FjUlVjTHZ4ZU5nWnB2UWJlRkl5MFFhTEJOUtIBtgFBVV95cUxQcVAwVFBpSUhwbUIxTnBJSUpDeDFNWE1kay1HQ2J3STRhZ045NTlCaWJiRkR5NTZ3S1hjeS03WVhxWk56UnFYSXNPa3VYOUxHdldMMFFJOEJjYmVRSjN3RVJDZi1jSXp6U21LZGU5SFY5dXJ6Mk1xQXVqbklaOE5aVGZNY1EtNWpMSnNzQjhoWDNPcVplTW1OQ2V0RnloakxBT29GSVdXYkpnU3ZFUDdEeF9SVkZ3dw?oc=5",
-      "tanggal": "2026-12-28T15:06:43.000Z",
-      "sumber": "detikNews",
       "hot": false
     }
   ]

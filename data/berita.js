@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-28T23:08:38.119Z",
+  "diperbarui": "2026-12-29T00:04:07.173Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
