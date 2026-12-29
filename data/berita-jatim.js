@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita-jatim.mjs.
 window.BERITA_JATIM = {
-  "diperbarui": "2026-12-29T14:42:07.046Z",
+  "diperbarui": "2026-12-29T15:41:23.378Z",
   "metode": "Google News RSS + Google Trends (Jawa Timur) otomatis",
   "tren": [
     {
@@ -75,8 +75,8 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-29T12:50:00.000Z",
       "berita": [
         {
-          "judul": "Analisis Pakar soal AS Serang Kuba Bikin Banyak Negara Ketakutan",
-          "url": "https://news.detik.com/berita/d-8817711/analisis-pakar-soal-as-serang-kuba-bikin-banyak-negara-ketakutan",
+          "judul": "PM Australia Prihatin Kuba Diserang AS: Kami Tak Ingin Lihat Perang Lagi",
+          "url": "https://news.detik.com/internasional/d-8819115/pm-australia-prihatin-kuba-diserang-as-kami-tak-ingin-lihat-perang-lagi",
           "sumber": "detikNews"
         },
         {
@@ -113,9 +113,9 @@ window.BERITA_JATIM = {
           "sumber": "NDTV Sports"
         },
         {
-          "judul": "Warriors’ Brandon Williams Makes Case for Bigger Role Without Curry",
-          "url": "https://bvmsports.com/2026/12/29/warriors-brandon-williams-makes-case-for-bigger-role-without-curry/",
-          "sumber": "BVM Sports"
+          "judul": "Phoenix Suns Survive Shorthanded Golden State Warriors One Hundred Ten to One Hundred Seven",
+          "url": "https://www.fanatik.com.tr/en/phoenix-suns-survive-shorthanded-golden-state-warriors-one-hundred-ten-to-one-hundred-seven-2650044",
+          "sumber": "Fanatik"
         }
       ]
     },
@@ -201,9 +201,9 @@ window.BERITA_JATIM = {
           "sumber": "ANTARA News"
         },
         {
-          "judul": "Daftar Harga BBM Pertamina 29 Desember 2026 Jelang Akhir Tahun, Lengkap di Seluruh Indonesia",
-          "url": "https://www.inews.id/news/nasional/daftar-harga-bbm-pertamina-29-desember-2026-jelang-akhir-tahun-lengkap-di-seluruh-indonesia",
-          "sumber": "iNews.ID"
+          "judul": "Update Daftar Harga BBM Pertamina, BP, Vivo dan Shell 27 Desember 2026",
+          "url": "https://ekonomi.bisnis.com/read/20261227/44/2032249/update-daftar-harga-bbm-pertamina-bp-vivo-dan-shell-27-desember-2026",
+          "sumber": "Bisnis.com - Ekonomi"
         }
       ]
     }
@@ -2335,6 +2335,30 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
+      "topik": "Olahraga",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "Kaltimedia",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNX25qU3R3dDdTX2hHR0JSZDBTVXFyRTFPS2xWZUhMTFhpeGNxUFZzeFZ5RnM2TnVKYkFVNnMwenJPbUszT2hBRFFSRnBNYWxWclpFZ21qeF82Vnd0XzhGaVJTZWRMVllQM1NGT0w1Rjd4UTgycGxGQURDT2RvcmxidlRDSDRXZjZJSnhyc0FMVjFTU2FYdGxtWVJ6MHVNeUF1TGhLM1NlYkhPYTByVHE1Nw?oc=5"
+        },
+        {
+          "sumber": "BorneoFlash.com",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOVVNVWU92UDV5VVNEM1pnS0p1czlhaDVhVUFsSmZKOGVQSXgydWswX1lnTi1xc1M0Ui1qMW1uYWo0QUdndXdZSWxZSEFTNDJiLUQ2OEV5NzVuQ0dFWHdNRlJuSWZra2ROaE0xVXpPZVRGZUxWanBLSFRJY0gyOWswOEYxclR0Q1pnQ1Y1ZmZITTdyZDhYOWliQnVrQ3hPdw?oc=5"
+        },
+        {
+          "sumber": "Radar Malang",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQX1gyemNzRmJjNkdrSGQ0NXRMNjR6bmF4bXV4NG1Uc3hVSmxFN05sb2lXMTFFWEhMNlZRdGRmVlN3aTd5ZW55QVVyZXJIVzNUMlp4VVF4RjdJaXVWVDdxUFMyWkJvc1hBYjZnVlVhMmxxR1lsbkhxQXJmQ3EtN2ZYYl9UVW85UElnUnJVb3ZFOVl4MkpzUUJLdUdjRHZFNk1FTkRVWDkxZzRzVmg4ckFtcEpacV9CLTVDMXNzOUhHeTfSAcYBQVVfeXFMTlRkTjBRZ01GbFhsbVZaNmxSZjFKWF9ONk5SbGlGWTNFNGZKaE5ncmYtenZzdjRMSXVqQVN3elktOG1QMk4zcjFUdmlqd2swdXVNU2hHZ0w2V1BMN0pwN0lCWVp5OUd6a2Z3TEstQ1ZxTFV3TWFzMTd5aE5nekNhT0V6Vk5rbnBGQkZVZlRBRmktUDhOdUJIeGloQllxVDBuWXNlZjRLOG5tS0ZlbVNWa0kyT01Bd0VOVFpiTlhBcjhsX3F4SEFR?oc=5"
+        }
+      ],
+      "dpc": [],
+      "judul": "Lawan Madura United, Borneo FC Tutup 2026 dengan 3 Poin",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQS3lZNU9hQkplajVaaVdMUmNoMzNOVzdFU2xpaFQwZjZXTFg2dDBSZ0JCTWxpRnE3dS1KdWs4RWxhbXZRS3dKMkJpLUg0cnctWGdJUHgtRi1pRzg5WlRBSGlWQzRCcWIteVp1RmY1ZHpmeFpXUUVpSVJjWk9SVWcxUGhmZUlaN0JfcG43VTF4aE1UQTJiM1BjQTg3c0RrWXM?oc=5",
+      "tanggal": "2026-12-28T23:33:00.000Z",
+      "sumber": "RM.ID",
+      "hot": false
+    },
+    {
       "topik": "Transportasi & infrastruktur",
       "ringkasan": "",
       "lain": [
@@ -3259,26 +3283,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQTXMxTlRUSGg1bHZqemxFWk9nWUhrMDM4VUd1X0gteHRPRU1iUnBTdmw0Y1FjUS1RTndWejlxSE5CMGoxaVVoQTc0X0hMWmZTWUNXRnhmUjVCdldLZUlCdlduYnBTNmJSY01qWVhBNHBXUGt5R1hZMXFkNFM1NmYwaEczSlM5bHhBZ3EwQXZZTkU2XzF0YURudGJ3TUVxbWo2NkU0?oc=5",
       "tanggal": "2026-12-29T01:33:00.000Z",
       "sumber": "Website Resmi Polri",
-      "hot": false
-    },
-    {
-      "topik": "Olahraga",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Kaltimedia",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNX25qU3R3dDdTX2hHR0JSZDBTVXFyRTFPS2xWZUhMTFhpeGNxUFZzeFZ5RnM2TnVKYkFVNnMwenJPbUszT2hBRFFSRnBNYWxWclpFZ21qeF82Vnd0XzhGaVJTZWRMVllQM1NGT0w1Rjd4UTgycGxGQURDT2RvcmxidlRDSDRXZjZJSnhyc0FMVjFTU2FYdGxtWVJ6MHVNeUF1TGhLM1NlYkhPYTByVHE1Nw?oc=5"
-        },
-        {
-          "sumber": "BorneoFlash.com",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOVVNVWU92UDV5VVNEM1pnS0p1czlhaDVhVUFsSmZKOGVQSXgydWswX1lnTi1xc1M0Ui1qMW1uYWo0QUdndXdZSWxZSEFTNDJiLUQ2OEV5NzVuQ0dFWHdNRlJuSWZra2ROaE0xVXpPZVRGZUxWanBLSFRJY0gyOWswOEYxclR0Q1pnQ1Y1ZmZITTdyZDhYOWliQnVrQ3hPdw?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "Lawan Madura United, Borneo FC Tutup 2026 dengan 3 Poin",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQS3lZNU9hQkplajVaaVdMUmNoMzNOVzdFU2xpaFQwZjZXTFg2dDBSZ0JCTWxpRnE3dS1KdWs4RWxhbXZRS3dKMkJpLUg0cnctWGdJUHgtRi1pRzg5WlRBSGlWQzRCcWIteVp1RmY1ZHpmeFpXUUVpSVJjWk9SVWcxUGhmZUlaN0JfcG43VTF4aE1UQTJiM1BjQTg3c0RrWXM?oc=5",
-      "tanggal": "2026-12-28T23:33:00.000Z",
-      "sumber": "RM.ID",
       "hot": false
     },
     {
@@ -4484,6 +4488,25 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
+      "topik": "Hukum & kriminal",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "Akurat Jatim",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSHg5WUZKZWw1RjJEam5CZ2hYQmJMaVM3N0VmTFpRLVNZckNuM1lwSTlCUEhoM0dLeGM4ODctRnp0d3ctMkZtTnpFQ3B0UkZmT1hUOFFqTHdjSFV3MnZDS2F4TlgzYnBlV21XZ2dHanVWUjdrc0oyQnpUVGN0bFdkaTFoaWxndE5NcmFId0hndWNBWWZRdHlLQVhrb05GY1FmMnQ2Y2tYaw?oc=5"
+        }
+      ],
+      "dpc": [
+        "psr-k",
+        "psr"
+      ],
+      "judul": "247 Orang Tewas Akibat Kecelakaan Lalu Lintas di Pasuruan Selama 2026",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNT3E4empuVW5tOWR0a0VoNGxELVJfMl8xTVZiUm1KUWsweHZHU1NuY3ltSHBxY3hheUdZMjRnbmhtX0pYdHlMTTRWb3RlZy1BcHFIYUU2bWdYQUJTNUxxUVRfckxDRm1aWFhEc012X3JJNEs4YWVORjZjZE1Dc2F6Q2pLVDR5VlFDRExGSmlTTGZsZVJWMzFzcWliVk1TT0Q4a3FRcG5QWVB3TVVkRzlDcTcwUWfSAboBQVVfeXFMT0dUWk5YaXVkYlRRWUFTWkFBcUN0OTlrNWNib2prZ1dFUHE3dVhYT1QyS29LZ29aR3NrZXNWQ3hQWWdTQkRzMGVmOTZNMVZxMkRvaGdVeG5LSC1zOWZuYXVPLUtHT19qRzVHbkNTVWdKV3l1YVVkYlBacXFEcFJsX3hPM0NqaUVnYmEweng1M3BpMVlfb1pkMG45RVlabTM3cFNzWTFNemkxNHo2amtGRzZFVzV2U3FIMUNB?oc=5",
+      "tanggal": "2026-12-29T15:30:56.000Z",
+      "sumber": "detikcom",
+      "hot": false
+    },
+    {
       "topik": "Umum",
       "ringkasan": "",
       "lain": [
@@ -4500,24 +4523,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNSGM2TWg0QU1YQm5XUVIwSV9qSk1CUTg2U2FLdURCUVJkaUI2YWlMSW1EdWJtWmxteTZEb1c0bkxGbDhGX00tTnVqbFhjaGt4SVpLN0VJRjU2UUNqamMxdFEtZjh2Z0w5Wll2WDhVZ2NkUUJneUVEOVVTQW4zY3lHRTFaNzVuWVdtZTZSeVBoYw?oc=5",
       "tanggal": "2026-12-29T13:46:43.000Z",
       "sumber": "Jurnal Jatim",
-      "hot": false
-    },
-    {
-      "topik": "Hukum & kriminal",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Jatimnet.com",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMUN5SlA5bUhFdVlKaWdyWEhEemt1YXhiTWp6SUZFSGw3bno5WUU0bDJjNm1OMl91ai14Y2FySGFzZGhFV090dFJnUVJ4YTVEQTZ2WGhrbWFTcnhGV3Bsdkt2SS1oQTgya3lpQlB2czVmNFpMOUp2OXItOV81V1RLLTU2ck1BOFR1?oc=5"
-        }
-      ],
-      "dpc": [
-        "bwi"
-      ],
-      "judul": "Sepanjang 2026, Polresta Banyuwangi Tangani 227 Perkara Kekerasan Perempuan dan Anak",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOWmRQZzlkVVNXd2JtM1dfYXNLYzRxN04xY3pab3JqT1ZzZ19tdXNHQk1YQVJMRlk2ZnktMUNwTkdDeWlqdnNQZkhRakNqZldMS0IyUXYtcWZlejg5ejdtWUkwNmo1S3ZOWFFXUVd4R3dFbHNfLVN3Wl90U24tNnVjTFhOa2h5R2FMZkFwcmxrZW9pb0dtazVTUVZzbmNGVk9fVHAxTjRRMW9GWkZOcjlmdkx3Zm13bmVibm52ZXlTZHdYODZiWGtlejc0cU0tb28?oc=5",
-      "tanggal": "2026-12-29T13:09:00.000Z",
-      "sumber": "TIMES Indonesia",
       "hot": false
     }
   ]

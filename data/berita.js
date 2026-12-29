@@ -1,8 +1,19 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-29T14:41:55.513Z",
+  "diperbarui": "2026-12-29T15:41:11.995Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Nasional",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Cak Imin Hormati Fatwa MUI soal LDII, Ingatkan Masyarakat Tak Lakukan Diskriminasi",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQc1JmUV9KY1drOFBremZ5TDNOdXlFZXpmWENkUWpid3VpQkhraFVpYkdWLVVaSmU4VE41aE1abVZPZ29hMUhqZDFzelo4MDR3VG5TcHRwcHF5VGF1c0x5dG5NQnBiS3F4TmhQblZpSDVBX2Vacl9RbFJhTlZGbU9BVHpQY0NQVU9Qay1FQmlWM0RxMkdiRkF4RTdINjBXc1ZjYXF3T2ZDQ0NmU3FkQ0cyVW8xQnM4QUZ4R0hsN1JMLVhLRl9iTVdBaA?oc=5",
+      "tanggal": "2026-12-29T14:50:00.000Z",
+      "sumber": "Kompas.com"
+    },
     {
       "cakupan": "Luar Jatim",
       "topik": "Politik",
@@ -56,6 +67,17 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQMWRCWG5SMDE2WlZTUEp4QTR6VVB1d25kOTA3c28zb0xUVVVFMUs4NE83cHJXa2I2VmtQUVAzcG00SkFLOElDOFpBdjgyUGhVWlB5TnFKTzE2R1I5OVV6elIwbk0tMDVENVozRDg5RTlhRDd1ZmNfZ3pBai1VSzlRamdFb01sV3BNREFZSm5sSHNuY0k2SXlLNnRLNndNZDJMVGo3R2pkQ0RRZFBCbGdRVjdOdnh4VkZGLVNsajV6MzBhc29qRENsS09feC1OdnJ0Ym5KOS1mbUg?oc=5",
       "tanggal": "2026-12-29T11:46:12.000Z",
       "sumber": "prudensi"
+    },
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Organisasi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Bangun Kekuatan dari Akar Rumput, Jaelani Bekali Ratusan Kader PKB Daratan Sultra",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPNUVoNVpyZHptanNzVjNkNURId1VoeVRxZ1FSN3FHSkNBOE5selpha0ZoWG5sY2lNRXNaTTg4bEZ3dVJGdDBTQWUtSnR3eXpwaF9wTXJWel9sVkp3WEdidnpmekFUYjZHdkZCb0JBRzlxX3g0YzdYUnVGVnZqUEF0OGdXQmEwN2tEd08tOFNSc0RwNmF0Y0loblZ5ck9rd1RUNnVBSHlB?oc=5",
+      "tanggal": "2026-12-29T10:47:19.000Z",
+      "sumber": "Sultratop.com"
     },
     {
       "cakupan": "Jatim",
@@ -965,6 +987,10 @@ window.BERITA = {
         {
           "sumber": "Beritalima.com",
           "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNWFlTc04yUVBiTkEySlZqZXRjYXZXUjgxYk5rMnJIYkZyY0xhVUZkVjVoTEIzRXBSXzRVVlRUS0VyN0p0Q2F3WVo4czM2UXUzNVdyYy1Jd0hDZ244ZmwyRGxXTXN6ZHBselNIVnFMeU8ydkNwVjRjdnNzRkJCcnFnMDFBdWRnTDNLOEU1OXMwclZtT1pXVUlRQVo4THl1X0dLSjhZbl9WRUw2bmZGVTUzMWVxX2JrektyblVBRzVpYVJTN2xlR2c?oc=5"
+        },
+        {
+          "sumber": "Pikiran Rakyat Gerbang Timur",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOTllYdTd0djRKeF81ZHFfaEVqenZuRm5fUnlnTXhHQlFqWnJ4N3pHbVF4VWVOUEl4cFhhd3R4eEVEMXJGWVRyczVhYkZnYlBhTWQ5c1BIcHNOMV9oa2ZScklkbG5lNWkwN0ZIenltY0pra3BjNnJLbVhDb0R1eUIzRzJYaEg4U2dDOElZanJJUUtFLXRzTFJRT3pNMTVSMGhQVXBwMEpFTGtVZE5EenJ4QVhYMV9vYVRWc2JESWhzQld2TVhxeWdTOUZ6OEw2Sk1PWlhzbmdPUFpOUQ?oc=5"
         }
       ],
       "dpc": [
@@ -2100,49 +2126,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVkhwamRMakg4SHdabVkwVklwUHFyRmV6SWNSQnUyaXBJT1VpNno0WWlfb2EtZElCSFI3ckExUW5HLWFiU2tiRTJlM3hYSkFiSTFZNjExeEdiMkg5QUt0NUs2T2FteW5tQl9IOExzQWJ0ZS1VQ01EMFJnQ19odUd5TVBlcU52SlhIanh4bDk1cEx4NnNwQVQ5LUhIOXRVSjBRdkNoWWFfRHY?oc=5",
       "tanggal": "2026-12-23T00:08:43.000Z",
       "sumber": "Suara Desa"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Kemanusiaan",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [
-        "mlg-k",
-        "mlg"
-      ],
-      "judul": "Antisipasi Banjir Malang Raya, Relawan NADI KOTA Cak Imin Bersihkan Drainase",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNUl83TWp4ZE5ZQnpvSGJOLWt3eUota3dTTHJyMHp6UUUwTVQ3NkhWY3JaRExHWWd3UEtOYk9VQmVhd1RjSWxQWnEwdzhiQzNWLWU1LXFoQzJxczJicTV3SXlVTWhfQ3dpMWlYTWEtTXlULUF0ZjNyU0tFM2U0MWFMWEN4Y0VrS20walgzU1VPMEdhSV9PQnY2UEFCYl80a1ZJ?oc=5",
-      "tanggal": "2026-12-22T15:27:08.000Z",
-      "sumber": "beritajatim.com"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Legislasi",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "pantau.com",
-          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNYlF3WFlTemNrdzRmMWtueEdGS0wwZkxlNl9nOVhEWVF3RnJ1a2VEcnV6T2Rnd0I3SFktaG1oLWV3RUt2LUI1QThlWEI0STRiQVF5RFBBU2tnQV9ISGd5N04ta1JpVmFXb2lMLWhiX3JqZHg5SHdUbmFfY09fbWVFcERHN1ZVbkNSRnJDLVVMUmIyeWNlRURIWWhNQ3Z4cjhKb2hRMS1nNXpsYlBET1QyV00wMVBsR3NEYTZUcVpuQTYxb2tFaTh5dXZZd1lIWEtyZXJwNGhPYTY?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "Fraksi PKB MPR dorong kesetaraan akses perempuan menuju Indonesia Emas",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQzBfei1PVHlkMC1WMFl0UExCclAtX0ZtOG0yTFJ5c1dUZnJNS0JCSjEyRlZGYW1lSVFoTVlYNC04YVg5d2VqQS04X3RLWk85TU1PMDJHc2hScjNvWEpiekJPNFYyZUZxZFpDMmlZMXFiTzRhRVBTOUtTdC1NWEF0b3ROeEZrQnVhOG00eWU2TmY5bGRfNTNjT2dQYlUybXhQaHJydVk3MGV2N3htdzBBZkRR0gG0AUFVX3lxTE1GTHlnOXppczlIUHk2aDJWbWRfSzJ2cXk1VW9vMTA5Qlo2Q1dSdzJRQUMwTnZCZjRWNTlTWF9VOHNacTlyYXJnTl9GVzZLNFRZTGpSUG9MVjlHUTFGUXJzVjJiRGRLZFUwX0Q4b2dlY2pJVU12SzJrR1I0MGdybjJ2d1E3QVpxMy1XdWdmYmM3aGhMdDFFNFhwbWdVdHZaRWQyR1dJako4RXdUR1cyVGpFblNCTw?oc=5",
-      "tanggal": "2026-12-22T14:58:25.000Z",
-      "sumber": "ANTARA News"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Legislasi",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [
-        "lmg"
-      ],
-      "judul": "Wilayah Fraksi Pkb Lamongan Luncurkan Gotong Royong Bersih Drainase Di Jalan Pahlawan",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSXladXVEcEw2TG5mZ2VmcllaMDFWUTZrUEZxN1N5SkRaQlNLOWY1WVhWeTEyQTlkeVpzYUJqcE5kN3pibDFfVGlBODBCMjJMbEJRbnFiYzIzMF93WjllMW1YOFJZVzF5NWNxcjZJNGtrb1F4cHg3dVM0NzJ2a1RwdV9mUml2V3djWmlQaHJZbWZiNGRmeGJFSTBsU0pZVVIxU3o0Xzl5ZC1BbnNVMmc?oc=5",
-      "tanggal": "2026-12-22T14:48:15.000Z",
-      "sumber": "Liputan Jatim"
     }
   ]
 };
