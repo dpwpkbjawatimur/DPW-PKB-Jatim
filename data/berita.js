@@ -1,8 +1,32 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-29T02:29:59.387Z",
+  "diperbarui": "2026-12-29T04:41:34.888Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Kelangkaan Gula Jadi Sorotan, Anggia Erma Rini : Tindak Tegas Jika Ada Mafia Gula",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxORXNFNFRsdURIWDNlTFRGQTVmSFB5UllQQW9xX0xFQTNBdXBjTGtKbFpQMGhyRkxfc2l4ZWtEWXVYWWFQT3dLMmo3Zjhvd19yZktZR1Byc0JLQ3FYQjlzT3lSM0pVRG5tWVBqdUdMTkRvUE9DQjBRZnZHTzhtUTY4M2FSUnZWRENsalk5Z3Q4NnViMFo3NHJPcTNRQWNkNUVGbE5LTXFxVTRSbF9MSUFGYVpraEZZMVd4Umc?oc=5",
+      "tanggal": "2026-12-29T02:00:00.000Z",
+      "sumber": "Radarbangsa.com"
+    },
+    {
+      "cakupan": "Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [
+        "smp"
+      ],
+      "judul": "Antara Sakitnya Wabup dan Ucapan Ketua PKB Sumenep yang Baru",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQRUs1c05PbjhHbU1kNXVMby1YNVFWRldDdHlFQVdld3E2ZFpUUEJNNGJPSzVWalBURHZWcHVIaGlqb2txUmZoaVBEMVZMUlZFd1AyTzNMdTRDX0theS1xVWV6RTgzZkhpdGVMeGczTG83dXc4QnNWdXFzS2h6OVV2d05oc0l5aFJBd2Q1bHN2dllCUzdhYkxWcGFzcw?oc=5",
+      "tanggal": "2026-12-29T00:08:00.000Z",
+      "sumber": "Suara Madura"
+    },
     {
       "cakupan": "Nasional",
       "topik": "Politik",
@@ -105,6 +129,17 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNd0MzRUV2QkdSM1IxUmZ2d2JaOUNLdzlDRGpPOXQ1VzBqMVpQbV8td3hlRkl4clRJMGFDT0ctZTBkRW9kZUNFRW9TWFBaRUFackRkREJCZ1RGLWp6aWgyRlBsX2VZZWFVRDUtUG5GcXA2YUtnWjZxUklZUFRmNFlpSV9FRFNOMVVrY3hNU0dUanQ5eTRtVTg2WU0wUWJ4MXZFclRvWldxWVpjT29iRkFxUkpTUVNVbGNpNFNPNTBSaw?oc=5",
       "tanggal": "2026-12-28T11:32:00.000Z",
       "sumber": "BANGSAONLINE.com"
+    },
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Pemilu",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "PKB Banjar Tolak Wacana Caleg Wajib S1, Akademisi ULM Beda Pandangan",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNSFBNNWhUdTVWUkF1OFVRaG15Z0RSQmc1VTUxMnVNSk85ZXBROFpUb296ZUF3T2NBMC1NSHJBVFZucGxYV3B2bll6bkNEeUwzc2hIU1hLdEVuc1dId3gyRW12RG9kMFRZNFB6U2NETDhjdWFSRW42eVcyMkVYbGhneXluejdEdWowUWNBSFhwYzg3V2ZaMm01a0dTMHhBM2ZCUVJENDhhY3F3T0xpR25SaktZWG42b0I3YTJzenFJMXPSAcYBQVVfeXFMTnMtaE94WEdjUXJKNmVvYWdsWGJZcnR4aFhNbkZrX1BYVlR5Y2pqckd0UE45b0JCMC1yNXJUZWVBNXJmaUY5VzV1OHBHRG1RMGx0dGoxbHpxUU5pNTN4REw5MFE2RXRHa0pNeUw3eFJ4VkgwOTltVmtwazRfakF5Z2NMaXJsazdodE9NLUIxZkZCeXBwYjlYVEJib2NVMXV1U2M3MDVXVEg1akl2Tzh6cTRfVXJmYmNnb1BfMVQwb0FyMDl6dWpB?oc=5",
+      "tanggal": "2026-12-28T11:06:05.000Z",
+      "sumber": "Radar Banjarmasin"
     },
     {
       "cakupan": "Jatim",
@@ -2451,176 +2486,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZFNlVlJVZ25SSkZHZldaTHhzSmkwVG1KMlFIdGkxa1k2a2hDUUE1VFdNaXBJbWJLdm4ycDk5WWhNWlZGdEpyQ0NxVV9xdXU1Y0wxeXFuS01Lc2t2N1dRVHpfVWtaUEZtLXRmNmN4ZnIzSDZvUXVxdXU0M01IeklfVHlJQ2tSNjhVMHdtZUMtQTNuSWt5UzFnc0NMSld0TmdkX3pzXzNTSEdkc3hoVDNVQmlKTVF5S2c?oc=5",
       "tanggal": "2026-12-22T04:48:00.000Z",
       "sumber": "Kompas.com"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Legislasi",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [
-        "bjn"
-      ],
-      "judul": "KeBee Project PKB Bojonegoro Terjunkan Fraksi Bersihkan Selokan",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMndLOExKejcxdE83M0RPT2NNdUJtU2V3ZXJ2c2dpQjkzVmZqdWw3UkJYRklyTl9UQWhIYUpuMW9ULXpZbHhLUXFDZzhrMHMyc3N2STdZazZmcmFPbERjdlBUMUE4WXRKYm85T1VKb0JfT1UxdjBOZTdEbVdtOUZnVVoxWGdEQllZVU8xWW9mX2lxRExlSjdXalpGTWtka3VIS2lEdg?oc=5",
-      "tanggal": "2026-12-22T04:36:54.000Z",
-      "sumber": "SuaraBanyuurip.com"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Kemanusiaan",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [
-        "pon"
-      ],
-      "judul": "Gerakan Nadi Kota PKB Sasar Pakunden Ponorogo, Sungai dan Drainase Dibersihkan Cegah Banjir",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOTldhZklEY3Z1Nk1wcENucFBrTUp3VnBUQllqdkNEY2x4bjhEOVlMdTd2WFhuUlJaWVk2V3dBRHRpdlI5amlIRnFkdjdWZ1RUbGgya2c0Z0YyWTY5VktjUENSTXo4T0FHd2FQdzItVURzM2g3cmNQZnlwc3lqWW1ERHhBZVAxS2JhVHhpTHdlRTE0WmNnOUktMUduR3BvMjl5SzFlSlFvOHh4U29lN2F4NjRTazRZLWF4aFgyUURWbTA4Wk5YZ3VTYlowUWM?oc=5",
-      "tanggal": "2026-12-22T04:32:10.000Z",
-      "sumber": "Tribunjatim.com"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Legislasi",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [
-        "smp"
-      ],
-      "judul": "Fraksi PKB DPRD Sumenep Gelar Aksi Bersih Lingkungan Pasca Hujan Lebat",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxObWg2blVOeHE1c1JPcW5QV0FwN05ZU1FvamF4UVkzaTV5YjgzaG1EaC1GNGJmRDJGSThhOFQ4ZGY0aVRublZwc05kelJjN0VpMVQ4eENyeDRVQUVnQjBsSC1TSFRnZVBmR0hZajBhNk9hZzFkZVlROE1fbVNNT2JfMHVIaFBMWE0yV1JnVDFHNG1URHhzc0NpTnd5ODZxZw?oc=5",
-      "tanggal": "2026-12-22T04:03:00.000Z",
-      "sumber": "Portal JTV"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Kemanusiaan",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Liputan Jatim",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPcHlKTmUxU3RQREdPb3J2RDMxY1pCbWl6OThpaG5TZlZQV04wRmdIYWJ4eDRSNVRHUG45UnhmT2d1ajlRUjJYV3U3Nm40Rnp4R3NkLWprYVlYVzZUeDJRWE4zd1hWTlRidy1ST0dLRTZ5cEVuYmZQMm9OeGpPZkZHMEc2YzdNTmFHVURTZ0F0VVNiSjN4b0xfNUM5Zl9OTk5ScXF2RnJ5ZUJjSjAxaHN2S3UybWdQdU9YUmxLMQ?oc=5"
-        }
-      ],
-      "dpc": [
-        "bjn"
-      ],
-      "judul": "Cegah Banjir, Fraksi PKB Bojonegoro Turun Langsung Bersihkan Saluran Irigasi di Desa Pacul",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPdkI4Nmc4N2NsUV81bjRfbUk2b29JZ0cwbDZVaTRXeGJJeHBOWEJxQnZEanp1WkdsMU45OVpJNDZIUmFGWEtWa1RMMDZKQWtKdHE5MDZmU2V6UmZDVmx1Y0QzeFNNZElKYjRGd2dvckRJOGVXVS1CRllBSDE4dTJIbTNLNmc3UnVCQmNJWGNzOVQ1OVI2dkFaSmRPRFVTblkxQVlELUVVQUNVOHFJNVBDUENPRENZbXhCb0ZqMVdHaU10cDVidEE?oc=5",
-      "tanggal": "2026-12-22T04:00:00.000Z",
-      "sumber": "blokBojonegoro.com"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Ekonomi",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Hari Ibu 2026, PKB Dorong Perempuan Pelaku UMKM Naik Kelas dan Berdaya Saing",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOaGpkN2I2WjNfTUd5SUtsYlZINnZlcjQ5SXhKeG0wSGg2c0FQMlh1QnpYTndFOU9tYkNGNHViRTB2NXdQT2NFOHd4LThuZW5fR29KMnpISVhjVFdiMlgxZlh2OThZUGE0N01TaDlZRl9acDQ1a1RxTTR1bHJtLUZlREljYk9xektkU09lSkR5ZTBaV2s3ZEJvQ1BRbURvVlU1eWJKRHNxV3FhcGJhWVkzRUZ0aw?oc=5",
-      "tanggal": "2026-12-22T03:37:48.000Z",
-      "sumber": "FPKB DPR RI"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Pemilu",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Tanggapi Wacana Caleg Minimal S1, Politisi PKB Nilai Kompetensi dan Integritas Lebih Utama",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPSkx6WGw0VFA5cDZfUlZCcnlRNlpUYWZIWklEXzUwN2xTRGhhdy1Yei1wcDctVFhyaEtDZ0dwREkwTWl1VG1rWU91Ry0xZ1JsNVdGZnhlVWhSRDBNYU02NFp6bHprZUN4MFdGeHVYbkZaSmZ1clNQUXg2aFdGQVVJS2hPWUwwU3prRU4xSV9DaERyNC1iRy1LN0tFeDZYTHRmMlNwZ1gzajAwMTZMcU5jNmt5QXoyMlVuRFc2RTRPMzEyUGdvTkd1ay1rbThfS03SAc8BQVVfeXFMTTlrOTlZbEY1ZmhYZVdlWG1xMEd3dkhsUkJLZXNLclVibFRWSEZ4em5Dd0JaUGs3Zl8xNEt6RFA2OVlxUXFJc3pSVkJQbWZsM2xWS2dYTmJzQzd6NmhlT1paMlEyRjVYRkxJY3VQdFdSZjc1V2ZzMUVaV3UzOTc5REdzUENfdVJBOEJ2ZmJjbUdXSkVNV0JVRFNjM1Nic1VNeFYzaFNlSmpvSzRzRmMyaHhYTVZjYy1NYlY3WFRsbnhENFFkTzk3bDlWdEFGdXlj?oc=5",
-      "tanggal": "2026-12-22T03:35:48.000Z",
-      "sumber": "Suara.com"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Waspada Calo JHT! Arzeti Bilbina Kecam Praktik Pemotongan Saldo hingga 50 Persen",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSm1KbDVTVUVhelExWEZETGFVVUs1WlMxbGdQSDlJaVR5Yk9xS0tvVm56QlhtajVCV3NqbFh4Q0x0ZFJNQkp5QVEyNVNnNzhCYl9iYVNWeTlOQUlLX1RPVWptSnJUcnB5YktLeE1FbU1sbWZ4MkpFOUZJaUtiaTRfUldIWnQ1SW9hZ2FBRTNTeFVGVXBtcVVjM3p5aTk2ZVpWOWJIdFpxQ2xlbms?oc=5",
-      "tanggal": "2026-12-22T03:32:06.000Z",
-      "sumber": "Nusantaraterkini.co"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Peringati Hari Ibu 2026, Ratna Juwita Sari: PKB Soroti Beban Berlapis Perempuan akibat Krisis Lingkungan",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNVWNSMlZiSkxJbGRaV1lKUTh4MlQ3bjdocG1fTFVzTzJnWk52UkIwbWNKbWl0dFplbHBUT0doZXVPV013QU10MmRvWllBZWIzTWpXTU1vOFJIUUgtLU8yNUFIUUsxTjBjMWdzU2pMRWZxRUpQVk1OLWVUUnRhWG5CZ05TN25KSjNXMkVSanlJZzY0MFBhTXg4cnNHVmpjZ3FVOV9PR242XzZ6VGZQeTl0N2FIZF8wY01nS0pPd3ZOUDRPbV96aTRoYk9GYXR4eFJKam43WERTTQ?oc=5",
-      "tanggal": "2026-12-22T03:22:14.000Z",
-      "sumber": "FPKB DPR RI"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Pemilu",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Wacana Syarat Ijazah S1 Caleg, PKB: Terlalu Sederhanakan Masalah Kompetensi DPR",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNeGpaQWpSSlRHUFFodmRzTi1ZUTZVeDdIZmV0OFBlS1VaalludXMxRWFZajhaUmR4Q3NUTW42VE04OC1rZnRVRGN5b0N2dmdFdk02bmE5TVFsRzFJNzdBRzZGLTRjeElrc3Z6enJBVDhhbGYyQ3BsT1lEcmRCUkdIU21nVTFOTWNzOHBrdXFRYU5USVVFTkswVjNwV2FGWlNrQ0RIcUlsMUtLMHhDODZSa09XY183Um5yWl9nOE8wdmxjdWlmNzBjcUlDdm9Zb3ZE0gHWAUFVX3lxTE9wSEk1ZENoOFltZEM3V0dGcWtMT3Y2R19XS1lkRzZVRzRWVE8xS3dZalJBRXFTanI5Y0pIY3JZQnNlSm9IY3JrZHRSMFVoaGlmRlNSZktFZlhmOGs5Ri15WVNXd1BnMG9oanlLeWNIZ3QyUjZ4OHlNeTFPdlljWGktRE5DVHNqWEZPM3BEOGtzVldvZ3h4NHZlSGU5cXpQSkVNRUd3T2FkTDRTaFY2VWFBV19IazlQem9Fd3RJdjlrR2tham9ONlBPNXBGNXg5S3Vja3VuN0E?oc=5",
-      "tanggal": "2026-12-22T03:17:46.000Z",
-      "sumber": "SINDOnews Nasional"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Organisasi",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Musran PKB se-Kecamatan Cibadak Digelar, Perkuat Konsolidasi dan Pembentukan Ranting Desa",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNVy11MTh1M3lTYzJ3Vmd6c2FRaGZGTEhTQ0dCSThBT3lydnJab01xWmNqT0hZV0pOVm12WFFKVEd1VG15dURtbmhrVzNfcUs5bzAwZktLd05nQ0JBRWg1a0gtWnRZUWZobGhvRzlCRzNfbjQ3MmFfZ25YNlZfZUdpWWJpd20wN05GUVh3VGVOMWtwNExuOTJGdExIZlg3OVl5Wl83QlpOTWVPMTBieDNmZ3RpV2owck5kX0tXS0Z5QQ?oc=5",
-      "tanggal": "2026-12-22T03:11:00.000Z",
-      "sumber": "suarasiber.co.id"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [
-        "pon"
-      ],
-      "judul": "KiBee Project PKB, Warga Pakunden Ponorogo Bersihkan Sungai dan Drainase",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOanA1Mk1xcXNzajhKcmRDQXdmbmJ4U0xPVndCWXJUYlhlRGkzenZ4c3FmWDh2NXE5N2R2X3ZsRnZZMG5XUVRWV2VNemtQMTFKcV9VaGtvY04zME1vM3JVcXQzTmwxT29tM0VhNVpTaVFaQi1CdWpSYkx0SFhHN3g5UDVUdzM3MzhPdHJoSEE5WjAyUnZpR3Npd1dwN0tpS0ZZRjVpRWFiWXFnTjUyM2xBSS01cVFYUkxFSDRMX2h4Y0XSAcYBQVVfeXFMTWphZ1otUGk0RHdwR1hobzZTbmlxc19SY1B6QjlhQ3hOUXVPZDlOR3FMbVp6cjRETUFOZTd2bDNheDdFMWpIOHFiaVJxYThNZmdyMDJmNlZGQTU1elN4MjhKRDVBaDN4WWNBS3JJVEVkRUtsZ3lDMFN4VXVidjQyM256T1dGS1pVOU5qZ2tVd2lTMTJPRVJBMGZYUFRZbmhsT0h2ekxRZjV6VllTOGl3eGZCZGdqcXp0ME5MclhMdDZFMjR3c3Fn?oc=5",
-      "tanggal": "2026-12-22T03:04:00.000Z",
-      "sumber": "Radar Madiun"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Pemilu",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Radar Banjarmasin",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNSFBNNWhUdTVWUkF1OFVRaG15Z0RSQmc1VTUxMnVNSk85ZXBROFpUb296ZUF3T2NBMC1NSHJBVFZucGxYV3B2bll6bkNEeUwzc2hIU1hLdEVuc1dId3gyRW12RG9kMFRZNFB6U2NETDhjdWFSRW42eVcyMkVYbGhneXluejdEdWowUWNBSFhwYzg3V2ZaMm01a0dTMHhBM2ZCUVJENDhhY3F3T0xpR25SaktZWG42b0I3YTJzenFJMXPSAcYBQVVfeXFMTnMtaE94WEdjUXJKNmVvYWdsWGJZcnR4aFhNbkZrX1BYVlR5Y2pqckd0UE45b0JCMC1yNXJUZWVBNXJmaUY5VzV1OHBHRG1RMGx0dGoxbHpxUU5pNTN4REw5MFE2RXRHa0pNeUw3eFJ4VkgwOTltVmtwazRfakF5Z2NMaXJsazdodE9NLUIxZkZCeXBwYjlYVEJib2NVMXV1U2M3MDVXVEg1akl2Tzh6cTRfVXJmYmNnb1BfMVQwb0FyMDl6dWpB?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "PKB Tolak Syarat Caleg Wajib S1, Ini Alasannya",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOemptYVR6T3R0SXZ0S0FSYXRXNVVMdTVLNlJ2N2pacFVXSDF1eVQ1dncyUGE1dVBuRGxlNS05T0dTQzJPdEV1WDhqeG95N05pRVowMUpfOThhNjVBbmY0NjlDQlc5SmUxSHotSU43SVVIV3k0Ql9xNUVXY2d3UWVldmFwWjktcnd4Z1dFbVJKQ041Z9IBigFBVV95cUxPUlFlRFN6c2ZIa25STW8ybi1VX3B1a2hwMEZpaE5hb1Z1anZhbHpIUThwRkdsMGRTMmplUGxFbmV5R19GeVpMdUxFQnhSNzZfVnpwOTR5NVFaOWc0RDVLSkxDZjEzYjlZck5qc1Biajh2bFNJeF9QWkhrQjZia3lsNW1ZMFkxd1c5WkE?oc=5",
-      "tanggal": "2026-12-22T02:48:35.000Z",
-      "sumber": "Liputan6.com"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Kemanusiaan",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Kelumajang",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNaDFxTi1ZbTBjMFN1M0haS3JndXNNTTAwNWFFbzFMNDVxV2taTDl4a05fTzBiYXhQUnJLT2hCak02V3Awa0JQNWxCTmIxUDZLeVNjT0RVRzd5LUpZMXZCODNXRFVzekxrV2NPdzRYYUpPdG5EVGpFd3pSWnBISi1JNmVVaTdkT1hYQ2NBQnN1TlJHUkpsLVYyaUc5UDcwYnBlbG9OeDh5UFkyNGpBOVc5NEVMM1dZRnowNVZZWdIBwgFBVV95cUxNRXJxcVlvdXJCbkRFVmt1Z0ozV1pCTTZPZU5BenBUbExXNnZVLVFnQ3J1VlV1U3MyVzJRWTlZcW82RkktMmlYd1ViOWZ3ZG1oMnVNelYyN2l5SDk5SG5MbWNhc0d6eHhHQ1dHQ0dIeVRrQUM5VXdiX05Yb1I2ZVBuOXdDOVRtSkVtb0xyLUJjYmJZTm5RNms4Ymh5Nl9CV3dRM3E1djlLcVRkdGx1aTJDMDdYekl4ZWVBa2ZLOFduTGcwUQ?oc=5"
-        }
-      ],
-      "dpc": [
-        "smp"
-      ],
-      "judul": "Fraksi PKB Sumenep Bersihkan Drainase, Cegah Banjir di Kawasan Pendidikan",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPazVSOENXZk9pQ3JCd3dvaHc0NUV2LW9FNlRiWVZTcjVqUmJjdWQzaU12QmZUN19uYk5hZkxSWmx3UkZscE9vYWVla29QazExaF9pMmRKV3BheWRaR195dUJNXzBfVzdiNTU1Q1poS2FHWG5kU2ktd005N2lsMVg1azNZeDRQdWFUbU9yeEJMUTcxZDFGWlhuZ3JSMkdXU1BXY2Exb2hNVElFYVZPeHh3c3JGLWlSQQ?oc=5",
-      "tanggal": "2026-12-22T02:41:00.000Z",
-      "sumber": "RRI.co.id"
     }
   ]
 };
