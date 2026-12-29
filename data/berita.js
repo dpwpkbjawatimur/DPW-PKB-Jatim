@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-29T13:53:18.185Z",
+  "diperbarui": "2026-12-29T14:41:55.513Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
@@ -11,6 +11,10 @@ window.BERITA = {
         {
           "sumber": "Radarbangsa.com",
           "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOLUhfUkVxSkdOVVdWTHFUeF9sdDRkNmRWQmNIU0MzZGdFYUhnemFGUVd4d1Q3b3Z0TUdSOVBPTkFXem4ySU5BUHNneWlmYm5MU1FTZnllYW9SbFZJczlYVF81LVVtUmtwalA1bnlJaDJkM1VJVkx4ZGE5X3hIVFVHa2pLVXFIX01ILWlVS1pvV1B5S3NybG1mZmttSEJjU0F4V1IxOENnTWR2QW9EdHNkTWJQdW9rUHFWUnZrOG1LMG0?oc=5"
+        },
+        {
+          "sumber": "PKB.ID",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPcnJYT3BHdmR3YmtMZ0dMbG4zekhtbWl1NE40QVVPRzhIeGloRFFMVVVfbVVYNWZFZGpSUjdjc2VaOUd2M1Nqb0NYMWI2dzQ0UFJ2SXF0T0k2RGxSZklGdnlEUU1RMTRxUWtIX09DM0dWeXhzME16dzlRN1VzV0J6WUx1THpBZHhORkgyQnE1UC1Rb0pZZm9HMWZwT0d6RkE?oc=5"
         }
       ],
       "dpc": [],
@@ -27,6 +31,10 @@ window.BERITA = {
         {
           "sumber": "PKB.ID",
           "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPcnJYT3BHdmR3YmtMZ0dMbG4zekhtbWl1NE40QVVPRzhIeGloRFFMVVVfbVVYNWZFZGpSUjdjc2VaOUd2M1Nqb0NYMWI2dzQ0UFJ2SXF0T0k2RGxSZklGdnlEUU1RMTRxUWtIX09DM0dWeXhzME16dzlRN1VzV0J6WUx1THpBZHhORkgyQnE1UC1Rb0pZZm9HMWZwT0d6RkE?oc=5"
+        },
+        {
+          "sumber": "SINDOnews Nasional",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQNEs3ZDU0OU1CTVphdFZSTEg0U1pKenhmSFhQbGgxQnp4a1ZoSUlBa3JVY05CbWtsSDVrZjlqdWRiWUphWEJvM1Z4UUh6WnlSTmx6aGJraXp0d1BvaEhSSVpkZjI1Ykw2aXhaNTU0Z3VnanhQdExDSDVFdHJIQWtNMTc4WE5GMUg1ZHBCbFFqTE9ZVUdlUkg3QmJpMVJsV0VHQ3lkX3hhVV9pQTdfcGxRYUlKN0RjM09EZ2hHOTNzZzl3T1Q1bFVNS29HYV8tdlRQbjFoRUV1M3l0d1hk0gHiAUFVX3lxTE1fa0RMYk84Vm95aDZrZV9USEFNWFI1a3U2VkpmcmhsVWJDNkhqNU10cnRKVlBrTTVCaG55WDBWdXNZTExCcGJLelAzWTl5X3JwcFVfclpONGpEenZITVhCNldNUlVpU08ydkFBWEk0cnNEN05fdUI1UTQ2ZHJtYm9ZN3FNQkk4UDlPM0ZsRTQxZFRVazRkWmZ5WHlSekNWMV9DSENtZDR0amJJT1BQcTZIbFh3aDVhNG1mSEtSZ1NHNmRUUnlLcy1QTEdhWS0yN2w3OFplYVZVZmJGVl9YU1R3SkE?oc=5"
         }
       ],
       "dpc": [],
@@ -2135,40 +2143,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSXladXVEcEw2TG5mZ2VmcllaMDFWUTZrUEZxN1N5SkRaQlNLOWY1WVhWeTEyQTlkeVpzYUJqcE5kN3pibDFfVGlBODBCMjJMbEJRbnFiYzIzMF93WjllMW1YOFJZVzF5NWNxcjZJNGtrb1F4cHg3dVM0NzJ2a1RwdV9mUml2V3djWmlQaHJZbWZiNGRmeGJFSTBsU0pZVVIxU3o0Xzl5ZC1BbnNVMmc?oc=5",
       "tanggal": "2026-12-22T14:48:15.000Z",
       "sumber": "Liputan Jatim"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "LiraNews.com",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUXVhY2dsdVI4ZTlYWXZqVGtnYVFiTThQZFdQN2JNQlc4QzdqVF8tcWlpaTI3ZmhnUHlKQTRKUGItcDNnTnhHYUs5SHduSHpPN1hlU0cwQVYxZ2plUUp5MW42NXRJVUtOLWVFUklmUkxUaHg3a1BXaTZnV0ktMVBScGh3VWlHbkFvMDdTNTA5aFhjcTNmbkhGUS1OYkd2SVpLZEhEQlptdFdXSDJUYUdkV1RpSmM2U05KWDdDWQ?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "Momentum Hari Ibu, Anisah Syakur Desak Negara Perkuat Perlindungan Perempuan dari Kekerasan",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNNV83SF9ONV9GSUVjWXhid2JFUGlkR2NveGxRTGF3alBUNVM5bTROT29TRUl6ZDFjSGw5eUFkS0xYWndseUNkVmVaWHFnUkFFMUdYN1htMmVpNlpxaUZhSFBWYUs4Qy1reFJlVDNQRkZBU2lmdW93R1NOV2lDcWVLX1Fta2pOUWxDeGtuczFMdUdkYnZkWkRBc3Zya1UtYzFSckdlMkp2aGFTbkdiZzF3ZGhUVFZ6amVPOWNvOXRBNA?oc=5",
-      "tanggal": "2026-12-22T14:27:03.000Z",
-      "sumber": "Liputan Jatim"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Suara Trenggalek",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBaMU5LMUNqUHdpcVVVNXB6OWc5Wk1nREJESHlKTjMydDVfMklFRGlfdllQOWlUOTBZenpFODE2UVVPb18xcTgwQWlfamFpbHY3LU1FcGpGdURDZTJhYk5LOVdzSG9hakVCZGh0bFZXS21Ka2dTT0tPUl9JbHpHQQ?oc=5"
-        }
-      ],
-      "dpc": [
-        "tgl"
-      ],
-      "judul": "Awali Nadi Kota – Kibee Project, PKB Trenggalek Bersihkan Sampah di Sungai Depan Pasar Subuh",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQSXhKTnAyMF9Vazhqc3o1THJGY3M0OXZHa1A1VDB4SlJ5WWduaVQwLXhnb0pKb2daUFlXN1lrOFE0cWpIRUozdHUyaFlpTjdEa2QxVGRacVlfazczbGdHRWxuR1B5RVRZM1VfOEh3QzllUHFVTmE1Q3FUZFB1b2hDc2ZKMnp4U3Itc0tmaS1tZmNKQ3ZRZXVESVdPS1ctMDZ5ZDJmVkRwRzhqc0VQUDZyWUl0eGN3dEsxMlNLTWtvLW45N1ZsV0xJ?oc=5",
-      "tanggal": "2026-12-22T14:26:58.000Z",
-      "sumber": "Bioz TV"
     }
   ]
 };
