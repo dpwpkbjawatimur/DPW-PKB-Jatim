@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-29T20:36:24.451Z",
+  "diperbarui": "2026-12-29T22:28:03.015Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
@@ -133,6 +133,17 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5lWHd3STZwaWY5eGtoVHlhSlc1YnB3ZGh3WGVUZG5BVFZvdy04ZEtYclZ1a1ZYR2Zoa3hDREJ3WkRLMVo2ejRRRTFCZ3g5aW5aekFHQ2FSRzV5eXhheVdWbVZIYi10T0cz?oc=5",
       "tanggal": "2026-12-29T08:13:52.000Z",
       "sumber": "Lensa Hukum"
+    },
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Pemilu",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Fraksi PKB MPR Dorong Evaluasi Sistem Demokrasi dan Pemilu Usai 2 Dekade Reformasi",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbjhJU1BYUWtkTjZvbTBjRElaWWZETk1UXzVtYWxwTkdPV0xOTnJNZEkzZXhrVi1la0RKQU5XNVBfRzM1YVN4T0Z5RWtDOTJ3dEpXN0ZXUWtEOEFIa3VRVURDcGNhNTAtZEZvSmFob0ZHZXBJd21yT0VhVl85Z0pIbkR6TTFyRmlLXzBJU1RUb0J2SV9FS1YySTdTRGdTYW9jZFo5TDBaejBOQ3hSQkV3dWZOYllwdlJKVUpPVnF1OXE?oc=5",
+      "tanggal": "2026-12-29T08:12:00.000Z",
+      "sumber": "Berita Nasional - Media Pencerah Bangsa"
     },
     {
       "cakupan": "Nasional",
