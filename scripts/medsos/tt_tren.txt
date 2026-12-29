@@ -7,7 +7,7 @@ dpwpkbjatim	7718445401367383304		Berantas Judol dan Pinjol, Perjuangkan Reforma 
 dpwpkbjatim	7718341591953558792	278	Daripada terjerat pinjol, masyarakat membutuhkan akses pembiayaan yang mudah, murah
 dpwpkbjatim	7718029751583083794	414	Selamat dan sukses kepada Andi Amran Sulaiman atas amanah baru sebagai Wakil Presiden
 dpwpkbjatim	7718010994995318024	339	Setelah melewati masa sulit di Papua, 34 warga Probolinggo akhirnya tiba di kampung halaman
-pekabemudajatim	7719167438780337426	3242	Bung Rocky Anggota Wantimpres RI sampaikan Kementerian Ideologis harusnya diasuh oleh
+pekabemudajatim	7719167438780337426	3332	Bung Rocky Anggota Wantimpres RI sampaikan Kementerian Ideologis harusnya diasuh oleh
 pekabemudajatim	7718056320955338002	794	Alhamdulillah, bersama DPW PKB Jatim dan A Muhaimin Iskandar
 dibaliklayar.pkbjatim	7718748416024595720	2284	Besok SENIN, Tetap semangat ya Lurs (bersama DPC PKB Kabupaten Pasuruan)
 mas__abduh	7719495128477617409	1603	Saya menyampaikan belasungkawa sedalam-dalamnya kepada keluarga dua mahasiswi IPB
@@ -19,13 +19,13 @@ mas__abduh	7717979420518010133	566	Penegakan hukum harus tetap berjalan, tetapi 
 mas__abduh	7717676941800738069	407	Tragedi kemanusiaan di Papua menjadi duka bagi kita semua
 mas__abduh	7717548137002339585	1728	Penghentian industri pinjaman online (pinjol) perlu dipertimbangkan secara serius
 mas__abduh	7717234881801030913	2549	Kebebasan pers tidak boleh dihalangi oleh intimidasi dan kekerasan
-cakthoriqofficial	7719135336642694420	4923	ULANG TAHUN DI KANTOR PKB JAWA TIMUR, awale onok seng njaluk ditukokno makan siang
+cakthoriqofficial	7719135336642694420	5177	ULANG TAHUN DI KANTOR PKB JAWA TIMUR, awale onok seng njaluk ditukokno makan siang
 pkb.surabaya	7718698530658962740	728	Langkah baru untuk memperkuat soliditas dan memperkokoh perjuangan partai di Kota Surabaya
 dpwpkbjatim	7720126123945889031	133	Darurat narkoba di Madura! Anak usia SMP sudah menjadi sasaran peredaran sabu. Anggota Komisi X DPR RI Fraksi PKB, Muhammad Hilman Mufidi, mendesak negara berge
-dpwpkbjatim	7724604501071629575	77	
-dpwpkbjatim	7724537638555864326	325	
-dpwpkbjatim	7724350381622332690	408	
-dpwpkbjatim	7724323837277523218	163	
+dpwpkbjatim	7724604501071629575	88	
+dpwpkbjatim	7724537638555864326	384	
+dpwpkbjatim	7724350381622332690	426	
+dpwpkbjatim	7724323837277523218	166	
 dpwpkbjatim	7724272563827903796	479	
 dpwpkbjatim	7723706654201564424	2620	
 dpwpkbjatim	7723106273025133831	392	
@@ -40,10 +40,10 @@ dpwpkbjatim	7722487880345521429	178
 dpwpkbjatim	7722432499300715796	120	
 dpwpkbjatim	7722404375498411270	201	
 dpwpkbjatim	7722101610440068370	290	
-mas__abduh	7723955918567640326	136	
-mas__abduh	7722867589323672852	161	
-mas__abduh	7722491383612738837	101	
-mas__abduh	7722481340637089044	154	
-mas__abduh	7722322457042029845	142	
+mas__abduh	7723955918567640326	137	
+mas__abduh	7722867589323672852	162	
+mas__abduh	7722491383612738837	102	
+mas__abduh	7722481340637089044	157	
+mas__abduh	7722322457042029845	145	
 mas__abduh	7722108361336016148	122	
 mas__abduh	7722107784870808884	98	
