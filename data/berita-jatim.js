@@ -1,61 +1,11 @@
 // Ditulis otomatis oleh scripts/update-berita-jatim.mjs.
 window.BERITA_JATIM = {
-  "diperbarui": "2026-12-29T19:44:03.385Z",
+  "diperbarui": "2026-12-29T20:36:36.013Z",
   "metode": "Google News RSS + Google Trends (Jawa Timur) otomatis",
   "tren": [
     {
-      "kata": "tottenham vs brighton",
-      "volume": "500+",
-      "tanggal": "2026-12-29T18:40:00.000Z",
-      "berita": [
-        {
-          "judul": "Bagaimana Nasib Marmoush? Enam Perubahan di Susunan Pemain Tottenham Lawan Brighton",
-          "url": "https://www.goal.com/id/berita/bagaimana-nasib-marmoush-enam-perubahan-di-susunan-pemain-tottenham-lawan-brighton/blt6fa180b36f77b35a",
-          "sumber": "Goal.com"
-        },
-        {
-          "judul": "Omar Marmoush Kembali Masuk Skuad Tottenham usai Dikritik De Zerbi",
-          "url": "https://sport.detik.com/sepakbola/liga-inggris/d-8818966/omar-marmoush-kembali-masuk-skuad-tottenham-usai-dikritik-de-zerbi",
-          "sumber": "detikSport"
-        },
-        {
-          "judul": "Prediksi Tottenham vs Brighton: The Seagulls Punya Peluang Curi Poin di London",
-          "url": "https://batampos.jawapos.com/olahraga/2612290022/prediksi-tottenham-vs-brighton-the-seagulls-punya-peluang-curi-poin-di-london",
-          "sumber": "Jawa Pos"
-        }
-      ]
-    },
-    {
-      "kata": "jorge jesus",
-      "volume": "500+",
-      "tanggal": "2026-12-29T11:20:00.000Z",
-      "berita": [
-        {
-          "judul": "Liga homenageia Jorge Jesus no dia da final em Leiria",
-          "url": "https://diadejogo.pt/noticias/liga-homenageia-jorge-jesus-no-dia-da-final-em-leiria-2026-12-28",
-          "sumber": "diadejogo.pt"
-        },
-        {
-          "judul": "Jesus homenageado durante \"final four\" da Taça da Liga",
-          "url": "https://bomdia.eu/jesus-homenageado-durante-final-four-da-taca-da-liga/",
-          "sumber": "BOM DIA - Portugal no Mundo"
-        },
-        {
-          "judul": "Jorge Jesus será homenageado na final four da Allianz Cup em Leiria",
-          "url": "https://www.record.pt/futebol/futebol-nacional/allianz-cup/detalhe/jorge-jesus-sera-homenageado-na-final-four-da-allianz-cup-em-leiria",
-          "sumber": "Record"
-        }
-      ]
-    },
-    {
-      "kata": "magrib hari ini",
-      "volume": "500+",
-      "tanggal": "2026-12-29T10:50:00.000Z",
-      "berita": []
-    },
-    {
       "kata": "everton vs man city",
-      "volume": "200+",
+      "volume": "1000+",
       "tanggal": "2026-12-29T19:30:00.000Z",
       "berita": [
         {
@@ -76,8 +26,52 @@ window.BERITA_JATIM = {
       ]
     },
     {
+      "kata": "tottenham vs brighton",
+      "volume": "1000+",
+      "tanggal": "2026-12-29T18:40:00.000Z",
+      "berita": [
+        {
+          "judul": "Tottenham Hotspur vs Brighton & Hove Albion: Premier League preview, team news, stats & head-to-head",
+          "url": "https://www.bbc.com/sport/football/live/c9144l1lke20t",
+          "sumber": "BBC"
+        },
+        {
+          "judul": "Tottenham vs Brighton Prediction: Premier League Preview",
+          "url": "https://theanalyst.com/articles/tottenham-vs-brighton-prediction-premier-league-preview-12-2026",
+          "sumber": "Opta Analyst"
+        },
+        {
+          "judul": "Spurs stars Sandro Tonali, Destiny Udogie and Mohammed Kudus set to miss out against Brighton",
+          "url": "https://onefootball.com/en/news/spurs-stars-sandro-tonali-destiny-udogie-and-mohammed-kudus-set-to-miss-out-against-brighton-44042896",
+          "sumber": "OneFootball"
+        }
+      ]
+    },
+    {
+      "kata": "liga inggris",
+      "volume": "500+",
+      "tanggal": "2026-12-29T20:20:00.000Z",
+      "berita": [
+        {
+          "judul": "Bagaimana Nasib Marmoush? Enam Perubahan di Susunan Pemain Tottenham Lawan Brighton",
+          "url": "https://www.goal.com/id/berita/bagaimana-nasib-marmoush-enam-perubahan-di-susunan-pemain-tottenham-lawan-brighton/blt6fa180b36f77b35a",
+          "sumber": "Goal.com"
+        },
+        {
+          "judul": "Omar Marmoush Kembali Masuk Skuad Tottenham usai Dikritik De Zerbi",
+          "url": "https://sport.detik.com/sepakbola/liga-inggris/d-8818966/omar-marmoush-kembali-masuk-skuad-tottenham-usai-dikritik-de-zerbi",
+          "sumber": "detikSport"
+        },
+        {
+          "judul": "Tak ingin Maddison cedera lagi, De Zerbi atur menit bermainnya",
+          "url": "https://www.antaranews.com/berita/5941760/tak-ingin-maddison-cedera-lagi-de-zerbi-atur-menit-bermainnya",
+          "sumber": "ANTARA News"
+        }
+      ]
+    },
+    {
       "kata": "hull city vs leeds",
-      "volume": "200+",
+      "volume": "500+",
       "tanggal": "2026-12-29T18:40:00.000Z",
       "berita": [
         {
@@ -98,19 +92,47 @@ window.BERITA_JATIM = {
       ]
     },
     {
+      "kata": "jorge jesus",
+      "volume": "500+",
+      "tanggal": "2026-12-29T11:20:00.000Z",
+      "berita": [
+        {
+          "judul": "Liga homenageia Jorge Jesus na Final Four da 20.ª edição da Taça da Liga",
+          "url": "https://golo.fm/destaque/liga-homenageia-jorge-jesus-na-final-four-da-20-a-edicao-da-taca-da-liga/",
+          "sumber": "Golo FM"
+        },
+        {
+          "judul": "Jesus homenageado durante \"final four\" da Taça da Liga",
+          "url": "https://bomdia.eu/jesus-homenageado-durante-final-four-da-taca-da-liga/",
+          "sumber": "BOM DIA - Portugal no Mundo"
+        },
+        {
+          "judul": "Jorge Jesus será homenageado na final four da Allianz Cup em Leiria",
+          "url": "https://www.record.pt/futebol/futebol-nacional/allianz-cup/detalhe/jorge-jesus-sera-homenageado-na-final-four-da-allianz-cup-em-leiria",
+          "sumber": "Record"
+        }
+      ]
+    },
+    {
+      "kata": "magrib hari ini",
+      "volume": "500+",
+      "tanggal": "2026-12-29T10:50:00.000Z",
+      "berita": []
+    },
+    {
       "kata": "timsel kpu bawaslu",
       "volume": "200+",
       "tanggal": "2026-12-29T15:10:00.000Z",
       "berita": [
         {
+          "judul": "Legislator Ungkap Usulan Penambahan Jumlah Anggota KPU dan Bawaslu",
+          "url": "https://news.detik.com/berita/d-8818781/legislator-ungkap-usulan-penambahan-jumlah-anggota-kpu-dan-bawaslu",
+          "sumber": "detikNews"
+        },
+        {
           "judul": "Timsel KPU-Bawaslu Persilakan Komisioner Kena Sanksi DKPP Ikut Seleksi Lagi - kumparan.com",
           "url": "https://kumparan.com/kumparannews/timsel-kpu-bawaslu-persilakan-komisioner-kena-sanksi-dkpp-ikut-seleksi-lagi-28rNQVV1n5o",
           "sumber": "Kumparan.com"
-        },
-        {
-          "judul": "Pendaftaran calon anggota KPU dan Bawaslu dibuka 31 Desember",
-          "url": "https://jambi.antaranews.com/video/5941862/pendaftaran-calon-anggota-kpu-dan-bawaslu-dibuka-31-desember",
-          "sumber": "ANTARA News Jambi"
         },
         {
           "judul": "KISP Dorong Timsel KPU dan Bawaslu Harus Bebas Titipan",
@@ -147,41 +169,19 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-29T12:50:00.000Z",
       "berita": [
         {
-          "judul": "AS-Kuba: 'Saya merasa seperti berada dalam film' – Kisah warga Kuba yang menyaksikan serangan AS di Havana",
-          "url": "https://www.bbc.com/indonesia/articles/cq7889dg49x3o",
+          "judul": "AS serang Kuba: Presiden Kuba menyatakan 'siaga tempur penuh' – Apa yang diketahui sejauh ini?",
+          "url": "https://www.bbc.com/indonesia/articles/c689973z1dd5o",
           "sumber": "BBC"
-        },
-        {
-          "judul": "Putin Telepon Presiden Kuba, Kecam Serangan AS ke Havana",
-          "url": "https://news.detik.com/internasional/d-8819241/putin-telepon-presiden-kuba-kecam-serangan-as-ke-havana",
-          "sumber": "detikNews"
         },
         {
           "judul": "Trump, Kuba, dan The Fed",
           "url": "https://www.kompas.id/artikel/trump-kuba-dan-the-fed",
           "sumber": "Kompas.id"
-        }
-      ]
-    },
-    {
-      "kata": "sinopsis film 2 guns",
-      "volume": "200+",
-      "tanggal": "2026-12-29T09:00:00.000Z",
-      "berita": [
+        },
         {
-          "judul": "Jadwal Bioskop Trans TV 28 Desember 2026 - 3 Januari 2027",
-          "url": "https://www.cnnindonesia.com/hiburan/20261228104812-220-1443536/jadwal-bioskop-trans-tv-28-desember-2026-3-januari-2027",
+          "judul": "FOTO: Fasilitas Militer Kuba Rusak Usai Digempur Serangan Udara AS",
+          "url": "https://www.cnnindonesia.com/internasional/20261229115219-136-1443972/foto-fasilitas-militer-kuba-rusak-usai-digempur-serangan-udara-as",
           "sumber": "CNN Indonesia"
-        },
-        {
-          "judul": "Sinopsis Film 2 Guns, Dua Agen Rahasia Terjebak Permainan Mafia",
-          "url": "https://www.detik.com/jabar/jabar-gaskeun/d-8816668/sinopsis-film-2-guns-dua-agen-rahasia-terjebak-permainan-mafia",
-          "sumber": "detikcom"
-        },
-        {
-          "judul": "Daftar 12 Film Hollywood yang Tayang di TV Jelang Tahun Baru 2027",
-          "url": "https://www.beritasatu.com/lifestyle/3052383/daftar-12-film-hollywood-yang-tayang-di-tv-jelang-tahun-baru-2027",
-          "sumber": "BeritaSatu.com"
         }
       ]
     },
@@ -1270,6 +1270,44 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
+      "topik": "Umum",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "KlikJatim",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQck0zTk9jWERJN2tMUzB1eXVRT3ZfWEJuY0sxRE1ucWZzQXJRWHNtVHczZHR4aDhRdEJTWnEwSl9CdjV5Y3VEM0p6XzZmdFk5UVBSdGljV3VwM0s1MXJPWjJYdXlUWjktbi13MEhoV2xSelV6U0Nvekx2Q2NzUk9VUktyQWxkY3dfR0JfMlQ4UVdrR0VlT3VWZEVaTGVQSTdBM0V1ZXV4ZEJnZ9IBrwFBVV95cUxNdVZQUkltYzQ4TkRWdWdXS1F3NGxFS1lOS2U0LTRER2hyaUVTXy1ma3JpckcycXRabF8xNFpuWFRfRTNOUlZ0VmlLc0JsbXBoT25raTlhNm5GcndUXzFIVVZvTGx3YXJORGpobThONUhjbDNIRUE3eFU0WlBBMlpKTmd2RjVWSGluMjh2OVBPRExQcm9nZlpQMl9haGR1VDdTMURMWERJS0dzbW1zZEJr?oc=5"
+        },
+        {
+          "sumber": "Memorandum.co.id",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOOEtJMy0xVXVsczd2MFRRVUtUNGdwemVITXYzTlRoUm12RmF1dk1paVlYbEZkY1pORVNEeWdyak5lYzFtQjhMaG5WRUZyczlueUZtRlhTc29mQkY3R3BYcnA2Y1JKMmZOY1Q0ckgtSVNxXzNhaXlqY2FlUlpvenR1RVBaVDdBZWh2TnJSVjJ1M2RLMFR1dWR2al83bTRPZ2tnMnVCMTl3cWg2Y2FscHNrZnBDaFRlYTA0eF9mbGhqT3dVelhrdHNRVtIBrwFBVV95cUxPWWxuWjZQdlhFN19aVThFazBOWHgtZGFwODdfZnEwVGt1R2NoOTFGWU5veFNIZzJoVm5kRjRlNkVpeFFIYkxpaU8tamNFNUh3ejRDSGd3RDZKal93YXNJa0FVZXBMMVhGWm1jYXE0RDl1ZnZvQ0dFaGdtUmI5cWt3Z0dLa25TWWR4dGxyc2oyQzFGLXNFUXNEcnBUd0tRMTB3LVhuSlVobGxDc3dIalEw?oc=5"
+        },
+        {
+          "sumber": "Antara News jatim",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxObHZwMUtJa3F2S2R4QzVGWXdRVHlQaDJmNnFyc2YzUUh5ZTVxYnk2TW1xY1ZhdEE1ZUY0UTR1eVkzbmY3b2ZrS0tzYXduQjhuNUtGcHpaQlkxaE9waWIxZklfMThlSjd3YndxeDVMbWhtV0Z3eTlvVVphdDROZWJleFhfdWExNFJtN2Q2V012eWZpWVdacS1EUXRaRdIBoAFBVV95cUxQUTBuR3NlS0pLR2cwUU1yZnlTa0w2eHRGZjRXRlhkWVZiWjlBRF9NMDliaVZWWG43enN5QllERDdkdjFkWS12NzJ6TXc2dWpHd3NPTXAtUGgxa3ktMUhVcF94aDI3bjdlazJ5WkhrWDJ4Z0IwVEpjM052ZXk2MHVzZkNKWXFURmE0QXBXMElLTkdpRTRkdDFoQ2lJNnBrWkZG?oc=5"
+        },
+        {
+          "sumber": "detikcom",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQVc1MGdfLXdfVUNTVnRLSm9Ud3BsUlhvTGN1VjN1NlNXU19HTjV3dThQWnZWZlJoZmRwRVZYLVpENnJ5RzU4M0QwSlZRY192VVNXelRTTTdyZTg3MHFOcEd0YVpqUjU2eVUwRmRzSnotbjZsTGNKVGtGR1NvbDYxM0pzb0VOUjkxeDY2X19aOVoyUGN3LVppVzlKd3JWTHpQRUtVbFJqNW5vRU51R1HSAbMBQVVfeXFMTXJadjN6N0VxYkxOa0hRNXZ3ejlIY0tVckxJRzFVSS1nQ1NvWk9TR3dOLW1FaHp6dUg5ODctZDZULTV3bHdWbloyM28zTnlRSHhCR0YyWkozZVl4bGl0MlpmV0c1VmxxUVhLOE1lSE41QjlVOEJ2S1F0eWhCWlFTbkdjZEtYS2tHSFQtRVZ5V3BfWlNUOWtoSjd1dDdUOXp0aDBhMzB3elJ4bUhvYXpjNU1UTnc?oc=5"
+        },
+        {
+          "sumber": "Radar Gresik",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOM1ZoWHhiclVDVEhQQ1NVTGlJRkNxV2h6ZjZVazB2VkpFWE1QeFhkR2M2T1c4enBDNHRMa19Vc0lERGdJaDlGRmhkSWZpSTJuak9SSlJCc214R19qZ0FQM3hXOU44dVotaHd2WnFOUGpacUtLZ3FYZEJSbU9nRGlUVlFrYXVFTVhPVDZOdTA1aWo4Y2NmNlk0ZF9NLUdfdWZ1R3Y1bzJzYUpkTXFtR3RLRENValpoYV90dEJVQTV5Wnk2bm1HMy1DRU51a2c2M2FHaVNrMWpBS2dKd9IB3wFBVV95cUxPWWdheXY3VmJiSmFlNlkxSHAwVFEwRWUwcFNJMUhBNzBCcG9FVkFEWmVtUzg1TVk4N096cHFHQ3RhVWEzdFNaaXdZc3cxR3dFZTdlWHg4YXNDVWVZcVBleHNOOElPV2RSOVlaaGM3UkpTNE1NMUg2STNqWDl2cUExMWc4SjkxTGJPNnlsdkR1cktpLXpOUUw0QW44N1YtZm1FcThnNFotZUZhQnpHdXlNQXlfcTJPdy03RmJyT0ItUHVQUHhTbHlMdjQ0OUZabUZpOXRZS1ZiVXRqRlUyNDJv?oc=5"
+        },
+        {
+          "sumber": "Website Resmi Polri",
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQOEZiNHdzWEFMT2o3cGl3cUlsYkVYRndCMTFvRkhXRnBSak9CT0V2ODhXY0N5TlRWUTRKNlEwLTFrX3h5OWlOU1p4Vzh5Zzk5Rm51SV90RjdodWpKQ09jNVlOd3J4T19vVzdZcVV5cXpuSUtsRmVtcWpsZFgzMlNoNThsZ2tRVkJiZzB0Vmh3Wmh3SXpOc3JsWHBicnVmNDI4YmJ2QkJ4V3NIb3h1MHNZc0ZsYUQzWUJ2WlpETnh1a0pYblBJMnJTdDJ5eWtxeUZ3QWVHRXlESlFqeHVsUmc?oc=5"
+        }
+      ],
+      "dpc": [
+        "sda"
+      ],
+      "judul": "Kriminalitas di Sidoarjo Turun 20,5 Persen Sepanjang 2026",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNY0RwWGZQN0VJbkFqM08wN0I1bnZRMWlzZFY3MGdNRmxXb04tWFNvZGJLeFhpMklFTjlEMF9pUlpNTVVXR05NUmR4VWExNUtxeWpRczZvOTk1WE9uMWtFZGNDRm42LUFwWHhDYzBCbUQzTzJSSFBSRlBtdUFzcnRpeHRxWVUtcWJrX1A0dFJNMlpZUG9EdDkxTmstSFhMT2FaNXR4dWpQQUdDakt6ODZzNnBmeElvN3PSAbwBQVVfeXFMTm40SEt6S3EwMXZKUjdJd3BSYTJxODBudWdwMXUwa0R3LVhoeW9STHBUTTJqOXZ5QTZoSTlWN0JobGlCeFNJMjJlcUhsbkxQY3JJZmpMc2FyNUxhUHpZQ1lUb2FHVE9qajVveThqV3lqOWItMkdNd09Wd3Q5WkNUOVUtMjhYbnZrODZ4Rm5ja0tmWW1IZm44aU5FWVNxUmpnVGlvX0VMcDFYcW1icm9rUDM1RU5FaEd6WTY2anQ?oc=5",
+      "tanggal": "2026-12-29T08:25:32.000Z",
+      "sumber": "Radar Sidoarjo",
+      "hot": false
+    },
+    {
       "topik": "Hukum & kriminal",
       "ringkasan": "",
       "lain": [
@@ -1382,40 +1420,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUm52YUtHdV9NQVcxSUh1SHZ5WTdnaTlmNUZweXBBX2hiWGF1cVd4ZlliY0dua3NWT0c0MXBkUVBNZzM0MW1aX3A0b215eGJXQ3dKS01wbXFYM25ZaEs2cmxkYm82UEl6T0ktbnhnNFZLR3NVTHN4YmVOTkkwVE5lUGFoWjFlZHpnSm9aOXlISWtNbkVaNXdpc2d3cmFRMnlidGxmRGRMM0ZrZFBicXo0?oc=5",
       "tanggal": "2026-12-27T23:00:38.000Z",
       "sumber": "detikcom",
-      "hot": false
-    },
-    {
-      "topik": "Umum",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "KlikJatim",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQck0zTk9jWERJN2tMUzB1eXVRT3ZfWEJuY0sxRE1ucWZzQXJRWHNtVHczZHR4aDhRdEJTWnEwSl9CdjV5Y3VEM0p6XzZmdFk5UVBSdGljV3VwM0s1MXJPWjJYdXlUWjktbi13MEhoV2xSelV6U0Nvekx2Q2NzUk9VUktyQWxkY3dfR0JfMlQ4UVdrR0VlT3VWZEVaTGVQSTdBM0V1ZXV4ZEJnZ9IBrwFBVV95cUxNdVZQUkltYzQ4TkRWdWdXS1F3NGxFS1lOS2U0LTRER2hyaUVTXy1ma3JpckcycXRabF8xNFpuWFRfRTNOUlZ0VmlLc0JsbXBoT25raTlhNm5GcndUXzFIVVZvTGx3YXJORGpobThONUhjbDNIRUE3eFU0WlBBMlpKTmd2RjVWSGluMjh2OVBPRExQcm9nZlpQMl9haGR1VDdTMURMWERJS0dzbW1zZEJr?oc=5"
-        },
-        {
-          "sumber": "Memorandum.co.id",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOOEtJMy0xVXVsczd2MFRRVUtUNGdwemVITXYzTlRoUm12RmF1dk1paVlYbEZkY1pORVNEeWdyak5lYzFtQjhMaG5WRUZyczlueUZtRlhTc29mQkY3R3BYcnA2Y1JKMmZOY1Q0ckgtSVNxXzNhaXlqY2FlUlpvenR1RVBaVDdBZWh2TnJSVjJ1M2RLMFR1dWR2al83bTRPZ2tnMnVCMTl3cWg2Y2FscHNrZnBDaFRlYTA0eF9mbGhqT3dVelhrdHNRVtIBrwFBVV95cUxPWWxuWjZQdlhFN19aVThFazBOWHgtZGFwODdfZnEwVGt1R2NoOTFGWU5veFNIZzJoVm5kRjRlNkVpeFFIYkxpaU8tamNFNUh3ejRDSGd3RDZKal93YXNJa0FVZXBMMVhGWm1jYXE0RDl1ZnZvQ0dFaGdtUmI5cWt3Z0dLa25TWWR4dGxyc2oyQzFGLXNFUXNEcnBUd0tRMTB3LVhuSlVobGxDc3dIalEw?oc=5"
-        },
-        {
-          "sumber": "Antara News jatim",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxObHZwMUtJa3F2S2R4QzVGWXdRVHlQaDJmNnFyc2YzUUh5ZTVxYnk2TW1xY1ZhdEE1ZUY0UTR1eVkzbmY3b2ZrS0tzYXduQjhuNUtGcHpaQlkxaE9waWIxZklfMThlSjd3YndxeDVMbWhtV0Z3eTlvVVphdDROZWJleFhfdWExNFJtN2Q2V012eWZpWVdacS1EUXRaRdIBoAFBVV95cUxQUTBuR3NlS0pLR2cwUU1yZnlTa0w2eHRGZjRXRlhkWVZiWjlBRF9NMDliaVZWWG43enN5QllERDdkdjFkWS12NzJ6TXc2dWpHd3NPTXAtUGgxa3ktMUhVcF94aDI3bjdlazJ5WkhrWDJ4Z0IwVEpjM052ZXk2MHVzZkNKWXFURmE0QXBXMElLTkdpRTRkdDFoQ2lJNnBrWkZG?oc=5"
-        },
-        {
-          "sumber": "detikcom",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQVc1MGdfLXdfVUNTVnRLSm9Ud3BsUlhvTGN1VjN1NlNXU19HTjV3dThQWnZWZlJoZmRwRVZYLVpENnJ5RzU4M0QwSlZRY192VVNXelRTTTdyZTg3MHFOcEd0YVpqUjU2eVUwRmRzSnotbjZsTGNKVGtGR1NvbDYxM0pzb0VOUjkxeDY2X19aOVoyUGN3LVppVzlKd3JWTHpQRUtVbFJqNW5vRU51R1HSAbMBQVVfeXFMTXJadjN6N0VxYkxOa0hRNXZ3ejlIY0tVckxJRzFVSS1nQ1NvWk9TR3dOLW1FaHp6dUg5ODctZDZULTV3bHdWbloyM28zTnlRSHhCR0YyWkozZVl4bGl0MlpmV0c1VmxxUVhLOE1lSE41QjlVOEJ2S1F0eWhCWlFTbkdjZEtYS2tHSFQtRVZ5V3BfWlNUOWtoSjd1dDdUOXp0aDBhMzB3elJ4bUhvYXpjNU1UTnc?oc=5"
-        },
-        {
-          "sumber": "Radar Gresik",
-          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOM1ZoWHhiclVDVEhQQ1NVTGlJRkNxV2h6ZjZVazB2VkpFWE1QeFhkR2M2T1c4enBDNHRMa19Vc0lERGdJaDlGRmhkSWZpSTJuak9SSlJCc214R19qZ0FQM3hXOU44dVotaHd2WnFOUGpacUtLZ3FYZEJSbU9nRGlUVlFrYXVFTVhPVDZOdTA1aWo4Y2NmNlk0ZF9NLUdfdWZ1R3Y1bzJzYUpkTXFtR3RLRENValpoYV90dEJVQTV5Wnk2bm1HMy1DRU51a2c2M2FHaVNrMWpBS2dKd9IB3wFBVV95cUxPWWdheXY3VmJiSmFlNlkxSHAwVFEwRWUwcFNJMUhBNzBCcG9FVkFEWmVtUzg1TVk4N096cHFHQ3RhVWEzdFNaaXdZc3cxR3dFZTdlWHg4YXNDVWVZcVBleHNOOElPV2RSOVlaaGM3UkpTNE1NMUg2STNqWDl2cUExMWc4SjkxTGJPNnlsdkR1cktpLXpOUUw0QW44N1YtZm1FcThnNFotZUZhQnpHdXlNQXlfcTJPdy03RmJyT0ItUHVQUHhTbHlMdjQ0OUZabUZpOXRZS1ZiVXRqRlUyNDJv?oc=5"
-        }
-      ],
-      "dpc": [
-        "sda"
-      ],
-      "judul": "Kriminalitas di Sidoarjo Turun 20,5 Persen Sepanjang 2026",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNY0RwWGZQN0VJbkFqM08wN0I1bnZRMWlzZFY3MGdNRmxXb04tWFNvZGJLeFhpMklFTjlEMF9pUlpNTVVXR05NUmR4VWExNUtxeWpRczZvOTk1WE9uMWtFZGNDRm42LUFwWHhDYzBCbUQzTzJSSFBSRlBtdUFzcnRpeHRxWVUtcWJrX1A0dFJNMlpZUG9EdDkxTmstSFhMT2FaNXR4dWpQQUdDakt6ODZzNnBmeElvN3PSAbwBQVVfeXFMTm40SEt6S3EwMXZKUjdJd3BSYTJxODBudWdwMXUwa0R3LVhoeW9STHBUTTJqOXZ5QTZoSTlWN0JobGlCeFNJMjJlcUhsbkxQY3JJZmpMc2FyNUxhUHpZQ1lUb2FHVE9qajVveThqV3lqOWItMkdNd09Wd3Q5WkNUOVUtMjhYbnZrODZ4Rm5ja0tmWW1IZm44aU5FWVNxUmpnVGlvX0VMcDFYcW1icm9rUDM1RU5FaEd6WTY2anQ?oc=5",
-      "tanggal": "2026-12-29T08:25:32.000Z",
-      "sumber": "Radar Sidoarjo",
       "hot": false
     },
     {
