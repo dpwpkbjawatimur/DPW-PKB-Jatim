@@ -1,8 +1,30 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-29T07:48:51.560Z",
+  "diperbarui": "2026-12-29T08:48:08.355Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Nasional",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Menko Muhaimin Sebut Keberhasilan SMK Go Global Diukur dari Penyerapan Kerja, Bukan Pelatihan",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNdjVSanlPV0FUQ2NNajQ5WXdSdHB5TThoYWNvNDliUzBFX19Zc0VIX0pHN0plQmxZSnJXazdiSEhBeS1aaXB5aUpxbUtuc1FmWll1NDVrYU5Fam5sVEFXLVR2UThKaUt1NU9QTlg4YmcwYmNlSF9uVFRrZU5BbDNJbWpJeGZXVm5qWm1hZUJTVF9wcGd2RnJGZG0xaWhRcmtyLWdScFBZMjQ3MDhwdmo1MHdBY0hES1liTkpXMWR2MFNSdkZ2SG5kVg?oc=5",
+      "tanggal": "2026-12-29T08:02:00.000Z",
+      "sumber": "Kompas.com"
+    },
+    {
+      "cakupan": "Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Hikmah Bafaqih: Penanganan HIV/AIDS Tak Cukup dengan Ketersediaan ARV",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxONHRYdGRZWjRGZUVzcmhycmdON2FlTXFTQkRfTDN4MkxnVnRRSm5TNzZ3TXh0Q0tuN01oTTVNdzFGUFpQbzhiamtYVXRBeklCUzl5bmM4OHd1bVdMSG1mYl81WE81X1RLaFg5d0FUOVR2TkxVNE9UZ2s3dzdQN1M0YnlqeDRaREZJLVYwcldUVXJhdF8zQlY3czFrOWM1R3lYbTFldU1NOA?oc=5",
+      "tanggal": "2026-12-29T07:52:16.000Z",
+      "sumber": "JATIM POS online"
+    },
     {
       "cakupan": "Jatim",
       "topik": "Politik",
@@ -968,6 +990,10 @@ window.BERITA = {
         {
           "sumber": "DPR RI",
           "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPcXdMSFFQZXlscl9KYV9WR1ZmSGJTZ1hVMzRSUGU0ajVmN1pnak5ZUmpsUUpjZ19rRkc1WnNuc3VGMnV4UXFEWkVXZVh1eWlWd29wMjFjZlRkS1E3b2pyUGwtY1hmRE5VMDd1VHRjdVFuUTBfcVBGOVBYY2NBemdyQnVuR3kyLUZWdWNWaF9wblV4bFdhdnRBOHEyMnpBQzc0V1ljcWNHblh6dC05R0NkUjhvN0Q?oc=5"
+        },
+        {
+          "sumber": "Lintas Lampung",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOcEF1aU01S0VDeDVGZEo4ZVo4eERfQy0yTnFvZEN6QUhza1pUUFlwWEFrY1NRX2xZczF1UlZnZVpFdk5jRlVtSmhHeXJMYzZEd2VLUDFRNE5BUXM4ZmswZlFhTmhwWkVybWpvcW5KZHQtZnZwcjFpRGUtNVRRWl9UMHB1aklDMmRrZlFwUVR6MDRHU3c?oc=5"
         }
       ],
       "dpc": [],
@@ -1825,6 +1851,17 @@ window.BERITA = {
       "sumber": "Indometro Media"
     },
     {
+      "cakupan": "Luar Jatim",
+      "topik": "Kemanusiaan",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Cegah Banjir, Fraksi PKB dan Relawan KiBee Project Normalisasi Drainase di Mateng",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOV3lka0QxSVdVZmxEZlJvVjJ2dkRfVWltajE2SU5kU3h3LTIyeDJLYURsZUZhVEZCTTFibHN4Tm1GR2RlNUJUVEttcFowS0M3NUtjazlBWTlaamFRTWd3YVZjTS1ETGxnaXFuWDJYN3V0ZTVrTXBNUHJ2alFycVJDUXlIMGN2Z1JhU0VuMEdUNUVrSWUyWFVFSjhiaGFmbjJLYzc0OVQ0VXU1OXJycldLcDJXTkR6QWPSAbYBQVVfeXFMTmhPX1RhZkh0QnZ1NlJXa0NUWUVkOXRUSE5WTXhQTmtwUXVtVnRuc0dMZGY4NVotQ2R0WVc4MkNOc3ZjUFdwdVdZWHRINTI4c1RSVHRhc09vQTlHM1ZKVkRhd3VjWWhlZU1LV3ZvLU9pYTNsVms2c2U1UVhPb0RNZ3ZLU1F6Wnd3VXlsWVpzUzVicWdmSDhGUUxxR2dGSGRjUzFiRkFMNzJTd2lDdE54WmljX1NjZnc?oc=5",
+      "tanggal": "2026-12-23T03:32:41.000Z",
+      "sumber": "iNews.ID"
+    },
+    {
       "cakupan": "Jatim",
       "topik": "Politik",
       "ringkasan": "",
@@ -2288,103 +2325,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPeDFOYXk5MThINU9DTUxfSFJUanpVNWVfZEtTRXBqRjJQSGxXN01JdnFVaTJGYWM5eGJ6Z3loLVpPdUpXWGRBNlRsRlhkWTFYQmJYckZCTjJvVU93MWFkcElUUXVyYWJNeURqOU1MS0ViUnJyR1pZOVNqNHNQczdXZnMtcVBScHE1OVhYMHpJaWJpaTRVbXBPbnlFOXBSQQ?oc=5",
       "tanggal": "2026-12-22T08:48:00.000Z",
       "sumber": "Nusa Daily"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [
-        "mlg-k",
-        "mlg"
-      ],
-      "judul": "Longsor TPA Supit Urang Picu Serbuan Lalat, Abdul Qodir Desak DLH Kota Malang Bertindak Cepat",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPZ2lGVXVqalNyTHVDejBwX3NRRlRXajVmTVEzM0d6UFJjZGI1bkN2eFdWeEdMRWllMUhMWGVQVTJkdlg0TFUwTVdfLUt2VkNBS21fM01uLVJKLWxVSVMydTlyWjduM1cyeXFxcFhSajZCeXZFV2c0cHhIVEkwVjlkS21GMFNqZ0dWSlFlQS1meTlhVE9TODBMcWZCU2RKSnVoM3VSZUFaRklTN0d6RElCLXdBaG5iNjFWWXgyVjVSejZIbHdiclJQWGJESHhwdERQNGt0TNIB2gFBVV95cUxOMmdORmRudnFkdEFKdVlRQWxqdkFwak1XSFpTTDNBNmVXSmswQldvc2lUY2piQVNsZU5rcFMxVGpsLUdRNGNWU1RYbUZZbEhYdmF3dHU1bVpVYmxkVm1MOHRGZGRlUjNGTElfX1ZLOU1jaTJxRm5UNGt5Z2ctRjZHbDRiTHpEZjF6S0t0bGs2anNLQXdJSnhJeHVDclpSSGVtWFZTUjMyUmJLNk9CdUFDOWtTbXJJT1BoQVBFQnhpMVRnOXgzS0ZTOFRpT2hqcnRHN3ROc1c0TFp4Zw?oc=5",
-      "tanggal": "2026-12-22T08:45:00.000Z",
-      "sumber": "gesuri.id"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Kemanusiaan",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Jajaran PKB Kota Semarang Kompak Deklarasi Dukung Mas Wawan Calon Wakil Wali Kota, Sudah Siapkan Program Atasi Banjir",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNRm81eUxmcUd5RVJBa1JUSkxLaFRqamdIMVpiVXd1WHNzRHV2UktLVVN0RFN4cnJWeU5YY0lreEtBc2VMY25yOTVVQmdocEx0RGthVEpHdFFiczRYS3F3QnY2M1NCWFU4QmJrTFFDWWxBR0RhNzFqcEtCUWUxT0F0ZEZZYmQwbmZINHhFQlNGUlpoN3VPRjZXamRjMHNvbGtYZWFndkxZRGJObzBIU1E2eTFlTGxqa2wwemZHSjdETHlwTXZHZFR2TGZkRmR2ZmJBZjJTamVidHZpcm9QcG1WWi1FekQ2SW8?oc=5",
-      "tanggal": "2026-12-22T08:38:43.000Z",
-      "sumber": "Lingkar"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Kemanusiaan",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Suara Merdeka Pantura",
-          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNdGF2VVphTjhJb0RlV3hCUURTTHJiX0lzdjhFN3lBOFdNQlhnMlVUcnR5TnpRVDZRby1YODlicGQ3SW1tWTlPNFhlUmdvSFVvaHY3VkFFYzNLZkRpSkZBUlh5VUFBVHllVUZYTzRCZ0hPelk4c2Y2ZnIyNVdpQjZjWVNTdk1RRVE2S0NpUVpVUjBtZHVzaDVONDdURENOa3Q2a2JBT05rbDVVWk1zUTR0dlU4cUZvejRyRFNZVG9MdlJSdmp5S3FpQlo5OXQ5WXZGYTZtMHNtZ242WEHSAeABQVVfeXFMUGNac2JSNmI3YjVNQUdwTHFIOVIxMVNVMEotVFZwR1hPeXhGcG5ReXd2YmE3dV9LNFBmYXhtdXRuUmZ5VWM0UUVJR09NWlZiczE5T3NwSDJ5UnIxZUxCUTlhbjNVc1JUT3B2SWZNSkNZb3BOQnFsNWVuQnItM18wZDhkaVVBRldsSERZV1dQdW5YMlhyOG51aEQzRTBGN09vNElmUHlETlQ4V1lTaENDdFNLV0kwM0NxcTZNNzNsVENkSFdrQTRJaGdxYlVObEZGaTNNaGRZeXZlbkM1S0pfMmI?oc=5"
-        }
-      ],
-      "dpc": [
-        "psr-k",
-        "psr"
-      ],
-      "judul": "Cegah Banjir, DPC PKB Pasuruan Gotong Royong Bersihkan Sungai",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOS0oxRFZtRjdxVHowQUZSbHltUEFFcmJ0X1ZObVFZc3RsTTN0aGZMWXZMY1dXSDQxRmdpNGh4RWlIcXE1VUQ5d3ZVSDVrYkJBdDMyM1FyRmdFUDB2Nm5fNThRQUlfUmhwZmVMYVp4UzZFYXNJMGZfb3F0SS1RSThNaHQ4M0J5Wm5hd3c?oc=5",
-      "tanggal": "2026-12-22T08:38:07.000Z",
-      "sumber": "kabarbaik.co"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [
-        "tag"
-      ],
-      "judul": "PKB Tulungagung Bersihkan Enceng Gondok di Sungai Pakel, Libatkan 80 Relawan",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOeHJVek9fOXZocG12R3pGeGZqM2Z5RTh3RVFPTU8tWTNxVkhqTlVobE9xdVRYdnBhZjZ2MmdzODhLMWhBTkpYb3F3U2g0SzFtLUN4SXZQdXJ6ZkR3a3RSWk1sYUJBUmh1Mi1NX1c2QzhFcEhJRzhMR3A5LXhZdmJzY3FBZENyUjJxMVFjOFhaSjVHSkZJa0FyWEsySkotQQ?oc=5",
-      "tanggal": "2026-12-22T08:29:00.000Z",
-      "sumber": "Afederasi"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Kemanusiaan",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "RRI.co.id",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMllzRWpoeC03d3ctNUdONm01YWpQU2dWZWJUcWF3YlpfZWFJcHE1WEh0WnpMa1dqUEs3VHpzWmJPS1VIMHlfQWhzdmVMelJxdS1IZFpSbFRJZzY1a2pDbkQ2a0o5M0k2MU13bkZIZDlrVTV6MWI0U010RjM2M2ZCT0I5bnJGOHNzVVpTQUxieHNXVmtHLWZldmh1WTZwRDRCM3VHVmp2V0lQTWZaVmcxYlZ2RQ?oc=5"
-        },
-        {
-          "sumber": "Pojokkiri",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNOW5abVEtOF91N2pqYWlvaUhPLVc3NnIxdGg4SERNTjZfUXk3a1JyUmlVbzJhNm9jcVJaWEM5VkdLT0NEVTA3aHdnYi1FSUZGNFg0VlRQNW9aZ3JVdW5obUhQdHczUFhfTWdlUERSWWU5UHozZ29lZU5BLXcwQ1Fkc2VrTU1naGlhUTlnd183RVV0cjRaWUdraE1mUQ?oc=5"
-        },
-        {
-          "sumber": "iNews.ID",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOV3lka0QxSVdVZmxEZlJvVjJ2dkRfVWltajE2SU5kU3h3LTIyeDJLYURsZUZhVEZCTTFibHN4Tm1GR2RlNUJUVEttcFowS0M3NUtjazlBWTlaamFRTWd3YVZjTS1ETGxnaXFuWDJYN3V0ZTVrTXBNUHJ2alFycVJDUXlIMGN2Z1JhU0VuMEdUNUVrSWUyWFVFSjhiaGFmbjJLYzc0OVQ0VXU1OXJycldLcDJXTkR6QWPSAbYBQVVfeXFMTmhPX1RhZkh0QnZ1NlJXa0NUWUVkOXRUSE5WTXhQTmtwUXVtVnRuc0dMZGY4NVotQ2R0WVc4MkNOc3ZjUFdwdVdZWHRINTI4c1RSVHRhc09vQTlHM1ZKVkRhd3VjWWhlZU1LV3ZvLU9pYTNsVms2c2U1UVhPb0RNZ3ZLU1F6Wnd3VXlsWVpzUzVicWdmSDhGUUxxR2dGSGRjUzFiRkFMNzJTd2lDdE54WmljX1NjZnc?oc=5"
-        }
-      ],
-      "dpc": [
-        "sit"
-      ],
-      "judul": "Cegah Banjir Susulan, Ratusan Relawan KiBee Project Cak Imin Bersama Nasim Khan Bersihkan Drainase Situbondo",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPMEhlWEtndy0tX0VlSHhNeGYzZGU1LVh2d0VtcmpDYnZjZktpX0xwbUxuWVVFQ1NvYUw1SE1BOXV5T0xXMThReno2Y0tEZlM1VlhwLVRTRnMyY3VzN25KSWFJZU1sbmExUVE1R1A2QVFIUXpNaGNDQjg1MWtpTEhyU1BOMmFZVjhJWXpEV2Rqa2JpSWNqVVFuQ0hfN1I5RUFjNVNLMF96XzhWamRKbHdMOFFwNHIwY0NsUnZyYXpnZ1lEaDB6TkxTSw?oc=5",
-      "tanggal": "2026-12-22T08:09:00.000Z",
-      "sumber": "Afederasi"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Kemanusiaan",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [
-        "mdn-k",
-        "mdn"
-      ],
-      "judul": "Antisipasi Banjir, Fraksi PKB Kabupaten Madiun Bersama Warga Bersihkan Irigasi Persawahan Desa Sumberejo",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPc0Vob3d5Q1pWbGN5UFFHc0JHSVVjSXRyUEE1Vi1EMlliamRrbTMzTkh1WGZKWXp0Wkg0ZTN5ekRKNGVYMzJvc2lvOXBzVmJ6U24xbEhpWkpFcjI3V2trY0o1VXRMY25WelllcnZBRzBKMVZvSEtWY2dxN0Fqa2FqMG5Ta0F1UGQ1OHlZUm5WaXFac3NDaWhWZENqdWhLS3FfVm1NYm5WLU1NY3NoV3NKZUltWk1wbkxLNzROdzhSeS1kaDFkMW1NUi1WSi1yZWs?oc=5",
-      "tanggal": "2026-12-22T08:07:44.000Z",
-      "sumber": "Sinergia Mediatama"
     }
   ]
 };
