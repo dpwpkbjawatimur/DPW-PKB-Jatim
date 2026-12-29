@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-29T16:40:54.244Z",
+  "diperbarui": "2026-12-29T17:38:10.817Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
@@ -13,6 +13,17 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQc1JmUV9KY1drOFBremZ5TDNOdXlFZXpmWENkUWpid3VpQkhraFVpYkdWLVVaSmU4VE41aE1abVZPZ29hMUhqZDFzelo4MDR3VG5TcHRwcHF5VGF1c0x5dG5NQnBiS3F4TmhQblZpSDVBX2Vacl9RbFJhTlZGbU9BVHpQY0NQVU9Qay1FQmlWM0RxMkdiRkF4RTdINjBXc1ZjYXF3T2ZDQ0NmU3FkQ0cyVW8xQnM4QUZ4R0hsN1JMLVhLRl9iTVdBaA?oc=5",
       "tanggal": "2026-12-29T14:50:00.000Z",
       "sumber": "Kompas.com"
+    },
+    {
+      "cakupan": "Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "PKB Jatim Soroti Ketidaktepatan Data Desil, Desak Penundaan Perlinsos Digital 2027",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOSjl4WUc2TldqM0JRQlB3T0tCU2plblJ3LXQ4bC1HQV9HaFJWbmVIYVl6aDRZNlpfeVg2d0JteFpzdjdSbW42d2M5TjRaOHI5Q2g0aVAwMVprbUVpUUxlSVgyUDBzcXduQlhVVTVWb1dxa2ZJeDBsSE1ZZVZoYWJSNHZ2SlN0SDI5ajd2dFJTZF9scXk5WU93ajFrb2prXzlfOWt0cUFsekRLcHAyanVmRHZQV1FvNXkyd1BWalNOZ2EyTGxnTUdwT2d6T1LSAdIBQVVfeXFMUENOQ0ZwOUdja241UjBqYmVCM0xGdF9fczVNa0VNd0FmOTZmWUQ4YUp4ODFYREpCdUctRzl4TWxYbERteS1YMUs0UThacUJRazlQX3F3LTlqRnZIcndJczNvTXRsV1NXSDl4MXV3eDkzWG9oYy1JV2xqdVRaT3Rtek5kdl9XMWZvS2dlaXh5YXVuSFJENkdJUUhpaEdjMUU2ay1BSVRqdWM3bzJ0Q05nNGw0TUJvTzRCdlJnOFB1M1Z5akNYQnFMcDdxeE9uZVRiLXp3?oc=5",
+      "tanggal": "2026-12-29T14:40:17.000Z",
+      "sumber": "Radar Surabaya"
     },
     {
       "cakupan": "Luar Jatim",
@@ -570,6 +581,10 @@ window.BERITA = {
         {
           "sumber": "Pedomanrakyat.com",
           "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQN08zcEY5ejY2NFNlT1Z1MUdBRVJTc1lHdWt4blh5emhhZ2ozdDdyanVaVHp3WG16S0JoSTNSTDVhbHk1QlZmdGZlYmtRQXVqZUl6eGZmSlo4UHd6dEh3MlhPM053dGpVVnlac0h5QlJVZXp1alJsM2UwSG90bzNYa3M1QUQ3b1ItdTJFQ25KaFA5ZFo4eFRFWm92THZuSlBJdTEwTlF1d01oSENMNHEw0gG0AUFVX3lxTE9kcWJYYlFJaW85Z2xjdDdaYWZSRnlIYjh5NUVyTmQ0dUd6eFJaUmdNVHhoZkdKX3NXRzlMQmlIamlaclkxTGlqc3dJVzU5UUJyRDZUbUtNMmo3YnJzdXBVTkxWR085bTBZNTJ1bGNFREpILXl3MHFfTl9OMWEtRkhwaG11YUtiSU9wLUxfVHZpSmhnZmduVk9ob21JajExNERRNXpWcElEX0dCWGtpa2I2WHhQSw?oc=5"
+        },
+        {
+          "sumber": "suaracelebes",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTUNZWFBfWC04cW1lQmR3VklNa2RnM0ZiRHY5MTBqRVEzQjBGQmVSYkplc0JtMVBvYVpRTDJlN3J3czdtUnBPNGViX0tSckV3azBrMm9UMzZodzZfZ3E1R0VYdWhpOFJBVldPb0NjTURLSjJuQ0hvQnNTS3BYTURrNmcydGw5M1dzMzR5NzhUVlhyTTZZcWQ4cTF0MWl6eWtMY0dIcXpYX2JlWWFfRmZKdTVpQ0F3OWozTVQ2ag?oc=5"
         }
       ],
       "dpc": [],

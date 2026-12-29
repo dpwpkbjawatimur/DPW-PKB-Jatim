@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita-jatim.mjs.
 window.BERITA_JATIM = {
-  "diperbarui": "2026-12-29T16:41:05.323Z",
+  "diperbarui": "2026-12-29T17:38:23.402Z",
   "metode": "Google News RSS + Google Trends (Jawa Timur) otomatis",
   "tren": [
     {
@@ -48,6 +48,28 @@ window.BERITA_JATIM = {
       ]
     },
     {
+      "kata": "jorge jesus",
+      "volume": "500+",
+      "tanggal": "2026-12-29T11:20:00.000Z",
+      "berita": [
+        {
+          "judul": "Liga homenageia Jorge Jesus no dia da final em Leiria",
+          "url": "https://diadejogo.pt/noticias/liga-homenageia-jorge-jesus-no-dia-da-final-em-leiria-2026-12-28",
+          "sumber": "diadejogo.pt"
+        },
+        {
+          "judul": "Jesus homenageado durante \"final four\" da Taça da Liga",
+          "url": "https://bomdia.eu/jesus-homenageado-durante-final-four-da-taca-da-liga/",
+          "sumber": "BOM DIA - Portugal no Mundo"
+        },
+        {
+          "judul": "Jorge Jesus será homenageado na final four da Allianz Cup em Leiria",
+          "url": "https://www.record.pt/futebol/futebol-nacional/allianz-cup/detalhe/jorge-jesus-sera-homenageado-na-final-four-da-allianz-cup-em-leiria",
+          "sumber": "Record"
+        }
+      ]
+    },
+    {
       "kata": "magrib hari ini",
       "volume": "500+",
       "tanggal": "2026-12-29T10:50:00.000Z",
@@ -81,9 +103,9 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-29T02:00:00.000Z",
       "berita": [
         {
-          "judul": "Paolo Maldini fa la sua top 11 all time: da Maradona a Pelé, a Baresi-Beckenbaue",
-          "url": "https://sport.sky.it/calcio/2026/12/28/paolo-maldini-top-11-all-time",
-          "sumber": "Sky Sport"
+          "judul": "Paolo Maldini incontra Alex Del Piero a Dubai e lo abbraccia: \"Scusami Ale. Mi dispiace parlarne davanti a te\"",
+          "url": "https://www.fanpage.it/sport/calcio/paolo-maldini-incontra-alex-del-piero-a-dubai-e-lo-abbraccia-scusami-ale-mi-dispiace-parlarne-davanti-a-te/",
+          "sumber": "Fanpage"
         },
         {
           "judul": "Maldini: «La fedeltà è diventata una rarità nel calcio di oggi»",
@@ -91,9 +113,31 @@ window.BERITA_JATIM = {
           "sumber": "Elbotola"
         },
         {
-          "judul": "Maldini: \"Da dirigente è come in famiglia, a volte devi essere duro. L'algoritmo non basta\"",
-          "url": "https://www.gazzetta.it/Calcio/28-12-2026/paolo-maldini-a-dubai-la-leadership-di-baresi-il-ruolo-di-dirigente-e-la-top-11.shtml",
-          "sumber": "La Gazzetta dello Sport"
+          "judul": "Milan Evening News (29 dic): Maldini, \"Mai affrontato Messi\"",
+          "url": "https://m.dongqiudi.com/it/article/100110359",
+          "sumber": "懂球帝"
+        }
+      ]
+    },
+    {
+      "kata": "harga bbm pertamina",
+      "volume": "200+",
+      "tanggal": "2026-12-29T13:10:00.000Z",
+      "berita": [
+        {
+          "judul": "Resmi! Daftar Harga BBM di Seluruh SPBU RI, Berlaku 29 Desember 2026",
+          "url": "https://www.cnbcindonesia.com/news/20261229075729-4-797929/resmi-daftar-harga-bbm-di-seluruh-spbu-ri-berlaku-29-desember-2026",
+          "sumber": "CNBC Indonesia"
+        },
+        {
+          "judul": "Harga BBM terpantau stabil menjelang perayaan Tahun Baru 2027",
+          "url": "https://ambon.antaranews.com/berita/360941/harga-bbm-terpantau-stabil-menjelang-perayaan-tahun-baru-2027",
+          "sumber": "ANTARA News"
+        },
+        {
+          "judul": "Update Daftar Harga BBM Pertamina, BP, Vivo dan Shell 27 Desember 2026",
+          "url": "https://ekonomi.bisnis.com/read/20261227/44/2032249/update-daftar-harga-bbm-pertamina-bp-vivo-dan-shell-27-desember-2026",
+          "sumber": "Bisnis.com - Ekonomi"
         }
       ]
     },
@@ -116,28 +160,6 @@ window.BERITA_JATIM = {
           "judul": "FOTO: Fasilitas Militer Kuba Rusak Usai Digempur Serangan Udara AS",
           "url": "https://www.cnnindonesia.com/internasional/20261229115219-136-1443972/foto-fasilitas-militer-kuba-rusak-usai-digempur-serangan-udara-as",
           "sumber": "CNN Indonesia"
-        }
-      ]
-    },
-    {
-      "kata": "jorge jesus",
-      "volume": "200+",
-      "tanggal": "2026-12-29T11:20:00.000Z",
-      "berita": [
-        {
-          "judul": "Liga homenageia Jorge Jesus no dia da final em Leiria",
-          "url": "https://diadejogo.pt/noticias/liga-homenageia-jorge-jesus-no-dia-da-final-em-leiria-2026-12-28",
-          "sumber": "diadejogo.pt"
-        },
-        {
-          "judul": "Jesus homenageado durante \"final four\" da Taça da Liga",
-          "url": "https://bomdia.eu/jesus-homenageado-durante-final-four-da-taca-da-liga/",
-          "sumber": "BOM DIA - Portugal no Mundo"
-        },
-        {
-          "judul": "Jorge Jesus será homenageado na final four da Allianz Cup em Leiria",
-          "url": "https://www.record.pt/futebol/futebol-nacional/allianz-cup/detalhe/jorge-jesus-sera-homenageado-na-final-four-da-allianz-cup-em-leiria",
-          "sumber": "Record"
         }
       ]
     },
@@ -169,9 +191,9 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-29T15:10:00.000Z",
       "berita": [
         {
-          "judul": "Legislator Ungkap Usulan Penambahan Jumlah Anggota KPU dan Bawaslu",
-          "url": "https://news.detik.com/berita/d-8818781/legislator-ungkap-usulan-penambahan-jumlah-anggota-kpu-dan-bawaslu",
-          "sumber": "detikNews"
+          "judul": "Profesionalitas Timsel KPU-Bawaslu Jadi Kunci",
+          "url": "https://epaper.mediaindonesia.com/detail/profesionalitas-timsel-kpu-bawaslu-jadi-kunci",
+          "sumber": "Epaper Media Indonesia"
         },
         {
           "judul": "Timsel KPU-Bawaslu Persilakan Komisioner Kena Sanksi DKPP Ikut Seleksi Lagi - kumparan.com",
@@ -179,31 +201,9 @@ window.BERITA_JATIM = {
           "sumber": "Kumparan.com"
         },
         {
-          "judul": "KISP Dorong Timsel KPU dan Bawaslu Harus Bebas Titipan",
-          "url": "https://news.republika.co.id/berita/tqszsq484/kisp-dorong-timsel-kpu-dan-bawaslu-harus-bebas-titipan",
-          "sumber": "republika.co.id"
-        }
-      ]
-    },
-    {
-      "kata": "harga bbm pertamina",
-      "volume": "100+",
-      "tanggal": "2026-12-29T13:10:00.000Z",
-      "berita": [
-        {
-          "judul": "Resmi! Daftar Harga BBM di Seluruh SPBU RI, Berlaku 29 Desember 2026",
-          "url": "https://www.cnbcindonesia.com/news/20261229075729-4-797929/resmi-daftar-harga-bbm-di-seluruh-spbu-ri-berlaku-29-desember-2026",
-          "sumber": "CNBC Indonesia"
-        },
-        {
-          "judul": "Harga BBM terpantau stabil menjelang perayaan Tahun Baru 2027",
-          "url": "https://ambon.antaranews.com/berita/360941/harga-bbm-terpantau-stabil-menjelang-perayaan-tahun-baru-2027",
-          "sumber": "ANTARA News"
-        },
-        {
-          "judul": "Update Daftar Harga BBM Pertamina, BP, Vivo dan Shell 27 Desember 2026",
-          "url": "https://ekonomi.bisnis.com/read/20261227/44/2032249/update-daftar-harga-bbm-pertamina-bp-vivo-dan-shell-27-desember-2026",
-          "sumber": "Bisnis.com - Ekonomi"
+          "judul": "Legislator Ungkap Usulan Penambahan Jumlah Anggota KPU dan Bawaslu",
+          "url": "https://news.detik.com/berita/d-8818781/legislator-ungkap-usulan-penambahan-jumlah-anggota-kpu-dan-bawaslu",
+          "sumber": "detikNews"
         }
       ]
     }
@@ -1851,6 +1851,34 @@ window.BERITA_JATIM = {
       "ringkasan": "",
       "lain": [
         {
+          "sumber": "Antara News jatim",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNeGVIYU9Yai1KdjNIOVRWM3pCblR0SU1JVDVQX3hpY3V2SGh6cW9hRnF3eDRkNUtkUkNmT3pHRkM4ZmlkSklKMmJCWXZLcmlkeGRuX0tjTGItd0RMR2hhZ09jaF9ZVnNvSFFJNjlRcXRaR18wV0dac1FLdFBwOWlfQ0t5UHJKMG1WeXZ0ZWI0eVBld0E3SGlLcU1nRzJQOE1YM0FlYnhUdFNoUdIBrwFBVV95cUxQR2p3YWpXZEk5cUFCZnFlTnU0MFFYdmNNY3NnRTVaSFdPaW4ySW5aVUVIcWQxY09pQml5SEVyN2xkcm5NMFJJU3lvV3VnVVJLd0RROUpDWk5xc3lNaEpxX3B0a01Iek5JQk9PdEhib21jY25MVzhvWFpjSlFMbmRfa01iR1lRZndTX3B4RkZ0aHRyYktPNXcyY3JQV2M3Mlg4M3NNeEVrUXdXNnpNNGhv?oc=5"
+        },
+        {
+          "sumber": "Radar Bangsa",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbm1RM2s1bzNxYkNKQmJrcnctbEsxZXR4akpVSHRwVUt4RlNzc2MxMkUzX2U3QmtoRk1wU2MyOU1FOUN6MkxGVDVKZmFSSnM2ckxCSVpGMmM5X3lFc0NiTnBidDJPT0lRb2NOYlRuampoZXpEZnVEay0wQWVUd3doNlI0VnhqeVVyXzRNMWJzXzBTeklZNnllZ3hrNFdOa0dvaThMb0pNTUUyeFhBRVpYM1pPMWU0QQ?oc=5"
+        },
+        {
+          "sumber": "Nusantara News",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNlZ5MGtJNnctX1RjRnRnX2V6MDJidTB2WGMxUXZkV3hOMmh6OU1ZQzNhVHJab0VLbGR4a3NjcDNFVmV4WnNVSEkxQnJrZFN4QWlabDM3WkpreXNYYmRFRkFsR210UURhRGZacXNLZzdTNHVVaTEyaEs4OWNWN3FJUTRxb1RJdXdfOU85TmVQbnNtblVERUsxT2lyaDlhYnpSdmZj?oc=5"
+        },
+        {
+          "sumber": "SIGAP88",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBBdFIzLWpvSUNscmJxOHZ3cUZ6bWdBTml4bE5nbmp4UURMNnRYbFE1VnFQTHBSczFrQXAyd09WMHIyNnBBN0NtelJMQ0g1XzJKOG5GTW9qVGJCWjB2V0lZYU15dklXQzgzdmh5M1dybF9XRF9LVWo5TGp1Y1pVUQ?oc=5"
+        }
+      ],
+      "dpc": [],
+      "judul": "Pimpin Apel Akhir Tahun 2026, Gubernur Khofifah Ajak ASN Tingkatkan Kesalehan Sosial dan Kualitas Pelayanan Publik",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQZElzekFzV0tjY05xcXluYXp0bWxNLTNoN251Ul9Bdm5EOVRNTm04c3lsWXZMVVFsaF9jN0hpRlhhbklMOTRhX01aVjRvM01mZVFCeEp6VW5KV0lYMGRkUHFiWDYyc2FHWVg3TGtZR3BpS09EUW5fVUVIZlMzNmtEUTRaNnVDMUd2MFdXMHFONndkWkJFYzBOTjNZZGloVk44RHZIZC00VUpTWmtPUkNxOVBaWGZtOXFnM2QtdkZ6MjBMdE5yaXExM1E5OHM5TmpqSmhtYUVLTWppdDdyQWlXMWZaa2dJSlk?oc=5",
+      "tanggal": "2026-12-29T12:14:38.000Z",
+      "sumber": "Dinas Komunikasi dan Informatika Provinsi Jawa Timur",
+      "hot": false
+    },
+    {
+      "topik": "Pemerintahan",
+      "ringkasan": "",
+      "lain": [
+        {
           "sumber": "Jatim TIMES",
           "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPV1lqS2ZFeVRRaTdETUtyM1BOcFRjNjZwbmJjNG5nLWN2Qk1SVm92YmMtajRsMFRnWUZZNlVvSUJYYVVtQks3R2JXMmtzWFVxMnF1Qmhfd29SSG9HN0trTEdQbHNDUkhOcFU2blRFV0FKajlaNC0tUVVCX1J6ZjhGU2R6MnJrTFlXalZUM18wVUVoMjNOT2NvOFo0TC12UFFzUkF4dDZieXNWYk53Y0ROak5IUFA3Y29PbUh4b21Uc25ldEcwbVJwWU5ldw?oc=5"
         },
@@ -2285,30 +2313,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbE9YRHpTWDBSVHJhMExXamk2aXNKcktPeW9Cd1FxMk9vRW5PY09WdGxOMWxPLUdmdzN5UWREU0JKWGQyN0JZcldzTk5ZMUpTM191UF93Y2pHMlhSeVZNaEZWS2x6Y2ZjY0pEamN5NS1UOTc0ZHVPcmctdElTX2ctNVNwYzJEclRyZEJ1VnRkd1g1N25MaXo1MWp2T1RhX0NVSXQwc2hjdnFPeTg?oc=5",
       "tanggal": "2026-12-23T09:27:00.000Z",
       "sumber": "rmbanten.com",
-      "hot": false
-    },
-    {
-      "topik": "Pemerintahan",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Antara News jatim",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNeGVIYU9Yai1KdjNIOVRWM3pCblR0SU1JVDVQX3hpY3V2SGh6cW9hRnF3eDRkNUtkUkNmT3pHRkM4ZmlkSklKMmJCWXZLcmlkeGRuX0tjTGItd0RMR2hhZ09jaF9ZVnNvSFFJNjlRcXRaR18wV0dac1FLdFBwOWlfQ0t5UHJKMG1WeXZ0ZWI0eVBld0E3SGlLcU1nRzJQOE1YM0FlYnhUdFNoUdIBrwFBVV95cUxQR2p3YWpXZEk5cUFCZnFlTnU0MFFYdmNNY3NnRTVaSFdPaW4ySW5aVUVIcWQxY09pQml5SEVyN2xkcm5NMFJJU3lvV3VnVVJLd0RROUpDWk5xc3lNaEpxX3B0a01Iek5JQk9PdEhib21jY25MVzhvWFpjSlFMbmRfa01iR1lRZndTX3B4RkZ0aHRyYktPNXcyY3JQV2M3Mlg4M3NNeEVrUXdXNnpNNGhv?oc=5"
-        },
-        {
-          "sumber": "Radar Bangsa",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbm1RM2s1bzNxYkNKQmJrcnctbEsxZXR4akpVSHRwVUt4RlNzc2MxMkUzX2U3QmtoRk1wU2MyOU1FOUN6MkxGVDVKZmFSSnM2ckxCSVpGMmM5X3lFc0NiTnBidDJPT0lRb2NOYlRuampoZXpEZnVEay0wQWVUd3doNlI0VnhqeVVyXzRNMWJzXzBTeklZNnllZ3hrNFdOa0dvaThMb0pNTUUyeFhBRVpYM1pPMWU0QQ?oc=5"
-        },
-        {
-          "sumber": "Nusantara News",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNlZ5MGtJNnctX1RjRnRnX2V6MDJidTB2WGMxUXZkV3hOMmh6OU1ZQzNhVHJab0VLbGR4a3NjcDNFVmV4WnNVSEkxQnJrZFN4QWlabDM3WkpreXNYYmRFRkFsR210UURhRGZacXNLZzdTNHVVaTEyaEs4OWNWN3FJUTRxb1RJdXdfOU85TmVQbnNtblVERUsxT2lyaDlhYnpSdmZj?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "Pimpin Apel Akhir Tahun 2026, Gubernur Khofifah Ajak ASN Tingkatkan Kesalehan Sosial dan Kualitas Pelayanan Publik",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQZElzekFzV0tjY05xcXluYXp0bWxNLTNoN251Ul9Bdm5EOVRNTm04c3lsWXZMVVFsaF9jN0hpRlhhbklMOTRhX01aVjRvM01mZVFCeEp6VW5KV0lYMGRkUHFiWDYyc2FHWVg3TGtZR3BpS09EUW5fVUVIZlMzNmtEUTRaNnVDMUd2MFdXMHFONndkWkJFYzBOTjNZZGloVk44RHZIZC00VUpTWmtPUkNxOVBaWGZtOXFnM2QtdkZ6MjBMdE5yaXExM1E5OHM5TmpqSmhtYUVLTWppdDdyQWlXMWZaa2dJSlk?oc=5",
-      "tanggal": "2026-12-29T12:14:38.000Z",
-      "sumber": "Dinas Komunikasi dan Informatika Provinsi Jawa Timur",
       "hot": false
     },
     {
@@ -3155,30 +3159,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQNThQc1N3cHNSUVVHSjNieGZySExfdGdEcFozYzNpMDN6VnFsWXpoN2l4VWs4dTh0bUJKQm1nbWFZdU9ueF8zajhnQzF1MzNKaTJBc3lSNnVZZWZVbU1CMU9tRHZSdEdnMEFZYUR2Q3p6T2wwOFQ4dWtIOTBNOTJJZUNGMjFNMENaOWp1UWVrQ2RDWFRNYW5mVHVrTjVheFNUYWQ4TnNyZElSVUIxRkRlb2Rsb9IBuAFBVV95cUxQVWJiSzdfejA3SkU3QzVHdzZHSDAwWnNyUEVvc0hKVVk2TzJIaEpsSlBtcjF6TkVSalE5QWpaOVpiLU9OZXRvNnpzZUYweDRDakJ0M2J4dWJoT1FfU2J2NksyOEVPNjJOaURSTFZ0UWZlLUxhcHlNcHFTVkxjUHptbFZwaEZlNHV2OEpmQUpQYlk3TktHTUUzNTh1UkFRSHp6ZVR5S3hEYzBLenFFMFduUzNHeVBPb01B?oc=5",
       "tanggal": "2026-12-23T06:15:34.000Z",
       "sumber": "Detik Sumsel",
-      "hot": false
-    },
-    {
-      "topik": "Umum",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "brilian-news.id",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQWFZFZ2I1RjIzSkJVd3ZhRWd5N0NZcHR2YmdJOWdkR3pjN2tGS1pocEl2MXk2aFcxRi1CN1VsbDExSG5zQm1PcEw2Sk90Y2hlU3FUcXA0Rndha0lITW1UbkNZVG9udWRWZjBNMGJWQmNOTkl0MVFwOVprT0cxRk05Z0Z3MjRRQU56Mkx4aWdMTjgxbllDRVlob0pYcWJWenZWdlI2NEdWSWlac3hjanNsaVBnbnlINHBreDl1el9GZ2JibW5xN29XazJNTm9UQQ?oc=5"
-        },
-        {
-          "sumber": "JATIM POS online",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOQ05TRzBxS0JSdVRfRTZVdXR0NWxvUjlrYkxDZzIzdW9HMjVUWExVZkhDRV9jbkVaa1B6T0lQR0hKd3oydU40UE5SeXRiQ1JpTFltUTdfbVAzcnpYdVI2UGViSk91VU9oSmN6SjNFbVZ5elIyOWF3LWdqWWpCaHZndVVFbjVFNU5sQm5uWFZkdloybGlRajQ4UDlpN2JIVng1SmRQYmxIcmpMWDcxX3k5dWpwVlM0MFE?oc=5"
-        },
-        {
-          "sumber": "Tribratanews",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPMnpwT20tdWRGNTRGUzdDalo3MER2SEEtQmR4bWJPcnEtb2JrNExhWmM1VVhCWXQwYlZXM1VXQkEyUU1GTXZSNHB2NWFMcThBdl90TUIxOV9hcVIxWjM4S2d6T29ab3BacVJhUmUxYkdzdEEzODY5MVRwNEFSclM1dm9aRE5CYnBCSU5zVFY2TklOdTZGcWhSY2p5OHY0dW9xeGtSVGVzUQ?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "Kompolnas Monitoring Kesiapan Pengamanan Natal dan Tahun Baru di Jawa Timur, Tekankan Pelayanan Humanis Polri",
-      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQaHhBQlJTS1pKME1SSF84UXRWMnhtNGUtQnhpX09GVjVqWkx6aHRjMTUwWktfLVRPSHcybG1nYUJaMUpScWZFU21rVWQwMUZ1S2ZpOTFFSFFraHdlenFqdHYtMzBpYjJ5ZXZjYWxBZEhYSHkxQUd2ZXNBOGVZNnhuMzJVckVrcGdHeHNySW5PLUhIbWZrV3BveXAzUVo4bFUxcnBEV2ctcUhOVi1DNVhKMm9zRzlsMXdPeldRN0FWVHpjV08zNVVPc0xsUURHZ0N4NEN3ZUlPdm40d19OM1kzbVRJSWV5M1VyTUE3Z0UtTjV5RV90WGlzSkJPb0ZrRm5yaHJ4SWhqNE9ldw?oc=5",
-      "tanggal": "2026-12-22T16:56:00.000Z",
-      "sumber": "Media Hub | POLRI",
       "hot": false
     },
     {
@@ -4527,6 +4507,24 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNSGM2TWg0QU1YQm5XUVIwSV9qSk1CUTg2U2FLdURCUVJkaUI2YWlMSW1EdWJtWmxteTZEb1c0bkxGbDhGX00tTnVqbFhjaGt4SVpLN0VJRjU2UUNqamMxdFEtZjh2Z0w5Wll2WDhVZ2NkUUJneUVEOVVTQW4zY3lHRTFaNzVuWVdtZTZSeVBoYw?oc=5",
       "tanggal": "2026-12-29T13:46:43.000Z",
       "sumber": "Jurnal Jatim",
+      "hot": false
+    },
+    {
+      "topik": "Hukum & kriminal",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "Jatimnet.com",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMUN5SlA5bUhFdVlKaWdyWEhEemt1YXhiTWp6SUZFSGw3bno5WUU0bDJjNm1OMl91ai14Y2FySGFzZGhFV090dFJnUVJ4YTVEQTZ2WGhrbWFTcnhGV3Bsdkt2SS1oQTgya3lpQlB2czVmNFpMOUp2OXItOV81V1RLLTU2ck1BOFR1?oc=5"
+        }
+      ],
+      "dpc": [
+        "bwi"
+      ],
+      "judul": "Sepanjang 2026, Polresta Banyuwangi Tangani 227 Perkara Kekerasan Perempuan dan Anak",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOWmRQZzlkVVNXd2JtM1dfYXNLYzRxN04xY3pab3JqT1ZzZ19tdXNHQk1YQVJMRlk2ZnktMUNwTkdDeWlqdnNQZkhRakNqZldMS0IyUXYtcWZlejg5ejdtWUkwNmo1S3ZOWFFXUVd4R3dFbHNfLVN3Wl90U24tNnVjTFhOa2h5R2FMZkFwcmxrZW9pb0dtazVTUVZzbmNGVk9fVHAxTjRRMW9GWkZOcjlmdkx3Zm13bmVibm52ZXlTZHdYODZiWGtlejc0cU0tb28?oc=5",
+      "tanggal": "2026-12-29T13:09:00.000Z",
+      "sumber": "TIMES Indonesia",
       "hot": false
     }
   ]
