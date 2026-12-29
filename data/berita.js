@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-29T00:04:07.173Z",
+  "diperbarui": "2026-12-29T02:29:59.387Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
@@ -2621,55 +2621,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPazVSOENXZk9pQ3JCd3dvaHc0NUV2LW9FNlRiWVZTcjVqUmJjdWQzaU12QmZUN19uYk5hZkxSWmx3UkZscE9vYWVla29QazExaF9pMmRKV3BheWRaR195dUJNXzBfVzdiNTU1Q1poS2FHWG5kU2ktd005N2lsMVg1azNZeDRQdWFUbU9yeEJMUTcxZDFGWlhuZ3JSMkdXU1BXY2Exb2hNVElFYVZPeHh3c3JGLWlSQQ?oc=5",
       "tanggal": "2026-12-22T02:41:00.000Z",
       "sumber": "RRI.co.id"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Pemilu",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Foto : PKB Ingatkan Ijazah S1 Tak Jamin Kualitas Caleg Halaman 1",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZXRxeFM4dzJDMlBZdVNoUjBhT0tlLTRld3pTV0Q3M0FCQmFlUXNFclV0TW1ZWEdsWk01ZWl0M1hnOVg0dFo4M29aQkFsMEtpR1JMWXpvYlkyMG5faENIaVZUbk9NcmZ1dnRVU0JnbE1fbU4zN1FyMnlaaG5ZR2M3Tk9tU2NubWFEb3pvTzNsOGdrZVlzZEpIekNrNm1TM1hNMlRjcXhPaUVpbC16?oc=5",
-      "tanggal": "2026-12-22T02:21:20.000Z",
-      "sumber": "Kompas.com"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Legislasi",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Beritaind",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOdUx3UWRIX1pGZHVJY0REMDY2eVJoWWJjVDIwZ19EZWlINTZYaGdtcGQtREhpdFlHUElydGF1RE9JVy15Mlk3SWo2aGpMcFMtMnVWQkN6MHR3SllnUm9HcFd6Z2lhbGF2cnZ2S2FZN3BvZHRhckVldk9idFJxd1BBM2I1d29QTHpPbzAzSDhTaHA2cUlMMVFOSnlXUW9IdGRCank1RllqRXBEMjJH0gGyAUFVX3lxTE9RZ0ZkaldLQjBhcjM0aTd5aG51dExIZlhDNkx6NEZKT2o3Z1pqanNmYUxHLTZKMXUwTGhNTHpoVVZiM3UxRlNkd0ZicWVzYVdTbmlLMkctTlcwcGhJMDljalBEejZLTHBRRGhkQ294WGpFSjBOTzdmbW1mNVAtNzRxZWNBMVFHczRwWFV3SDBjVFgtU0lKX2ZHOU1CVHBSeHNUeUY5ZTNKN3BFQUE5OFM1WlE?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "Hari Ibu Bukan Sekadar Perayaan, Fraksi PKB Ingatkan Negara Hadir Lindungi Perempuan dari Kekerasan Seksual",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQSm94VENjUVh5c1h1UjdSUE00SVI1SUw3OE12aVF3UkJmdXhYcHFOcHBwQmd6WVNKcDFyT1dxYUNxN3dlWlcwSDZDTkRyMjRrTXZMQjRzY1hrbnpCcGNuaXkxdkEyRWdneVl3MEVhTHlkLTlaRUhQbGRvSzdGeDNKWktsbkVIQkJlaUQ5bTJQMEE0UnVxallXQk9CaFJPb0JVaWd0djBYQkN6Wm5KMkxuMmxBT0VyY3p1UDcxbVd0TjU0SXBUTEZQQ3FSTHk3NzFtbjlyYWpYZEZfa0Zy?oc=5",
-      "tanggal": "2026-12-22T02:11:54.000Z",
-      "sumber": "FPKB DPR RI"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Pemilu",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Muhammad Khozin: Kompetensi Caleg Tak Hanya Ijazah S1",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTEtsYWtZY3ZzMkMwcGcwNExyOElHUENUWnM1MWxWeW5RMlBJVmUyQ1NXZmx5dEpKWkMzb3dDdEVMOEdhTlhmQS1sYkE3NHBMVzhPcTNMeFhoUktWdGRsTWdfUE5qbUdidGJLaWl3MmxLRkZ4WkVGNHFQR0kxRTB3Y0Y2X0lDQnJSYVpWQ1BmdHJIMVRSdjdRVGtUZnBKUHN5XzBLMlZ5cTdMNUpNeFZvZ2VyNA?oc=5",
-      "tanggal": "2026-12-22T02:04:32.000Z",
-      "sumber": "Monitor Indonesia"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Kemanusiaan",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "PKB Kuansing Hadir di Tengah Bencana, Cak Mus Pimpin Langsung Penyaluran Bantuan untuk Korban Banjir",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQNTlvZk9xOWlxM0tLMUtYRkhHY2pLTDdqdUt0T3NfN0drXzZTeGxzVEtYQlhlM0s5SDNqTk5hSFluU3N0aEp6cFdxUzc2RmQ4eWtaVnNDcEhwMXk5UHJ2V3dsc24xWHV3RzZ5R3RLUGFMeC1VQ3p6WHpxWkdWWjdGMlFXelFza3hXMWFfRWkzYVIzRG5nWjZ6MUlDTUZjVGkwZktfd01QaE1pOHpQSllNYnFzVC14RmJST2tBbVhoY3dabjhhdWZrWkRMclFPakJfc2c?oc=5",
-      "tanggal": "2026-12-22T00:25:00.000Z",
-      "sumber": "BukaMata.Co"
     }
   ]
 };
