@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita-jatim.mjs.
 window.BERITA_JATIM = {
-  "diperbarui": "2026-12-30T10:40:27.392Z",
+  "diperbarui": "2026-12-30T11:36:14.143Z",
   "metode": "Google News RSS + Google Trends (Jawa Timur) otomatis",
   "tren": [
     {
@@ -19,9 +19,9 @@ window.BERITA_JATIM = {
           "sumber": "detikInet"
         },
         {
-          "judul": "Peringatan Dini Cuaca Malam Tahun Baru 2027: BMKG Petakan Wilayah Hujan Lebat hingga Ekstrem",
-          "url": "https://www.kompas.tv/info-publik/710473/peringatan-dini-cuaca-malam-tahun-baru-2027-bmkg-petakan-wilayah-hujan-lebat-hingga-ekstrem",
-          "sumber": "Kompas.tv"
+          "judul": "70 Daerah Berstatus Awas, BNPB Ingatkan Wisatawan Pantau Cuaca",
+          "url": "https://tirto.id/70-daerah-berstatus-awas-bnpb-ingatkan-wisatawan-pantau-cuaca-ifbq",
+          "sumber": "Tirto.id"
         }
       ]
     },
@@ -53,41 +53,19 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-30T04:40:00.000Z",
       "berita": [
         {
-          "judul": "Digitalisasi Keuangan Jadi Penopang di Tengah Ekonomi Global yang Melambat.",
-          "url": "https://www.kompasiana.com/zavirakurnia0506/6b2bd68bc925c476f01488d3/digitalisasi-keuangan-jadi-penopang-di-tengah-ekonomi-global-yang-melambat",
-          "sumber": "Kompasiana.com"
+          "judul": "Dolar Nyaris Rp18.500, Menko Ekonomi: Kami Paham Kekhawatiran Rakyat",
+          "url": "https://www.cnbcindonesia.com/market/20261230112031-17-798370/dolar-nyaris-rp18500-menko-ekonomi-kami-paham-kekhawatiran-rakyat",
+          "sumber": "CNBC Indonesia"
         },
         {
-          "judul": "Indonesia Jangan Menjadi Pasar Uang Digital Dunia",
-          "url": "https://swa.co.id/read/481143/indonesia-jangan-menjadi-pasar-uang-digital-dunia",
-          "sumber": "SWA.co.id"
+          "judul": "Foto : Rupiah Dibuka Melemah ke Rp 18.476 per Dollar AS, Investor Cermati Risalah The Fed Halaman 1",
+          "url": "https://money.kompas.com/image/2026/12/30/092722826/rupiah-dibuka-melemah-ke-rp-18476-per-dollar-as-investor-cermati-risalah-the?page=1",
+          "sumber": "Kompas.com"
         },
         {
-          "judul": "Transaksi Kripto Makin Lesu? Setoran Pajaknya Turun 47,38%",
-          "url": "https://ikpi.or.id/articles/transaksi-kripto-makin-lesu-setoran-pajaknya-turun-4738",
-          "sumber": "Ikatan Konsultan Pajak Indonesia"
-        }
-      ]
-    },
-    {
-      "kata": "gempa terkini",
-      "volume": "500+",
-      "tanggal": "2026-12-30T06:00:00.000Z",
-      "berita": [
-        {
-          "judul": "Gempa Bumi Guncang Maluku Utara Rabu 30 Desember 2026, Gempanya Terjadi Siang Ini di Daruba",
-          "url": "https://manado.tribunnews.com/nasional/1905433/gempa-bumi-guncang-maluku-utara-rabu-30-desember-2026-gempanya-terjadi-siang-ini-di-daruba",
-          "sumber": "Tribunmanado.co.id"
-        },
-        {
-          "judul": "Gempa bumi hari ini: gempa bumi terbaru in Makian sejak 2026",
-          "url": "https://www.volcanodiscovery.com/id/wilayah/600734/gempa-bumi/makian.html",
-          "sumber": "Volcano Discovery"
-        },
-        {
-          "judul": "Selama Sepekan Aktivitas Seismisitas di Maluku Utara Tercatat 77 Kejadian Gempabumi",
-          "url": "https://spektroom.co.id/selama-sepekan-aktivitas-seismisitas-di-maluku-utara-tercatat-77-kejadian-gempabumi/",
-          "sumber": "https://spektroom.co.id/"
+          "judul": "Rupiah melemah dipengaruhi nada The Fed yang masih \"hawkish\"",
+          "url": "https://ambon.antaranews.com/berita/361280/rupiah-melemah-dipengaruhi-nada-the-fed-yang-masih-hawkish",
+          "sumber": "ANTARA News"
         }
       ]
     },
@@ -114,24 +92,46 @@ window.BERITA_JATIM = {
       ]
     },
     {
+      "kata": "lakers vs rockets",
+      "volume": "500+",
+      "tanggal": "2026-12-30T04:00:00.000Z",
+      "berita": [
+        {
+          "judul": "Lakers 131-113 Rockets (Dec 29, 2026) Game Recap",
+          "url": "https://www.espn.com/nba/recap/_/gameId/401910219",
+          "sumber": "ESPN"
+        },
+        {
+          "judul": "Lakers vs. Rockets Player Grades: Houston, the Lakers are a problem",
+          "url": "https://www.silverscreenandroll.com/lakers-analysis/130831/lakers-rockets-stats-box-score-recap-luka-doncic-austin-reaves",
+          "sumber": "Silver Screen and Roll"
+        },
+        {
+          "judul": "The Los Angeles Lakers surge past Houston with third-quarter dominance.",
+          "url": "https://www.nba.com/inside-the-game/blueprint/0022600470/postgame",
+          "sumber": "NBA.com"
+        }
+      ]
+    },
+    {
       "kata": "bantuan langsung tunai",
       "volume": "200+",
       "tanggal": "2026-12-30T07:50:00.000Z",
       "berita": [
         {
-          "judul": "BLT Dana Desa 2027: Syarat, Cara Cek Penerima, Nominal, dan Jadwal Cairnya",
-          "url": "https://www.detik.com/jogja/bisnis/d-8819658/blt-dana-desa-2027-syarat-cara-cek-penerima-nominal-dan-jadwal-cairnya",
-          "sumber": "detikcom"
+          "judul": "Sinergi TNI-Polri Kawal Penyaluran BLT-DD Triwulan Akhir Tahun 2026 di Desa Tumpeng",
+          "url": "https://tribratanews.reslumajang.jatim.polri.go.id/sinergi-tni-polri-kawal-penyaluran-blt-dd-triwulan-akhir-tahun-2026-di-desa-tumpeng",
+          "sumber": "Tribratanews Polres Lumajang"
         },
         {
-          "judul": "BLT DD 2027 Masih Dianggarkan, Desa Diberi Ruang untuk Menyesuaikan Besaran Bantuan - radarutara.disway.id",
-          "url": "https://radarutara.disway.id/ketrina/read/686352/blt-dd-2027-masih-dianggarkan-desa-diberi-ruang-untuk-menyesuaikan-besaran-bantuan",
-          "sumber": "Disway"
+          "judul": "Dukung Penyaluran Bantuan Pemerintah, Babinsa Desa Muara Pantuan Dampingi Pembagian BLT Dana Desa Tahun 2026",
+          "url": "https://patrolihukumindonesia.com/dukung-penyaluran-bantuan-pemerintah-babinsa-desa-muara-pantuan-dampingi-pembagian-blt-dana-desa-tahun-2026/",
+          "sumber": "patrolihukumindonesia.com"
         },
         {
-          "judul": "Cara Cek Bantuan Langsung Tunai via NIK KTP, Syarat, Desil, dan Jadwal BLT Dana Desa 2027",
-          "url": "https://www.inforiau.co/cara-cek-bantuan-langsung-tunai-via-nik-ktp-syarat-desil-dan-jadwal-blt-dana-desa-2027-44556",
-          "sumber": "Inforiau"
+          "judul": "Koramil Lumbang Kawal Penyaluran BLT DD Tahun 2026 Di Wilayah Desa Binaan",
+          "url": "https://investigasi88.com/koramil-lumbang-kawal-penyaluran-blt-dd-tahun-2026-di-wilayah-desa-binaan/",
+          "sumber": "investigasi88.com"
         }
       ]
     },
@@ -141,19 +141,19 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-30T06:10:00.000Z",
       "berita": [
         {
-          "judul": "Prakiraan Cuaca Sulawesi Besok Rabu 30 Desember 2026, Gorontalo dan Mamuju Berpotensi Hujan Ringan",
-          "url": "https://style.tribunnews.com/news/395276/prakiraan-cuaca-sulawesi-besok-rabu-30-desember-2026-gorontalo-dan-mamuju-berpotensi-hujan-ringan",
-          "sumber": "TribunStyle.com"
+          "judul": "Wagub: Menurut BMKG, Besok Cuaca Jakarta Cerah hingga 4 Januari",
+          "url": "https://news.detik.com/berita/d-8820167/wagub-menurut-bmkg-besok-cuaca-jakarta-cerah-hingga-4-januari",
+          "sumber": "detikNews"
         },
         {
-          "judul": "BMKG Prediksi Hujan Ringan di Tiga Kota Sulawesi",
-          "url": "https://bsinews.id/prakiraan-cuaca-sulawesi-desember-2026",
-          "sumber": "bsinews.id"
+          "judul": "Jakarta Lanjutkan Modifikasi Cuaca untuk Antisipasi Hujan Tahun Baru",
+          "url": "https://www.cnnindonesia.com/nasional/20261229173719-20-1444163/jakarta-lanjutkan-modifikasi-cuaca-untuk-antisipasi-hujan-tahun-baru",
+          "sumber": "CNN Indonesia"
         },
         {
-          "judul": "Prakiraan Cuaca Sulut Hari Ini Jumat 25 Desember 2026, BMKG: Manado Berawan, Minahasa Potensi Hujan",
-          "url": "https://manado.tribunnews.com/sulawesi-utara/1905072/prakiraan-cuaca-sulut-hari-ini-jumat-25-desember-2026-bmkg-manado-berawan-minahasa-potensi-hujan",
-          "sumber": "Tribunmanado.co.id"
+          "judul": "BMKG prakirakan potensi awan hujan di Jabodetabek masih tinggi",
+          "url": "https://www.antaranews.com/berita/5941679/bmkg-prakirakan-potensi-awan-hujan-di-jabodetabek-masih-tinggi",
+          "sumber": "ANTARA News"
         }
       ]
     },
@@ -168,14 +168,14 @@ window.BERITA_JATIM = {
           "sumber": "Kompas.com"
         },
         {
-          "judul": "Sinopsis Jumanji: The Next Level, Bioskop Trans TV 27 Desember 2026",
-          "url": "https://www.cnnindonesia.com/hiburan/20261222194004-220-1442007/sinopsis-jumanji-the-next-level-bioskop-trans-tv-27-desember-2026",
+          "judul": "Sinopsis Jumanji: Open World, Akhir Petualangan Bravestone Cs",
+          "url": "https://www.cnnindonesia.com/hiburan/20261229131901-220-1444013/sinopsis-jumanji-open-world-akhir-petualangan-bravestone-cs",
           "sumber": "CNN Indonesia"
         },
         {
-          "judul": "Kevin Hart akui sudah hafal luar-dalam semua hal tentang The Rock",
-          "url": "https://www.antaranews.com/berita/5930387/kevin-hart-akui-sudah-hafal-luar-dalam-semua-hal-tentang-the-rock",
-          "sumber": "ANTARA News"
+          "judul": "Main Jumanji di HP, Dapat Voucher Bioskop",
+          "url": "https://www.medcom.id/gaya/family/nbw5OARK-main-jumanji-di-hp-dapat-voucher-bioskop",
+          "sumber": "Medcom.id"
         }
       ]
     },
@@ -207,19 +207,19 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-30T05:20:00.000Z",
       "berita": [
         {
-          "judul": "Houston Rockets vs Los Angeles Lakers Dec 29, 2026 Box Scores",
-          "url": "https://www.nba.com/game/hou-vs-lal-0022600470/box-score",
-          "sumber": "NBA.com"
-        },
-        {
-          "judul": "Lakers year in review: Three shocking twists that turned 2026 upside down",
-          "url": "https://sports.yahoo.com/nba/articles/lakers-review-three-shocking-twists-212351034.html",
+          "judul": "Joel Embiid throws a diss at Kings as 76ers start to heat up",
+          "url": "https://sports.yahoo.com/nba/articles/joel-embiid-throws-diss-kings-081614138.html",
           "sumber": "Yahoo Sports"
         },
         {
-          "judul": "Milwaukee Bucks vs Oklahoma City Thunder Dec 29, 2026 Box Scores",
-          "url": "https://www.nba.com/game/mil-vs-okc-0022600467/box-score",
-          "sumber": "NBA.com"
+          "judul": "76ers news: Joel Embiid throws a diss at Kings as Philly starts to heat up",
+          "url": "https://clutchpoints.com/nba/philadelphia-76ers/76ers-news-joel-embiid-throws-diss-kings-philly-starts-to-heat-up",
+          "sumber": "ClutchPoints"
+        },
+        {
+          "judul": "LeBron James Breaks NBA Age Record In 23 Minutes While Dominick Barlow 'Erupts’ For 22 Points",
+          "url": "https://sports.ndtv.com/us/nba/lebron-james-breaks-nba-age-record-in-23-minutes-while-dominick-barlow-erupts-for-22-points-12529422",
+          "sumber": "NDTV Sports"
         }
       ]
     }
@@ -2974,6 +2974,28 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
+      "topik": "Pemerintahan",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "Kompas.com",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOaU5IT1NUQkdBSnBBa1NzNU5USFlrWmljc1VZVjItbFBubUpXa2x3bXZ4M0xGb3NsalVTaUxXUGpzNWRWSG9ZYldkcEJuVU00ZHlGX0lxQnRBSVhDNEhSWklZN04xcWdieTBfV0dNTWpJYTlLLU9tY3ZGUVVTVnV1Wm9tVm1hanhHS0pKRVBCTlpOY1JZS1ZuRkVuUGlzQzhtN3BIQzQ0bURmLVMtWTVoZTMtODZFajZoNGJyMU9uWEJJQURwX2F4LXI5bDBTSm0tZ04yNTRPejRUYmN2?oc=5"
+        },
+        {
+          "sumber": "Suara Surabaya",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOQ2xSTnRGaEtBTENVTzctUm0yWmg1YWwtbHFwQmk2NUp3eDctYm5OeGMzcmlLUmNKOXFBV0dsVC1pOThRaGV6R3JWaVFOelkwRVJOUFVRZkE5UXhoeXhJM0JsUWllRjZrYm5RNENmZzVOY1RoZG82YkFJMld4RHFjVzRaQTM1bE9qbzNINnlqYTJGc2d0YzFTQjZMbGl3cjdmVjRWN1VqV1FON1d1cnVKZFo3VGRnMnZXS0EwaFJfMHpwT21q?oc=5"
+        }
+      ],
+      "dpc": [
+        "sby"
+      ],
+      "judul": "Pemkot Surabaya Imbau Warga Aktif Laporkan Pohon Rawan Bahayakan Pengguna Jalan",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQNjAwQU12UzNsZXhXaksxYWtib0Nna2lCbUNFc3YxR3plZm1VcEZaV1BzTW1pZnJMVkdZZk43VUVpRjh4VW55d1Q3a0VUcmJIZS13WVFPUXVFbTFVS2h0MEpNQzhwTjJ6VkQwU3JYRmJXcnEtM0F0cGhBaWZWb0JVZzdsbmpDN0loMDRPaThNdWV3LVVLQmtISnprRXhNT1YxSWFuRVJ1dFFZNzVVcXFqM0VCU2pWcnB3a1BOZU5sYw?oc=5",
+      "tanggal": "2026-12-30T07:25:58.000Z",
+      "sumber": "Pemerintah Kota Surabaya",
+      "hot": false
+    },
+    {
       "topik": "Umum",
       "ringkasan": "",
       "lain": [
@@ -4265,24 +4287,6 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
-      "topik": "Pemerintahan",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Kompas.com",
-          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOaU5IT1NUQkdBSnBBa1NzNU5USFlrWmljc1VZVjItbFBubUpXa2x3bXZ4M0xGb3NsalVTaUxXUGpzNWRWSG9ZYldkcEJuVU00ZHlGX0lxQnRBSVhDNEhSWklZN04xcWdieTBfV0dNTWpJYTlLLU9tY3ZGUVVTVnV1Wm9tVm1hanhHS0pKRVBCTlpOY1JZS1ZuRkVuUGlzQzhtN3BIQzQ0bURmLVMtWTVoZTMtODZFajZoNGJyMU9uWEJJQURwX2F4LXI5bDBTSm0tZ04yNTRPejRUYmN2?oc=5"
-        }
-      ],
-      "dpc": [
-        "sby"
-      ],
-      "judul": "Pemkot Surabaya Imbau Warga Aktif Laporkan Pohon Rawan Bahayakan Pengguna Jalan",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQNjAwQU12UzNsZXhXaksxYWtib0Nna2lCbUNFc3YxR3plZm1VcEZaV1BzTW1pZnJMVkdZZk43VUVpRjh4VW55d1Q3a0VUcmJIZS13WVFPUXVFbTFVS2h0MEpNQzhwTjJ6VkQwU3JYRmJXcnEtM0F0cGhBaWZWb0JVZzdsbmpDN0loMDRPaThNdWV3LVVLQmtISnprRXhNT1YxSWFuRVJ1dFFZNzVVcXFqM0VCU2pWcnB3a1BOZU5sYw?oc=5",
-      "tanggal": "2026-12-30T07:25:58.000Z",
-      "sumber": "Pemerintah Kota Surabaya",
-      "hot": false
-    },
-    {
       "topik": "Pendidikan & kesehatan",
       "ringkasan": "",
       "lain": [
@@ -4314,6 +4318,22 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNENBMGg4TW1sOXllWExoNUV5ZnNGZHBtRTUzVEVhVWNOS0h1T3RCZkZ6Q2MtSnM1Rndid21YcE9hR2lRNG1VdGhpN3ZnMHpLY2xRYlFwYXhHMjVYRG1JeC1WTEtLLXZRNk9uTjFHSFN0cnRSR3lyVV8zTkdhOEhFcFRnZEdHZExiNmNHMXluUTQyNDh6ZkVpaVNEZ1Iwa0FlZUdtS3RZZU1xU25kdGpZRHh30gG3AUFVX3lxTFBudWZKTlc4cHgxRUlhMkwxSEY3THI1N1NJUVBwajQxd2pGdGUtdGtCdFZfSDN5ODNjQnRnMFQ3SlJaaUY5NkZlZnlseEVnMVhRTG5oWlJ4c3A0am9VT1VNV1ZLTW96R0dDRkxCMkltY0E3Y1Q4ZUJrRkNMOTJWRThTVlJMOWRLTWtacW5fU0NKM3NKZ1FrZlhwcFdCV2J2NlNKajJlcFppVUo2U2RJZUhsUHpfQnIxOA?oc=5",
       "tanggal": "2026-12-30T06:37:39.000Z",
       "sumber": "detikNews",
+      "hot": false
+    },
+    {
+      "topik": "Pemerintahan",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "rentak.id",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNa19wRElTWFEtM3BwSERBRnhZMzBhamJ3NFI4Rzh3LUg1Y2hDWTExM0VDdDBqeEFUQ3pSTzFuY1FJVkZPOGxZcG5HZk1FTjVDaVdBX3lsa1JUVkZCbDZpaHdvWnVLUm5vTzhiLU04ZTBoU0xLcE8wVHMxWWk2aGcxeVk1ZWRfZEtRTWlOeTQ0Rk5xSC1lQUVqUkU0TlVVQTlaamlKZWxQRGdVVEtO?oc=5"
+        }
+      ],
+      "dpc": [],
+      "judul": "Puguh DPRD Jatim Dorong Skrining Kesehatan Mental Siswa dan Guru Seluruh Jawa Timur untuk Cegah Bullying",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNSmtuLVdIdXlKLW41ZDdtLW5wZDRfcS0xazlSQWdBOUdibDRmUzlqVVRVMC1iRVNEOVZNUDB5SmVoUExFeEdTeU9pV1A4bkt2c1lLX24tX3hveHRWTmZPSGw3M2FwLUJmdlZIdUJOYjlnbUplRi14Ry0yYVh4N1JBcDl1MlRsLThJRElfbHV0em1fSlphQ1BuLWJFYXpjRGRCQUI1b2F1aFBCSkNobEV4dk03eElWbTdOWU9iNUYzRXYyOGc?oc=5",
+      "tanggal": "2026-12-30T05:29:09.000Z",
+      "sumber": "Maklumat ID",
       "hot": false
     },
     {
@@ -4403,22 +4423,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQS2ZlUDBkdkR0Vy1XR2FTVmNYVXBJRDhyTTRmVUM1YzJRRXVmd0xIYWxnaDE0UVBMR0NyZXNRdFFXZjBFY2Z4YURFTG5HWlJyUlcyZVI0VzdxenJlODJpMnFCcWd1dW9QWXVseG5LS0loUFkzSGFQMkx6d2Y3WVdTelUtc1pBd05sdFhOV1Q1elVsQmV2ZVZDUnJ4emHSAaIBQVVfeXFMT1VJWElFT05BVjVaZjZ6bHJMeW9Vd09xTjR4SV83a1UwcjlDTVduTlFGTGdTcnR3bk5YSGF1ZHRwcVJPdUU2dHRkdG5aME9BWHVKNGplR0ktREpoSkVDZWVWSHdBQjFvNWxncW14Y0g4Y0VMTDZETTdEOW1Cdm1fcFlVVVBOdjZDWUdIa2VkSW5IMC1yeDVGSmVFNENfOGRhRi13?oc=5",
       "tanggal": "2026-12-30T04:00:00.000Z",
       "sumber": "jatimnow.com",
-      "hot": false
-    },
-    {
-      "topik": "Olahraga",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "AFU.id",
-          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNOHN4MHQxaXVSUUh4Rlc4alBNQ0stUG1yUUI1SmkweF8wSE1UM3Z2VUhtRDFPN0tBUkVQQnN3WEFkVmhtcW1EUW82U0FVMTNBVWl0RDZHSExtSHNWTjVDU08zNG1vMElhTGpkQURua2hzdTBlZUNzLWdQMU5aSk9qR0RadGp6V3BWajlJbEV3TG5qNVlDMXBrMk5ZcXQtNi1JdHJ0M1lLR0VpMExEWEM5ME1tQ290SHp6bjdKekJ5RFQ3MW1XTVZlUlBGU1FubXliMElXUDVQN0twV1Q1OGpEMDhVcVU0WXVEOXo3Qg?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "Magis Hugo Samir Antar Borneo FC Kalahkan Madura United",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTTlGS2pvamppTS1rRVdXT25kZmJlclVzMjNGNDBXVC01elZIM0NldWxSdEJhblpFdUxpWVl0TnU2b1BUT2J5VUJpTGtzVDJjSjVNbzYxay1teHpUSi05NEZ0LXozZjZTVldiMkoxYmhSNXI4UmR5ZGVCcGJKLWFaRzc5LWtKWEFUOTdlazl5bVFVWVdfQzVid1lTSXVXMGM?oc=5",
-      "tanggal": "2026-12-30T01:33:20.000Z",
-      "sumber": "EKSPOSKALTIM",
       "hot": false
     }
   ]
