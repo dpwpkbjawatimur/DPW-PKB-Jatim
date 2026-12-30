@@ -22,7 +22,7 @@ mas__abduh	7717234881801030913	2549	Kebebasan pers tidak boleh dihalangi oleh in
 cakthoriqofficial	7719135336642694420	5180	ULANG TAHUN DI KANTOR PKB JAWA TIMUR, awale onok seng njaluk ditukokno makan siang
 pkb.surabaya	7718698530658962740	728	Langkah baru untuk memperkuat soliditas dan memperkokoh perjuangan partai di Kota Surabaya
 dpwpkbjatim	7720126123945889031	133	Darurat narkoba di Madura! Anak usia SMP sudah menjadi sasaran peredaran sabu. Anggota Komisi X DPR RI Fraksi PKB, Muhammad Hilman Mufidi, mendesak negara berge
-dpwpkbjatim	7724604501071629575	227	
+dpwpkbjatim	7724604501071629575	229	
 dpwpkbjatim	7724537638555864326	679	
 dpwpkbjatim	7724350381622332690	583	
 dpwpkbjatim	7724323837277523218	187	
@@ -47,4 +47,5 @@ mas__abduh	7722481340637089044	160
 mas__abduh	7722322457042029845	148	
 mas__abduh	7722108361336016148	122	
 mas__abduh	7722107784870808884	98	
-dpwpkbjatim	7724972268543233301	181	
+dpwpkbjatim	7724972268543233301	285	
+pekabemudajatim	7725020616386039048	35	
