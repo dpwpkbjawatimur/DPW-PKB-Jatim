@@ -1,22 +1,22 @@
 // Ditulis otomatis oleh scripts/update-berita-jatim.mjs.
 window.BERITA_JATIM = {
-  "diperbarui": "2026-12-30T19:43:50.713Z",
+  "diperbarui": "2026-12-30T20:36:27.162Z",
   "metode": "Google News RSS + Google Trends (Jawa Timur) otomatis",
   "tren": [
     {
       "kata": "man utd vs sunderland",
-      "volume": "5000+",
+      "volume": "10000+",
       "tanggal": "2026-12-30T18:40:00.000Z",
       "berita": [
         {
-          "judul": "Team news for Man Utd v Sunderland",
-          "url": "https://www.manutd.com/en/news/team-news-for-united-v-sunderland-30-dec-2026",
-          "sumber": "Manchester United"
+          "judul": "Man Utd vs Sunderland LIVE! Premier League score updates, news, prediction, line-ups and how to watch or stream",
+          "url": "https://www.skysports.com/football/live-blog/13610550/man-utd-vs-sunderland-live-premier-league-score-updates-news-prediction-line-ups-and-how-to-watch-or-stream",
+          "sumber": "Sky Sports"
         },
         {
-          "judul": "Manchester United vs Sunderland predictions: Tight encounter expected",
-          "url": "https://www.goal.com/en-ca/betting/tips/manchester-united-vs-sunderland-predictions-30-12-2026/A%3Ablt43a7c208895019cb",
-          "sumber": "Goal.com"
+          "judul": "Manchester United vs Sunderland: Premier League preview, team news, stats & head-to-head",
+          "url": "https://www.bbc.com/sport/football/live/cm6227gd9776t",
+          "sumber": "BBC"
         },
         {
           "judul": "Manchester United vs Sunderland LIVE: Kickoff Time, Lineups and Premier League Match Updates",
@@ -26,30 +26,52 @@ window.BERITA_JATIM = {
       ]
     },
     {
-      "kata": "malam tahun baru",
+      "kata": "klasemen liga inggris",
       "volume": "5000+",
-      "tanggal": "2026-12-30T17:10:00.000Z",
+      "tanggal": "2026-12-30T20:20:00.000Z",
       "berita": [
         {
-          "judul": "Tahun Baru di Jakarta Bakal Padat, Ini Kiat Supaya Tak Kena Macet",
-          "url": "https://www.kompas.id/artikel/jakarta-bersiap-sambut-malam-tahun-baru-2027?open_from=Terbaru_Page",
-          "sumber": "Kompas.id"
+          "judul": "Manchester City Gagal Pangkas Jarak dengan Arsenal Imbang dari Everton",
+          "url": "https://tribratanews.polri.go.id/article/manchester-city-gagal-pangkas-jarak-dengan-arsenal-imbang-dari-everton",
+          "sumber": "Tribratanews"
         },
         {
-          "judul": "Puncak Malam Tahun Baru di Bundaran HI, Jalan Sudirman-Thamrin Ditutup",
-          "url": "https://www.cnnindonesia.com/nasional/20261230133442-20-1444435/puncak-malam-tahun-baru-di-bundaran-hi-jalan-sudirman-thamrin-ditutup",
+          "judul": "“Saya ingin lebih banyak lagi!” Nico O'Reilly ungkap rahasia di balik terobosannya bersama Manchester City pada 2026",
+          "url": "https://www.goal.com/id/berita/saya-ingin-lebih-banyak-lagi-nico-o-reilly-ungkap-rahasia-di-balik-terobosannya-bersama-manchester-city-pada-2026/blt729c2b4a3a2a67d4",
+          "sumber": "Goal.com"
+        },
+        {
+          "judul": "Everton Redam Manchester City, Donnarumma Diberi Waktu Berbenah",
+          "url": "https://www.kompas.id/artikel/everton-redam-manchester-city-donnarumma-diberi-waktu-berbenah?open_from=Tagar_Page",
+          "sumber": "Kompas.id"
+        }
+      ]
+    },
+    {
+      "kata": "liga inggris",
+      "volume": "2000+",
+      "tanggal": "2026-12-30T19:50:00.000Z",
+      "berita": [
+        {
+          "judul": "Man United Vs Sunderland: Sebagus Apa Pochettino Lawan The Black Cats?",
+          "url": "https://sport.detik.com/sepakbola/liga-inggris/d-8819931/man-united-vs-sunderland-sebagus-apa-pochettino-lawan-the-black-cats",
+          "sumber": "detikSport"
+        },
+        {
+          "judul": "MU Wajib Menang atau Jeblos ke Dasar Klasemen di Malam Tahun Baru",
+          "url": "https://www.cnnindonesia.com/olahraga/20261230083508-142-1444289/mu-wajib-menang-atau-jeblos-ke-dasar-klasemen-di-malam-tahun-baru",
           "sumber": "CNN Indonesia"
         },
         {
-          "judul": "Rano Karno Ungkap Rencana Prabowo Hadiri Perayaan Tahun Baru di HI",
-          "url": "https://news.detik.com/berita/d-8820684/rano-karno-ungkap-rencana-prabowo-hadiri-perayaan-tahun-baru-di-hi",
-          "sumber": "detikNews"
+          "judul": "8 Pemain Manchester United Absen Lawan Sunderland, Siapa Saja?",
+          "url": "https://www.liputan6.com/bola/read/8362487/8-pemain-manchester-united-absen-lawan-sunderland-siapa-saja",
+          "sumber": "Liputan6.com"
         }
       ]
     },
     {
       "kata": "fulham vs arsenal",
-      "volume": "1000+",
+      "volume": "2000+",
       "tanggal": "2026-12-30T18:40:00.000Z",
       "berita": [
         {
@@ -58,64 +80,42 @@ window.BERITA_JATIM = {
           "sumber": "Arsenal.com"
         },
         {
-          "judul": "Premier League talking points: Alvaro Arbeloa faces Arsenal test, Man Utd chase back-to-back wins and Liverpool visit Aston Villa",
-          "url": "https://www.skysports.com/football/news/13628032/premier-league-talking-points-as-alvaro-arbeloa-faces-arsenal-test-man-utd-chase-back-to-back-wins-aston-villa-and-liverpool-prepare-for-shoot-out",
+          "judul": "Fulham vs Arsenal LIVE! Premier League score updates, news, prediction, line-ups and how to watch or stream",
+          "url": "https://www.skysports.com/football/live-blog/13610546/fulham-vs-arsenal-live-premier-league-score-updates-news-prediction-line-ups-and-how-to-watch-or-stream",
           "sumber": "Sky Sports"
         },
         {
-          "judul": "Fulham vs Arsenal predictions: League leaders backed to bounce back",
-          "url": "https://www.goal.com/en-ca/betting/tips/fulham-vs-arsenal-predictions-30-12-2026/A%3Ablt622ad6b2dac6ec34",
+          "judul": "Preview: Fulham vs Arsenal - prediction, team news, lineups",
+          "url": "https://www.sportsmole.co.uk/football/arsenal/preview/fulham-vs-arsenal-prediction-team-news-lineups_611947.html",
+          "sumber": "Sports Mole"
+        }
+      ]
+    },
+    {
+      "kata": "aston villa vs liverpool",
+      "volume": "1000+",
+      "tanggal": "2026-12-30T19:20:00.000Z",
+      "berita": [
+        {
+          "judul": "Team news: Confirmed Liverpool line-up v Aston Villa",
+          "url": "https://www.liverpoolfc.com/news/team-news-confirmed-liverpool-line-up-v-aston-villa",
+          "sumber": "Liverpool FC"
+        },
+        {
+          "judul": "'A favourite to win the trophy!' - Unai Emery delivers bold Liverpool verdict ahead of huge Villa Park clash",
+          "url": "https://www.goal.com/en-ca/news/aston-villa-unai-emery-liverpool-title-favourites-premier-league/bltbe1e7bcf75e10c3d",
           "sumber": "Goal.com"
-        }
-      ]
-    },
-    {
-      "kata": "new year's eve",
-      "volume": "500+",
-      "tanggal": "2026-12-30T17:30:00.000Z",
-      "berita": [
-        {
-          "judul": "The best beauty moments of 2026 to inspire your New Year’s Eve look",
-          "url": "https://vogueadria.com/best-beauty-moments-2026-new-years-eve-look/",
-          "sumber": "Vogue Adria"
         },
         {
-          "judul": "25 Pretty New Year’s Hair Ideas to Try No Matter What Your Plans Include",
-          "url": "https://www.glamour.com/gallery/new-years-hair-ideas-to-try",
-          "sumber": "Glamour"
-        },
-        {
-          "judul": "Party Hair And Makeup Trends Defining Christmas 2026 And New Year’s Eve",
-          "url": "https://www.forbes.com/sites/laiafarrangraves/2026/12/22/party-hair-and-makeup-trends-defining-christmas-2026-and-new-years-eve/",
-          "sumber": "Forbes"
-        }
-      ]
-    },
-    {
-      "kata": "jadwal mu",
-      "volume": "500+",
-      "tanggal": "2026-12-30T17:20:00.000Z",
-      "berita": [
-        {
-          "judul": "Jadwal Liga Inggris Nanti Malam: MU Vs Sunderland, Arsenal dan Liverpool Main",
-          "url": "https://sport.detik.com/sepakbola/liga-inggris/d-8819638/jadwal-liga-inggris-nanti-malam-mu-vs-sunderland-arsenal-dan-liverpool-main",
-          "sumber": "detikSport"
-        },
-        {
-          "judul": "Arsenal dan Manchester City panaskan persaingan puncak klasemen Liga Inggris",
-          "url": "https://riau.antaranews.com/berita/463319/arsenal-dan-manchester-city-panaskan-persaingan-puncak-klasemen-liga-inggris",
-          "sumber": "ANTARA News Riau"
-        },
-        {
-          "judul": "Jadwal Liga Inggris Pekan ke-18: Fulham Vs Arsenal, Man United Vs Sunderland",
-          "url": "https://bola.kompas.com/read/2026/12/29/05072158/jadwal-liga-inggris-pekan-ke-18-fulham-vs-arsenal-man-united-vs-sunderland",
-          "sumber": "Kompas.com"
+          "judul": "Preview: Aston Villa vs Liverpool - prediction, team news, lineups",
+          "url": "https://www.sportsmole.co.uk/football/aston-villa/top-four-race/preview/aston-villa-vs-liverpool-prediction-team-news-lineups_611993.html",
+          "sumber": "Sports Mole"
         }
       ]
     },
     {
       "kata": "ipswich vs chelsea",
-      "volume": "200+",
+      "volume": "500+",
       "tanggal": "2026-12-30T19:30:00.000Z",
       "berita": [
         {
@@ -136,30 +136,8 @@ window.BERITA_JATIM = {
       ]
     },
     {
-      "kata": "aston villa vs liverpool",
-      "volume": "200+",
-      "tanggal": "2026-12-30T19:20:00.000Z",
-      "berita": [
-        {
-          "judul": "Emery sebut laga kontra Liverpool jadi ujian besar bagi Aston Villa",
-          "url": "https://sulteng.antaranews.com/berita/405983/emery-sebut-laga-kontra-liverpool-jadi-ujian-besar-bagi-aston-villa",
-          "sumber": "ANTARA News Sulteng"
-        },
-        {
-          "judul": "\"Salah satu favorit juara!\" Unai Emery beri penilaian tegas soal Liverpool jelang duel besar di Villa Park",
-          "url": "https://www.goal.com/id/berita/salah-satu-favorit-juara-unai-emery-beri-penilaian-tegas-soal-liverpool-jelang-duel-besar-di-villa-park/bltbe1e7bcf75e10c3d",
-          "sumber": "Goal.com"
-        },
-        {
-          "judul": "Jadwal Aston Villa Vs Liverpool: Pesan Tegas Andoni Iraola untuk The Reds",
-          "url": "https://bola.kompas.com/read/2026/12/30/09092148/jadwal-aston-villa-vs-liverpool-pesan-tegas-andoni-iraola-untuk-the-reds",
-          "sumber": "Kompas.com"
-        }
-      ]
-    },
-    {
       "kata": "newcastle vs nottingham forest",
-      "volume": "200+",
+      "volume": "500+",
       "tanggal": "2026-12-30T19:10:00.000Z",
       "berita": [
         {
@@ -168,14 +146,36 @@ window.BERITA_JATIM = {
           "sumber": "Sports Mole"
         },
         {
-          "judul": "Latest. Confirmed line-up: Willock in for Forest fixture",
-          "url": "https://www.newcastleunited.com/en/news/nottingham-forest-h-team-news-26-27",
-          "sumber": "Newcastle United"
+          "judul": "Licensable picture: Premier League - Newcastle United v Nottingham Forest",
+          "url": "https://www.reutersconnect.com/item/premier-league-newcastle-united-v-nottingham-forest/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQ1UxSEhKQVI",
+          "sumber": "Reuters Connect"
         },
         {
-          "judul": "Ousmane Diomande absence from Nottingham Forest squad vs Newcastle United explained",
-          "url": "https://www.nottinghampost.com/sport/football/football-news/nottingham-forest-team-news-newcastle-11297634",
-          "sumber": "Nottingham Post"
+          "judul": "Willock Reaches Premier League Milestone Against Forest",
+          "url": "https://cwibc.co.id/en/willock-premier-league-milestone",
+          "sumber": "cwibc.co.id"
+        }
+      ]
+    },
+    {
+      "kata": "chizaram ezenwata",
+      "volume": "200+",
+      "tanggal": "2026-12-30T20:20:00.000Z",
+      "berita": [
+        {
+          "judul": "Ipswich vs Chelsea LIVE! Premier League score updates, news, prediction, line-ups and how to watch or stream",
+          "url": "https://www.skysports.com/football/live-blog/13610581/ipswich-vs-chelsea-live-premier-league-score-updates-news-prediction-line-ups-and-how-to-watch-or-stream",
+          "sumber": "Sky Sports"
+        },
+        {
+          "judul": "Who is Chelsea’s 18-year-old striker Chizaram Ezenwata?",
+          "url": "https://sports.yahoo.com/soccer/articles/chelsea-18-old-striker-chizaram-195802252.html",
+          "sumber": "Yahoo Sports"
+        },
+        {
+          "judul": "The insane G/A stats that forced Alonso to give academy striker a start tonight",
+          "url": "https://www.yardbarker.com/soccer/articles/the_insane_ga_stats_that_forced_alonso_to_give_academy_striker_a_start_tonight/s1_15956_44779172",
+          "sumber": "Yardbarker"
         }
       ]
     },
@@ -195,31 +195,31 @@ window.BERITA_JATIM = {
           "sumber": "Steady"
         },
         {
-          "judul": "Premier League - Crystal Palace v AFC Bournemouth",
-          "url": "https://www.reutersconnect.com/item/premier-league-crystal-palace-v-afc-bournemouth/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQ1UxSUFJQk0",
-          "sumber": "Reuters Connect"
+          "judul": "Crystal Palace Targets Bournemouth Win to Escape Relegation Zone",
+          "url": "https://cwibc.co.id/en/crystal-palace-bournemouth-relegation",
+          "sumber": "cwibc.co.id"
         }
       ]
     },
     {
-      "kata": "mu vs sunderland",
-      "volume": "200+",
-      "tanggal": "2026-12-30T16:30:00.000Z",
+      "kata": "coventry city vs brentford",
+      "volume": "100+",
+      "tanggal": "2026-12-30T20:00:00.000Z",
       "berita": [
         {
-          "judul": "Man United Vs Sunderland: Sebagus Apa Pochettino Lawan The Black Cats?",
-          "url": "https://sport.detik.com/sepakbola/liga-inggris/d-8819931/man-united-vs-sunderland-sebagus-apa-pochettino-lawan-the-black-cats",
-          "sumber": "detikSport"
+          "judul": "Coventry City vs Brentford: Premier League preview, team news, stats & head-to-head",
+          "url": "https://www.bbc.com/sport/football/live/cw077gd59gryt",
+          "sumber": "BBC"
         },
         {
-          "judul": "MU Wajib Menang atau Jeblos ke Dasar Klasemen di Malam Tahun Baru",
-          "url": "https://www.cnnindonesia.com/olahraga/20261230083508-142-1444289/mu-wajib-menang-atau-jeblos-ke-dasar-klasemen-di-malam-tahun-baru",
-          "sumber": "CNN Indonesia"
+          "judul": "Preview: Coventry City vs. Brentford - prediction, team news, lineups",
+          "url": "https://www.sportsmole.co.uk/football/coventry-city/relegation-battle/preview/coventry-vs-brentford-prediction-team-news-lineups_611967.html",
+          "sumber": "Sports Mole"
         },
         {
-          "judul": "8 Pemain Manchester United Absen Lawan Sunderland, Siapa Saja?",
-          "url": "https://www.liputan6.com/bola/read/8362487/8-pemain-manchester-united-absen-lawan-sunderland-siapa-saja",
-          "sumber": "Liputan6.com"
+          "judul": "EPL Streams: Premier League Soccer 2026 Live Stream From Anywhere",
+          "url": "https://steady.page/en/epltv-live/posts/fc20fcd5-b559-4661-a2a6-848903a1b4e3",
+          "sumber": "Steady"
         }
       ]
     }
@@ -1518,7 +1518,7 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVEIxeFFDZ2VTNXRwSHRGZGplc3FEMWlqdDlnUFpCa0p3QVNURnp4US1fRHYtZHprWXJUSGdoWlJadEd6Y2xxUF9aVmxJenBXSlFNa3lMYTZZb2daVUNOVFNnTjVMNkx3TjhmMUl5QlZBV1ZFM3pmODd2VVotUnZ1NENvb3VKRUlROTFMMGVtdk8zZDhvSE5ILWZwdXBJOUlUbEVj?oc=5",
       "tanggal": "2026-12-28T04:06:39.000Z",
       "sumber": "Antara News jatim",
-      "hot": true
+      "hot": false
     },
     {
       "topik": "Olahraga",
@@ -1550,7 +1550,7 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNc3FNX3YtRVdYOVhQR3pNMXM4Ny1JUGRRRGkteW5ha1RETmNySGVJQ09MaVZ5ZU56RmFmOS1Tbk9rRmVGakFNdkJVN255UGhOQXBnSXBxcUUzQjJONVZPNERJUW5mbURwWWxDaW5HNjU0RnZLdnB3NnBGcmY4S2hTUU1ZS1NFUlJUNHJQSUZMTkZsaEJNeXg5UlRFVm5iaHozcjVEcXhTdXlndnZ1eXlIQW1KUTc3MU5HZXNVZG8zWW00b3FGYmNNTUFB0gHPAUFVX3lxTE41SzhPTG1xRUlGQzZyYURpLTlhc1FlSTBLSzVtZVROR09GLVlwUU5qODBMLTVub2dRXzhVSDdyNzExWkFNOFlrdnlrcWJScUVIcFRHak52Vk9HTTBUd2lhMC1mQmlhNHNjSFB6dFhQQVk1ZzAwdzV0MjZaQi01c3VUM0N6V09hVTNRcVBlNkYxQ3BWWXN6eXBQT1VTWmV5aVZaNGhCVzFEVllsZDA2MlVJcUFCTHktVmtIS2lHWTNjRDFNU3hVNjZwcTRJdkZqZw?oc=5",
       "tanggal": "2026-12-28T02:30:12.000Z",
       "sumber": "detikcom",
-      "hot": true
+      "hot": false
     },
     {
       "topik": "Bencana & cuaca",
@@ -2474,7 +2474,7 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPeUEyWDF6Rm5yS3pzbXBwbmFqMGw1V3o2LTFiNlpnbmNNVy1XWDZuLXNhbzllQlc2XzhsRmhFTjVNdk4xZE90N0FsRE1COFd3NDhHQnlDM1VBeTE1SHNFRzVvX0RHM1M1SjY5Z1Y1LWpMVzRieFBQN2lPaXNCb051SWxLUlhCZGFtNk1jM2dCUEZucEdwTlU0NDlaa3VWcENQN3Vma0VEWVBTVFhpaF8wZ1I1NmtTTmY2UU04VktNX1phNDNGbXhHdEsxSQ?oc=5",
       "tanggal": "2026-12-27T05:30:54.000Z",
       "sumber": "Suara Surabaya",
-      "hot": true
+      "hot": false
     },
     {
       "topik": "Hukum & kriminal",
@@ -4034,6 +4034,25 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
+      "topik": "Umum",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "detikcom",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQXlEdVlYOUlrTENXbnc4ZkpwQ25Ua3RBU24xUU1feU9rS19rWjdoeG1RQXFsdG9NRGFiUnBhX0d5b1plWFQ0QV9MdVJiRDZwN1d4dnAzdGRTUl9XZnRsb0RrMExmV05SSjJGdDVxYzdoNDI4aGFNTFdtU1ZKVWxhTld5elNmY29fUVpfemdLX2VTOEpiYUg4REhlbk0tdGVTdUJJ0gGoAUFVX3lxTFBLdE9uczNYQ1QxUktMX1Fld0pKbzV4R0NRZjBlVk11bHF5em9Vb3I3emJBNkFVOFRVVnMwUnZRTFpoSERNUmFHT0l1d0piQ2h4RElqRWFHcjdZRWVRcldYazVsdW1ZckhqY1RfSFNVSl9MTlB4QjN3dnREUnhYSXU0MjUzajEzUDIxTVVzUEQ4WWFrbE5NRG1LS2lCMXNoQVp1UE16ZmtXSQ?oc=5"
+        }
+      ],
+      "dpc": [
+        "mlg-k",
+        "mlg"
+      ],
+      "judul": "Viral! Bule Keluhkan Kejanggalan Takaran Isi BBM di SPBU Malang: Kapasitas 17 Liter, Diisi 17,6 Liter",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQLUlkZXlqZjFQRFg1c2dHcVgyMEtBbWRUVGRibVVVVHRUUEJTRnFpemFHR0l5a09zR0IxY3NzYXQ0cGltd0lCb3hSNks5b3FkanBHZmhzVEFNci1TX0h3YU85T1AybTd6OWdBa2tQcm1KTEZMWlBUaVZ2QnRROFZiUmFnWDAyM09LZGhHWUVYUDdFWjY1bl85Z2w5R2dZaHBwUl8tUjdpNHRxblNvRDhRVUVfeDdPazFaSWJPTU16WnNGYUlBaEk5ZA?oc=5",
+      "tanggal": "2026-12-30T11:27:00.000Z",
+      "sumber": "Kompas.com",
+      "hot": false
+    },
+    {
       "topik": "Hukum & kriminal",
       "ringkasan": "",
       "lain": [
@@ -4345,24 +4364,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOUUYtRmJMQjNHN1cwRWpaN29GUzNjY29SN05wOWJIU3JUOFh6V3ZJVnBpa2VaUHMwS081RE96ajF5SnVEQ18xVU0zSUs5cWJIeEdsOHFxR0RXVXV0bUJyYVotNlA2ZjMwVTVPaU5MWlcwUXFyMnhPMWRRSzBDVk9qMmdvT3pIQnBSSlZsQTY5UjZXUk5mVFJVSlI4THZPRnB0TFBodlcxOXNqSlg0WEd1NmNLeWxxX1J1WlRoMmlUNXNKdE1iV0Jz?oc=5",
       "tanggal": "2026-12-30T04:20:18.000Z",
       "sumber": "Suara Surabaya",
-      "hot": false
-    },
-    {
-      "topik": "Ekonomi",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "RRI.co.id",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOOUxpcG1xYW9oblZoTW5kZUlMVTBXSmVSc1ROREQxLVlETThmTUx2aGluci1hVjVLNXNldnI2QldZQ25JVHdJUUo1dnhId1o0and3MGJHdUFYZW9vM1Qxcm92ZGZ6MFNVZ0hhRkVUWW1QVWZVRF9na2dGRmtGTkh3R01wYUhqcFVCZXZEMm02WHd2UzJoWWQxd0pzRWtscGY5UU4tT1pn?oc=5"
-        }
-      ],
-      "dpc": [
-        "pon"
-      ],
-      "judul": "Jelang Nataru, Arus Penumpang Terminal Seloaji Ponorogo Masih Landai",
-      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBvYnotYjdxeWdhRnhEcXV1QWljZVc3NG5DeWtRWElwSkFlZFlKdHNYOEFOdzFJVFpFamRNZzJsOTlXcUd3?oc=5",
-      "tanggal": "2026-12-30T04:08:01.000Z",
-      "sumber": "JTV Madiun",
       "hot": false
     }
   ]
