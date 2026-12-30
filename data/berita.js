@@ -1,8 +1,43 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-30T03:45:19.505Z",
+  "diperbarui": "2026-12-30T04:48:25.073Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [
+        "jbr"
+      ],
+      "judul": "Proyek Flyover Mangli Belum Buka Jalur Alternatif, PKB Jember Desak Pemkab Segera Ungkap ke Publik",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPSVpQTTVjbjhaM2JORXdwR2Z6aW1LTkVQbWpjU29oWWl1a3pURk9xci1VMU1IY3JrbGZONDR5c293aDhtU3dCdkR3WGRWWlFjcTJBZUkzYXo1a3dubkZYX3huYUZPZkQ1NXlHMUsxYVZMbnRCYWV4ZEM2WE1hallvXzVOQXZ0bENpajBvMm9IMERDTEF1YU1IMUhWb2ZIX1dfZHA5Uk93WVhZUWcwMjlFcWRyREtlclNrcEtFN05UNFdUZw?oc=5",
+      "tanggal": "2026-12-30T04:33:00.000Z",
+      "sumber": "Pojoksatu"
+    },
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Pemilu",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Legislator PKB Nilai Seleksi KPU-Bawaslu Perlu Selaras Revisi UU Pemilu",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPcHlwTmM5eTdjQVFaZ2xreUtscWtHcTc5MkFRQWgzMDhLNktlQlIzUWdyYmNaYWI2MDhIYVZRZ0dzbjhPZUtrcWY4T2FRYmxNZmNpQXFXaXpHQWhhVHAwMlNRMnVGRUd4TjJ5MGdFb20yMGhfY2dPY0N0QXp5azhoTDYxQVZjOWtZb2EyM1lwaklhOXBabnhTdS1Zekw1Y05yS2pXZ05ULXZNZ1BUejdiRNIBtgFBVV95cUxPUEh3VW9ldWd5U0tTSndWLS1yblZpc1RwYTkzV3R5T2Npc2VzRXlfemc4OHhpVGxhZ1ljS3VIT2dxZ3FjVHlwYy1pZVVzb2h6MkhZRFIyanNHN281YzZ5RTdUNVdtN2Q3ZEQ1Sl9BWVcwbzBkQVJHal8zbVlMcXFiR2pBLVh3WkptMlpWUG9vVVh1c1dVcFZobXJHeVN1QndtSEpjbU5od0kxelp3WThKQ0x2SmdOUQ?oc=5",
+      "tanggal": "2026-12-30T04:32:26.000Z",
+      "sumber": "detikNews"
+    },
+    {
+      "cakupan": "Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Ubaidillah Usulkan Badan Koordinasi Pembangunan Regional",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9feDdhc2hlXzcxaVRaU2JtMVhoRlZGeEg1SXhnaHpQczRlcEVGaUZLR0sta1duX29QeDRYazB4ck12NFRqSFRMX0hXLXFOUVI4MTh0RDVvRGhmNk9MTW45N1JvbldZYlVLZ1J5c0lVNA?oc=5",
+      "tanggal": "2026-12-30T03:45:25.000Z",
+      "sumber": "Demokratis.co.id"
+    },
     {
       "cakupan": "Luar Jatim",
       "topik": "Politik",
@@ -120,6 +155,10 @@ window.BERITA = {
         {
           "sumber": "Surya.co.id",
           "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPOWZRTy04S2Z0M2dTVUFHaXZaMkhvNkNKZnd5UERnZFVRUS05d3kwQmphc2RuZm5SdThDWXdoXy1LZW9taElNTHJlOHdOcVVfRHItOXdzUFBxeUdHR2Q1TlFQQTF6OEcySVpBZ3dVWFpsMXhjRncyRTRQR1pkQlI5TzhXNDZQMm8xNFpTVmduSWFKNXptZ2tiSWhfQWZvRzU1MnNwVm9JR2Z1VUlfMVc5aHFOelRjMW1mdkhYMG1JblVxS1N3?oc=5"
+        },
+        {
+          "sumber": "HARIAN DISWAY",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPbC13c0o2Y3VreGt2YnIyNFo0eVNZb3pUUHgzYTUwNThpTnBYRmFSeVhabEI3SzNWQUFKRndKeklPOS1MMDFUOVZ3OTJoRVZDRWRJVmlEbGZ6WlgyTzNQNG1iRERjb2wxVVRLUlpBSjdwc0lRUVptZnh1VWxrallpSFNVejhpeno4TU4zRHk5RUVQR21VWEM3ZjFyd2R2OVAtLUJLS0lzWk9MZnVVdVB2ZEhaQk1kM2fSAbYBQVVfeXFMT0R1Rkx2Y0RWYXlXazRIOWxsOTdiZ3pxR0dIdmppZjRmX1dYalVZMWdzUlYtVnNzczFqaTFDV3ZTdjVMNTk4bm55b0RTOWJCcVFNN08wUWFmSzFIekFMcXlwY0JWTUJRWjBPYVNIT0lwcHJOOUczOW9FX0dtNVZ6ZDROZGllSTQxOVNfSDRic0tkWmdfVWpZdU4wWmNEWk5GcndUczg0MjZwUkw5blFOZ1hFZWFDZWc?oc=5"
         }
       ],
       "dpc": [],
@@ -1291,6 +1330,17 @@ window.BERITA = {
     },
     {
       "cakupan": "Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Arzeti Bilbina Minta Pengawasan Pangan Nataru Dimulai dari Distributor",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOY0Y1V21IaWExVFRrQ3E0M1pDdHZ4MUlPZWs3bW5IM0Nya0RIUkY2Uk1LaXlLMnVCbm14YWIxVE5CTHlIQVRtUEFqMnloblNzQjNFRVc5aWU5QTlhdHhHNS1rV21NUVpUVWZBOUhPYi1sb1RMRk1mYjFjUlRTMFVwRG5lNHFhdF9IQ3VvRFNvUUxKQ0RCYTY0?oc=5",
+      "tanggal": "2026-12-25T15:21:11.000Z",
+      "sumber": "sudut kota"
+    },
+    {
+      "cakupan": "Jatim",
       "topik": "Ekonomi",
       "ringkasan": "",
       "lain": [],
@@ -2102,6 +2152,22 @@ window.BERITA = {
       "sumber": "Bacasaja.id"
     },
     {
+      "cakupan": "Luar Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "Radarbangsa.com",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSHZSWUpWYi1IaGVWX1hqMWlaejU0cGZObjc3MjFzOXhjWWlxamVhMS02TFdxNnRGZ2FybGYzOUw3WTFEMjMwNnRJd1A2bkdLOENhaWNzVERlT3hpVGNabFBfdWFhM2NCOWt3ZzFCSENldERaMFRlVUZNNlVRTHp4eFMtcGZkZ1ZEaHZmZFNzQm8zXzNjVUxOQVRsRktRVHVnSDZxVUdpU2pxZmZ0MjZrMFpQeEtLZVJqREtPbUZGMkFPdw?oc=5"
+        }
+      ],
+      "dpc": [],
+      "judul": "Legislator PKB Dorong Pengawasan Pangan hingga Distributor Jelang Puncak Nataru",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQT2ppMEpNOFI5ZGQzT1ZzRmNtNE1QdVExSmplQXYwRlVacVk1WlFnWnJCNk1sSk9faWU0bDR6RFZCNjdqYkRPekxtM1g3RTFzZHphZmx3YUJUOHJLTVc1TmhyUUJ3ZWFCOHNCMnE5OTh6dGN4TU55dDFpYW5aMlV1X195QVF5aE9CLVlaSDVoeWtDVk15NlB4azllUnI0dHliSjJIdXNQamxNUQ?oc=5",
+      "tanggal": "2026-12-23T05:30:23.000Z",
+      "sumber": "Kedai Pena"
+    },
+    {
       "cakupan": "Jatim",
       "topik": "Politik",
       "ringkasan": "",
@@ -2113,56 +2179,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSVk3R3lZMENoWmhSRkhHcXJPT0F6WnhsRzBsU2hGTEhrY0wwWTlnVUxpS1YzWWxwbDBoWV9sdmRrbFozbEVIeWRPVTN0eHllVlVUeWszTHVRQTNBaktHRjNOY3pjaHVLckZJdHhDemdRTHJ4RmRER2lWdWM2SmhEVl9TOVNNbzIyczB1NnZfaFUzeGZORUFxUWphY3BiUEk2NUQ2ZXZKRTVHbDVoV0pqMGtZSHRxc01w?oc=5",
       "tanggal": "2026-12-23T04:48:00.000Z",
       "sumber": "jatimupdate.id"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Legislasi",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [
-        "sby"
-      ],
-      "judul": "Fraksi PKB Surabaya Gelar Penghijauan di Tahura Jeruk, Ning Ais Dorong Gerakan NADI KOTA",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNOEpXTTZYeUk1YzVhcUljOVptanhKOTZmSV8yY3pydlAzODRMaTF2a3IzVnVBRGI3NXFRMkFjeVVyZUx6a1E2eGlkWXJJSkZaQWpkVEY1c0RhTzZOOEVSNkg1a1JNMXU4MHB4dHY4b3RWTEhzMURyMFBiTVFPYm5rQVBUX3YwVnFHS0JaSVBhbTZBNW5pMjN1QlF4Vld3UnJoZWd1ZTVNTUt3TzhBNkxna2k2eGw4UHFpV3RBUURjdWZVNUM0R3plUTZBUUM?oc=5",
-      "tanggal": "2026-12-23T04:37:25.000Z",
-      "sumber": "Tribunjatim.com"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Kedai Pena",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQT2ppMEpNOFI5ZGQzT1ZzRmNtNE1QdVExSmplQXYwRlVacVk1WlFnWnJCNk1sSk9faWU0bDR6RFZCNjdqYkRPekxtM1g3RTFzZHphZmx3YUJUOHJLTVc1TmhyUUJ3ZWFCOHNCMnE5OTh6dGN4TU55dDFpYW5aMlV1X195QVF5aE9CLVlaSDVoeWtDVk15NlB4azllUnI0dHliSjJIdXNQamxNUQ?oc=5"
-        },
-        {
-          "sumber": "Radarbangsa.com",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSHZSWUpWYi1IaGVWX1hqMWlaejU0cGZObjc3MjFzOXhjWWlxamVhMS02TFdxNnRGZ2FybGYzOUw3WTFEMjMwNnRJd1A2bkdLOENhaWNzVERlT3hpVGNabFBfdWFhM2NCOWt3ZzFCSENldERaMFRlVUZNNlVRTHp4eFMtcGZkZ1ZEaHZmZFNzQm8zXzNjVUxOQVRsRktRVHVnSDZxVUdpU2pxZmZ0MjZrMFpQeEtLZVJqREtPbUZGMkFPdw?oc=5"
-        },
-        {
-          "sumber": "sudut kota",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOY0Y1V21IaWExVFRrQ3E0M1pDdHZ4MUlPZWs3bW5IM0Nya0RIUkY2Uk1LaXlLMnVCbm14YWIxVE5CTHlIQVRtUEFqMnloblNzQjNFRVc5aWU5QTlhdHhHNS1rV21NUVpUVWZBOUhPYi1sb1RMRk1mYjFjUlRTMFVwRG5lNHFhdF9IQ3VvRFNvUUxKQ0RCYTY0?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "Jelang Puncak Libur Nataru, Arzeti Bilbina Dorong Pengawasan Pangan hingga Distributor",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPQmhobFY5VWdldXh2Nkg1R0d6Qld1b3VfekY5ZHpJUVkxc2p2STFFLWlBbmMzNjA2QnU3QVl6NEhKa1h5dERSRzU1VDNmSFk4V0VrcmJQZXBXcy1IRE9GMjlzMmFvTXd0TVBaS1hvWG5vX3FfMkg4Tmlfb0N4blR1RUh6QmRkSm10eWRucFBtQ05LTHZTa1VoTkVHRjQ3TjNiR1NnNFJ4SnpZVEpKS0c0YTNlS1NJeFR2T0lJRWJrajg?oc=5",
-      "tanggal": "2026-12-23T04:10:12.000Z",
-      "sumber": "FPKB DPR RI"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Legislasi",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [
-        "tag"
-      ],
-      "judul": "Arif Zaenudin Fraksi PKB Desak Pengusutan Dugaan Pesta Miras 36 Anak di Bawah Umur di Tulungagung",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5iaEhvOGxmUlljX2ZwUTVTUF9YZENSblhYc1R0WjdrU2g1WmhTclBDRGNqUmh0WElwNGhXdHN6YzJ1SmljOExkT2Z6U0J3QkxOM1NrMjItc0RoN0NLaHEtTGZlNHZ2TFNCeWZTN050RHV0YjRiNy0w?oc=5",
-      "tanggal": "2026-12-23T03:46:00.000Z",
-      "sumber": "Indometro Media"
     }
   ]
 };
