@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-30T09:43:12.349Z",
+  "diperbarui": "2026-12-30T10:40:16.570Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
@@ -26,6 +26,17 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNY290N2xUeWtVWk11dkVaOHNqN3d6VVhwcU55UDA4Ti1HVy1zT0VXRHlIU0VBeklYYmVwYnV2clRqR1VwNUlOQlJ3YzJXMm9qVjhPQ0xGT3ZiUGcxaC1yQzBhREhockxfVWU4TjU0QWJjUEE3MDE3OE9Ob0ZBT05tTkRSUnRfMTFTYjZ3Nm1wX2w4TGk2ZEdSVGVETkxCTHFfZW5lZnkyWG42c0FaUWNSeEs2WGNGbVJJVm1JeXhobjdlWFUt?oc=5",
       "tanggal": "2026-12-30T09:19:00.000Z",
       "sumber": "Kompas.com"
+    },
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Pendidikan",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Gus An’im PKB: Kemenag Harus Perjuangkan Kenaikan Anggaran BOP dan Insentif Guru Ngaji",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQM0llR1ZEaHB0Zzd4VTEzc2t0SkVPMWFiNXNubWJXTHlLdzJyVWtEQ1B4bzFIeGxqVXE1WGkzdE9RbzdVV0ZUR0VYU3JMNWhvSzRJd18yXzV1TkJudTZTRm4zU09MZlVQWDhlTFVfd1RxLThOcl96TW51UzJjVmQtaEFEeGxGVVRCWUZWZ0NCLVpNRFF4NzZwV2hOeGUxcXNNZXYydjhIRUE5enN1UFE?oc=5",
+      "tanggal": "2026-12-30T08:05:50.000Z",
+      "sumber": "barometer99.com"
     },
     {
       "cakupan": "Jatim",
@@ -233,6 +244,17 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxONHNsRDRMOG5DZi1XSTVmaXFadVI0THNWV2ZUcmVSdDZhYXB3UHNQTkJ0bUFudGtoaGV1RjVxYTlhWUMxM0x0dGM0UldrR01uaDh6T09lUVRZZUZNVXNOQ1U0N2xpZnA3aVM0QTZTejZaaFEwenJiazQ0ZkI0RTBJR0tsaGVHVmxQbnNBb2F1QmRTREEwRGUzYTczSUhPUnFRNjRGaWV2YlBOV2d6dVNuUm9tc0Y4Tm5SSlB6Y9IBwgFBVV95cUxNTWpGdWl1MW10ZVlWRS1pQlBUVW43TTF4STRvWVM4WFhTWlQwZTZ0a3dZaXM4Q2Nva1hLaC1JWTZuZmhmUjEzdkhSWVFaazJtMUJOdkdDUU90SGdieHc5ZXF4NmpEREFGSHdNRC0zZWpkdTlzU1BLd1F3S21xWjlwS3NGWWx6WkVjQjJWbnA3R2hlRHBfX0VxVng4MUltendSNUxmWjdPdEc1cVRIVTBSYS0wZFF5eWQ3WU12c1AzUTJzUQ?oc=5",
       "tanggal": "2026-12-30T01:20:43.000Z",
       "sumber": "GenPI.co"
+    },
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Stok Pangan Melimpah Tapi Harga Tinggi, Elpisina PKB Minta Evaluasi Menjelang El Nino 2027",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQZHdHdk9yZmpRQUZ3MWRRM0hxTUZ4MVJrNmVBMF81aEhlRVhtNzNmaVNad2haV3Y3aUVNOWJHWHpwcUhzcEZKQzRwMEljbTdwMUVYY29ZMWVQN0J2TnRBRTNRS3E0YU5PVnZpNjc0aXZPaG01TGxjMloxc0lGbHc2SERUWlJWWENnekt1MjFCOEZUSDNERzA1N3FEZHVfUzM4a280YkxjVlRKbnR3NTVSWWNNb281d2NmV1FzX0Z3WmZZNHVRSGc?oc=5",
+      "tanggal": "2026-12-30T00:04:29.000Z",
+      "sumber": "FPKB DPR RI"
     },
     {
       "cakupan": "Luar Jatim",
@@ -723,7 +745,12 @@ window.BERITA = {
       "cakupan": "Luar Jatim",
       "topik": "Politik",
       "ringkasan": "",
-      "lain": [],
+      "lain": [
+        {
+          "sumber": "RRI.co.id",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOLW1KMjJGQUU0SXNEY0ZBVTJoaW9SblctVFdVTHk3LWlFNnJqWWlJWWFJc1IwTmRiYnBkZVU0cU00aUI2NTdUOXBzSGFKZFh3dEowSEY0dm52VW1wUld1RVgxNXVQOUpIeGVpc0dwLThSajljV3p0cXgyT01pYzkwV1B2bTRHcUpNbi1kR3haRy1meXpLdGJGNmMybVFwY1pSelJKSXVDVWFlb0FpNGNmT2lPY2lfTlptY3N2aHF0bw?oc=5"
+        }
+      ],
       "dpc": [],
       "judul": "Hadiri Pengukuhan DPC PKB Makassar, Appi Ajak Perkuat Sinergi Bangun Kota - sulsel.disway.id",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQLTFwVTdCUHphZEMzWk5Gc19IdC1pYlFKR0JKMTZSbmFPSGw5NVhxM1RGWS1QdGNWdTVJbXRPd29CMWxwWWJZbHkzbE92bXVVMzlGUWE5LTdibWIxVkJKMmdZU2JwU3BTNTc4NENvd0tPQmJIYzJoLXRUZU9leXhIRHRiWDN3N281eHJBdGZOS0psX1pBYWxybVdvaUdRV1ozaHZ1azlnVjVFSzlPcUdoS1Y2WGfSAasBQVVfeXFMTVBfbHdZdXhlTmlFdWNqZHA3U0tZLUZZUFFBQUNKTDBjS1JkWlJCSnJUZ2cwNmpTSzdRZ2tGcjJEeGstckx1Zk1LS0g1WFhUVUtNMjZGRVRuakVsekZpdzJhby1TTkRRNUxRenJUcGI2VTU4ZjBOY2VXOG5hYXRnMDRuM2x1dGZjWHBlcTZWbFV3ZEtVWEFtS2hDMmpZODN1MERrTW45VXFtdzRR?oc=5",
@@ -2019,6 +2046,17 @@ window.BERITA = {
       "sumber": "BeritaSatu.com"
     },
     {
+      "cakupan": "Luar Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Gus Halim Minta Komdigi dan BSSN Perkuat Keamanan Siber Jelang Nataru",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPbXhZUlFKZVhsZHo2MFJraGJTQVB0OGhlZE1OcHVia2lSMG5LbnBPNDRacjM4NXJGRkxhRjluSjk3YjNWdXpDOENkbDVza08tWjlYV3kzb2FCQ2ZhYXBqdVhNSndmZDl6UkQ5N1dsX1BwbUMwRllXdjJ6amJmaVZPU2Z6VEhsZ1NLYnZESnctOHJWSElqNmdFWFIyaU0zTVY1dU9B?oc=5",
+      "tanggal": "2026-12-23T15:45:45.000Z",
+      "sumber": "Liputan Jatim"
+    },
+    {
       "cakupan": "Nasional",
       "topik": "Ekonomi",
       "ringkasan": "",
@@ -2126,36 +2164,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZEpxdmdVUjVYb0lOb19IaHUzVTZzdUF0aVYzclZwOHNkemE5ZnRxVmNQZjdrX3BNZVBxR2JXdmhNZHJrOGVFcEJhVGY2X2I0bHNyalhYRXplTXRGRlFFN3pLTUNmM1BVcDlEUzhfODZzd3d1SGR0N2lHT3F5cmVqbmYxcm56QUowM2k2Vi01eWh5TEZNUS1CUklYa0JCTmRzeU9EaUJISGtuWGVYZGJLUjExUnlWUdIBpAFBVV95cUxPemlveFRxNGJNbFVPdDBub016REpvaEtzUzdlV3BrMmhoUW5xTXp4MjMtQVE4QWMtMEN6bkg2UUNzNUdxbzc1ZWNsbWVNSC1kak84bEp4SFhBWk1HUk4tSFpYSkpqbXEydDhfWHk5TElTRjZkSEtGMUttVnRiLUdjSmh5YjFaX093SVlCWnlLUzJQTlhCZEtVM2lCYWEwNk9ja0xqTw?oc=5",
       "tanggal": "2026-12-23T11:10:00.000Z",
       "sumber": "Ketik"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Liputan Jatim",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPbXhZUlFKZVhsZHo2MFJraGJTQVB0OGhlZE1OcHVia2lSMG5LbnBPNDRacjM4NXJGRkxhRjluSjk3YjNWdXpDOENkbDVza08tWjlYV3kzb2FCQ2ZhYXBqdVhNSndmZDl6UkQ5N1dsX1BwbUMwRllXdjJ6amJmaVZPU2Z6VEhsZ1NLYnZESnctOHJWSElqNmdFWFIyaU0zTVY1dU9B?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "Gus Halim Minta Komdigi dan BSSN Perkuat Keamanan Siber Jelang Nataru",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOcXd0VWJYYUdjdXc3c0Ryb240Sm9hby1vZ2RqMmV1SngxcmxRaEpUWmZBTWd6VzM5Q2w5NDVETndxNDdLemJ3bVh6S0FBZE43bmRha3BpMWhadEJWTW1ZalFHMFJqZTRqQkI0NUVGSE03enQ1MGhiTmhtNWVHempXeUI4eGl6MEpEZ3dpeThpRE1IUTRzS3gwWDRPTktvdkRidUFVZXJOdVo?oc=5",
-      "tanggal": "2026-12-23T09:53:25.000Z",
-      "sumber": "Lentera.co"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [
-        "mlg-k",
-        "mlg"
-      ],
-      "judul": "Hikmah Bafaqih Ingatkan Bahaya Pola Asuh ‘Gelas Kaca’ dan Adiksi Gawai di SMAN 6 Kota Malang",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB1ODFTZmE4anVLYmkwUk9JdEEtN0hTdW9BWGFKVWVsaEdFeWhZVmdwSUNDSW1lMUJsYmJ2TGlNU2VXUmcyTC1QdXYtTlRSdzExaXkxRHpsNWozR1l0eFBJWXpFMUJxWlNocnNYcUJKRUtoeDFPWUE?oc=5",
-      "tanggal": "2026-12-23T09:49:12.000Z",
-      "sumber": "JatimSatuNews"
     }
   ]
 };
