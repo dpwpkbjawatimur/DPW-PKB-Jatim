@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-30T22:32:35.162Z",
+  "diperbarui": "2026-12-30T23:28:36.253Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
@@ -2162,28 +2162,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPbzF5c1Y2S3lWczZ3bGlJMkxhbkhoa0hnaC1EUEplSEZqTzlQbWRlMkVVdng5RDZyanFsNFg3dUYycUFsb2M1ekJMMERLai1vX19FeUJ5LWxuYVRjNGNTTlFseEgzV3JNaDF4U2tfTUhLeGZ0blBtUk4yb2N5a0tOMG9XNWxQbDVod3BnMVdtZWJxUWQwazJ1UHJqcVFmeUlZSmpMaQ?oc=5",
       "tanggal": "2026-12-23T23:43:22.000Z",
       "sumber": "Berita Nasional - Media Pencerah Bangsa"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Organisasi",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Anak dan Istri Ir. H. Muhammad Ali Duppa Pengurus Kadin Siapa? Profil Anna Mu'awanah Disorot Usai Suami Meninggal Dunia Umur 58 Tahun, Asal Jatim? - Jatim Network",
-      "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxPRE5sMEJLX282ZFg4TWQxVFVJaGJFUFVnM2t3bHBEUzNsUVRUQTI2ZjZtaG5pVlNkN1hUaDdSYnBmUEVSYTc1QWtVXzgwZThrc1ljUlBOTGNCbjA1Yy0tbjZ3bzZMc05jVmUxaXpTT0JHRHg1RnNIbUg3YTMzVTFuRXoyZDlHMk45Y1NUWGQ4UzJsT0duT2tPWXlMeWxFZ01lNnNwdEZadGs1N0N3S0I2cHdTWGlSXzFXQzREMHVvdlBrUkdTVzJKb1l2bTVZelBEamJvYUw2enpKTkF3YU04cWt2TUtaOWJnOFdhX0RrNC1seERjeW1qb1YxNUNsOG1XNzhldExDa3k5TEQ5V3ljMHBPbWtQZTNMZUlhNHBn0gGjAkFVX3lxTFBHaXI5SzVGWVdvWjBhaFJabWd0aVQwaWswWlNEbHA3R0xJbFg5TWRJX0Y1MHlscE9pVFM2MEEyTXJCX3VJWkVoZWZPYjk4STRhVzBJdE45elBBaTN3cmZEVTkxczdNVE1Mb0s5SHpjY2tFSGYwTlNSSlZ1UlFuaWNmcnZFRVpmMzFGcHdXQ1JuUmFlQ3ZvdXFiN05TQjRpSjc5LTYtR3BJMU94dXNxUjBKbUl1LVJ1a0h3aldPMEt3a1RDNTFFWG5uRklrTFhFN3l3VnNrUS1hUHpLVU5NZjFjQUhwUkQxREIteWZua2otV2pDMUFUN2pLRWFmNTBZWGlDVVU3T3h2aER6NWFWdE1Wd2hfRkJack5FZUxGWUc4aDQxYw?oc=5",
-      "tanggal": "2026-12-23T23:18:05.000Z",
-      "sumber": "Jatim Network"
-    },
-    {
-      "cakupan": "Nasional",
-      "topik": "Ekonomi",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "PKB mendukung presiden meninjau aturan hukum termasuk soal pinjol",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQk9LUFRPSEd1Mkp3VzZEd25Lc010OXhuTk4wSnlmVDluWUJiYkF3TXlyZU1pRGlZcDA2ZzQ5SEF0YVl2SFQzVGFFWll3NFJHLTkzRnJVSV8xS0N3aUJvVVZJaWFSNzlvTmZ3YzFVXzlLZks5MXRKZ1RXTS1TQzlyV1hIeVZ4d0poQ0VyMnJfeWVLLS16RmI5SUZ0bkVsd2tfSGVscWFMLTJ3V0FoOElN?oc=5",
-      "tanggal": "2026-12-23T22:44:15.000Z",
-      "sumber": "ANTARA News Mataram"
     }
   ]
 };

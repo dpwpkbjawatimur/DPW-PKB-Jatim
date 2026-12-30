@@ -1,12 +1,56 @@
 // Ditulis otomatis oleh scripts/update-berita-jatim.mjs.
 window.BERITA_JATIM = {
-  "diperbarui": "2026-12-30T22:32:46.080Z",
+  "diperbarui": "2026-12-30T23:28:46.706Z",
   "metode": "Google News RSS + Google Trends (Jawa Timur) otomatis",
   "tren": [
     {
-      "kata": "ipswich vs chelsea",
-      "volume": "5000+",
-      "tanggal": "2026-12-30T19:30:00.000Z",
+      "kata": "klasemen aston villa vs liverpool",
+      "volume": "2000+",
+      "tanggal": "2026-12-30T22:30:00.000Z",
+      "berita": [
+        {
+          "judul": "Aston Villa Vs Liverpool: Si Merah Menang Comeback 5-2",
+          "url": "https://sport.detik.com/sepakbola/liga-inggris/d-8820836/aston-villa-vs-liverpool-si-merah-menang-comeback-5-2",
+          "sumber": "detikSport"
+        },
+        {
+          "judul": "\"Salah satu favorit juara!\" Unai Emery beri penilaian tegas soal Liverpool jelang duel besar di Villa Park",
+          "url": "https://www.goal.com/id/berita/salah-satu-favorit-juara-unai-emery-beri-penilaian-tegas-soal-liverpool-jelang-duel-besar-di-villa-park/bltbe1e7bcf75e10c3d",
+          "sumber": "Goal.com"
+        },
+        {
+          "judul": "Jadwal Aston Villa Vs Liverpool: Pesan Tegas Andoni Iraola untuk The Reds",
+          "url": "https://bola.kompas.com/read/2026/12/30/09092148/jadwal-aston-villa-vs-liverpool-pesan-tegas-andoni-iraola-untuk-the-reds",
+          "sumber": "Kompas.com"
+        }
+      ]
+    },
+    {
+      "kata": "premier league",
+      "volume": "2000+",
+      "tanggal": "2026-12-30T20:00:00.000Z",
+      "berita": [
+        {
+          "judul": "Man Utd 2-0 Sunderland: Marcus Rashford and Bruno Fernandes on target",
+          "url": "https://www.bbc.com/sport/football/live/cm6227gd9776t",
+          "sumber": "BBC"
+        },
+        {
+          "judul": "Rashford and Fernandes sink Sunderland as Manchester United turn on style",
+          "url": "https://www.theguardian.com/football/2026/dec/30/manchester-united-sunderland-premier-league-match-report",
+          "sumber": "The Guardian"
+        },
+        {
+          "judul": "Team news for Man Utd v Sunderland",
+          "url": "https://www.manutd.com/en/news/team-news-for-united-v-sunderland-30-dec-2026",
+          "sumber": "Manchester United"
+        }
+      ]
+    },
+    {
+      "kata": "epl",
+      "volume": "1000+",
+      "tanggal": "2026-12-30T19:50:00.000Z",
       "berita": [
         {
           "judul": "Ipswich Town vs Chelsea: Premier League preview, team news, stats & head-to-head",
@@ -19,53 +63,9 @@ window.BERITA_JATIM = {
           "sumber": "Chelsea Football Club"
         },
         {
-          "judul": "Ipswich Town vs Chelsea Match Highlights | Premier League – Matchday 18",
-          "url": "https://www.beinsports.com/en-mena/football/premier-league/articles-video/ipswich-town-vs-chelsea-match-highlights-2026-12-31",
-          "sumber": "beIN SPORTS"
-        }
-      ]
-    },
-    {
-      "kata": "aston villa vs liverpool",
-      "volume": "5000+",
-      "tanggal": "2026-12-30T19:20:00.000Z",
-      "berita": [
-        {
-          "judul": "Premier League: Liverpool fight back to hit five at Villa, Chelsea thrash Ipswich",
-          "url": "https://www.bbc.com/sport/football/live/c34gn2wljzwdt",
-          "sumber": "BBC"
-        },
-        {
-          "judul": "Aston Villa v Liverpool: Premier League – live",
-          "url": "https://www.theguardian.com/football/live/2026/dec/30/aston-villa-v-liverpool-premier-league-live-score-updates",
-          "sumber": "The Guardian"
-        },
-        {
-          "judul": "Team news: Confirmed Liverpool line-up v Aston Villa",
-          "url": "https://www.liverpoolfc.com/news/team-news-confirmed-liverpool-line-up-v-aston-villa",
-          "sumber": "Liverpool FC"
-        }
-      ]
-    },
-    {
-      "kata": "manchester united f.c. vs sunderland",
-      "volume": "2000+",
-      "tanggal": "2026-12-30T22:00:00.000Z",
-      "berita": [
-        {
-          "judul": "Man Utd 2-0 Sunderland: Marcus Rashford and Bruno Fernandes on target",
-          "url": "https://www.bbc.com/sport/football/live/cm6227gd9776t",
-          "sumber": "BBC"
-        },
-        {
-          "judul": "Team news for Man Utd v Sunderland",
-          "url": "https://www.manutd.com/en/news/team-news-for-united-v-sunderland-30-dec-2026",
-          "sumber": "Manchester United"
-        },
-        {
-          "judul": "Man Utd vs Sunderland LIVE! Premier League score updates, news, prediction, line-ups and how to watch or stream",
-          "url": "https://www.skysports.com/football/live-blog/13610550/man-utd-vs-sunderland-live-premier-league-score-updates-news-prediction-line-ups-and-how-to-watch-or-stream",
-          "sumber": "Sky Sports"
+          "judul": "Chelsea player ratings vs Ipswich Town: Moises Caicedo brace leads four-goal rout as Morgan Rogers shines at Portman Road",
+          "url": "https://www.goal.com/en-ca/news/chelsea-player-ratings-vs-ipswich-town-moises-caicedo-brace-leads-four-goal-rout-as-morgan-rogers-shines-at-portman-road/blted0e69975c947e99",
+          "sumber": "Goal.com"
         }
       ]
     },
@@ -92,6 +92,28 @@ window.BERITA_JATIM = {
       ]
     },
     {
+      "kata": "chizaram ezenwata",
+      "volume": "500+",
+      "tanggal": "2026-12-30T20:20:00.000Z",
+      "berita": [
+        {
+          "judul": "Who is Chelsea striker Chizaram Ezenwata, the teenager who starts against Ipswich? | News | Official Site",
+          "url": "https://www.chelseafc.com/en/news/article/who-is-chelsea-striker-chizaram-ezenwata-starts-against-ipswich",
+          "sumber": "Chelsea Football Club"
+        },
+        {
+          "judul": "The insane G/A stats that forced Alonso to give academy striker a start tonight",
+          "url": "https://www.yardbarker.com/soccer/articles/the_insane_ga_stats_that_forced_alonso_to_give_academy_striker_a_start_tonight/s1_15956_44779172",
+          "sumber": "Yardbarker"
+        },
+        {
+          "judul": "Why Estevao and Welbeck aren’t in Chelsea squad vs Ipswich",
+          "url": "https://www.standard.co.uk/sport/football/estevao-welbeck-injury-latest-chelsea-fc-alonso-ipswich-b1310690.html",
+          "sumber": "London Evening Standard"
+        }
+      ]
+    },
+    {
       "kata": "coventry city vs brentford",
       "volume": "500+",
       "tanggal": "2026-12-30T20:00:00.000Z",
@@ -102,36 +124,36 @@ window.BERITA_JATIM = {
           "sumber": "BBC"
         },
         {
-          "judul": "(WATCHLIVE/FREE+) Newcastle vs Nottm Forest Live FREE Premier League…",
-          "url": "https://steady.page/en/live-stream-online/posts/ed0a92c2-01f2-4f97-b873-ababd76c720b",
-          "sumber": "Steady"
+          "judul": "Brentford Recall Kelleher and Schade for Coventry Clash",
+          "url": "https://www.suaralandak.co.id/en/brentford-kelleher-schade-coventry",
+          "sumber": "www.suaralandak.co.id"
         },
         {
-          "judul": "Coventry 1 Brentford 3: Lampard looking over his shoulder amid horror run",
-          "url": "https://www.thesun.co.uk/sport/41566444/coventry-brentford-match-report-rudoni-anthony-thiago-carvalho/",
-          "sumber": "The Sun"
+          "judul": "Keith Andrews' Brentford push Coventry towards relegation zone",
+          "url": "https://www.rte.ie/sport/soccer/2026/1230/1604333-andrews-brentford-push-coventry-towards-relegation-zone/",
+          "sumber": "RTE.ie"
         }
       ]
     },
     {
-      "kata": "klasemen ipswich vs chelsea",
+      "kata": "aston villa vs liverpool f.c. standings",
       "volume": "200+",
-      "tanggal": "2026-12-30T22:20:00.000Z",
+      "tanggal": "2026-12-30T23:10:00.000Z",
       "berita": [
         {
-          "judul": "Ipswich Vs Chelsea: The Blues Berpesta Gol di Portman Road",
-          "url": "https://sport.detik.com/sepakbola/liga-inggris/d-8820832/ipswich-vs-chelsea-the-blues-berpesta-gol-di-portman-road",
-          "sumber": "detikSport"
+          "judul": "Aston Villa 2-5 Liverpool: Tyrone Mings' red card turns the game as Reds come from two down to score five in big win",
+          "url": "https://www.skysports.com/football/news/13626759/aston-villa-2-5-liverpool-tyrone-mings-red-card-turns-the-game-as-reds-come-from-two-down-to-score-five-in-big-win",
+          "sumber": "Sky Sports"
         },
         {
-          "judul": "‘Musim ini penuh pasang surut!’ Jordan Henderson beri peringatan tegas kepada skuad Chelsea jelang lawatan ke Ipswich",
-          "url": "https://www.goal.com/id/berita/musim-ini-penuh-pasang-surut-jordan-henderson-beri-peringatan-tegas-kepada-skuad-chelsea-jelang-lawatan-ke-ipswich/bltc416fe7d57de0fa5",
+          "judul": "Chiesa leads stunning Liverpool comeback victory as Mings red costs Aston Villa",
+          "url": "https://www.theguardian.com/football/2026/dec/30/aston-villa-liverpool-premier-league-match-report",
+          "sumber": "The Guardian"
+        },
+        {
+          "judul": "Liverpool player ratings vs Aston Villa: Dominik Szoboszlai orchestrates comeback while Florian Wirtz caps off sensational display",
+          "url": "https://www.goal.com/en-ca/news/liverpool-player-ratings-aston-villa-dominik-szoboszlai-comeback-florian-wirtz-/blt1c0c1a3dc3e42975",
           "sumber": "Goal.com"
-        },
-        {
-          "judul": "Prediksi Skor Ipswich Town vs Chelsea di Liga Inggris: Ujian Konsistensi The Blues Tanpa Joao Pedro",
-          "url": "https://pontianakpost.jawapos.com/sepak-bola/2612300016/prediksi-skor-ipswich-town-vs-chelsea-di-liga-inggris-ujian-konsistensi-the-blues-tanpa-joao-pedro",
-          "sumber": "Pontianak Post"
         }
       ]
     },
@@ -163,25 +185,25 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-30T22:00:00.000Z",
       "berita": [
         {
-          "judul": "Kejagung Sanksi Disiplin 185 Pegawai Sepanjang 2026, 9 Jaksa Diberhentikan",
-          "url": "https://news.detik.com/berita/d-8818597/kejagung-sanksi-disiplin-185-pegawai-sepanjang-2026-9-jaksa-diberhentikan",
-          "sumber": "detikNews"
+          "judul": "5 Pejabat Termasuk Wamen Ditangkap Kejaksaan, Korupsi Kuota Tuna",
+          "url": "https://www.cnbcindonesia.com/news/20261230164041-4-798520/5-pejabat-termasuk-wamen-ditangkap-kejaksaan-korupsi-kuota-tuna",
+          "sumber": "CNBC Indonesia"
         },
         {
-          "judul": "Mengapa Kerugian Negara Tak Sebanding dengan Uang Pengganti?",
-          "url": "https://www.tempo.co/hukum/capaian-kerja-kejaksaan-agung-2026-2312664",
-          "sumber": "Tempo.co"
+          "judul": "Kejaksaan Libya Tangkap Lima Pejabat atas Dugaan Monopoli Kuota Tuna",
+          "url": "https://gadget.qoo10.co.id/nasional/kejaksaan-libya-tangkap-lima-pejabat-monopoli-kuota-tuna/",
+          "sumber": "gadget.qoo10.co.id"
         },
         {
-          "judul": "Kejaksaan selamatkan keuangan negara Rp6,91 triliun",
-          "url": "https://www.antaranews.com/berita/5941190/kejaksaan-selamatkan-keuangan-negara-rp691-triliun",
+          "judul": "Polda Kaltim selamatkan Rp82,4 miliar kerugian negara dari korupsi",
+          "url": "https://kaltim.antaranews.com/berita/274103/polda-kaltim-selamatkan-rp824-miliar-kerugian-negara-dari-korupsi",
           "sumber": "ANTARA News"
         }
       ]
     },
     {
       "kata": "diego simeone",
-      "volume": "100+",
+      "volume": "200+",
       "tanggal": "2026-12-30T20:40:00.000Z",
       "berita": [
         {
@@ -198,28 +220,6 @@ window.BERITA_JATIM = {
           "judul": "Napoli's 2-2 at Atalanta saves Allegri's job as De Laurentiis eyes Simone Inzaghi for summer",
           "url": "https://m.dongqiudi.com/en/news/524261",
           "sumber": "懂球帝"
-        }
-      ]
-    },
-    {
-      "kata": "aston villa",
-      "volume": "100+",
-      "tanggal": "2026-12-30T20:30:00.000Z",
-      "berita": [
-        {
-          "judul": "Emery sebut laga kontra Liverpool jadi ujian besar bagi Aston Villa",
-          "url": "https://sulteng.antaranews.com/berita/405983/emery-sebut-laga-kontra-liverpool-jadi-ujian-besar-bagi-aston-villa",
-          "sumber": "ANTARA News Sulteng"
-        },
-        {
-          "judul": "Jadwal Aston Villa Vs Liverpool: Pesan Tegas Andoni Iraola untuk The Reds",
-          "url": "https://bola.kompas.com/read/2026/12/30/09092148/jadwal-aston-villa-vs-liverpool-pesan-tegas-andoni-iraola-untuk-the-reds",
-          "sumber": "Kompas.com"
-        },
-        {
-          "judul": "Liverpool Tertinggal 1-2 dari 10 Pemain Aston Villa di Babak I",
-          "url": "https://sport.detik.com/sepakbola/liga-inggris/d-8820826/liverpool-tertinggal-1-2-dari-10-pemain-aston-villa-di-babak-i",
-          "sumber": "detikSport"
         }
       ]
     }
