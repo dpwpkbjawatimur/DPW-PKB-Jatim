@@ -1,13 +1,33 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-30T12:42:42.229Z",
+  "diperbarui": "2026-12-30T13:51:55.448Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Legislasi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Fraksi PKB Setujui Perda BMD, Minta Aset Daerah Ditertibkan",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQeUEtbkxuWjB2TjQyUXpXWGpBOWpyZVJqcWRmODdpZTBlNk5FR3FHbmF0WVdsMUoyb2FCTFNTU0p2M2h4Q0pFT1NwS0pTQlVoU0hFSlQ2TjFhZDhxSDFzYW5BNmRQYVVWX0YwQWM0LUItN2FsVUFwTjJST1BsOHVBc1hBME9yYVdjUnc?oc=5",
+      "tanggal": "2026-12-30T12:58:10.000Z",
+      "sumber": "kabar1news.com"
+    },
     {
       "cakupan": "Jatim",
       "topik": "Pendidikan",
       "ringkasan": "",
-      "lain": [],
+      "lain": [
+        {
+          "sumber": "Jatim TIMES",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQbWFqX0tJUS1KTGhZdXNKMGVIdm5IN1hsS2UwNVJOUWhJMld5NXBPRzBpRGc0V0VUTTR1SU1DZ1BsTlo2Ti1SYUtEQnVwcWhVMjlSZVJFdDVtMER3d2g5QnZoWGxUbjdOSnBvaGhoZEpjZXlzQjduY0NGTXpBb2V1dlVKMmpQVmZWM044OVJQNWNCZGpybFpXMmQyNmx6cEhqTTRuYWN1ak9zb0NnRFlIQXZRY1NfaTJWWHppVXk4RFllakVnUUlULQ?oc=5"
+        },
+        {
+          "sumber": "MalangTIMES",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPZ1RYUGZCVk9MV3EtSHhsc0FOanliUUMySHh3RF9QVGNVUTRRQUt4dnAtd1VDMjZmY2sxMVFoYW5yWV9pYjl4SmFrdUZ4WG11NENmZGFEcndKdzdKekZlV1JaWjJQalNJZ0dOUWlhV0F3QzVGazVqY3FLVlFlQ2FsbFgyNDNra29BMjFhUnYwNi05RGZxWmptSjE1Q3ptWmZXOHJuOUgzX0Jpa3U2czlYRXhhNjE1WmZtZ256YXVRcHRwZkhQZVBNaF9B?oc=5"
+        }
+      ],
       "dpc": [
         "mlg-k",
         "mlg"
@@ -53,7 +73,12 @@ window.BERITA = {
       "cakupan": "Jatim",
       "topik": "Legislasi",
       "ringkasan": "",
-      "lain": [],
+      "lain": [
+        {
+          "sumber": "Malang Posco Media",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOOF9hRTFmalEtUUlCcjNYWHl1TjRyVWdta3MwNTdBcU5jWEtpcDJDUlBRYTgzUW9XYWx1ZGpMZW5GOFA5a2o5YURDZ0pPSktIXzZ6Y3RVUktsUkpTMGwteXR2Wk9UMWhpYk1HWDNWbWhmRmJ0U1RKMk9VaVU4MC1NanpJM25rSlhF?oc=5"
+        }
+      ],
       "dpc": [
         "mlg-k",
         "mlg"
@@ -2154,46 +2179,6 @@ window.BERITA = {
       "judul": "Stok Beras Bulog Tembus 4,1 Juta Ton, Nasim Khan Minta Penyerapan Petani 2027 Dimaksimalkan",
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNS2NPaDlqZTNOVGpWOHNXVGV4LXNRQlFmTVRPUXRsWjlhcVVWQVFIaUdDNDN1bUhYYzhCVEZSYzM5OFZ5TlZQUG02YWlSdkRucS0yQlZKUEZlWGQyRjE5V3Q1bFNnSnM3dDEyZTF1WW90eXgtWllRbkNCRzRHN1BibzNxU0JiYnNtOE1oSlpyQmdJOVZzRjY2bVl3VzZjNkR2Vzg3QkZxcXF1QXJQNHlfTjY5UE9USDVRVnY3UFhB?oc=5",
       "tanggal": "2026-12-23T14:34:47.000Z",
-      "sumber": "Liputan Jatim"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Legislasi",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [
-        "tag"
-      ],
-      "judul": "Fraksi PKB Tulungagung Beri Catatan Kritis di Akhir Tahun 2026",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTGMyemlKcldNbGlsU0czaUFLa2IyR1ZUSnNoakFWOEZya19ZNXdiRE94V3hHNXhHd3UwZEZ4RGhCNng1MlU4aXRsb1dMb3ItUUxhSk9LM2xrZkx6S05YUDZYVEEyYWhEdm5CTlhCNklGOWxpTEZJQU54RFJTVGppaWFCNGR6RHUxQnRqZXFGLWhVNlhjN3h4SGNna2tQUTFrY2c?oc=5",
-      "tanggal": "2026-12-23T13:18:41.000Z",
-      "sumber": "bidiknasional.com"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [
-        "psr-k",
-        "psr"
-      ],
-      "judul": "Pasuruan Bersholawat Bersama Habib Syech bin Abdul Qodir Assegaf Dilaksanakan Kapan dan di Mana? Simak Informasinya di Sini! - Jatim Network",
-      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPN1VaUnc0SDBmeDZNdVotQmprUEtLZmVWa0hMYmdzeGdGcjI3SE42bGtOZFBSWGhrVjFsaEVGUW93OE1raEw3N1BqcUFwaVlNcF9BeHNaczdrb0VoNnhJQThGakZUMnM4VGEtSkttdVhkQmluTHpqcjZVUXZvMjh5T1U0YnZCem44VGFpSHViQVNYUUNmdlZOdFNicW5ocUFqZTdZbHZIRGgzdHd6RWcyLURsbDk5ZGdPOS0zZTlZakdSS2VXczM0X2ZlMVh5OXRtTlM5OXVGTUxIUmV6Q29hLVhMNkdKNXlvVTlETDkwWi1XZGxHRjlzSm5RdU5wcFppUWVaeHJrdm1tai1xcF9B0gGUAkFVX3lxTE1NU3FMdmtUQnEtcGxXTmZRM21NOU91UlVPRHBkcFRXNG1yNWpWR2xVRjBXa29NdzR1S0czRWFTVEdOa0Y5cUg4c3hGTkl4QXkwaGJKS3VGOW9LOU1rRy1kZ0kyc1pMU3FvMUFpbEEyM1VkY1hDOElQbC1XaWxBS3ByanVWc21kVWxKc1lKc0lZQ2ZGOGxFTVRZbWE3bV9PMHdPMmZOX2Znd2JUcXdobnpXaG45QklpVzBPVXJPZlhJVC1YTTlaSld3Y1J0UTNjdER6d0NaRTdqbW1ta0JnSFh6YUtHbUhTYzBDc2l4R0hKYnlFRTdzN0RlYjVnb1dqUkctdWV0d3U5WGhwcUJFU0p1SVNwSQ?oc=5",
-      "tanggal": "2026-12-23T13:00:00.000Z",
-      "sumber": "Jatim Network"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Legislasi",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [
-        "jbr"
-      ],
-      "judul": "Ketua Fraksi PKB Jember Realisasi Jalan Paving Desa Pegunungan",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNbHMwUkM4MUFUZWdWREg2SGVYY1p6c2NLTTZMTlV6SEtaMUVKMFdZNGs3SENWWWJ5ZEVrNXNBOEpwN3dNQmlzaUFQNWdzYmp2NDI5eTd6a01sYzBNZk1FWjVDSXJNZEJBMEJ1OUJibkJ1eGhTTmxkNGV0ajE4a1VUcWU4RVYxcjBKell0T0FkQml6NXloZG1lNHpR?oc=5",
-      "tanggal": "2026-12-23T12:44:00.000Z",
       "sumber": "Liputan Jatim"
     }
   ]
