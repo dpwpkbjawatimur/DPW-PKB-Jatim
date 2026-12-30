@@ -1,8 +1,27 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-30T14:44:26.741Z",
+  "diperbarui": "2026-12-30T15:41:22.702Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Jatim",
+      "topik": "Legislasi",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "Zonanusantara.com",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNck0xUWJlSkxvV3RocF9EcmpjMGhoWGFSbW00dDE3b3YwQ090R2ZlRkdRenc0X0Ewd1ZqX0RPaUphQ1Z1QWdueDZYNlZTWFJNbWh6Q25NT3hfbW1uT01Qb1RPeFJxYk1USlB5MjRROU8yZk9IdXVPeVJoelYwZDlQai16T193SHV6YnJCLWg0dWRjbnljWkJNSjBjOA?oc=5"
+        }
+      ],
+      "dpc": [
+        "mlg-k",
+        "mlg"
+      ],
+      "judul": "Evaluasi 2026, Fraksi PKB DPRD Kota Malang Beri 11 Catatan Kritis bagi Pemkot",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQUURGZy1nYVk3UUVudTdEQVFmcGNVcTNBaGxtMDEtSFA5VHEzcGVkaVhNdmFwRS1FU2Q4MjB3VGs1M2pxX3A2YlEwcUQ2YWVhMUhrSlJ6aGZObGJDYXowWWN4M1Y4TkpKSWRhX21KeVlnNHlWcGI2RTF6UnpaVzcwVHFsOHZEMFk1aDhOM1FUV24wdVplU090elhFaHR1cUZ2a3ZacG5UbERmU1hvOGtsNExzbENoU3hQOGYwRGg5TDZ3S3VUTlpNR1FQbFBfeFJL?oc=5",
+      "tanggal": "2026-12-30T14:58:45.000Z",
+      "sumber": "Pikiran Rakyat Jatim"
+    },
     {
       "cakupan": "Luar Jatim",
       "topik": "Legislasi",
@@ -26,6 +45,10 @@ window.BERITA = {
         {
           "sumber": "MalangTIMES",
           "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPZ1RYUGZCVk9MV3EtSHhsc0FOanliUUMySHh3RF9QVGNVUTRRQUt4dnAtd1VDMjZmY2sxMVFoYW5yWV9pYjl4SmFrdUZ4WG11NENmZGFEcndKdzdKekZlV1JaWjJQalNJZ0dOUWlhV0F3QzVGazVqY3FLVlFlQ2FsbFgyNDNra29BMjFhUnYwNi05RGZxWmptSjE1Q3ptWmZXOHJuOUgzX0Jpa3U2czlYRXhhNjE1WmZtZ256YXVRcHRwZkhQZVBNaF9B?oc=5"
+        },
+        {
+          "sumber": "Ketik",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQbnVOVHotdjFLX3FSUUVEZ1RRTVdqWlZ4V0pLRWx0QVI0dUFUaDhwWmhfSXNscGhSSDlYUTVjN2VySmVhOVpOMUxfUloxQW5uaTJQNUhCdUhfN3FVNHNFQ3BoblhXX2doWkRhRUNQUy1Od2dJTnNUdFJHMUU2S2NkNF94Z196WU8wY3VKc0tUdlV6NENrMy1rMDg5b0VRYm9VaFFMVldwSGJnM2RfaVJz0gGvAUFVX3lxTFBudU5Uei12MUtfcVJRRURnVFFNV2paVnhXSktFbHRBUjR1QVRoOHBaaF9Jc2xwaFJIOVhRNWM3ZXJKZWE5Wk4xTF9SWjFBbm5pMlA1SEJ1SF83cVU0c0VDcGhuWFdfZ2haRGFFQ1BTLU53Z0lOc1R0UkcxRTZLY2Q0X3hnX3pZTzBjdUpzS1R2VXo0Q2szLWswODlvRVFib1VoUUxWV3BIYmczZF9pUnM?oc=5"
         }
       ],
       "dpc": [
@@ -81,6 +104,10 @@ window.BERITA = {
         {
           "sumber": "Malang Posco Media",
           "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOOF9hRTFmalEtUUlCcjNYWHl1TjRyVWdta3MwNTdBcU5jWEtpcDJDUlBRYTgzUW9XYWx1ZGpMZW5GOFA5a2o5YURDZ0pPSktIXzZ6Y3RVUktsUkpTMGwteXR2Wk9UMWhpYk1HWDNWbWhmRmJ0U1RKMk9VaVU4MC1NanpJM25rSlhF?oc=5"
+        },
+        {
+          "sumber": "Tugu Malang ID",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOVXZVb0x5eXhsbEVEdWMwOHIweTdkWWdwVDlnc2VBVXkwSFRLWkNyU3h3LWZ1QnNhMkpWaXNfODl6OUlhZDRlcU9QZ3NXbzZPOVZGODgzX19uNXQ2UC1xaHNUMEFmc3pMSkNLdnJ1N084ZDNFcEM3ODdiay1uYkx0RVRn?oc=5"
         }
       ],
       "dpc": [
@@ -2124,6 +2151,17 @@ window.BERITA = {
       "sumber": "Jatim Network"
     },
     {
+      "cakupan": "Nasional",
+      "topik": "Ekonomi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "PKB mendukung presiden meninjau aturan hukum termasuk soal pinjol",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQk9LUFRPSEd1Mkp3VzZEd25Lc010OXhuTk4wSnlmVDluWUJiYkF3TXlyZU1pRGlZcDA2ZzQ5SEF0YVl2SFQzVGFFWll3NFJHLTkzRnJVSV8xS0N3aUJvVVZJaWFSNzlvTmZ3YzFVXzlLZks5MXRKZ1RXTS1TQzlyV1hIeVZ4d0poQ0VyMnJfeWVLLS16RmI5SUZ0bkVsd2tfSGVscWFMLTJ3V0FoOElN?oc=5",
+      "tanggal": "2026-12-23T22:44:15.000Z",
+      "sumber": "ANTARA News Mataram"
+    },
+    {
       "cakupan": "Jatim",
       "topik": "Kemanusiaan",
       "ringkasan": "",
@@ -2168,22 +2206,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPbXhZUlFKZVhsZHo2MFJraGJTQVB0OGhlZE1OcHVia2lSMG5LbnBPNDRacjM4NXJGRkxhRjluSjk3YjNWdXpDOENkbDVza08tWjlYV3kzb2FCQ2ZhYXBqdVhNSndmZDl6UkQ5N1dsX1BwbUMwRllXdjJ6amJmaVZPU2Z6VEhsZ1NLYnZESnctOHJWSElqNmdFWFIyaU0zTVY1dU9B?oc=5",
       "tanggal": "2026-12-23T15:45:45.000Z",
       "sumber": "Liputan Jatim"
-    },
-    {
-      "cakupan": "Nasional",
-      "topik": "Ekonomi",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "ANTARA News Mataram",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQk9LUFRPSEd1Mkp3VzZEd25Lc010OXhuTk4wSnlmVDluWUJiYkF3TXlyZU1pRGlZcDA2ZzQ5SEF0YVl2SFQzVGFFWll3NFJHLTkzRnJVSV8xS0N3aUJvVVZJaWFSNzlvTmZ3YzFVXzlLZks5MXRKZ1RXTS1TQzlyV1hIeVZ4d0poQ0VyMnJfeWVLLS16RmI5SUZ0bkVsd2tfSGVscWFMLTJ3V0FoOElN?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "PKB dukung Presiden untuk tinjau aturan hukum, termasuk soal pinjol",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQM3k3dUhBRkhWQTNNUS0zZWtQVjhuQ3hHaEkyN2FvYUVtMzdvUFJ2dG1lWUJPdHUzVHJBTXlwcWxybWNFMUhxOWQ4TFkyMGtFRnhDOWxFUG91WnpSemEzQVRzdjJmQzY0dXRUX29UdTdzTjB2VVRORjhyd1JfREI1R2lsdE5jb1J6cFA1bWIzMGJPQkI0X1JnMThvN0tDYWx6cjdNMmVWalhhb04tLWw00gGvAUFVX3lxTFAzeTd1SEFGSFZBM01RLTNla1BWOG5DeEdoSTI3YW9hRW0zN29QUnZ0bWVZQk90dTNUckFNeXBxbHJtY0UxSHE5ZDhMWTIwa0VGeEM5bEVQb3VaelJ6YTNBVHN2MmZDNjR1dFRfb1R1N3NOMHZVVE5GOHJ3Ul9EQjVHaWx0TmNvUnpwUDVtYjMwYk9CQjRfUmcxOG83S0NhbHpyN00yZVZqWGFvTi0tbDQ?oc=5",
-      "tanggal": "2026-12-23T15:35:52.000Z",
-      "sumber": "ANTARA News"
     }
   ]
 };
