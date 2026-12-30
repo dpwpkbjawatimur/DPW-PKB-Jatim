@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-30T20:36:15.127Z",
+  "diperbarui": "2026-12-30T21:31:57.977Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
@@ -2184,19 +2184,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQk9LUFRPSEd1Mkp3VzZEd25Lc010OXhuTk4wSnlmVDluWUJiYkF3TXlyZU1pRGlZcDA2ZzQ5SEF0YVl2SFQzVGFFWll3NFJHLTkzRnJVSV8xS0N3aUJvVVZJaWFSNzlvTmZ3YzFVXzlLZks5MXRKZ1RXTS1TQzlyV1hIeVZ4d0poQ0VyMnJfeWVLLS16RmI5SUZ0bkVsd2tfSGVscWFMLTJ3V0FoOElN?oc=5",
       "tanggal": "2026-12-23T22:44:15.000Z",
       "sumber": "ANTARA News Mataram"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Kemanusiaan",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [
-        "sit"
-      ],
-      "judul": "Jalur Pantura Situbondo Sempat Banjir, Fraksi PKB Bersihkan Saluran Air",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZV9fR2JwTWZtM2tEd2ZsZzZjZ0JZWHVNWXdPTXc0eGRvN2x5WURqYzBGSno2VndoR0pRTUU4ekQybXBVdFFvV0N1czVQLS1tN2xSQlVQNnBEZnYxa0lJS0syX1ZuMWNwNjlQTjhMMFZ1SFdwSGZZWDRNN3hnMHFLQ2xFUEhha0RGdXd4TTZETHZwYk1ZQ20tdldxOVp0U004cWpTZA?oc=5",
-      "tanggal": "2026-12-23T21:08:00.000Z",
-      "sumber": "Liputan Jatim"
     }
   ]
 };

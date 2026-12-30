@@ -1,32 +1,10 @@
 // Ditulis otomatis oleh scripts/update-berita-jatim.mjs.
 window.BERITA_JATIM = {
-  "diperbarui": "2026-12-30T20:36:27.162Z",
+  "diperbarui": "2026-12-30T21:32:09.484Z",
   "metode": "Google News RSS + Google Trends (Jawa Timur) otomatis",
   "tren": [
     {
-      "kata": "man utd vs sunderland",
-      "volume": "10000+",
-      "tanggal": "2026-12-30T18:40:00.000Z",
-      "berita": [
-        {
-          "judul": "Man Utd vs Sunderland LIVE! Premier League score updates, news, prediction, line-ups and how to watch or stream",
-          "url": "https://www.skysports.com/football/live-blog/13610550/man-utd-vs-sunderland-live-premier-league-score-updates-news-prediction-line-ups-and-how-to-watch-or-stream",
-          "sumber": "Sky Sports"
-        },
-        {
-          "judul": "Manchester United vs Sunderland: Premier League preview, team news, stats & head-to-head",
-          "url": "https://www.bbc.com/sport/football/live/cm6227gd9776t",
-          "sumber": "BBC"
-        },
-        {
-          "judul": "Manchester United vs Sunderland LIVE: Kickoff Time, Lineups and Premier League Match Updates",
-          "url": "https://www.beinsports.com/en-us/soccer/premier-league/articles/live-blog-manchester-united-vs-sunderland-premier-league-2026-12-30",
-          "sumber": "beIN SPORTS"
-        }
-      ]
-    },
-    {
-      "kata": "klasemen liga inggris",
+      "kata": "hasil liga inggris",
       "volume": "5000+",
       "tanggal": "2026-12-30T20:20:00.000Z",
       "berita": [
@@ -49,12 +27,12 @@ window.BERITA_JATIM = {
     },
     {
       "kata": "liga inggris",
-      "volume": "2000+",
+      "volume": "5000+",
       "tanggal": "2026-12-30T19:50:00.000Z",
       "berita": [
         {
-          "judul": "Man United Vs Sunderland: Sebagus Apa Pochettino Lawan The Black Cats?",
-          "url": "https://sport.detik.com/sepakbola/liga-inggris/d-8819931/man-united-vs-sunderland-sebagus-apa-pochettino-lawan-the-black-cats",
+          "judul": "Bruno Fernandes Gagal Penalti, MU Ungguli Sunderland 1-0 di Babak I",
+          "url": "https://sport.detik.com/sepakbola/liga-inggris/d-8820823/bruno-fernandes-gagal-penalti-mu-ungguli-sunderland-1-0-di-babak-i",
           "sumber": "detikSport"
         },
         {
@@ -70,140 +48,162 @@ window.BERITA_JATIM = {
       ]
     },
     {
-      "kata": "fulham vs arsenal",
+      "kata": "ipswich vs chelsea",
       "volume": "2000+",
-      "tanggal": "2026-12-30T18:40:00.000Z",
+      "tanggal": "2026-12-30T19:30:00.000Z",
       "berita": [
         {
-          "judul": "Team news: Guimaraes returns to face Fulham",
-          "url": "https://www.arsenal.com/news/team-news-guimaraes-returns-to-face-fulham-a3S1o4G6jSyE",
-          "sumber": "Arsenal.com"
+          "judul": "Ipswich Town vs Chelsea: Premier League preview, team news, stats & head-to-head",
+          "url": "https://www.bbc.com/sport/football/live/cwq662m0lmplt",
+          "sumber": "BBC"
         },
         {
-          "judul": "Fulham vs Arsenal LIVE! Premier League score updates, news, prediction, line-ups and how to watch or stream",
-          "url": "https://www.skysports.com/football/live-blog/13610546/fulham-vs-arsenal-live-premier-league-score-updates-news-prediction-line-ups-and-how-to-watch-or-stream",
-          "sumber": "Sky Sports"
+          "judul": "Who is Chelsea striker Chizaram Ezenwata, the teenager who starts against Ipswich? | News | Official Site",
+          "url": "https://www.chelseafc.com/en/news/article/who-is-chelsea-striker-chizaram-ezenwata-starts-against-ipswich",
+          "sumber": "Chelsea Football Club"
         },
         {
-          "judul": "Preview: Fulham vs Arsenal - prediction, team news, lineups",
-          "url": "https://www.sportsmole.co.uk/football/arsenal/preview/fulham-vs-arsenal-prediction-team-news-lineups_611947.html",
+          "judul": "Preview: Ipswich Town vs. Chelsea - prediction, team news, lineups",
+          "url": "https://www.sportsmole.co.uk/football/ipswich-town/relegation-battle/preview/ipswich-vs-chelsea-prediction-team-news-lineups_611973.html",
           "sumber": "Sports Mole"
         }
       ]
     },
     {
       "kata": "aston villa vs liverpool",
-      "volume": "1000+",
+      "volume": "2000+",
       "tanggal": "2026-12-30T19:20:00.000Z",
       "berita": [
+        {
+          "judul": "Aston Villa vs Liverpool: Premier League preview, team news, stats & head-to-head",
+          "url": "https://www.bbc.com/sport/football/live/cqx22nk38rdxt",
+          "sumber": "BBC"
+        },
         {
           "judul": "Team news: Confirmed Liverpool line-up v Aston Villa",
           "url": "https://www.liverpoolfc.com/news/team-news-confirmed-liverpool-line-up-v-aston-villa",
           "sumber": "Liverpool FC"
         },
         {
-          "judul": "'A favourite to win the trophy!' - Unai Emery delivers bold Liverpool verdict ahead of huge Villa Park clash",
-          "url": "https://www.goal.com/en-ca/news/aston-villa-unai-emery-liverpool-title-favourites-premier-league/bltbe1e7bcf75e10c3d",
+          "judul": "Aston Villa vs Liverpool predictions: Tight clash backed at Villa Park",
+          "url": "https://www.goal.com/en-ca/betting/tips/aston-villa-vs-liverpool-predictions-30-12-2026/A%3Ablt14f83f55e481dfdb",
           "sumber": "Goal.com"
-        },
-        {
-          "judul": "Preview: Aston Villa vs Liverpool - prediction, team news, lineups",
-          "url": "https://www.sportsmole.co.uk/football/aston-villa/top-four-race/preview/aston-villa-vs-liverpool-prediction-team-news-lineups_611993.html",
-          "sumber": "Sports Mole"
         }
       ]
     },
     {
-      "kata": "ipswich vs chelsea",
-      "volume": "500+",
-      "tanggal": "2026-12-30T19:30:00.000Z",
-      "berita": [
-        {
-          "judul": "‘Musim ini penuh pasang surut!’ Jordan Henderson beri peringatan tegas kepada skuad Chelsea jelang lawatan ke Ipswich",
-          "url": "https://www.goal.com/id/berita/musim-ini-penuh-pasang-surut-jordan-henderson-beri-peringatan-tegas-kepada-skuad-chelsea-jelang-lawatan-ke-ipswich/bltc416fe7d57de0fa5",
-          "sumber": "Goal.com"
-        },
-        {
-          "judul": "Prediksi Ipswich Vs Chelsea: The Blues Unggulan Supercomputer",
-          "url": "https://sport.detik.com/sepakbola/liga-inggris/d-8819726/prediksi-ipswich-vs-chelsea-the-blues-unggulan-supercomputer",
-          "sumber": "detikSport"
-        },
-        {
-          "judul": "Reece James belum kembali, Chelsea kini kehilangan Marco Palestra",
-          "url": "https://jabar.antaranews.com/berita/727481/reece-james-belum-kembali-chelsea-kini-kehilangan-marco-palestra",
-          "sumber": "ANTARA News Jawa Barat"
-        }
-      ]
-    },
-    {
-      "kata": "newcastle vs nottingham forest",
-      "volume": "500+",
-      "tanggal": "2026-12-30T19:10:00.000Z",
-      "berita": [
-        {
-          "judul": "Preview: Newcastle United vs Nottingham Forest - prediction, team news, lineups",
-          "url": "https://www.sportsmole.co.uk/football/newcastle-united/preview/newcastle-vs-nottm-forest-prediction-team-news-lineups_611954.html",
-          "sumber": "Sports Mole"
-        },
-        {
-          "judul": "Licensable picture: Premier League - Newcastle United v Nottingham Forest",
-          "url": "https://www.reutersconnect.com/item/premier-league-newcastle-united-v-nottingham-forest/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQ1UxSEhKQVI",
-          "sumber": "Reuters Connect"
-        },
-        {
-          "judul": "Willock Reaches Premier League Milestone Against Forest",
-          "url": "https://cwibc.co.id/en/willock-premier-league-milestone",
-          "sumber": "cwibc.co.id"
-        }
-      ]
-    },
-    {
-      "kata": "chizaram ezenwata",
-      "volume": "200+",
+      "kata": "klasemen liga inggris",
+      "volume": "1000+",
       "tanggal": "2026-12-30T20:20:00.000Z",
       "berita": [
         {
-          "judul": "Ipswich vs Chelsea LIVE! Premier League score updates, news, prediction, line-ups and how to watch or stream",
-          "url": "https://www.skysports.com/football/live-blog/13610581/ipswich-vs-chelsea-live-premier-league-score-updates-news-prediction-line-ups-and-how-to-watch-or-stream",
-          "sumber": "Sky Sports"
+          "judul": "Emery sebut laga kontra Liverpool jadi ujian besar bagi Aston Villa",
+          "url": "https://sulteng.antaranews.com/berita/405983/emery-sebut-laga-kontra-liverpool-jadi-ujian-besar-bagi-aston-villa",
+          "sumber": "ANTARA News Sulteng"
         },
         {
-          "judul": "Who is Chelsea’s 18-year-old striker Chizaram Ezenwata?",
-          "url": "https://sports.yahoo.com/soccer/articles/chelsea-18-old-striker-chizaram-195802252.html",
-          "sumber": "Yahoo Sports"
+          "judul": "Jadwal Aston Villa Vs Liverpool: Pesan Tegas Andoni Iraola untuk The Reds",
+          "url": "https://bola.kompas.com/read/2026/12/30/09092148/jadwal-aston-villa-vs-liverpool-pesan-tegas-andoni-iraola-untuk-the-reds",
+          "sumber": "Kompas.com"
         },
         {
-          "judul": "The insane G/A stats that forced Alonso to give academy striker a start tonight",
-          "url": "https://www.yardbarker.com/soccer/articles/the_insane_ga_stats_that_forced_alonso_to_give_academy_striker_a_start_tonight/s1_15956_44779172",
-          "sumber": "Yardbarker"
+          "judul": "\"Salah satu favorit juara!\" Unai Emery beri penilaian tegas soal Liverpool jelang duel besar di Villa Park",
+          "url": "https://www.goal.com/id/berita/salah-satu-favorit-juara-unai-emery-beri-penilaian-tegas-soal-liverpool-jelang-duel-besar-di-villa-park/bltbe1e7bcf75e10c3d",
+          "sumber": "Goal.com"
         }
       ]
     },
     {
-      "kata": "crystal palace vs bournemouth",
-      "volume": "200+",
-      "tanggal": "2026-12-30T19:00:00.000Z",
+      "kata": "premier league",
+      "volume": "500+",
+      "tanggal": "2026-12-30T20:00:00.000Z",
       "berita": [
         {
-          "judul": "Preview: Crystal Palace vs. Bournemouth - prediction, team news, lineups",
-          "url": "https://www.sportsmole.co.uk/football/crystal-palace/relegation-battle/preview/crystal-palace-vs-bournemouth-prediction-team-news-lineups_611972.html",
-          "sumber": "Sports Mole"
+          "judul": "Bruno Fernandes and Marcus Rashford make history as Man Utd duo break Premier League record in Nottingham Forest win",
+          "url": "https://www.goal.com/en-ca/news/bruno-fernandes-marcus-rashford-break-ryan-giggs-andy-cole-man-utd-record/bltbdcfbb38979c4cc3",
+          "sumber": "Goal.com"
         },
         {
-          "judul": "Premier League live streams from anywhere",
-          "url": "https://steady.page/en/live-sports-streaming/posts/a91ce084-8ce5-4547-a6f4-17c68dc2827a",
-          "sumber": "Steady"
+          "judul": "Bruno's 2026 could top these Premier League charts",
+          "url": "https://www.manutd.com/en/news/bruno-fernandes-2026-stats-close-to-records",
+          "sumber": "Manchester United"
         },
         {
-          "judul": "Crystal Palace Targets Bournemouth Win to Escape Relegation Zone",
-          "url": "https://cwibc.co.id/en/crystal-palace-bournemouth-relegation",
-          "sumber": "cwibc.co.id"
+          "judul": "Fernandes Chases Four Records as United Set Diallo Price",
+          "url": "https://bsinews.id/en/fernandes-records-diallo-transfer-price",
+          "sumber": "bsinews.id"
+        }
+      ]
+    },
+    {
+      "kata": "jadwal liga inggris",
+      "volume": "500+",
+      "tanggal": "2026-12-30T19:50:00.000Z",
+      "berita": [
+        {
+          "judul": "Tempat Nonton Premier League 2026/27 Pekan Ke-18: Deretan Duel Seru Tutup Tahun 2026",
+          "url": "https://www.vidio.com/blog/premier-league-2026-27-pekan-ke-18/",
+          "sumber": "Vidio"
+        },
+        {
+          "judul": "Jadwal Liga Inggris: Arsenal, Liverpool, dan MU Incar Poin Penuh",
+          "url": "https://www.cnnindonesia.com/olahraga/20261229164729-142-1444137/jadwal-liga-inggris-arsenal-liverpool-dan-mu-incar-poin-penuh",
+          "sumber": "CNN Indonesia"
+        },
+        {
+          "judul": "Jadwal Liga Inggris Nanti Malam: MU Vs Sunderland, Arsenal dan Liverpool Main",
+          "url": "https://sport.detik.com/sepakbola/liga-inggris/d-8819638/jadwal-liga-inggris-nanti-malam-mu-vs-sunderland-arsenal-dan-liverpool-main",
+          "sumber": "detikSport"
+        }
+      ]
+    },
+    {
+      "kata": "arsenal",
+      "volume": "200+",
+      "tanggal": "2026-12-30T21:20:00.000Z",
+      "berita": [
+        {
+          "judul": "Saksikan Fulham vs Arsenal hari ini: Siapa yang menyiarkan laga ini di TV dan melalui streaming langsung?",
+          "url": "https://www.goal.com/id/berita/saksikan-fulham-vs-arsenal-hari-ini-siapa-yang-menyiarkan-laga-ini-di-tv-dan-melalui-streaming-langsung/blt525cff804c9a3b4d",
+          "sumber": "Goal.com"
+        },
+        {
+          "judul": "Fulham Vs Arsenal: The Gunners Bangkit Unggul 2-1 di Babak I",
+          "url": "https://sport.detik.com/sepakbola/liga-inggris/d-8820822/fulham-vs-arsenal-the-gunners-bangkit-unggul-2-1-di-babak-i",
+          "sumber": "detikSport"
+        },
+        {
+          "judul": "Jadwal Siaran Langsung Liga Inggris Malam Ini di SCTV, Nantikan Duel Fulham vs Arsenal, Cek Jam Tayang dan Live Streaming - Suara Merdeka",
+          "url": "https://www.suaramerdeka.com/bola/0418107047/jadwal-siaran-langsung-liga-inggris-malam-ini-di-sctv-nantikan-duel-fulham-vs-arsenal-cek-jam-tayang-dan-live-streaming?page=2",
+          "sumber": "Suara Merdeka"
+        }
+      ]
+    },
+    {
+      "kata": "chelsea",
+      "volume": "200+",
+      "tanggal": "2026-12-30T20:30:00.000Z",
+      "berita": [
+        {
+          "judul": "Para Pemain Chelsea Tak Boleh Main FPL Lagi",
+          "url": "https://sport.detik.com/sepakbola/liga-inggris/d-8820773/para-pemain-chelsea-tak-boleh-main-fpl-lagi",
+          "sumber": "detikSport"
+        },
+        {
+          "judul": "Chelsea Larang Pemain dan Staf Main Fantasy Premier League",
+          "url": "https://peradaban.id/chelsea-larang-main-fantasy-premier-league",
+          "sumber": "Peradaban.id"
+        },
+        {
+          "judul": "Chelsea minta staf hapus akun Fantasy Premier League demi cegah bocoran",
+          "url": "https://www.tufutbolero.com/id/berita/chelsea-minta-staf-hapus-akun-fantasy-premier-league-demi-925125",
+          "sumber": "Tu Futbolero"
         }
       ]
     },
     {
       "kata": "coventry city vs brentford",
-      "volume": "100+",
+      "volume": "200+",
       "tanggal": "2026-12-30T20:00:00.000Z",
       "berita": [
         {
@@ -217,8 +217,8 @@ window.BERITA_JATIM = {
           "sumber": "Sports Mole"
         },
         {
-          "judul": "EPL Streams: Premier League Soccer 2026 Live Stream From Anywhere",
-          "url": "https://steady.page/en/epltv-live/posts/fc20fcd5-b559-4661-a2a6-848903a1b4e3",
+          "judul": "[#!LIVESTREAMs!]™ Sunderland vs Manchester United Live free Premier League December, 30, 2026",
+          "url": "https://steady.page/en/live-stream-online/posts/87d3206e-8d77-4c05-96af-43285f8b9eb1",
           "sumber": "Steady"
         }
       ]
@@ -4160,6 +4160,22 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
+      "topik": "Hukum & kriminal",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "Potretkota.com",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOa1FTSlBwREVXY2ZtNklqT2lwUkVMbEc2SnJBSk02SkJueGNCNW1UOFRMLUhUdDlsSFVraThob1NIM0Z0UFRHTVV3WkFGSFdPUmdMQzlqX2lFemdqVWxSSTBDd1Z5cEVUd0FOT1RhREtHc2IxU19ISUtuVkFnQWthZFprc2tEOGNBZ0cwSXA5ZVY5TlAt0gGaAUFVX3lxTFBPZndvYVJGR0lqVkFoMUFKNGJHSzYtZWRGSHpfZkQyTVRra0tHZGI0TXFfZWdDT0xhOVB1MXk2bXVtamFxa3RLYmtCVy11NnRVdE5xZjJsZGpOVm56VjVZS3l2WjB1OEdGYV9qeFAxRUlGRG5VVnhROWU0RkpkVXNZYzgwUnJHRTh6cktIYnJ0TXEwS1FWQXJTaHc?oc=5"
+        }
+      ],
+      "dpc": [],
+      "judul": "Eks Kadis ESDM Jatim Nurkholis Segera Disidang, Berkas Dilimpahkan ke Kejari",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQbzZIeVVIVHVieEtuMlJPZFRpUE1qTXF2aVo4ekxRNlpIaEZrcUxaTWFDei1hUE0zTXcwNzBzNFFvN01pSzM3R1gtalZoV2txV0hWcXc4MVRiUXhud0Vvbm9pRV9adDhieE43dTdXX1Bkdk1hR0kyNGc4aE5xWkxOSk1VS2pWSFExVHJwd3hMQTF6NDRXNXlzU2lQM3BIXzB0U2NEU04zcjlRVVZvQ2toYXhLX1dhTTZJTnhHRHhGMGRuU0lCSzlrYQ?oc=5",
+      "tanggal": "2026-12-30T08:10:00.000Z",
+      "sumber": "Kompas.com",
+      "hot": false
+    },
+    {
       "topik": "Pemerintahan",
       "ringkasan": "",
       "lain": [
@@ -4346,24 +4362,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBWSUljbXhaWlhKN1FHRGlUdVMxWlR6a0VrMWd0YjFBYTBoemV0ZzlBdXNTdjBwM2c5bE9OUU9aWVhlcHcx?oc=5",
       "tanggal": "2026-12-30T04:24:37.000Z",
       "sumber": "JTV Madiun",
-      "hot": false
-    },
-    {
-      "topik": "Umum",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Kompas.com",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNbkZhclZpTHdRQnh3T2lJM0h4Wi1qcEItUFgtYi0wOEd2ZGs3QUdMLXpNbVdscnhoX2NkT01tVW14YUx3Y0hmOXJKaVR6QUdTTEV6TVdIQjVfTTltQUlNLWZoMk1YUzlKX2NxMU4zOGNnQU1BcWh1VlhCX0V1Qlh3RDhXLXFibXNrYnlwU0xDRWt1RTM2b1RyVTlpbmxKMVBBUWozWmFyOHRSOUs3Z3ZhR2VmQl92azRUYjZDNUxndUQ3V1kxQVFR?oc=5"
-        }
-      ],
-      "dpc": [
-        "sda"
-      ],
-      "judul": "Pemuda 18 Tahun di Sidoarjo Diduga Gelapkan Mobil Rental, Korban Merugi Rp460 Juta",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOUUYtRmJMQjNHN1cwRWpaN29GUzNjY29SN05wOWJIU3JUOFh6V3ZJVnBpa2VaUHMwS081RE96ajF5SnVEQ18xVU0zSUs5cWJIeEdsOHFxR0RXVXV0bUJyYVotNlA2ZjMwVTVPaU5MWlcwUXFyMnhPMWRRSzBDVk9qMmdvT3pIQnBSSlZsQTY5UjZXUk5mVFJVSlI4THZPRnB0TFBodlcxOXNqSlg0WEd1NmNLeWxxX1J1WlRoMmlUNXNKdE1iV0Jz?oc=5",
-      "tanggal": "2026-12-30T04:20:18.000Z",
-      "sumber": "Suara Surabaya",
       "hot": false
     }
   ]
