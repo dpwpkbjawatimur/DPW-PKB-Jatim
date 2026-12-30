@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-30T05:45:50.060Z",
+  "diperbarui": "2026-12-30T06:52:59.902Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
@@ -98,7 +98,12 @@ window.BERITA = {
       "cakupan": "Jatim",
       "topik": "Ekonomi",
       "ringkasan": "",
-      "lain": [],
+      "lain": [
+        {
+          "sumber": "dara.co.id",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQbEFWM3ZHT1lGTUNSNW5kYWgtNXFrczJOMk12ZmZtY05QV1BIa2xycGtRZ2F1ZVFVNW5PRW55dlpQbnJfQXhLNm5FVzdZNXR3M05PQU1sYWlLc3k0OHEyT2JfOHhSeU10OUxvSWU3U2ttcm12Q3B0VTlIZjEtZEJrZ3hqbE1IWTdzMkZjcWJXd3ZiNzZ0My0tRGNHNVhDLVBsazl4a0x6VWFzU0dWcHUyVTRCQTBBcVB0WE1fUnpkU1E5WUduNTJlWQ?oc=5"
+        }
+      ],
       "dpc": [],
       "judul": "Antisipasi Serangan, Rivqy Abdul Halim Minta Bank Himbara Perkuat Keamanan Siber",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOcUgtOHdsR3A4Mm5nWXFENXJ1YmVkY0FTV2N6NmpCUkxRdFBlZGdCbkFVdTd0MVJNTGtBWXE4bjVJSXFSakFTXzVXNFhJM3FHUXNzWndfWFA1MGpsd3RscFU0eWtPVU5nRDdBd0JBLTBma0xkS0lCeFI3RkM2VklXdm95cnhGak14M1RKVW9fcVcyZng0bmk2VzJ6OW9vSkVYTFE?oc=5",
@@ -109,7 +114,12 @@ window.BERITA = {
       "cakupan": "Jatim",
       "topik": "Kemanusiaan",
       "ringkasan": "",
-      "lain": [],
+      "lain": [
+        {
+          "sumber": "Jatim TIMES",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOY3E4ZlBQS044OV9PVUpTZllRTGtUVmxEU0pJck84UHNwcndqTmhYQmM5elFzUG80d2hUbkJ5U2JDTXdfQkdOR1h1VlpobXlTTWhjb3Z6dG82b2pFbDc4NWVlSEhJMFVTT0tFdk9waEhNRGxKUGh6NmtMX25pVFVSQnprVTh1NlIzNm1MNDM1MnN5TzdZSW12QzdYeHVteDluRkotOEZNZEY1TERFQk13U2phN2FTYk5ScXNhM0F4a0ZiMEEyZFhveC1IdFdhSi1Z?oc=5"
+        }
+      ],
       "dpc": [
         "sda"
       ],
@@ -1540,6 +1550,19 @@ window.BERITA = {
       "sumber": "Radartegal.com"
     },
     {
+      "cakupan": "Jatim",
+      "topik": "Legislasi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [
+        "jbr"
+      ],
+      "judul": "Soroti Ketimpangan Infrastruktur, Fraksi PKB DPRD Jember Kritik Proyek Double Way Kaliwates",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQaHVEWkx6OERmMjFRYkJWRXlwLUVVaVRvT3JyTEQ1Um9jU1BnYlRiUXhDNGh3RWNqTXhpVE5wdXk2Y0FQWmIxZU1YbGJITFUyMlZpUE9wQzlMZFpSTWNqU2dYS1I2NjRCeWdENEZqNHF3eTExWVpsXzM5c3c2RGVnTmV5NHgwVF9BakNobmlmR2dMQ3JETGNFTjd4NEJWMGU4bEJ2OUdCS0h6bHJpRklzQUNB?oc=5",
+      "tanggal": "2026-12-25T02:29:54.000Z",
+      "sumber": "kabarbaik.co"
+    },
+    {
       "cakupan": "Luar Jatim",
       "topik": "Politik",
       "ringkasan": "",
@@ -2127,79 +2150,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNR0VMYVpHLVpaRGI5SnZCOEItVFlXcWNIUmlMdGN3aXhMelF1cEZHT0Z4UDg2RGRwVXVIX1ZHci1IQTVVS2NEZENlbzJZTVFHZV91N3U1OFFaVlI3RlJ4VHloX19GUXNXZVNGb1lBWG1ibTlXQXBaUnNIa2Q5SW5mMlhQTmRPTjVJenBBZw?oc=5",
       "tanggal": "2026-12-23T07:29:00.000Z",
       "sumber": "blokTuban.com"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Organisasi",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [
-        "sby"
-      ],
-      "judul": "Sungai Kotor Jadi Ancaman Banjir, Kader PKB Dikerahkan Bersihkan Saluran Air di Surabaya",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQQkFOeXV1aXliQWJJbnpDdWJVaXB2MTR1OVZkZDBnRFJuNVp2NHNBQUg1NDdZbWFjaEZiZlhRck1jNm5fZWxsZk1pbjBmcGV2U195dGNpZDcyYWVXUHZJUkY1dXYzUndiVEs1RHl3MmVrSmFWcWZyOWdrdW1xTndBSndnV2ZqMDB3bTVnTndmRDlPeFl4MGcxU3Fqeld2cG1kSjc2THFrYlU5QjFZb3dWbm9aT05iQ3V4NE05aGFCcUNlNGPSAcIBQVVfeXFMTzhfcG9RQlhLbXBIckhuTWo1WWJvYTg0dmJ1bmFfTUtPOEc0MFBmR3lUc2NKNl9XWC1RNEIwNkhWQWZreXBwaFdHYW9LUVdDczZuUGZOeUZlNmVhbjcyalB5UkNvX2J0eWZoaVJDRTd0dEpoV0UyNUhYdmpWY0dLdFp6OFpXajJZQWIycXJIU0ZSd1ZJN181OWpPVm5VeFZtaDlmMFVibFBuY3A5TlhyMkliNU1tUUlrME1GU3hoSHFlZUE?oc=5",
-      "tanggal": "2026-12-23T06:34:21.000Z",
-      "sumber": "iNews.ID"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "beritajatim.com",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQUzF3OWpadF9yNzNFcFN2cU1yZi11b09QbkotSWsySERHbi13dDY4VHdFNENHR0lMRDNRV04tOFlnTTdoS3lualU5WlRuSEliVVI2TDZaakZFaExoQmNCS05JZVdyOGVkTkxfaHh1MmJyQ1JPLVhYT2hwWWpRRmgwWEoxZWppbWZCZmRHNHRPcmx5UzJjTFpYTHJ4ZnN4ZHF6aTZfd2VCZ2F5Z2pMR0k5UQ?oc=5"
-        }
-      ],
-      "dpc": [
-        "sby"
-      ],
-      "judul": "PKB Surabaya Tanam 500 Cemara Udang di Tahura Jeruk Lewat Gerakan Nadi Kota - memorandum.disway.id",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNLURJcG93dXdRRHhxNEdMblJmLVJ5M1JWNGc2SDBBSGtzUnMwMzFTa2ZFc2prRXQzWmw0QXVHOVNOeEJpTHg2U1B1dWgxWU41T19WT0hlNjlEZWtFRURXdGV3YXdVRkV4aFJDNFRDYW4yVGRMc2h0ZTlaU0tMRWRHNVYzd3B0ZTNSb1lDUDJtT096bS1FYkk3NVVGS0FqUHJ0SWJpYVJVLVVWUXhTbmlrWkFxU3BWd01ZZ3FkdVVwODlRNGvSAbYBQVVfeXFMTkZLdl9RN0lYazFXLU1OaTFiZzBrdXhOM0pySHNQa2JJM1RyZUpEdUNfMktQQ1FVRE8zbmRwRnZfaW9xYlF3bVk1M055bEpvaFVEdWlrV2Jhd2NDeVZLMU9IdFZCNjVtOGVvSmVpZk9hdUtORXppTU9aTlV3Nk5FZXR5TUhTcThFVkRMVGs4aUNsZ2YyR2cxeFIwb2o4RHJjcURYczYzcnRDcjF5aDF0LXNIVnpjOEE?oc=5",
-      "tanggal": "2026-12-23T06:23:00.000Z",
-      "sumber": "Memorandum.co.id"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Pemilu",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "PKB Garut Mulai Jaring Caleg Perempuan untuk 2029, Akui Kesiapan Figur Masih Jadi Tantangan",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPcmxLR0p1T0lfRHhYRHV2X1R0cERId2hYVVpCazBIQ2MwRkh5RnpWQ2QyRUJiZC1UZVlSYWpVMGdYV0hkYjM0UFVPMVdEcTlkc1c3TUJIWG9pT2dMZUxDeDhwS1JETU9JSjNCRHozaHdlU3JLTnlLSlZhcU1JNTNDbFFLY3E4NWxxTVdtXzk4eHowaHBuLXVueTRjUjZwNkwwQTRCOTNUWGt4QjRYUHFnNXVySzREa2VpYWZDMm4yeDc2VDctZGZDeUIyUGdteFhfNkZj?oc=5",
-      "tanggal": "2026-12-23T06:11:13.000Z",
-      "sumber": "Gosip Garut"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Legislasi",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "kabarbaik.co",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQaHVEWkx6OERmMjFRYkJWRXlwLUVVaVRvT3JyTEQ1Um9jU1BnYlRiUXhDNGh3RWNqTXhpVE5wdXk2Y0FQWmIxZU1YbGJITFUyMlZpUE9wQzlMZFpSTWNqU2dYS1I2NjRCeWdENEZqNHF3eTExWVpsXzM5c3c2RGVnTmV5NHgwVF9BakNobmlmR2dMQ3JETGNFTjd4NEJWMGU4bEJ2OUdCS0h6bHJpRklzQUNB?oc=5"
-        }
-      ],
-      "dpc": [
-        "jbr"
-      ],
-      "judul": "Fraksi PKB Jember Kritik Proyek Double Way Rp19,8 Miliar",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQaTN4U2ozaDhhMDBVQ0RXOHdUdm00ZEhfZG1fRlF0aFF3cTZHQndaWTUwQ3p0NXJDYld1RDdubGZFQU1JbkVnbGFoSDJEV0t4UXhHVUtTUEJ5Q1A4YUpUcXZkd0p6d3AtQ1VfemZFTjdBWl9hNVlIeWhTQ2RRcVhWcnpocFBRMncxdDJRR002dHrSAZYBQVVfeXFMUExrd2FmREFxMzFvaWJ1OTdZeXZvMzB6VnZBRy1GYlhoZXBQeW1zN3J1UHdmYTZ6MXNCaUFwUENyU1pRRWpOUnpTNFJUZVYxeElVM09ac1JXbUVuY2QwMnZNQXM4QklTYU54dlUwa0F6R01na1pvaTBpUFhnX18xT3BDMzNabGFtQkthbnQ5N1ZHX3FBMFhn?oc=5",
-      "tanggal": "2026-12-23T06:11:00.000Z",
-      "sumber": "jatimnow.com"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [
-        "sby"
-      ],
-      "judul": "Nadi Kota Jadi Gerakan Politik Hijau, PKB Surabaya Tanam 500 Pohon - Nawacita Post",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOaGtDc19WVlpVb3pqT0Z6WGk5dWFtYnJpNWVyTUd6M01pc21nNVhQU2ptRFY5T25fNjdlT0dzaEJWQ0pFT0pVVVhybFR1UV9Bc1dBMk9WVm9rTllqcENidFBhOXFKWWx6eWZRN1pCcXc2dFZHanlsLU95eEgta3NPSzZwc1ZuQ0ZfaGdKOWoxMlNRTGIzcmVzX2tNaGF5b0t6emRMU1lvazdtVENKZWpNem5R0gG3AUFVX3lxTE12V0tqOG9Tb1NnWVlxcng2SjI0V3Q3Ul9tcTJpZUNvakE2a2RhWmZDVHg4TEp4RENfWGRTMmNEazJhTklDRmZoaTQ5bHNsd3FDUllDbmdib3FQVEhwSGEtZkRCQ3c4dXN1WWVXX293TDM3YWs2SlpvRTBhWm9qMElEa3VjZ05tNXVoOW1RY1ljUXJWa1RsbGZRdkpyTjlRbWNBZHFMc0pJOUNyNVFtaVNGaFRVM0Q1MA?oc=5",
-      "tanggal": "2026-12-23T05:52:38.000Z",
-      "sumber": "Nawacita Post"
     }
   ]
 };
