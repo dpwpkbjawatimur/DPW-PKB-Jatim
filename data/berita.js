@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-30T13:51:55.448Z",
+  "diperbarui": "2026-12-30T14:44:26.741Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
@@ -45,6 +45,10 @@ window.BERITA = {
         {
           "sumber": "Lentera Today",
           "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOaGd2dnFIQ1JYWEZHRTFzV2lROUt0TXpJcWlPX0FNLWlOWER0MUtON1ZLSy16TXhGdXR5VG9Jd1FqMnRSN3FYOUZXb29qb0ZHcndfRWNfMmx5ZGttVVpwMklmMHVrNGNQZ0dDejVJY2xLU19vXzdfVlllckJ3MkFobjIyYnBzMVZqekpLTGNyMWhMZkpLV3FsUGsxZVZWdG9VWm9oZ3kxcGVJaWZVaGxrSHhrMHg1UVE3QkZMT2dnUEY?oc=5"
+        },
+        {
+          "sumber": "MalangVoice",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNRG9FSnN2YTB4T1BPeTh6MjZDalBfT1RQVkREVnBXUExva1M5RnRyelU3MEQ5dld3Z04wQjR0QTNyTmtqS3NnRWFlcFlobU5yWWw0eW9XV0tReFdGMzZudFhwZ1kxN1JNYWswd1MwZU4yWFFoODJzNTVVclhfVVpGRGZDQ1RiMHpnMVk0OTFVZTBieHVlbjBtc3FpYTlGNXZmVVlv?oc=5"
         }
       ],
       "dpc": [
@@ -301,6 +305,17 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQUU5Fc0JvZHZnUTdvbXJYSC0yWUhJbU5IRUdUQ1FkS0lZcW1hTC1kazV6N1lWczJqVFhIbGhpaDFKYjlVVVRnWkoyWm1qaGkzYlpJWl93Z0Y2a2ZUV1loc1c0U08wSDY5eTFTRXVBc1FQelpOdlVraXRPT3NIM2N4cmI3VHptRG5sdkdVUFp0bllYQy11em10M3J4MnZET2wxM2NtdlZteEIwOThTN3pyOE9LVi1TREwwQ1kxZmh3aVJvQ3V1S2ZoaXdhY0xiRGtN?oc=5",
       "tanggal": "2026-12-30T02:47:19.000Z",
       "sumber": "Surya.co.id"
+    },
+    {
+      "cakupan": "Nasional",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Kursi Mentan Kosong Usai Amran Jadi Wapres, PKB Desak Presiden Segera Tunjuk Sosok Definitif",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOVWF4TFdMV21XTUhsUnNEUGpXRm5YZVJmQW5pOC10dzJaTHJwdEpqYWFQcHVQdXRjeTE0OHNNT05CdjEzRUJxZ3pVb0dhekhfeHZ0cG9odVMyQWJaQjJ5a3F4b01WelNqYUpZNXJPUEFuc1h3OGdyVmpoSl9UTTAxTnJsaTdHWVV5YUpCdnVCS1J3R0tIVi1yRnhkMUhFRzNnWm05cjBZX1NwSko3dUw2X08xdkQ4RTB6UG5HanRpWXU4RkhOSkY5SENuZHlXRDU5RjJPSw?oc=5",
+      "tanggal": "2026-12-30T02:13:12.000Z",
+      "sumber": "Newest Indonesia"
     },
     {
       "cakupan": "Jatim",
@@ -2169,17 +2184,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQM3k3dUhBRkhWQTNNUS0zZWtQVjhuQ3hHaEkyN2FvYUVtMzdvUFJ2dG1lWUJPdHUzVHJBTXlwcWxybWNFMUhxOWQ4TFkyMGtFRnhDOWxFUG91WnpSemEzQVRzdjJmQzY0dXRUX29UdTdzTjB2VVRORjhyd1JfREI1R2lsdE5jb1J6cFA1bWIzMGJPQkI0X1JnMThvN0tDYWx6cjdNMmVWalhhb04tLWw00gGvAUFVX3lxTFAzeTd1SEFGSFZBM01RLTNla1BWOG5DeEdoSTI3YW9hRW0zN29QUnZ0bWVZQk90dTNUckFNeXBxbHJtY0UxSHE5ZDhMWTIwa0VGeEM5bEVQb3VaelJ6YTNBVHN2MmZDNjR1dFRfb1R1N3NOMHZVVE5GOHJ3Ul9EQjVHaWx0TmNvUnpwUDVtYjMwYk9CQjRfUmcxOG83S0NhbHpyN00yZVZqWGFvTi0tbDQ?oc=5",
       "tanggal": "2026-12-23T15:35:52.000Z",
       "sumber": "ANTARA News"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Ekonomi",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Stok Beras Bulog Tembus 4,1 Juta Ton, Nasim Khan Minta Penyerapan Petani 2027 Dimaksimalkan",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNS2NPaDlqZTNOVGpWOHNXVGV4LXNRQlFmTVRPUXRsWjlhcVVWQVFIaUdDNDN1bUhYYzhCVEZSYzM5OFZ5TlZQUG02YWlSdkRucS0yQlZKUEZlWGQyRjE5V3Q1bFNnSnM3dDEyZTF1WW90eXgtWllRbkNCRzRHN1BibzNxU0JiYnNtOE1oSlpyQmdJOVZzRjY2bVl3VzZjNkR2Vzg3QkZxcXF1QXJQNHlfTjY5UE9USDVRVnY3UFhB?oc=5",
-      "tanggal": "2026-12-23T14:34:47.000Z",
-      "sumber": "Liputan Jatim"
     }
   ]
 };
