@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-30T00:05:26.788Z",
+  "diperbarui": "2026-12-30T00:56:30.417Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
@@ -2161,30 +2161,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQelhJZTNhWU9BZ1dWTEpyY29NNGVlUTQxa1k1VGNOdzhjc2lyb21IYjNQVnR1SWhqRTR0MUhXS1EyM2wxNUtMa2xWaXVzOWRVQVVxbXNfN0ZoenMxRVVMNUhtaDlVSjJXR3p5eExyNVpZaGR6VXByU256TmUxWnBGbDNSbXpoSkdhdmtxbjQ2bU1DOXdUbjQ4eDF0NGtfNE16OWpuWVZILUFJdV9Kc0JhMzNFTGlfQmhRTVdWeU1rV1RQTHZt?oc=5",
       "tanggal": "2026-12-23T01:19:32.000Z",
       "sumber": "TIMES Indonesia"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Legislasi",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Fraksi PKB DPRD Jatim ajak masyarakat jaga lingkungan lewat bersih sungai",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQM2FRX0h1ZFN1Y25LZk1DZTV0RERzdFNwbGRXQ2ZwRUwwSDJ3bG5mQlFhRzRaNnlsQnBSVTllU2JySkZ2Yndod2JwR1BPQmlmckVtR1hFVldjSm5fMWF4UHpNYW0zOWhfdnF0dDdDLWRLbzFKdzctUXE1T3dNeDF4TzZyZkNWaEVnSUdJaGNqa1hZNXpjWmY1NlJSZ0F2NG5ITWZnNjM1aGoyWGdXR3hRZEhVZjFnZGRM0gG-AUFVX3lxTFBrUWduY1hEbEltUVJ5R1A2TjY2MGZmSnlnYW5scUFzZi1wYVFZeFdoVjVMNGdVX0VRcjlOSDhscjVJTHJRek9XZ3B2QUZGaUpFbmVlWGp0LUxuS2NPbVJUajdqRHRNajZoZThrTHFTS1puUndYU2xOSUlGN0lvWFpIaGpvdFhVT1dZUE5nTTRNUFhic0Z3YlpHUmF0a0R0QzdOWFF3TS0wbm5ZOVFLbjFKMW1DMEtfbTI1NXM1QWc?oc=5",
-      "tanggal": "2026-12-23T00:39:24.000Z",
-      "sumber": "Antara News jatim"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Kemanusiaan",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [
-        "tbn"
-      ],
-      "judul": "Anna Mu’awanah Pimpin Aksi Bersih Drainase di Tuban, Warga Diajak Cegah Banjir",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVkhwamRMakg4SHdabVkwVklwUHFyRmV6SWNSQnUyaXBJT1VpNno0WWlfb2EtZElCSFI3ckExUW5HLWFiU2tiRTJlM3hYSkFiSTFZNjExeEdiMkg5QUt0NUs2T2FteW5tQl9IOExzQWJ0ZS1VQ01EMFJnQ19odUd5TVBlcU52SlhIanh4bDk1cEx4NnNwQVQ5LUhIOXRVSjBRdkNoWWFfRHY?oc=5",
-      "tanggal": "2026-12-23T00:08:43.000Z",
-      "sumber": "Suara Desa"
     }
   ]
 };
