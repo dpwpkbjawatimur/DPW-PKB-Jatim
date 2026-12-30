@@ -1,55 +1,11 @@
 // Ditulis otomatis oleh scripts/update-berita-jatim.mjs.
 window.BERITA_JATIM = {
-  "diperbarui": "2026-12-30T21:32:09.484Z",
+  "diperbarui": "2026-12-30T22:32:46.080Z",
   "metode": "Google News RSS + Google Trends (Jawa Timur) otomatis",
   "tren": [
     {
-      "kata": "hasil liga inggris",
-      "volume": "5000+",
-      "tanggal": "2026-12-30T20:20:00.000Z",
-      "berita": [
-        {
-          "judul": "Manchester City Gagal Pangkas Jarak dengan Arsenal Imbang dari Everton",
-          "url": "https://tribratanews.polri.go.id/article/manchester-city-gagal-pangkas-jarak-dengan-arsenal-imbang-dari-everton",
-          "sumber": "Tribratanews"
-        },
-        {
-          "judul": "“Saya ingin lebih banyak lagi!” Nico O'Reilly ungkap rahasia di balik terobosannya bersama Manchester City pada 2026",
-          "url": "https://www.goal.com/id/berita/saya-ingin-lebih-banyak-lagi-nico-o-reilly-ungkap-rahasia-di-balik-terobosannya-bersama-manchester-city-pada-2026/blt729c2b4a3a2a67d4",
-          "sumber": "Goal.com"
-        },
-        {
-          "judul": "Everton Redam Manchester City, Donnarumma Diberi Waktu Berbenah",
-          "url": "https://www.kompas.id/artikel/everton-redam-manchester-city-donnarumma-diberi-waktu-berbenah?open_from=Tagar_Page",
-          "sumber": "Kompas.id"
-        }
-      ]
-    },
-    {
-      "kata": "liga inggris",
-      "volume": "5000+",
-      "tanggal": "2026-12-30T19:50:00.000Z",
-      "berita": [
-        {
-          "judul": "Bruno Fernandes Gagal Penalti, MU Ungguli Sunderland 1-0 di Babak I",
-          "url": "https://sport.detik.com/sepakbola/liga-inggris/d-8820823/bruno-fernandes-gagal-penalti-mu-ungguli-sunderland-1-0-di-babak-i",
-          "sumber": "detikSport"
-        },
-        {
-          "judul": "MU Wajib Menang atau Jeblos ke Dasar Klasemen di Malam Tahun Baru",
-          "url": "https://www.cnnindonesia.com/olahraga/20261230083508-142-1444289/mu-wajib-menang-atau-jeblos-ke-dasar-klasemen-di-malam-tahun-baru",
-          "sumber": "CNN Indonesia"
-        },
-        {
-          "judul": "8 Pemain Manchester United Absen Lawan Sunderland, Siapa Saja?",
-          "url": "https://www.liputan6.com/bola/read/8362487/8-pemain-manchester-united-absen-lawan-sunderland-siapa-saja",
-          "sumber": "Liputan6.com"
-        }
-      ]
-    },
-    {
       "kata": "ipswich vs chelsea",
-      "volume": "2000+",
+      "volume": "5000+",
       "tanggal": "2026-12-30T19:30:00.000Z",
       "berita": [
         {
@@ -63,81 +19,59 @@ window.BERITA_JATIM = {
           "sumber": "Chelsea Football Club"
         },
         {
-          "judul": "Preview: Ipswich Town vs. Chelsea - prediction, team news, lineups",
-          "url": "https://www.sportsmole.co.uk/football/ipswich-town/relegation-battle/preview/ipswich-vs-chelsea-prediction-team-news-lineups_611973.html",
-          "sumber": "Sports Mole"
+          "judul": "Ipswich Town vs Chelsea Match Highlights | Premier League – Matchday 18",
+          "url": "https://www.beinsports.com/en-mena/football/premier-league/articles-video/ipswich-town-vs-chelsea-match-highlights-2026-12-31",
+          "sumber": "beIN SPORTS"
         }
       ]
     },
     {
       "kata": "aston villa vs liverpool",
-      "volume": "2000+",
+      "volume": "5000+",
       "tanggal": "2026-12-30T19:20:00.000Z",
       "berita": [
         {
-          "judul": "Aston Villa vs Liverpool: Premier League preview, team news, stats & head-to-head",
-          "url": "https://www.bbc.com/sport/football/live/cqx22nk38rdxt",
+          "judul": "Premier League: Liverpool fight back to hit five at Villa, Chelsea thrash Ipswich",
+          "url": "https://www.bbc.com/sport/football/live/c34gn2wljzwdt",
           "sumber": "BBC"
+        },
+        {
+          "judul": "Aston Villa v Liverpool: Premier League – live",
+          "url": "https://www.theguardian.com/football/live/2026/dec/30/aston-villa-v-liverpool-premier-league-live-score-updates",
+          "sumber": "The Guardian"
         },
         {
           "judul": "Team news: Confirmed Liverpool line-up v Aston Villa",
           "url": "https://www.liverpoolfc.com/news/team-news-confirmed-liverpool-line-up-v-aston-villa",
           "sumber": "Liverpool FC"
-        },
-        {
-          "judul": "Aston Villa vs Liverpool predictions: Tight clash backed at Villa Park",
-          "url": "https://www.goal.com/en-ca/betting/tips/aston-villa-vs-liverpool-predictions-30-12-2026/A%3Ablt14f83f55e481dfdb",
-          "sumber": "Goal.com"
         }
       ]
     },
     {
-      "kata": "klasemen liga inggris",
-      "volume": "1000+",
-      "tanggal": "2026-12-30T20:20:00.000Z",
+      "kata": "manchester united f.c. vs sunderland",
+      "volume": "2000+",
+      "tanggal": "2026-12-30T22:00:00.000Z",
       "berita": [
         {
-          "judul": "Emery sebut laga kontra Liverpool jadi ujian besar bagi Aston Villa",
-          "url": "https://sulteng.antaranews.com/berita/405983/emery-sebut-laga-kontra-liverpool-jadi-ujian-besar-bagi-aston-villa",
-          "sumber": "ANTARA News Sulteng"
+          "judul": "Man Utd 2-0 Sunderland: Marcus Rashford and Bruno Fernandes on target",
+          "url": "https://www.bbc.com/sport/football/live/cm6227gd9776t",
+          "sumber": "BBC"
         },
         {
-          "judul": "Jadwal Aston Villa Vs Liverpool: Pesan Tegas Andoni Iraola untuk The Reds",
-          "url": "https://bola.kompas.com/read/2026/12/30/09092148/jadwal-aston-villa-vs-liverpool-pesan-tegas-andoni-iraola-untuk-the-reds",
-          "sumber": "Kompas.com"
-        },
-        {
-          "judul": "\"Salah satu favorit juara!\" Unai Emery beri penilaian tegas soal Liverpool jelang duel besar di Villa Park",
-          "url": "https://www.goal.com/id/berita/salah-satu-favorit-juara-unai-emery-beri-penilaian-tegas-soal-liverpool-jelang-duel-besar-di-villa-park/bltbe1e7bcf75e10c3d",
-          "sumber": "Goal.com"
-        }
-      ]
-    },
-    {
-      "kata": "premier league",
-      "volume": "500+",
-      "tanggal": "2026-12-30T20:00:00.000Z",
-      "berita": [
-        {
-          "judul": "Bruno Fernandes and Marcus Rashford make history as Man Utd duo break Premier League record in Nottingham Forest win",
-          "url": "https://www.goal.com/en-ca/news/bruno-fernandes-marcus-rashford-break-ryan-giggs-andy-cole-man-utd-record/bltbdcfbb38979c4cc3",
-          "sumber": "Goal.com"
-        },
-        {
-          "judul": "Bruno's 2026 could top these Premier League charts",
-          "url": "https://www.manutd.com/en/news/bruno-fernandes-2026-stats-close-to-records",
+          "judul": "Team news for Man Utd v Sunderland",
+          "url": "https://www.manutd.com/en/news/team-news-for-united-v-sunderland-30-dec-2026",
           "sumber": "Manchester United"
         },
         {
-          "judul": "Fernandes Chases Four Records as United Set Diallo Price",
-          "url": "https://bsinews.id/en/fernandes-records-diallo-transfer-price",
-          "sumber": "bsinews.id"
+          "judul": "Man Utd vs Sunderland LIVE! Premier League score updates, news, prediction, line-ups and how to watch or stream",
+          "url": "https://www.skysports.com/football/live-blog/13610550/man-utd-vs-sunderland-live-premier-league-score-updates-news-prediction-line-ups-and-how-to-watch-or-stream",
+          "sumber": "Sky Sports"
         }
       ]
     },
     {
       "kata": "jadwal liga inggris",
-      "volume": "500+",
+      "volume": "1000+",
       "tanggal": "2026-12-30T19:50:00.000Z",
       "berita": [
         {
@@ -158,68 +92,134 @@ window.BERITA_JATIM = {
       ]
     },
     {
-      "kata": "arsenal",
-      "volume": "200+",
-      "tanggal": "2026-12-30T21:20:00.000Z",
-      "berita": [
-        {
-          "judul": "Saksikan Fulham vs Arsenal hari ini: Siapa yang menyiarkan laga ini di TV dan melalui streaming langsung?",
-          "url": "https://www.goal.com/id/berita/saksikan-fulham-vs-arsenal-hari-ini-siapa-yang-menyiarkan-laga-ini-di-tv-dan-melalui-streaming-langsung/blt525cff804c9a3b4d",
-          "sumber": "Goal.com"
-        },
-        {
-          "judul": "Fulham Vs Arsenal: The Gunners Bangkit Unggul 2-1 di Babak I",
-          "url": "https://sport.detik.com/sepakbola/liga-inggris/d-8820822/fulham-vs-arsenal-the-gunners-bangkit-unggul-2-1-di-babak-i",
-          "sumber": "detikSport"
-        },
-        {
-          "judul": "Jadwal Siaran Langsung Liga Inggris Malam Ini di SCTV, Nantikan Duel Fulham vs Arsenal, Cek Jam Tayang dan Live Streaming - Suara Merdeka",
-          "url": "https://www.suaramerdeka.com/bola/0418107047/jadwal-siaran-langsung-liga-inggris-malam-ini-di-sctv-nantikan-duel-fulham-vs-arsenal-cek-jam-tayang-dan-live-streaming?page=2",
-          "sumber": "Suara Merdeka"
-        }
-      ]
-    },
-    {
-      "kata": "chelsea",
-      "volume": "200+",
-      "tanggal": "2026-12-30T20:30:00.000Z",
-      "berita": [
-        {
-          "judul": "Para Pemain Chelsea Tak Boleh Main FPL Lagi",
-          "url": "https://sport.detik.com/sepakbola/liga-inggris/d-8820773/para-pemain-chelsea-tak-boleh-main-fpl-lagi",
-          "sumber": "detikSport"
-        },
-        {
-          "judul": "Chelsea Larang Pemain dan Staf Main Fantasy Premier League",
-          "url": "https://peradaban.id/chelsea-larang-main-fantasy-premier-league",
-          "sumber": "Peradaban.id"
-        },
-        {
-          "judul": "Chelsea minta staf hapus akun Fantasy Premier League demi cegah bocoran",
-          "url": "https://www.tufutbolero.com/id/berita/chelsea-minta-staf-hapus-akun-fantasy-premier-league-demi-925125",
-          "sumber": "Tu Futbolero"
-        }
-      ]
-    },
-    {
       "kata": "coventry city vs brentford",
-      "volume": "200+",
+      "volume": "500+",
       "tanggal": "2026-12-30T20:00:00.000Z",
       "berita": [
         {
-          "judul": "Coventry City vs Brentford: Premier League preview, team news, stats & head-to-head",
+          "judul": "Coventry City 1-3 Brentford: Jaidon Anthony, Igor Thiago and Fabio Carvalho goals as Bees beat 10-man Sky Blues",
           "url": "https://www.bbc.com/sport/football/live/cw077gd59gryt",
           "sumber": "BBC"
         },
         {
-          "judul": "Preview: Coventry City vs. Brentford - prediction, team news, lineups",
-          "url": "https://www.sportsmole.co.uk/football/coventry-city/relegation-battle/preview/coventry-vs-brentford-prediction-team-news-lineups_611967.html",
-          "sumber": "Sports Mole"
+          "judul": "(WATCHLIVE/FREE+) Newcastle vs Nottm Forest Live FREE Premier League…",
+          "url": "https://steady.page/en/live-stream-online/posts/ed0a92c2-01f2-4f97-b873-ababd76c720b",
+          "sumber": "Steady"
         },
         {
-          "judul": "[#!LIVESTREAMs!]™ Sunderland vs Manchester United Live free Premier League December, 30, 2026",
-          "url": "https://steady.page/en/live-stream-online/posts/87d3206e-8d77-4c05-96af-43285f8b9eb1",
-          "sumber": "Steady"
+          "judul": "Coventry 1 Brentford 3: Lampard looking over his shoulder amid horror run",
+          "url": "https://www.thesun.co.uk/sport/41566444/coventry-brentford-match-report-rudoni-anthony-thiago-carvalho/",
+          "sumber": "The Sun"
+        }
+      ]
+    },
+    {
+      "kata": "klasemen ipswich vs chelsea",
+      "volume": "200+",
+      "tanggal": "2026-12-30T22:20:00.000Z",
+      "berita": [
+        {
+          "judul": "Ipswich Vs Chelsea: The Blues Berpesta Gol di Portman Road",
+          "url": "https://sport.detik.com/sepakbola/liga-inggris/d-8820832/ipswich-vs-chelsea-the-blues-berpesta-gol-di-portman-road",
+          "sumber": "detikSport"
+        },
+        {
+          "judul": "‘Musim ini penuh pasang surut!’ Jordan Henderson beri peringatan tegas kepada skuad Chelsea jelang lawatan ke Ipswich",
+          "url": "https://www.goal.com/id/berita/musim-ini-penuh-pasang-surut-jordan-henderson-beri-peringatan-tegas-kepada-skuad-chelsea-jelang-lawatan-ke-ipswich/bltc416fe7d57de0fa5",
+          "sumber": "Goal.com"
+        },
+        {
+          "judul": "Prediksi Skor Ipswich Town vs Chelsea di Liga Inggris: Ujian Konsistensi The Blues Tanpa Joao Pedro",
+          "url": "https://pontianakpost.jawapos.com/sepak-bola/2612300016/prediksi-skor-ipswich-town-vs-chelsea-di-liga-inggris-ujian-konsistensi-the-blues-tanpa-joao-pedro",
+          "sumber": "Pontianak Post"
+        }
+      ]
+    },
+    {
+      "kata": "klasemen crystal palace vs bournemouth",
+      "volume": "200+",
+      "tanggal": "2026-12-30T22:10:00.000Z",
+      "berita": [
+        {
+          "judul": "Saksikan Crystal Palace vs AFC Bournemouth hari ini: Tayang di TV mana dan melalui layanan streaming apa?",
+          "url": "https://www.goal.com/id/berita/saksikan-crystal-palace-vs-afc-bournemouth-hari-ini-tayang-di-tv-mana-dan-melalui-layanan-streaming-apa/bltad5ce7dee2c26a7c",
+          "sumber": "Goal.com"
+        },
+        {
+          "judul": "Prediksi Skor Crystal Palace vs Bournemouth di Liga Inggris: The Eagles Terbang dari Zona Degradasi",
+          "url": "https://pontianakpost.jawapos.com/sepak-bola/2612300009/prediksi-skor-crystal-palace-vs-bournemouth-di-liga-inggris-the-eagles-terbang-dari-zona-degradasi",
+          "sumber": "Pontianak Post"
+        },
+        {
+          "judul": "Prediksi Skor Crystal Palace vs AFC Bournemouth di Liga Inggris: Head to Head dan Susunan Pemain",
+          "url": "https://www.pikiran-rakyat.com/bola/pr-0110640103/prediksi-skor-crystal-palace-vs-afc-bournemouth-di-liga-inggris-head-to-head-dan-susunan-pemain?page=all",
+          "sumber": "Pikiran-Rakyat.com"
+        }
+      ]
+    },
+    {
+      "kata": "korupsi",
+      "volume": "200+",
+      "tanggal": "2026-12-30T22:00:00.000Z",
+      "berita": [
+        {
+          "judul": "Kejagung Sanksi Disiplin 185 Pegawai Sepanjang 2026, 9 Jaksa Diberhentikan",
+          "url": "https://news.detik.com/berita/d-8818597/kejagung-sanksi-disiplin-185-pegawai-sepanjang-2026-9-jaksa-diberhentikan",
+          "sumber": "detikNews"
+        },
+        {
+          "judul": "Mengapa Kerugian Negara Tak Sebanding dengan Uang Pengganti?",
+          "url": "https://www.tempo.co/hukum/capaian-kerja-kejaksaan-agung-2026-2312664",
+          "sumber": "Tempo.co"
+        },
+        {
+          "judul": "Kejaksaan selamatkan keuangan negara Rp6,91 triliun",
+          "url": "https://www.antaranews.com/berita/5941190/kejaksaan-selamatkan-keuangan-negara-rp691-triliun",
+          "sumber": "ANTARA News"
+        }
+      ]
+    },
+    {
+      "kata": "diego simeone",
+      "volume": "100+",
+      "tanggal": "2026-12-30T20:40:00.000Z",
+      "berita": [
+        {
+          "judul": "Diego Simeone offered world-record contract to leave Atletico Madrid and become highest-paid manager ever",
+          "url": "https://www.goal.com/en/news/diego-simeone-atletico-madrid-al-hilal/blt89870a7e33a22c4f",
+          "sumber": "Goal.com"
+        },
+        {
+          "judul": "The Arabs have put their fortune on the table! A full 300 million euro offer",
+          "url": "https://en.haberler.com/the-arabs-have-put-their-fortune-on-the-table-a-2369207/",
+          "sumber": "Haberler.com"
+        },
+        {
+          "judul": "Napoli's 2-2 at Atalanta saves Allegri's job as De Laurentiis eyes Simone Inzaghi for summer",
+          "url": "https://m.dongqiudi.com/en/news/524261",
+          "sumber": "懂球帝"
+        }
+      ]
+    },
+    {
+      "kata": "aston villa",
+      "volume": "100+",
+      "tanggal": "2026-12-30T20:30:00.000Z",
+      "berita": [
+        {
+          "judul": "Emery sebut laga kontra Liverpool jadi ujian besar bagi Aston Villa",
+          "url": "https://sulteng.antaranews.com/berita/405983/emery-sebut-laga-kontra-liverpool-jadi-ujian-besar-bagi-aston-villa",
+          "sumber": "ANTARA News Sulteng"
+        },
+        {
+          "judul": "Jadwal Aston Villa Vs Liverpool: Pesan Tegas Andoni Iraola untuk The Reds",
+          "url": "https://bola.kompas.com/read/2026/12/30/09092148/jadwal-aston-villa-vs-liverpool-pesan-tegas-andoni-iraola-untuk-the-reds",
+          "sumber": "Kompas.com"
+        },
+        {
+          "judul": "Liverpool Tertinggal 1-2 dari 10 Pemain Aston Villa di Babak I",
+          "url": "https://sport.detik.com/sepakbola/liga-inggris/d-8820826/liverpool-tertinggal-1-2-dari-10-pemain-aston-villa-di-babak-i",
+          "sumber": "detikSport"
         }
       ]
     }
@@ -720,6 +720,50 @@ window.BERITA_JATIM = {
       "ringkasan": "",
       "lain": [
         {
+          "sumber": "Suara Surabaya",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZi10MGV5TUFSQ3ZwWl9nZFNJZVFtNnR2Yy1BekdmakpRUGl6Zk13bWJnSHI0OWtoZk0wVnNSU2U3a1hzbV9KMXhqaWNWY241Z21XTmNuWlY5RG1lVzdaYjd6NnNpYWdtandwMEhxNG0wVFBveXYtUFdFaTdmaDRhcnJ2UnZqZ05DR1hwaXNsYTVTZFVrX0dEWndMMndBQ2NrZXFjVGF0Zmh4dThyb29Ydk5vLXpMa1k?oc=5"
+        },
+        {
+          "sumber": "KilasJatim.com",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcmRMd052RGl3SHh3ZEtzRTA4SkwzeTJ1cG0wbUNxWWZ4Y2JYNFZjT2ExdThabjhCbUxOWkY0ZE5sZTVrN1h3RVBQSDBLLWUteTZaNE1xR2U0aWdqZVAzN1Y2aFBtTG5Wd2VqeVp2OXhYRTFkenFYSHQtdGduUzZVVXhSRkZfLXphN2NULUUtazBmSzcxUlR3SE5rU05uZnF0ZzQ3eg?oc=5"
+        },
+        {
+          "sumber": "FaktualNews.co",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQdjFldDJuM1RFanI5ZUF2eHAtR2Z6LXJSVW5UMWcwY3MzR2s5YnlvQmpQZ3VKbmFSRk9uQXh2c3hzRFdKdHFoeWJReW9HU0JoSi1KX2pObmlsRU9GUkViVXZYcTF0U1VVcFFOeVR0RkFXT0FkVkNsU1hNSHNyY09YbGhnOE9Udw?oc=5"
+        },
+        {
+          "sumber": "HARIAN DISWAY",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQYlNhcFlPR0NhbVFSUllFbEZjSERzWXNYR1lsY1ZUazM3YV9vRGFteFlfekh0TzlMbFdBdjNMR29UUHMxLTNyaHRvU0Zxc2djQWhXSllrNDVCMWFJNjYzQmFFc1c1YU5kdnppUUVCelJtYVpNbnpEczJLVDQwZnYxUlhlVzVGTkY0enFGdnIza20zb1N0RHBJQk9pNVFoMG5JZTB0SHZvakhVdkVuUmRsTDU1THFETUJLdmZaeDBreWrSAb8BQVVfeXFMT0swNmt4OEg4S0pJOWFhOVk1NmxkNHBUWDdDeTZVQnprR0ptUVh1RFVlcWpNeUxJVmN6LUgtSjJGak1ULXJrdGVvRENyNmFrcnpuVDFTVnFGenVGVWhEQkxaOTRHeldRUzkybFJlaVFpUU05LTVTS3JYWk9sWDlzSUtmR1liTDduWGNXRjR1UTl6N1lkRWhHazk0UHQ3eklTQ2tTQVltVkM4eUJPR0RRVEhPVFM2T3o0MGI4T3IwQms?oc=5"
+        },
+        {
+          "sumber": "SIGAP88",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSEp4S2RpbS1CUEZmR1c4UVBaWXpXaWpNeEp4MWx4SWtWSEVQYTZlSzRFNjJaS0FpVVlxOGxKcTljN0o3d0RtUzQzRG1Vb193T1BUQXhsUHBYWXNvRmJXNjZ2RW5QdXVRZmJWS1F0STg5d21ELVJhX3RGZGtZQzFUczhKUXBnSnhvREJmdlZtVk9fUkk4N0ZMcVE1TWk?oc=5"
+        },
+        {
+          "sumber": "d-onenews.com",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQSDBueE5NRXlmUjFLMGlLeldrX1FMR1Y4WXFwVmgySlgzWW9yVDJBTnFsLVh0OXpnSG9hcThicjZGd0I1Yms4ZDFXaFV1bzAxc3dqUGxrSk5DaFVFaGVUenpsaGxxVWdESFpUVV9RSzlUdldRb1ZlUnBmT284VUxvZkQ3MlVvMGluRzlaZVB3cw?oc=5"
+        },
+        {
+          "sumber": "Radarbangsa.com",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQcGRUX1Z3d2NrQjN6RUtpNWliX0MxMlN1NEtDNG9IWkNOMGVjMmYtaVRRQ1ZYaXpZcF9YZlJOT1Z5akdLNFY2M1IwZ1ItZTZXSGp3emthRG53c3FMTU5kakdIUGxvTG5kZ3dNMWYzeXhCTl9DTlExWjYtdS1CSVN6TWgyQXZTWnVkRTYxZ21LYUdEWUgxQkhPWlN1UmpEcHZBNjVpRUg3TlZVSVVmR1VnNjBaTGFZNWlm?oc=5"
+        },
+        {
+          "sumber": "iNews.ID",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNbW53dnpFR3QzRDFoTkRtWVY3dUtyb3lHVTRSZUk3dV9ydENKTWt3clBLZWN2dFFYSHVXcmpPaXZ2bTN3WFh4SlowMmFZVk5OZWo4cENQbk1iOHl1TkxJTkJJWVZvQVE1WVd5TWktTmNlNU01aFNLb2hYenpRdjNEQ2ZXUmpTeUo1Si1kNElicmFSZEJBdWRIQUJaWjhtWEpxS1RVc1BxTVhrTGdYV1NlVU9LS2ZHb1hw0gG3AUFVX3lxTE1ycWRnZXM0WG1UN05UdTJRTnByOEVaTmRfQXBHUGhiTklqUGtGc0tqS0t4cm94Rk9MVVJocFR0XzNCb25US1dtT1ZJdGJiaG1DZFdIT05VUzc1OHVNM01ENFRvR0V4VHBHWnNRQWZVYV9XVkdmcnFuMngtZ2JpUGtaZER0V0tUY0hzUHNqazZtMWh1S21wQll1dkVUZTJSYy1QU29XT1dBTzR3Q2JqRmhjeC1kZVlVQQ?oc=5"
+        }
+      ],
+      "dpc": [],
+      "judul": "42 Anggota Polda Jatim Dipecat Sepanjang 2026, Ini Pelanggarannya",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNOF9mZlFhMUdyRlV3RHRNT3FNMmRaS2xzQkxzRnR6bmN0XzJaRUdTeUNmZXVIcUhnV1A2V1ZKTDFHcWN1TXdPM2J6cWNmYzRKNUxZZHdFYVM5S01KU0N1b3VSLWJhMXN0UG5yX25UQm8xSi14bHp6MzVjWXFnZExSaXgyc3BkTHgwSlRpWlBDa1hOMzQ5RFo4ckhSRlFUeDBDN0F0cTBLMm1uT1NuOVE?oc=5",
+      "tanggal": "2026-12-29T07:05:00.000Z",
+      "sumber": "Bicara Surabaya",
+      "hot": false
+    },
+    {
+      "topik": "Hukum & kriminal",
+      "ringkasan": "",
+      "lain": [
+        {
           "sumber": "Koran Jakarta",
           "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNSjk0cDdFdjFRUnpYM1Zid18yMG5qT0p4X0hEOXBnMUdxWVBxcVEwTkFDTHRuNGF2dzRkeXdBc0N4RmFkbWVjcUdHRXB4dlVrWGFMVFUySWFiWjlXZUFyN0lkUElnc2gwN3g0enE4eEU4cmg4cEtwTzFVU0lTM3g1Q3FjNXZlTlBfeE5IREVuN2J5WW5XRHFiTE1TeG1xa3g0MENINm1yeVF4T3pnWE5hV3ZuMmhCM1BfNnp6UG92SGQwdUthRHZLVtIBzgFBVV95cUxQbkR6NGpQQUI0TmNUVkxHZkdIWHdadVFnQThwc0E1QnNmNzRQRDR6aVVSYk9SN18xZVFWbTNSUWVUVTkxVVZUNnlLMUpHNXJIN3c2aUMwTU5Bdlc0UkR5aGk0UGFUbFB0bzdnQTU4ZkdDZmtiUUR6SVlzYnRfbGRRZ0NyYkx5dlpDWGlKRm5VWFY0NzFaSVlIMlYtcUMydk9mS2t4bC1VVWQ4aEtuVXA5UnQ1T19LY0luSklHQUx5QklYemtzNnRkY2laTnVrUQ?oc=5"
         },
@@ -1079,46 +1123,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPSmNGZlF1OVFCVnRFYl9UNHZPY3ZTZXoyRzdHMERzSGhuZGt1Y1hwaDN3VmQxekNmTWExU2wxbU5jZU5ON3FBcVJubjBFUU9nYm9HTmZ0WkpZa1hnVUxMZHc1LWdleDVzM1cxYl96WHpRY19nOFJqeFR3UFlwRUotcG1abldIV25qWEtsOWJsZXBIREdLb3AwTE1Gblc2QjFXSGxVNE8zR2YxR0dBN2dvN1dna0JPak1aVU5sLVVvd1JiMmpkd2xSckd30gHPAUFVX3lxTE9WVk85ZkhpVzJMVlpfQW45OXdBV0ZmUWV4bDMzUTJlLXM1VFNzVG1ZelBuQm1hNFhPeldVeWZzRkZ2ZE4xR2ZnQmVFMjdEUDJYMjhKXzI3RU01Z2tYeE5MaTJDSFp5ZjRtNndGdmdzTHNxa3dnSFpTTGxsQWFZY1hGWTF1YURCU0NfNW56bEg1TjFpbW5lOEtzNjc3M2hTVU40Y3JvZ3VhbXFvekVPSldOS0F2YXo1d19wMENya09KLVNRdWNtT3Y1WjdvaGM5OA?oc=5",
       "tanggal": "2026-12-24T01:59:46.000Z",
       "sumber": "CNN Indonesia",
-      "hot": false
-    },
-    {
-      "topik": "Hukum & kriminal",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Suara Surabaya",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZi10MGV5TUFSQ3ZwWl9nZFNJZVFtNnR2Yy1BekdmakpRUGl6Zk13bWJnSHI0OWtoZk0wVnNSU2U3a1hzbV9KMXhqaWNWY241Z21XTmNuWlY5RG1lVzdaYjd6NnNpYWdtandwMEhxNG0wVFBveXYtUFdFaTdmaDRhcnJ2UnZqZ05DR1hwaXNsYTVTZFVrX0dEWndMMndBQ2NrZXFjVGF0Zmh4dThyb29Ydk5vLXpMa1k?oc=5"
-        },
-        {
-          "sumber": "KilasJatim.com",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcmRMd052RGl3SHh3ZEtzRTA4SkwzeTJ1cG0wbUNxWWZ4Y2JYNFZjT2ExdThabjhCbUxOWkY0ZE5sZTVrN1h3RVBQSDBLLWUteTZaNE1xR2U0aWdqZVAzN1Y2aFBtTG5Wd2VqeVp2OXhYRTFkenFYSHQtdGduUzZVVXhSRkZfLXphN2NULUUtazBmSzcxUlR3SE5rU05uZnF0ZzQ3eg?oc=5"
-        },
-        {
-          "sumber": "FaktualNews.co",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQdjFldDJuM1RFanI5ZUF2eHAtR2Z6LXJSVW5UMWcwY3MzR2s5YnlvQmpQZ3VKbmFSRk9uQXh2c3hzRFdKdHFoeWJReW9HU0JoSi1KX2pObmlsRU9GUkViVXZYcTF0U1VVcFFOeVR0RkFXT0FkVkNsU1hNSHNyY09YbGhnOE9Udw?oc=5"
-        },
-        {
-          "sumber": "HARIAN DISWAY",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQYlNhcFlPR0NhbVFSUllFbEZjSERzWXNYR1lsY1ZUazM3YV9vRGFteFlfekh0TzlMbFdBdjNMR29UUHMxLTNyaHRvU0Zxc2djQWhXSllrNDVCMWFJNjYzQmFFc1c1YU5kdnppUUVCelJtYVpNbnpEczJLVDQwZnYxUlhlVzVGTkY0enFGdnIza20zb1N0RHBJQk9pNVFoMG5JZTB0SHZvakhVdkVuUmRsTDU1THFETUJLdmZaeDBreWrSAb8BQVVfeXFMT0swNmt4OEg4S0pJOWFhOVk1NmxkNHBUWDdDeTZVQnprR0ptUVh1RFVlcWpNeUxJVmN6LUgtSjJGak1ULXJrdGVvRENyNmFrcnpuVDFTVnFGenVGVWhEQkxaOTRHeldRUzkybFJlaVFpUU05LTVTS3JYWk9sWDlzSUtmR1liTDduWGNXRjR1UTl6N1lkRWhHazk0UHQ3eklTQ2tTQVltVkM4eUJPR0RRVEhPVFM2T3o0MGI4T3IwQms?oc=5"
-        },
-        {
-          "sumber": "SIGAP88",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSEp4S2RpbS1CUEZmR1c4UVBaWXpXaWpNeEp4MWx4SWtWSEVQYTZlSzRFNjJaS0FpVVlxOGxKcTljN0o3d0RtUzQzRG1Vb193T1BUQXhsUHBYWXNvRmJXNjZ2RW5QdXVRZmJWS1F0STg5d21ELVJhX3RGZGtZQzFUczhKUXBnSnhvREJmdlZtVk9fUkk4N0ZMcVE1TWk?oc=5"
-        },
-        {
-          "sumber": "d-onenews.com",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQSDBueE5NRXlmUjFLMGlLeldrX1FMR1Y4WXFwVmgySlgzWW9yVDJBTnFsLVh0OXpnSG9hcThicjZGd0I1Yms4ZDFXaFV1bzAxc3dqUGxrSk5DaFVFaGVUenpsaGxxVWdESFpUVV9RSzlUdldRb1ZlUnBmT284VUxvZkQ3MlVvMGluRzlaZVB3cw?oc=5"
-        },
-        {
-          "sumber": "Radarbangsa.com",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQcGRUX1Z3d2NrQjN6RUtpNWliX0MxMlN1NEtDNG9IWkNOMGVjMmYtaVRRQ1ZYaXpZcF9YZlJOT1Z5akdLNFY2M1IwZ1ItZTZXSGp3emthRG53c3FMTU5kakdIUGxvTG5kZ3dNMWYzeXhCTl9DTlExWjYtdS1CSVN6TWgyQXZTWnVkRTYxZ21LYUdEWUgxQkhPWlN1UmpEcHZBNjVpRUg3TlZVSVVmR1VnNjBaTGFZNWlm?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "42 Anggota Polda Jatim Dipecat Sepanjang 2026, Ini Pelanggarannya",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNOF9mZlFhMUdyRlV3RHRNT3FNMmRaS2xzQkxzRnR6bmN0XzJaRUdTeUNmZXVIcUhnV1A2V1ZKTDFHcWN1TXdPM2J6cWNmYzRKNUxZZHdFYVM5S01KU0N1b3VSLWJhMXN0UG5yX25UQm8xSi14bHp6MzVjWXFnZExSaXgyc3BkTHgwSlRpWlBDa1hOMzQ5RFo4ckhSRlFUeDBDN0F0cTBLMm1uT1NuOVE?oc=5",
-      "tanggal": "2026-12-29T07:05:00.000Z",
-      "sumber": "Bicara Surabaya",
       "hot": false
     },
     {
@@ -3980,6 +3984,24 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
+      "topik": "Ekonomi",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "detikcom",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOMkgyYjNndGwzdlhxZW8yTnlGdDVzc2tLSXZvTkVBZ0pMSFUxdFB4SUJhalhkTERkTHJEZ2tTVTd0SXVacjBBVk9mOXI4TXRTa2NUVXl2SkZWVlluWGxKVVlUM1dsWjhmZnVUVEJRZVN3ank0VWthM0FZRVNpOHhoWnZCd1JlVnhBazhScmhNMS1Lb01GQy1BRWYtOVBOZmZIZ0YzcHFncEhpZWpWYlFNR2hzZ1IzVFM3S0VnTmwwTi1pZFJJdkJSddIBzgFBVV95cUxPSDE1ZUs4WDNadV9wV04xSlhuLU91azR4Z0NSWFBsZzhMWTVHbnFFc3RKRkFYQnY5c180VF84cTZBY2t2Z2NKLTl5cUVZdld1cHJlUlZQaUpOWlowaFlPb184T3dEOGw2blFNV0ZheTN6aTBuVF9fNHJ1YmNkT1JobWIwdjdna215SGlvcjFFRzVnSGJSSmprN3VyMml0OThOcXo3WDJ0TTlPeXRNUmZEUXY1OGJXa2wtUG95TkFvSEg3U3FWakRPMmd2dXA2Zw?oc=5"
+        }
+      ],
+      "dpc": [
+        "sby"
+      ],
+      "judul": "Guru di Surabaya Pakai Data Pribadi Wali Murid untuk Pinjol hingga Rp 2 M",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPT21EZWhFY3JlSWRPUDlzd3RNaEpwejVXVURKMmZxVlJERmc1MFNnM1Zvc3l4dlppSUZfTnd4ZWhrSXRTMWZmMVowRUVsQk1KN0xfMnd1NGJWVU9kZlJKbDBDQkNEUHNTWTBYQ1p2d1dCc0Juc043Wm50TGlETk9CZ3ZBVUhWLXJwV3JseGZIcEh2OFFWM21RVDUxV0NlMVU5em5iOHowUHdaRDlpT3Z6TEMxc9IBuAFBVV95cUxPc2ZoQVozNHBUU2I2UzVSNHB2cVhFcmZ6SC1pOTNHVmxQMWdYUWp2VTZHYTh1TjhyTHFlc0s5MEd2UTFfRXFqZlJMbnFKRFl0dkNWRjV1OXZRVHdva082OWFuTFBYU3pBTG5tcHFheFZENGhabzAxaVR3RzRXYkVxY2Z1WTNNRDF2b29kTm5EbWt0TGptbFM0YUgxVU1yT1MxS3AzRkJJSWx4UHBUMnpibmFBZ3VUZFRR?oc=5",
+      "tanggal": "2026-12-30T21:58:44.000Z",
+      "sumber": "detikNews",
+      "hot": false
+    },
+    {
       "topik": "Hukum & kriminal",
       "ringkasan": "",
       "lain": [
@@ -3998,6 +4020,24 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
+      "topik": "Ekonomi",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "TIMES Indonesia",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNzM3SUV4aGZJdGg2V1kwaG56SWNrUnZkOEp6clRxWk5YZ3VJcHlaNUNNQWl0OTJTQlMtZnY1Q2pSV0FXOW5CZ1hrdXhRczduSHRKd3RNVzl2NXpZQUtSTWdkanNubTlpTFR4VnhhNUVMUlhoMkFtaUVNN2FTbXhiTWlCT1Z3ZUc0c19SY2dfalExU3J3MW9mend4YV9nSDdBY2pPMTFfa0V3NlU5U1doZnJHZTBoZlJicUpV?oc=5"
+        }
+      ],
+      "dpc": [
+        "jbr"
+      ],
+      "judul": "Ekonomi Jember Tumbuh 6,21 Persen, PAD 2026 Tembus Rp 1,247 Triliun",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNUTRrcmNKX1dPV3puMG03SkhxOU54NGxHYTFvRmFfRzg2WmRyTndLSmhpa1Q4bkZMRS1QVFhLcVhGZGdqdFhnWENGNlhtc2RvV3ZBRzZQRDkzOUNvWkEtODVKQ2kyRk1aUHZrdDV6YVU5VkxPaU84TjFyMWYtYVJOWnJVSzc1ZVBQU094ejZMXzVTWEhaUHZ2RW1JVVFEVEFpUkxn?oc=5",
+      "tanggal": "2026-12-30T16:19:58.000Z",
+      "sumber": "PANTURA7.com",
+      "hot": false
+    },
+    {
       "topik": "Transportasi & infrastruktur",
       "ringkasan": "",
       "lain": [
@@ -4013,6 +4053,25 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNd1BNNU9nVlZlSE8wVG9RaEt1S1hQODFyU0hiVnYzYllsTUZYeWx3SjA5OGROaVVsLVFnN21MNE94ckUzYWtONHVtaWtRanh3QnBKMFREYk1JQ3RWZWJMajEwODZGTGdVc2M0Z001UFc4cFZyZFBRamU0S3NHLW1NY2xOanR2RnhrVktZUGNfN2FDT3ZKTS02UklxaVBJdnU0dDdtUTYyajRWMzBTZHgxNlR4NTU4aG5pM2FUa0o2MUJrM3VUMWxqYWxpZ9IB0AFBVV95cUxPZ1BwUWgxYTdWSldVUVBhTmNjR2pYZGFXRUxocUZKUm95dXIwLUNVazJvZHc5Nm13SGdSVl9IOVNUSnZodmZuLXhiblJuRlVrYzJaVDFKQ1NmZ1prQ2g1cURwYzVIaUlEcmZaNHpaMHVGVkNTODJIZWlWM2RJYnRObHZpMXNDU1ExVkdNRXNOdjBGcUJ3S2tUZGxqamhZQmlSVTZRRk1VLXByY1RtN3ZOdWhqbW1VUVR0eHNKSlJxemJZY1BFOUxTNHkxZnZFcjNx?oc=5",
       "tanggal": "2026-12-30T13:00:00.000Z",
       "sumber": "Suara Merdeka Surabaya",
+      "hot": false
+    },
+    {
+      "topik": "Umum",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "Kompas.com",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQYjFVUU82NUhNMl8xdFBBOC1vaWNHcW52ZmFpeUpMWmNiWHNsOE01YTJFZUlaaHpNVFFYWVlLeWFJRG90Y1RVdXZvZW83ZlUxUWNubjJnVmx3UTJxMkdycUp6VkZ4VHZfQTFVdjhRdmdBa2xWSGdBYnB1X2xvV1FOeTFiQWkwamRBYnM4WFlXTnR1RE5JQVUtUkdTczVuRlRxc1hsdXN3TWkyclcwa3NDRTBqdjVlYXN0Q3Q3SlJtNjN4dw?oc=5"
+        }
+      ],
+      "dpc": [
+        "mlg-k",
+        "mlg"
+      ],
+      "judul": "Pertamina Cek SPBU di Malang Usai Viral Bule Protes BBM Tak Sesuai Isi",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQc3Qwb1Z6c1MyUnIwNGdFbnloX1dwTkFpalhSV1pRTm5VTGlBMjhiWVJ3OTdlUXpweHpLQ1B1cWp0RjE5b1VoMVF4TGlOLXlSeWdpendwaUJ1bzM1ZjdqY1BrNlprd19ReGpHSGFZeUQ1QXJ0NV9YSTRTX1lsMjNZV09vdjBWTkxxSWUteExtNEcxS3NFWTFJRkpRWjlLQ2VJTWZCZUdlWE1Pb25fWDRYNEptR1pkQdIBuwFBVV95cUxNeVR0WHkzWjY1SzZDeXdMcHAxa3hZbi1sb01EYWJOU2NadmRmM3JzcGMxVWE2SnJYOFBLdlllekdwS1RIVFFfVkgweEtmbnhFSjZXbllvX0Z6b3A1SmpaRjhOU1FlSlh2cTQxNFBIOXg0YURMMVE0QXl3TDNpT3lEQWhFaDJ1anFKTjZCVlhSanVzSVp2RUJvT1ZnWWlnbk9DU3dRQmhCcFMyYW5wbVp1dlBOVXdWdG9ZaUdB?oc=5",
+      "tanggal": "2026-12-30T12:25:46.000Z",
+      "sumber": "detikcom",
       "hot": false
     },
     {
@@ -4050,6 +4109,24 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQLUlkZXlqZjFQRFg1c2dHcVgyMEtBbWRUVGRibVVVVHRUUEJTRnFpemFHR0l5a09zR0IxY3NzYXQ0cGltd0lCb3hSNks5b3FkanBHZmhzVEFNci1TX0h3YU85T1AybTd6OWdBa2tQcm1KTEZMWlBUaVZ2QnRROFZiUmFnWDAyM09LZGhHWUVYUDdFWjY1bl85Z2w5R2dZaHBwUl8tUjdpNHRxblNvRDhRVUVfeDdPazFaSWJPTU16WnNGYUlBaEk5ZA?oc=5",
       "tanggal": "2026-12-30T11:27:00.000Z",
       "sumber": "Kompas.com",
+      "hot": false
+    },
+    {
+      "topik": "Pemerintahan",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "ANTARA News",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQd0FWbVktSWVLOGRhZzRiaDk1VjNETkZzcHVGcnRZc19MbXIwaG8wZ29xdWFKVENBcEV3RzRmeUg0VEgtelRMRFBFZWRsUHBTd3pra1pYNEx1NGUya0JrUjRGR25yRktWTXM0N3IyWGp4alY2c2JsX2NlcWpCUFBuOTNPQlNWNVVodTNMN2NOTUE0UmxyWEdCNFF1cTdPZ0pwNGJCeDBudDZqbE3SAasBQVVfeXFMUHdBVm1ZLUllSzhkYWc0Ymg5NVYzRE5Gc3B1RnJ0WXNfTG1yMGhvMGdvcXVhSlRDQXBFd0c0ZnlINFRILXpUTERQRWVkbFBwU3d6a2taWDRMdTRlMmtCa1I0RkduckZLVk1zNDdyMlhqeGpWNnNibF9jZXFqQlBQbjkzT0JTVjVVaHUzTDdjTk1BNFJsclhHQjRRdXE3T2dKcDRiQngwbnQ2amxN?oc=5"
+        }
+      ],
+      "dpc": [
+        "sby"
+      ],
+      "judul": "Penerbangan Langsung Surabaya–Gorontalo Dimulai 11 Januari, Gubernur Gusnar Dorong Konektivitas Wisata dan Bisnis",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPeVNod1lYdDRNLXhSNXlmWXdpdmRtdTM3UkFOWXJ0WW93NFZ5NHZjTU9KR1BVek5XeUE2RVhOajRyNFNOaWNUQXRNVnBrMHV2Y1Ztd2duYXNBckVack13dk1WaklVVy02MDNQcF9qd3VVS1FNdzJrUmFzWW16UjVPRUxQZDBRNlI2NjVveWFQdU1NbldwTWZMc2N4NUN3VnFWZm1pLWdQV2ZOdGZnNzVfTUdlSFpGbUt2Q3BHb09jZEwxeXJmMFR0ek1zd2dFOTlCc3kzbnZxZ0REWUdGQ3ZlTWpTdlNfQWx2QkFpdEg5dzY?oc=5",
+      "tanggal": "2026-12-30T10:55:33.000Z",
+      "sumber": "Pemerintah Provinsi Gorontalo",
       "hot": false
     },
     {
@@ -4294,74 +4371,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOVjNfeDJ4NnRxM3VFVF9GSjV4OXZ5RGJmck4ycmpFVmJZQy0xak9SWHBUazAydFlnWkNya2RPMmtWZ1NmUUx0QXdKYUUxczhicUR0YU5BTGpnSFpmQ0JNbFpuSm5QWU1BbEZsZEx1eDZxNHhqaWpUNTV1RkNnSEYyQzJTd0JnTHlKQ1JwOEpPUm5LdHJqN3J3MXZqaDNfOEZUcW1TQ25pdmV4VEZSMjZnVtIBsAFBVV95cUxOVjNfeDJ4NnRxM3VFVF9GSjV4OXZ5RGJmck4ycmpFVmJZQy0xak9SWHBUazAydFlnWkNya2RPMmtWZ1NmUUx0QXdKYUUxczhicUR0YU5BTGpnSFpmQ0JNbFpuSm5QWU1BbEZsZEx1eDZxNHhqaWpUNTV1RkNnSEYyQzJTd0JnTHlKQ1JwOEpPUm5LdHJqN3J3MXZqaDNfOEZUcW1TQ25pdmV4VEZSMjZnVg?oc=5",
       "tanggal": "2026-12-30T06:15:50.000Z",
       "sumber": "ANTARA News",
-      "hot": false
-    },
-    {
-      "topik": "Pemerintahan",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "detikcom",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPeDUydWk2LXZLNmtqYloxdEg0Qy1manhyWFJqNE02bXNuNVhwSVIzazVtbXBTRG5uYTNQU215aTEtZjJzcUo3Unc2cWxvLVJxRHFjWmxtZWtmaGpvT3ZEbnpOS2VVYi04VWd6dnMxRVd3QV8zVGZsbm5TMGVJTV9GMldBbWRZZS1zaVhDVTlOM3loRVZxNFp2ZlBCck9zaU40QXotcTRpckh5YVJfbVE2Ulltb2NLb3c5dGdN0gHAAUFVX3lxTE1pRTVxalN6TzUyREVpMUROc2prX19VMkctNHJid2dsMTJZSE1UWW13WTlFNkdZY1BBaVNOOHVNWmY3aHFHM05kcEotb1VtRTRBcTdyTlRHckp0R19HUEliODZDNEt3N2tCb1BRR3lURHp2NGktV0QyR01vZlV5TS0xdWFVdXVnQkgtc0R3dUlhb2pXLXVuMHJ3MkZkOGo2LTFWdUo0cGF0LXlpZEotd0RfMmNYVUNTLWozbDY3cmtWRg?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "Gubernur Khofifah Dorong Optimalisasi Zakat untuk Percepat Pengentasan Kemiskinan di Jatim - harian.disway.id",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPMFRYeDRmS005N21KZE1ZWFBEaXAxSkpNZ0pWVzBFMUMxMmhGYjFXQ1dzMk42N2Y2eFo5aHlzY3V4cnhuV09xZy1wT2JEMkdTbzJrN3dnNDFPcDRQRFZZZ0xRNWN0bV9kNFV6R3hTN0czOGtOYlJLRzg2M0lpcndLVUlFc0h2S2JaMDJzSjdHVkhzMUpZWUtOaUNpVkZZVW5IRUd2WUVQcmpDTHNWNXZJUkxZaHF3b0ItWVJKWl9NM1hhWURld3fSAcQBQVVfeXFMTlkwRTcybnB6R3VtMTN0M0VkQ0FMTElPbGxCb1NiRTB0TGoxaEpHVUl0VHJWNlpNMFUzN3hYUFREbUZyN3FrdjYxZVozbXAtVUZhNjBIaFdiUzJHMDhqVnljeDh3SEVmcWNWa0JXNHo0OWpPeERSdDRXMTNwQ3JpOFZOeEJTNWpTU3NsWVVIdzRPUkNtcTZ2LWRMYldpLUdKaHBrdHBTYUpucTEzWWRQWF92dHJZcFNTSmNiRHNuSjNtOE5QYw?oc=5",
-      "tanggal": "2026-12-30T05:32:00.000Z",
-      "sumber": "HARIAN DISWAY",
-      "hot": false
-    },
-    {
-      "topik": "Pemerintahan",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "rentak.id",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNa19wRElTWFEtM3BwSERBRnhZMzBhamJ3NFI4Rzh3LUg1Y2hDWTExM0VDdDBqeEFUQ3pSTzFuY1FJVkZPOGxZcG5HZk1FTjVDaVdBX3lsa1JUVkZCbDZpaHdvWnVLUm5vTzhiLU04ZTBoU0xLcE8wVHMxWWk2aGcxeVk1ZWRfZEtRTWlOeTQ0Rk5xSC1lQUVqUkU0TlVVQTlaamlKZWxQRGdVVEtO?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "Puguh DPRD Jatim Dorong Skrining Kesehatan Mental Siswa dan Guru Seluruh Jawa Timur untuk Cegah Bullying",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNSmtuLVdIdXlKLW41ZDdtLW5wZDRfcS0xazlSQWdBOUdibDRmUzlqVVRVMC1iRVNEOVZNUDB5SmVoUExFeEdTeU9pV1A4bkt2c1lLX24tX3hveHRWTmZPSGw3M2FwLUJmdlZIdUJOYjlnbUplRi14Ry0yYVh4N1JBcDl1MlRsLThJRElfbHV0em1fSlphQ1BuLWJFYXpjRGRCQUI1b2F1aFBCSkNobEV4dk03eElWbTdOWU9iNUYzRXYyOGc?oc=5",
-      "tanggal": "2026-12-30T05:29:09.000Z",
-      "sumber": "Maklumat ID",
-      "hot": false
-    },
-    {
-      "topik": "Bencana & cuaca",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "InfoPublik",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQQUpPOWVEUVl0dVh6WXE4eTdpcGhLeW1jcF83OFBkVldldzFnXy1XdHhEdXpQbS1uX1BIQ0V6MEZ5NUhVaHY0ZXRGS3U0NW5scmVlSlhYQlZwaWRHZXN2dUR2YkpoWGVPN25yd2JYSlV6c3lzUXNlc0VfTEFqbGhhMDdHWk1pTXViVUFjdzNvRFNkZUdnT3JEYVVKeGdFaWpHOWxNWmtFUXFaTFlNRmVoWmlfQk15LXc3bUNwSkwwQkVkb2xLZ0JnNDVJNA?oc=5"
-        }
-      ],
-      "dpc": [
-        "smp"
-      ],
-      "judul": "Waspada! Jatim Siaga Cuaca Ekstrem, Sumenep Diprakirakan Hujan Petir Merata Hari Ini",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPWGVhS3NZYXAwSXZIWDRsQVVqQW5FZDIwWjNvdnZTUEVwMXZRRE5SX1ZheURDcGdMRnc1dHNEeTY4TERLLXhOUERfclpaZUFnZHgwRU4yZzBVV3lnQkg3TnhJRWh0Wmh3WUdYWWhVN2pEOGxhNG54OHJrMjFvSU9YVlZ6RmZCWEpvdHpEOFZjTWphTnJCcjIwTDFyZUJWVy1CRXNKUlR6TFJ6VWZCMHMzb0VhbGtrbWFCcE1J?oc=5",
-      "tanggal": "2026-12-30T04:51:00.000Z",
-      "sumber": "Website | Kabupaten Sumenep",
-      "hot": false
-    },
-    {
-      "topik": "Olahraga",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Radar Madiun",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbUp0TjJCZVBXQlNqZklQbzJCemxRSUhFaG9TM2pVZTlTME52MFZFQWVRRXM1SFRPaFVhNUxVTnc5azk1amJ5SnA0TmpGbmIycVFjVkYwSzJIUmJ4Smhya1ZwRHVidWVGYkVKUmlEYjczTW1HbFBDWlVZY2tkNDhwM2p5dEVyVkxkeUdTSm02M2MwcUdMdm9zdFJqX0hJZUgzLTk2dDNxcTVwWnR3NEVzUEk3Rm3SAboBQVVfeXFMUDBzRWVnYlB0SWhMUlVlWFhGZ1NiZU91YzJnWWtQYlVEcFZ5U0RBakp6azZfMHpTZW5OdXZ4aDlWcmJlQzFCM0RQaDI4aUE3RGtvcXVTdzdfRGxjcGc4Ml9HZHdxcUFNSHk5c1JqUmpLMjdhdTd6S2FhRjY5OGVnRFo5aXdxU2RpZE1Cc2dhdk80ZUZEV1NWcXdCX2NVak1NVWdwaWFuV3FEaUE5SmxjS1FWLWt3VkFWaEJ3?oc=5"
-        }
-      ],
-      "dpc": [
-        "pon"
-      ],
-      "judul": "Peredaran Miras Ilegal di Ponorogo Naik 92,59 Persen, 500 Liter Dimusnahkan",
-      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBWSUljbXhaWlhKN1FHRGlUdVMxWlR6a0VrMWd0YjFBYTBoemV0ZzlBdXNTdjBwM2c5bE9OUU9aWVhlcHcx?oc=5",
-      "tanggal": "2026-12-30T04:24:37.000Z",
-      "sumber": "JTV Madiun",
       "hot": false
     }
   ]
