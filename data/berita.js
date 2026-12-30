@@ -1,13 +1,18 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-30T01:54:28.618Z",
+  "diperbarui": "2026-12-30T02:44:00.260Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
       "cakupan": "Jatim",
       "topik": "Legislasi",
       "ringkasan": "",
-      "lain": [],
+      "lain": [
+        {
+          "sumber": "Surya.co.id",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPOWZRTy04S2Z0M2dTVUFHaXZaMkhvNkNKZnd5UERnZFVRUS05d3kwQmphc2RuZm5SdThDWXdoXy1LZW9taElNTHJlOHdOcVVfRHItOXdzUFBxeUdHR2Q1TlFQQTF6OEcySVpBZ3dVWFpsMXhjRncyRTRQR1pkQlI5TzhXNDZQMm8xNFpTVmduSWFKNXptZ2tiSWhfQWZvRzU1MnNwVm9JR2Z1VUlfMVc5aHFOelRjMW1mdkhYMG1JblVxS1N3?oc=5"
+        }
+      ],
       "dpc": [],
       "judul": "Soroti Ketidakakuratan Data Desil, PKB DPRD Jatim Kritik Kepemilikan Utang sebagai Indikator Mampu",
       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPamZsY2pvWVFVbjJHVTE5WURLd1pLVEFpY1NIdkdvdXYwSTFmVG05cW1RX0VrZzQ0QTh6LW1WZlU5VlpkbGlwQm0xTEExNFRsVGFpMXRLOGxZTndicDI2UWU0czdNcnpjb0J3Y1NlZjZNS0VFMllOXzFfTEdKdjB3dlZaQ3JaVjl6VFNzYmxGczdnTTFhc3dLVjBLZkdnY0pvQ19PN1RNSGNhXzZhdXdoSDRvc0R6Sk50Z2F0QmlkUTJmUjhac2hyZ3NYLXBUZU4wZjExVjJn?oc=5",
@@ -1858,6 +1863,22 @@ window.BERITA = {
       "sumber": "Ketik"
     },
     {
+      "cakupan": "Luar Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "Liputan Jatim",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPbXhZUlFKZVhsZHo2MFJraGJTQVB0OGhlZE1OcHVia2lSMG5LbnBPNDRacjM4NXJGRkxhRjluSjk3YjNWdXpDOENkbDVza08tWjlYV3kzb2FCQ2ZhYXBqdVhNSndmZDl6UkQ5N1dsX1BwbUMwRllXdjJ6amJmaVZPU2Z6VEhsZ1NLYnZESnctOHJWSElqNmdFWFIyaU0zTVY1dU9B?oc=5"
+        }
+      ],
+      "dpc": [],
+      "judul": "Gus Halim Minta Komdigi dan BSSN Perkuat Keamanan Siber Jelang Nataru",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOcXd0VWJYYUdjdXc3c0Ryb240Sm9hby1vZ2RqMmV1SngxcmxRaEpUWmZBTWd6VzM5Q2w5NDVETndxNDdLemJ3bVh6S0FBZE43bmRha3BpMWhadEJWTW1ZalFHMFJqZTRqQkI0NUVGSE03enQ1MGhiTmhtNWVHempXeUI4eGl6MEpEZ3dpeThpRE1IUTRzS3gwWDRPTktvdkRidUFVZXJOdVo?oc=5",
+      "tanggal": "2026-12-23T09:53:25.000Z",
+      "sumber": "Lentera.co"
+    },
+    {
       "cakupan": "Jatim",
       "topik": "Politik",
       "ringkasan": "",
@@ -2022,6 +2043,19 @@ window.BERITA = {
       "dpc": [
         "sby"
       ],
+      "judul": "Nadi Kota Jadi Gerakan Politik Hijau PKB Surabaya, Faridz Afif Tanam 500 Pohon",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPU29BbUpOLWZYdkoyWHZBTXQ0djNnVklNUXhOOEVMUDlGUlZ0OXF0R3htUUM2ekdoSjBKbDlNdVNsamt1YUdkTEJwRVdaMDJUcllYWU1mYUZ2SzZmNzNLZHROcW40UHBIREZ2eXBSU3hEX0hsb0FTV2VnU0tWM2dyQ0gzUGRTYXh3a2dydWxJeXBJREpsLWdXalVMUWR1V2VpNUZnSmVDTVhfUW100gGyAUFVX3lxTE1ObDdLTVhMSFlUWldtMHViZGN1LXF6LW5RamJwbHJRbWNocTNxYjR4LWVwWGNsQm9OZk5vMG9USkEtRVg1dXJQdG9zUEN6X2pMOUJ6QUE3NGZjYU1pZlNpM1pGNkpORVNGekZqUHY1SXFpMDU1RjQ4S1NyVnNZQjY0S2Q1OFU0LTBTeC1CZ0YwSkFSblV4OFJNbGs5NGYtN0tfSUhqTTg1R0NiWC1fQmhkeEE?oc=5",
+      "tanggal": "2026-12-23T05:38:00.000Z",
+      "sumber": "Bacasaja.id"
+    },
+    {
+      "cakupan": "Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [
+        "sby"
+      ],
       "judul": "PKB Surabaya Tanam 500 Pohon, Afif: Politik Tak Hanya Hadir Saat Kontestasi Elektoral",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSVk3R3lZMENoWmhSRkhHcXJPT0F6WnhsRzBsU2hGTEhrY0wwWTlnVUxpS1YzWWxwbDBoWV9sdmRrbFozbEVIeWRPVTN0eHllVlVUeWszTHVRQTNBaktHRjNOY3pjaHVLckZJdHhDemdRTHJ4RmRER2lWdWM2SmhEVl9TOVNNbzIyczB1NnZfaFUzeGZORUFxUWphY3BiUEk2NUQ2ZXZKRTVHbDVoV0pqMGtZSHRxc01w?oc=5",
       "tanggal": "2026-12-23T04:48:00.000Z",
@@ -2109,48 +2143,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOOXB6UlEycE1tdkYxWThRUjgtWEtqZ2kyUVNkaHJ0OGt1Y0FaS0ZPMllvYVVaNHFWdzloMDlnbUR2RjBneFJrNDVUU2pDNW0waHJ1LXl6ZVM4X3pLdGp2dW8wWHNHMzBVNi1ZcW9JcEhKbnlBLTA1eVFOSk40YnhrYUotQ19FNWNVNE9FOGhkZkd0YllFRmN2b2trdF9MWnR6cWVWdlowU3NKaEZWR0VLaGQ1WXlaTlNrTFNIRktQemhKaW1ZaTZ2NVFSWjNYc3k0MjFwbTFQcTZ5U2PSAeABQVVfeXFMTXNIRUhFTXQ3LTZ4ZjB4M0VLci1TSVhlRzNmQ2VGNzlCYlpLOWVHNFI3WUtRX0xoZGZZWXVMODFJOU54NXZJZTgxNjhwajB3dDAwTUlBMVdwcmRfMDBrQVdwbnZIVnpCcGxBeW5sNVdRZF91clZ2WUJsa3h5djBpY3p5U1hpZHJUSUhCbUpNb3pieUhtYVUyT0R5ZURWMlVqQTRFTDh4UmltQUQxUWJrS2RZTlIzUFgzMEdWaWM2NzRIQl9MSUdrMjRONjA2UW16X3dFaEpjTUh4cTNVanJBVlM?oc=5",
       "tanggal": "2026-12-23T03:26:17.000Z",
       "sumber": "Trenggalek Njenggelek"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Nawacita Post",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOaGtDc19WVlpVb3pqT0Z6WGk5dWFtYnJpNWVyTUd6M01pc21nNVhQU2ptRFY5T25fNjdlT0dzaEJWQ0pFT0pVVVhybFR1UV9Bc1dBMk9WVm9rTllqcENidFBhOXFKWWx6eWZRN1pCcXc2dFZHanlsLU95eEgta3NPSzZwc1ZuQ0ZfaGdKOWoxMlNRTGIzcmVzX2tNaGF5b0t6emRMU1lvazdtVENKZWpNem5R0gG3AUFVX3lxTE12V0tqOG9Tb1NnWVlxcng2SjI0V3Q3Ul9tcTJpZUNvakE2a2RhWmZDVHg4TEp4RENfWGRTMmNEazJhTklDRmZoaTQ5bHNsd3FDUllDbmdib3FQVEhwSGEtZkRCQ3c4dXN1WWVXX293TDM3YWs2SlpvRTBhWm9qMElEa3VjZ05tNXVoOW1RY1ljUXJWa1RsbGZRdkpyTjlRbWNBZHFMc0pJOUNyNVFtaVNGaFRVM0Q1MA?oc=5"
-        },
-        {
-          "sumber": "Bacasaja.id",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPU29BbUpOLWZYdkoyWHZBTXQ0djNnVklNUXhOOEVMUDlGUlZ0OXF0R3htUUM2ekdoSjBKbDlNdVNsamt1YUdkTEJwRVdaMDJUcllYWU1mYUZ2SzZmNzNLZHROcW40UHBIREZ2eXBSU3hEX0hsb0FTV2VnU0tWM2dyQ0gzUGRTYXh3a2dydWxJeXBJREpsLWdXalVMUWR1V2VpNUZnSmVDTVhfUW100gGyAUFVX3lxTE1ObDdLTVhMSFlUWldtMHViZGN1LXF6LW5RamJwbHJRbWNocTNxYjR4LWVwWGNsQm9OZk5vMG9USkEtRVg1dXJQdG9zUEN6X2pMOUJ6QUE3NGZjYU1pZlNpM1pGNkpORVNGekZqUHY1SXFpMDU1RjQ4S1NyVnNZQjY0S2Q1OFU0LTBTeC1CZ0YwSkFSblV4OFJNbGs5NGYtN0tfSUhqTTg1R0NiWC1fQmhkeEE?oc=5"
-        }
-      ],
-      "dpc": [
-        "sby"
-      ],
-      "judul": "PKB Surabaya Tanam 500 Pohon, Faridz Afif Dorong Nadi Kota Jadi Gerakan Perubahan Berbasis Kepedulian",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNTnRVekVNZ1h4RENZZ09MV3M5Mk1lbGlvTkFKNkdYdE9CcklJdWhvYlRJZm9nZ05SMkhzTVBqZ296Y29uSjgxNnlFU18wd2RPUDh0V18tRGtXZnRoclFyQkxtcjUybmR1SEFYdUczWlVLcUxuQ3NxRDZNZDdZZ2Z3X0VUd2R0c2RQb3BlZUIyc2wwenE5S3M3UlVja3NHUFdFTGx2X2R2d2hWNjZ4ZmVKZlBzYTJpdFlUZjh4bHVYXzI0bkZNLVp5enVQd0dzd19oM2c?oc=5",
-      "tanggal": "2026-12-23T02:25:21.000Z",
-      "sumber": "Kabar Jawa Timur"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Liputan Jatim",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPbXhZUlFKZVhsZHo2MFJraGJTQVB0OGhlZE1OcHVia2lSMG5LbnBPNDRacjM4NXJGRkxhRjluSjk3YjNWdXpDOENkbDVza08tWjlYV3kzb2FCQ2ZhYXBqdVhNSndmZDl6UkQ5N1dsX1BwbUMwRllXdjJ6amJmaVZPU2Z6VEhsZ1NLYnZESnctOHJWSElqNmdFWFIyaU0zTVY1dU9B?oc=5"
-        },
-        {
-          "sumber": "Lentera.co",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOcXd0VWJYYUdjdXc3c0Ryb240Sm9hby1vZ2RqMmV1SngxcmxRaEpUWmZBTWd6VzM5Q2w5NDVETndxNDdLemJ3bVh6S0FBZE43bmRha3BpMWhadEJWTW1ZalFHMFJqZTRqQkI0NUVGSE03enQ1MGhiTmhtNWVHempXeUI4eGl6MEpEZ3dpeThpRE1IUTRzS3gwWDRPTktvdkRidUFVZXJOdVo?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "Gus Halim Minta Komdigi dan BSSN Perkuat Keamanan Siber Jelang Nataru",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPOENJbmkwOW5od05jR1RocHpRanRwaWFVSHNwUHFUcHk2VGxFcHk2NXZYVTkxeUw2WmlRVmtYbWhmVFJWT1h6RWV2Y0FzazIyZl9rcFJ4VGc2cy1HRkxvTWtTQlJOY0RTVE05QU5sZW5zN3RUZkF6UTFmdVBnbWZRYTdnOE8yZ0FIQWdrMWIzdUdQbGdJcGZTbWJVRURoeXFfMXJ5Z3JPQXhEX0k?oc=5",
-      "tanggal": "2026-12-23T02:19:35.000Z",
-      "sumber": "FPKB DPR RI"
     }
   ]
 };
