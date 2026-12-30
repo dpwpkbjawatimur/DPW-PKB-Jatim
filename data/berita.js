@@ -1,8 +1,30 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-30T00:56:30.417Z",
+  "diperbarui": "2026-12-30T01:54:28.618Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Jatim",
+      "topik": "Legislasi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Soroti Ketidakakuratan Data Desil, PKB DPRD Jatim Kritik Kepemilikan Utang sebagai Indikator Mampu",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPamZsY2pvWVFVbjJHVTE5WURLd1pLVEFpY1NIdkdvdXYwSTFmVG05cW1RX0VrZzQ0QTh6LW1WZlU5VlpkbGlwQm0xTEExNFRsVGFpMXRLOGxZTndicDI2UWU0czdNcnpjb0J3Y1NlZjZNS0VFMllOXzFfTEdKdjB3dlZaQ3JaVjl6VFNzYmxGczdnTTFhc3dLVjBLZkdnY0pvQ19PN1RNSGNhXzZhdXdoSDRvc0R6Sk50Z2F0QmlkUTJmUjhac2hyZ3NYLXBUZU4wZjExVjJn?oc=5",
+      "tanggal": "2026-12-30T01:49:13.000Z",
+      "sumber": "Tribunjatim.com"
+    },
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "PKB soal Wacana Pengangkatan PPPK Paruh Waktu, Pemerintah Diminta Terbitkan Regulasi - GenPI.co",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxONHNsRDRMOG5DZi1XSTVmaXFadVI0THNWV2ZUcmVSdDZhYXB3UHNQTkJ0bUFudGtoaGV1RjVxYTlhWUMxM0x0dGM0UldrR01uaDh6T09lUVRZZUZNVXNOQ1U0N2xpZnA3aVM0QTZTejZaaFEwenJiazQ0ZkI0RTBJR0tsaGVHVmxQbnNBb2F1QmRTREEwRGUzYTczSUhPUnFRNjRGaWV2YlBOV2d6dVNuUm9tc0Y4Tm5SSlB6Y9IBwgFBVV95cUxNTWpGdWl1MW10ZVlWRS1pQlBUVW43TTF4STRvWVM4WFhTWlQwZTZ0a3dZaXM4Q2Nva1hLaC1JWTZuZmhmUjEzdkhSWVFaazJtMUJOdkdDUU90SGdieHc5ZXF4NmpEREFGSHdNRC0zZWpkdTlzU1BLd1F3S21xWjlwS3NGWWx6WkVjQjJWbnA3R2hlRHBfX0VxVng4MUltendSNUxmWjdPdEc1cVRIVTBSYS0wZFF5eWQ3WU12c1AzUTJzUQ?oc=5",
+      "tanggal": "2026-12-30T01:20:43.000Z",
+      "sumber": "GenPI.co"
+    },
     {
       "cakupan": "Luar Jatim",
       "topik": "Pemilu",
@@ -40,7 +62,12 @@ window.BERITA = {
       "cakupan": "Jatim",
       "topik": "Politik",
       "ringkasan": "",
-      "lain": [],
+      "lain": [
+        {
+          "sumber": "Surya.co.id",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPOWZRTy04S2Z0M2dTVUFHaXZaMkhvNkNKZnd5UERnZFVRUS05d3kwQmphc2RuZm5SdThDWXdoXy1LZW9taElNTHJlOHdOcVVfRHItOXdzUFBxeUdHR2Q1TlFQQTF6OEcySVpBZ3dVWFpsMXhjRncyRTRQR1pkQlI5TzhXNDZQMm8xNFpTVmduSWFKNXptZ2tiSWhfQWZvRzU1MnNwVm9JR2Z1VUlfMVc5aHFOelRjMW1mdkhYMG1JblVxS1N3?oc=5"
+        }
+      ],
       "dpc": [],
       "judul": "PKB Jatim Soroti Ketidaktepatan Data Desil, Desak Penundaan Perlinsos Digital 2027",
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOSjl4WUc2TldqM0JRQlB3T0tCU2plblJ3LXQ4bC1HQV9HaFJWbmVIYVl6aDRZNlpfeVg2d0JteFpzdjdSbW42d2M5TjRaOHI5Q2g0aVAwMVprbUVpUUxlSVgyUDBzcXduQlhVVTVWb1dxa2ZJeDBsSE1ZZVZoYWJSNHZ2SlN0SDI5ajd2dFJTZF9scXk5WU93ajFrb2prXzlfOWt0cUFsekRLcHAyanVmRHZQV1FvNXkyd1BWalNOZ2EyTGxnTUdwT2d6T1LSAdIBQVVfeXFMUENOQ0ZwOUdja241UjBqYmVCM0xGdF9fczVNa0VNd0FmOTZmWUQ4YUp4ODFYREpCdUctRzl4TWxYbERteS1YMUs0UThacUJRazlQX3F3LTlqRnZIcndJczNvTXRsV1NXSDl4MXV3eDkzWG9oYy1JV2xqdVRaT3Rtek5kdl9XMWZvS2dlaXh5YXVuSFJENkdJUUhpaEdjMUU2ay1BSVRqdWM3bzJ0Q05nNGw0TUJvTzRCdlJnOFB1M1Z5akNYQnFMcDdxeE9uZVRiLXp3?oc=5",
@@ -90,6 +117,10 @@ window.BERITA = {
         {
           "sumber": "SINDOnews Nasional",
           "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQNEs3ZDU0OU1CTVphdFZSTEg0U1pKenhmSFhQbGgxQnp4a1ZoSUlBa3JVY05CbWtsSDVrZjlqdWRiWUphWEJvM1Z4UUh6WnlSTmx6aGJraXp0d1BvaEhSSVpkZjI1Ykw2aXhaNTU0Z3VnanhQdExDSDVFdHJIQWtNMTc4WE5GMUg1ZHBCbFFqTE9ZVUdlUkg3QmJpMVJsV0VHQ3lkX3hhVV9pQTdfcGxRYUlKN0RjM09EZ2hHOTNzZzl3T1Q1bFVNS29HYV8tdlRQbjFoRUV1M3l0d1hk0gHiAUFVX3lxTE1fa0RMYk84Vm95aDZrZV9USEFNWFI1a3U2VkpmcmhsVWJDNkhqNU10cnRKVlBrTTVCaG55WDBWdXNZTExCcGJLelAzWTl5X3JwcFVfclpONGpEenZITVhCNldNUlVpU08ydkFBWEk0cnNEN05fdUI1UTQ2ZHJtYm9ZN3FNQkk4UDlPM0ZsRTQxZFRVazRkWmZ5WHlSekNWMV9DSENtZDR0amJJT1BQcTZIbFh3aDVhNG1mSEtSZ1NHNmRUUnlLcy1QTEdhWS0yN2w3OFplYVZVZmJGVl9YU1R3SkE?oc=5"
+        },
+        {
+          "sumber": "FPKB DPR RI",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNLTZVb2VmR0JPNlM4ZnpYUDlEZUZmejJ5UjFEVzNJcmJoVURXdlBKLVZmXzJrQnNhTXFQdXV5R051NGpRaXVJMC1sNDhXSVZJWlc4dG51LTM1TmpGQ3RsbHRBTDllVmphalJmN2k4QVhNUHpJMU1DdFVDVExnUlNQT2lKaEZnT214dVVXUm1XUy15M1JmQS1UcTJ2NTJWakZXZHliWXo5TVJEV0o2OTNBemJQWnZHRmtodEFGYWlfU3VkZi1YUlhv?oc=5"
         }
       ],
       "dpc": [],
@@ -2120,47 +2151,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPOENJbmkwOW5od05jR1RocHpRanRwaWFVSHNwUHFUcHk2VGxFcHk2NXZYVTkxeUw2WmlRVmtYbWhmVFJWT1h6RWV2Y0FzazIyZl9rcFJ4VGc2cy1HRkxvTWtTQlJOY0RTVE05QU5sZW5zN3RUZkF6UTFmdVBnbWZRYTdnOE8yZ0FIQWdrMWIzdUdQbGdJcGZTbWJVRURoeXFfMXJ5Z3JPQXhEX0k?oc=5",
       "tanggal": "2026-12-23T02:19:35.000Z",
       "sumber": "FPKB DPR RI"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Abdul Qodir Desak Impor Udang Ekuador Dihentikan, Pemprov Jatim Diminta Perkuat Kualitas Benih",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPRlZmTnJCSS1XeWNkRlB1aENlUWhhRThPdE1wYlhHRm5IWDhVRlZnNVU5QmJnMXc5VkttOG94aElBMG1kZ0l4aExIemdoZ0R0YlF2dlFUWHlfTUpnUFA3SHp6V3p5Q2JhV3FBVHZ5X3c4bmJyY2pPMkhnWU8zZTJCOXJSN1JJUVZzaDNzTWQ3eXc3NDRCN2s1bkxwWk9mNjRJTWh1WHNuY21fSFJ2cTR4YmxZRlZONkJDeHBOWk1HNG01Vkk?oc=5",
-      "tanggal": "2026-12-23T01:51:32.000Z",
-      "sumber": "Liputan Jatim"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Liputan Jatim",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPcHlKTmUxU3RQREdPb3J2RDMxY1pCbWl6OThpaG5TZlZQV04wRmdIYWJ4eDRSNVRHUG45UnhmT2d1ajlRUjJYV3U3Nm40Rnp4R3NkLWprYVlYVzZUeDJRWE4zd1hWTlRidy1ST0dLRTZ5cEVuYmZQMm9OeGpPZkZHMEc2YzdNTmFHVURTZ0F0VVNiSjN4b0xfNUM5Zl9OTk5ScXF2RnJ5ZUJjSjAxaHN2S3UybWdQdU9YUmxLMQ?oc=5"
-        },
-        {
-          "sumber": "times.co.id",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSnQtVWd3c244T2pIc0EtZld0ME1KdnJZWmJSV1ZLQ094Mm9oM0dDNE9vTV9PNUJHVTVNZGNIeTQ2QnJQbFQ1dk1paHdDaEZPSDhKY3hYQ1lIS0Ytd0lnUVNkV3YzVUtDWFFXSW5aSkZsbDB4Si1VbFBHUFoybTd4ckhCWFFyZDFFTG16dF9KTDZIQlhtVXdN?oc=5"
-        },
-        {
-          "sumber": "TIMES Network AI",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSnQtVWd3c244T2pIc0EtZld0ME1KdnJZWmJSV1ZLQ094Mm9oM0dDNE9vTV9PNUJHVTVNZGNIeTQ2QnJQbFQ1dk1paHdDaEZPSDhKY3hYQ1lIS0Ytd0lnUVNkV3YzVUtDWFFXSW5aSkZsbDB4Si1VbFBHUFoybTd4ckhCWFFyZDFFTG16dF9KTDZIQlhtVXdN?oc=5"
-        },
-        {
-          "sumber": "Bakabar.com",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOY3ZZcllSRjllMV9LT2FQM2xobjFLQnZGLVZNZVA2a1MxRXFBX0EzdWt3RzIxS1lfdkZNN0hXTEhHZGYtQ0xWUDhDSW1YUWN6Y2daSUtJbEJYOUlpMDdzRjZRVlVZNm1OYTlSMjZMWU9RUHZJblRueWpkaGdJSHBialVwNUlleW4zOG9KY1Jjc3ZVcVcyY1dtVU1FdTdGRXJSQjJwaVlkOE13ZWl1Q2lYbDJPRkxzbmZOV2lib1RuSGEyQXAwTWxCetIBxwFBVV95cUxQSDVfYzFYN0tEVUJIWUFsLTlHTUdTMXdhdEFxNmtmRXFQOTNtZ3czbTJ6ZjJGNmFXQkQ5UnpRUV9qVXFnN0JMSmk4Mk1hY0RVbXFoN1ZTWk45WG5CcjRBV1J1RXoyQmhLdll3WWRrWURWTGNidl9rNFlBWUU3TXV2WUdTd2pkc2w2eXZITGUyS1U2NUREWU5sckpQVnFRWlo0MWV4X0RHSGJBbGRmMkVYQ1V0SXBLZ0lhM1Z5Z0Fzd2htZW9PTXdF?oc=5"
-        }
-      ],
-      "dpc": [
-        "bws"
-      ],
-      "judul": "Pekan Nadi Kota di Bondowoso, PKB Bersihkan Drainase untuk Cegah Genangan",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQelhJZTNhWU9BZ1dWTEpyY29NNGVlUTQxa1k1VGNOdzhjc2lyb21IYjNQVnR1SWhqRTR0MUhXS1EyM2wxNUtMa2xWaXVzOWRVQVVxbXNfN0ZoenMxRVVMNUhtaDlVSjJXR3p5eExyNVpZaGR6VXByU256TmUxWnBGbDNSbXpoSkdhdmtxbjQ2bU1DOXdUbjQ4eDF0NGtfNE16OWpuWVZILUFJdV9Kc0JhMzNFTGlfQmhRTVdWeU1rV1RQTHZt?oc=5",
-      "tanggal": "2026-12-23T01:19:32.000Z",
-      "sumber": "TIMES Indonesia"
     }
   ]
 };
