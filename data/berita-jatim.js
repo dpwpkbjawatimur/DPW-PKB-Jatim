@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita-jatim.mjs.
 window.BERITA_JATIM = {
-  "diperbarui": "2026-12-29T23:02:33.163Z",
+  "diperbarui": "2026-12-30T00:07:44.768Z",
   "metode": "Google News RSS + Google Trends (Jawa Timur) otomatis",
   "tren": [
     {
@@ -14,8 +14,8 @@ window.BERITA_JATIM = {
           "sumber": "detikSport"
         },
         {
-          "judul": "Everton vs Man City: Momen Sempurna The Citizens Ancam Arsenal",
-          "url": "https://www.cnnindonesia.com/olahraga/20261229141303-142-1444046/everton-vs-man-city-momen-sempurna-the-citizens-ancam-arsenal",
+          "judul": "Klasemen Liga Inggris usai Man City Imbang: Peluang Arsenal Melenggang",
+          "url": "https://www.cnnindonesia.com/olahraga/20261230055151-142-1444261/klasemen-liga-inggris-usai-man-city-imbang-peluang-arsenal-melenggang",
           "sumber": "CNN Indonesia"
         },
         {
@@ -26,97 +26,9 @@ window.BERITA_JATIM = {
       ]
     },
     {
-      "kata": "tottenham vs brighton",
-      "volume": "2000+",
-      "tanggal": "2026-12-29T18:40:00.000Z",
-      "berita": [
-        {
-          "judul": "Marmoush Samai Rekor Zidan, Salah Melesat Jauh di Puncak",
-          "url": "https://www.goal.com/id/berita/marmoush-samai-rekor-zidan-salah-melesat-jauh-di-puncak/bltb0cb7af97163f898",
-          "sumber": "Goal.com"
-        },
-        {
-          "judul": "Tottenham Vs Brighton Selesai 1-1",
-          "url": "https://sport.detik.com/sepakbola/liga-inggris/d-8819253/tottenham-vs-brighton-selesai-1-1",
-          "sumber": "detikSport"
-        },
-        {
-          "judul": "Prediksi Tottenham vs Brighton: The Seagulls Punya Peluang Curi Poin di London",
-          "url": "https://batampos.jawapos.com/olahraga/2612290022/prediksi-tottenham-vs-brighton-the-seagulls-punya-peluang-curi-poin-di-london",
-          "sumber": "Jawa Pos"
-        }
-      ]
-    },
-    {
       "kata": "premier league",
-      "volume": "500+",
+      "volume": "1000+",
       "tanggal": "2026-12-29T21:00:00.000Z",
-      "berita": [
-        {
-          "judul": "Everton earn hard-fought draw against Man City",
-          "url": "https://www.bbc.com/sport/football/live/cm6224946ln6t",
-          "sumber": "BBC"
-        },
-        {
-          "judul": "Manchester City drop Donnarumma then two points at improved Everton",
-          "url": "https://www.theguardian.com/football/2026/dec/29/everton-manchester-city-premire-league-match-report",
-          "sumber": "The Guardian"
-        },
-        {
-          "judul": "Man City player ratings vs Everton: Marc Guehi stars but Erling Haaland frustrated in stalemate",
-          "url": "https://www.goal.com/en-sa/news/man-city-player-ratings-vs-everton-marc-guehi-shines-erling-haaland-frustrated/blt30979bcce54d39f3",
-          "sumber": "Goal.com"
-        }
-      ]
-    },
-    {
-      "kata": "klasemen liga inggris",
-      "volume": "200+",
-      "tanggal": "2026-12-29T22:40:00.000Z",
-      "berita": [
-        {
-          "judul": "Mengapa Brighton Jadi Ancaman Terbesar Arsenal dalam Perebutan Gelar?",
-          "url": "https://www.kompas.id/artikel/mengapa-brighton-jadi-ancaman-terbesar-arsenal-dalam-perebutan-gelar",
-          "sumber": "Kompas.id"
-        },
-        {
-          "judul": "Klasemen Liga Inggris Jelang Laga Penutup Tahun 2026",
-          "url": "https://sport.detik.com/sepakbola/liga-inggris/d-8818008/klasemen-liga-inggris-jelang-laga-penutup-tahun-2026",
-          "sumber": "detikSport"
-        },
-        {
-          "judul": "Persaingan Liga Inggris Makin Panas, Arsenal Dapat Tekanan dari Manchester City",
-          "url": "https://rri.co.id/lhokseumawe/sepak-bola/3013633/persaingan-liga-inggris-makin-panas-arsenal-dapat-tekanan-dari-manchester-city",
-          "sumber": "RRI.co.id"
-        }
-      ]
-    },
-    {
-      "kata": "benfica vs sporting cp",
-      "volume": "200+",
-      "tanggal": "2026-12-29T21:30:00.000Z",
-      "berita": [
-        {
-          "judul": "How to watch Benfica vs Sporting: Live streams, TV channels & kick-off time for Primeira Liga 2026/27 fixture",
-          "url": "https://www.techradar.com/entertainment/football/watch-benfica-vs-sporting-primeira-liga-2026-27-free",
-          "sumber": "TechRadar"
-        },
-        {
-          "judul": "Benfica-Sporting CP: Benfica arrive with five straight wins",
-          "url": "https://www.tufutbolero.com/en/news/benfica-sporting-cp-benfica-arrive-with-five-straight-wins-bd66aa",
-          "sumber": "Tu Futbolero"
-        },
-        {
-          "judul": "【MATCH PREVIEW】++ Benfica vs Sporting CP: Everything to Know About the Lisbon Derby",
-          "url": "https://steady.page/en/live-football/posts/ffea5bc7-cec0-4636-828b-7878c1b6ac4b",
-          "sumber": "Steady"
-        }
-      ]
-    },
-    {
-      "kata": "epl",
-      "volume": "200+",
-      "tanggal": "2026-12-29T21:20:00.000Z",
       "berita": [
         {
           "judul": "Hull City 0-5 Leeds United: Daniel Farke's side brush aside Hull to move into top four",
@@ -136,24 +48,90 @@ window.BERITA_JATIM = {
       ]
     },
     {
+      "kata": "benfica vs sporting cp",
+      "volume": "500+",
+      "tanggal": "2026-12-29T21:30:00.000Z",
+      "berita": [
+        {
+          "judul": "Preview: Benfica vs Sporting Lisbon - prediction, team news, lineups",
+          "url": "https://www.sportsmole.co.uk/football/benfica/preview/benfica-vs-sporting-lisbon-prediction-team-news-lineups_611907.html",
+          "sumber": "Sports Mole"
+        },
+        {
+          "judul": "Irankunda and Circati Could Shape Portugal's Lisbon Derby",
+          "url": "https://cwibc.co.id/en/australians-lisbon-derby-impact",
+          "sumber": "cwibc.co.id"
+        },
+        {
+          "judul": "【MATCH PREVIEW】++ Benfica vs Sporting CP: Everything to Know About the Lisbon Derby",
+          "url": "https://steady.page/en/live-football/posts/ffea5bc7-cec0-4636-828b-7878c1b6ac4b",
+          "sumber": "Steady"
+        }
+      ]
+    },
+    {
+      "kata": "klasemen liga inggris",
+      "volume": "200+",
+      "tanggal": "2026-12-29T22:40:00.000Z",
+      "berita": [
+        {
+          "judul": "Mengapa Brighton Jadi Ancaman Terbesar Arsenal dalam Perebutan Gelar?",
+          "url": "https://www.kompas.id/artikel/mengapa-brighton-jadi-ancaman-terbesar-arsenal-dalam-perebutan-gelar",
+          "sumber": "Kompas.id"
+        },
+        {
+          "judul": "Klasemen Liga Inggris: Man City dan Brighton Persilahkan Arsenal Menjauh di Puncak",
+          "url": "https://bola.kompas.com/read/2026/12/30/05450298/klasemen-liga-inggris-man-city-dan-brighton-persilahkan-arsenal-menjauh-di",
+          "sumber": "Kompas.com"
+        },
+        {
+          "judul": "Klasemen Liga Inggris Jelang Laga Penutup Tahun 2026",
+          "url": "https://sport.detik.com/sepakbola/liga-inggris/d-8818008/klasemen-liga-inggris-jelang-laga-penutup-tahun-2026",
+          "sumber": "detikSport"
+        }
+      ]
+    },
+    {
+      "kata": "city",
+      "volume": "200+",
+      "tanggal": "2026-12-29T21:40:00.000Z",
+      "berita": [
+        {
+          "judul": "Everton earn hard-fought draw against Man City",
+          "url": "https://www.bbc.com/sport/football/live/cm6224946ln6t",
+          "sumber": "BBC"
+        },
+        {
+          "judul": "Manchester City drop Donnarumma then two points at improved Everton",
+          "url": "https://www.theguardian.com/football/2026/dec/29/everton-manchester-city-premire-league-match-report",
+          "sumber": "The Guardian"
+        },
+        {
+          "judul": "[Live/fREE]*** EBenfica vs Sporting CP Live Free Today Liga Portugal…",
+          "url": "https://steady.page/en/livescore/posts/c2085806-7ca3-4fc2-b25a-f0a517e13c5c",
+          "sumber": "Steady"
+        }
+      ]
+    },
+    {
       "kata": "benfica",
       "volume": "200+",
       "tanggal": "2026-12-29T21:00:00.000Z",
       "berita": [
         {
-          "judul": "Maxi Araújo e Doumbia de início no Sporting, Benfica... à Benfica",
-          "url": "https://sapo.pt/artigo/maxi-araujo-e-doumbia-de-inicio-no-sporting-benfica-a-benfica-6b3419bea27590ca0e39ea7d",
-          "sumber": "sapo.pt"
+          "judul": "Ambiente antes do dérbi!",
+          "url": "https://www.abola.pt/video/ambiente-antes-do-derbi-2026122919151811590",
+          "sumber": "A Bola"
         },
         {
-          "judul": "VÍDEO: Zalazar \"gela\" Estádio da Luz com um golaço",
-          "url": "https://maisfutebol.iol.pt/liga/benfica/video-zalazar-gela-o-estadio-da-luz-com-um-golaco",
-          "sumber": "Maisfutebol"
+          "judul": "\"É preciso pezinho no chão e muita humildade\": Marco Silva analisa triunfo no dérbi",
+          "url": "https://www.cmjornal.pt/desporto/futebol/detalhe/e-preciso-pezinho-no-chao-e-muita-humildade-marco-silva-analisa-triunfo-no-derbi",
+          "sumber": "Correio da Manhã"
         },
         {
-          "judul": "Quem mais podia ser? Foi desta forma que Pavlidis fez 'explodir' a Luz",
-          "url": "https://www.noticiasaominuto.com/desporto/3106485/quem-mais-podia-ser-foi-desta-forma-que-pavlidis-fez-explodir-a-luz",
-          "sumber": "Notícias ao Minuto"
+          "judul": "Marco Silva gostou da «gasolina» da Luz",
+          "url": "https://sapo.pt/artigo/marco-silva-gostou-da-gasolina-da-luz-6b3442c1425707e5ab2c4ee0",
+          "sumber": "SAPO Mag"
         }
       ]
     },
@@ -173,8 +151,8 @@ window.BERITA_JATIM = {
           "sumber": "ANTARA News"
         },
         {
-          "judul": "Jadwal Liga Inggris: Arsenal, Liverpool, dan MU Incar Poin Penuh",
-          "url": "https://www.cnnindonesia.com/olahraga/20261229164729-142-1444137/jadwal-liga-inggris-arsenal-liverpool-dan-mu-incar-poin-penuh",
+          "judul": "2 Rival Arsenal Tergelincir di Laga Terakhir 2026",
+          "url": "https://www.cnnindonesia.com/olahraga/20261230055408-142-1444262/2-rival-arsenal-tergelincir-di-laga-terakhir-2026",
           "sumber": "CNN Indonesia"
         }
       ]
@@ -195,9 +173,31 @@ window.BERITA_JATIM = {
           "sumber": "Sözcü Gazetesi"
         },
         {
-          "judul": "Hull City - Leeds United Maçında Gol: James Justin (37. dakika)",
-          "url": "https://www.ensondakika.com.tr/hull-city-leeds-united-macinda-gol-james-justin-37-dakika/772215/",
-          "sumber": "Ensondakika"
+          "judul": "Hull City 0-5 Leeds: Stach ile Longstaff’ın gol şöleni sürdü",
+          "url": "https://www.tufutbolero.com/tr/haberler/hull-city-0-5-leeds-stach-ile-longstaff-in-gol-soleni-surdu-85f37b",
+          "sumber": "Tu Futbolero"
+        }
+      ]
+    },
+    {
+      "kata": "2027",
+      "volume": "100+",
+      "tanggal": "2026-12-29T23:30:00.000Z",
+      "berita": [
+        {
+          "judul": "Francesca Eastwood Shares ‘Last Photo’ She Took of Dad Clint Eastwood Before His Death: ‘Still a Twinkle in His Eye’",
+          "url": "https://people.com/francesca-eastwood-shares-last-photo-she-took-of-dad-clint-eastwood-before-his-death-12426769",
+          "sumber": "People.com"
+        },
+        {
+          "judul": "Clint Eastwood's Daughter Francesca Reveals Last Photo She Took of Him",
+          "url": "https://www.hollywoodreporter.com/movies/movie-news/clint-eastwood-last-photo-daughter-francesca-eastwood-1236786713/",
+          "sumber": "The Hollywood Reporter"
+        },
+        {
+          "judul": "Clint Eastwood’s Daughter Shares Emotional Home Videos and Photos of the Icon After His Death: ‘Couldn’t Have Asked for a Better Childhood’",
+          "url": "https://variety.com/2026/film/news/clint-eastwood-morgan-home-videos-photos-death-1236985498/",
+          "sumber": "Variety"
         }
       ]
     },
@@ -480,7 +480,7 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNY3B4LUhZWnQwTmJPZGlDX1hZMEQ1Wno5ZjZFODM5THVyTWEtYlVDREFRQXZ6blFjSTR1SEJvNTVZY1dMaTYtc1ZGcDhhMFNMVTBQSFgzRGpGdHlLMWR6WU0yRDhjSlJQSlRwZXB0X1pWWENzVzhtSzVSaElibzNZcV9yOC1tNS1uOVdZbGVVVVk?oc=5",
       "tanggal": "2026-12-27T10:42:53.000Z",
       "sumber": "Peradaban.id",
-      "hot": false
+      "hot": true
     },
     {
       "topik": "Umum",
@@ -919,7 +919,7 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPcTh4MVVHWDFmVmhGeUlkRFB0RHMybEpOYmNlcTdzTkhGNjJGVV8xdmM3T3Z1N1lxN2sydUt2dGJTaXFINWNaR01GNEkxcGhMNjIwZXg2YUhacVNzeDZ4RjZoN0xZaU0tUERqbkRhOU44YnRtaTFTYWJhZjFaak5hWVZFOWk3bVVfUzJHdUM5OUdPVml1RVFXV25iN3lVRk9jSlgzVm1keFQ0bkxBNHBYNkZUSmhuVnFWTUo4Tm9vakJNaEtoMmx3cHV2a3VpdUVqN2c?oc=5",
       "tanggal": "2026-12-26T02:28:13.000Z",
       "sumber": "Lentera Today",
-      "hot": false
+      "hot": true
     },
     {
       "topik": "Bencana & cuaca",
@@ -965,7 +965,7 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNQVM4UEJKY2xWd3hnclZuM0FKVXFDNFhsOGtGZXpLX3pPS2xFakVyX29LOEJaQ3BpYUJJczdVdDlOQ0dJbmpKc3VXTTJFTXJwSWFZWGh0WUZmUTNhcHFMSnY5VWxTbGZEWWlweFdEVFBuWk56ZXJBZTlFS0w4RFRwM0dsdTJNRVUweHVwcXZiY3dLYVNLQUZvdlVNZGR1YkNJRnRzb084MDE5eFBMam94WWNBaFhoUzRaM2c2bVBDekp4VmdoUmV5bVI1S0Y?oc=5",
       "tanggal": "2026-12-26T01:40:42.000Z",
       "sumber": "Suara Surabaya",
-      "hot": false
+      "hot": true
     },
     {
       "topik": "Hukum & kriminal",
@@ -2886,7 +2886,7 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPemw3SENWSkJEd25aWGl2c3BxZXFoT2xtc1Q3VUVZR2Q1cXFsZ252ZDlSc2diQ2lDa3JpbWlRVjJGVjFpTUVaV2VTcmFhWko5OV91ZjQ4WGpxYkw3WndBd2lLcGRheGRYR2FWRE5VdmZ1RmdYaDlqVm93aGtuNlJXRmI2NURmZmNqWlhtQXNYcUFJQldCYmkzS2tpclNKUGJBOWFnUG9sMFMxZ25uQ0Z5cUxB0gG3AUFVX3lxTE5nOTNqRVhZcmJUNmktd2VpN2d5dDRLNThMUW1qbjFqWldNM2dkd1diWFpKN3QyM0Etd3RQdEpXUTJmcHZnVWZic01vOEY3Y2pEVE83eWJRNkFvWmVvNFVlenlSdExaSXI5dVhoMmF3LTcwMDdKUzFrZ3M5T1RKQTRvbU9zZmhUeXZSeml1dFlpT05CMG9FTGpWWmtmWkIwbmVqQ3QwT3dselk5VEV5LVlPNV9relpNYw?oc=5",
       "tanggal": "2026-12-24T11:52:23.000Z",
       "sumber": "detikcom",
-      "hot": false
+      "hot": true
     },
     {
       "topik": "Ekonomi",
@@ -3772,7 +3772,7 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPQnVRbzlsNTd6bU1KaUJvVUR5cGJSSl9DdEZrZ1hGOEVZWkV2ak9xTUFsTGZ0WHNHZl9hU3FUMVRtV0pOZFhlVjVPYmZQLTlRMUc5YjkwVkJPSXJnQTJ3TXRwMVFYX25Hb2NSUG04VEc4bkxHUC1KODI2YlFIUzUtR1lDTlZvY3NrenUxWGo5MF9tdXlySmMyR3hjMEU2RVFhWkhfNDV4Qmt1T051OXMw?oc=5",
       "tanggal": "2026-12-26T14:55:00.000Z",
       "sumber": "Nusantara News",
-      "hot": false
+      "hot": true
     },
     {
       "topik": "Ekonomi",
