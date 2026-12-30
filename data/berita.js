@@ -1,8 +1,19 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-30T15:41:22.702Z",
+  "diperbarui": "2026-12-30T16:38:46.902Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "PKB Kabupaten Bekasi Kebut Musran, 10 Kecamatan Ditargetkan Rampung Januari 2027",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQd1N1SWNvZklsQlpJQUJpenpnNVEyVmk3Zmg0QVJhUUVoUEtleWpJd3ROVlZBSDNJYWNrTFNEc2d1RXYzcmlCRElzREh0NjN4OURzeXNVcUF4aHRfc3pOdGlXQ1pUMDhhRXEzMjJXdGtEYkNMQ3cyV21JNUpVOG51NzllNlNoamZkVDBhSTNnV1V0UThMZ2RYSU9pNkhWc09QRGdadFhpUkVqdkdpVVBIckRJY0E?oc=5",
+      "tanggal": "2026-12-30T15:31:18.000Z",
+      "sumber": "Radarbekasi.id"
+    },
     {
       "cakupan": "Jatim",
       "topik": "Legislasi",
@@ -11,6 +22,10 @@ window.BERITA = {
         {
           "sumber": "Zonanusantara.com",
           "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNck0xUWJlSkxvV3RocF9EcmpjMGhoWGFSbW00dDE3b3YwQ090R2ZlRkdRenc0X0Ewd1ZqX0RPaUphQ1Z1QWdueDZYNlZTWFJNbWh6Q25NT3hfbW1uT01Qb1RPeFJxYk1USlB5MjRROU8yZk9IdXVPeVJoelYwZDlQai16T193SHV6YnJCLWg0dWRjbnljWkJNSjBjOA?oc=5"
+        },
+        {
+          "sumber": "Malang Posco Media",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOOF9hRTFmalEtUUlCcjNYWHl1TjRyVWdta3MwNTdBcU5jWEtpcDJDUlBRYTgzUW9XYWx1ZGpMZW5GOFA5a2o5YURDZ0pPSktIXzZ6Y3RVUktsUkpTMGwteXR2Wk9UMWhpYk1HWDNWbWhmRmJ0U1RKMk9VaVU4MC1NanpJM25rSlhF?oc=5"
         }
       ],
       "dpc": [
@@ -123,7 +138,12 @@ window.BERITA = {
       "cakupan": "Jatim",
       "topik": "Legislasi",
       "ringkasan": "",
-      "lain": [],
+      "lain": [
+        {
+          "sumber": "iNews.ID",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPY3d5cUZSMUpNbG0yNHdBOS1KT19WUU1IdzFkOW1UNnhqZFRLYVduRlE1cm0zQkdNMnlXRlBDaUYyeTBLdHVwOWJfeW1wN3dGQzBoSEt5THIxcHdnbnRHc0hkTV9YdGFKYlE1eHZpTUJNWFZNN1VlMFBzWWFsV1cybm5xU3Q1RWYxRFhWcm9Fd0xuS0hHQTFLdEdja0pDWV9VSllxNzB6OWNZWjJESE400gGuAUFVX3lxTE1iYkYxTzZ4ZklacGY1NG1NUjRaQVNLN2FmSGdnNkRjaW5kMEVNWndGNUN0Z1ZQVnl4eUVBblkzQk91WkVpRFFtMmZwT2pYMUk2SkVnQ2NOa1l3emcwd1M1cXZqNjBuOEktaGlwSmlNMWlfRDFGbU4xM0NJVGlSRFBCRWM1X2xkRU1CMkJxb3Z0bS1nVVZoZGN2cENKcTFFaGVFUExtaERWSHZRTERZdw?oc=5"
+        }
+      ],
       "dpc": [
         "pon"
       ],
@@ -2172,39 +2192,6 @@ window.BERITA = {
       "judul": "Jalur Pantura Situbondo Sempat Banjir, Fraksi PKB Bersihkan Saluran Air",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZV9fR2JwTWZtM2tEd2ZsZzZjZ0JZWHVNWXdPTXc0eGRvN2x5WURqYzBGSno2VndoR0pRTUU4ekQybXBVdFFvV0N1czVQLS1tN2xSQlVQNnBEZnYxa0lJS0syX1ZuMWNwNjlQTjhMMFZ1SFdwSGZZWDRNN3hnMHFLQ2xFUEhha0RGdXd4TTZETHZwYk1ZQ20tdldxOVp0U004cWpTZA?oc=5",
       "tanggal": "2026-12-23T21:08:00.000Z",
-      "sumber": "Liputan Jatim"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "PKB Gelar Kegiatan Nadi Kota, Tekan Sampah Sungai di Jawa Timur",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVmNOLS1CUXpmbXVMOW1TNm9hT01GdUxESk9lc3lKc3M5V0U1WS1GSm5Sa2txNGg2ZE41VW4ybW1fVFZQallLUTNVVHQ5d3lmYkNaVVBrN3gwSGczSDBSN2RLS0NOMkxnZlpLWWQ0S29LVF9KQkFKOEhQUHNuUDJrc0Zvb1B3aU5SZlRVUEZoSXlmNGtISjJ6YnI3MGUtdlJEbnFVZHhEZXJPY0RXTGxFYlBlbnVEOUs2?oc=5",
-      "tanggal": "2026-12-23T16:15:26.000Z",
-      "sumber": "Surya.co.id"
-    },
-    {
-      "cakupan": "Nasional",
-      "topik": "Ekonomi",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Dukung Arahan Prabowo, PKB Desak Evaluasi Bunga hingga Denda Pinjol",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPT0hweVlZbEdVbkNfRTlEYTNuMUtmNV9MZElKVjJRaU5wSEFnZkZFeWgycFZxRk43aTBFZ2NGRk0xbThUclJVQVN0YUExZUF6MkluNDlsUklDS1Y0WFFvZVMybkpBMklkUDNLUnl1VDRCeHVDQUJQRFhsMXpSMlBYRlZseGExR1BZMmR2cWJDcGZxb2Joa0tSay11aVhSQ3Rkemx1cTBzUUtXSlFyZ2U0?oc=5",
-      "tanggal": "2026-12-23T15:49:20.000Z",
-      "sumber": "BeritaSatu.com"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Gus Halim Minta Komdigi dan BSSN Perkuat Keamanan Siber Jelang Nataru",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPbXhZUlFKZVhsZHo2MFJraGJTQVB0OGhlZE1OcHVia2lSMG5LbnBPNDRacjM4NXJGRkxhRjluSjk3YjNWdXpDOENkbDVza08tWjlYV3kzb2FCQ2ZhYXBqdVhNSndmZDl6UkQ5N1dsX1BwbUMwRllXdjJ6amJmaVZPU2Z6VEhsZ1NLYnZESnctOHJWSElqNmdFWFIyaU0zTVY1dU9B?oc=5",
-      "tanggal": "2026-12-23T15:45:45.000Z",
       "sumber": "Liputan Jatim"
     }
   ]

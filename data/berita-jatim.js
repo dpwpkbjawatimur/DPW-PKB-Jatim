@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita-jatim.mjs.
 window.BERITA_JATIM = {
-  "diperbarui": "2026-12-30T15:41:35.200Z",
+  "diperbarui": "2026-12-30T16:38:59.542Z",
   "metode": "Google News RSS + Google Trends (Jawa Timur) otomatis",
   "tren": [
     {
@@ -31,11 +31,6 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-30T06:00:00.000Z",
       "berita": [
         {
-          "judul": "Getaran Gempa Situbondo Dirasakan hingga Sumenep dan Denpasar",
-          "url": "https://www.kompas.id/artikel/getaran-gempa-situbondo-dirasakan-hingga-sumenep-dan-denpasar",
-          "sumber": "Kompas.id"
-        },
-        {
           "judul": "Gempa Magnitudo 4,6 Guncang Situbondo Siang Ini",
           "url": "https://www.detik.com/jatim/berita/d-8819963/gempa-magnitudo-4-6-guncang-situbondo-siang-ini",
           "sumber": "detikcom"
@@ -44,6 +39,11 @@ window.BERITA_JATIM = {
           "judul": "BPBD Situbondo laporkan tak ada dampak gempa bumi magnitudo 4,6",
           "url": "https://jatim.antaranews.com/berita/1135406/bpbd-situbondo-laporkan-tak-ada-dampak-gempa-bumi-magnitudo-46",
           "sumber": "Antara News jatim"
+        },
+        {
+          "judul": "Gempa M 4,6 Guncang Situbondo, Terasa hingga Madura dan Bali",
+          "url": "https://www.liputan6.com/regional/read/8362226/gempa-m-46-guncang-situbondo-terasa-hingga-madura-dan-bali",
+          "sumber": "Liputan6.com"
         }
       ]
     },
@@ -151,9 +151,9 @@ window.BERITA_JATIM = {
           "sumber": "IDN Times"
         },
         {
-          "judul": "Sinopsis Jumanji: Open World, Akhir Petualangan Bravestone Cs",
-          "url": "https://www.cnnindonesia.com/hiburan/20261229131901-220-1444013/sinopsis-jumanji-open-world-akhir-petualangan-bravestone-cs",
-          "sumber": "CNN Indonesia"
+          "judul": "Main Jumanji di HP, Dapat Voucher Bioskop",
+          "url": "https://www.medcom.id/gaya/family/nbw5OARK-main-jumanji-di-hp-dapat-voucher-bioskop",
+          "sumber": "Medcom.id"
         }
       ]
     },
@@ -185,19 +185,19 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-30T06:10:00.000Z",
       "berita": [
         {
-          "judul": "BMKG: Sebagian Wilayah Jakarta Berpotensi Hujan Saat Malam Tahun Baru 2027",
-          "url": "https://megapolitan.kompas.com/read/2026/12/30/19304231/bmkg-sebagian-wilayah-jakarta-berpotensi-hujan-saat-malam-tahun-baru-2027",
-          "sumber": "Kompas.com"
+          "judul": "BMKG: Waspada Hujan Lebat Disertai Petir di Kabupaten Bone Malam Ini, Mulai Pukul 22.50 WIB",
+          "url": "https://databoks.katadata.co.id/lingkungan/statistik/6349ba6e7805dea/bmkg-waspada-hujan-lebat-disertai-petir-di-kabupaten-bone-malam-ini-mulai-pukul-22-50-wib",
+          "sumber": "Databoks"
         },
         {
-          "judul": "Wagub: Menurut BMKG, Besok Cuaca Jakarta Cerah hingga 4 Januari",
-          "url": "https://news.detik.com/berita/d-8820167/wagub-menurut-bmkg-besok-cuaca-jakarta-cerah-hingga-4-januari",
-          "sumber": "detikNews"
+          "judul": "BPBD Sulsel Siapkan Perahu Karet untuk Antisipasi Banjir di Makassar",
+          "url": "https://sulsel.idntimes.com/news/sulawesi-selatan/bpbd-sulsel-siapkan-perahu-karet-untuk-antisipasi-banjir-di-makassar-00-ghkwk-w2lcmh",
+          "sumber": "IDN Times Sulsel"
         },
         {
-          "judul": "Jakarta Lanjutkan Modifikasi Cuaca untuk Antisipasi Hujan Tahun Baru",
-          "url": "https://www.cnnindonesia.com/nasional/20261229173719-20-1444163/jakarta-lanjutkan-modifikasi-cuaca-untuk-antisipasi-hujan-tahun-baru",
-          "sumber": "CNN Indonesia"
+          "judul": "Rencana Liburan di Daerah Wisata Sulsel? Cek Cuaca Rabu 30 Desember 2026",
+          "url": "https://www.detik.com/sulsel/berita/d-8817925/rencana-liburan-di-daerah-wisata-sulsel-cek-cuaca-rabu-30-desember-2026",
+          "sumber": "detikcom"
         }
       ]
     },
@@ -217,8 +217,8 @@ window.BERITA_JATIM = {
           "sumber": "Yahoo Sports"
         },
         {
-          "judul": "LA Clippers vs Indiana Pacers Dec 29, 2026 Box Scores",
-          "url": "https://www.nba.com/game/lac-vs-ind-0022600464/box-score",
+          "judul": "Philadelphia 76ers vs Sacramento Kings Dec 29, 2026 Box Scores",
+          "url": "https://www.nba.com/game/phi-vs-sac-0022600469/box-score",
           "sumber": "NBA.com"
         }
       ]
@@ -2858,30 +2858,6 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
-      "topik": "Pemerintahan",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "TurnBackHoax",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNc2RXdDFUbEhtR1d5Q0g0enZnaGtyOHFnc2o5Wmp0WHFUTTFlUnVUbzhGLUJZYlhYVlFvdVAtZzVVazkyc2E1N0xDWXBVWG8zd1FFU0kwWmlIS3dJZERSUmQtamNzNzFLMm92OXRGcmFLdnRXdEJSUmJhUXFFcFJRVENuTUFFSUFpY0otMWZtMFZaeTNEc3N3MWJpd0hFekpRUm1JWnlFMXhaeHJhb3c?oc=5"
-        },
-        {
-          "sumber": "InfoPublik",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOUzJodDA5YnI3QzlxLXFpand3M0tZWkp1Z1BPOWpHd2ZxN00tanFUSjV6T2gzSmk3d3FWb0RRWS0yRDBLblpUbU1tRnhmWkZNTkJaMDUwdlZVV2hiNkUxSGpZWTQ5Vm5feC02cU1zOEd1LVA4UDlCTWthZFVzYnN6X1JPaC0wbnpPTS1LaXl5MWp6OUtBNW5zeThxN0VYc2cta2lrdlVvUHJHYlIzTEYxWHRTRlFjX1E?oc=5"
-        },
-        {
-          "sumber": "Tribratanews",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSlFkdVNkSkpCbktwb3pHampPRzROa0wwcEVPaGUtSy1qWXhEVDgwd1Y1Y1FWWmhHSFNpUDctb1lGYVF3UHlqSVBMcjdJeVhGX0RubHBJSlRWeW5ZS3U3dkd5UHMyTW03Tk9oQmxCWnhySTZwRHVmYzVZTGwzckhnTG1oQUxrUE1Yb2xmWWE0M243MmJseHdrSQ?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "[HOAKS] Video Gubernur Jawa Timur Khofifah Berbagi Hadiah di Facebook",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQYTRYYU9pNEtkSEE1VWgyR0hjeFkyY3o2bW9teThCNEU0b0JqRDdZNXREUVVfODU2ZnVGNGZOT2FlX1c1Q1ZMOEF4NjlnSHNTNGdwWVFuY21iNFRfRUJwRDRDek9ZNFJjMjA5bVNOdDBoazNSUXdtMzBkd0pPbEdpN2RpQjdaRGRSQ3NMVnRoSE8zYXp4RlRyNmJyWmd0djRDX29ZOVNpT05CX053YlVnUDJnV0ppRnRxU0RXRg?oc=5",
-      "tanggal": "2026-12-23T16:01:00.000Z",
-      "sumber": "Kementerian Komunikasi dan Digital",
-      "hot": false
-    },
-    {
       "topik": "Bencana & cuaca",
       "ringkasan": "",
       "lain": [
@@ -3996,23 +3972,21 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
-      "topik": "Umum",
+      "topik": "Transportasi & infrastruktur",
       "ringkasan": "",
       "lain": [
         {
-          "sumber": "Suara Surabaya",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNVHpQLTdtUFhaZFA4TERkY0FnaFpEVm9NSmoxS1FiYW5YbUZCMUFTeURVODJabzNGc0syRDZxMnpHS2VtOUpWZTlHQmIyQjltc1I2dUZ6Q0xPYXhNNTR4eVZ2WWJUWExLRE41ZlY1RktScmJpaDJtUjEwYUlvNkVfZVI4MDNid1I3VjBUNFBXTThxXy16a0FhNlVCZVp3S2xZY3k2bmRtUTRXbm1Fb085LVZvamFIdmxmOElNQ3EtN0tMNUx6?oc=5"
-        },
-        {
-          "sumber": "detikcom",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZTRxM2pGWlhLTkY3aTRBV1VYYjN3bFdXOEpPQTRtdzNlUktZcFZvdE9NcVlGX295QkhGVTBQcWZWRXUtcU5jS1ZaYUprSlZsLTE5TzBVVHBfcUtmNE1EMFhaMG1QdExXLU1GMUFUei1RTTNvZndwMFBFTWlBMl9KV0V0UEluWmlhZmlsU1lzZ2tSdXlNVlMtVDl1QWdGU3d3VG9iSXJXcFJMN0F2OHc2OENGa2VZWjDSAbwBQVVfeXFMTnhXMV9zTHU4Y2l0TDRjal9DMFp1aVp0clZ3X3o1TGViV3pnamZWeUZqMVhSdE1oeDJqTTJBUFVaRGxpdVRGNkNJWFNpQ2FCbjN4VTY3MGhYT01EYUM5dVRMbkpSVld5Y0o4M1FLZDFtOXAzVktucUtzLU52OFlKRU5SSnFaNFNJWERJWVBrYmZGWExzdFVIYUliTkx4ZVBlUkJILW83WWRqbVM5NUo2eFFfcHl0S1JtRnVrdkU?oc=5"
+          "sumber": "kabarbisnis.com",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOb2hYcGE3NzZnb0UxTVhEVHRKUGFqbXBzUUZDemVYNmU0Y3pDQVNBT1V0bWlCYnpLYmF1dUhYWmtMU3N2TVdWN1RQR3ZRR3dVY1Z3THQycTEtLVJmVDNweV9NazRBeTBxUEk0TVlmSVhkRG5LTEo5bkZQM2o3Vm04V0hhZm5SUU5vRHppUjBwY2VEVHVvTlRTQnhVM2ZXdlNEaC04M0VDbFR4Qk4zbzZXYllSTzctem8tSDE0?oc=5"
         }
       ],
-      "dpc": [],
-      "judul": "Video: Kapolri Launching Poliran di Jatim, 11 Ribu Tenaga Kerja Tersalurkan",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOb092eFhlaUVMWXhWaTl0VlNyd3BfRW51RE1TWGxGXzBxRHhEYTlNbjFIeUFoV0FINmJKU2ZWT0wtbTBKdDVad1pJYXpuUUM3NTNHeGhwVG1MbmoxSEdnVTlUeER6eS1xLXdwUE56Q2EyU29mWGNYcWREMGtPTm8waklSWWhpNVNubXpYZkJsRUt4bDlZRzBfTGFrWWFEZjlyVVVObVk1Zkx1MUxtUm9tc2psUE5HMUhPOW9jRkdITjRRdnc?oc=5",
-      "tanggal": "2026-12-23T15:50:43.000Z",
-      "sumber": "20detik",
+      "dpc": [
+        "sby"
+      ],
+      "judul": "PLN UIT JBM Fokus Lonjakan Listrik Kawasan Wisata dan Madura di Libur Nataru - Suara Merdeka Surabaya",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNd1BNNU9nVlZlSE8wVG9RaEt1S1hQODFyU0hiVnYzYllsTUZYeWx3SjA5OGROaVVsLVFnN21MNE94ckUzYWtONHVtaWtRanh3QnBKMFREYk1JQ3RWZWJMajEwODZGTGdVc2M0Z001UFc4cFZyZFBRamU0S3NHLW1NY2xOanR2RnhrVktZUGNfN2FDT3ZKTS02UklxaVBJdnU0dDdtUTYyajRWMzBTZHgxNlR4NTU4aG5pM2FUa0o2MUJrM3VUMWxqYWxpZ9IB0AFBVV95cUxPZ1BwUWgxYTdWSldVUVBhTmNjR2pYZGFXRUxocUZKUm95dXIwLUNVazJvZHc5Nm13SGdSVl9IOVNUSnZodmZuLXhiblJuRlVrYzJaVDFKQ1NmZ1prQ2g1cURwYzVIaUlEcmZaNHpaMHVGVkNTODJIZWlWM2RJYnRObHZpMXNDU1ExVkdNRXNOdjBGcUJ3S2tUZGxqamhZQmlSVTZRRk1VLXByY1RtN3ZOdWhqbW1VUVR0eHNKSlJxemJZY1BFOUxTNHkxZnZFcjNx?oc=5",
+      "tanggal": "2026-12-30T13:00:00.000Z",
+      "sumber": "Suara Merdeka Surabaya",
       "hot": false
     },
     {
@@ -4050,6 +4024,22 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPdEdiczB1OWE2WWh6dzJndjBObDRUMlFGTjJia2ZLQUYtd1ozZ2JpYkZuQ1JjQWFmdnZyTUJHOW1PS0hJZHhOWWRQbk9GWGlYXzcwRjZUWS1QdHF3dFROLXdFNHZGNm9qYjI5bHVxSUQ2OUVrMWhfSkdvaEVsMGxMNW12SG1lMVN6NjU0YUNZYUV0SjlfQjRxd2pXMG4xdDVyRTZOVUg3enJnakNCTFdtaNIBtgFBVV95cUxQQ3RmWEI4U3FLSk9oaDJITnJENWUwWDZleDY4V1h6TUNNcUNFSTBGQlNYYjRmOUVSbXZNZERVQlVTZjYtWDQyLWVrNWg1elVCWHR3d2Y4V3psaXNpRUVSdDN1a3ozOTVhZDhDT1JfWXUxMjZNRTM4OFQweVRLVDB0eXJLUWVJaU5mX2pmU0R5LTdyTDdRd1JmSkkwTGp4SWdvWjBhMnVXb2k5REZ2NWNMZ1ZtUnhZZw?oc=5",
       "tanggal": "2026-12-30T10:30:40.000Z",
       "sumber": "detikcom",
+      "hot": false
+    },
+    {
+      "topik": "Umum",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "indoposco.id",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWjhOdnlsVHAwYUJZdUFpQVp1dnBTUDM0Yld1RFJoNkQxR3pEX004REl3TmVYMHBMTVZUY2lJVGpKcnhKUENnb3lvaWtMaUJFRmVUSlpIN2VoU0xRaXlDQ3RndnFiTDItZm4waEs1RWNqZUFfaHdHc2FvTExsYzM2SmRTMjZ3VU0zUm9CMXoxdWZhV2drQmEtbzduZ2k?oc=5"
+        }
+      ],
+      "dpc": [],
+      "judul": "Bea Cukai Jakarta Sita 15,24 Juta Rokok Ilegal, Mayoritas dari Jatim",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPbzFrbk9WdFBHWi1nVmQ3TkJ1SzQweERmZXBkZE5MNzJSLWRCbDktUFVJUG5IcnBzbnlvTzFod1ozREVDYk9TVUh4S0IxQjc4SjJ1TU5vSFpnMjNnOFV1UzJ3U19hNE9hNUtBMkFrWEpsYTdQbXZRM3BBQnpvQ3FHeG9vcnd4NEtrQkhIYWl1Z0sxcTNXS2lHaXpPOGNXYzBvZjE4RTR6UV92cVhQX2dmRV9lWE15ODh3UmpDalZKb3FXZm_SAcgBQVVfeXFMTmhLTXBJbGxoZWlqbnRJNTRNNFBtWGxVN2VLaE9DR1g0bDl0M0w3QUFtMW1ObDFOcDFaRVRrRl9uWFhJakdFRmFmVU1ENHJqbms3cjRnZWxsUWxRNXFQcDZxMUxEcXpjWDh4bVFXU3NHZzR2ZGlpZjRwNVpBSU9JQ3JzbnRmTElvNk95NXotX0lOVGtuSUlDX2VpRXFxMTRCOGxqZ3hRN2hfVGdOOVVFbGVaRm8zNEd2SXJWalFKUVl4M1lTSGJCNWw?oc=5",
+      "tanggal": "2026-12-30T10:10:52.000Z",
+      "sumber": "CNBC Indonesia",
       "hot": false
     },
     {
@@ -4262,6 +4252,24 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
+      "topik": "Bencana & cuaca",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "InfoPublik",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQQUpPOWVEUVl0dVh6WXE4eTdpcGhLeW1jcF83OFBkVldldzFnXy1XdHhEdXpQbS1uX1BIQ0V6MEZ5NUhVaHY0ZXRGS3U0NW5scmVlSlhYQlZwaWRHZXN2dUR2YkpoWGVPN25yd2JYSlV6c3lzUXNlc0VfTEFqbGhhMDdHWk1pTXViVUFjdzNvRFNkZUdnT3JEYVVKeGdFaWpHOWxNWmtFUXFaTFlNRmVoWmlfQk15LXc3bUNwSkwwQkVkb2xLZ0JnNDVJNA?oc=5"
+        }
+      ],
+      "dpc": [
+        "smp"
+      ],
+      "judul": "Waspada! Jatim Siaga Cuaca Ekstrem, Sumenep Diprakirakan Hujan Petir Merata Hari Ini",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPWGVhS3NZYXAwSXZIWDRsQVVqQW5FZDIwWjNvdnZTUEVwMXZRRE5SX1ZheURDcGdMRnc1dHNEeTY4TERLLXhOUERfclpaZUFnZHgwRU4yZzBVV3lnQkg3TnhJRWh0Wmh3WUdYWWhVN2pEOGxhNG54OHJrMjFvSU9YVlZ6RmZCWEpvdHpEOFZjTWphTnJCcjIwTDFyZUJWVy1CRXNKUlR6TFJ6VWZCMHMzb0VhbGtrbWFCcE1J?oc=5",
+      "tanggal": "2026-12-30T04:51:00.000Z",
+      "sumber": "Website | Kabupaten Sumenep",
+      "hot": false
+    },
+    {
       "topik": "Olahraga",
       "ringkasan": "",
       "lain": [
@@ -4348,22 +4356,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQS2ZlUDBkdkR0Vy1XR2FTVmNYVXBJRDhyTTRmVUM1YzJRRXVmd0xIYWxnaDE0UVBMR0NyZXNRdFFXZjBFY2Z4YURFTG5HWlJyUlcyZVI0VzdxenJlODJpMnFCcWd1dW9QWXVseG5LS0loUFkzSGFQMkx6d2Y3WVdTelUtc1pBd05sdFhOV1Q1elVsQmV2ZVZDUnJ4emHSAaIBQVVfeXFMT1VJWElFT05BVjVaZjZ6bHJMeW9Vd09xTjR4SV83a1UwcjlDTVduTlFGTGdTcnR3bk5YSGF1ZHRwcVJPdUU2dHRkdG5aME9BWHVKNGplR0ktREpoSkVDZWVWSHdBQjFvNWxncW14Y0g4Y0VMTDZETTdEOW1Cdm1fcFlVVVBOdjZDWUdIa2VkSW5IMC1yeDVGSmVFNENfOGRhRi13?oc=5",
       "tanggal": "2026-12-30T04:00:00.000Z",
       "sumber": "jatimnow.com",
-      "hot": false
-    },
-    {
-      "topik": "Olahraga",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "AFU.id",
-          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNOHN4MHQxaXVSUUh4Rlc4alBNQ0stUG1yUUI1SmkweF8wSE1UM3Z2VUhtRDFPN0tBUkVQQnN3WEFkVmhtcW1EUW82U0FVMTNBVWl0RDZHSExtSHNWTjVDU08zNG1vMElhTGpkQURua2hzdTBlZUNzLWdQMU5aSk9qR0RadGp6V3BWajlJbEV3TG5qNVlDMXBrMk5ZcXQtNi1JdHJ0M1lLR0VpMExEWEM5ME1tQ290SHp6bjdKekJ5RFQ3MW1XTVZlUlBGU1FubXliMElXUDVQN0twV1Q1OGpEMDhVcVU0WXVEOXo3Qg?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "Magis Hugo Samir Antar Borneo FC Kalahkan Madura United",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTTlGS2pvamppTS1rRVdXT25kZmJlclVzMjNGNDBXVC01elZIM0NldWxSdEJhblpFdUxpWVl0TnU2b1BUT2J5VUJpTGtzVDJjSjVNbzYxay1teHpUSi05NEZ0LXozZjZTVldiMkoxYmhSNXI4UmR5ZGVCcGJKLWFaRzc5LWtKWEFUOTdlazl5bVFVWVdfQzVid1lTSXVXMGM?oc=5",
-      "tanggal": "2026-12-30T01:33:20.000Z",
-      "sumber": "EKSPOSKALTIM",
       "hot": false
     }
   ]
