@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-30T16:38:46.902Z",
+  "diperbarui": "2026-12-30T17:37:06.290Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
@@ -26,6 +26,10 @@ window.BERITA = {
         {
           "sumber": "Malang Posco Media",
           "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOOF9hRTFmalEtUUlCcjNYWHl1TjRyVWdta3MwNTdBcU5jWEtpcDJDUlBRYTgzUW9XYWx1ZGpMZW5GOFA5a2o5YURDZ0pPSktIXzZ6Y3RVUktsUkpTMGwteXR2Wk9UMWhpYk1HWDNWbWhmRmJ0U1RKMk9VaVU4MC1NanpJM25rSlhF?oc=5"
+        },
+        {
+          "sumber": "Tugu Malang ID",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOVXZVb0x5eXhsbEVEdWMwOHIweTdkWWdwVDlnc2VBVXkwSFRLWkNyU3h3LWZ1QnNhMkpWaXNfODl6OUlhZDRlcU9QZ3NXbzZPOVZGODgzX19uNXQ2UC1xaHNUMEFmc3pMSkNLdnJ1N084ZDNFcEM3ODdiay1uYkx0RVRn?oc=5"
         }
       ],
       "dpc": [

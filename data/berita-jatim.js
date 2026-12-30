@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita-jatim.mjs.
 window.BERITA_JATIM = {
-  "diperbarui": "2026-12-30T16:38:59.542Z",
+  "diperbarui": "2026-12-30T17:37:16.346Z",
   "metode": "Google News RSS + Google Trends (Jawa Timur) otomatis",
   "tren": [
     {
@@ -70,24 +70,46 @@ window.BERITA_JATIM = {
       ]
     },
     {
-      "kata": "veda ega pratama",
-      "volume": "1000+",
-      "tanggal": "2026-12-30T04:50:00.000Z",
+      "kata": "malam tahun baru",
+      "volume": "500+",
+      "tanggal": "2026-12-30T17:10:00.000Z",
       "berita": [
         {
-          "judul": "Top 3 Sports: Veda Perkenalkan Diri di Honda, KB Stars Menang Beruntun",
-          "url": "https://www.cnnindonesia.com/olahraga/20261230070738-142-1444275/top-3-sports-veda-perkenalkan-diri-di-honda-kb-stars-menang-beruntun",
-          "sumber": "CNN Indonesia"
+          "judul": "Polda Metro Jaya Matangkan Kesiapan Pengamanan Malam Tahun Baru 2027 melalui Tactical Real Game",
+          "url": "https://tribratanews.metro.polri.go.id/polda-metro-jaya-matangkan-kesiapan-pengamanan-malam-tahun-baru-2027-melalui-tactical-real-game/",
+          "sumber": "Tribratanews Polda Metro Jaya"
         },
         {
-          "judul": "Penampakan Motor Veda Ega Pratama untuk Moto3 2027, Ada yang Beda!",
-          "url": "https://oto.detik.com/otosport/d-8819332/penampakan-motor-veda-ega-pratama-untuk-moto3-2027-ada-yang-beda",
-          "sumber": "detikOto"
+          "judul": "Drone Show hingga Konser Wali Akan Warnai Malam Tahun Baru di Bundaran HI",
+          "url": "https://news.detik.com/berita/d-8820742/drone-show-hingga-konser-wali-akan-warnai-malam-tahun-baru-di-bundaran-hi",
+          "sumber": "detikNews"
         },
         {
-          "judul": "Debut mengesankan Veda Ega Pratama",
-          "url": "https://www.antaranews.com/berita/5940563/debut-mengesankan-veda-ega-pratama?page=all",
-          "sumber": "ANTARA News"
+          "judul": "Tahun Baru di Jakarta Bakal Padat, Ini Kiat Supaya Tak Kena Macet",
+          "url": "https://www.kompas.id/artikel/jakarta-bersiap-sambut-malam-tahun-baru-2027?open_from=Terbaru_Page",
+          "sumber": "Kompas.id"
+        }
+      ]
+    },
+    {
+      "kata": "jumanji open world",
+      "volume": "500+",
+      "tanggal": "2026-12-30T08:40:00.000Z",
+      "berita": [
+        {
+          "judul": "‘Jumanji: Open World’ Tops U.K., Ireland Holiday Box Office",
+          "url": "https://variety.com/2026/film/box-office/jumanji-open-world-uk-ireland-holiday-box-office-1236985976/",
+          "sumber": "Variety"
+        },
+        {
+          "judul": "Dwayne Johnson Celebrates ‘Biggest Christmas Day Opening in Movie History.’ His Movie Finished Second",
+          "url": "https://www.yahoo.com/entertainment/movies/box-office-results/articles/dwayne-johnson-celebrates-biggest-christmas-223011302.html",
+          "sumber": "Yahoo"
+        },
+        {
+          "judul": "Movie Review: ‘Jumanji: Open World’ is Stuck in Arrested Development",
+          "url": "https://insessionfilm.com/movie-review-jumanji-open-world/",
+          "sumber": "InSession Film"
         }
       ]
     },
@@ -107,9 +129,9 @@ window.BERITA_JATIM = {
           "sumber": "Disway"
         },
         {
-          "judul": "Cara Cek Bantuan Langsung Tunai via NIK KTP, Syarat, Desil, dan Jadwal BLT Dana Desa 2027",
-          "url": "https://www.inforiau.co/cara-cek-bantuan-langsung-tunai-via-nik-ktp-syarat-desil-dan-jadwal-blt-dana-desa-2027-44556",
-          "sumber": "Inforiau"
+          "judul": "MUSYAWARAH DESA TETAPKAN 7 KPM BLT-DD TAHUN 2027, PEMERINTAH DESA KEDepANKAN TRANSPARANSI DAN KETEPATAN SASARAN",
+          "url": "https://mitramabes.com/musyawarah-desa-tetapkan-7-kpm-blt-dd-tahun-2027-pemerintah-desa-kedepankan-transparansi-dan-ketepatan-sasaran/",
+          "sumber": "mitra mabes"
         }
       ]
     },
@@ -136,46 +158,24 @@ window.BERITA_JATIM = {
       ]
     },
     {
-      "kata": "jumanji open world",
+      "kata": "jadwal mu",
       "volume": "200+",
-      "tanggal": "2026-12-30T08:40:00.000Z",
+      "tanggal": "2026-12-30T17:20:00.000Z",
       "berita": [
         {
-          "judul": "Sinopsis, Daftar Pemain, dan Jadwal Tayang Jumanji: Open World",
-          "url": "https://www.kompas.com/hype/read/2026/12/30/150900566/sinopsis-daftar-pemain-dan-jadwal-tayang-jumanji--open-world",
+          "judul": "Jadwal Liga Inggris Nanti Malam: MU Vs Sunderland, Arsenal dan Liverpool Main",
+          "url": "https://sport.detik.com/sepakbola/liga-inggris/d-8819638/jadwal-liga-inggris-nanti-malam-mu-vs-sunderland-arsenal-dan-liverpool-main",
+          "sumber": "detikSport"
+        },
+        {
+          "judul": "Arsenal dan Manchester City panaskan persaingan puncak klasemen Liga Inggris",
+          "url": "https://riau.antaranews.com/berita/463319/arsenal-dan-manchester-city-panaskan-persaingan-puncak-klasemen-liga-inggris",
+          "sumber": "ANTARA News Riau"
+        },
+        {
+          "judul": "Jadwal Liga Inggris Pekan ke-18: Fulham Vs Arsenal, Man United Vs Sunderland",
+          "url": "https://bola.kompas.com/read/2026/12/29/05072158/jadwal-liga-inggris-pekan-ke-18-fulham-vs-arsenal-man-united-vs-sunderland",
           "sumber": "Kompas.com"
-        },
-        {
-          "judul": "Review Film Jumanji: Open World, Kevin Hart Bikin Ngakak-Baby Blues",
-          "url": "https://www.idntimes.com/hype/entertainment/review-film-jumanji-open-world-kevin-hart-bikin-ngakak-baby-blues-00-syg99-kwv90s",
-          "sumber": "IDN Times"
-        },
-        {
-          "judul": "Main Jumanji di HP, Dapat Voucher Bioskop",
-          "url": "https://www.medcom.id/gaya/family/nbw5OARK-main-jumanji-di-hp-dapat-voucher-bioskop",
-          "sumber": "Medcom.id"
-        }
-      ]
-    },
-    {
-      "kata": "jumanji",
-      "volume": "200+",
-      "tanggal": "2026-12-30T07:50:00.000Z",
-      "berita": [
-        {
-          "judul": "‘Jumanji: Open World’ Review: Snipe Hunt of a Safari",
-          "url": "https://www.wsj.com/arts-culture/film/jumanji-open-world-review-snipe-hunt-of-a-safari-0de92b80",
-          "sumber": "WSJ"
-        },
-        {
-          "judul": "‘Jumanji: Open World’ Tops U.K., Ireland Holiday Box Office",
-          "url": "https://variety.com/2026/film/box-office/jumanji-open-world-uk-ireland-holiday-box-office-1236985976/",
-          "sumber": "Variety"
-        },
-        {
-          "judul": "Jumanji: Open World",
-          "url": "https://www.pluggedin.com/movie-reviews/jumanji-open-world-2026/",
-          "sumber": "Plugged In"
         }
       ]
     },
@@ -185,41 +185,41 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-30T06:10:00.000Z",
       "berita": [
         {
-          "judul": "BMKG: Waspada Hujan Lebat Disertai Petir di Kabupaten Bone Malam Ini, Mulai Pukul 22.50 WIB",
-          "url": "https://databoks.katadata.co.id/lingkungan/statistik/6349ba6e7805dea/bmkg-waspada-hujan-lebat-disertai-petir-di-kabupaten-bone-malam-ini-mulai-pukul-22-50-wib",
+          "judul": "Peringatan Dini BMKG: Kalimantan Utara Berpotensi Hujan Lebat Disertai Petir Malam Ini, Mulai Pukul 23.05 WIB",
+          "url": "https://databoks.katadata.co.id/lingkungan/statistik/a97e2fb92bf6df3/peringatan-dini-bmkg-kalimantan-utara-berpotensi-hujan-lebat-disertai-petir-malam-ini-mulai-pukul-23-05-wib",
           "sumber": "Databoks"
         },
         {
-          "judul": "BPBD Sulsel Siapkan Perahu Karet untuk Antisipasi Banjir di Makassar",
-          "url": "https://sulsel.idntimes.com/news/sulawesi-selatan/bpbd-sulsel-siapkan-perahu-karet-untuk-antisipasi-banjir-di-makassar-00-ghkwk-w2lcmh",
-          "sumber": "IDN Times Sulsel"
+          "judul": "Cuaca Samarinda Hari Ini 30 Desember 2026, Berawan Sepanjang Hari",
+          "url": "https://kaltim.tribunnews.com/tribun-etam/1179618/cuaca-samarinda-hari-ini-30-desember-2026-berawan-sepanjang-hari",
+          "sumber": "Tribunkaltim.co"
         },
         {
-          "judul": "Rencana Liburan di Daerah Wisata Sulsel? Cek Cuaca Rabu 30 Desember 2026",
-          "url": "https://www.detik.com/sulsel/berita/d-8817925/rencana-liburan-di-daerah-wisata-sulsel-cek-cuaca-rabu-30-desember-2026",
-          "sumber": "detikcom"
+          "judul": "Ramalan Cuaca Kaltim dan IKN, 29 Desember 2026, Cek di Sini! - nomorsatukaltim.disway.id",
+          "url": "https://nomorsatukaltim.disway.id/ragam/read/84431/ramalan-cuaca-kaltim-dan-ikn-29-desember-2026-cek-di-sini",
+          "sumber": "Nomor Satu Kaltim"
         }
       ]
     },
     {
-      "kata": "kings vs 76ers",
+      "kata": "widiyanti putri wardhana",
       "volume": "100+",
-      "tanggal": "2026-12-30T05:20:00.000Z",
+      "tanggal": "2026-12-30T12:30:00.000Z",
       "berita": [
         {
-          "judul": "Houston Rockets vs Los Angeles Lakers Dec 29, 2026 Box Scores",
-          "url": "https://www.nba.com/game/hou-vs-lal-0022600470/box-score",
-          "sumber": "NBA.com"
+          "judul": "Mobil Termahal di Garasi Menteri Terkaya Berharta Rp 6 Triliun",
+          "url": "https://oto.detik.com/berita/d-8819725/mobil-termahal-di-garasi-menteri-terkaya-berharta-rp-6-triliun",
+          "sumber": "detikOto"
         },
         {
-          "judul": "Lakers year in review: Three shocking twists that turned 2026 upside down",
-          "url": "https://sports.yahoo.com/nba/articles/lakers-review-three-shocking-twists-212351034.html",
-          "sumber": "Yahoo Sports"
+          "judul": "Mengenal Widiyanti Putri Wardhana, Menteri Terkaya di Era Prabowo, Intip Deretan Mobil Pribadi",
+          "url": "https://kaltimpost.jawapos.com/nasional/2612300070/mengenal-widiyanti-putri-wardhana-menteri-terkaya-di-era-prabowo-intip-deretan-mobil-pribadi",
+          "sumber": "Kaltim Post"
         },
         {
-          "judul": "Philadelphia 76ers vs Sacramento Kings Dec 29, 2026 Box Scores",
-          "url": "https://www.nba.com/game/phi-vs-sac-0022600469/box-score",
-          "sumber": "NBA.com"
+          "judul": "Widiyanti Miliki Mercedes Benz G63 Senilai Rp 8,8 Miliar",
+          "url": "https://cwibc.co.id/koleksi-mobil-mewah-widiyanti",
+          "sumber": "cwibc.co.id"
         }
       ]
     }
@@ -1514,7 +1514,7 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNc3FNX3YtRVdYOVhQR3pNMXM4Ny1JUGRRRGkteW5ha1RETmNySGVJQ09MaVZ5ZU56RmFmOS1Tbk9rRmVGakFNdkJVN255UGhOQXBnSXBxcUUzQjJONVZPNERJUW5mbURwWWxDaW5HNjU0RnZLdnB3NnBGcmY4S2hTUU1ZS1NFUlJUNHJQSUZMTkZsaEJNeXg5UlRFVm5iaHozcjVEcXhTdXlndnZ1eXlIQW1KUTc3MU5HZXNVZG8zWW00b3FGYmNNTUFB0gHPAUFVX3lxTE41SzhPTG1xRUlGQzZyYURpLTlhc1FlSTBLSzVtZVROR09GLVlwUU5qODBMLTVub2dRXzhVSDdyNzExWkFNOFlrdnlrcWJScUVIcFRHak52Vk9HTTBUd2lhMC1mQmlhNHNjSFB6dFhQQVk1ZzAwdzV0MjZaQi01c3VUM0N6V09hVTNRcVBlNkYxQ3BWWXN6eXBQT1VTWmV5aVZaNGhCVzFEVllsZDA2MlVJcUFCTHktVmtIS2lHWTNjRDFNU3hVNjZwcTRJdkZqZw?oc=5",
       "tanggal": "2026-12-28T02:30:12.000Z",
       "sumber": "detikcom",
-      "hot": false
+      "hot": true
     },
     {
       "topik": "Bencana & cuaca",
@@ -1826,7 +1826,7 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVEIxeFFDZ2VTNXRwSHRGZGplc3FEMWlqdDlnUFpCa0p3QVNURnp4US1fRHYtZHprWXJUSGdoWlJadEd6Y2xxUF9aVmxJenBXSlFNa3lMYTZZb2daVUNOVFNnTjVMNkx3TjhmMUl5QlZBV1ZFM3pmODd2VVotUnZ1NENvb3VKRUlROTFMMGVtdk8zZDhvSE5ILWZwdXBJOUlUbEVj?oc=5",
       "tanggal": "2026-12-28T04:06:39.000Z",
       "sumber": "Antara News jatim",
-      "hot": false
+      "hot": true
     },
     {
       "topik": "Ekonomi",
@@ -2466,7 +2466,7 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPeUEyWDF6Rm5yS3pzbXBwbmFqMGw1V3o2LTFiNlpnbmNNVy1XWDZuLXNhbzllQlc2XzhsRmhFTjVNdk4xZE90N0FsRE1COFd3NDhHQnlDM1VBeTE1SHNFRzVvX0RHM1M1SjY5Z1Y1LWpMVzRieFBQN2lPaXNCb051SWxLUlhCZGFtNk1jM2dCUEZucEdwTlU0NDlaa3VWcENQN3Vma0VEWVBTVFhpaF8wZ1I1NmtTTmY2UU04VktNX1phNDNGbXhHdEsxSQ?oc=5",
       "tanggal": "2026-12-27T05:30:54.000Z",
       "sumber": "Suara Surabaya",
-      "hot": false
+      "hot": true
     },
     {
       "topik": "Hukum & kriminal",
@@ -3950,28 +3950,6 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
-      "topik": "Umum",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Bicara Surabaya",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVlZYRXhLY3RfUzBKYWlZVXRQQm9rM0x6MHhZbC10UHF2aGpsY1RLRml2MHVBaUp4RkJDeEdDdXY2WDNZc1BWaG9tSWtUd1VfOXBobXhfbXRBV3VoZHJBdy1RN2FZSTFzUm1vcEROeENCUDJiRjZHUzZqWlBMelB4UVowb2hmNTFoTk1UczBfSElwR0xQMktrYVVHVnpHT1U2UGczbi1nWHFwdw?oc=5"
-        },
-        {
-          "sumber": "Kompas.com",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPdkJUX3JzdUFqdTFfbzFqbVp4azNRcHJNc3lOcURiM2lYWVdtSVNuTElEOF9NaGo0WFdBMmRZaWFZNGk2cW5iUVhGZ2pfNXZ6bzFCTUNEXzZtTFNoaXh5NEJtMnpEY0RiSWhZZTdpT210c0ZlMlhTYVA5OUFXWTkyUTZ4MmpWaVJqMU84R20xeFAxZDRCbzFNZnNwaWtpd1dUclhCbVRPYm1mUXRGR09FSk52V0d1WktjRUxwSWxjU3J1OFdPZkE?oc=5"
-        }
-      ],
-      "dpc": [
-        "sby"
-      ],
-      "judul": "Hiburan Malam di Surabaya Harus Tutup Pukul 18.00 WIB Jelang Natal",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZ2pFdC1HazN1X3ZsNXFXNjN6UVlDTDZjRXphdWhDa1hsVzVCY2VFV05vUzhnOWpMb0hveEpScEplVW5KWkgwX3hzN2RGdXFROVJ0eGRYd3FJV29sTFZiMjNhQXM5aUN4SXZYLURPTHNHY3ZWSVBYQVhJT1dxT0cxMnl3cUloNUxaT1kzaFpxNlM3QXFCSl9yeDJWaXo0NTlZdFE3clJWS05uV3VzXzhaYdIBtgFBVV95cUxObHM2cm5CdndTaDg5ZGNPb20tQm5xM0lrZ01mSE1OcHB1ckVXcDZXTmdQbG1YSWJXTjVMZTVuZEhYeHAyajg3UktUeWVqMXFWX21zRzV2SkNpSGhvbXdFTW5lZlBnSXQ2OF9ZOGs2U2xZWXU4QWw1eUVqMzgxWVIwX3dDLWM4NTZlZ3Rfd3ZtcVJVR0JLNHl3NkRqMlR5RU5QM2hnWlpvOHYtSzZpYmM3eXprUkxDQQ?oc=5",
-      "tanggal": "2026-12-23T16:45:11.000Z",
-      "sumber": "detikcom",
-      "hot": false
-    },
-    {
       "topik": "Transportasi & infrastruktur",
       "ringkasan": "",
       "lain": [
@@ -4148,6 +4126,22 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOOWw1QXBfY1NtNHR5NzJQci00X01LNVZFTnZKYWEwVXhiUUFiY2gzNWxmenFaaVZBQ2JnZ3BKZHptTmZhc2FtRkxzckluMDFpU0R4czlMMXAwbU9aVUVWYVdQelJIY1pkUHJjQ3ppbkdaMTJyWUtUUE5wY0dESjJCWk9DaTZfWVFaX1hqTWJVRUdlVlFzRGNaZ0xLeFF0MzdoSXREQ1FYOXVuajB6bE1xam5hcUlkZ1M0TEdQYmE3ZnhxNFdLNFRFdDVMLTNSZFdmTjNvcXNvOWNoeW5N?oc=5",
       "tanggal": "2026-12-30T08:00:25.000Z",
       "sumber": "beritasurabayaonline.net",
+      "hot": false
+    },
+    {
+      "topik": "Pemerintahan",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "Lentera Today",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZHpKRnpkUzh5U3RJV3FXM0Frdjhua0VfRjBqUVFPbVpNY1o5WUtQbjhSUmtmbGJBOW5HMlIxazFRZE45N2xscmE1enAzVTA5eW1vWElpajhJZXhWVUJydkdCWFIyX1dNX0wxRS00eThQUWZDdF92UUdwWHEwV24yZ25wT2lUbkdNRDROb0FXV2s4QzBfeGRwS28zQ19IRWJFTzVj?oc=5"
+        }
+      ],
+      "dpc": [],
+      "judul": "Khofifah Temukan Pasokan Gula dan Tapioka Tersendat, Dorong Opsi Impor Terbatas Jelang Ramadhan",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOMkxjNFJzU0J3cUt4anpkdGZqS2NBbmRaRmNkdnZyWUtJRG1UeXk1QjE1eUxadUpkMkJSS2lpSkt2cHNpZUJ3Q1ZSWUFwcEpxMndEaU1laXAtaWhkc2dLYXpYOUlJcWwxQ0VCLTlPbFBUUUFyUExxemFHcDNMY0EyZVlqLWR2blN1c1lOWEZmdXQtRU1LSC02Y3lVUXlkQUpJenhseDZWZE1XM29lQlZWSGVENVBQLWd2TzhkWFAyempRUUxkUG5YTlhFaUNEQdIB0wFBVV95cUxQbWZ4amlRVEZxOFp0Z3MzRTBjUF9jQmQ1U2RhUzhRcW9nU2JVV2dqMDdfSzZWWUdoc0ViQnZVV2pCV3pQV19JdWFnanBFYVFBczBVcDdETm9oZTN6SE4xbks5d3RueFVDaklfTkxNNEVrTlpXYWhfNGQ0SmU2ZXFyNFNoNGFGcTdPSzN3Vk5va0lxb0FTWV9UM1MzYXFrNWdyempVeDcwRmJ6QnphTEE0bjh1QTJjZkxTYW85THJlOVhPY2Y5NElGUHhodTRfZXN6RjlB?oc=5",
+      "tanggal": "2026-12-30T07:25:00.000Z",
+      "sumber": "Harian Merah Putih",
       "hot": false
     },
     {
