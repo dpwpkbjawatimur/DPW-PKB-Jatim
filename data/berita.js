@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-30T07:59:15.662Z",
+  "diperbarui": "2026-12-30T08:52:37.328Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
@@ -40,6 +40,10 @@ window.BERITA = {
         {
           "sumber": "Head Topics",
           "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUC0zemdSOHZxNk42dnlZOG90QUUtTFlRQThGeHBpbXpaUTd3RWNwSFlhXzVHb2pSSG54V0V2Qlk5eDBnbXNGUVd6cDMwcDBlX2lRRU1GVWt0Sm41RUVwekk2RHFYcGpESVRxd0RlVFZwck9ZbXlZamh3MkJ4cW54em1lUTNkalJCZFpROTNLbzRPYlEzM1dlVQ?oc=5"
+        },
+        {
+          "sumber": "Suryamalang.com",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOY0IxSGpQUHltZFJNQ2lLSXVpaThKUUduc1lJLWdyMi1VTzhvbkNoNnc1eGc5NFJyRkJzN3RtNVJtSHZKOVJ2NVdfWDR0R0lzWThMQ2l4QWo4cm5HRkdtNlhBMkx5eXcwXzRWNW5lak0yOFV0Rml5Qm8xRnVzTHR2RFpoNzhFbW40NzhFUldEb2ZnZ3J1Nmc2RG14ajhqX0pEdlRFWU9QZGM2cUI1anI2SXZ1VjFyYzFFNDF5U1ZSaHRmNEFxM2xRZlJMeGVZM3VQ?oc=5"
         }
       ],
       "dpc": [],
@@ -84,6 +88,17 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPcHlwTmM5eTdjQVFaZ2xreUtscWtHcTc5MkFRQWgzMDhLNktlQlIzUWdyYmNaYWI2MDhIYVZRZ0dzbjhPZUtrcWY4T2FRYmxNZmNpQXFXaXpHQWhhVHAwMlNRMnVGRUd4TjJ5MGdFb20yMGhfY2dPY0N0QXp5azhoTDYxQVZjOWtZb2EyM1lwaklhOXBabnhTdS1Zekw1Y05yS2pXZ05ULXZNZ1BUejdiRNIBtgFBVV95cUxPUEh3VW9ldWd5U0tTSndWLS1yblZpc1RwYTkzV3R5T2Npc2VzRXlfemc4OHhpVGxhZ1ljS3VIT2dxZ3FjVHlwYy1pZVVzb2h6MkhZRFIyanNHN281YzZ5RTdUNVdtN2Q3ZEQ1Sl9BWVcwbzBkQVJHal8zbVlMcXFiR2pBLVh3WkptMlpWUG9vVVh1c1dVcFZobXJHeVN1QndtSEpjbU5od0kxelp3WThKQ0x2SmdOUQ?oc=5",
       "tanggal": "2026-12-30T04:32:26.000Z",
       "sumber": "detikNews"
+    },
+    {
+      "cakupan": "Nasional",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Usai LDII Dinyatakan Sesat oleh MUI, Cak Imin: Nggak Boleh Diskriminasi - Kilat",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVEZmOE51RmxSWkNDejNtd3JBUFduNVZSa1d3SlI2VzBvRFFYeGlCQ2NWb3JDS3BGQkNUSEJhS3M2aG84VnFSblIyVHA4VEh1R2FGQURUR21TeTcwVlNJMExrWklONmtPUUlja242cURyenlFUE1FQV9LOFM5dDBud1BwY3MxSlB2ZU83a3JiRG85d0dWd25Md2VVT2pTWmZGbXNKRUVKNnhKWE9LUjh6Ujdn0gG3AUFVX3lxTE8wTDEzb1NVNGYxQTJyX21ZbHcweU5RenozRl9vTHlfMHd6MnROcDJpREVhaDZNWDdpZzFVbzlMdlV1Y3dNUEJselk1MWZzYVRLVkkyc2kyLXhialN0cGt3UDBoUjJhQ3hrdlY2U3FQRHhlQzJHUUFqMHFrR0tnVjBOc3JsVVVDdi1GalBjVzItTW1yb3h4bmhkRzNyejNESkZsT3FOZ1g5NVhnMlo4RURvS2J4Q3JNbw?oc=5",
+      "tanggal": "2026-12-30T04:15:00.000Z",
+      "sumber": "Kilat"
     },
     {
       "cakupan": "Jatim",
@@ -2134,19 +2149,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZV9fR2JwTWZtM2tEd2ZsZzZjZ0JZWHVNWXdPTXc0eGRvN2x5WURqYzBGSno2VndoR0pRTUU4ekQybXBVdFFvV0N1czVQLS1tN2xSQlVQNnBEZnYxa0lJS0syX1ZuMWNwNjlQTjhMMFZ1SFdwSGZZWDRNN3hnMHFLQ2xFUEhha0RGdXd4TTZETHZwYk1ZQ20tdldxOVp0U004cWpTZA?oc=5",
       "tanggal": "2026-12-23T09:04:00.000Z",
       "sumber": "Liputan Jatim"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Pendidikan",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [
-        "sby"
-      ],
-      "judul": "PKB Surabaya Gandeng Komunitas Lingkungan Hijaukan Tahura Jeruk Lakarsantri",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQb1RYU2VDZFhfR20tckdzY3V1OEZpVUFyRkpIQW9ma3FHTzVla29Tbm1WRDFnaEZjMmowa01XSGl5Zm84Z1JWbnA4YzNBQnVqaHJxSk1CNzNsNXJ3Zk1nRkhHdkMzcFowaFQ2ZjU0RXpndVhCdVVnMVRZYjdxV3M2MUlwNUo5MkFqd292bmtxX2RjZHN5aVRPLV9HSXlFSFB4a21USnF4R2NXaUxWOU52SjFlcU1wd3FxZkQ1OHZjRGViMzhqN2lFVW5B?oc=5",
-      "tanggal": "2026-12-23T08:39:59.000Z",
-      "sumber": "Surya.co.id"
     }
   ]
 };
