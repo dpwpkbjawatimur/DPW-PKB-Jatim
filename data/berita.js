@@ -1,8 +1,21 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-30T06:52:59.902Z",
+  "diperbarui": "2026-12-30T07:59:15.662Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Jatim",
+      "topik": "Kemanusiaan",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [
+        "sda"
+      ],
+      "judul": "Anik Maslachah: Jangan Hanya Atasi Genangan, Benahi Akar Banjir Sidoarjo",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNWW00UkxyRkk4eDRQVWVpSW1kZzhtYkxWeWQ2X2FKaEliR0EtTzFLa1lmUmlvX0N1N21BaTZ0WEhPdTUtcm8yeVhxeEE0TEZBQWlkdnNIdkFxa2VZTXBtNW9pYS1SSlBQSkNWbE8yZ3g4V0F4RVB3OWloUXJtaEhiYWx3WjJWOEFxMG8wZVdlMkxqdlFGUDZuNG15TWhUeldXUFRZOA?oc=5",
+      "tanggal": "2026-12-30T07:45:00.000Z",
+      "sumber": "Liputan Jatim"
+    },
     {
       "cakupan": "Luar Jatim",
       "topik": "Politik",
@@ -2134,22 +2147,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQb1RYU2VDZFhfR20tckdzY3V1OEZpVUFyRkpIQW9ma3FHTzVla29Tbm1WRDFnaEZjMmowa01XSGl5Zm84Z1JWbnA4YzNBQnVqaHJxSk1CNzNsNXJ3Zk1nRkhHdkMzcFowaFQ2ZjU0RXpndVhCdVVnMVRZYjdxV3M2MUlwNUo5MkFqd292bmtxX2RjZHN5aVRPLV9HSXlFSFB4a21USnF4R2NXaUxWOU52SjFlcU1wd3FxZkQ1OHZjRGViMzhqN2lFVW5B?oc=5",
       "tanggal": "2026-12-23T08:39:59.000Z",
       "sumber": "Surya.co.id"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "blokBojonegoro.com",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNRmZrbGxOaGFvVG0yNzNOU2hsSlZDN2FBajhXRHh6Q05Jbi1zaThWN1VKRzdyQVlTczhxXzM0eHdYWmlRX2tyZG56T3c3dTBHUG5Rc2tTamxsTVZ3THlvY2hIN1BnNEFyeGwyTUthenVVa0RUeGt6U3Z1bURaX2FOa3lEb3FTaURuQnNlanB2Mk93cE92dV9wSnhPU3hzSlE?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "Kabar Duka, Suami Anna Muawanah, Ali Duppa Tutup Usia",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNR0VMYVpHLVpaRGI5SnZCOEItVFlXcWNIUmlMdGN3aXhMelF1cEZHT0Z4UDg2RGRwVXVIX1ZHci1IQTVVS2NEZENlbzJZTVFHZV91N3U1OFFaVlI3RlJ4VHloX19GUXNXZVNGb1lBWG1ibTlXQXBaUnNIa2Q5SW5mMlhQTmRPTjVJenBBZw?oc=5",
-      "tanggal": "2026-12-23T07:29:00.000Z",
-      "sumber": "blokTuban.com"
     }
   ]
 };
