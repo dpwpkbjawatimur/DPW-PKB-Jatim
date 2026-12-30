@@ -1,8 +1,43 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-30T02:44:00.260Z",
+  "diperbarui": "2026-12-30T03:45:19.505Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Jadwal Layanan BPKB Polda Metro Jaya Saat Libur Tahun Baru 2027",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQck5FcUlNMWZ2d2JXRnFVTGI2N2JsY2gxdWg3OVlvc2h1ODFLMlJQeXQyNW5ybkRUM1RacHZDemZ4S09RQjFIMmJKRXNQWTZfVXduS2gyZlZlOUtsalBkeHVWakZLUGJ1anBOWVpOV1U0TEJ6bHZBZmhDY2JoVTlYQmxiTXZWb3gtWjdmaDFiMmFvTl9jNWZnZ0x6aW9KMnprOFNUY1RJVzJrRDZjck5UbGxsT0l6NUUwUzRJ?oc=5",
+      "tanggal": "2026-12-30T03:04:00.000Z",
+      "sumber": "Kompas.com"
+    },
+    {
+      "cakupan": "Jatim",
+      "topik": "Ekonomi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Antisipasi Serangan, Rivqy Abdul Halim Minta Bank Himbara Perkuat Keamanan Siber",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOcUgtOHdsR3A4Mm5nWXFENXJ1YmVkY0FTV2N6NmpCUkxRdFBlZGdCbkFVdTd0MVJNTGtBWXE4bjVJSXFSakFTXzVXNFhJM3FHUXNzWndfWFA1MGpsd3RscFU0eWtPVU5nRDdBd0JBLTBma0xkS0lCeFI3RkM2VklXdm95cnhGak14M1RKVW9fcVcyZng0bmk2VzJ6OW9vSkVYTFE?oc=5",
+      "tanggal": "2026-12-30T02:47:28.000Z",
+      "sumber": "Kosadata"
+    },
+    {
+      "cakupan": "Jatim",
+      "topik": "Kemanusiaan",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [
+        "sda"
+      ],
+      "judul": "Banjir Sidoarjo Tersisa 5 Kecamatan, Anik Maslachah Soroti Penyusutan Lahan Hijau",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQUU5Fc0JvZHZnUTdvbXJYSC0yWUhJbU5IRUdUQ1FkS0lZcW1hTC1kazV6N1lWczJqVFhIbGhpaDFKYjlVVVRnWkoyWm1qaGkzYlpJWl93Z0Y2a2ZUV1loc1c0U08wSDY5eTFTRXVBc1FQelpOdlVraXRPT3NIM2N4cmI3VHptRG5sdkdVUFp0bllYQy11em10M3J4MnZET2wxM2NtdlZteEIwOThTN3pyOE9LVi1TREwwQ1kxZmh3aVJvQ3V1S2ZoaXdhY0xiRGtN?oc=5",
+      "tanggal": "2026-12-30T02:47:19.000Z",
+      "sumber": "Surya.co.id"
+    },
     {
       "cakupan": "Jatim",
       "topik": "Legislasi",
@@ -18,6 +53,20 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPamZsY2pvWVFVbjJHVTE5WURLd1pLVEFpY1NIdkdvdXYwSTFmVG05cW1RX0VrZzQ0QTh6LW1WZlU5VlpkbGlwQm0xTEExNFRsVGFpMXRLOGxZTndicDI2UWU0czdNcnpjb0J3Y1NlZjZNS0VFMllOXzFfTEdKdjB3dlZaQ3JaVjl6VFNzYmxGczdnTTFhc3dLVjBLZkdnY0pvQ19PN1RNSGNhXzZhdXdoSDRvc0R6Sk50Z2F0QmlkUTJmUjhac2hyZ3NYLXBUZU4wZjExVjJn?oc=5",
       "tanggal": "2026-12-30T01:49:13.000Z",
       "sumber": "Tribunjatim.com"
+    },
+    {
+      "cakupan": "Jatim",
+      "topik": "Legislasi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [
+        "prb-k",
+        "prb"
+      ],
+      "judul": "Kekayaan Wakil Ketua DPRD Kabupaten Probolinggo dari PKB Tembus Rp 12,99 Miliar, Ini Penjelasannya",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOSElRNjhZRl9RUmxRME5ocjdBdHR3MFFsMmxjMklBRGN2WVU0SVBNYmI5bEZ2a1BxSXJrN0Jfblc0a1hJSVZpOFNYdGJ1OUk5M2EwM3JKb1hMd2Nud2RZYVU3ajlMNWpwSTlVLVlFWE9McWk3ZnRPZ1dFZzhXdW5MNEZTLVh6dkF1NTJSbkVBMER3MzJCV29NdHJpa3BfQWZ3bnNvNTJkYVZMU1g2ZTUwVG45dk1hSGhrT2NzWkdYaG5IVE9OcTRsLXZIRWZGOXdOODBjSzRyTnpOdVVuQ0w5ddIB5gFBVV95cUxOLUo0N0dNR3RYMWdlWGowTk1DOWN6M2ExdzNDOHpIWTR6UGs4U3FXN3FmODYwV1VuQ3JuLU4yeWtKb3l0RDdLWEVOQXdpbDFHbjNJRVc5YVYydDJlYUxrZ1VXRUIybGcyUHgwbWtzbEJ6UmI4ZWVUZzVxV0xQTGU4Ml9WQ1V0VURybW9Da3hOOXRfZXYxSFU1YU9xWHNxZjlNU19kOC14bzhFLTZTSmtSdWMzMF9EQWU5cko4RlMwaWZ4WDBnSURZNUZhVXB6aHdwWnFxeVpkMGNPdW5lWGlTTm5ESGtNdw?oc=5",
+      "tanggal": "2026-12-30T01:42:33.000Z",
+      "sumber": "Radar Bromo"
     },
     {
       "cakupan": "Luar Jatim",
@@ -886,6 +935,10 @@ window.BERITA = {
         {
           "sumber": "RRI.co.id",
           "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOLW1KMjJGQUU0SXNEY0ZBVTJoaW9SblctVFdVTHk3LWlFNnJqWWlJWWFJc1IwTmRiYnBkZVU0cU00aUI2NTdUOXBzSGFKZFh3dEowSEY0dm52VW1wUld1RVgxNXVQOUpIeGVpc0dwLThSajljV3p0cXgyT01pYzkwV1B2bTRHcUpNbi1kR3haRy1meXpLdGJGNmMybVFwY1pSelJKSXVDVWFlb0FpNGNmT2lPY2lfTlptY3N2aHF0bw?oc=5"
+        },
+        {
+          "sumber": "Koran Makassar",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPX0Y3X0R1V1FRTU1EUElzWWotb1hDNFFsekxUb2llWVZlYUdseWVNem80UEMteFIxeGxtbFQtZ210cUV0Rm9pc2ZXb0lTeFNxREdxZi1uanpGTkZQQ0d0LVM1TmVCbU5hWk9RclpXZk9vV0xXbmR0aUhhdXpsREY3TUQ4dzVlSkxuSHRud1FRbHkzRFU0Q2V4YUNSN1Ixck1OWnlrVXlRREhqUmtxLTVmQ0gyME9MeS1kaHRWcEthNlBVWUN0emc?oc=5"
         }
       ],
       "dpc": [],
@@ -2110,39 +2163,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5iaEhvOGxmUlljX2ZwUTVTUF9YZENSblhYc1R0WjdrU2g1WmhTclBDRGNqUmh0WElwNGhXdHN6YzJ1SmljOExkT2Z6U0J3QkxOM1NrMjItc0RoN0NLaHEtTGZlNHZ2TFNCeWZTN050RHV0YjRiNy0w?oc=5",
       "tanggal": "2026-12-23T03:46:00.000Z",
       "sumber": "Indometro Media"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Kemanusiaan",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Cegah Banjir, Fraksi PKB dan Relawan KiBee Project Normalisasi Drainase di Mateng",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOV3lka0QxSVdVZmxEZlJvVjJ2dkRfVWltajE2SU5kU3h3LTIyeDJLYURsZUZhVEZCTTFibHN4Tm1GR2RlNUJUVEttcFowS0M3NUtjazlBWTlaamFRTWd3YVZjTS1ETGxnaXFuWDJYN3V0ZTVrTXBNUHJ2alFycVJDUXlIMGN2Z1JhU0VuMEdUNUVrSWUyWFVFSjhiaGFmbjJLYzc0OVQ0VXU1OXJycldLcDJXTkR6QWPSAbYBQVVfeXFMTmhPX1RhZkh0QnZ1NlJXa0NUWUVkOXRUSE5WTXhQTmtwUXVtVnRuc0dMZGY4NVotQ2R0WVc4MkNOc3ZjUFdwdVdZWHRINTI4c1RSVHRhc09vQTlHM1ZKVkRhd3VjWWhlZU1LV3ZvLU9pYTNsVms2c2U1UVhPb0RNZ3ZLU1F6Wnd3VXlsWVpzUzVicWdmSDhGUUxxR2dGSGRjUzFiRkFMNzJTd2lDdE54WmljX1NjZnc?oc=5",
-      "tanggal": "2026-12-23T03:32:41.000Z",
-      "sumber": "iNews.ID"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Portal Lebak",
-          "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNLU9BU2k4Y2czMmw2b2NvWmNELThTaFZ5UlZ4SXN1N3N5YThMSDNfdmNvTUJSUmV0RlV5Yl9MOE4tSzMtNldhTll6TVRzVGlqeVJXZWZGXzJlb3FSZEF0MW1fWmZWRE54T1pHV1JxZ3Zza05maEZKSWJzTzRqZ3NjSGNQWDV0Nm9hRVFkSk1WalFmczF1aXBIeEh5U3h0LV9qeXFhN0h0OGNzdm4zaURXMFJ6MEhUakhtNjU3UzNIakUyNXEzY3hNWnY1NlgzQi1ScDhPT3JBazZSR2FsRmtKdVRMWm5QQndDYmlseVcxR2FMWmprLXBDXzRNWFZDZw?oc=5"
-        },
-        {
-          "sumber": "Suara Trenggalek",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBaMU5LMUNqUHdpcVVVNXB6OWc5Wk1nREJESHlKTjMydDVfMklFRGlfdllQOWlUOTBZenpFODE2UVVPb18xcTgwQWlfamFpbHY3LU1FcGpGdURDZTJhYk5LOVdzSG9hakVCZGh0bFZXS21Ka2dTT0tPUl9JbHpHQQ?oc=5"
-        }
-      ],
-      "dpc": [
-        "tgl"
-      ],
-      "judul": "Lewat Nadi Kota - Kibee Project, DPC PKB Trenggalek Dorong Kepedulian Lingkungan",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOOXB6UlEycE1tdkYxWThRUjgtWEtqZ2kyUVNkaHJ0OGt1Y0FaS0ZPMllvYVVaNHFWdzloMDlnbUR2RjBneFJrNDVUU2pDNW0waHJ1LXl6ZVM4X3pLdGp2dW8wWHNHMzBVNi1ZcW9JcEhKbnlBLTA1eVFOSk40YnhrYUotQ19FNWNVNE9FOGhkZkd0YllFRmN2b2trdF9MWnR6cWVWdlowU3NKaEZWR0VLaGQ1WXlaTlNrTFNIRktQemhKaW1ZaTZ2NVFSWjNYc3k0MjFwbTFQcTZ5U2PSAeABQVVfeXFMTXNIRUhFTXQ3LTZ4ZjB4M0VLci1TSVhlRzNmQ2VGNzlCYlpLOWVHNFI3WUtRX0xoZGZZWXVMODFJOU54NXZJZTgxNjhwajB3dDAwTUlBMVdwcmRfMDBrQVdwbnZIVnpCcGxBeW5sNVdRZF91clZ2WUJsa3h5djBpY3p5U1hpZHJUSUhCbUpNb3pieUhtYVUyT0R5ZURWMlVqQTRFTDh4UmltQUQxUWJrS2RZTlIzUFgzMEdWaWM2NzRIQl9MSUdrMjRONjA2UW16X3dFaEpjTUh4cTNVanJBVlM?oc=5",
-      "tanggal": "2026-12-23T03:26:17.000Z",
-      "sumber": "Trenggalek Njenggelek"
     }
   ]
 };
