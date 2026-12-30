@@ -1,39 +1,39 @@
 // Ditulis otomatis oleh scripts/update-berita-jatim.mjs.
 window.BERITA_JATIM = {
-  "diperbarui": "2026-12-30T18:39:49.068Z",
+  "diperbarui": "2026-12-30T19:43:50.713Z",
   "metode": "Google News RSS + Google Trends (Jawa Timur) otomatis",
   "tren": [
     {
-      "kata": "gempa hari ini",
+      "kata": "man utd vs sunderland",
       "volume": "5000+",
-      "tanggal": "2026-12-30T06:00:00.000Z",
+      "tanggal": "2026-12-30T18:40:00.000Z",
       "berita": [
         {
-          "judul": "Gempa Magnitudo 4,6 Guncang Situbondo Siang Ini",
-          "url": "https://www.detik.com/jatim/berita/d-8819963/gempa-magnitudo-4-6-guncang-situbondo-siang-ini",
-          "sumber": "detikcom"
+          "judul": "Team news for Man Utd v Sunderland",
+          "url": "https://www.manutd.com/en/news/team-news-for-united-v-sunderland-30-dec-2026",
+          "sumber": "Manchester United"
         },
         {
-          "judul": "BPBD Situbondo laporkan tak ada dampak gempa bumi magnitudo 4,6",
-          "url": "https://jatim.antaranews.com/berita/1135406/bpbd-situbondo-laporkan-tak-ada-dampak-gempa-bumi-magnitudo-46",
-          "sumber": "Antara News jatim"
+          "judul": "Manchester United vs Sunderland predictions: Tight encounter expected",
+          "url": "https://www.goal.com/en-ca/betting/tips/manchester-united-vs-sunderland-predictions-30-12-2026/A%3Ablt43a7c208895019cb",
+          "sumber": "Goal.com"
         },
         {
-          "judul": "Gempa M 4,6 Guncang Situbondo, Terasa hingga Madura dan Bali",
-          "url": "https://www.liputan6.com/regional/read/8362226/gempa-m-46-guncang-situbondo-terasa-hingga-madura-dan-bali",
-          "sumber": "Liputan6.com"
+          "judul": "Manchester United vs Sunderland LIVE: Kickoff Time, Lineups and Premier League Match Updates",
+          "url": "https://www.beinsports.com/en-us/soccer/premier-league/articles/live-blog-manchester-united-vs-sunderland-premier-league-2026-12-30",
+          "sumber": "beIN SPORTS"
         }
       ]
     },
     {
       "kata": "malam tahun baru",
-      "volume": "2000+",
+      "volume": "5000+",
       "tanggal": "2026-12-30T17:10:00.000Z",
       "berita": [
         {
-          "judul": "Polda Metro Jaya Matangkan Kesiapan Pengamanan Malam Tahun Baru 2027 melalui Tactical Real Game",
-          "url": "https://tribratanews.metro.polri.go.id/polda-metro-jaya-matangkan-kesiapan-pengamanan-malam-tahun-baru-2027-melalui-tactical-real-game/",
-          "sumber": "Tribratanews Polda Metro Jaya"
+          "judul": "Tahun Baru di Jakarta Bakal Padat, Ini Kiat Supaya Tak Kena Macet",
+          "url": "https://www.kompas.id/artikel/jakarta-bersiap-sambut-malam-tahun-baru-2027?open_from=Terbaru_Page",
+          "sumber": "Kompas.id"
         },
         {
           "judul": "Puncak Malam Tahun Baru di Bundaran HI, Jalan Sudirman-Thamrin Ditutup",
@@ -41,132 +41,61 @@ window.BERITA_JATIM = {
           "sumber": "CNN Indonesia"
         },
         {
-          "judul": "Tahun Baru di Jakarta Bakal Padat, Ini Kiat Supaya Tak Kena Macet",
-          "url": "https://www.kompas.id/artikel/jakarta-bersiap-sambut-malam-tahun-baru-2027?open_from=Terbaru_Page",
-          "sumber": "Kompas.id"
+          "judul": "Rano Karno Ungkap Rencana Prabowo Hadiri Perayaan Tahun Baru di HI",
+          "url": "https://news.detik.com/berita/d-8820684/rano-karno-ungkap-rencana-prabowo-hadiri-perayaan-tahun-baru-di-hi",
+          "sumber": "detikNews"
         }
       ]
     },
     {
-      "kata": "bkn",
+      "kata": "fulham vs arsenal",
       "volume": "1000+",
-      "tanggal": "2026-12-30T12:30:00.000Z",
+      "tanggal": "2026-12-30T18:40:00.000Z",
       "berita": [
         {
-          "judul": "Nilai Ambang Batas SKD CPNS 2026, Cek Passing Grade dan Mekanismenya Sesuai KepmenPANRB",
-          "url": "https://www.kompas.tv/info-publik/710415/nilai-ambang-batas-skd-cpns-2026-cek-passing-grade-dan-mekanismenya-sesuai-kepmenpanrb",
-          "sumber": "Kompas.tv"
+          "judul": "Team news: Guimaraes returns to face Fulham",
+          "url": "https://www.arsenal.com/news/team-news-guimaraes-returns-to-face-fulham-a3S1o4G6jSyE",
+          "sumber": "Arsenal.com"
         },
         {
-          "judul": "Perbedaan Ambang Batas Nilai SKD CPNS: Pelamar Umum, Cum Laude, hingga Olahragawan",
-          "url": "https://www.detik.com/edu/detikpedia/d-8816620/perbedaan-ambang-batas-nilai-skd-cpns-pelamar-umum-cum-laude-hingga-olahragawan",
-          "sumber": "detikcom"
+          "judul": "Premier League talking points: Alvaro Arbeloa faces Arsenal test, Man Utd chase back-to-back wins and Liverpool visit Aston Villa",
+          "url": "https://www.skysports.com/football/news/13628032/premier-league-talking-points-as-alvaro-arbeloa-faces-arsenal-test-man-utd-chase-back-to-back-wins-aston-villa-and-liverpool-prepare-for-shoot-out",
+          "sumber": "Sky Sports"
         },
         {
-          "judul": "Latihan Soal SKD CPNS 2026 di Simulasi Online CAT BKN Gratis, Ini Cara Daftar di cat.bkn.go.id",
-          "url": "https://bangka.tribunnews.com/news/1707408/latihan-soal-skd-cpns-2026-di-simulasi-online-cat-bkn-gratis-ini-cara-daftar-di-catbkngoid",
-          "sumber": "Bangkapos.com"
-        }
-      ]
-    },
-    {
-      "kata": "jumanji open world",
-      "volume": "500+",
-      "tanggal": "2026-12-30T08:40:00.000Z",
-      "berita": [
-        {
-          "judul": "‘Jumanji: Open World’ Tops U.K., Ireland Holiday Box Office",
-          "url": "https://variety.com/2026/film/box-office/jumanji-open-world-uk-ireland-holiday-box-office-1236985976/",
-          "sumber": "Variety"
-        },
-        {
-          "judul": "Dwayne Johnson Celebrates ‘Biggest Christmas Day Opening in Movie History.’ His Movie Finished Second",
-          "url": "https://www.yahoo.com/entertainment/movies/box-office-results/articles/dwayne-johnson-celebrates-biggest-christmas-223011302.html",
-          "sumber": "Yahoo"
-        },
-        {
-          "judul": "‘Jumanji’ Shows Life, ‘Avengers’ Trails ‘Spidey’",
-          "url": "https://theankler.com/avenegers-doomsday-christmas-box-office/",
-          "sumber": "The Ankler"
-        }
-      ]
-    },
-    {
-      "kata": "bantuan langsung tunai",
-      "volume": "500+",
-      "tanggal": "2026-12-30T07:50:00.000Z",
-      "berita": [
-        {
-          "judul": "BLT Dana Desa 2027: Syarat, Cara Cek Penerima, Nominal, dan Jadwal Cairnya",
-          "url": "https://www.detik.com/jogja/bisnis/d-8819658/blt-dana-desa-2027-syarat-cara-cek-penerima-nominal-dan-jadwal-cairnya",
-          "sumber": "detikcom"
-        },
-        {
-          "judul": "BLT DD 2027 Masih Dianggarkan, Desa Diberi Ruang untuk Menyesuaikan Besaran Bantuan - radarutara.disway.id",
-          "url": "https://radarutara.disway.id/ketrina/read/686352/blt-dd-2027-masih-dianggarkan-desa-diberi-ruang-untuk-menyesuaikan-besaran-bantuan",
-          "sumber": "Disway"
-        },
-        {
-          "judul": "MUSYAWARAH DESA TETAPKAN 7 KPM BLT-DD TAHUN 2027, PEMERINTAH DESA KEDepANKAN TRANSPARANSI DAN KETEPATAN SASARAN",
-          "url": "https://mitramabes.com/musyawarah-desa-tetapkan-7-kpm-blt-dd-tahun-2027-pemerintah-desa-kedepankan-transparansi-dan-ketepatan-sasaran/",
-          "sumber": "mitra mabes"
-        }
-      ]
-    },
-    {
-      "kata": "bmkg gempa hari ini",
-      "volume": "500+",
-      "tanggal": "2026-12-30T06:10:00.000Z",
-      "berita": [
-        {
-          "judul": "Fenomena Perihelion: Bumi Dekati Matahari Awal Januari",
-          "url": "https://www.detik.com/jabar/berita/d-8819376/fenomena-perihelion-bumi-dekati-matahari-awal-januari",
-          "sumber": "detikcom"
-        },
-        {
-          "judul": "Perihelion 3 Januari 2027, Bumi Dekati Matahari: Apakah Indonesia Makin Panas?",
-          "url": "https://suaratimur.com/berita/perihelion-3-januari-2027-bumi-dekat-matahari",
-          "sumber": "SuaraTimur"
-        },
-        {
-          "judul": "BMKG Jelaskan Dampak Perihelion bagi Bumi pada 2027",
-          "url": "https://www.suaralandak.co.id/bmkg-dampak-perihelion-bumi-2027",
-          "sumber": "www.suaralandak.co.id"
+          "judul": "Fulham vs Arsenal predictions: League leaders backed to bounce back",
+          "url": "https://www.goal.com/en-ca/betting/tips/fulham-vs-arsenal-predictions-30-12-2026/A%3Ablt622ad6b2dac6ec34",
+          "sumber": "Goal.com"
         }
       ]
     },
     {
       "kata": "new year's eve",
-      "volume": "200+",
+      "volume": "500+",
       "tanggal": "2026-12-30T17:30:00.000Z",
       "berita": [
         {
-          "judul": "Las Vegas Strip Closed to Cars December 31: What to Know",
-          "url": "https://deeparrival.com/news/las-vegas-strip-closed-new-years-eve-december-31-2026/",
-          "sumber": "deeparrival.com"
+          "judul": "The best beauty moments of 2026 to inspire your New Year’s Eve look",
+          "url": "https://vogueadria.com/best-beauty-moments-2026-new-years-eve-look/",
+          "sumber": "Vogue Adria"
         },
         {
-          "judul": "New Year's Eve & New Year's Day Essentials with Paul Zahn",
-          "url": "https://news3lv.com/news/arc/new-years-eve-new-years-day-essentials-with-paul-zahn-12-29-2026?teaserSource=trending",
-          "sumber": "KSNV"
+          "judul": "25 Pretty New Year’s Hair Ideas to Try No Matter What Your Plans Include",
+          "url": "https://www.glamour.com/gallery/new-years-hair-ideas-to-try",
+          "sumber": "Glamour"
         },
         {
-          "judul": "Nevada National Guard assisting law enforcement on the Strip during New Year’s celebration",
-          "url": "https://www.8newsnow.com/news/local-news/nevada-national-guard-assisting-law-enforcement-on-the-strip-during-new-years-celebration/",
-          "sumber": "KLAS 8 News Now"
+          "judul": "Party Hair And Makeup Trends Defining Christmas 2026 And New Year’s Eve",
+          "url": "https://www.forbes.com/sites/laiafarrangraves/2026/12/22/party-hair-and-makeup-trends-defining-christmas-2026-and-new-years-eve/",
+          "sumber": "Forbes"
         }
       ]
     },
     {
       "kata": "jadwal mu",
-      "volume": "200+",
+      "volume": "500+",
       "tanggal": "2026-12-30T17:20:00.000Z",
       "berita": [
-        {
-          "judul": "Tempat Nonton Premier League 2026/27 Pekan Ke-18: Deretan Duel Seru Tutup Tahun 2026",
-          "url": "https://www.vidio.com/blog/premier-league-2026-27-pekan-ke-18/",
-          "sumber": "Vidio"
-        },
         {
           "judul": "Jadwal Liga Inggris Nanti Malam: MU Vs Sunderland, Arsenal dan Liverpool Main",
           "url": "https://sport.detik.com/sepakbola/liga-inggris/d-8819638/jadwal-liga-inggris-nanti-malam-mu-vs-sunderland-arsenal-dan-liverpool-main",
@@ -176,12 +105,105 @@ window.BERITA_JATIM = {
           "judul": "Arsenal dan Manchester City panaskan persaingan puncak klasemen Liga Inggris",
           "url": "https://riau.antaranews.com/berita/463319/arsenal-dan-manchester-city-panaskan-persaingan-puncak-klasemen-liga-inggris",
           "sumber": "ANTARA News Riau"
+        },
+        {
+          "judul": "Jadwal Liga Inggris Pekan ke-18: Fulham Vs Arsenal, Man United Vs Sunderland",
+          "url": "https://bola.kompas.com/read/2026/12/29/05072158/jadwal-liga-inggris-pekan-ke-18-fulham-vs-arsenal-man-united-vs-sunderland",
+          "sumber": "Kompas.com"
+        }
+      ]
+    },
+    {
+      "kata": "ipswich vs chelsea",
+      "volume": "200+",
+      "tanggal": "2026-12-30T19:30:00.000Z",
+      "berita": [
+        {
+          "judul": "‘Musim ini penuh pasang surut!’ Jordan Henderson beri peringatan tegas kepada skuad Chelsea jelang lawatan ke Ipswich",
+          "url": "https://www.goal.com/id/berita/musim-ini-penuh-pasang-surut-jordan-henderson-beri-peringatan-tegas-kepada-skuad-chelsea-jelang-lawatan-ke-ipswich/bltc416fe7d57de0fa5",
+          "sumber": "Goal.com"
+        },
+        {
+          "judul": "Prediksi Ipswich Vs Chelsea: The Blues Unggulan Supercomputer",
+          "url": "https://sport.detik.com/sepakbola/liga-inggris/d-8819726/prediksi-ipswich-vs-chelsea-the-blues-unggulan-supercomputer",
+          "sumber": "detikSport"
+        },
+        {
+          "judul": "Reece James belum kembali, Chelsea kini kehilangan Marco Palestra",
+          "url": "https://jabar.antaranews.com/berita/727481/reece-james-belum-kembali-chelsea-kini-kehilangan-marco-palestra",
+          "sumber": "ANTARA News Jawa Barat"
+        }
+      ]
+    },
+    {
+      "kata": "aston villa vs liverpool",
+      "volume": "200+",
+      "tanggal": "2026-12-30T19:20:00.000Z",
+      "berita": [
+        {
+          "judul": "Emery sebut laga kontra Liverpool jadi ujian besar bagi Aston Villa",
+          "url": "https://sulteng.antaranews.com/berita/405983/emery-sebut-laga-kontra-liverpool-jadi-ujian-besar-bagi-aston-villa",
+          "sumber": "ANTARA News Sulteng"
+        },
+        {
+          "judul": "\"Salah satu favorit juara!\" Unai Emery beri penilaian tegas soal Liverpool jelang duel besar di Villa Park",
+          "url": "https://www.goal.com/id/berita/salah-satu-favorit-juara-unai-emery-beri-penilaian-tegas-soal-liverpool-jelang-duel-besar-di-villa-park/bltbe1e7bcf75e10c3d",
+          "sumber": "Goal.com"
+        },
+        {
+          "judul": "Jadwal Aston Villa Vs Liverpool: Pesan Tegas Andoni Iraola untuk The Reds",
+          "url": "https://bola.kompas.com/read/2026/12/30/09092148/jadwal-aston-villa-vs-liverpool-pesan-tegas-andoni-iraola-untuk-the-reds",
+          "sumber": "Kompas.com"
+        }
+      ]
+    },
+    {
+      "kata": "newcastle vs nottingham forest",
+      "volume": "200+",
+      "tanggal": "2026-12-30T19:10:00.000Z",
+      "berita": [
+        {
+          "judul": "Preview: Newcastle United vs Nottingham Forest - prediction, team news, lineups",
+          "url": "https://www.sportsmole.co.uk/football/newcastle-united/preview/newcastle-vs-nottm-forest-prediction-team-news-lineups_611954.html",
+          "sumber": "Sports Mole"
+        },
+        {
+          "judul": "Latest. Confirmed line-up: Willock in for Forest fixture",
+          "url": "https://www.newcastleunited.com/en/news/nottingham-forest-h-team-news-26-27",
+          "sumber": "Newcastle United"
+        },
+        {
+          "judul": "Ousmane Diomande absence from Nottingham Forest squad vs Newcastle United explained",
+          "url": "https://www.nottinghampost.com/sport/football/football-news/nottingham-forest-team-news-newcastle-11297634",
+          "sumber": "Nottingham Post"
+        }
+      ]
+    },
+    {
+      "kata": "crystal palace vs bournemouth",
+      "volume": "200+",
+      "tanggal": "2026-12-30T19:00:00.000Z",
+      "berita": [
+        {
+          "judul": "Preview: Crystal Palace vs. Bournemouth - prediction, team news, lineups",
+          "url": "https://www.sportsmole.co.uk/football/crystal-palace/relegation-battle/preview/crystal-palace-vs-bournemouth-prediction-team-news-lineups_611972.html",
+          "sumber": "Sports Mole"
+        },
+        {
+          "judul": "Premier League live streams from anywhere",
+          "url": "https://steady.page/en/live-sports-streaming/posts/a91ce084-8ce5-4547-a6f4-17c68dc2827a",
+          "sumber": "Steady"
+        },
+        {
+          "judul": "Premier League - Crystal Palace v AFC Bournemouth",
+          "url": "https://www.reutersconnect.com/item/premier-league-crystal-palace-v-afc-bournemouth/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQ1UxSUFJQk0",
+          "sumber": "Reuters Connect"
         }
       ]
     },
     {
       "kata": "mu vs sunderland",
-      "volume": "100+",
+      "volume": "200+",
       "tanggal": "2026-12-30T16:30:00.000Z",
       "berita": [
         {
@@ -198,28 +220,6 @@ window.BERITA_JATIM = {
           "judul": "8 Pemain Manchester United Absen Lawan Sunderland, Siapa Saja?",
           "url": "https://www.liputan6.com/bola/read/8362487/8-pemain-manchester-united-absen-lawan-sunderland-siapa-saja",
           "sumber": "Liputan6.com"
-        }
-      ]
-    },
-    {
-      "kata": "widiyanti putri wardhana",
-      "volume": "100+",
-      "tanggal": "2026-12-30T12:30:00.000Z",
-      "berita": [
-        {
-          "judul": "Mobil Termahal di Garasi Menteri Terkaya Berharta Rp 6 Triliun",
-          "url": "https://oto.detik.com/berita/d-8819725/mobil-termahal-di-garasi-menteri-terkaya-berharta-rp-6-triliun",
-          "sumber": "detikOto"
-        },
-        {
-          "judul": "Mengenal Widiyanti Putri Wardhana, Menteri Terkaya di Era Prabowo, Intip Deretan Mobil Pribadi",
-          "url": "https://kaltimpost.jawapos.com/nasional/2612300070/mengenal-widiyanti-putri-wardhana-menteri-terkaya-di-era-prabowo-intip-deretan-mobil-pribadi",
-          "sumber": "Kaltim Post"
-        },
-        {
-          "judul": "Widiyanti Miliki Mercedes Benz G63 Senilai Rp 8,8 Miliar",
-          "url": "https://cwibc.co.id/koleksi-mobil-mewah-widiyanti",
-          "sumber": "cwibc.co.id"
         }
       ]
     }
@@ -1489,6 +1489,38 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
+      "topik": "Umum",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "Kompas.tv",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQSzE2RUI1MnZxOWVtUnRVYmpoc25pR2ZuZFdOTWVMM29XSzNGY0ZBLTA3OU5yWDRUa2xEZXlNbmhzbUhqTVZCbE1IVDRGdVFvWV9hYXNfTGFJaWtXMGg3eUJNeFQ1Q1BXRlhuVkEwWE5vV2c5c0ZDYjNxWXpwVWpiNGNYVTNIb0tDWmRrLUdQd2N5VU1jYndyOGhFZUpmQWR6bUxNaEhUZkRjd2h1NjhMbFNSR0JIWkxob2REMDc1THNnYndGdmxfRkc5MNIB0AFBVV95cUxQUnE5cHdKZ20xRVFyYWpmU255cHlPdU5NelRpaU5nT1VmQm1rSTNrRFFPTEJwemRJTXRkdDZiU3BKakNaV2ttdjROckZ3NEhRWDVSSVZTWUMwUUd5MXVYZzREYVNBTnRpb2YtbHNDTV9NTTBqRzl2YTUtaFYtZTk0SHA2Q2ZpWjNLS0Q5ZDdoOURvQVJNdnlRcGo0enNFVm82cXN0d3NmR2NINDdrOGlHSjg3T1RSOE1QVlpyRk1fckhlaG42TEctMEZ6OUFxV1JB?oc=5"
+        },
+        {
+          "sumber": "MetroTVNews.com",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdG5Xcmt5WVNxOVlTRWQyMDhNekZnSEhUcURkRV9lSWVNR09UN1kweFpvZUVLc21KblF1S3FrNXAzTjh0RVJXMGJFcDVOd3NWMGxkNFJEMXlSY1ZyRjBDZTlPeVViMENJTVhHUG9yZmZQb1pjeDRubGhPOWFhdWRZY2dIVnFxaFQ3SWVXYjZKazdTdUJBR3FIWklQa1hmRi1NLVE?oc=5"
+        },
+        {
+          "sumber": "Website Resmi Polri",
+          "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPT1dsQUd2OEljOEdiQTNVTWt5dXJXNzUzUnZ0dkZJbjY2eFdKb01GaUJyYUxoc1l1eU1GMTZVSlo1QzZNWUhGVlhmbFVvVW1IUEphb3hJQy0zb05aUzdvcFVjcXppclVCYWR4Q1NRbi0zdm0wbXFNME5KU01fNEFNdEhuUHZIcVdGMkVEUHNBaUNmWlVqZk1MWkR6UjQzTkJlci1iOS0xTFdzOE1MbkF5cHJ6ZWh2aGtvV2pzdS1aTjY3NkdsTkNXREJxMFZQX1ltRmF6dG15T1ZMRzVFWHNteXJpU21ySm1KVlU4MDJJRzE?oc=5"
+        },
+        {
+          "sumber": "Kompas.com",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNREtRZEF3ZklQM182dl9LSTVCQk9MRkNGWG5ZdEJXMnc4eC1Cck91MmlzUEEtU1hNUzgyX2FsdWVJcUY1dzYwYy1BRnBOVGhXdXBIQ0gteUlSYm1jdUswZy16NnVRdk1LaHk3VGhkcGQ3SjZpeEFDR1hkNzUzZXAyWVgyQ09xaXdUbmpNYjJ6dUFvcWx3bGpDLVplSTJTR1N2N2dNVWpCQ0dDdk1kQ2lkOVJpTzNJUkNoVi1rckdZeWNSQQ?oc=5"
+        },
+        {
+          "sumber": "Suara.com",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPSmJ6RTJDd1dtalF5TjVUek9PcW5zOTdvN0xQSzRSYlBBN203MWNQNEZXenNNX2JYZ2pleE1mY0RPczZhX2pneGM4Qkt4bmttR0lHQ25BTTBOdkNOUWtNcWQzeXNWTjJGUmY3N0tDU1haX1ZTQ19CRm5wZGNrck03MVhwUk9lcVZURHdHT2hON2V0Q21TWk42bFliMDBCQjZZZFlVN0VjekxlU2VKdUxQTDJjbmxTSzJOTWRkNGlDVnVNUdIBxwFBVV95cUxNQ2tFVXZWOWpIVkpWMzY3ZWVRd1dxWUVnRDM3WlZaWENPWE4xU1I0UUZCZ0QwQkJ1WFVyUWcyYXhYVm5oRV9PeU5oSXNUNHI5a1haMXI2dE4tOTJmS05OMXhJRnRDZ20wYnJ1Nl9VbUIyZGE0YmYyY0hjT252Sk84N3IwaFhEdzlzR0dYUXk2N0FjRDNwN2xUdnlqNURFYzdPTGNMNDJBYUx2YmRaeGJtNnV4ejFyYmp6R0tqVTZXWEdROGV4ZDNr?oc=5"
+        }
+      ],
+      "dpc": [],
+      "judul": "Tempat gratis malam tahun baru 2027 Jawa Timur",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVEIxeFFDZ2VTNXRwSHRGZGplc3FEMWlqdDlnUFpCa0p3QVNURnp4US1fRHYtZHprWXJUSGdoWlJadEd6Y2xxUF9aVmxJenBXSlFNa3lMYTZZb2daVUNOVFNnTjVMNkx3TjhmMUl5QlZBV1ZFM3pmODd2VVotUnZ1NENvb3VKRUlROTFMMGVtdk8zZDhvSE5ILWZwdXBJOUlUbEVj?oc=5",
+      "tanggal": "2026-12-28T04:06:39.000Z",
+      "sumber": "Antara News jatim",
+      "hot": true
+    },
+    {
       "topik": "Olahraga",
       "ringkasan": "",
       "lain": [
@@ -1803,34 +1835,6 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-28T06:14:00.000Z",
       "sumber": "Liputan Jatim",
       "hot": false
-    },
-    {
-      "topik": "Umum",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Kompas.tv",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQSzE2RUI1MnZxOWVtUnRVYmpoc25pR2ZuZFdOTWVMM29XSzNGY0ZBLTA3OU5yWDRUa2xEZXlNbmhzbUhqTVZCbE1IVDRGdVFvWV9hYXNfTGFJaWtXMGg3eUJNeFQ1Q1BXRlhuVkEwWE5vV2c5c0ZDYjNxWXpwVWpiNGNYVTNIb0tDWmRrLUdQd2N5VU1jYndyOGhFZUpmQWR6bUxNaEhUZkRjd2h1NjhMbFNSR0JIWkxob2REMDc1THNnYndGdmxfRkc5MNIB0AFBVV95cUxQUnE5cHdKZ20xRVFyYWpmU255cHlPdU5NelRpaU5nT1VmQm1rSTNrRFFPTEJwemRJTXRkdDZiU3BKakNaV2ttdjROckZ3NEhRWDVSSVZTWUMwUUd5MXVYZzREYVNBTnRpb2YtbHNDTV9NTTBqRzl2YTUtaFYtZTk0SHA2Q2ZpWjNLS0Q5ZDdoOURvQVJNdnlRcGo0enNFVm82cXN0d3NmR2NINDdrOGlHSjg3T1RSOE1QVlpyRk1fckhlaG42TEctMEZ6OUFxV1JB?oc=5"
-        },
-        {
-          "sumber": "MetroTVNews.com",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdG5Xcmt5WVNxOVlTRWQyMDhNekZnSEhUcURkRV9lSWVNR09UN1kweFpvZUVLc21KblF1S3FrNXAzTjh0RVJXMGJFcDVOd3NWMGxkNFJEMXlSY1ZyRjBDZTlPeVViMENJTVhHUG9yZmZQb1pjeDRubGhPOWFhdWRZY2dIVnFxaFQ3SWVXYjZKazdTdUJBR3FIWklQa1hmRi1NLVE?oc=5"
-        },
-        {
-          "sumber": "Website Resmi Polri",
-          "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPT1dsQUd2OEljOEdiQTNVTWt5dXJXNzUzUnZ0dkZJbjY2eFdKb01GaUJyYUxoc1l1eU1GMTZVSlo1QzZNWUhGVlhmbFVvVW1IUEphb3hJQy0zb05aUzdvcFVjcXppclVCYWR4Q1NRbi0zdm0wbXFNME5KU01fNEFNdEhuUHZIcVdGMkVEUHNBaUNmWlVqZk1MWkR6UjQzTkJlci1iOS0xTFdzOE1MbkF5cHJ6ZWh2aGtvV2pzdS1aTjY3NkdsTkNXREJxMFZQX1ltRmF6dG15T1ZMRzVFWHNteXJpU21ySm1KVlU4MDJJRzE?oc=5"
-        },
-        {
-          "sumber": "Kompas.com",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNREtRZEF3ZklQM182dl9LSTVCQk9MRkNGWG5ZdEJXMnc4eC1Cck91MmlzUEEtU1hNUzgyX2FsdWVJcUY1dzYwYy1BRnBOVGhXdXBIQ0gteUlSYm1jdUswZy16NnVRdk1LaHk3VGhkcGQ3SjZpeEFDR1hkNzUzZXAyWVgyQ09xaXdUbmpNYjJ6dUFvcWx3bGpDLVplSTJTR1N2N2dNVWpCQ0dDdk1kQ2lkOVJpTzNJUkNoVi1rckdZeWNSQQ?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "Tempat gratis malam tahun baru 2027 Jawa Timur",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVEIxeFFDZ2VTNXRwSHRGZGplc3FEMWlqdDlnUFpCa0p3QVNURnp4US1fRHYtZHprWXJUSGdoWlJadEd6Y2xxUF9aVmxJenBXSlFNa3lMYTZZb2daVUNOVFNnTjVMNkx3TjhmMUl5QlZBV1ZFM3pmODd2VVotUnZ1NENvb3VKRUlROTFMMGVtdk8zZDhvSE5ILWZwdXBJOUlUbEVj?oc=5",
-      "tanggal": "2026-12-28T04:06:39.000Z",
-      "sumber": "Antara News jatim",
-      "hot": true
     },
     {
       "topik": "Ekonomi",
