@@ -1,8 +1,53 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-30T04:48:25.073Z",
+  "diperbarui": "2026-12-30T05:45:50.060Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "BeritaJejaring.co.id",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1PeE45a1drdkZiN1VIWkRDb2tkcFZrdFJPVHBfUV8zN1Vma2kxWWRUZklqMkFrZEtCa0hwYUtWam9nd04xejhueVFmWUtMZkZGUjRSbjVDMjNXOTNfTmlBRXFyZVJxNzdYWXVzbkgteURkOFk?oc=5"
+        }
+      ],
+      "dpc": [],
+      "judul": "Gus Halim Desak Pemerintah Evaluasi Keamanan Siber Dukcapil",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4xX3Jqb2lfeXZwQ0tnMmJHOFJnRmhtNEJEQktyclk1MHFqbTdtX21ubVBQMHV3ZnpHRG56TXRSTEkxS0pNUFVsc1VqeXhzU1Z1MC1VV3pjdjdoUVIzQzhPM3ZYMVd3UGZkcWFCbWdR?oc=5",
+      "tanggal": "2026-12-30T05:18:10.000Z",
+      "sumber": "bsinews.id"
+    },
+    {
+      "cakupan": "Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "Head Topics",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUC0zemdSOHZxNk42dnlZOG90QUUtTFlRQThGeHBpbXpaUTd3RWNwSFlhXzVHb2pSSG54V0V2Qlk5eDBnbXNGUVd6cDMwcDBlX2lRRU1GVWt0Sm41RUVwekk2RHFYcGpESVRxd0RlVFZwck9ZbXlZamh3MkJ4cW54em1lUTNkalJCZFpROTNLbzRPYlEzM1dlVQ?oc=5"
+        }
+      ],
+      "dpc": [],
+      "judul": "PKB Jatim Soroti Data Desil Tidak Akurat, Warga Miskin Terancam Tak Dapat Bansos",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQSHViRWxEaURLYnJ1NkluNFhkUXp5c3FaUV9SR0NJNXJaWGYxOHdPbUlNX3hzdXg3bVhiOGlnS3UxUlNGOERmSThORU1qZ2dlYlFWdXRfZG9aZkY1NGJ1NWF2OHpISGYxWlFybTVodWFsVUFMajlObm81eVB0bUxDM1IwYWRXVjJJMHVONlptREozOVkwZTZVMGhweTM5NmY2eHF0dDh6UUphdUJVLTVaVXMtaVctZllOTlp3UWJTYWxiZlYxdG5J?oc=5",
+      "tanggal": "2026-12-30T05:06:42.000Z",
+      "sumber": "Jawa Pos"
+    },
+    {
+      "cakupan": "Jatim",
+      "topik": "Legislasi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [
+        "pon"
+      ],
+      "judul": "Refleksi Akhir Tahun, Fraksi PKB Ponorogo Soroti Pemerataan Pembangunan dan Tata Kelola Pemerintahan",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNaGExWnhYcnU2QWJrX01aalRyZGVQTkg5d3p2dGF0TENhclNFaVV0Q2diMmdKY1JnRDZZRjh1ZW96ampFUWZfU3piZElCSVJIYndsRG90dTFnX3ExWktJQzBZMkx6TTM0LXNoam5GN012emVPNktGWVVua3VlOW1QWVhnaTlJdXUyMVNoRy1EUXhhSjN4ekUwR3FucWVLb1lYcHA1ZVZ1b2JGaHBmTFFKTGxyUVotclMyOEJXay1TNDhZN052VnlZa29HQ0MtMlZTOU05aUR5dVM?oc=5",
+      "tanggal": "2026-12-30T04:53:11.000Z",
+      "sumber": "Tribunjatim.com"
+    },
     {
       "cakupan": "Jatim",
       "topik": "Politik",
@@ -1332,7 +1377,12 @@ window.BERITA = {
       "cakupan": "Jatim",
       "topik": "Politik",
       "ringkasan": "",
-      "lain": [],
+      "lain": [
+        {
+          "sumber": "Radarbangsa.com",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSHZSWUpWYi1IaGVWX1hqMWlaejU0cGZObjc3MjFzOXhjWWlxamVhMS02TFdxNnRGZ2FybGYzOUw3WTFEMjMwNnRJd1A2bkdLOENhaWNzVERlT3hpVGNabFBfdWFhM2NCOWt3ZzFCSENldERaMFRlVUZNNlVRTHp4eFMtcGZkZ1ZEaHZmZFNzQm8zXzNjVUxOQVRsRktRVHVnSDZxVUdpU2pxZmZ0MjZrMFpQeEtLZVJqREtPbUZGMkFPdw?oc=5"
+        }
+      ],
       "dpc": [],
       "judul": "Arzeti Bilbina Minta Pengawasan Pangan Nataru Dimulai dari Distributor",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOY0Y1V21IaWExVFRrQ3E0M1pDdHZ4MUlPZWs3bW5IM0Nya0RIUkY2Uk1LaXlLMnVCbm14YWIxVE5CTHlIQVRtUEFqMnloblNzQjNFRVc5aWU5QTlhdHhHNS1rV21NUVpUVWZBOUhPYi1sb1RMRk1mYjFjUlRTMFVwRG5lNHFhdF9IQ3VvRFNvUUxKQ0RCYTY0?oc=5",
@@ -2146,39 +2196,10 @@ window.BERITA = {
       "dpc": [
         "sby"
       ],
-      "judul": "Nadi Kota Jadi Gerakan Politik Hijau PKB Surabaya, Faridz Afif Tanam 500 Pohon",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPU29BbUpOLWZYdkoyWHZBTXQ0djNnVklNUXhOOEVMUDlGUlZ0OXF0R3htUUM2ekdoSjBKbDlNdVNsamt1YUdkTEJwRVdaMDJUcllYWU1mYUZ2SzZmNzNLZHROcW40UHBIREZ2eXBSU3hEX0hsb0FTV2VnU0tWM2dyQ0gzUGRTYXh3a2dydWxJeXBJREpsLWdXalVMUWR1V2VpNUZnSmVDTVhfUW100gGyAUFVX3lxTE1ObDdLTVhMSFlUWldtMHViZGN1LXF6LW5RamJwbHJRbWNocTNxYjR4LWVwWGNsQm9OZk5vMG9USkEtRVg1dXJQdG9zUEN6X2pMOUJ6QUE3NGZjYU1pZlNpM1pGNkpORVNGekZqUHY1SXFpMDU1RjQ4S1NyVnNZQjY0S2Q1OFU0LTBTeC1CZ0YwSkFSblV4OFJNbGs5NGYtN0tfSUhqTTg1R0NiWC1fQmhkeEE?oc=5",
-      "tanggal": "2026-12-23T05:38:00.000Z",
-      "sumber": "Bacasaja.id"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Radarbangsa.com",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSHZSWUpWYi1IaGVWX1hqMWlaejU0cGZObjc3MjFzOXhjWWlxamVhMS02TFdxNnRGZ2FybGYzOUw3WTFEMjMwNnRJd1A2bkdLOENhaWNzVERlT3hpVGNabFBfdWFhM2NCOWt3ZzFCSENldERaMFRlVUZNNlVRTHp4eFMtcGZkZ1ZEaHZmZFNzQm8zXzNjVUxOQVRsRktRVHVnSDZxVUdpU2pxZmZ0MjZrMFpQeEtLZVJqREtPbUZGMkFPdw?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "Legislator PKB Dorong Pengawasan Pangan hingga Distributor Jelang Puncak Nataru",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQT2ppMEpNOFI5ZGQzT1ZzRmNtNE1QdVExSmplQXYwRlVacVk1WlFnWnJCNk1sSk9faWU0bDR6RFZCNjdqYkRPekxtM1g3RTFzZHphZmx3YUJUOHJLTVc1TmhyUUJ3ZWFCOHNCMnE5OTh6dGN4TU55dDFpYW5aMlV1X195QVF5aE9CLVlaSDVoeWtDVk15NlB4azllUnI0dHliSjJIdXNQamxNUQ?oc=5",
-      "tanggal": "2026-12-23T05:30:23.000Z",
-      "sumber": "Kedai Pena"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [
-        "sby"
-      ],
-      "judul": "PKB Surabaya Tanam 500 Pohon, Afif: Politik Tak Hanya Hadir Saat Kontestasi Elektoral",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSVk3R3lZMENoWmhSRkhHcXJPT0F6WnhsRzBsU2hGTEhrY0wwWTlnVUxpS1YzWWxwbDBoWV9sdmRrbFozbEVIeWRPVTN0eHllVlVUeWszTHVRQTNBaktHRjNOY3pjaHVLckZJdHhDemdRTHJ4RmRER2lWdWM2SmhEVl9TOVNNbzIyczB1NnZfaFUzeGZORUFxUWphY3BiUEk2NUQ2ZXZKRTVHbDVoV0pqMGtZSHRxc01w?oc=5",
-      "tanggal": "2026-12-23T04:48:00.000Z",
-      "sumber": "jatimupdate.id"
+      "judul": "Nadi Kota Jadi Gerakan Politik Hijau, PKB Surabaya Tanam 500 Pohon - Nawacita Post",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOaGtDc19WVlpVb3pqT0Z6WGk5dWFtYnJpNWVyTUd6M01pc21nNVhQU2ptRFY5T25fNjdlT0dzaEJWQ0pFT0pVVVhybFR1UV9Bc1dBMk9WVm9rTllqcENidFBhOXFKWWx6eWZRN1pCcXc2dFZHanlsLU95eEgta3NPSzZwc1ZuQ0ZfaGdKOWoxMlNRTGIzcmVzX2tNaGF5b0t6emRMU1lvazdtVENKZWpNem5R0gG3AUFVX3lxTE12V0tqOG9Tb1NnWVlxcng2SjI0V3Q3Ul9tcTJpZUNvakE2a2RhWmZDVHg4TEp4RENfWGRTMmNEazJhTklDRmZoaTQ5bHNsd3FDUllDbmdib3FQVEhwSGEtZkRCQ3c4dXN1WWVXX293TDM3YWs2SlpvRTBhWm9qMElEa3VjZ05tNXVoOW1RY1ljUXJWa1RsbGZRdkpyTjlRbWNBZHFMc0pJOUNyNVFtaVNGaFRVM0Q1MA?oc=5",
+      "tanggal": "2026-12-23T05:52:38.000Z",
+      "sumber": "Nawacita Post"
     }
   ]
 };
