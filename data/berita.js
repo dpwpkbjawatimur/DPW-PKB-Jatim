@@ -1,8 +1,54 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-30T11:36:02.451Z",
+  "diperbarui": "2026-12-30T12:42:42.229Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Jatim",
+      "topik": "Pendidikan",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [
+        "mlg-k",
+        "mlg"
+      ],
+      "judul": "Evaluasi 11 Persoalan Kota Malang, Fraksi PKB Soroti Insentif Guru MI dan Perundungan",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOdG9PNGh0LWpMWTdNcnVNajZTUHpvM0J6ckVNQzdCOUhRc0hVcjFQRHZKeFRjZExqV01DVTJ4N19OUmFKaGFBOUlEWG5BX0lRRTQ5aGtIZ3VJVWl1UHlFQkgxa2ltOHUyczJSRVBVUTZxU001V2xYLWpKMlptUnAxbjNWN3NtT1pncnVMWHZXaURRejg2dTV3cFRnd0dtY3pnbVgyRFNSc0c?oc=5",
+      "tanggal": "2026-12-30T12:08:50.000Z",
+      "sumber": "Memontum"
+    },
+    {
+      "cakupan": "Jatim",
+      "topik": "Legislasi",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "Lentera Today",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOaGd2dnFIQ1JYWEZHRTFzV2lROUt0TXpJcWlPX0FNLWlOWER0MUtON1ZLSy16TXhGdXR5VG9Jd1FqMnRSN3FYOUZXb29qb0ZHcndfRWNfMmx5ZGttVVpwMklmMHVrNGNQZ0dDejVJY2xLU19vXzdfVlllckJ3MkFobjIyYnBzMVZqekpLTGNyMWhMZkpLV3FsUGsxZVZWdG9VWm9oZ3kxcGVJaWZVaGxrSHhrMHg1UVE3QkZMT2dnUEY?oc=5"
+        }
+      ],
+      "dpc": [
+        "mlg-k",
+        "mlg"
+      ],
+      "judul": "Evaluasi Akhir Tahun, Fraksi PKB Desak Pemkot Malang Benahi 11 Persoalan Strategis",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPODJYVWZLT2ktQ0VnVFl0OWwzZUthT1hseldLOXNhdTFrYXZ1X1NjOElpdE1PLW5BaXhjOFUtbWxBT2ZmN1h3TzRoTXpSenc3SGYya3U5djZJc1FZTExXOGVjYmY2VE92LTJncEhGRGxxZHFNbWNkSU95cEV5SWllYlNkSnp2bXJQSk9hN0F1LTVJRXFoUk1aNWROSWFxM21mN0g5MW9BRTNtdGNqellGaWt6Vmt5a0lv?oc=5",
+      "tanggal": "2026-12-30T12:04:23.000Z",
+      "sumber": "Lentera.co"
+    },
+    {
+      "cakupan": "Jatim",
+      "topik": "Legislasi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [
+        "bjn"
+      ],
+      "judul": "Setujui Raperda Pengelolaan Aset Daerah, PKB Beri Delapan Rekomendasi untuk Pemkab Bojonegoro",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOMV96U0V3RG1CbEpSWUpaRXFaRnI4UjA2SG5DYW9FUU1NUVJleXNpQ3REQWNGSE81QjNHZmh3XzhjVkhvcHEtTmUtZVhkS1RFanJ4WTVITmFWTWM5dnBFTzRkTmpPcExER2xNOUdWdUE1amdFaS1Bc3VuSHdsNXhNR3hINlZwRm0tSzBvSlV1QldsUFlkb1drelZSOFRHR0t4N2JVZG94WU5telZHdmstd3hmZUxYYURPT3RDTkQ5Q0NMMElIX2c?oc=5",
+      "tanggal": "2026-12-30T11:56:13.000Z",
+      "sumber": "kabarjagad"
+    },
     {
       "cakupan": "Jatim",
       "topik": "Legislasi",
@@ -105,7 +151,16 @@ window.BERITA = {
       "cakupan": "Jatim",
       "topik": "Legislasi",
       "ringkasan": "",
-      "lain": [],
+      "lain": [
+        {
+          "sumber": "MalangTIMES",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPZ1RYUGZCVk9MV3EtSHhsc0FOanliUUMySHh3RF9QVGNVUTRRQUt4dnAtd1VDMjZmY2sxMVFoYW5yWV9pYjl4SmFrdUZ4WG11NENmZGFEcndKdzdKekZlV1JaWjJQalNJZ0dOUWlhV0F3QzVGazVqY3FLVlFlQ2FsbFgyNDNra29BMjFhUnYwNi05RGZxWmptSjE1Q3ptWmZXOHJuOUgzX0Jpa3U2czlYRXhhNjE1WmZtZ256YXVRcHRwZkhQZVBNaF9B?oc=5"
+        },
+        {
+          "sumber": "Jatim TIMES",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQbWFqX0tJUS1KTGhZdXNKMGVIdm5IN1hsS2UwNVJOUWhJMld5NXBPRzBpRGc0V0VUTTR1SU1DZ1BsTlo2Ti1SYUtEQnVwcWhVMjlSZVJFdDVtMER3d2g5QnZoWGxUbjdOSnBvaGhoZEpjZXlzQjduY0NGTXpBb2V1dlVKMmpQVmZWM044OVJQNWNCZGpybFpXMmQyNmx6cEhqTTRuYWN1ak9zb0NnRFlIQXZRY1NfaTJWWHppVXk4RFllakVnUUlULQ?oc=5"
+        }
+      ],
       "dpc": [
         "pon"
       ],
@@ -192,6 +247,10 @@ window.BERITA = {
         {
           "sumber": "dara.co.id",
           "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQbEFWM3ZHT1lGTUNSNW5kYWgtNXFrczJOMk12ZmZtY05QV1BIa2xycGtRZ2F1ZVFVNW5PRW55dlpQbnJfQXhLNm5FVzdZNXR3M05PQU1sYWlLc3k0OHEyT2JfOHhSeU10OUxvSWU3U2ttcm12Q3B0VTlIZjEtZEJrZ3hqbE1IWTdzMkZjcWJXd3ZiNzZ0My0tRGNHNVhDLVBsazl4a0x6VWFzU0dWcHUyVTRCQTBBcVB0WE1fUnpkU1E5WUduNTJlWQ?oc=5"
+        },
+        {
+          "sumber": "SketsIndo",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUlVFVFc4eXdCZ0NXYUpBcTRkc3ZHcDNoVUpFOE5UUFVoWFJvS1NBUTJnWnJFTUJZSUJJTDdoeTM2T2RWZ1pEbXotR2IzV3RJQWNpYTM4NV9YYUMtVGVieVZYQmdUTnVudy11bENGV2I4VTNfcTQxX252SHBuRG5nU1dCTHRkc1dRbTg5b0s2QnJXWlZ3THVMdFllQ1l2OHBGTFlkTUFKV3hUR1d6MHNkSm53?oc=5"
         }
       ],
       "dpc": [],
@@ -2136,17 +2195,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNbHMwUkM4MUFUZWdWREg2SGVYY1p6c2NLTTZMTlV6SEtaMUVKMFdZNGs3SENWWWJ5ZEVrNXNBOEpwN3dNQmlzaUFQNWdzYmp2NDI5eTd6a01sYzBNZk1FWjVDSXJNZEJBMEJ1OUJibkJ1eGhTTmxkNGV0ajE4a1VUcWU4RVYxcjBKell0T0FkQml6NXloZG1lNHpR?oc=5",
       "tanggal": "2026-12-23T12:44:00.000Z",
       "sumber": "Liputan Jatim"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Kemanusiaan",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "PKB Kota Pekalongan Buka Posko Sahabat Rakyat, Warga hingga Gen Z Bisa Adukan Persoalan - jateng.disway.id",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPb1EwT1JCMWxud1lpVzRNdkd1bXhERjZidkRlY3A4Wm9DYUxuTWx2VnFKQk9JdFF4cnpKQjBrM1JQTk9iU19FREtqeDlmX2JjVXlUSS1mNkxFa0VYRHNqVHpKNEduQy15ekNveHR6OEJBS2hQNWw5Z0kzZGZ0TXEwVGVQOFRBZGpnaGh6eFJkSnR2TXQ3T09MeUg2bUpSZUlqemRXUWZISnFoc1pjMHhoNUw5N3NRZXl0T3N6WGV4TjNrSk9sWGFhbWhXVDZ2WnJkcjBBOUV1ek7SAb8BQVVfeXFMTndOVmFmLWRBMjFUTE1PUFFyM3hXSnNtRkY3blNsa3J3czdLLUIydTlnaVJlVHV2UW83OHJOQk9xQjREbUU5V1FCNFpnallCQzZ5eHNZVzNzcGxuSjNSbzRidE1wSGZoTHkzQ1lCSkJYb2pHa3R0QmtVaVo4N2I3aTZNR3VOUzZTeFJudzVCWExYY0UydldiZUd3SWR0dDB6eUZFZ2NiNGZudDVpRDg2ejZKb09HR2dKV3ltUEpLRWM?oc=5",
-      "tanggal": "2026-12-23T11:44:00.000Z",
-      "sumber": "Disway"
     }
   ]
 };
