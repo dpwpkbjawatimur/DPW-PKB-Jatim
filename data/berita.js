@@ -1,8 +1,32 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-30T08:52:37.328Z",
+  "diperbarui": "2026-12-30T09:43:12.349Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Jatim",
+      "topik": "Legislasi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [
+        "pon"
+      ],
+      "judul": "Refleksi Akhir Tahun 2026, Fraksi PKB Soroti Jalan Rusak dan Aspirasi Warga Ponorogo yang Belum Terwujud",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNMlRxd1htNE15Tl83RElPRlF6R0FyekpvYXZSLWNVVGVkUnU0Ny1QZ0R6NnMyckh5RGZ3OTJ0aUNjTy1WRGRhMEwtRjZIemM2T1I2bEFIc1NkdFQyd1FfNTJkdGFnd1N6OGYxelRzUHlYbDhiSFlUWjdCR3h4MF9lWnBRaEppcmx4Ylk2TFUtQkZqdy03bzhpdFlncjZ1dkI5X19tamxjTGx6d2hoNThpUGU4WU9IQnJuREdOSi1oS2dWV01GWWVsZA?oc=5",
+      "tanggal": "2026-12-30T09:39:28.000Z",
+      "sumber": "Lingkar Wilis"
+    },
+    {
+      "cakupan": "Nasional",
+      "topik": "Ekonomi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Menko Muhaimin Soroti Jeratan Pinjol dan Judol, Desak Pembenahan Ekosistem Pembiayaan",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNY290N2xUeWtVWk11dkVaOHNqN3d6VVhwcU55UDA4Ti1HVy1zT0VXRHlIU0VBeklYYmVwYnV2clRqR1VwNUlOQlJ3YzJXMm9qVjhPQ0xGT3ZiUGcxaC1yQzBhREhockxfVWU4TjU0QWJjUEE3MDE3OE9Ob0ZBT05tTkRSUnRfMTFTYjZ3Nm1wX2w4TGk2ZEdSVGVETkxCTHFfZW5lZnkyWG42c0FaUWNSeEs2WGNGbVJJVm1JeXhobjdlWFUt?oc=5",
+      "tanggal": "2026-12-30T09:19:00.000Z",
+      "sumber": "Kompas.com"
+    },
     {
       "cakupan": "Jatim",
       "topik": "Kemanusiaan",
@@ -64,6 +88,19 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNaGExWnhYcnU2QWJrX01aalRyZGVQTkg5d3p2dGF0TENhclNFaVV0Q2diMmdKY1JnRDZZRjh1ZW96ampFUWZfU3piZElCSVJIYndsRG90dTFnX3ExWktJQzBZMkx6TTM0LXNoam5GN012emVPNktGWVVua3VlOW1QWVhnaTlJdXUyMVNoRy1EUXhhSjN4ekUwR3FucWVLb1lYcHA1ZVZ1b2JGaHBmTFFKTGxyUVotclMyOEJXay1TNDhZN052VnlZa29HQ0MtMlZTOU05aUR5dVM?oc=5",
       "tanggal": "2026-12-30T04:53:11.000Z",
       "sumber": "Tribunjatim.com"
+    },
+    {
+      "cakupan": "Jatim",
+      "topik": "Legislasi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [
+        "pon"
+      ],
+      "judul": "Fraksi PKB Ponorogo Evaluasi Kinerja 2026, Infrastruktur dan Pelayanan Publik Jadi Sorotan - Koran Memo",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPeVF0Y1NRN0dtSE5JUDhJY0ZCdFJnLUp3UTd1aW9JRmRzQVdvZ0xKVVNuenY1RFFWRHRIWnhMN1RZVjVNWXlpRHlLT00zRVBKaVg1WEZ5cmdjNUNFWWJZNExtRU5oQktGUkpONzBJZlhtR1ZtWC0xQS0xcWNTNFg0bDhUM3ZodzdBRFU0WHVLQVZwSjlFdXQxT0FQOHFJMUgtMm9qUXpMSHA4ZklKMVZ0OENzbnhFTUFVZnhuSUFlUVNEQmpaV0JRMXdzejZDYXfSAdQBQVVfeXFMT3hWN01iRFJxb19tRmZjbks4ZEthd3l1OHNmMkVYN1ozREsyc1N1ZHJCdXY0dHdvbDNMRmo4RWVhQ3JTaTRWdV96cTNPdm93S09KQzVTRTlTZFZRQzVnT3U5RmZwR0VfYlRyenUwOHZEQUZFNGtUSU9UUjM5TkNPUEZZRzZJalh0UzM5Q21UWkw4WUNaUnFpdDRwR0ZFSU9Ga21TTkkwRWxjMTdsYzZUZDlFTFotNGJQVkNWbWtiSW5CTlNHaENoYzJid0dzVURCR0FybzE?oc=5",
+      "tanggal": "2026-12-30T04:38:40.000Z",
+      "sumber": "Koran Memo"
     },
     {
       "cakupan": "Jatim",
@@ -681,6 +718,17 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQaUNaTmFBR1NnT2F0dXQtNUpMSWd3Z2FlSG0yeTNXZHhDSHU5cUtRZjRlVDl2WlZBZkt0OFpna0k1cUkxMWJpZmY5bnNqMF9LZUxKeWZYdzZocVUzejIyU1BUemNNXzZiVy13emZFNnpRcnZuR0FqcjR2R3FVSGlFYUw2MXVoVHAzMEV6ZF85YUxYd2VNbHhLcEJiSk1zY3dmQUcwcGxnalB5TFVROTdVUWViMGlvbmRyV0dmY19UTlNJV1JKVm1DVVBzNEJURno1TllkMw?oc=5",
       "tanggal": "2026-12-28T07:49:00.000Z",
       "sumber": "TIMES Indonesia"
+    },
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Hadiri Pengukuhan DPC PKB Makassar, Appi Ajak Perkuat Sinergi Bangun Kota - sulsel.disway.id",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQLTFwVTdCUHphZEMzWk5Gc19IdC1pYlFKR0JKMTZSbmFPSGw5NVhxM1RGWS1QdGNWdTVJbXRPd29CMWxwWWJZbHkzbE92bXVVMzlGUWE5LTdibWIxVkJKMmdZU2JwU3BTNTc4NENvd0tPQmJIYzJoLXRUZU9leXhIRHRiWDN3N281eHJBdGZOS0psX1pBYWxybVdvaUdRV1ozaHZ1azlnVjVFSzlPcUdoS1Y2WGfSAasBQVVfeXFMTVBfbHdZdXhlTmlFdWNqZHA3U0tZLUZZUFFBQUNKTDBjS1JkWlJCSnJUZ2cwNmpTSzdRZ2tGcjJEeGstckx1Zk1LS0g1WFhUVUtNMjZGRVRuakVsekZpdzJhby1TTkRRNUxRenJUcGI2VTU4ZjBOY2VXOG5hYXRnMDRuM2x1dGZjWHBlcTZWbFV3ZEtVWEFtS2hDMmpZODN1MERrTW45VXFtdzRR?oc=5",
+      "tanggal": "2026-12-28T07:15:00.000Z",
+      "sumber": "Disway Sulsel"
     },
     {
       "cakupan": "Luar Jatim",
@@ -1937,6 +1985,19 @@ window.BERITA = {
     },
     {
       "cakupan": "Jatim",
+      "topik": "Kemanusiaan",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [
+        "sit"
+      ],
+      "judul": "Jalur Pantura Situbondo Sempat Banjir, Fraksi PKB Bersihkan Saluran Air",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZV9fR2JwTWZtM2tEd2ZsZzZjZ0JZWHVNWXdPTXc0eGRvN2x5WURqYzBGSno2VndoR0pRTUU4ekQybXBVdFFvV0N1czVQLS1tN2xSQlVQNnBEZnYxa0lJS0syX1ZuMWNwNjlQTjhMMFZ1SFdwSGZZWDRNN3hnMHFLQ2xFUEhha0RGdXd4TTZETHZwYk1ZQ20tdldxOVp0U004cWpTZA?oc=5",
+      "tanggal": "2026-12-23T21:08:00.000Z",
+      "sumber": "Liputan Jatim"
+    },
+    {
+      "cakupan": "Jatim",
       "topik": "Politik",
       "ringkasan": "",
       "lain": [],
@@ -2095,60 +2156,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB1ODFTZmE4anVLYmkwUk9JdEEtN0hTdW9BWGFKVWVsaEdFeWhZVmdwSUNDSW1lMUJsYmJ2TGlNU2VXUmcyTC1QdXYtTlRSdzExaXkxRHpsNWozR1l0eFBJWXpFMUJxWlNocnNYcUJKRUtoeDFPWUE?oc=5",
       "tanggal": "2026-12-23T09:49:12.000Z",
       "sumber": "JatimSatuNews"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Organisasi",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "PKB Ajak Masyarakat Peduli Lingkungan Lewat Gerakan Nadi Kota, Kader Bersihkan Sungai di Tenggilis",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPR0xyLURHYWM4YXhrZXFjWVBnQk40XzFxMlU4Nmhva25ybi1VZ2NEWVNsNldJeDlxa1VqQUg5RTdoTnZ6V3hmamJhV1pxano0bjhMYXU5SUhZdGVyZGxCdE84SUZuQ2JINUUwNGFiTVg5eEdsQ1lqQlk1UkZfcDdISDE1RlNWYnBXYjROcTlrWFVObUJFOVpuRElLS29WTDRlYW80aFZwRmowRWtCQk1uYVhmTE1zUEFPUDJIWW5hRWt0MzExWHZfTExlMXpScU9vaFhWa2VDa2p6QQ?oc=5",
-      "tanggal": "2026-12-23T09:14:59.000Z",
-      "sumber": "Tribunjatim.com"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Disway Sulsel",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQLTFwVTdCUHphZEMzWk5Gc19IdC1pYlFKR0JKMTZSbmFPSGw5NVhxM1RGWS1QdGNWdTVJbXRPd29CMWxwWWJZbHkzbE92bXVVMzlGUWE5LTdibWIxVkJKMmdZU2JwU3BTNTc4NENvd0tPQmJIYzJoLXRUZU9leXhIRHRiWDN3N281eHJBdGZOS0psX1pBYWxybVdvaUdRV1ozaHZ1azlnVjVFSzlPcUdoS1Y2WGfSAasBQVVfeXFMTVBfbHdZdXhlTmlFdWNqZHA3U0tZLUZZUFFBQUNKTDBjS1JkWlJCSnJUZ2cwNmpTSzdRZ2tGcjJEeGstckx1Zk1LS0g1WFhUVUtNMjZGRVRuakVsekZpdzJhby1TTkRRNUxRenJUcGI2VTU4ZjBOY2VXOG5hYXRnMDRuM2x1dGZjWHBlcTZWbFV3ZEtVWEFtS2hDMmpZODN1MERrTW45VXFtdzRR?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "Saefuddin Zuhri Ajak PKB Perkuat Sinergi Bangun Samarinda",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPdUFnUmU3T1JGNGo3WXhlOWNSTjlfTEtwV09lVlphN3BpSG81VUdUVVJPSjFHNVYtTmlFUm1GSmZSSmFJaEYtRlJwWG1wSG01OHlWR3dhckRlejVTaXgtdVZCT3plR09CY28zOVdQY1RkMmpwZU03b2dFWUVnVm1Qdkh2Yw?oc=5",
-      "tanggal": "2026-12-23T09:11:59.000Z",
-      "sumber": "Popnews.id"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [
-        "mlg-k",
-        "mlg"
-      ],
-      "judul": "Di Hadapan Wali Murid SMAN 6 Malang, Hikmah Bafaqih Ungkap Pemicu Utama Perundungan",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOaVo2emZnWHA4TkxjQXMzcUJ5UVR0VnMzQlNYeURLTmJCbnhvUWNQSmZCTGEzSzlSOXZpeTJNdnoxVnNaTEMxRUJKNk9HekxlM084N0ljeFUxVW1JZDVFb0FTMEktTHdEbjNrVjdiOXVTZ18wb2s1b2hudU1WZ0xzRjBmZnY5ejFTZF9OUzZ4aWNsVkcxelFDVlN1NEVTZko0ckFEbjNqaXA2SjF2ZmktNA?oc=5",
-      "tanggal": "2026-12-23T09:08:00.000Z",
-      "sumber": "Harian Bhirawa"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Kemanusiaan",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [
-        "sit"
-      ],
-      "judul": "Jalur Pantura Situbondo Sempat Banjir, Fraksi PKB Bersihkan Saluran Air",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZV9fR2JwTWZtM2tEd2ZsZzZjZ0JZWHVNWXdPTXc0eGRvN2x5WURqYzBGSno2VndoR0pRTUU4ekQybXBVdFFvV0N1czVQLS1tN2xSQlVQNnBEZnYxa0lJS0syX1ZuMWNwNjlQTjhMMFZ1SFdwSGZZWDRNN3hnMHFLQ2xFUEhha0RGdXd4TTZETHZwYk1ZQ20tdldxOVp0U004cWpTZA?oc=5",
-      "tanggal": "2026-12-23T09:04:00.000Z",
-      "sumber": "Liputan Jatim"
     }
   ]
 };
