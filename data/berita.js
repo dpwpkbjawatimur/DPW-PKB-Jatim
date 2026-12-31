@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-31T00:02:28.050Z",
+  "diperbarui": "2026-12-31T01:32:16.226Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
@@ -559,6 +559,19 @@ window.BERITA = {
     },
     {
       "cakupan": "Jatim",
+      "topik": "Organisasi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [
+        "bkl"
+      ],
+      "judul": "Baiat 70 Kader Loyalis, Ketua LKK PKB Bangkalan Farid Dorong Kuatkan Grassroot dan Gerakan Digital",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNOGo2MmEzUzF6MG5lVkE0MzFQMW5hVk1pLUxENUdLYjFZeDc5NW1haUZTakFMaDR3LURMclY0Ty11ZkhldVVjdFU0UEl0bFU3NG5SaU9fb2ZGN2NpU0h1Y3J4S29nYzN4SlVsN0F5NVYzUmlVV0VvdWNuOVJIMFg4T2huSGtzMTZTNnJzOXB1UkVrbE9HNE1vbjlGRzdoV0EzX3U1OVhYV2REbk9YYXBCZHhteXVvM25kdmthZzB2SUdvRDFkVDFXbnFEdTNYd3Z1aXYtSFg5SQ?oc=5",
+      "tanggal": "2026-12-29T10:45:00.000Z",
+      "sumber": "BANGSAONLINE.com"
+    },
+    {
+      "cakupan": "Jatim",
       "topik": "Kemanusiaan",
       "ringkasan": "",
       "lain": [],
@@ -879,6 +892,10 @@ window.BERITA = {
         {
           "sumber": "Suara Merdeka Pantura",
           "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNdGF2VVphTjhJb0RlV3hCUURTTHJiX0lzdjhFN3lBOFdNQlhnMlVUcnR5TnpRVDZRby1YODlicGQ3SW1tWTlPNFhlUmdvSFVvaHY3VkFFYzNLZkRpSkZBUlh5VUFBVHllVUZYTzRCZ0hPelk4c2Y2ZnIyNVdpQjZjWVNTdk1RRVE2S0NpUVpVUjBtZHVzaDVONDdURENOa3Q2a2JBT05rbDVVWk1zUTR0dlU4cUZvejRyRFNZVG9MdlJSdmp5S3FpQlo5OXQ5WXZGYTZtMHNtZ242WEHSAeABQVVfeXFMUGNac2JSNmI3YjVNQUdwTHFIOVIxMVNVMEotVFZwR1hPeXhGcG5ReXd2YmE3dV9LNFBmYXhtdXRuUmZ5VWM0UUVJR09NWlZiczE5T3NwSDJ5UnIxZUxCUTlhbjNVc1JUT3B2SWZNSkNZb3BOQnFsNWVuQnItM18wZDhkaVVBRldsSERZV1dQdW5YMlhyOG51aEQzRTBGN09vNElmUHlETlQ4V1lTaENDdFNLV0kwM0NxcTZNNzNsVENkSFdrQTRJaGdxYlVObEZGaTNNaGRZeXZlbkM1S0pfMmI?oc=5"
+        },
+        {
+          "sumber": "SMPANTURA",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOanlsOXV6TDFfeFFMbnJHLTRmTWRxeDBjV0FJMXdqNGo2YW91MW0tWWRJRmxHS3R0SGIycmF4STJob2E1SzFxeE1Bdy1zNmNmZ3NZUnBDdjJrV3lBcmtYZHJLbldTYlYzeFJnRndDSzlZdHJqVWQ4ajFKa3VQODBkeTJmcUlvcl81cVhpNU9HNmU2SGZESlRRRU5yWUVkbXpCT3A0WVhpeGZORlFaNWVGTHN5ZzcyUkxJMGoyZC1KQUlkcVpWS0E?oc=5"
         }
       ],
       "dpc": [],
