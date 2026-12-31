@@ -1,13 +1,22 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-31T13:29:33.022Z",
+  "diperbarui": "2026-12-31T14:25:15.328Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
       "cakupan": "Jatim",
       "topik": "Politik",
       "ringkasan": "",
-      "lain": [],
+      "lain": [
+        {
+          "sumber": "Kabar Jawa Timur",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPQWhlZWh6eVp6UlAwRnpiU3ZMbjcxb1NkUGF5NUF6M29SU0lGQUhBX2FGMEs4RHBBYVhlM2FGTE52Yjd6eUk4VmprRjdWRG1aUmZrT3ZKQ0EyYTE2eTJYTFlNeXpTOEVrWDVUTk1TUlRNblN2NmwyemdLdGlZTHNJdWZjUUc3d1hNN2xKTWF2eHlHZ2N5QXhIb0RycDMyd2tx?oc=5"
+        },
+        {
+          "sumber": "Mattanews.co",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNdUl5ajktWnVIcHVFam1URnVzdlhQb2tJUV8xZy1nR1U2eldfUDBRb2RMNjlrbVVMeXhhalRSRHUzbTZEN083dXpBUlBZYmlwTWtpUjhwU2t5aE9jSm9vSlRiS2lmSUVENWhCdnZOQWZlNEQ2amdQSFRuN09jLXdka1lIYnozYVFXNVEzeWZfZ0cwQURy?oc=5"
+        }
+      ],
       "dpc": [
         "sby"
       ],
@@ -33,7 +42,12 @@ window.BERITA = {
       "cakupan": "Jatim",
       "topik": "Legislasi",
       "ringkasan": "",
-      "lain": [],
+      "lain": [
+        {
+          "sumber": "Pikiran Rakyat Jatim",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPYV83WGdSODl5dmg4S2IwdDQ2UVFQam43RkVhZy1fbDFVU1lNdEZZR2dTSVJqV0p2WjQ2Q3JjdVdid1JtR0cyRmROMFhxdHlwUGhmb2FKNk9wZTBZaWMwUVZvcmRNX0NXR1dEM3JGTVJ5VldBNTdOcFVRM2xiWldNendpd2tBeFRWNm5xZG1YSVl1YkRrVXl2d0ZfV3pLLXRTWjBMd1FhbEdocHdIZWJpZE1KYXlzNnhzcE5vOC02WWM0WDljWWVTdzVyVHdvRHB1MWc?oc=5"
+        }
+      ],
       "dpc": [
         "sby"
       ],
@@ -2176,22 +2190,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSXR0Zzc0MURQTERiM1lxU2pQOFpMNDBudnRZUEk4RXRCZlF3ZUd1d2NrcnQxTzRDeVYzckgyNnFaR1JMcElCdFZ3RjZSYzVzdl9KaHNXTFgzNjV1SXM4bnBLQ2F1cHlqMEl2cDhXMWdxX0NRX0kzMUpqMmZ4QlptUTNVRVZmbUpVdUFVMUliRnJHa0pIamJFUVFFR21SUDQ5cU5GMnJ3a2pwcjBZQjJDYVBOMC0?oc=5",
       "tanggal": "2026-12-24T23:32:38.000Z",
       "sumber": "Berita Nasional - Media Pencerah Bangsa"
-    },
-    {
-      "cakupan": "Nasional",
-      "topik": "Legislasi",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Liputan Jatim",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPN3Rnd2pJMWxJZlNfRVQtalNWRXZULUJiMHotamRiUjFJWHI0NHJoYll6WjR6WEVQYWlmdnRqNktPOENfUmhFX3V5cXhaYjhOaUtNSTM0TjNMelppUzlXZ0JhR2ZTdjFjVUZxdUU2VUNBdl9HWGpuSlpWM1VuRGU2TWswS3QtMnhLcnh3cTF5djJ1NjctSXJjU1J0ZS0tRS1rR1ItX3llc1dUOUF1?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "Fraksi PKB DPRD Kabupaten Pekalongan Gelar Gerakan Nadi Kota, Bersihkan Saluran Drainase di Wilayah Kedungwun - radarpekalongan.disway.id",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOcHRUaXFTUHNRSzVwU2VJWlppakIyQjR3TVItTEJqcXZGOE1nM2hhdXhhUjJLV3RaaUNvZHRLcC1iNUhwREoxay1YeWVmOVRHYnhQenVYSUxTUVUzTTJlNTY2bjFPV3JlQk1lSVZqZXlnT0xLS2xwZEpiaW9uRF9NeWpIam15Uk91ODBaa2djdmQxSWt3SkVhWWZvenBVM0QzT0Y0YVJqcTJJakdUSTN5UnNmTG9JYzAzRWJCNEdfVXJVQ2dhcXZtcGg5bjRFT2ZmTGZTcVJ0eWgwYnlLWWs0anRVUTZDUmQ10gHoAUFVX3lxTE5wdFRpcVNQc1FLNXBTZUlaWmlqQjJCNHdNUi1MQmpxdkY4TWczaGF1eGFSMktXdFppQ29kdEtwLWI1SHBESjFrLVh5ZWY5VEdieFB6dVhJTFNRVTNNMmU1NjZuMU9XcmVCTWVJVmpleWdPTEtLbHBkSmJpb25EX015akhqbXlST3U4MFprZ2N2ZDFJa3dKRWFZZm96cFUzRDNPRjRhUmpxMklqR1RJM3lSc2ZMb0ljMDNFYkI0R19VclVDZ2Fxdm1waDluNEVPZmZMZlNxUnR5aDBieUtZazRqdFVRNkNSZDU?oc=5",
-      "tanggal": "2026-12-24T13:53:00.000Z",
-      "sumber": "Radar Pekalongan"
     }
   ]
 };
