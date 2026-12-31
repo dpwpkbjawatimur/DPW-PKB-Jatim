@@ -1,8 +1,21 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-31T12:05:50.698Z",
+  "diperbarui": "2026-12-31T13:29:33.022Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [
+        "sby"
+      ],
+      "judul": "PKB Surabaya Soroti 9 Persoalan Kota Sepanjang 2026, Desak Pemkot Segera Eksekusi Pembangunan - memorandum.disway.id",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOcDBlOFY4c3FMQUxCWFhCaFdSQVM5ejlRMU02bm5GaFBiS0lPb1BTRjZucGl0N0w0TUp3ZHpQVldsWTZQTzFBSTczUmhiSVJlWFBIMGdja281Q1RJME9BUGVWbkltWE05eHRWRjhESjRCNmZ5LWd1U0Y4eHNtY0tsQzdQeTlJdWpQVEZWTlFMWWVlYmVfSklITk5rUzZ4QTA3TS1OaFpWYy1oOVZWalh2dXU1TDF6WXhLQnpkMl9KaFBEblBMbjNXQzEwcHpjellqa1RXZkhqdU1md9IBzAFBVV95cUxNOTNXbmtLMDhGOHFPbVdEd3ZSMThuWTFndEI2VlRydXNVOEgxZU5BaGs4TUpoRnBoUUFpdEltbHAwUnk0eVFVOUJMa2tXLUJRLUhlS0ZDMm04cmp0eGZ1ak1hdVJTTFVySks5M0hDYzV1Y2paMjE3cjhtcy0yZ2pPdlB3dm10Z21Oc0JZMENfd3oxdl8zVGpXNXF0TGVIRVBSYUViZVdIQVNsXzdJdDgwTks2dUVmX0tyby1tSGwwaTJ3VGRyRVJkampMUHA?oc=5",
+      "tanggal": "2026-12-31T11:51:00.000Z",
+      "sumber": "Memorandum.co.id"
+    },
     {
       "cakupan": "Jatim",
       "topik": "Politik",
@@ -30,6 +43,19 @@ window.BERITA = {
       "sumber": "cakrawalanews.co"
     },
     {
+      "cakupan": "Jatim",
+      "topik": "Legislasi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [
+        "sby"
+      ],
+      "judul": "Diary Fraksi PKB Surabaya Catat Sembilan Persoalan Pembangunan, dari Rutilahu hingga SWK Sepi",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNZTIwWXVpZGcwZHZzcmh5WU1nS25BQWpvMU9XRFVkTjZlSDY0SUgxS2RGQUo5cTUwVEx3blBmSWJRbmhzYThMaXpVaVN0aHhnVlF4S3YwdnFIUkNGcW1DaDF0d2d6UUkxQjVIYk1QcWlwVXR5eGYtdmJ1bTUzZWlNUmtQY1kzUmxrcDlfRm91VXh2b05IU1p3T0VBdkRzSDVucy1ZMzViS2JYcXVLc1BYOG0wOFQzQ2ExbngtS1pFazFrcm5D?oc=5",
+      "tanggal": "2026-12-31T10:49:00.000Z",
+      "sumber": "jatimupdate.id"
+    },
+    {
       "cakupan": "Luar Jatim",
       "topik": "Organisasi",
       "ringkasan": "",
@@ -50,6 +76,17 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPRXBRVWhBQ0VKT1VJbnVVaWQ5X3QwTGppM3dadEtKcWRmZnc2SzB3OUs1NkNpZTlfVVhYaHdnZElBc2FzZ2xJQlJnS0xVLVJNblBiR2pOY2FWUnZZUkU5YjVXTjJlSjhnVnNnQmJlUkwxbGVwcEFZWEEyLXNQcDBOUnp3MkxjRlhsdk5EcnN5M1dXXzRQcEhLcDVhWFVCZklIY3dkRkhyNTFLU0xXR1ZRUmRqdWhRVU9rdHNmVWo3VjJrV01EVHVaOXhBcFRweWF1SjNtUmFFUmwyMFlxcmR2VTRn?oc=5",
       "tanggal": "2026-12-31T10:04:16.000Z",
       "sumber": "NTBSatu"
+    },
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "PKB Sumut Ditantang Tinggalkan Politik Seremonial, Muniruddin, Faisal dan Edy Desak Pembentukan Tim Advokasi Jemput Bola",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQbzhJdWlMVGpVcXI2RWJZZUs1SmlBMlZpd0RQZVNEZzEzWC1PTV9HdGlObmYxRnhVVnQxcGZzNUs0RkI0blVWSV9IWVFmN2dQaWp2b253SkdCbGxHc25RNWVuTjFyNjBMRjI5eThfX1R3RXRJajVaNmFDNVY1RExhSXRWZ2dqaXRSV045bDZrcURqSGdQaFdwaXJNVmdmckZ3NHVGMjg3Y0w2MHVJSUhROURNNkZLVFdaQ05Qc2Z5VHpiQVJ5Ml9Tcmxqd0x2dDZZcVczVXdPYy1aZ3htdFg3TFhiZEJfeE54aFHSAeoBQVVfeXFMUENuY0VxOVVPR3pTUnNJbUE3VnhNZmIwTk9WN0ROYmxhZ05JQ1pGMFlVNTlqQzVtNFByTU5nenlpTVdvY0ZtVU1RbkoyaU9UVFFLQnU4c2JSS1ZvNnB5cVVwZWdUMFZPcTQycmdyYVg3UUhqS1k3dHRpbXZ4MW1YcjFjSGI4UGNyYkU3ZFJFb1BLVlkzallhT09VVXMxX1pOYXZXVFFLV1ozVldDNng1U1p5V2hlVUFSeHFUdlpTakZOV2dnTVZXUm0wdWxqaF8zQ2Zuay1KNFNtSER3cTAyQ2EzNFhFZ0NNbHRR?oc=5",
+      "tanggal": "2026-12-31T10:04:00.000Z",
+      "sumber": "Sumut24"
     },
     {
       "cakupan": "Jatim",
@@ -1957,6 +1994,17 @@ window.BERITA = {
     },
     {
       "cakupan": "Jatim",
+      "topik": "Legislasi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Peduli Lingkungan, Ketua Fraksi PKB DPRD Jatim Salurkan 1.000 Bibit Pohon",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNclItNFRxWEJiMXVObkx2Nm9KSFU4anJ6TVJadTAyaVhPMEE5ZFJDZVVkSjF3SzVkZExIRzdGc0hSM05oQUlSOFU1WF8tV0dUQXJPRjZKNTl4WDU5dHp0WDhDS2R3Nk5USVVFeVNjakQ4RHFlLXZiQkVkTS1nLXZXcTNNVkRrUDVZSFJyd2dkN2FuVVRFTmZoenRoT3lqckpacGFRTVM2VW1UNnFTaW5Z?oc=5",
+      "tanggal": "2026-12-25T15:00:00.000Z",
+      "sumber": "Radarbangsa.com"
+    },
+    {
+      "cakupan": "Jatim",
       "topik": "Ekonomi",
       "ringkasan": "",
       "lain": [],
@@ -2144,35 +2192,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOcHRUaXFTUHNRSzVwU2VJWlppakIyQjR3TVItTEJqcXZGOE1nM2hhdXhhUjJLV3RaaUNvZHRLcC1iNUhwREoxay1YeWVmOVRHYnhQenVYSUxTUVUzTTJlNTY2bjFPV3JlQk1lSVZqZXlnT0xLS2xwZEpiaW9uRF9NeWpIam15Uk91ODBaa2djdmQxSWt3SkVhWWZvenBVM0QzT0Y0YVJqcTJJakdUSTN5UnNmTG9JYzAzRWJCNEdfVXJVQ2dhcXZtcGg5bjRFT2ZmTGZTcVJ0eWgwYnlLWWs0anRVUTZDUmQ10gHoAUFVX3lxTE5wdFRpcVNQc1FLNXBTZUlaWmlqQjJCNHdNUi1MQmpxdkY4TWczaGF1eGFSMktXdFppQ29kdEtwLWI1SHBESjFrLVh5ZWY5VEdieFB6dVhJTFNRVTNNMmU1NjZuMU9XcmVCTWVJVmpleWdPTEtLbHBkSmJpb25EX015akhqbXlST3U4MFprZ2N2ZDFJa3dKRWFZZm96cFUzRDNPRjRhUmpxMklqR1RJM3lSc2ZMb0ljMDNFYkI0R19VclVDZ2Fxdm1waDluNEVPZmZMZlNxUnR5aDBieUtZazRqdFVRNkNSZDU?oc=5",
       "tanggal": "2026-12-24T13:53:00.000Z",
       "sumber": "Radar Pekalongan"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "PKB Kabupaten Tegal Luncurkan 17 Mobil SEMAR, Siap Layani Aduan dan Aspirasi Masyarakat",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSG5RNWJZY1ZzSGc4eXhmM0E2Y3RPRFVxdktvNk9vRUVldGZvc09yTThXZk83YjVfSGM1Mi05SVR2UVJGNjBQc0xKVXpvQlJnNkg0LTNfRldnTE80N3RQUGdXNm83a2ZOMVBnbmR4TVBKcGV1eFl4MmxwWjdqdVJJTjlXZ3Z5Unk1aVZWZWpxai1rSVNtaThyaVp6aGRjQzRzbjFRX0pfMG1mNlBqcmJMZ3FEN3Y?oc=5",
-      "tanggal": "2026-12-24T13:20:24.000Z",
-      "sumber": "SMPANTURA"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Legislasi",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Radarbangsa.com",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNclItNFRxWEJiMXVObkx2Nm9KSFU4anJ6TVJadTAyaVhPMEE5ZFJDZVVkSjF3SzVkZExIRzdGc0hSM05oQUlSOFU1WF8tV0dUQXJPRjZKNTl4WDU5dHp0WDhDS2R3Nk5USVVFeVNjakQ4RHFlLXZiQkVkTS1nLXZXcTNNVkRrUDVZSFJyd2dkN2FuVVRFTmZoenRoT3lqckpacGFRTVM2VW1UNnFTaW5Z?oc=5"
-        }
-      ],
-      "dpc": [
-        "ngj"
-      ],
-      "judul": "Semangat Penghijauan, Ketua Fraksi PKB DPRD Jatim Salurkan 1.000 Bibit Pohon kepada Relawan Nganjuk",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNGw0UVg4SUQ0dzV2YkdKcU13SERpazRLSEx1ZTlyZlFRdTktTHhiSGYzbnR1MFI5cExHZjdYc1RzcFI4djRKOHh1OEg3c2QwaXFNVl9UbFd5TWdUblRCNjBiaG4yT2dZVVdwQzdWMC1FenIwZ25TOUlVOEE5cEZjNjlSS1NNNVRocnBwTldqVlEyXzhNRHNfN0RjQkx4M3BoOWNwNDVIZGQtanJxMzgwemJmYkNqSV91VTg1QzBHcjNrMmFBRFFiTQ?oc=5",
-      "tanggal": "2026-12-24T12:43:00.000Z",
-      "sumber": "Liputan Jatim"
     }
   ]
 };
