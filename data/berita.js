@@ -1,8 +1,21 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-31T15:16:01.025Z",
+  "diperbarui": "2026-12-31T16:15:23.364Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Jatim",
+      "topik": "Kemanusiaan",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [
+        "sda"
+      ],
+      "judul": "Catatan akhir tahun DPC PKB Sidoarjo: Banjir bukan lagi musibah musiman, tapi masalah tata kelola",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNTUtzZl9xaFMxTHFPTHZzSUloRF9TblQyYjB5SnBaanhyRkUzSjJ5SVhRVDB5NGVSTUpwdGloZUlxWDNuVHhKMXNqU01CVWwzc3FKWXJHTGxHcnlTWTE1Ukh1eVlfZEl0bEI4Y0hWZVJDd29qY2JCQTAzNS1EVkxYVjI4cjNUVnlKbmNiVThicEJqWlRObE1IYlg2OG9KUDZBMVZZSDdzbkI3WVpTb3JkcEFVVUt3dWVJekV5MHBiS0lVMU11OEN0Zkdjdw?oc=5",
+      "tanggal": "2026-12-31T15:16:20.000Z",
+      "sumber": "Media Berita Bangsa"
+    },
     {
       "cakupan": "Jatim",
       "topik": "Politik",
@@ -1237,7 +1250,12 @@ window.BERITA = {
       "cakupan": "Luar Jatim",
       "topik": "Organisasi",
       "ringkasan": "",
-      "lain": [],
+      "lain": [
+        {
+          "sumber": "Harian.news",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA4ckV3RlZNR200R0FxUjJKZzVicV9pNHVPZFUzdm1BbzFkajVwa29uTFl3OUlZVFdtR2VrWk40TlpxZjVrTTROeXJrMzczSUtWeU8xQW9qTEtlVFJnNnFjdUJDZ1U2TXFCZ28wVlQ0elJYeUU?oc=5"
+        }
+      ],
       "dpc": [],
       "judul": "Kukuhkan Pengurus 2026–2031, PKB Makassar Pasang Target Tembus Unsur Pimpinan DPRD",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNUm5lQ3pfRDBtVjlPN0hxcjNWRDNTSWpqOTlLOFJtUGFxRnctVlVheklHd3JGeS0xOVp3NlF5TFhIVDJ0WTF1c0hNWVNYNXlqN0ZpRGVWemh3Vkh4WDJpZFFIOWRpQVdqN05xWk0zX0xLbXlOanBuNXVxckVHOVBLa3RWd1l5aVgzUkRuWFBSUmRlN3FfeHdCSklQMkI2WlY5TWZIMWJmQjhNMWZVY0U3dFdfZw?oc=5",
