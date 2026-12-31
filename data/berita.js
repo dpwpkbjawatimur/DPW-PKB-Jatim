@@ -1,8 +1,19 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-31T01:32:16.226Z",
+  "diperbarui": "2026-12-31T02:43:13.868Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Rivqy Abdul Halim Minta Himbara Siaga Siber 24 Jam saat Nataru",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPeERxMXRQSWtQanpVdWtxbFRCLWRiNzh2OEx4SEdLTUV2STNfbXN1V2xrSDZCR3l0eDZXbnJWQ2RfNXpyc3NXT0JSRXBhQmUwdHFHVjJ5ZmloXzhlSmNWUVpNM0FFN19uSXFYZVdQVEpjVVZIeEg0cFFWZmRjaVU5U2ZfRnpTWVhWTno2d0xITUtxa1JVclE?oc=5",
+      "tanggal": "2026-12-31T00:27:14.000Z",
+      "sumber": "JournalArta"
+    },
     {
       "cakupan": "Luar Jatim",
       "topik": "Politik",
@@ -2134,39 +2145,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNcDJ3SGlsWnJ0QTlCaHRwLU9IV0E2U2JiN3VIbm9nZTYxdUJ3VmV3U216UzdCQm5XT1hQWkc2UnE1VDZRcFV2ME0tX251bUhWbktkMlBlTTl4bk5XaTZMeE5XOWllQll2Y2ZaSDlyZk1adm5seEFnLWlobkZuVUFFTW1ubGwxbVJTbHBfZWYwemlTeW5ldDhCWmJPRjhUVk05cG1JcWY5aG5na1lzU0UydGFEVGlfTHllekxFaTJVcVFpU1NaUmkw?oc=5",
       "tanggal": "2026-12-24T04:11:00.000Z",
       "sumber": "RRI.co.id"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Ekonomi",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "PKB Minta Aturan Pinjol Diubah, Soroti Bunga hingga Denda yang Bebani Warga",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMmtXNGVjQ3BuSGo4VEQtU2VoSTVKME0wX2Q2Nkx6YlhfZnhaLWk1alRFWC0yOUViNkZ3N3RrdnVpc0wycllaeGp3OW53dVEzYkdwOHI2MGF6ckx1LVd2YWxIWld5cVA1MEZzV2NEUkk5RzNqaHhxQU9xX2tGTkZCQ2R3eWdad3ByUkJ0SHRUMWtPenBUTTE0bktXdEI1Mjl3NGhVclJBbUREM2F2OThNWG14QUNlV25YMW9F?oc=5",
-      "tanggal": "2026-12-24T02:42:23.000Z",
-      "sumber": "Merdeka"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Jelang Natal, PKB Kotamobagu Turun Bersihkan Drainase Gereja GMIBM Pusat, Gandeng DLH hingga Jemaat",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPYTI0eHFUMGV6X0d3TXJ2NVZzUlRYZHctakhvN2VxODAwR2UtM1lzX3ppODFRWmF5SUdzMkV3X3pid19nQ1gwVzhjaWJGVTJMZ2J3c3RhSzNWbnZ0NnpuczZNQ2pnRUt4Z25xN1R4YWxyUmE0OG5Ub3F2YWRvVTZDbGVjWXByTHp2c1dXQkJmaHZnaVVpeUs3Q0lKcDlpOFhFZ3J4S0hrMG92aEhSYm1jbVpUZ0s2TnQ1cVlhSW56aV9KQVk3d05xVHlrN2ZMUWtXLXc?oc=5",
-      "tanggal": "2026-12-24T02:02:05.000Z",
-      "sumber": "ProBMR"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "PKB dan Jemaat GMIBM Bahu-Membahu Jaga Kelestarian Lingkungan Kotamobagu",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZi1MNWd4ZGtoOThjUWhITUw4ZjBEcTlhOEdkSWFzOF9kY2V4VXJJc0xZMFlDTGItNGR4VXZIbllRVFZIZHlrcVY4QUNMeW12azdDRW9KWUlycldScUNSbXl0bWtjS29mUGtRbm9TS2FuVmVvRTdobTZ1Wk5FcXY3dmNHcmdXMTNybTFRMEtJaXVZWjAzVmxXRHNRQWNWRzczXzFabF85YUk1UGRnWTlz?oc=5",
-      "tanggal": "2026-12-24T02:00:44.000Z",
-      "sumber": "DetikSulawesi.com"
     }
   ]
 };
