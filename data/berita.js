@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-31T22:03:25.546Z",
+  "diperbarui": "2026-12-31T23:03:33.898Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
@@ -135,6 +135,17 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNT3VkbElkOV9pOTAxYXBnQ0UzdW04OW1IT09BOGgyNktJVWdPbk9zSUszUXJlTWZoWE1fNU9WRDZnbW1XazJ4djJLcjNkMlZrOU41YmFXMnpuclpTTWdybDF5LVFzTnBkMkRBemJUdkZyWHpMR0FlYkgyU1NGejYzU0otOUtTUURxNjFBTXFwcXhFWDZhQ3RBZVROckxjcGt2VGVlRkZmQXdvLXNhSVFXbVZmYVBzZmk5N0c4c2xrT3h2TEU3d3ZIZXRlQ25MRlJFMTZaU3I1cWM?oc=5",
       "tanggal": "2026-12-31T09:51:41.000Z",
       "sumber": "Akurat.co"
+    },
+    {
+      "cakupan": "Nasional",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Legislator PKB Kritik Menteri Nusron Soal Alih Fungsi Lahan Sawah",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPaE9WRkZjMGg1NE9QTWJZT1VMdk5KNDhhT0c4UFZCTzZDY1hQa3hvM0lJcS1BWGdwR1JjaE5DYm96UldLdHRJM2ZUYTNYZTloZzQ2bHRSOTZsUXhab1kxMTRFX3NpWTJIejhMTkdmNExnR21HeVpXaW9COEJ1R3I0a1FKbFozdXhHdFZWRE5tQVdwNjltSVVyakd3?oc=5",
+      "tanggal": "2026-12-31T08:58:00.000Z",
+      "sumber": "SinPo.id"
     },
     {
       "cakupan": "Luar Jatim",
