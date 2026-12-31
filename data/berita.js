@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-31T23:03:33.898Z",
+  "diperbarui": "2026-12-31T23:59:03.313Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
@@ -2231,17 +2231,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQaHVEWkx6OERmMjFRYkJWRXlwLUVVaVRvT3JyTEQ1Um9jU1BnYlRiUXhDNGh3RWNqTXhpVE5wdXk2Y0FQWmIxZU1YbGJITFUyMlZpUE9wQzlMZFpSTWNqU2dYS1I2NjRCeWdENEZqNHF3eTExWVpsXzM5c3c2RGVnTmV5NHgwVF9BakNobmlmR2dMQ3JETGNFTjd4NEJWMGU4bEJ2OUdCS0h6bHJpRklzQUNB?oc=5",
       "tanggal": "2026-12-25T02:29:54.000Z",
       "sumber": "kabarbaik.co"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Legislator PKB Sebut Putusan MK Perkuat BRAN dalam Agenda Reforma Agraria",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSXR0Zzc0MURQTERiM1lxU2pQOFpMNDBudnRZUEk4RXRCZlF3ZUd1d2NrcnQxTzRDeVYzckgyNnFaR1JMcElCdFZ3RjZSYzVzdl9KaHNXTFgzNjV1SXM4bnBLQ2F1cHlqMEl2cDhXMWdxX0NRX0kzMUpqMmZ4QlptUTNVRVZmbUpVdUFVMUliRnJHa0pIamJFUVFFR21SUDQ5cU5GMnJ3a2pwcjBZQjJDYVBOMC0?oc=5",
-      "tanggal": "2026-12-24T23:32:38.000Z",
-      "sumber": "Berita Nasional - Media Pencerah Bangsa"
     }
   ]
 };
