@@ -1,13 +1,58 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-31T02:43:13.868Z",
+  "diperbarui": "2026-12-31T03:43:59.385Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "CAKAP RAKYAT Refleksi PKB 2026: Struktur Rapi, Program Ngena, Basis Harus Kuat",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPQkdVZmZJallSSzlBaGFPSWxFQjZLbG1LRGlaZGVBQ1FzcnlZc1hyUnFwd3VrV0FrY0FLcnR3dzgtN2xnQUc4Yy16aXZic0xqdGhZdHN1ZFNmOGVyenBkdFV6NkptWGZuOWFUbmhtTDI0M0VweWxwcjlZekN3VWMwd2hXbXdRdlNIbll6V0hHb1JZbXBGb09jVEhUeERqUlhtd1R0QU92X0ZfajlZSGRCamFGbERLUlpDQXc?oc=5",
+      "tanggal": "2026-12-31T03:35:39.000Z",
+      "sumber": "CAKAPLAH.com"
+    },
     {
       "cakupan": "Jatim",
       "topik": "Politik",
       "ringkasan": "",
       "lain": [],
+      "dpc": [
+        "mlg-k",
+        "mlg"
+      ],
+      "judul": "PKB Kota Malang Soroti Penonaktifan BPJS PBI JK, Pemkot Diminta Lindungi Warga",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQVDBfNkFKbGR0V0NtcklFMC1LY2JBeTdEa3g0bUhiUktSc2oybXFTdXlNWWU3dXFMRkREOGFSU3V2V0ZiWFpZdEZtdlZnRGdLc3JmLTMxQlZ3anlEaWlXOXhQanV6dERHQnM1a2hlMTBycDVfNkktMGNaMUdnVjF1OUlrcUoxVXBvR2pkV2c5QQ?oc=5",
+      "tanggal": "2026-12-31T03:26:20.000Z",
+      "sumber": "Malang Pariwara"
+    },
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Pemilu",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Refleksi Akhir 2026, PKB Wajo di Bawah Kepemimpinan Sumardi Arifin Perkuat Konsolidasi, Bidik Delapan Kursi pada Pemilu 2029",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQWHZCcGpDVVM0MTN3dUs3UFBzeWMzYlJ0OHFtbVMzNUlHaHd2dWhDMkdDdzlsaEg4VmZGdTNVX2FKbG5rLVZ3WGRsSnRlWkpZekNkM3daQnA5U1A3YkphR2ZERTdxVlEyTGRVVHEwQ3hZMzNsbk5kdUl2MWJ2R2lRWFM3M1ptVnRSX1Q5Vk81YjZCOFAzeTRESEtBU2JoYmVhZ0ZqODBVbXFmZ0RHNU5tbkIxQXNLMGppUGFiVVdtSC1mbS0xUDFFRk9Ccl81YVhKWF9BS3RJVEk2NUhR?oc=5",
+      "tanggal": "2026-12-31T02:49:21.000Z",
+      "sumber": "BugisPos.com"
+    },
+    {
+      "cakupan": "Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "dara.co.id",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQbEFWM3ZHT1lGTUNSNW5kYWgtNXFrczJOMk12ZmZtY05QV1BIa2xycGtRZ2F1ZVFVNW5PRW55dlpQbnJfQXhLNm5FVzdZNXR3M05PQU1sYWlLc3k0OHEyT2JfOHhSeU10OUxvSWU3U2ttcm12Q3B0VTlIZjEtZEJrZ3hqbE1IWTdzMkZjcWJXd3ZiNzZ0My0tRGNHNVhDLVBsazl4a0x6VWFzU0dWcHUyVTRCQTBBcVB0WE1fUnpkU1E5WUduNTJlWQ?oc=5"
+        },
+        {
+          "sumber": "SketsIndo",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUlVFVFc4eXdCZ0NXYUpBcTRkc3ZHcDNoVUpFOE5UUFVoWFJvS1NBUTJnWnJFTUJZSUJJTDdoeTM2T2RWZ1pEbXotR2IzV3RJQWNpYTM4NV9YYUMtVGVieVZYQmdUTnVudy11bENGV2I4VTNfcTQxX252SHBuRG5nU1dCTHRkc1dRbTg5b0s2QnJXWlZ3THVMdFllQ1l2OHBGTFlkTUFKV3hUR1d6MHNkSm53?oc=5"
+        }
+      ],
       "dpc": [],
       "judul": "Rivqy Abdul Halim Minta Himbara Siaga Siber 24 Jam saat Nataru",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPeERxMXRQSWtQanpVdWtxbFRCLWRiNzh2OEx4SEdLTUV2STNfbXN1V2xrSDZCR3l0eDZXbnJWQ2RfNXpyc3NXT0JSRXBhQmUwdHFHVjJ5ZmloXzhlSmNWUVpNM0FFN19uSXFYZVdQVEpjVVZIeEg0cFFWZmRjaVU5U2ZfRnpTWVhWTno2d0xITUtxa1JVclE?oc=5",
@@ -51,6 +96,17 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQUURGZy1nYVk3UUVudTdEQVFmcGNVcTNBaGxtMDEtSFA5VHEzcGVkaVhNdmFwRS1FU2Q4MjB3VGs1M2pxX3A2YlEwcUQ2YWVhMUhrSlJ6aGZObGJDYXowWWN4M1Y4TkpKSWRhX21KeVlnNHlWcGI2RTF6UnpaVzcwVHFsOHZEMFk1aDhOM1FUV24wdVplU090elhFaHR1cUZ2a3ZacG5UbERmU1hvOGtsNExzbENoU3hQOGYwRGg5TDZ3S3VUTlpNR1FQbFBfeFJL?oc=5",
       "tanggal": "2026-12-30T14:58:45.000Z",
       "sumber": "Pikiran Rakyat Jatim"
+    },
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Kemanusiaan",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "DPC PKB Makassar Salurkan Bantuan Operasional Perkuat Pondok...",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQb0R5VVVKekRPRkcwbnZ5bm1sdXoySHNDSl9mSXJFaXBGRmVtWl9ZVDZpZHFZTnRRTDBmTTFHdVNVYmVvU21OcjQteTQ1TEMwQ0lFbkdRc1BoVGVQVHVsN1R2SDZjXzAzcnpYMW4tRDAtaXI3bVF4NUhkMHlySGJ5OWdKc2NiZTNranE4djhYWGtObERaa3JSeFpVVnJDNndHb0FCcWs5U3VaR3RvTU9Lai00V0hOSTRrczJkWjlZWUzSAccBQVVfeXFMTnJVbVZpX0xhUFQ0NE13V1I2MldqWWF5Q0ZvSGw4NUtMSDdqNEhvekF0TG56RUVzTlhlRkFjdnBRMVhBYjdMWlRKNklPNjNoNnQ0U1BfNDE4LW5XeDY3dnNGMVhON253eUNDRlJWbS1td0daRkdCWlczUVpza2NiNGNpcUZhZ3BvQmRoLUpUN2tSV1RjR2c2ZXQ0M3VIdGVkYzktX3ZuSWFFQ0JPZm1iTDNtYU1vRHI0NXdMaVpLYnJOOHd1WnVvQQ?oc=5",
+      "tanggal": "2026-12-30T14:23:11.000Z",
+      "sumber": "SINDOmakassar"
     },
     {
       "cakupan": "Luar Jatim",

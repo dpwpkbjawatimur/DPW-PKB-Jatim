@@ -1,151 +1,161 @@
 // Ditulis otomatis oleh scripts/update-berita-jatim.mjs.
 window.BERITA_JATIM = {
-  "diperbarui": "2026-12-31T02:43:25.425Z",
+  "diperbarui": "2026-12-31T03:44:10.843Z",
   "metode": "Google News RSS + Google Trends (Jawa Timur) otomatis",
   "tren": [
     {
-      "kata": "bmkg",
-      "volume": "100000+",
-      "tanggal": "2026-12-31T02:10:00.000Z",
-      "berita": [
-        {
-          "judul": "Gempa M 6,8 Guncang Trenggalek Jatim",
-          "url": "https://news.detik.com/berita/d-8821019/gempa-m-6-8-guncang-trenggalek-jatim",
-          "sumber": "detikNews"
-        },
-        {
-          "judul": "Gempa M 6,8 Guncang Trenggalek, BMKG: Tidak Berpotensi Tsunami",
-          "url": "https://surabaya.kompas.com/read/2026/12/31/092912178/gempa-m-68-guncang-trenggalek-bmkg-tidak-berpotensi-tsunami",
-          "sumber": "Kompas.com"
-        },
-        {
-          "judul": "Gempa Magnitudo 6,8 Guncang Tulungagung Hari Ini 31 Desember 2026, Tidak Berpotensi Tsunami",
-          "url": "https://radarsolo.jawapos.com/nasional/2612310010/gempa-magnitudo-68-guncang-tulungagung-hari-ini-31-desember-2026-tidak-berpotensi-tsunami",
-          "sumber": "Radar Solo"
-        }
-      ]
-    },
-    {
       "kata": "gempa hari ini",
-      "volume": "50000+",
+      "volume": "200000+",
       "tanggal": "2026-12-31T02:10:00.000Z",
       "berita": [
         {
-          "judul": "Dalam Rentang Dua Jam, Mentawai Diguncang Tiga Kali Gempa Pagi Ini",
-          "url": "https://klikpositif.com/dalam-rentang-dua-jam-mentawai-diguncang-tiga-kali-gempa-pagi-ini/",
-          "sumber": "KlikPositif.com"
+          "judul": "Gempa Magnitudo 6,8 Guncang Trenggalek Jatim",
+          "url": "https://www.cnnindonesia.com/nasional/20261231092812-20-1444727/gempa-magnitudo-68-guncang-trenggalek-jatim",
+          "sumber": "CNN Indonesia"
         },
         {
-          "judul": "Gempa M 5,0 Guncang Barat Daya Mentawai Hari Ini, BMKG: Tak Berpotensi Tsunami! - palpres.disway.id",
-          "url": "https://palpres.disway.id/news/read/786477/gempa-m-50-guncang-barat-daya-mentawai-hari-ini-bmkg-tak-berpotensi-tsunami",
-          "sumber": "PALPRES.COM"
-        },
-        {
-          "judul": "Gempa signifikan magnitudo 5.3 mengguncang dekat Tuapejat (Mentawai Islands Regency, Sumatera Barat)",
-          "url": "https://www.volcanodiscovery.com/id/gempa-bumi/berita/456456/gempa-signifikan-magnitudo-5-3-mengguncang-dekat-tuapejat-mentawai-islands-regency-sumatera-barat.html",
-          "sumber": "Volcano Discovery"
-        }
-      ]
-    },
-    {
-      "kata": "gempa terbaru",
-      "volume": "500+",
-      "tanggal": "2026-12-31T02:20:00.000Z",
-      "berita": [
-        {
-          "judul": "Pangandaran Diguncang Gempa Bumi Magnitudo 4,5 Tengah Malam",
-          "url": "https://www.cnbcindonesia.com/news/20261230073430-4-798260/pangandaran-diguncang-gempa-bumi-magnitudo-45-tengah-malam",
+          "judul": "Gempa Trenggalek M6,8 Tidak Berpotensi Tsunami",
+          "url": "https://www.cnbcindonesia.com/news/20261231100239-4-798684/gempa-trenggalek-m68-tidak-berpotensi-tsunami",
           "sumber": "CNBC Indonesia"
         },
         {
-          "judul": "Gempa M 4,5 Guncang Pangandaran, BPBD Pastikan Tak Ada Kerusakan dan Ingatkan Wisatawan Waspada Hoaks",
-          "url": "https://bandung.kompas.com/read/2026/12/30/194639578/gempa-m-45-guncang-pangandaran-bpbd-pastikan-tak-ada-kerusakan-dan-ingatkan",
-          "sumber": "Kompas.com"
-        },
-        {
-          "judul": "Pasca gempa M 4,5 BPBD Pangandaran pantau pesisir pantai",
-          "url": "https://megapolitan.antaranews.com/berita/572288/pasca-gempa-m-45-bpbd-pangandaran-pantau-pesisir-pantai",
-          "sumber": "ANTARA News Megapolitan"
+          "judul": "Gempa Berpusat di Gunungkidul Juga Terjadi Pagi Ini",
+          "url": "https://www.detik.com/jogja/berita/d-8821086/gempa-berpusat-di-gunungkidul-juga-terjadi-pagi-ini",
+          "sumber": "detikcom"
         }
       ]
     },
     {
-      "kata": "gempa baru saja",
-      "volume": "500+",
-      "tanggal": "2026-12-31T02:20:00.000Z",
+      "kata": "klasemen ipswich vs chelsea",
+      "volume": "10000+",
+      "tanggal": "2026-12-30T22:20:00.000Z",
       "berita": [
         {
-          "judul": "Gempa Bumi Bermagnitudo 4.0 Guncang Waropen, Papua",
-          "url": "https://tribratanews.polri.go.id/article/gempa-bumi-bermagnitudo-40-guncang-waropen-papua",
-          "sumber": "Tribratanews"
+          "judul": "Video: Chelsea Pesta Gol di Kandang Ipswich Town",
+          "url": "https://20.detik.com/detikupdate/20261231-261231014/video-chelsea-pesta-gol-di-kandang-ipswich-town",
+          "sumber": "20detik"
         },
         {
-          "judul": "Gempa Berkekuatan 1,6 Tercatat di Kawasan Pegunungan Arfak",
-          "url": "https://rri.co.id/sorong/regional/3021194/gempa-berkekuatan-16-tercatat-di-kawasan-pegunungan-arfak",
-          "sumber": "RRI.co.id"
+          "judul": "Rating pemain Chelsea vs Ipswich Town: Dua gol Moises Caicedo antar kemenangan 4-0, Morgan Rogers bersinar di Portman Road",
+          "url": "https://www.goal.com/id/berita/rating-pemain-chelsea-vs-ipswich-town-dua-gol-moises-caicedo-antar-kemenangan-4-0-morgan-rogers-bersinar-di-portman-road/blted0e69975c947e99",
+          "sumber": "Goal.com"
         },
         {
-          "judul": "Terkini! Gempa Bumi Baru Saja Terjadi Rabu Malam Ini 30 Desember 2026",
-          "url": "https://gorontalo.tribunnews.com/nasional/94296/terkini-gempa-bumi-baru-saja-terjadi-rabu-malam-ini-30-desember-2026",
-          "sumber": "Tribun Gorontalo"
+          "judul": "Chelsea Benamkan Ipswich Town di Dasar Klasemen Liga Premier Inggris 2026/2027",
+          "url": "https://www.tagar.id/chelsea-benamkan-ipswich-town-di-dasar-klasemen-liga-premier-inggris-2026-2027",
+          "sumber": "www.tagar.id"
         }
       ]
     },
     {
-      "kata": "bmkg malang",
-      "volume": "500+",
+      "kata": "gempa situbondo",
+      "volume": "5000+",
       "tanggal": "2026-12-31T02:20:00.000Z",
       "berita": [
         {
-          "judul": "Peringatan Cuaca BMKG: Hujan Lebat Disertai Petir Mengancam Kabupaten Malang, Kabupaten Kediri, Kabupaten Jember, dan Sekitarnya Sore Ini, Mulai Pukul 16.15 WIB",
-          "url": "https://databoks.katadata.co.id/lingkungan/statistik/12ad308437a646e/peringatan-cuaca-bmkg-hujan-lebat-disertai-petir-mengancam-kabupaten-malang-kabupaten-kediri-kabupaten-jember-dan-sekitarnya-sore-ini-mulai-pukul-16-15-wib",
-          "sumber": "Databoks"
+          "judul": "Getaran Gempa Situbondo Dirasakan hingga Sumenep dan Denpasar",
+          "url": "https://www.kompas.id/artikel/getaran-gempa-situbondo-dirasakan-hingga-sumenep-dan-denpasar",
+          "sumber": "Kompas.id"
         },
         {
-          "judul": "Antisipasi Cuaca Ekstrem, Disparbud Minta Pengelola Wisata di Kabupaten Malang Aktif Beri Peringatan",
-          "url": "https://timesindonesia.co.id/peristiwa-daerah/624734/antisipasi-cuaca-ekstrem-disparbud-minta-pengelola-wisata-di-kabupaten-malang-aktif-beri-peringatan",
-          "sumber": "TIMES Indonesia"
-        },
-        {
-          "judul": "Prakiraan Cuaca Malang dan Batu Rabu 30 Desember 2026: Waspada Hujan Petir",
-          "url": "https://www.tribunnews.com/regional/7930675/prakiraan-cuaca-malang-dan-batu-rabu-30-desember-2026-waspada-hujan-petir",
-          "sumber": "Tribunnews.com"
-        }
-      ]
-    },
-    {
-      "kata": "apakah ada gempa hari ini",
-      "volume": "500+",
-      "tanggal": "2026-12-31T02:20:00.000Z",
-      "berita": []
-    },
-    {
-      "kata": "info bmkg gempa hari ini",
-      "volume": "200+",
-      "tanggal": "2026-12-31T02:20:00.000Z",
-      "berita": [
-        {
-          "judul": "Gempa M 2,5 Goyang Perairan Gunungkidul Sore Ini",
-          "url": "https://www.detik.com/jogja/berita/d-8815749/gempa-m-2-5-goyang-perairan-gunungkidul-sore-ini",
+          "judul": "Gempa Magnitudo 4,6 Guncang Situbondo Siang Ini",
+          "url": "https://www.detik.com/jatim/berita/d-8819963/gempa-magnitudo-4-6-guncang-situbondo-siang-ini",
           "sumber": "detikcom"
         },
         {
-          "judul": "Gempa Hari Ini M3,3 Dekat Gunungkidul, Terasa II MMI di Bantul Pukul 08.56 WIB",
-          "url": "https://gadget.qoo10.co.id/berita-utama/gempa-hari-ini-m33-dekat-gunungkidul-terasa-ii-mmi-di-bantul-pukul-08-56-wib/",
-          "sumber": "gadget.qoo10.co.id"
-        },
-        {
-          "judul": "Gempa Hari Ini Guncang Bantul DIY, Cek Magnitudo dan Pusatnya",
-          "url": "https://www.inews.id/regional/yogya/gempa-hari-ini-guncang-bantul-diy-cek-magnitudo-dan-pusatnya",
-          "sumber": "iNews.ID"
+          "judul": "Gempa M 4,6 Guncang Situbondo, Terasa hingga Madura dan Bali",
+          "url": "https://www.liputan6.com/regional/read/8362226/gempa-m-46-guncang-situbondo-terasa-hingga-madura-dan-bali",
+          "sumber": "Liputan6.com"
         }
       ]
     },
     {
-      "kata": "gempa hari ini banyuwangi",
+      "kata": "asn digital",
+      "volume": "5000+",
+      "tanggal": "2026-12-31T00:30:00.000Z",
+      "berita": [
+        {
+          "judul": "BKN Integrasikan MyASN ke 47 Layanan ASN Digital",
+          "url": "https://bsinews.id/bkn-integrasikan-myasn-asn-digital",
+          "sumber": "bsinews.id"
+        },
+        {
+          "judul": "Cara Mengatasi OTP MFA Tidak Valid di ASN Digital BKN",
+          "url": "https://www.suaralandak.co.id/atasi-otp-mfa-asn-digital-bkn",
+          "sumber": "www.suaralandak.co.id"
+        },
+        {
+          "judul": "Cara Pakai MyASN BKN untuk Cek Data dan Usulan Kepegawaian",
+          "url": "https://suaratimur.com/berita/myasn-bkn-cara-cek-data-usulan-kepegawaian",
+          "sumber": "SuaraTimur"
+        }
+      ]
+    },
+    {
+      "kata": "korupsi",
+      "volume": "2000+",
+      "tanggal": "2026-12-30T22:00:00.000Z",
+      "berita": [
+        {
+          "judul": "ICW Ungkap Penindakan Korupsi Turun Saat Tahun Pemilu, Naik Lagi Tahun Berikutnya",
+          "url": "https://nasional.kompas.com/read/2026/12/29/17243811/icw-ungkap-penindakan-korupsi-turun-saat-tahun-pemilu-naik-lagi-tahun",
+          "sumber": "Kompas.com"
+        },
+        {
+          "judul": "ICW Peringatkan Bahaya Pelemahan Pasal Kerugian Negara",
+          "url": "https://www.liputan6.com/news/read/8362016/icw-peringatkan-bahaya-pelemahan-pasal-kerugian-negara",
+          "sumber": "Liputan6.com"
+        },
+        {
+          "judul": "Kontradiksi Penyidikan dan Penindakan Korupsi sepanjang 2025",
+          "url": "https://tirto.id/kontradiksi-penyidikan-dan-penindakan-korupsi-sepanjang-2025-ifdk",
+          "sumber": "Tirto.id"
+        }
+      ]
+    },
+    {
+      "kata": "manchester united f.c. vs sunderland a.f.c. standings",
+      "volume": "1000+",
+      "tanggal": "2026-12-30T22:00:00.000Z",
+      "berita": [
+        {
+          "judul": "Team news for Man Utd v Sunderland",
+          "url": "https://www.manutd.com/en/news/team-news-for-united-v-sunderland-30-dec-2026",
+          "sumber": "Manchester United"
+        },
+        {
+          "judul": "Man Utd 2-0 Sunderland: Bruno Fernandes scores after penalty miss as United ease relegation fears with back-to-back wins",
+          "url": "https://www.skysports.com/football/news/13626750/man-utd-2-0-sunderland-bruno-fernandes-scores-after-penalty-miss-as-united-ease-relegation-fears-with-back-to-back-wins",
+          "sumber": "Sky Sports"
+        },
+        {
+          "judul": "Man Utd 2-0 Sunderland: Marcus Rashford and Bruno Fernandes on target",
+          "url": "https://www.bbc.com/sport/football/live/cm6227gd9776t",
+          "sumber": "BBC"
+        }
+      ]
+    },
+    {
+      "kata": "warriors vs rockets",
       "volume": "200+",
-      "tanggal": "2026-12-31T02:20:00.000Z",
-      "berita": []
+      "tanggal": "2026-12-31T03:20:00.000Z",
+      "berita": [
+        {
+          "judul": "Rockets Face Warriors Without Curry and Green in San Francisco",
+          "url": "https://cwibc.co.id/en/rockets-warriors-san-francisco-matchup",
+          "sumber": "cwibc.co.id"
+        },
+        {
+          "judul": "Anthony Davis makes major appearance ahead of official Warriors trade",
+          "url": "https://basketnews.com/news-262198-anthony-davis-makes-major-appearance-ahead-of-official-warriors-trade.html",
+          "sumber": "BasketNews.com"
+        },
+        {
+          "judul": "Rockets vs. Warriors odds and predictions: Houston at 63% with Kevin Durant, Stephen Curry out",
+          "url": "https://news.kalshi.com/p/rockets-vs-warriors-odds-and-predictions",
+          "sumber": "Kalshi News"
+        }
+      ]
     },
     {
       "kata": "earthquake",
@@ -153,18 +163,18 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-31T02:20:00.000Z",
       "berita": [
         {
-          "judul": "Moderate mag. 4.0 earthquake - Indian Ocean, 63 km northeast of Sipura Island, Indonesia, on Wednesday, Dec 30, 2026, at 06:34 pm (GMT +0)",
-          "url": "https://www.volcanodiscovery.com/earthquakes/quake-info/23901631/mag4quake-Dec-30-2026-Southern-Sumatra-Indonesia.html",
+          "judul": "Moderate mag. 4.0 earthquake - Kabupaten Bantul, 17 km west of Wonosari, Indonesia, on Thursday, Dec 31, 2026, at 01:56 am (GMT +0)",
+          "url": "https://www.volcanodiscovery.com/earthquakes/quake-info/23902697/mag3quake-Dec-31-2026-Java-Indonesia.html",
           "sumber": "Volcano Discovery"
         },
         {
-          "judul": "M3.0 earthquake in FLORES REGION, Indonesia",
-          "url": "https://cedarnews.net/newstasks/1374337/m3-0-earthquake-in-flores-region-indonesia/",
+          "judul": "M3.5 earthquake strikes near Yogyakarta, Indonesia",
+          "url": "https://cedarnews.net/newstasks/1326005/m3-5-earthquake-strikes-near-yogyakarta-indonesia/",
           "sumber": "cedarnews.net"
         },
         {
-          "judul": "Light mag. 3.7 earthquake - Indian Ocean, 111 km southwest of Tasikmalaya, Indonesia, on Tuesday, Dec 29, 2026, at 10:07 pm (GMT +0)",
-          "url": "https://www.volcanodiscovery.com/earthquakes/quake-info/23898727/mag3quake-Dec-29-2026-Java-Indonesia.html",
+          "judul": "Moderate magnitude 4.0 earthquake hits near Yogyakarta, Kota Yogyakarta, Daerah Istimewa Yogyakarta, Indonesia",
+          "url": "https://www.volcanodiscovery.com/earthquakes/news/462182/Moderate-magnitude-40-earthquake-hits-near-Yogyakarta-Kota-Yogyakarta-Daerah-Istimewa-Yogyakarta-Ind.html",
           "sumber": "Volcano Discovery"
         }
       ]
@@ -175,19 +185,41 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-31T02:20:00.000Z",
       "berita": [
         {
-          "judul": "BPBD Surabaya Minta Warga Waspada Cuaca Ekstrem hingga 4 Januari 2027",
-          "url": "https://www.surabaya.go.id/id/berita/26111/bpbd-surabaya-minta-warga-waspada-cuaca-ekstrem-hingga-4-januari-2027",
-          "sumber": "Pemerintah Kota Surabaya"
-        },
-        {
-          "judul": "Peringatan Cuaca BMKG: Hujan Lebat Disertai Petir Mengancam Kabupaten Bangkalan, Kabupaten Jember, dan Kabupaten Kediri Siang Ini, Mulai Pukul 12.45 WIB",
-          "url": "https://databoks.katadata.co.id/lingkungan/statistik/a96ddd44b7a869f/peringatan-cuaca-bmkg-hujan-lebat-disertai-petir-mengancam-kabupaten-bangkalan-kabupaten-jember-dan-kabupaten-kediri-siang-ini-mulai-pukul-12-45-wib",
-          "sumber": "Databoks"
-        },
-        {
           "judul": "Prakiraan Cuaca Surabaya Saat Malam Tahun Baru 2027, Hujan Petir hingga Berawan Tebal",
           "url": "https://surabaya.kompas.com/read/2026/12/31/080041878/prakiraan-cuaca-surabaya-saat-malam-tahun-baru-2027-hujan-petir-hingga",
           "sumber": "Kompas.com"
+        },
+        {
+          "judul": "BMKG: Waspada Hujan Lebat Disertai Petir di Jawa Timur Pagi Ini, Mulai Pukul 08.50 WIB",
+          "url": "https://databoks.katadata.co.id/lingkungan/statistik/175b128badf8e11/bmkg-waspada-hujan-lebat-disertai-petir-di-jawa-timur-pagi-ini-mulai-pukul-08-50-wib",
+          "sumber": "Databoks"
+        },
+        {
+          "judul": "BPBD Surabaya Minta Warga Waspada Cuaca Ekstrem hingga 4 Januari 2027",
+          "url": "https://www.surabaya.go.id/id/berita/26111/bpbd-surabaya-minta-warga-waspada-cuaca-ekstrem-hingga-4-januari-2027",
+          "sumber": "Pemerintah Kota Surabaya"
+        }
+      ]
+    },
+    {
+      "kata": "klasemen crystal palace vs bournemouth",
+      "volume": "200+",
+      "tanggal": "2026-12-30T22:10:00.000Z",
+      "berita": [
+        {
+          "judul": "Saksikan Crystal Palace vs AFC Bournemouth hari ini: Tayang di TV mana dan melalui layanan streaming apa?",
+          "url": "https://www.goal.com/id/berita/saksikan-crystal-palace-vs-afc-bournemouth-hari-ini-tayang-di-tv-mana-dan-melalui-layanan-streaming-apa/bltad5ce7dee2c26a7c",
+          "sumber": "Goal.com"
+        },
+        {
+          "judul": "Prediksi Skor Crystal Palace vs Bournemouth di Liga Inggris: The Eagles Terbang dari Zona Degradasi",
+          "url": "https://pontianakpost.jawapos.com/sepak-bola/2612300009/prediksi-skor-crystal-palace-vs-bournemouth-di-liga-inggris-the-eagles-terbang-dari-zona-degradasi",
+          "sumber": "Pontianak Post"
+        },
+        {
+          "judul": "Prediksi Skor Crystal Palace vs AFC Bournemouth di Liga Inggris: Head to Head dan Susunan Pemain",
+          "url": "https://www.pikiran-rakyat.com/bola/pr-0110640103/prediksi-skor-crystal-palace-vs-afc-bournemouth-di-liga-inggris-head-to-head-dan-susunan-pemain?page=all",
+          "sumber": "Pikiran-Rakyat.com"
         }
       ]
     }
@@ -259,7 +291,7 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNY3B4LUhZWnQwTmJPZGlDX1hZMEQ1Wno5ZjZFODM5THVyTWEtYlVDREFRQXZ6blFjSTR1SEJvNTVZY1dMaTYtc1ZGcDhhMFNMVTBQSFgzRGpGdHlLMWR6WU0yRDhjSlJQSlRwZXB0X1pWWENzVzhtSzVSaElibzNZcV9yOC1tNS1uOVdZbGVVVVk?oc=5",
       "tanggal": "2026-12-27T10:42:53.000Z",
       "sumber": "Peradaban.id",
-      "hot": true
+      "hot": false
     },
     {
       "topik": "Hukum & kriminal",
@@ -1392,7 +1424,7 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPUFRFdGVEa3BmbTg3UGFmUnNodmRhZG1RLTM5MS1YUmNRa0VNSERnbzRkZ0NCU1pib01DY0dyNUNUaWE2dXNGaXpBZUNUcDN6aUJnV3ZmUXlpU3hEWEdRcHAyeEVRY0wzV0I2NmpqWU1qRHoxM2pkUmY5emMtWkRodkdEZTJyWERKaUZ5ejVXME10ZUlNclhiMEx6aVN0T2dYd1h3V0R3aWplR2RqQmgxZXhrREk4emRCVUdBVXZHMUo0NV9OaTA1cWMtOENJVVRDWUVBRk1LONIB0AFBVV95cUxPVVRVN08zZnJibUJyODlnV0RJXzMydmFYRTByUW51bXRuUW9ua1dOSmdSS3ZuLTA3Q3RMeFVieWxGbjRzd0xWREV3ZkhIdl90TFlWbE1CdEJ2QUZJZ3RUNVdRUnQ3cVNmcGVfOG95QVpZWWI1MHhHc2ZMM1F0OUdDdUJBUGFmSnd3RWtzNlRiRl90WmllTGplV3VoRklfRWtmbVFHempud2dBU1ZKbDFBZXg4WUtRSFVxdFpQcV9kb1FCSDZvaFUzbXZFeHBSdkpX?oc=5",
       "tanggal": "2026-12-24T08:51:00.000Z",
       "sumber": "Kompas.tv",
-      "hot": true
+      "hot": false
     },
     {
       "topik": "Pemerintahan",
@@ -1657,6 +1689,36 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOdlVjRW9RRzU0eG43OTdhWk9wUzBiU0YtQWIycHRwdUtMSGo3ZGJUVXpDeEEzX0JsMG5oMVVDWi1WRExwLUNCaGhWelVCZjRzMXdoaTdWeW9OeWhvbEZDNVF0M2JXdzR6cnZhT3hpSWNCbi01d1EwX29aRVBvNjVmN0czbmM1d2JsVi1ZQTJ3UVk2dkNDWmQwUzJ3YUJIbkN4TmFueldhZlBiNFR5aWQ4c3dCTU1RdkNyQzFubjN6cVRDdGl3Y1ZBWWxfZjNtQdIB0wFBVV95cUxObTNvUkhhQm9JOFBCTFZ0T2I5cF9HQ01NQm9uNkN4TnhJMmpacXF1UGdhSE1RRVBvNHJEQ19kTEZjckhTWnUwa2pzdWV6dkhTUW1sbV9JX3NuejlObEk4Unp4SW5UWm5ZWDhwaDZIbVR4WUJCNERPX1AwQjdLeVF1X0NpckYyXzZOUjB2RXdpMUNSZE5YOWFGMGZGd0RRc3NacE1kUk1QQWFvWUJ6NlNQVWRFS0RxRFItc2hvd3NyazU4NmhUYmVJRFl4cUZlMVZLdG5r?oc=5",
       "tanggal": "2026-12-24T07:30:00.000Z",
       "sumber": "Harian Merah Putih",
+      "hot": false
+    },
+    {
+      "topik": "Bencana & cuaca",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "Suara Surabaya",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZVZVZWE2RlNuZXEyUG0zeWQzQ21NWDVPZ1FaOEhacnNaX295MlJSTlNra3B4cllkTTRjbThBSExFdWI5U2NXS0VZeVhnNjZiZ05OU0dlZllfOXB5Smp5MF9yNU1hc0UtV1h5My1Nek1jemY4NDA2aXM4ODJnVGl5MVZFMWFxVEsyQkNxMGdETndjbkg1MjNVVkNvYmpXZjBZYml6b2hR?oc=5"
+        },
+        {
+          "sumber": "Tribratanews",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVHN4Nnp5OVE4aVRMZlZvQlFJZFNaWWpza1RxeFV4Q3BQZS1zMkRCSzEzcXlETUdIbzk0T3lacFhhMkY4MDNoMmR5dEtHSUdMZFI3SHNsLVg4WUtKM1pIWFhnTjdRYjZXWWhZbVVqZTFCSnNKZ08wUlFmY1JGWHE2UEhVLWVHR1A3SEUwX1VORHRQZUU0WW9oM2taT2s0d3M?oc=5"
+        },
+        {
+          "sumber": "detikNews",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQUXpsRi0xZ1NRclJCRUx6ajk3MnR3MDFVWmU1eHc0ZkJncnYzcFZ0RjI3TjlkY1JlUXQ2U0loZzQwaUYzZ3ZzOTl4SWwtcjFpa3BQdzJ2MlZ6a2MzandsTEJMVXh3b2ZvUkItVHZ2bzI5c2JkcWtTNTlrOXJ1RlluRDBn0gGHAUFVX3lxTE9TR196ckRqRDgtQXJ5d0h2TmhsMnlqZVdpeU5iTHNiaFY4Yy14MGpVZ3BBdTA2bUdDNENDTG5vN3VBdEZGVjVOZDRxRlFhX3ExdGctdG9aN1ZoTURkSDZITlZmanFvQkd2bTVUQzYtR3ZRN1M3Um00eUkxbTlrR0dDUzY3b0xraw?oc=5"
+        },
+        {
+          "sumber": "20detik",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQaGdPeEw1MXBjZUczLWZkR3RlRDZ5ZGg1T2YzU1lORGlpQnh1OXVadjJwaV90RnJVZGt4YnQzUWduaTFKbWFQNi1YUENKU21YeTRoMm4xal9LRkp4RVRydU9oUTYzMDNLRnNJdEdIRG82WGd4THdKWXB5RnZTQ05UQlFtX3ppR1VMZ1N0aE92eWR5TFhRZFBaMktzU2JoeVpLeFp1N1h0V01MRVhuNWlfaHJwdlQ?oc=5"
+        }
+      ],
+      "dpc": [
+        "tgl"
+      ],
+      "judul": "Gempa Bumi Tektonik M6,8 di Selatan Jawa, Trenggalek, Jawa Timur, Tidak Berpotensi Tsunami",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOS2hETWVEYUo5ZGFITFhualJYYW9RdGd4eG1pandVVXBsY0RTU0Z1dE56MEJjOERqOVhFOEtsdDJiZ25hMGthbGt5RDVFZTdBUDNwSmx1Z0tVRkw3el9vS2daOTNsaTUxTU1LMWRfLVF4WTBycHpYNDBTYmgzcEtlVW5ER1FBX0dqY2t5cC1DWEs1OFlac3FXWHpiSnF5WURLeHdPYTBrNGRjazVtR2RhXzNtWEdYSHVFazBzT01uSFg2SUpkT0ZEZQ?oc=5",
+      "tanggal": "2026-12-31T03:00:05.000Z",
+      "sumber": "BMKG - Badan Meteorologi, Klimatologi, dan Geofisika",
       "hot": false
     },
     {
@@ -1982,7 +2044,7 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNVkhrUTRkRk1Bck4yaGJ6dGkycEl1X2JQYkhZOTFzZzA2MnRxOXZzckkxamVFb1Z1MERaODJxNlE3MUl2TFlvckJJdzRLWTBERk1LS1ZzQm11WmFCaVF2TGNRVHMtOWNYZlBoMUhvMmRKRERmUlc3MThJMGNtcUpJTjllTzkxTHpsQXVNUVpjMHE1SENkYXVEN01ZRFpXUERieXl0T0pmWUstQUIyX3VtdDIyM25LUERjak1EQlUtSGphaFQ5N3Rsb3FFVjBPRXJ2VVHSAdABQVVfeXFMTUxqRGZudUg5RkZxRk5zQXNsV3RWQ1hRWFhBTU1MeDVYaXRFbjIxUHdxQ3VwYWVWZTJvcFpnNkg3cFRnUERSa1FMb3kyQllleWZ4WDg4N09LLUxURVJIa2Nrb3NzYzJaRy15LXZVRUdGMzFEbGp6MUtMaDd6X2dYQ01UbFRZREg1Ykh3eHNvS1NhZUFpUVNyRmdmbjVYV2VuLTJURHBTaC1HbEJtbWRyUXV4QUt0cEFid3BleDJ6a29mZEw0SEUtSVZtdlVCWHRlQg?oc=5",
       "tanggal": "2026-12-26T05:27:55.000Z",
       "sumber": "iNews.ID",
-      "hot": true
+      "hot": false
     },
     {
       "topik": "Hukum & kriminal",
@@ -2132,6 +2194,30 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
+      "topik": "Ekonomi",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "Lentera Today",
+          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNcnEtMVpqbC1kS1VYLUk4U01xbDhMS3JLem5XQkR3WHU0NWNUT2tDdmpwdk14Y2djemc2MjFUQ3lBVzV4SFkwS0pxSURXNXJWYVp5QUt2VkpFTlhwdG8tLUptQ2ZZbm41bjVNWkwzREh2emtVbGZlTHozZFZ6VEhOS1BQSHZGN2F3R0doYkQwcFJLUHpQSjRqekVhTE0zVTBHOEFmUWYtVjZNYUFia0tXUkh6R0t0TE9ybmxaOVMzVEdHNXRBaVZIUnJGMkRQM085MGEtMlQ0djVxZGp3T2M4OXNzWFZ5bXp4ZHlxVUNlS3NpQQ?oc=5"
+        },
+        {
+          "sumber": "ANTARA News",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOVjNfeDJ4NnRxM3VFVF9GSjV4OXZ5RGJmck4ycmpFVmJZQy0xak9SWHBUazAydFlnWkNya2RPMmtWZ1NmUUx0QXdKYUUxczhicUR0YU5BTGpnSFpmQ0JNbFpuSm5QWU1BbEZsZEx1eDZxNHhqaWpUNTV1RkNnSEYyQzJTd0JnTHlKQ1JwOEpPUm5LdHJqN3J3MXZqaDNfOEZUcW1TQ25pdmV4VEZSMjZnVtIBsAFBVV95cUxOVjNfeDJ4NnRxM3VFVF9GSjV4OXZ5RGJmck4ycmpFVmJZQy0xak9SWHBUazAydFlnWkNya2RPMmtWZ1NmUUx0QXdKYUUxczhicUR0YU5BTGpnSFpmQ0JNbFpuSm5QWU1BbEZsZEx1eDZxNHhqaWpUNTV1RkNnSEYyQzJTd0JnTHlKQ1JwOEpPUm5LdHJqN3J3MXZqaDNfOEZUcW1TQ25pdmV4VEZSMjZnVg?oc=5"
+        },
+        {
+          "sumber": "HARIAN DISWAY",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPZXA1SklwY2dzVlo5M2prX1R1U2xlSTAwTmZQemJDeUxkYzhGa0U5Ui1mVlB6Nk9YTnJkZjJmSW5KSWl4M29ZaFhhTkc4SkdQUFozdkQxdjdFQ19ldm5ZS2xFaGZ4TTlzZ3JVNWJlVzNWSHNUX1dsTG5GLVFlMkxFbXRQMnFqTGlxd1FvRHRJaFhTWVVsa2FVZGtGb3d0SjBEMmVPeE5PZDNSVWZhTktCd1JaVS0yc3pIZVB1WloyMTFsaTVvUmhENXB0SXd0bGVuVElUNNIB0wFBVV95cUxPb1dWcHFFbkR1NnZSd0xkMGY5c2hIZFRrZzBxRmxYRnVMY1NZdU9MOGFvbEhUNDlRVWFaU1RiOTQtZkZNOVVjWnlEdDkxcjhaS3BtZEFMTWlZZF9EWmxxSVJjeGpFWlVhbElfMzZrbWtqU1pSNkVGdnlqS2NieGpUZEFaYmxvN0dkS2JLem1tZjFjTGlLcWhGa0FaeXFGeU9YcEE5elBEMTB1cXFsd0d3ZEIzNU0yLTdQODlyQlFjLWhSVDA5SkZFeGU5QkRHNEw0NDdR?oc=5"
+        }
+      ],
+      "dpc": [],
+      "judul": "Gubernur Khofifah Pantau Harga Sembako di Pasar Sayur Caruban, Pastikan Stok Aman Jelang Ramadhan",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOcWc3cURhQ0xCd2xKVFhVSkJSZmJreGozX2dBNk82czc1OTZmUlVyaEhsanFMdTVEZTgwUjRBNWhaZm80eUQ3akJyc2U4QnEyazl0WWpzLURxdTVvZDVsajJGOGxhVTR5NHZxMEl5RnAwektEcWRvTzNRN1VhQjFMRWpIQ2otcE5DeVc1dFAwR2FvMWIwMWJQZk9wQ3h2Nzl3SXFhYmJWRi10TEFvRmxHaUlFMUd3V09FVjBDZUpB?oc=5",
+      "tanggal": "2026-12-31T01:07:09.000Z",
+      "sumber": "madiunkab.go.id",
+      "hot": false
+    },
+    {
       "topik": "Pemerintahan",
       "ringkasan": "",
       "lain": [
@@ -2206,6 +2292,32 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcWY5cHh1U1RPeXdzbGIxZ09lSEJ2am9NR1ZZYWkyaXRVMTFWNmptQmVmR2JNUl9BcFd0WS1EdHBaLVFVVXg2Z1gwcERjMjNaMEotSG1MYzNYcUpvcWlfOTlackdxT0g2YzNmTGpMeEhsWXhBcnFGZXdPUzA5NklIMmtEMEM5YUZLLVRRSUVuWkZDX0xjLVJOcXU0cFFLZlhWYlNXaTZFQUdxaDdCNVFTdA?oc=5",
       "tanggal": "2026-12-30T01:06:42.000Z",
       "sumber": "malang-post.com",
+      "hot": false
+    },
+    {
+      "topik": "Bencana & cuaca",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "TIMES Indonesia",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNLTJIcmdZNWRqVHFhWDB2WVJpVHRPcERjNFpyYUpiQnQ5QnV4UkRKVlpJV1h2LXJKY2F2R1JubEVoTFQ0a2Z5cnlvRjFpRDhfbVpkUUlhdXpaY3ZxcWdZd0RiNUgtb3J6NjZwSmRuV0dJY0xMdE4xdFhtaEw5SFM0ckhDREFtRWI3TFNteHlIeUwtbjFaa3o4LXRLY3VBWUxrRW9udkoxR0UyTVVIeExDdUpKc2tsQ0U0aEVpQ3JqYkswclFGOS1nSENmOThEQQ?oc=5"
+        },
+        {
+          "sumber": "kontan.co.id",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQek1aakFVMWtxZVZfSTdKQU1Qa0UxM3M2RmR3YVNZQlJPaTJrZGwwb185Xzg4Vll5M3czYkpmS0JSVk1CSkxxX2pLSkliY0dNQmdxb1NaUVJsUVJMTGpyQUs4TGFQQ0phTXVwT2ZtTHg5eUo0d0xERDFEMDR1NG51MlVmTUFBODZEMF9hTURjNTdDRnNTcTZ3SnR2RnZMemNfa3loUThjN2XSAaIBQVVfeXFMUHowcXpOX243ekJ2YTdWSFFScjZpd3NaS2RhLWNSOGkxUEVwVk5wMFMtc0RGdUdKOUs4bjZ0cFNkV2E5ZGpFM1ZDR3YtLTNqUFJocW5sN3B6cnpRTlBvUEppRFRTOUxiTU5YNU5PVGpaQXU0ejd4MTNxR1BhbkxZSURUNW5BdG9ud0VYamxkSzk3dmR5OEJrR3h5Mm4wdFpjalFB?oc=5"
+        },
+        {
+          "sumber": "Surya.co.id",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxObUFKdHFBd1c1VzZuQ1ZVcU9uT1dDekxDYnYzYWswMkZ1bXc4cnJGV0pua3lSNXVCX3JSaTZFU3FOX2p5WDc1bWxaSXNpcHV0bG8xdzlSYTBINUZlS0s1MTJKMU9aZThhU3NJQ200SXVIVGhVVGZDNnV0YVRHcXl4Q2hrUDVHdW52T0hvd2VaSWg4LVV0b0w5cmVEZmtTdDhRdXNPRkRRU01fLWtCY0JvVzVwaldtVUp1dzVkdkktdXZwTy1FYUZRVHVoUi1UTU13eERCY0ZFTTNNV0toMHU1MA?oc=5"
+        }
+      ],
+      "dpc": [
+        "pct"
+      ],
+      "judul": "Gempa Bumi Bermagnitudo 3.3 Guncang Pacitan, Jawa Timur",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNUdZUWNRY2dKdkJIQ1lFOFBlcHc1WVN1NFU0Qk5ZVlpoaV9OUFFQMG5NODBMbTdGTmlBcTZUZ3dlQjdTcUlrb3c0SU15cmZKYUtGYXd3S1NBbF84dUtrUk9YcjJ5OUpsZ1k1Sm41bTJsRkJLRW91dEVvUldTVnlkN0VvdU1ncnVCdDE4OXBzWF9HQjVibmJLckRvQQ?oc=5",
+      "tanggal": "2026-12-29T23:06:26.000Z",
+      "sumber": "Tribratanews",
       "hot": false
     },
     {
@@ -2629,7 +2741,7 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxNMEZKLXBFOU15XzhKZjhmZEg5cDNjX0ZMbXgzX05FRGtNUW9xY3RueGdWQkZ5OWpJS2d6YTVyaHY5U3VGblVRU2Vwc0VTdVd4bjRPNlVQM3hqbTBJblBDR0p2akJiSVRSdk9FN1NJbkJxVWhtOGt3WXpBWExKREVIMUtoX0NOYXRfV3VmSTNHbHFScWFEWlRqd2w4UXhXdXZ1SWgtS1c5VWlYTDhhLWNGZXZmTjhMM0JjN0ZUWkNFU2FVaExGZHZwTFEwY3drUTFSc0ZFS19IckVCWC00a0lDU2NfaVpJYldxZGZXTUU4cFJpZklYUm9kSTE5RzNmdXhTVWhoMVRubDZqbjlyYlNfU2p5M19mOGxFQmFadnFncTFpbzk1dFd3aGZNOHFOLWRfWTFvdW9FVFVyV0djRGVfMHFnc1NGLUE2WVYxeHNjaHNWNVFHWGhxaFFBSFgySlRkTDdpNXdWYUR5VkpN?oc=5",
       "tanggal": "2026-12-24T22:27:17.000Z",
       "sumber": "Databoks",
-      "hot": true
+      "hot": false
     },
     {
       "topik": "Bencana & cuaca",
@@ -2779,26 +2891,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNQV9NMkloMG9uVTg0RVdScEk2WUFDQlRJTWtZQUszS28wYjNEdkJqdzloaXVENW51SmJ1a0tqUndWUGlhYVJuYnp1SEFqbzdscU95VmlGMG93V2lFZnZtTDVjeXgycW5XSklnV3YtWGZMWVp0bjVhM19tRTdKaXlsc0w3eXRZaFNLVUF0MHdDNFFySXZDTy1wRldmN3lqUEZoZ3J5ekoxZE9Dc1k0Zlc4ZXZicXdpRE9USXhobE1nQUpCZFY3TGNzSWtuRWVaTHJSQ2l0S2R0Z1NWOG8?oc=5",
       "tanggal": "2026-12-24T05:24:41.000Z",
       "sumber": "Suara Surabaya",
-      "hot": false
-    },
-    {
-      "topik": "Ekonomi",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Lentera Today",
-          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNcnEtMVpqbC1kS1VYLUk4U01xbDhMS3JLem5XQkR3WHU0NWNUT2tDdmpwdk14Y2djemc2MjFUQ3lBVzV4SFkwS0pxSURXNXJWYVp5QUt2VkpFTlhwdG8tLUptQ2ZZbm41bjVNWkwzREh2emtVbGZlTHozZFZ6VEhOS1BQSHZGN2F3R0doYkQwcFJLUHpQSjRqekVhTE0zVTBHOEFmUWYtVjZNYUFia0tXUkh6R0t0TE9ybmxaOVMzVEdHNXRBaVZIUnJGMkRQM085MGEtMlQ0djVxZGp3T2M4OXNzWFZ5bXp4ZHlxVUNlS3NpQQ?oc=5"
-        },
-        {
-          "sumber": "ANTARA News",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOVjNfeDJ4NnRxM3VFVF9GSjV4OXZ5RGJmck4ycmpFVmJZQy0xak9SWHBUazAydFlnWkNya2RPMmtWZ1NmUUx0QXdKYUUxczhicUR0YU5BTGpnSFpmQ0JNbFpuSm5QWU1BbEZsZEx1eDZxNHhqaWpUNTV1RkNnSEYyQzJTd0JnTHlKQ1JwOEpPUm5LdHJqN3J3MXZqaDNfOEZUcW1TQ25pdmV4VEZSMjZnVtIBsAFBVV95cUxOVjNfeDJ4NnRxM3VFVF9GSjV4OXZ5RGJmck4ycmpFVmJZQy0xak9SWHBUazAydFlnWkNya2RPMmtWZ1NmUUx0QXdKYUUxczhicUR0YU5BTGpnSFpmQ0JNbFpuSm5QWU1BbEZsZEx1eDZxNHhqaWpUNTV1RkNnSEYyQzJTd0JnTHlKQ1JwOEpPUm5LdHJqN3J3MXZqaDNfOEZUcW1TQ25pdmV4VEZSMjZnVg?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "Gubernur Khofifah Pantau Harga Sembako di Pasar Sayur Caruban, Pastikan Stok Aman Jelang Ramadhan",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOcWc3cURhQ0xCd2xKVFhVSkJSZmJreGozX2dBNk82czc1OTZmUlVyaEhsanFMdTVEZTgwUjRBNWhaZm80eUQ3akJyc2U4QnEyazl0WWpzLURxdTVvZDVsajJGOGxhVTR5NHZxMEl5RnAwektEcWRvTzNRN1VhQjFMRWpIQ2otcE5DeVc1dFAwR2FvMWIwMWJQZk9wQ3h2Nzl3SXFhYmJWRi10TEFvRmxHaUlFMUd3V09FVjBDZUpB?oc=5",
-      "tanggal": "2026-12-31T01:07:09.000Z",
-      "sumber": "madiunkab.go.id",
       "hot": false
     },
     {
@@ -3041,6 +3133,28 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPOHVwaldqSEpEN0tBa1d1UDRSM01MUnNZUTYwenRGMzh2U1d4QmZYQ1RGVVBWNF9JUlNHR3hnZTh3STF1QTA2M3NVMGtLVHVtelhJZzcyeTRDQlgzZkVvX1VaTkhneXlXdFJfVHlmd2xEekREMmQ3aWZ5MW9tZ19fNlRkbTBPNlZtaERuRWNkVnBJZEVFS3EtZV9vcUpXYl9TZHNNWUtta3RpdUVlWm41dXZyWG5EbTZf?oc=5",
       "tanggal": "2026-12-29T06:40:26.000Z",
       "sumber": "Suara Surabaya",
+      "hot": false
+    },
+    {
+      "topik": "Bencana & cuaca",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "20detik",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQdVZXb1hLdVdLRFBaRjY1RFY3TkhFY1haZC1Hb3lzV1RKa1h2WlR0dl9XbkRucUxVTm1VMVVpMk80aXk4b2JCU2FJbzhIVWdXUmRySFRIZ2Rkb1RGTTd4R0FQU0Nob20wMjE3cUJqVnZ1RHJDX2Q5Szl1Zkk0bFRIblFESXlCdUFXenl6RkhNREhYQ3VybXc3VkNqbVJITGlocTBsZ2x5bEVfbVlJN1FfZTNxOUswRnlyTGxmZ0RXajczU1FfbDY0eVh2enlRUQ?oc=5"
+        },
+        {
+          "sumber": "SURYAKABAR.com",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPRnRPX05KWUEyUjBxa1pjQ1luQTc3UE5iZ3hKc3BpN1M2VUJVWk1HbDZxeXVpelJqb1RpczZwYno1QlBqRC1Pa0Fvc3gwQ3dqVHFDNTk4MkNqd2FsYzllVU1rOE1xb2F1ZlhGd0h6ak41UVQwZU9VWXI2RmFubXFFZTd5d1c2YVVCdlFvb09PUUxwc29sR3RoelpzUnh6SC1OaVE?oc=5"
+        }
+      ],
+      "dpc": [
+        "sda"
+      ],
+      "judul": "Geger Buaya Muncul Saat Banjir di Sidoarjo",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNODFzWXl2cHlBX25CT1ozeDF6VF92ckxtVDNjQTRyRGxTQ3cxeHJJREpObVZBUy15N3ZmUDZFOWZ5d0lrdzF5cmIzbWhpZ1p2TEJod3ptV0lOM0VaQ0d2OFJ0ZS05NS1HUGVUbGgzV3p1UEV5SGs3TFRpTjlVSFRZWTFsWmU2N196MmxBVHhsa03SAZYBQVVfeXFMTmU1bmdLZm0yUnJvcXBkd1Q5TkdfZFpLNGx6RnIxbmI4V2l5OEQzODQxQWp0ejlxaEhhNE1EaUVPdkRyLUl5SWtUNUZqa21BU0M5OUpyTlpxdWs1ZzJwM3YzRUNPV3FrcGYyOGVYX29vcEtBYkNDdXRES2o3Vm9fZFFFUE4taTNDNzdXU05tMFdDOGNPQXZB?oc=5",
+      "tanggal": "2026-12-29T06:15:43.000Z",
+      "sumber": "detikcom",
       "hot": false
     },
     {
@@ -3941,6 +4055,45 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
+      "topik": "Bencana & cuaca",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "detikcom",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOMllqQ1lwR1RqcVZqZWhocTNNSkhXUlg5enY5RTVqN2V6THVxOG5wenFXTm5LU1gyQzRHVVE2dXFaeEozVnRKcGJ5eEZCSUpEclhrbldjVHNzOUZ3czlmakNGcWRfME1abHZmY0VlX19nLVg4Tmd1LTVLbzdhS3J3M1VMTkZPaW9JQ3NkaC1DaEZLRk1fNFJGMndjREZDaElmSHU3MDRn0gGrAUFVX3lxTE5MeWctSFdmVDBfdjhEX3VpZ3FUb2lBYzg5QVEwX0RLREhCaG5KRVFQVTdtSlBkRUNQMlR6emN5Qm9KeUhad2pEc0hHREt6Z21iRXBTd3dlUUlfbnVRcTk2UUhib0txRFVCWFdjNUZBaVh5a25KZ1FBSXU2RXFITHVBN0JxOTFqdDNySXkwV3hoLWhFMFhwcWdocUpVUm1aNDFrNjdreHYzbDNzNA?oc=5"
+        }
+      ],
+      "dpc": [
+        "sby",
+        "tgl"
+      ],
+      "judul": "Gempa Hari Ini M6,8 Guncang Trenggalek Jatim Terasa hingga Surabaya",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBaQjhwbk5weEVmQS1MMW5GcURMdklfOEpNLVcxbVB2Snh0T3lGeVpnRTF6OV8tSm80N0tSUXZzbzFYOEVQTDBkRHBQc05tM1ZacWdEWDNwZW9DTldsUFBCXzBXMmNhYTg3ZHJPcnJ3?oc=5",
+      "tanggal": "2026-12-31T03:00:49.000Z",
+      "sumber": "Penasultra",
+      "hot": true
+    },
+    {
+      "topik": "Bencana & cuaca",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "detikcom",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPRERQR0pDUUlHVHdYYnY5RXQ0ckZwUTdzYV91MVNvZWhoMzR5Y2dma0hXSTkyWDJnRUpSVUxjNmtObmltbk9OaWhLTVdUNXpGNTZXQmVhWmtTMXAzYW55UHlrNzlnNVJDV1B1QXFOWkVSblB3S0ZTUTZfbm5JRzloOEFJX0JxckpTSThmblVZZE5iMk1QUkZFR091MlVscU5RUlJCRS1yUFkycVdZVU1mMjNCeTfSAboBQVVfeXFMTks0WTRxWFlWbVFjdllvdUhZS25mUGpxbEl6R0hMSWVBMFNmbnI5cmp2bVJCSERPMm9LWTdDRG1CaUhSaVFjN3NwSVh4ZzBhNlVFUGYxcVc2dnRwVm1TZVVMalk1Ui1TV3R3OHZ5UkhVUFAwVGU4MWxIaTBqSzlCWTdhNkZsOXJlZXIxa2xKUzNGbUk4MG05d29Kejlnc3FUVVc1ZG9zYUhGQUtlbzZ1U3ZEUFJDN3BLZGxn?oc=5"
+        }
+      ],
+      "dpc": [
+        "mlg-k",
+        "mlg",
+        "tgl"
+      ],
+      "judul": "Gempa Trenggalek Bermagnitudo 6,8 Terasa hingga Malang Raya, Warga Berhamburan Keluar Rumah",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQWmpIQTM2WXpQRTlfQ0E3YWlTVkZKSzd2cFZiend3cUp1UGlsRFlqZ0V0c0F2U3lvNXp4Z2NYbDlDS3BDZndjODhxRnFyOS1vcEpzTkNJRkpWdlE0OEhzR21GaU9PdnJTbjhzYmVTS3RzMFpGYklNN3MxaDctU2o0TDdBZUNINjNNVGtyTHVST2hwT3FnVWtOOUpmZ2tWNG5fUTlHQkltZkJ2dHIzQXFLVGszVGVZbzBnbWI4Z0F3VjlFNmFxWVROcGZNWU5WN1kxRThaUjZ3eFRzVmd4aFhfUkFR0gHnAUFVX3lxTFBtSXpBVDRramFaazRYMFBUdEo5YW1CQVgtYzV3aWpJbU5sRjFsYURmcFJ6dF9mRXlDNmJ5eHhqczRxT3hkcnJyZURRYUg4UUxtTXd0eDFyV083Z25kZDNvRGkyclBjeVdTNE8zZ3JMQVlhbUdOMVZqZWtRVW4yYk1nZE5DTjF4Z3Y3ZUhBUW9lbWg3RW5PekZ0N2lLaXF2aWJvNDVMaVBYNnVaSHlfZENMczZSdXFoQ2FaRWtwb0M3YTMtZkkwUUsyZ2o4XzloTl9QOVpWdkgxUlpmWW5yb1BJbmhHZS03Zw?oc=5",
+      "tanggal": "2026-12-31T02:30:05.000Z",
+      "sumber": "Radar Malang",
+      "hot": false
+    },
+    {
       "topik": "Hukum & kriminal",
       "ringkasan": "",
       "lain": [
@@ -4024,6 +4177,24 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNUTRrcmNKX1dPV3puMG03SkhxOU54NGxHYTFvRmFfRzg2WmRyTndLSmhpa1Q4bkZMRS1QVFhLcVhGZGdqdFhnWENGNlhtc2RvV3ZBRzZQRDkzOUNvWkEtODVKQ2kyRk1aUHZrdDV6YVU5VkxPaU84TjFyMWYtYVJOWnJVSzc1ZVBQU094ejZMXzVTWEhaUHZ2RW1JVVFEVEFpUkxn?oc=5",
       "tanggal": "2026-12-30T16:19:58.000Z",
       "sumber": "PANTURA7.com",
+      "hot": false
+    },
+    {
+      "topik": "Hukum & kriminal",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "jurnal9.tv",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZnNSZ0lJRFNGRG1NZlB5YlF0MFJuM3BDSTFkMXEwNDdjOXdHU0J2NnhjTjZtNVBtN2RXWHYxUHg2dlZxSk4zS0dTYjNqdDRyWERqU1RRWC1KNHB3cmFZYXRGSFN4amlVMUgxZ3A0bXZvaTNDUGFzdDVvUjJFaDdFNEdqY1g3SWRNOUxmYUF3Vnhybm1CdnRpTENzcTBJRXdnYnZDM3lnTEQ?oc=5"
+        }
+      ],
+      "dpc": [
+        "sby"
+      ],
+      "judul": "Polrestabes Surabaya Siapkan Pengamanan 5 Titik Keramainan Malam Tahun Baru",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPV01rUFh0SkFHd3AtdUhGNVZsMHduSU56eF9oQ0Qyc2xKVjNrZFZRejVGeGxnWVNCNWZqNV9XaHpVdUY1WUlsdmtBb0lnZ2lBLTMxaXFjVkpsSlhLS2NYclZ3TDNfbHRoTkY0YzhOUEk4SmU3RHhybnJ1LU44ajhZdi1abnpJS0hYdjI0NHVVMW5kcU42VTB0R0IzRFVnQkNpOHRzeVp6VnNoNmNiSWpkTFpNV19ZRF9kdTBXMdIBwgFBVV95cUxQVkNmMTFoQUpreE1fVE1zMk5Sazk2Z0ZIUFMtbTgwY25QNHJSQi1sVGVwT3UwOUgtSU1IYldjUFRVRjVMMlhSUUwwSExYTkg5X1JKU1ZISFNoc29WR0pRQl8ybTEyT0JwSmNQUi1LWlUzNXJSMUs0U05yUDNBRWhBYk9rcUg2NkRwOGVRZ2tNSGpSYVlfYWFFVkJYemoxVGJGWGxsX3dEcU52ejNwcV9GYUxjWjRjLWJKRER5WUx2VWprUQ?oc=5",
+      "tanggal": "2026-12-30T15:45:19.000Z",
+      "sumber": "detikcom",
       "hot": false
     },
     {
@@ -4191,6 +4362,22 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
+      "topik": "Pemerintahan",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "sinar ngawi",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdHVQdUpQYm9ULUtZeVN1c0dsUllLMTQtanhJdUszemdYZDFwVVA4aEtVajk0MmlJLTk4djdGQUNBd0VHa09aTGgzcVVVNlFKTzg1Z1MxdlJ4UE9uZloyUC1USG1UMURqRmE0dFUtZ3BCNC1DVC16OXI2Ymk5RmxySmljSkE?oc=5"
+        }
+      ],
+      "dpc": [],
+      "judul": "Gubernur Khofifah Perkuat Sinergi Daerah dan TNI-Polri untuk Ketahanan Pangan Jatim",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQSjVqRUpHS0h3YVVwRjhra2xoNmxKa2h1MndrNHdjVzhBSjZhcC03OThuTDlQLXBfRHplLVFBNHZUVXFCUzlhMnpMU0JRbEVsS2pPVzd3aEVVdlNicFdUdzJrckNtb2FFSnlGZm9RcWdZZmpxeUdTVnI3YmpMbFlUSHo3Y2xPMERVcTZsNC1wTzZVNm9Qa1cta3E4dmU5ZEJfdkk1T0pTaFV2eE5RcDN3dEl5ODBybUZ5M0REdGZkdw?oc=5",
+      "tanggal": "2026-12-30T09:07:24.000Z",
+      "sumber": "Dinas Komunikasi dan Informatika Provinsi Jawa Timur",
+      "hot": false
+    },
+    {
       "topik": "Umum",
       "ringkasan": "",
       "lain": [
@@ -4206,128 +4393,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOSGhRT1JxSHQzRklPeGd0MHNVOUFOd1BtZlQwM3hIQWxQb1BKc1NLc3lHdVVCQ09hN3B3ZllLZ2kxeGpKN1l6R0lXQmxIRjJjbkdjcGVXcGNxaTJMT1ZuTUQwc0VLQV9pNkhPdnFNZVR1dzFza0owNThqVk5veTZzOUdEVHpFaGdJS2MySFJLWHctN0N3d3V1emZDMDFuRjEtdFNtTlIwNnp1MW1HX3VyR2FmZ2V2MnJCR1FTLVdB?oc=5",
       "tanggal": "2026-12-30T09:04:00.000Z",
       "sumber": "InfoPublik",
-      "hot": false
-    },
-    {
-      "topik": "Pemerintahan",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Harian Bhirawa",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOTHlMa2ZiTV9HbThEWFhzem1qcjZ1YXdwWEdnd19PdUFTZGtrQTl4VmFoTXlhZ0QtMGJXUFZoOEc1SUttVk5MYnpYaHZLb1ItamZvYTZUOHcxY3BfVkEzYmJ5REwxWHFfWUFJNFc5ZG94aWtsMzBtUWQwVHlWT3hIc1lVdXJBZ1d4VE1kUF9fM3RuQWNJM1p5al9JY3ZtM3QzWW5vREF1WFFhTTBMWDlDZlVlaGQ1NnpIdnpOamFVVFBwZw?oc=5"
-        }
-      ],
-      "dpc": [
-        "sby"
-      ],
-      "judul": "Pemprov Jatim: Pembangunan Flyover Taman Pelangi Surabaya segera Dimulai",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNaVRKZGF6NGFtaXY5TktERWVKZnpDTi14SUJVYU9WZ3BCWGo4SzZoajV5YmpQSnRsV3lub1pONGljcG03U0JrNmM2VmJCY09RWFBBaTJxaUd6eW1uWXVYYmhHOW8wRUNrUnYyZF9DSHVXTzloLTBzM3MyUTFxUk1NalhMcW9RejFQYnJxSU42VjNDTjFOUk5jQ05veXNvNXVjZU1FdXJQbE9sd1ExaERoaWs0LXRuQzJPUWow?oc=5",
-      "tanggal": "2026-12-30T08:48:20.000Z",
-      "sumber": "Suara Surabaya",
-      "hot": false
-    },
-    {
-      "topik": "Bencana & cuaca",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Suara Surabaya",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNYk1DWmFpdmQ5TmhrZERGa19oQ2xtbGJENVY2c1E5d0NDTlpFZmE3V2FkYVRiUUJwMVk1bEJURUVoVkNQSG5Bcl8zVGVmTUxiS2NpZ3NEWE9FbkVEbzFnSVNSVnVUUXFGWFdlRW50Mk9mU0p1Q0NSc2ZuTFRuTTUxUHl1MHpqZGY3WDUyYm5SdW5feTlsNjh3S1NtTDNBVEJnaHExT2JUcmRIVm16UkdBM3BiTQ?oc=5"
-        }
-      ],
-      "dpc": [
-        "sda"
-      ],
-      "judul": "Pemkab Sidoarjo Siapkan Embung 9 Hektare untuk Kurangi Risiko Banjir",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPcXk1MWg5Q3N0aHZsSXFBWVl2WUZBelFpaW5lRlJ3YWRSNTBWOHh4S0tHNmJhZGtDV3VsdVkwVVJfSXVhcVZyblhUWDB1czBXLVJFVWhfYzk0VjIxbHpHUmllNkI2UnRBQUhQZjlTdEJYdEdCSDk0Y24zUkVjUVowcFgwQXVpRU9KclVNbWRzRDdKWTdONkpZdHN2OGZWSDh3dFhSUjNBYVdIOG5IWTN3aWdiUWxFUQ?oc=5",
-      "tanggal": "2026-12-30T08:21:00.000Z",
-      "sumber": "InfoPublik",
-      "hot": false
-    },
-    {
-      "topik": "Hukum & kriminal",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Potretkota.com",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOa1FTSlBwREVXY2ZtNklqT2lwUkVMbEc2SnJBSk02SkJueGNCNW1UOFRMLUhUdDlsSFVraThob1NIM0Z0UFRHTVV3WkFGSFdPUmdMQzlqX2lFemdqVWxSSTBDd1Z5cEVUd0FOT1RhREtHc2IxU19ISUtuVkFnQWthZFprc2tEOGNBZ0cwSXA5ZVY5TlAt0gGaAUFVX3lxTFBPZndvYVJGR0lqVkFoMUFKNGJHSzYtZWRGSHpfZkQyTVRra0tHZGI0TXFfZWdDT0xhOVB1MXk2bXVtamFxa3RLYmtCVy11NnRVdE5xZjJsZGpOVm56VjVZS3l2WjB1OEdGYV9qeFAxRUlGRG5VVnhROWU0RkpkVXNZYzgwUnJHRTh6cktIYnJ0TXEwS1FWQXJTaHc?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "Eks Kadis ESDM Jatim Nurkholis Segera Disidang, Berkas Dilimpahkan ke Kejari",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQbzZIeVVIVHVieEtuMlJPZFRpUE1qTXF2aVo4ekxRNlpIaEZrcUxaTWFDei1hUE0zTXcwNzBzNFFvN01pSzM3R1gtalZoV2txV0hWcXc4MVRiUXhud0Vvbm9pRV9adDhieE43dTdXX1Bkdk1hR0kyNGc4aE5xWkxOSk1VS2pWSFExVHJwd3hMQTF6NDRXNXlzU2lQM3BIXzB0U2NEU04zcjlRVVZvQ2toYXhLX1dhTTZJTnhHRHhGMGRuU0lCSzlrYQ?oc=5",
-      "tanggal": "2026-12-30T08:10:00.000Z",
-      "sumber": "Kompas.com",
-      "hot": false
-    },
-    {
-      "topik": "Pemerintahan",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Antara News jatim",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNRFpCUU1GVFR2bWR4UkxpNk84ZmlweHVLdFJjRmo2eEZtenJMYm0xSEdBWmFnT2k0bnYzWXRtZHB1MV9oM2Jydy1yeUFNSkloZTZCdmJtSU1fRUNURUMwdmU0aHZWb0xDOFc2dWFhTUFzUjMxUTVxNW1KZTYza1ZVcjhqaE9TVnFuRnJSM0cyMNIBlAFBVV95cUxPRlZHNWZVbVlKR1FZbTJENC1QOGtySmxRaWZLOEU3ZVR6TERCMk9GeWwyZ1BmdXBsd293am9wREkzbUpVVlZnRXFWbTJmTzAzMnZSeU5ZV19CSlZRWE1YblBoaTZNV210VUFXOWZTeE5fdVppUHFVTkpVV0l2bGJ1YUJDN3BmRlMzT0NyZW55NzlkREdn?oc=5"
-        }
-      ],
-      "dpc": [
-        "sby"
-      ],
-      "judul": "Pemkot dan Jasamarga Salurkan 400 Paket Sembako CSR untuk Warga Desil 1-3 Kawasan Tol Surabaya-Gempol",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNZHRQdXFyRjN0QW82NnVFRG5lLVQ3NzdNZEYwRVVkbnpicW5VSEQxTDBSbDkxTTY0eE4wOGRmd1FKWVdaZTVMejliVElhMjJVcW5hdlFnSUdBUXhET3ppMWc0TTBnT0RqU3FWTV9QaTAzeUtZcnRyS19GZUZRRlhLdXRvd0I0dkhhMmwyNV9qc0NHbkM0aDRyaFk0b2dpTG5ZQUlqRU9ocmNLdy1SOXVWemZoU2pIRWlrbWp6Qnl3QklqazVNV3hzcFMzakQzNVRQR3N6c09FTW9Kdm5G?oc=5",
-      "tanggal": "2026-12-30T08:00:34.000Z",
-      "sumber": "Pemerintah Kota Surabaya",
-      "hot": false
-    },
-    {
-      "topik": "Pemerintahan",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Barometer Jatim",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWFhib3FqaVRuME10SnpHa0xZRW5qVGU3NEljZTNlMEVOS3FpNlEyb2c4NFNzaU1BLVRqWURNRXppZUZCVXUyNDVpd1pLay1tOTNrUVZncUFrbElQU05EcVgxU3FoeDZTVnVqUEhKRTJ1NlpTdnFWQlE0U2pUa1ZjWGstMTNWNjFMUmRONmVqVF91NktodWI3WVJCVHpWZDVIZWthVVVTeU5nb0xENnfSAbMBQVVfeXFMUEJmbkRqQVMtNTB3X2pMMGkyQ0JPVUZQelNFdWhkajAzU09PaWlJMzdtLS1mWWQ3aTRrUFRqNXNpX1I3dVI2RDFBNEhOZ0o3TzdvWEpLMFFoazFiSXJsTENOcGFuNzNyakZvM0lVYjQ5MnUyUGdyeklDaE9rdmIySGRNaWNpb2dXMnp0Yll5dUdLdjN3UjZ3MVVLUl82OEJqelZEMVp2dkRKV3Q4emt3dEQzRlk?oc=5"
-        }
-      ],
-      "dpc": [
-        "sby"
-      ],
-      "judul": "Arif Fathoni Sampaikan Laporan Kinerja Pemkot Surabaya 2026, Apresiasi Prestasi Eri Cahyadi di Kancah Dunia",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOOWw1QXBfY1NtNHR5NzJQci00X01LNVZFTnZKYWEwVXhiUUFiY2gzNWxmenFaaVZBQ2JnZ3BKZHptTmZhc2FtRkxzckluMDFpU0R4czlMMXAwbU9aVUVWYVdQelJIY1pkUHJjQ3ppbkdaMTJyWUtUUE5wY0dESjJCWk9DaTZfWVFaX1hqTWJVRUdlVlFzRGNaZ0xLeFF0MzdoSXREQ1FYOXVuajB6bE1xam5hcUlkZ1M0TEdQYmE3ZnhxNFdLNFRFdDVMLTNSZFdmTjNvcXNvOWNoeW5N?oc=5",
-      "tanggal": "2026-12-30T08:00:25.000Z",
-      "sumber": "beritasurabayaonline.net",
-      "hot": false
-    },
-    {
-      "topik": "Pendidikan & kesehatan",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "BWI24JAM",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPY0tCYkhPN0hZbVFidU4wcjRRQ1hWVGd3Q0Z5NTZNNEw4UUtLSFlYWHdtZHBOQlZjMzZXZzRTTTlRRkFZSmFORHZOYkJrTDQ1NzkzX192MTBuRnItSmVMZlp6VC0tYmV3aURENUJtX3Z5VEhOQ0dIenhGMjJ4YWNQQTJmZmJ5RGZKTGJtOTdhQTRYQXZ3OW8yN29PSHVXSk5DZ29SQUxwUWoybjcxa1NfcERDMHduM0k?oc=5"
-        }
-      ],
-      "dpc": [
-        "bwi"
-      ],
-      "judul": "Banyuwangi Siagakan 10 Pos Kesehatan dan 45 Puskesmas Selama Nataru, Layanan Gratis untuk Semua",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQcVhyTmFJbTZ2ZTBtUjJnNHdYVWg3eFI0ZEc0alBsR3g5VlQtcWtaR3JfVXp4eldzTndCMVk5WGlqOHBSb0dNWW92RTdSeUpWUXlXU29iNGFiYTZEVkZwa0ZfTUk2bHlvMFJ1THRYdm9mbkdDQ2NvamVnTWE1bDlxdWIweVFra2Fub2VKZUEzSE4tdnpIb19YS2N6U25kNGsxWEN5WVgzWmRjNWFsSWFsY1FXaEtTVjB6QnRvaE9HOE4xbmhhRWNQcDhFLVA?oc=5",
-      "tanggal": "2026-12-30T07:00:50.000Z",
-      "sumber": "bidiknasional.com",
-      "hot": false
-    },
-    {
-      "topik": "Hukum & kriminal",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Suara Surabaya",
-          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPWkZKaDZTQ3lrQlRaOS1md3lyYWdGSDE1OEk4Z2poSldpdHR0NGhJcnFKNmNELUZMWEV6WF9DYWNwYVFDbmNTZHIyS3BaQU10dXRmTzJOcXNfd3A5R3FMZURuMnRlQWZ0NE5xOV9FR1l0VVk4aFpwWF94V19ZWjVZNEFRbF9kbk9veFVjM2U2cFl2ajF6VXpzaC1QOGhoRDM0akhnUERFM3ljanJESnByVDRTZ3ZqeWtNMG80aWxEald3MUpsVmFCQ2NwRWVNQjVramdYa0Vudw?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "Kapolda Jatim Tegur Kapolres Sibuk Ngonten tapi Sulit Dikonfirmasi Media",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNENBMGg4TW1sOXllWExoNUV5ZnNGZHBtRTUzVEVhVWNOS0h1T3RCZkZ6Q2MtSnM1Rndid21YcE9hR2lRNG1VdGhpN3ZnMHpLY2xRYlFwYXhHMjVYRG1JeC1WTEtLLXZRNk9uTjFHSFN0cnRSR3lyVV8zTkdhOEhFcFRnZEdHZExiNmNHMXluUTQyNDh6ZkVpaVNEZ1Iwa0FlZUdtS3RZZU1xU25kdGpZRHh30gG3AUFVX3lxTFBudWZKTlc4cHgxRUlhMkwxSEY3THI1N1NJUVBwajQxd2pGdGUtdGtCdFZfSDN5ODNjQnRnMFQ3SlJaaUY5NkZlZnlseEVnMVhRTG5oWlJ4c3A0am9VT1VNV1ZLTW96R0dDRkxCMkltY0E3Y1Q4ZUJrRkNMOTJWRThTVlJMOWRLTWtacW5fU0NKM3NKZ1FrZlhwcFdCV2J2NlNKajJlcFppVUo2U2RJZUhsUHpfQnIxOA?oc=5",
-      "tanggal": "2026-12-30T06:37:39.000Z",
-      "sumber": "detikNews",
       "hot": false
     }
   ]
