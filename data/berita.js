@@ -1,8 +1,21 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-31T11:11:34.510Z",
+  "diperbarui": "2026-12-31T12:05:50.698Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [
+        "sby"
+      ],
+      "judul": "Rutilahu hingga Balai RW, Ini 9 Catatan Kritis PKB untuk Pemkot Surabaya",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQMTktZlVjdDA4cGFPVVdkMW5oeVpTdmVkd0VLYTIwdUU3SHk2Q25CYmVRWVhyNWI4eFgxc1hYQzZDMkxCMnJDamctS0QxdFpjbU1QMUVWYlhQaWhNa2pyTm04Y3hqUjlna0hmU0Zab252dS1vRmFqOFpqdUdCY3ZpWklCd3JvTm9MQV9tNlRsUFh4X05haFJTaVpNQnlYTVpPb3Azc3dubjZELWRQQWJ5dXdZUFY5MzQ?oc=5",
+      "tanggal": "2026-12-31T11:43:41.000Z",
+      "sumber": "Tribunjatim.com"
+    },
     {
       "cakupan": "Jatim",
       "topik": "Legislasi",
@@ -15,6 +28,17 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbHh1azNxWnNpaFlJRVl4eVVjWldoVWhRamxzSHBIY05MekxTZDY0OWdpOHBGNVd6cUJZYy1sMkhXb3Bmb2JHWmhtc1ZXb3k2RGVZX216ZDRSSEtJci1xRkVqWlVyanhYSnp5ZjViZW1FZ0R3V1V4UkdjRklRd1dtb04xY2Y5SU5yTVRnS09rOXNBb0VEbm1NWFJ6M2k4Rl9EWVpkQU50ZzN6Tm1iTkVj?oc=5",
       "tanggal": "2026-12-31T10:56:50.000Z",
       "sumber": "cakrawalanews.co"
+    },
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Organisasi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Diskusi Politik Kehadiran dan Advokasi Kader, Peserta Forum Desak PKB Sumut Jangan Sekadar Berburu Suara, Harus Hadir Membela Rakyat",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNMXpOVlpadjZmaFFQaVNPXzVQcVA2UE96ZXlzNzBKdFZuSC1nM0JSckpEMWhQcjJoTjJDRVVfLVNzakVrUkNrS2dDaTFUMUVZUG1VcmhsLXV1VXk5c21pNDBxcFhVWnNfeHgxc0dVbDZucEFzNEVuOHh0di1iMDdZbzRXNzgxSXNlX055QUtfTFlTeFJsbVkyYjBQVWxKb0l3OGNFN0JSTmozNkZwMzhzZXBGOERhM0lZMHE4dHFIdmVSYkNlcWMtUFl2aEtxVUxKaXR5QXo2cEttcm9YbUxWTmcxdVJ0MkpVWEgtSXhpbWkwWFNpVmNRMnNB0gH6AUFVX3lxTE80ZVlxSnRmQlprcDY0QURDQkpWSDVwS09iNEdNVFMxdHFsb3Z4ZjhRUDNsMl9IZkJ6bVBfZUl2UlBxOXRiTS0zQjZHZlZDRGRmRGowcDBEWFRaYzRfVll3aEtDeWtxMFZ6NGlMM1lGUFNPYkt4Q0VQcXJBSDhjQU02dEtucklaRlc2cGhhcWt0UXZ3ZDlxYi1rdGRmQ29RSlFtYkFmRkkyS2V3ZW1tTFJHYm4xbDVOaDY2TldOS2tpc1lNdWFjX3RmdlVGYzc3XzhoOVVrMkRXWHN3UkxZRDRpWU96Smxqd3BXYU9JeU50ckJXVl8wUW1EWnc?oc=5",
+      "tanggal": "2026-12-31T10:13:00.000Z",
+      "sumber": "Sumut24"
     },
     {
       "cakupan": "Luar Jatim",
@@ -248,6 +272,10 @@ window.BERITA = {
         {
           "sumber": "Tugu Malang ID",
           "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOVXZVb0x5eXhsbEVEdWMwOHIweTdkWWdwVDlnc2VBVXkwSFRLWkNyU3h3LWZ1QnNhMkpWaXNfODl6OUlhZDRlcU9QZ3NXbzZPOVZGODgzX19uNXQ2UC1xaHNUMEFmc3pMSkNLdnJ1N084ZDNFcEM3ODdiay1uYkx0RVRn?oc=5"
+        },
+        {
+          "sumber": "Mattanews.co",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNdUl5ajktWnVIcHVFam1URnVzdlhQb2tJUV8xZy1nR1U2eldfUDBRb2RMNjlrbVVMeXhhalRSRHUzbTZEN083dXpBUlBZYmlwTWtpUjhwU2t5aE9jSm9vSlRiS2lmSUVENWhCdnZOQWZlNEQ2amdQSFRuN09jLXdka1lIYnozYVFXNVEzeWZfZ0cwQURy?oc=5"
         }
       ],
       "dpc": [
@@ -2144,33 +2172,6 @@ window.BERITA = {
       "judul": "Semangat Penghijauan, Ketua Fraksi PKB DPRD Jatim Salurkan 1.000 Bibit Pohon kepada Relawan Nganjuk",
       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNGw0UVg4SUQ0dzV2YkdKcU13SERpazRLSEx1ZTlyZlFRdTktTHhiSGYzbnR1MFI5cExHZjdYc1RzcFI4djRKOHh1OEg3c2QwaXFNVl9UbFd5TWdUblRCNjBiaG4yT2dZVVdwQzdWMC1FenIwZ25TOUlVOEE5cEZjNjlSS1NNNVRocnBwTldqVlEyXzhNRHNfN0RjQkx4M3BoOWNwNDVIZGQtanJxMzgwemJmYkNqSV91VTg1QzBHcjNrMmFBRFFiTQ?oc=5",
       "tanggal": "2026-12-24T12:43:00.000Z",
-      "sumber": "Liputan Jatim"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Ingatkan Risiko Pemanfaatan Balpres Ilegal sebagai Bahan Bakar PLTU, Fauqi PKB: Jangan Bebani Negara",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNX01VVVhxUHA3UjE2WnR2QkJLakRRUG5hQlY2NDFMMU5nVHZUM19EejBmcDFCZ1oySDNrUUVxTDhIUUlUaFh2YUx1aU1NcGFpbGJ3aWZGWTJuZE53VDBKWDRXSFhTcTlqeHAyUTJMa05CUXlkWFBJUXR2MXh6RGN0d2dRbXFKdlJNRHFIZlVDaWk4MUl2MGhXQTlON2FpSjBnNnl1Z3VlcXkwVWhycVFKUUcxWWNZQnRjQWFGZnRKVkd1eGJXTFNvZWtISXBrcDFQNE5J?oc=5",
-      "tanggal": "2026-12-24T12:02:00.000Z",
-      "sumber": "Radarbangsa.com"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Organisasi",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "surabayapagi.com",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOaUxNek5BSHJpYXFIRnlmTmlEMjJQbThCeFBaNEJYaWh1WmNYT2w1OXdTWXlhSVlIT2xTMzdiWnN1TGJ4OFJxRVd1UDdqZVhrcGViRXJrYldUNEpVYmFscVhsZkJweGdhUEd4YlVOZ0RnMHMwd2R6ZHh6alZ5N0NyR3R3UXRCWjBHelczLXBCSUx5UlAwMGVkVmRtckpoc2IwVUViNTVrZHNOVUZmUHhIcGFjQmR1aWvSAbwBQVVfeXFMTkMxeE9wSG9kTVV2QVBLRUN0WldCMUlTeUtPa3Jhbk5ndzFZSERtMmdQYTNSQWlHZ3FaeHBWc2tQRkRPZzB2ZmFLeVVPeEkzTlZUUWRUNWRBUmJIenJ4ZjU2UkV5OUdtdW00SWhnV1U0cFAtdHoxbFk4TnRqRklEWlBvS2FVbnNGbUJVSGZnQ25xaVQxbEF1U05ocy1zNTZ3U1R0UkI2bFBJbHpVcV95N1pJOW84RXpKMjN3a2E?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "Dukung Gerakan Nadi Kota, Neng Abidah Ajak Kader PKB Turun Tangan Rawat Lingkungan",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPOFRIWlFkUmpVUDMydWt4ZFRDRG4yeEZDcndnSU9fTDZkSzZZV2JqYlo0NkQwU0lmSjljUTQ2REJFa2lIejBqUnhQU29Gc1lDSXBXX29xQ1lQN2JPQ2ZCSnlMeHFCaFV4RkcwZ3pFUWp1VWY5QkJxcEVuV2hkdFBQV2lkT3hJdi1fdHFidG5WdzVadVYta0hRdkRfcUk4RTZuY1psbmZlNTNXZUhQc1pJVmY4RQ?oc=5",
-      "tanggal": "2026-12-24T11:12:00.000Z",
       "sumber": "Liputan Jatim"
     }
   ]
