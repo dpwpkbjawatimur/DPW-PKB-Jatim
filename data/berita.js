@@ -1,8 +1,19 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-31T09:14:33.895Z",
+  "diperbarui": "2026-12-31T10:14:57.784Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Pendidikan",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Refleksi Akhir Tahun, Fraksi PKB Lobar Soroti Perjuangan Pendidikan hingga Perlindungan Guru Ngaji",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPRXBRVWhBQ0VKT1VJbnVVaWQ5X3QwTGppM3dadEtKcWRmZnc2SzB3OUs1NkNpZTlfVVhYaHdnZElBc2FzZ2xJQlJnS0xVLVJNblBiR2pOY2FWUnZZUkU5YjVXTjJlSjhnVnNnQmJlUkwxbGVwcEFZWEEyLXNQcDBOUnp3MkxjRlhsdk5EcnN5M1dXXzRQcEhLcDVhWFVCZklIY3dkRkhyNTFLU0xXR1ZRUmRqdWhRVU9rdHNmVWo3VjJrV01EVHVaOXhBcFRweWF1SjNtUmFFUmwyMFlxcmR2VTRn?oc=5",
+      "tanggal": "2026-12-31T10:04:16.000Z",
+      "sumber": "NTBSatu"
+    },
     {
       "cakupan": "Luar Jatim",
       "topik": "Politik",
@@ -718,6 +729,17 @@ window.BERITA = {
       "dpc": [],
       "judul": "Usai Serangan Ransomware, Gus Halim Minta Komdigi dan BSSN Kawal Pemulihan Layanan Dukcapil",
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNbk91dlhwSnlVaEEyZElnbWsxZkpoRnhlSTR5QWRLY0NBSFBRbFNSdWYwZ25pemxQMmMwcWVDZmMtZkI1MF9uVC1iZmdfQTFSTXhRLTkxaUFER3A4VmpCYnk3ZHFJZG1lT21EZXJ5SFRfdW9wRERTMElmbWpESmlIMENsWE1IU0s0R0VaejRpb1ZKREUyTkFBYjV3Wkk3V21OVGg2LWs4TWVtSF94S243djRKdWlXRWNYcm4yamxwWQ?oc=5",
+      "tanggal": "2026-12-29T12:12:21.000Z",
+      "sumber": "Liputan Jatim"
+    },
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Serangan Ransomware Mengganggu Dukcapil, Gus Halim Minta Transparansi dan Tindakan Cepat",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNcko1MXRYQ0oyM1o0UFpGb2dVSUFoUjN1TkxTNERXb3dLYUxWbTN3a25yWWg4RWZJOU1QLWpKSVJBOHhHb285UlI2ZlctQmV2a3FJZ0FDTEdtWU5aRUlfQVpYUldod0o1NmdIQS1TVm5uM2FwWkd1VzV2V1lBYTU4MS1QZWRvYWJ3emIxdVEtQ0Q2S3gwcXZRU1NNcnBjTk50a0kxV25ZMWpLVk1KOUdBbkc0dEVrLTA0MmFiQmc1Y0tfRVJCZmlYRg?oc=5",
       "tanggal": "2026-12-29T12:12:21.000Z",
       "sumber": "Liputan Jatim"
     },
@@ -2135,44 +2157,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQeXlhdnlEa1dqWkE3QzVlMU5tNlhid0ZoLWtiNzZlQjY2M3BZVXdLVWxlRnl2RkNvR0FyaHR4X05CNFZXSldMeVVUaTRjb1BJUnA2NkdWUjdldmNJazNTT1BTS1h5R3JZaTUxX19NNWFXZHRVaGw4OE9hTkM4WlFVa1FiaHVFdl9sSGlaNVplZ2tWeDV4UmNGRjUzZGl6RjRIYnRoMW85dUd4X3E5RUlhZXlGaFVSRi1FVnRoTnpUZU55UQ?oc=5",
       "tanggal": "2026-12-24T10:41:00.000Z",
       "sumber": "DPD PDI Perjuangan Jawa Timur"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Kr Jogja",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNLW0xQTFxWHRDdEYtQWRrWVRldWJMTmtFakhKOGg5UDBVZ2NrM1Jrb3RZWlZxQXdvOEhyTGRvM3dHS3JmTC04b2Q0TmpHa1MwZDhpOXNXRVVhb2NQaHROaTFic21Cc2NYajNfdUpFbi1aQnc0dmJnNmxGNXlTc3pTMmpFX0R4bkhHMXhoUUFNTWphNUdMWUU5XzhWOTV1a0tRZnREVVMtRGRvWHNrbk5PMTgwd2FwNTjSAbwBQVVfeXFMTWVFTGNsQm9tNVRMVGIzZzM0UGhvZHJOZFJaWmJCcUNySHkzMVFtSFMzZTJoUHRqcHRIYk5JUWtGYUFza1B6aWZ5QU45WExSRk5BTHVkWTBOc0pVb3ozdlY4ZWtLeTVQTy1tbXp3QzRMaXVBM2lCTEo4X3hQTTkzUWMyOXg2VnZ5eXFyVERZWERwN0J1UWVsa3RUbzhvWXhvWDQ5eThmWGU5MUtTS18yY3h0eUVMZVhSVFAybkM?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "Tersumbat Sampah Bambu dan Plastik, PKB Sragen Bersihkan Pintu Sungai Garuda",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQU3NReTU5YWdUaUdlZzRqLVVGUWE2VTM4Y01kRzFDMXFZU1ltOGxsODA5MThwQXVjRkhfNjRveUhNVHhGMUVxd0JyZmtjYnB4Ynd4ZUx4ZW5rUWhlZTM4eGFyOXZfSHNMalAzdU9XZ2Z5Y05Ya0xyaVZucjJmbEhFMVJpbkJLdEtaS2FOdXVOSGwxbk5Kd2FOTk1KT2pkLWhvQWxTbllXYm0zNWs2YjkzMlZDa3dPVlhiN05YSkJINmjSAcYBQVVfeXFMTUh3LWN6RDZINFdjalJJZW80cGJmdnBkWTVjMjhyOFFob1pIbVJDVFIzbGxLTlJLVnFoTVY2UEZYR1NzRzRoZkk3MUg0RjBiOFZSY196NEg0UW9Hd2dEeS0yRW1vOER2OXE5TzhqS1hrdTVsZlVjYkdDTHZwSVFvTzc3bEFRdXFzM3dURTRqMm1iZHZGQWsxTE5BdHdlNFlYbDVMOTVsdXpDZllpN0lWdUN2OHlqSVQ3N2EwNG5MNm12a1NEV0VR?oc=5",
-      "tanggal": "2026-12-24T10:01:18.000Z",
-      "sumber": "Radar Solo"
-    },
-    {
-      "cakupan": "Nasional",
-      "topik": "Pendidikan",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Foto : Cak Imin Minta Koperasi Pesantren Dibuka untuk Publik agar Tak Bangkrut",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNYXF1bjg1dERXZ1dFaldqRGNqZWFXTFRlMG4yS0xkWUdZaVhuTVBNLUFVRE5ZM3ZUaGVVeXRRaDhiUmEwZVI0RnZsVXRVSHdfVzVjbzVOdUh5cGJ5Y2FSLUVXOWVINXpJdnd2WjlrTlBJVlBxaTdLcm9MUHhUb0haQ01ZM2pfaGZucUxYNmw0cEEyNzZIN0lNV0d0c2tWdV9WRjhCTXF2Z05kUW5OV0JVLUI0dDlGLXdKUDNES2o3NHBMUm8?oc=5",
-      "tanggal": "2026-12-24T09:54:58.000Z",
-      "sumber": "Kompas.com"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Jangan Biarkan PKB Tertinggal dari Perubahan Regulasi, Dorong Evaluasi dan Adendum PKB Pasca UU 27/2026",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPUlAtNFo3dkNhUkt3ZXJRelVDY3NzeHpZbVJ4dEtYdXBGZVBETElZbHhDLUh1NkdqR1k2SDNNWGQxX0ZQa0I0NlFaY2hOcG0wMHpXRXVwUHN5cHc2dkFmeVBkc2xIQkpvaWFiN3ktc00wS052d0JJTHRUX1BDa2ZkUlJ3UGVSd1VKLUxranVQTld2bVp2NkMtcjBYeHkyTmJEbV9zTWxqZWhXMUR2dFhMTW95Y0I3d2Q1bXN4THZtLU54YzIx?oc=5",
-      "tanggal": "2026-12-24T09:29:16.000Z",
-      "sumber": "FSP KEP SPSI"
     }
   ]
 };
