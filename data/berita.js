@@ -1,8 +1,21 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-31T10:14:57.784Z",
+  "diperbarui": "2026-12-31T11:11:34.510Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Jatim",
+      "topik": "Legislasi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [
+        "sby"
+      ],
+      "judul": "Evaluasi Pembangunan Surabaya 2026, Fraksi PKB Ingatkan Pekerjaan Rumah Pemkot",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbHh1azNxWnNpaFlJRVl4eVVjWldoVWhRamxzSHBIY05MekxTZDY0OWdpOHBGNVd6cUJZYy1sMkhXb3Bmb2JHWmhtc1ZXb3k2RGVZX216ZDRSSEtJci1xRkVqWlVyanhYSnp5ZjViZW1FZ0R3V1V4UkdjRklRd1dtb04xY2Y5SU5yTVRnS09rOXNBb0VEbm1NWFJ6M2k4Rl9EWVpkQU50ZzN6Tm1iTkVj?oc=5",
+      "tanggal": "2026-12-31T10:56:50.000Z",
+      "sumber": "cakrawalanews.co"
+    },
     {
       "cakupan": "Luar Jatim",
       "topik": "Pendidikan",
@@ -13,6 +26,17 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPRXBRVWhBQ0VKT1VJbnVVaWQ5X3QwTGppM3dadEtKcWRmZnc2SzB3OUs1NkNpZTlfVVhYaHdnZElBc2FzZ2xJQlJnS0xVLVJNblBiR2pOY2FWUnZZUkU5YjVXTjJlSjhnVnNnQmJlUkwxbGVwcEFZWEEyLXNQcDBOUnp3MkxjRlhsdk5EcnN5M1dXXzRQcEhLcDVhWFVCZklIY3dkRkhyNTFLU0xXR1ZRUmRqdWhRVU9rdHNmVWo3VjJrV01EVHVaOXhBcFRweWF1SjNtUmFFUmwyMFlxcmR2VTRn?oc=5",
       "tanggal": "2026-12-31T10:04:16.000Z",
       "sumber": "NTBSatu"
+    },
+    {
+      "cakupan": "Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Menteri Nusron Sebut Sawah Boleh Dipakai untuk MBG dan Kopdes, Muhammad Khozin: Rusak Reputasi Pemerintah",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNT3VkbElkOV9pOTAxYXBnQ0UzdW04OW1IT09BOGgyNktJVWdPbk9zSUszUXJlTWZoWE1fNU9WRDZnbW1XazJ4djJLcjNkMlZrOU41YmFXMnpuclpTTWdybDF5LVFzTnBkMkRBemJUdkZyWHpMR0FlYkgyU1NGejYzU0otOUtTUURxNjFBTXFwcXhFWDZhQ3RBZVROckxjcGt2VGVlRkZmQXdvLXNhSVFXbVZmYVBzZmk5N0c4c2xrT3h2TEU3d3ZIZXRlQ25MRlJFMTZaU3I1cWM?oc=5",
+      "tanggal": "2026-12-31T09:51:41.000Z",
+      "sumber": "Akurat.co"
     },
     {
       "cakupan": "Luar Jatim",
@@ -70,7 +94,12 @@ window.BERITA = {
       "cakupan": "Jatim",
       "topik": "Legislasi",
       "ringkasan": "",
-      "lain": [],
+      "lain": [
+        {
+          "sumber": "Teropongdesa",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNZElxR2kxVmpLdUtoaXcyME5idE9oVWtjR2dKT2VnVXRMRHljWlR3VGpEQ3RiLTRMYmE1RmFtRDZzbTZaZnZ5OGh4OXVWbkxDUDFDeHlLSVZ3VUhjT0xiZllJQTZPUTV4Q3BaV0lxQ2pMRjNXbm9LbmdTVnQtdUNBVXpBRnB3QWExM2NxZW9zdWkzZWhzQUZpeHAzLVdqQUpIN0k3M1BlUkVTSWF4WkRIUElrV2RFTWxqdWJmUktXcnB2Tk51NWxWOHVCeE1OOFJWQnZOa0Q4TmU2WU0?oc=5"
+        }
+      ],
       "dpc": [
         "bjn"
       ],
@@ -2143,20 +2172,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPOFRIWlFkUmpVUDMydWt4ZFRDRG4yeEZDcndnSU9fTDZkSzZZV2JqYlo0NkQwU0lmSjljUTQ2REJFa2lIejBqUnhQU29Gc1lDSXBXX29xQ1lQN2JPQ2ZCSnlMeHFCaFV4RkcwZ3pFUWp1VWY5QkJxcEVuV2hkdFBQV2lkT3hJdi1fdHFidG5WdzVadVYta0hRdkRfcUk4RTZuY1psbmZlNTNXZUhQc1pJVmY4RQ?oc=5",
       "tanggal": "2026-12-24T11:12:00.000Z",
       "sumber": "Liputan Jatim"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [
-        "mlg-k",
-        "mlg"
-      ],
-      "judul": "Serapan Belanja Modal APBD Kabupaten Malang Baru 15,79 Persen, Abdul Qodir Soroti Kinerja OPD",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQeXlhdnlEa1dqWkE3QzVlMU5tNlhid0ZoLWtiNzZlQjY2M3BZVXdLVWxlRnl2RkNvR0FyaHR4X05CNFZXSldMeVVUaTRjb1BJUnA2NkdWUjdldmNJazNTT1BTS1h5R3JZaTUxX19NNWFXZHRVaGw4OE9hTkM4WlFVa1FiaHVFdl9sSGlaNVplZ2tWeDV4UmNGRjUzZGl6RjRIYnRoMW85dUd4X3E5RUlhZXlGaFVSRi1FVnRoTnpUZU55UQ?oc=5",
-      "tanggal": "2026-12-24T10:41:00.000Z",
-      "sumber": "DPD PDI Perjuangan Jawa Timur"
     }
   ]
 };
