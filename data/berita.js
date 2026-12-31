@@ -1,8 +1,62 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-31T04:48:14.473Z",
+  "diperbarui": "2026-12-31T05:46:00.580Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [
+        "blt-k",
+        "blt"
+      ],
+      "judul": "Resolusi PKB Kabupaten Blitar 2027 Siap Membersamai Rakyat dan Menguatkan Manfaat",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPbk5jSWNZYThES2tMNlpmNTNIOGxrQ2U1czdMSlh6TVRSUzZBZWpmN1lQTUd5WmhIcXVNWUdNdDRMQXFKUDczSHpWUmN4SEJQNmF5TDJtZzJ6QXMyOEFGOHVXZ1A0YWl0dUhIdEpkSTE4UU1qV0JkUFJDRnQyXzIwOWNPQzlOdHBId09SSDc3R0xqOFR5NHlUd0pEcHpoQi1GbXROMW42YXZZSHNvRWdzU21fT2pfZ1dtUjhBZU1ZS0c1MkZuc2xxSGNsdVRCUlFh0gHWAUFVX3lxTE9DNWUyUWdZRFJmazVPVFQwQ25WSEJqUWlGNk1xTHdYMUN0Wnh0R3BFRlZzTWNGbUh4QlFSSk1ldUxkdEFHbGlBQktjTnRtRkJjaEhaT3VJR3ZPWndZdkZhTWpvS29HOXYxaWpXYmVBaGhJdDRuNmJTR3lHWW5SLTB4WGpoU0NrbEFrZ3c0QzlJWjhjbWt2c1FTeXNTWG5LendYOTJzbGZCVTlnMlAzQy1fVmFIOE9seG9raXJtbjY1amt0ajNHa2ZqX2hnOE9QR1lqMmhHRkE?oc=5",
+      "tanggal": "2026-12-31T05:05:02.000Z",
+      "sumber": "Blitar Kawentar"
+    },
+    {
+      "cakupan": "Jatim",
+      "topik": "Legislasi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [
+        "sit"
+      ],
+      "judul": "Sambut Wisatawan Nataru 2027, Fraksi PKB Komisi II DPRD Situbondo Dorong Evaluasi dan Peningkatan Fasilitas Wisata",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOX0Via3pYMHZka01vVDI1M3VVVm9yR08zZUwybmlkXzNLZ09xekdsOExwNXVVZkRNOXJIOXdUNjR6Y0xIYTJvS2M1QlhSM1ZYdDVSajJEOEdTWUV6Z1NSSjVCbGJFcjF4V0JxczdKR3NHS09xWnRrTkU0U3BkcTdONVhUOUFDM2o0NC1yQURDbk5YazNVMHNnZllYMS1uVjZQV0VaaG9rbzBlalh1ZHRISGFlUFdKb1F3ei01ZU1UdFphTnB1a2JGQWdqWmo4Y09ZelZjTHhCSGFOZFF3REE?oc=5",
+      "tanggal": "2026-12-31T05:04:58.000Z",
+      "sumber": "Liputan Jatim"
+    },
+    {
+      "cakupan": "Jatim",
+      "topik": "Legislasi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [
+        "bjn"
+      ],
+      "judul": "PKB Bojonegoro Setujui Perda Barang Milik Daerah, tetapi Beri 8 Catatan Penting",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQU0pZcUFzUUlYSDFObVE2VmRSLVRrMDZzMXE1bFZzcU5tQWczYVpEMmgwMkU1Mjc3cWdXRHhCMHlfbGZNWldsOXBzSVp2REdVcEdoSHF5WlFpdTN0cldtVmdRRVFra1NMZThaRnRMYWdXTlBYbE5uNmFTQmdiR2xkemtCRFo5R3NsajFReUFacVVqVnRZSWpPdUpzdnVuRnpyckpvVTBLcXlpNkV3WkxwbUowUlpZMk5laEcyN1A0SU5JRjA3SXVBa3JlZFRlRUdBNERMN0xmYVo?oc=5",
+      "tanggal": "2026-12-31T05:04:33.000Z",
+      "sumber": "Pikiran Rakyat Gerbang Timur"
+    },
+    {
+      "cakupan": "Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [
+        "blt-k",
+        "blt"
+      ],
+      "judul": "PKB Kabupaten Blitar Tutup 2026 dengan Kinerja Cemerlang: Perkuat Struktur, Pertajam Peran Anak Muda",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPanpkNUtWRXhfUjZ4YjBXWEd2TW1UTi1YS09TZHE1Y1NmQ2d5Z2hva2ZYZ09hZXNxdEdaemM2LTNhRXpqZVZKNlpRSmhfeHhoS2VCcGJ3RVh0bkhPU0JEdFpObWlZUmtybVBsVWF2ZHV2blc2UzdWMU5FRDdlaEVHVzVUTVEycktMNEdOc1VEZHg3Nmo1eFM3bEhOVkpTYVFWVjdqMlhQR2gyQ0hYU3QtWmtfcGZ0emItQzFzZnFaa25aT1p0Mm43dVRVZDdOUnBTNExHZE9aV2pEWFdRNDZTeHdwT2pIUVnSAewBQVVfeXFMUEF4YzdySDNBN3Y1bElYcGZaSC1aZjJac0lyUnJOV3duV2g3S0pFUmZFVHlWRThoZUZVMGc1STJtMXFXRTl4UUYzV3YtTW9uMVdaYldaUlZTd0RqRUlJMjdGY2dEbVBpT3lKUV9PZDl4UU5Mek1MOEpKRVpHZWl6NU10VXRTRlBtcHhNSFViUTgzdEs4dUpPWXZ6RUdlN2RwYmZONTBuN2tGNDNhempfcmwtQjREYXBVYXAwM2xaV01HZzJBSDJTV3FiV0lnUC1CT09vTXdldXpoeHJyc0RpWXFvSWh1RGdIR3V5V3M?oc=5",
+      "tanggal": "2026-12-31T04:48:42.000Z",
+      "sumber": "Blitar Kawentar"
+    },
     {
       "cakupan": "Luar Jatim",
       "topik": "Politik",
@@ -2193,41 +2247,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPeEtjM2RzNFR4Ym5uOFY0QnJFM1BXT0xySkVKQmtsTFE2RlRLdmNsTFBIWGw5RHpZS3p4RzNPQzRsVmVld0pBVGprLUU0WVlXU0VCSERmVnB6RnJVMEtmQnRXemJmTUJ5bDNINTItclhKbmltVzd2QmozQVRpeWZFQWtxQ3AtbmNseGJ0ZjE2V3hZOVV5MUhfZWI0U0xpMjEtbVRpeXFobw?oc=5",
       "tanggal": "2026-12-24T06:12:57.000Z",
       "sumber": "totabuan.news"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Organisasi",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Hadapi Musim Hujan, Seratusan Kader PKB Demak Turun Bersihkan Drainase Kota - Suara Merdeka",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQYXY2U29kN05XVVJESTE1czBjbGhTY2dpRTJwSTl4bS1OcW9IaWt4TEZ5S1RuVmZNNzQxaFRxeDlfdUJpWTNXY0FvOUtFSndBaTNFRlVGZnduWTROQVNKYUNSU25rN0F1M1FmcVB4V1dUWW42cHNBQldXTTRHOERtekpWWFJWQ3daUm5HcmMxS1E0UXZKS1JEa0NrblFyLVpPYzlNMlc5MlhPbXQyOWh6Q3YxZGJ2cnRXS2ozeG1QdXdDdTRfYjhF0gHMAUFVX3lxTE1ycUxjLXEwQm9WLUtMdHZMMDRUemRQVjFLS1Z1UHBRV2pYNVdBMm9kV2dTUzVrTlhWdTJ2TVVUc0l1blJvb0pyNnppbXpRVnF3ZWlXQWI0aHRHVTNWeDRmS3pPTGhlbGdQMHNkQ05UM0ZBS1ZIN1RlRlI5ZE1qeW9IZE5BZnVRN1lacm95b0Z3bUJXajZ4NnRzc2tHYm5JYmlzN2VEajk0RGNhNVNZUDZfT2F6TEZpX3poMEMza1g3QVJ5YkpGTzlYT2txdA?oc=5",
-      "tanggal": "2026-12-24T05:35:00.000Z",
-      "sumber": "Suara Merdeka"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Pendidikan",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [
-        "bkl"
-      ],
-      "judul": "Revitalisasi 50 Sekolah di Bangkalan, Politikus PKB ini Minta Dispendik Transparan",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNE9RX212V0xadVpjdnNPN1N0YW9uNzdXdW0wTURYRFdZT1lYYnRSZGdWSjNRcDVONThuY3VzRVFGVUhXeUpOLXc5c3ZHelVMbzJteHplMl8tMm41WVNkYUIzak9BNk9kR2ZJbkpzTm5JZWl1SDdncFNKdEU1OGNHRFA0V0thY0s3bEJaemlqc2xYRnlGYlhFRnBraVhfcm90TEl4UDIwTExxWk1BVXNRNDJSN3RUdDNpemdfdzFVdWVoUQ?oc=5",
-      "tanggal": "2026-12-24T05:34:00.000Z",
-      "sumber": "BANGSAONLINE.com"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Hadiri Sosialisasi Bawaslu, Ketua PKB Bekasi Dorong Masyarakat Tak Apatis terhadap Demokrasi",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQR0xrSlJySndOOVhLY0ZGTDhtNU5xRFVjSUxlUUZwcDgyTmNzQXl5WENfYjIydWVBcGdRU21EWVZwVlplVlgxU3Z4OXRDQ0Rkc2ctTURqMlBveEtHVURHYk81QXlUMHliTVZwcnkyNHowMG9yZnFaUGVET1E3UmxhdzdRaHA3cnhRT0lLamJzTG5LSDd4ZFlXSjdXbU1fWnVzUnFFSkFHOXlyYVNvN0pqLVZ0VlktRXNKekF3?oc=5",
-      "tanggal": "2026-12-24T05:28:41.000Z",
-      "sumber": "beritapasundan.com"
     }
   ]
 };

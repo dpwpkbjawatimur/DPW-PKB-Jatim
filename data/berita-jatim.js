@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita-jatim.mjs.
 window.BERITA_JATIM = {
-  "diperbarui": "2026-12-31T04:48:25.852Z",
+  "diperbarui": "2026-12-31T05:46:11.339Z",
   "metode": "Google News RSS + Google Trends (Jawa Timur) otomatis",
   "tren": [
     {
@@ -9,19 +9,41 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-31T02:10:00.000Z",
       "berita": [
         {
+          "judul": "Gempa Bumi Tektonik M6,8 di Selatan Jawa, Trenggalek, Jawa Timur, Tidak Berpotensi Tsunami",
+          "url": "https://www.bmkg.go.id/siaran-pers/english-gempa-bumi-tektonik-m68-di-selatan-jawa-trenggalek-jawa-timur-tidak-berpotensi-tsunami",
+          "sumber": "BMKG - Badan Meteorologi, Klimatologi, dan Geofisika"
+        },
+        {
           "judul": "Gempa M 6,8 Trenggalek Guncang Jatim, Jateng dan DIY, Sejumlah Bangunan Rusak, Belum Ada Laporan Korban Jiwa",
           "url": "https://www.bnpb.go.id/berita/gempa-m-68-trenggalek-guncang-jatim-jateng-dan-diy-sejumlah-bangunan-rusak-belum-ada-laporan-korban-jiwa",
           "sumber": "Badan Nasional Penanggulangan Bencana"
         },
         {
-          "judul": "Gempa Magnitudo 6,8 Guncang Trenggalek Jatim",
-          "url": "https://www.cnnindonesia.com/nasional/20261231092812-20-1444727/gempa-magnitudo-68-guncang-trenggalek-jatim",
-          "sumber": "CNN Indonesia"
+          "judul": "Gempa M 6,4 Trenggalek, 18 Perjalanan KA di Daop 6 Yogyakarta Sempat Berhenti Luar Biasa",
+          "url": "https://regional.kompas.com/read/2026/12/31/115116878/gempa-m-64-trenggalek-18-perjalanan-ka-di-daop-6-yogyakarta-sempat-berhenti",
+          "sumber": "Kompas.com"
+        }
+      ]
+    },
+    {
+      "kata": "klasemen aston villa vs liverpool",
+      "volume": "20000+",
+      "tanggal": "2026-12-30T22:30:00.000Z",
+      "berita": [
+        {
+          "judul": "Liverpool Sukses Mengatasi Perlawanan Ketat Aston Villa 5-2",
+          "url": "https://tribratanews.polri.go.id/article/liverpool-sukses-mengatasi-perlawanan-ketat-aston-villa-5-2",
+          "sumber": "Tribratanews"
         },
         {
-          "judul": "Gempa Trenggalek, 14 Perjalanan KA di Daop 5 Purwokerto Sempat Berhenti",
-          "url": "https://regional.kompas.com/read/2026/12/31/113013578/gempa-trenggalek-14-perjalanan-ka-di-daop-5-purwokerto-sempat-berhenti",
-          "sumber": "Kompas.com"
+          "judul": "Iraola, \"Kartu Merah Menyelamatkan Kami\"",
+          "url": "https://www.kompas.id/artikel/iraola-kami-ikut-diselamatkan-kartu-merah",
+          "sumber": "Kompas.id"
+        },
+        {
+          "judul": "Villa Vs Liverpool: Kartu Merah Mings Titik Balik Comeback The Reds",
+          "url": "https://sport.detik.com/sepakbola/liga-inggris/d-8821039/villa-vs-liverpool-kartu-merah-mings-titik-balik-comeback-the-reds",
+          "sumber": "detikSport"
         }
       ]
     },
@@ -31,19 +53,19 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-31T00:30:00.000Z",
       "berita": [
         {
-          "judul": "Muncul Invalid Authenticator Code di ASN Digital BKN? Ini Penyebab dan Cara Mengatasinya",
-          "url": "https://www.suara.com/bisnis/2026/12/30/103625/muncul-invalid-authenticator-code-di-asn-digital-bkn-ini-penyebab-dan-cara-mengatasinya",
-          "sumber": "Suara.com"
-        },
-        {
-          "judul": "Cara Pakai MyASN BKN untuk Cek Data dan Usulan Kepegawaian",
-          "url": "https://suaratimur.com/berita/myasn-bkn-cara-cek-data-usulan-kepegawaian",
-          "sumber": "SuaraTimur"
+          "judul": "BKN Integrasikan MyASN ke 47 Layanan ASN Digital",
+          "url": "https://bsinews.id/bkn-integrasikan-myasn-asn-digital",
+          "sumber": "bsinews.id"
         },
         {
           "judul": "Cara Mengatasi OTP MFA Tidak Valid di ASN Digital BKN",
           "url": "https://www.suaralandak.co.id/atasi-otp-mfa-asn-digital-bkn",
           "sumber": "www.suaralandak.co.id"
+        },
+        {
+          "judul": "Cara Pakai MyASN BKN untuk Cek Data dan Usulan Kepegawaian",
+          "url": "https://suaratimur.com/berita/myasn-bkn-cara-cek-data-usulan-kepegawaian",
+          "sumber": "SuaraTimur"
         }
       ]
     },
@@ -70,30 +92,8 @@ window.BERITA_JATIM = {
       ]
     },
     {
-      "kata": "korupsi",
-      "volume": "2000+",
-      "tanggal": "2026-12-30T22:00:00.000Z",
-      "berita": [
-        {
-          "judul": "Uang Pengganti Korupsi Plaza Rp314,5 Juta Diserahkan, Total Pulih Rp6,88 Miliar",
-          "url": "https://sorot.co/berita/uang-pengganti-korupsi-plaza-rp3145-juta-diserahkan-total-pulih-rp688-miliar",
-          "sumber": "sorot.co"
-        },
-        {
-          "judul": "Duit Korupsi Plaza Klaten Rp 6,8 M Kembali, Kerugian Negara Pulih 100%",
-          "url": "https://www.detik.com/jateng/hukum-dan-kriminal/d-8819862/duit-korupsi-plaza-klaten-rp-6-8-m-kembali-kerugian-negara-pulih-100",
-          "sumber": "detikcom"
-        },
-        {
-          "judul": "3 Terpidana Korupsi Plaza Klaten Kembalikan Rp314,5 Juta, Nominalnya Jomplang, Ada yang Bayar Sejuta",
-          "url": "https://solo.tribunnews.com/solo-raya/356536/3-terpidana-korupsi-plaza-klaten-kembalikan-rp3145-juta-nominalnya-jomplang-ada-yang-bayar-sejuta",
-          "sumber": "Tribunsolo.com"
-        }
-      ]
-    },
-    {
       "kata": "bpjs ketenagakerjaan",
-      "volume": "500+",
+      "volume": "1000+",
       "tanggal": "2026-12-31T04:30:00.000Z",
       "berita": [
         {
@@ -110,6 +110,28 @@ window.BERITA_JATIM = {
           "judul": "BPJS Ketenagakerjaan Sulut Cairkan Klaim Rp502,89 Miliar, Peserta Diimbau Tidak Gunakan Jasa Calo",
           "url": "https://manadopost.jawapos.com/ekbis/2612310002/bpjs-ketenagakerjaan-sulut-cairkan-klaim-rp50289-miliar-peserta-diimbau-tidak-gunakan-jasa-calo",
           "sumber": "Manado Post"
+        }
+      ]
+    },
+    {
+      "kata": "warriors vs rockets",
+      "volume": "500+",
+      "tanggal": "2026-12-31T03:20:00.000Z",
+      "berita": [
+        {
+          "judul": "Warriors Host Third-Place Rockets After Green Trade Agreement",
+          "url": "https://www.suaralandak.co.id/en/warriors-host-rockets-green-trade",
+          "sumber": "www.suaralandak.co.id"
+        },
+        {
+          "judul": "【WARRIORS VS ROCKETS】++ Houston and Golden State NBA Showdown: Match Report and Key Moments",
+          "url": "https://steady.page/en/live-sports-tv/posts/2b79fce3-6efa-4947-9fdf-8a282b771659",
+          "sumber": "Steady"
+        },
+        {
+          "judul": "Rockets Warriors Basketball",
+          "url": "https://www.idahostatejournal.com/sports/national/rockets-warriors-basketball/image_6b93e7d0-5735-55a5-8384-ba6e2a0a545f.html",
+          "sumber": "Idaho State Journal"
         }
       ]
     },
@@ -136,46 +158,24 @@ window.BERITA_JATIM = {
       ]
     },
     {
-      "kata": "warriors vs rockets",
-      "volume": "200+",
-      "tanggal": "2026-12-31T03:20:00.000Z",
-      "berita": [
-        {
-          "judul": "Rockets Face Warriors at Chase Center Amid Team Struggles",
-          "url": "https://peradaban.id/en/rockets-warriors-chase-center",
-          "sumber": "Peradaban.id"
-        },
-        {
-          "judul": "【NBA ACTION】++ Golden State vs Houston: Latest Scores, Game Story and Basketball Updates",
-          "url": "https://steady.page/en/live-sports-tv/posts/e8149122-9700-4d9c-b07f-2df8aa533944",
-          "sumber": "Steady"
-        },
-        {
-          "judul": "How to watch Warriors vs. Rockets",
-          "url": "https://sports.yahoo.com/nba/articles/watch-warriors-vs-rockets-003000864.html",
-          "sumber": "Yahoo Sports"
-        }
-      ]
-    },
-    {
       "kata": "earthquake",
       "volume": "200+",
       "tanggal": "2026-12-31T02:20:00.000Z",
       "berita": [
         {
-          "judul": "Moderate mag. 4.0 earthquake - Kabupaten Bantul, 17 km west of Wonosari, Indonesia, on Thursday, Dec 31, 2026, at 01:56 am (GMT +0)",
-          "url": "https://www.volcanodiscovery.com/earthquakes/quake-info/23902697/mag3quake-Dec-31-2026-Java-Indonesia.html",
-          "sumber": "Volcano Discovery"
+          "judul": "M6.4 Earthquake Off East Java Sends Tremors Across Bali",
+          "url": "https://en.tempo.co/read/2126665/m6-4-earthquake-off-east-java-sends-tremors-across-bali",
+          "sumber": "Tempo.co English"
         },
         {
-          "judul": "M3.5 earthquake strikes near Yogyakarta, Indonesia",
-          "url": "https://cedarnews.net/newstasks/1326005/m3-5-earthquake-strikes-near-yogyakarta-indonesia/",
-          "sumber": "cedarnews.net"
+          "judul": "KAI temporarily suspends 15 train services following 6.8M quake",
+          "url": "https://en.antaranews.com/news/452144/kai-temporarily-suspends-15-train-services-following-68m-quake",
+          "sumber": "ANTARA News"
         },
         {
-          "judul": "Moderate magnitude 4.0 earthquake hits near Yogyakarta, Kota Yogyakarta, Daerah Istimewa Yogyakarta, Indonesia",
-          "url": "https://www.volcanodiscovery.com/earthquakes/news/462182/Moderate-magnitude-40-earthquake-hits-near-Yogyakarta-Kota-Yogyakarta-Daerah-Istimewa-Yogyakarta-Ind.html",
-          "sumber": "Volcano Discovery"
+          "judul": "M6.8 earthquake hits off Indonesia's East Java, no tsunami threat",
+          "url": "https://news.cgtn.com/news/2026-12-31/news-1TjHg0qjqyk/p.html",
+          "sumber": "CGTN"
         }
       ]
     },
@@ -202,24 +202,24 @@ window.BERITA_JATIM = {
       ]
     },
     {
-      "kata": "klasemen crystal palace vs bournemouth",
-      "volume": "200+",
-      "tanggal": "2026-12-30T22:10:00.000Z",
+      "kata": "harga bbm pertalite naik",
+      "volume": "100+",
+      "tanggal": "2026-12-30T22:50:00.000Z",
       "berita": [
         {
-          "judul": "Saksikan Crystal Palace vs AFC Bournemouth hari ini: Tayang di TV mana dan melalui layanan streaming apa?",
-          "url": "https://www.goal.com/id/berita/saksikan-crystal-palace-vs-afc-bournemouth-hari-ini-tayang-di-tv-mana-dan-melalui-layanan-streaming-apa/bltad5ce7dee2c26a7c",
-          "sumber": "Goal.com"
+          "judul": "Video: Di Bawah Bayang-bayang Kenaikan BBM di Awal 2027",
+          "url": "https://20.detik.com/detik-sore/20261230-261230066/video-di-bawah-bayang-bayang-kenaikan-bbm-di-awal-2027",
+          "sumber": "20detik"
         },
         {
-          "judul": "Prediksi Skor Crystal Palace vs Bournemouth di Liga Inggris: The Eagles Terbang dari Zona Degradasi",
-          "url": "https://pontianakpost.jawapos.com/sepak-bola/2612300009/prediksi-skor-crystal-palace-vs-bournemouth-di-liga-inggris-the-eagles-terbang-dari-zona-degradasi",
-          "sumber": "Pontianak Post"
+          "judul": "Harga BBM Subsidi 2026 Tak Naik, Bahlil: Atas Arahan Bapak Presiden",
+          "url": "https://money.kompas.com/read/2026/12/31/093900126/harga-bbm-subsidi-2026-tak-naik-bahlil--atas-arahan-bapak-presiden",
+          "sumber": "Kompas.com"
         },
         {
-          "judul": "Prediksi Skor Crystal Palace vs AFC Bournemouth di Liga Inggris: Head to Head dan Susunan Pemain",
-          "url": "https://www.pikiran-rakyat.com/bola/pr-0110640103/prediksi-skor-crystal-palace-vs-afc-bournemouth-di-liga-inggris-head-to-head-dan-susunan-pemain?page=all",
-          "sumber": "Pikiran-Rakyat.com"
+          "judul": "Pertalite Naik Jadi Rp 12 Ribu per Liter? Ini Jawaban Dirut Pertamina",
+          "url": "https://news.republika.co.id/berita/tquywe487/pertalite-naik-jadi-rp-12-ribu-per-liter-ini-jawaban-dirut-pertamina",
+          "sumber": "republika.co.id"
         }
       ]
     }
@@ -2894,32 +2894,6 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
-      "topik": "Pemerintahan",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "https://www.suaralandak.co.id/",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBBc1RUeHBqSmdwS3ZXZnZfajY5NUNLRE0wRGt6WGlMMEFXVllBVmZTLWFaUjRXaUR6QTlubWhVeGwweWxFYnJ0YTZzdi1FTHZDZU1OUmtwU3FIc29Uc05CQmRjWHJuTGRXaE9vd1BFMDJYbVVndmFR?oc=5"
-        },
-        {
-          "sumber": "Limapagi",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBYd182VS1aSWF0OWE0Z1puY2o1RU9jeThCQ1pHMWZOWlY4d0FJMVF5ZzgyTERrTGN0VThuS0VzUERrMVhWTlNiMjQ1eno2dW9QeUswbWlsWHdFWkZmOGQ1WWhYemRxZmxaeFpwRE5YejNVdw?oc=5"
-        },
-        {
-          "sumber": "cwibc.co.id",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE8zNnNfVjl6UWo3azhOUG5wNjR2V3gxZ2plUHNBQmxSalNQU0VOMzM3SDFiTWlOdHVYendETVZrRmlCRmJHdXcxYzFqLVVxcGRMWGE0U3M0OUJ4aUk2SzFvQXFWaw?oc=5"
-        }
-      ],
-      "dpc": [
-        "sda"
-      ],
-      "judul": "Pemprov Jatim, Pemkab Sidoarjo dan BBWS Kebut Pengerjaan Normalisasi Kali Buntung Sepanjang 50 Km",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNQV9NMkloMG9uVTg0RVdScEk2WUFDQlRJTWtZQUszS28wYjNEdkJqdzloaXVENW51SmJ1a0tqUndWUGlhYVJuYnp1SEFqbzdscU95VmlGMG93V2lFZnZtTDVjeXgycW5XSklnV3YtWGZMWVp0bjVhM19tRTdKaXlsc0w3eXRZaFNLVUF0MHdDNFFySXZDTy1wRldmN3lqUEZoZ3J5ekoxZE9Dc1k0Zlc4ZXZicXdpRE9USXhobE1nQUpCZFY3TGNzSWtuRWVaTHJSQ2l0S2R0Z1NWOG8?oc=5",
-      "tanggal": "2026-12-24T05:24:41.000Z",
-      "sumber": "Suara Surabaya",
-      "hot": false
-    },
-    {
       "topik": "Bencana & cuaca",
       "ringkasan": "",
       "lain": [
@@ -4174,6 +4148,24 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
+      "topik": "Umum",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "File Satu",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNDk5U3VHQm1DRWdtS2doUEtXS1BhSmJ4WWM5aS1VY2Z6ajltaGtsNkRPREFMQmtKYjNqbnM5YW1DVjd3bWg2b1cyV2diWTJBUmdfdkZrMlh1N2xzLW43WjE1NnJNNW41LTI5bDIyR3Z2a0N0TUFuY3JEWF9xb293VEE0MVFkNmd3NmxLaEZadGdjcllpN3JQSnRuVmZRRi1GY3NUWm1waW1KNzJGOHRfZ1hza3AxM2l0?oc=5"
+        }
+      ],
+      "dpc": [
+        "jbr"
+      ],
+      "judul": "GANGGUAN KAMTIBMAS DI JEMBER TURUN 15 PERSEN, PELANGGARAN ANJLOK HAMPIR 83 PERSEN",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNZ3RJdEtVM29pYnhWYjdRT1lNZy1CaGRWYkE1ckhaVVNvQ1NNVTRJUXJWRkhoUGlqZzdWNFJHckxwYkFuYklibGxqLUlBNkdBSlIxbHlRMHh0ODJnRllWWFJ6Y2JvZjlnbE44WTBLcFVieUx0V3BKeDJ0aExaSlZkZkEzX2htbUhFNi1lTTVKZDJYbV9MVzlPMExNMTgtVi1HdkxOVHBRNUdRX2dPV1ZLalVpX3hDTjBjMkE?oc=5",
+      "tanggal": "2026-12-30T17:50:51.000Z",
+      "sumber": "K Radio Jember 102,9 FM",
+      "hot": false
+    },
+    {
       "topik": "Hukum & kriminal",
       "ringkasan": "",
       "lain": [
@@ -4207,6 +4199,25 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNUTRrcmNKX1dPV3puMG03SkhxOU54NGxHYTFvRmFfRzg2WmRyTndLSmhpa1Q4bkZMRS1QVFhLcVhGZGdqdFhnWENGNlhtc2RvV3ZBRzZQRDkzOUNvWkEtODVKQ2kyRk1aUHZrdDV6YVU5VkxPaU84TjFyMWYtYVJOWnJVSzc1ZVBQU094ejZMXzVTWEhaUHZ2RW1JVVFEVEFpUkxn?oc=5",
       "tanggal": "2026-12-30T16:19:58.000Z",
       "sumber": "PANTURA7.com",
+      "hot": false
+    },
+    {
+      "topik": "Hukum & kriminal",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "Pemerintah Provinsi Jawa Tengah",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOcFFBMWxGX1lGNlBDc2xETWlqSUt2aUZ0TVVyb0FIeDRUR3ZYdU1hTmltbGw0LThvQ0NULXFVNDlUU3F2UTBhRV9EbzgweXlSMEJJYnNqMlhQSEZMcXFBdzAxS1BVQlpjV0N2am5sYVIxMDEycmlNUUR3VzNWOHFZMDAxNDRFLXRhWTE1Q3dpYkZiNno3TEJUOXpRdFZWQXNkTDl0UGw0YmdYMGFmTVdxa01CTlM2UUxqOXROX3lENnc0Qll0MmdtNWhqYnhMd1k2THRr?oc=5"
+        }
+      ],
+      "dpc": [
+        "mlg-k",
+        "mlg"
+      ],
+      "judul": "[HOAKS] Ibu dari Pelaku Pembunuhan Siswi di Kota Malang Tidak Terima Anaknya Dihukum Pidana Mati",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxORnI5dVNWblRvQjhIMTAzYzEyYXQzQzYxMy15VFRPV1lOOExDdVBDNGtGMTBqbW82NGx6QVVpRmtGRkp6akdOMnB5NnFTY2tJQkhQUDc3V1dXekdkRWJjSmhoMzY4UEhpQXZtcy1rdXNRZXdrcFE4QUZhYzZLMWd1djQ5ZGhtUU94SHJLSUVzcWZ2Z1lieG5oNXRDdG52M1pZd3VmS19Jc2paUXhsalhDc2VGZ2trcGVuUkJGZkFPaXJ2MTktUWtpN1gyY1lGS0RUVGZ1OVR6ZFJJRW45OXlMcw?oc=5",
+      "tanggal": "2026-12-30T16:02:00.000Z",
+      "sumber": "Kementerian Komunikasi dan Digital",
       "hot": false
     },
     {
@@ -4389,22 +4400,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQM3NQcTVJTzY4R1FIWE1xWURnRE5XVUxhZk9mQ0VSUmQ2TW9taU9CckZYRERXdkViNVJHVnUtRHB4U2hSVEUxNm9kWTFNTFRxSnJTdGdjaHdCNnZXRTdEVkV4OG15U3FmUjVTb0FBVERfR1J3X0ZhSDdvMklPN01icVhiZWRhYjJLa1RpNWxpYUo1UWJDSXA0UUltQXpHeTlFNFk5X0tmSTR4dkY2Y1JKZjA5cndSTjBKRGpZWQ?oc=5",
       "tanggal": "2026-12-30T09:22:19.000Z",
       "sumber": "beritajatim.com",
-      "hot": false
-    },
-    {
-      "topik": "Pemerintahan",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "sinar ngawi",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdHVQdUpQYm9ULUtZeVN1c0dsUllLMTQtanhJdUszemdYZDFwVVA4aEtVajk0MmlJLTk4djdGQUNBd0VHa09aTGgzcVVVNlFKTzg1Z1MxdlJ4UE9uZloyUC1USG1UMURqRmE0dFUtZ3BCNC1DVC16OXI2Ymk5RmxySmljSkE?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "Gubernur Khofifah Perkuat Sinergi Daerah dan TNI-Polri untuk Ketahanan Pangan Jatim",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQSjVqRUpHS0h3YVVwRjhra2xoNmxKa2h1MndrNHdjVzhBSjZhcC03OThuTDlQLXBfRHplLVFBNHZUVXFCUzlhMnpMU0JRbEVsS2pPVzd3aEVVdlNicFdUdzJrckNtb2FFSnlGZm9RcWdZZmpxeUdTVnI3YmpMbFlUSHo3Y2xPMERVcTZsNC1wTzZVNm9Qa1cta3E4dmU5ZEJfdkk1T0pTaFV2eE5RcDN3dEl5ODBybUZ5M0REdGZkdw?oc=5",
-      "tanggal": "2026-12-30T09:07:24.000Z",
-      "sumber": "Dinas Komunikasi dan Informatika Provinsi Jawa Timur",
       "hot": false
     }
   ]
