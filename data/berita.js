@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-31T16:15:23.364Z",
+  "diperbarui": "2026-12-31T17:15:39.718Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
@@ -636,7 +636,12 @@ window.BERITA = {
       "cakupan": "Jatim",
       "topik": "Politik",
       "ringkasan": "",
-      "lain": [],
+      "lain": [
+        {
+          "sumber": "SINDOnews Nasional",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQT2FSWlBHZS04c0hCOVFhSENadWtxRVVaOVNGM05HYy1aaFVWeW5iUERUbTJsRlNqQkpxT0k3RDlVdTc5U0hnSzRhcXkwdjdKWmxvUUwwQ1BKd29vcHhCRmVDWkpBX3hqOW9tT0hVUnpUcFFuek5yX0g3QjBBRldLVEpnSkR0TGlQSEh2a2pabVhsQ2ZrUGx4OXlHTkFBOC1sb2NVbWE3d0lwdlJjYmI4QVl1bUJwd0JQeHNIMHhfejNnSEQ1V1VBOHZiT2NSMG9XQjJB0gHYAUFVX3lxTE9CU2p4Y0VfM3lmSXRDWnJSUk5uVEpuNkJsVXVFVmUtOENmRXhWSlVuS01MNUFpS0gtbDZ0QXVWYkFnOWY4R2djV2psLXF0NTBlajBRSmo4dGNETVRBZFFEdHU2V09xZk1QYnI0MENaUlV4Rk5XTjRXRVRfazhRNXVCcDBoVDVlYkE4NmRyNUZrRkVrQmxzSklEeXFOSkRLMGpLeWVoak9lRjFFc1pEMW53bVZZNFVRR3RxdW5iSHVWS2R2VTdTeExRSS1vY1czb2luTHp3ZHNmeQ?oc=5"
+        }
+      ],
       "dpc": [],
       "judul": "Ubaidillah Usulkan Badan Koordinasi Pembangunan Regional",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9feDdhc2hlXzcxaVRaU2JtMVhoRlZGeEg1SXhnaHpQczRlcEVGaUZLR0sta1duX29QeDRYazB4ck12NFRqSFRMX0hXLXFOUVI4MTh0RDVvRGhmNk9MTW45N1JvbldZYlVLZ1J5c0lVNA?oc=5",
