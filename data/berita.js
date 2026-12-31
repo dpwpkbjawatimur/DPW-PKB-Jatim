@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-31T08:02:35.002Z",
+  "diperbarui": "2026-12-31T09:14:33.895Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
@@ -108,7 +108,12 @@ window.BERITA = {
       "cakupan": "Jatim",
       "topik": "Kemanusiaan",
       "ringkasan": "",
-      "lain": [],
+      "lain": [
+        {
+          "sumber": "Suara Investor",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOX1BqYS1maGJza1FOX01mTHZVRlNQWkF3Wm9KSFNueGc3Y2x3M3V5NVRUTVdMMEFRTkxDLW5vYXQ2Ull6bGdVNXFsNEtVUUVoY3c2ZlVGRWFPMGctZ0t3RDU4SkZZejkxcXBZYmcyWVg2SVQzSUxPWDAxbVpvNmFhRUxVTkUwazdmYW9sb2lJazJiUDFkM0N4U0ZDUWZHc1RlelYzZ0t1MUNxZ1ZXSVlCU2ZPcXpfZGZ5cUxKUkdKYS0xQnpmMm5EaVZVUnc?oc=5"
+        }
+      ],
       "dpc": [],
       "judul": "Bencana Hidrometeorologi Meningkat, Ratna Juwita Sari Dorong Pemerintah Perketat Pengawasan DAS Kritis",
       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQYm5QaXY3RUhGczhnU2V0cnU2Q3k4OUwxUXJVMVdPSjhvcDdjQ2RnYlRjVWZoUVFweF9lNnJHdVg0NENuUHBpbTFrNWthM0NNSi0yQzhnSFZzRUItbDlGYm9vRVh3LS1XcE56cW1UY0RNOEtXWGlDSXF2eXRIYkthdnZMdFRfcEU1dGxtSEpOUHNUdm9RNnViTFRWLXoxdmFubjFQNS1vOThjSjJfOU0xUDFQcXcxNzRsN0hIYjl1NGJYRU1KQ2lWeFFYVllZV0hzU2VzVHdR?oc=5",
@@ -2168,30 +2173,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPUlAtNFo3dkNhUkt3ZXJRelVDY3NzeHpZbVJ4dEtYdXBGZVBETElZbHhDLUh1NkdqR1k2SDNNWGQxX0ZQa0I0NlFaY2hOcG0wMHpXRXVwUHN5cHc2dkFmeVBkc2xIQkpvaWFiN3ktc00wS052d0JJTHRUX1BDa2ZkUlJ3UGVSd1VKLUxranVQTld2bVp2NkMtcjBYeHkyTmJEbV9zTWxqZWhXMUR2dFhMTW95Y0I3d2Q1bXN4THZtLU54YzIx?oc=5",
       "tanggal": "2026-12-24T09:29:16.000Z",
       "sumber": "FSP KEP SPSI"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "UP PKB Kedaung Angke Siapkan 3 Titik Pengecekan Ramp Chek, Pastikan Pemudik Aman",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPMEkzNUh4QnJBa1BhZXZ2NTlHb0tCSzNlYlNBMXp0c1FhUG5rQThKZ0ptUnE3RmNtMzZYOWZleE1mdE1BaHhiemdjYmNEeXhXTThoMnpMTDBUbjQ1LWhzMUo3RkhsbWgtTVgwcDBtZl9IX0NYQTZZMG1PSGNPWThqRFBhLTEyUQ?oc=5",
-      "tanggal": "2026-12-24T08:59:00.000Z",
-      "sumber": "Lampumerahnews.Id"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Legislasi",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [
-        "jbr"
-      ],
-      "judul": "PKB Jember Kritisi Proyek Median Jalan, Nilai Anggaran Besar Abaikan Jalanan Desa",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxON2lXS3gyci1WRk1WSWlRc0ZoQWNGdGd3OW92Mkp4dl8xVjN6QzUyaTBtQ21abjg0RUxUbm9UaG9lYWE4aEhNR0xpbFplUmhBU1paakVIT1FvZVdBZW5wS0Izam1ySzNMRnlJbFFyTFdOYWlqQWZVMm9TbEUtOEppR3NpcEFHbnpoVnpWbVVPM3hWR1plekJpWmg1TG5MaHM2cWZRUVNzRzFjN00?oc=5",
-      "tanggal": "2026-12-24T08:03:00.000Z",
-      "sumber": "Pojoksatu"
     }
   ]
 };
