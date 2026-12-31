@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-31T20:06:40.624Z",
+  "diperbarui": "2026-12-31T21:06:38.627Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
@@ -311,6 +311,10 @@ window.BERITA = {
         {
           "sumber": "SketsIndo",
           "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUlVFVFc4eXdCZ0NXYUpBcTRkc3ZHcDNoVUpFOE5UUFVoWFJvS1NBUTJnWnJFTUJZSUJJTDdoeTM2T2RWZ1pEbXotR2IzV3RJQWNpYTM4NV9YYUMtVGVieVZYQmdUTnVudy11bENGV2I4VTNfcTQxX252SHBuRG5nU1dCTHRkc1dRbTg5b0s2QnJXWlZ3THVMdFllQ1l2OHBGTFlkTUFKV3hUR1d6MHNkSm53?oc=5"
+        },
+        {
+          "sumber": "Lintas Lampung",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE40Z29ZRXBKQkdwZHVwZEJLNktwWGJmZWNIQlU3SjE2V0wzUzctaG9QVVZtcXFfa08tbl82aEVqbTVmQnVBM3d4Rkd6RTk1TTFseVAzUENySEU0R0hXZEstUXVR?oc=5"
         }
       ],
       "dpc": [],
@@ -687,6 +691,10 @@ window.BERITA = {
         {
           "sumber": "Jatim TIMES",
           "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOY3E4ZlBQS044OV9PVUpTZllRTGtUVmxEU0pJck84UHNwcndqTmhYQmM5elFzUG80d2hUbkJ5U2JDTXdfQkdOR1h1VlpobXlTTWhjb3Z6dG82b2pFbDc4NWVlSEhJMFVTT0tFdk9waEhNRGxKUGh6NmtMX25pVFVSQnprVTh1NlIzNm1MNDM1MnN5TzdZSW12QzdYeHVteDluRkotOEZNZEY1TERFQk13U2phN2FTYk5ScXNhM0F4a0ZiMEEyZFhveC1IdFdhSi1Z?oc=5"
+        },
+        {
+          "sumber": "MalangTIMES",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNeWlqMUZVbXVGSXIwd1lKQXBjTjBvOFdibDg0Nk1FdTVpSTUxTFFnYk5jcHlOaFpaN1dtMlVyckJyQy1xSmJIazQyVmVJVEVJVFBOTE9waGxrSldGMUpwVGQtY0hwMEdhc2gtRDZwWjJJdHpPbTZIQUQwVlJhSnZVWktEbjYyNnJlUjBaWFFvRmFlT216cVE4b1VOZUZnYzZKWUhWNG9jS0JDanB5NEpvTFBTNXVaUTBkcDBtaEh5TklQVjUxTldDdHk0YXZLbzkyaGc?oc=5"
         }
       ],
       "dpc": [
