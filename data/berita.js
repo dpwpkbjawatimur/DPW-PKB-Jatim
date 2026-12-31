@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-31T14:25:15.328Z",
+  "diperbarui": "2026-12-31T15:16:01.025Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
@@ -29,7 +29,12 @@ window.BERITA = {
       "cakupan": "Jatim",
       "topik": "Politik",
       "ringkasan": "",
-      "lain": [],
+      "lain": [
+        {
+          "sumber": "Surya.co.id",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxORndJMUcwU2xXN20xTHR2QmtHdjlWUWtLMy1HaFFFRG10c1d5S0VyT05vdjJMZ1J0RS1XRUJwVkg1eUZzU19EX1MwNHdyd2lyTzJud1VENEVlM2xHemZvcm9HSWI5VVhoTnRZV0ppS25qdlgtQm8wSk4tMm1SYWZPRFRSdmpsZWFpWUFpaHN4T296VWQ5UndOdjNOcFhzM0w2akMwQlF2am56WXY1ZkZ3TTN2ZmRhMk14cjRkaWRpTnhGS0Y0aTExaHdkN1ZETjd3MjZOQko3dngxaFpSUnlpeGVn?oc=5"
+        }
+      ],
       "dpc": [
         "sby"
       ],
@@ -60,7 +65,12 @@ window.BERITA = {
       "cakupan": "Jatim",
       "topik": "Legislasi",
       "ringkasan": "",
-      "lain": [],
+      "lain": [
+        {
+          "sumber": "beritajatim.com",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNTlgyaFlWd09HSVA3R05GZ1pSN0hza2lyVXB2LVA1X3ZwOXoxSVVTVW40Y01iWFF3aFFrSGFXRkg5WTZkTVBhS3hLWjJDOE1ZSU5MSDdIMG1BTEVxdXhaTUo1WVZtcVRaOW1sUDNOemJ2TG92ME9naXRKTUR6MkhsNjFGenJremZ5Yi00SC0ydDM3RnpnTmJxZXI3TUc1MzVJV0JWRlRWNGJqbkxSSXRMUQ?oc=5"
+        }
+      ],
       "dpc": [
         "sby"
       ],

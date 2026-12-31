@@ -1,27 +1,93 @@
 // Ditulis otomatis oleh scripts/update-berita-jatim.mjs.
 window.BERITA_JATIM = {
-  "diperbarui": "2026-12-31T14:25:26.383Z",
+  "diperbarui": "2026-12-31T15:16:10.984Z",
   "metode": "Google News RSS + Google Trends (Jawa Timur) otomatis",
   "tren": [
     {
       "kata": "weather tomorrow",
-      "volume": "500+",
+      "volume": "1000+",
       "tanggal": "2026-12-31T13:40:00.000Z",
       "berita": [
         {
-          "judul": "Powerful winter storm sweeps across California ahead of the new year, in photos",
-          "url": "https://apnews.com/photo-gallery/powerful-winter-storm-sweeps-across-california-ahead-new-year-photos-66651de733ea4322ae9f41e664b0eecd",
+          "judul": "Fresh snow forecast for final day of 2026",
+          "url": "https://www.ctvnews.ca/calgary/article/fresh-snow-forecast-for-final-day-of-2026/",
+          "sumber": "CTV News"
+        },
+        {
+          "judul": "Edmonton and Parts of Alberta Could Ring in 2027 with 5-10cm of Snow",
+          "url": "https://instantweatherinc.com/article/alberta/2026/12/30/snowfall",
+          "sumber": "Instant Weather"
+        },
+        {
+          "judul": "A Snowy New Year’s Eve Is Coming, But the Holiday Weather Has More Surprises in Store",
+          "url": "https://heartlandnews.ca/2026/12/30/a-snowy-new-years-eve-is-coming-but-the-holiday-weather-has-more-surprises-in-store/",
+          "sumber": "FortSaskOnline.com"
+        }
+      ]
+    },
+    {
+      "kata": "happy new year",
+      "volume": "500+",
+      "tanggal": "2026-12-31T11:40:00.000Z",
+      "berita": [
+        {
+          "judul": "South Pacific islands first to welcome 2027, as fireworks light up Auckland and Sydney",
+          "url": "https://apnews.com/article/new-years-eve-fireworks-sydney-australia-8c0870b9549ec039b8c807495641ce02",
           "sumber": "AP News"
         },
         {
-          "judul": "Live updates: California storms’ flood threat to shift toward Los Angeles as blizzard conditions shut ski resorts",
-          "url": "https://www.cnn.com/weather/live-news/california-storms-rain-snow-el-nino",
-          "sumber": "CNN"
+          "judul": "‘New Year’s capital’ Sydney ushers in 2027 with fireworks",
+          "url": "https://www.timesofisrael.com/liveblog_entry/new-years-capital-sydney-ushers-in-2027-with-fireworks/",
+          "sumber": "The Times of Israel"
         },
         {
-          "judul": "Powerful storm pummels California, flooding streets and submerging vehicles",
-          "url": "https://www.bbc.com/news/videos/c8wyy7er7zxdo",
-          "sumber": "BBC"
+          "judul": "Australia and New Zealand welcome in 2027 as world celebrates New Year’s Eve – latest updates",
+          "url": "https://www.theguardian.com/lifeandstyle/live/2026/dec/31/new-years-eve-around-the-world-2027-arrives-latest-news-updates",
+          "sumber": "The Guardian"
+        }
+      ]
+    },
+    {
+      "kata": "al-ettifaq vs al feiha",
+      "volume": "200+",
+      "tanggal": "2026-12-31T13:40:00.000Z",
+      "berita": [
+        {
+          "judul": "Tak Ada Transfer di Musim Dingin: Papas Hadapkan Al-Ettifaq pada Ujian Berat",
+          "url": "https://www.goal.com/id/berita/tak-ada-transfer-di-musim-dingin-papas-hadapkan-al-ettifaq-pada-ujian-berat/bltc8c56c323afa364f",
+          "sumber": "Goal.com"
+        },
+        {
+          "judul": "Prediksi Skor Al-Ettifaq vs Al-Fayha di Liga Saudi: Head to Head, Susunan Pemain dan Daftar Cedera",
+          "url": "https://www.pikiran-rakyat.com/bola/pr-0110640966/prediksi-skor-al-ettifaq-vs-al-fayha-di-liga-saudi-head-to-head-susunan-pemain-dan-daftar-cedera?page=all",
+          "sumber": "Pikiran-Rakyat.com"
+        },
+        {
+          "judul": "Al-Ettifaq: pertandingan, hasil, dan pemain",
+          "url": "https://www.tufutbolero.com/id/tim/al-ettifaq",
+          "sumber": "Tu Futbolero"
+        }
+      ]
+    },
+    {
+      "kata": "pertamina",
+      "volume": "200+",
+      "tanggal": "2026-12-31T13:20:00.000Z",
+      "berita": [
+        {
+          "judul": "Viral Kekesalan Bule Merasa Dicurangi Saat Isi Bensin di Malang",
+          "url": "https://travel.detik.com/travel-news/d-8820837/viral-kekesalan-bule-merasa-dicurangi-saat-isi-bensin-di-malang",
+          "sumber": "detikTravel"
+        },
+        {
+          "judul": "Viral WNA Soroti Dugaan Ketidaksesuaian Takaran BBM, Pertamina Angkat Bicara",
+          "url": "https://industri.kontan.co.id/news/viral-wna-soroti-dugaan-ketidaksesuaian-takaran-bbm-pertamina-angkat-bicara",
+          "sumber": "kontan.co.id"
+        },
+        {
+          "judul": "Bule Ini Kaget Isi Bensin 18,44 Liter di SPBU Indonesia, Padahal Kapasitas Tangki Honda XL750 Cuma 16,9 Liter",
+          "url": "https://www.gridoto.com/read/224444667/bule-ini-kaget-isi-bensin-1844-liter-di-spbu-indonesia-padahal-kapasitas-tangki-honda-xl750-cuma-169-liter",
+          "sumber": "Gridoto"
         }
       ]
     },
@@ -31,41 +97,19 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-31T13:20:00.000Z",
       "berita": [
         {
-          "judul": "‘Wednesday’, ‘One Piece’, ‘Untamed’, ‘The Watcher’, ‘Forever’ Among 19 Netflix Series To Return In 2027",
-          "url": "https://deadline.com/2026/12/wednesday-one-piece-untamed-netflix-series-return-2027-1237258177/",
-          "sumber": "Deadline"
+          "judul": "Vanessa Kirby's R-Rated 128-Minute Movie On Netflix Is Still Her Masterpiece",
+          "url": "https://screenrant.com/vanessa-kirby-pieces-of-a-woman-movie-masterpiece/",
+          "sumber": "ScreenRant"
         },
         {
-          "judul": "Everything That’s Streaming in January 2027",
-          "url": "https://bookandfilmglobe.com/television/everything-thats-streaming-in-january-2027/",
-          "sumber": "Book and Film Globe"
-        },
-        {
-          "judul": "Netflix Kicks Off New Year With Major Shows, Movies: What's Coming In January",
-          "url": "https://www.newsbreak.com/daily-voice-525087/5100591299061-netflix-kicks-off-new-year-with-major-shows-movies-what-s-coming-in-january",
-          "sumber": "NewsBreak: Local News & Alerts"
-        }
-      ]
-    },
-    {
-      "kata": "happy new year",
-      "volume": "200+",
-      "tanggal": "2026-12-31T11:40:00.000Z",
-      "berita": [
-        {
-          "judul": "South Pacific islands first to welcome 2027, as fireworks light up Auckland and Sydney",
-          "url": "https://apnews.com/article/new-years-eve-fireworks-sydney-australia-8c0870b9549ec039b8c807495641ce02",
-          "sumber": "AP News"
-        },
-        {
-          "judul": "New Zealand welcomes 2027 with fireworks over Auckland's Sky Tower",
-          "url": "https://www.yahoo.com/news/world/articles/zealand-welcomes-2027-fireworks-over-133932427.html",
+          "judul": "4 spectacular movies to watch on Netflix this week (December 28-January 3)",
+          "url": "https://www.yahoo.com/entertainment/movies/articles/4-spectacular-movies-watch-netflix-230019978.html",
           "sumber": "Yahoo"
         },
         {
-          "judul": "World rings in 2027 after a year of new wars, political upheaval and AI threats",
-          "url": "https://www.nbcnews.com/world/north-america/new-year-eve-day-iran-war-ukraine-russia-ai-political-upheaval-trump-rcna617207",
-          "sumber": "NBC News"
+          "judul": "What's New on Netflix This Weekend: Guillermo del Toro's 'Frankenstein' Returns and Jamie Dornan Leads 'The Twin'",
+          "url": "https://parade.com/tv/new-netflix-shows-to-watch-this-weekend-january-1-3-2026",
+          "sumber": "Parade Magazine"
         }
       ]
     },
@@ -80,14 +124,14 @@ window.BERITA_JATIM = {
           "sumber": "Kompas.com"
         },
         {
-          "judul": "47++ Ucapan Tahun Baru 2027 Singkat, Bermakna, dan Penuh Doa",
-          "url": "https://news.detik.com/berita/d-8821858/47-ucapan-tahun-baru-2027-singkat-bermakna-dan-penuh-doa",
-          "sumber": "detikNews"
+          "judul": "​50 Ucapan Tahun Baru 2027 untuk Perusahaan, Karyawan, Klien, dan Mitra Bisnis",
+          "url": "https://nasional.kontan.co.id/news/50-ucapan-tahun-baru-2027-untuk-perusahaan-karyawan-klien-dan-mitra-bisnis",
+          "sumber": "kontan.co.id"
         },
         {
-          "judul": "5 Twibbon Tahun Baru 2027, Desain Menarik untuk Meriahkan Media Sosial",
-          "url": "https://www.popbela.com/career/inspiration/5-twibbon-tahun-baru-2027-desain-menarik-00-2y52l-f59rwh",
-          "sumber": "Popbela.com"
+          "judul": "20 Link Twibbon Tahun Baru 2027 Gratis, Lengkap Cara Download dan Pasang Foto",
+          "url": "https://inet.detik.com/cyberlife/d-8821830/20-link-twibbon-tahun-baru-2027-gratis-lengkap-cara-download-dan-pasang-foto",
+          "sumber": "detikInet"
         }
       ]
     },
@@ -124,58 +168,36 @@ window.BERITA_JATIM = {
           "sumber": "www.suaralandak.co.id"
         },
         {
-          "judul": "Goal by Julio Cascante | A-League Men | 1 Jan 2027",
-          "url": "https://aleagues.com.au/videos/id/goal-by-julio-cascante/6410345151112/",
-          "sumber": "A-Leagues"
-        },
-        {
           "judul": "ALM REPORT: Central Coast 2-5 City",
           "url": "https://melbournecityfc.com.au/news/20261231-alm-report/",
           "sumber": "Melbourne City"
+        },
+        {
+          "judul": "Goal by Julio Cascante | A-League Men | 1 Jan 2027",
+          "url": "https://aleagues.com.au/videos/id/goal-by-julio-cascante/6410345151112/",
+          "sumber": "A-Leagues"
         }
       ]
     },
     {
-      "kata": "al-ettifaq vs al feiha",
+      "kata": "uphill",
       "volume": "100+",
-      "tanggal": "2026-12-31T13:40:00.000Z",
+      "tanggal": "2026-12-31T12:00:00.000Z",
       "berita": [
         {
-          "judul": "Tak Ada Transfer di Musim Dingin: Papas Hadapkan Al-Ettifaq pada Ujian Berat",
-          "url": "https://www.goal.com/id/berita/tak-ada-transfer-di-musim-dingin-papas-hadapkan-al-ettifaq-pada-ujian-berat/bltc8c56c323afa364f",
-          "sumber": "Goal.com"
+          "judul": "Curious about uphill skiing and splitboarding? Try them out on these N.E. slopes.",
+          "url": "https://www.bostonglobe.com/2026/12/31/lifestyle/uphill-skiing-new-england-globe-compass/",
+          "sumber": "The Boston Globe"
         },
         {
-          "judul": "Prediksi Skor Al-Ettifaq vs Al-Fayha di Liga Saudi: Head to Head, Susunan Pemain dan Daftar Cedera",
-          "url": "https://www.pikiran-rakyat.com/bola/pr-0110640966/prediksi-skor-al-ettifaq-vs-al-fayha-di-liga-saudi-head-to-head-susunan-pemain-dan-daftar-cedera?page=all",
-          "sumber": "Pikiran-Rakyat.com"
+          "judul": "Modern mountain photography – where hours of uphill struggle end with a queue of selfie-takers",
+          "url": "https://www.yahoo.com/lifestyle/pets-animals/articles/modern-mountain-photography-where-hours-042000719.html",
+          "sumber": "Yahoo"
         },
         {
-          "judul": "Al-Ettifaq: pertandingan, hasil, dan pemain",
-          "url": "https://www.tufutbolero.com/id/tim/al-ettifaq",
-          "sumber": "Tu Futbolero"
-        }
-      ]
-    },
-    {
-      "kata": "pertamina",
-      "volume": "100+",
-      "tanggal": "2026-12-31T13:20:00.000Z",
-      "berita": [
-        {
-          "judul": "Viral Kekesalan Bule Merasa Dicurangi Saat Isi Bensin di Malang",
-          "url": "https://travel.detik.com/travel-news/d-8820837/viral-kekesalan-bule-merasa-dicurangi-saat-isi-bensin-di-malang",
-          "sumber": "detikTravel"
-        },
-        {
-          "judul": "Viral WNA Soroti Dugaan Ketidaksesuaian Takaran BBM, Pertamina Angkat Bicara",
-          "url": "https://industri.kontan.co.id/news/viral-wna-soroti-dugaan-ketidaksesuaian-takaran-bbm-pertamina-angkat-bicara",
-          "sumber": "kontan.co.id"
-        },
-        {
-          "judul": "Bule Ini Kaget Isi Bensin 18,44 Liter di SPBU Indonesia, Padahal Kapasitas Tangki Honda XL750 Cuma 16,9 Liter",
-          "url": "https://www.gridoto.com/read/224444667/bule-ini-kaget-isi-bensin-1844-liter-di-spbu-indonesia-padahal-kapasitas-tangki-honda-xl750-cuma-169-liter",
-          "sumber": "Gridoto"
+          "judul": "Modern mountain photography – where hours of uphill struggle end with a queue of people waiting to take a selfie!",
+          "url": "https://www.digitalcameraworld.com/photography/travel-photography/modern-mountain-photography-where-hours-of-uphill-struggle-end-with-a-queue-of-people-waiting-to-take-a-selfie",
+          "sumber": "Digital Camera World"
         }
       ]
     },
@@ -185,41 +207,19 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-31T11:50:00.000Z",
       "berita": [
         {
-          "judul": "Singapore’s Wong Warns of Rising Cyber Threats, Economic Risks",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-31/singapore-s-wong-warns-of-rising-cyber-threats-economic-risks",
-          "sumber": "Bloomberg"
+          "judul": "Singapore's economy grew 3.9% from 2021 to 2025, labour productivity also rose: MOF report",
+          "url": "https://www.asiaone.com/singapore/economy-growth-labour-productivity-jobs-mof-report-2026",
+          "sumber": "AsiaOne.com"
+        },
+        {
+          "judul": "Singapore PM says economy grew faster than expected despite challenges",
+          "url": "https://lufkindailynews.com/news_reuters/business/singapore-pm-says-economy-grew-faster-than-expected-despite-challenges/article_6bda1c89-2a4b-55d0-812b-fcb8a9afefb6.html",
+          "sumber": "The Lufkin Daily News"
         },
         {
           "judul": "Singapore must build on stability, trust and reliability in 2027, says PM Wong in New Year message (VIDEO)",
           "url": "https://www.malaymail.com/news/singapore/2026/12/31/singapore-must-build-on-stability-trust-and-reliability-in-2027-says-pm-wong-in-new-year-message-video/249133",
           "sumber": "Malay Mail"
-        },
-        {
-          "judul": "Singapore's economy has performed better than expected, but pace may not continue indefinitely: PM Wong",
-          "url": "https://www.businesstimes.com.sg/singapore/singapores-economy-has-performed-better-expected-pace-may-not-continue-indefinitely-pm-wong",
-          "sumber": "The Business Times"
-        }
-      ]
-    },
-    {
-      "kata": "kematian",
-      "volume": "100+",
-      "tanggal": "2026-12-31T08:50:00.000Z",
-      "berita": [
-        {
-          "judul": "Hukum: Sidang pembunuhan siswa SMAN 7 Malang Silva hadirkan saksi kunci – 'Tunggu, hentikan, hentikan [jangan aniaya saya]'",
-          "url": "https://www.bbc.com/indonesia/articles/cqrmmjmg4wxzo",
-          "sumber": "BBC"
-        },
-        {
-          "judul": "Muntah Darah, ABH Terdakwa Pembunuh Silva Diduga Makan Nasi Basi di Lapas",
-          "url": "https://news.detik.com/berita/d-8820824/muntah-darah-abh-terdakwa-pembunuh-silva-diduga-makan-nasi-basi-di-lapas",
-          "sumber": "detikNews"
-        },
-        {
-          "judul": "Emil Dardak Minta Keluarga Silva Tak Ditinggalkan, Berharap Tuntutan Jaksa Berkeadilan",
-          "url": "https://surabaya.tribunnews.com/surabaya-metro/1958241/emil-dardak-minta-keluarga-silva-tak-ditinggalkan-berharap-tuntutan-jaksa-berkeadilan",
-          "sumber": "Surya.co.id"
         }
       ]
     }
@@ -3081,6 +3081,28 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
+      "topik": "Umum",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "Kabarpas",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMEVRRmEtY01GSEYwWE5sWWFUTFl6STRkelNWNFFIQi1XQlNSS1FHX3Rra1p2NjNPOFZwTE45ZG1saV84RWhzeTB6eFNaSnJuZVRjN1ZVZGl0Y2pYZzFsamF5V1pEbjFkUV95NXA1aWlVMG1oXzIxUjZTVG5FTFRZUW5COXJFRFpZdndJc1p3VENkcG92VE04WnVlNlc0dkhXM005N0dxeWlMQnpX?oc=5"
+        },
+        {
+          "sumber": "Ngopibareng.id",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxON3hZUjh6b3M3RC0xOThsdXNCa2FiVlhhTVppSUctSHdFZ0dicHE4TzN5bHVPRnZmVHpMRjBsMmlWWjVHU2xUT2dIbEZxT25pVElqbUNxUUZoQUwzZWtGVHY4M0F4SzF2Y2s1ejVFSE1ycWpSMm8tZ1RQWUhLektVTlBzVm9MekNQd0toaV83M3lGR21YX2pBWHVqOW50VGRLUVlJb3ZiOUx3REE?oc=5"
+        }
+      ],
+      "dpc": [
+        "jbr"
+      ],
+      "judul": "Kemiskinan Jember Cetak Rekor Terendah, Pengangguran Turun ke 2,82 Persen",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNUGdxU0N1Z2dadXdtMldMR0RoTFkyLTRkVkhCMHNZNDlFZ3h3QWRkeFRKM2UzRWxmQl9vbWloTDRCLWNPXzFOSkZ2Z01yYkxhMzRiVzlvdFhfTHlBVVpTQXFfSWZ4bUlVcGs5VlRJUzR2RjNhTWhzVXV6WW1RbEEtOWUzM01URmJKMG4wV20zcmZhWUZqb2hreUR4bDZhOUtVcWZF0gGoAUFVX3lxTE9SSTM4Ynlma2FuQV84R2hxdEVpaGY1TnVzenoyUmFOVUZsTkR5UXNxOFBNd05UTENpMXZDalRaSUI2WXlDZFNzaTBKV2F5M3hFNFpfazdRbGx0X0hxTEFWTkpGQ1BfNDI5dFRxQ3ZiQWdOcGtKSzgyMXJlZURSQ3I0N1AxR2tiUEtxelhTYkRCQ3Q4V3FuVG9CUzNraEZ1YkQzM0hzS0ROdw?oc=5",
+      "tanggal": "2026-12-30T13:37:00.000Z",
+      "sumber": "realita.co",
+      "hot": false
+    },
+    {
       "topik": "Pemerintahan",
       "ringkasan": "",
       "lain": [
@@ -4356,25 +4378,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNUTRrcmNKX1dPV3puMG03SkhxOU54NGxHYTFvRmFfRzg2WmRyTndLSmhpa1Q4bkZMRS1QVFhLcVhGZGdqdFhnWENGNlhtc2RvV3ZBRzZQRDkzOUNvWkEtODVKQ2kyRk1aUHZrdDV6YVU5VkxPaU84TjFyMWYtYVJOWnJVSzc1ZVBQU094ejZMXzVTWEhaUHZ2RW1JVVFEVEFpUkxn?oc=5",
       "tanggal": "2026-12-30T16:19:58.000Z",
       "sumber": "PANTURA7.com",
-      "hot": false
-    },
-    {
-      "topik": "Hukum & kriminal",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Pemerintah Provinsi Jawa Tengah",
-          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOcFFBMWxGX1lGNlBDc2xETWlqSUt2aUZ0TVVyb0FIeDRUR3ZYdU1hTmltbGw0LThvQ0NULXFVNDlUU3F2UTBhRV9EbzgweXlSMEJJYnNqMlhQSEZMcXFBdzAxS1BVQlpjV0N2am5sYVIxMDEycmlNUUR3VzNWOHFZMDAxNDRFLXRhWTE1Q3dpYkZiNno3TEJUOXpRdFZWQXNkTDl0UGw0YmdYMGFmTVdxa01CTlM2UUxqOXROX3lENnc0Qll0MmdtNWhqYnhMd1k2THRr?oc=5"
-        }
-      ],
-      "dpc": [
-        "mlg-k",
-        "mlg"
-      ],
-      "judul": "[HOAKS] Ibu dari Pelaku Pembunuhan Siswi di Kota Malang Tidak Terima Anaknya Dihukum Pidana Mati",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxORnI5dVNWblRvQjhIMTAzYzEyYXQzQzYxMy15VFRPV1lOOExDdVBDNGtGMTBqbW82NGx6QVVpRmtGRkp6akdOMnB5NnFTY2tJQkhQUDc3V1dXekdkRWJjSmhoMzY4UEhpQXZtcy1rdXNRZXdrcFE4QUZhYzZLMWd1djQ5ZGhtUU94SHJLSUVzcWZ2Z1lieG5oNXRDdG52M1pZd3VmS19Jc2paUXhsalhDc2VGZ2trcGVuUkJGZkFPaXJ2MTktUWtpN1gyY1lGS0RUVGZ1OVR6ZFJJRW45OXlMcw?oc=5",
-      "tanggal": "2026-12-30T16:02:00.000Z",
-      "sumber": "Kementerian Komunikasi dan Digital",
       "hot": false
     }
   ]
