@@ -1,8 +1,19 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-31T06:54:51.494Z",
+  "diperbarui": "2026-12-31T08:02:35.002Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Malam Tahun Baru 2027, PKB Garut Gelar Istighosah dan Orasi Politik",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5CZDRuN1NGcTZGb2pzekZrM0hkY0hJRHF1RmtFYVB6VmRRQVltZ2hMeE1yTE1RZVhMdVJHdlkwR2tiVmRwUHp1SXVmNno5RkNQVDlJVDZWbUdyMXNhekdaTXpiQWFaU19PX01lUk83ZFlFTnhkN29TUGxR?oc=5",
+      "tanggal": "2026-12-31T07:30:20.000Z",
+      "sumber": "Warta Garut"
+    },
     {
       "cakupan": "Jatim",
       "topik": "Legislasi",
@@ -2181,44 +2192,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxON2lXS3gyci1WRk1WSWlRc0ZoQWNGdGd3OW92Mkp4dl8xVjN6QzUyaTBtQ21abjg0RUxUbm9UaG9lYWE4aEhNR0xpbFplUmhBU1paakVIT1FvZVdBZW5wS0Izam1ySzNMRnlJbFFyTFdOYWlqQWZVMm9TbEUtOEppR3NpcEFHbnpoVnpWbVVPM3hWR1plekJpWmg1TG5MaHM2cWZRUVNzRzFjN00?oc=5",
       "tanggal": "2026-12-24T08:03:00.000Z",
       "sumber": "Pojoksatu"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Pos Aceh",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNDltOTdQaTY3ZlJNeGlhc3FTdkdXaWdoUk5lc25rUG5wVVo5azJTWnBUdThFbUtpU1hiT2w2UWFrVW9SWmZHZkRsbWZQaldsa1Bxci01cWdlU1Y0QVJSR3h6SDIxWTUtRlBRYi1IZkRMeDR3b1p0NWxrSkJTREZfQnNCRWJRbTcwMjhYd0Y5OTZEWUV0a3libWh4MXg0c3pLZjFESm1TTQ?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "PKB Kotamobagu Libatkan Berbagai Elemen dalam Aksi NADI Kota",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOWXpUXzY0N2hCUkhIMVg3U2dLMUxWUW1nWXhoYUR6bEUxZUZzUzFiQlNGbU5BUlFRYWF0TUFvOTJseU1PQUxVN0ZaSWhkbkd3NUVQajlkZVlCcFM2elZNN24wNVhrUlpQR2dfM2lVUEZxZXNJNmw5MG9tUVVYSkJRSC1XaExVeW5RMmh6OW82T3pxbms?oc=5",
-      "tanggal": "2026-12-24T07:56:20.000Z",
-      "sumber": "satubmr"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Gerakan NADI Kota, PKB Kotamobagu Bangun Kolaborasi Jaga Kebersihan",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQUFhuUHZQT0F2ZjBUcjh4RmRUcV9wVmxlTEp3b1NQZ0x6MTBybzVhdHc4S0pxalJmWGJFanZDNFhKYnhtRUxhVmxfS2x1M3pNZmtZVEdMMlZSMG9DYjhDU0lUdWN0X1hFZWh1Z2F4MWpOYVVkSEhHS01VMUwta1NGQVhzT0huQ1dGcEZtRUR0b0lPZEk?oc=5",
-      "tanggal": "2026-12-24T07:52:42.000Z",
-      "sumber": "https://detailnews.id/"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "PKB Sula Bersih-bersih Kota Sanana Lewat KiBee Lestari Project",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQcDV3NGVaU0p2dWZlTExUQ1dVNGJVcGtkcHNGYVA0RXBxMWVsSVBqdVVNcEViRG01MHBrT2VBMnFDeVB6TW1STTQ3TkhnSG1PWGlOR01Gb2NzeEZtaHJrOVRTUHBmWDJQejhOLVRrT01uNnZMNklXVjdTTlhqcFZUd29UZ1d2LVpkWExGMWRzVm5EUlIwNE42bVdmbHJtV0U0S3c?oc=5",
-      "tanggal": "2026-12-24T07:37:13.000Z",
-      "sumber": "tandaseru.com"
     }
   ]
 };
