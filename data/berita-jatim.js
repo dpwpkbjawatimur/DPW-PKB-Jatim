@@ -1,34 +1,12 @@
 // Ditulis otomatis oleh scripts/update-berita-jatim.mjs.
 window.BERITA_JATIM = {
-  "diperbarui": "2026-12-30T23:28:46.706Z",
+  "diperbarui": "2026-12-31T00:02:38.869Z",
   "metode": "Google News RSS + Google Trends (Jawa Timur) otomatis",
   "tren": [
     {
-      "kata": "klasemen aston villa vs liverpool",
-      "volume": "2000+",
-      "tanggal": "2026-12-30T22:30:00.000Z",
-      "berita": [
-        {
-          "judul": "Aston Villa Vs Liverpool: Si Merah Menang Comeback 5-2",
-          "url": "https://sport.detik.com/sepakbola/liga-inggris/d-8820836/aston-villa-vs-liverpool-si-merah-menang-comeback-5-2",
-          "sumber": "detikSport"
-        },
-        {
-          "judul": "\"Salah satu favorit juara!\" Unai Emery beri penilaian tegas soal Liverpool jelang duel besar di Villa Park",
-          "url": "https://www.goal.com/id/berita/salah-satu-favorit-juara-unai-emery-beri-penilaian-tegas-soal-liverpool-jelang-duel-besar-di-villa-park/bltbe1e7bcf75e10c3d",
-          "sumber": "Goal.com"
-        },
-        {
-          "judul": "Jadwal Aston Villa Vs Liverpool: Pesan Tegas Andoni Iraola untuk The Reds",
-          "url": "https://bola.kompas.com/read/2026/12/30/09092148/jadwal-aston-villa-vs-liverpool-pesan-tegas-andoni-iraola-untuk-the-reds",
-          "sumber": "Kompas.com"
-        }
-      ]
-    },
-    {
-      "kata": "premier league",
-      "volume": "2000+",
-      "tanggal": "2026-12-30T20:00:00.000Z",
+      "kata": "manchester united f.c. vs sunderland",
+      "volume": "5000+",
+      "tanggal": "2026-12-30T22:00:00.000Z",
       "berita": [
         {
           "judul": "Man Utd 2-0 Sunderland: Marcus Rashford and Bruno Fernandes on target",
@@ -48,46 +26,68 @@ window.BERITA_JATIM = {
       ]
     },
     {
-      "kata": "epl",
-      "volume": "1000+",
-      "tanggal": "2026-12-30T19:50:00.000Z",
+      "kata": "klasemen aston villa vs liverpool",
+      "volume": "2000+",
+      "tanggal": "2026-12-30T22:30:00.000Z",
       "berita": [
         {
-          "judul": "Ipswich Town vs Chelsea: Premier League preview, team news, stats & head-to-head",
-          "url": "https://www.bbc.com/sport/football/live/cwq662m0lmplt",
-          "sumber": "BBC"
+          "judul": "Aston Villa Vs Liverpool: Si Merah Menang Comeback 5-2",
+          "url": "https://sport.detik.com/sepakbola/liga-inggris/d-8820836/aston-villa-vs-liverpool-si-merah-menang-comeback-5-2",
+          "sumber": "detikSport"
         },
         {
-          "judul": "Who is Chelsea striker Chizaram Ezenwata, the teenager who starts against Ipswich? | News | Official Site",
-          "url": "https://www.chelseafc.com/en/news/article/who-is-chelsea-striker-chizaram-ezenwata-starts-against-ipswich",
-          "sumber": "Chelsea Football Club"
-        },
-        {
-          "judul": "Chelsea player ratings vs Ipswich Town: Moises Caicedo brace leads four-goal rout as Morgan Rogers shines at Portman Road",
-          "url": "https://www.goal.com/en-ca/news/chelsea-player-ratings-vs-ipswich-town-moises-caicedo-brace-leads-four-goal-rout-as-morgan-rogers-shines-at-portman-road/blted0e69975c947e99",
+          "judul": "\"Salah satu favorit juara!\" Unai Emery beri penilaian tegas soal Liverpool jelang duel besar di Villa Park",
+          "url": "https://www.goal.com/id/berita/salah-satu-favorit-juara-unai-emery-beri-penilaian-tegas-soal-liverpool-jelang-duel-besar-di-villa-park/bltbe1e7bcf75e10c3d",
           "sumber": "Goal.com"
+        },
+        {
+          "judul": "Hasil Babak I Villa Vs Liverpool: The Lions Unggul dengan 10 Pemain",
+          "url": "https://www.medcom.id/olahraga/liga-inggris/yNLZWo2k-hasil-babak-i-villa-vs-liverpool-the-lions-unggul-dengan-10-pemain",
+          "sumber": "Medcom.id"
         }
       ]
     },
     {
-      "kata": "jadwal liga inggris",
-      "volume": "1000+",
-      "tanggal": "2026-12-30T19:50:00.000Z",
+      "kata": "liverpool",
+      "volume": "500+",
+      "tanggal": "2026-12-30T22:10:00.000Z",
       "berita": [
         {
-          "judul": "Tempat Nonton Premier League 2026/27 Pekan Ke-18: Deretan Duel Seru Tutup Tahun 2026",
-          "url": "https://www.vidio.com/blog/premier-league-2026-27-pekan-ke-18/",
-          "sumber": "Vidio"
+          "judul": "'I don't speak after games!' - Andoni Iraola reveals his strict Alexander Isak rule ahead of Aston Villa",
+          "url": "https://www.goal.com/en-ca/news/liverpool-andoni-iraola-alexander-isak-hull-city-talks/bltcfaea08ba0b268a1",
+          "sumber": "Goal.com"
         },
         {
-          "judul": "Jadwal Liga Inggris: Arsenal, Liverpool, dan MU Incar Poin Penuh",
-          "url": "https://www.cnnindonesia.com/olahraga/20261229164729-142-1444137/jadwal-liga-inggris-arsenal-liverpool-dan-mu-incar-poin-penuh",
-          "sumber": "CNN Indonesia"
+          "judul": "Liverpool legend implores Alexander Isak to do one thing to help himself out of current ‘rut’",
+          "url": "https://www.empireofthekop.com/2026/12/29/aldridge-isak-advice-practice-perfect/",
+          "sumber": "The Empire of The Kop"
         },
         {
-          "judul": "Jadwal Liga Inggris Nanti Malam: MU Vs Sunderland, Arsenal dan Liverpool Main",
-          "url": "https://sport.detik.com/sepakbola/liga-inggris/d-8819638/jadwal-liga-inggris-nanti-malam-mu-vs-sunderland-arsenal-dan-liverpool-main",
-          "sumber": "detikSport"
+          "judul": "‘Not So Easy’—Florian Wirtz Offers Explanation for Alexander Isak’s Liverpool Struggles",
+          "url": "https://forzafootball.com/it/news/not-so-easy-wirtz-offers-explanation-for-isaks-liverpool-struggles-159502101",
+          "sumber": "Forza Football"
+        }
+      ]
+    },
+    {
+      "kata": "korupsi",
+      "volume": "500+",
+      "tanggal": "2026-12-30T22:00:00.000Z",
+      "berita": [
+        {
+          "judul": "5 Pejabat Termasuk Wamen Ditangkap Kejaksaan, Korupsi Kuota Tuna",
+          "url": "https://www.cnbcindonesia.com/news/20261230164041-4-798520/5-pejabat-termasuk-wamen-ditangkap-kejaksaan-korupsi-kuota-tuna",
+          "sumber": "CNBC Indonesia"
+        },
+        {
+          "judul": "Kejaksaan Libya Tangkap Lima Pejabat atas Dugaan Monopoli Kuota Tuna",
+          "url": "https://gadget.qoo10.co.id/nasional/kejaksaan-libya-tangkap-lima-pejabat-monopoli-kuota-tuna/",
+          "sumber": "gadget.qoo10.co.id"
+        },
+        {
+          "judul": "Polda Kaltim selamatkan Rp82,4 miliar kerugian negara dari korupsi",
+          "url": "https://kaltim.antaranews.com/berita/274103/polda-kaltim-selamatkan-rp824-miliar-kerugian-negara-dari-korupsi",
+          "sumber": "ANTARA News"
         }
       ]
     },
@@ -102,9 +102,9 @@ window.BERITA_JATIM = {
           "sumber": "Chelsea Football Club"
         },
         {
-          "judul": "The insane G/A stats that forced Alonso to give academy striker a start tonight",
-          "url": "https://www.yardbarker.com/soccer/articles/the_insane_ga_stats_that_forced_alonso_to_give_academy_striker_a_start_tonight/s1_15956_44779172",
-          "sumber": "Yardbarker"
+          "judul": "Team News: Alonso stuns everyone with start for academy starlet against Ipswich",
+          "url": "https://www.talkchelsea.net/team-news-line-ups/alonso-stunts-everyone-start-starlet/",
+          "sumber": "Talk Chelsea"
         },
         {
           "judul": "Why Estevao and Welbeck aren’t in Chelsea squad vs Ipswich",
@@ -124,14 +124,36 @@ window.BERITA_JATIM = {
           "sumber": "BBC"
         },
         {
-          "judul": "Brentford Recall Kelleher and Schade for Coventry Clash",
-          "url": "https://www.suaralandak.co.id/en/brentford-kelleher-schade-coventry",
-          "sumber": "www.suaralandak.co.id"
+          "judul": "Coventry City dealt huge blow ahead of Liverpool game",
+          "url": "https://www.daveockop.com/latest-news/coventry-city-dealt-huge-blow-ahead-of-liverpool-game/",
+          "sumber": "DaveOCKOP"
         },
         {
-          "judul": "Keith Andrews' Brentford push Coventry towards relegation zone",
-          "url": "https://www.rte.ie/sport/soccer/2026/1230/1604333-andrews-brentford-push-coventry-towards-relegation-zone/",
-          "sumber": "RTE.ie"
+          "judul": "Brentford Face Coventry With Jensen Ruled Out Injured",
+          "url": "https://cwibc.co.id/en/brentford-coventry-jensen-injury",
+          "sumber": "cwibc.co.id"
+        }
+      ]
+    },
+    {
+      "kata": "jadwal liga inggris",
+      "volume": "500+",
+      "tanggal": "2026-12-30T19:50:00.000Z",
+      "berita": [
+        {
+          "judul": "Klasemen Liga Inggris: Arsenal Nyaman di Atas, MU Jauhi Zona Merah",
+          "url": "https://sport.detik.com/sepakbola/liga-inggris/d-8820846/klasemen-liga-inggris-arsenal-nyaman-di-atas-mu-jauhi-zona-merah",
+          "sumber": "detikSport"
+        },
+        {
+          "judul": "2 Rival Arsenal Tergelincir di Laga Terakhir 2026",
+          "url": "https://www.cnnindonesia.com/olahraga/20261230055408-142-1444262/2-rival-arsenal-tergelincir-di-laga-terakhir-2026",
+          "sumber": "CNN Indonesia"
+        },
+        {
+          "judul": "Kaleidoskop 2026: Arsenal Akhiri Puasa Gelar Liga Inggris setelah 22 Tahun",
+          "url": "https://www.medcom.id/olahraga/liga-inggris/JKR2YwpK-kaleidoskop-2026-arsenal-akhiri-puasa-gelar-liga-inggris-setelah-22-tahun",
+          "sumber": "Medcom.id"
         }
       ]
     },
@@ -151,9 +173,9 @@ window.BERITA_JATIM = {
           "sumber": "The Guardian"
         },
         {
-          "judul": "Liverpool player ratings vs Aston Villa: Dominik Szoboszlai orchestrates comeback while Florian Wirtz caps off sensational display",
-          "url": "https://www.goal.com/en-ca/news/liverpool-player-ratings-aston-villa-dominik-szoboszlai-comeback-florian-wirtz-/blt1c0c1a3dc3e42975",
-          "sumber": "Goal.com"
+          "judul": "Aston Villa 2-5 Liverpool: Player Ratings",
+          "url": "https://www.thisisanfield.com/2026/12/aston-villa-2-5-liverpool-player-ratings/",
+          "sumber": "This Is Anfield"
         }
       ]
     },
@@ -180,48 +202,10 @@ window.BERITA_JATIM = {
       ]
     },
     {
-      "kata": "korupsi",
-      "volume": "200+",
-      "tanggal": "2026-12-30T22:00:00.000Z",
-      "berita": [
-        {
-          "judul": "5 Pejabat Termasuk Wamen Ditangkap Kejaksaan, Korupsi Kuota Tuna",
-          "url": "https://www.cnbcindonesia.com/news/20261230164041-4-798520/5-pejabat-termasuk-wamen-ditangkap-kejaksaan-korupsi-kuota-tuna",
-          "sumber": "CNBC Indonesia"
-        },
-        {
-          "judul": "Kejaksaan Libya Tangkap Lima Pejabat atas Dugaan Monopoli Kuota Tuna",
-          "url": "https://gadget.qoo10.co.id/nasional/kejaksaan-libya-tangkap-lima-pejabat-monopoli-kuota-tuna/",
-          "sumber": "gadget.qoo10.co.id"
-        },
-        {
-          "judul": "Polda Kaltim selamatkan Rp82,4 miliar kerugian negara dari korupsi",
-          "url": "https://kaltim.antaranews.com/berita/274103/polda-kaltim-selamatkan-rp824-miliar-kerugian-negara-dari-korupsi",
-          "sumber": "ANTARA News"
-        }
-      ]
-    },
-    {
       "kata": "diego simeone",
       "volume": "200+",
       "tanggal": "2026-12-30T20:40:00.000Z",
-      "berita": [
-        {
-          "judul": "Diego Simeone offered world-record contract to leave Atletico Madrid and become highest-paid manager ever",
-          "url": "https://www.goal.com/en/news/diego-simeone-atletico-madrid-al-hilal/blt89870a7e33a22c4f",
-          "sumber": "Goal.com"
-        },
-        {
-          "judul": "The Arabs have put their fortune on the table! A full 300 million euro offer",
-          "url": "https://en.haberler.com/the-arabs-have-put-their-fortune-on-the-table-a-2369207/",
-          "sumber": "Haberler.com"
-        },
-        {
-          "judul": "Napoli's 2-2 at Atalanta saves Allegri's job as De Laurentiis eyes Simone Inzaghi for summer",
-          "url": "https://m.dongqiudi.com/en/news/524261",
-          "sumber": "懂球帝"
-        }
-      ]
+      "berita": []
     }
   ],
   "items": [
@@ -1244,6 +1228,42 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
+      "topik": "Olahraga",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "Bola.com",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOR1JPYVlmVWE4OGpvLTAyVkZEUk5iZ2g4ODIzSXdVMkJNeXpDblZEUm5xdF9EYi0tRXZvYldqV1ZDT290dHkwMHo1bGVzQU1hdmthSU1vdlJJS3NHdWpQbnRveTVxU3ItMElocUYzOFdOSTN3VVdLWVNWMDBOQ1JfVTlnSnBEcG9NTF9qZ2d5V0taZTkxaHFLYlBVbmxVdnBtTk5pckdXZTYwUkFqeHBOcTR4N0w2UGpvXy1QYl9UVnBvbEhkTEd1ellub3c4ZkJLY0traXR30gHHAUFVX3lxTE5ZUUJYcjl5SjdQQkJ2azVxLVhGeHBucHF4ZHAtYlgtRERibVhoZmd1Q21HN2tEbTF6RHJQWGxhOWJNYzZTT0lxc0l5LWswc3VEa3JtUVpqN1V2YTRnalA2RHNFMkswcF94bzNjVWZIcHZYMUxuOTVqWVgyN2F5a0o0aW9IRmN0anB5aDFyZy1XOW9maWtsXzZhYXhSNGI1SXk0VElBNEtzZjhzc2xSMTFRbDBrSFNNdVFBWXlNcVV5Z3JVbzhjcUE?oc=5"
+        },
+        {
+          "sumber": "iNews.ID",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQODFON2ZPcHB3QWxWREN6MEJfMWQ1cTgzZzlRQ0xFcWRjZU1BMEljX2FZLUM1eld6T1pGY1hnVnhCa0VjN29uMzBEVXRXaHBQRVhEOExQZmZzR0YydVRpQWFEd0M0aDlMZG9NQTVJZWhRb3hPSE1UZTE4cHNiaFRTVTFlT0pPN0Z3dVB2Qk9RdzJESkQ2bHR2a251ckhwVmh3Y19sbdIBqgFBVV95cUxQellhdmxTeVlHUlo0am9UbkI5cWRtbnV2MGZqdHJBUm81LTAyR0NaUUtWN2E5emtiRWhjM3FiUThqdGtVaVdVeVNDZlJ2V0RNZDhoQW15b0NnRGpKSVRvLXhLYzVxQjBJN3c3SnRTdDBNaE96alJGcmR0M0J0aTdlaGRvZlhUVlNKbFUtYjJkLUdNNXJ6YlVzaGZVZWhZYTY0SFRrR3hHd3YzZw?oc=5"
+        },
+        {
+          "sumber": "detikSport",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOejBjUmN1UEFVZXdaR3pDaERzRnN0XzdxQ214XzMyODJQNUFGeFNaWld6LU90R0p3RjdaRW4zdWxkTndsdWhSU0hrUTZzX3puOUFGWEtIRkdYQXNlUlh2WmxVd3NNRHBHUFBZMHBiZTFVWUxHTVVNd0k5Wl91cjFnOHloME4xNUJUemNvd2k5ZkZoS1RtS01XSFVUZnR1Q0RGTmIwbU1IdTI5WnV6aktFcdIBtgFBVV95cUxQa2VSZ2M3VUJYRWpXYkNTM3JvZng1MTRVZ2xod0l3QVRmWnE3Vkh2S0tqb084bHFaMEtkNFV1a2pPLTVTTFR5Q1o3ZUJkOUtEaVNCSGRud1VJLU9Ja2poN1VtUzZKbnhQYk5ReTR5S3JRZmxBbGxnOUR0NWlIX2M1ZmhiNDJCMjY2a3BBNERKcS1OcHdCY2hZNWhOZ19raUZ4ZUUyNFp6eWl5TjlIWEozeW0zOXBUQQ?oc=5"
+        },
+        {
+          "sumber": "detikcom",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOMV9TY1BOcFBldTlYN3pfTW5GYnA0WmNLMXllRVhpVHFZdnVwZmVOa2drSHBPcjdibG9GcnZSbmtFX01PMWgtTTFHT0hBdXZJZ2pabjRqay1jTXRIaTQ4OXVPUEZ2SVNsbjlEazBMaDAxUmRrQVJNUmN5b1R4S0JVWjJQeVc3TzdZUlRFdDgxemhmczN6MVdGSWk2andfV05UR2FldzRB0gGrAUFVX3lxTE9BaWt5V0k0cmNadzV4V3BZbl9IZS1mdDBUcTR1VXN6V3FDbXB2U2lHWXZWSzJNTnZBQkNITUJyTzlJazM5U2dSSE94Yzl6V180VVVHVHhPRzJhMmtzREJsUUdsQXktLTZaNU5kOE5FaDNmQVgwMUVNLUJ1RFVQd1pZNjRCc2c0ZEQ5NHprZl9jMzVYQm5ILXhvZjFSdlJLS1ZFbXdFLWRRLUV5bw?oc=5"
+        },
+        {
+          "sumber": "Forza Football",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5RNV9hTG0wQWZqRGg5U0huOHQtWFhPMDNPbDJ4SnltcWdMczE4LVdMUThvNzJqMUhXelJ0cml4VEpvM1FvWWlDYk5LQXBaRldlbzRmTDlrTnZpbmgzRXZUc2VURGtBdHhIb05LLVNteEpmWlg3?oc=5"
+        },
+        {
+          "sumber": "BusamID",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSGNFZXRZS0s2YndNQ2w0UTFfMHdXTm04YnZIci1JQUZ2Y0d3b2UwUWFwVGtaNjhwZUU1ei01SlliMTJlSEFJRW5lTzB6YXNJckd3MmpLRlU5LTcyWGZNeGhXWkE2UUxYT3hLc0MyU0pDV2x1NmU0UHloejk5MHNCME90MThWdFdo?oc=5"
+        }
+      ],
+      "dpc": [],
+      "judul": "Hasil Super League: Menang 2-0, Borneo FC Kudeta Posisi Madura United",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQZG85X094NTJ2cXVMV09EYU5Wc2lLSjZqRTNQUjNkNzlRRWpaVjNvUkhFdEF3WTNpNTJCelIxWTJfQVF3ZUFLV2RaRDRkZUplTEJwV0phQWJKYmkyUkNCMHFZVmI0dEhZYlRQcWFVcVRJVC1wWjl0Ym1qQ1FBcVVkTUsxVnVzXzRLVEdveFpjZ0hmZGp3ZUFjT3pGVHBad3NnMGxYSE1lT2VnT2FrVUxtbmxDV0x3NzAtZEp2MmdiX1JwUm9TQVZaclQ5VTHSAdIBQVVfeXFMUDNDSTZ6Y1pMZnRjSU9HajRZZUJJODllYjRWRWdKeTZSbzdsQXlCbWtTX2lXczc5R0FXUFlrWC1hWUdvWG9YMjdlV3M4TEhZYWdnQXVaMjEyOFdWS0Vwc09PQURpTi1xeDJ4eE1hTEFydGNTVnJLOWxJcFg4cW9tYzVDR2FyNFJlMzFOdDNuZkVWT1VUTlBkQU80NnVpOEF6NHlRbTYzOWt6UkhuVHg5YnlkMWNnYUNMcWpSclZNczVPb19UWGJyS0tseFVKSlFHdDlR?oc=5",
+      "tanggal": "2026-12-28T13:53:49.000Z",
+      "sumber": "CNN Indonesia",
+      "hot": false
+    },
+    {
       "topik": "Umum",
       "ringkasan": "",
       "lain": [
@@ -1458,38 +1478,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQa1NOUHlKMjhLRTRuaVNkVWZvMDJ1V1JJYl9TWFdURnc5MkJTMGlNZWhraGx1c3Z6SGxLcVJEMU9scUU0UUtZRGlRNk8xNTRLOUw5bGpFM19oQl94OUxiQVlNemZNNkM0TGdCSnF4T0twZDhGNHMwYWkxcEI3OTU5cGhtTjRNM3phcW9EOEVheVRQNVE0V2FCb3NWWEwwX1lHdkFyRnJBeFp1aEJfYjZFNllreGJSU0R4blpSMDN2TXRTUQ?oc=5",
       "tanggal": "2026-12-29T02:16:08.000Z",
       "sumber": "Lentera.co",
-      "hot": false
-    },
-    {
-      "topik": "Olahraga",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Bola.com",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOR1JPYVlmVWE4OGpvLTAyVkZEUk5iZ2g4ODIzSXdVMkJNeXpDblZEUm5xdF9EYi0tRXZvYldqV1ZDT290dHkwMHo1bGVzQU1hdmthSU1vdlJJS3NHdWpQbnRveTVxU3ItMElocUYzOFdOSTN3VVdLWVNWMDBOQ1JfVTlnSnBEcG9NTF9qZ2d5V0taZTkxaHFLYlBVbmxVdnBtTk5pckdXZTYwUkFqeHBOcTR4N0w2UGpvXy1QYl9UVnBvbEhkTEd1ellub3c4ZkJLY0traXR30gHHAUFVX3lxTE5ZUUJYcjl5SjdQQkJ2azVxLVhGeHBucHF4ZHAtYlgtRERibVhoZmd1Q21HN2tEbTF6RHJQWGxhOWJNYzZTT0lxc0l5LWswc3VEa3JtUVpqN1V2YTRnalA2RHNFMkswcF94bzNjVWZIcHZYMUxuOTVqWVgyN2F5a0o0aW9IRmN0anB5aDFyZy1XOW9maWtsXzZhYXhSNGI1SXk0VElBNEtzZjhzc2xSMTFRbDBrSFNNdVFBWXlNcVV5Z3JVbzhjcUE?oc=5"
-        },
-        {
-          "sumber": "iNews.ID",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQODFON2ZPcHB3QWxWREN6MEJfMWQ1cTgzZzlRQ0xFcWRjZU1BMEljX2FZLUM1eld6T1pGY1hnVnhCa0VjN29uMzBEVXRXaHBQRVhEOExQZmZzR0YydVRpQWFEd0M0aDlMZG9NQTVJZWhRb3hPSE1UZTE4cHNiaFRTVTFlT0pPN0Z3dVB2Qk9RdzJESkQ2bHR2a251ckhwVmh3Y19sbdIBqgFBVV95cUxQellhdmxTeVlHUlo0am9UbkI5cWRtbnV2MGZqdHJBUm81LTAyR0NaUUtWN2E5emtiRWhjM3FiUThqdGtVaVdVeVNDZlJ2V0RNZDhoQW15b0NnRGpKSVRvLXhLYzVxQjBJN3c3SnRTdDBNaE96alJGcmR0M0J0aTdlaGRvZlhUVlNKbFUtYjJkLUdNNXJ6YlVzaGZVZWhZYTY0SFRrR3hHd3YzZw?oc=5"
-        },
-        {
-          "sumber": "detikSport",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOejBjUmN1UEFVZXdaR3pDaERzRnN0XzdxQ214XzMyODJQNUFGeFNaWld6LU90R0p3RjdaRW4zdWxkTndsdWhSU0hrUTZzX3puOUFGWEtIRkdYQXNlUlh2WmxVd3NNRHBHUFBZMHBiZTFVWUxHTVVNd0k5Wl91cjFnOHloME4xNUJUemNvd2k5ZkZoS1RtS01XSFVUZnR1Q0RGTmIwbU1IdTI5WnV6aktFcdIBtgFBVV95cUxQa2VSZ2M3VUJYRWpXYkNTM3JvZng1MTRVZ2xod0l3QVRmWnE3Vkh2S0tqb084bHFaMEtkNFV1a2pPLTVTTFR5Q1o3ZUJkOUtEaVNCSGRud1VJLU9Ja2poN1VtUzZKbnhQYk5ReTR5S3JRZmxBbGxnOUR0NWlIX2M1ZmhiNDJCMjY2a3BBNERKcS1OcHdCY2hZNWhOZ19raUZ4ZUUyNFp6eWl5TjlIWEozeW0zOXBUQQ?oc=5"
-        },
-        {
-          "sumber": "detikcom",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOMV9TY1BOcFBldTlYN3pfTW5GYnA0WmNLMXllRVhpVHFZdnVwZmVOa2drSHBPcjdibG9GcnZSbmtFX01PMWgtTTFHT0hBdXZJZ2pabjRqay1jTXRIaTQ4OXVPUEZ2SVNsbjlEazBMaDAxUmRrQVJNUmN5b1R4S0JVWjJQeVc3TzdZUlRFdDgxemhmczN6MVdGSWk2andfV05UR2FldzRB0gGrAUFVX3lxTE9BaWt5V0k0cmNadzV4V3BZbl9IZS1mdDBUcTR1VXN6V3FDbXB2U2lHWXZWSzJNTnZBQkNITUJyTzlJazM5U2dSSE94Yzl6V180VVVHVHhPRzJhMmtzREJsUUdsQXktLTZaNU5kOE5FaDNmQVgwMUVNLUJ1RFVQd1pZNjRCc2c0ZEQ5NHprZl9jMzVYQm5ILXhvZjFSdlJLS1ZFbXdFLWRRLUV5bw?oc=5"
-        },
-        {
-          "sumber": "Forza Football",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5RNV9hTG0wQWZqRGg5U0huOHQtWFhPMDNPbDJ4SnltcWdMczE4LVdMUThvNzJqMUhXelJ0cml4VEpvM1FvWWlDYk5LQXBaRldlbzRmTDlrTnZpbmgzRXZUc2VURGtBdHhIb05LLVNteEpmWlg3?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "Hasil Super League: Menang 2-0, Borneo FC Kudeta Posisi Madura United",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQZG85X094NTJ2cXVMV09EYU5Wc2lLSjZqRTNQUjNkNzlRRWpaVjNvUkhFdEF3WTNpNTJCelIxWTJfQVF3ZUFLV2RaRDRkZUplTEJwV0phQWJKYmkyUkNCMHFZVmI0dEhZYlRQcWFVcVRJVC1wWjl0Ym1qQ1FBcVVkTUsxVnVzXzRLVEdveFpjZ0hmZGp3ZUFjT3pGVHBad3NnMGxYSE1lT2VnT2FrVUxtbmxDV0x3NzAtZEp2MmdiX1JwUm9TQVZaclQ5VTHSAdIBQVVfeXFMUDNDSTZ6Y1pMZnRjSU9HajRZZUJJODllYjRWRWdKeTZSbzdsQXlCbWtTX2lXczc5R0FXUFlrWC1hWUdvWG9YMjdlV3M4TEhZYWdnQXVaMjEyOFdWS0Vwc09PQURpTi1xeDJ4eE1hTEFydGNTVnJLOWxJcFg4cW9tYzVDR2FyNFJlMzFOdDNuZkVWT1VUTlBkQU80NnVpOEF6NHlRbTYzOWt6UkhuVHg5YnlkMWNnYUNMcWpSclZNczVPb19UWGJyS0tseFVKSlFHdDlR?oc=5",
-      "tanggal": "2026-12-28T13:53:49.000Z",
-      "sumber": "CNN Indonesia",
       "hot": false
     },
     {
@@ -2958,6 +2946,28 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
+      "topik": "Pemerintahan",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "detikcom",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNXzN6YzNnXzc5Q2xIZUlJYnlObnEyOFhQdjNCd2VxMnhoZEJQOENLWHluQ1FtRUR5elhiRWlCZDJHVXdqWGxvZi1SRTdoOGlFVDE5VFRkT01BLVdKeG5KeG1scUNTdzFrRG1acnBtbEFDVVJKOHEydkY0bU9qeXo4ZHdWcHZQLWVKMUFSdkdob00xSERzYlBjLWpCbHBlQWZnOGtXUG9uWUNralNpZU5tQ2hjeTAzUdIBuwFBVV95cUxNYjdRb2V0LUhyNXdLcjhPd2RubXRGS05MOGNvbXhNV1BERF9YRE5HZ2d4cGlwTmJCc1E2dm93MUEtU2xlLThvZl81NzdzTlVCcnllY09fQ2xjNU9FRU93M3JFYjY4a2s5NG5yQl93TXhadnB5WldueWRVYUREQmFrbEhobDJrdzRJY1BuU1ZMR0g4QjJ1bDRKWTVYOWVrSGRLekRaTUNtUUhPd1RXa3lIa1ZqZmNnbHNlbHNJ?oc=5"
+        },
+        {
+          "sumber": "Validnews.id",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPcG81OEEzMVViUXFFQjJhcDZQeWdqQnJtWXlMcDF0MWloY253RUlXeDhBem5KM3U2bk1yaHc2XzRkT2FJanlRaTVGd25TUFFsN0VqYUMyZ0o1bDhRTndRVUt6SGd0WXRaTlFrUjR4dnFITjcwRGdiSjYweE40akF0d0lDamFxQllZTzZ3VnFuWk1vX0c0aV9FWGVUd0VqZDFFeFBwNVNjNTJVLTdja05BaV96TVg3eDVFSTQ1MEVPcw?oc=5"
+        }
+      ],
+      "dpc": [
+        "sby"
+      ],
+      "judul": "Pemkot Surabaya revitalisasi wisata Kalimas sambut tahun baru",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNcU41ejhESlRFLVlqRzB0QXRFb255OC1HWV9GQlNPMGJ2MkRNWWxXdXAxNElycURmVGhKb3czWFNuNXdsN3IwWmlIRDBLTG1uRHo0amctT3J5cXc0ZW8yLWlqQ0dnOHZmRnFnTXg0a0prbVdnbnlsajBZZldLUDlaUUdvOXV6dGJxN2U5Ukx6QXJZOGdSd1hrMkEwUmlsbHpSX3VtdkFn0gGoAUFVX3lxTE93cUpINEN4YWdYTzhHeHpwTGI4Q0loZGpSOGlNeTA4UDhUR2E1aTJHNDJYdTdXUjBIS211cjh1amR5Ty1Td2JWTmNoQVp1QWtmTDdDYkNvdUxobjFSWmQtSUFfOURTb2dHS1dYdXp5M3NSM1J5X25jdy1MZV9BejhkY2N0QzliVmFHOW9zby0xT1M2bUhkS1pPa0xTanZsSDlhNzhKekYyeg?oc=5",
+      "tanggal": "2026-12-29T13:10:42.000Z",
+      "sumber": "ANTARA News",
+      "hot": false
+    },
+    {
       "topik": "Umum",
       "ringkasan": "",
       "lain": [
@@ -3984,6 +3994,24 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
+      "topik": "Hukum & kriminal",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "Ngopibareng.id",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNUkN2eHpyMllwUDNpQlNCTmxLMl9qM0dUZUNVT21uX3dWYTVRb1k1MTE0OWlhelRLY0lWVkV3Mmx5Y25adGpmQjFESmN1N0w1N0phUXN4eHZKZ1hFSHlIUVVoZTllVy16ZTNuNDc1VUZmZ184T0lGUVhmWWk3OTJhdy1iX0R3M1Jtb29SSGJNTWNtVHJ1X0lGc0pQR1c0aW9jZEpodUJCMUcxeEdkMnNSbFAyUWlJREVka3lmaFl5LWdBZEtaWi0xWG1PYw?oc=5"
+        }
+      ],
+      "dpc": [
+        "bwi"
+      ],
+      "judul": "Satpol PP Banyuwangi Tutup Sementara Tempat Hiburan Malam Usai Digerebek Kasus Narkoba",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNY0RyUEpxMk1hNFF0UnQwWVJuazlLa2lpLWo3MWRHUDdKX3h2X3Q1SzZkTkM1T2VsUGFWeUViME9IRE9XMW01Mk8xaUIzRjJfNGVCajVvVGdwRE1wbkpxRGRkYlJna0ExaVZGSGJlQTg0UmFfa3FHTXVwOVZ5cDVqM1FzSWM4TXV5TVBRbXZsRkI3ajQ2U0UxY21nSURQbTRMbDNnXzJyaHF5LXZNUU5GcjRGcldRMmdEUjlSZlln?oc=5",
+      "tanggal": "2026-12-30T23:42:18.000Z",
+      "sumber": "KilasJatim.com",
+      "hot": false
+    },
+    {
       "topik": "Ekonomi",
       "ringkasan": "",
       "lain": [
@@ -4336,41 +4364,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQcVhyTmFJbTZ2ZTBtUjJnNHdYVWg3eFI0ZEc0alBsR3g5VlQtcWtaR3JfVXp4eldzTndCMVk5WGlqOHBSb0dNWW92RTdSeUpWUXlXU29iNGFiYTZEVkZwa0ZfTUk2bHlvMFJ1THRYdm9mbkdDQ2NvamVnTWE1bDlxdWIweVFra2Fub2VKZUEzSE4tdnpIb19YS2N6U25kNGsxWEN5WVgzWmRjNWFsSWFsY1FXaEtTVjB6QnRvaE9HOE4xbmhhRWNQcDhFLVA?oc=5",
       "tanggal": "2026-12-30T07:00:50.000Z",
       "sumber": "bidiknasional.com",
-      "hot": false
-    },
-    {
-      "topik": "Hukum & kriminal",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Suara Surabaya",
-          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPWkZKaDZTQ3lrQlRaOS1md3lyYWdGSDE1OEk4Z2poSldpdHR0NGhJcnFKNmNELUZMWEV6WF9DYWNwYVFDbmNTZHIyS3BaQU10dXRmTzJOcXNfd3A5R3FMZURuMnRlQWZ0NE5xOV9FR1l0VVk4aFpwWF94V19ZWjVZNEFRbF9kbk9veFVjM2U2cFl2ajF6VXpzaC1QOGhoRDM0akhnUERFM3ljanJESnByVDRTZ3ZqeWtNMG80aWxEald3MUpsVmFCQ2NwRWVNQjVramdYa0Vudw?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "Kapolda Jatim Tegur Kapolres Sibuk Ngonten tapi Sulit Dikonfirmasi Media",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNENBMGg4TW1sOXllWExoNUV5ZnNGZHBtRTUzVEVhVWNOS0h1T3RCZkZ6Q2MtSnM1Rndid21YcE9hR2lRNG1VdGhpN3ZnMHpLY2xRYlFwYXhHMjVYRG1JeC1WTEtLLXZRNk9uTjFHSFN0cnRSR3lyVV8zTkdhOEhFcFRnZEdHZExiNmNHMXluUTQyNDh6ZkVpaVNEZ1Iwa0FlZUdtS3RZZU1xU25kdGpZRHh30gG3AUFVX3lxTFBudWZKTlc4cHgxRUlhMkwxSEY3THI1N1NJUVBwajQxd2pGdGUtdGtCdFZfSDN5ODNjQnRnMFQ3SlJaaUY5NkZlZnlseEVnMVhRTG5oWlJ4c3A0am9VT1VNV1ZLTW96R0dDRkxCMkltY0E3Y1Q4ZUJrRkNMOTJWRThTVlJMOWRLTWtacW5fU0NKM3NKZ1FrZlhwcFdCV2J2NlNKajJlcFppVUo2U2RJZUhsUHpfQnIxOA?oc=5",
-      "tanggal": "2026-12-30T06:37:39.000Z",
-      "sumber": "detikNews",
-      "hot": false
-    },
-    {
-      "topik": "Ekonomi",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "realita.co",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbFZlTkRCN1FqSzJxZndqMEtsUDJFb2V2a3BzVUlXa3VpR2JYaUJEZnpzbllBRUdjbmRrczlQdkFVYWhmbkdJdTFRM0wyeHh1UUdWT3Z6YmhLU1Z3NHZKWmtMNXNYMDFlb3lsdmtnSFllWW1oWmlkTld3YjVCVXhlVnN5T25WNlVQeXE0UElOeHJJVWp4TXg5aGl5QlNoN25YRmZlS2dWaG1yRWNpOWZBZF94ME1zY1BFaGhz0gHAAUFVX3lxTE9EQk8tVENUOTlNQVRxTVNqYi1HbXAyMzNPLWZibHlhdVZSdEFRYlFXRXotcHR5WlpmZVIxN2ZfaUVPeTZnMmxRekhHbXFua1R5YWZxWUtRS1EwTTZsb2ZrSGxUM2xnSHVmZ0JOVFFXM3F2NFlMb1ZqR2JJbWVLa2hPMUYyZVVCWmVsN3FXOWhlM2xweElpSllPVERPUC1BcUxHUGlNRjF0YmNVUDI2X0s2YW52VnFXMHNVcUhRTzlBSg?oc=5"
-        }
-      ],
-      "dpc": [
-        "mdn-k",
-        "mdn"
-      ],
-      "judul": "Khofifah pantau stok dan harga bahan pangan di Pasar Caruban Madiun",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOVjNfeDJ4NnRxM3VFVF9GSjV4OXZ5RGJmck4ycmpFVmJZQy0xak9SWHBUazAydFlnWkNya2RPMmtWZ1NmUUx0QXdKYUUxczhicUR0YU5BTGpnSFpmQ0JNbFpuSm5QWU1BbEZsZEx1eDZxNHhqaWpUNTV1RkNnSEYyQzJTd0JnTHlKQ1JwOEpPUm5LdHJqN3J3MXZqaDNfOEZUcW1TQ25pdmV4VEZSMjZnVtIBsAFBVV95cUxOVjNfeDJ4NnRxM3VFVF9GSjV4OXZ5RGJmck4ycmpFVmJZQy0xak9SWHBUazAydFlnWkNya2RPMmtWZ1NmUUx0QXdKYUUxczhicUR0YU5BTGpnSFpmQ0JNbFpuSm5QWU1BbEZsZEx1eDZxNHhqaWpUNTV1RkNnSEYyQzJTd0JnTHlKQ1JwOEpPUm5LdHJqN3J3MXZqaDNfOEZUcW1TQ25pdmV4VEZSMjZnVg?oc=5",
-      "tanggal": "2026-12-30T06:15:50.000Z",
-      "sumber": "ANTARA News",
       "hot": false
     }
   ]

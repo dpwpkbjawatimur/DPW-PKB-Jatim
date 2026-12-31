@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-30T23:28:36.253Z",
+  "diperbarui": "2026-12-31T00:02:28.050Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
@@ -68,6 +68,10 @@ window.BERITA = {
         {
           "sumber": "Ketik",
           "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQbnVOVHotdjFLX3FSUUVEZ1RRTVdqWlZ4V0pLRWx0QVI0dUFUaDhwWmhfSXNscGhSSDlYUTVjN2VySmVhOVpOMUxfUloxQW5uaTJQNUhCdUhfN3FVNHNFQ3BoblhXX2doWkRhRUNQUy1Od2dJTnNUdFJHMUU2S2NkNF94Z196WU8wY3VKc0tUdlV6NENrMy1rMDg5b0VRYm9VaFFMVldwSGJnM2RfaVJz0gGvAUFVX3lxTFBudU5Uei12MUtfcVJRRURnVFFNV2paVnhXSktFbHRBUjR1QVRoOHBaaF9Jc2xwaFJIOVhRNWM3ZXJKZWE5Wk4xTF9SWjFBbm5pMlA1SEJ1SF83cVU0c0VDcGhuWFdfZ2haRGFFQ1BTLU53Z0lOc1R0UkcxRTZLY2Q0X3hnX3pZTzBjdUpzS1R2VXo0Q2szLWswODlvRVFib1VoUUxWV3BIYmczZF9pUnM?oc=5"
+        },
+        {
+          "sumber": "Malang Pariwara",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOb243R1NfNDVvUmQ5QWFqN3JObG1ySDhfTDN4a3I5eEVyQUJSMzNNVXdyMjVNLVktc2U3VlFWaFhFd292Y2RNZG5ZTWJLcmVDeXE2dDNUdEZ3OERaX0xILWVaQXBJTDlrZGxaZmt5STZJeVdMLXJRblpUN2FMM1R3MDVzZ0p0cU5HS2dObTZacjZFcU16ZW9XQVJUU3k?oc=5"
         }
       ],
       "dpc": [
@@ -2146,22 +2150,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZi1MNWd4ZGtoOThjUWhITUw4ZjBEcTlhOEdkSWFzOF9kY2V4VXJJc0xZMFlDTGItNGR4VXZIbllRVFZIZHlrcVY4QUNMeW12azdDRW9KWUlycldScUNSbXl0bWtjS29mUGtRbm9TS2FuVmVvRTdobTZ1Wk5FcXY3dmNHcmdXMTNybTFRMEtJaXVZWjAzVmxXRHNRQWNWRzczXzFabF85YUk1UGRnWTlz?oc=5",
       "tanggal": "2026-12-24T02:00:44.000Z",
       "sumber": "DetikSulawesi.com"
-    },
-    {
-      "cakupan": "Nasional",
-      "topik": "Ekonomi",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "VOI.ID",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQNkp5emxzb2Z5ZGJyUkFEdUtSeFpuZnNrOC1veU9VbDQzOWZPaHphbV9vRWxzS3JYVE9tQWxwU0dPb1RxbVZ2QjFQN3RTR3BmVHhYMGVKYkxEbENERENiRHN0bWFqVktNcElBSTdlUi1JQ2RCRlZudWF1TkRpNVkwWHBnUmFibVlpSWxwaDRPWnM?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "Prabowo Minta UU Tak Bela Rakyat Ditinjau, PKB Singgung Pinjol",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPbzF5c1Y2S3lWczZ3bGlJMkxhbkhoa0hnaC1EUEplSEZqTzlQbWRlMkVVdng5RDZyanFsNFg3dUYycUFsb2M1ekJMMERLai1vX19FeUJ5LWxuYVRjNGNTTlFseEgzV3JNaDF4U2tfTUhLeGZ0blBtUk4yb2N5a0tOMG9XNWxQbDVod3BnMVdtZWJxUWQwazJ1UHJqcVFmeUlZSmpMaQ?oc=5",
-      "tanggal": "2026-12-23T23:43:22.000Z",
-      "sumber": "Berita Nasional - Media Pencerah Bangsa"
     }
   ]
 };
