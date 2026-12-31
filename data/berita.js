@@ -1,8 +1,41 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-31T03:43:59.385Z",
+  "diperbarui": "2026-12-31T04:48:14.473Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Sembilan Orang Hilang dalam Insiden Rakit Terbalik di Riau, Komisi V PKB Minta Pencarian Dioptimalkan",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQRWU3THNVMGl0ZnBpSldfdmFQQnVXbnFEbzdSdXUwWUhLWGRLV0ZjSHN0TjNtMGVkRGVDUXhhM3doNE5JM0NXRktKUEl3c2Y4ekFtZUhXY1J5c0Joc0VUVVM5TWwzRTZaRkg3UG5pS0I2eW1QVHVTTFM3NDZUUG1JRWFpaDNlaEx0Qkg4d3JNZFVSOGJUeWc5NGhnWlowY3JFWVhEc3dpRlB3WXFCMmwtalFPQzBZcjFQMkZHcUVtb0NIUlRWd3ZOUDNCUGh3NEd1RFFBYQ?oc=5",
+      "tanggal": "2026-12-31T04:33:12.000Z",
+      "sumber": "FPKB DPR RI"
+    },
+    {
+      "cakupan": "Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Jawab Kritik Publik, Faisol Riza Sebut Dua Tahun Prabowo Bukan Tanpa Hasil",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdWFpdlNnQWxwRkhJVklad0VMc2V1Y3lHUGNsNVB4NzNVVktwWDl4N3VZNjNEWWZmMGNkVEFuSm1ZaGJWREhCWDJTTTY3dzZrSkZMQ0ViUTJZaWp0SzFiaTR2VVJPbk1falFLaTdfOE9zWUxlTXo2ZFJLRnFIOHNkZ25fSzhhM2pkeGN4RURrREJZcllEUnlFSU1jUV9oT1I0cmc?oc=5",
+      "tanggal": "2026-12-31T04:13:34.000Z",
+      "sumber": "Kedai Pena"
+    },
+    {
+      "cakupan": "Jatim",
+      "topik": "Kemanusiaan",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Bencana Hidrometeorologi Meningkat, Ratna Juwita Sari Dorong Pemerintah Perketat Pengawasan DAS Kritis",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQYm5QaXY3RUhGczhnU2V0cnU2Q3k4OUwxUXJVMVdPSjhvcDdjQ2RnYlRjVWZoUVFweF9lNnJHdVg0NENuUHBpbTFrNWthM0NNSi0yQzhnSFZzRUItbDlGYm9vRVh3LS1XcE56cW1UY0RNOEtXWGlDSXF2eXRIYkthdnZMdFRfcEU1dGxtSEpOUHNUdm9RNnViTFRWLXoxdmFubjFQNS1vOThjSjJfOU0xUDFQcXcxNzRsN0hIYjl1NGJYRU1KQ2lWeFFYVllZV0hzU2VzVHdR?oc=5",
+      "tanggal": "2026-12-31T04:12:36.000Z",
+      "sumber": "FPKB DPR RI"
+    },
     {
       "cakupan": "Luar Jatim",
       "topik": "Politik",
@@ -32,7 +65,12 @@ window.BERITA = {
       "cakupan": "Luar Jatim",
       "topik": "Pemilu",
       "ringkasan": "",
-      "lain": [],
+      "lain": [
+        {
+          "sumber": "BeritaSatu.com",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQdlVpcFNaSENPUGc0REdYMDFRQVMxSU5Vb1NSWDNHX1pCUFhiV0hoTC1lWGFja2pLMGE3QUNQdm5NaWlZNWJzeXlSc2IxNXlqRWduOHdBWVR4NzFVMWZnQ1QyWUhucUliN09HcS01SkYyZU4wREg2aVl6TjFLcXYwQlBRZ0NQWjNGcTRNcUV4eGNVdVpYbWlnNzJFeEJUSnBy?oc=5"
+        }
+      ],
       "dpc": [],
       "judul": "Refleksi Akhir 2026, PKB Wajo di Bawah Kepemimpinan Sumardi Arifin Perkuat Konsolidasi, Bidik Delapan Kursi pada Pemilu 2029",
       "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQWHZCcGpDVVM0MTN3dUs3UFBzeWMzYlJ0OHFtbVMzNUlHaHd2dWhDMkdDdzlsaEg4VmZGdTNVX2FKbG5rLVZ3WGRsSnRlWkpZekNkM3daQnA5U1A3YkphR2ZERTdxVlEyTGRVVHEwQ3hZMzNsbk5kdUl2MWJ2R2lRWFM3M1ptVnRSX1Q5Vk81YjZCOFAzeTRESEtBU2JoYmVhZ0ZqODBVbXFmZ0RHNU5tbkIxQXNLMGppUGFiVVdtSC1mbS0xUDFFRk9Ccl81YVhKWF9BS3RJVEk2NUhR?oc=5",
@@ -2190,17 +2228,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQR0xrSlJySndOOVhLY0ZGTDhtNU5xRFVjSUxlUUZwcDgyTmNzQXl5WENfYjIydWVBcGdRU21EWVZwVlplVlgxU3Z4OXRDQ0Rkc2ctTURqMlBveEtHVURHYk81QXlUMHliTVZwcnkyNHowMG9yZnFaUGVET1E3UmxhdzdRaHA3cnhRT0lLamJzTG5LSDd4ZFlXSjdXbU1fWnVzUnFFSkFHOXlyYVNvN0pqLVZ0VlktRXNKekF3?oc=5",
       "tanggal": "2026-12-24T05:28:41.000Z",
       "sumber": "beritapasundan.com"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Legislasi",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Aksi Nadi Kota, Fraksi PKB-Relawan Bersihkan Rumpun Bambu di Bendung Krapyak Sragen",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNcDJ3SGlsWnJ0QTlCaHRwLU9IV0E2U2JiN3VIbm9nZTYxdUJ3VmV3U216UzdCQm5XT1hQWkc2UnE1VDZRcFV2ME0tX251bUhWbktkMlBlTTl4bk5XaTZMeE5XOWllQll2Y2ZaSDlyZk1adm5seEFnLWlobkZuVUFFTW1ubGwxbVJTbHBfZWYwemlTeW5ldDhCWmJPRjhUVk05cG1JcWY5aG5na1lzU0UydGFEVGlfTHllekxFaTJVcVFpU1NaUmkw?oc=5",
-      "tanggal": "2026-12-24T04:11:00.000Z",
-      "sumber": "RRI.co.id"
     }
   ]
 };

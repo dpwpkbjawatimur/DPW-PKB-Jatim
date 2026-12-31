@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita-jatim.mjs.
 window.BERITA_JATIM = {
-  "diperbarui": "2026-12-31T03:44:10.843Z",
+  "diperbarui": "2026-12-31T04:48:25.852Z",
   "metode": "Google News RSS + Google Trends (Jawa Timur) otomatis",
   "tren": [
     {
@@ -9,63 +9,19 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-31T02:10:00.000Z",
       "berita": [
         {
+          "judul": "Gempa M 6,8 Trenggalek Guncang Jatim, Jateng dan DIY, Sejumlah Bangunan Rusak, Belum Ada Laporan Korban Jiwa",
+          "url": "https://www.bnpb.go.id/berita/gempa-m-68-trenggalek-guncang-jatim-jateng-dan-diy-sejumlah-bangunan-rusak-belum-ada-laporan-korban-jiwa",
+          "sumber": "Badan Nasional Penanggulangan Bencana"
+        },
+        {
           "judul": "Gempa Magnitudo 6,8 Guncang Trenggalek Jatim",
           "url": "https://www.cnnindonesia.com/nasional/20261231092812-20-1444727/gempa-magnitudo-68-guncang-trenggalek-jatim",
           "sumber": "CNN Indonesia"
         },
         {
-          "judul": "Gempa Trenggalek M6,8 Tidak Berpotensi Tsunami",
-          "url": "https://www.cnbcindonesia.com/news/20261231100239-4-798684/gempa-trenggalek-m68-tidak-berpotensi-tsunami",
-          "sumber": "CNBC Indonesia"
-        },
-        {
-          "judul": "Gempa Berpusat di Gunungkidul Juga Terjadi Pagi Ini",
-          "url": "https://www.detik.com/jogja/berita/d-8821086/gempa-berpusat-di-gunungkidul-juga-terjadi-pagi-ini",
-          "sumber": "detikcom"
-        }
-      ]
-    },
-    {
-      "kata": "klasemen ipswich vs chelsea",
-      "volume": "10000+",
-      "tanggal": "2026-12-30T22:20:00.000Z",
-      "berita": [
-        {
-          "judul": "Video: Chelsea Pesta Gol di Kandang Ipswich Town",
-          "url": "https://20.detik.com/detikupdate/20261231-261231014/video-chelsea-pesta-gol-di-kandang-ipswich-town",
-          "sumber": "20detik"
-        },
-        {
-          "judul": "Rating pemain Chelsea vs Ipswich Town: Dua gol Moises Caicedo antar kemenangan 4-0, Morgan Rogers bersinar di Portman Road",
-          "url": "https://www.goal.com/id/berita/rating-pemain-chelsea-vs-ipswich-town-dua-gol-moises-caicedo-antar-kemenangan-4-0-morgan-rogers-bersinar-di-portman-road/blted0e69975c947e99",
-          "sumber": "Goal.com"
-        },
-        {
-          "judul": "Chelsea Benamkan Ipswich Town di Dasar Klasemen Liga Premier Inggris 2026/2027",
-          "url": "https://www.tagar.id/chelsea-benamkan-ipswich-town-di-dasar-klasemen-liga-premier-inggris-2026-2027",
-          "sumber": "www.tagar.id"
-        }
-      ]
-    },
-    {
-      "kata": "gempa situbondo",
-      "volume": "5000+",
-      "tanggal": "2026-12-31T02:20:00.000Z",
-      "berita": [
-        {
-          "judul": "Getaran Gempa Situbondo Dirasakan hingga Sumenep dan Denpasar",
-          "url": "https://www.kompas.id/artikel/getaran-gempa-situbondo-dirasakan-hingga-sumenep-dan-denpasar",
-          "sumber": "Kompas.id"
-        },
-        {
-          "judul": "Gempa Magnitudo 4,6 Guncang Situbondo Siang Ini",
-          "url": "https://www.detik.com/jatim/berita/d-8819963/gempa-magnitudo-4-6-guncang-situbondo-siang-ini",
-          "sumber": "detikcom"
-        },
-        {
-          "judul": "Gempa M 4,6 Guncang Situbondo, Terasa hingga Madura dan Bali",
-          "url": "https://www.liputan6.com/regional/read/8362226/gempa-m-46-guncang-situbondo-terasa-hingga-madura-dan-bali",
-          "sumber": "Liputan6.com"
+          "judul": "Gempa Trenggalek, 14 Perjalanan KA di Daop 5 Purwokerto Sempat Berhenti",
+          "url": "https://regional.kompas.com/read/2026/12/31/113013578/gempa-trenggalek-14-perjalanan-ka-di-daop-5-purwokerto-sempat-berhenti",
+          "sumber": "Kompas.com"
         }
       ]
     },
@@ -75,19 +31,41 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-31T00:30:00.000Z",
       "berita": [
         {
-          "judul": "BKN Integrasikan MyASN ke 47 Layanan ASN Digital",
-          "url": "https://bsinews.id/bkn-integrasikan-myasn-asn-digital",
-          "sumber": "bsinews.id"
-        },
-        {
-          "judul": "Cara Mengatasi OTP MFA Tidak Valid di ASN Digital BKN",
-          "url": "https://www.suaralandak.co.id/atasi-otp-mfa-asn-digital-bkn",
-          "sumber": "www.suaralandak.co.id"
+          "judul": "Muncul Invalid Authenticator Code di ASN Digital BKN? Ini Penyebab dan Cara Mengatasinya",
+          "url": "https://www.suara.com/bisnis/2026/12/30/103625/muncul-invalid-authenticator-code-di-asn-digital-bkn-ini-penyebab-dan-cara-mengatasinya",
+          "sumber": "Suara.com"
         },
         {
           "judul": "Cara Pakai MyASN BKN untuk Cek Data dan Usulan Kepegawaian",
           "url": "https://suaratimur.com/berita/myasn-bkn-cara-cek-data-usulan-kepegawaian",
           "sumber": "SuaraTimur"
+        },
+        {
+          "judul": "Cara Mengatasi OTP MFA Tidak Valid di ASN Digital BKN",
+          "url": "https://www.suaralandak.co.id/atasi-otp-mfa-asn-digital-bkn",
+          "sumber": "www.suaralandak.co.id"
+        }
+      ]
+    },
+    {
+      "kata": "lindu",
+      "volume": "2000+",
+      "tanggal": "2026-12-31T02:10:00.000Z",
+      "berita": [
+        {
+          "judul": "Pemkab Sigi perkuat peran warga cegah tambang emas ilegal di kawasan konservasi",
+          "url": "https://sulteng.antaranews.com/berita/406037/pemkab-sigi-perkuat-peran-warga-cegah-tambang-emas-ilegal-di-kawasan-konservasi",
+          "sumber": "ANTARA News Sulteng"
+        },
+        {
+          "judul": "Bupati Sigi Tegaskan Penindakan PETI, Warga yang Tampung Penambang Ikut Disasar",
+          "url": "https://radarpalu.jawapos.com/daerah/2612290029/bupati-sigi-tegaskan-penindakan-peti-warga-yang-tampung-penambang-ikut-disasar",
+          "sumber": "Radar Palu"
+        },
+        {
+          "judul": "Bupati Sigi Siapkan Pos Pemantauan PETI di Lindu, Pengawasan Libatkan TNI-Polri",
+          "url": "https://palu.tribunnews.com/sulteng/199513/bupati-sigi-siapkan-pos-pemantauan-peti-di-lindu-pengawasan-libatkan-tni-polri",
+          "sumber": "Tribunpalu.com"
         }
       ]
     },
@@ -97,41 +75,63 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-30T22:00:00.000Z",
       "berita": [
         {
-          "judul": "ICW Ungkap Penindakan Korupsi Turun Saat Tahun Pemilu, Naik Lagi Tahun Berikutnya",
-          "url": "https://nasional.kompas.com/read/2026/12/29/17243811/icw-ungkap-penindakan-korupsi-turun-saat-tahun-pemilu-naik-lagi-tahun",
-          "sumber": "Kompas.com"
+          "judul": "Uang Pengganti Korupsi Plaza Rp314,5 Juta Diserahkan, Total Pulih Rp6,88 Miliar",
+          "url": "https://sorot.co/berita/uang-pengganti-korupsi-plaza-rp3145-juta-diserahkan-total-pulih-rp688-miliar",
+          "sumber": "sorot.co"
         },
         {
-          "judul": "ICW Peringatkan Bahaya Pelemahan Pasal Kerugian Negara",
-          "url": "https://www.liputan6.com/news/read/8362016/icw-peringatkan-bahaya-pelemahan-pasal-kerugian-negara",
-          "sumber": "Liputan6.com"
+          "judul": "Duit Korupsi Plaza Klaten Rp 6,8 M Kembali, Kerugian Negara Pulih 100%",
+          "url": "https://www.detik.com/jateng/hukum-dan-kriminal/d-8819862/duit-korupsi-plaza-klaten-rp-6-8-m-kembali-kerugian-negara-pulih-100",
+          "sumber": "detikcom"
         },
         {
-          "judul": "Kontradiksi Penyidikan dan Penindakan Korupsi sepanjang 2025",
-          "url": "https://tirto.id/kontradiksi-penyidikan-dan-penindakan-korupsi-sepanjang-2025-ifdk",
-          "sumber": "Tirto.id"
+          "judul": "3 Terpidana Korupsi Plaza Klaten Kembalikan Rp314,5 Juta, Nominalnya Jomplang, Ada yang Bayar Sejuta",
+          "url": "https://solo.tribunnews.com/solo-raya/356536/3-terpidana-korupsi-plaza-klaten-kembalikan-rp3145-juta-nominalnya-jomplang-ada-yang-bayar-sejuta",
+          "sumber": "Tribunsolo.com"
         }
       ]
     },
     {
-      "kata": "manchester united f.c. vs sunderland a.f.c. standings",
-      "volume": "1000+",
-      "tanggal": "2026-12-30T22:00:00.000Z",
+      "kata": "bpjs ketenagakerjaan",
+      "volume": "500+",
+      "tanggal": "2026-12-31T04:30:00.000Z",
       "berita": [
         {
-          "judul": "Team news for Man Utd v Sunderland",
-          "url": "https://www.manutd.com/en/news/team-news-for-united-v-sunderland-30-dec-2026",
-          "sumber": "Manchester United"
+          "judul": "Pembayaran klaim BPJS Ketenagakerjaan Sulut capai Rp502,89 M",
+          "url": "https://manado.antaranews.com/berita/330836/pembayaran-klaim-bpjs-ketenagakerjaan-sulut-capai-rp50289-m",
+          "sumber": "ANTARA News Manado"
         },
         {
-          "judul": "Man Utd 2-0 Sunderland: Bruno Fernandes scores after penalty miss as United ease relegation fears with back-to-back wins",
-          "url": "https://www.skysports.com/football/news/13626750/man-utd-2-0-sunderland-bruno-fernandes-scores-after-penalty-miss-as-united-ease-relegation-fears-with-back-to-back-wins",
-          "sumber": "Sky Sports"
+          "judul": "BPJS Ketenagakerjaan Cianjur Permudah Pekerja Miliki Rumah Lewat Program MLT",
+          "url": "https://www.radarcianjur.com/cianjur-raya/94518073675/bpjs-ketenagakerjaan-cianjur-permudah-pekerja-miliki-rumah-lewat-program-mlt",
+          "sumber": "Radar Cianjur"
         },
         {
-          "judul": "Man Utd 2-0 Sunderland: Marcus Rashford and Bruno Fernandes on target",
-          "url": "https://www.bbc.com/sport/football/live/cm6227gd9776t",
-          "sumber": "BBC"
+          "judul": "BPJS Ketenagakerjaan Sulut Cairkan Klaim Rp502,89 Miliar, Peserta Diimbau Tidak Gunakan Jasa Calo",
+          "url": "https://manadopost.jawapos.com/ekbis/2612310002/bpjs-ketenagakerjaan-sulut-cairkan-klaim-rp50289-miliar-peserta-diimbau-tidak-gunakan-jasa-calo",
+          "sumber": "Manado Post"
+        }
+      ]
+    },
+    {
+      "kata": "klasemen newcastle vs nottingham forest",
+      "volume": "500+",
+      "tanggal": "2026-12-30T22:10:00.000Z",
+      "berita": [
+        {
+          "judul": "Prediksi Newcastle United vs Nottingham Forest: The Magpies Bidik Posisi 10 Besar Jelang Tahun Baru",
+          "url": "https://radarjogja.jawapos.com/mainbola/2612300033/prediksi-newcastle-united-vs-nottingham-forest-the-magpies-bidik-posisi-10-besar-jelang-tahun-baru",
+          "sumber": "Radar Jogja"
+        },
+        {
+          "judul": "Glasner Hadapi Keraguan Kondisi Tiga Pemain Forest",
+          "url": "https://www.limapagi.id/glasner-kondisi-pemain-forest",
+          "sumber": "Limapagi"
+        },
+        {
+          "judul": "Newcastle Hadapi Nottingham Forest dengan Thiaw Diragukan Tampil",
+          "url": "https://peradaban.id/newcastle-hadapi-nottingham-forest",
+          "sumber": "Peradaban.id"
         }
       ]
     },
@@ -141,19 +141,19 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-31T03:20:00.000Z",
       "berita": [
         {
-          "judul": "Rockets Face Warriors Without Curry and Green in San Francisco",
-          "url": "https://cwibc.co.id/en/rockets-warriors-san-francisco-matchup",
-          "sumber": "cwibc.co.id"
+          "judul": "Rockets Face Warriors at Chase Center Amid Team Struggles",
+          "url": "https://peradaban.id/en/rockets-warriors-chase-center",
+          "sumber": "Peradaban.id"
         },
         {
-          "judul": "Anthony Davis makes major appearance ahead of official Warriors trade",
-          "url": "https://basketnews.com/news-262198-anthony-davis-makes-major-appearance-ahead-of-official-warriors-trade.html",
-          "sumber": "BasketNews.com"
+          "judul": "【NBA ACTION】++ Golden State vs Houston: Latest Scores, Game Story and Basketball Updates",
+          "url": "https://steady.page/en/live-sports-tv/posts/e8149122-9700-4d9c-b07f-2df8aa533944",
+          "sumber": "Steady"
         },
         {
-          "judul": "Rockets vs. Warriors odds and predictions: Houston at 63% with Kevin Durant, Stephen Curry out",
-          "url": "https://news.kalshi.com/p/rockets-vs-warriors-odds-and-predictions",
-          "sumber": "Kalshi News"
+          "judul": "How to watch Warriors vs. Rockets",
+          "url": "https://sports.yahoo.com/nba/articles/watch-warriors-vs-rockets-003000864.html",
+          "sumber": "Yahoo Sports"
         }
       ]
     },
@@ -185,19 +185,19 @@ window.BERITA_JATIM = {
       "tanggal": "2026-12-31T02:20:00.000Z",
       "berita": [
         {
-          "judul": "Prakiraan Cuaca Surabaya Saat Malam Tahun Baru 2027, Hujan Petir hingga Berawan Tebal",
-          "url": "https://surabaya.kompas.com/read/2026/12/31/080041878/prakiraan-cuaca-surabaya-saat-malam-tahun-baru-2027-hujan-petir-hingga",
-          "sumber": "Kompas.com"
-        },
-        {
-          "judul": "BMKG: Waspada Hujan Lebat Disertai Petir di Jawa Timur Pagi Ini, Mulai Pukul 08.50 WIB",
-          "url": "https://databoks.katadata.co.id/lingkungan/statistik/175b128badf8e11/bmkg-waspada-hujan-lebat-disertai-petir-di-jawa-timur-pagi-ini-mulai-pukul-08-50-wib",
-          "sumber": "Databoks"
-        },
-        {
           "judul": "BPBD Surabaya Minta Warga Waspada Cuaca Ekstrem hingga 4 Januari 2027",
           "url": "https://www.surabaya.go.id/id/berita/26111/bpbd-surabaya-minta-warga-waspada-cuaca-ekstrem-hingga-4-januari-2027",
           "sumber": "Pemerintah Kota Surabaya"
+        },
+        {
+          "judul": "Peringatan BMKG: Kabupaten Jember dan Kabupaten Ngawi Akan Diguyur Hujan Lebat Disertai Petir Pagi Ini, Mulai Pukul 10.40 WIB",
+          "url": "https://databoks.katadata.co.id/lingkungan/statistik/68487168488c0f5/peringatan-bmkg-kabupaten-jember-dan-kabupaten-ngawi-akan-diguyur-hujan-lebat-disertai-petir-pagi-ini-mulai-pukul-10-40-wib",
+          "sumber": "Databoks"
+        },
+        {
+          "judul": "Prakiraan Cuaca Surabaya Saat Malam Tahun Baru 2027, Hujan Petir hingga Berawan Tebal",
+          "url": "https://surabaya.kompas.com/read/2026/12/31/080041878/prakiraan-cuaca-surabaya-saat-malam-tahun-baru-2027-hujan-petir-hingga",
+          "sumber": "Kompas.com"
         }
       ]
     },
@@ -2218,6 +2218,32 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
+      "topik": "Ekonomi",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "detikcom",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOMkgyYjNndGwzdlhxZW8yTnlGdDVzc2tLSXZvTkVBZ0pMSFUxdFB4SUJhalhkTERkTHJEZ2tTVTd0SXVacjBBVk9mOXI4TXRTa2NUVXl2SkZWVlluWGxKVVlUM1dsWjhmZnVUVEJRZVN3ank0VWthM0FZRVNpOHhoWnZCd1JlVnhBazhScmhNMS1Lb01GQy1BRWYtOVBOZmZIZ0YzcHFncEhpZWpWYlFNR2hzZ1IzVFM3S0VnTmwwTi1pZFJJdkJSddIBzgFBVV95cUxPSDE1ZUs4WDNadV9wV04xSlhuLU91azR4Z0NSWFBsZzhMWTVHbnFFc3RKRkFYQnY5c180VF84cTZBY2t2Z2NKLTl5cUVZdld1cHJlUlZQaUpOWlowaFlPb184T3dEOGw2blFNV0ZheTN6aTBuVF9fNHJ1YmNkT1JobWIwdjdna215SGlvcjFFRzVnSGJSSmprN3VyMml0OThOcXo3WDJ0TTlPeXRNUmZEUXY1OGJXa2wtUG95TkFvSEg3U3FWakRPMmd2dXA2Zw?oc=5"
+        },
+        {
+          "sumber": "Kompas.com",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPTlpaZGNlNXh6M2JVS0tNM3pDcHdPa3FrNEdsa2FQLVdTcF9JQS1SVkxrUjRnNXcxOFU1ZVJnNE05WlBDc0dJREFzUFh4QUlmakNrNzJjbll4VGZvNkpqSG14d3NTNGlNZGtWdE00Y3B2Snc1QnZFUWtXNi14ZWVTVk1hWGgwa1NqeXEwTHZfMzFjUlhpSzk3ZTZ1bXRrZTMwbWZkc180ODQtZWxiME9xUlctcE9zMC1Odld1R3Z5Z091Vnl1Snh5Sw?oc=5"
+        },
+        {
+          "sumber": "CNN Indonesia",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPT2Uya3piY1pueVV1aVhDMC1xOWhfZDFOWVF3R3BKMjZBeWtNN1FrNGd0cWxxekdjTnBELTBOR2JZSEU5b0FWdWVGZmdFUGppTDE1SlhOM2s5MFNfZUNheFFsY0docHNoQ2t6U2JPbHY5SXZzVlBfYjAtRG9Gd1dWbWdaUVRKUng1ZjNpU2d3Rjd5WTFTSkJfUENNR2N1alB4TEJBWWFZcUtIdy1ZbWc5UUh4d01yQS1UYnFqc1I5RUEzT3R3MGdIR0RaRdIB0AFBVV95cUxQbmI0eERrVnJqZWl1b3pobzNqQVZIX0E0MlgzSm1IYWh6YTZFM0NUYlo5QVdoMklvZzhmbVd2akxkXzZLcG5PMUZ1VDY5MVdocm9Mei1qVVlSaG1QTkxSaGxicFJjcWhuSnVGdFl2b01NNjBCTEVXRUtiS2twOEJ4ckN6b3ZiUWdWaDdXUDJyLTZNQkx4NTI5cG10T0dkV1RhLWNjbHd5OU9iTnRoMldYRWxRWmxBSUJaTVpfUThFSmVsd3BWU2ZsTVJoWHJrdlNl?oc=5"
+        }
+      ],
+      "dpc": [
+        "sby"
+      ],
+      "judul": "Guru di Surabaya Pakai Data Pribadi Wali Murid untuk Pinjol hingga Rp 2 M",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPT21EZWhFY3JlSWRPUDlzd3RNaEpwejVXVURKMmZxVlJERmc1MFNnM1Zvc3l4dlppSUZfTnd4ZWhrSXRTMWZmMVowRUVsQk1KN0xfMnd1NGJWVU9kZlJKbDBDQkNEUHNTWTBYQ1p2d1dCc0Juc043Wm50TGlETk9CZ3ZBVUhWLXJwV3JseGZIcEh2OFFWM21RVDUxV0NlMVU5em5iOHowUHdaRDlpT3Z6TEMxc9IBuAFBVV95cUxPc2ZoQVozNHBUU2I2UzVSNHB2cVhFcmZ6SC1pOTNHVmxQMWdYUWp2VTZHYTh1TjhyTHFlc0s5MEd2UTFfRXFqZlJMbnFKRFl0dkNWRjV1OXZRVHdva082OWFuTFBYU3pBTG5tcHFheFZENGhabzAxaVR3RzRXYkVxY2Z1WTNNRDF2b29kTm5EbWt0TGptbFM0YUgxVU1yT1MxS3AzRkJJSWx4UHBUMnpibmFBZ3VUZFRR?oc=5",
+      "tanggal": "2026-12-30T21:58:44.000Z",
+      "sumber": "detikNews",
+      "hot": false
+    },
+    {
       "topik": "Pemerintahan",
       "ringkasan": "",
       "lain": [
@@ -2894,25 +2920,48 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
-      "topik": "Ekonomi",
+      "topik": "Bencana & cuaca",
       "ringkasan": "",
       "lain": [
         {
           "sumber": "detikcom",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOMkgyYjNndGwzdlhxZW8yTnlGdDVzc2tLSXZvTkVBZ0pMSFUxdFB4SUJhalhkTERkTHJEZ2tTVTd0SXVacjBBVk9mOXI4TXRTa2NUVXl2SkZWVlluWGxKVVlUM1dsWjhmZnVUVEJRZVN3ank0VWthM0FZRVNpOHhoWnZCd1JlVnhBazhScmhNMS1Lb01GQy1BRWYtOVBOZmZIZ0YzcHFncEhpZWpWYlFNR2hzZ1IzVFM3S0VnTmwwTi1pZFJJdkJSddIBzgFBVV95cUxPSDE1ZUs4WDNadV9wV04xSlhuLU91azR4Z0NSWFBsZzhMWTVHbnFFc3RKRkFYQnY5c180VF84cTZBY2t2Z2NKLTl5cUVZdld1cHJlUlZQaUpOWlowaFlPb184T3dEOGw2blFNV0ZheTN6aTBuVF9fNHJ1YmNkT1JobWIwdjdna215SGlvcjFFRzVnSGJSSmprN3VyMml0OThOcXo3WDJ0TTlPeXRNUmZEUXY1OGJXa2wtUG95TkFvSEg3U3FWakRPMmd2dXA2Zw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOMllqQ1lwR1RqcVZqZWhocTNNSkhXUlg5enY5RTVqN2V6THVxOG5wenFXTm5LU1gyQzRHVVE2dXFaeEozVnRKcGJ5eEZCSUpEclhrbldjVHNzOUZ3czlmakNGcWRfME1abHZmY0VlX19nLVg4Tmd1LTVLbzdhS3J3M1VMTkZPaW9JQ3NkaC1DaEZLRk1fNFJGMndjREZDaElmSHU3MDRn0gGrAUFVX3lxTE5MeWctSFdmVDBfdjhEX3VpZ3FUb2lBYzg5QVEwX0RLREhCaG5KRVFQVTdtSlBkRUNQMlR6emN5Qm9KeUhad2pEc0hHREt6Z21iRXBTd3dlUUlfbnVRcTk2UUhib0txRFVCWFdjNUZBaVh5a25KZ1FBSXU2RXFITHVBN0JxOTFqdDNySXkwV3hoLWhFMFhwcWdocUpVUm1aNDFrNjdreHYzbDNzNA?oc=5"
         },
         {
-          "sumber": "Kompas.com",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPTlpaZGNlNXh6M2JVS0tNM3pDcHdPa3FrNEdsa2FQLVdTcF9JQS1SVkxrUjRnNXcxOFU1ZVJnNE05WlBDc0dJREFzUFh4QUlmakNrNzJjbll4VGZvNkpqSG14d3NTNGlNZGtWdE00Y3B2Snc1QnZFUWtXNi14ZWVTVk1hWGgwa1NqeXEwTHZfMzFjUlhpSzk3ZTZ1bXRrZTMwbWZkc180ODQtZWxiME9xUlctcE9zMC1Odld1R3Z5Z091Vnl1Snh5Sw?oc=5"
+          "sumber": "20detik",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNbUxoQW01ODVtOV9GbjJBV2dzR00xbTFiZUtQVGxidjRIVkNsdVNJNHVxaFg3Wm8taUxOUHBHVFZzRHFtLVh2V1ExeUsxaTdJY292ZWFrN25QdnFTRm9QQ0M5Q3pEcjF4LWhBd1duaHBsdTR0MGZaemhXbnpHYnE0eV84eXRWMWJSaGw4aEdjempsWlpCb2lua0xaOUlBci1PaURQTHNGWUlBTUt5?oc=5"
+        }
+      ],
+      "dpc": [
+        "sby",
+        "tgl"
+      ],
+      "judul": "Gempa Hari Ini M6,8 Guncang Trenggalek Jatim Terasa hingga Surabaya",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBaQjhwbk5weEVmQS1MMW5GcURMdklfOEpNLVcxbVB2Snh0T3lGeVpnRTF6OV8tSm80N0tSUXZzbzFYOEVQTDBkRHBQc05tM1ZacWdEWDNwZW9DTldsUFBCXzBXMmNhYTg3ZHJPcnJ3?oc=5",
+      "tanggal": "2026-12-31T03:00:49.000Z",
+      "sumber": "Penasultra",
+      "hot": true
+    },
+    {
+      "topik": "Pemerintahan",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "ANTARA News",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQd0FWbVktSWVLOGRhZzRiaDk1VjNETkZzcHVGcnRZc19MbXIwaG8wZ29xdWFKVENBcEV3RzRmeUg0VEgtelRMRFBFZWRsUHBTd3pra1pYNEx1NGUya0JrUjRGR25yRktWTXM0N3IyWGp4alY2c2JsX2NlcWpCUFBuOTNPQlNWNVVodTNMN2NOTUE0UmxyWEdCNFF1cTdPZ0pwNGJCeDBudDZqbE3SAasBQVVfeXFMUHdBVm1ZLUllSzhkYWc0Ymg5NVYzRE5Gc3B1RnJ0WXNfTG1yMGhvMGdvcXVhSlRDQXBFd0c0ZnlINFRILXpUTERQRWVkbFBwU3d6a2taWDRMdTRlMmtCa1I0RkduckZLVk1zNDdyMlhqeGpWNnNibF9jZXFqQlBQbjkzT0JTVjVVaHUzTDdjTk1BNFJsclhHQjRRdXE3T2dKcDRiQngwbnQ2amxN?oc=5"
+        },
+        {
+          "sumber": "ANTARA News Gorontalo",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZ0JSc01BWmlfTER1UllmQmNwZmcxWEVLMjJsWHB6aFpXaWhwUFFqWm1oX2ItX3NMZEJOcDVsNGFSdDJ3WWtVSU1xczh3TmlyanRyLVZpaUgzQVRhWW52RTZYeWpCTmRLcm51bi1aTUtKaVBCN05UMFdzWmM2NHVMQWxKM19reENPRkZKMmtwUVpDaUJybnlLaVRBMmxsZ3VJQkd4VzBtV3o3alotOU1J0gG0AUFVX3lxTE4tUGtCNWxwRHJXajd6bkxnNG5HcmRmVzFmcDZMcG1qQm9JVUVkYkxFU08xRGlsaFZrTGtHMzA0amRta2VoazlxZ1RMQ1hPcGpYTkZ0TEdBbXg3X1ktaTJGbk85TzgxOF9tdlR0MUZsREs4Tk5nTnNpS0JEMmdwcTZ6XzVMLWJxWjZuNkFHUXdCZGs3NDBUdHcwVHQ3RGtzY1VjS0FJaFdrOTA5a3QtSEtHUVBtcQ?oc=5"
         }
       ],
       "dpc": [
         "sby"
       ],
-      "judul": "Guru di Surabaya Pakai Data Pribadi Wali Murid untuk Pinjol hingga Rp 2 M",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPT21EZWhFY3JlSWRPUDlzd3RNaEpwejVXVURKMmZxVlJERmc1MFNnM1Zvc3l4dlppSUZfTnd4ZWhrSXRTMWZmMVowRUVsQk1KN0xfMnd1NGJWVU9kZlJKbDBDQkNEUHNTWTBYQ1p2d1dCc0Juc043Wm50TGlETk9CZ3ZBVUhWLXJwV3JseGZIcEh2OFFWM21RVDUxV0NlMVU5em5iOHowUHdaRDlpT3Z6TEMxc9IBuAFBVV95cUxPc2ZoQVozNHBUU2I2UzVSNHB2cVhFcmZ6SC1pOTNHVmxQMWdYUWp2VTZHYTh1TjhyTHFlc0s5MEd2UTFfRXFqZlJMbnFKRFl0dkNWRjV1OXZRVHdva082OWFuTFBYU3pBTG5tcHFheFZENGhabzAxaVR3RzRXYkVxY2Z1WTNNRDF2b29kTm5EbWt0TGptbFM0YUgxVU1yT1MxS3AzRkJJSWx4UHBUMnpibmFBZ3VUZFRR?oc=5",
-      "tanggal": "2026-12-30T21:58:44.000Z",
-      "sumber": "detikNews",
+      "judul": "Penerbangan Langsung Surabaya–Gorontalo Dimulai 11 Januari, Gubernur Gusnar Dorong Konektivitas Wisata dan Bisnis",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPeVNod1lYdDRNLXhSNXlmWXdpdmRtdTM3UkFOWXJ0WW93NFZ5NHZjTU9KR1BVek5XeUE2RVhOajRyNFNOaWNUQXRNVnBrMHV2Y1Ztd2duYXNBckVack13dk1WaklVVy02MDNQcF9qd3VVS1FNdzJrUmFzWW16UjVPRUxQZDBRNlI2NjVveWFQdU1NbldwTWZMc2N4NUN3VnFWZm1pLWdQV2ZOdGZnNzVfTUdlSFpGbUt2Q3BHb09jZEwxeXJmMFR0ek1zd2dFOTlCc3kzbnZxZ0REWUdGQ3ZlTWpTdlNfQWx2QkFpdEg5dzY?oc=5",
+      "tanggal": "2026-12-30T10:55:33.000Z",
+      "sumber": "Pemerintah Provinsi Gorontalo",
       "hot": false
     },
     {
@@ -4060,25 +4109,6 @@ window.BERITA_JATIM = {
       "lain": [
         {
           "sumber": "detikcom",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOMllqQ1lwR1RqcVZqZWhocTNNSkhXUlg5enY5RTVqN2V6THVxOG5wenFXTm5LU1gyQzRHVVE2dXFaeEozVnRKcGJ5eEZCSUpEclhrbldjVHNzOUZ3czlmakNGcWRfME1abHZmY0VlX19nLVg4Tmd1LTVLbzdhS3J3M1VMTkZPaW9JQ3NkaC1DaEZLRk1fNFJGMndjREZDaElmSHU3MDRn0gGrAUFVX3lxTE5MeWctSFdmVDBfdjhEX3VpZ3FUb2lBYzg5QVEwX0RLREhCaG5KRVFQVTdtSlBkRUNQMlR6emN5Qm9KeUhad2pEc0hHREt6Z21iRXBTd3dlUUlfbnVRcTk2UUhib0txRFVCWFdjNUZBaVh5a25KZ1FBSXU2RXFITHVBN0JxOTFqdDNySXkwV3hoLWhFMFhwcWdocUpVUm1aNDFrNjdreHYzbDNzNA?oc=5"
-        }
-      ],
-      "dpc": [
-        "sby",
-        "tgl"
-      ],
-      "judul": "Gempa Hari Ini M6,8 Guncang Trenggalek Jatim Terasa hingga Surabaya",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBaQjhwbk5weEVmQS1MMW5GcURMdklfOEpNLVcxbVB2Snh0T3lGeVpnRTF6OV8tSm80N0tSUXZzbzFYOEVQTDBkRHBQc05tM1ZacWdEWDNwZW9DTldsUFBCXzBXMmNhYTg3ZHJPcnJ3?oc=5",
-      "tanggal": "2026-12-31T03:00:49.000Z",
-      "sumber": "Penasultra",
-      "hot": true
-    },
-    {
-      "topik": "Bencana & cuaca",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "detikcom",
           "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPRERQR0pDUUlHVHdYYnY5RXQ0ckZwUTdzYV91MVNvZWhoMzR5Y2dma0hXSTkyWDJnRUpSVUxjNmtObmltbk9OaWhLTVdUNXpGNTZXQmVhWmtTMXAzYW55UHlrNzlnNVJDV1B1QXFOWkVSblB3S0ZTUTZfbm5JRzloOEFJX0JxckpTSThmblVZZE5iMk1QUkZFR091MlVscU5RUlJCRS1yUFkycVdZVU1mMjNCeTfSAboBQVVfeXFMTks0WTRxWFlWbVFjdllvdUhZS25mUGpxbEl6R0hMSWVBMFNmbnI5cmp2bVJCSERPMm9LWTdDRG1CaUhSaVFjN3NwSVh4ZzBhNlVFUGYxcVc2dnRwVm1TZVVMalk1Ui1TV3R3OHZ5UkhVUFAwVGU4MWxIaTBqSzlCWTdhNkZsOXJlZXIxa2xKUzNGbUk4MG05d29Kejlnc3FUVVc1ZG9zYUhGQUtlbzZ1U3ZEUFJDN3BLZGxn?oc=5"
         }
       ],
@@ -4198,6 +4228,24 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
+      "topik": "Umum",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "Kabarpas",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMEVRRmEtY01GSEYwWE5sWWFUTFl6STRkelNWNFFIQi1XQlNSS1FHX3Rra1p2NjNPOFZwTE45ZG1saV84RWhzeTB6eFNaSnJuZVRjN1ZVZGl0Y2pYZzFsamF5V1pEbjFkUV95NXA1aWlVMG1oXzIxUjZTVG5FTFRZUW5COXJFRFpZdndJc1p3VENkcG92VE04WnVlNlc0dkhXM005N0dxeWlMQnpX?oc=5"
+        }
+      ],
+      "dpc": [
+        "jbr"
+      ],
+      "judul": "Kemiskinan Jember Cetak Rekor Terendah, Pengangguran Turun ke 2,82 Persen",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNUGdxU0N1Z2dadXdtMldMR0RoTFkyLTRkVkhCMHNZNDlFZ3h3QWRkeFRKM2UzRWxmQl9vbWloTDRCLWNPXzFOSkZ2Z01yYkxhMzRiVzlvdFhfTHlBVVpTQXFfSWZ4bUlVcGs5VlRJUzR2RjNhTWhzVXV6WW1RbEEtOWUzM01URmJKMG4wV20zcmZhWUZqb2hreUR4bDZhOUtVcWZF0gGoAUFVX3lxTE9SSTM4Ynlma2FuQV84R2hxdEVpaGY1TnVzenoyUmFOVUZsTkR5UXNxOFBNd05UTENpMXZDalRaSUI2WXlDZFNzaTBKV2F5M3hFNFpfazdRbGx0X0hxTEFWTkpGQ1BfNDI5dFRxQ3ZiQWdOcGtKSzgyMXJlZURSQ3I0N1AxR2tiUEtxelhTYkRCQ3Q4V3FuVG9CUzNraEZ1YkQzM0hzS0ROdw?oc=5",
+      "tanggal": "2026-12-30T13:37:00.000Z",
+      "sumber": "realita.co",
+      "hot": false
+    },
+    {
       "topik": "Transportasi & infrastruktur",
       "ringkasan": "",
       "lain": [
@@ -4291,24 +4339,6 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
-      "topik": "Pemerintahan",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "ANTARA News",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQd0FWbVktSWVLOGRhZzRiaDk1VjNETkZzcHVGcnRZc19MbXIwaG8wZ29xdWFKVENBcEV3RzRmeUg0VEgtelRMRFBFZWRsUHBTd3pra1pYNEx1NGUya0JrUjRGR25yRktWTXM0N3IyWGp4alY2c2JsX2NlcWpCUFBuOTNPQlNWNVVodTNMN2NOTUE0UmxyWEdCNFF1cTdPZ0pwNGJCeDBudDZqbE3SAasBQVVfeXFMUHdBVm1ZLUllSzhkYWc0Ymg5NVYzRE5Gc3B1RnJ0WXNfTG1yMGhvMGdvcXVhSlRDQXBFd0c0ZnlINFRILXpUTERQRWVkbFBwU3d6a2taWDRMdTRlMmtCa1I0RkduckZLVk1zNDdyMlhqeGpWNnNibF9jZXFqQlBQbjkzT0JTVjVVaHUzTDdjTk1BNFJsclhHQjRRdXE3T2dKcDRiQngwbnQ2amxN?oc=5"
-        }
-      ],
-      "dpc": [
-        "sby"
-      ],
-      "judul": "Penerbangan Langsung Surabaya–Gorontalo Dimulai 11 Januari, Gubernur Gusnar Dorong Konektivitas Wisata dan Bisnis",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPeVNod1lYdDRNLXhSNXlmWXdpdmRtdTM3UkFOWXJ0WW93NFZ5NHZjTU9KR1BVek5XeUE2RVhOajRyNFNOaWNUQXRNVnBrMHV2Y1Ztd2duYXNBckVack13dk1WaklVVy02MDNQcF9qd3VVS1FNdzJrUmFzWW16UjVPRUxQZDBRNlI2NjVveWFQdU1NbldwTWZMc2N4NUN3VnFWZm1pLWdQV2ZOdGZnNzVfTUdlSFpGbUt2Q3BHb09jZEwxeXJmMFR0ek1zd2dFOTlCc3kzbnZxZ0REWUdGQ3ZlTWpTdlNfQWx2QkFpdEg5dzY?oc=5",
-      "tanggal": "2026-12-30T10:55:33.000Z",
-      "sumber": "Pemerintah Provinsi Gorontalo",
-      "hot": false
-    },
-    {
       "topik": "Hukum & kriminal",
       "ringkasan": "",
       "lain": [
@@ -4375,24 +4405,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQSjVqRUpHS0h3YVVwRjhra2xoNmxKa2h1MndrNHdjVzhBSjZhcC03OThuTDlQLXBfRHplLVFBNHZUVXFCUzlhMnpMU0JRbEVsS2pPVzd3aEVVdlNicFdUdzJrckNtb2FFSnlGZm9RcWdZZmpxeUdTVnI3YmpMbFlUSHo3Y2xPMERVcTZsNC1wTzZVNm9Qa1cta3E4dmU5ZEJfdkk1T0pTaFV2eE5RcDN3dEl5ODBybUZ5M0REdGZkdw?oc=5",
       "tanggal": "2026-12-30T09:07:24.000Z",
       "sumber": "Dinas Komunikasi dan Informatika Provinsi Jawa Timur",
-      "hot": false
-    },
-    {
-      "topik": "Umum",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Suara Surabaya",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSkRraUZxQ1llU19kcnFES216TU1kcW51b2J6R3RyaUY5VFVWMElFaXFaZ21Fall0enlwOVZaLVlUVDY3T2VmZG1IUVhuMlNRUXZXYjJLN1l1eEpJNktsLTdCLVdFdHpva1d1UHBlbm1pTUt5SnhMUUZFUzVEY3FHTVN6Vk1QWEc1ZzhFNG9tc0pzWENLU09DRlZFUFp1cHVtVjBFN1RxOTlLY3BWMUlz?oc=5"
-        }
-      ],
-      "dpc": [
-        "sda"
-      ],
-      "judul": "Kabar Baik bagi PPPK Sidoarjo, 1.084 Pegawai Diusulkan Menjadi Penuh Waktu",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOSGhRT1JxSHQzRklPeGd0MHNVOUFOd1BtZlQwM3hIQWxQb1BKc1NLc3lHdVVCQ09hN3B3ZllLZ2kxeGpKN1l6R0lXQmxIRjJjbkdjcGVXcGNxaTJMT1ZuTUQwc0VLQV9pNkhPdnFNZVR1dzFza0owNThqVk5veTZzOUdEVHpFaGdJS2MySFJLWHctN0N3d3V1emZDMDFuRjEtdFNtTlIwNnp1MW1HX3VyR2FmZ2V2MnJCR1FTLVdB?oc=5",
-      "tanggal": "2026-12-30T09:04:00.000Z",
-      "sumber": "InfoPublik",
       "hot": false
     }
   ]
