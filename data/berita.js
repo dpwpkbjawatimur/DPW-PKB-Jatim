@@ -1,8 +1,22 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2026-12-31T05:46:00.580Z",
+  "diperbarui": "2026-12-31T06:54:51.494Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Jatim",
+      "topik": "Legislasi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [
+        "mlg-k",
+        "mlg"
+      ],
+      "judul": "Abd. Wahid Soroti Minimnya Anggaran Infrastruktur Kota Malang, PKB Dorong Belanja Modal Diperkuat",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNa05WdnRlSi1RdGhvUUUzZUtiMnpBcWJnaXFwTnRqRkpONlJOMzlDV0JpSEgtLWV3bmNWNzlaUzF0eG96Mmo1ZV8xZkZXZEpiYmR1ZUFpSHFieGNubGI3ZHJiaFpORzdMUDFXOERIQl9YckdIT1B2ZXpkWUp5em03ci1pbEk1OWpXM1I5VHdvc3pNZXhK?oc=5",
+      "tanggal": "2026-12-31T06:26:23.000Z",
+      "sumber": "Malang Pariwara"
+    },
     {
       "cakupan": "Jatim",
       "topik": "Politik",
@@ -2205,48 +2219,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQcDV3NGVaU0p2dWZlTExUQ1dVNGJVcGtkcHNGYVA0RXBxMWVsSVBqdVVNcEViRG01MHBrT2VBMnFDeVB6TW1STTQ3TkhnSG1PWGlOR01Gb2NzeEZtaHJrOVRTUHBmWDJQejhOLVRrT01uNnZMNklXVjdTTlhqcFZUd29UZ1d2LVpkWExGMWRzVm5EUlIwNE42bVdmbHJtV0U0S3c?oc=5",
       "tanggal": "2026-12-24T07:37:13.000Z",
       "sumber": "tandaseru.com"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "PKB Kotamobagu Rangkul Pemerintah dan Tokoh Agama, Bergerak Bersihkan Lingkungan Lewat NADI Kota",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQUDd1M20wQ0tEY0J4WENIOGtSWGxIWVVLVnJFc2FjZGtibjNJMUtfOUc5YVR6VFNoNDhRbE16SkpHZmFWU0NuZjVoNmpxd0RNS2RJcFBpd0NDbUVwbXlzS2I3RG1OeVVFSGZZOEVOM01sOE9hVHgzc3pFOUZFMHRQTWhmTjFwclVaSGJ2RzZNTE1wQmRteEtkU2Fma1lHbUZDZEdaNWxlOUJseUVFeDRkMkROUi1uY0xmdlFOVA?oc=5",
-      "tanggal": "2026-12-24T06:18:43.000Z",
-      "sumber": "DetikManado.com"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Kemanusiaan",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "iNews.ID",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPbWpLakdXcy02Uk1QVmduQmFXSXJKVkxVLURqOFJkRHlZOUxRSDZVN0VxZUtXQkQwdU5uRnl5Q211YjhQTFpBVk1SazlwbkcyeUhjT1dCT0RGSnJoOXlvdGZWZXNDZE90WEc5ZVVwX1RTeF9sWFFnWjlEVFlxVEtSZDBubUpPOG9pRGt6TGxjRlVsdlNFNi1FWWlmV3otNzR2cWVsWEZNNjZHUC1XV09CRFR5bzZtWjhUZ21mU1JFUzUzem9WWGxlTVc4aU_SAcsBQVVfeXFMUEswNWtNOGx6ajZRU2RLV3BSVmRiWDg0U2hnRWJ6YXVrSHB6UG11ZzJVdUUyMHk3WGZGdmkyWmpURTBwTWF0NUFLcnR1ZzFQMloyRk1aYlhrbXExZEYxZFYtXzNPaUNHNHJwbzdsMW8xOGlwN2Vsc3pMNXZaVnNrbmI2YmNQREVLTE9sOG9qZlFZbU03UTdpakFkRG9LSWk3bUlyTW56X1BjdHAtbFZQRVdpYndIZ2ZIenp1eUhaZ0RYZE1LVklfM2REN3c?oc=5"
-        },
-        {
-          "sumber": "Kontras X",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOaTNZQ0xlRjdiTDAxVU55ay0wWUN2dGozUFJvVlh6YmhlRHBYSWY3UEFyZXVkZWZ1X1I3ZkpvV0htVTk1dWhjNWk5RGw5RkhBUS1URk9YWnl1dUxKMjZWdnpiQjZQeDlwY2ptX3RUalZId0pTTDlPdENnWWdpdFhrZEFCemQ2dmZheUNGaUREZnpFSmk3dXYxXw?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "PKB Grobogan Gelar Aksi Bersih Lingkungan, Launching Posko Sahabat Rakyat",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPdjZRUkt5RkttUnlDdjJHV2lQSVowanZqc3ZvR0VqaUZjXy12ekZ4U2tvOTY0Wmxab1oxcHRsbnpDZnpTeEw5QktNQ1Z4Q2pBZVVKS193OWVmVXNoZGtULXVkZG1hdTFkaTNOY1FNR3BqX3FZNjI3LTFxcnQzN2U1bURzMzN3RVI2X1QtcjExenNlWlRrMHowbm9kay1kSTlZVXQ0bDkxdG1rLU5rRS1GZXhUNExLeVlXT3hrNngzMkfSAcYBQVVfeXFMT1pUMlREWUxMMVRLM0t4MFpzZWlxbjZtcEpLRTlFSXhKNlFMTmhsdzFrX3NkZmI1WXhNNUxhQk1nbHJVYVpFZ0NsTmFrcWZLck5NMXR1RFNuNXQwbkd2STRFTzhIdGlkOVNvTXFFTU5CTk51OVJSalFhSGFhTHgtVkZ4Q0EtOW4wZERJNVpfT2JaalQ0bEpLUy16Y21HU3BrYVdKRlNKNGo1VF9LejJpdmpOLUo3YnU3Y0Nscmk4Ql84bkNVMjhn?oc=5",
-      "tanggal": "2026-12-24T06:14:54.000Z",
-      "sumber": "Radar Kudus"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "PKB Kotamobagu Bersinergi dengan Pemkot dan Gereja untuk NADI Kota",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPeEtjM2RzNFR4Ym5uOFY0QnJFM1BXT0xySkVKQmtsTFE2RlRLdmNsTFBIWGw5RHpZS3p4RzNPQzRsVmVld0pBVGprLUU0WVlXU0VCSERmVnB6RnJVMEtmQnRXemJmTUJ5bDNINTItclhKbmltVzd2QmozQVRpeWZFQWtxQ3AtbmNseGJ0ZjE2V3hZOVV5MUhfZWI0U0xpMjEtbVRpeXFobw?oc=5",
-      "tanggal": "2026-12-24T06:12:57.000Z",
-      "sumber": "totabuan.news"
     }
   ]
 };
