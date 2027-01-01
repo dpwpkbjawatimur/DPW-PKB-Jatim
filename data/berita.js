@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2027-01-01T17:59:40.170Z",
+  "diperbarui": "2027-01-01T18:44:38.151Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
@@ -124,6 +124,17 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAwMzhHTF9vS3VjdXlfMDhOMUstRXFhMS1MS09VREJlaV8tWjN3b1lWeFVBZ1RBbF9rTU4wNmFMd2NiRERueWthd2U3eVVnN255ajJwTi1UQmZkUlVYemJj?oc=5",
       "tanggal": "2027-01-01T01:34:35.000Z",
       "sumber": "Warta Garut"
+    },
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Kemanusiaan",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "PKB Lobar Luncurkan Posko Keliling - Pos Bali",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNUTZlYjh2OUNKckg0bDhodmpYd1hUQkpQWHdNQWhaTFF1OWtJeWdHcmJpYjExbWE3bkMtRkR4ZnNCcXRSNE5sNXJ1Y3A5WW1QMFhmSHJvcHBLS2w5MnNhR201M3dIMlJJLXFfeFZmOVExQWk1WTVoWHBDX0xDMlVENUdKSdIBiAFBVV95cUxQTUFIbjFtRmN2SE40SGx2bFJIMFM3ak01bU1xSk93a3NGQ21WVl8wZ2tXbGpfR2VyNm1vcUN4TkFDUE1KOHFmV2lSMmpueTNaWk9nNFpYMGdzb0FYQXlCX2ZMT256N0NaUHIzSU5kUEdiU055OGtTeW9UM1U1TXZveWF2dmtlZzBE?oc=5",
+      "tanggal": "2027-01-01T01:18:21.000Z",
+      "sumber": "Pos Bali"
     },
     {
       "cakupan": "Jatim",

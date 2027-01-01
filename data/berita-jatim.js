@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita-jatim.mjs.
 window.BERITA_JATIM = {
-  "diperbarui": "2027-01-01T17:59:52.204Z",
+  "diperbarui": "2027-01-01T18:44:49.775Z",
   "metode": "Google News RSS + Google Trends (Jawa Timur) otomatis",
   "tren": [
     {
@@ -36,14 +36,14 @@ window.BERITA_JATIM = {
           "sumber": "Goal.com"
         },
         {
-          "judul": "Prediksi Skor Millwall vs Wolverhampton Wanderers, Head to Head Statistik EFL Championship",
-          "url": "https://jambi.tribunnews.com/superball/1214595/prediksi-skor-millwall-vs-wolverhampton-wanderers-head-to-head-statistik-efl-championship",
-          "sumber": "Tribunjambi.com"
-        },
-        {
           "judul": "Jadwal dan Klasemen Liga Championship, Elkan Baggott Starter Lawan Wolves",
           "url": "https://aktualita.co/olahraga/jadwal-klasemen-liga-championship-pekan-25",
           "sumber": "Aktualita.co"
+        },
+        {
+          "judul": "Susunan Pemain Millwall vs Wolverhampton Wanderers di Championsip: Wolves Tanpa Pencetak Gol Terbanyak Mereka",
+          "url": "https://www.pikiran-rakyat.com/bola/pr-0110643068/susunan-pemain-millwall-vs-wolverhampton-wanderers-di-championsip-wolves-tanpa-pencetak-gol-terbanyak-mereka?page=all",
+          "sumber": "Pikiran-Rakyat.com"
         }
       ]
     },
@@ -119,12 +119,12 @@ window.BERITA_JATIM = {
       "tanggal": "2027-01-01T15:20:00.000Z",
       "berita": [
         {
-          "judul": "Bristol City 1-2 West Ham: Mohamadou Kante scores late winner",
-          "url": "https://www.bbc.com/sport/football/live/c8044nvd1nvlt",
+          "judul": "Championship: Boro score fourth against Preston; West Ham lead Bristol City; West Brom 0-0 Stoke",
+          "url": "https://www.bbc.com/sport/football/live/cqvg2ye4ydx4t",
           "sumber": "BBC"
         },
         {
-          "judul": "Bristol City v West Ham, Middlesbrough v Preston, Gabriel ‘fulfilling dream’: football news – live",
+          "judul": "Bristol City 1-2 West Ham, Middlesbrough 7-1 Preston, Gabriel ‘fulfilling dream’: football news – live",
           "url": "https://www.theguardian.com/football/live/2027/jan/01/transfer-window-opens-full-efl-programme-premier-league-news-and-more-football-live",
           "sumber": "The Guardian"
         },
@@ -147,14 +147,14 @@ window.BERITA_JATIM = {
       "tanggal": "2027-01-01T08:30:00.000Z",
       "berita": [
         {
-          "judul": "Western Sydney-Macarthur, Friday 1 January: five visiting absences",
-          "url": "https://www.tufutbolero.com/en/news/western-sydney-macarthur-friday-1-january-five-visiting-7d01f4",
-          "sumber": "Tu Futbolero"
+          "judul": "Western Sydney Wanderers vs Macarthur: A-League Men stats & head-to-head",
+          "url": "https://www.bbc.com/sport/football/live/cx5yyvq92mg6t",
+          "sumber": "BBC"
         },
         {
-          "judul": "By the Numbers: Firepower at Wanderland",
-          "url": "https://wswanderersfc.com.au/news/by-the-numbers-firepower-at-wanderland/",
-          "sumber": "Western Sydney Wanderers"
+          "judul": "Western Sydney Wanderers 3-1 Macarthur: Comeback Win",
+          "url": "https://www.football.com/ng/news/192272",
+          "sumber": "Football.com"
         },
         {
           "judul": "Bulls Fall to Wanderers in New Year’s Day Derby",
@@ -169,19 +169,19 @@ window.BERITA_JATIM = {
       "tanggal": "2027-01-01T14:10:00.000Z",
       "berita": [
         {
-          "judul": "Mahfud MD Sebut Geng Solo Bisa Dipanggil Jadi Saksi Kasus Makar, Menolak Hadir Bisa Dijemput Paksa",
-          "url": "https://afu.id/hukum-kriminal/mahfud-md-sebut-geng-solo-bisa-dipanggil-jadi-saksi-kasus-makar-menolak-hadir-bisa-dijemput-paksa",
-          "sumber": "AFU.id"
-        },
-        {
-          "judul": "Mahfud Soroti Otokrasi Elektoral dan Lemahnya Partisipasi Publik",
-          "url": "https://beritajejaring.co.id/mahfud-soroti-otokrasi-elektoral-indonesia",
-          "sumber": "BeritaJejaring.co.id"
+          "judul": "Mahfud Kritik Otokrasi Elektoral dan Praktik Hukum Indonesia",
+          "url": "https://peradaban.id/mahfud-kritik-otokrasi-elektoral",
+          "sumber": "Peradaban.id"
         },
         {
           "judul": "Mahfud MD Kritik Otokrasi Elektoral Indonesia dalam Dua Tahun Terakhir",
           "url": "https://wow.tribunnews.com/news/424053/mahfud-md-kritik-otokrasi-elektoral-indonesia-dalam-dua-tahun-terakhir",
           "sumber": "TribunWow.com"
+        },
+        {
+          "judul": "Mahfud Soroti Otokrasi Elektoral dan Lemahnya Partisipasi Publik",
+          "url": "https://beritajejaring.co.id/mahfud-soroti-otokrasi-elektoral-indonesia",
+          "sumber": "BeritaJejaring.co.id"
         }
       ]
     },
@@ -3307,6 +3307,28 @@ window.BERITA_JATIM = {
       "ringkasan": "",
       "lain": [
         {
+          "sumber": "detikcom",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPalRjalRDd0Q0XzNvWWF0WVBxVWxUV2dMdWxnOFd2R0VXX0dlQ19xYkVDOG51M3J0RWh0VU5CZmZWaUI4bG1jcDBXaC12MmRwbHJFUVZzMzJGSFhWNXBGeVpKXzAxYzNZSm54M3NIaEJ2NXQxOVdqS0Y5Wkx5bzVZVnFTSjAtclFjajNSSm56VlBSbnkwX0RhLTRMRjE0U1FlbHJHeXRMVEcwcHlKZGJEdV9reXotOFhEeWtHdXlFNGxEM1J1ZEHSAcsBQVVfeXFMTW5fZDRmRUg3YmpwTXYxQkE1U3NtZEtCWDIxQmVlRnFobnZLdDVrUDJCdDRYTy1mS0hydjN3bkRwb3hHZElHRDB4dlFrTXdodHNPNktJQWZSRkRyOTh5OXFqYnlwWlZ4aTYya0U5cE9UN2dlUkVXVk5pUzUxUGpOeEhKbkVmSHhGaUp1c2pVNHNYTzVlN2haZG1FSHdtWk9aLUJlVHNOdUxXUWp0OVBHWVB2Mm5vb3RYaXVKV21aYzJpQ0tsOFBlekVCMzQ?oc=5"
+        },
+        {
+          "sumber": "Lamongan Network",
+          "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxORTFUallJMThsTlBuVC1ROEl5a2E1d3kwWm5NcWVqb1NuNmJjWVhhSFdrNk0xNjlFY21qS2FoVW9QdHh2Yl9xSGxXbWdRNEh6cDliX1B1U1U4a1B0NFB0SEY4bFRsN25VMWNYMi1pLUFiN0dBRm9sYVNabUJYZW9YMlNCNGN1OWZGc3Raa1dMd0RCNGs2NGNCY19Ld1NXY08xYzhEUHNuYXdfMXg2R2Ftc1QwdEEyb2pFaTlRWVJScWJCUmNINzNLcDFtRDZTV3RBSUlKdjhpaWJualNlT0dLZldYSThNb3RGT2RpaEl4cTE2ZU93YkY5Sk03dzllRGRzTUdfanp30gGLAkFVX3lxTE9HeVJfX0lCWXJ5Nk9Xa2pZdnRpQXZtVldTRVFNSUxOalJtcVJITnM3Q2JpYjRLbFl1bWxBeDlFU1BDTllIUTEwTG9xS2lfMThienVmU1Bkajl6MXJfbU90ZkdVRmhYQUJkejh4Z0hpMUh0Ny1CODI4eWN3eFZvRzVqSGxpX2NKd1k2TGR4anFXME5fLVZlVmRDWERONURXUzlhclZ1VHcxU2tuTWFVQUc3anByZjdGaDJNalBwZDhCV050TVFxMUs1LVVpNW1YSG50VE0zSktvNG9rdXloWi1rQ1pCR1p6dER0MUhNaGRBMHZ6Yk5ZNW10THFmYkV4LWR5TkhrUU9IUzNmbw?oc=5"
+        }
+      ],
+      "dpc": [
+        "sby"
+      ],
+      "judul": "Video Klarifikasi Rutan Surabaya soal Heboh Nasi Basi-Pemukulan 4 ABH Kasus Silva",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNbGF5SDF4MUdvYkF5SV9iSEVtMkZyWjNkZDVva0hSY0xmUFo5Z3N3N3ltUU1VczJzSEVRajc3Rkt6d0dfYnpBQW1EcVIzWUtZZEQxR1RiRXc3bU5aNldjYjVCRkRMLUdTaTRDTUdlLXRTZ1VhaklwdlV4alRKaWxSYlVGVkQxeVVmREdLbEVYX3FYUVZ1Wk9SQjJCWF9aR2JmeDY2Y05RQUNMc2J0d1JXT1duSHY4QnpSMXhEbVduQWg0UHNua2g4emt6YzhYUQ?oc=5",
+      "tanggal": "2026-12-31T09:56:47.000Z",
+      "sumber": "20detik",
+      "hot": false
+    },
+    {
+      "topik": "Umum",
+      "ringkasan": "",
+      "lain": [
+        {
           "sumber": "fraksi gerindra dpr-ri",
           "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQaHhxWFZXV3NuRGZMMXBTOGozS2pQa2xwNFhyN05iXzFxTTRqb011Wk9mdWU5U0JSNThMdUlEN2ZzS1JxeDU1OUpMdGtjajRRM2M0ekV0TjBrZUMyZzRZalljbm9jSHpEUWtOUFA4dDF3SmREcUE5emM3ZGlWdm1iVEdNLXFTYk1WRk5takR3aWM5Zm9YSF81bUMxN1p1RFFjREVWU2Y3U0VYMkZ0dTVSM043bDBvRHlU?oc=5"
         },
@@ -4343,6 +4365,24 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
+      "topik": "Bencana & cuaca",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "ANTARA News",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPTnJ4MUhwMEROOGtqQ0hoa3FhWmhyWENGTTFmMGlEUmVSVUQ5T2dCTjR3Z1RNZlVvWXYtbm5ydTItZURRY01uQ2g4Q0N0YTB6Y1VRVDRNQ0VNN1Fyb3RPTHN5Ql9MVDBwak9vT0NQbk1xVEoxWVZ3WGtDSWpZakUyU0NiM0JsU2h5OGdadkNBWGJ6cHBKT293d2VfTkVGQ2JmZzdZTHl6M0ljWWpKWXIxX3dB?oc=5"
+        }
+      ],
+      "dpc": [
+        "btu"
+      ],
+      "judul": "Khofifah Pastikan Wisata Kota Batu Kembali Normal, Banjir Hanya Satu Jam",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSFE3ZDdVb3dVOGxINGdCYUxnNEtjS1lRLWF4NmRoUjg3Z1owVXIxNmhIa2JkV3RYaFI0dU5HVU51YmVJQXJGVm9hTkxCbEYwQzFBMGQxdWFkalZ3N2RuR0tDdF9yc0VqSVJHSnUyZXdTOG1BdWU4Z3U5bkV3UENFR1RFUUE5X21GLXhXN3I1UVNCanhGQ2tqejh4QTY0QlFMUUZ1djB3ZGRxekhDRDB30gG0AUFVX3lxTFBVbzR2V0RpUWd0a3pBM2s5VmxKWUtiX1dlM1liRXlyaEVEeC02TzFpNTN3bVhDb1E4WUIxazg4dXZzNjhEQ3gzUDM0eUpoRVRUVGZTWTloSldyTXBxSzBBcmV3WUFtVkxRbWFBeFhXMEw3RkFaZmt3c2pGMWNhQ08wWGJqY2Q5Yl9yNlBEN2xpQ0JrUGxlRkR2a2JGU3piS2pRLTVBQkRIT0NtV1owWGtBNEFwZg?oc=5",
+      "tanggal": "2027-01-01T11:35:00.000Z",
+      "sumber": "Harian Merah Putih",
+      "hot": false
+    },
+    {
       "topik": "Pemerintahan",
       "ringkasan": "",
       "lain": [
@@ -4490,43 +4530,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORlFLNTFNNEFQVVhRY21jSUhKU2Q3eVkzUTIxeUp2VTFCZElOTHZLNlV0ZVk3M2JUX1cyQmRYWjZnRXFwR0g0UlpmeFhaaFNQMUF6ekd1cVpGXzA4cXdsaEVpTzN3X0FURWhpSV95NF9iRFViZEFPZ0JHUndiMzh2YTN6VXRRTk1qbnp5bGVoNk1RN3diaG5YNUNYbnNBZFBwTzJzUmR4OHNfZ9IBrwFBVV95cUxOTTl0TGMtaGRFUVN6WWZOQ1JuZy1VSXU4WlYtMmRYSUt4OFF6VEhFaExxRkZzTGE3aUgtU1ZKNEpqUnp6Y21SQ0hlN1QzTUlCQkVpdGNFTEZtelEtS1d2ZERfcjFKb25YNE1IcHRORjBwanhlcUlqNmZQT2JnYll6U3VPNldYdG9lek1adlJ1bHVKYlREWFN0b0s2RTlNQTR1RzNVc1BxdkQtT2V6N3lB?oc=5",
       "tanggal": "2026-12-31T13:40:49.000Z",
       "sumber": "Antara News jatim",
-      "hot": false
-    },
-    {
-      "topik": "Hukum & kriminal",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Suara Surabaya",
-          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNNXRiYkZkSWhWOFF4M29nYVhlWkNqREVtOFdmTmdKRW0xYXdfNC1kdjRLczNMZDNCZkx1S1BXYy13aW9iUzU4Ny1Od0tjckNrY1ZsdGhqYnBZckU5QU5lYkkxdEI4UWo0b2YwSW52cnA5dTI3TEx2Rl9QYkVVNFFCdjNjNnZCYmx4SGRjMWs5NUhodGNzNUNzSTNhVGJvbHhJWGFKbS1sblFEUWx0S3Q3c2JCY0tIR2FJM1JFQllMS09acW5hX1JDQkFubWxYUG9OY0JB?oc=5"
-        }
-      ],
-      "dpc": [
-        "sby"
-      ],
-      "judul": "Polisi Siagakan 1.600 Personel Amankan Malam Pergantian Tahun di Surabaya",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNbEtkNkotVV92bnZGb2U5alpHS1MwX3JjcnYyOGx5NDBMSjdEa2tnbjhqRFk3d2Q5RGhmU0g0Y0FWZzNXV2t5WFMyc0RMcGQxc0JJZ2NxMWpvcUk4d0ZyemZYWFo5cTdJOF9Hd1hxdkVwU0twNzZYSGdhSWVUNHNEX1p5RWQ3VURVMEVVcVhZQzZZNHR1RXJaNWxRSnhYeFdqbktGRVZma3dXSTA3MlBDQTJKZ1lsODJiOUM0NHQwdjNubndE?oc=5",
-      "tanggal": "2026-12-31T13:24:00.000Z",
-      "sumber": "Kompas.com",
-      "hot": false
-    },
-    {
-      "topik": "Umum",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Ngopibareng.id",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPY2VxdHBKSlg4aWFWbVl5bl9VMEZuLWEyNEpYYjBVSHNGY3VOTHp1ZHQ4NS14TWlYdmdUbEswSXZudnJRM0xaWVhMbW1aUG9ua0FDb1hEZC1xZlU0WEVfQ3JWclAxOFRQdEFWcndxUTFGdk90dlRXX0tFSklSYTV2eXlaU2Q0cnQwalV2RDNYbFczdmZUTm9zVWtQYw?oc=5"
-        }
-      ],
-      "dpc": [
-        "kdr-k",
-        "kdr"
-      ],
-      "judul": "Wajah Baru NAFF di Malam Tahun Baru Kediri: Ujian Formasi, Album Ganda, dan Suara Keras Anti-Bullying",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOWWZhZ3lwUW9hZjN2X0FpUFJZczkzR0NWcW1MSDY5b2NicF9PMTFfWEZOTVhmUnMxZUtVLWRZamxoWEJTQ0VSa1hOdWtsS3hmZjk4X2s1eTA2U2gzc2R3WkxlSWFLYkkwOHlKVG4zMFo5RTdlekhkamxlaURyNlg3T1c1andHaVFlQVZyMUZUZTRWSmNhaE5ONVNTbGttOGJidkg3cHh5TjhUNWljQTEwN1hGVGY0RnB0XzItU19mdWh3U1pncE1ya1Bn?oc=5",
-      "tanggal": "2026-12-31T13:19:42.000Z",
-      "sumber": "Metara News",
       "hot": false
     }
   ]
