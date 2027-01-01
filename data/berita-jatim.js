@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita-jatim.mjs.
 window.BERITA_JATIM = {
-  "diperbarui": "2027-01-01T17:10:56.448Z",
+  "diperbarui": "2027-01-01T17:59:52.204Z",
   "metode": "Google News RSS + Google Trends (Jawa Timur) otomatis",
   "tren": [
     {
@@ -119,7 +119,7 @@ window.BERITA_JATIM = {
       "tanggal": "2027-01-01T15:20:00.000Z",
       "berita": [
         {
-          "judul": "West Ham score late winner as Ramsey loses first Bristol City game",
+          "judul": "Bristol City 1-2 West Ham: Mohamadou Kante scores late winner",
           "url": "https://www.bbc.com/sport/football/live/c8044nvd1nvlt",
           "sumber": "BBC"
         },
@@ -129,8 +129,8 @@ window.BERITA_JATIM = {
           "sumber": "The Guardian"
         },
         {
-          "judul": "Starting XI | Hammers make one change to start the New Year",
-          "url": "https://www.whufc.com/en/news/starting-xi-or-hammers-make-one-change-to-start-the-new-year",
+          "judul": "Match Report | Kanté strikes late to give Hammers winning start to 2027",
+          "url": "https://www.whufc.com/en/news/match-report-or-kante-strikes-late-to-give-hammers-winning-start-to-2027",
           "sumber": "West Ham United"
         }
       ]
@@ -169,19 +169,19 @@ window.BERITA_JATIM = {
       "tanggal": "2027-01-01T14:10:00.000Z",
       "berita": [
         {
-          "judul": "Mahfud MD Kritik Otokrasi Elektoral Indonesia dalam Dua Tahun Terakhir",
-          "url": "https://wow.tribunnews.com/news/424053/mahfud-md-kritik-otokrasi-elektoral-indonesia-dalam-dua-tahun-terakhir",
-          "sumber": "TribunWow.com"
-        },
-        {
           "judul": "Mahfud MD Sebut Geng Solo Bisa Dipanggil Jadi Saksi Kasus Makar, Menolak Hadir Bisa Dijemput Paksa",
           "url": "https://afu.id/hukum-kriminal/mahfud-md-sebut-geng-solo-bisa-dipanggil-jadi-saksi-kasus-makar-menolak-hadir-bisa-dijemput-paksa",
           "sumber": "AFU.id"
         },
         {
-          "judul": "Mahfud MD: Geng Solo Bisa Dijemput Paksa! Hakim Diminta Bongkar Keterkaitan Nama-Nama di Lingkaran Jokowi",
-          "url": "https://monitorindonesia.com/hukum/read/2027/01/641057/mahfud-md-geng-solo-bisa-dijemput-paksa-hakim-diminta-bongkar-keterkaitan-nama-nama-di-lingkaran-jokowi",
-          "sumber": "Monitor Indonesia"
+          "judul": "Mahfud Soroti Otokrasi Elektoral dan Lemahnya Partisipasi Publik",
+          "url": "https://beritajejaring.co.id/mahfud-soroti-otokrasi-elektoral-indonesia",
+          "sumber": "BeritaJejaring.co.id"
+        },
+        {
+          "judul": "Mahfud MD Kritik Otokrasi Elektoral Indonesia dalam Dua Tahun Terakhir",
+          "url": "https://wow.tribunnews.com/news/424053/mahfud-md-kritik-otokrasi-elektoral-indonesia-dalam-dua-tahun-terakhir",
+          "sumber": "TribunWow.com"
         }
       ]
     },
@@ -1922,6 +1922,34 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
+      "topik": "Bencana & cuaca",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "Tribratanews",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPaUZRR2FLdTBubXFYVWFPNWtIcW5Gc1lOcl9oT3FTUHVVdW5qX25jVWdESkRzTEJKWmZVODEzc0h5NzFtNkRwc192bVdFcElhbkg4YmlUMklEbkNydE5fbzRMdHJtc1JabEppbTdBci15OTJTa1RfTDhLMFNOSnlVdnhCdzQ2SldiVkQ1V2l0VWNEcUV4RVdnN2RWc1BiTlJ5M3lDWTU5d1VQbTBSYzE3S1hrcVlKQUtMU0lzRlNn?oc=5"
+        },
+        {
+          "sumber": "iNews.ID",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPeU96bHc5bWxFSkJocWJpQTRFVzFUUFZwRkxJNUFleDN2RmlBaUxHNHI0LVEteVFtMXhTRU82VGwwREd6Tzg2XzV0Vzd4V2RPTWZ5VG5ULWV1dXY5ZVc0d19oeDdmVHBVY0lZTTRlNFRSY1lIOGdJY015ZWVRUzg2aklCcWFuaDg1T1JNZGtjeHRMbkVJeUhTaG5vY3hKUHNKdUNHU9IBowFBVV95cUxOblZSeExSOEVsUWNtWGRZZDcwU1VJN1J3OEJnOWRqVzJvT05xY1hienBhUjA4T0wxbkZlUERMVHhTdTIzRF9aNk81MnFoVFA5d1NROEVFOFRsUXU3aVlzdzYtOGRWMFNWcm9qTFRWUzVIX2NZMTdHclQyRm5oVExLWm5rTGhjRlFaWThZZG1DMTNMMnZMaDZiWUJtc3ZCandUaWJj?oc=5"
+        },
+        {
+          "sumber": "detikcom",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZHh3bXVyb2o3bFhra2JhbUxKZmJKS3VSNFpKNTlXVExWQnpIRUJpUnFUazNFd29KdG5BNEF1QVkxSkRFVVh5MTVsYjV0Q1hydmlQSTQxQ05DWUVtMDlYWGRpNHdHTWxyV0NUTU1MVWc1am1xajVxWTVLWUNZbGx6MWZoX1pTal9objdSTFhjSzkySmZjN3VZZmNfSG85SDRnUEhoetIBqgFBVV95cUxQSUtPWGN2SzN2ampkd2Q5bjVpNElOejR1eHA2cUtiMDBUaWFmRVI3YXZGXy1wWjRmNk0xV3pUc1dWTnZCWHg4bVZQYTdMczR1U2RYUVJ2TGVndFM5U3FMZnZvX3Q2NF9UWkFyX3JWTjZMMkdRbFNTcGZTVG5IYjVETExJb3A2TFVDOHV5YXY1X1NkM3FIWkdRQ1Jac3hqczRwN2V5c3llS3owQQ?oc=5"
+        },
+        {
+          "sumber": "majalahnurani.com",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPMXNRdng2Q3Naa1ROM25IVnZwRXdwTThsR2J1VmN3UmFwRnFBMjNKLUc0WUpEc1RQS19DXzllSG1BMEI0ZGJ0TEowbE1NWkpFdFFVNzBpRmxRcWlCWFBnQ0xod254YXBaX0k0TkwxbVBpbTI0LWZxYUhNV3RIa2ZZQ21xbVVBZVJ2UnJoSS1Hb1FZRzhBdlYzTTl4RW84aTRRZ29tWVo3YkI0cTRsbTZWZ2dMaC14WjA?oc=5"
+        }
+      ],
+      "dpc": [],
+      "judul": "Polda Jatim Catat 1,33 Juta Kendaraan Melintas Selama Operasi Lilin Semeru, Masyarakat Diimbau Tertib di Malam Tahun Baru",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQcjRmWVdfQUVibDNfWmYyTDlNVGhjQ1NyN0pNRXdTVmhxNVMwMUFXMVNxcEpUbWY2MmxhSVpXYVNuYWlmbW9Ic1dQVEpWazctOTFHM3hUSEhzdVFDTG83cWNhbzFodk4wOG84TU9jRlhfSUZVT0RJMHBPMkQ2cTUwRDZIeHhYN1hid3E0YmplUEd0ckdEcGFUcTVNbjFabElQTDRnUklrYk9DSHdIMDZSU19JdlNqR0VIX1hkQkxjOHdBTjktV29qV2RGUkVHZEZ1Q2dwd1ZQRlMtQ2ZyZUhkMGx5V09aSHliaU41U3l2dw?oc=5",
+      "tanggal": "2027-01-01T02:42:00.000Z",
+      "sumber": "Website Resmi Polri",
+      "hot": false
+    },
+    {
       "topik": "Hukum & kriminal",
       "ringkasan": "",
       "lain": [
@@ -2440,30 +2468,6 @@ window.BERITA_JATIM = {
       "judul": "Libur Tahun Baru 2027, Polda Jatim Terjunkan Personel Ditlantas Urai Kepadatan Arus Wisata di Kota Batu",
       "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQc3ZsSlNLRGtCdlVUUVV1cnJGd25LeWYxYjBJMjU4eDJsd3hpbXJ5NC1pWlYySUhZSldEV18yLUJMTEpadVcxWmhrMURReHZjNVplZFhNWXNyeTdXYlVnZTVsNEVBTWkwUENPbzJ3WUdGSHYtSHNscDBRVzdnaUE5dElUa2g0RWxJR0JXMV9mbzlyZmNqTkI4MVU3d283SzVrSkNNR1pINWIxNnZ4dVNmc3k4ZkVrdmhMbjREdE1SanNTOHIteTJxTlpBNnRBa0dHcjVtVVJ2cm4?oc=5",
       "tanggal": "2027-01-01T02:46:00.000Z",
-      "sumber": "Website Resmi Polri",
-      "hot": false
-    },
-    {
-      "topik": "Bencana & cuaca",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Tribratanews",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPaUZRR2FLdTBubXFYVWFPNWtIcW5Gc1lOcl9oT3FTUHVVdW5qX25jVWdESkRzTEJKWmZVODEzc0h5NzFtNkRwc192bVdFcElhbkg4YmlUMklEbkNydE5fbzRMdHJtc1JabEppbTdBci15OTJTa1RfTDhLMFNOSnlVdnhCdzQ2SldiVkQ1V2l0VWNEcUV4RVdnN2RWc1BiTlJ5M3lDWTU5d1VQbTBSYzE3S1hrcVlKQUtMU0lzRlNn?oc=5"
-        },
-        {
-          "sumber": "iNews.ID",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPeU96bHc5bWxFSkJocWJpQTRFVzFUUFZwRkxJNUFleDN2RmlBaUxHNHI0LVEteVFtMXhTRU82VGwwREd6Tzg2XzV0Vzd4V2RPTWZ5VG5ULWV1dXY5ZVc0d19oeDdmVHBVY0lZTTRlNFRSY1lIOGdJY015ZWVRUzg2aklCcWFuaDg1T1JNZGtjeHRMbkVJeUhTaG5vY3hKUHNKdUNHU9IBowFBVV95cUxOblZSeExSOEVsUWNtWGRZZDcwU1VJN1J3OEJnOWRqVzJvT05xY1hienBhUjA4T0wxbkZlUERMVHhTdTIzRF9aNk81MnFoVFA5d1NROEVFOFRsUXU3aVlzdzYtOGRWMFNWcm9qTFRWUzVIX2NZMTdHclQyRm5oVExLWm5rTGhjRlFaWThZZG1DMTNMMnZMaDZiWUJtc3ZCandUaWJj?oc=5"
-        },
-        {
-          "sumber": "detikcom",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZHh3bXVyb2o3bFhra2JhbUxKZmJKS3VSNFpKNTlXVExWQnpIRUJpUnFUazNFd29KdG5BNEF1QVkxSkRFVVh5MTVsYjV0Q1hydmlQSTQxQ05DWUVtMDlYWGRpNHdHTWxyV0NUTU1MVWc1am1xajVxWTVLWUNZbGx6MWZoX1pTal9objdSTFhjSzkySmZjN3VZZmNfSG85SDRnUEhoetIBqgFBVV95cUxQSUtPWGN2SzN2ampkd2Q5bjVpNElOejR1eHA2cUtiMDBUaWFmRVI3YXZGXy1wWjRmNk0xV3pUc1dWTnZCWHg4bVZQYTdMczR1U2RYUVJ2TGVndFM5U3FMZnZvX3Q2NF9UWkFyX3JWTjZMMkdRbFNTcGZTVG5IYjVETExJb3A2TFVDOHV5YXY1X1NkM3FIWkdRQ1Jac3hqczRwN2V5c3llS3owQQ?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "Polda Jatim Catat 1,33 Juta Kendaraan Melintas Selama Operasi Lilin Semeru, Masyarakat Diimbau Tertib di Malam Tahun Baru",
-      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQcjRmWVdfQUVibDNfWmYyTDlNVGhjQ1NyN0pNRXdTVmhxNVMwMUFXMVNxcEpUbWY2MmxhSVpXYVNuYWlmbW9Ic1dQVEpWazctOTFHM3hUSEhzdVFDTG83cWNhbzFodk4wOG84TU9jRlhfSUZVT0RJMHBPMkQ2cTUwRDZIeHhYN1hid3E0YmplUEd0ckdEcGFUcTVNbjFabElQTDRnUklrYk9DSHdIMDZSU19JdlNqR0VIX1hkQkxjOHdBTjktV29qV2RGUkVHZEZ1Q2dwd1ZQRlMtQ2ZyZUhkMGx5V09aSHliaU41U3l2dw?oc=5",
-      "tanggal": "2027-01-01T02:42:00.000Z",
       "sumber": "Website Resmi Polri",
       "hot": false
     },
@@ -3190,6 +3194,28 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
+      "topik": "Bencana & cuaca",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "Radar Malang",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOTlZ1Y2g4cXRZczg2emdoV3VmLS1Cd2JDUXYtSXV4N1Nnb3BpQXFXYTAtVWZjZTRSdHdmRGpvOFBpZDREeHljYXNPSklMa2ZfTlJDWWN3d1VHN01CWXJiQ29kZ01Bb3dIcHBvME9yMlVMVjNGQjZNM1BQbFdoVVE3cktDdzRnakJHbkVaVUpqOURWTjNVSUpvV3lINlRkaU1LOFZKLVJiUmdJRG9oRGVhb0hOeHZmMXo3Q19yTUp6SHlkQi1QTWQ5MHlMQWY3R1F3MlVsSEdxNWpid2PSAeABQVVfeXFMT3dpeEhiTGRTMG81NGkwbFNBTERWblc5RUZhRHlWR3EwRXlSZmhERVpiTGIwZmd3MTltTU9qMFJyUDFYQmhzNDVGMjJPNTlyLUMtY3FJdjNGZ2UtdkVQX0d1eVpxMXlISTdPWkV1WWFHd0VsUDBpc0NZRHdtSGNTYUZ4M283WEJibVRDWFRUOFFZSERpUld5SHlDb2JxanJRTFhBSnVycm5HY2tmZ3hRdFp1TUJaOFBkc2wwcl9SREQ2YWxpNzZNV3RUZUdkdHFGR21ONThtRnU1WUNVelRfZ04?oc=5"
+        },
+        {
+          "sumber": "IMCNEWS",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdGpsQk1XWXVzWWMwV3Uwai0tQUx5cWNoeTk5NG1wX0RmVGRQMzlIbTZVZkpybzVWM3h5aENBRmRzZk8yX0prV0k0M09aaWtVTXNoejhqb29JR0txX2owY0NlRTVXcV8yY3hFWWgzQXpuN2h2VzNlcHFjbUROX2JCcng2NVJYX09ROHFtbkdHV2F2RWVKT1VrWlFaUkJWMW15amxkSWN2S1ZLY0l5ZFAwZA?oc=5"
+        }
+      ],
+      "dpc": [
+        "lmj"
+      ],
+      "judul": "Dampak Gempa Jatim: 41 Rumah Rusak di Lumajang dan Peninjauan",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5WRWlpcjhUbzBfeGx1ZmNmeng2ZXR1Z3l1THhoTWpKSkpRTS1JR1UyNUJwenl0a1hHRnBqQnVseE1tbmJsSDhTT1IzNnpwYzB1dFBSTFpaYks5QTBmUWJpYkZSVVlEVE11dTlLVFlycms?oc=5",
+      "tanggal": "2026-12-31T20:30:39.000Z",
+      "sumber": "Penasultra",
+      "hot": false
+    },
+    {
       "topik": "Umum",
       "ringkasan": "",
       "lain": [
@@ -3838,6 +3864,26 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
+      "topik": "Pemerintahan",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "KlikJatim",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOYUVGekx4aW9jQks5ejI4VkNITjc4TDJyMUdBRmhEMjJvRVVfOXA4cUpkR3lZUjd6T2djYVFqMjZtZ1RmSTNvYkRhMW1Zd0VhVTJMNXRnTHMwUmhQUHdpcXJkVWtCRGpWekVNa1pWZkhhNVZ5dkFYRzV0VWcwS0VDOWpoY1dSWEM1NnBDR01aOTdMNDV3aC1HWS1hZHExbEJ3NkRqbkxmRHRlN2tOTGRFbTZtSTNZTlBVMXhkLUxGZG1fa2Fh0gHKAUFVX3lxTFBQTGcxUU96NkFQQmtIUDg2MENzYTk2ZkxqeHoxa25ZOGVMbzk5d1oyR0Nic2Z0M19BTDdiQzhwYWc5bmtIVG40QWdNRmNzaWt3OVdnV3R5YTZwU0VkNDdoRGJGMTRjeGRPcm1Hdk9JYWU5dUlodW9LeG5mVlBJN2UyVmMtZXZQclFCV0tTX1kxZk5LTElWS2pwczRyaHVTckVSNVpXc0xKREw5Wk8wdFlORGdsU1ZmZG94ZnBnT0Q1Ni1iU1A5cWpEU0E?oc=5"
+        },
+        {
+          "sumber": "Kabar Nusantara",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQQUJOZ2FnZHNsS1dEYzBFdzV3elhYNFVDTzM4clE2ZlVIcVBFaGZwNXhPSENvUV93dDRyN09LQVB3SFZ1dEpGRWk5MG82UVZoZDhOeDFvT3lEbzMtb1c5QWlRYWpPejZQWGRpQzJKTXQ1d1o2RjZjd2c3ZC1JUmV0LUJQOFgwZDg?oc=5"
+        }
+      ],
+      "dpc": [],
+      "judul": "Perkuat Pengentasan Kemiskinan, Pemprov Jatim Salurkan Bantuan Rp10,7 Miliar",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNbDcwT21hQ1F4VUxXcnJfNEtld250TnhoVFhCa19CZlR4aFdpaVJhdGZ3amwwLU5RZ1ZRb2d2SWd2SG9mOGJnZDFaZUs4Szh6X25zZ2VseFZqWVRxNnQ0bGxxX2hLY3B6NnRVbFF6d2hLeEVjdnM3WWw2VHFXa05IZkVKdjBWREl1YUR6Q19QeTlKMlR3dkVKYzZJRXJmbUVHSUNhWG9n?oc=5",
+      "tanggal": "2026-12-28T14:11:15.000Z",
+      "sumber": "Harian Bhirawa",
+      "hot": false
+    },
+    {
       "topik": "Bencana & cuaca",
       "ringkasan": "",
       "lain": [
@@ -4353,24 +4399,6 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
-      "topik": "Bencana & cuaca",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Radar Malang",
-          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOTlZ1Y2g4cXRZczg2emdoV3VmLS1Cd2JDUXYtSXV4N1Nnb3BpQXFXYTAtVWZjZTRSdHdmRGpvOFBpZDREeHljYXNPSklMa2ZfTlJDWWN3d1VHN01CWXJiQ29kZ01Bb3dIcHBvME9yMlVMVjNGQjZNM1BQbFdoVVE3cktDdzRnakJHbkVaVUpqOURWTjNVSUpvV3lINlRkaU1LOFZKLVJiUmdJRG9oRGVhb0hOeHZmMXo3Q19yTUp6SHlkQi1QTWQ5MHlMQWY3R1F3MlVsSEdxNWpid2PSAeABQVVfeXFMT3dpeEhiTGRTMG81NGkwbFNBTERWblc5RUZhRHlWR3EwRXlSZmhERVpiTGIwZmd3MTltTU9qMFJyUDFYQmhzNDVGMjJPNTlyLUMtY3FJdjNGZ2UtdkVQX0d1eVpxMXlISTdPWkV1WWFHd0VsUDBpc0NZRHdtSGNTYUZ4M283WEJibVRDWFRUOFFZSERpUld5SHlDb2JxanJRTFhBSnVycm5HY2tmZ3hRdFp1TUJaOFBkc2wwcl9SREQ2YWxpNzZNV3RUZUdkdHFGR21ONThtRnU1WUNVelRfZ04?oc=5"
-        }
-      ],
-      "dpc": [
-        "lmj"
-      ],
-      "judul": "Dampak Gempa Jatim: 41 Rumah Rusak di Lumajang dan Peninjauan",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5WRWlpcjhUbzBfeGx1ZmNmeng2ZXR1Z3l1THhoTWpKSkpRTS1JR1UyNUJwenl0a1hHRnBqQnVseE1tbmJsSDhTT1IzNnpwYzB1dFBSTFpaYks5QTBmUWJpYkZSVVlEVE11dTlLVFlycms?oc=5",
-      "tanggal": "2026-12-31T20:30:39.000Z",
-      "sumber": "Penasultra",
-      "hot": false
-    },
-    {
       "topik": "Umum",
       "ringkasan": "",
       "lain": [
@@ -4499,22 +4527,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOWWZhZ3lwUW9hZjN2X0FpUFJZczkzR0NWcW1MSDY5b2NicF9PMTFfWEZOTVhmUnMxZUtVLWRZamxoWEJTQ0VSa1hOdWtsS3hmZjk4X2s1eTA2U2gzc2R3WkxlSWFLYkkwOHlKVG4zMFo5RTdlekhkamxlaURyNlg3T1c1andHaVFlQVZyMUZUZTRWSmNhaE5ONVNTbGttOGJidkg3cHh5TjhUNWljQTEwN1hGVGY0RnB0XzItU19mdWh3U1pncE1ya1Bn?oc=5",
       "tanggal": "2026-12-31T13:19:42.000Z",
       "sumber": "Metara News",
-      "hot": false
-    },
-    {
-      "topik": "Hukum & kriminal",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "BWI24JAM",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNdDBieDJ3QUY4N0JRdHhkcVpUcWJjRzI0OUMzNG52ME5iLWdubXFQWlVtM0gtZll4akNLeG5CV1BjeWVnVTBtSXZpend2a0lkZVJQbU5HLTNjWG1nN1VtV3pkd3phNTF1TVZsV0JJMnlTM19kb09RbjJPalBWYVFsZGpVZXE0WHpmbVZKSEpTWElkbEpfMEw1UlpSN2xFcDhwTHBiUEdaS0E3bHFDR2M2dExVSHBVQTc1UVE?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "Wilayah Ini Jadi Peredaran Narkoba Terbanyak di Jatim",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQLVVqaVoteGk1ZE5YNzRjNlFRdEFKTENuM0JhSUEwT2ZKVE81N1VDOTRUUHBDMlMzNWV2VG82Z1ppZXcyVmh2RGNkR0hIWUFiY3UyVlZtR1hQMVJVZHNUT2w3bzZaRFQxeHEwOEUyOGdqMHNJOC1yaGUzLUNLb2llTlJJcFVhWGhwUUp4RmhYRUo1ZGtIQ3laUXc5NUtCa19LaC0wSFc5TzZwRjQ3R1R30gG0AUFVX3lxTE5kRHIyajdHWENYOUp1S1dlWnpLNHNaSVVSQlQ4OGF5VHNrNGJ3RVhBQ0xhSy0xbWtEdjB6ZmQ5dGYwTkVScGZ5LWJvVUhwNkFrT2tQczBNMXRCdmNaaWIyODFOdTJidElVQzQwNWVaT2VpYnZuNmZydXRaRmRhSGN3dFl5QzJnY3dUOUYtQ2RYNkxuWUZKLWdROFlJLUpibFhLc25jNU4tbUY0Q0k1VUgzWVIxeg?oc=5",
-      "tanggal": "2026-12-31T12:00:34.000Z",
-      "sumber": "detikcom",
       "hot": false
     }
   ]
