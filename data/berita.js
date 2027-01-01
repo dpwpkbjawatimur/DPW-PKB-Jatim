@@ -1,8 +1,19 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2027-01-01T00:56:23.310Z",
+  "diperbarui": "2027-01-01T01:58:47.020Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Organisasi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Kaleidoskop 2026: PKB Garut Perkuat Pengabdian hingga Konsolidasi Kader",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAwMzhHTF9vS3VjdXlfMDhOMUstRXFhMS1MS09VREJlaV8tWjN3b1lWeFVBZ1RBbF9rTU4wNmFMd2NiRERueWthd2U3eVVnN255ajJwTi1UQmZkUlVYemJj?oc=5",
+      "tanggal": "2027-01-01T01:34:35.000Z",
+      "sumber": "Warta Garut"
+    },
     {
       "cakupan": "Jatim",
       "topik": "Kemanusiaan",
@@ -64,6 +75,10 @@ window.BERITA = {
         {
           "sumber": "Pikiran Rakyat Jatim",
           "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPYV83WGdSODl5dmg4S2IwdDQ2UVFQam43RkVhZy1fbDFVU1lNdEZZR2dTSVJqV0p2WjQ2Q3JjdVdid1JtR0cyRmROMFhxdHlwUGhmb2FKNk9wZTBZaWMwUVZvcmRNX0NXR1dEM3JGTVJ5VldBNTdOcFVRM2xiWldNendpd2tBeFRWNm5xZG1YSVl1YkRrVXl2d0ZfV3pLLXRTWjBMd1FhbEdocHdIZWJpZE1KYXlzNnhzcE5vOC02WWM0WDljWWVTdzVyVHdvRHB1MWc?oc=5"
+        },
+        {
+          "sumber": "Antara News jatim",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQUHlyLW5jY2t2RURmMjR2QUtrTmVzUUZmQmNuQ2o5OC1ZZXkySHBRX1hndVNwRDl3TGx1TnJ6cm9aWE94djg1TzNIU3dMQnYyb1ZDci1aaGZ2UkNlNThJemRuc2dQV2d1a1dsM09kNjUwLVlwZHNTSE5TSml4UkpHUTNsZmx4WTJuUld2ZTFMX2pTUVEycUHSAZsBQVVfeXFMTUVPWVR5UkMtY2ozdl9LWWtFRVhQcW84dmZ5bVZmN3paN045RjJoVHdmSHA3Z2wyemJvYmNGWG1velo1VEgtSkVWay02ZEFWT2R2T2U0WjVwRnRhTmxoMnd1OHRNZHdRdzNfdmdRRVpRd18tQkVkSnJVbkpsbXc4dE00aXFoQ09KbGFhWFd4UVUzdUR2WE9iVnVYd2c?oc=5"
         }
       ],
       "dpc": [
