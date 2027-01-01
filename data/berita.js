@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2027-01-01T09:17:36.279Z",
+  "diperbarui": "2027-01-01T10:17:32.631Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
@@ -261,7 +261,12 @@ window.BERITA = {
       "cakupan": "Nasional",
       "topik": "Politik",
       "ringkasan": "",
-      "lain": [],
+      "lain": [
+        {
+          "sumber": "Media Indonesia",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQODdNYnFpaVhabXVheTBzUmI4a2VqTUZYSTVLSURTMHBzOE9qdEwtX2NzUE1yVWpDbXBDR0VtbjlfQ1lRd3JqTmkxN3VwZkpUeldhcEtzX3hXUzhHRWFSMTIwSko5blU5V2tndUk3bHEyVzVKaVU0QUdWWkdldlJQbWFwTy16NWw2cUVUTHdxenktSVBvS2YzZkFRUE1MOE9FUmZkTFFfb25DYkE?oc=5"
+        }
+      ],
       "dpc": [],
       "judul": "Legislator PKB Kritik Menteri Nusron Soal Alih Fungsi Lahan Sawah",
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPaE9WRkZjMGg1NE9QTWJZT1VMdk5KNDhhT0c4UFZCTzZDY1hQa3hvM0lJcS1BWGdwR1JjaE5DYm96UldLdHRJM2ZUYTNYZTloZzQ2bHRSOTZsUXhab1kxMTRFX3NpWTJIejhMTkdmNExnR21HeVpXaW9COEJ1R3I0a1FKbFozdXhHdFZWRE5tQVdwNjltSVVyakd3?oc=5",
@@ -2264,52 +2269,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOMzNlekN0VmhsUGtWalNuU3lRNlhhQmExWlhxb1ZXeWd6TjRvWERvWXhuNDcteWFRX2tvN3dOQlA1X055cHVWNEo1a0psN0h1bDZGUWdtY1FRSHR5YXZRSHJIdEp2Yl9ZNzhRb2xZUFluTkpLZy1PNmZNNVNBMFUzNkh3YS1za0R5SkJCYVJONm96S0xaWFlvUzVzb2lPQUs5RHVlTQ?oc=5",
       "tanggal": "2026-12-25T10:32:11.000Z",
       "sumber": "infodesanews"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Legislasi",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Anggota DPR Rivqy Abdul Halim Dorong Kebijakan Biaya Ekspor DSI Cakup Seluruh Komoditas dan Pertimbangkan Skala Usaha",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOLW1sS1NOXzhvWlFHVGUxbG9wUlpyZVVlbmlzU2kyMnRxeTZkYWowQXQyQ2VPQVJXQW81cDNtNGU5bnBMcnhLWGNhQU9KT3ByaDhHa1M1QWdVcVU2NzU5UExPdlJPX2VTMGZWeXpwemVIUVM4NU9nb0dDbXVuQXZVaXVSRTBHYXFMM2JNNnBjVENGRGJrVHJwa1hVYUp6bk5wU0FIQmdkclRDLUF1cEw4bFhObUNpWGhHcEFyZUVCUHB1WHptWUNLOFRhZjBOY011U21ZUkhUcXZSVXNRMnNEWEU2Q0FyWkE5R2hkaw?oc=5",
-      "tanggal": "2026-12-25T10:00:00.000Z",
-      "sumber": "pantau.com"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Legislator PKB Angkat Topi Kapolri Bongkar Judol: Hukum Berat!",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPYUk2UWtqUll2RkZQb3JQZXBmT01iTEZITC1QZ2dINlBKYkFIYzNzLU4xcTFEbHl5LWp6OGZGQlRQbUF2d3JUTXV4SjVVc2YzM2V4YVF4RFJsWlZLSG04ZVUwUk1rUzVvOE1PYlM5R3EtVE1ud2d6RWZsSERUc0VNR29CMlZTTHFncWo1a3AzXzB2MmRSQnBsRi16aXBvSlprV2fSAacBQVVfeXFMTUU1YUlKTVhZWlNJVFhuNHNPRXhZdUVfYnVIckxuejV6VVgwQXJPb2dFeGlKQnlXbjJtaFlvclpocWhYWGpIZzVVZDJwbk1CRm1Eems5LXFKV1FZMEZ1THV0SC04U2N0ajdHTS1UbzBXMjdsNDBPNVByR29fb0xsWVZrVFZSeVd1Q2UzNnUwakstcklDVG4yUWEwWlgzSV9EWjFoMGQ0ZUk?oc=5",
-      "tanggal": "2026-12-25T09:28:34.000Z",
-      "sumber": "detikNews"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Kemanusiaan",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [
-        "ngj"
-      ],
-      "judul": "Terjang Ancaman Banjir, Ide Brilian Cak Imin Lewat KiBee Project Hidupkan Kembali Gotong Royong di Nganjuk - Nawacita Post",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPUUZsZmdLbUFaSHdCWEFkXzh4RGNkcXgxQ1dhRjhVUHhacXNfZjNGS295akhBUmRhaEpiS1hWVkJQQ3ZULWMwWmtnTTZCeGp4NWJOdHgtaGtSeHh1UDR6WFNzMmFwd0ttcXUxVmdtQzVSQU5xRlFSbEVUOGJHRVRaTjBxVE0tTjlsLTdpdTdmaFlEWkw0Zm45a0RUOHZCeGJ2TXZlbWlOZmdFekt4TmpfV2ZRUGxpMTFkMDllMW9scXBSR0NwWXVadlhxWmpEUEFENE9PUElvLURTTXNoWFpZNVhJSmlmeFXSAewBQVVfeXFMT1hWVXhBdTROenpHbDJYd3JqZU1RMzVEcHhBeDlncF9VQ3paRTN5Ukp0QVBDVXhyai1ZZGZjWHhlWTdqaEtpZjVaYzdGN0tDQlplQVJaYmdRMkdzNVVBb0dJdFpGNW11eDFXVUdELWdTU1RvaHByTlhGVTIzTVBZUHJOeUdXMlJwdWM3dWNydWdFb2VkcXZLR2hDU0ZBSlVWekpOVTJHTmROS0pOcDFFRFJZRTNCdHdwQ0g4X1pUNkhmTU8xSlpFb0VoLWZud1VPcEM3N05hZWt4bGstR1lpLTU1bEZpa1J5Uk1MZHQ?oc=5",
-      "tanggal": "2026-12-25T09:25:34.000Z",
-      "sumber": "Nawacita Post"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Polemik Pers di Subulussalam: PKB Desak Sekda Buka Data CSR Perusahaan",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUVBRcmh4eXFYSkpKSHJZQWMyaXVOelQ1UGpHdjBpZTR0SG9uSWE0MDhSSEhEOVM1aXFhRnFRYk13dUxxQ0hyRmVXcUdhVS1HNlBUWlhQUmZJMmJMeUZKX19qWGNqSFpJd2oweXJ6QmVlWFRVUHNfbWVGdVFfNUpGU01nVFRfenRUX05aaUdPdFVDV2FyOWt1OWVPRlZCcmNWVk9rUDMwOVNhTjMxeko1SzM1STJrNC1t?oc=5",
-      "tanggal": "2026-12-25T09:24:00.000Z",
-      "sumber": "RRI.co.id"
     }
   ]
 };
