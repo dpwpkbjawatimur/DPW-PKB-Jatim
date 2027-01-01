@@ -1,8 +1,41 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2027-01-01T06:56:39.834Z",
+  "diperbarui": "2027-01-01T08:07:37.654Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Ekonomi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Gus Abduh PKB: Usut Tuntas Penipuan Rp 2,2 Miliar Berkedok Pinjol oleh Oknum Guru",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOLVVkUkMtZm8xQ19GOGhfVUZHeC1nMmRScTdmeTdvOHJlLTFqRU9nbmRWbU5IY3pZUng5Rm1EakxqUF9YbXFiSHJPWVJuOVI2cVYweFdrODN4X2xqcEhlQlNORkU5eWdEYnZLM0tkS3Q1Ul8ycnpGUDVLSlgxYnRWWEUtc3J2UXl2VUEyelR6QzdLcmZuX2JtWnc2S3EzR0ppR0prXzNmenZKTGl4SFJDOG1STlZXRVNC?oc=5",
+      "tanggal": "2027-01-01T07:15:13.000Z",
+      "sumber": "FPKB DPR RI"
+    },
+    {
+      "cakupan": "Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Nasim Khan Minta Pemerintah Awasi Harga Pangan Saat Nataru",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOdXJYa1lxQjYwcWhjNGgyUFBqVk9ST0ZQdmFQRjUzNmxOUTB3TnRWc2k0Z1J5dEx1X0JmbWZmZG5haFMxdFJzMVFNRl9ZSmF6b0tpSzBETEJJNXpVLU1qTnFvZEhUTUw2VEY3OE15cVRzWk1YZnJMMzlGdVdSWFVHOHZ1WHNvTklHNEhkOEgxelJFckU?oc=5",
+      "tanggal": "2027-01-01T07:15:00.000Z",
+      "sumber": "Lintas Lampung"
+    },
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Jawa Tengah Beri Diskon Pokok PKB 5 Persen Sepanjang 2027",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBaMlFpUWs0ejZxRklTVlU0OU9QdFhRVG9lM1l5SFp4akVXUkwxMlpoaEFOUlluQlNXVTJDclJOVndSSGxoTTZfMnZkR0dzQndiaDRRV1ROS1VpT3ItZ1dxM2FkTWZnb3Nod1p5d1oyRU04WUxzSEhqeUFKSmc?oc=5",
+      "tanggal": "2027-01-01T07:09:43.000Z",
+      "sumber": "gadget.qoo10.co.id"
+    },
     {
       "cakupan": "Luar Jatim",
       "topik": "Politik",
