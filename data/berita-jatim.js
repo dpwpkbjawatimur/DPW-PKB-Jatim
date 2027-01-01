@@ -1,8 +1,30 @@
 // Ditulis otomatis oleh scripts/update-berita-jatim.mjs.
 window.BERITA_JATIM = {
-  "diperbarui": "2027-01-01T15:17:10.880Z",
+  "diperbarui": "2027-01-01T16:14:15.608Z",
   "metode": "Google News RSS + Google Trends (Jawa Timur) otomatis",
   "tren": [
+    {
+      "kata": "al-nassr vs al-hilal",
+      "volume": "1000+",
+      "tanggal": "2027-01-01T15:50:00.000Z",
+      "berita": [
+        {
+          "judul": "Jelang Derbi Kontra Al Nassr, Al Hilal Beri Sambutan Tak Terduga untuk Inzaghi!",
+          "url": "https://www.goal.com/id/berita/jelang-derbi-kontra-al-nassr-al-hilal-beri-sambutan-tak-terduga-untuk-inzaghi/blt0d45a16816c1855c",
+          "sumber": "Goal.com"
+        },
+        {
+          "judul": "Al Nassr Main Hari Ini, Cristiano Ronaldo Dekati 1.000 Gol Lagi?",
+          "url": "https://www.cnnindonesia.com/olahraga/20270101072638-142-1445109/al-nassr-main-hari-ini-cristiano-ronaldo-dekati-1000-gol-lagi",
+          "sumber": "CNN Indonesia"
+        },
+        {
+          "judul": "Prediksi Skor Al-Nassr vs Al-Hilal: Ronaldo dan Watkins Jadi Ancaman di Derby Riyadh - Suara Merdeka",
+          "url": "https://www.suaramerdeka.com/bola/0418115163/prediksi-skor-al-nassr-vs-al-hilal-ronaldo-dan-watkins-jadi-ancaman-di-derby-riyadh?page=5",
+          "sumber": "Suara Merdeka"
+        }
+      ]
+    },
     {
       "kata": "neom sc vs al-ahli saudi",
       "volume": "1000+",
@@ -70,36 +92,8 @@ window.BERITA_JATIM = {
       ]
     },
     {
-      "kata": "harga bbm pertamina dex",
-      "volume": "500+",
-      "tanggal": "2027-01-01T15:00:00.000Z",
-      "berita": [
-        {
-          "judul": "Pertalite Bakal Naik Jadi Rp 12.000 pada 2027? Ini Fakta dan Harga Terkini",
-          "url": "https://video.kompas.com/watch/1977278/pertalite-bakal-naik-jadi-rp-12000-pada-2027-ini-fakta-dan-harga-terkini",
-          "sumber": "Kompas.com"
-        },
-        {
-          "judul": "Daftar Harga BBM Pertamina dan SPBU Swasta 1 Januari 2027",
-          "url": "https://oto.detik.com/berita/d-8822802/daftar-harga-bbm-pertamina-dan-spbu-swasta-1-januari-2027",
-          "sumber": "detikOto"
-        },
-        {
-          "judul": "Harga BBM Hari Ini 1 Januari 2027, Cek Harga Pertalite dan Pertamax",
-          "url": "https://www.kompas.tv/info-publik/710906/harga-bbm-hari-ini-1-januari-2027-cek-harga-pertalite-dan-pertamax?page=all",
-          "sumber": "Kompas.tv"
-        }
-      ]
-    },
-    {
-      "kata": "kartu tanda penduduk",
-      "volume": "200+",
-      "tanggal": "2027-01-01T12:40:00.000Z",
-      "berita": []
-    },
-    {
       "kata": "jalan tol gempol pasuruan",
-      "volume": "200+",
+      "volume": "500+",
       "tanggal": "2027-01-01T12:30:00.000Z",
       "berita": [
         {
@@ -120,46 +114,52 @@ window.BERITA_JATIM = {
       ]
     },
     {
-      "kata": "western sydney vs macarthur fc",
+      "kata": "liga championship",
       "volume": "200+",
-      "tanggal": "2027-01-01T08:30:00.000Z",
+      "tanggal": "2027-01-01T13:40:00.000Z",
       "berita": [
         {
-          "judul": "Winger Timnas Indonesia Luke Vickery Jadi Starter di Liga Australia, Macarthur FC Kena Comeback",
-          "url": "https://www.bola.com/indonesia/read/8363228/winger-timnas-indonesia-luke-vickery-jadi-starter-di-liga-australia-macarthur-fc-kena-comeback",
-          "sumber": "Bola.com"
+          "judul": "Cara mendapatkan tiket Birmingham City vs Lincoln City: Harga tiket Championship, jadwal pertandingan, penjualan menit terakhir, dan lainnya",
+          "url": "https://www.goal.com/id/tiket-perjalanan/pertandingan/cara-mendapatkan-tiket-birmingham-city-vs-lincoln-city-harga-tiket-championship-jadwal-pertandingan-penjualan-menit-terakhir-dan-lainnya/A~blt1d146cf110879ca3",
+          "sumber": "Goal.com"
         },
         {
-          "judul": "Western Sydney vs Macarthur FC: Wanderers Bangkit lewat Gol Milanovic dan Borrello",
-          "url": "https://aktualita.co/olahraga/western-sydney-vs-macarthur-fc",
-          "sumber": "Aktualita.co"
+          "judul": "Birmingham Bidik Kemenangan atas Lincoln City di Championship",
+          "url": "https://beritajejaring.co.id/birmingham-lincoln-city-championship",
+          "sumber": "BeritaJejaring.co.id"
         },
         {
-          "judul": "Prediksi Skor Western Sydney vs Macarthur di A League 2026/2027: Duel Ketat di Awal Tahun 2027",
-          "url": "https://www.jawapos.com/sepak-bola-dunia/2701010004/prediksi-skor-western-sydney-vs-macarthur-di-a-league-20262027-duel-ketat-di-awal-tahun-2027?page=all",
-          "sumber": "Jawa Pos"
+          "judul": "Birmingham City Jamu Lincoln City di Championship",
+          "url": "https://peradaban.id/birmingham-jamu-lincoln-championship",
+          "sumber": "Peradaban.id"
         }
       ]
     },
     {
-      "kata": "auckland fc vs adelaide utd",
+      "kata": "kartu tanda penduduk",
       "volume": "200+",
-      "tanggal": "2027-01-01T04:40:00.000Z",
+      "tanggal": "2027-01-01T12:40:00.000Z",
+      "berita": []
+    },
+    {
+      "kata": "bristol city vs west ham",
+      "volume": "100+",
+      "tanggal": "2027-01-01T15:20:00.000Z",
       "berita": [
         {
-          "judul": "Live: Auckland FC v Adelaide United – A-League Men round 11",
-          "url": "https://www.stuff.co.nz/sport/361064964/live-auckland-fc-v-adelaide-united-league-men-round-11",
-          "sumber": "Stuff"
+          "judul": "Bristol City v West Ham United: Championship stats & head-to-head",
+          "url": "https://www.bbc.com/sport/football/live/c8044nvd1nvlt",
+          "sumber": "BBC"
         },
         {
-          "judul": "Auckland FC vs Adelaide United – Match highlights | All Football",
-          "url": "https://m.dongqiudi.com/en/live/4590415",
-          "sumber": "懂球帝"
+          "judul": "Bristol City v West Ham, Middlesbrough v Preston, Gabriel ‘fulfilling dream’: football news – live",
+          "url": "https://www.theguardian.com/football/live/2027/jan/01/transfer-window-opens-full-efl-programme-premier-league-news-and-more-football-live",
+          "sumber": "The Guardian"
         },
         {
-          "judul": "Auckland stunned as Adelaide's resurgence continues",
-          "url": "https://www.canberratimes.com.au/story/9416227/auckland-stunned-as-adelaides-resurgence-continues/",
-          "sumber": "The Canberra Times"
+          "judul": "Preview: Bristol City vs West Ham United - prediction, team news, lineups",
+          "url": "https://www.sportsmole.co.uk/football/bristol-city/preview/bristol-city-vs-west-ham-prediction-team-news-lineups_612092.html",
+          "sumber": "Sports Mole"
         }
       ]
     },
@@ -169,11 +169,6 @@ window.BERITA_JATIM = {
       "tanggal": "2027-01-01T14:10:00.000Z",
       "berita": [
         {
-          "judul": "Mahfud MD: Geng Solo Bisa Dijemput Paksa Jika Mangkir dari Panggilan Hakim",
-          "url": "https://rmol.id/politik/read/2027/01/01/733776/mahfud-md-geng-solo-bisa-dijemput-paksa-jika-mangkir-dari-panggilan-hakim",
-          "sumber": "Rmol.id"
-        },
-        {
           "judul": "Mahfud MD Kritik Otokrasi Elektoral Indonesia dalam Dua Tahun Terakhir",
           "url": "https://wow.tribunnews.com/news/424053/mahfud-md-kritik-otokrasi-elektoral-indonesia-dalam-dua-tahun-terakhir",
           "sumber": "TribunWow.com"
@@ -182,28 +177,33 @@ window.BERITA_JATIM = {
           "judul": "Mahfud MD Sebut Geng Solo Bisa Dipanggil Jadi Saksi Kasus Makar, Menolak Hadir Bisa Dijemput Paksa",
           "url": "https://afu.id/hukum-kriminal/mahfud-md-sebut-geng-solo-bisa-dipanggil-jadi-saksi-kasus-makar-menolak-hadir-bisa-dijemput-paksa",
           "sumber": "AFU.id"
+        },
+        {
+          "judul": "Mahfud MD: Geng Solo Bisa Dijemput Paksa! Hakim Diminta Bongkar Keterkaitan Nama-Nama di Lingkaran Jokowi",
+          "url": "https://monitorindonesia.com/hukum/read/2027/01/641057/mahfud-md-geng-solo-bisa-dijemput-paksa-hakim-diminta-bongkar-keterkaitan-nama-nama-di-lingkaran-jokowi",
+          "sumber": "Monitor Indonesia"
         }
       ]
     },
     {
-      "kata": "ahmad sahroni",
+      "kata": "seleksi anggota kpu",
       "volume": "100+",
-      "tanggal": "2027-01-01T06:50:00.000Z",
+      "tanggal": "2027-01-01T12:40:00.000Z",
       "berita": [
         {
-          "judul": "Polda Jatim Periksa Kompol SA Terkait Dugaan Permintaan Uang Rp20 Juta",
-          "url": "https://tribratanews.polri.go.id/article/polda-jatim-periksa-kompol-sa-terkait-dugaan-permintaan-uang-rp20-juta",
-          "sumber": "Tribratanews"
+          "judul": "Pendaftaran Dibuka 31 Desember 2026, Ini 15 Syarat Jadi Calon Anggota KPU",
+          "url": "https://video.kompas.com/watch/1977248/pendaftaran-dibuka-31-desember-2026-ini-15-syarat-jadi-calon-anggota-kpu",
+          "sumber": "Kompas.com"
         },
         {
-          "judul": "Sahroni Minta Kapolri Pecat Oknum Polisi Minta Uang Gelar Perkara",
-          "url": "https://news.detik.com/berita/d-8822752/sahroni-minta-kapolri-pecat-oknum-polisi-minta-uang-gelar-perkara",
+          "judul": "Pendaftaran Calon Anggota KPU-Bawaslu Dibuka 7 Januari 2027, Timsel Jamin Independen",
+          "url": "https://www.kompas.id/artikel/pendaftaran-calon-anggota-kpu-bawaslu-dibuka-7-januari-2027-timsel-jamin-independenpen",
+          "sumber": "Kompas.id"
+        },
+        {
+          "judul": "Akademisi Harap Kerja Timsel KPU Tak Dibenturkan Revisi UU Pemilu",
+          "url": "https://news.detik.com/berita/d-8822204/akademisi-harap-kerja-timsel-kpu-tak-dibenturkan-revisi-uu-pemilu",
           "sumber": "detikNews"
-        },
-        {
-          "judul": "Viral Minta Rp 20 Juta untuk Gelar Perkara, Kompol SA Dipatsus",
-          "url": "https://berita.liputan6.com/regional/read/8363024/viral-minta-rp-20-juta-untuk-gelar-perkara-kompol-sa-dipatsus",
-          "sumber": "Liputan6.com"
         }
       ]
     }
@@ -850,6 +850,53 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
+      "topik": "Bencana & cuaca",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "detikcom",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOMllqQ1lwR1RqcVZqZWhocTNNSkhXUlg5enY5RTVqN2V6THVxOG5wenFXTm5LU1gyQzRHVVE2dXFaeEozVnRKcGJ5eEZCSUpEclhrbldjVHNzOUZ3czlmakNGcWRfME1abHZmY0VlX19nLVg4Tmd1LTVLbzdhS3J3M1VMTkZPaW9JQ3NkaC1DaEZLRk1fNFJGMndjREZDaElmSHU3MDRn0gGrAUFVX3lxTE5MeWctSFdmVDBfdjhEX3VpZ3FUb2lBYzg5QVEwX0RLREhCaG5KRVFQVTdtSlBkRUNQMlR6emN5Qm9KeUhad2pEc0hHREt6Z21iRXBTd3dlUUlfbnVRcTk2UUhib0txRFVCWFdjNUZBaVh5a25KZ1FBSXU2RXFITHVBN0JxOTFqdDNySXkwV3hoLWhFMFhwcWdocUpVUm1aNDFrNjdreHYzbDNzNA?oc=5"
+        },
+        {
+          "sumber": "20detik",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNbUxoQW01ODVtOV9GbjJBV2dzR00xbTFiZUtQVGxidjRIVkNsdVNJNHVxaFg3Wm8taUxOUHBHVFZzRHFtLVh2V1ExeUsxaTdJY292ZWFrN25QdnFTRm9QQ0M5Q3pEcjF4LWhBd1duaHBsdTR0MGZaemhXbnpHYnE0eV84eXRWMWJSaGw4aEdjempsWlpCb2lua0xaOUlBci1PaURQTHNGWUlBTUt5?oc=5"
+        },
+        {
+          "sumber": "Suara Surabaya",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOcmd4QVA4T21ldTBEeEhXZmtwLUVLalIyTmhYa3VES2RkYVM0R3R2Q295NWZscjRWU1ZtWWk1N0VDMmR4Wm9DWklTT1Ixcy04cTBDUjFhSXFOWE9SM29ZWV9hUEhyWE9WT2pNYmFqR0JRa3c5am5sR2dtcDRMakNiV1ZBRWx3a2g0SjRXTUotZl9PbmsxbjhLLU80Y0IxVjdjangxR2lfRDJKZS1aelRGLVNTQTk3ZklPRGdsM1BwS2c?oc=5"
+        },
+        {
+          "sumber": "SinPo.id",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQYm1fN2k1dWtCd0tPRDYweUV4emQ1X0l1VlVIeDhKUnZlaExYNnp6alJEa0FQUTI5ZzAxU0ZDRkhlWHYzbU0tMjd6LWNPN2VfcVl3TU5IMkNIbFU0V1lWUlNhcVhXUmpXbDJxN3NVc2tpQjRHSktPVTl1WDNxY0xNWjRZSFE?oc=5"
+        },
+        {
+          "sumber": "SIGAP88",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1QLXRFU3daSnFaU2cza1FLQUFWNkxLaF9nYVRjM0JKT09PaW9McFVuVEd5OUxMaVBTUXlhVWh3MzJOa0xKMnhOaVRxZ1NmemFUT0IzYjB4TVdJUk5lb1QyUVhsVEgxODdRT2ViQVJmdw?oc=5"
+        },
+        {
+          "sumber": "Jatimnet.com",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5wOTF4aXp2bFVPdlpQVWtYTWVLUVdsdVhfb3h2Qlh1MVg0c3JIMVZRXzRRbkRxQTZrOVY3c19TTmhBZVB3QjJJRDJscFhERVl0eXpUZG5ZQ1FMdEtqS2ktaWVXZng2V2ZFVWxRbHg4UThvMEpMSXVWLTIzemxLdw?oc=5"
+        },
+        {
+          "sumber": "Sin Po",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQbFJEMUd6bEY3X2dhazFxalhhVDZMQ0NJdzdKaTl0UkdXSS0wY3JCeUYtalVHVGdjWDVQVEFVanFkd0kzWk50dUZHX1pEU1Q3dmZHZG9fLXhkMlh1eERWUXpTNENlLWR0YkVMakNta1lYQ0NIRjg0OGFRLVNHOUJaTEsxVkJCMzJFSW4yenVjWURsMm8?oc=5"
+        },
+        {
+          "sumber": "BeritaBojonegoro.com",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNc0s1VVVfNk9QQm9hMHNyOWZEUlpJZVdMeGVzTUtrNjdxb3E1b3ZkU1RRbXVwTHBxaHVMVjhvb0h5QXNiTVF6Uncybm16NngtMnU2NTJCNUR2cFF1Smk3YS1sMDBOb2NvNGFwRmxsb1ltaVZIdWtzUmxsQ3dSbzZSYl9XT25KZVZnVHh1eGdJUzBPMElmMEp4aEFB?oc=5"
+        }
+      ],
+      "dpc": [
+        "sby",
+        "tgl"
+      ],
+      "judul": "Gempa Hari Ini M6,8 Guncang Trenggalek Jatim Terasa hingga Surabaya",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBaQjhwbk5weEVmQS1MMW5GcURMdklfOEpNLVcxbVB2Snh0T3lGeVpnRTF6OV8tSm80N0tSUXZzbzFYOEVQTDBkRHBQc05tM1ZacWdEWDNwZW9DTldsUFBCXzBXMmNhYTg3ZHJPcnJ3?oc=5",
+      "tanggal": "2026-12-31T03:00:49.000Z",
+      "sumber": "Penasultra",
+      "hot": false
+    },
+    {
       "topik": "Hukum & kriminal",
       "ringkasan": "",
       "lain": [
@@ -1070,49 +1117,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPSW1RYTN2cTlVd3pBZ1UxQUJGUXVNRzF4TjRvS2tqTTBPME0wdWxGRUJldmZSd2V5bmpJcmdTNHFLMGVkdXdYWjR6ZV9XZzBralNHb1ZHd0FaV3J3LTlVX3NjT3lucUxNbHpHaWlROXdzZFV0djZnemF6RWVoUDRfZUtJRHZkZnBTUlBzYnJiNVZNR00tZXR5MldvaEZPQnNSZEpYTmRUdFB2OFN1dzUxRmJmVHcyRExmYlQyb0UzTm03Z1B3d2N3TQ?oc=5",
       "tanggal": "2026-12-31T12:32:00.000Z",
       "sumber": "Kompas.com",
-      "hot": false
-    },
-    {
-      "topik": "Bencana & cuaca",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "detikcom",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOMllqQ1lwR1RqcVZqZWhocTNNSkhXUlg5enY5RTVqN2V6THVxOG5wenFXTm5LU1gyQzRHVVE2dXFaeEozVnRKcGJ5eEZCSUpEclhrbldjVHNzOUZ3czlmakNGcWRfME1abHZmY0VlX19nLVg4Tmd1LTVLbzdhS3J3M1VMTkZPaW9JQ3NkaC1DaEZLRk1fNFJGMndjREZDaElmSHU3MDRn0gGrAUFVX3lxTE5MeWctSFdmVDBfdjhEX3VpZ3FUb2lBYzg5QVEwX0RLREhCaG5KRVFQVTdtSlBkRUNQMlR6emN5Qm9KeUhad2pEc0hHREt6Z21iRXBTd3dlUUlfbnVRcTk2UUhib0txRFVCWFdjNUZBaVh5a25KZ1FBSXU2RXFITHVBN0JxOTFqdDNySXkwV3hoLWhFMFhwcWdocUpVUm1aNDFrNjdreHYzbDNzNA?oc=5"
-        },
-        {
-          "sumber": "20detik",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNbUxoQW01ODVtOV9GbjJBV2dzR00xbTFiZUtQVGxidjRIVkNsdVNJNHVxaFg3Wm8taUxOUHBHVFZzRHFtLVh2V1ExeUsxaTdJY292ZWFrN25QdnFTRm9QQ0M5Q3pEcjF4LWhBd1duaHBsdTR0MGZaemhXbnpHYnE0eV84eXRWMWJSaGw4aEdjempsWlpCb2lua0xaOUlBci1PaURQTHNGWUlBTUt5?oc=5"
-        },
-        {
-          "sumber": "Suara Surabaya",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOcmd4QVA4T21ldTBEeEhXZmtwLUVLalIyTmhYa3VES2RkYVM0R3R2Q295NWZscjRWU1ZtWWk1N0VDMmR4Wm9DWklTT1Ixcy04cTBDUjFhSXFOWE9SM29ZWV9hUEhyWE9WT2pNYmFqR0JRa3c5am5sR2dtcDRMakNiV1ZBRWx3a2g0SjRXTUotZl9PbmsxbjhLLU80Y0IxVjdjangxR2lfRDJKZS1aelRGLVNTQTk3ZklPRGdsM1BwS2c?oc=5"
-        },
-        {
-          "sumber": "SinPo.id",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQYm1fN2k1dWtCd0tPRDYweUV4emQ1X0l1VlVIeDhKUnZlaExYNnp6alJEa0FQUTI5ZzAxU0ZDRkhlWHYzbU0tMjd6LWNPN2VfcVl3TU5IMkNIbFU0V1lWUlNhcVhXUmpXbDJxN3NVc2tpQjRHSktPVTl1WDNxY0xNWjRZSFE?oc=5"
-        },
-        {
-          "sumber": "SIGAP88",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1QLXRFU3daSnFaU2cza1FLQUFWNkxLaF9nYVRjM0JKT09PaW9McFVuVEd5OUxMaVBTUXlhVWh3MzJOa0xKMnhOaVRxZ1NmemFUT0IzYjB4TVdJUk5lb1QyUVhsVEgxODdRT2ViQVJmdw?oc=5"
-        },
-        {
-          "sumber": "Jatimnet.com",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5wOTF4aXp2bFVPdlpQVWtYTWVLUVdsdVhfb3h2Qlh1MVg0c3JIMVZRXzRRbkRxQTZrOVY3c19TTmhBZVB3QjJJRDJscFhERVl0eXpUZG5ZQ1FMdEtqS2ktaWVXZng2V2ZFVWxRbHg4UThvMEpMSXVWLTIzemxLdw?oc=5"
-        },
-        {
-          "sumber": "Sin Po",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQbFJEMUd6bEY3X2dhazFxalhhVDZMQ0NJdzdKaTl0UkdXSS0wY3JCeUYtalVHVGdjWDVQVEFVanFkd0kzWk50dUZHX1pEU1Q3dmZHZG9fLXhkMlh1eERWUXpTNENlLWR0YkVMakNta1lYQ0NIRjg0OGFRLVNHOUJaTEsxVkJCMzJFSW4yenVjWURsMm8?oc=5"
-        }
-      ],
-      "dpc": [
-        "sby",
-        "tgl"
-      ],
-      "judul": "Gempa Hari Ini M6,8 Guncang Trenggalek Jatim Terasa hingga Surabaya",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBaQjhwbk5weEVmQS1MMW5GcURMdklfOEpNLVcxbVB2Snh0T3lGeVpnRTF6OV8tSm80N0tSUXZzbzFYOEVQTDBkRHBQc05tM1ZacWdEWDNwZW9DTldsUFBCXzBXMmNhYTg3ZHJPcnJ3?oc=5",
-      "tanggal": "2026-12-31T03:00:49.000Z",
-      "sumber": "Penasultra",
       "hot": false
     },
     {
@@ -2362,6 +2366,32 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
+      "topik": "Bencana & cuaca",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "Kompas.com",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQOE5Pc3BWcTQ3V1Z4UmVEVy16eWRXcVhISVhGZ0dSM05xb21NYnBHbjVqZVJtQXg3Mm1LbDM2UWpFUExOVnVwbDNOaXEtSjVnaFVDMXp4SEFQN2lSQXdUWmdGdThXejZOdlNsaDVYSldXTkR0UTdmM1N2eFdGQnIxdVRrY3RTR2N6Y2JUUlhvSklHT0pPdHc1RUVLVk52OU5WOWFrdUN3eFM2R0NTaU8xZmpPdF9JQTJI?oc=5"
+        },
+        {
+          "sumber": "Kabar Nusantara",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOVHFjekVDWEphRGpzMXNUTEVCVUFPbzRqc2hqSFdkRFpUVlF5dUR2SFRlSkcyNU50RDUxRHozM3JHOTB0cmoyZ2trZ3JJWExieDVac0pXdng5NWNDa2gzQnJpTUQ4SGZYNXc2ZnBMNmYzNnJ2MzJOZUpzemhmZThkUk5hdWIzTWRSekE?oc=5"
+        },
+        {
+          "sumber": "VIVA Jatim",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNWRMclVDM2NUZVpsenpIZGVCRlB1NUk2NFZpd2QteHhHNVdRSWhqZHZ3TE55WURPY040WDd4b2R0NF9lX29PZHIxRUEybXZhbXVWNXcwQXpqX1lOTUctaV9RTnI2bFN3UDF3cVYxZzJURV9QcHBNeVczY2lPUkZSRTFVVmtuRkppeWkzd083eWVPUUtHS0l1LV9BQ2dYNXRaT1Q4d3lST216X0RPeUVqWmZKZlh2d2xDY3U0NHpzRmRGZ9IBxwFBVV95cUxNQm1hXzh2M3ZUU1hVZTNlZmMwaWVBSFBYRk90alR5eTZiLUpuVFJySDhUakJaRWQ0dGxRVHRRRjNyNk5YeGluQUljaXZLakVYd1BjLVRVYURvMlhJSk51UDdyWWRGWWxvVERSN01KOUg5MG5sMjVuNFRyeElhTHVtZmRxdkl5Z3p6bFM5TDJScUo4YVNzY2FwZmdhVnE2MWpHRnhqU04tM29jVDhjZFdGa2x5VUo3MU8wZWFDaHhad0hlUUZfUDZj?oc=5"
+        }
+      ],
+      "dpc": [
+        "btu"
+      ],
+      "judul": "Khofifah Pastikan Banjir di Kota Batu Sudah Surut Total",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOVXl6U3BXR3dqa2pwNFh6WnBZaDI1N2ZrTkExSEtpODJLN3o3MVlSaDBqZzVqR1VsWlJ0WUFlTHpJdm9GNElKb2cxRmRSUWFqU1VWdGVDQ2duNkQ1SWJPY05WckRvWi1LdDJNVjRXMjVzNXpWckxJcVdkTXBHclVESnU4MEpSUWFicnNUbVVpQV93bk1yUTJHbVVhS0I0VDBKMm04cw?oc=5",
+      "tanggal": "2027-01-01T13:14:02.000Z",
+      "sumber": "Suara Surabaya",
+      "hot": false
+    },
+    {
       "topik": "Umum",
       "ringkasan": "",
       "lain": [
@@ -2385,6 +2415,32 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQNlEtRUxpc1BQNEs4bXpGYVNSUTI1cGN4cHh5Xy1uVDhieTJqVDRxekRCbllDSFctZ0JTU2JISGRTczR2ZW16bWtrQjE4ZUFfQk5CVUE4SHlYVWQ5dTJFUkNDXzNIb29rTGtlY2xDZUFfU2xOcDZQNWhnODBKM3c0ZWt6VW14X1dFbDN4UG1neUZYZll4S3NYRE9ORjZOT3ZEUjhxYzcyam5UX1BUNE1WZXpRck5WdTBtNFZyLWJORlBWeTh5cGl4WU9DbUt3X2M?oc=5",
       "tanggal": "2027-01-01T04:48:39.000Z",
       "sumber": "Suara Surabaya",
+      "hot": false
+    },
+    {
+      "topik": "Hukum & kriminal",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "detikcom",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNLVNKcU9TRzBTaGg0bl9Ra1FmY0psazF6Q3hoS3h2ZXpDR21CaFhZWFNxNGd1eW9VVEJtdnotam51RmtfVzZzTE5ZX05qbXQ1NU9qd21IMWhxR01jbGJ5LThPOVNBdURjaEtYbE9qVnpaMm1ORlJ4NlRCcnNfYVRtekhfblZWSXphV1JTQ05ScGl6Z0dEc2c5SkxHeDNTUzdDZk1pN25ma2LSAa4BQVVfeXFMT1RuSzJPVHVYWTZmUE5JVmV4X1V6cXl6UGMzUUlmbDB1MVdZV2V6bE9iSlhBNXYwMXI2OFBqZDB6WHpfQU42RjltRzQxN3FIblBfcE5hSndOejc2bkRXVUJWbV9sSnV3TFlpOVNVYXFqTzlmYUV5eXA1b2N0NFF5OFV2OGhHeExBVTlMMnljMkJndV94RHhGVWhOekFRWHBsX3lDZDZNTHFISUsxOHNR?oc=5"
+        },
+        {
+          "sumber": "Nahdlatul Wathan Online",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPU0pKcXdodElCeFF5OXJYQVFPMHFROVNZRHktQnB5cGtFQTdNbThjVmlYWk10M0xLb29FYlBjcUdpZ0g1SFZ2NEd2MF96b0x3YXZaMmtZNElkazVtT0dkVTd1NzMxSHlhN0RvZ1p1c0ZtTEVZZ0hvMmZlQy10QTJ5NnUybm1wUHJ3NlE?oc=5"
+        },
+        {
+          "sumber": "Korlantas Polri",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQZW9kbXU5d0djSUd1S1hNNGVGM2RhMVpBR0Y1cE1jV1Q4cTJ0NWtuWTQzdDY2UzVHeXVDOEpuTDJYQ1R5bHRfYWJkZHI5c0JFMGI1OWZXNzh4dF9uYXpFbUVha0FDVzJSOUhGWlpGTjdJbC1aTFFvQ1dHNXlORGdKS2dWaHJTYlFRakRwZXVkVGlueklUaGVma2N3STdhZndCNTRzOC1FQU9WUWdzQUdUdXM0a0VwWTNtRFUycTExWWtpLXZWVThLMXNUaw?oc=5"
+        }
+      ],
+      "dpc": [
+        "btu"
+      ],
+      "judul": "Libur Tahun Baru 2027, Polda Jatim Terjunkan Personel Ditlantas Urai Kepadatan Arus Wisata di Kota Batu",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQc3ZsSlNLRGtCdlVUUVV1cnJGd25LeWYxYjBJMjU4eDJsd3hpbXJ5NC1pWlYySUhZSldEV18yLUJMTEpadVcxWmhrMURReHZjNVplZFhNWXNyeTdXYlVnZTVsNEVBTWkwUENPbzJ3WUdGSHYtSHNscDBRVzdnaUE5dElUa2g0RWxJR0JXMV9mbzlyZmNqTkI4MVU3d283SzVrSkNNR1pINWIxNnZ4dVNmc3k4ZkVrdmhMbjREdE1SanNTOHIteTJxTlpBNnRBa0dHcjVtVVJ2cm4?oc=5",
+      "tanggal": "2027-01-01T02:46:00.000Z",
+      "sumber": "Website Resmi Polri",
       "hot": false
     },
     {
@@ -3090,28 +3146,6 @@ window.BERITA_JATIM = {
       "lain": [
         {
           "sumber": "Kompas.com",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQOE5Pc3BWcTQ3V1Z4UmVEVy16eWRXcVhISVhGZ0dSM05xb21NYnBHbjVqZVJtQXg3Mm1LbDM2UWpFUExOVnVwbDNOaXEtSjVnaFVDMXp4SEFQN2lSQXdUWmdGdThXejZOdlNsaDVYSldXTkR0UTdmM1N2eFdGQnIxdVRrY3RTR2N6Y2JUUlhvSklHT0pPdHc1RUVLVk52OU5WOWFrdUN3eFM2R0NTaU8xZmpPdF9JQTJI?oc=5"
-        },
-        {
-          "sumber": "Kabar Nusantara",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOVHFjekVDWEphRGpzMXNUTEVCVUFPbzRqc2hqSFdkRFpUVlF5dUR2SFRlSkcyNU50RDUxRHozM3JHOTB0cmoyZ2trZ3JJWExieDVac0pXdng5NWNDa2gzQnJpTUQ4SGZYNXc2ZnBMNmYzNnJ2MzJOZUpzemhmZThkUk5hdWIzTWRSekE?oc=5"
-        }
-      ],
-      "dpc": [
-        "btu"
-      ],
-      "judul": "Khofifah Pastikan Banjir di Kota Batu Sudah Surut Total",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOVXl6U3BXR3dqa2pwNFh6WnBZaDI1N2ZrTkExSEtpODJLN3o3MVlSaDBqZzVqR1VsWlJ0WUFlTHpJdm9GNElKb2cxRmRSUWFqU1VWdGVDQ2duNkQ1SWJPY05WckRvWi1LdDJNVjRXMjVzNXpWckxJcVdkTXBHclVESnU4MEpSUWFicnNUbVVpQV93bk1yUTJHbVVhS0I0VDBKMm04cw?oc=5",
-      "tanggal": "2027-01-01T13:14:02.000Z",
-      "sumber": "Suara Surabaya",
-      "hot": false
-    },
-    {
-      "topik": "Bencana & cuaca",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Kompas.com",
           "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOUlpsRnB2N1JEdEc1cm5EcC1KSUpTUXRBbG0xeXF6ZHJPM0Y4Q2QtWVRJbEV4Z2RTM09mX3lvaVBLbGczTkNVajZkcFBra3BKRjZ3WVhLXzdwTmw4SzRMek9YSmgtZkNHM25vZFJUYlQ4R0V1ZlBTVmZiVGdpSXZwSGhiRGtuTGFUZjZfd3hwREJRN3RxVUVjcldkeUw2LVZnem9DcXpTLTZ1UlNLZkMwNXN1VDFDRnpuWnlXNVc5YldVNGx2WFBOYg?oc=5"
         },
         {
@@ -3126,28 +3160,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUllkRXZJMjhScWhrdnRLVDNaeFQ0Wk5LakpjVGQ2a1pkMDZ1RC0tSkxqS3BtWjU5TUduUnNsVF9sR3FxMjhvcGZuNWdFRFJKbU1CRWRFV3YxUUtfeG44OE5ab2V6N3lwYzhuM3pFT1p6V1RjRUVzcDhKRGx4TXVJSjNBRHlhR0syVmhySVBneTZSNWFTdklHZFNZS1cyeWNIWXBjTVZleGg5TlNFMk1pQ3hLSdIBuAFBVV95cUxOb3FPdWJlUTJvWS0zbXVzdTNTdTNWa1BDQUdCeEtmczEzYy01aXdJUEhYdy1pYlVqZE5hWDZucDBRYmZxaS1MdnZEQUhKTE5XV0VweWVvaG9rVTRJaC05dEYxTnplLVV0ejdFQlVYc0FqWG8xSmVXSHo5Y0ZzckVQaWQxTVA3S09QZ2dtd2lJMXAweXZPUWZxOTJkV1FnczR2NW5mTGZHVVJsRndhdU5DMnBoRHlFeHFF?oc=5",
       "tanggal": "2027-01-01T09:50:44.000Z",
       "sumber": "detikcom",
-      "hot": false
-    },
-    {
-      "topik": "Hukum & kriminal",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "detikcom",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNLVNKcU9TRzBTaGg0bl9Ra1FmY0psazF6Q3hoS3h2ZXpDR21CaFhZWFNxNGd1eW9VVEJtdnotam51RmtfVzZzTE5ZX05qbXQ1NU9qd21IMWhxR01jbGJ5LThPOVNBdURjaEtYbE9qVnpaMm1ORlJ4NlRCcnNfYVRtekhfblZWSXphV1JTQ05ScGl6Z0dEc2c5SkxHeDNTUzdDZk1pN25ma2LSAa4BQVVfeXFMT1RuSzJPVHVYWTZmUE5JVmV4X1V6cXl6UGMzUUlmbDB1MVdZV2V6bE9iSlhBNXYwMXI2OFBqZDB6WHpfQU42RjltRzQxN3FIblBfcE5hSndOejc2bkRXVUJWbV9sSnV3TFlpOVNVYXFqTzlmYUV5eXA1b2N0NFF5OFV2OGhHeExBVTlMMnljMkJndV94RHhGVWhOekFRWHBsX3lDZDZNTHFISUsxOHNR?oc=5"
-        },
-        {
-          "sumber": "Nahdlatul Wathan Online",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPU0pKcXdodElCeFF5OXJYQVFPMHFROVNZRHktQnB5cGtFQTdNbThjVmlYWk10M0xLb29FYlBjcUdpZ0g1SFZ2NEd2MF96b0x3YXZaMmtZNElkazVtT0dkVTd1NzMxSHlhN0RvZ1p1c0ZtTEVZZ0hvMmZlQy10QTJ5NnUybm1wUHJ3NlE?oc=5"
-        }
-      ],
-      "dpc": [
-        "btu"
-      ],
-      "judul": "Libur Tahun Baru 2027, Polda Jatim Terjunkan Personel Ditlantas Urai Kepadatan Arus Wisata di Kota Batu",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQc3ZsSlNLRGtCdlVUUVV1cnJGd25LeWYxYjBJMjU4eDJsd3hpbXJ5NC1pWlYySUhZSldEV18yLUJMTEpadVcxWmhrMURReHZjNVplZFhNWXNyeTdXYlVnZTVsNEVBTWkwUENPbzJ3WUdGSHYtSHNscDBRVzdnaUE5dElUa2g0RWxJR0JXMV9mbzlyZmNqTkI4MVU3d283SzVrSkNNR1pINWIxNnZ4dVNmc3k4ZkVrdmhMbjREdE1SanNTOHIteTJxTlpBNnRBa0dHcjVtVVJ2cm4?oc=5",
-      "tanggal": "2027-01-01T02:46:00.000Z",
-      "sumber": "Website Resmi Polri",
       "hot": false
     },
     {

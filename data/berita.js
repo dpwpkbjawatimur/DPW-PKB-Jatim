@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2027-01-01T15:16:58.929Z",
+  "diperbarui": "2027-01-01T16:14:03.167Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
@@ -573,6 +573,10 @@ window.BERITA = {
         {
           "sumber": "Malang Pariwara",
           "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOb243R1NfNDVvUmQ5QWFqN3JObG1ySDhfTDN4a3I5eEVyQUJSMzNNVXdyMjVNLVktc2U3VlFWaFhFd292Y2RNZG5ZTWJLcmVDeXE2dDNUdEZ3OERaX0xILWVaQXBJTDlrZGxaZmt5STZJeVdMLXJRblpUN2FMM1R3MDVzZ0p0cU5HS2dObTZacjZFcU16ZW9XQVJUU3k?oc=5"
+        },
+        {
+          "sumber": "Ketik.com",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQNnR1NmZzcVYzdjFXTE5ZQnhkU2xub21ZUy1QdG1TOUZPSlROVktJeDNhaVRqZ2M0QWJrWjJfQjlEbTBUUENTcmU4MGYyT2FKekFFQkhXZ1RGY0xLOVBVbXBVX2V0Z3drMnV2bkpQZ0JwZTlHODhhd0FjNVdPVThEVC1ZdHdCRkZZaEhQQkN5S2tCMFVmZm1teWdjVFhVRzRucVZzQ0wzM1RhbVUzUlY3clFKWDdpOFUwVTgzbDFTVUNMcTZYQnVqeXB5Y1FaVzDSAa8BQVVfeXFMUG51TlR6LXYxS19xUlFFRGdUUU1XalpWeFdKS0VsdEFSNHVBVGg4cFpoX0lzbHBoUkg5WFE1YzdlckplYTlaTjFMX1JaMUFubmkyUDVIQnVIXzdxVTRzRUNwaG5YV19naFpEYUVDUFMtTndnSU5zVHRSRzFFNktjZDRfeGdfellPMGN1SnNLVHZVejRDazMtazA4OW9FUWJvVWhRTFZXcEhiZzNkX2lScw?oc=5"
         }
       ],
       "dpc": [
@@ -2207,22 +2211,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOMzNlekN0VmhsUGtWalNuU3lRNlhhQmExWlhxb1ZXeWd6TjRvWERvWXhuNDcteWFRX2tvN3dOQlA1X055cHVWNEo1a0psN0h1bDZGUWdtY1FRSHR5YXZRSHJIdEp2Yl9ZNzhRb2xZUFluTkpLZy1PNmZNNVNBMFUzNkh3YS1za0R5SkJCYVJONm96S0xaWFlvUzVzb2lPQUs5RHVlTQ?oc=5",
       "tanggal": "2026-12-25T22:34:44.000Z",
       "sumber": "infodesanews"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Radarbangsa.com",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSHZSWUpWYi1IaGVWX1hqMWlaejU0cGZObjc3MjFzOXhjWWlxamVhMS02TFdxNnRGZ2FybGYzOUw3WTFEMjMwNnRJd1A2bkdLOENhaWNzVERlT3hpVGNabFBfdWFhM2NCOWt3ZzFCSENldERaMFRlVUZNNlVRTHp4eFMtcGZkZ1ZEaHZmZFNzQm8zXzNjVUxOQVRsRktRVHVnSDZxVUdpU2pxZmZ0MjZrMFpQeEtLZVJqREtPbUZGMkFPdw?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "Arzeti Bilbina Minta Pengawasan Pangan Nataru Dimulai dari Distributor",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOY0Y1V21IaWExVFRrQ3E0M1pDdHZ4MUlPZWs3bW5IM0Nya0RIUkY2Uk1LaXlLMnVCbm14YWIxVE5CTHlIQVRtUEFqMnloblNzQjNFRVc5aWU5QTlhdHhHNS1rV21NUVpUVWZBOUhPYi1sb1RMRk1mYjFjUlRTMFVwRG5lNHFhdF9IQ3VvRFNvUUxKQ0RCYTY0?oc=5",
-      "tanggal": "2026-12-25T15:21:11.000Z",
-      "sumber": "sudut kota"
     }
   ]
 };
