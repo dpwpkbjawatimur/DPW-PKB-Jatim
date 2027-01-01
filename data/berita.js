@@ -1,8 +1,32 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2027-01-01T13:28:49.875Z",
+  "diperbarui": "2027-01-01T14:22:48.869Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Jatim",
+      "topik": "Legislasi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [
+        "sby"
+      ],
+      "judul": "Ketua Fraksi PKB Soroti Kinerja Pemkot Surabaya, 70 Persen SWK Disebut Sepi",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNODQ2MzVSTFhxQ2FYX05NckxtRlh4LXhoa3VmZkdmWDcxZkl3dElzTDUzekQyejEzNHkwZWRDa1pWdWtuZ0RCUW81TWlLWVBfa3VZb2JMMmF6Z2x1QTdjOHRfVG9EdFVSRzZoMmRJd2UtSTc0T00zREdUV2hJMG4tbDVXdHFYYU9JWjFrZ0RjaWx3dFFmdjNraHNCVGNCM3BkdWtDeHI2THBXSkdVeVVZ?oc=5",
+      "tanggal": "2027-01-01T13:56:40.000Z",
+      "sumber": "Kabar Jawa Timur"
+    },
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "DPC PKB Aceh Tamiang Kembali Gelar Jumat Berkah, Sasar Lima Desa di Kecamatan Bendahara",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNYkVlODdSTFpSU2JfOEJETUNXUFZLTlhHUzJpRENtTndHaUVERmZrQTZ6bVRpYzk0QnpiV1NndF9UZnVtTEg1T3dON0h3ZnZ5ZGNpZGdOQ3FuTGZPRTJjSy02OGxaWkQtNWszendodXp1Vk53enRZQUxZQ0ZyRHdOVW8zd3dTQzRhUlZkNS0zZWo0ZlRwZnRZSXRtWUdhT0I3bzJReHF2ZW9jU0xPOFlkX1NmRXZUWDdqeEh3VHlLbWNLSUwzOHfSAcMBQVVfeXFMUDF5RFJnUGZUN2RybGJoWHY5R3NvbGp0dUV5Ym1HaGhIeVBucmtJQzZta1BUNngtZkFPclRVVWNWNmV0OXFDcTVncFotUHZZQnBFcFN1eU94Z1d5TDNzblRRYi1ieWhMMXJOMEZnZHhRaEYzWFdlMlJ4RWxuendUWG9BX0wwWTNIeFBzV0VVbFB4cG50TGg5dVo4UjE2VWw0MlN0NmF4MW1jbThvaWdzTU9wUVJMTTB4U2lneU1UOWRhTWp3?oc=5",
+      "tanggal": "2027-01-01T10:00:08.000Z",
+      "sumber": "Kabar Tamiang"
+    },
     {
       "cakupan": "Luar Jatim",
       "topik": "Pendidikan",
@@ -2223,35 +2247,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNRWhLaHJ6UVR6TnN3Tmg5WWJaWXZaNEdBYmNGVVNwZE1Da3VKWDRTa1Z5SFBMaW40MU8wZ0Y4UWtDQmNJUUMxUEhiZXJpRF8zVDU4QWFnTElUMlNJb2ZRNlVzbmdNd0wzb2N5YkVKZG5pWWVENHBHQV9FQlc3MnhGZ19fT3lCQVNhbTFQVWVrS3RlMlgxbUJKRmhmQXd4RTJtdUh0bG1MUzBEYWMwWC1uVndJbDQwNnFZbmlmNndnN19EQy1BM0E?oc=5",
       "tanggal": "2026-12-25T14:49:04.000Z",
       "sumber": "BeritaNasional.ID"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Kemanusiaan",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Panjinasional",
-          "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPWkZnWV9INUxiRFdCOTlCVTY3N01oYmxlbXBOVUxKSUxMNTJMeG12Vk12YUdqOEZ5T29nRGdYQnlQQVRPczlyZlhFTmRtUkpMaW1BaXhNdHFXMWQxLURWbmNpRDFhNzc5M2Z1WUhTdy15allxZF9jQ25YQ0ZidjhpUURmSmVKN1owVjRWV1FlNWVWWE5XWi1QMDhHaHc1WDRRSHdRSTBiMGp0djBiUEVuU0Z5Mm1RWXc3UWxWakR0OHNwWU12cWdFRjVJaE0yWnROdWEtRlV1al9IMzByVnhEdHJPQ3hCUnpGOFlGMnVMeHNmY284dGfSAfsBQVVfeXFMTkxWQUdLQkJxb3ZyVkRRUmZiMkdLV185dDlnVTBCMlktZ2tCNWpidko0WHM5cHh2blhLbXo5SFRXcnNlckR2dGJNWS1Fb0QtRnctZE92cUxDSlR3eEFka0l2ODBnUUM2aHBjZDZPZGh2eTBKcTNlUXhmV3hYZFMwYlV4WFVuNzBvUXhJT2JYeXdzNXE5T0hfalo4aDdsWFphdXVlRmJQRGtjckhKeVlKN2JTS3lnZklVSkZfWnlMT1A0R3VCVm1kWUNUeGRwNGd2aWdxYVVsQ1dVb293WkpUbXBZVkQ2RC00RHk0Q3RDcEJWRzFXVFdRVTV0QnM?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "Sriatun Subandi Sambangi Warga Terdampak Banjir, Empat Desa di Waru Terima Bantuan",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQV0JlVjNSZXJxZFNQUVBwWHFzNWlLdkRYUVhIRHNhSlpUMXRmSWVDS2U1c1lNbWtFQ0FVSklTNzlvQjBkZjZxaDZEaUNqOXBSRVc4bm82MHk3T21ZSW1HaFZKM2Rtb0NRYVNGN2F4SkVob2M2UnZwNW5GWU9yRmxsd1lTYVBtS1RaWVNtb3oycnFKV2JzR1k0b3dWSzc4V0g0eHVUUHNzME_SAbABQVVfeXFMUEtFSlppTUhST1pOWWNmVXVyUXRWeTFheTJqSHpfNTEwdnMwaF9vbG5yNzRFZnNHSDdMRGhZX2NBOWJXRlkxejZEanUwMTlwVnQ3bUVoY2JLMUw3ekp0dWVDUlIwc1M3MVB6dzZFT1JISGtCcU9nOXJJcFU1SVd4eGJsenhWSFNKQlpBSW9na1VCREg5dl9Da3pncUdJUjFhSklaQUo2cnFLMXNrNnpLVjc?oc=5",
-      "tanggal": "2026-12-25T14:11:35.000Z",
-      "sumber": "MediaGetar.com"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Kemanusiaan",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [
-        "sda"
-      ],
-      "judul": "Susuri Permukiman Terdampak Banjir di Waru, Ketua PKK Sidoarjo Sriatun Salurkan Sembako hingga Vitamin di 4 Desa",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQQkptLWlINWtzYlpjVWRhcXBObmdrNzNWdTZtaExhMDFlU2R5UlRLMHdvMllCVGpzMnRyTmdLY3MtLU9zVXZQakcxVmZMMng4cXVQUU1OVVZZcHhWN2l3eUxfeDZVZkluVWlTMzB4RFpkRXVlVmwzZzM5M2Z0S0pnSWZEa04wenNPR1RjMEJ3clRPN2lxWEFkc05zcmlSMHJ1N0pDVVJnM01NeE1TTTVDUE1PQ1RmdWRHWmFzdVdjRjNXLV9pR1M1S19QVGlha1dRVlFGS1B1ZVZOa2NLNmFBOHl30gHnAUFVX3lxTE40a1Q5SEVLVGQyNHF0OUVva1hxSEdLVzhJLXp4Q1prNG5abEdoWkM5eWdld09menYxa1FTcHBINGE3eGQtdHltWHVxSVM5aDF2OF9RcG5XNGhkUmd0Z255aGZBZWdUMXBZSUhoWHlBRGdCMTVxdmU3U3VTQVU2Q1JGTTlDOVNQOS1VV0ZINEZYSUJQekVlamJvc0xrM3VaZWZHMlZ3QkZiRXFveV81NnBCZkRnb2M4bGNPaDJDU2c5b29YTmFFRmtlRjlreXhpZjNUZW9qcVIxNkc4d0c3X2x6ZVFqeF92RQ?oc=5",
-      "tanggal": "2026-12-25T13:44:00.000Z",
-      "sumber": "Republik Jatim"
     }
   ]
 };
