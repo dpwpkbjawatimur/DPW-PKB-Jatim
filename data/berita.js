@@ -1,8 +1,19 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2027-01-01T04:52:26.416Z",
+  "diperbarui": "2027-01-01T05:50:41.406Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Sawah Bisa Dipakai MBG dan Kopdes, PKB Pertanyakan Mengapa Rumah Rakyat Tidak",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPS1FxdUVxMlNYbkI3STgxY2FpUjY1SU94eDZWdmF3MHV5aThkNWRzelBPS0l4dWstTGRuUG0zM0FhQlNOaUJxa2tMTzRzRTVsMDNxV3VfcGZvLXprVTBKcFFyN1JIV3NOZ1FIY182UklMVzZYOUJ3WGY1ekZkU2R6SU9MWWNjVy1KXzlBX3MxbXlzYUhKTzJOeTkwbjBzclQtdmVqcmFWZUZNSlRIZTY1Q1pkaHQxc3B0bUhHTEVDeVhmaUNQa3p5RTBhVdIB0AFBVV95cUxPZmhzNHdGV2UyV081TTAyMkVhaEcyNE1jWkRNR2xSUWk4dVJmTmdnNnNxbHhvNDVPUVB2eGN1bnlfX0lYTEg3YmxLakI4eDQ1SGtCMGh0QndxT3pHdjRZZzVWcXVUSXVnd01JSHZVclg2bVItdzJhb1Y3VzhPRk1oZ3pOMGJIR2xzYXA2cWRLSU1vbmlONm5HUHVVcjFsVXVrOTVsMzduR0doMi0yZGl1MzVndy1CSWIwbWJndzVjQmRUZ3pTY0xYdzFLb0tHeGFI?oc=5",
+      "tanggal": "2027-01-01T05:03:39.000Z",
+      "sumber": "Radar Situbondo"
+    },
     {
       "cakupan": "Jatim",
       "topik": "Politik",
@@ -2257,17 +2268,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNXzgzNmZHYUMtdE1nYkRwbGdvOW5xSWZZUlZjcFotWDdxZ0ZIRXZSWVVucHFiN0YxbldjRmhHV2g4eXRKdkg1TjM2SXlnendEOTZqbzJ6cXZVYkxYd0diS3NCTE5YbFVDdXh5SW40MWxmeXhBc2JBeVNVdlA5dnVRWFk3ZzR0M3lldWo5THJFOG5ib3UzbUNZVXZnSzJpWVh4UUF4d282TTlkQ19NQ2ptbExKaWFlYmZsVmNQVnhNeDh3Y2stZUVNV2owY9IB0AFBVV95cUxOUklXVHNra1h5WWhJNDJJbmwtU0JMUWFIQWJZWDFSUzNHVlI1ZVRzYmF5UU5jbmQ0Q2YwTVlNSklHT0hsU3hubHdoQzAwUFRzc0luaF9mTzhfZGJYRlBsQ21CT3RoWTd5Qk5lSFFDMXFGQ016cFZ2SDFqQjJ3czNrZzJGa0pmV3h1WGtROUxFejFHZ1BsTmFwOVhDY3dNS041UTVDTlVfY1lGeVN6aHVfMUZwNzhiN3BTWUVpTXRNZlhHSEVtWnlDdGFYSHhEQ0Yt?oc=5",
       "tanggal": "2026-12-25T06:52:49.000Z",
       "sumber": "Radar Sidoarjo"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Jadi Pelopor di Jawa Tengah, DPC PKB Kabupaten Tegal Luncurkan Mobil SEMAR - radartegal.disway.id",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNdFN0dXZNaVFYUUthTHdINjFpMzRWdjBvRnU1VkpkQ19WeG5qQUJ4V1JfN2dKblZpelM1YW9KcnA0M3VfcEdGZUhnakdzcHNuRnpTT0tKQkd1d2NUTG5EYS01dUU4UG5LanZpc0JsMjBJb3dIbDRzYkpsY3dfNm9pMDJaMVBpdzZRLVR0VGNkRUpaU1VlSVR1YnUtQS10UXlidndvLVRlbE9WbGl3X29yaExENjhiTVpKZUtOYtIBswFBVV95cUxOaUIyVHJUaEJ4M3owWnJQWnY2NGRHQjNSMXhjTkpIUXluc1RndUU0TzBwZUl6dHlkVEtrZzNkSV91YVRtc1ozSzZ0dks3UjAya2tTWV9UcDhhMXhWWEYxY1BpeHBFMUZHbnJiRDd2aDJWajdsTldZTTBCdlN3MWpmdDVSMWk5TE1UZGx6RmJfZFJxVnJ2bWY5RWRHYnlmZ0tyeC13MU8tSTVHSmFZOS1mY2haOA?oc=5",
-      "tanggal": "2026-12-25T05:00:00.000Z",
-      "sumber": "Radartegal.com"
     }
   ]
 };
