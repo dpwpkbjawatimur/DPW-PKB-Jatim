@@ -1,8 +1,19 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2027-01-01T23:00:54.010Z",
+  "diperbarui": "2027-01-01T23:59:02.012Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Wacana Pertalite Naik Rp12 Ribu di Awal Tahun, Rivqy Abdul Halim: Bukti Kita Belum Mandiri Energi",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNTk0yYnlhV2l3VGZSTWU3OHBOOU94dHpyRl8yZzZCd19GMnQ2YXZBT2JuVmtuX3AxZHRSM283MG9rYzdBLWZwYUpVZkpjR1hNOGVYMkxJcUVPa3JQaEVWcldEWHNnOGlrV01lTGJLOGxidERYZ2ZxUW1Ud1QyZklQRk44NHJTcm45Y2NXLU9uVnZyM05mR2lrT2VwMUI1Sk8yUXk4TGFWaUF4M0t6NEQ0RTNuOEF4ZThFYkRvZHJ0M2RfNWJ5YUZzNThOSHFwTknSAc8BQVVfeXFMTU5NMmJ5YVdpd1RmUk1lNzhwTjlPeHR6ckZfMmc2QndfRjJ0NmF2QU9iblZrbl9wMWR0UjNvNzBva2M3QS1mcGFKVWZKY0dYTThlWDJMSXFFT2tyUGhFVnJXRFhzZzhpa1dNZUxiSzhsYnREWGdmcVFtVHdUMmZJUEZOODRyU3JuOWNjVy1PblZ2cjNOZkdpa09lcDFCNUpPMlF5OExhVmlBeDNLejRENEUzbjhBeGU4RWJEb2RydDNkXzVieWFGczU4TkhxcE5J?oc=5",
+      "tanggal": "2027-01-01T14:39:19.000Z",
+      "sumber": "Jakartanews.id"
+    },
     {
       "cakupan": "Jatim",
       "topik": "Legislasi",
@@ -323,6 +334,17 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5CZDRuN1NGcTZGb2pzekZrM0hkY0hJRHF1RmtFYVB6VmRRQVltZ2hMeE1yTE1RZVhMdVJHdlkwR2tiVmRwUHp1SXVmNno5RkNQVDlJVDZWbUdyMXNhekdaTXpiQWFaU19PX01lUk83ZFlFTnhkN29TUGxR?oc=5",
       "tanggal": "2026-12-31T07:30:20.000Z",
       "sumber": "Warta Garut"
+    },
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Organisasi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Kader PDIP Daftar Balon Bupati Grobogan Lewat PKB",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNdFJpNTBrUURLTUx1WGkzYmliMVRwSFd2QjR0QTlyMmRtWnJRUnBIaWdJamMzWGRCNnAwUW93LUZwYmx0R2lpYkVVQ0ZDOXE1UHdKLUFfelkzOEtJZkp1SmJja0hVS3FqQTBoeGVSbUFvS1dzMGlfUFozRm1SN2RZeUZ4UFR2bTFwTEJ4WGRB?oc=5",
+      "tanggal": "2026-12-31T06:58:07.000Z",
+      "sumber": "Lingkar"
     },
     {
       "cakupan": "Jatim",
@@ -1475,6 +1497,10 @@ window.BERITA = {
         {
           "sumber": "RRI.co.id",
           "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOLW1KMjJGQUU0SXNEY0ZBVTJoaW9SblctVFdVTHk3LWlFNnJqWWlJWWFJc1IwTmRiYnBkZVU0cU00aUI2NTdUOXBzSGFKZFh3dEowSEY0dm52VW1wUld1RVgxNXVQOUpIeGVpc0dwLThSajljV3p0cXgyT01pYzkwV1B2bTRHcUpNbi1kR3haRy1meXpLdGJGNmMybVFwY1pSelJKSXVDVWFlb0FpNGNmT2lPY2lfTlptY3N2aHF0bw?oc=5"
+        },
+        {
+          "sumber": "Harian.news",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPUzR4Zk5XRDM0M3JiaWkzZ0dTaWk1ekxrSzBDTlUxYlRZNHVfazNfUV9qRk9Ka2gzNGQwblItLVB5VzlicXBidC1TaDZvT0dKb2s0Q3Q3bHlyNVFtbklIZ1Baay1GbDZuUGdVY3hyeVBJNUNzTklHTjdHLS1wY2YzN0Jlal9QdHRPb1BsZ1lwZw?oc=5"
         }
       ],
       "dpc": [],

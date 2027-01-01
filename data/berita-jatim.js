@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita-jatim.mjs.
 window.BERITA_JATIM = {
-  "diperbarui": "2027-01-01T23:01:06.175Z",
+  "diperbarui": "2027-01-01T23:59:16.403Z",
   "metode": "Google News RSS + Google Trends (Jawa Timur) otomatis",
   "tren": [
     {
@@ -14,8 +14,8 @@ window.BERITA_JATIM = {
           "sumber": "Goal.com"
         },
         {
-          "judul": "Hasil Saudi Pro League: Ronaldo Gagal Cetak Gol, Al Nassr Kalah",
-          "url": "https://www.cnnindonesia.com/olahraga/20270102041215-142-1445324/hasil-saudi-pro-league-ronaldo-gagal-cetak-gol-al-nassr-kalah",
+          "judul": "FOTO: Ronaldo Tak Berdaya Hadapi Al Hillal",
+          "url": "https://www.cnnindonesia.com/olahraga/20270102060031-144-1445328/foto-ronaldo-tak-berdaya-hadapi-al-hillal",
           "sumber": "CNN Indonesia"
         },
         {
@@ -36,9 +36,9 @@ window.BERITA_JATIM = {
           "sumber": "BBC"
         },
         {
-          "judul": "Leeds 3-1 Everton: Dominic Calvert-Lewin shines and Jordan Pickford has difficult night as Daniel Farke's move fourth",
-          "url": "https://www.skysports.com/football/news/13626788/leeds-3-1-everton-dominic-calvert-lewin-shines-and-jordan-pickford-has-difficult-night-as-daniel-farkes-move-fourth",
-          "sumber": "Sky Sports"
+          "judul": "Calvert-Lewin haunts Everton to move Leeds up to fourth and boost European push",
+          "url": "https://www.theguardian.com/football/2027/jan/01/everton-leeds-premier-league-match-report",
+          "sumber": "The Guardian"
         },
         {
           "judul": "‘Late calls to be made’ admits Daniel Farke ahead of Everton clash",
@@ -48,7 +48,7 @@ window.BERITA_JATIM = {
       ]
     },
     {
-      "kata": "subuh",
+      "kata": "subuh surabaya",
       "volume": "1000+",
       "tanggal": "2027-01-01T20:40:00.000Z",
       "berita": [
@@ -70,12 +70,6 @@ window.BERITA_JATIM = {
       ]
     },
     {
-      "kata": "subuh surabaya",
-      "volume": "200+",
-      "tanggal": "2027-01-01T20:40:00.000Z",
-      "berita": []
-    },
-    {
       "kata": "leeds",
       "volume": "200+",
       "tanggal": "2027-01-01T19:30:00.000Z",
@@ -86,9 +80,9 @@ window.BERITA_JATIM = {
           "sumber": "Kompas.com"
         },
         {
-          "judul": "Cetak Gol ke Gawang Everton, Dominic Calvert-Lewin Ungkap Ancaman Pembunuhan terhadap Keluarganya",
-          "url": "https://mediaindonesia.com/sepak-bola/973631/cetak-gol-ke-gawang-everton-dominic-calvert-lewin-ungkap-ancaman-pembunuhan-terhadap-keluarganya",
-          "sumber": "Media Indonesia"
+          "judul": "Redknapp Soroti Insiden Branthwaite dan Hackett Kritik VAR",
+          "url": "https://www.limapagi.id/redknapp-hackett-kritik-insiden-everton",
+          "sumber": "Limapagi"
         },
         {
           "judul": "Prediksi Leeds United vs Everton: The Whites Bidik Empat Besar, The Toffees Terancam Terpuruk",
@@ -103,19 +97,19 @@ window.BERITA_JATIM = {
       "tanggal": "2027-01-01T19:00:00.000Z",
       "berita": [
         {
-          "judul": "Tempat Nonton Pekan Ke-18 La Liga 2026/27: Derbi Catalunya jadi Sorotan",
-          "url": "https://www.vidio.com/blog/pekan-ke-18-la-liga-2026-27/",
-          "sumber": "Vidio"
+          "judul": "Bocoran iPhone Edisi Anniversary ke-20: Desain, Spesifikasi, dan Harga",
+          "url": "https://style.kontan.co.id/news/bocoran-iphone-edisi-anniversary-ke-20-desain-spesifikasi-dan-harga",
+          "sumber": "kontan.co.id"
         },
         {
-          "judul": "Flick Sampaikan Kabar Gembira, Waspadai Penguasaan Bola Espanyol",
-          "url": "https://www.goal.com/id/berita/flick-sampaikan-kabar-gembira-waspadai-penguasaan-bola-espanyol/blta2f5f046c895d230",
-          "sumber": "Goal.com"
+          "judul": "iPhone 20 Pro titanium mungkin sedikit lebih kecil dari iPhone 18 Pro",
+          "url": "https://www.antaranews.com/berita/5943698/iphone-20-pro-titanium-mungkin-sedikit-lebih-kecil-dari-iphone-18-pro",
+          "sumber": "ANTARA News"
         },
         {
-          "judul": "3 Kekalahan Terakhir Barcelona di Markas Espanyol sebelum 2026/2027",
-          "url": "https://www.idntimes.com/sport/soccer/kekalahan-terakhir-barcelona-di-markas-espanyol-sebelum-2026-2027-c1c2-01-l5z3m-q0vxw9",
-          "sumber": "IDN Times"
+          "judul": "iPhone 20 bakal Dibekali Layar OLED Samsung, Warna Foto dan Video Lebih Hidup?",
+          "url": "https://www.liputan6.com/tekno/read/8362143/iphone-20-bakal-dibekali-layar-oled-samsung-warna-foto-dan-video-lebih-hidup",
+          "sumber": "Liputan6.com"
         }
       ]
     },
@@ -152,14 +146,36 @@ window.BERITA_JATIM = {
           "sumber": "Kompas.com"
         },
         {
-          "judul": "Pemerintah Kaji Harga BBM Subsidi 2027, Bahlil Bilang Begini",
-          "url": "https://industri.kontan.co.id/news/pemerintah-kaji-harga-bbm-subsidi-2027-bahlil-bilang-begini",
-          "sumber": "kontan.co.id"
-        },
-        {
           "judul": "Harga BBM Hari Ini 1 Januari 2027, Cek Harga Pertalite dan Pertamax",
           "url": "https://www.kompas.tv/info-publik/710906/harga-bbm-hari-ini-1-januari-2027-cek-harga-pertalite-dan-pertamax?page=all",
           "sumber": "Kompas.tv"
+        },
+        {
+          "judul": "Pemerintah Kaji Harga BBM Subsidi 2027, Bahlil Bilang Begini",
+          "url": "https://industri.kontan.co.id/news/pemerintah-kaji-harga-bbm-subsidi-2027-bahlil-bilang-begini",
+          "sumber": "kontan.co.id"
+        }
+      ]
+    },
+    {
+      "kata": "mahfud md",
+      "volume": "200+",
+      "tanggal": "2027-01-01T14:10:00.000Z",
+      "berita": [
+        {
+          "judul": "Mahfud Kritik Otokrasi Elektoral dan Praktik Hukum Indonesia",
+          "url": "https://peradaban.id/mahfud-kritik-otokrasi-elektoral",
+          "sumber": "Peradaban.id"
+        },
+        {
+          "judul": "Mahfud MD Kritik Otokrasi Elektoral Indonesia dalam Dua Tahun Terakhir",
+          "url": "https://wow.tribunnews.com/news/424053/mahfud-md-kritik-otokrasi-elektoral-indonesia-dalam-dua-tahun-terakhir",
+          "sumber": "TribunWow.com"
+        },
+        {
+          "judul": "Mahfud Soroti Otokrasi Elektoral dan Lemahnya Partisipasi Publik",
+          "url": "https://beritajejaring.co.id/mahfud-soroti-otokrasi-elektoral-indonesia",
+          "sumber": "BeritaJejaring.co.id"
         }
       ]
     },
@@ -191,19 +207,19 @@ window.BERITA_JATIM = {
       "tanggal": "2027-01-01T16:00:00.000Z",
       "berita": [
         {
-          "judul": "World Darts Championship 2027 LIVE: Luke Littler beats Rob Cross in quarter-finals - scores, results & updates",
+          "judul": "'We threw everything at each other' - Littler overcomes Cross in quality quarter-final",
           "url": "https://www.bbc.com/sport/darts/live/cjvg2v5dypyxt",
           "sumber": "BBC"
         },
         {
-          "judul": "Did Andrew Gilding beat Luke Humphries? No, Humphries won their world darts quarter-final 5-1",
-          "url": "https://www.nacionale.com/en/articles/andrew-gilding-luke-humphries-result-world-darts-championship-quarter-final",
-          "sumber": "Nacionale"
+          "judul": "Luke Humphries flies through Andrew Gilding challenge to reach semi-finals",
+          "url": "https://www.eastkilbridetoday.co.uk/sport/national/26860015.luke-humphries-flies-andrew-gilding-challenge-reach-semi-finals/",
+          "sumber": "www.eastkilbridetoday.co.uk"
         },
         {
-          "judul": "PDC world darts quarter-finals: Smith surges past Anderson and joins Joyce in last four – live",
-          "url": "https://www.theguardian.com/sport/live/2027/jan/01/pdc-world-darts-quarter-finals-live-luke-littler-gary-anderson-ross-smith-luke-humphries?page=with:block-6b37986a8f08571f4744e360",
-          "sumber": "The Guardian"
+          "judul": "Luke Littler vs Luke Humphries Preview & Prediction | 2026-27 PDC World Darts Championship | Semi-Final",
+          "url": "https://www.thestatszone.com/luke-littler-vs-luke-humphries-preview-prediction-2026-27-pdc-world-darts-championship-semi-final-259745",
+          "sumber": "The Stats Zone"
         }
       ]
     }
@@ -2032,6 +2048,36 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
+      "topik": "Umum",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "detikcom",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNSVVUeXBBZzJsZ19fbXNyOFRGTEhnb1AybzJIcU5Pa3lLWkU2SnNxSFJNb2JoaE4wX0piREtEWFFkblFDbFhtMmd5cHUtbFQ1akVoQ1lJSUJVY2FmTlh6Zk54YUpFMjZGbG5xUHg1UGhsWklxSzRwMld5Q1Yxa3FWblJpdW90RENPN1JMc2oxSzdudXBnQmlZ0gGcAUFVX3lxTE1SUFQ2MEdHY3YtWnc3VzFGUEsxU1NjSXlqdnJYanVnVzFlVDByd2tyakF4NUd0V2RmSmFFQU1Fa3Zfc2lEZlZKRFZUODQ1TGNmMl9WVURyNWt6dW1zNHZmdE9RMXAzWmhOWVk4SVhzVkM2RklmWlozNEpvbVV6cTNPeVp6NnYyZFhwN3BSa01wNFJFVHZmNFh0bzU4dg?oc=5"
+        },
+        {
+          "sumber": "Kompas.com",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNVEJCb1FjVFBUSjBacVBsRl9rVWNHQVp5MFhwejFHUm9icm1CQkY0cURpanZzZWZkbzcxZHVON3lTdlotSF9IQkxYNEFKSHAyX0l2OXFjcWx0SjJrcU5USFI4eGFISUpGMHpBb2JTdHEya2JIbWM3ODI3bnRvS3IyUGkzc2tuRldXdVdBX3RzdEU3Tmg1RC1TbXJzYzExMzNEcVVBTmRqVmZMUlpEckFYZ2k4YXB6bW9FNkd3ZkhwR1pjYzlMc3ZZ?oc=5"
+        },
+        {
+          "sumber": "Antara News jatim",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQTVJtR0g0a0JzYUtTamZsQkN0NjBZWjIzZ3V5dmF3aDN5UDRJOUZFazdaOFBiTm5mRmlhcXN1V21fUEs5ZWdROWhNR2dUX09KMWhBcXR5OUVqUDBqaUZtTUFQdEJDREg4ZzZzUHQzY25QZTZ0c1FOenVyZk05S3Z3bjJZLXlyeE95U2N5WExrN0pRUGplRVo2ZFlRVkpRNnJE0gGmAUFVX3lxTE1ZOHZOZmdvUW5POXU2bjBhRlQ0cjBMU3ZFcFZIWnJ5UEV3UkxHWG1wcTg0Mkp5ZFl3aG1CU093R3FldnJwNXBoVkJSTzRkQi1MbFB1elAzVVRiZUh4WjlQdDJGR2pydzRacFhpeGRIR2RkVE1wcmJueE9UV0xCX1lscFEwYzZRZXJLOWxvSjBhbmI4ZTJwMzVLUDhWQ3VzcElSQlV5X3c?oc=5"
+        },
+        {
+          "sumber": "d-onenews.com",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOQUdWOFNVT1VRTjJBSHNHQ29NcVJhNVVOc014QVlvc2hYMEFkNkswYWxBa1FmY0tLd3c0ZEh5Y3FMRHVFMWY2STU0ekF5MDNUd3hQOS13aEJoZWZfWlJaeTRhRE8zNkFQb1VFbzE0akxtZHo1dmF2dHNVVDVsLUxJRg?oc=5"
+        }
+      ],
+      "dpc": [
+        "sby"
+      ],
+      "judul": "DLH Surabaya Catat Sampah Tahun Baru Capai 6 Ton, 120 Petugas Dikerahkan untuk Bersihkan",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQNlEtRUxpc1BQNEs4bXpGYVNSUTI1cGN4cHh5Xy1uVDhieTJqVDRxekRCbllDSFctZ0JTU2JISGRTczR2ZW16bWtrQjE4ZUFfQk5CVUE4SHlYVWQ5dTJFUkNDXzNIb29rTGtlY2xDZUFfU2xOcDZQNWhnODBKM3c0ZWt6VW14X1dFbDN4UG1neUZYZll4S3NYRE9ORjZOT3ZEUjhxYzcyam5UX1BUNE1WZXpRck5WdTBtNFZyLWJORlBWeTh5cGl4WU9DbUt3X2M?oc=5",
+      "tanggal": "2027-01-01T04:48:39.000Z",
+      "sumber": "Suara Surabaya",
+      "hot": false
+    },
+    {
       "topik": "Bencana & cuaca",
       "ringkasan": "",
       "lain": [
@@ -2441,32 +2487,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNVkhrUTRkRk1Bck4yaGJ6dGkycEl1X2JQYkhZOTFzZzA2MnRxOXZzckkxamVFb1Z1MERaODJxNlE3MUl2TFlvckJJdzRLWTBERk1LS1ZzQm11WmFCaVF2TGNRVHMtOWNYZlBoMUhvMmRKRERmUlc3MThJMGNtcUpJTjllTzkxTHpsQXVNUVpjMHE1SENkYXVEN01ZRFpXUERieXl0T0pmWUstQUIyX3VtdDIyM25LUERjak1EQlUtSGphaFQ5N3Rsb3FFVjBPRXJ2VVHSAdABQVVfeXFMTUxqRGZudUg5RkZxRk5zQXNsV3RWQ1hRWFhBTU1MeDVYaXRFbjIxUHdxQ3VwYWVWZTJvcFpnNkg3cFRnUERSa1FMb3kyQllleWZ4WDg4N09LLUxURVJIa2Nrb3NzYzJaRy15LXZVRUdGMzFEbGp6MUtMaDd6X2dYQ01UbFRZREg1Ykh3eHNvS1NhZUFpUVNyRmdmbjVYV2VuLTJURHBTaC1HbEJtbWRyUXV4QUt0cEFid3BleDJ6a29mZEw0SEUtSVZtdlVCWHRlQg?oc=5",
       "tanggal": "2026-12-26T05:27:55.000Z",
       "sumber": "iNews.ID",
-      "hot": false
-    },
-    {
-      "topik": "Umum",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "detikcom",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNSVVUeXBBZzJsZ19fbXNyOFRGTEhnb1AybzJIcU5Pa3lLWkU2SnNxSFJNb2JoaE4wX0piREtEWFFkblFDbFhtMmd5cHUtbFQ1akVoQ1lJSUJVY2FmTlh6Zk54YUpFMjZGbG5xUHg1UGhsWklxSzRwMld5Q1Yxa3FWblJpdW90RENPN1JMc2oxSzdudXBnQmlZ0gGcAUFVX3lxTE1SUFQ2MEdHY3YtWnc3VzFGUEsxU1NjSXlqdnJYanVnVzFlVDByd2tyakF4NUd0V2RmSmFFQU1Fa3Zfc2lEZlZKRFZUODQ1TGNmMl9WVURyNWt6dW1zNHZmdE9RMXAzWmhOWVk4SVhzVkM2RklmWlozNEpvbVV6cTNPeVp6NnYyZFhwN3BSa01wNFJFVHZmNFh0bzU4dg?oc=5"
-        },
-        {
-          "sumber": "Kompas.com",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNVEJCb1FjVFBUSjBacVBsRl9rVWNHQVp5MFhwejFHUm9icm1CQkY0cURpanZzZWZkbzcxZHVON3lTdlotSF9IQkxYNEFKSHAyX0l2OXFjcWx0SjJrcU5USFI4eGFISUpGMHpBb2JTdHEya2JIbWM3ODI3bnRvS3IyUGkzc2tuRldXdVdBX3RzdEU3Tmg1RC1TbXJzYzExMzNEcVVBTmRqVmZMUlpEckFYZ2k4YXB6bW9FNkd3ZkhwR1pjYzlMc3ZZ?oc=5"
-        },
-        {
-          "sumber": "Antara News jatim",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQTVJtR0g0a0JzYUtTamZsQkN0NjBZWjIzZ3V5dmF3aDN5UDRJOUZFazdaOFBiTm5mRmlhcXN1V21fUEs5ZWdROWhNR2dUX09KMWhBcXR5OUVqUDBqaUZtTUFQdEJDREg4ZzZzUHQzY25QZTZ0c1FOenVyZk05S3Z3bjJZLXlyeE95U2N5WExrN0pRUGplRVo2ZFlRVkpRNnJE0gGmAUFVX3lxTE1ZOHZOZmdvUW5POXU2bjBhRlQ0cjBMU3ZFcFZIWnJ5UEV3UkxHWG1wcTg0Mkp5ZFl3aG1CU093R3FldnJwNXBoVkJSTzRkQi1MbFB1elAzVVRiZUh4WjlQdDJGR2pydzRacFhpeGRIR2RkVE1wcmJueE9UV0xCX1lscFEwYzZRZXJLOWxvSjBhbmI4ZTJwMzVLUDhWQ3VzcElSQlV5X3c?oc=5"
-        }
-      ],
-      "dpc": [
-        "sby"
-      ],
-      "judul": "DLH Surabaya Catat Sampah Tahun Baru Capai 6 Ton, 120 Petugas Dikerahkan untuk Bersihkan",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQNlEtRUxpc1BQNEs4bXpGYVNSUTI1cGN4cHh5Xy1uVDhieTJqVDRxekRCbllDSFctZ0JTU2JISGRTczR2ZW16bWtrQjE4ZUFfQk5CVUE4SHlYVWQ5dTJFUkNDXzNIb29rTGtlY2xDZUFfU2xOcDZQNWhnODBKM3c0ZWt6VW14X1dFbDN4UG1neUZYZll4S3NYRE9ORjZOT3ZEUjhxYzcyam5UX1BUNE1WZXpRck5WdTBtNFZyLWJORlBWeTh5cGl4WU9DbUt3X2M?oc=5",
-      "tanggal": "2027-01-01T04:48:39.000Z",
-      "sumber": "Suara Surabaya",
       "hot": false
     },
     {
@@ -4389,6 +4409,25 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
+      "topik": "Hukum & kriminal",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "Kompas.com",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQcm1WeU5MQUw4Y3liOUhwYzc3UGgzMWJ4cFRaa0k5T2JOX0ZWbGYwZ0s5ZFMzd2Q3U3R6TzVGcVNyYTZmVk9rQ0FYSDJYa0ZLcEVWdVpLZVFuU01jZE0tdkxtUDE5QS1ZRlpMaHR5Mk55VURCVEpWZEctaFhjWGU0LTJFWk9xTnBYZGJsRzcxVmRuMnQ3SUhDZFM1VFhvTFBKZXI1OHFSTENxdEJpUGhLZlZPSGpXUUQyMnJzSll2TDA?oc=5"
+        }
+      ],
+      "dpc": [
+        "mlg-k",
+        "mlg"
+      ],
+      "judul": "PN Malang Tolak Praperadilan Tersangka Pembunuhan Silva, Ini Alasannya | BERUT",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPSDJkNlNqdzFQM0lDT09QNmNodFA0S1ZZY05pSlF5akxRU2RVYTRlNF94aWdRc3V3Y1UzdFNFQTRNa1pzaGJ5Rkh2cElZVkkxWmNsd3lVOWVVcGxRakp2ZmZiU3lHelRzRFZNWnFieUI5ODNrd2pOZWNFSktXRjYwRVc1NFNmdlMwLUw1SHgzcWhYcXhScWJsODZ3QXdveEtzRnFCc3pqM1JIN0RYYU5uWF85NNIBuAFBVV95cUxPbmpSaVI1RzhrRWVLNVlXblVBenhObEtGbVdKeHFHSE1ndjZuYm02U29oUjIxTzY4dWczR09OLV9JU1lDUWdud3ladUpnSG9vQndFYl9kYTZ4N2k0ZzNJeG83Mkxad0F1Nl92N2NoVmxqU0N0Nk5GMndMZng0N1pHZ2EwbG91QUQ3Wi1faEVrVkJ4TXhRcGkwWDAtOW40SU40WFpSa3JjdVhFV0NqM2dYaWlGOGFYRU8t?oc=5",
+      "tanggal": "2027-01-01T17:23:00.000Z",
+      "sumber": "Kompas.tv",
+      "hot": false
+    },
+    {
       "topik": "Bencana & cuaca",
       "ringkasan": "",
       "lain": [
@@ -4535,25 +4574,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPN0tMeU1BOWladnpYazJoTk5RWFppMm1fNFB0b3ZiWU9ZeGFUMFFBczRqRk5Rdk9FUkxpZG41WEUtM0RVelJqcU5GNzd3ZmJrOEt5ZVNlWlRqYVhIaXpLZUVmdlpUVG5zWnpxenJtWEk2dDdyMWVmVmRYQ3FEdFdJcDVIMWg5a3dPSGg4ZXpCQTBzVmNsSWVxWlBrLUhQeTFHTUFJSVFsbw?oc=5",
       "tanggal": "2026-12-31T13:48:18.000Z",
       "sumber": "kabarpublik",
-      "hot": false
-    },
-    {
-      "topik": "Umum",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Malang Pagi",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNQjlMM1hZMEVodWp2V3E1REJlbEVXbEd0YlBrOXo5RnNWR0ZEMGVzYTNYMlJ4QU1BcDhId3VXX09xSlhYcjFpV2ctaEoxeU1lRmtiS1lqODRSLUhJcXR1NWVIRmZhN2tRaTZwaW9zTEdyZC1YbC1TNUwzYV92a29PYWpfS3RCRmI1a3c5cEU5QU03RVRXcFoxY0hoc1ZwaXJDX2d1Mw?oc=5"
-        }
-      ],
-      "dpc": [
-        "mlg-k",
-        "mlg"
-      ],
-      "judul": "Pertamina pastikan takaran BBM SPBU di Malang sesuai ketentuan",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORlFLNTFNNEFQVVhRY21jSUhKU2Q3eVkzUTIxeUp2VTFCZElOTHZLNlV0ZVk3M2JUX1cyQmRYWjZnRXFwR0g0UlpmeFhaaFNQMUF6ekd1cVpGXzA4cXdsaEVpTzN3X0FURWhpSV95NF9iRFViZEFPZ0JHUndiMzh2YTN6VXRRTk1qbnp5bGVoNk1RN3diaG5YNUNYbnNBZFBwTzJzUmR4OHNfZ9IBrwFBVV95cUxOTTl0TGMtaGRFUVN6WWZOQ1JuZy1VSXU4WlYtMmRYSUt4OFF6VEhFaExxRkZzTGE3aUgtU1ZKNEpqUnp6Y21SQ0hlN1QzTUlCQkVpdGNFTEZtelEtS1d2ZERfcjFKb25YNE1IcHRORjBwanhlcUlqNmZQT2JnYll6U3VPNldYdG9lek1adlJ1bHVKYlREWFN0b0s2RTlNQTR1RzNVc1BxdkQtT2V6N3lB?oc=5",
-      "tanggal": "2026-12-31T13:40:49.000Z",
-      "sumber": "Antara News jatim",
       "hot": false
     }
   ]
