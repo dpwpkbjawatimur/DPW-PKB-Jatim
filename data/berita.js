@@ -1,8 +1,30 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2027-01-01T08:07:37.654Z",
+  "diperbarui": "2027-01-01T09:17:36.279Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Pendidikan",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Fraksi PKB Kawal APBD Rp 2,3 Triliun dan Perda Guru Ngaji, Kades Minta Program Berkelanjutan",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQbkFJdldHMkdYbkJma0VDM1VRWTBRcjh6YzliWDAzeXMxRU1ZdmpnRVNQNmJTYmxXVFVYb0FwQjBfUG9mejZJLVphOU04NENxRm9mRlVTUUdpVjNDWm5OdEh4TW9NV0IzRGZoYjY5T2JEQmt4QlAyX0w3elVqOV9PSGRxT3FOVmc5cHJjZEdQWHpGbXRFcUUxUnhCOE5SYk01SllKUXZFZm8xUUZ6V2VJRVE2Zld4a0lTalVsbWhCZHNjZFZVNHZQRU1kcV9sLTJObHlKTjlKYTNrdEx20gHiAUFVX3lxTE1ZcHpaREVldFplZVhmU3dWbWRtNDNTTGh2SmdfbnNFUVhHc0EyTk9Wa1UxZ2tKZ0p5SEx4Y19saEp5MGVsSzY4cGtubHo2ay1vSG1TT01oQW5oWHFFbGh2Y3dJYzJwX1dNdm5yOUpwbXItdkVPY0NvemcwaUtBalVGMkNVTWtYMWFZWG15RHFDZzVHeTctSWpDTlp6SGZsNXU4R000YVVPaF9rVjZEOUNsTXpBOENwWTBXWEtvMF83d3hCUTVIeGN5dzRfQlUyR0hvTjhxRllDdVZXa2lCenNUYlE?oc=5",
+      "tanggal": "2027-01-01T08:25:18.000Z",
+      "sumber": "Lombok Post"
+    },
+    {
+      "cakupan": "Nasional",
+      "topik": "Legislasi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Muhammad Iqbal Ditunjuk Jadi Ketua Fraksi PKB DPRA, Gantikan Munawar AR",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNeTB4Qk44c21DME0yRHFRRUp3Y252N1NNVGJMamN4b0ZTcnBQSXp1MmFXaWxwR1lrWmQ4S05VQzMwZ0ZqeGU4WTFpaG82Nlg5QXlZV056bEtpQ1FNLTg1dkJVWmJydExaZkNvQkVsWlZGZFR0S1BrdThCNFNJdmdZeWNOb0hSLWI3YXlzXzlSdVJXNm9FWWhrcGI0cEZScklMUWFONUp3V0Z0b00?oc=5",
+      "tanggal": "2027-01-01T08:15:00.000Z",
+      "sumber": "INFOACEH.net"
+    },
     {
       "cakupan": "Luar Jatim",
       "topik": "Ekonomi",
@@ -18,7 +40,12 @@ window.BERITA = {
       "cakupan": "Jatim",
       "topik": "Politik",
       "ringkasan": "",
-      "lain": [],
+      "lain": [
+        {
+          "sumber": "DPR RI",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQSmdYR1g1V1JyaDRfZWxDWS1MQW83bTBIZXp6S0lTdFZ0SGk5YjlWQmN1Tjl3S2dkb0dBX19RS2NSRTZWaXZNY2dKbFZiTXl1MTlTcGhaNDV6RzNTQ0ZaWF9VVjJYbmpTeXpLdlJrRV9pVTR1b2t5OUJtLWxqNnM2d0lMUnhnZ21Vb25CZjdfN014WmJGQkJYcURTMmVsRThpdFpLV1poNkFOSlh1Qy1HYlNxMFdMVWx0Smwtb0FJMm5wM2RETmZlUWVtV0M?oc=5"
+        }
+      ],
       "dpc": [],
       "judul": "Nasim Khan Minta Pemerintah Awasi Harga Pangan Saat Nataru",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOdXJYa1lxQjYwcWhjNGgyUFBqVk9ST0ZQdmFQRjUzNmxOUTB3TnRWc2k0Z1J5dEx1X0JmbWZmZG5haFMxdFJzMVFNRl9ZSmF6b0tpSzBETEJJNXpVLU1qTnFvZEhUTUw2VEY3OE15cVRzWk1YZnJMMzlGdVdSWFVHOHZ1WHNvTklHNEhkOEgxelJFckU?oc=5",
