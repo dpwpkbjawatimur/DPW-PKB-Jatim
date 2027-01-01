@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2027-01-01T10:17:32.631Z",
+  "diperbarui": "2027-01-01T11:12:43.299Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
@@ -78,7 +78,12 @@ window.BERITA = {
       "cakupan": "Jatim",
       "topik": "Politik",
       "ringkasan": "",
-      "lain": [],
+      "lain": [
+        {
+          "sumber": "beritajatim.com",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOXzZ3RjUxNFVYRlF5RDZxd1FJUW8zQlVwYUFneVVKVXk4MndPaTdlMTJjNm5WMzItS1JDMXdGS2NLdV9tRkJzdGNITUhnLU1NQ0ZLRXdYYlVXWDJ4akZ4ZGFScHVjaW1Da3ZPN2RZOU5fYkd1bE9JR2M4dVpld0NqX1pXSDR5ckwxRVVySkthelAtdUtEOTRWZFdfcWxwT3pkTXFCTVNWaDVqRmpDZnc?oc=5"
+        }
+      ],
       "dpc": [],
       "judul": "Jatim Terbanyak Terima Jenazah PMI di 2026, Arzeti Bilbina Desak Pelindungan Kesehatan Diperkuat",
       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNV25ZRW1paS1PT28yclhjOWpJMHpzM1JEYVRwU1NDdEZ6eThjTmZWSjVsUzFhbmVvdzRnSUp0cHRzYi1YN2poZmt1Z09iSFNYZExFYkRlaWZGTmxrMk5FejkxeXlvbFo0TGdJaXZDUW5wYkxaWlluVTdOQnFaWXNqTHNLUnNQSFVkcUpkRHE5M2ZJR3NYQ3ZuQlNWdlcwZFdwcVM2eU1DMVZrQjNpeDB2TklfN19aT1FYUC1LUS1MamljVm1kQk5PTW5wT3JaZw?oc=5",
@@ -2169,6 +2174,17 @@ window.BERITA = {
       "sumber": "FPKB DPR RI"
     },
     {
+      "cakupan": "Luar Jatim",
+      "topik": "Pemilu",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Musyawarah Ranting PKB Kecamatan Kunduran, Siapkan Strategi Pemilu 2029",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOMzNlekN0VmhsUGtWalNuU3lRNlhhQmExWlhxb1ZXeWd6TjRvWERvWXhuNDcteWFRX2tvN3dOQlA1X055cHVWNEo1a0psN0h1bDZGUWdtY1FRSHR5YXZRSHJIdEp2Yl9ZNzhRb2xZUFluTkpLZy1PNmZNNVNBMFUzNkh3YS1za0R5SkJCYVJONm96S0xaWFlvUzVzb2lPQUs5RHVlTQ?oc=5",
+      "tanggal": "2026-12-25T22:34:44.000Z",
+      "sumber": "infodesanews"
+    },
+    {
       "cakupan": "Jatim",
       "topik": "Politik",
       "ringkasan": "",
@@ -2247,28 +2263,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNYXIxZGZIZXd1N2Nsa3hteFoxX0ZtRDlIMmIyVWZGc0lreW05eGFnREVsU1k0VWREcUFLRTFwdDJGd0RWSWxXVXUzTVNRY3hjVWhVVVlfbUYtRDlETkstNWE0OEtmb2ZCcXVQbkpjV3puc2pCUWNqb3NYQm5CNlFxdmswX09BUmtReTY0aTJ0VUczc3Y0cHlJUzZzZ2ZnUnlSVzVpQnB5QnA0d1ZMWW1td3J0Y2NzX2VNQ3dHSA?oc=5",
       "tanggal": "2026-12-25T11:34:48.000Z",
       "sumber": "Penarakyat.Com"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Natal 2026, PKB Ajak Masyarakat Perkuat Toleransi",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOSW80bmlSeXFoSTZ4YkJCTzVwMDdkXzFkUWVBaDdKaFlKc1JLajhhWFg3Mkp1RUptMGpzcG9CQlZlc0NYaGN4Tkt1Y21EcEZOaTB0SUxjbkp0R3U4a0hXdTRHUk1yLXlaVGFvcGRKWWQwZDNtQnpiOC1JRUxkUUwxSkZ5WEVLdWNLUVloUEFDNXc?oc=5",
-      "tanggal": "2026-12-25T10:51:00.000Z",
-      "sumber": "Rmol.id"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Pemilu",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Musyawarah Ranting PKB Kecamatan Kunduran, Siapkan Strategi Pemilu 2029",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOMzNlekN0VmhsUGtWalNuU3lRNlhhQmExWlhxb1ZXeWd6TjRvWERvWXhuNDcteWFRX2tvN3dOQlA1X055cHVWNEo1a0psN0h1bDZGUWdtY1FRSHR5YXZRSHJIdEp2Yl9ZNzhRb2xZUFluTkpLZy1PNmZNNVNBMFUzNkh3YS1za0R5SkJCYVJONm96S0xaWFlvUzVzb2lPQUs5RHVlTQ?oc=5",
-      "tanggal": "2026-12-25T10:32:11.000Z",
-      "sumber": "infodesanews"
     }
   ]
 };
