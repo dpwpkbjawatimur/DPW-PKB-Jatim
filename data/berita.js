@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2027-01-01T22:00:52.324Z",
+  "diperbarui": "2027-01-01T23:00:54.010Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
@@ -2211,17 +2211,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNbHh1UnZScEZ2T3BSLWVmblpiOV84R19La3pkWU9XSlJnMDROek5CSV9kczlqY3RyLUpHV0hSNVJrLWtSLUxORGlRMDlVbVRjQjByQ3JoZ3lwa1V2Y2NtQllIZDF4TlBFbk5YVTNyeXplbFRkWks0Skd6eWZPb3NaNV9mX1B4N3FSd0F1WDlGSHlZRjV4aVlUbUdIT19qXzhmcEl4NXB2cURDckIyeUZYclhKRUFoLVZC?oc=5",
       "tanggal": "2026-12-26T00:05:55.000Z",
       "sumber": "FPKB DPR RI"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Pemilu",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Musyawarah Ranting PKB Kecamatan Kunduran, Siapkan Strategi Pemilu 2029",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOMzNlekN0VmhsUGtWalNuU3lRNlhhQmExWlhxb1ZXeWd6TjRvWERvWXhuNDcteWFRX2tvN3dOQlA1X055cHVWNEo1a0psN0h1bDZGUWdtY1FRSHR5YXZRSHJIdEp2Yl9ZNzhRb2xZUFluTkpLZy1PNmZNNVNBMFUzNkh3YS1za0R5SkJCYVJONm96S0xaWFlvUzVzb2lPQUs5RHVlTQ?oc=5",
-      "tanggal": "2026-12-25T22:34:44.000Z",
-      "sumber": "infodesanews"
     }
   ]
 };
