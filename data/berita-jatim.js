@@ -1,27 +1,27 @@
 // Ditulis otomatis oleh scripts/update-berita-jatim.mjs.
 window.BERITA_JATIM = {
-  "diperbarui": "2027-01-01T18:44:49.775Z",
+  "diperbarui": "2027-01-01T19:38:45.919Z",
   "metode": "Google News RSS + Google Trends (Jawa Timur) otomatis",
   "tren": [
     {
       "kata": "al-nassr vs al-hilal",
-      "volume": "5000+",
+      "volume": "10000+",
       "tanggal": "2027-01-01T15:50:00.000Z",
       "berita": [
         {
-          "judul": "Al Nassr vs Al Hilal: Tempat Menonton, Saluran TV, Streaming, dan Waktu Kick-off | Goal.com Indonesia",
-          "url": "https://www.goal.com/id/berita/saksikan-al-nassr-fc-vs-al-hilal-secara-langsung-hari-ini-siapa-yang-menyiarkan-pertandingan-di-tv-dan-lewat-streaming/blt144bac4673596e3c",
+          "judul": "Al Nassr Vs Al Hilal: Ronaldo dkk. Kalah 0-1",
+          "url": "https://sport.detik.com/sepakbola/bola-dunia/d-8823629/al-nassr-vs-al-hilal-ronaldo-dkk-kalah-0-1",
+          "sumber": "detikSport"
+        },
+        {
+          "judul": "Kutukan Piala Dunia Menghantam Derbi Riyadh: Tiket Laga Al Nassr vs Al Hilal Tembus Ribuan Riyal",
+          "url": "https://www.goal.com/id/berita/kutukan-piala-dunia-menghantam-derbi-riyadh-tiket-laga-al-nassr-vs-al-hilal-tembus-ribuan-riyal/bltd1ad00d462a091c7",
           "sumber": "Goal.com"
         },
         {
           "judul": "Al Nassr Main Hari Ini, Cristiano Ronaldo Dekati 1.000 Gol Lagi?",
           "url": "https://www.cnnindonesia.com/olahraga/20270101072638-142-1445109/al-nassr-main-hari-ini-cristiano-ronaldo-dekati-1000-gol-lagi",
           "sumber": "CNN Indonesia"
-        },
-        {
-          "judul": "Prediksi Skor Al-Nassr vs Al-Hilal: Ronaldo dan Watkins Jadi Ancaman di Derby Riyadh - Suara Merdeka",
-          "url": "https://www.suaramerdeka.com/bola/0418115163/prediksi-skor-al-nassr-vs-al-hilal-ronaldo-dan-watkins-jadi-ancaman-di-derby-riyadh?page=5",
-          "sumber": "Suara Merdeka"
         }
       ]
     },
@@ -70,28 +70,6 @@ window.BERITA_JATIM = {
       ]
     },
     {
-      "kata": "cek bsu 2027",
-      "volume": "1000+",
-      "tanggal": "2027-01-01T08:40:00.000Z",
-      "berita": [
-        {
-          "judul": "BSU Januari 2027 Jadi Cair? Ini Penjelasan Pemerintah soal Sisa Rp 300.000",
-          "url": "https://video.kompas.com/watch/1977270/bsu-januari-2027-jadi-cair-ini-penjelasan-pemerintah-soal-sisa-rp-300000",
-          "sumber": "Kompas.com"
-        },
-        {
-          "judul": "5 Bansos Cair Januari 2027 Lengkap Cara Daftarnya, Ada BSU-BLT Dana Desa!",
-          "url": "https://www.detik.com/jogja/bisnis/d-8819961/5-bansos-cair-januari-2027-lengkap-cara-daftarnya-ada-bsu-blt-dana-desa",
-          "sumber": "detikcom"
-        },
-        {
-          "judul": "Deretan Hoaks Seputar PHK, Simak Faktanya",
-          "url": "https://www.liputan6.com/cek-fakta/read/8363017/deretan-hoaks-seputar-phk-simak-faktanya",
-          "sumber": "Liputan6.com"
-        }
-      ]
-    },
-    {
       "kata": "jalan tol gempol pasuruan",
       "volume": "500+",
       "tanggal": "2027-01-01T12:30:00.000Z",
@@ -114,6 +92,50 @@ window.BERITA_JATIM = {
       ]
     },
     {
+      "kata": "leeds vs everton",
+      "volume": "200+",
+      "tanggal": "2027-01-01T19:10:00.000Z",
+      "berita": [
+        {
+          "judul": "‘Late calls to be made’ admits Daniel Farke ahead of Everton clash",
+          "url": "https://www.leedsunited.com/en/news/late-calls-to-be-made-admits-daniel-farke-ahead-of-everton-clash",
+          "sumber": "Leeds United | Official Website"
+        },
+        {
+          "judul": "Everton Team News For 2027 Opener At Leeds & Transfer Latest",
+          "url": "https://www.evertonfc.com/news/2026/december/31/everton-team-news-for-2027-opener-at-leeds/",
+          "sumber": "Everton FC"
+        },
+        {
+          "judul": "Leeds United vs Everton predictions: Farke’s men grind out the victory",
+          "url": "https://www.goal.com/en-ca/betting/tips/leeds-united-vs-everton-predictions-01-01-2027/A%3Abltd542dd2032ebf9b7",
+          "sumber": "Goal.com"
+        }
+      ]
+    },
+    {
+      "kata": "liga arab",
+      "volume": "200+",
+      "tanggal": "2027-01-01T16:30:00.000Z",
+      "berita": [
+        {
+          "judul": "Video: En-Nesyri Hukum Hamdallah dan Ungguli Ronaldo Jelang Derbi Riyadh",
+          "url": "https://www.goal.com/id/berita/video-en-nesyri-hukum-hamdallah-dan-ungguli-ronaldo-jelang-derbi-riyadh/bltf2cd404b2e41dce8",
+          "sumber": "Goal.com"
+        },
+        {
+          "judul": "Ronaldo Tercecer dalam Persaingan Top Skor Saudi Pro League",
+          "url": "https://sport.detik.com/sepakbola/bola-dunia/d-8823121/ronaldo-tercecer-dalam-persaingan-top-skor-saudi-pro-league",
+          "sumber": "detikSport"
+        },
+        {
+          "judul": "En Nesyri Salip Ronaldo dalam Perebutan Top Skor Liga Saudi",
+          "url": "https://beritajejaring.co.id/en-nesyri-salip-ronaldo-top-skor",
+          "sumber": "BeritaJejaring.co.id"
+        }
+      ]
+    },
+    {
       "kata": "bristol city vs west ham",
       "volume": "200+",
       "tanggal": "2027-01-01T15:20:00.000Z",
@@ -129,8 +151,8 @@ window.BERITA_JATIM = {
           "sumber": "The Guardian"
         },
         {
-          "judul": "Match Report | Kanté strikes late to give Hammers winning start to 2027",
-          "url": "https://www.whufc.com/en/news/match-report-or-kante-strikes-late-to-give-hammers-winning-start-to-2027",
+          "judul": "Parker | We showed massive character",
+          "url": "https://www.whufc.com/en/news/parker-or-we-showed-massive-character",
           "sumber": "West Ham United"
         }
       ]
@@ -140,28 +162,6 @@ window.BERITA_JATIM = {
       "volume": "200+",
       "tanggal": "2027-01-01T12:40:00.000Z",
       "berita": []
-    },
-    {
-      "kata": "western sydney vs macarthur fc",
-      "volume": "200+",
-      "tanggal": "2027-01-01T08:30:00.000Z",
-      "berita": [
-        {
-          "judul": "Western Sydney Wanderers vs Macarthur: A-League Men stats & head-to-head",
-          "url": "https://www.bbc.com/sport/football/live/cx5yyvq92mg6t",
-          "sumber": "BBC"
-        },
-        {
-          "judul": "Western Sydney Wanderers 3-1 Macarthur: Comeback Win",
-          "url": "https://www.football.com/ng/news/192272",
-          "sumber": "Football.com"
-        },
-        {
-          "judul": "Bulls Fall to Wanderers in New Year’s Day Derby",
-          "url": "https://macarthurfc.com.au/news/bulls-fall-to-wanderers-in-new-years-day-derby/",
-          "sumber": "Macarthur FC"
-        }
-      ]
     },
     {
       "kata": "mahfud md",
@@ -191,8 +191,8 @@ window.BERITA_JATIM = {
       "tanggal": "2027-01-01T12:40:00.000Z",
       "berita": [
         {
-          "judul": "Resmi Dibuka pada 7 Januari 2027, Ini Link Pendaftaran Calon Anggota KPU-Bawaslu",
-          "url": "https://nasional.kompas.com/read/2026/12/31/15371311/resmi-dibuka-pada-7-januari-2027-ini-link-pendaftaran-calon-anggota-kpu",
+          "judul": "Pendaftaran Dibuka 31 Desember 2026, Ini 15 Syarat Jadi Calon Anggota KPU",
+          "url": "https://video.kompas.com/watch/1977248/pendaftaran-dibuka-31-desember-2026-ini-15-syarat-jadi-calon-anggota-kpu",
           "sumber": "Kompas.com"
         },
         {
