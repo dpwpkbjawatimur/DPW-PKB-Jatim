@@ -1,16 +1,16 @@
 // Ditulis otomatis oleh scripts/update-berita-jatim.mjs.
 window.BERITA_JATIM = {
-  "diperbarui": "2027-01-01T16:14:15.608Z",
+  "diperbarui": "2027-01-01T17:10:56.448Z",
   "metode": "Google News RSS + Google Trends (Jawa Timur) otomatis",
   "tren": [
     {
       "kata": "al-nassr vs al-hilal",
-      "volume": "1000+",
+      "volume": "5000+",
       "tanggal": "2027-01-01T15:50:00.000Z",
       "berita": [
         {
-          "judul": "Jelang Derbi Kontra Al Nassr, Al Hilal Beri Sambutan Tak Terduga untuk Inzaghi!",
-          "url": "https://www.goal.com/id/berita/jelang-derbi-kontra-al-nassr-al-hilal-beri-sambutan-tak-terduga-untuk-inzaghi/blt0d45a16816c1855c",
+          "judul": "Al Nassr vs Al Hilal: Tempat Menonton, Saluran TV, Streaming, dan Waktu Kick-off | Goal.com Indonesia",
+          "url": "https://www.goal.com/id/berita/saksikan-al-nassr-fc-vs-al-hilal-secara-langsung-hari-ini-siapa-yang-menyiarkan-pertandingan-di-tv-dan-lewat-streaming/blt144bac4673596e3c",
           "sumber": "Goal.com"
         },
         {
@@ -26,30 +26,8 @@ window.BERITA_JATIM = {
       ]
     },
     {
-      "kata": "neom sc vs al-ahli saudi",
-      "volume": "1000+",
-      "tanggal": "2027-01-01T13:30:00.000Z",
-      "berita": [
-        {
-          "judul": "Absen Mendadak Kacaukan Rencana Al-Ahli Jelang Laga Kontra Neom",
-          "url": "https://www.goal.com/id/berita/absen-mendadak-kacaukan-rencana-al-ahli-jelang-laga-kontra-neom/bltb4fbdaba61b1d027",
-          "sumber": "Goal.com"
-        },
-        {
-          "judul": "Al-Ahli Dihantam Dua Pukulan: Mendy Cedera, Toney Diskors untuk Laga Kontra NEOM SC",
-          "url": "https://m.dongqiudi.com/id/article/100114019",
-          "sumber": "懂球帝"
-        },
-        {
-          "judul": "Prediksi Skor Neom vs Al-Ahli Saudi, Head to Head Statistik Liga Arab Saudi",
-          "url": "https://jambi.tribunnews.com/superball/1214573/prediksi-skor-neom-vs-al-ahli-saudi-head-to-head-statistik-liga-arab-saudi",
-          "sumber": "Tribunjambi.com"
-        }
-      ]
-    },
-    {
       "kata": "millwall vs wolves",
-      "volume": "1000+",
+      "volume": "2000+",
       "tanggal": "2027-01-01T12:00:00.000Z",
       "berita": [
         {
@@ -66,6 +44,28 @@ window.BERITA_JATIM = {
           "judul": "Jadwal dan Klasemen Liga Championship, Elkan Baggott Starter Lawan Wolves",
           "url": "https://aktualita.co/olahraga/jadwal-klasemen-liga-championship-pekan-25",
           "sumber": "Aktualita.co"
+        }
+      ]
+    },
+    {
+      "kata": "neom sc vs al-ahli saudi",
+      "volume": "1000+",
+      "tanggal": "2027-01-01T13:30:00.000Z",
+      "berita": [
+        {
+          "judul": "Video: Neom Curi Hasil Imbang di Menit Akhir dari Al-Ahli dan Makin Memojokkan Pusic",
+          "url": "https://www.goal.com/id/berita/video-neom-curi-hasil-imbang-di-menit-akhir-dari-al-ahli-dan-makin-memojokkan-pusic/blt48162d76a1980624",
+          "sumber": "Goal.com"
+        },
+        {
+          "judul": "Neom SC vs Al-Ahli Saudi 2-2: Gol menit 90+6 gagalkan kemenangan tamu",
+          "url": "https://jabar.antaranews.com/berita/727975/neom-sc-vs-al-ahli-saudi-2-2-gol-menit-90-6-gagalkan-kemenangan-tamu",
+          "sumber": "ANTARA News Jawa Barat"
+        },
+        {
+          "judul": "Al-Ahli Siapkan Pengganti Mendy dan Toney Hadapi Neom",
+          "url": "https://beritajejaring.co.id/al-ahli-pengganti-mendy-toney-neom",
+          "sumber": "BeritaJejaring.co.id"
         }
       ]
     },
@@ -114,24 +114,24 @@ window.BERITA_JATIM = {
       ]
     },
     {
-      "kata": "liga championship",
+      "kata": "bristol city vs west ham",
       "volume": "200+",
-      "tanggal": "2027-01-01T13:40:00.000Z",
+      "tanggal": "2027-01-01T15:20:00.000Z",
       "berita": [
         {
-          "judul": "Cara mendapatkan tiket Birmingham City vs Lincoln City: Harga tiket Championship, jadwal pertandingan, penjualan menit terakhir, dan lainnya",
-          "url": "https://www.goal.com/id/tiket-perjalanan/pertandingan/cara-mendapatkan-tiket-birmingham-city-vs-lincoln-city-harga-tiket-championship-jadwal-pertandingan-penjualan-menit-terakhir-dan-lainnya/A~blt1d146cf110879ca3",
-          "sumber": "Goal.com"
+          "judul": "West Ham score late winner as Ramsey loses first Bristol City game",
+          "url": "https://www.bbc.com/sport/football/live/c8044nvd1nvlt",
+          "sumber": "BBC"
         },
         {
-          "judul": "Birmingham Bidik Kemenangan atas Lincoln City di Championship",
-          "url": "https://beritajejaring.co.id/birmingham-lincoln-city-championship",
-          "sumber": "BeritaJejaring.co.id"
+          "judul": "Bristol City v West Ham, Middlesbrough v Preston, Gabriel ‘fulfilling dream’: football news – live",
+          "url": "https://www.theguardian.com/football/live/2027/jan/01/transfer-window-opens-full-efl-programme-premier-league-news-and-more-football-live",
+          "sumber": "The Guardian"
         },
         {
-          "judul": "Birmingham City Jamu Lincoln City di Championship",
-          "url": "https://peradaban.id/birmingham-jamu-lincoln-championship",
-          "sumber": "Peradaban.id"
+          "judul": "Starting XI | Hammers make one change to start the New Year",
+          "url": "https://www.whufc.com/en/news/starting-xi-or-hammers-make-one-change-to-start-the-new-year",
+          "sumber": "West Ham United"
         }
       ]
     },
@@ -142,24 +142,24 @@ window.BERITA_JATIM = {
       "berita": []
     },
     {
-      "kata": "bristol city vs west ham",
-      "volume": "100+",
-      "tanggal": "2027-01-01T15:20:00.000Z",
+      "kata": "western sydney vs macarthur fc",
+      "volume": "200+",
+      "tanggal": "2027-01-01T08:30:00.000Z",
       "berita": [
         {
-          "judul": "Bristol City v West Ham United: Championship stats & head-to-head",
-          "url": "https://www.bbc.com/sport/football/live/c8044nvd1nvlt",
-          "sumber": "BBC"
+          "judul": "Western Sydney-Macarthur, Friday 1 January: five visiting absences",
+          "url": "https://www.tufutbolero.com/en/news/western-sydney-macarthur-friday-1-january-five-visiting-7d01f4",
+          "sumber": "Tu Futbolero"
         },
         {
-          "judul": "Bristol City v West Ham, Middlesbrough v Preston, Gabriel ‘fulfilling dream’: football news – live",
-          "url": "https://www.theguardian.com/football/live/2027/jan/01/transfer-window-opens-full-efl-programme-premier-league-news-and-more-football-live",
-          "sumber": "The Guardian"
+          "judul": "By the Numbers: Firepower at Wanderland",
+          "url": "https://wswanderersfc.com.au/news/by-the-numbers-firepower-at-wanderland/",
+          "sumber": "Western Sydney Wanderers"
         },
         {
-          "judul": "Preview: Bristol City vs West Ham United - prediction, team news, lineups",
-          "url": "https://www.sportsmole.co.uk/football/bristol-city/preview/bristol-city-vs-west-ham-prediction-team-news-lineups_612092.html",
-          "sumber": "Sports Mole"
+          "judul": "Bulls Fall to Wanderers in New Year’s Day Derby",
+          "url": "https://macarthurfc.com.au/news/bulls-fall-to-wanderers-in-new-years-day-derby/",
+          "sumber": "Macarthur FC"
         }
       ]
     },
@@ -191,8 +191,8 @@ window.BERITA_JATIM = {
       "tanggal": "2027-01-01T12:40:00.000Z",
       "berita": [
         {
-          "judul": "Pendaftaran Dibuka 31 Desember 2026, Ini 15 Syarat Jadi Calon Anggota KPU",
-          "url": "https://video.kompas.com/watch/1977248/pendaftaran-dibuka-31-desember-2026-ini-15-syarat-jadi-calon-anggota-kpu",
+          "judul": "Resmi Dibuka pada 7 Januari 2027, Ini Link Pendaftaran Calon Anggota KPU-Bawaslu",
+          "url": "https://nasional.kompas.com/read/2026/12/31/15371311/resmi-dibuka-pada-7-januari-2027-ini-link-pendaftaran-calon-anggota-kpu",
           "sumber": "Kompas.com"
         },
         {
@@ -2498,6 +2498,33 @@ window.BERITA_JATIM = {
       "ringkasan": "",
       "lain": [
         {
+          "sumber": "Radar Malang",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdE5JS1Rwb1I5TWRuZWRsb3J2Yl9aRlBGS0c5SXBJMkVHOWlhYnp1VmRtWDNBZkYxU0xUZEZJN3FLd25vNmdwOVZmX1FYSDJLYUdJVmJWZmZINl9EQ3FmTElLN0pOQUpWUUl4RF9BTHBxMmVYZk1SN3Jmb2pUdzgwNWprODlMZjFxM3VVYzllZjlZbXFKTkt3bkpNbEt1RXl2R3I2YUh5X2l0SEFkUUtLR2JVcmg3Y1hn0gG-AUFVX3lxTE1NSVd6U0o5T0Q1enRfcGlSSlMtbV80a1V6SWdLRnlDRXo2N08yQUhHeVVMUjd2LXhrTklCb1B6MFR6N3hWbzZObmdkV1NrMW82elRCOVVacFoxT19BQUN4REM3SjJsTkR6TGs5M2xMQTFEWEcxM0F4OEtta1RIamtkOE55YUpnWXhWSWFSMGJHdXh2VElmSTY0Yl8yZ2J3S3VRbmFDU0xTVHZNcWpJeUpDTDEzVi1mLXY5WjJQQ2c?oc=5"
+        },
+        {
+          "sumber": "detikcom",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdDczV182ckdnTTk0MV8wTldvdTZ6U2xKa0VpLTA1RDJhME1RLXJDTXVaeHRIMWZfSFVPNGc4Z0lWZWlubVVadFYtWVY5VFVhMHFsalpSSXhjRExzUzVqNlF4YklNeThKYVc1Skd0ZkJFckU5bkZaRFpYNHFZeTFJVnp0RmpGTUluMXJjbkt6Ty1iR0Fha0JpdkdoMnUyZVFlOHhLOdIBqgFBVV95cUxNcllxRUdOWXh3eUhLWm9kdU90TFdjdGMtTXlQSWhyVmh5cm95TkEwUVRCdkR1VEZEc05nUlYwbVlJdGViY09lNzQ3dlBWRjJIQ09aNHRpRm1yMXFOWWQxVmttOTh6MmJMa0kxd09tNlZvWVR4c1NyV1ZnYXBmYmI5MXVvRTB4aUg4b3l1cHBaUi1ENU02UnNoc0d5Uk9OcDlObnFzNWltcnh6dw?oc=5"
+        },
+        {
+          "sumber": "Lingkar",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNcjVIZl9iamw3dXZ1TTNRNFJjMVViVERJbGgyb0E5dHR5WURzS09RVmpqM0gzeTd4WF8wSmFDVS1zZmphY3pvTUpEcmNWa3BEaHBfazNfNlRNcHZzQzVFbGNlQU5LWDloNUhQbVRZTGdrR3p4X1BaUHdwa25BVnpHendKZjkyWjNZRGxBZDBn?oc=5"
+        }
+      ],
+      "dpc": [
+        "mlg-k",
+        "mlg"
+      ],
+      "judul": "Sungai Brantas Meluap, Kampung Warna Warni Malang dan 8 Titik Lainnya Banjir",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOOFh6dGhZUWF1U1pwTXBIYVp0TXcybWtzUGRqcW80Zlg1dmZudGFfT2YtUkItSVJjZTBSeGo1bWJNSTlpcUNLNVlGOTFfRFAxOUtKT1hvNmEzZlFBYmJnSkpWNmxwVnV1c1MtUFc3NVZ4TnlrXzNlMlRjOElVUEpVY2x5eWphSWlCeDRXNUo1ZExndFdELWQ0bWZweTlMUGQwd2FoaWkzTmJYRkwwcWFqYmtMbVVydjcydVZLRFBRREhmOUlPOUtSTA?oc=5",
+      "tanggal": "2026-12-31T14:52:00.000Z",
+      "sumber": "Kompas.com",
+      "hot": false
+    },
+    {
+      "topik": "Bencana & cuaca",
+      "ringkasan": "",
+      "lain": [
+        {
           "sumber": "ANTARA News Sumbar",
           "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVGN5Y0RJY0RtX3JjaEFWSGtHTEZfRzV2LXlYVGExUnZlcTdaeVVXbUp5THoxTTFRbEFPMHdLZWFmdHJhdFlkc1BFU016Z1dteFZJVnBoc2d6WFNrcnNIWEdNSmpkYnBpdjJJd24teXhwQjNpRU9TQ0NqQUhoVU9NOW8tcGlxRWdXMDdrdnpVMXB5akk?oc=5"
         },
@@ -3225,29 +3252,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVWJHczZ4cXN5TnVrQ1pUc1VsMjB1b19FWl9CTkVlY3hQVVRKOTVZS3NvZUM5dGtuNGpGVFcxT2stanI0SlpuN3BVQVJtRkJYcWczRlN5cnpWZEFOQUZDRlViajRiOFByZzlyQWNXZjgzQ1VZOXBvN2NWeGYta1ZGUFlKNVZjLTFWRDRuNjJVakZlVWJUdGhoU0lZbDBJRW9JeDNvR2g0bVhWT1HSAa8BQVVfeXFMTW9hYVQyc1ZxNTgwczdkY0pNOFFBOWVybThuZGN0TmktWlZsZDEyR3BSNnpQMnhmeG9XTk1KaGg3UHhjU0xhTmdzSXhXSzNTMkZfM1pYSUh6VzlMM0lRNUMzXzd1V256d1N5TXY2UmVuTjl5SGx2ZGIzeEUtN3huR1BRV1NrR3hQVmE1dndxU1hyTGdnOXdZaHZZX1FiUnJONDEwak0zbFZrWGVsOGxsZw?oc=5",
       "tanggal": "2026-12-31T15:30:59.000Z",
       "sumber": "ANTARA News",
-      "hot": false
-    },
-    {
-      "topik": "Bencana & cuaca",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Radar Malang",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdE5JS1Rwb1I5TWRuZWRsb3J2Yl9aRlBGS0c5SXBJMkVHOWlhYnp1VmRtWDNBZkYxU0xUZEZJN3FLd25vNmdwOVZmX1FYSDJLYUdJVmJWZmZINl9EQ3FmTElLN0pOQUpWUUl4RF9BTHBxMmVYZk1SN3Jmb2pUdzgwNWprODlMZjFxM3VVYzllZjlZbXFKTkt3bkpNbEt1RXl2R3I2YUh5X2l0SEFkUUtLR2JVcmg3Y1hn0gG-AUFVX3lxTE1NSVd6U0o5T0Q1enRfcGlSSlMtbV80a1V6SWdLRnlDRXo2N08yQUhHeVVMUjd2LXhrTklCb1B6MFR6N3hWbzZObmdkV1NrMW82elRCOVVacFoxT19BQUN4REM3SjJsTkR6TGs5M2xMQTFEWEcxM0F4OEtta1RIamtkOE55YUpnWXhWSWFSMGJHdXh2VElmSTY0Yl8yZ2J3S3VRbmFDU0xTVHZNcWpJeUpDTDEzVi1mLXY5WjJQQ2c?oc=5"
-        },
-        {
-          "sumber": "detikcom",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdDczV182ckdnTTk0MV8wTldvdTZ6U2xKa0VpLTA1RDJhME1RLXJDTXVaeHRIMWZfSFVPNGc4Z0lWZWlubVVadFYtWVY5VFVhMHFsalpSSXhjRExzUzVqNlF4YklNeThKYVc1Skd0ZkJFckU5bkZaRFpYNHFZeTFJVnp0RmpGTUluMXJjbkt6Ty1iR0Fha0JpdkdoMnUyZVFlOHhLOdIBqgFBVV95cUxNcllxRUdOWXh3eUhLWm9kdU90TFdjdGMtTXlQSWhyVmh5cm95TkEwUVRCdkR1VEZEc05nUlYwbVlJdGViY09lNzQ3dlBWRjJIQ09aNHRpRm1yMXFOWWQxVmttOTh6MmJMa0kxd09tNlZvWVR4c1NyV1ZnYXBmYmI5MXVvRTB4aUg4b3l1cHBaUi1ENU02UnNoc0d5Uk9OcDlObnFzNWltcnh6dw?oc=5"
-        }
-      ],
-      "dpc": [
-        "mlg-k",
-        "mlg"
-      ],
-      "judul": "Sungai Brantas Meluap, Kampung Warna Warni Malang dan 8 Titik Lainnya Banjir",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOOFh6dGhZUWF1U1pwTXBIYVp0TXcybWtzUGRqcW80Zlg1dmZudGFfT2YtUkItSVJjZTBSeGo1bWJNSTlpcUNLNVlGOTFfRFAxOUtKT1hvNmEzZlFBYmJnSkpWNmxwVnV1c1MtUFc3NVZ4TnlrXzNlMlRjOElVUEpVY2x5eWphSWlCeDRXNUo1ZExndFdELWQ0bWZweTlMUGQwd2FoaWkzTmJYRkwwcWFqYmtMbVVydjcydVZLRFBRREhmOUlPOUtSTA?oc=5",
-      "tanggal": "2026-12-31T14:52:00.000Z",
-      "sumber": "Kompas.com",
       "hot": false
     },
     {
@@ -4293,6 +4297,24 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
+      "topik": "Pemerintahan",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "beritasurabayaonline.net",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOanc3R0UzZHhZWGRObWh1bG1HM2V5QlF2czEzcGp0aDZYejhTbjJPc29pRkFBMDF2V2YtTEgxUTFONlF2VFM5bEd6Y2tJbjRIOHhSanJ2Qi0tOHVvZnIxUFZwUmVLWVNoWVB2QXdWNGtGTDRINHVDTUEteDJYVnJvS2FVMWJvY002ZEJYYlh1WDQ0UmwySDhiRENVZHh2WVE3V3IzWHhlSE4wc2FMQzF1MWQ5N3Brd3p6aVhZOXJac0czUQ?oc=5"
+        }
+      ],
+      "dpc": [
+        "sby"
+      ],
+      "judul": "Wali Kota Ajak Warga Jelajahi Wisata Surabaya",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOWndJbXBUbnZlUDdSNXVZWUV2ZVctdktWZVF3cno0ci1oblREMHAybDlaVlFySTRIOFZKVXdYQVBKc1F2VC1EMmd6QkdDZ1BIekVvcXFjX1l1SjlJcGNhQU85RTZhNnlCWG16eWxYZFFpTm12dEpJcDZFSHM0cy1aQzlTWExRZTdOMm53?oc=5",
+      "tanggal": "2027-01-01T10:05:29.000Z",
+      "sumber": "majalahnurani.com",
+      "hot": false
+    },
+    {
       "topik": "Hukum & kriminal",
       "ringkasan": "",
       "lain": [
@@ -4493,24 +4515,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQLVVqaVoteGk1ZE5YNzRjNlFRdEFKTENuM0JhSUEwT2ZKVE81N1VDOTRUUHBDMlMzNWV2VG82Z1ppZXcyVmh2RGNkR0hIWUFiY3UyVlZtR1hQMVJVZHNUT2w3bzZaRFQxeHEwOEUyOGdqMHNJOC1yaGUzLUNLb2llTlJJcFVhWGhwUUp4RmhYRUo1ZGtIQ3laUXc5NUtCa19LaC0wSFc5TzZwRjQ3R1R30gG0AUFVX3lxTE5kRHIyajdHWENYOUp1S1dlWnpLNHNaSVVSQlQ4OGF5VHNrNGJ3RVhBQ0xhSy0xbWtEdjB6ZmQ5dGYwTkVScGZ5LWJvVUhwNkFrT2tQczBNMXRCdmNaaWIyODFOdTJidElVQzQwNWVaT2VpYnZuNmZydXRaRmRhSGN3dFl5QzJnY3dUOUYtQ2RYNkxuWUZKLWdROFlJLUpibFhLc25jNU4tbUY0Q0k1VUgzWVIxeg?oc=5",
       "tanggal": "2026-12-31T12:00:34.000Z",
       "sumber": "detikcom",
-      "hot": false
-    },
-    {
-      "topik": "Pemerintahan",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "gesuri.id",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxObnNnb1VZRWlTb2hnOFJtQ0xhTXZYSnRLODRYVTRjNlNKTFdvNXVMSnB5czhiblY5OE5qVnJWd2xZY1VvdEJfSC1tZjZZWjVFSkxSVlR2alkxYjVCZnhxellvT2FqSW00SHh6NEZBVDdPUE1MS21xRHFacTZPeTF2RmM5d3NyTzZPX0QtQ2hzcVpfYXJJSFZsa2lCVWZmQXlqcjZmT2c5aWFJd0h2dEk5TnVUNGw3MXFER0ZOdmcxa9IBxAFBVV95cUxPYmNiWGtFMnE4THZjOFFKclNFYVdVVGlpS0psMkZuTl85dnUwaVVjTkRzUmxBbHBja1ZUdE1HSGhXb3lWTHFHQmpMbjZqX0ZOZ01TZS10dDJlYUhWVGdjT3Q2WmdYV3BOMUFiWEphQTFaaUJ6cVFrSEV3TXJoeWNjXzZXZXM5aXp4Q1F3aXJRYkx5VC1fODlfc2tyOVVNbm5rdy1JWkstLVU5YW01bUs3T2U2UmpIWkhOT2VRSDFUeVVMWVkx?oc=5"
-        }
-      ],
-      "dpc": [
-        "jbr"
-      ],
-      "judul": "Wakil Ketua DPRD Jember apresiasi pemda dan beri catatan akhir tahun",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZU1rNlI2WDB4ZURnSnNkRmpXVzZKdWdRcmYyVU9vZTNDUGJKbXZKalQtY1V2OTJYZWdRbEZtZm9IUE92YXhyT3YzdVJhYWNuV2F6MkZVeEpHZmhPUS1VYlhuTmhjd0d6UjhNU2ZCSTJEdjhCUm5uUFpxcWxZUGQxMm1qam4xby1XSjVEZV8zbDJHVmZWLXhUd3JRYjNoNkRUS0poUUdKdEhSam93NUVQZmtR0gG3AUFVX3lxTFBSWkZfM2t3d2hBc28xY04wS0hwcUFQQmFMNkRjU0Y4MzZ4b3JsNzFqUlU1dDZ3TzIxa0dqcXlDamd4RU0xZG1rTU9kTm95Z0NLWW1OYmItTW9zVWhSdmh2LUlrQlUyalhIbXF5WGJvWDlTVkc5Y0ZGeVlxb2tzTVM4WVlIaHRWN1NuT01JcS1VbU16S2VORk1GWWF6UHZMU0o0Q2E2OUFScWNGbUhmdUJhRzhMd1Iycw?oc=5",
-      "tanggal": "2026-12-31T11:08:04.000Z",
-      "sumber": "Antara News jatim",
       "hot": false
     }
   ]
