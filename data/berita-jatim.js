@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita-jatim.mjs.
 window.BERITA_JATIM = {
-  "diperbarui": "2027-01-01T19:38:45.919Z",
+  "diperbarui": "2027-01-01T20:30:23.231Z",
   "metode": "Google News RSS + Google Trends (Jawa Timur) otomatis",
   "tren": [
     {
@@ -9,14 +9,14 @@ window.BERITA_JATIM = {
       "tanggal": "2027-01-01T15:50:00.000Z",
       "berita": [
         {
+          "judul": "Al Nassr vs Al Hilal: Tempat Menonton, Saluran TV, Streaming, dan Waktu Kick-off | Goal.com Indonesia",
+          "url": "https://www.goal.com/id/berita/saksikan-al-nassr-fc-vs-al-hilal-secara-langsung-hari-ini-siapa-yang-menyiarkan-pertandingan-di-tv-dan-lewat-streaming/blt144bac4673596e3c",
+          "sumber": "Goal.com"
+        },
+        {
           "judul": "Al Nassr Vs Al Hilal: Ronaldo dkk. Kalah 0-1",
           "url": "https://sport.detik.com/sepakbola/bola-dunia/d-8823629/al-nassr-vs-al-hilal-ronaldo-dkk-kalah-0-1",
           "sumber": "detikSport"
-        },
-        {
-          "judul": "Kutukan Piala Dunia Menghantam Derbi Riyadh: Tiket Laga Al Nassr vs Al Hilal Tembus Ribuan Riyal",
-          "url": "https://www.goal.com/id/berita/kutukan-piala-dunia-menghantam-derbi-riyadh-tiket-laga-al-nassr-vs-al-hilal-tembus-ribuan-riyal/bltd1ad00d462a091c7",
-          "sumber": "Goal.com"
         },
         {
           "judul": "Al Nassr Main Hari Ini, Cristiano Ronaldo Dekati 1.000 Gol Lagi?",
@@ -26,24 +26,24 @@ window.BERITA_JATIM = {
       ]
     },
     {
-      "kata": "millwall vs wolves",
-      "volume": "2000+",
-      "tanggal": "2027-01-01T12:00:00.000Z",
+      "kata": "harga bbm pertamina dex",
+      "volume": "1000+",
+      "tanggal": "2027-01-01T15:00:00.000Z",
       "berita": [
         {
-          "judul": "Millwall vs Wolves: Siaran TV, Streaming Langsung, dan Waktu Kick-off | Goal.com Indonesia",
-          "url": "https://www.goal.com/id/berita/saksikan-millwall-vs-wolverhampton-wanderers-hari-ini-siapa-yang-menyiarkan-laga-ini-di-tv-dan-streaming-langsung/bltef63a5a64ec55619",
-          "sumber": "Goal.com"
+          "judul": "Pertalite Bakal Naik Jadi Rp 12.000 pada 2027? Ini Fakta dan Harga Terkini",
+          "url": "https://video.kompas.com/watch/1977278/pertalite-bakal-naik-jadi-rp-12000-pada-2027-ini-fakta-dan-harga-terkini",
+          "sumber": "Kompas.com"
         },
         {
-          "judul": "Jadwal dan Klasemen Liga Championship, Elkan Baggott Starter Lawan Wolves",
-          "url": "https://aktualita.co/olahraga/jadwal-klasemen-liga-championship-pekan-25",
-          "sumber": "Aktualita.co"
+          "judul": "Daftar Harga BBM Pertamina dan SPBU Swasta 1 Januari 2027",
+          "url": "https://oto.detik.com/berita/d-8822802/daftar-harga-bbm-pertamina-dan-spbu-swasta-1-januari-2027",
+          "sumber": "detikOto"
         },
         {
-          "judul": "Susunan Pemain Millwall vs Wolverhampton Wanderers di Championsip: Wolves Tanpa Pencetak Gol Terbanyak Mereka",
-          "url": "https://www.pikiran-rakyat.com/bola/pr-0110643068/susunan-pemain-millwall-vs-wolverhampton-wanderers-di-championsip-wolves-tanpa-pencetak-gol-terbanyak-mereka?page=all",
-          "sumber": "Pikiran-Rakyat.com"
+          "judul": "Pemerintah Kaji Harga BBM Subsidi 2027, Bahlil Bilang Begini",
+          "url": "https://industri.kontan.co.id/news/pemerintah-kaji-harga-bbm-subsidi-2027-bahlil-bilang-begini",
+          "sumber": "kontan.co.id"
         }
       ]
     },
@@ -70,30 +70,8 @@ window.BERITA_JATIM = {
       ]
     },
     {
-      "kata": "jalan tol gempol pasuruan",
-      "volume": "500+",
-      "tanggal": "2027-01-01T12:30:00.000Z",
-      "berita": [
-        {
-          "judul": "Polisi Ungkap Dugaan Penyebab Kecelakaan Maut di Tol Gempas",
-          "url": "https://tribratanews.polri.go.id/article/polisi-ungkap-dugaan-penyebab-kecelakaan-maut-di-tol-gempas",
-          "sumber": "Tribratanews"
-        },
-        {
-          "judul": "Mobil Tabrakan di Tol Gempol-Pasuruan, 3 Orang Tewas",
-          "url": "https://news.detik.com/berita/d-8823008/mobil-tabrakan-di-tol-gempol-pasuruan-3-orang-tewas",
-          "sumber": "detikNews"
-        },
-        {
-          "judul": "Mobil Xpander Kecelakaan di Tol Gempol: Kondisi Ringsek, 2 Orang Tewas - kumparan.com",
-          "url": "https://kumparan.com/kumparannews/mobil-xpander-kecelakaan-di-tol-gempol-kondisi-ringsek-2-orang-tewas-28sYC2nfYUQ",
-          "sumber": "Kumparan.com"
-        }
-      ]
-    },
-    {
       "kata": "leeds vs everton",
-      "volume": "200+",
+      "volume": "500+",
       "tanggal": "2027-01-01T19:10:00.000Z",
       "berita": [
         {
@@ -114,28 +92,6 @@ window.BERITA_JATIM = {
       ]
     },
     {
-      "kata": "liga arab",
-      "volume": "200+",
-      "tanggal": "2027-01-01T16:30:00.000Z",
-      "berita": [
-        {
-          "judul": "Video: En-Nesyri Hukum Hamdallah dan Ungguli Ronaldo Jelang Derbi Riyadh",
-          "url": "https://www.goal.com/id/berita/video-en-nesyri-hukum-hamdallah-dan-ungguli-ronaldo-jelang-derbi-riyadh/bltf2cd404b2e41dce8",
-          "sumber": "Goal.com"
-        },
-        {
-          "judul": "Ronaldo Tercecer dalam Persaingan Top Skor Saudi Pro League",
-          "url": "https://sport.detik.com/sepakbola/bola-dunia/d-8823121/ronaldo-tercecer-dalam-persaingan-top-skor-saudi-pro-league",
-          "sumber": "detikSport"
-        },
-        {
-          "judul": "En Nesyri Salip Ronaldo dalam Perebutan Top Skor Liga Saudi",
-          "url": "https://beritajejaring.co.id/en-nesyri-salip-ronaldo-top-skor",
-          "sumber": "BeritaJejaring.co.id"
-        }
-      ]
-    },
-    {
       "kata": "bristol city vs west ham",
       "volume": "200+",
       "tanggal": "2027-01-01T15:20:00.000Z",
@@ -151,21 +107,15 @@ window.BERITA_JATIM = {
           "sumber": "The Guardian"
         },
         {
-          "judul": "Parker | We showed massive character",
-          "url": "https://www.whufc.com/en/news/parker-or-we-showed-massive-character",
-          "sumber": "West Ham United"
+          "judul": "West Ham: Scott Parker applauds his side for finding a way to win",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cmdxxvnv0ddlo",
+          "sumber": "BBC"
         }
       ]
     },
     {
-      "kata": "kartu tanda penduduk",
-      "volume": "200+",
-      "tanggal": "2027-01-01T12:40:00.000Z",
-      "berita": []
-    },
-    {
       "kata": "mahfud md",
-      "volume": "100+",
+      "volume": "200+",
       "tanggal": "2027-01-01T14:10:00.000Z",
       "berita": [
         {
@@ -186,8 +136,30 @@ window.BERITA_JATIM = {
       ]
     },
     {
+      "kata": "liga championship",
+      "volume": "200+",
+      "tanggal": "2027-01-01T13:40:00.000Z",
+      "berita": [
+        {
+          "judul": "Liga Championship 2027, Aturan Belanja Skuad Mulai Diawasi Langsung pada Bursa Transfer Januari",
+          "url": "https://gadget.qoo10.co.id/olahraga/liga-championship-2027-aturan-belanja-skuad-mulai-diawasi-langsung-pada-bursa-transfer-januari/",
+          "sumber": "gadget.qoo10.co.id"
+        },
+        {
+          "judul": "Millwall vs Wolves: Siaran TV, Streaming Langsung, dan Waktu Kick-off | Goal.com Indonesia",
+          "url": "https://www.goal.com/id/berita/saksikan-millwall-vs-wolverhampton-wanderers-hari-ini-siapa-yang-menyiarkan-laga-ini-di-tv-dan-streaming-langsung/bltef63a5a64ec55619",
+          "sumber": "Goal.com"
+        },
+        {
+          "judul": "Jadwal dan Klasemen Liga Championship, Elkan Baggott Starter Lawan Wolves",
+          "url": "https://aktualita.co/olahraga/jadwal-klasemen-liga-championship-pekan-25",
+          "sumber": "Aktualita.co"
+        }
+      ]
+    },
+    {
       "kata": "seleksi anggota kpu",
-      "volume": "100+",
+      "volume": "200+",
       "tanggal": "2027-01-01T12:40:00.000Z",
       "berita": [
         {
@@ -204,6 +176,34 @@ window.BERITA_JATIM = {
           "judul": "Akademisi Harap Kerja Timsel KPU Tak Dibenturkan Revisi UU Pemilu",
           "url": "https://news.detik.com/berita/d-8822204/akademisi-harap-kerja-timsel-kpu-tak-dibenturkan-revisi-uu-pemilu",
           "sumber": "detikNews"
+        }
+      ]
+    },
+    {
+      "kata": "kartu tanda penduduk",
+      "volume": "200+",
+      "tanggal": "2027-01-01T12:40:00.000Z",
+      "berita": []
+    },
+    {
+      "kata": "video",
+      "volume": "100+",
+      "tanggal": "2027-01-01T19:00:00.000Z",
+      "berita": [
+        {
+          "judul": "Pink Ranger Hacker Seizes Site Selling Hidden-Camera Videos",
+          "url": "https://gizmodo.com/pink-ranger-hacker-strikes-again-seizing-site-that-sold-secretly-filmed-videos-of-women-2000858911",
+          "sumber": "Gizmodo"
+        },
+        {
+          "judul": "Pink Ranger hacker wipes voyeur site, swaps spy footage for toilet videos",
+          "url": "https://cybernews.com/security/martha-root-voyeur-site-seized-videos-wiped/",
+          "sumber": "Cybernews"
+        },
+        {
+          "judul": "Martha Root Erases 75000 Secret Videos From Exploitation Site",
+          "url": "https://cwibc.co.id/en/martha-root-erases-secret-videos",
+          "sumber": "cwibc.co.id"
         }
       ]
     }
@@ -304,6 +304,10 @@ window.BERITA_JATIM = {
         {
           "sumber": "Radar Sidoarjo",
           "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPVkhBbmdNN3BYbVZsQ205eWpyc3pkOGltTF9XcGlvUjQyLTExakQ2LW9UXzN6SjB6Q1RZQ0VMV0NIeGxwTGFTWkhlektKblFPcjJ2OUM5MHdlcVcza2RxS3g2YmFBaEFHcGpPVnBObW4yVV9GVHdVWHBpaV9hX1d1SHJJTGdzRmoxM1huMHp3QXRLU1dxSXRaM3l4NU1QV0lfOFB0VnZmZkVMRk9NY3owNmJBdXBMZ9IBuwFBVV95cUxQbTFZOC1VQmhLNDU2c2pFNmx2SUhneXNYM0cwRlZQaW5RdThpNHZ3bVdfR0xyMFA4a0pMWDNXVzNQRlRzT3plWFgwakxROE9fZTdDUVVPRzdubUh6cXBMRk1BdWw5dWJBWHlXam5WY05KY0pXbk1XZkRNLWR3QlUyZTZSeF9BUXJxZnRlWjdYbFVkZWlyWDhwUVl3b1dyalBHTkFUSmloWDFWZlRNOWNwdWRZU1prazhXWlVB?oc=5"
+        },
+        {
+          "sumber": "Gresik Satu",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVEJhODlOQ1paQTJKWVItTjJRajlCcy1ka01RRFIzVUZIWEg3TVNjRFJ6TUMwR0hONmIwMWhTelN5MHEyOW1hTFpwcFNaQzN1YUFZNmU3ZEl4WGw4OU1HMU1qU2lYOGZSVmJsWG8waXhrbnJRQ3h6dE9SbG5JMGUxdUFHZTAxTEpzc0NPX1lvNUVrTFhYaEcyZlBvbzg?oc=5"
         }
       ],
       "dpc": [],
@@ -1626,6 +1630,40 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
+      "topik": "Hukum & kriminal",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "Radar Sidoarjo",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNclE1U0EtNHYzbW82WHh1SHdMTkM1OEtCUzdoYThTOURjTC15UFN4cl9oTS1QTFY1djFQN3I0SEI4UE9IZUZWQ1J0dUxmcjNHaVFrdG1WMkxOYjlpVXRkTlZfTGE2Z1pBNFB3QV9PUGRtSkhCSE5takVEZTU3NF9uN0RJMWcyTHNhUWp2QmdKcUd2NlFMMkdGM09GSFdBU0Nlc18xVXVUS0xvaF8tRWJQRTVFemRfaFJKU1FYMnRmTm3SAcYBQVVfeXFMUE5JT0xCTHVKakFHbHNqdE1SSkJBb21LN2lJTEdkdmN5QXgxaGItR2ZpNmY3Y0t2MFF1U2NkdEVhQXJwUzFVQ1JKcWdRejVvSGZYdFJVbmlmWVRsUTVWMVZPSDNmUlRmMmlKcHNMZllKbVdJUlBoaFBFSjlNYUphaEtCS3JINF9JT2NCT0lNbUFNMWhoazVrOFp4VHdxLXU1T19oNTZjQXdhT3hEaHdOcUpLaE5nMUlUOVdUTmd3emhORE1RbGdn?oc=5"
+        },
+        {
+          "sumber": "iNews.ID",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPa0lHWTV5cGZ6T0FsUEpUeDNacjJEODdVR1lNRXhqMllDRllpSDRUN3NaZC1RMnFVMzg4c09oOFhsQjJJNDRIU3hwUEVNSkJYcjZlR2xyLXY2MVFCV1Vod290REJKeFUwZlNJV0dBY0tabDBaS1VJOGNpU2lEQmdhLTlaYzNVelE2cmJQT3VxSlNLYVotVWpqbjlwZE85RV85ckFyaG9RQ2paNEFoaVFDVExWTUlmQ2hMZWNiY09yZGNSbFpXRVNDTHgyX0bSAcsBQVVfeXFMT0VsLUNSZHhjazMtWUlMckswRk1tSFZ1NHBBQXhOT2JocGlleC1QZG5rMm9tNU1qS1c3ZXNWXzZnTUhQMHl6cDg1UE41eXo3bDl2ak1GX0JudlQ0YVBhbm40TXBWdGdTZjROTXVRYjlRRkM3WlNmdWY0UHZXSmt5MlRMdjhSWWxWYWhaYUtRcEk2N1pSa2huNVNvT3lTenlJS0h0Skd0S2pKbktpbUxRTF9vTHY1cjZmQ1c4NXBLbFVXZXFMd0tNRDM4YXM?oc=5"
+        },
+        {
+          "sumber": "suara indonesia banyuwangi",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQN3hWQ0NkQXR5cENJd3hnVUlwQXUwTVNQeDNZQWpzSXMtZnUwcXhTRm5oY041UDAxSHpDVjlyWlRqdjZESWVPcUdTcnl4aDdDdnk4eXJjVFVua1VLLXVDRGo2Nld6RXpUN0MzelBXdW5FdnZkYktuRmdNd0drWllDQWNQTlE1SGl6WW94eWI4SDZRWVZBbGdwMHNNX3hhSWxVb1BDc2ROTWZvQl9pXzlkWWtZbHhHeDFBNXhvNXNub2JHZHUxaEdsOU10SVFieFpLZkpUd0RMLXo3Q2pXdlpB?oc=5"
+        },
+        {
+          "sumber": "KilasJatim.com",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOVm5BZkh2cm9XMkxNOWRMVWlhclRPeElLN3JJTUFEREFwV2xELTRwOS1oQVlwczhQdHpEZ015STNFUTlrRUlxeFZIc1FtMG0zRkRNbmFIUUZXTmdjZWpoeFgyYWUtLVZRVVdsTGVNRGRGSVJKazNvTC1BUUdrV2lnMF9Rai1sQm9oN0Y2MjMzZUFJS1RvbHNDNEdrRURBU3E1WnI2NWQxMVBVYnBVYlZVV1BmN1JiLWNHaWh1MHpUVHd5RThYZkhCcDJEWkJFWEtnMXF5Qw?oc=5"
+        },
+        {
+          "sumber": "detikcom",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQm9HRFJGc2ItUFZxOC1GQlREVVdrcUhleDlWbk9Vd2UtQnFXWVE4Z0V4cTR3enVicFE0M0U5TnYwLVRjV3dCekF6elhrU01vQWFWMnFHUnRNcHZjVlhzYkpVVUh3RU9LRS1sMUpVQ3pvWUE4WFZLdVVvZ2JURHZodGNUalU4TkhkcVN5dVlzQ01rMnkyNVhNajRPaThqeHpxc2xtRzZoeHAtTkZ0M3dQSdIBtgFBVV95cUxQY09HZThSY3luY0xySVREa21lTmRnSHFpOVQwLUJydElLY3c3MVJPb2w4V3Z2RVdyZWpValhmOGp6RU9oLUQtbFo0SDdGdVY2YzE0bHhPdXN5UGc0ajNtVVBaa0drYVdrTlpCVC1wOHNHaHRjUng2SXVpWVJUUzBpVFFKdjdpcWh1Vkp1MVFxRmlqT0NseEE5dDFuV0RsVWZSWlpfelZlQ1BOaTlHTUtXajRQaDFCZw?oc=5"
+        }
+      ],
+      "dpc": [
+        "sda"
+      ],
+      "judul": "Polresta Sidoarjo Musnahkan 1,8 Kg Sabu Hasil Ungkap Kasus 2026",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQTXMxTlRUSGg1bHZqemxFWk9nWUhrMDM4VUd1X0gteHRPRU1iUnBTdmw0Y1FjUS1RTndWejlxSE5CMGoxaVVoQTc0X0hMWmZTWUNXRnhmUjVCdldLZUlCdlduYnBTNmJSY01qWVhBNHBXUGt5R1hZMXFkNFM1NmYwaEczSlM5bHhBZ3EwQXZZTkU2XzF0YURudGJ3TUVxbWo2NkU0?oc=5",
+      "tanggal": "2026-12-29T01:33:00.000Z",
+      "sumber": "Website Resmi Polri",
+      "hot": false
+    },
+    {
       "topik": "Pemerintahan",
       "ringkasan": "",
       "lain": [
@@ -2209,36 +2247,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNUdZUWNRY2dKdkJIQ1lFOFBlcHc1WVN1NFU0Qk5ZVlpoaV9OUFFQMG5NODBMbTdGTmlBcTZUZ3dlQjdTcUlrb3c0SU15cmZKYUtGYXd3S1NBbF84dUtrUk9YcjJ5OUpsZ1k1Sm41bTJsRkJLRW91dEVvUldTVnlkN0VvdU1ncnVCdDE4OXBzWF9HQjVibmJLckRvQQ?oc=5",
       "tanggal": "2026-12-29T23:06:26.000Z",
       "sumber": "Tribratanews",
-      "hot": false
-    },
-    {
-      "topik": "Hukum & kriminal",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Radar Sidoarjo",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNclE1U0EtNHYzbW82WHh1SHdMTkM1OEtCUzdoYThTOURjTC15UFN4cl9oTS1QTFY1djFQN3I0SEI4UE9IZUZWQ1J0dUxmcjNHaVFrdG1WMkxOYjlpVXRkTlZfTGE2Z1pBNFB3QV9PUGRtSkhCSE5takVEZTU3NF9uN0RJMWcyTHNhUWp2QmdKcUd2NlFMMkdGM09GSFdBU0Nlc18xVXVUS0xvaF8tRWJQRTVFemRfaFJKU1FYMnRmTm3SAcYBQVVfeXFMUE5JT0xCTHVKakFHbHNqdE1SSkJBb21LN2lJTEdkdmN5QXgxaGItR2ZpNmY3Y0t2MFF1U2NkdEVhQXJwUzFVQ1JKcWdRejVvSGZYdFJVbmlmWVRsUTVWMVZPSDNmUlRmMmlKcHNMZllKbVdJUlBoaFBFSjlNYUphaEtCS3JINF9JT2NCT0lNbUFNMWhoazVrOFp4VHdxLXU1T19oNTZjQXdhT3hEaHdOcUpLaE5nMUlUOVdUTmd3emhORE1RbGdn?oc=5"
-        },
-        {
-          "sumber": "iNews.ID",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPa0lHWTV5cGZ6T0FsUEpUeDNacjJEODdVR1lNRXhqMllDRllpSDRUN3NaZC1RMnFVMzg4c09oOFhsQjJJNDRIU3hwUEVNSkJYcjZlR2xyLXY2MVFCV1Vod290REJKeFUwZlNJV0dBY0tabDBaS1VJOGNpU2lEQmdhLTlaYzNVelE2cmJQT3VxSlNLYVotVWpqbjlwZE85RV85ckFyaG9RQ2paNEFoaVFDVExWTUlmQ2hMZWNiY09yZGNSbFpXRVNDTHgyX0bSAcsBQVVfeXFMT0VsLUNSZHhjazMtWUlMckswRk1tSFZ1NHBBQXhOT2JocGlleC1QZG5rMm9tNU1qS1c3ZXNWXzZnTUhQMHl6cDg1UE41eXo3bDl2ak1GX0JudlQ0YVBhbm40TXBWdGdTZjROTXVRYjlRRkM3WlNmdWY0UHZXSmt5MlRMdjhSWWxWYWhaYUtRcEk2N1pSa2huNVNvT3lTenlJS0h0Skd0S2pKbktpbUxRTF9vTHY1cjZmQ1c4NXBLbFVXZXFMd0tNRDM4YXM?oc=5"
-        },
-        {
-          "sumber": "suara indonesia banyuwangi",
-          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQN3hWQ0NkQXR5cENJd3hnVUlwQXUwTVNQeDNZQWpzSXMtZnUwcXhTRm5oY041UDAxSHpDVjlyWlRqdjZESWVPcUdTcnl4aDdDdnk4eXJjVFVua1VLLXVDRGo2Nld6RXpUN0MzelBXdW5FdnZkYktuRmdNd0drWllDQWNQTlE1SGl6WW94eWI4SDZRWVZBbGdwMHNNX3hhSWxVb1BDc2ROTWZvQl9pXzlkWWtZbHhHeDFBNXhvNXNub2JHZHUxaEdsOU10SVFieFpLZkpUd0RMLXo3Q2pXdlpB?oc=5"
-        },
-        {
-          "sumber": "KilasJatim.com",
-          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOVm5BZkh2cm9XMkxNOWRMVWlhclRPeElLN3JJTUFEREFwV2xELTRwOS1oQVlwczhQdHpEZ015STNFUTlrRUlxeFZIc1FtMG0zRkRNbmFIUUZXTmdjZWpoeFgyYWUtLVZRVVdsTGVNRGRGSVJKazNvTC1BUUdrV2lnMF9Rai1sQm9oN0Y2MjMzZUFJS1RvbHNDNEdrRURBU3E1WnI2NWQxMVBVYnBVYlZVV1BmN1JiLWNHaWh1MHpUVHd5RThYZkhCcDJEWkJFWEtnMXF5Qw?oc=5"
-        }
-      ],
-      "dpc": [
-        "sda"
-      ],
-      "judul": "Polresta Sidoarjo Musnahkan 1,8 Kg Sabu Hasil Ungkap Kasus 2026",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQTXMxTlRUSGg1bHZqemxFWk9nWUhrMDM4VUd1X0gteHRPRU1iUnBTdmw0Y1FjUS1RTndWejlxSE5CMGoxaVVoQTc0X0hMWmZTWUNXRnhmUjVCdldLZUlCdlduYnBTNmJSY01qWVhBNHBXUGt5R1hZMXFkNFM1NmYwaEczSlM5bHhBZ3EwQXZZTkU2XzF0YURudGJ3TUVxbWo2NkU0?oc=5",
-      "tanggal": "2026-12-29T01:33:00.000Z",
-      "sumber": "Website Resmi Polri",
       "hot": false
     },
     {
@@ -3322,7 +3330,7 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNbGF5SDF4MUdvYkF5SV9iSEVtMkZyWjNkZDVva0hSY0xmUFo5Z3N3N3ltUU1VczJzSEVRajc3Rkt6d0dfYnpBQW1EcVIzWUtZZEQxR1RiRXc3bU5aNldjYjVCRkRMLUdTaTRDTUdlLXRTZ1VhaklwdlV4alRKaWxSYlVGVkQxeVVmREdLbEVYX3FYUVZ1Wk9SQjJCWF9aR2JmeDY2Y05RQUNMc2J0d1JXT1duSHY4QnpSMXhEbVduQWg0UHNua2g4emt6YzhYUQ?oc=5",
       "tanggal": "2026-12-31T09:56:47.000Z",
       "sumber": "20detik",
-      "hot": false
+      "hot": true
     },
     {
       "topik": "Umum",
