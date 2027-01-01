@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2027-01-01T02:50:20.867Z",
+  "diperbarui": "2027-01-01T03:48:46.025Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
@@ -37,6 +37,17 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNTUtzZl9xaFMxTHFPTHZzSUloRF9TblQyYjB5SnBaanhyRkUzSjJ5SVhRVDB5NGVSTUpwdGloZUlxWDNuVHhKMXNqU01CVWwzc3FKWXJHTGxHcnlTWTE1Ukh1eVlfZEl0bEI4Y0hWZVJDd29qY2JCQTAzNS1EVkxYVjI4cjNUVnlKbmNiVThicEJqWlRObE1IYlg2OG9KUDZBMVZZSDdzbkI3WVpTb3JkcEFVVUt3dWVJekV5MHBiS0lVMU11OEN0Zkdjdw?oc=5",
       "tanggal": "2026-12-31T15:16:20.000Z",
       "sumber": "Media Berita Bangsa"
+    },
+    {
+      "cakupan": "Jatim",
+      "topik": "Ekonomi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Ekonomi Jatim 2027 Ditargetkan Tak Hanya Tumbuh di Ring I, Anik Maslachah Dorong Pemerataan ke Selatan dan Madura",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPMWFrUFFaeDRObUY5WnRSWUZNMkhrMlA2VjVQc0xQZktRdUhfeHU3clE5LWw4VVpnSXNzZ0NtNGFpX0VKZk43TE5hd2xzNV91V00wSkdsS3QwVnpzSHFXeDdPMmdGX0hVZEhaaElZZ1FWaEUxcjlBSlhlbWZkSUU0MngxWl9nTktvclI3QzBadHBQVE5zdXlHZ2tTTHppcTFYNHFwYldsbFFtc3UzcmlZMS1mT0I0ajBuN3BQZEUtU2VTM2JMQW9NbFRURGNnUFJwdFpuR2U3MWlvZlFXcElyWjVMWVVHd9IB5gFBVV95cUxPMWFrUFFaeDRObUY5WnRSWUZNMkhrMlA2VjVQc0xQZktRdUhfeHU3clE5LWw4VVpnSXNzZ0NtNGFpX0VKZk43TE5hd2xzNV91V00wSkdsS3QwVnpzSHFXeDdPMmdGX0hVZEhaaElZZ1FWaEUxcjlBSlhlbWZkSUU0MngxWl9nTktvclI3QzBadHBQVE5zdXlHZ2tTTHppcTFYNHFwYldsbFFtc3UzcmlZMS1mT0I0ajBuN3BQZEUtU2VTM2JMQW9NbFRURGNnUFJwdFpuR2U3MWlvZlFXcElyWjVMWVVHdw?oc=5",
+      "tanggal": "2026-12-31T12:19:44.000Z",
+      "sumber": "Jakartanews.id"
     },
     {
       "cakupan": "Jatim",
