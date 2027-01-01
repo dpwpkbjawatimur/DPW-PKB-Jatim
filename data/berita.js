@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2027-01-01T11:12:43.299Z",
+  "diperbarui": "2027-01-01T12:04:21.959Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
@@ -2252,17 +2252,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQQkptLWlINWtzYlpjVWRhcXBObmdrNzNWdTZtaExhMDFlU2R5UlRLMHdvMllCVGpzMnRyTmdLY3MtLU9zVXZQakcxVmZMMng4cXVQUU1OVVZZcHhWN2l3eUxfeDZVZkluVWlTMzB4RFpkRXVlVmwzZzM5M2Z0S0pnSWZEa04wenNPR1RjMEJ3clRPN2lxWEFkc05zcmlSMHJ1N0pDVVJnM01NeE1TTTVDUE1PQ1RmdWRHWmFzdVdjRjNXLV9pR1M1S19QVGlha1dRVlFGS1B1ZVZOa2NLNmFBOHl30gHnAUFVX3lxTE40a1Q5SEVLVGQyNHF0OUVva1hxSEdLVzhJLXp4Q1prNG5abEdoWkM5eWdld09menYxa1FTcHBINGE3eGQtdHltWHVxSVM5aDF2OF9RcG5XNGhkUmd0Z255aGZBZWdUMXBZSUhoWHlBRGdCMTVxdmU3U3VTQVU2Q1JGTTlDOVNQOS1VV0ZINEZYSUJQekVlamJvc0xrM3VaZWZHMlZ3QkZiRXFveV81NnBCZkRnb2M4bGNPaDJDU2c5b29YTmFFRmtlRjlreXhpZjNUZW9qcVIxNkc4d0c3X2x6ZVFqeF92RQ?oc=5",
       "tanggal": "2026-12-25T13:44:00.000Z",
       "sumber": "Republik Jatim"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Nasim Khan Apresiasi Sirkuit BMX Pump Track di Asembagus, Jadi Wadah Anak Muda Hindari Balap Liar",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNYXIxZGZIZXd1N2Nsa3hteFoxX0ZtRDlIMmIyVWZGc0lreW05eGFnREVsU1k0VWREcUFLRTFwdDJGd0RWSWxXVXUzTVNRY3hjVWhVVVlfbUYtRDlETkstNWE0OEtmb2ZCcXVQbkpjV3puc2pCUWNqb3NYQm5CNlFxdmswX09BUmtReTY0aTJ0VUczc3Y0cHlJUzZzZ2ZnUnlSVzVpQnB5QnA0d1ZMWW1td3J0Y2NzX2VNQ3dHSA?oc=5",
-      "tanggal": "2026-12-25T11:34:48.000Z",
-      "sumber": "Penarakyat.Com"
     }
   ]
 };

@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita-jatim.mjs.
 window.BERITA_JATIM = {
-  "diperbarui": "2027-01-01T11:12:53.244Z",
+  "diperbarui": "2027-01-01T12:04:33.582Z",
   "metode": "Google News RSS + Google Trends (Jawa Timur) otomatis",
   "tren": [
     {
@@ -9,47 +9,25 @@ window.BERITA_JATIM = {
       "tanggal": "2027-01-01T03:20:00.000Z",
       "berita": [
         {
-          "judul": "Pesawat Ini Terbang Tahun 2027 tapi Mendarat Tahun 2026, Kok Bisa?",
-          "url": "https://travel.kompas.com/read/2027/01/01/165526927/pesawat-ini-terbang-tahun-2027-tapi-mendarat-tahun-2026-kok-bisa",
-          "sumber": "Kompas.com"
-        },
-        {
-          "judul": "Unik! 37 Penerbangan Berangkat Tahun 2027, Mendarat pada 2026",
-          "url": "https://travel.detik.com/travel-news/d-8822383/unik-37-penerbangan-berangkat-tahun-2027-mendarat-pada-2026",
-          "sumber": "detikTravel"
+          "judul": "Penerbangan Ini Berangkat 1 Januari, Mendarat di 31 Desember 2026",
+          "url": "https://www.cnnindonesia.com/gaya-hidup/20270101103151-269-1445137/penerbangan-ini-berangkat-1-januari-mendarat-di-31-desember-2026",
+          "sumber": "CNN Indonesia"
         },
         {
           "judul": "Bukan Mesin Waktu, 37 Penerbangan Bawa Penumpang Kembali ke 2026",
           "url": "https://www.liputan6.com/global/read/8363042/bukan-mesin-waktu-37-penerbangan-bawa-penumpang-kembali-ke-2026",
           "sumber": "Liputan6.com"
-        }
-      ]
-    },
-    {
-      "kata": "jadwal sholat",
-      "volume": "1000+",
-      "tanggal": "2027-01-01T04:20:00.000Z",
-      "berita": [
-        {
-          "judul": "Jadwal Sholat Palembang Sekitarnya Hari Ini 1 Januari 2027",
-          "url": "https://www.detik.com/sumbagsel/berita/d-8821136/jadwal-sholat-palembang-sekitarnya-hari-ini-1-januari-2027",
-          "sumber": "detikcom"
         },
         {
-          "judul": "Catat Waktunya! Ini Jadwal Sholat & Adzan Kota Palembang untuk Hari Kamis, 31 Desember 2026 - palpres.disway.id",
-          "url": "https://palpres.disway.id/keagamaan/read/786399/catat-waktunya-ini-jadwal-sholat-adzan-kota-palembang-untuk-hari-kamis-31-desember-2026",
-          "sumber": "PALPRES.COM"
-        },
-        {
-          "judul": "Kemenag Tetapkan Waktu Salat Palembang pada 31 Desember 2026",
-          "url": "https://peradaban.id/jadwal-salat-palembang-desember-2026",
-          "sumber": "Peradaban.id"
+          "judul": "37 Pesawat Terbang Berangkat 2027, Mendarat Balik ke 2026",
+          "url": "https://journalarta.com/news/2027/01/01/pesawat-terbang-tahun-baru/",
+          "sumber": "JournalArta"
         }
       ]
     },
     {
       "kata": "cek bsu 2027",
-      "volume": "500+",
+      "volume": "1000+",
       "tanggal": "2027-01-01T08:40:00.000Z",
       "berita": [
         {
@@ -70,6 +48,28 @@ window.BERITA_JATIM = {
       ]
     },
     {
+      "kata": "jadwal sholat",
+      "volume": "1000+",
+      "tanggal": "2027-01-01T04:20:00.000Z",
+      "berita": [
+        {
+          "judul": "Jadwal Sholat di Cirebon Hari Ini, Jumat 1 Januari 2027",
+          "url": "https://www.detik.com/jabar/cirebon-raya/d-8821349/jadwal-sholat-di-cirebon-hari-ini-jumat-1-januari-2027",
+          "sumber": "detikcom"
+        },
+        {
+          "judul": "Jadwal Sholat dan Imsakiyah Puasa Wilayah Surabaya Jumat, 1 Januari 2027",
+          "url": "https://wow.tribunnews.com/news/423887/jadwal-sholat-dan-imsakiyah-puasa-wilayah-surabaya-jumat-1-januari-2027",
+          "sumber": "TribunWow.com"
+        },
+        {
+          "judul": "Jadwal Salat Hari Ini, Jumat 1 Januari 2027, Jam Berapa Zuhur dan Magrib?",
+          "url": "https://aktualita.co/religi/jadwal-salat-hari-ini-1-januari-2027",
+          "sumber": "Aktualita.co"
+        }
+      ]
+    },
+    {
       "kata": "pelicans vs lakers",
       "volume": "500+",
       "tanggal": "2027-01-01T02:20:00.000Z",
@@ -85,9 +85,31 @@ window.BERITA_JATIM = {
           "sumber": "Steady"
         },
         {
-          "judul": "Luka Dončić, Austin Reaves Match Kobe And Shaq For Lakers",
-          "url": "https://dallassportsjournal.com/luka-doncic-austin-reaves-lakers-kobe-bryant-shaquille-oneal-pelicans/",
-          "sumber": "Dallas Hoops Journal"
+          "judul": "Luka Doncic-Austin Reaves Duo Tie Shaquille O’Neal, Kobe Bryant in Lakers History",
+          "url": "https://lastwordonsports.com/basketball/2027/01/01/luka-doncic-reaves-duo-2/",
+          "sumber": "Last Word On Sports"
+        }
+      ]
+    },
+    {
+      "kata": "jalan tol gempol - pasuruan",
+      "volume": "200+",
+      "tanggal": "2027-01-01T08:40:00.000Z",
+      "berita": [
+        {
+          "judul": "Mobil Tabrakan di Tol Gempol-Pasuruan, 3 Orang Tewas",
+          "url": "https://news.detik.com/berita/d-8823008/mobil-tabrakan-di-tol-gempol-pasuruan-3-orang-tewas",
+          "sumber": "detikNews"
+        },
+        {
+          "judul": "Mobil Xpander Tabrak Belakang Truk di Tol Gempas Pasuruan, 2 Orang Tewas",
+          "url": "https://surabaya.kompas.com/read/2027/01/01/121633878/mobil-xpander-tabrak-belakang-truk-di-tol-gempas-pasuruan-2-orang-tewas",
+          "sumber": "Kompas.com"
+        },
+        {
+          "judul": "Dua Meninggal dalam Kecelakaan Mobil di Tol Gempol-Pasuruan KM 801",
+          "url": "https://www.suarasurabaya.net/kelanakota/2027/dua-meninggal-dalam-kecelakaan-mobil-di-tol-gempol-pasuruan-km-801/",
+          "sumber": "Suara Surabaya"
         }
       ]
     },
@@ -97,19 +119,19 @@ window.BERITA_JATIM = {
       "tanggal": "2027-01-01T08:30:00.000Z",
       "berita": [
         {
-          "judul": "Western Sydney Wanderers vs Macarthur FC – Match highlights | All Football",
-          "url": "https://m.dongqiudi.com/en/live/4590417",
-          "sumber": "懂球帝"
+          "judul": "Prediksi Skor Western Sydney Wanderers vs Macarthur FC, Head to Head Statistik A-League",
+          "url": "https://jambi.tribunnews.com/superball/1214557/prediksi-skor-western-sydney-wanderers-vs-macarthur-fc-head-to-head-statistik-a-league",
+          "sumber": "Tribunjambi.com"
         },
         {
-          "judul": "Toure relishing Fraser battle ahead of Macarthur clash",
-          "url": "https://sydneyfc.com/news/al-hassan-toure-sydney-fc-a-league-macarthur-ryan-fraser/",
-          "sumber": "Sydney FC"
+          "judul": "Luke Vickery Beri Kabar Baik untuk John Herdman, Penyedia Asis Ragnar Oratmangoen dkk di Timnas Indonesia Gacor di A-League",
+          "url": "https://www.bolasport.com/read/314443992/luke-vickery-beri-kabar-baik-untuk-john-herdman-penyedia-asis-ragnar-oratmangoen-dkk-di-timnas-indonesia-gacor-di-a-league",
+          "sumber": "Bolasport.com"
         },
         {
-          "judul": "By the Numbers: Firepower at Wanderland",
-          "url": "https://wswanderersfc.com.au/news/by-the-numbers-firepower-at-wanderland/",
-          "sumber": "Western Sydney Wanderers"
+          "judul": "Prediksi Skor Western Sydney vs Macarthur di A League 2026/2027: Duel Ketat di Awal Tahun 2027",
+          "url": "https://www.jawapos.com/sepak-bola-dunia/2701010004/prediksi-skor-western-sydney-vs-macarthur-di-a-league-20262027-duel-ketat-di-awal-tahun-2027?page=all",
+          "sumber": "Jawa Pos"
         }
       ]
     },
@@ -119,19 +141,19 @@ window.BERITA_JATIM = {
       "tanggal": "2027-01-01T04:40:00.000Z",
       "berita": [
         {
-          "judul": "New Year nightmare as Auckland FC fall to Adelaide United to continue recent struggles",
-          "url": "https://www.nzherald.co.nz/sport/football/auckland-fc/auckland-fc-v-adelaide-united-live-updates-from-a-league-mens-clash-in-auckland/FASHEO53N5H55DXSGEL2P25SWI/",
-          "sumber": "NZ Herald"
-        },
-        {
-          "judul": "Auckland FC vs Adelaide United – Match highlights | All Football",
-          "url": "https://m.dongqiudi.com/en/live/4590415",
-          "sumber": "懂球帝"
+          "judul": "Auckland FC suffer back-to-back losses for first time as Adelaide strike twice",
+          "url": "https://www.stuff.co.nz/sport/361064964/live-auckland-fc-v-adelaide-united-league-men-round-11",
+          "sumber": "Stuff"
         },
         {
           "judul": "Auckland stunned as Adelaide's resurgence continues",
           "url": "https://www.canberratimes.com.au/story/9416227/auckland-stunned-as-adelaides-resurgence-continues/",
           "sumber": "The Canberra Times"
+        },
+        {
+          "judul": "Auckland FC v Adelaide United – Shark Highlights | A-League Men 2026-27 | Matchweek 11",
+          "url": "https://aleagues.com.au/videos/id/auckland-fc-v-adelaide-united-shark-highlights-a-league-men-2026-27-matchweek-11/6410375917112/",
+          "sumber": "A-Leagues"
         }
       ]
     },
@@ -154,28 +176,6 @@ window.BERITA_JATIM = {
           "judul": "GP Ansor DKI dukung sikap MUI terkait ajaran LDII",
           "url": "https://www.antaranews.com/berita/5945155/gp-ansor-dki-dukung-sikap-mui-terkait-ajaran-ldii",
           "sumber": "ANTARA News"
-        }
-      ]
-    },
-    {
-      "kata": "jalan tol gempol - pasuruan",
-      "volume": "100+",
-      "tanggal": "2027-01-01T08:40:00.000Z",
-      "berita": [
-        {
-          "judul": "Mobil Tabrakan di Tol Gempol-Pasuruan, 3 Orang Tewas",
-          "url": "https://news.detik.com/berita/d-8823008/mobil-tabrakan-di-tol-gempol-pasuruan-3-orang-tewas",
-          "sumber": "detikNews"
-        },
-        {
-          "judul": "Dua Meninggal dalam Kecelakaan Mobil di Tol Gempol-Pasuruan KM 801",
-          "url": "https://www.suarasurabaya.net/kelanakota/2027/dua-meninggal-dalam-kecelakaan-mobil-di-tol-gempol-pasuruan-km-801/",
-          "sumber": "Suara Surabaya"
-        },
-        {
-          "judul": "Mobil Xpander Tabrak Belakang Truk di Tol Gempas Pasuruan, 2 Orang Tewas",
-          "url": "https://surabaya.kompas.com/read/2027/01/01/121633878/mobil-xpander-tabrak-belakang-truk-di-tol-gempas-pasuruan-2-orang-tewas",
-          "sumber": "Kompas.com"
         }
       ]
     },
@@ -212,14 +212,14 @@ window.BERITA_JATIM = {
           "sumber": "CNN Indonesia"
         },
         {
+          "judul": "Kemnaker Pastikan Kebijakan UMP Baru Menjamin Kehidupan Layak Bagi Pekerja",
+          "url": "https://nasional.kontan.co.id/news/kemnaker-pastikan-kebijakan-ump-baru-menjamin-kehidupan-layak-bagi-pekerja",
+          "sumber": "kontan.co.id"
+        },
+        {
           "judul": "Gaji Buruh DKI 2027 Rp 6,1 Juta, Bos Ritel Ancang-Ancang Lakukan Ini",
           "url": "https://www.cnbcindonesia.com/news/20261230083001-4-798283/gaji-buruh-dki-2027-rp-61-juta-bos-ritel-ancang-ancang-lakukan-ini",
           "sumber": "CNBC Indonesia"
-        },
-        {
-          "judul": "Tahun Baru Gaji Baru! UMP NTT 2027 Berlaku Hari Ini, Kota Kupang Tertinggi",
-          "url": "https://www.detik.com/bali/berita/d-8821916/tahun-baru-gaji-baru-ump-ntt-2027-berlaku-hari-ini-kota-kupang-tertinggi",
-          "sumber": "detikcom"
         }
       ]
     }
@@ -2394,6 +2394,32 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
+      "topik": "Umum",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "detikcom",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPLUptWERUT3JNTk5kUmtnM1d6ai04cVdfOUhzUDR5OXpPZ2VnU1E3eGZISG1xeGpYcUM4aFlxWk9ncjRyN2VxVGVUbWkwYmt0Tjk1TzVYdFlwWW5nSnBselh0SWQtQlFQbEplbEFkOFpMYmg1WmkzVHlfT3d4WDRrTjVyLWlpdDA2Nk9UMl9CbVZHdXh3RS14Y1ZkNlZseVl3VnZvaWFRcjdxRk3SAbABQVVfeXFMUEVlQVktYmlzcVlvY2o4LXBlQnpMWVpJaEthVUgzdmExV3B3Q0FLX2p5bDBKbEptLTFTdHNGS2ZZYndWdGNZcURYOGdaM29wbU5MVGdoVXpndzRPSlF6R3R4WUV0c1FkV0Z4UEtpUmlsYUJJSGZPTGZMYzFZS3dWTW4tNzdQd1hibFJHQmpUbFRBa0NHb21fdVlaazhWRVc0YlZDM2FSTnRxLWRDTUt5ZFg?oc=5"
+        },
+        {
+          "sumber": "RRI.co.id",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVWkzVjd3SjUyWHM0NGVYcnFrTnZoTGFFb2xsMlBuMnRkMm5WMzQxZkhDMy1DV1AxSmloRG9ZUWE0T3A5Zm9pSnp6MmdfVFNaQjBaU3Q3YmdxUVZVcjAxT3lDVFFDMFdueDVnamxnS2lVZ0pOWXFMZVFmZlZrRmwydUFtUUlEZU1xNWN2bnctVzAtM2FBYlQ3dDBLakQ5dTlFX2ZlVEVNWlBpV0Y3XzFUenJ6MHFmYU9Zb0E?oc=5"
+        },
+        {
+          "sumber": "Radar Sidoarjo",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPQ2JJdWdtVW80TnNsbHlDWHNZYlRMU21YNHJvT0dtWmV1SFpTRWYtYmo5YjVnZDBVMWlXTDFsMUU0LWdOQlN4eFl3Ny1Da1JWVko3OVhDTk5GdHZsMlZobW5JNkl0eFZTcGRGTThNNjh1d29kZ1BTem5CSkpfMEpMMnR4QUZfcHctMWtoWEdRT3lUXzhSSy05Zk1rRlRpT0drSThGTkJxenNubHFEY3F5cWduUTl4dDl1WmJ0LUhtb0w0QmpHUm5iZnR3cG1fVzFpREdQbtIB2gFBVV95cUxOR2NCTlRiMDFETUY1WkdVaHhWajNxa2RaOEpfNDFlSTBRMWtUQ1V3aF9fVm5LcVc1X19lVkt6SE54ekxSMk9vXzR3VG1RcXFnc2hvUERycUhqNDd6N19wR1hoRm9rcC1pRDJJdWZHVTQtRVMzSDU5cTJ5MXJaM3F4cFV6UF9yWFF6bEM4OWp6VDhESDZKbU0zWG5wU3N1OHVDSjFkc1E3c3oyaDVNNzVBb29uU1k4b0xNTEdBajhnTnR6OWRIQkxVUlNPcDBMcW51VHhTTWRfTzhmdw?oc=5"
+        }
+      ],
+      "dpc": [
+        "sby"
+      ],
+      "judul": "Ribuan Masyarakat Surabaya Sambut Tahun Baru 2027 dengan Pesta Kembang Api",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNMjdfQWozSXZpQ1N0TENFVDRZb2ppQTZXQmRWcjVKbF9JaDRwTjdWZG1wakpvVHNCTEplajNiSHd4dmd6aDdieThUZEVFQkxybnoyc0ozemZSWXM3MS02SHBMdExzOE8tR2VNNkJyMHBnaEhjN3JjdUJpekFWTzJHSXc5RDRueW9jOVM1NW5zNFlZenZKWk5CbmtfNVpPa0ZSWjBFekh4VEdMTmU1eTJ6bG9Hekd5SGVicnlOSzV3?oc=5",
+      "tanggal": "2026-12-31T17:53:33.000Z",
+      "sumber": "Suara Surabaya",
+      "hot": false
+    },
+    {
       "topik": "Hukum & kriminal",
       "ringkasan": "",
       "lain": [
@@ -3069,19 +3095,19 @@ window.BERITA_JATIM = {
       "lain": [
         {
           "sumber": "detikcom",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPLUptWERUT3JNTk5kUmtnM1d6ai04cVdfOUhzUDR5OXpPZ2VnU1E3eGZISG1xeGpYcUM4aFlxWk9ncjRyN2VxVGVUbWkwYmt0Tjk1TzVYdFlwWW5nSnBselh0SWQtQlFQbEplbEFkOFpMYmg1WmkzVHlfT3d4WDRrTjVyLWlpdDA2Nk9UMl9CbVZHdXh3RS14Y1ZkNlZseVl3VnZvaWFRcjdxRk3SAbABQVVfeXFMUEVlQVktYmlzcVlvY2o4LXBlQnpMWVpJaEthVUgzdmExV3B3Q0FLX2p5bDBKbEptLTFTdHNGS2ZZYndWdGNZcURYOGdaM29wbU5MVGdoVXpndzRPSlF6R3R4WUV0c1FkV0Z4UEtpUmlsYUJJSGZPTGZMYzFZS3dWTW4tNzdQd1hibFJHQmpUbFRBa0NHb21fdVlaazhWRVc0YlZDM2FSTnRxLWRDTUt5ZFg?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNSVVUeXBBZzJsZ19fbXNyOFRGTEhnb1AybzJIcU5Pa3lLWkU2SnNxSFJNb2JoaE4wX0piREtEWFFkblFDbFhtMmd5cHUtbFQ1akVoQ1lJSUJVY2FmTlh6Zk54YUpFMjZGbG5xUHg1UGhsWklxSzRwMld5Q1Yxa3FWblJpdW90RENPN1JMc2oxSzdudXBnQmlZ0gGcAUFVX3lxTE1SUFQ2MEdHY3YtWnc3VzFGUEsxU1NjSXlqdnJYanVnVzFlVDByd2tyakF4NUd0V2RmSmFFQU1Fa3Zfc2lEZlZKRFZUODQ1TGNmMl9WVURyNWt6dW1zNHZmdE9RMXAzWmhOWVk4SVhzVkM2RklmWlozNEpvbVV6cTNPeVp6NnYyZFhwN3BSa01wNFJFVHZmNFh0bzU4dg?oc=5"
         },
         {
-          "sumber": "RRI.co.id",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVWkzVjd3SjUyWHM0NGVYcnFrTnZoTGFFb2xsMlBuMnRkMm5WMzQxZkhDMy1DV1AxSmloRG9ZUWE0T3A5Zm9pSnp6MmdfVFNaQjBaU3Q3YmdxUVZVcjAxT3lDVFFDMFdueDVnamxnS2lVZ0pOWXFMZVFmZlZrRmwydUFtUUlEZU1xNWN2bnctVzAtM2FBYlQ3dDBLakQ5dTlFX2ZlVEVNWlBpV0Y3XzFUenJ6MHFmYU9Zb0E?oc=5"
+          "sumber": "Kompas.com",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNVEJCb1FjVFBUSjBacVBsRl9rVWNHQVp5MFhwejFHUm9icm1CQkY0cURpanZzZWZkbzcxZHVON3lTdlotSF9IQkxYNEFKSHAyX0l2OXFjcWx0SjJrcU5USFI4eGFISUpGMHpBb2JTdHEya2JIbWM3ODI3bnRvS3IyUGkzc2tuRldXdVdBX3RzdEU3Tmg1RC1TbXJzYzExMzNEcVVBTmRqVmZMUlpEckFYZ2k4YXB6bW9FNkd3ZkhwR1pjYzlMc3ZZ?oc=5"
         }
       ],
       "dpc": [
         "sby"
       ],
-      "judul": "Ribuan Masyarakat Surabaya Sambut Tahun Baru 2027 dengan Pesta Kembang Api",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNMjdfQWozSXZpQ1N0TENFVDRZb2ppQTZXQmRWcjVKbF9JaDRwTjdWZG1wakpvVHNCTEplajNiSHd4dmd6aDdieThUZEVFQkxybnoyc0ozemZSWXM3MS02SHBMdExzOE8tR2VNNkJyMHBnaEhjN3JjdUJpekFWTzJHSXc5RDRueW9jOVM1NW5zNFlZenZKWk5CbmtfNVpPa0ZSWjBFekh4VEdMTmU1eTJ6bG9Hekd5SGVicnlOSzV3?oc=5",
-      "tanggal": "2026-12-31T17:53:33.000Z",
+      "judul": "DLH Surabaya Catat Sampah Tahun Baru Capai 6 Ton, 120 Petugas Dikerahkan untuk Bersihkan",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQNlEtRUxpc1BQNEs4bXpGYVNSUTI1cGN4cHh5Xy1uVDhieTJqVDRxekRCbllDSFctZ0JTU2JISGRTczR2ZW16bWtrQjE4ZUFfQk5CVUE4SHlYVWQ5dTJFUkNDXzNIb29rTGtlY2xDZUFfU2xOcDZQNWhnODBKM3c0ZWt6VW14X1dFbDN4UG1neUZYZll4S3NYRE9ORjZOT3ZEUjhxYzcyam5UX1BUNE1WZXpRck5WdTBtNFZyLWJORlBWeTh5cGl4WU9DbUt3X2M?oc=5",
+      "tanggal": "2027-01-01T04:48:39.000Z",
       "sumber": "Suara Surabaya",
       "hot": false
     },
@@ -4261,21 +4287,21 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
-      "topik": "Umum",
+      "topik": "Bencana & cuaca",
       "ringkasan": "",
       "lain": [
         {
-          "sumber": "detikcom",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNSVVUeXBBZzJsZ19fbXNyOFRGTEhnb1AybzJIcU5Pa3lLWkU2SnNxSFJNb2JoaE4wX0piREtEWFFkblFDbFhtMmd5cHUtbFQ1akVoQ1lJSUJVY2FmTlh6Zk54YUpFMjZGbG5xUHg1UGhsWklxSzRwMld5Q1Yxa3FWblJpdW90RENPN1JMc2oxSzdudXBnQmlZ0gGcAUFVX3lxTE1SUFQ2MEdHY3YtWnc3VzFGUEsxU1NjSXlqdnJYanVnVzFlVDByd2tyakF4NUd0V2RmSmFFQU1Fa3Zfc2lEZlZKRFZUODQ1TGNmMl9WVURyNWt6dW1zNHZmdE9RMXAzWmhOWVk4SVhzVkM2RklmWlozNEpvbVV6cTNPeVp6NnYyZFhwN3BSa01wNFJFVHZmNFh0bzU4dg?oc=5"
+          "sumber": "Kompas.com",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOUlpsRnB2N1JEdEc1cm5EcC1KSUpTUXRBbG0xeXF6ZHJPM0Y4Q2QtWVRJbEV4Z2RTM09mX3lvaVBLbGczTkNVajZkcFBra3BKRjZ3WVhLXzdwTmw4SzRMek9YSmgtZkNHM25vZFJUYlQ4R0V1ZlBTVmZiVGdpSXZwSGhiRGtuTGFUZjZfd3hwREJRN3RxVUVjcldkeUw2LVZnem9DcXpTLTZ1UlNLZkMwNXN1VDFDRnpuWnlXNVc5YldVNGx2WFBOYg?oc=5"
         }
       ],
       "dpc": [
-        "sby"
+        "btu"
       ],
-      "judul": "DLH Surabaya Catat Sampah Tahun Baru Capai 6 Ton, 120 Petugas Dikerahkan untuk Bersihkan",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQNlEtRUxpc1BQNEs4bXpGYVNSUTI1cGN4cHh5Xy1uVDhieTJqVDRxekRCbllDSFctZ0JTU2JISGRTczR2ZW16bWtrQjE4ZUFfQk5CVUE4SHlYVWQ5dTJFUkNDXzNIb29rTGtlY2xDZUFfU2xOcDZQNWhnODBKM3c0ZWt6VW14X1dFbDN4UG1neUZYZll4S3NYRE9ORjZOT3ZEUjhxYzcyam5UX1BUNE1WZXpRck5WdTBtNFZyLWJORlBWeTh5cGl4WU9DbUt3X2M?oc=5",
-      "tanggal": "2027-01-01T04:48:39.000Z",
-      "sumber": "Suara Surabaya",
+      "judul": "Khofifah Tinjau Lokas Banjir di Kota Batu, Pastikan Wisata Tetap Aman",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUllkRXZJMjhScWhrdnRLVDNaeFQ0Wk5LakpjVGQ2a1pkMDZ1RC0tSkxqS3BtWjU5TUduUnNsVF9sR3FxMjhvcGZuNWdFRFJKbU1CRWRFV3YxUUtfeG44OE5ab2V6N3lwYzhuM3pFT1p6V1RjRUVzcDhKRGx4TXVJSjNBRHlhR0syVmhySVBneTZSNWFTdklHZFNZS1cyeWNIWXBjTVZleGg5TlNFMk1pQ3hLSdIBuAFBVV95cUxOb3FPdWJlUTJvWS0zbXVzdTNTdTNWa1BDQUdCeEtmczEzYy01aXdJUEhYdy1pYlVqZE5hWDZucDBRYmZxaS1MdnZEQUhKTE5XV0VweWVvaG9rVTRJaC05dEYxTnplLVV0ejdFQlVYc0FqWG8xSmVXSHo5Y0ZzckVQaWQxTVA3S09QZ2dtd2lJMXAweXZPUWZxOTJkV1FnczR2NW5mTGZHVVJsRndhdU5DMnBoRHlFeHFF?oc=5",
+      "tanggal": "2027-01-01T09:50:44.000Z",
+      "sumber": "detikcom",
       "hot": false
     },
     {
@@ -4331,6 +4357,24 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMUdKVkhzS1VqTlhZNlhGb1AtazlBSHVYTVp0a1RLelFLamZwalh2amRKQ2l1Tkp3SjdJLTFBVEhQaEc2blFLODBHTzctZUdubVd1MVl5dXlwYjV3UEttal80ZGlvR281NFdXbEkwWkZjVnpwMHBtc2ctUGg4a0pzTHlBWTBPaXhXaFp1VHZjbjfSAZYBQVVfeXFMTWdFNWxXUUZidURzM19JMk03RFJDNHVsSmRLbXdNZ0xMRjc5S29jVnJMcVA4d0kzQ1ZJWE4xbkdCc3FUc2ptTmUwMi12dElxSlpnNlVaajFIWnVvX0RHRXZRek1rMVJtS093Z3dWTXhxQkVPNHdjUTJSZnZfUEplc2NRT1JZS2diMk4zSTN6dnBVdTVqamtB?oc=5",
       "tanggal": "2026-12-31T18:34:00.000Z",
       "sumber": "ANTARA Foto",
+      "hot": false
+    },
+    {
+      "topik": "Pemerintahan",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "Lentera Today",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPVnhtYnlQVTJXZEUwbnotc1R1dkY2ZmljaE1pOXBOSDNWSmo2M2hrMTBaSGxMLTktR1V1cmZqUDFwclcwQ3paWnhFTlozeGV5LU1yZFp0TGZsZEpUWjVHSDV0RXFrejZIalFoYmFOajFHLXhocHhqY2RBbG9YY09QV2x2MVF5Z0hBa1ZSeGZ4dldsUWpXMjVJN3JsYzVjd0x6UGJ3REpXRTJIc1ZZaFJRYWJqLTBjb3NrR21oRVRGaENHZw?oc=5"
+        }
+      ],
+      "dpc": [
+        "jbr"
+      ],
+      "judul": "Gubernur Khofifah Bawa Kado Akhir Tahun Pendidikan di Jember: Salurkan Bantuan 1.675 Murid, Resmikan Revitalisasi 21 Sekolah dan RPS Rp1,2 Miliar bagi SMKN 2 Jember",
+      "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxNVHpQX3pUMG1HamVnekxKTURDbVYzQ3E1UVYtbTBjaUY4SVg0QUZqd1kxd0lDVXFYcHRSYjdLVXliRF9rcm1xRk9kRjMwVE1RSFpLM3R4SUpRUmtGVmw1eWpsb1JFQVJLMG1mMkhFWFNJUU5EZkhyVWR5a2pqdVUxU3FTV3dtZUpZb1VRWUtQdUZCeV9YeHBMYWt2cF9JUWtzODFpY0ItMkQxRFZlZC1vOW96TXhLU1lFbmVHdGJ1SlJianQxM2k2ZU5QcGxDZWh0a25kYVhDSmZmZDAwMmV2WGVnVjRFR2NhQ2ZFeVJ5TDZjQXphbWo0MjNQS0pOWGdXWWtFRHp4T0RGOHRFV1FUM0JLT2xSaHlVWEgybEJISnBBeXIyZ1E?oc=5",
+      "tanggal": "2026-12-31T15:08:44.000Z",
+      "sumber": "Pemerintah Provinsi Jawa Timur",
       "hot": false
     },
     {
@@ -4459,41 +4503,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZU1rNlI2WDB4ZURnSnNkRmpXVzZKdWdRcmYyVU9vZTNDUGJKbXZKalQtY1V2OTJYZWdRbEZtZm9IUE92YXhyT3YzdVJhYWNuV2F6MkZVeEpHZmhPUS1VYlhuTmhjd0d6UjhNU2ZCSTJEdjhCUm5uUFpxcWxZUGQxMm1qam4xby1XSjVEZV8zbDJHVmZWLXhUd3JRYjNoNkRUS0poUUdKdEhSam93NUVQZmtR0gG3AUFVX3lxTFBSWkZfM2t3d2hBc28xY04wS0hwcUFQQmFMNkRjU0Y4MzZ4b3JsNzFqUlU1dDZ3TzIxa0dqcXlDamd4RU0xZG1rTU9kTm95Z0NLWW1OYmItTW9zVWhSdmh2LUlrQlUyalhIbXF5WGJvWDlTVkc5Y0ZGeVlxb2tzTVM4WVlIaHRWN1NuT01JcS1VbU16S2VORk1GWWF6UHZMU0o0Q2E2OUFScWNGbUhmdUJhRzhMd1Iycw?oc=5",
       "tanggal": "2026-12-31T11:08:04.000Z",
       "sumber": "Antara News jatim",
-      "hot": false
-    },
-    {
-      "topik": "Bencana & cuaca",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "detikcom",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdDczV182ckdnTTk0MV8wTldvdTZ6U2xKa0VpLTA1RDJhME1RLXJDTXVaeHRIMWZfSFVPNGc4Z0lWZWlubVVadFYtWVY5VFVhMHFsalpSSXhjRExzUzVqNlF4YklNeThKYVc1Skd0ZkJFckU5bkZaRFpYNHFZeTFJVnp0RmpGTUluMXJjbkt6Ty1iR0Fha0JpdkdoMnUyZVFlOHhLOdIBqgFBVV95cUxNcllxRUdOWXh3eUhLWm9kdU90TFdjdGMtTXlQSWhyVmh5cm95TkEwUVRCdkR1VEZEc05nUlYwbVlJdGViY09lNzQ3dlBWRjJIQ09aNHRpRm1yMXFOWWQxVmttOTh6MmJMa0kxd09tNlZvWVR4c1NyV1ZnYXBmYmI5MXVvRTB4aUg4b3l1cHBaUi1ENU02UnNoc0d5Uk9OcDlObnFzNWltcnh6dw?oc=5"
-        }
-      ],
-      "dpc": [
-        "mlg-k",
-        "mlg"
-      ],
-      "judul": "Video Debit Air Sungai Naik Kampung Warna-Waning Malang Waspada Banjir",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZWx4cFlrSWIxUEVlOFBtaGJONlRFbkI1NC05cHFLWDNha3FDd3pIck1pdDlPel8tc3Fkel8weUpPcUxYanlsalV5YkdsZEhSd0ZzQ2pRaFFFWXRvU2lqNnZ6TVR3cEhIOHBOUmk3SzJaRkhMRUR4b1hjQ1pOeUl5TEVXY0ZpUkFpNUZGWDJpMFlvajI4R1M0Rl9MYk5lMlB0RUVnQVB0Y2cweUp3TWFXX0tGQjFBeGNFNDVjdWJfWQ?oc=5",
-      "tanggal": "2026-12-31T10:44:33.000Z",
-      "sumber": "20detik",
-      "hot": false
-    },
-    {
-      "topik": "Hukum & kriminal",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Antara News jatim",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQU2RqNTNBZ3JpN2hSZnBxZS00MGo1VGp6VnEzRmNUaHk4Wmw5R3VxdkNPeWIyVEFVRU5jUnpsaTVOYkhsaTRSWEtlamJVRUE3UEtSSmZyS3Y3VlE1V2ozN2ZFSk5TWU9DRllVQlg4NjVxbHFoS2wtNHB5Vjl5NHNybnRPYk1QXzhYTzh4TV93TElaVExhWDhsME9wV2o5YlNubXJVczhQNFQ1X2twdElz0gG0AUFVX3lxTFBURlptZ0FqX1JXaWFmZWR3Q2x1aWpDNDRlRWdrVkNRTHM5TEFMRXBoRDZIeENpVjB1ekFiREw3b1NtZUl1dXZzakx5UHZ6S0ZEenRrRkZLekdLNy16c25Od1JXT1hEaTcwZjhUWTEtUkFyRWl5XzcxeXZYcGE2R1VQSzg5WGVBenJkaGstUE53S2hnX3Jvd1JITUxhSGwzOUxUV0tlX0pUaU5BcTE3RTMzUkd6QQ?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "IPW Apresiasi Polda Jatim Patsus Kompol SA Terkait Pungutan Rp20 Juta",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPaENhU3RQWVZ2d0NpcGlUTU82ZEN2c0VaYjZUZnUzNnlLaFdNSlVqV08xYi1pUkxVa1VteHF3cm1PQzlsREpkX1dJVUdQVExOTXRzR0lPemNnaWN6aElkWk5qSF9qd1Fza3JjV0lFREFqdXlzOEIwUjhxaU5xQi1jZlp6RGhMYUUtaGRlRGFjOW92Nk03YlJ2TWV6NDFueGFSanc0QVpCejRHYUVGRldqRjdUM3VrZ3M?oc=5",
-      "tanggal": "2026-12-31T10:02:45.000Z",
-      "sumber": "Suara Surabaya",
       "hot": false
     }
   ]
