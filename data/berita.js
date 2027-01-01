@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2027-01-01T03:48:46.025Z",
+  "diperbarui": "2027-01-01T04:52:26.416Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
@@ -24,6 +24,19 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAwMzhHTF9vS3VjdXlfMDhOMUstRXFhMS1MS09VREJlaV8tWjN3b1lWeFVBZ1RBbF9rTU4wNmFMd2NiRERueWthd2U3eVVnN255ajJwTi1UQmZkUlVYemJj?oc=5",
       "tanggal": "2027-01-01T01:34:35.000Z",
       "sumber": "Warta Garut"
+    },
+    {
+      "cakupan": "Jatim",
+      "topik": "Kemanusiaan",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [
+        "sda"
+      ],
+      "judul": "Bukan Soal Takdir Tahunan, PKB Bongkar 5 Pekerjaan Rumah Pemkab Sidoarjo di Balik Banjir Desember 2026",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOX3ZCbGltanNGLU8wa3g0VHc2MXJSR3FoZFQ3WWZCSU5rWXBqVTZzT29uQVB0MHRpOHprM1BYakVWcDhDWkN4VXRTeE1iN2VzR2ZaOFJPUzc1LWUwMkZQTnZoMk9zOFNLTnVwS3Nod19FcFVfSUhSZGtxaUEyNGMyakFBY0RTTUxNMVhqMDdYQThiNTdpZkNtamZ4QnE5REV4dlFxcXVjR0l1UHdtakpkbThmTXZLNlpTUE5BWDdhalZyXzgz?oc=5",
+      "tanggal": "2026-12-31T17:01:36.000Z",
+      "sumber": "rmoljatim.id"
     },
     {
       "cakupan": "Jatim",

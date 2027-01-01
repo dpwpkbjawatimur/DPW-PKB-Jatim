@@ -1,71 +1,49 @@
 // Ditulis otomatis oleh scripts/update-berita-jatim.mjs.
 window.BERITA_JATIM = {
-  "diperbarui": "2027-01-01T03:48:58.333Z",
+  "diperbarui": "2027-01-01T04:52:37.056Z",
   "metode": "Google News RSS + Google Trends (Jawa Timur) otomatis",
   "tren": [
     {
-      "kata": "hari tahun baru",
-      "volume": "20000+",
-      "tanggal": "2026-12-31T17:10:00.000Z",
-      "berita": [
-        {
-          "judul": "Dunia Berganti Tahun, Ini Negara Pertama dan Terakhir Masuki 2027",
-          "url": "https://news.detik.com/foto-news/d-8822653/dunia-berganti-tahun-ini-negara-pertama-dan-terakhir-masuki-2027",
-          "sumber": "detikNews"
-        },
-        {
-          "judul": "Ondel-ondel Raksasa Jadi Saksi Perayaan Tahun Baru 2027",
-          "url": "https://www.kompas.id/artikel/ondel-ondel-raksasa-jadi-saksi-pergantian-tahun-baru-2027",
-          "sumber": "Kompas.id"
-        },
-        {
-          "judul": "Malam tahun baru 2027 di Ternate",
-          "url": "https://www.antarafoto.com/es/view/2940555/malam-tahun-baru-2027-di-ternate",
-          "sumber": "ANTARA Foto"
-        }
-      ]
-    },
-    {
-      "kata": "new year's day",
-      "volume": "2000+",
-      "tanggal": "2026-12-31T17:30:00.000Z",
-      "berita": [
-        {
-          "judul": "What stores close early on New Year’s Eve? Who’s open on New Year’s Day? - WBBH",
-          "url": "https://www.gulfcoastnewsnow.com/article/businesses-closed-new-years-day-eve-walmart-hours/74822994",
-          "sumber": "Gulf Coast News and Weather"
-        },
-        {
-          "judul": "Three US grocery store chains to close for New Year’s Day",
-          "url": "https://www.independent.co.uk/bulletin/lifestyle/trader-joes-costco-aldi-store-closures-new-years-day-b3110803.html",
-          "sumber": "The Independent"
-        },
-        {
-          "judul": "Aldi opening hours over the New Year’s period",
-          "url": "https://newswav.com/article/aldi-opening-hours-over-the-new-year-s-period-A2612_t4akVk",
-          "sumber": "Newswav"
-        }
-      ]
-    },
-    {
-      "kata": "2027 berapa hari",
+      "kata": "pesawat terbang",
       "volume": "1000+",
-      "tanggal": "2026-12-31T17:10:00.000Z",
+      "tanggal": "2027-01-01T03:20:00.000Z",
       "berita": [
         {
-          "judul": "Kalender Hijriah 1448-1449 H: Cek Jadwal Ramadhan, Idul Fitri dan Idul Adha 2027",
-          "url": "https://www.detik.com/bali/berita/d-8821972/kalender-hijriah-1448-1449-h-cek-jadwal-ramadhan-idul-fitri-dan-idul-adha-2027",
+          "judul": "Unik! 37 Penerbangan Berangkat Tahun 2027, Mendarat pada 2026",
+          "url": "https://travel.detik.com/travel-news/d-8822383/unik-37-penerbangan-berangkat-tahun-2027-mendarat-pada-2026",
+          "sumber": "detikTravel"
+        },
+        {
+          "judul": "Pesawat ANA Terbang dari Tokyo dan Tiba di Los Angeles pada 2026",
+          "url": "https://bsinews.id/penerbangan-ana-lintas-tanggal",
+          "sumber": "bsinews.id"
+        },
+        {
+          "judul": "37 Penerbangan Sambut 2027 Lalu Mendarat Kembali di 2026",
+          "url": "https://www.limapagi.id/37-penerbangan-kembali-tahun-2026",
+          "sumber": "Limapagi"
+        }
+      ]
+    },
+    {
+      "kata": "jadwal sholat",
+      "volume": "500+",
+      "tanggal": "2027-01-01T04:20:00.000Z",
+      "berita": [
+        {
+          "judul": "Jadwal Sholat Palembang Sekitarnya Hari Ini 1 Januari 2027",
+          "url": "https://www.detik.com/sumbagsel/berita/d-8821136/jadwal-sholat-palembang-sekitarnya-hari-ini-1-januari-2027",
           "sumber": "detikcom"
         },
         {
-          "judul": "Ramadan 2027 Diperkirakan Mulai 8 Februari, Umat Islam Bersiap",
-          "url": "https://www.limapagi.id/ramadan-2027-mulai-februari",
-          "sumber": "Limapagi"
+          "judul": "Catat Waktunya! Ini Jadwal Sholat & Adzan Kota Palembang untuk Hari Kamis, 31 Desember 2026 - palpres.disway.id",
+          "url": "https://palpres.disway.id/keagamaan/read/786399/catat-waktunya-ini-jadwal-sholat-adzan-kota-palembang-untuk-hari-kamis-31-desember-2026",
+          "sumber": "PALPRES.COM"
         },
         {
-          "judul": "Jadwal Puasa hingga Tarawih Pertama Bulan Ramadhan 2027 berdasarkan Ketentuan Muhammadiyah",
-          "url": "https://wow.tribunnews.com/news/423561/jadwal-puasa-hingga-tarawih-pertama-bulan-ramadhan-2027-berdasarkan-ketentuan-muhammadiyah",
-          "sumber": "TribunWow.com"
+          "judul": "Kemenag Rilis Jadwal Sholat Palembang 31 Desember 2026",
+          "url": "https://peradaban.id/jadwal-sholat-palembang-31-desember-2026",
+          "sumber": "Peradaban.id"
         }
       ]
     },
@@ -81,7 +59,7 @@ window.BERITA_JATIM = {
         },
         {
           "judul": "Ancaman Siber Meningkat, Ketahui Tanda dan Pencegahannya",
-          "url": "https://www.kompas.id/artikel/ancaman-siber-meningkat-ketahui-tanda-dan-pencegahannya-yang-menyasar-individu",
+          "url": "https://www.kompas.id/artikel/ancaman-siber-meningkat-ketahui-tanda-dan-pencegahannya-yang-menyasar-individu?open_from=Tagar_Page",
           "sumber": "Kompas.id"
         },
         {
@@ -92,46 +70,46 @@ window.BERITA_JATIM = {
       ]
     },
     {
-      "kata": "pesawat terbang",
-      "volume": "200+",
-      "tanggal": "2027-01-01T03:20:00.000Z",
-      "berita": [
-        {
-          "judul": "Pesawat RI Jatuh Tepat di Hari Tahun Baru, 102 Orang Tewas",
-          "url": "https://www.cnbcindonesia.com/news/20261231105003-4-798709/pesawat-ri-jatuh-tepat-di-hari-tahun-baru-102-orang-tewas",
-          "sumber": "CNBC Indonesia"
-        },
-        {
-          "judul": "Oktober 2026: Aksi Tak Senonoh Wanita di Pesawat, Maskapai Baru Terbang di CGK",
-          "url": "https://travel.detik.com/travel-news/d-8821018/oktober-2026-aksi-tak-senonoh-wanita-di-pesawat-maskapai-baru-terbang-di-cgk",
-          "sumber": "detikTravel"
-        },
-        {
-          "judul": "Catat! Aturan Baru Bawa Power Bank di Pesawat Lion Group Mulai 2027",
-          "url": "https://travel.detik.com/travel-news/d-8822057/catat-aturan-baru-bawa-power-bank-di-pesawat-lion-group-mulai-2027",
-          "sumber": "detikTravel"
-        }
-      ]
-    },
-    {
       "kata": "pelicans vs lakers",
       "volume": "200+",
       "tanggal": "2027-01-01T02:20:00.000Z",
       "berita": [
         {
-          "judul": "Lakers star sits out of New Year’s Eve game at Pelicans",
-          "url": "https://nypost.com/2026/12/31/sports/lakers-lose-walker-kessler-pelicans-game-illness/",
-          "sumber": "New York Post"
-        },
-        {
-          "judul": "【WESTERN CONFERENCE】++ New Orleans vs Los Angeles: NBA Match Report and Latest Basketball News",
-          "url": "https://steady.page/en/livesportstv/posts/bd99f739-480b-4507-98dc-56eef32a08ef",
+          "judul": "+LIVESTREAMS]FREE!!! Lakers vs Pelicans Live NBA Basketball",
+          "url": "https://steady.page/en/todayplay/posts/5527315d-bd39-4e68-989c-b0c5345fddf8",
           "sumber": "Steady"
         },
         {
-          "judul": "Cleveland Cavaliers vs Charlotte Hornets Prediction, 2 Jan 2027",
-          "url": "https://scoregpt.app/ai-nba-predictions/cleveland-cavaliers-vs-charlotte-hornets-2027-01-02",
-          "sumber": "ScoreGPT"
+          "judul": "NO.pelicanslakers.010127-.031.jpg",
+          "url": "https://www.theadvocate.com/no-pelicanslakers-010127--031-jpg/image_f4550c80-d1e1-58fd-bc8e-040cfb624152.html",
+          "sumber": "The Advocate"
+        },
+        {
+          "judul": "The Los Angeles Lakers held off New Orleans down the stretch.",
+          "url": "https://www.nba.com/inside-the-game/blueprint/0022600483/postgame",
+          "sumber": "NBA.com"
+        }
+      ]
+    },
+    {
+      "kata": "ldii",
+      "volume": "200+",
+      "tanggal": "2027-01-01T00:30:00.000Z",
+      "berita": [
+        {
+          "judul": "MUI: Tak Ada Maksud Musuhi dan Kucilkan Warga LDII",
+          "url": "https://news.detik.com/berita/d-8822743/mui-tak-ada-maksud-musuhi-dan-kucilkan-warga-ldii",
+          "sumber": "detikNews"
+        },
+        {
+          "judul": "PUI Minta LDII Buktikan Perubahan Paradigma Lewat Praktik Nyata, Bukan Sekadar Pernyataan",
+          "url": "https://mui.or.id/baca/berita/pui-minta-ldii-buktikan-perubahan-paradigma-lewat-praktik-nyata-bukan-sekadar-pernyataan",
+          "sumber": "MUI - Majelis Ulama Indonesia"
+        },
+        {
+          "judul": "GP Ansor DKI Dukung Keputusan MUI soal LDII, Tolak Persekusi",
+          "url": "https://mozaik.inilah.com/news/gp-ansor-dki-dukung-keputusan-mui-soal-ldii-tolak-persekusi",
+          "sumber": "Mozaik Islam"
         }
       ]
     },
@@ -173,53 +151,75 @@ window.BERITA_JATIM = {
           "sumber": "Tribunnews.com"
         },
         {
-          "judul": "Al-Taawoun Tahan Al-Ittihad 2-2, Hamdallah Pecahkan Rekor 162 Gol",
-          "url": "https://gadget.qoo10.co.id/news/al-taawoun-tahan-al-ittihad-2-2-hamdallah-rekor-162-gol/",
-          "sumber": "gadget.qoo10.co.id"
+          "judul": "Hamdallah Pilih Hormati Al-Ittihad Usai Cetak Gol Bersejarah",
+          "url": "https://beritajejaring.co.id/hamdallah-hormati-al-ittihad",
+          "sumber": "BeritaJejaring.co.id"
         }
       ]
     },
     {
-      "kata": "ldii",
+      "kata": "auckland fc vs adelaide utd",
       "volume": "100+",
-      "tanggal": "2027-01-01T00:30:00.000Z",
+      "tanggal": "2027-01-01T04:40:00.000Z",
       "berita": [
         {
-          "judul": "MUI: Tak Ada Maksud Musuhi dan Kucilkan Warga LDII",
-          "url": "https://news.detik.com/berita/d-8822743/mui-tak-ada-maksud-musuhi-dan-kucilkan-warga-ldii",
-          "sumber": "detikNews"
+          "judul": "Incredible late Olimpico sees Adelaide stun Mariners for first win",
+          "url": "https://aleagues.com.au/news/news-adelaide-united-central-coast-mariners-match-report/",
+          "sumber": "A-Leagues"
         },
         {
-          "judul": "PUI Minta LDII Buktikan Perubahan Paradigma Lewat Praktik Nyata, Bukan Sekadar Pernyataan",
-          "url": "https://mui.or.id/baca/berita/pui-minta-ldii-buktikan-perubahan-paradigma-lewat-praktik-nyata-bukan-sekadar-pernyataan",
-          "sumber": "MUI - Majelis Ulama Indonesia"
+          "judul": "Reds rejoice after legend helps earn first A-League win",
+          "url": "https://www.canberratimes.com.au/story/9414392/reds-rejoice-after-legend-helps-earn-first-a-league-win/",
+          "sumber": "The Canberra Times"
         },
         {
-          "judul": "GP Ansor DKI Dukung Keputusan MUI soal LDII, Tolak Persekusi",
-          "url": "https://mozaik.inilah.com/news/gp-ansor-dki-dukung-keputusan-mui-soal-ldii-tolak-persekusi",
-          "sumber": "Mozaik Islam"
+          "judul": "A-Leagues: Adelaide seal first ALM win, City women thrash Sydney",
+          "url": "https://neoskosmos.com/en/2026/12/28/sport/football/a-leagues-adelaide-seal-first-alm-win-city-women-thrash-sydney/",
+          "sumber": "Neos Kosmos"
         }
       ]
     },
     {
-      "kata": "tanggal",
+      "kata": "upah",
       "volume": "100+",
-      "tanggal": "2026-12-31T17:40:00.000Z",
+      "tanggal": "2027-01-01T03:20:00.000Z",
       "berita": [
         {
-          "judul": "Kalender 2027 Lengkap dengan Tanggal Merah dan Cuti Bersama, Ini Daftarnya",
-          "url": "https://money.kompas.com/read/2026/12/30/103403426/kalender-2027-lengkap-dengan-tanggal-merah-dan-cuti-bersama-ini-daftarnya?page=all",
-          "sumber": "Kompas.com"
+          "judul": "Kemnaker Pastikan Kebijakan UMP Baru Menjamin Kehidupan Layak Bagi Pekerja",
+          "url": "https://nasional.kontan.co.id/news/kemnaker-pastikan-kebijakan-ump-baru-menjamin-kehidupan-layak-bagi-pekerja",
+          "sumber": "kontan.co.id"
         },
         {
-          "judul": "Long Weekend Januari 2027 Lengkap Jadwal WFA 1 Hari, Cek Tanggalnya!",
-          "url": "https://www.detik.com/sumbagsel/berita/d-8822532/long-weekend-januari-2027-lengkap-jadwal-wfa-1-hari-cek-tanggalnya",
+          "judul": "Gaji Buruh DKI 2027 Rp 6,1 Juta, Bos Ritel Ancang-Ancang Lakukan Ini",
+          "url": "https://www.cnbcindonesia.com/news/20261230083001-4-798283/gaji-buruh-dki-2027-rp-61-juta-bos-ritel-ancang-ancang-lakukan-ini",
+          "sumber": "CNBC Indonesia"
+        },
+        {
+          "judul": "UMP Bali 2027 Rp 4,5 Juta Resmi Berlaku Hari Ini, Gajimu Naik?",
+          "url": "https://www.detik.com/bali/berita/d-8821891/ump-bali-2027-rp-4-5-juta-resmi-berlaku-hari-ini-gajimu-naik",
+          "sumber": "detikcom"
+        }
+      ]
+    },
+    {
+      "kata": "cek bansos kemensos",
+      "volume": "100+",
+      "tanggal": "2026-12-31T23:30:00.000Z",
+      "berita": [
+        {
+          "judul": "Cara Cek Bansos PKH dan BPNT Desember 2026 Pakai NIK",
+          "url": "https://www.detik.com/sumut/berita/d-8817055/cara-cek-bansos-pkh-dan-bpnt-desember-2026-pakai-nik",
           "sumber": "detikcom"
         },
         {
-          "judul": "Hari Ini 31 Desember 2026 Libur atau Tidak? Cek Ketentuan SKB 3 Menteri",
-          "url": "https://sumsel.akurat.co/nasional/918910/hari-ini-31-desember-2026-libur-atau-tidak-cek-ketentuan-skb-3-menteri",
-          "sumber": "Akurat Sumsel"
+          "judul": "Cara Cek Penerima Bansos Kemensos 2026 Lewat HP, Ini Langkahnya",
+          "url": "https://www.liputan6.com/bisnis/read/8361731/cara-cek-penerima-bansos-kemensos-2026-lewat-hp-ini-langkahnya",
+          "sumber": "Liputan6.com"
+        },
+        {
+          "judul": "Cara Cek Desil Bansos Secara Online",
+          "url": "https://www.suara.com/lifestyle/2026/12/29/202000/cara-cek-desil-bansos-secara-online",
+          "sumber": "Suara.com"
         }
       ]
     }
@@ -1111,6 +1111,46 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
+      "topik": "Bencana & cuaca",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "Kompas.com",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQdVUxZHJ5RENpa3FRcm9UMTN4NlBrUDdzNG9LLXoyR1N4ekRKRG5BVnRjTVU5MHVKOVNzVC1JQ3dwMVVIekN2N1l2aWdwT3ByZXJ2RllPNGwzc3VKZzlCNHBkcWJPMXF1bDRNME9GX3B2WWZCVTRnNGtHb2dhdEhOcngzM2FrYzA0UndUam52X01TUG1BUlh4TnEybkctS1FRN0I2c0VzUEFLZGJBT3dHY0lRR2k3XzdVcV84ZnZ6NW1ldw?oc=5"
+        },
+        {
+          "sumber": "ANTARA News",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOd0dwMENIUHBCM3dnZEhZVWxUeVBMWmFRbGhZTWgtaXRCTHZWNjllM3BBZEJXa2FSVUs5YVdhMGJwOVN5UGJlOFFRSmdLbUxGVHpQYWxuS3hDVUlOYzJkZ3BLS3QzTFRUbjA3bzBzUnBCblhJQWszR3ViMXQ2bTlZWS1mcEtoenMwaFVVWHRZdlQtZEJJSkRldGQ0THNFV0dwSU9UekMxTEPSAasBQVVfeXFMUF94VzQwQ3dTQzNiWWRBanlkWG9DVHdic2V2c21zS2tQTm5YRjZOb2lUSlZlVVJKYnBVSmZLM1N5X1hMRnJMaWM1bWZkdVk0Z2VXVXoyYnZ3SS1BVmdsa3BaVThKbGxqM21hN1BoMWI3YXl6dnRvWGNoY0tWcURwX1J6RG9OeTlKSHduMG9pcVlrSWZTcVlTRXpYXy16ZmMzaGZBWEhuNDdGZXpN?oc=5"
+        },
+        {
+          "sumber": "ANTARA News Makassar",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPNTE2TjNPY1k1VXlVRjdtVkJuUm9JakZGcUpmRTlGNXdZREhoWDNKV0VPTGZ5N1Y2VjFhcXNMRllUeVRoSVFST2l0SHhySy1TV004cXRuWENfajNHdDFQM3hWZ3JwdXdVS1h4SnFteEVheWpjY2tZSi1UR0NhWjA5UDR1VGhVdmwzZE05WHowOA?oc=5"
+        },
+        {
+          "sumber": "Suara.com",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNOWZMVXFDaUxpVHlyNzNJXzZ0UWJ3MFA1OVFBaDN3NmdIM2ZrWXF4QjZWVHNpTVJtQW51ZFBGSDl6Z0NieENfMGxCRXNkTzNjQVNYbjlRdUNoblJuOUpJalhERjByR3NIcXRpMVVxb0dJMDNxbHgxdHZEenZYQk9FM250YTZsUWxPcUI5cGdPOHZSdzdCbFN0WnlQTldzLTdJSGfSAacBQVVfeXFMT0UweFFiazU2cmpxaWdVZm9rR01wTjVsYjU1b25lVVJTcXZRMk9PWFdyczRuY3BLdkxHMmo4a2RaNTZzeFk0eUJjcVA2bEJ5VW5XajhBMW04Ynl2b3FGN0hWcElTWHNJMGhGUnhwTWJXY3pfWjZUSE1keTk0VDc3M0h3NmJFcmJxWlB5TFdndzF3TE52elkya2pZS2hia1dCVEdTR1ZKZVE?oc=5"
+        },
+        {
+          "sumber": "Kompas.id",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQbXU1SVFqVVg0Wll5a3pIX21udFUxVjk3OXIzeGtmWFZLeTlIelJ4UTRscS03ZFdLdXVGYkRZUmVWUE8xdWFvTDhzbFhuWlZiRU9MQzVybmRKYzBZOVlsYTZ2VGc1U2t4T3ZHTDhZdVBGZW04d1JjY2NvZmlmZWU5RzBubzlGRzAxaURQZHR1bklQZw?oc=5"
+        },
+        {
+          "sumber": "CNN Indonesia",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQc1A1SnBKSEpyZGRiZlU0LVI0dm55dTdWZlotOWMzT1F5YzdxeTNJdzFoTGNJMzRvc0N4Rk43LU1sYzg1N3RjeFA3SFVuSzBBb1FoY05iWTRSaVJoRC1oR1V1RVRRUHZWcWhmbmthbW1PV3p4LW5uenp5MzY0Mnh0dURaMjRQZUc2aldXQzhVYjBJMmRwd3YzREdaRW9yaXgzSnAxdjliSDRPMVo5R0NETXY1NndMOTctLUtRd3J4RUVVQzFl0gHKAUFVX3lxTFBLZVZtNV85VDhhRXdWYmQ1cWc4QkVXbzRwYVd2Q3ZRMUdSY1liWEdRa0l4dlRZc2xhTFR2c3BmRXBJamRCN0FRTi1Ob251QnZaNEJCdUwybmdCdHlRUklVWGpFS05NYVJhb3pCS2FOdWtZVnVXQXBMeEFsRk1UQm90ZXV3UHdpYlJqRnQ0MWxUNVBZcDVESHVxQWNqcE42NzJ3QW5CR3RRQVhhcDFEUXctVklibXBnM3FjRHhoSGRvbi01OGhrc3c4OGc?oc=5"
+        }
+      ],
+      "dpc": [
+        "mlg-k",
+        "mlg",
+        "tgl"
+      ],
+      "judul": "Gempa Trenggalek Rusak 9 Rumah dan Kandang Ayam di Malang",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPNVhWRkVMcGs1ZHNMa0plaTdJY3BoUkttaHhBdEFKZVlCcF96Q29kNUtkNnlkRUpXSTlsbXVqZnB1MHRfUnIwRHhuWmNObWNpVkpwaG9hNGNUdVRxT01qeE02WFNlcU5Bd0xmcExIcmZ1VWhUMC1Sd2xCcmVxV2ZHUnJpdHdvcFoxTHBIVUVfeTNXSlQ5dWpBMEZBSFlvNEhERWhlaNIBqgFBVV95cUxQMkVRTEF4RThqLXBsdG44U0trbXREeWh0QV9OQ2ZiSHd0eFF6bUhTR0E1SldRSFprOGh2aUl5UVFpS0Y2QW5JZ1FlSk9WclIyWlBJMmJfeUJVcGF3ZlpoVU9vREpLZkJ0bjZZcFF0ZlFSSWxiTTRTVklrWW02UnVVdjNMYWVzMTlpTS1lamhidGRQRGtiSXZycUg0Yl9SbjFaWUNjUXRUTkJ5UQ?oc=5",
+      "tanggal": "2026-12-31T08:15:09.000Z",
+      "sumber": "detikcom",
+      "hot": false
+    },
+    {
       "topik": "Hukum & kriminal",
       "ringkasan": "",
       "lain": [
@@ -1370,42 +1410,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPSW1RYTN2cTlVd3pBZ1UxQUJGUXVNRzF4TjRvS2tqTTBPME0wdWxGRUJldmZSd2V5bmpJcmdTNHFLMGVkdXdYWjR6ZV9XZzBralNHb1ZHd0FaV3J3LTlVX3NjT3lucUxNbHpHaWlROXdzZFV0djZnemF6RWVoUDRfZUtJRHZkZnBTUlBzYnJiNVZNR00tZXR5MldvaEZPQnNSZEpYTmRUdFB2OFN1dzUxRmJmVHcyRExmYlQyb0UzTm03Z1B3d2N3TQ?oc=5",
       "tanggal": "2026-12-31T12:32:00.000Z",
       "sumber": "Kompas.com",
-      "hot": false
-    },
-    {
-      "topik": "Bencana & cuaca",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Kompas.com",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQdVUxZHJ5RENpa3FRcm9UMTN4NlBrUDdzNG9LLXoyR1N4ekRKRG5BVnRjTVU5MHVKOVNzVC1JQ3dwMVVIekN2N1l2aWdwT3ByZXJ2RllPNGwzc3VKZzlCNHBkcWJPMXF1bDRNME9GX3B2WWZCVTRnNGtHb2dhdEhOcngzM2FrYzA0UndUam52X01TUG1BUlh4TnEybkctS1FRN0I2c0VzUEFLZGJBT3dHY0lRR2k3XzdVcV84ZnZ6NW1ldw?oc=5"
-        },
-        {
-          "sumber": "ANTARA News",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOd0dwMENIUHBCM3dnZEhZVWxUeVBMWmFRbGhZTWgtaXRCTHZWNjllM3BBZEJXa2FSVUs5YVdhMGJwOVN5UGJlOFFRSmdLbUxGVHpQYWxuS3hDVUlOYzJkZ3BLS3QzTFRUbjA3bzBzUnBCblhJQWszR3ViMXQ2bTlZWS1mcEtoenMwaFVVWHRZdlQtZEJJSkRldGQ0THNFV0dwSU9UekMxTEPSAasBQVVfeXFMUF94VzQwQ3dTQzNiWWRBanlkWG9DVHdic2V2c21zS2tQTm5YRjZOb2lUSlZlVVJKYnBVSmZLM1N5X1hMRnJMaWM1bWZkdVk0Z2VXVXoyYnZ3SS1BVmdsa3BaVThKbGxqM21hN1BoMWI3YXl6dnRvWGNoY0tWcURwX1J6RG9OeTlKSHduMG9pcVlrSWZTcVlTRXpYXy16ZmMzaGZBWEhuNDdGZXpN?oc=5"
-        },
-        {
-          "sumber": "ANTARA News Makassar",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPNTE2TjNPY1k1VXlVRjdtVkJuUm9JakZGcUpmRTlGNXdZREhoWDNKV0VPTGZ5N1Y2VjFhcXNMRllUeVRoSVFST2l0SHhySy1TV004cXRuWENfajNHdDFQM3hWZ3JwdXdVS1h4SnFteEVheWpjY2tZSi1UR0NhWjA5UDR1VGhVdmwzZE05WHowOA?oc=5"
-        },
-        {
-          "sumber": "Suara.com",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNOWZMVXFDaUxpVHlyNzNJXzZ0UWJ3MFA1OVFBaDN3NmdIM2ZrWXF4QjZWVHNpTVJtQW51ZFBGSDl6Z0NieENfMGxCRXNkTzNjQVNYbjlRdUNoblJuOUpJalhERjByR3NIcXRpMVVxb0dJMDNxbHgxdHZEenZYQk9FM250YTZsUWxPcUI5cGdPOHZSdzdCbFN0WnlQTldzLTdJSGfSAacBQVVfeXFMT0UweFFiazU2cmpxaWdVZm9rR01wTjVsYjU1b25lVVJTcXZRMk9PWFdyczRuY3BLdkxHMmo4a2RaNTZzeFk0eUJjcVA2bEJ5VW5XajhBMW04Ynl2b3FGN0hWcElTWHNJMGhGUnhwTWJXY3pfWjZUSE1keTk0VDc3M0h3NmJFcmJxWlB5TFdndzF3TE52elkya2pZS2hia1dCVEdTR1ZKZVE?oc=5"
-        },
-        {
-          "sumber": "Kompas.id",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQbXU1SVFqVVg0Wll5a3pIX21udFUxVjk3OXIzeGtmWFZLeTlIelJ4UTRscS03ZFdLdXVGYkRZUmVWUE8xdWFvTDhzbFhuWlZiRU9MQzVybmRKYzBZOVlsYTZ2VGc1U2t4T3ZHTDhZdVBGZW04d1JjY2NvZmlmZWU5RzBubzlGRzAxaURQZHR1bklQZw?oc=5"
-        }
-      ],
-      "dpc": [
-        "mlg-k",
-        "mlg",
-        "tgl"
-      ],
-      "judul": "Gempa Trenggalek Rusak 9 Rumah dan Kandang Ayam di Malang",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPNVhWRkVMcGs1ZHNMa0plaTdJY3BoUkttaHhBdEFKZVlCcF96Q29kNUtkNnlkRUpXSTlsbXVqZnB1MHRfUnIwRHhuWmNObWNpVkpwaG9hNGNUdVRxT01qeE02WFNlcU5Bd0xmcExIcmZ1VWhUMC1Sd2xCcmVxV2ZHUnJpdHdvcFoxTHBIVUVfeTNXSlQ5dWpBMEZBSFlvNEhERWhlaNIBqgFBVV95cUxQMkVRTEF4RThqLXBsdG44U0trbXREeWh0QV9OQ2ZiSHd0eFF6bUhTR0E1SldRSFprOGh2aUl5UVFpS0Y2QW5JZ1FlSk9WclIyWlBJMmJfeUJVcGF3ZlpoVU9vREpLZkJ0bjZZcFF0ZlFSSWxiTTRTVklrWW02UnVVdjNMYWVzMTlpTS1lamhidGRQRGtiSXZycUg0Yl9SbjFaWUNjUXRUTkJ5UQ?oc=5",
-      "tanggal": "2026-12-31T08:15:09.000Z",
-      "sumber": "detikcom",
       "hot": false
     },
     {
@@ -4354,6 +4358,25 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
+      "topik": "Umum",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "Ngopibareng.id",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPY2VxdHBKSlg4aWFWbVl5bl9VMEZuLWEyNEpYYjBVSHNGY3VOTHp1ZHQ4NS14TWlYdmdUbEswSXZudnJRM0xaWVhMbW1aUG9ua0FDb1hEZC1xZlU0WEVfQ3JWclAxOFRQdEFWcndxUTFGdk90dlRXX0tFSklSYTV2eXlaU2Q0cnQwalV2RDNYbFczdmZUTm9zVWtQYw?oc=5"
+        }
+      ],
+      "dpc": [
+        "kdr-k",
+        "kdr"
+      ],
+      "judul": "Wajah Baru NAFF di Malam Tahun Baru Kediri: Ujian Formasi, Album Ganda, dan Suara Keras Anti-Bullying",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOWWZhZ3lwUW9hZjN2X0FpUFJZczkzR0NWcW1MSDY5b2NicF9PMTFfWEZOTVhmUnMxZUtVLWRZamxoWEJTQ0VSa1hOdWtsS3hmZjk4X2s1eTA2U2gzc2R3WkxlSWFLYkkwOHlKVG4zMFo5RTdlekhkamxlaURyNlg3T1c1andHaVFlQVZyMUZUZTRWSmNhaE5ONVNTbGttOGJidkg3cHh5TjhUNWljQTEwN1hGVGY0RnB0XzItU19mdWh3U1pncE1ya1Bn?oc=5",
+      "tanggal": "2026-12-31T13:19:42.000Z",
+      "sumber": "Metara News",
+      "hot": false
+    },
+    {
       "topik": "Hukum & kriminal",
       "ringkasan": "",
       "lain": [
@@ -4439,22 +4462,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOT3ZTaDdlMkJqYWVHMzV1a01VWmRwUTYyR2tyUUlGS2ltQjhGbDZPZ0paVTVKQndwWEx2RmdsbUZEalN1LWtDSGxyQVJQaldnV0Jic3ZNNXF0NWtqb0EyejRVU21JZUFPTVhmYllfYUh3VVQ5R0JUalBrdUVGbDRjYzZHbHcyZ1pDNHpoUnpOSC0taFpTU0g0eTRmSGp3UFFCNFRfMFUtZ0VIeFlNSUZ5SEVTVE1YRjZoenNkN29jOXU?oc=5",
       "tanggal": "2026-12-31T08:26:34.000Z",
       "sumber": "Pemerintah Kota Surabaya",
-      "hot": false
-    },
-    {
-      "topik": "Hukum & kriminal",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Website Resmi Polri",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQVW1HRmN6Nk5FdFU3WDZRNWNsQUtIWVdjWFE5dGNybjd4eUxRbjEzcU5pczJFT2RGZXJXZVhVTTU2NDR1Ukw5cnRSUFJ2MWwtUDhid1ZVaTFTUERnSnRBYldkQlJLNU9rVXJTZVUzN2ljQzlxRGZBWW8yekJENHZkTmRiQUZTQzZUZ3Flbi1JZGk3M1ZBWmFHenNqYkhOZGJ5TzFtUjgyLTNOLUdXR0xzeTVnTzJ4ZU5IZEpZcXdSN1NlSkdDSWppOA?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "Polda Jatim Bongkar 4 Klaster TPPU Narkotika, Sita Lebih dari Rp 71 M",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOQi1pMTNPU0daTTJOS2FHTGUtb1VQT0FnOXZ2amdPR2dId2RXWkZqYTRkc29mbkQwWmxseFN5Z1RMb3o0SkJjNHg5eG1PSVR5ZmFaaE1RWVRabVRpV2xlQkFjSXJSSEI0dF9uenl6c1Y5VXk0MkNQdHNoVFZ6aDNRZE1Cd1pLVW9HREVmdU5Pa1N1OFRjOHZ1d1RDZE1yenktQUlBUUlCRnMwVEx40gGyAUFVX3lxTE1VcVFXQVZSQWVCOFFlc0QxYkZOQ2x1UjYtS09vSENmaU5CVEs5b1BZOTJQV0x6Mzc1RWtNZlBDc0JQM3BaZWNkWlBHR0laMUdKdFpTci1jdDVCLWZaVm00UW5NRlpWeklyZFloeTFYLVdWYXg5aWxzSFVEcGNJOWpQVTU5N0lDOFNSYlFHZEtBMUs5eG5TeFBHMUZ0NHBDcm1GZk5oQ0ppMmtieGc5QVRKaVE?oc=5",
-      "tanggal": "2026-12-31T08:13:33.000Z",
-      "sumber": "detikNews",
       "hot": false
     }
   ]
