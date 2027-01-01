@@ -1,8 +1,19 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2027-01-01T01:58:47.020Z",
+  "diperbarui": "2027-01-01T02:50:20.867Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Jatim Terbanyak Terima Jenazah PMI di 2026, Arzeti Bilbina Desak Pelindungan Kesehatan Diperkuat",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNV25ZRW1paS1PT28yclhjOWpJMHpzM1JEYVRwU1NDdEZ6eThjTmZWSjVsUzFhbmVvdzRnSUp0cHRzYi1YN2poZmt1Z09iSFNYZExFYkRlaWZGTmxrMk5FejkxeXlvbFo0TGdJaXZDUW5wYkxaWlluVTdOQnFaWXNqTHNLUnNQSFVkcUpkRHE5M2ZJR3NYQ3ZuQlNWdlcwZFdwcVM2eU1DMVZrQjNpeDB2TklfN19aT1FYUC1LUS1MamljVm1kQk5PTW5wT3JaZw?oc=5",
+      "tanggal": "2027-01-01T02:44:32.000Z",
+      "sumber": "FPKB DPR RI"
+    },
     {
       "cakupan": "Luar Jatim",
       "topik": "Organisasi",
@@ -2233,19 +2244,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNdFN0dXZNaVFYUUthTHdINjFpMzRWdjBvRnU1VkpkQ19WeG5qQUJ4V1JfN2dKblZpelM1YW9KcnA0M3VfcEdGZUhnakdzcHNuRnpTT0tKQkd1d2NUTG5EYS01dUU4UG5LanZpc0JsMjBJb3dIbDRzYkpsY3dfNm9pMDJaMVBpdzZRLVR0VGNkRUpaU1VlSVR1YnUtQS10UXlidndvLVRlbE9WbGl3X29yaExENjhiTVpKZUtOYtIBswFBVV95cUxOaUIyVHJUaEJ4M3owWnJQWnY2NGRHQjNSMXhjTkpIUXluc1RndUU0TzBwZUl6dHlkVEtrZzNkSV91YVRtc1ozSzZ0dks3UjAya2tTWV9UcDhhMXhWWEYxY1BpeHBFMUZHbnJiRDd2aDJWajdsTldZTTBCdlN3MWpmdDVSMWk5TE1UZGx6RmJfZFJxVnJ2bWY5RWRHYnlmZ0tyeC13MU8tSTVHSmFZOS1mY2haOA?oc=5",
       "tanggal": "2026-12-25T05:00:00.000Z",
       "sumber": "Radartegal.com"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Legislasi",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [
-        "jbr"
-      ],
-      "judul": "Soroti Ketimpangan Infrastruktur, Fraksi PKB DPRD Jember Kritik Proyek Double Way Kaliwates",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQaHVEWkx6OERmMjFRYkJWRXlwLUVVaVRvT3JyTEQ1Um9jU1BnYlRiUXhDNGh3RWNqTXhpVE5wdXk2Y0FQWmIxZU1YbGJITFUyMlZpUE9wQzlMZFpSTWNqU2dYS1I2NjRCeWdENEZqNHF3eTExWVpsXzM5c3c2RGVnTmV5NHgwVF9BakNobmlmR2dMQ3JETGNFTjd4NEJWMGU4bEJ2OUdCS0h6bHJpRklzQUNB?oc=5",
-      "tanggal": "2026-12-25T02:29:54.000Z",
-      "sumber": "kabarbaik.co"
     }
   ]
 };
