@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2027-01-01T14:22:48.869Z",
+  "diperbarui": "2027-01-01T15:16:58.929Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
@@ -2223,30 +2223,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOY0Y1V21IaWExVFRrQ3E0M1pDdHZ4MUlPZWs3bW5IM0Nya0RIUkY2Uk1LaXlLMnVCbm14YWIxVE5CTHlIQVRtUEFqMnloblNzQjNFRVc5aWU5QTlhdHhHNS1rV21NUVpUVWZBOUhPYi1sb1RMRk1mYjFjUlRTMFVwRG5lNHFhdF9IQ3VvRFNvUUxKQ0RCYTY0?oc=5",
       "tanggal": "2026-12-25T15:21:11.000Z",
       "sumber": "sudut kota"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Legislasi",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Peduli Lingkungan, Ketua Fraksi PKB DPRD Jatim Salurkan 1.000 Bibit Pohon",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNclItNFRxWEJiMXVObkx2Nm9KSFU4anJ6TVJadTAyaVhPMEE5ZFJDZVVkSjF3SzVkZExIRzdGc0hSM05oQUlSOFU1WF8tV0dUQXJPRjZKNTl4WDU5dHp0WDhDS2R3Nk5USVVFeVNjakQ4RHFlLXZiQkVkTS1nLXZXcTNNVkRrUDVZSFJyd2dkN2FuVVRFTmZoenRoT3lqckpacGFRTVM2VW1UNnFTaW5Z?oc=5",
-      "tanggal": "2026-12-25T15:00:00.000Z",
-      "sumber": "Radarbangsa.com"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Ekonomi",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [
-        "sit"
-      ],
-      "judul": "Nasim Khan Gandeng Bank BTN Dorong UMKM Situbondo Naik Kelas, Dua TikToker Lokal Bikin Suasana Meriah",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNRWhLaHJ6UVR6TnN3Tmg5WWJaWXZaNEdBYmNGVVNwZE1Da3VKWDRTa1Z5SFBMaW40MU8wZ0Y4UWtDQmNJUUMxUEhiZXJpRF8zVDU4QWFnTElUMlNJb2ZRNlVzbmdNd0wzb2N5YkVKZG5pWWVENHBHQV9FQlc3MnhGZ19fT3lCQVNhbTFQVWVrS3RlMlgxbUJKRmhmQXd4RTJtdUh0bG1MUzBEYWMwWC1uVndJbDQwNnFZbmlmNndnN19EQy1BM0E?oc=5",
-      "tanggal": "2026-12-25T14:49:04.000Z",
-      "sumber": "BeritaNasional.ID"
     }
   ]
 };
