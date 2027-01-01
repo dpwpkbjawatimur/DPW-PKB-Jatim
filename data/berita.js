@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2027-01-01T05:50:41.406Z",
+  "diperbarui": "2027-01-01T06:56:39.834Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
@@ -2250,24 +2250,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUVBRcmh4eXFYSkpKSHJZQWMyaXVOelQ1UGpHdjBpZTR0SG9uSWE0MDhSSEhEOVM1aXFhRnFRYk13dUxxQ0hyRmVXcUdhVS1HNlBUWlhQUmZJMmJMeUZKX19qWGNqSFpJd2oweXJ6QmVlWFRVUHNfbWVGdVFfNUpGU01nVFRfenRUX05aaUdPdFVDV2FyOWt1OWVPRlZCcmNWVk9rUDMwOVNhTjMxeko1SzM1STJrNC1t?oc=5",
       "tanggal": "2026-12-25T09:24:00.000Z",
       "sumber": "RRI.co.id"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Kemanusiaan",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Gelora Jatim",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQX3JwN0piN2NiakNPS0ZBSTVWMHprOUZrazVxNWlVbDdJX2UzbmRVd01jMDZTU3JsTlRYOWh1NGpVRXA4bTFMTVdnRjNfY3A5R0MySmxpZ0RpNmJkLWF6YV9LYmZzX0xwcUtXaVBDWXZ0bWM2aVhacFFXVHBMVnNlNERRTG5meWNEWjJCb1lrSHAwLTR0R2VhR1dvV2ltdVFRREZSSVdtdlFoZFE2R2YtRk95MWUwS2podzRuUmhEU2xDdGs?oc=5"
-        }
-      ],
-      "dpc": [
-        "sda"
-      ],
-      "judul": "Sriatun Salurkan 70 Paket Sembako Korban Banjir di Taman dan Krian Sidoarjo",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNXzgzNmZHYUMtdE1nYkRwbGdvOW5xSWZZUlZjcFotWDdxZ0ZIRXZSWVVucHFiN0YxbldjRmhHV2g4eXRKdkg1TjM2SXlnendEOTZqbzJ6cXZVYkxYd0diS3NCTE5YbFVDdXh5SW40MWxmeXhBc2JBeVNVdlA5dnVRWFk3ZzR0M3lldWo5THJFOG5ib3UzbUNZVXZnSzJpWVh4UUF4d282TTlkQ19NQ2ptbExKaWFlYmZsVmNQVnhNeDh3Y2stZUVNV2owY9IB0AFBVV95cUxOUklXVHNra1h5WWhJNDJJbmwtU0JMUWFIQWJZWDFSUzNHVlI1ZVRzYmF5UU5jbmQ0Q2YwTVlNSklHT0hsU3hubHdoQzAwUFRzc0luaF9mTzhfZGJYRlBsQ21CT3RoWTd5Qk5lSFFDMXFGQ016cFZ2SDFqQjJ3czNrZzJGa0pmV3h1WGtROUxFejFHZ1BsTmFwOVhDY3dNS041UTVDTlVfY1lGeVN6aHVfMUZwNzhiN3BTWUVpTXRNZlhHSEVtWnlDdGFYSHhEQ0Yt?oc=5",
-      "tanggal": "2026-12-25T06:52:49.000Z",
-      "sumber": "Radar Sidoarjo"
     }
   ]
 };
