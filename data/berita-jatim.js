@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita-jatim.mjs.
 window.BERITA_JATIM = {
-  "diperbarui": "2027-01-01T20:30:23.231Z",
+  "diperbarui": "2027-01-01T21:11:56.378Z",
   "metode": "Google News RSS + Google Trends (Jawa Timur) otomatis",
   "tren": [
     {
@@ -9,8 +9,8 @@ window.BERITA_JATIM = {
       "tanggal": "2027-01-01T15:50:00.000Z",
       "berita": [
         {
-          "judul": "Al Nassr vs Al Hilal: Tempat Menonton, Saluran TV, Streaming, dan Waktu Kick-off | Goal.com Indonesia",
-          "url": "https://www.goal.com/id/berita/saksikan-al-nassr-fc-vs-al-hilal-secara-langsung-hari-ini-siapa-yang-menyiarkan-pertandingan-di-tv-dan-lewat-streaming/blt144bac4673596e3c",
+          "judul": "Video: Messi Membayangi Ronaldo di Derbi Riyadh",
+          "url": "https://www.goal.com/id/berita/video-messi-membayangi-ronaldo-di-derbi-riyadh/bltdc157f224f6f604c",
           "sumber": "Goal.com"
         },
         {
@@ -22,6 +22,50 @@ window.BERITA_JATIM = {
           "judul": "Al Nassr Main Hari Ini, Cristiano Ronaldo Dekati 1.000 Gol Lagi?",
           "url": "https://www.cnnindonesia.com/olahraga/20270101072638-142-1445109/al-nassr-main-hari-ini-cristiano-ronaldo-dekati-1000-gol-lagi",
           "sumber": "CNN Indonesia"
+        }
+      ]
+    },
+    {
+      "kata": "subuh",
+      "volume": "1000+",
+      "tanggal": "2027-01-01T20:40:00.000Z",
+      "berita": [
+        {
+          "judul": "Jadwal Sholat di Bandung Hari Ini, Sabtu 2 Januari 2027",
+          "url": "https://www.detik.com/jabar/jabar-gaskeun/d-8822755/jadwal-sholat-di-bandung-hari-ini-sabtu-2-januari-2027",
+          "sumber": "detikcom"
+        },
+        {
+          "judul": "JADWAL SALAT UNTUK DENPASAR DAN SEKITARNYA JUMAT (1/1/2027)",
+          "url": "https://radarbali.jawapos.com/bali/2701010001/jadwal-salat-untuk-denpasar-dan-sekitarnya-jumat-112027",
+          "sumber": "Radar Bali"
+        },
+        {
+          "judul": "Catat! Jadwal Sholat Wilayah Palembang dan Sekitarnya, 2 Januari 2027 - palpres.disway.id",
+          "url": "https://palpres.disway.id/keagamaan/read/786507/catat-jadwal-sholat-wilayah-palembang-dan-sekitarnya-2-januari-2027",
+          "sumber": "PALPRES.COM"
+        }
+      ]
+    },
+    {
+      "kata": "leeds vs everton",
+      "volume": "1000+",
+      "tanggal": "2027-01-01T19:10:00.000Z",
+      "berita": [
+        {
+          "judul": "‘Late calls to be made’ admits Daniel Farke ahead of Everton clash",
+          "url": "https://www.leedsunited.com/en/news/late-calls-to-be-made-admits-daniel-farke-ahead-of-everton-clash",
+          "sumber": "Leeds United | Official Website"
+        },
+        {
+          "judul": "Everton Team News For 2027 Opener At Leeds & Transfer Latest",
+          "url": "https://www.evertonfc.com/news/2026/december/31/everton-team-news-for-2027-opener-at-leeds/",
+          "sumber": "Everton FC"
+        },
+        {
+          "judul": "Leeds United vs Everton predictions: Farke’s men grind out the victory",
+          "url": "https://www.goal.com/en-ca/betting/tips/leeds-united-vs-everton-predictions-01-01-2027/A%3Abltd542dd2032ebf9b7",
+          "sumber": "Goal.com"
         }
       ]
     },
@@ -70,26 +114,10 @@ window.BERITA_JATIM = {
       ]
     },
     {
-      "kata": "leeds vs everton",
-      "volume": "500+",
-      "tanggal": "2027-01-01T19:10:00.000Z",
-      "berita": [
-        {
-          "judul": "‘Late calls to be made’ admits Daniel Farke ahead of Everton clash",
-          "url": "https://www.leedsunited.com/en/news/late-calls-to-be-made-admits-daniel-farke-ahead-of-everton-clash",
-          "sumber": "Leeds United | Official Website"
-        },
-        {
-          "judul": "Everton Team News For 2027 Opener At Leeds & Transfer Latest",
-          "url": "https://www.evertonfc.com/news/2026/december/31/everton-team-news-for-2027-opener-at-leeds/",
-          "sumber": "Everton FC"
-        },
-        {
-          "judul": "Leeds United vs Everton predictions: Farke’s men grind out the victory",
-          "url": "https://www.goal.com/en-ca/betting/tips/leeds-united-vs-everton-predictions-01-01-2027/A%3Abltd542dd2032ebf9b7",
-          "sumber": "Goal.com"
-        }
-      ]
+      "kata": "subuh surabaya",
+      "volume": "200+",
+      "tanggal": "2027-01-01T20:40:00.000Z",
+      "berita": []
     },
     {
       "kata": "bristol city vs west ham",
@@ -97,7 +125,7 @@ window.BERITA_JATIM = {
       "tanggal": "2027-01-01T15:20:00.000Z",
       "berita": [
         {
-          "judul": "Championship: Boro score fourth against Preston; West Ham lead Bristol City; West Brom 0-0 Stoke",
+          "judul": "Championship: Boro score sixth against Preston; Bristol City equalise against West Ham; West Brom 1-0 Stoke",
           "url": "https://www.bbc.com/sport/football/live/cqvg2ye4ydx4t",
           "sumber": "BBC"
         },
@@ -107,9 +135,9 @@ window.BERITA_JATIM = {
           "sumber": "The Guardian"
         },
         {
-          "judul": "West Ham: Scott Parker applauds his side for finding a way to win",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cmdxxvnv0ddlo",
-          "sumber": "BBC"
+          "judul": "Parker | We showed massive character",
+          "url": "https://www.whufc.com/en/news/parker-or-we-showed-massive-character",
+          "sumber": "West Ham United"
         }
       ]
     },
@@ -151,39 +179,11 @@ window.BERITA_JATIM = {
           "sumber": "Goal.com"
         },
         {
-          "judul": "Jadwal dan Klasemen Liga Championship, Elkan Baggott Starter Lawan Wolves",
-          "url": "https://aktualita.co/olahraga/jadwal-klasemen-liga-championship-pekan-25",
-          "sumber": "Aktualita.co"
+          "judul": "Prediksi Skor Millwall vs Wolverhampton Wanderers, Head to Head Statistik EFL Championship",
+          "url": "https://jambi.tribunnews.com/superball/1214595/prediksi-skor-millwall-vs-wolverhampton-wanderers-head-to-head-statistik-efl-championship",
+          "sumber": "Tribunjambi.com"
         }
       ]
-    },
-    {
-      "kata": "seleksi anggota kpu",
-      "volume": "200+",
-      "tanggal": "2027-01-01T12:40:00.000Z",
-      "berita": [
-        {
-          "judul": "Pendaftaran Dibuka 31 Desember 2026, Ini 15 Syarat Jadi Calon Anggota KPU",
-          "url": "https://video.kompas.com/watch/1977248/pendaftaran-dibuka-31-desember-2026-ini-15-syarat-jadi-calon-anggota-kpu",
-          "sumber": "Kompas.com"
-        },
-        {
-          "judul": "Pendaftaran Calon Anggota KPU-Bawaslu Dibuka 7 Januari 2027, Timsel Jamin Independen",
-          "url": "https://www.kompas.id/artikel/pendaftaran-calon-anggota-kpu-bawaslu-dibuka-7-januari-2027-timsel-jamin-independenpen",
-          "sumber": "Kompas.id"
-        },
-        {
-          "judul": "Akademisi Harap Kerja Timsel KPU Tak Dibenturkan Revisi UU Pemilu",
-          "url": "https://news.detik.com/berita/d-8822204/akademisi-harap-kerja-timsel-kpu-tak-dibenturkan-revisi-uu-pemilu",
-          "sumber": "detikNews"
-        }
-      ]
-    },
-    {
-      "kata": "kartu tanda penduduk",
-      "volume": "200+",
-      "tanggal": "2027-01-01T12:40:00.000Z",
-      "berita": []
     },
     {
       "kata": "video",
@@ -191,19 +191,19 @@ window.BERITA_JATIM = {
       "tanggal": "2027-01-01T19:00:00.000Z",
       "berita": [
         {
-          "judul": "Pink Ranger Hacker Seizes Site Selling Hidden-Camera Videos",
-          "url": "https://gizmodo.com/pink-ranger-hacker-strikes-again-seizing-site-that-sold-secretly-filmed-videos-of-women-2000858911",
-          "sumber": "Gizmodo"
+          "judul": "Pemerintah Desa Sukokerto Promosikan Pantai Tambaksari Lewat Lomba Video Konten Kreator",
+          "url": "https://probolinggokab.go.id/pemerintah-desa-sukokerto-promosikan-pantai-tambaksari-lewat-lomba-video-konten-kreator/",
+          "sumber": "Pemerintah Kabupaten Probolinggo"
         },
         {
-          "judul": "Pink Ranger hacker wipes voyeur site, swaps spy footage for toilet videos",
-          "url": "https://cybernews.com/security/martha-root-voyeur-site-seized-videos-wiped/",
-          "sumber": "Cybernews"
+          "judul": "Pemdes Sukokerto Gelar Lomba Video Kreator, Promosikan Wisata Pantai Tambaksari Lewat Media Sosial",
+          "url": "https://bromoijen.bratapos.com/read/pemdes-sukokerto-gelar-lomba-video-kreator-promosikan-wisata-pantai-tambaksari-lewat-media-sosial",
+          "sumber": "Bratapos.com"
         },
         {
-          "judul": "Martha Root Erases 75000 Secret Videos From Exploitation Site",
-          "url": "https://cwibc.co.id/en/martha-root-erases-secret-videos",
-          "sumber": "cwibc.co.id"
+          "judul": "A Permanent Path for Telemedicine Prescribing: What the DEA’s Special Registration Rule Means for Digital Health",
+          "url": "https://www.wsgr.com/en/insights/a-permanent-path-for-telemedicine-prescribing-what-the-deas-special-registration-rule-means-for-digital-health.html",
+          "sumber": "Wilson Sonsini"
         }
       ]
     }
