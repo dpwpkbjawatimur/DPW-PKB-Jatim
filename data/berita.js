@@ -1,8 +1,19 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2027-01-02T06:39:05.423Z",
+  "diperbarui": "2027-01-02T07:45:26.018Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Jatim",
+      "topik": "Ekonomi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Nasim Khan Siap Kawal Program Prabowo Perkuat Keadilan Ekonomi pada Tahun 2027",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNY2gtZHhkZjQ3dmxDVjVtNm9lMlJWYjloY2g3eTNTaGJyTFpFSS1KOFBXd1RHV2NmSF95OGdkRkpDVngzWGY0b1lqVS0zUUF6eWlONmg3MGRDWV82WjVjWk1sQ3F0Q2VGOUNBZlY2N1JhcldReGRiMGRjVGViZU9QZFZna0VBYjZRQjVIVGVOSDVwamo3dDFiU0YyNTRVaHhhYzZ0Vm55dUZDZ0VQOXlubDNQUXBmcWlWT3NNbFNDZw?oc=5",
+      "tanggal": "2027-01-02T07:13:00.000Z",
+      "sumber": "TIMES Indonesia"
+    },
     {
       "cakupan": "Jatim",
       "topik": "Politik",
@@ -1216,6 +1227,22 @@ window.BERITA = {
       "sumber": "JATIM POS online"
     },
     {
+      "cakupan": "Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "Jakartanews.id",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOMzJISXhyRjNuYlRHRGlzbXZ1eXB4WDJEZDI1YkN5ZjdjMVpQZnFmOTIzTFN1R29FVzlOU1VGNDlnWjFybFctWHZ2UE03aFlJeVRMV1FvVVNWQllRZWFLYXpGeVp5R2V6cE1IUFpkNmp6N0VldGtDcGIwUmNCcFNyOHNmOE9HcXdITDVxSFRkMnFXNlVtM2ZDY2VTdGpjU20tRmtITk1LU29nX3RmaEZXc29jQTNjV2xfSHdSeFgzNVJwN0MxT1RLVdIByAFBVV95cUxOMzJISXhyRjNuYlRHRGlzbXZ1eXB4WDJEZDI1YkN5ZjdjMVpQZnFmOTIzTFN1R29FVzlOU1VGNDlnWjFybFctWHZ2UE03aFlJeVRMV1FvVVNWQllRZWFLYXpGeVp5R2V6cE1IUFpkNmp6N0VldGtDcGIwUmNCcFNyOHNmOE9HcXdITDVxSFRkMnFXNlVtM2ZDY2VTdGpjU20tRmtITk1LU29nX3RmaEZXc29jQTNjV2xfSHdSeFgzNVJwN0MxT1RLVQ?oc=5"
+        }
+      ],
+      "dpc": [],
+      "judul": "Arzeti Bilbina Minta Layanan JKN Tetap Optimal saat Nataru",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOcEF1aU01S0VDeDVGZEo4ZVo4eERfQy0yTnFvZEN6QUhza1pUUFlwWEFrY1NRX2xZczF1UlZnZVpFdk5jRlVtSmhHeXJMYzZEd2VLUDFRNE5BUXM4ZmswZlFhTmhwWkVybWpvcW5KZHQtZnZwcjFpRGUtNVRRWl9UMHB1aklDMmRrZlFwUVR6MDRHU3c?oc=5",
+      "tanggal": "2026-12-29T07:51:00.000Z",
+      "sumber": "Lintas Lampung"
+    },
+    {
       "cakupan": "Luar Jatim",
       "topik": "Organisasi",
       "ringkasan": "",
@@ -2180,33 +2207,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNcTNHUVdHRzhxTHFwYXJHQ00weWVKNWJzN2U5X1hDRGV1ZGEzT0wtOE5MRG04WlN1VmNOM0F6WWpWNkRUODdlRElOaWlVRmhyYU92NEJLSlB0MU9oeHdVZ1hQRi1DYWR4dHI1NEZZNHg4NkNZNFE0NGZyS0ZaVlBaaFRYNnBEUTYyRi1sTXREWlFSQzVWd3RYdzZYOVY1ZEFURlkxLVdYLUZ2N190NkJRVEZlZkpNOGR5OXBTQy1XaDZXT19jeWx0ay1kZXN5NWs?oc=5",
       "tanggal": "2026-12-26T08:02:28.000Z",
       "sumber": "Bangkapos.com"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Lintas Lampung",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOcEF1aU01S0VDeDVGZEo4ZVo4eERfQy0yTnFvZEN6QUhza1pUUFlwWEFrY1NRX2xZczF1UlZnZVpFdk5jRlVtSmhHeXJMYzZEd2VLUDFRNE5BUXM4ZmswZlFhTmhwWkVybWpvcW5KZHQtZnZwcjFpRGUtNVRRWl9UMHB1aklDMmRrZlFwUVR6MDRHU3c?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "Arzeti PKB Minta Layanan JKN Luar Domisili dan UGD Tetap Optimal Saat Libur Nataru",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPMi12MWszWjZPQnkyQ0plbHdtWU1Ib3dSSGg3MHRRUG9MUjE1LVVnYUhuamFJQWVLYjh4UkxZblR2LVozeFBNRFJZQUdVajgzbkZfVFcycllFRHpMVzM4djhhYzNQRWl2cV9venNxRU1JcmdLM1NINmVtclpNellHdW5ydW5DSEZRZUdIc0d4dFREc1c2eHVuYjVZWUtmUk05Uk0yWHVzS1VqSXJMZDFZYmdRMmFaSUc0MDNqeGhn?oc=5",
-      "tanggal": "2026-12-26T07:00:00.000Z",
-      "sumber": "Radarbangsa.com"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Ekonomi",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Bersama Nasim Khan-BTN, Ratusan Pelaku UMKM Asembagus Hadiri Sosialisasi Kemitraan BUMN",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdXQ1RmVKQlZLR0FyTGlMYzIzS1h1R3VDMXJBdXE4RDI2dzZXOWdKTTVVTThVOEtfdEtYdVFxQk0wQmRJX1owdlhvX2lPWFZWVnZlaWRXNFVOZFo1YnhtU0dTRWJXb2FuWnBGZVFLWlBpcWhfX3dPNHRGUFJtWVpoX0M4QjZvbzI4cXdIU29FZjNpTXl0SnoxNGNQeXVoQndfQWtUVU4yX1FuNGVpbGc?oc=5",
-      "tanggal": "2026-12-26T06:52:00.000Z",
-      "sumber": "Pojokkiri"
     }
   ]
 };

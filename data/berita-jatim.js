@@ -1,27 +1,27 @@
 // Ditulis otomatis oleh scripts/update-berita-jatim.mjs.
 window.BERITA_JATIM = {
-  "diperbarui": "2027-01-02T06:39:17.342Z",
+  "diperbarui": "2027-01-02T07:45:38.084Z",
   "metode": "Google News RSS + Google Trends (Jawa Timur) otomatis",
   "tren": [
     {
       "kata": "park bo young",
-      "volume": "500+",
+      "volume": "1000+",
       "tanggal": "2027-01-02T02:20:00.000Z",
       "berita": [
+        {
+          "judul": "Park Bo Young Pens Heartfelt Letter To Fans After Confirming Relationship With Gong Myoung",
+          "url": "https://www.soompi.com/article/1902268wpp/park-bo-young-pens-heartfelt-letter-to-fans-after-confirming-relationship-with-gong-myoung",
+          "sumber": "Soompi"
+        },
         {
           "judul": "Park Bo-young Dating Gong Myung, First Rumor With Kim Hee-won Revisited",
           "url": "https://www.chosun.com/english/kpop-culture-en/2027/01/02/A3LVAY6JHRDWLBBR343SNTEILI/",
           "sumber": "조선일보"
         },
         {
-          "judul": "Park Bo-young and Gong Myung — Actors Confirm Relationship as 2027’s First Star Couple",
-          "url": "https://en.koreadaily.com/park-bo-young-gong-myung-dating/",
-          "sumber": "The Korea Daily"
-        },
-        {
-          "judul": "Park Bo Young, Gong Myung named Dispatch’s 2027 New Year’s couple",
-          "url": "https://www.dzrh.com.ph/post/park-bo-young-gong-myung-named-dispatchs-2027-new-years-couple",
-          "sumber": "DZRH"
+          "judul": "Park Bo-young and Gong Myung are dating, agency confirms",
+          "url": "https://www.koreaherald.com/article/10986246",
+          "sumber": "The Korea Herald"
         }
       ]
     },
@@ -53,11 +53,6 @@ window.BERITA_JATIM = {
       "tanggal": "2027-01-02T00:30:00.000Z",
       "berita": [
         {
-          "judul": "New US-Israeli attacks target Iran’s top leaders and suspected chemical weapons sites: Live updates",
-          "url": "https://www.cnn.com/2027/01/01/world/live-news/us-iran-strikes",
-          "sumber": "CNN"
-        },
-        {
           "judul": "Iran war live: Trump’s US, Israel launch attacks on Iran; IRGC hits back",
           "url": "https://www.aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran",
           "sumber": "Al Jazeera"
@@ -66,28 +61,11 @@ window.BERITA_JATIM = {
           "judul": "Middle East crisis live: Iran’s supreme leader Mojtaba Khamenei reportedly targeted; US deploys ‘mother of all bombs’ in attacks",
           "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
           "sumber": "The Guardian"
-        }
-      ]
-    },
-    {
-      "kata": "mauricio pochettino",
-      "volume": "200+",
-      "tanggal": "2027-01-02T04:50:00.000Z",
-      "berita": [
-        {
-          "judul": "Pelatih Brighton Kejutkan Manchester United dengan Pernyataannya Jelang Duel Sabtu",
-          "url": "https://www.goal.com/id/berita/pelatih-brighton-kejutkan-manchester-united-dengan-pernyataannya-jelang-duel-sabtu/blt15c730a542a6c29b",
-          "sumber": "Goal.com"
         },
         {
-          "judul": "Liga Inggris Malam Ini: MU Tantang Brighton, Arsenal dan Liverpool Main",
-          "url": "https://sport.detik.com/sepakbola/liga-inggris/d-8823687/liga-inggris-malam-ini-mu-tantang-brighton-arsenal-dan-liverpool-main",
-          "sumber": "detikSport"
-        },
-        {
-          "judul": "Prediksi Skor dan Line Up Brighton Vs Man United di Liga Inggris",
-          "url": "http://bola.kompas.com/read/2027/01/02/12394178/prediksi-skor-dan-line-up-brighton-vs-man-united-di-liga-inggris?source=terkini_artikel",
-          "sumber": "Kompas.com"
+          "judul": "New US-Israeli attacks target Iran’s top leaders and suspected chemical weapons sites: Live updates",
+          "url": "https://www.cnn.com/2027/01/01/world/live-news/us-iran-strikes",
+          "sumber": "CNN"
         }
       ]
     },
@@ -97,11 +75,6 @@ window.BERITA_JATIM = {
       "tanggal": "2027-01-02T04:20:00.000Z",
       "berita": [
         {
-          "judul": "A-League Men Matchweek 11 Preview",
-          "url": "https://wellingtonphoenix.com/news/a-league-men-matchweek-11-preview/",
-          "sumber": "Wellington Phoenix"
-        },
-        {
           "judul": "Jale celebrates milestone with match-winning brace",
           "url": "https://www.themercury.com.au/sport/football/jale-celebrates-milestone-with-matchwinning-brace/video/cf1803806acac3d9c30c09a3b5abff4f",
           "sumber": "The Mercury"
@@ -110,6 +83,11 @@ window.BERITA_JATIM = {
           "judul": "Jets women seeking New Year’s victory at home",
           "url": "https://www.nbnnews.com.au/2026/12/31/jets-women-seeking-new-years-victory-at-home/",
           "sumber": "NBN News"
+        },
+        {
+          "judul": "A-League Men Matchweek 11 Preview",
+          "url": "https://wellingtonphoenix.com/news/a-league-men-matchweek-11-preview/",
+          "sumber": "Wellington Phoenix"
         }
       ]
     },
@@ -142,24 +120,46 @@ window.BERITA_JATIM = {
       "berita": []
     },
     {
-      "kata": "leeds",
-      "volume": "200+",
-      "tanggal": "2027-01-01T19:30:00.000Z",
+      "kata": "live sydney",
+      "volume": "100+",
+      "tanggal": "2027-01-02T07:00:00.000Z",
       "berita": [
         {
-          "judul": "Leeds terus memukau dan naik ke peringkat keempat Liga Primer Inggris",
-          "url": "https://www.goal.com/id/berita/leeds-terus-memukau-dan-naik-ke-peringkat-keempat-liga-primer-inggris/bltf969f26135a1eb62",
-          "sumber": "Goal.com"
+          "judul": "BCI Origami wins Sydney Hobart’s Tattersall Cup by just over 10 minutes to make history",
+          "url": "https://www.nytimes.com/athletic/7900365/2026/12/31/bci-origami-tattersall-cup-2026-sydney-hobart/",
+          "sumber": "The New York Times"
         },
         {
-          "judul": "FOTO: Tiga Gol dan Tiga Poin Antar Leeds ke Papan Atas",
-          "url": "https://www.cnnindonesia.com/olahraga/20270102101323-144-1445382/foto-tiga-gol-dan-tiga-poin-antar-leeds-ke-papan-atas",
-          "sumber": "CNN Indonesia"
+          "judul": "2026 Rolex Sydney Hobart Yacht Race - Defining element",
+          "url": "https://www.sail-world.com/news/302560/2026-RSHYR-%E2%80%93-Defining-element",
+          "sumber": "Sail-World.com"
         },
         {
-          "judul": "Hasil Leeds Vs Everton 3-1: Calvert-Lewin Gemilang, The Whites Salip Liverpool",
-          "url": "https://bola.kompas.com/read/2027/01/02/05292158/hasil-leeds-vs-everton-3-1-calvert-lewin-gemilang-the-whites-salip-liverpool",
-          "sumber": "Kompas.com"
+          "judul": "Watch the 2026 Rolex Sydney Hobart Prizegiving (replay)",
+          "url": "https://www.livesaildie.com/watch-the-2026-rolex-sydney-hobart-prizegiving-live",
+          "sumber": "Live Sail Die"
+        }
+      ]
+    },
+    {
+      "kata": "mauricio pochettino",
+      "volume": "100+",
+      "tanggal": "2027-01-02T04:50:00.000Z",
+      "berita": [
+        {
+          "judul": "Evra Jawab Pogba: Para Pemain MU yang Sekarang Biangnya!",
+          "url": "https://sport.detik.com/sepakbola/liga-inggris/d-8819292/evra-jawab-pogba-para-pemain-mu-yang-sekarang-biangnya",
+          "sumber": "detikSport"
+        },
+        {
+          "judul": "Paul Pogba Sebut Kritik Roy Keane dkk Pukul Mental Pemain Manchester United",
+          "url": "https://www.kompas.tv/olahraga/710469/paul-pogba-sebut-kritik-roy-keane-dkk-pukul-mental-pemain-manchester-united?page=all",
+          "sumber": "Kompas.tv"
+        },
+        {
+          "judul": "Pochettino Minta Skuad Man United Terima Kritik dari Para Legenda",
+          "url": "https://www.inilah.com/pochettino-minta-skuad-man-united-terima-kritik-dari-para-legenda",
+          "sumber": "Inilah.com"
         }
       ]
     },
@@ -174,36 +174,36 @@ window.BERITA_JATIM = {
           "sumber": "Al Jazeera"
         },
         {
-          "judul": "Hong Kong: Three Cruise Ships on New Year’s Eve for First Time",
-          "url": "https://cruiseindustrynews.com/cruise-news/2026/12/hong-kong-three-cruise-ships-on-new-years-eve-for-first-time/",
-          "sumber": "Cruise Industry News"
+          "judul": "Hong Kong’s New Year’s Day buzzes with drones, lion dances, babies and PLA open day",
+          "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3380028/hong-kongs-security-remains-priority-30th-year-return-chinese-rule-paul-chan",
+          "sumber": "South China Morning Post"
         },
         {
-          "judul": "Hong Kong catering takes HK$400m as holiday travel grows",
-          "url": "https://journalarta.com/en/2027/01/02/hong-kong-catering-takings-rose-15-as-outbound-resident-trips-climbed-22-8/",
-          "sumber": "JournalArta"
+          "judul": "Hong Kong’s 2027 New Year countdown featured a ...",
+          "url": "https://pluang.com/en/news-feed/pertunjukan-kembang-api-tahun-baru-hong-kong-2027",
+          "sumber": "Pluang"
         }
       ]
     },
     {
-      "kata": "subuh",
+      "kata": "mu vs brighton",
       "volume": "100+",
-      "tanggal": "2027-01-01T20:40:00.000Z",
+      "tanggal": "2027-01-02T00:00:00.000Z",
       "berita": [
         {
-          "judul": "Sambut Tahun Baru 2027, Kapolres Gorontalo Ajak Warga Aktif Jaga Kamtibmas",
-          "url": "https://rri.co.id/gorontalo/nataru/3020542/sambut-tahun-baru-2027-kapolres-gorontalo-ajak-warga-aktif-jaga-kamtibmas",
-          "sumber": "RRI.co.id"
+          "judul": "Liga Inggris pekan ke-19 Manchester United tandang ke Brighton",
+          "url": "https://kupang.antaranews.com/berita/211163/liga-inggris-pekan-ke-19-manchester-united-tandang-ke-brighton",
+          "sumber": "ANTARA News"
         },
         {
-          "judul": "Jumat Pertama 2027, Kapolda Gorontalo Ajak Masyarakat Jaga Gorontalo dari Miras dan Narkoba",
-          "url": "https://go-pena.id/readmore/jumat-pertama-2027-kapolda-gorontalo-ajak-masyarakat-jaga-gorontalo-dari-miras-dan-narkoba",
-          "sumber": "Go-Pena"
+          "judul": "Prediksi Skor dan Line Up Brighton Vs Man United di Liga Inggris",
+          "url": "http://bola.kompas.com/read/2027/01/02/12394178/prediksi-skor-dan-line-up-brighton-vs-man-united-di-liga-inggris?source=terkini_artikel",
+          "sumber": "Kompas.com"
         },
         {
-          "judul": "Perkuat Ruang Dialog dan Komunikasi Publik, Wakapolda Gorontalo Hadiri Dialog Publik KZ Media",
-          "url": "https://penanews.net/perkuat-ruang-dialog-dan-komunikasi-publik-wakapolda-gorontalo-hadiri-dialog-publik-kz-media/",
-          "sumber": "Penanews.net"
+          "judul": "Manajer MU Sebut Brighton Layak Dicontoh",
+          "url": "https://sport.detik.com/sepakbola/liga-inggris/d-8823635/manajer-mu-sebut-brighton-adalah-klub-yang-layak-dicontoh",
+          "sumber": "detikSport"
         }
       ]
     }
@@ -312,6 +312,14 @@ window.BERITA_JATIM = {
         {
           "sumber": "SIGAP88",
           "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdHhvS05lREs1dHlzQlE3OFhHcXk5TlRsNWQ4NXNQdjRfTmE3RzZOYlAzVnRGVWtvMVppVjlLX3hNZEthcl9iRndZYnctcGVtQW9YbWNhNVQ4Yk1XVDhNNC1nZGJvcUQ0YTY5LTQ2ZUpoLXlqbHVUUWJaLWpBdGFZM0JFNUxQVkFoX2NtRmRB?oc=5"
+        },
+        {
+          "sumber": "Radar Gresik",
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOaFlENHNGUWRWWTFWZUtIMzN1QU1idl95UW5yVDJMUGFhXzVFVGpESG9JOVZGMWNRZF8wb2ZFbEVacEF3Y0cyLTFlWHllczNYeGVJUlQ1R0Mza25kWEk4OHNYV1JKb2xHZV82X09zOU9RdUt3RkYzdEVnSDV2aHhpR0I5VVNWeEtmdHFUSzB2ZVUzVFBJblZ4TUduOXRyd1Z2WmNaRTl0XzBVNmdRZDVOZVVqTDY0dVl1dmhERTgwZkdHdV9BUDZVVUppbzF4M01salp4TWlJdkVUN0VxQ0VXdEduSdIB6AFBVV95cUxQcU91eWZhTG1jam55WkhVNTJHNG9HMFBxUlBYZGFkeFlTTzhuYV85VGx1YS1zWXUySG1rMmZqZGFvcEZtNmlqTnNCRlE3V1cwMjVxZTFkRzNFQlI1R2tNQ2RBaE9xbTdtb192NkFFR1VzU3NzaUdNRUxQN1NOT21CQlFsUVFzaTktSVZCV3VxQ1pXVHJOTE5WSVRoNWZBNDljWlEwMUlmUlVWUFhwRkVtYkEwa0lBOFRZMGZfajJrZnF3LTZQaTMzVnpuSGdqV1J4R2l5V1ppSFZIeU1oQVA2eHdoVUJ3S0ZJ?oc=5"
+        },
+        {
+          "sumber": "Radar Jatim",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPeUJ0RDJiUVpGRjdaQW1sYUdJVFl1LXJMel9XVVk2ZFJMczVUX2dsa2ZPODlZc2FUcndtRTdOQkdHblFYRm9yQ3Jfc21qcDZCbm5XSmFiYjZBckpzV2RqSWt4cEszZGtMRzRQZUJwRnVYVVJFOFBnRGlEX045SnhQSzNKWWpLQUtISHgxa291MkdsTDQ4dDFIZXE0cGRlaXd3QXkwQngyOFdwOG5CcC1QbnJRZ2pzSmdOWjBSTm90cU5sZmVJenk5MVRqN0dmRUxfLXB6RVgyaV9YZ9IB3wFBVV95cUxNcTBUdThCanpRS2dkYWxsSFl1Tk0wY1ZfcHRBekx2dW1kaGVyZ2s0dDBZbk5EbWR5UGNpUGdGSzdHeHNHU2xTRFFJU2NCTG04OWlncWE1Q0IwUC1ud1l2Qi1fcUR6SjNsNjJDZl9rMWRoOE9oWGtaOFFvdlRybFhxbXVFV0VmbzFody1CQlRHZFV6elZ0RVMtRnZIR2ZhRUo2ck1HSUJhNk80azRTak13VFdwT193TTAwNlMxdDNBVjI1eGlRRDdHQ3d1bjBJc1VQcno3UkM3dFIwT0JXdFBz?oc=5"
         }
       ],
       "dpc": [],
@@ -319,6 +327,78 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVEIxeFFDZ2VTNXRwSHRGZGplc3FEMWlqdDlnUFpCa0p3QVNURnp4US1fRHYtZHprWXJUSGdoWlJadEd6Y2xxUF9aVmxJenBXSlFNa3lMYTZZb2daVUNOVFNnTjVMNkx3TjhmMUl5QlZBV1ZFM3pmODd2VVotUnZ1NENvb3VKRUlROTFMMGVtdk8zZDhvSE5ILWZwdXBJOUlUbEVj?oc=5",
       "tanggal": "2026-12-28T04:06:39.000Z",
       "sumber": "Antara News jatim",
+      "hot": false
+    },
+    {
+      "topik": "Hukum & kriminal",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "detikcom",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNY0VwU25ELXp2MGlNdFR3eHRYZlhzTkJsWjhRYUhkUVhxS2toM3lxUE9EUEFEX3dXTnl5VVFRTmw2ZHpyWTZqYWR2UkxzeFBKam90dWVlbnRjYlFvTV93MzREbU9acHhnWV9BOFBqQUdJazVBbGlxREcxV0o2RnpjVVo4N3ZNRXFaSFVmd3I4YjgxanFvc1ZNS29xU1ZSTUo4NHYtZmszb2NhVVB0VEI2akFtUGN4SExpaElTaS14RC1uMUxBR245atIBzgFBVV95cUxPbDdfdkN0ZGJLa0RDOFkydHgtQ1VmM0RMRVVINHNDdkp4ZFRHVU9wcnNMN2dpd3l1LUJnb2R6NkpJYjFVRkRWVnNkT01GdDBNOS1MaWdOYVI5S1ZMVmRjY1N4Q084dk1GRmt1My1Sc0xLV0twd0hJVnBTSUVwQWh6NGdsLWpDZGI2VHJzWnE1T19JNnkyWFBaVkRZMy0wZkFDUEFvNTVETjBHakJSa0d5eFl5Y0NUOWxZVEF5Y05ycllNZ21ELTJhZE81czFTdw?oc=5"
+        },
+        {
+          "sumber": "ANTARA News",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQThaZ2thVDV0MDM3cXluSWlCNU5IVzB6TkpwelZxTkcyMENJX0I3dk5LVnMzMldPTE4xOWNhdENZT1RGbmF1czREXzAxMzJZN2lkUU1ZeWZzU1FROVlwTXkxT1JOLS0xRXhxa3JPdUxjYzhVQ0M0TkRDdUxMcmlUTWtaTHkxRmVuOWRXVy1kaS1RRUFqR3llcWJ1dTlIeE1f0gGjAUFVX3lxTFBydDkyN2M5dnhHMXNqVV94U3ZTRG41VUdJSmRDS0hkOVdRUTlucUhlM0xsZXJ6amYxZGZJU2pSUVNMeFdYREdWQWF2OXFpMFUzNUNDQW9yZ2dmX1I5bF9IUmZ0dl9OZnFzT1k2QUt1YnFldzkwSnM4STlSd0RFNnZJajdUU01LaDVtbEk1dlBFLUtGSHpaR1pabnRDWVVaaVdQejA?oc=5"
+        },
+        {
+          "sumber": "detikNews",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNMERwQmVXZzRWc0p1aWYwSmRlQUd1dmQ2UThHVmxfY3I1OGdyZVFHdXlHTUlQU1U4SXJLWHRrSmI1LTRiazRhSkdSbG1rZFhjeURZVU9KdElMZThaZ2J0QWd6YWU4WThubWFwQUJnR0dXX1VJRXBxOHVLUkxPcEg1YWRpYUJJTU5fam5uMW5BOS15anV2VUQ3Y1R1N2FqdUxJeW1ESks1VUFyRkR4YUFtbnVpdDIyQ1XSAbwBQVVfeXFMTlBYUG9qeGpJcU5YRjhZTmxyVERYQnFxd09IZ2hpRUR1UFQtaVlQajFxdkw3VGhScllwcHhrOVpVU1hDXzdQR2JGOXJOWXJqcGdPZ3FJbU12UVVJOWlWV1BXTzJVX0VBbkVsbW5HblJ6b2JVUU5wRDhhamM1d09hTVpHWWxBN2lvNThONlpuRXZCNV8tMjJDWXVaeWxLRjd6Y0ptbDZuZ21COEVYVUtrcHJRMWlpczVyQU42ZVk?oc=5"
+        },
+        {
+          "sumber": "Suara Surabaya",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOcTVFVFFNZ0d6UVN4UDY4LXdkbTBKQVFwTUFjU25wRTZyVXV6MTRWTzZKOVZjMmxYNWJyWXZpSURKMDM0dWJvT0F6UVZaa09tR1RTZ2N2Q3Fpa1ktUWIwZmdiYkVValJQV3U4czVKeVN5VG1lSEVNbi14cE94Tm91OVNITGhhM3VhZXZQVU9EWk5CWUp1al94VVV6ZDJ6TWQyNDFPUktzVUtvaTY2NlhZbl9CRERKOG5CUFRYNW1vRUV5SkFmNllleEUyZw?oc=5"
+        },
+        {
+          "sumber": "Kompas.com",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNQ25KTUtVNVVmTU9FTUpXZ2ZuYkZGaGNaRHBBZm1qaE8xMmlNUzBON0ZUd3lFLUpNX29wWEE3Q2FOZTN2VmIxNUpmd1pVYVZzd2VPQVJJYXYzVEk2dG5OcjlUM1pBSUNKSllTbWpVcWZuV1hCQm1XS0RQWk93ZjRyYVlvRUxnRUliZ1NjM0V5OWIxcUVOdmpwbDgzZFVOY3lVMUEtLVlodFRQXzVURmNHM3ZRdlRuYkJzUEh1dHEtZ010QldnSmJCeDFuV3JMTktWWmVLVWtqNW1lXzlGQWo3UktR?oc=5"
+        },
+        {
+          "sumber": "jatimnow.com",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOaEVrZktiRVlieWxFd1hZVGxmaVQ2YTVRM1FSaDRwbi01MzdGbnQ0VTNDNml0aGh3b1VxaGdCcm9idG0yU2JUYnBhajRQVWNrNnV2YVBGMzhuVG82WHNKYjN3V0RjekhlMHhYdHI1Q1lNY1VSNXVkS3gybjh1M1VFdnNlS2cyWWNucll1Wk1KcFV0NDEtMHZSd2hUakVIVEpyNjlQTE1NNWtZWXNh0gGyAUFVX3lxTE5mbU5Yd3QwTkVkMDhlVDhjekVfZFRPNGduLUlCVnNzMWdfa1hNbHBXTzM5ZGZYdFVFbVNfYkhPZTRDUEF3cEVoSXExc3RtSlA2YkVUSzZaWmRjemlwS252cW1xVHNsR19pN3JUanIxeXEzMTFJMEtKZUg4N25nUllhdlZjSmVGN0lVdjA3eWhvVm9nd2lvU2lUSkxLY1lkZHBhVENCUXhJT3RnWHlKN1JQWUE?oc=5"
+        },
+        {
+          "sumber": "VIVA Jatim",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTVFmQjNlTWhFbUJvb3BiZkNsWExqc1I1eDlwc2tPT0EwQ1RKNWJ2NFEwcnlPazBzM1pUWHZERElMVDRrUmVJTEh5Vk52OUR4eDF1bi1Ta3BjcGlLVnRFWm1MUExUUk5pRnFyLXNJQUlPbkZORUJ5dUI1d2pXUmthMVJMV1ZyZVlveFVIMDIzanIweTNBMVhJMGhISkFGZENJV1Y4TkpRZTVVMFYyMlRDTGNyNlBWZ9IBuwFBVV95cUxONTVldTJ0dXJZSV9wcTlySUJOdlZWRmZXVlhmZHc3RWxHSlY0U1VlMjRpZ1BaNW5RZ2dFOXROVzVFb3ZNX1ROekZOSjNmc2RKRjEtcEpFcVBZOTBiakVMM0l3WXFaZnhjVXRVVFN6Sm9LUEdva1JvWUxHTmk2SUxJSExQNktVclFuNGVZVlZnUDB2S3BSb2pFM2kzZWF2Z2ZhbF9IeC1McWRCQnRJU3Y0NHFUNmh1SWY1Nlln?oc=5"
+        },
+        {
+          "sumber": "Memo Indonesia",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVWQ4VEdaWEFmb00xVE1KOW5fb0ZKRnRXWUxYV2ZveEVZSFhkT0o4eVNEZDdVVE5LYnBNUjZYUGIxT0xZMDNLMlQ3RWJxbnllak11d3I3MU4yZmcyTWpqOUtRSjlsMURtT05rSHhtLVRGTGVQUWcwUTRiTmsyeDNuQlFPdFBrM1hkQXRmTmV0dlktRzVkRHMtWUVxelowV1ZaWWViNXhBWlRjNWpOZGlyRmU1VmFkR2hWaGhESHJCdw?oc=5"
+        },
+        {
+          "sumber": "Tekape.co -",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSDBIYXRtSERzdHJybzhsU25HTHdzNndHelB1eFF6MTFuUzBJVUVlY1lqcW0yTWtiQVY4MV9MeThGU2I4Wm9tRjhRRTBUVE10c0dDMVRWQno5TXpjV05iSHJOdkxtbXpva3ZhMk9RbDBObUVKd1JFRnZ6djlGRkd6TjVYRGhsVVdNeE15aExrTTVVYkVkWGVKZQ?oc=5"
+        },
+        {
+          "sumber": "Media Hub | POLRI",
+          "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQQTBGbmlrTF9fZUQzanBGWG5mVGJFVkpzQXhsek4wZ3F6anluZXBrSzRsaV9EWjBROXJUYWZKaDlDbHBUMXpuemFHLXRDTWx5djMyakFlRnhscmN0cll5UjhOSERIbU1KQ1VuU2hhNmxnb1NJc3hnblE3dHhRSXJPcGI0NzNSZVFtOHpZSzdRQ2FETG5PVURnaGJ0Qld5WmxZMnc4MmRiTDFxZVBGYU15UnlYaV9Ba2ktVUJCcW1QMWdlb2w3ejRLSTZsNVhERER4R0w1QW5BY0JqZ2V6TENTTUNfVnBCZGRsZmRHRldkXy15TFRldjRmcERVcTNzdnBFR0o5Q1RYaw?oc=5"
+        },
+        {
+          "sumber": "Suara Merdeka Jatim",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOdGhxcEsydTlsbVBPWVItWW5NdWpwaVl5U2xwRnhQeGg4QUotbndJM3RrWkgxRndCSFRnbXlZYWxKZjI0Yk90TE1CLWtLOXJ6VVdibjkxaDdGX2pRcEFqQUZPdGxVdXlPWFZhbkt0bFp5OGdmSFc0UEZVQ0dKTDV4Ukdma0hETXN0QW04T1RFY19IZXRIam1rZjcyaEMzUUowemtFa2JLbk9MaFowaDNVR0phNVB0VVRVUEJqbnF5ZndnS1p5Z0tDdW9Obmpua2p1R3fSAdcBQVVfeXFMUElpajJiY1RvM3pYRDRmTmRPbDFrQUxqQ0hIajBIc1RCeVgxejZ5MkIyUzVKV1FBYXJGai1xMnlpdzJFZUprS1JWbUlmc29uczVXcmF4ZFVJZjJzOHM2bWg3Y2pjTnFLekZkM2Z4Yi1VSEVibXcwdjFpaURvZjdNRUxRZ1A0NGxtYUlhdUoxRUNzU3JLcHZxWWlUVlNodlFVVVBMZjEtWGoySDJzdW55N1NqNGpTVGNWU3FCVzV3c3Y1NFpUSl9iWkpkNFNQQXNZNzBFcE9MUnM?oc=5"
+        },
+        {
+          "sumber": "Okezone.com",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNejNjX2xPUHd0all5a29yTTVJYk5vLVJHcXlNWW8zLTI4ZGFrWFhZSzg4STZjai1LcmhZbURzUThYNVRlLWROcWREVUpDN3RVVFh0U3pVMHNTNElBN2RXTXR5bDVySm1HdEtqWFBaMUNKM0M4RHNpTldWRDNkUEpOenRsNGp6X1BYMFcySExfVExlbjA3UHFlZ3B2YjlSTnZXRFdFSDFjTzFJb0VrN002TUJOM1h5OF9lYkVNR3hrbFhaUWh1VGZmNVNzVVnSAcsBQVVfeXFMUFBzTHo2MDZLMk9EWU12MkxpX0JZTl9pbHAzcjB4Y25FUVlfbXhZd3VWaV9TYzFETElPYUVlSVlrOE5KQWo3TUwzRFJraklncDlmY0hlLWZaMjhHU08xcVR0OVpSTGV4NlNQMlU0R3oyMW9qUnljNDF2am9yV1liYVlrZC1jUW9leDFzTmZJWUllVDBCaXp0ZmgwWlkxZ2NqRnpTdklJWkxtSFJnb0EzbW5vbk15U0ZtNDhqZ0pWZW9jangxc3piQnZrVlU?oc=5"
+        },
+        {
+          "sumber": "Jatimnet.com",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPYXF2cXVORDQtRUNoT3dnd2RxZGZfWUp6cFFUdF9lWDFlSmtIMDN2dE1mQVZJbklTMjQ5ZnhraXR1ek5yc0pobFdZeHVFUk5BU2o4bnNmWHk2YWhsYzNra1NKZVlVM3NNRnZyb04xSi0zWXlqSTB1eUdORmlCblBhbmRSLXhqNDk4VmNlQ3NySXdSM0J6X1l2c3p1VThmd3h5SnZUazZlWHBwVFQ0ZndOQTZxUk5mZjlMZlRJ?oc=5"
+        },
+        {
+          "sumber": "Media Fakta",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPUm9GSDNQUF9raW0zb1U3UDllY0VyUElpSEhGMXdLUjZjcDRiVzVNaHhNbi1ob3lwQlNueHV3azVScU1HLWxDakZtQXJBbFl6RmUxdDlZc0FqcXdWdTMwRGR1a2RKYURqRXVWcjhSTHBkTHlHVzFzWG9lckp2MGNHNklKTC1yak4takdKLTJZcUVBaXo0eUtTX0hiTEFDZHRFQmE4eDhnNDBxYkZs?oc=5"
+        },
+        {
+          "sumber": "Tekape.co",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSDBIYXRtSERzdHJybzhsU25HTHdzNndHelB1eFF6MTFuUzBJVUVlY1lqcW0yTWtiQVY4MV9MeThGU2I4Wm9tRjhRRTBUVE10c0dDMVRWQno5TXpjV05iSHJOdkxtbXpva3ZhMk9RbDBObUVKd1JFRnZ6djlGRkd6TjVYRGhsVVdNeE15aExrTTVVYkVkWGVKZQ?oc=5"
+        }
+      ],
+      "dpc": [],
+      "judul": "Polda Jatim Tindak Tegas Oknum Anggota yang Meminta Uang Rp20 Juta untuk Gelar Perkara, Kompol SA Dipatsus 20 Hari",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPaEhRMnNMMTBRNlI1bFo2TUVxWkhfOUxmbWJTdFZRWVlnVjRzd0thazVvclhnRHRKUXNCYXFRRE9PckJqeEtlVWhuMEsxWGU0VzFLSmlKZjFvVVYxaG9USmV6dm5FQk5jci1FWUJmMkZYcmRiOTc0YUlISFhGcmVEaE1SaWVqU1RSTGFCdldiaVctUG5Wem5CbGdpYkwza01pMEE5ZTh2cjVmeU1URWtIYjQtMnA3T0RTdFFjeEhzVElmcEFyMkZ1OUZHWUg0M3pNdUJzNEptemxlYUtDZEtMRXdON1BLYUU?oc=5",
+      "tanggal": "2026-12-31T05:35:00.000Z",
+      "sumber": "Website Resmi Polri",
       "hot": false
     },
     {
@@ -391,74 +471,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNY3B4LUhZWnQwTmJPZGlDX1hZMEQ1Wno5ZjZFODM5THVyTWEtYlVDREFRQXZ6blFjSTR1SEJvNTVZY1dMaTYtc1ZGcDhhMFNMVTBQSFgzRGpGdHlLMWR6WU0yRDhjSlJQSlRwZXB0X1pWWENzVzhtSzVSaElibzNZcV9yOC1tNS1uOVdZbGVVVVk?oc=5",
       "tanggal": "2026-12-27T10:42:53.000Z",
       "sumber": "Peradaban.id",
-      "hot": false
-    },
-    {
-      "topik": "Hukum & kriminal",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "detikcom",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNY0VwU25ELXp2MGlNdFR3eHRYZlhzTkJsWjhRYUhkUVhxS2toM3lxUE9EUEFEX3dXTnl5VVFRTmw2ZHpyWTZqYWR2UkxzeFBKam90dWVlbnRjYlFvTV93MzREbU9acHhnWV9BOFBqQUdJazVBbGlxREcxV0o2RnpjVVo4N3ZNRXFaSFVmd3I4YjgxanFvc1ZNS29xU1ZSTUo4NHYtZmszb2NhVVB0VEI2akFtUGN4SExpaElTaS14RC1uMUxBR245atIBzgFBVV95cUxPbDdfdkN0ZGJLa0RDOFkydHgtQ1VmM0RMRVVINHNDdkp4ZFRHVU9wcnNMN2dpd3l1LUJnb2R6NkpJYjFVRkRWVnNkT01GdDBNOS1MaWdOYVI5S1ZMVmRjY1N4Q084dk1GRmt1My1Sc0xLV0twd0hJVnBTSUVwQWh6NGdsLWpDZGI2VHJzWnE1T19JNnkyWFBaVkRZMy0wZkFDUEFvNTVETjBHakJSa0d5eFl5Y0NUOWxZVEF5Y05ycllNZ21ELTJhZE81czFTdw?oc=5"
-        },
-        {
-          "sumber": "ANTARA News",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQThaZ2thVDV0MDM3cXluSWlCNU5IVzB6TkpwelZxTkcyMENJX0I3dk5LVnMzMldPTE4xOWNhdENZT1RGbmF1czREXzAxMzJZN2lkUU1ZeWZzU1FROVlwTXkxT1JOLS0xRXhxa3JPdUxjYzhVQ0M0TkRDdUxMcmlUTWtaTHkxRmVuOWRXVy1kaS1RRUFqR3llcWJ1dTlIeE1f0gGjAUFVX3lxTFBydDkyN2M5dnhHMXNqVV94U3ZTRG41VUdJSmRDS0hkOVdRUTlucUhlM0xsZXJ6amYxZGZJU2pSUVNMeFdYREdWQWF2OXFpMFUzNUNDQW9yZ2dmX1I5bF9IUmZ0dl9OZnFzT1k2QUt1YnFldzkwSnM4STlSd0RFNnZJajdUU01LaDVtbEk1dlBFLUtGSHpaR1pabnRDWVVaaVdQejA?oc=5"
-        },
-        {
-          "sumber": "detikNews",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNMERwQmVXZzRWc0p1aWYwSmRlQUd1dmQ2UThHVmxfY3I1OGdyZVFHdXlHTUlQU1U4SXJLWHRrSmI1LTRiazRhSkdSbG1rZFhjeURZVU9KdElMZThaZ2J0QWd6YWU4WThubWFwQUJnR0dXX1VJRXBxOHVLUkxPcEg1YWRpYUJJTU5fam5uMW5BOS15anV2VUQ3Y1R1N2FqdUxJeW1ESks1VUFyRkR4YUFtbnVpdDIyQ1XSAbwBQVVfeXFMTlBYUG9qeGpJcU5YRjhZTmxyVERYQnFxd09IZ2hpRUR1UFQtaVlQajFxdkw3VGhScllwcHhrOVpVU1hDXzdQR2JGOXJOWXJqcGdPZ3FJbU12UVVJOWlWV1BXTzJVX0VBbkVsbW5HblJ6b2JVUU5wRDhhamM1d09hTVpHWWxBN2lvNThONlpuRXZCNV8tMjJDWXVaeWxLRjd6Y0ptbDZuZ21COEVYVUtrcHJRMWlpczVyQU42ZVk?oc=5"
-        },
-        {
-          "sumber": "Suara Surabaya",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOcTVFVFFNZ0d6UVN4UDY4LXdkbTBKQVFwTUFjU25wRTZyVXV6MTRWTzZKOVZjMmxYNWJyWXZpSURKMDM0dWJvT0F6UVZaa09tR1RTZ2N2Q3Fpa1ktUWIwZmdiYkVValJQV3U4czVKeVN5VG1lSEVNbi14cE94Tm91OVNITGhhM3VhZXZQVU9EWk5CWUp1al94VVV6ZDJ6TWQyNDFPUktzVUtvaTY2NlhZbl9CRERKOG5CUFRYNW1vRUV5SkFmNllleEUyZw?oc=5"
-        },
-        {
-          "sumber": "Kompas.com",
-          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNQ25KTUtVNVVmTU9FTUpXZ2ZuYkZGaGNaRHBBZm1qaE8xMmlNUzBON0ZUd3lFLUpNX29wWEE3Q2FOZTN2VmIxNUpmd1pVYVZzd2VPQVJJYXYzVEk2dG5OcjlUM1pBSUNKSllTbWpVcWZuV1hCQm1XS0RQWk93ZjRyYVlvRUxnRUliZ1NjM0V5OWIxcUVOdmpwbDgzZFVOY3lVMUEtLVlodFRQXzVURmNHM3ZRdlRuYkJzUEh1dHEtZ010QldnSmJCeDFuV3JMTktWWmVLVWtqNW1lXzlGQWo3UktR?oc=5"
-        },
-        {
-          "sumber": "jatimnow.com",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOaEVrZktiRVlieWxFd1hZVGxmaVQ2YTVRM1FSaDRwbi01MzdGbnQ0VTNDNml0aGh3b1VxaGdCcm9idG0yU2JUYnBhajRQVWNrNnV2YVBGMzhuVG82WHNKYjN3V0RjekhlMHhYdHI1Q1lNY1VSNXVkS3gybjh1M1VFdnNlS2cyWWNucll1Wk1KcFV0NDEtMHZSd2hUakVIVEpyNjlQTE1NNWtZWXNh0gGyAUFVX3lxTE5mbU5Yd3QwTkVkMDhlVDhjekVfZFRPNGduLUlCVnNzMWdfa1hNbHBXTzM5ZGZYdFVFbVNfYkhPZTRDUEF3cEVoSXExc3RtSlA2YkVUSzZaWmRjemlwS252cW1xVHNsR19pN3JUanIxeXEzMTFJMEtKZUg4N25nUllhdlZjSmVGN0lVdjA3eWhvVm9nd2lvU2lUSkxLY1lkZHBhVENCUXhJT3RnWHlKN1JQWUE?oc=5"
-        },
-        {
-          "sumber": "VIVA Jatim",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTVFmQjNlTWhFbUJvb3BiZkNsWExqc1I1eDlwc2tPT0EwQ1RKNWJ2NFEwcnlPazBzM1pUWHZERElMVDRrUmVJTEh5Vk52OUR4eDF1bi1Ta3BjcGlLVnRFWm1MUExUUk5pRnFyLXNJQUlPbkZORUJ5dUI1d2pXUmthMVJMV1ZyZVlveFVIMDIzanIweTNBMVhJMGhISkFGZENJV1Y4TkpRZTVVMFYyMlRDTGNyNlBWZ9IBuwFBVV95cUxONTVldTJ0dXJZSV9wcTlySUJOdlZWRmZXVlhmZHc3RWxHSlY0U1VlMjRpZ1BaNW5RZ2dFOXROVzVFb3ZNX1ROekZOSjNmc2RKRjEtcEpFcVBZOTBiakVMM0l3WXFaZnhjVXRVVFN6Sm9LUEdva1JvWUxHTmk2SUxJSExQNktVclFuNGVZVlZnUDB2S3BSb2pFM2kzZWF2Z2ZhbF9IeC1McWRCQnRJU3Y0NHFUNmh1SWY1Nlln?oc=5"
-        },
-        {
-          "sumber": "Memo Indonesia",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVWQ4VEdaWEFmb00xVE1KOW5fb0ZKRnRXWUxYV2ZveEVZSFhkT0o4eVNEZDdVVE5LYnBNUjZYUGIxT0xZMDNLMlQ3RWJxbnllak11d3I3MU4yZmcyTWpqOUtRSjlsMURtT05rSHhtLVRGTGVQUWcwUTRiTmsyeDNuQlFPdFBrM1hkQXRmTmV0dlktRzVkRHMtWUVxelowV1ZaWWViNXhBWlRjNWpOZGlyRmU1VmFkR2hWaGhESHJCdw?oc=5"
-        },
-        {
-          "sumber": "Tekape.co -",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSDBIYXRtSERzdHJybzhsU25HTHdzNndHelB1eFF6MTFuUzBJVUVlY1lqcW0yTWtiQVY4MV9MeThGU2I4Wm9tRjhRRTBUVE10c0dDMVRWQno5TXpjV05iSHJOdkxtbXpva3ZhMk9RbDBObUVKd1JFRnZ6djlGRkd6TjVYRGhsVVdNeE15aExrTTVVYkVkWGVKZQ?oc=5"
-        },
-        {
-          "sumber": "Media Hub | POLRI",
-          "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQQTBGbmlrTF9fZUQzanBGWG5mVGJFVkpzQXhsek4wZ3F6anluZXBrSzRsaV9EWjBROXJUYWZKaDlDbHBUMXpuemFHLXRDTWx5djMyakFlRnhscmN0cll5UjhOSERIbU1KQ1VuU2hhNmxnb1NJc3hnblE3dHhRSXJPcGI0NzNSZVFtOHpZSzdRQ2FETG5PVURnaGJ0Qld5WmxZMnc4MmRiTDFxZVBGYU15UnlYaV9Ba2ktVUJCcW1QMWdlb2w3ejRLSTZsNVhERER4R0w1QW5BY0JqZ2V6TENTTUNfVnBCZGRsZmRHRldkXy15TFRldjRmcERVcTNzdnBFR0o5Q1RYaw?oc=5"
-        },
-        {
-          "sumber": "Suara Merdeka Jatim",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOdGhxcEsydTlsbVBPWVItWW5NdWpwaVl5U2xwRnhQeGg4QUotbndJM3RrWkgxRndCSFRnbXlZYWxKZjI0Yk90TE1CLWtLOXJ6VVdibjkxaDdGX2pRcEFqQUZPdGxVdXlPWFZhbkt0bFp5OGdmSFc0UEZVQ0dKTDV4Ukdma0hETXN0QW04T1RFY19IZXRIam1rZjcyaEMzUUowemtFa2JLbk9MaFowaDNVR0phNVB0VVRVUEJqbnF5ZndnS1p5Z0tDdW9Obmpua2p1R3fSAdcBQVVfeXFMUElpajJiY1RvM3pYRDRmTmRPbDFrQUxqQ0hIajBIc1RCeVgxejZ5MkIyUzVKV1FBYXJGai1xMnlpdzJFZUprS1JWbUlmc29uczVXcmF4ZFVJZjJzOHM2bWg3Y2pjTnFLekZkM2Z4Yi1VSEVibXcwdjFpaURvZjdNRUxRZ1A0NGxtYUlhdUoxRUNzU3JLcHZxWWlUVlNodlFVVVBMZjEtWGoySDJzdW55N1NqNGpTVGNWU3FCVzV3c3Y1NFpUSl9iWkpkNFNQQXNZNzBFcE9MUnM?oc=5"
-        },
-        {
-          "sumber": "Okezone.com",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNejNjX2xPUHd0all5a29yTTVJYk5vLVJHcXlNWW8zLTI4ZGFrWFhZSzg4STZjai1LcmhZbURzUThYNVRlLWROcWREVUpDN3RVVFh0U3pVMHNTNElBN2RXTXR5bDVySm1HdEtqWFBaMUNKM0M4RHNpTldWRDNkUEpOenRsNGp6X1BYMFcySExfVExlbjA3UHFlZ3B2YjlSTnZXRFdFSDFjTzFJb0VrN002TUJOM1h5OF9lYkVNR3hrbFhaUWh1VGZmNVNzVVnSAcsBQVVfeXFMUFBzTHo2MDZLMk9EWU12MkxpX0JZTl9pbHAzcjB4Y25FUVlfbXhZd3VWaV9TYzFETElPYUVlSVlrOE5KQWo3TUwzRFJraklncDlmY0hlLWZaMjhHU08xcVR0OVpSTGV4NlNQMlU0R3oyMW9qUnljNDF2am9yV1liYVlrZC1jUW9leDFzTmZJWUllVDBCaXp0ZmgwWlkxZ2NqRnpTdklJWkxtSFJnb0EzbW5vbk15U0ZtNDhqZ0pWZW9jangxc3piQnZrVlU?oc=5"
-        },
-        {
-          "sumber": "Jatimnet.com",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPYXF2cXVORDQtRUNoT3dnd2RxZGZfWUp6cFFUdF9lWDFlSmtIMDN2dE1mQVZJbklTMjQ5ZnhraXR1ek5yc0pobFdZeHVFUk5BU2o4bnNmWHk2YWhsYzNra1NKZVlVM3NNRnZyb04xSi0zWXlqSTB1eUdORmlCblBhbmRSLXhqNDk4VmNlQ3NySXdSM0J6X1l2c3p1VThmd3h5SnZUazZlWHBwVFQ0ZndOQTZxUk5mZjlMZlRJ?oc=5"
-        },
-        {
-          "sumber": "Media Fakta",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPUm9GSDNQUF9raW0zb1U3UDllY0VyUElpSEhGMXdLUjZjcDRiVzVNaHhNbi1ob3lwQlNueHV3azVScU1HLWxDakZtQXJBbFl6RmUxdDlZc0FqcXdWdTMwRGR1a2RKYURqRXVWcjhSTHBkTHlHVzFzWG9lckp2MGNHNklKTC1yak4takdKLTJZcUVBaXo0eUtTX0hiTEFDZHRFQmE4eDhnNDBxYkZs?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "Polda Jatim Tindak Tegas Oknum Anggota yang Meminta Uang Rp20 Juta untuk Gelar Perkara, Kompol SA Dipatsus 20 Hari",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPaEhRMnNMMTBRNlI1bFo2TUVxWkhfOUxmbWJTdFZRWVlnVjRzd0thazVvclhnRHRKUXNCYXFRRE9PckJqeEtlVWhuMEsxWGU0VzFLSmlKZjFvVVYxaG9USmV6dm5FQk5jci1FWUJmMkZYcmRiOTc0YUlISFhGcmVEaE1SaWVqU1RSTGFCdldiaVctUG5Wem5CbGdpYkwza01pMEE5ZTh2cjVmeU1URWtIYjQtMnA3T0RTdFFjeEhzVElmcEFyMkZ1OUZHWUg0M3pNdUJzNEptemxlYUtDZEtMRXdON1BLYUU?oc=5",
-      "tanggal": "2026-12-31T05:35:00.000Z",
-      "sumber": "Website Resmi Polri",
       "hot": false
     },
     {
@@ -1462,6 +1474,38 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
+      "topik": "Bencana & cuaca",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "Tribratanews",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPaUZRR2FLdTBubXFYVWFPNWtIcW5Gc1lOcl9oT3FTUHVVdW5qX25jVWdESkRzTEJKWmZVODEzc0h5NzFtNkRwc192bVdFcElhbkg4YmlUMklEbkNydE5fbzRMdHJtc1JabEppbTdBci15OTJTa1RfTDhLMFNOSnlVdnhCdzQ2SldiVkQ1V2l0VWNEcUV4RVdnN2RWc1BiTlJ5M3lDWTU5d1VQbTBSYzE3S1hrcVlKQUtMU0lzRlNn?oc=5"
+        },
+        {
+          "sumber": "iNews.ID",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPeU96bHc5bWxFSkJocWJpQTRFVzFUUFZwRkxJNUFleDN2RmlBaUxHNHI0LVEteVFtMXhTRU82VGwwREd6Tzg2XzV0Vzd4V2RPTWZ5VG5ULWV1dXY5ZVc0d19oeDdmVHBVY0lZTTRlNFRSY1lIOGdJY015ZWVRUzg2aklCcWFuaDg1T1JNZGtjeHRMbkVJeUhTaG5vY3hKUHNKdUNHU9IBowFBVV95cUxOblZSeExSOEVsUWNtWGRZZDcwU1VJN1J3OEJnOWRqVzJvT05xY1hienBhUjA4T0wxbkZlUERMVHhTdTIzRF9aNk81MnFoVFA5d1NROEVFOFRsUXU3aVlzdzYtOGRWMFNWcm9qTFRWUzVIX2NZMTdHclQyRm5oVExLWm5rTGhjRlFaWThZZG1DMTNMMnZMaDZiWUJtc3ZCandUaWJj?oc=5"
+        },
+        {
+          "sumber": "detikcom",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZHh3bXVyb2o3bFhra2JhbUxKZmJKS3VSNFpKNTlXVExWQnpIRUJpUnFUazNFd29KdG5BNEF1QVkxSkRFVVh5MTVsYjV0Q1hydmlQSTQxQ05DWUVtMDlYWGRpNHdHTWxyV0NUTU1MVWc1am1xajVxWTVLWUNZbGx6MWZoX1pTal9objdSTFhjSzkySmZjN3VZZmNfSG85SDRnUEhoetIBqgFBVV95cUxQSUtPWGN2SzN2ampkd2Q5bjVpNElOejR1eHA2cUtiMDBUaWFmRVI3YXZGXy1wWjRmNk0xV3pUc1dWTnZCWHg4bVZQYTdMczR1U2RYUVJ2TGVndFM5U3FMZnZvX3Q2NF9UWkFyX3JWTjZMMkdRbFNTcGZTVG5IYjVETExJb3A2TFVDOHV5YXY1X1NkM3FIWkdRQ1Jac3hqczRwN2V5c3llS3owQQ?oc=5"
+        },
+        {
+          "sumber": "majalahnurani.com",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPMXNRdng2Q3Naa1ROM25IVnZwRXdwTThsR2J1VmN3UmFwRnFBMjNKLUc0WUpEc1RQS19DXzllSG1BMEI0ZGJ0TEowbE1NWkpFdFFVNzBpRmxRcWlCWFBnQ0xod254YXBaX0k0TkwxbVBpbTI0LWZxYUhNV3RIa2ZZQ21xbVVBZVJ2UnJoSS1Hb1FZRzhBdlYzTTl4RW84aTRRZ29tWVo3YkI0cTRsbTZWZ2dMaC14WjA?oc=5"
+        },
+        {
+          "sumber": "JatimTerkini.com",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQVGMxbGdJUGtYMmxTZHRxNDlsWDIwRC1xU19FMmpGOEx2TGwzUHRuTlNvSVFTckktVjB0UDlKTEZiRDdpaVRLRkdYRllGM2h5M1dLc0loblNnZ1FFdGZ0aTBmWW50QzdrQUdQUG1RSzNaNkhKSXFvdDVrUEE1eUc3cW1qZFdYUGh5RUhnOUh4OWFVay1faUxyZFBqdFJ6YnZTZG4wYXlMNF9zTGh6TkZua21qTjVMRnhURmRfdlUyTmxDOTJF?oc=5"
+        }
+      ],
+      "dpc": [],
+      "judul": "Polda Jatim Catat 1,33 Juta Kendaraan Melintas Selama Operasi Lilin Semeru, Masyarakat Diimbau Tertib di Malam Tahun Baru",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQcjRmWVdfQUVibDNfWmYyTDlNVGhjQ1NyN0pNRXdTVmhxNVMwMUFXMVNxcEpUbWY2MmxhSVpXYVNuYWlmbW9Ic1dQVEpWazctOTFHM3hUSEhzdVFDTG83cWNhbzFodk4wOG84TU9jRlhfSUZVT0RJMHBPMkQ2cTUwRDZIeHhYN1hid3E0YmplUEd0ckdEcGFUcTVNbjFabElQTDRnUklrYk9DSHdIMDZSU19JdlNqR0VIX1hkQkxjOHdBTjktV29qV2RGUkVHZEZ1Q2dwd1ZQRlMtQ2ZyZUhkMGx5V09aSHliaU41U3l2dw?oc=5",
+      "tanggal": "2027-01-01T02:42:00.000Z",
+      "sumber": "Website Resmi Polri",
+      "hot": false
+    },
+    {
       "topik": "Hukum & kriminal",
       "ringkasan": "",
       "lain": [
@@ -2016,34 +2060,6 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
-      "topik": "Bencana & cuaca",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Tribratanews",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPaUZRR2FLdTBubXFYVWFPNWtIcW5Gc1lOcl9oT3FTUHVVdW5qX25jVWdESkRzTEJKWmZVODEzc0h5NzFtNkRwc192bVdFcElhbkg4YmlUMklEbkNydE5fbzRMdHJtc1JabEppbTdBci15OTJTa1RfTDhLMFNOSnlVdnhCdzQ2SldiVkQ1V2l0VWNEcUV4RVdnN2RWc1BiTlJ5M3lDWTU5d1VQbTBSYzE3S1hrcVlKQUtMU0lzRlNn?oc=5"
-        },
-        {
-          "sumber": "iNews.ID",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPeU96bHc5bWxFSkJocWJpQTRFVzFUUFZwRkxJNUFleDN2RmlBaUxHNHI0LVEteVFtMXhTRU82VGwwREd6Tzg2XzV0Vzd4V2RPTWZ5VG5ULWV1dXY5ZVc0d19oeDdmVHBVY0lZTTRlNFRSY1lIOGdJY015ZWVRUzg2aklCcWFuaDg1T1JNZGtjeHRMbkVJeUhTaG5vY3hKUHNKdUNHU9IBowFBVV95cUxOblZSeExSOEVsUWNtWGRZZDcwU1VJN1J3OEJnOWRqVzJvT05xY1hienBhUjA4T0wxbkZlUERMVHhTdTIzRF9aNk81MnFoVFA5d1NROEVFOFRsUXU3aVlzdzYtOGRWMFNWcm9qTFRWUzVIX2NZMTdHclQyRm5oVExLWm5rTGhjRlFaWThZZG1DMTNMMnZMaDZiWUJtc3ZCandUaWJj?oc=5"
-        },
-        {
-          "sumber": "detikcom",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZHh3bXVyb2o3bFhra2JhbUxKZmJKS3VSNFpKNTlXVExWQnpIRUJpUnFUazNFd29KdG5BNEF1QVkxSkRFVVh5MTVsYjV0Q1hydmlQSTQxQ05DWUVtMDlYWGRpNHdHTWxyV0NUTU1MVWc1am1xajVxWTVLWUNZbGx6MWZoX1pTal9objdSTFhjSzkySmZjN3VZZmNfSG85SDRnUEhoetIBqgFBVV95cUxQSUtPWGN2SzN2ampkd2Q5bjVpNElOejR1eHA2cUtiMDBUaWFmRVI3YXZGXy1wWjRmNk0xV3pUc1dWTnZCWHg4bVZQYTdMczR1U2RYUVJ2TGVndFM5U3FMZnZvX3Q2NF9UWkFyX3JWTjZMMkdRbFNTcGZTVG5IYjVETExJb3A2TFVDOHV5YXY1X1NkM3FIWkdRQ1Jac3hqczRwN2V5c3llS3owQQ?oc=5"
-        },
-        {
-          "sumber": "majalahnurani.com",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPMXNRdng2Q3Naa1ROM25IVnZwRXdwTThsR2J1VmN3UmFwRnFBMjNKLUc0WUpEc1RQS19DXzllSG1BMEI0ZGJ0TEowbE1NWkpFdFFVNzBpRmxRcWlCWFBnQ0xod254YXBaX0k0TkwxbVBpbTI0LWZxYUhNV3RIa2ZZQ21xbVVBZVJ2UnJoSS1Hb1FZRzhBdlYzTTl4RW84aTRRZ29tWVo3YkI0cTRsbTZWZ2dMaC14WjA?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "Polda Jatim Catat 1,33 Juta Kendaraan Melintas Selama Operasi Lilin Semeru, Masyarakat Diimbau Tertib di Malam Tahun Baru",
-      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQcjRmWVdfQUVibDNfWmYyTDlNVGhjQ1NyN0pNRXdTVmhxNVMwMUFXMVNxcEpUbWY2MmxhSVpXYVNuYWlmbW9Ic1dQVEpWazctOTFHM3hUSEhzdVFDTG83cWNhbzFodk4wOG84TU9jRlhfSUZVT0RJMHBPMkQ2cTUwRDZIeHhYN1hid3E0YmplUEd0ckdEcGFUcTVNbjFabElQTDRnUklrYk9DSHdIMDZSU19JdlNqR0VIX1hkQkxjOHdBTjktV29qV2RGUkVHZEZ1Q2dwd1ZQRlMtQ2ZyZUhkMGx5V09aSHliaU41U3l2dw?oc=5",
-      "tanggal": "2027-01-01T02:42:00.000Z",
-      "sumber": "Website Resmi Polri",
-      "hot": false
-    },
-    {
       "topik": "Umum",
       "ringkasan": "",
       "lain": [
@@ -2125,6 +2141,36 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQSUw5Vi1jVGthazlBbWZGenVFZDdQZThfeXZLSGdESHM4Q1Q0UWJyZkZjdWdoZER2bWdfck9ZOFQ0Y29MeVFNamc3UkRHdkdxSDJhU1pndVo2UklXMmJjbTVaa0JHVkpzOEVTdjhfRTNSY0pPRGhSTGhWeG5TWTlGVjdNR0FkZks0S3ZnUzJWTTNvZjh6akxjbElhVE9ucmp30gGjAUFVX3lxTFB4V2JSaWpEdTdSR3Q2SERWUFhkSTdQWGJHTEFPNk1hQmJDbmp0TTVPZU9pZFBDN3BnbFpRc0FGZGJmOGlBbWlmWDNRemJ6d2UteFI0YlVFSkpkOEFRZmtVRDkxNG5udm4xV1J1dEpzNnBuWTVlRFZLRGJBeEZqUEpHOWxHOGVhM0N4WE9oOTZTS0R6blZBOV9ZeFAtV05Oal9GdzQ?oc=5",
       "tanggal": "2026-12-31T09:09:22.000Z",
       "sumber": "ANTARA News",
+      "hot": false
+    },
+    {
+      "topik": "Ekonomi",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "detikcom",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOMkgyYjNndGwzdlhxZW8yTnlGdDVzc2tLSXZvTkVBZ0pMSFUxdFB4SUJhalhkTERkTHJEZ2tTVTd0SXVacjBBVk9mOXI4TXRTa2NUVXl2SkZWVlluWGxKVVlUM1dsWjhmZnVUVEJRZVN3ank0VWthM0FZRVNpOHhoWnZCd1JlVnhBazhScmhNMS1Lb01GQy1BRWYtOVBOZmZIZ0YzcHFncEhpZWpWYlFNR2hzZ1IzVFM3S0VnTmwwTi1pZFJJdkJSddIBzgFBVV95cUxPSDE1ZUs4WDNadV9wV04xSlhuLU91azR4Z0NSWFBsZzhMWTVHbnFFc3RKRkFYQnY5c180VF84cTZBY2t2Z2NKLTl5cUVZdld1cHJlUlZQaUpOWlowaFlPb184T3dEOGw2blFNV0ZheTN6aTBuVF9fNHJ1YmNkT1JobWIwdjdna215SGlvcjFFRzVnSGJSSmprN3VyMml0OThOcXo3WDJ0TTlPeXRNUmZEUXY1OGJXa2wtUG95TkFvSEg3U3FWakRPMmd2dXA2Zw?oc=5"
+        },
+        {
+          "sumber": "Kompas.com",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPTlpaZGNlNXh6M2JVS0tNM3pDcHdPa3FrNEdsa2FQLVdTcF9JQS1SVkxrUjRnNXcxOFU1ZVJnNE05WlBDc0dJREFzUFh4QUlmakNrNzJjbll4VGZvNkpqSG14d3NTNGlNZGtWdE00Y3B2Snc1QnZFUWtXNi14ZWVTVk1hWGgwa1NqeXEwTHZfMzFjUlhpSzk3ZTZ1bXRrZTMwbWZkc180ODQtZWxiME9xUlctcE9zMC1Odld1R3Z5Z091Vnl1Snh5Sw?oc=5"
+        },
+        {
+          "sumber": "CNN Indonesia",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPT2Uya3piY1pueVV1aVhDMC1xOWhfZDFOWVF3R3BKMjZBeWtNN1FrNGd0cWxxekdjTnBELTBOR2JZSEU5b0FWdWVGZmdFUGppTDE1SlhOM2s5MFNfZUNheFFsY0docHNoQ2t6U2JPbHY5SXZzVlBfYjAtRG9Gd1dWbWdaUVRKUng1ZjNpU2d3Rjd5WTFTSkJfUENNR2N1alB4TEJBWWFZcUtIdy1ZbWc5UUh4d01yQS1UYnFqc1I5RUEzT3R3MGdIR0RaRdIB0AFBVV95cUxQbmI0eERrVnJqZWl1b3pobzNqQVZIX0E0MlgzSm1IYWh6YTZFM0NUYlo5QVdoMklvZzhmbVd2akxkXzZLcG5PMUZ1VDY5MVdocm9Mei1qVVlSaG1QTkxSaGxicFJjcWhuSnVGdFl2b01NNjBCTEVXRUtiS2twOEJ4ckN6b3ZiUWdWaDdXUDJyLTZNQkx4NTI5cG10T0dkV1RhLWNjbHd5OU9iTnRoMldYRWxRWmxBSUJaTVpfUThFSmVsd3BWU2ZsTVJoWHJrdlNl?oc=5"
+        },
+        {
+          "sumber": "Suara Surabaya",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQX2pUSVFiZDNOSllRdjZkZTREZklUaEpBT1Rsc1d2UTVQTHpZMjFEazJLT1JQQWJkc0VlUEg5QVI5eDBZOG5xcDU0SExIT1J3OEpVMFpJek5FM2xxTzFUVmdQcm9vRkRpM2tlNkl5UUxmUlpKdnpEai05SzBENHdXd1ZILUVseEZUZ2FYNXVaMnZ5NWZvWHRoN0xZT3JVbUpnVm4yYWNWODUtRENqbm5yZ012c0lYQ05OSXNNZEVoWE5xcndGZ1M4NHh0Nzdzdw?oc=5"
+        }
+      ],
+      "dpc": [
+        "sby"
+      ],
+      "judul": "Guru di Surabaya Pakai Data Pribadi Wali Murid untuk Pinjol hingga Rp 2 M",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPT21EZWhFY3JlSWRPUDlzd3RNaEpwejVXVURKMmZxVlJERmc1MFNnM1Zvc3l4dlppSUZfTnd4ZWhrSXRTMWZmMVowRUVsQk1KN0xfMnd1NGJWVU9kZlJKbDBDQkNEUHNTWTBYQ1p2d1dCc0Juc043Wm50TGlETk9CZ3ZBVUhWLXJwV3JseGZIcEh2OFFWM21RVDUxV0NlMVU5em5iOHowUHdaRDlpT3Z6TEMxc9IBuAFBVV95cUxPc2ZoQVozNHBUU2I2UzVSNHB2cVhFcmZ6SC1pOTNHVmxQMWdYUWp2VTZHYTh1TjhyTHFlc0s5MEd2UTFfRXFqZlJMbnFKRFl0dkNWRjV1OXZRVHdva082OWFuTFBYU3pBTG5tcHFheFZENGhabzAxaVR3RzRXYkVxY2Z1WTNNRDF2b29kTm5EbWt0TGptbFM0YUgxVU1yT1MxS3AzRkJJSWx4UHBUMnpibmFBZ3VUZFRR?oc=5",
+      "tanggal": "2026-12-30T21:58:44.000Z",
+      "sumber": "detikNews",
       "hot": false
     },
     {
@@ -2550,32 +2596,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNQktJaEVNcnJkUERnYll6Wm5MY0NydUtaV0NOOV9fMG8yQWNqRWJjTE9kVmR2Yzl5ZlQ0MktjdndQR0FnTGhrZ25EdWZUcWwteWh3TlV6UW5WRGN5RHNmZ2hkRGJNSEpGa0FVYjhDWUhYbmZrYlNvNVdtUGRnZXhrMndSQjlyTlpUQ0dWQWNnRC02Zm93RUZMODRPZkRMc3dMMjZSbmxBSEsyczZVaHNXSkVDVmlHOEZnVkQ0NW1hSUh0Z0k?oc=5",
       "tanggal": "2026-12-31T01:50:09.000Z",
       "sumber": "Lentera Today",
-      "hot": false
-    },
-    {
-      "topik": "Ekonomi",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "detikcom",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOMkgyYjNndGwzdlhxZW8yTnlGdDVzc2tLSXZvTkVBZ0pMSFUxdFB4SUJhalhkTERkTHJEZ2tTVTd0SXVacjBBVk9mOXI4TXRTa2NUVXl2SkZWVlluWGxKVVlUM1dsWjhmZnVUVEJRZVN3ank0VWthM0FZRVNpOHhoWnZCd1JlVnhBazhScmhNMS1Lb01GQy1BRWYtOVBOZmZIZ0YzcHFncEhpZWpWYlFNR2hzZ1IzVFM3S0VnTmwwTi1pZFJJdkJSddIBzgFBVV95cUxPSDE1ZUs4WDNadV9wV04xSlhuLU91azR4Z0NSWFBsZzhMWTVHbnFFc3RKRkFYQnY5c180VF84cTZBY2t2Z2NKLTl5cUVZdld1cHJlUlZQaUpOWlowaFlPb184T3dEOGw2blFNV0ZheTN6aTBuVF9fNHJ1YmNkT1JobWIwdjdna215SGlvcjFFRzVnSGJSSmprN3VyMml0OThOcXo3WDJ0TTlPeXRNUmZEUXY1OGJXa2wtUG95TkFvSEg3U3FWakRPMmd2dXA2Zw?oc=5"
-        },
-        {
-          "sumber": "Kompas.com",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPTlpaZGNlNXh6M2JVS0tNM3pDcHdPa3FrNEdsa2FQLVdTcF9JQS1SVkxrUjRnNXcxOFU1ZVJnNE05WlBDc0dJREFzUFh4QUlmakNrNzJjbll4VGZvNkpqSG14d3NTNGlNZGtWdE00Y3B2Snc1QnZFUWtXNi14ZWVTVk1hWGgwa1NqeXEwTHZfMzFjUlhpSzk3ZTZ1bXRrZTMwbWZkc180ODQtZWxiME9xUlctcE9zMC1Odld1R3Z5Z091Vnl1Snh5Sw?oc=5"
-        },
-        {
-          "sumber": "CNN Indonesia",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPT2Uya3piY1pueVV1aVhDMC1xOWhfZDFOWVF3R3BKMjZBeWtNN1FrNGd0cWxxekdjTnBELTBOR2JZSEU5b0FWdWVGZmdFUGppTDE1SlhOM2s5MFNfZUNheFFsY0docHNoQ2t6U2JPbHY5SXZzVlBfYjAtRG9Gd1dWbWdaUVRKUng1ZjNpU2d3Rjd5WTFTSkJfUENNR2N1alB4TEJBWWFZcUtIdy1ZbWc5UUh4d01yQS1UYnFqc1I5RUEzT3R3MGdIR0RaRdIB0AFBVV95cUxQbmI0eERrVnJqZWl1b3pobzNqQVZIX0E0MlgzSm1IYWh6YTZFM0NUYlo5QVdoMklvZzhmbVd2akxkXzZLcG5PMUZ1VDY5MVdocm9Mei1qVVlSaG1QTkxSaGxicFJjcWhuSnVGdFl2b01NNjBCTEVXRUtiS2twOEJ4ckN6b3ZiUWdWaDdXUDJyLTZNQkx4NTI5cG10T0dkV1RhLWNjbHd5OU9iTnRoMldYRWxRWmxBSUJaTVpfUThFSmVsd3BWU2ZsTVJoWHJrdlNl?oc=5"
-        }
-      ],
-      "dpc": [
-        "sby"
-      ],
-      "judul": "Guru di Surabaya Pakai Data Pribadi Wali Murid untuk Pinjol hingga Rp 2 M",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPT21EZWhFY3JlSWRPUDlzd3RNaEpwejVXVURKMmZxVlJERmc1MFNnM1Zvc3l4dlppSUZfTnd4ZWhrSXRTMWZmMVowRUVsQk1KN0xfMnd1NGJWVU9kZlJKbDBDQkNEUHNTWTBYQ1p2d1dCc0Juc043Wm50TGlETk9CZ3ZBVUhWLXJwV3JseGZIcEh2OFFWM21RVDUxV0NlMVU5em5iOHowUHdaRDlpT3Z6TEMxc9IBuAFBVV95cUxPc2ZoQVozNHBUU2I2UzVSNHB2cVhFcmZ6SC1pOTNHVmxQMWdYUWp2VTZHYTh1TjhyTHFlc0s5MEd2UTFfRXFqZlJMbnFKRFl0dkNWRjV1OXZRVHdva082OWFuTFBYU3pBTG5tcHFheFZENGhabzAxaVR3RzRXYkVxY2Z1WTNNRDF2b29kTm5EbWt0TGptbFM0YUgxVU1yT1MxS3AzRkJJSWx4UHBUMnpibmFBZ3VUZFRR?oc=5",
-      "tanggal": "2026-12-30T21:58:44.000Z",
-      "sumber": "detikNews",
       "hot": false
     },
     {
@@ -4442,6 +4462,44 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
+      "topik": "Bencana & cuaca",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "detikcom",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOcWRxbFpELTREM3czRXRMTlBBVXE3NEZZN2dJSEJzQnhxT0NtdDZ2NFFlUmc4LTBlOVRMSjZGWVQ2WXpBR1RBLTlMQ3FNSzczQ2hzS21rMDc0NDU1YjB2M0JLX3VBUEl1LWQyTFFYdGV2b3F5bFFsOU5VQldGbWpnandSVzM3a25LUEoyYWlmck1KSjlubnlPLUh0Zmt0NmhvME0zQdIBqgFBVV95cUxOdlRYN3BnMmx5VzlkVFlGVU91Y2ZQX3pER1BoM04xTURobVktSElDRlN2YkRBdTRIcS1WbGZWMnZMM2w1Y04xS2ROWUVKREVfUllScmJSc0RzVHFmbmRvbW1hVkg4ZFJUMmFzYVlJelktRGZJazdfeXdSdmo5UWp1bFdIUlhVb1FyWVJ4WFgtTEE0a1k1LTV3NkZQMldLT3R0clpyeTNFMzdRQQ?oc=5"
+        }
+      ],
+      "dpc": [
+        "psr-k",
+        "psr"
+      ],
+      "judul": "Keluh Kesah Warga Kota Pasuruan Habiskan Malam Tahun Baru di Tengah Banjir",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNdVFYdUthcU45THRrNncxM1hvNV9kMjE5NkNZTjVwWUxEcTZVWVhPekQ2Z2MwdHBzMVdueWVZSUpvSHlpeHBJRGRJTFpvZzBEQUd6cHI0dFZ6QmxFUDFFYUt4ekhKT3NESThjb0VTZWkxSmJFcWhTbGx4eG8zaWRVU3p2VDBBZjQ4Nzlud1VKcW8wTDBLem5lOW5HTHJ1ZnJJWFlMaW5NWFRZa3dJdjFF?oc=5",
+      "tanggal": "2027-01-01T04:10:09.000Z",
+      "sumber": "Akurat Jatim",
+      "hot": false
+    },
+    {
+      "topik": "Umum",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "Kabarpas",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVlI2NGZOa3M0S09CekpMelFKQ09zVVlLbzlJS0lzTllBaFBhaFhEY09GQ1dKX2xpMTJpTklCOEY3S0RYdUZSNHItYUxrWlVpY2NoMmpXTFBTUmg4blVwWWxMal9ZeE4yV0dxcnZSQTQ0MEFaaVBGNmxHMWdrNEZBcm42MndwZHM1TC1xQll5Q3BWQ3JNZFh6X21mX3Ewc2tiTFJjMDVrUzk?oc=5"
+        }
+      ],
+      "dpc": [
+        "psr-k",
+        "psr"
+      ],
+      "judul": "Usung Satu Data Berjuta Manfaat, Masrur Widat Pimpin IPNU Pasuruan 2026-2028",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOaHlvX2I2QWNXbXBsQTEtcXluV19XNWRPbWJEaHFtVHlfMEdRNy1Rdmo5QllXcjlSNTdHUVdrWENoZmthVjR4bUxrZl8tTUxXeS1LdGRPOVlaWXlmeG5pOXZYM1NwSFlaTTcxeXlYazNNTmlhV2lxOFg5emlDajJiZG5HM0ZWUlVvZWFucmtrOXJTUmVQdUxxMFdfZ1VhcFI3bmpVVU9Jbm15MTg3dzlwLXM2R1pBZ9IBuwFBVV95cUxPR1JKWUxxZ29NOFJVNnd4dXN1MlZGSTdzNGp6MjEtRlY4bXZTYnFFRkhiaGtfUW1PdUhNV0JxVmFNWGlSSkROZUxqWm9Cb2tLa0RCRTRmOUxDYWh2ajBIVkZ2NF9IMnU2ckNDY0lYTXBmN2VXNWJ3RGJJU0pLczQ0bkh3dDFUTFhsbERtQnNBUjlIZHh1V1lLQTFSV19HNmFhamVVQjRFdkRLLXhsQWtCeXViS21Dek1pY1NR?oc=5",
+      "tanggal": "2027-01-01T02:00:00.000Z",
+      "sumber": "NU Online Jawa Timur",
+      "hot": false
+    },
+    {
       "topik": "Hukum & kriminal",
       "ringkasan": "",
       "lain": [
@@ -4477,43 +4535,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMUdKVkhzS1VqTlhZNlhGb1AtazlBSHVYTVp0a1RLelFLamZwalh2amRKQ2l1Tkp3SjdJLTFBVEhQaEc2blFLODBHTzctZUdubVd1MVl5dXlwYjV3UEttal80ZGlvR281NFdXbEkwWkZjVnpwMHBtc2ctUGg4a0pzTHlBWTBPaXhXaFp1VHZjbjfSAZYBQVVfeXFMTWdFNWxXUUZidURzM19JMk03RFJDNHVsSmRLbXdNZ0xMRjc5S29jVnJMcVA4d0kzQ1ZJWE4xbkdCc3FUc2ptTmUwMi12dElxSlpnNlVaajFIWnVvX0RHRXZRek1rMVJtS093Z3dWTXhxQkVPNHdjUTJSZnZfUEplc2NRT1JZS2diMk4zSTN6dnBVdTVqamtB?oc=5",
       "tanggal": "2026-12-31T18:34:00.000Z",
       "sumber": "ANTARA Foto",
-      "hot": false
-    },
-    {
-      "topik": "Umum",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Kabarpas",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxORkl5aDgycnFpY0Fua29aVGtWU0pDLTFxM05IOHhZUk9sbWdUU2gydlNHSE1iWEVXRTVYMnBlOVFCQWRJdTgzNEVDdlc4cnZVSnZHazNMYVk5TkhYM2FoNWFNSm4yRW9fVC1FbnkxSFZ5ak9hNzdfaHVjTW1Sdk5QT1k0bG01bGlJX05VMzVLRQ?oc=5"
-        }
-      ],
-      "dpc": [
-        "psr-k",
-        "psr"
-      ],
-      "judul": "Dilantik, Ansor Kota Pasuruan Siapkan Aplikasi Pendataan 1.000 Kader",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdUR6c3pNNGRwV25rQ0U3bFUzclpYN0lwUF9IR1c2TThyekNVbVhsS192VEZOaG9JbS01cVRCOElNUnh1LXBZQUVDMkpjcldDdG9wckpMSThXYmtmS0UtdEFScVB3NUJPXzEtMlZXU0tWSkowaG1acXVSLW1tWFVEd1lUNFd4OVgtbWpEMXo2U3ZyS0hVSmp5dTZCTzhpYjB3amxRcVg5ZnRuXzTSAbABQVVfeXFMUHNKeXp4QkprTXdwamxCVnN4bHlfeXBISTREcm9OQzJSdV9XWE1Jckg1b2ttSHB0MHd5SjBkZ1drMVdXT0NiX09MTG52Y1QtLXVUN2hOU2FsZGVLcnpxcE9fRF9UeUI0WHBmTzNxZjFGWUNJR0piLTZHbUp0ZnAxUl9MTXkybG5mS3hPZjJpZ2FQamRQNXlhUmxoR3NwTVlVTEZzUXdIaUVxaV84QUVFZ3U?oc=5",
-      "tanggal": "2026-12-31T17:18:10.000Z",
-      "sumber": "NU Online Jawa Timur",
-      "hot": false
-    },
-    {
-      "topik": "Pemerintahan",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Lentera Today",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPVnhtYnlQVTJXZEUwbnotc1R1dkY2ZmljaE1pOXBOSDNWSmo2M2hrMTBaSGxMLTktR1V1cmZqUDFwclcwQ3paWnhFTlozeGV5LU1yZFp0TGZsZEpUWjVHSDV0RXFrejZIalFoYmFOajFHLXhocHhqY2RBbG9YY09QV2x2MVF5Z0hBa1ZSeGZ4dldsUWpXMjVJN3JsYzVjd0x6UGJ3REpXRTJIc1ZZaFJRYWJqLTBjb3NrR21oRVRGaENHZw?oc=5"
-        }
-      ],
-      "dpc": [
-        "jbr"
-      ],
-      "judul": "Gubernur Khofifah Bawa Kado Akhir Tahun Pendidikan di Jember: Salurkan Bantuan 1.675 Murid, Resmikan Revitalisasi 21 Sekolah dan RPS Rp1,2 Miliar bagi SMKN 2 Jember",
-      "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxNVHpQX3pUMG1HamVnekxKTURDbVYzQ3E1UVYtbTBjaUY4SVg0QUZqd1kxd0lDVXFYcHRSYjdLVXliRF9rcm1xRk9kRjMwVE1RSFpLM3R4SUpRUmtGVmw1eWpsb1JFQVJLMG1mMkhFWFNJUU5EZkhyVWR5a2pqdVUxU3FTV3dtZUpZb1VRWUtQdUZCeV9YeHBMYWt2cF9JUWtzODFpY0ItMkQxRFZlZC1vOW96TXhLU1lFbmVHdGJ1SlJianQxM2k2ZU5QcGxDZWh0a25kYVhDSmZmZDAwMmV2WGVnVjRFR2NhQ2ZFeVJ5TDZjQXphbWo0MjNQS0pOWGdXWWtFRHp4T0RGOHRFV1FUM0JLT2xSaHlVWEgybEJISnBBeXIyZ1E?oc=5",
-      "tanggal": "2026-12-31T15:08:44.000Z",
-      "sumber": "Pemerintah Provinsi Jawa Timur",
       "hot": false
     }
   ]
