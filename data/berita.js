@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2027-01-02T10:59:52.127Z",
+  "diperbarui": "2027-01-02T11:30:50.988Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
@@ -24,6 +24,17 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNY2gtZHhkZjQ3dmxDVjVtNm9lMlJWYjloY2g3eTNTaGJyTFpFSS1KOFBXd1RHV2NmSF95OGdkRkpDVngzWGY0b1lqVS0zUUF6eWlONmg3MGRDWV82WjVjWk1sQ3F0Q2VGOUNBZlY2N1JhcldReGRiMGRjVGViZU9QZFZna0VBYjZRQjVIVGVOSDVwamo3dDFiU0YyNTRVaHhhYzZ0Vm55dUZDZ0VQOXlubDNQUXBmcWlWT3NNbFNDZw?oc=5",
       "tanggal": "2027-01-02T07:13:00.000Z",
       "sumber": "TIMES Indonesia"
+    },
+    {
+      "cakupan": "Nasional",
+      "topik": "Legislasi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Kawal Pemerintahan Prabowo, Ini Tiga Fokus Perjuangan Fraksi PKB pada 2027",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNRzBqc1JTVV9fY0JzbFBwYmJNQ3BBdWxkaUtZUS1GdVpxUzhKTzdGeXZYcTRLam9KRngxSm1RcUQwRl93T2x6NHF0R2JZYnFOVnZVdC1HTEprX290SFRROHgtVHk1c2E4Vk56OExqTnYxUHRZS0Z1OFpSTHZrNVJKRlVWMjMySnpGdWxaaHlYVmZVSVc1YVYxQVNPQnZtc2dDNUo0RzVHdExDaUtZQkVDMW9zZjdpWFZqOWtIanZJWVBCZWlIZ2JUcE9FTWM1TjhWajlBNlFMYkRPdVU?oc=5",
+      "tanggal": "2027-01-02T07:05:54.000Z",
+      "sumber": "Monitor Indonesia"
     },
     {
       "cakupan": "Jatim",
@@ -2198,17 +2209,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQb2txT0FPbHpXRkRMc3VhczNhbHE5VVVwVXMzNlRGYm4xZy05cHg2eUdvNkV1Q2U1aWh3VTZrZVRhVklvdkVaRWpPTW8zOGFOSVFjVnFJdTJDaXJvVXBsdG9DOXY3Z2lFdDZBNVpKU1RwVUJjQVMwUTlLRThHaU1oblZxTTJsaUZ5aDFJdTRhTkU2RDRncGVDV0gwYVdUMWN6UHhvSg?oc=5",
       "tanggal": "2026-12-26T12:10:57.000Z",
       "sumber": "sudut kota"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Kemanusiaan",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "PKB Salurkan Bantuan Kepada Warga Terdampak Banjir di Padangsidimpuan dan Mandailing Natal",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPUnNUSWFfbDV4aEVWcVRzOVNhcDZEd2dabU4xaTBsdE5rSWI4bGh3OEh2eTFKbzFBSHhRUkdISzRIM1BXaExmMXVaSlVoUzlWVVdHU2RkMkMtckNjM0x6M3FXM3J0VlpPMGFvZ05wTXF6SkZnQjJmb3M5czIwRzZsWjRZT1QxaDU4bXYzV1dkWXR4am1lNW43VGpVX1JZM25PMGIySlQtcjZZMFVfREtTcEhiTGQyMkhtUjdvYkFVeHlqUGFQQzRR0gHHAUFVX3lxTFBqYTFFUEtRQjB5dzJtemk5WUVDdVBhQ2owRjcyRWhsRjBMTVpWLUxHNHFnN24wc1VoM2RoaVBmRFhodWRfSDNIMi1DYzQybTdNaVpSWk51Szlxb2lKMmtuVmtrODBpcDgwWnhRcmUtbHFTNzVMOHFCZkFlbXFpY0V2Y1ZkOUhzazZNRlhaclJqSEJ1MVA5bi1ldzctWjUwTUZRbkg4ejk0TG9mMUNkSDEwM2ZKN0FqZTNqaENZUXRnUFJrcW9ldzA?oc=5",
-      "tanggal": "2026-12-26T11:29:00.000Z",
-      "sumber": "digtara.com"
     }
   ]
 };

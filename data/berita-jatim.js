@@ -1,49 +1,33 @@
 // Ditulis otomatis oleh scripts/update-berita-jatim.mjs.
 window.BERITA_JATIM = {
-  "diperbarui": "2027-01-02T11:00:02.083Z",
+  "diperbarui": "2027-01-02T11:31:03.536Z",
   "metode": "Google News RSS + Google Trends (Jawa Timur) otomatis",
   "tren": [
     {
-      "kata": "park bo young",
-      "volume": "1000+",
-      "tanggal": "2027-01-02T02:20:00.000Z",
-      "berita": [
-        {
-          "judul": "Park Bo-young Apologizes for Dating Gong Myung, Gong Myung Focuses on Drama Promotion",
-          "url": "https://www.chosun.com/english/kpop-culture-en/2027/01/02/OVYVQWL2WRFH3G3FMCR4C2RDWU/",
-          "sumber": "조선일보"
-        },
-        {
-          "judul": "Park Bo Young And Gong Myoung Reported To Be Dating By Dispatch; Agency Currently \"Checking\"",
-          "url": "https://www.soompi.com/article/1902244wpp/park-bo-young-and-gong-myoung-reported-to-be-dating-by-dispatch-agency-currently-checking",
-          "sumber": "Soompi"
-        },
-        {
-          "judul": "Park Bo Young Personally Addresses Her Relationship With Gong Myung",
-          "url": "https://www.koreaboo.com/news/park-bo-young-personally-addresses-relationship-gong-myung/",
-          "sumber": "Koreaboo"
-        }
-      ]
+      "kata": "magrib surabaya",
+      "volume": "500+",
+      "tanggal": "2027-01-02T10:50:00.000Z",
+      "berita": []
     },
     {
-      "kata": "kepolisian daerah jawa timur",
-      "volume": "500+",
-      "tanggal": "2027-01-02T02:00:00.000Z",
+      "kata": "cagliari vs genoa",
+      "volume": "200+",
+      "tanggal": "2027-01-02T11:20:00.000Z",
       "berita": [
         {
-          "judul": "Polda Jatim Periksa Kompol SA Terkait Dugaan Permintaan Uang Rp20 Juta",
-          "url": "https://tribratanews.polri.go.id/article/polda-jatim-periksa-kompol-sa-terkait-dugaan-permintaan-uang-rp20-juta",
-          "sumber": "Tribratanews"
+          "judul": "Preview: Cagliari vs Genoa - prediction, team news, lineups",
+          "url": "https://www.sportsmole.co.uk/football/cagliari/preview/cagliari-vs-genoa-prediction-team-news-lineups_612095.html",
+          "sumber": "Sports Mole"
         },
         {
-          "judul": "Sahroni Minta Kapolri Pecat Oknum Polisi Minta Uang Gelar Perkara",
-          "url": "https://news.detik.com/berita/d-8822752/sahroni-minta-kapolri-pecat-oknum-polisi-minta-uang-gelar-perkara",
-          "sumber": "detikNews"
+          "judul": "Watch Cagliari vs Genoa live today: TV channel and streaming details",
+          "url": "https://www.goal.com/en-ca/news/watch-cagliari-vs-genoa-live-today-tv-channel-and-streaming-details/blt1fed0d8c034c6703",
+          "sumber": "Goal.com"
         },
         {
-          "judul": "Viral Minta Rp 20 Juta untuk Gelar Perkara, Kompol SA Dipatsus",
-          "url": "https://berita.liputan6.com/regional/read/8363024/viral-minta-rp-20-juta-untuk-gelar-perkara-kompol-sa-dipatsus",
-          "sumber": "Liputan6.com"
+          "judul": "Serie A: Cagliari vs. Genoa – Confirmed line-ups and updates",
+          "url": "https://football-italia.net/serie-a-cagliari-genoa-confirmed-line-ups/",
+          "sumber": "Football Italia"
         }
       ]
     },
@@ -141,19 +125,19 @@ window.BERITA_JATIM = {
       "tanggal": "2027-01-02T07:00:00.000Z",
       "berita": [
         {
-          "judul": "BCI Origami wins Sydney Hobart’s Tattersall Cup by just over 10 minutes to make history",
-          "url": "https://www.nytimes.com/athletic/7900365/2026/12/31/bci-origami-tattersall-cup-2026-sydney-hobart/",
-          "sumber": "The New York Times"
+          "judul": "Sydney Hobart: We have a winner!",
+          "url": "https://www.sailingscuttlebutt.com/2026/12/31/sydney-hobart-we-have-a-winner/",
+          "sumber": "Scuttlebutt Sailing News"
+        },
+        {
+          "judul": "Bci Origami finishes in time to claim the Tattersall Cup",
+          "url": "https://www.boatingnz.co.nz/2027/01/bci-origami-finishes-in-time-to-claim-the-tattersall-cup/",
+          "sumber": "Boating New Zealand"
         },
         {
           "judul": "From Bowen to Bass Strait: ‘Bush Chooks’ lead record NQ charge in Sydney Hobart",
           "url": "https://www.townsvillebulletin.com.au/news/townsville/north-queensland-sailors-brave-50knot-gales-to-finish-sydney-hobart-yacht-race/news-story/dd2e015937a52141b65b79b796380fe4",
           "sumber": "Townsville Bulletin"
-        },
-        {
-          "judul": "Watch the 2026 Rolex Sydney Hobart Prizegiving (replay)",
-          "url": "https://www.livesaildie.com/watch-the-2026-rolex-sydney-hobart-prizegiving-live",
-          "sumber": "Live Sail Die"
         }
       ]
     },
@@ -195,9 +179,9 @@ window.BERITA_JATIM = {
           "sumber": "Kompas.tv"
         },
         {
-          "judul": "Kritik Mentalitas Pemain, Evra: Generasi Man United Sekarang Lembek",
-          "url": "https://www.beritasatu.com/sport/3052428/kritik-mentalitas-pemain-evra-generasi-man-united-sekarang-lembek",
-          "sumber": "BeritaSatu.com"
+          "judul": "Paul Pogba Nilai Eks Pemain \"Menghancurkan\" Man Utd, Patrice Evra Salahkan \"Generasi Baru\"",
+          "url": "https://lombokpost.jawapos.com/bahas-bola/2612290071/paul-pogba-nilai-eks-pemain-menghancurkan-man-utd-patrice-evra-salahkan-generasi-baru",
+          "sumber": "Lombok Post"
         }
       ]
     },
@@ -217,9 +201,9 @@ window.BERITA_JATIM = {
           "sumber": "Dimsum Daily"
         },
         {
-          "judul": "Hujan Ekstrem Lumpuhkan Hong Kong dan Tutup Sekolah",
-          "url": "https://cwibc.co.id/hujan-ekstrem-lumpuhkan-hong-kong",
-          "sumber": "cwibc.co.id"
+          "judul": "Hong Kong Tiba-Tiba Lumpuh, Sekolah Tutup & Bisnis Disetop",
+          "url": "https://www.cnbcindonesia.com/news/20261231190344-4-798944/hong-kong-tiba-tiba-lumpuh-sekolah-tutup-bisnis-disetop",
+          "sumber": "CNBC Indonesia"
         }
       ]
     }
