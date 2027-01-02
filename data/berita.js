@@ -1,8 +1,19 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2027-01-02T01:49:57.865Z",
+  "diperbarui": "2027-01-02T02:40:01.157Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "PKB Yakin Kapolri Tak Gentar dengan Serangan Personal yang Masif",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQMDZBcXRCQ0h3SDFaRFZYbF9UWEdSd2RiNVNSTkI2RWRtTTY2dDktdGxKVnVpMWdvd2xOMnhIX2JKb1FHUWUxWE9ucE8xeFoxYlkyVld1eWtFNklkdzhIT3kzellPaUtXdXZMVm56b3EzRktzMTlrVGZyVWJmZXExSEg5UmYxSXE2eGZ5QXlUdVh5dndQTndRN3pfMTA2Yjd2djNuTjJsTdIBrAFBVV95cUxQTmMyaHFVb0IyMVB3M1ZNNFVJTXhiekQ1UWFGUlJ1UHRwWVU4ckJ4MVBuVVQtZUxSWFlLTTdTRUhHV1FfcTdJY1J2NVFOMWZtb0d0U25Xc3BzYW4tTWpRNWx4WWtTekpWLS10eHJsc0htVEVGMzdCTUxFeWhSdlIxa2tQc2dBS3JheHJFT1lIQ0JXaVJVNFZua2E1anpRUS1LVndqYW0zcEJGOHFY?oc=5",
+      "tanggal": "2027-01-02T01:59:51.000Z",
+      "sumber": "detikNews"
+    },
     {
       "cakupan": "Jatim",
       "topik": "Politik",
@@ -2150,6 +2161,22 @@ window.BERITA = {
       "sumber": "Bangkapos.com"
     },
     {
+      "cakupan": "Luar Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "Lintas Lampung",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOcEF1aU01S0VDeDVGZEo4ZVo4eERfQy0yTnFvZEN6QUhza1pUUFlwWEFrY1NRX2xZczF1UlZnZVpFdk5jRlVtSmhHeXJMYzZEd2VLUDFRNE5BUXM4ZmswZlFhTmhwWkVybWpvcW5KZHQtZnZwcjFpRGUtNVRRWl9UMHB1aklDMmRrZlFwUVR6MDRHU3c?oc=5"
+        }
+      ],
+      "dpc": [],
+      "judul": "Arzeti PKB Minta Layanan JKN Luar Domisili dan UGD Tetap Optimal Saat Libur Nataru",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPMi12MWszWjZPQnkyQ0plbHdtWU1Ib3dSSGg3MHRRUG9MUjE1LVVnYUhuamFJQWVLYjh4UkxZblR2LVozeFBNRFJZQUdVajgzbkZfVFcycllFRHpMVzM4djhhYzNQRWl2cV9venNxRU1JcmdLM1NINmVtclpNellHdW5ydW5DSEZRZUdIc0d4dFREc1c2eHVuYjVZWUtmUk05Uk0yWHVzS1VqSXJMZDFZYmdRMmFaSUc0MDNqeGhn?oc=5",
+      "tanggal": "2026-12-26T07:00:00.000Z",
+      "sumber": "Radarbangsa.com"
+    },
+    {
       "cakupan": "Jatim",
       "topik": "Ekonomi",
       "ringkasan": "",
@@ -2205,30 +2232,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNOTlVVEVJRXU2UXV2Tlc1eU1WVk13a3RXdEdMRndsZjNYRzRRUENoNDhsWUtrOGpLT0hwemtYVmQwMnZXQkI1OUMwTVRPaHpyakxZLVNFSENhdjI0WnY5Rnd4M0lvYmFCcEJ4TEpvcVN2Z2xKLXVSWFBKaHFFU01XYm5Bb0hjS1hzdEU5MGc4d2pTcXozY3ZLTTdfN0c4MDZ4OERsMGdEdXF0eXlDYklkNQ?oc=5",
       "tanggal": "2026-12-26T03:39:00.000Z",
       "sumber": "Beritalima.com"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Radarbangsa.com",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPMi12MWszWjZPQnkyQ0plbHdtWU1Ib3dSSGg3MHRRUG9MUjE1LVVnYUhuamFJQWVLYjh4UkxZblR2LVozeFBNRFJZQUdVajgzbkZfVFcycllFRHpMVzM4djhhYzNQRWl2cV9venNxRU1JcmdLM1NINmVtclpNellHdW5ydW5DSEZRZUdIc0d4dFREc1c2eHVuYjVZWUtmUk05Uk0yWHVzS1VqSXJMZDFZYmdRMmFaSUc0MDNqeGhn?oc=5"
-        },
-        {
-          "sumber": "DPR RI",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPcXdMSFFQZXlscl9KYV9WR1ZmSGJTZ1hVMzRSUGU0ajVmN1pnak5ZUmpsUUpjZ19rRkc1WnNuc3VGMnV4UXFEWkVXZVh1eWlWd29wMjFjZlRkS1E3b2pyUGwtY1hmRE5VMDd1VHRjdVFuUTBfcVBGOVBYY2NBemdyQnVuR3kyLUZWdWNWaF9wblV4bFdhdnRBOHEyMnpBQzc0V1ljcWNHblh6dC05R0NkUjhvN0Q?oc=5"
-        },
-        {
-          "sumber": "Lintas Lampung",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOcEF1aU01S0VDeDVGZEo4ZVo4eERfQy0yTnFvZEN6QUhza1pUUFlwWEFrY1NRX2xZczF1UlZnZVpFdk5jRlVtSmhHeXJMYzZEd2VLUDFRNE5BUXM4ZmswZlFhTmhwWkVybWpvcW5KZHQtZnZwcjFpRGUtNVRRWl9UMHB1aklDMmRrZlFwUVR6MDRHU3c?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "Libur Nataru, Arzeti Bilbina Minta Layanan JKN di Luar Domisili dan UGD Tetap Optimal",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNclZLOENiWk0yQ2Jtc3EzZ3lSTk53M202b2JsamlfTWgwcjVaelhiVGxfcl9JdGo2T3dJdHl3b19NeEFRX3RDMVNHaTRUNU1zdm51UkU2ZUtsVmptVDRPRzhudnEtVVJ3bUcwQnhKYUFZY1dCZ2pjSGtyVG1aQ01aNHJNY2pLVWZqOFQ5Tl9lN05ndTU4T2JEazRqOHhmWEJUMmp6aVFvT2t5VERPRlQ0b1hWSkJUa2s0Y0RfT1ZfOA?oc=5",
-      "tanggal": "2026-12-26T02:06:15.000Z",
-      "sumber": "FPKB DPR RI"
     }
   ]
 };
