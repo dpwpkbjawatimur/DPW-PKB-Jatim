@@ -1,13 +1,29 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2027-01-02T02:40:01.157Z",
+  "diperbarui": "2027-01-02T03:39:08.605Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Jazilul Fawaid Dukung Kapolri Suyudi Hadapi Serangan Personal dan Lanjutkan Reformasi Polri",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOd2pRbWdfd2xfakFPQ1dXNDRYdS04d3BfQ2dhbHZsaWpFLXlWOXZmSFBNbjVhejNQb2w1cjIxb2dDUzhnblVnQVV1WmQ5R1M1b1NRaU53MmgzdGQ5clhDMDlWMm5KR19uQjhhUG54U2xIVmQ3WmViNmdtZW9IRkVNRS02OHE3SXVkVE5FcFdieXBmaGNVSTRxdWZ1TUIyQWtWd0NpQ2wtMUxFcXotNldBbQ?oc=5",
+      "tanggal": "2027-01-02T03:31:25.000Z",
+      "sumber": "Aktual.com"
+    },
     {
       "cakupan": "Luar Jatim",
       "topik": "Politik",
       "ringkasan": "",
-      "lain": [],
+      "lain": [
+        {
+          "sumber": "BIDIKKASUSNEWS.COM",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOdEtJbGV0ZlJqUXRqSTY1cmxGLWFiTnpPdDdsSWZNYnpTbmlTWVlDdGg4Y05nWjViejJOaC1BY0lPWkEtMXQ5empFYkxCQk5DUmJVNUU2LU40ajdpdFJzTFpWekdQVUgyUWRyZ2VWdjlvVmtSZWxTQ0YyLW1kYmVXXzR2dFhkQQ?oc=5"
+        }
+      ],
       "dpc": [],
       "judul": "PKB Yakin Kapolri Tak Gentar dengan Serangan Personal yang Masif",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQMDZBcXRCQ0h3SDFaRFZYbF9UWEdSd2RiNVNSTkI2RWRtTTY2dDktdGxKVnVpMWdvd2xOMnhIX2JKb1FHUWUxWE9ucE8xeFoxYlkyVld1eWtFNklkdzhIT3kzellPaUtXdXZMVm56b3EzRktzMTlrVGZyVWJmZXExSEg5UmYxSXE2eGZ5QXlUdVh5dndQTndRN3pfMTA2Yjd2djNuTjJsTdIBrAFBVV95cUxQTmMyaHFVb0IyMVB3M1ZNNFVJTXhiekQ1UWFGUlJ1UHRwWVU4ckJ4MVBuVVQtZUxSWFlLTTdTRUhHV1FfcTdJY1J2NVFOMWZtb0d0U25Xc3BzYW4tTWpRNWx4WWtTekpWLS10eHJsc0htVEVGMzdCTUxFeWhSdlIxa2tQc2dBS3JheHJFT1lIQ0JXaVJVNFZua2E1anpRUS1LVndqYW0zcEJGOHFY?oc=5",
