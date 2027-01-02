@@ -1,8 +1,19 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2027-01-02T08:36:14.232Z",
+  "diperbarui": "2027-01-02T09:29:33.804Z",
   "metode": "Google News RSS otomatis",
   "items": [
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Legislasi",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Polemik Mediasi Kasus Mirza, Jahirin: PKB Kabupaten Pekalongan Hanya Berupaya Memfasilitasi Perdamaian - radarpekalongan.disway.id",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOV1gyQTN1N2RudGhFazJqOTZmNk5Fc3Y1cTAwako1eUpXdjVBd2pVNEx0VW5fV3VKc3pwLXhWUUpMaS02OTg0RVM2T1l3cng3clhJRExHaGwwWmt6cEVzbC15dWhRU1pMX0s0X3EwbmV4TUVESUlKR2dpMkt2NTAyWWpWMVp1dXV1VFpYdXAxY3lnUG40Zkk4Nkpqd1VCcUV1WUlTeUdtR0w4U2tDZWRWX2xDU3J2U2ZiU2Y2a0FnYVNabEZ2OEFFVldBSU51c1pGYzZrVlFNOHVqYVc3NFZPbnZYdHpDWEXSAd4BQVVfeXFMT0pBOEZqR21vNkt2SnBzWFNZMm9RMzY5LWFidEdyTU14NThTMDV1RFB1QU0xN1BuYXhFcXlNUW1Hb2JnalQ5SGVNWld6R09rbGQ3bXd1SmM2bDdnT1A5a21kd1FFVDVMaXBUdXdyVVlxek5xenJjR3BRaHlDOTRpUWF5MTBYOVFGMFZIQzZUNjhxQktTMVBNbjB0N1plaVoyc1hGQmI1Qmw5VWhKd2FqZmZtZklGdThucEsxdVZaNVFJaWNxMUVNNUFyaUhmR1hyakFxcTh1QlR2RmF0ZldR?oc=5",
+      "tanggal": "2027-01-02T07:37:00.000Z",
+      "sumber": "Radar Pekalongan"
+    },
     {
       "cakupan": "Jatim",
       "topik": "Ekonomi",
