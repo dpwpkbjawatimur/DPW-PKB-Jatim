@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2027-01-02T05:35:05.869Z",
+  "diperbarui": "2027-01-02T06:39:05.423Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
@@ -80,7 +80,12 @@ window.BERITA = {
       "cakupan": "Nasional",
       "topik": "Legislasi",
       "ringkasan": "",
-      "lain": [],
+      "lain": [
+        {
+          "sumber": "Kontras Aceh",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOLVdBNl9xWjZOUFpHRUNLUlVwZi1DSFo2bi1nQWVFZm5tZmR0VW5hMS1vUnBwZ0JwUEYzNXNkc0lUSEVmSWRPTk9MZ2xQZi1OOVdvUzlIbVBUU1NGWVBJQ0VidDA3djcyQXg1cXV3YkZpaFJqcVJHTzNoTDR2WDhrd1doVjloUEdjUlk1ZjZ5Z2FlekRldk02dmNGai1UQWNRN1A2UEMzUzVOdEJGMWpNd3JpRTNzYk1PczNUYmk4a3U5VG1ZUzJNclZ1YnYzaEdwSFM0aF9tRXhTMWM?oc=5"
+        }
+      ],
       "dpc": [],
       "judul": "Muhammad Iqbal Ditunjuk Jadi Ketua Fraksi PKB DPRA, Gantikan Munawar AR",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNeTB4Qk44c21DME0yRHFRRUp3Y252N1NNVGJMamN4b0ZTcnBQSXp1MmFXaWxwR1lrWmQ4S05VQzMwZ0ZqeGU4WTFpaG82Nlg5QXlZV056bEtpQ1FNLTg1dkJVWmJydExaZkNvQkVsWlZGZFR0S1BrdThCNFNJdmdZeWNOb0hSLWI3YXlzXzlSdVJXNm9FWWhrcGI0cEZScklMUWFONUp3V0Z0b00?oc=5",
@@ -2202,17 +2207,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdXQ1RmVKQlZLR0FyTGlMYzIzS1h1R3VDMXJBdXE4RDI2dzZXOWdKTTVVTThVOEtfdEtYdVFxQk0wQmRJX1owdlhvX2lPWFZWVnZlaWRXNFVOZFo1YnhtU0dTRWJXb2FuWnBGZVFLWlBpcWhfX3dPNHRGUFJtWVpoX0M4QjZvbzI4cXdIU29FZjNpTXl0SnoxNGNQeXVoQndfQWtUVU4yX1FuNGVpbGc?oc=5",
       "tanggal": "2026-12-26T06:52:00.000Z",
       "sumber": "Pojokkiri"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Organisasi",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "PKB Bangka Kukuhkan Pengurus DPAC dan Perkuat Konsolidasi",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVXktSnN2ZXZ5RzB3QnhPVFV0MlZFMFJDaXdnMXhodlJNSVZ3cmJ6dk9QNnA1LVZBS25EbkQ5LXJDa1hQbWVSN3pCd0MtZnpfQ3B3Vm1kUW5GeTl4VkhXcUh2MHVlcE9USUR3aWpJbEduR2lKRFhselk3RFpoY2V6NU40RHJmNDN4LTJnQ1llWXFTY3VTOUVYYkZuUElyWWRHMlRZbkRnQVdBd1RL?oc=5",
-      "tanggal": "2026-12-26T05:44:00.000Z",
-      "sumber": "RRI.co.id"
     }
   ]
 };
