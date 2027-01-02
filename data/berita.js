@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2027-01-02T04:39:59.002Z",
+  "diperbarui": "2027-01-02T05:35:05.869Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
@@ -2213,17 +2213,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVXktSnN2ZXZ5RzB3QnhPVFV0MlZFMFJDaXdnMXhodlJNSVZ3cmJ6dk9QNnA1LVZBS25EbkQ5LXJDa1hQbWVSN3pCd0MtZnpfQ3B3Vm1kUW5GeTl4VkhXcUh2MHVlcE9USUR3aWpJbEduR2lKRFhselk3RFpoY2V6NU40RHJmNDN4LTJnQ1llWXFTY3VTOUVYYkZuUElyWWRHMlRZbkRnQVdBd1RL?oc=5",
       "tanggal": "2026-12-26T05:44:00.000Z",
       "sumber": "RRI.co.id"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Bagi Hasil Opsen PKB Pati, Masuk ke Desa Rp 13,94 M Lewat DBH",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOQ2hXT2xiM1ZSRzAwdjFJeG11VmNPYTc4bTdzZ0NrMnBhSkotaENvTG1HNXpNRnpReTlGdXVESDFYQklTLTdCZEZ5MU1EUFJqM3NfZUdPNXhxS2RDeWdGMmJ4UkRyM1EtdTBwQjdtNTNRbDlOREU2VWV6NGRkQ2tJdkxiTzg1dlpBdlZITS0tel9XRjhPczJ2MUVCMFg3WmhTdXlhRlJacVhUaENM?oc=5",
-      "tanggal": "2026-12-26T04:59:00.000Z",
-      "sumber": "murianews.com"
     }
   ]
 };

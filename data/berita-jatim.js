@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita-jatim.mjs.
 window.BERITA_JATIM = {
-  "diperbarui": "2027-01-02T04:40:12.348Z",
+  "diperbarui": "2027-01-02T05:35:16.875Z",
   "metode": "Google News RSS + Google Trends (Jawa Timur) otomatis",
   "tren": [
     {
@@ -14,14 +14,58 @@ window.BERITA_JATIM = {
           "sumber": "Soompi"
         },
         {
-          "judul": "Park Bo-young Dating Gong Myung, First Rumor With Kim Hee-won Revisited",
-          "url": "https://www.chosun.com/english/kpop-culture-en/2027/01/02/A3LVAY6JHRDWLBBR343SNTEILI/",
-          "sumber": "조선일보"
+          "judul": "Actors Park Boyoung and Gong Myoung confirm they are dating",
+          "url": "https://biz.chosun.com/en/en-entertainment/2027/01/02/GK3A6ZGRUJBM3CK26OEUITAKNM/",
+          "sumber": "Chosunbiz"
         },
         {
-          "judul": "‘Four-Year Age Gap, with Park Bo-young Older’ Park Bo-young and Gong Myung at Center of Dating Rumors... ‘Together on Christmas Eve, Too’",
-          "url": "https://en.fnnews.com/news/202701021136164263",
-          "sumber": "파이낸셜뉴스"
+          "judul": "Park Bo-young Swiftly Shut Down Kim Hee-won Rumors With 'Threat to Sue,' While Her Agency Says 'Checking' on Gong Myung; A Heart-Fluttering Contrast",
+          "url": "https://www.sportschosun.com/en/celebrity/2027-01-02/202701020100006410000319",
+          "sumber": "스포츠조선"
+        }
+      ]
+    },
+    {
+      "kata": "iran",
+      "volume": "500+",
+      "tanggal": "2027-01-02T00:30:00.000Z",
+      "berita": [
+        {
+          "judul": "New US-Israeli attacks target Iran’s top leaders and suspected chemical weapons sites: Live updates",
+          "url": "https://www.cnn.com/2027/01/01/world/live-news/us-iran-strikes",
+          "sumber": "CNN"
+        },
+        {
+          "judul": "Iran war live: Trump says Iran’s supreme leader may be dead after US strike",
+          "url": "https://www.aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran",
+          "sumber": "Al Jazeera"
+        },
+        {
+          "judul": "Middle East crisis live: Iran’s supreme leader Mojtaba Khamenei reportedly targeted; US deploys ‘mother of all bombs’ in attacks",
+          "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
+          "sumber": "The Guardian"
+        }
+      ]
+    },
+    {
+      "kata": "wellington phoenix vs newcastle jets",
+      "volume": "200+",
+      "tanggal": "2027-01-02T04:20:00.000Z",
+      "berita": [
+        {
+          "judul": "Live: Newcastle Jets v Wellington Phoenix - A-League Women",
+          "url": "https://www.stuff.co.nz/sport/361075582/midfielder-marks-100th-game-double-seal-phoenix-comeback-win",
+          "sumber": "Stuff"
+        },
+        {
+          "judul": "Jale celebrates milestone with match-winning brace",
+          "url": "https://www.themercury.com.au/sport/football/jale-celebrates-milestone-with-matchwinning-brace/video/cf1803806acac3d9c30c09a3b5abff4f",
+          "sumber": "The Mercury"
+        },
+        {
+          "judul": "Jets women seeking New Year’s victory at home",
+          "url": "https://www.nbnnews.com.au/2026/12/31/jets-women-seeking-new-years-victory-at-home/",
+          "sumber": "NBN News"
         }
       ]
     },
@@ -48,68 +92,24 @@ window.BERITA_JATIM = {
       ]
     },
     {
-      "kata": "iran",
-      "volume": "200+",
-      "tanggal": "2027-01-02T00:30:00.000Z",
-      "berita": [
-        {
-          "judul": "New US-Israeli attacks target Iran’s top leaders and suspected chemical weapons sites: Live updates",
-          "url": "https://www.cnn.com/2027/01/01/world/live-news/us-iran-strikes",
-          "sumber": "CNN"
-        },
-        {
-          "judul": "Iran war live: Trump says Iran’s supreme leader may be dead after US strike",
-          "url": "https://www.aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran",
-          "sumber": "Al Jazeera"
-        },
-        {
-          "judul": "Middle East crisis live: Iran’s supreme leader Mojtaba Khamenei reportedly targeted; Trump says US conducting major strikes",
-          "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
-          "sumber": "The Guardian"
-        }
-      ]
-    },
-    {
       "kata": "pegawai pemerintah dengan perjanjian kerja",
       "volume": "200+",
       "tanggal": "2027-01-02T00:30:00.000Z",
       "berita": [
         {
-          "judul": "80 Dosen PPPK UIN KHAS Jember Lolos Seleksi Administrasi PNS",
-          "url": "https://uinkhas.ac.id/news/80-dosen-pppk-uin-khas-jember-lolos-seleksi-administrasi-pns",
-          "sumber": "Universitas Islam Negeri Kiai Haji Achmad Siddiq Jember"
+          "judul": "252.807 Guru PPPK Paruh Waktu Ditargetkan Dikelola Kemendikdasmen di 2027",
+          "url": "https://www.kompas.com/edu/read/2027/01/01/143000071/252.807-guru-pppk-paruh-waktu-ditargetkan-dikelola-kemendikdasmen-di-2027",
+          "sumber": "Kompas.com"
         },
         {
-          "judul": "3.635 Dosen PPPK Kemenag Lolos Administrasi PNS, Ini Tahapan Berikutnya",
-          "url": "https://www.detik.com/hikmah/khazanah/d-8823208/3-635-dosen-pppk-kemenag-lolos-administrasi-pns-ini-tahapan-berikutnya",
-          "sumber": "detikcom"
+          "judul": "251.145 Guru PPPK Paruh Waktu Selesai Isi Data Pengalihan ke Penuh Waktu",
+          "url": "https://batampos.jawapos.com/nasional/2701010005/251145-guru-pppk-paruh-waktu-selesai-isi-data-pengalihan-ke-penuh-waktu",
+          "sumber": "Jawa Pos"
         },
         {
-          "judul": "3.635 PPPK Dosen Kemenag Lolos Administrasi CPNS, Ini Jadwal SKD-SKB",
-          "url": "https://radarsurabayabisnis.jawapos.com/infrastruktur/2701010011/3635-pppk-dosen-kemenag-lolos-administrasi-cpns-ini-jadwal-skd-skb",
-          "sumber": "Radar Surabaya Bisnis"
-        }
-      ]
-    },
-    {
-      "kata": "subuh",
-      "volume": "200+",
-      "tanggal": "2027-01-01T20:40:00.000Z",
-      "berita": [
-        {
-          "judul": "Jadwal Sholat di Bandung Hari Ini, Sabtu 2 Januari 2027",
-          "url": "https://www.detik.com/jabar/jabar-gaskeun/d-8822755/jadwal-sholat-di-bandung-hari-ini-sabtu-2-januari-2027",
-          "sumber": "detikcom"
-        },
-        {
-          "judul": "JADWAL SALAT UNTUK DENPASAR DAN SEKITARNYA JUMAT (1/1/2027)",
-          "url": "https://radarbali.jawapos.com/bali/2701010001/jadwal-salat-untuk-denpasar-dan-sekitarnya-jumat-112027",
-          "sumber": "Radar Bali"
-        },
-        {
-          "judul": "Catat! Jadwal Sholat Wilayah Palembang dan Sekitarnya, 2 Januari 2027 - palpres.disway.id",
-          "url": "https://palpres.disway.id/keagamaan/read/786507/catat-jadwal-sholat-wilayah-palembang-dan-sekitarnya-2-januari-2027",
-          "sumber": "PALPRES.COM"
+          "judul": "PPPK Paruh Waktu Jadi Penuh Waktu Mulai 1 Januari 2027, Dasco Kawal Anggaran Rp23 Triliun APBN",
+          "url": "https://inanews.co.id/2026/12/pppk-paruh-waktu-jadi-penuh-waktu-mulai-1-januari-2027-dasco-kawal-anggaran-rp23-triliun-apbn/",
+          "sumber": "INAnews"
         }
       ]
     },
@@ -120,46 +120,24 @@ window.BERITA_JATIM = {
       "berita": []
     },
     {
-      "kata": "leeds",
-      "volume": "200+",
-      "tanggal": "2027-01-01T19:30:00.000Z",
-      "berita": [
-        {
-          "judul": "Leeds terus memukau dan naik ke peringkat keempat Liga Primer Inggris",
-          "url": "https://www.goal.com/id/berita/leeds-terus-memukau-dan-naik-ke-peringkat-keempat-liga-primer-inggris/bltf969f26135a1eb62",
-          "sumber": "Goal.com"
-        },
-        {
-          "judul": "FOTO: Tiga Gol dan Tiga Poin Antar Leeds ke Papan Atas",
-          "url": "https://www.cnnindonesia.com/olahraga/20270102101323-144-1445382/foto-tiga-gol-dan-tiga-poin-antar-leeds-ke-papan-atas",
-          "sumber": "CNN Indonesia"
-        },
-        {
-          "judul": "Hasil Leeds Vs Everton 3-1: Calvert-Lewin Gemilang, The Whites Salip Liverpool",
-          "url": "https://bola.kompas.com/read/2027/01/02/05292158/hasil-leeds-vs-everton-3-1-calvert-lewin-gemilang-the-whites-salip-liverpool",
-          "sumber": "Kompas.com"
-        }
-      ]
-    },
-    {
-      "kata": "wellington phoenix vs newcastle jets",
+      "kata": "mauricio pochettino",
       "volume": "100+",
-      "tanggal": "2027-01-02T04:20:00.000Z",
+      "tanggal": "2027-01-02T04:50:00.000Z",
       "berita": [
         {
-          "judul": "Live: Newcastle Jets v Wellington Phoenix - A-League Women",
-          "url": "https://www.stuff.co.nz/sport/361075582/midfielder-marks-100th-game-double-seal-phoenix-comeback-win",
-          "sumber": "Stuff"
+          "judul": "Sekarang Belum Waktunya Bahas Kontrak Maguire dan Shaw di MU",
+          "url": "https://sport.detik.com/sepakbola/liga-inggris/d-8823699/sekarang-belum-waktunya-bahas-kontrak-maguire-dan-shaw-di-mu",
+          "sumber": "detikSport"
         },
         {
-          "judul": "Jale celebrates milestone with match-winning brace",
-          "url": "https://www.themercury.com.au/sport/football/jale-celebrates-milestone-with-matchwinning-brace/video/cf1803806acac3d9c30c09a3b5abff4f",
-          "sumber": "The Mercury"
+          "judul": "Manchester United Belum Mau Bahas Kontrak Baru Luke Shaw dan Harry Maguire",
+          "url": "https://www.liputan6.com/bola/read/8363335/manchester-united-belum-mau-bahas-kontrak-baru-luke-shaw-dan-harry-maguire",
+          "sumber": "Liputan6.com"
         },
         {
-          "judul": "Jets women seeking New Year’s victory at home",
-          "url": "https://www.nbnnews.com.au/2026/12/31/jets-women-seeking-new-years-victory-at-home/",
-          "sumber": "NBN News"
+          "judul": "Pertaruhan Nasib Manchester United Lebih Penting, Pochettino Coret Omongan Soal Kontrak Pemain",
+          "url": "https://www.tribunnews.com/superskor/7932175/pertaruhan-nasib-manchester-united-lebih-penting-pochettino-coret-omongan-soal-kontrak-pemain",
+          "sumber": "Tribunnews.com"
         }
       ]
     },
@@ -169,19 +147,19 @@ window.BERITA_JATIM = {
       "tanggal": "2027-01-02T02:50:00.000Z",
       "berita": [
         {
-          "judul": "New blood or blockbusters? Experts differ over Hong Kong film fund review",
-          "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3380025/new-blood-or-blockbusters-experts-differ-over-hong-kong-film-fund-review",
-          "sumber": "South China Morning Post"
+          "judul": "Hujan Ekstrem Lumpuhkan Hong Kong dan Tutup Sekolah",
+          "url": "https://cwibc.co.id/hujan-ekstrem-lumpuhkan-hong-kong",
+          "sumber": "cwibc.co.id"
         },
         {
-          "judul": "Traffic accident in Japan’s Niigata leaves three Hong Kong tourists dead, one seriously injured",
-          "url": "https://hongkongfp.com/2026/12/31/traffic-accident-in-japans-niigata-leaves-three-hong-kong-tourists-dead-one-seriously-injured/",
-          "sumber": "Hong Kong Free Press HKFP"
+          "judul": "Hong Kong Tiba-Tiba Lumpuh, Sekolah Tutup & Bisnis Disetop",
+          "url": "https://www.cnbcindonesia.com/news/20261231190344-4-798944/hong-kong-tiba-tiba-lumpuh-sekolah-tutup-bisnis-disetop",
+          "sumber": "CNBC Indonesia"
         },
         {
-          "judul": "Niigata 3-car crash on icy road: 3 HKers killed, 1 seriously injured",
-          "url": "https://news.tvb.com/sc/1214762-Niigata3carcrashonicyroad3HKerskilled1seriouslyinjured",
-          "sumber": "TVB"
+          "judul": "Hujan Ekstrem Lumpuhkan Hong Kong dan Hentikan Aktivitas Bisnis",
+          "url": "https://beritajejaring.co.id/hujan-ekstrem-lumpuhkan-hong-kong",
+          "sumber": "BeritaJejaring.co.id"
         }
       ]
     },
@@ -204,6 +182,28 @@ window.BERITA_JATIM = {
           "judul": "Brighton vs Man Utd: Siaran TV, Streaming Langsung, dan Waktu Kick-off | Goal.com Indonesia",
           "url": "https://www.goal.com/id/berita/saksikan-brighton-and-hove-albion-vs-manchester-united-hari-ini-siapa-yang-menyiarkan-laga-di-tv-dan-melalui-streaming-langsung/blta8629843edcef9e9",
           "sumber": "Goal.com"
+        }
+      ]
+    },
+    {
+      "kata": "subuh",
+      "volume": "100+",
+      "tanggal": "2027-01-01T20:40:00.000Z",
+      "berita": [
+        {
+          "judul": "Polresta Palu Tangani 138 Kasus Narkoba Sepanjang 2026, Sita 48.038 Butir Obat Keras",
+          "url": "https://media.alkhairaat.id/polresta-palu-tangani-138-kasus-narkoba-sepanjang-2026-sita-48-038-butir-obat-keras/",
+          "sumber": "Media Alkhairaat"
+        },
+        {
+          "judul": "Polda Sulsel Gelar Jumat Keliling di Masjid Al-Muawanah RRI Makassar",
+          "url": "https://rri.co.id/makassar/regional/3027026/polda-sulsel-gelar-jumat-keliling-di-masjid-al-muawanah-rri-makassar",
+          "sumber": "RRI.co.id"
+        },
+        {
+          "judul": "KAPOLRESTA PALU GELAR JUMAT KELILING DI MASJID NURUL IMAN, AJAK JAMAAH PERANGI NARKOBA DAN JUDI",
+          "url": "https://tribratanews.sulteng.polri.go.id/2027/01/01/kapolresta-palu-gelar-jumat-keliling-di-masjid-nurul-iman-ajak-jamaah-perangi-narkoba-dan-judi/",
+          "sumber": "Website Resmi Polri"
         }
       ]
     }
@@ -2360,38 +2360,6 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
-      "topik": "Bencana & cuaca",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Limapagi",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9yUnhpMlBoSUJfRVhGNnNkRFA2UUs3MzRiZFJRY2gwcW9GYWcyRlY1aTdYcm9BTXN2OG05dmYxZnhBTVhVZHNCQnJUMEhXa1YwbEdEcjZPLVh6MEZ4Nk44QXd2NXh5UmJRb3Nhag?oc=5"
-        },
-        {
-          "sumber": "BeritaBojonegoro.com",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcEpBaW5ocVJsa2FnNmg3UTRfTUh3R295LW95cDlrM3pxY0xFNWNmR1MwbzlWelk5TlRzSjdJeE9uaVZxNFVuVnZRdmlWcFJLM0hlSlk3aWh2NDR5bWdxVUhXYmkzU3hBajJ5cEV5XzRFSHpJM0JhMl9ZbG15ZTlKRGdnRUFqYXNMYWtjTE5EeHl4dw?oc=5"
-        },
-        {
-          "sumber": "beritablora.com",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxORkJWQktFbTFJTENHQlplS0R6SHBjdVJvNUY0UnRGQjVqRmNhcFdQS0w5QWVUaGRGTFRWSjU1NDBqM0JBNklhWDVNb25LMmtwcUFDMFVTQjBVNDRUcG1wdEFQZWNFRnY2OFRTcUpJRVNQaDhYemhoczZMdl9kTXoyLVRVOFgxbUxYZEc4?oc=5"
-        },
-        {
-          "sumber": "MediaKompeten",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPSWlHSmlTZnUyczloNVBrcDVtRjJpdy1Mbnl0M2JMdTZ5NEgxLTNJYk5OakQteUFHZEFvWEh1ajhzOWdPRndWZGVfd0o5WjFuQ0h6c3lxYWtqenZFc3pGeDdnNl9GTXNpemk4YnEtQVNxc21sMXhlbDJsQW01dGlmLVBRRDNCVkpaRmhadXlpcXpiUktPdGlsdG9R?oc=5"
-        }
-      ],
-      "dpc": [
-        "tbn",
-        "lmg",
-        "bjn"
-      ],
-      "judul": "BMKG Keluarkan Peringatan Cuaca Ekstrem di Bojonegoro, Tuban, dan Lamongan hingga 28 Desember 2026",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNVkhrUTRkRk1Bck4yaGJ6dGkycEl1X2JQYkhZOTFzZzA2MnRxOXZzckkxamVFb1Z1MERaODJxNlE3MUl2TFlvckJJdzRLWTBERk1LS1ZzQm11WmFCaVF2TGNRVHMtOWNYZlBoMUhvMmRKRERmUlc3MThJMGNtcUpJTjllTzkxTHpsQXVNUVpjMHE1SENkYXVEN01ZRFpXUERieXl0T0pmWUstQUIyX3VtdDIyM25LUERjak1EQlUtSGphaFQ5N3Rsb3FFVjBPRXJ2VVHSAdABQVVfeXFMTUxqRGZudUg5RkZxRk5zQXNsV3RWQ1hRWFhBTU1MeDVYaXRFbjIxUHdxQ3VwYWVWZTJvcFpnNkg3cFRnUERSa1FMb3kyQllleWZ4WDg4N09LLUxURVJIa2Nrb3NzYzJaRy15LXZVRUdGMzFEbGp6MUtMaDd6X2dYQ01UbFRZREg1Ykh3eHNvS1NhZUFpUVNyRmdmbjVYV2VuLTJURHBTaC1HbEJtbWRyUXV4QUt0cEFid3BleDJ6a29mZEw0SEUtSVZtdlVCWHRlQg?oc=5",
-      "tanggal": "2026-12-26T05:27:55.000Z",
-      "sumber": "iNews.ID",
-      "hot": false
-    },
-    {
       "topik": "Hukum & kriminal",
       "ringkasan": "",
       "lain": [
@@ -4274,27 +4242,19 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
-      "topik": "Hukum & kriminal",
+      "topik": "Pemerintahan",
       "ringkasan": "",
       "lain": [
         {
-          "sumber": "detikcom",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYm80Z1lBLVJsdkZ3YzVzS2ZiZ2pyTEZkUXB1dlRMU205SGwxN2h3VDRhNnJ3MkpzRE5pY0Ixd2owcUdUMHpZQVNCaVg0NV9ZUVd3UVZfbkdYdHlQWWtkY2JObzBxZEliOEV1NXpLNkNzU1h4OVNJbkhaTVo5ZGpiRFdXY3dMNGg1VWFWVV9Tc0xfR3dHb19BMkRSN3Z0VXRXdk14OHd6WWlEMUhRMExNcHF30gG3AUFVX3lxTFBkQkg3d0VIUzU5S2Nfb29lMVlVYzFTX2NHSmlfRF9fM05hcUdJTWVHaEtfTF9GV2ZkdTdwYU9rNmlyLVl1VURqc3hud290djdkS1FHV2FRckQ4bnQzcDI0dEhGSV9FR3l0MFpFelVwRU5BbEh5ano4M2FiQnRaeE9aZjBXWU5vc1VpMHJWVlM1bkFLNVpTR3hTazd1RXR0N0VuOTlpdy1NamItdlVRaFowSWZGMXhySQ?oc=5"
-        },
-        {
-          "sumber": "malang-post.com",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZWppTVlXQnBmTzNUUXUzNGxhdFhMV21iMUNKVjBrZHd1STFkSjVHU3VvWkoxNnZCNlV0VENiZFZuazI4aU04YXFTSklSUDQ0N2ZrdS1nTlNiandvOGpZYXJNYnVXRThzcjJ4aktnOFR3Mk1GQ2JhT1pKekdsRTZRUUV5c0VHRWMxdzRyNV85TDl2NW1sTE0wV2hvcWs3ZlRlQXBIa1FMMEljUQ?oc=5"
+          "sumber": "Lentera Today",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNenJzZ2JHMjNJVzhHemRqNkphejBhY25PYWJ2eTNnQVUxeGJlbVA3ZkkxSmtXOGllVHR1YzYyaE9zWmdDS0dTVUZzV1F2ZXhpVjA1WUQwWjFENnR1NVBfNzVkUTdaT1NLNTFEaHg5eERCNzR1OFZ0bDRQZjI0VHNZUTRYLVpONnhOaGYzRlN3Um5TUkFxZ29IZ2htM3RHVEJ4dlkxR3oyM09ldGdFZUJhQTVGaEZtN0tMT0pWY2otMktIUkxaM1hvYW82OA?oc=5"
         }
       ],
-      "dpc": [
-        "btu",
-        "psr-k",
-        "psr"
-      ],
-      "judul": "Bocah Asal Pasuruan Tewas Tenggelam di Hotel Singhasari Batu, Polisi Dalami Sistem Pengawasan",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOUmZUOTgwWXdxdzJJWjdBcXBURGZ5cWNvc0thZkMwTmVtMkw4em9rbDNRcm85RmlHakFCYW90RTBRd2R1RDFlZTQ1RURKekpuYXFFck1Cc2VqdmZST3IyVzByZjJOY1FpZ2dyMHIycDhqOVNQQ01RTHR0ampBa3N2N0lBTlNSUVV0QllwRm1uNnBNMzlEZzQzbXRtUjlvOFZxaVRpMER0SmZfQzJIQ2MycTNQaWpqM0ZMMV90eU5XOVRja0xqNDEw0gHGAUFVX3lxTE9sSGpHRVo0WnVOUG9lb3BxWjJ5ZTA0S001enBlZTFOR3dRVTkyUzBqcEFfcHhjbklOQ2hmUzJ6bWFXRVNWYjhOSUpWM1JEaUpJeWFfMDlyWnNLQTJuX19SSEEzU2ZLdVpfMmY3SnhuTmY0NVFjRVdHV0hVcDZGdzFrdG1sUDhmMnFPYUtmREc0WDBYYm40NXJUbHVpUTdJUXNKd3k0OVNyZWVDU3RxUDFWNjNfcGhVd2RYb1pmNkZVSURRY3lHdw?oc=5",
-      "tanggal": "2026-12-26T05:32:52.000Z",
-      "sumber": "iNews.ID",
+      "dpc": [],
+      "judul": "Kajati Jatim Selamatkan Aset Pemprov Rp165 Miliar Lebih, Gubernur Khofifah Perkuat Sinergi Penegakan Hukum dan Tata Kelola Pemerintahan",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxONndmVnZrWkx3SlBtalhkdkFXSEdBdTlDNWhER09PT2J1cXdId0JJOWlkR1NUaTQ1eVVINWRYMGVBYjQ4dEw2SWx0RklaVGR4RzBZUXlteTh2dW9rUklyQjdMMGdPRkR6SzVtMFRJVVJHUVJBbi1GRXAtWWFEUGROaGN2UER4TVY2a1E?oc=5",
+      "tanggal": "2027-01-02T03:40:00.000Z",
+      "sumber": "Kabar Nusantara",
       "hot": false
     },
     {
@@ -4332,6 +4292,25 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSFE3ZDdVb3dVOGxINGdCYUxnNEtjS1lRLWF4NmRoUjg3Z1owVXIxNmhIa2JkV3RYaFI0dU5HVU51YmVJQXJGVm9hTkxCbEYwQzFBMGQxdWFkalZ3N2RuR0tDdF9yc0VqSVJHSnUyZXdTOG1BdWU4Z3U5bkV3UENFR1RFUUE5X21GLXhXN3I1UVNCanhGQ2tqejh4QTY0QlFMUUZ1djB3ZGRxekhDRDB30gG0AUFVX3lxTFBVbzR2V0RpUWd0a3pBM2s5VmxKWUtiX1dlM1liRXlyaEVEeC02TzFpNTN3bVhDb1E4WUIxazg4dXZzNjhEQ3gzUDM0eUpoRVRUVGZTWTloSldyTXBxSzBBcmV3WUFtVkxRbWFBeFhXMEw3RkFaZmt3c2pGMWNhQ08wWGJqY2Q5Yl9yNlBEN2xpQ0JrUGxlRkR2a2JGU3piS2pRLTVBQkRIT0NtV1owWGtBNEFwZg?oc=5",
       "tanggal": "2027-01-01T11:35:00.000Z",
       "sumber": "Harian Merah Putih",
+      "hot": false
+    },
+    {
+      "topik": "Bencana & cuaca",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "TIMES Indonesia",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQV25VdHU2OE44ZlZBaWRxcFpuVUZ5alF3czhmU0FDS2FjcWlMdjZvR21JVDhwMlhjS1VIMm4zQUVzNXY5OS1pOFNZWWc4aUFHaUl5WkFVNElDMmd6ekdoN3VBenZvTEx4YUpOLUl2VW5WNGhIdERrSTNYdzdFMVlLcG9rM1NNSFk4QTRkcWt2Z09PQXp0NmdUYkUyOUhIbm9RZncwb0hFUWh6MGRjZWg4ZUlqWU9sa1cyWTF6ZQ?oc=5"
+        }
+      ],
+      "dpc": [
+        "mlg-k",
+        "mlg"
+      ],
+      "judul": "BPBD Malang Salurkan Bantuan ke Puluhan Rumah Terdampak Gempa, Kerugian Masih Didata",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPRVdZRlliWVA3WnZEcXhpWE1zV0RkeDViVVhKelVUVURpUHY2ZlZwVkxhcE9lV2wwMVNpOEtzTDlnTGtMQ0ZQcjBuellfODNhWHg4eG5FbGRocjlZNGd1bTdtOE5BLXA0YTh2bnpneF9tb3BnU1FTQ1pUa2JnelZ6b2RZWlFhN25mRno5N1RyNjl3dGh2TGJvZlZrcTBtOVJHNm9aWHU2QS1oZ3YyMWVlUUpnY0NMVVQ2MXc1RFJ0NW00a1E?oc=5",
+      "tanggal": "2027-01-01T10:08:40.000Z",
+      "sumber": "Lentera Today",
       "hot": false
     },
     {
