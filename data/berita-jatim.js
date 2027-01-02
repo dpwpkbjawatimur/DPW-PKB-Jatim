@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita-jatim.mjs.
 window.BERITA_JATIM = {
-  "diperbarui": "2027-01-02T09:29:45.016Z",
+  "diperbarui": "2027-01-02T10:08:35.791Z",
   "metode": "Google News RSS + Google Trends (Jawa Timur) otomatis",
   "tren": [
     {
@@ -9,8 +9,8 @@ window.BERITA_JATIM = {
       "tanggal": "2027-01-02T02:20:00.000Z",
       "berita": [
         {
-          "judul": "Park Bo-young and Gong Myung Confirm Dating, Past Event Revisited",
-          "url": "https://www.chosun.com/english/kpop-culture-en/2027/01/02/RU5WTJLLQVCHRIJD6TRPCNYBAM/",
+          "judul": "Park Bo-young Apologizes for Dating Gong Myung, Gong Myung Focuses on Drama Promotion",
+          "url": "https://www.chosun.com/english/kpop-culture-en/2027/01/02/OVYVQWL2WRFH3G3FMCR4C2RDWU/",
           "sumber": "조선일보"
         },
         {
@@ -19,9 +19,9 @@ window.BERITA_JATIM = {
           "sumber": "Soompi"
         },
         {
-          "judul": "South Korean actors Park Bo-young and Gong Myoung are officially dating, with their agency BH Entertainment confirming their relationship following reports from local outlet Dispatch.\n \nLink to full story in the comments.",
-          "url": "https://www.facebook.com/abscbnNEWS/photos/south-korean-actors-park-bo-young-and-gong-myoung-are-officially-dating-with-the/1846647464177168/",
-          "sumber": "Facebook"
+          "judul": "Park Bo-young and Gong Myung Face Early 2027 Celebrity Dating Rumors",
+          "url": "https://www.hellokpop.com/news/park-bo-young-and-gong-myung-face-early-2027-celebrity-dating-rumors/",
+          "sumber": "hellokpop"
         }
       ]
     },
@@ -48,46 +48,24 @@ window.BERITA_JATIM = {
       ]
     },
     {
-      "kata": "iran",
-      "volume": "500+",
-      "tanggal": "2027-01-02T00:30:00.000Z",
+      "kata": "naruto",
+      "volume": "200+",
+      "tanggal": "2027-01-02T06:40:00.000Z",
       "berita": [
         {
-          "judul": "Iran war live: Trump’s US, Israel launch attacks on Iran; IRGC hits back",
-          "url": "https://www.aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran",
-          "sumber": "Al Jazeera"
+          "judul": "Kishimoto Garap Manga Naruto Shadow Rising untuk 2027",
+          "url": "https://beritajejaring.co.id/kishimoto-manga-naruto-shadow-rising",
+          "sumber": "BeritaJejaring.co.id"
         },
         {
-          "judul": "New US-Israeli attacks target Iran’s top leaders and suspected chemical weapons sites: Live updates",
-          "url": "https://www.cnn.com/2027/01/01/world/live-news/us-iran-strikes",
-          "sumber": "CNN"
+          "judul": "Naruto Shadow Rising: Deretan Atlet Dunia Penggemar Sang Ninja",
+          "url": "https://skor.id/posts/800444/naruto-shadow-rising-deretan-atlet-dunia-penggemar-sang-ninja",
+          "sumber": "SKOR.id"
         },
         {
-          "judul": "What we know about US and Israel's latest strikes on Iran",
-          "url": "https://www.bbc.com/news/articles/ck9ddqxx042do",
-          "sumber": "BBC"
-        }
-      ]
-    },
-    {
-      "kata": "pegawai pemerintah dengan perjanjian kerja",
-      "volume": "500+",
-      "tanggal": "2027-01-02T00:30:00.000Z",
-      "berita": [
-        {
-          "judul": "80 Dosen PPPK UIN KHAS Jember Lolos Seleksi Administrasi PNS",
-          "url": "https://uinkhas.ac.id/news/80-dosen-pppk-uin-khas-jember-lolos-seleksi-administrasi-pns",
-          "sumber": "Universitas Islam Negeri Kiai Haji Achmad Siddiq Jember"
-        },
-        {
-          "judul": "3.635 Dosen PPPK Kemenag Lolos Administrasi PNS, Ini Tahapan Berikutnya",
-          "url": "https://www.detik.com/hikmah/khazanah/d-8823208/3-635-dosen-pppk-kemenag-lolos-administrasi-pns-ini-tahapan-berikutnya",
-          "sumber": "detikcom"
-        },
-        {
-          "judul": "3.635 PPPK Dosen Kemenag Lolos Administrasi CPNS, Ini Jadwal SKD-SKB",
-          "url": "https://radarsurabayabisnis.jawapos.com/infrastruktur/2701010011/3635-pppk-dosen-kemenag-lolos-administrasi-cpns-ini-jadwal-skd-skb",
-          "sumber": "Radar Surabaya Bisnis"
+          "judul": "Masashi Kishimoto Comeback! Manga Naruto: Shadow Rising Siap Rilis 2027",
+          "url": "https://portalmadura.com/masashi-kishimoto-comeback-manga-naruto-shadow-rising-siap-rilis-2027-350178/",
+          "sumber": "PortalMadura.com"
         }
       ]
     },
@@ -97,11 +75,6 @@ window.BERITA_JATIM = {
       "tanggal": "2027-01-02T04:20:00.000Z",
       "berita": [
         {
-          "judul": "Live: Wellington Phoenix v Newcastle Jets - A-League Men",
-          "url": "https://www.stuff.co.nz/sport/361075578/live-wellington-phoenix-v-newcastle-jets-league-men",
-          "sumber": "Stuff"
-        },
-        {
           "judul": "Jale celebrates milestone with match-winning brace",
           "url": "https://www.themercury.com.au/sport/football/jale-celebrates-milestone-with-matchwinning-brace/video/cf1803806acac3d9c30c09a3b5abff4f",
           "sumber": "The Mercury"
@@ -110,6 +83,55 @@ window.BERITA_JATIM = {
           "judul": "ALM MATCH REPORT: Jets begin 2027 in style",
           "url": "https://newcastlejetsfc.com.au/news/alm-match-report-jets-kick-off-2027-in-style/",
           "sumber": "Newcastle Jets"
+        },
+        {
+          "judul": "Jets women seeking New Year’s victory at home",
+          "url": "https://www.nbnnews.com.au/2026/12/31/jets-women-seeking-new-years-victory-at-home/",
+          "sumber": "NBN News"
+        }
+      ]
+    },
+    {
+      "kata": "sydney fc vs brisbane roar",
+      "volume": "100+",
+      "tanggal": "2027-01-02T09:20:00.000Z",
+      "berita": [
+        {
+          "judul": "Prediksi Skor Sydney FC vs Brisbane Roar, Head to Head Statistik A-League",
+          "url": "https://jambi.tribunnews.com/superball/1214634/prediksi-skor-sydney-fc-vs-brisbane-roar-head-to-head-statistik-a-league",
+          "sumber": "Tribunjambi.com"
+        },
+        {
+          "judul": "Sydney FC vs Brisbane Roar, Sabtu: Sydney peringkat keempat dengan dua pemain absen",
+          "url": "https://www.tufutbolero.com/id/berita/sydney-fc-vs-brisbane-roar-sabtu-sydney-peringkat-keempat-f00895",
+          "sumber": "Tu Futbolero"
+        },
+        {
+          "judul": "Live Streaming Bola Sydney FC Women vs Brisbane Roar Women",
+          "url": "https://m.dongqiudi.com/id/live/4625716",
+          "sumber": "懂球帝"
+        }
+      ]
+    },
+    {
+      "kata": "tarif listrik",
+      "volume": "100+",
+      "tanggal": "2027-01-02T08:30:00.000Z",
+      "berita": [
+        {
+          "judul": "Tarif Listrik Januari 2027, Berapa Harga per kWh?",
+          "url": "https://money.kompas.com/read/2027/01/01/104154826/tarif-listrik-januari-2027-berapa-harga-per-kwh",
+          "sumber": "Kompas.com"
+        },
+        {
+          "judul": "Tarif Listrik PLN 2027 Berubah? Ini Rincian Harga per kWh Semua Golongan",
+          "url": "https://www.kompas.tv/info-publik/711005/tarif-listrik-pln-2027-berubah-ini-rincian-harga-per-kwh-semua-golongan",
+          "sumber": "Kompas.tv"
+        },
+        {
+          "judul": "Permen ESDM Nomor 7 Tahun 2024 tentang Tarif Tenaga Listrik PLN",
+          "url": "https://www.ruangenergi.com/permen-esdm-nomor-7-tahun-2024-tentang-tarif-tenaga-listrik-pln/",
+          "sumber": "RuangEnergi.com"
         }
       ]
     },
@@ -136,24 +158,24 @@ window.BERITA_JATIM = {
       ]
     },
     {
-      "kata": "naruto",
+      "kata": "lamine camara",
       "volume": "100+",
-      "tanggal": "2027-01-02T06:40:00.000Z",
+      "tanggal": "2027-01-02T04:50:00.000Z",
       "berita": [
         {
-          "judul": "Kishimoto Garap Manga Naruto Shadow Rising untuk 2027",
-          "url": "https://beritajejaring.co.id/kishimoto-manga-naruto-shadow-rising",
-          "sumber": "BeritaJejaring.co.id"
+          "judul": "Monaco envoie Camara à Liverpool pour 55 ME",
+          "url": "https://www.foot01.com/monaco/monaco-envoie-camara-a-liverpool-pour-55-me",
+          "sumber": "Foot01"
         },
         {
-          "judul": "Naruto Shadow Rising: Deretan Atlet Dunia Penggemar Sang Ninja",
-          "url": "https://skor.id/posts/800444/naruto-shadow-rising-deretan-atlet-dunia-penggemar-sang-ninja",
-          "sumber": "SKOR.id"
+          "judul": "« Je crois fortement qu’il restera avec nous jusqu’à la fin de la saison »… L’entraîneur de l’AS Monaco Filipe Luis espère conserver Lamine Camara cet hiver",
+          "url": "https://www.nicematin.com/sports/football/je-crois-fortement-qu-il-restera-avec-nous-jusqu-a-la-fin-de-la-saison-l-entraineur-de-l-as-monaco-filipe-luis-espere-conserver-lamine-camara-cet-hiver-10784287",
+          "sumber": "Nice-Matin"
         },
         {
-          "judul": "Masashi Kishimoto Comeback! Manga Naruto: Shadow Rising Siap Rilis 2027",
-          "url": "https://portalmadura.com/masashi-kishimoto-comeback-manga-naruto-shadow-rising-siap-rilis-2027-350178/",
-          "sumber": "PortalMadura.com"
+          "judul": "Iraola : « J'attends des mouvements » au mercato de Liverpool, Chiesa vers la sortie",
+          "url": "https://m.dongqiudi.com/fr/news/570502",
+          "sumber": "懂球帝"
         }
       ]
     },
@@ -163,19 +185,19 @@ window.BERITA_JATIM = {
       "tanggal": "2027-01-02T04:50:00.000Z",
       "berita": [
         {
-          "judul": "Pochettino Terima Kritikan Legenda MU, tapi Senang Didukung Pogba",
-          "url": "https://sport.detik.com/sepakbola/liga-inggris/d-8823763/pochettino-terima-kritikan-legenda-mu-tapi-senang-didukung-pogba",
-          "sumber": "detikSport"
+          "judul": "Mauricio Pochettino Minta Man United Rekrut Pemain Jangka Panjang",
+          "url": "https://bola.kompas.com/read/2027/01/02/15325908/mauricio-pochettino-minta-man-united-rekrut-pemain-jangka-panjang",
+          "sumber": "Kompas.com"
         },
         {
-          "judul": "Paul Pogba Sebut Kritik Roy Keane dkk Pukul Mental Pemain Manchester United",
-          "url": "https://www.kompas.tv/olahraga/710469/paul-pogba-sebut-kritik-roy-keane-dkk-pukul-mental-pemain-manchester-united?page=all",
-          "sumber": "Kompas.tv"
+          "judul": "Bursa Transfer Januari 2027: Manchester United Siap Lepas Lisandro Martinez ke Atletico Madrid",
+          "url": "https://pontianakpost.jawapos.com/sepak-bola/2701020041/bursa-transfer-januari-2027-manchester-united-siap-lepas-lisandro-martinez-ke-atletico-madrid",
+          "sumber": "Pontianak Post"
         },
         {
-          "judul": "Kritik Mentalitas Pemain, Evra: Generasi Man United Sekarang Lembek",
-          "url": "https://www.beritasatu.com/sport/3052428/kritik-mentalitas-pemain-evra-generasi-man-united-sekarang-lembek",
-          "sumber": "BeritaSatu.com"
+          "judul": "\"Beberapa hasil positif tak akan mengubah rencana kami!\" Mauricio Pochettino tuntut rekrutan Januari untuk Man Utd meski kemenangan atas Sunderland meredakan kekhawatiran degradasi",
+          "url": "https://www.goal.com/id/berita/beberapa-hasil-positif-tak-akan-mengubah-rencana-kami-mauricio-pochettino-tuntut-rekrutan-januari-untuk-man-utd-meski-kemenangan-atas-sunderland-meredakan-kekhawatiran-degradasi/blt6fd679a5406de4a0",
+          "sumber": "Goal.com"
         }
       ]
     },
@@ -185,41 +207,19 @@ window.BERITA_JATIM = {
       "tanggal": "2027-01-02T02:50:00.000Z",
       "berita": [
         {
-          "judul": "Hong Kong lights up skies with its largest-ever drone show",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/hong-kong-lights-up-skies-with-its-largest-ever-drone-show",
-          "sumber": "Al Jazeera"
+          "judul": "Police investigate fatal accident of cyclist, 58, on Hong Kong Island",
+          "url": "https://www.scmp.com/news/hong-kong/article/3380123/police-investigate-fatal-accident-cyclist-58-hong-kong-island",
+          "sumber": "South China Morning Post"
         },
         {
-          "judul": "Hong Kong’s 2027 New Year countdown featured a ...",
-          "url": "https://pluang.com/en/news-feed/pertunjukan-kembang-api-tahun-baru-hong-kong-2027",
-          "sumber": "Pluang"
-        },
-        {
-          "judul": "Spectators at East Coast Park Precinct left staring at woman's back during Victoria Harbour New Year fireworks",
-          "url": "https://www.dimsumdaily.hk/spectators-at-east-coast-park-precinct-left-staring-at-womans-back-during-victoria-harbour-new-year-fireworks/",
+          "judul": "Cyclist dies after suspected solo crash on Shek O Road near Lan Nai Wan",
+          "url": "https://www.dimsumdaily.hk/cyclist-dies-after-suspected-solo-crash-on-shek-o-road-near-lan-nai-wan/",
           "sumber": "Dimsum Daily"
-        }
-      ]
-    },
-    {
-      "kata": "mu vs brighton",
-      "volume": "100+",
-      "tanggal": "2027-01-02T00:00:00.000Z",
-      "berita": [
-        {
-          "judul": "Kunci MU Bangkit: Maguire di Belakang, Rashford di Depan",
-          "url": "https://www.cnnindonesia.com/olahraga/20270102093504-142-1445378/kunci-mu-bangkit-maguire-di-belakang-rashford-di-depan",
-          "sumber": "CNN Indonesia"
         },
         {
-          "judul": "Liga Inggris Malam Ini: MU Tantang Brighton, Arsenal dan Liverpool Main",
-          "url": "https://sport.detik.com/sepakbola/liga-inggris/d-8823687/liga-inggris-malam-ini-mu-tantang-brighton-arsenal-dan-liverpool-main",
-          "sumber": "detikSport"
-        },
-        {
-          "judul": "Prediksi Skor dan Line Up Brighton Vs Man United di Liga Inggris",
-          "url": "http://bola.kompas.com/read/2027/01/02/12394178/prediksi-skor-dan-line-up-brighton-vs-man-united-di-liga-inggris?source=terkini_artikel",
-          "sumber": "Kompas.com"
+          "judul": "Hujan Ekstrem Lumpuhkan Hong Kong dan Tutup Sekolah",
+          "url": "https://cwibc.co.id/hujan-ekstrem-lumpuhkan-hong-kong",
+          "sumber": "cwibc.co.id"
         }
       ]
     }
@@ -2077,6 +2077,36 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
+      "topik": "Hukum & kriminal",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "detikcom",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNLVNKcU9TRzBTaGg0bl9Ra1FmY0psazF6Q3hoS3h2ZXpDR21CaFhZWFNxNGd1eW9VVEJtdnotam51RmtfVzZzTE5ZX05qbXQ1NU9qd21IMWhxR01jbGJ5LThPOVNBdURjaEtYbE9qVnpaMm1ORlJ4NlRCcnNfYVRtekhfblZWSXphV1JTQ05ScGl6Z0dEc2c5SkxHeDNTUzdDZk1pN25ma2LSAa4BQVVfeXFMT1RuSzJPVHVYWTZmUE5JVmV4X1V6cXl6UGMzUUlmbDB1MVdZV2V6bE9iSlhBNXYwMXI2OFBqZDB6WHpfQU42RjltRzQxN3FIblBfcE5hSndOejc2bkRXVUJWbV9sSnV3TFlpOVNVYXFqTzlmYUV5eXA1b2N0NFF5OFV2OGhHeExBVTlMMnljMkJndV94RHhGVWhOekFRWHBsX3lDZDZNTHFISUsxOHNR?oc=5"
+        },
+        {
+          "sumber": "Nahdlatul Wathan Online",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPU0pKcXdodElCeFF5OXJYQVFPMHFROVNZRHktQnB5cGtFQTdNbThjVmlYWk10M0xLb29FYlBjcUdpZ0g1SFZ2NEd2MF96b0x3YXZaMmtZNElkazVtT0dkVTd1NzMxSHlhN0RvZ1p1c0ZtTEVZZ0hvMmZlQy10QTJ5NnUybm1wUHJ3NlE?oc=5"
+        },
+        {
+          "sumber": "Korlantas Polri",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQZW9kbXU5d0djSUd1S1hNNGVGM2RhMVpBR0Y1cE1jV1Q4cTJ0NWtuWTQzdDY2UzVHeXVDOEpuTDJYQ1R5bHRfYWJkZHI5c0JFMGI1OWZXNzh4dF9uYXpFbUVha0FDVzJSOUhGWlpGTjdJbC1aTFFvQ1dHNXlORGdKS2dWaHJTYlFRakRwZXVkVGlueklUaGVma2N3STdhZndCNTRzOC1FQU9WUWdzQUdUdXM0a0VwWTNtRFUycTExWWtpLXZWVThLMXNUaw?oc=5"
+        },
+        {
+          "sumber": "Media Hub | POLRI",
+          "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNZTFkMDlUaFd0N1I1LUUyaWt0aHRCc3FZX0Z2cERSSl91Tk80YVVuZmNYYy1zanJqU0dSQ3lqLW05T2U0R2ZEODNnd1NFelItcXdhSVBpRlJCQmxvZzYxVzlIWVVpZnpMT1FkWTlsNUlUTzdGMEloWlNKWmhIVWJZd0dLT2Joc3lVMG9kc2gyZUNydzJILUpHNE5TZ2RfcE9pZkV2S3R0ZDJuXzd0NjBvczlaU1k5WElQbHgzbGlWbkZsczNzcVJoaDJxMDlzbUhpMVRhdDFyNnd2eGZwX1EybFhBTmxYRTF4eVUweHhZVDFjd1kyb3ZDMW9hQnhiRi0xT2hDVFdyWUVtOVJKOWg1T2c5NXZFUQ?oc=5"
+        }
+      ],
+      "dpc": [
+        "btu"
+      ],
+      "judul": "Libur Tahun Baru 2027, Polda Jatim Terjunkan Personel Ditlantas Urai Kepadatan Arus Wisata di Kota Batu",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQc3ZsSlNLRGtCdlVUUVV1cnJGd25LeWYxYjBJMjU4eDJsd3hpbXJ5NC1pWlYySUhZSldEV18yLUJMTEpadVcxWmhrMURReHZjNVplZFhNWXNyeTdXYlVnZTVsNEVBTWkwUENPbzJ3WUdGSHYtSHNscDBRVzdnaUE5dElUa2g0RWxJR0JXMV9mbzlyZmNqTkI4MVU3d283SzVrSkNNR1pINWIxNnZ4dVNmc3k4ZkVrdmhMbjREdE1SanNTOHIteTJxTlpBNnRBa0dHcjVtVVJ2cm4?oc=5",
+      "tanggal": "2027-01-01T02:46:00.000Z",
+      "sumber": "Website Resmi Polri",
+      "hot": false
+    },
+    {
       "topik": "Umum",
       "ringkasan": "",
       "lain": [
@@ -2492,29 +2522,27 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
-      "topik": "Hukum & kriminal",
+      "topik": "Pemerintahan",
       "ringkasan": "",
       "lain": [
         {
-          "sumber": "detikcom",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNLVNKcU9TRzBTaGg0bl9Ra1FmY0psazF6Q3hoS3h2ZXpDR21CaFhZWFNxNGd1eW9VVEJtdnotam51RmtfVzZzTE5ZX05qbXQ1NU9qd21IMWhxR01jbGJ5LThPOVNBdURjaEtYbE9qVnpaMm1ORlJ4NlRCcnNfYVRtekhfblZWSXphV1JTQ05ScGl6Z0dEc2c5SkxHeDNTUzdDZk1pN25ma2LSAa4BQVVfeXFMT1RuSzJPVHVYWTZmUE5JVmV4X1V6cXl6UGMzUUlmbDB1MVdZV2V6bE9iSlhBNXYwMXI2OFBqZDB6WHpfQU42RjltRzQxN3FIblBfcE5hSndOejc2bkRXVUJWbV9sSnV3TFlpOVNVYXFqTzlmYUV5eXA1b2N0NFF5OFV2OGhHeExBVTlMMnljMkJndV94RHhGVWhOekFRWHBsX3lDZDZNTHFISUsxOHNR?oc=5"
+          "sumber": "Lentera Today",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNenJzZ2JHMjNJVzhHemRqNkphejBhY25PYWJ2eTNnQVUxeGJlbVA3ZkkxSmtXOGllVHR1YzYyaE9zWmdDS0dTVUZzV1F2ZXhpVjA1WUQwWjFENnR1NVBfNzVkUTdaT1NLNTFEaHg5eERCNzR1OFZ0bDRQZjI0VHNZUTRYLVpONnhOaGYzRlN3Um5TUkFxZ29IZ2htM3RHVEJ4dlkxR3oyM09ldGdFZUJhQTVGaEZtN0tMT0pWY2otMktIUkxaM1hvYW82OA?oc=5"
         },
         {
-          "sumber": "Nahdlatul Wathan Online",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPU0pKcXdodElCeFF5OXJYQVFPMHFROVNZRHktQnB5cGtFQTdNbThjVmlYWk10M0xLb29FYlBjcUdpZ0g1SFZ2NEd2MF96b0x3YXZaMmtZNElkazVtT0dkVTd1NzMxSHlhN0RvZ1p1c0ZtTEVZZ0hvMmZlQy10QTJ5NnUybm1wUHJ3NlE?oc=5"
+          "sumber": "bidiknasional.com",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOdmh6RlFyWnNJcWhoVFo4bTNTdE9sT1FpSWVzLVFRNEJtYjRJSHRjSkNiM3F4c3gxeEl0c1dWTUs3SnJjdEVfaS1mQUxnSXRuRmo1bU5FcXc5ZFY5T2lIZ0ZMcHpHQ2FPQVktU2Y0amtHMFQtNW1CR3ZYSkhaX3RrVjR2VjJZSlAzME1wOTVzMG5YVU4yaTJiX0J0NjMxc3lkV1ozeDlLWDM3bTMtTlhvblRya0c1RkxKNzlCUnI4MUhFQVZlQlgyal9B?oc=5"
         },
         {
-          "sumber": "Korlantas Polri",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQZW9kbXU5d0djSUd1S1hNNGVGM2RhMVpBR0Y1cE1jV1Q4cTJ0NWtuWTQzdDY2UzVHeXVDOEpuTDJYQ1R5bHRfYWJkZHI5c0JFMGI1OWZXNzh4dF9uYXpFbUVha0FDVzJSOUhGWlpGTjdJbC1aTFFvQ1dHNXlORGdKS2dWaHJTYlFRakRwZXVkVGlueklUaGVma2N3STdhZndCNTRzOC1FQU9WUWdzQUdUdXM0a0VwWTNtRFUycTExWWtpLXZWVThLMXNUaw?oc=5"
+          "sumber": "Jatimnet.com",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE4yQmk1OGE5R0czTTZTMkQxSnhiNW02aVJQdzdVZm1aSmx4UEQ0Rm5Pd0xKQ213VXlhOVRVOS1YcS0tZ3lka21tWThCQ0FydDIzeGtrdm9OY2w5cDVfMkxGVDZCenhnVVlRMXZnRzdKVVpQeExyaWx1R3Fwbw?oc=5"
         }
       ],
-      "dpc": [
-        "btu"
-      ],
-      "judul": "Libur Tahun Baru 2027, Polda Jatim Terjunkan Personel Ditlantas Urai Kepadatan Arus Wisata di Kota Batu",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQc3ZsSlNLRGtCdlVUUVV1cnJGd25LeWYxYjBJMjU4eDJsd3hpbXJ5NC1pWlYySUhZSldEV18yLUJMTEpadVcxWmhrMURReHZjNVplZFhNWXNyeTdXYlVnZTVsNEVBTWkwUENPbzJ3WUdGSHYtSHNscDBRVzdnaUE5dElUa2g0RWxJR0JXMV9mbzlyZmNqTkI4MVU3d283SzVrSkNNR1pINWIxNnZ4dVNmc3k4ZkVrdmhMbjREdE1SanNTOHIteTJxTlpBNnRBa0dHcjVtVVJ2cm4?oc=5",
-      "tanggal": "2027-01-01T02:46:00.000Z",
-      "sumber": "Website Resmi Polri",
+      "dpc": [],
+      "judul": "Kajati Jatim Selamatkan Aset Pemprov Rp165 Miliar Lebih, Gubernur Khofifah Perkuat Sinergi Penegakan Hukum dan Tata Kelola Pemerintahan",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxONndmVnZrWkx3SlBtalhkdkFXSEdBdTlDNWhER09PT2J1cXdId0JJOWlkR1NUaTQ1eVVINWRYMGVBYjQ4dEw2SWx0RklaVGR4RzBZUXlteTh2dW9rUklyQjdMMGdPRkR6SzVtMFRJVVJHUVJBbi1GRXAtWWFEUGROaGN2UER4TVY2a1E?oc=5",
+      "tanggal": "2027-01-02T03:40:00.000Z",
+      "sumber": "Kabar Nusantara",
       "hot": false
     },
     {
@@ -3188,26 +3216,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQMHNqN0dQSHlWa3BjRDBORERUei1FUVBjV3Y0S09FdGxka0xaSV9ZMXNRSEhra19GaWw4ZVVVV0ZKVGN2cS00anBXSGR1eE03ZVd3ME5lVm5TejB1YUFZZVNnOHFqTTdmd0hfaU0wSUVWeTlveEs2SDNQUTNkZWM4ajg3RjQ1bThPS2RwUkI0d2tsM2V5bFHSAZsBQVVfeXFMTzVMS05iYXJVQi1xMF9pSmc2Ti16NFVFY0dMaEhyQURyRDBKdFYyOTdIV0FOTmMwRGh1WlhsOHM2Ym16NFBFZjM5Sk5KTXJiYl9fUHZIVXpuWEJNamJzNFk2V0Q1MEhNcmFla3BfblpjTlZLX0JhX19WUUcxdlk3SHpCMXVqQ05vT2loTVloRmxQZG1UeHZ0QlUwZUk?oc=5",
       "tanggal": "2026-12-26T22:30:24.000Z",
       "sumber": "detikcom",
-      "hot": false
-    },
-    {
-      "topik": "Pemerintahan",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Lentera Today",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNenJzZ2JHMjNJVzhHemRqNkphejBhY25PYWJ2eTNnQVUxeGJlbVA3ZkkxSmtXOGllVHR1YzYyaE9zWmdDS0dTVUZzV1F2ZXhpVjA1WUQwWjFENnR1NVBfNzVkUTdaT1NLNTFEaHg5eERCNzR1OFZ0bDRQZjI0VHNZUTRYLVpONnhOaGYzRlN3Um5TUkFxZ29IZ2htM3RHVEJ4dlkxR3oyM09ldGdFZUJhQTVGaEZtN0tMT0pWY2otMktIUkxaM1hvYW82OA?oc=5"
-        },
-        {
-          "sumber": "bidiknasional.com",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOdmh6RlFyWnNJcWhoVFo4bTNTdE9sT1FpSWVzLVFRNEJtYjRJSHRjSkNiM3F4c3gxeEl0c1dWTUs3SnJjdEVfaS1mQUxnSXRuRmo1bU5FcXc5ZFY5T2lIZ0ZMcHpHQ2FPQVktU2Y0amtHMFQtNW1CR3ZYSkhaX3RrVjR2VjJZSlAzME1wOTVzMG5YVU4yaTJiX0J0NjMxc3lkV1ozeDlLWDM3bTMtTlhvblRya0c1RkxKNzlCUnI4MUhFQVZlQlgyal9B?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "Kajati Jatim Selamatkan Aset Pemprov Rp165 Miliar Lebih, Gubernur Khofifah Perkuat Sinergi Penegakan Hukum dan Tata Kelola Pemerintahan",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxONndmVnZrWkx3SlBtalhkdkFXSEdBdTlDNWhER09PT2J1cXdId0JJOWlkR1NUaTQ1eVVINWRYMGVBYjQ4dEw2SWx0RklaVGR4RzBZUXlteTh2dW9rUklyQjdMMGdPRkR6SzVtMFRJVVJHUVJBbi1GRXAtWWFEUGROaGN2UER4TVY2a1E?oc=5",
-      "tanggal": "2027-01-02T03:40:00.000Z",
-      "sumber": "Kabar Nusantara",
       "hot": false
     },
     {
@@ -4276,6 +4284,26 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
+      "topik": "Olahraga",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "Tribunjatim.com",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOSTRDUVNDcDZDWUwtWldqamhDQWtObEZXNzZ0cjEyMmY0ZlVDZWlieHVSNW04a1Roam1xZ2hiNmpQaV9ZbzJ1Znl5eEVHWmY1R2cxMmtHZHdCamstMUo0dDhNLXB5b1huaXNXOFc3THZnQTdfTFNqaWo2UDJfVGlyMTlQb1lxb1djV3M2VGg4dzBjbjJMdDhiSFFFLUVaVm9RaEZVMGl3M2l1UkU3N2ZuTGo2RzNVUlctM1ZrbUFCTmgtbHlyMzlhMU5FQ2prRWh3V3NXSDRwUVZmdw?oc=5"
+        }
+      ],
+      "dpc": [
+        "mdn-k",
+        "mdn",
+        "pon"
+      ],
+      "judul": "Pria yang Panjat Atap Ruko di Madiun Ternyata Kabur dari Panti Dhuafa Ponorogo",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNTTJjQU0zX0lUYWFoMWgyMlk4cVI2S01mMWRwZFAwYnNsUGhkeHJ0LTRCMVlEbWQ3UW5QWmhqcjlNVEVRcEVyaE1sS2ZOYmE1QnNnRHdOZ0ZDemJrMG5PMHN4OHg5MVdNUFI2Nm5YZE85VEt1b2MtSWVreFo4R0R1RzlEeGN2T3dQN19Zd3F6M2RYVVdpZ2ZOZW1jTm9SNVNtNkU3dm1jeTJ1ZnBSbmFnWnN4MlpSc0IyU0NwRA?oc=5",
+      "tanggal": "2027-01-02T10:04:37.000Z",
+      "sumber": "Lentera Today",
+      "hot": false
+    },
+    {
       "topik": "Umum",
       "ringkasan": "",
       "lain": [
@@ -4531,25 +4559,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMUdKVkhzS1VqTlhZNlhGb1AtazlBSHVYTVp0a1RLelFLamZwalh2amRKQ2l1Tkp3SjdJLTFBVEhQaEc2blFLODBHTzctZUdubVd1MVl5dXlwYjV3UEttal80ZGlvR281NFdXbEkwWkZjVnpwMHBtc2ctUGg4a0pzTHlBWTBPaXhXaFp1VHZjbjfSAZYBQVVfeXFMTWdFNWxXUUZidURzM19JMk03RFJDNHVsSmRLbXdNZ0xMRjc5S29jVnJMcVA4d0kzQ1ZJWE4xbkdCc3FUc2ptTmUwMi12dElxSlpnNlVaajFIWnVvX0RHRXZRek1rMVJtS093Z3dWTXhxQkVPNHdjUTJSZnZfUEplc2NRT1JZS2diMk4zSTN6dnBVdTVqamtB?oc=5",
       "tanggal": "2026-12-31T18:34:00.000Z",
       "sumber": "ANTARA Foto",
-      "hot": false
-    },
-    {
-      "topik": "Umum",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Kabarpas",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxORkl5aDgycnFpY0Fua29aVGtWU0pDLTFxM05IOHhZUk9sbWdUU2gydlNHSE1iWEVXRTVYMnBlOVFCQWRJdTgzNEVDdlc4cnZVSnZHazNMYVk5TkhYM2FoNWFNSm4yRW9fVC1FbnkxSFZ5ak9hNzdfaHVjTW1Sdk5QT1k0bG01bGlJX05VMzVLRQ?oc=5"
-        }
-      ],
-      "dpc": [
-        "psr-k",
-        "psr"
-      ],
-      "judul": "Dilantik, Ansor Kota Pasuruan Siapkan Aplikasi Pendataan 1.000 Kader",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdUR6c3pNNGRwV25rQ0U3bFUzclpYN0lwUF9IR1c2TThyekNVbVhsS192VEZOaG9JbS01cVRCOElNUnh1LXBZQUVDMkpjcldDdG9wckpMSThXYmtmS0UtdEFScVB3NUJPXzEtMlZXU0tWSkowaG1acXVSLW1tWFVEd1lUNFd4OVgtbWpEMXo2U3ZyS0hVSmp5dTZCTzhpYjB3amxRcVg5ZnRuXzTSAbABQVVfeXFMUHNKeXp4QkprTXdwamxCVnN4bHlfeXBISTREcm9OQzJSdV9XWE1Jckg1b2ttSHB0MHd5SjBkZ1drMVdXT0NiX09MTG52Y1QtLXVUN2hOU2FsZGVLcnpxcE9fRF9UeUI0WHBmTzNxZjFGWUNJR0piLTZHbUp0ZnAxUl9MTXkybG5mS3hPZjJpZ2FQamRQNXlhUmxoR3NwTVlVTEZzUXdIaUVxaV84QUVFZ3U?oc=5",
-      "tanggal": "2026-12-31T17:18:10.000Z",
-      "sumber": "NU Online Jawa Timur",
       "hot": false
     }
   ]
