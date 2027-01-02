@@ -1,33 +1,11 @@
 // Ditulis otomatis oleh scripts/update-berita-jatim.mjs.
 window.BERITA_JATIM = {
-  "diperbarui": "2027-01-02T00:53:01.704Z",
+  "diperbarui": "2027-01-02T01:50:08.812Z",
   "metode": "Google News RSS + Google Trends (Jawa Timur) otomatis",
   "tren": [
     {
-      "kata": "al-nassr vs al-hilal",
-      "volume": "10000+",
-      "tanggal": "2027-01-01T15:50:00.000Z",
-      "berita": [
-        {
-          "judul": "Simone Inzaghi kalahkan Cristiano Ronaldo di Al Nassr-Al Hilal! Bola membentur mistar, kartu kuning, kartu merah dan protes warnai derby Riyadh",
-          "url": "https://www.goal.com/id/berita/simone-inzaghi-kalahkan-cristiano-ronaldo-di-al-nassr-al-hilal-bola-membentur-mistar-kartu-kuning-kartu-merah-dan-protes-warnai-derby-riyadh/blt22d0c7a7a9ff3220",
-          "sumber": "Goal.com"
-        },
-        {
-          "judul": "FOTO: Ronaldo Tak Berdaya Hadapi Al Hillal",
-          "url": "https://www.cnnindonesia.com/olahraga/20270102060031-144-1445328/foto-ronaldo-tak-berdaya-hadapi-al-hillal",
-          "sumber": "CNN Indonesia"
-        },
-        {
-          "judul": "Al Nassr Vs Al Hilal: Ronaldo dkk. Kalah 0-1",
-          "url": "https://sport.detik.com/sepakbola/bola-dunia/d-8823629/al-nassr-vs-al-hilal-ronaldo-dkk-kalah-0-1",
-          "sumber": "detikSport"
-        }
-      ]
-    },
-    {
       "kata": "leeds vs everton",
-      "volume": "2000+",
+      "volume": "5000+",
       "tanggal": "2027-01-01T19:10:00.000Z",
       "berita": [
         {
@@ -36,14 +14,14 @@ window.BERITA_JATIM = {
           "sumber": "BBC"
         },
         {
-          "judul": "Calvert-Lewin haunts Everton to move Leeds up to fourth and boost European push",
-          "url": "https://www.theguardian.com/football/2027/jan/01/everton-leeds-premier-league-match-report",
-          "sumber": "The Guardian"
-        },
-        {
           "judul": "‘Late calls to be made’ admits Daniel Farke ahead of Everton clash",
           "url": "https://www.leedsunited.com/en/news/late-calls-to-be-made-admits-daniel-farke-ahead-of-everton-clash",
           "sumber": "Leeds United | Official Website"
+        },
+        {
+          "judul": "Leeds 3-1 Everton: Dominic Calvert-Lewin shines and Jordan Pickford has difficult night as Daniel Farke's side move fourth",
+          "url": "https://www.skysports.com/football/news/13626788/leeds-3-1-everton-dominic-calvert-lewin-shines-and-jordan-pickford-has-difficult-night-as-daniel-farkes-move-fourth",
+          "sumber": "Sky Sports"
         }
       ]
     },
@@ -59,8 +37,8 @@ window.BERITA_JATIM = {
       "tanggal": "2027-01-01T19:30:00.000Z",
       "berita": [
         {
-          "judul": "Leeds United terus memimpikan Liga Champions setelah kalahkan Everton yang terpuruk",
-          "url": "https://www.goal.com/id/berita/leeds-united-terus-memimpikan-liga-champions-setelah-kalahkan-everton-yang-terpuruk/blt3a74f48a042d930b",
+          "judul": "Leeds terus memukau dan naik ke peringkat keempat Liga Primer Inggris",
+          "url": "https://www.goal.com/id/berita/leeds-terus-memukau-dan-naik-ke-peringkat-keempat-liga-primer-inggris/bltf969f26135a1eb62",
           "sumber": "Goal.com"
         },
         {
@@ -69,9 +47,9 @@ window.BERITA_JATIM = {
           "sumber": "Kompas.com"
         },
         {
-          "judul": "Klasemen Liga Inggris: Leeds Ramaikan Persaingan Papan Atas",
-          "url": "https://www.cnnindonesia.com/olahraga/20270102072551-142-1445342/klasemen-liga-inggris-leeds-ramaikan-persaingan-papan-atas",
-          "sumber": "CNN Indonesia"
+          "judul": "Prediksi Leeds United vs Everton: The Whites Bidik Empat Besar, The Toffees Terancam Terpuruk",
+          "url": "https://radarjogja.jawapos.com/mainbola/2701010018/prediksi-leeds-united-vs-everton-the-whites-bidik-empat-besar-the-toffees-terancam-terpuruk",
+          "sumber": "Radar Jogja"
         }
       ]
     },
@@ -81,63 +59,107 @@ window.BERITA_JATIM = {
       "tanggal": "2027-01-01T19:00:00.000Z",
       "berita": [
         {
-          "judul": "Leafs' Gavin McKenna and Easton Cowan spark controversy in viral anthem video",
-          "url": "https://sports.yahoo.com/nhl/articles/leafs-gavin-mckenna-easton-cowan-235307571.html",
-          "sumber": "Yahoo Sports"
+          "judul": "Bisnis Jasa Pembuatan Konten Video untuk UMKM, Peluang Usaha Digital yang Makin Dibutuhkan pada 2027",
+          "url": "https://sidakpost.id/bisnis-jasa-pembuatan-konten-video-untuk-umkm-peluang-usaha-digital-yang-makin-dibutuhkan-pada-2027/",
+          "sumber": "Sidakpost.id"
         },
         {
-          "judul": "Tempat Nonton Pekan Ke-18 La Liga 2026/27: Derbi Catalunya jadi Sorotan",
-          "url": "https://www.vidio.com/blog/pekan-ke-18-la-liga-2026-27/",
-          "sumber": "Vidio"
+          "judul": "Tren Konten Video Pendek dan Live Shopping yang Wajib Diadaptasi Pelaku UMKM Tahun 2027",
+          "url": "https://potensibisnis.pikiran-rakyat.com/tips-trik/pr-6910641098/tren-konten-video-pendek-dan-live-shopping-yang-wajib-diadaptasi-pelaku-umkm-tahun-2027",
+          "sumber": "Potensi Bisnis"
         },
         {
-          "judul": "Flick Sampaikan Kabar Gembira, Waspadai Penguasaan Bola Espanyol",
-          "url": "https://www.goal.com/id/berita/flick-sampaikan-kabar-gembira-waspadai-penguasaan-bola-espanyol/blta2f5f046c895d230",
-          "sumber": "Goal.com"
+          "judul": "Live Commerce Berbasis Storytelling Dorong Omzet UMKM",
+          "url": "https://rri.co.id/padang/ekonomi/umkm/3016622/live-commerce-berbasis-storytelling-dorong-omzet-umkm",
+          "sumber": "RRI.co.id"
         }
       ]
     },
     {
-      "kata": "bristol city vs west ham",
-      "volume": "200+",
-      "tanggal": "2027-01-01T15:20:00.000Z",
+      "kata": "wizards vs spurs",
+      "volume": "100+",
+      "tanggal": "2027-01-02T00:40:00.000Z",
       "berita": [
         {
-          "judul": "Bristol City 1-2 West Ham: Mohamadou Kante scores late winner",
-          "url": "https://www.bbc.com/sport/football/live/c8044nvd1nvlt",
+          "judul": "Wizards coach says he hasn't yet spoken with Draymond Green since trade sending him to Washington",
+          "url": "https://apnews.com/article/washington-wizards-draymond-green-1f8d00b927fcadce4689452c715a127c",
+          "sumber": "AP News"
+        },
+        {
+          "judul": "$55 Kalshi referral code “DIMERS” updated for Mavericks vs. Rockets on New Year’s Day",
+          "url": "https://www.dimers.com/promo/news/kalshi-promo-code-dimers-rose-bowl-kickoff-january-1-2027",
+          "sumber": "Dimers"
+        },
+        {
+          "judul": "It’s time for Basketball: San Antonio Spurs at Washington Wizards",
+          "url": "https://sports.yahoo.com/nba/articles/time-basketball-san-antonio-spurs-213000917.html",
+          "sumber": "Yahoo Sports"
+        }
+      ]
+    },
+    {
+      "kata": "iran",
+      "volume": "100+",
+      "tanggal": "2027-01-02T00:30:00.000Z",
+      "berita": [
+        {
+          "judul": "US and Israel launch renewed airstrikes against Iran: Live updates",
+          "url": "https://www.cnn.com/2027/01/01/world/live-news/us-iran-strikes",
+          "sumber": "CNN"
+        },
+        {
+          "judul": "US and Israel launch strikes on Iran with explosions heard in Tehran and across country",
+          "url": "https://www.bbc.com/news/live/cm9wwgg2vnk9t",
           "sumber": "BBC"
         },
         {
-          "judul": "Bristol City 1-2 West Ham, Middlesbrough 7-1 Preston, Gabriel ‘fulfilling dream’: football news – live",
-          "url": "https://www.theguardian.com/football/live/2027/jan/01/transfer-window-opens-full-efl-programme-premier-league-news-and-more-football-live",
-          "sumber": "The Guardian"
-        },
-        {
-          "judul": "Parker | We showed massive character",
-          "url": "https://www.whufc.com/en/news/parker-or-we-showed-massive-character",
-          "sumber": "West Ham United"
+          "judul": "Iran war updates: Explosions heard in Tehran and Mashhad",
+          "url": "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes",
+          "sumber": "Al Jazeera"
         }
       ]
     },
     {
-      "kata": "harga bbm pertamina dex",
-      "volume": "200+",
-      "tanggal": "2027-01-01T15:00:00.000Z",
+      "kata": "pegawai pemerintah dengan perjanjian kerja",
+      "volume": "100+",
+      "tanggal": "2027-01-02T00:30:00.000Z",
       "berita": [
         {
-          "judul": "Pertalite Bakal Naik Jadi Rp 12.000 pada 2027? Ini Fakta dan Harga Terkini",
-          "url": "https://video.kompas.com/watch/1977278/pertalite-bakal-naik-jadi-rp-12000-pada-2027-ini-fakta-dan-harga-terkini",
+          "judul": "252.807 Guru PPPK Paruh Waktu Ditargetkan Dikelola Kemendikdasmen di 2027",
+          "url": "https://www.kompas.com/edu/read/2027/01/01/143000071/252.807-guru-pppk-paruh-waktu-ditargetkan-dikelola-kemendikdasmen-di-2027",
           "sumber": "Kompas.com"
         },
         {
-          "judul": "Pemerintah Kaji Harga BBM Subsidi 2027, Bahlil Bilang Begini",
-          "url": "https://industri.kontan.co.id/news/pemerintah-kaji-harga-bbm-subsidi-2027-bahlil-bilang-begini",
-          "sumber": "kontan.co.id"
+          "judul": "251.145 Guru PPPK Paruh Waktu Selesai Isi Data Pengalihan ke Penuh Waktu",
+          "url": "https://batampos.jawapos.com/nasional/2701010005/251145-guru-pppk-paruh-waktu-selesai-isi-data-pengalihan-ke-penuh-waktu",
+          "sumber": "Jawa Pos"
         },
         {
-          "judul": "Harga BBM Hari Ini 1 Januari 2027, Cek Harga Pertalite dan Pertamax",
-          "url": "https://www.kompas.tv/info-publik/710906/harga-bbm-hari-ini-1-januari-2027-cek-harga-pertalite-dan-pertamax?page=all",
-          "sumber": "Kompas.tv"
+          "judul": "Mana Regulasi Peralihan ke PPPK Penuh Waktu? Bu Rini: Guru, Nakes, Teknis Jangan Ditinggalkan!",
+          "url": "https://m.jpnn.com/news/mana-regulasi-peralihan-ke-pppk-penuh-waktu-bu-rini-guru-nakes-teknis-jangan-ditinggalkan",
+          "sumber": "JPNN.com"
+        }
+      ]
+    },
+    {
+      "kata": "mu vs brighton",
+      "volume": "100+",
+      "tanggal": "2027-01-02T00:00:00.000Z",
+      "berita": [
+        {
+          "judul": "Liga Inggris pekan ke-19 Manchester United tandang ke Brighton",
+          "url": "https://kupang.antaranews.com/berita/211163/liga-inggris-pekan-ke-19-manchester-united-tandang-ke-brighton",
+          "sumber": "ANTARA News"
+        },
+        {
+          "judul": "Manajer MU Sebut Brighton Layak Dicontoh",
+          "url": "https://sport.detik.com/sepakbola/liga-inggris/d-8823635/manajer-mu-sebut-brighton-adalah-klub-yang-layak-dicontoh",
+          "sumber": "detikSport"
+        },
+        {
+          "judul": "Brighton Vs Man United: The Seagulls Enggan Terkecoh Peringkat Setan Merah",
+          "url": "https://bola.kompas.com/read/2027/01/01/18014748/brighton-vs-man-united-the-seagulls-enggan-terkecoh-peringkat-setan-merah",
+          "sumber": "Kompas.com"
         }
       ]
     },
@@ -147,19 +169,19 @@ window.BERITA_JATIM = {
       "tanggal": "2027-01-01T18:30:00.000Z",
       "berita": [
         {
-          "judul": "Watch Al Nassr FC vs Al Hilal live today: Who is broadcasting the match on TV and via live stream?",
-          "url": "https://www.goal.com/en-ca/news/live-stream-online-tv-where-to-watch-al-nassr-fc-v-al-hilal/blt144bac4673596e3c",
+          "judul": "Al Nassr vs Al Hilal SFC Standings After Mandash’s Derby Winner",
+          "url": "https://aktualita.co/en/football/al-nassr-vs-al-hilal-sfc-standings",
+          "sumber": "Aktualita.co"
+        },
+        {
+          "judul": "Licensable picture: Al-Nassr v Al-Hilal - Saudi Pro League",
+          "url": "https://www.reutersconnect.com/item/al-nassr-v-al-hilal-saudi-pro-league/dGFnOnJldXRlcnMuY29tLDIwMjc6bmV3c21sX01UMUFOQURMMDAwTVg3VkRR",
+          "sumber": "Reuters Connect"
+        },
+        {
+          "judul": "Three left-backs: how did Postecoglou cover Al-Nassr's absences for the Al-Hilal derby?",
+          "url": "https://www.goal.com/en/news/three-left-backs-how-did-postecoglou-cover-al-nassr-s-absences-for-the-al-hilal-derby/blt13d8af2303a97e33",
           "sumber": "Goal.com"
-        },
-        {
-          "judul": "Preview: Al-Nassr vs Al-Hilal - prediction, team news, lineups",
-          "url": "https://www.sportsmole.co.uk/football/al-nassr/preview/al-nassr-vs-al-hilal-prediction-team-news-lineups_612115.html",
-          "sumber": "Sports Mole"
-        },
-        {
-          "judul": "Watkins Brings Seven Derby Goals to His First Riyadh Meeting",
-          "url": "https://jadwallive.com/en/news/23952",
-          "sumber": "jadwallive.com"
         }
       ]
     },
@@ -182,28 +204,6 @@ window.BERITA_JATIM = {
           "judul": "Jadwal Film Indonesia Tayang di SCTV saat Libur Tahun Baru 2027",
           "url": "https://www.idntimes.com/hype/entertainment/jadwal-film-indonesia-tayang-di-sctv-saat-libur-tahun-baru-2027-q9t01-00-kf7vq-9r7v9z",
           "sumber": "IDN Times"
-        }
-      ]
-    },
-    {
-      "kata": "championship",
-      "volume": "100+",
-      "tanggal": "2027-01-01T16:00:00.000Z",
-      "berita": [
-        {
-          "judul": "'We threw everything at each other' - Littler overcomes Cross in quality quarter-final",
-          "url": "https://www.bbc.com/sport/darts/live/cjvg2v5dypyxt",
-          "sumber": "BBC"
-        },
-        {
-          "judul": "Did Andrew Gilding beat Luke Humphries? No, Humphries won their world darts quarter-final 5-1",
-          "url": "https://www.nacionale.com/en/articles/andrew-gilding-luke-humphries-result-world-darts-championship-quarter-final",
-          "sumber": "Nacionale"
-        },
-        {
-          "judul": "PDC world darts quarter-finals: Smith surges past Anderson and joins Joyce in last four – live",
-          "url": "https://www.theguardian.com/sport/live/2027/jan/01/pdc-world-darts-quarter-finals-live-luke-littler-gary-anderson-ross-smith-luke-humphries?page=with:block-6b37c9858f0848269f6e72a1",
-          "sumber": "The Guardian"
         }
       ]
     }
@@ -1037,52 +1037,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOOFJ3MEpzd29ya0V6TmFYdTNFVDdzNWdGc21GMlp1ck1tcDdPMk1vNmRjYUt1QkQ4LXhYSmZqUmhVX0UzZDQtZy1pWXRya2U5SmF6TWZ4LVotcDlWX0FCY3VNUnJwNFktUGVteWxtRFNtRGt0V1RxNThGLUJsVl9GZFotOVlydDNqYTJGTVFpU2JwMlA4czBiWm9VYWZkbnJabWo1dTVrT0Y0cjB4OHc?oc=5",
       "tanggal": "2026-12-27T15:48:39.000Z",
       "sumber": "kabarpublik",
-      "hot": false
-    },
-    {
-      "topik": "Bencana & cuaca",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Radar Sidoarjo",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNRU5wVkpMT2d3aVhOOTNMN0JRcUFDSnB6Z09uTUhtTGFMMmh6ajl6NGFpWTlXZElvTG9OZ2wtR2hzM1Nfam02VVRhZjI1Z01TYmdFMWNISGZiaG9mNU4yYV9kQkYwbUdUNF90ZEQtYUhSS0FXTDlIRHlTZHVXN3JZR0s5cHBQWEh2Sk9POTY5d2JkM3p6MWpoWEl5d2JjMFRPUEFmbXBaQ05mYVNNTjNocHRrRkZyOFlfWVROMzFR0gHDAUFVX3lxTE9FMmFpdXA4T0JkcU1kTUdfVTU5X0d5UGJNY1lGQVZ2T3owYzFJX1NQcHNYbGJvb0Nwd2JZWkxXeXlsZHFOVE9XUnhiNG5MV25oVHJNa2pGM0lPVkxKdU94MDVqYnpQd2xQQU1UcDI4dTFaV29IemhCQzlyNmZDMTViQ2FwWG55MFlCQmMwWDB6YzU4NTdkeGc4T3Jfd1R4RzhwS05GOHJrb2Ytd3B3NnBPcjFhX1VwY0N0WlpwaWpiOWs3MA?oc=5"
-        },
-        {
-          "sumber": "realita.co",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPQ0dBV29QanQyMmJqYWVNSWFISGQzRjFnakMybzhIVGlzRklsN0pILWFEWWJvNC1BcUdGbWYxNnVneFpDcUlMTVBsSHAxSU8xOGtpZzViZkJYUG5fU0ZZSnlENHA3d3lwSWdCdTlSaUhGVjI4LXZqSHR5MHIyZWNkbDlEbHN5N0Y0V3Q0aWFOelJQOVRpZlJEdHhrZ9IBoAFBVV95cUxOVUFzRDdnbnpaUERpR2Zkems4TFRYb0lzSTdqWnNVSFFKSmpkbFpqamljaWFRbXR6Rkc5MWhlOUtYSFFpdmxGdEhUV0VmWEx6ZGdMRkt3WDU4Y0IyZm84dXlLY0o4aVd2R1F4YjM1TTBQLTRaVXFnTG43bEVFdUpNZGVHalBRUTZKUE43d0dDakI0NE5EZ0pzbGNYdnV2Z3ZY?oc=5"
-        },
-        {
-          "sumber": "Deliknews.com",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQaEdhOUZaUU00REhvOU9zeFBUSDVfV01WUk5McGxia09zWExtOVlPaGp4OUcwTVpwVTd4ckp3elBxelc1NWZ5R0FRLVE2WkZqQnJpZGJSYmFfU0JEY2x0QXphT3VMNGR3Q1o1MXNmLXdFOVlKT29Xb01wNFlDWGd3U3h0M0lfdU1Lb29FUGNJV2dTMG9DdEVtOGNsS1BYekV3eGY3ZGwybHh4dHdncU9lYzRMR2dtQQ?oc=5"
-        },
-        {
-          "sumber": "VIVA Jatim",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbUdJY0xRY2p4S29NMmNzZVRiZDZVZ0FTSndZZzd0R0RNVFY1R2l5NjJlQzZDcUZsWVg0M3ZPS0dyd3JET2FleHlnVFZnNXFRWG9FX3gxQ09MSWV5eFNZVXkzUVlQOUFlQ0k3bWhzQmVrVE5kR3h3bDhkNWtiMktyWlZ0dHlSRjlQQy04eDBVQVBWUFNnc1VfclJ3REo2QVdPMHV2dWM0NGt6d9IBrwFBVV95cUxPTUFVMjJKQ2RZanNmTUE0S1ROSmdqdll0MVc1RTNRT1FHa0lLNkVGVmVQZ1hsMVlfa3lzemhDaWxfZFpwbTFMRXJxMHFDanhwMi1hUG1hY1FUeTZ1dF9aMHQwSW5DcXFnT1Y0UVZROG5LRjNrdDRUbmd6S1dDd050YWZOZGMzZVA5M1djLUJqWlB4LXdaektDYmV6dGgwTlczckdXQ2NSV2VzV3dLN3FF?oc=5"
-        },
-        {
-          "sumber": "detikcom",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOX0h1Nnp5Y0V4VVFYdDJLalNQQmZJSVc2ek5GME9WR1lsSmxZMVlRWEtyU2dXNFBZRVN4R25DdUViTjYyeDdETURZMUU4UXU1UTRFN0JEMzNjU1JKd05sdEVzaGVSbFFvLXZraXZXM3RaX0tqdS0wODNqRTlpNXVVVlpFcTcxaVpjM2d2dmhraU5jOGUxUEttY3pma21ZamVtV2VaRzhtdXFFeGPSAbABQVVfeXFMTklQaFh1ek5mUGpIOE9JclNmalQyVnZiUE9DQ3N3MjlDV055WE5EbDQtZDdpajBWUlBzbE1HUmxUQUZ2OHFVNWZFUFJybThta1RQaTg5UElROVdMWE94aFJxeWtXaFl4MGUyUHc4aFhUdmUzLTNOT2Y1dWNsc0tzWWxoM1BhMDRIcldtUkVjcTZzZGFiNW9tSFVLSzFPVzRGTEdHODFpUXhlcHRXQWdmRGE?oc=5"
-        },
-        {
-          "sumber": "VOICE Indonesia",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPTGxEc1l5WFhRMFMwMEh0YVljQXk4eW9yYmlGQ2M2azJnTlBXanJ4T08wS2NQM0NHR3FxOW51Wmk1NGJELU5GVU1ELWZvUFYtNnZlMmlmcF9rWUFtVmpBUEZHUlI4UW9FRW9CbFBEOVdmdlY4SHpZY2lQcXIzZTVLanBpNGRFVjVEX1A1UjVxWkVESGJmQUtHNWQ1SkZLTFhpekh0ZWdqNmpqOHV2?oc=5"
-        },
-        {
-          "sumber": "Sinarpos.co.id",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWUpya2ZlY1lBaGRxTXR6S0QwSkI0MFcxVXVVb2FKcDRHOVp3a3FoOTZ4TFJ2WlVISWpwcE9aYTNCRHViVUxuMnFKNWk5Nm55SGNzcnZmZnlrUmNGSXY5U2VXVS12QU9iMnlJejhmendPNUV3MWl4Vm5BMkd3NnBGODZzbTNYTHY3VS0yUzQxT3IteVJTbTRwWHlOcEhPTk5nZ0HSAacBQVVfeXFMUG5aVzdiTU9oTktrbllwVng3OHJHdE9jd2JOekdiQUpfXzVhQlFaLV8wb2FvMDF0RzZaNzBZT29zdkZLbS1RNVdHSGlKWDczWUl3YzBuQ0hMZ29NVm5UT2E3anRHbGNBYklTS09PRUxWa0diN1o4a3lQQ1libmRxVHlXX1ZlaTlmUG53d0loYWR3Z01XXzN4M3BiNEFFRFZ6NFY4NkdWTXM?oc=5"
-        },
-        {
-          "sumber": "jatimupdate.id",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9DNG1FRGIxcXIwaHotQTVQalN0eUNFal8xZm5jUTg2aXRrdjBiYXg2N0h0S0FJNG4xUXkwZ2dDX1VQVllvUWVNYWNSZk9Rcm1xc1ZJV3BwcmhsSTlWaEROUXBWRi1pbHpXbkE?oc=5"
-        }
-      ],
-      "dpc": [
-        "sda"
-      ],
-      "judul": "Pemkab Sidoarjo Target Bangun Dua Dam hingga Embung pada 2027 untuk Kendalikan Banjir",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNQVM4UEJKY2xWd3hnclZuM0FKVXFDNFhsOGtGZXpLX3pPS2xFakVyX29LOEJaQ3BpYUJJczdVdDlOQ0dJbmpKc3VXTTJFTXJwSWFZWGh0WUZmUTNhcHFMSnY5VWxTbGZEWWlweFdEVFBuWk56ZXJBZTlFS0w4RFRwM0dsdTJNRVUweHVwcXZiY3dLYVNLQUZvdlVNZGR1YkNJRnRzb084MDE5eFBMam94WWNBaFhoUzRaM2c2bVBDekp4VmdoUmV5bVI1S0Y?oc=5",
-      "tanggal": "2026-12-26T01:40:42.000Z",
-      "sumber": "Suara Surabaya",
       "hot": false
     },
     {
@@ -4373,26 +4327,6 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
-      "topik": "Umum",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "detikcom",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdUdXVFBhYWszMFkxUlVTbDlKWTh5RXA1VWMtZWRLcFQ4MGQtMVZYeFgteTJTUFBsZFNPY1JuLTRQYjEzZHhONVRtczJFc1V3WUlld0gxT1FONVZBZ18tWXBOTkhwLUVyS1I4XzMteEIyN296Ry1SRzVxaS05N010NGFONVE4bVF4THY0bjdQQWpIVUcxZUNObVl4c0RCZXR2a3BB0gGoAUFVX3lxTFBTQk1UbVctLVoza2taVTNnSzR4eDhTWDlZeVlsZ2plUUtRRTdQSGdNVllwTzJWZkQ3VjdmMjJyaU45UVpFQW9rbFFmVVJRQ2hsSnZza01iTjBuUzBUWS1KbFA3bk4weDEzU2Q5a01wS3N6bTFHRDBWTnVXMW9YUHVwbmZUOUV5Ymxwb0JTRDQ5TW4xY0k4cWRwV2U3MGFyM3pObGRMTTVHVg?oc=5"
-        },
-        {
-          "sumber": "Kompas.com",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPRUpDbFBRNXpYZkdBQzJHc01oT3lrR2U0N0kzTmZzSTlHak9MR2ZNZ2tqbXZZRFdxY0VfTEpEYzlPdm5heThKOWdXOXE4clFfd0FSUjZIRzV2NXU0eVhvRXJZdUUxQ2d2UjI4MnQ4RGYxRE5fbWtBT2k5UGJESmdIVGRMQ3Ftd0lIWkNhcVEzQlg0Sk5oMEgyLVJvTXJVR1JIR0Zucm90VHVoM0pFeWU2Qkp6dmlfNDh6d19HUVpKUjYzZUloaUdxaA?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "Hotman Paris Sindir Mutasi Kajati Jatim Abdul Qohar di Tengah Sidang Kasus Silva",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQT0J4N2gzMjhJM09FaVRJYzdZS1IxMjhqZXdYVWh5ZGVfaDIzbkZlZklaWFN3TV82c1R6TXFjeDU3S3JLSGgwaG1ES1o5S0ZoYzV4NVVXVDBMbTRTZE1MelhPZzRTV1NkcVp6YXBmdU1TZjBibEJrY3ZfY2pYQWNsa1JnTjRId3ZBcUk3alBpUWRBQjl2THB6aGpnYUtFcVhTOUgtVW43WUVPeGtqUVJ2d0ZMMlNLcG42dDFDOGdKdw?oc=5",
-      "tanggal": "2026-12-26T01:01:58.000Z",
-      "sumber": "Memo Indonesia",
-      "hot": false
-    },
-    {
       "topik": "Hukum & kriminal",
       "ringkasan": "",
       "lain": [
@@ -4464,6 +4398,25 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNM0NnajdiR0VsS1F0ZWZMaVQ4eFUxQTdXU0Z4aGtmdE0zU0Q4Wlo2MXFjVzdPQ1RCOVRxeXhxbkxrNVpEV0JwdWJNaENFeWdGaGlJNjBMcEgzRDNKQ0VLU2ZzM2x0eUdOVVFsNU80cWJTS3dKcXdOeDQ1VVZTM1htQlNpRWo1cGZDY3FaYTUybkQtOUh0cVHSAZsBQVVfeXFMTVZWN05hVUJmVG0yYVJJM1pvSG1RNVpINl9MVlVQbEd2VFZPTWlRXzVjaHBZYXBpTmd5clIwcl9RVGZwSWV2OXdmOG5GTHVqWVc5VXZxakZ4QndMZncwSVF4YVBqTXhrWjFZVmVaazh0M09UZlNCajFzNGxNblphWmxkVUtLVmptRC1jQUNOYUQ2bGFOaGwzejZLcFE?oc=5",
       "tanggal": "2027-01-01T06:21:51.000Z",
       "sumber": "detikNews",
+      "hot": false
+    },
+    {
+      "topik": "Bencana & cuaca",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "Pemerintah Kabupaten Probolinggo",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQaXFCQ2ZoMjc3TFNqNGpqcUtsYy1qaHFicVVXNFprb0tPUzB5QmxrYmVhMmNwQ0EyY0FhVEFXbm51MGU5clV3NU95WGlpOHZIYTBXMmNWYVhrUTFGU3dtN1BNRm9RaHhBYW4zX0x6UnlyMGQ2eUNDejRHTVRTeG1Qdm9nMmxVS25LVnZOV2ZtdTFSRk5CNk54UDNpSGlqWXh0d2ctYnJxZw?oc=5"
+        }
+      ],
+      "dpc": [
+        "prb-k",
+        "prb"
+      ],
+      "judul": "Polres Probolinggo Gerak Cepat Tangani Longsor, Jalur Wisata Gunung Bromo Kembali Dibuka",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNbzF3bWNlbXF4RHZwQ3dtQ2pxT01OdldvSVpkdWszRlNIWTFvZFF2RG1jV2t1SEg0UXl6OTJ6ZEgwTFNfUXpkbkFzQ3VxT0V2NU85UU94WWVjSTloZVFFVGNzRnFGZVdMUmRtWDVyQ3dJX0VUWExCSk5Qa1hqTG5lMnRyWkhXRHZKRERxMHg4bWZzdWtSQ010Um1Jd1JEVDdJa1gzT3hueWZTVUZsVm5vTU5HMk1iTEI2UkRlWllHOWg5bXk1?oc=5",
+      "tanggal": "2027-01-01T06:06:00.000Z",
+      "sumber": "Website Resmi Polri",
       "hot": false
     },
     {
@@ -4558,6 +4511,25 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPN0tMeU1BOWladnpYazJoTk5RWFppMm1fNFB0b3ZiWU9ZeGFUMFFBczRqRk5Rdk9FUkxpZG41WEUtM0RVelJqcU5GNzd3ZmJrOEt5ZVNlWlRqYVhIaXpLZUVmdlpUVG5zWnpxenJtWEk2dDdyMWVmVmRYQ3FEdFdJcDVIMWg5a3dPSGg4ZXpCQTBzVmNsSWVxWlBrLUhQeTFHTUFJSVFsbw?oc=5",
       "tanggal": "2026-12-31T13:48:18.000Z",
       "sumber": "kabarpublik",
+      "hot": false
+    },
+    {
+      "topik": "Umum",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "Malang Pagi",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNQjlMM1hZMEVodWp2V3E1REJlbEVXbEd0YlBrOXo5RnNWR0ZEMGVzYTNYMlJ4QU1BcDhId3VXX09xSlhYcjFpV2ctaEoxeU1lRmtiS1lqODRSLUhJcXR1NWVIRmZhN2tRaTZwaW9zTEdyZC1YbC1TNUwzYV92a29PYWpfS3RCRmI1a3c5cEU5QU03RVRXcFoxY0hoc1ZwaXJDX2d1Mw?oc=5"
+        }
+      ],
+      "dpc": [
+        "mlg-k",
+        "mlg"
+      ],
+      "judul": "Pertamina pastikan takaran BBM SPBU di Malang sesuai ketentuan",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORlFLNTFNNEFQVVhRY21jSUhKU2Q3eVkzUTIxeUp2VTFCZElOTHZLNlV0ZVk3M2JUX1cyQmRYWjZnRXFwR0g0UlpmeFhaaFNQMUF6ekd1cVpGXzA4cXdsaEVpTzN3X0FURWhpSV95NF9iRFViZEFPZ0JHUndiMzh2YTN6VXRRTk1qbnp5bGVoNk1RN3diaG5YNUNYbnNBZFBwTzJzUmR4OHNfZ9IBrwFBVV95cUxOTTl0TGMtaGRFUVN6WWZOQ1JuZy1VSXU4WlYtMmRYSUt4OFF6VEhFaExxRkZzTGE3aUgtU1ZKNEpqUnp6Y21SQ0hlN1QzTUlCQkVpdGNFTEZtelEtS1d2ZERfcjFKb25YNE1IcHRORjBwanhlcUlqNmZQT2JnYll6U3VPNldYdG9lek1adlJ1bHVKYlREWFN0b0s2RTlNQTR1RzNVc1BxdkQtT2V6N3lB?oc=5",
+      "tanggal": "2026-12-31T13:40:49.000Z",
+      "sumber": "Antara News jatim",
       "hot": false
     }
   ]

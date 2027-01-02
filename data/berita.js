@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2027-01-02T00:52:50.460Z",
+  "diperbarui": "2027-01-02T01:49:57.865Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
@@ -2124,7 +2124,12 @@ window.BERITA = {
       "cakupan": "Jatim",
       "topik": "Ekonomi",
       "ringkasan": "",
-      "lain": [],
+      "lain": [
+        {
+          "sumber": "Ketik.com",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUkxQTWU1SEpTS1I1M0MyOHhWeC1MR0FXbDIwZm5HOGdwSVRxM05OYzUybHd1VWJ1VGtUVEx0TU1HYWt1MkstcXBrNjV1cGEwRHVPSUdJTHhsazdvNmJzSVQyaDFYRFQzWmVSRkVONXRkaUJYVDVmWFdSSldyaU1mYkxRbURNS2NvTG8xcEFwQmhqSjRGakI4djdFN2hWWEdvUFJBc1lUTFpfLTBNcFHSAZwBQVVfeXFMT205ZTJ3dnplVEszcEdPbFl6S0U4SVljQlZjUy1FNkFxY196NHlYMGF2M1lZb0E1bXIwZEtVbENka2JNRzFRbVhieWVwNGpaOVdfNGhueFZfRnpCc044Z2VUd2NRZVhicGhPNHpXLXViWFM5RkUzYXRPWDlvZXFrR3Y0RUZ3T0E2OFE4cHF4a1AzRUg5WkhQS3Vsd3pC?oc=5"
+        }
+      ],
       "dpc": [
         "sit"
       ],
