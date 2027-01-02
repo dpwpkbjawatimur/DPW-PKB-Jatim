@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2027-01-02T03:39:08.605Z",
+  "diperbarui": "2027-01-02T04:39:59.002Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
@@ -2224,30 +2224,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOQ2hXT2xiM1ZSRzAwdjFJeG11VmNPYTc4bTdzZ0NrMnBhSkotaENvTG1HNXpNRnpReTlGdXVESDFYQklTLTdCZEZ5MU1EUFJqM3NfZUdPNXhxS2RDeWdGMmJ4UkRyM1EtdTBwQjdtNTNRbDlOREU2VWV6NGRkQ2tJdkxiTzg1dlpBdlZITS0tel9XRjhPczJ2MUVCMFg3WmhTdXlhRlJacVhUaENM?oc=5",
       "tanggal": "2026-12-26T04:59:00.000Z",
       "sumber": "murianews.com"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Muhammad Khozin Soroti WFA ASN Desember 2026, Layanan Publik Diminta Tak Terganggu - GenPI.co",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPMTMweVVvV082b2ducWluSjU1NWplNnN1bU9uZFJGUUxXMUtWNW9yckNINURJX2t2ZHd6N2hGUnJuNzZSODhuTVY5SmV6WXV3X2ZlblBnblhOcXplbmxTeUFRS19DcjlqLXR1NmRKZ0VmNVdqTjdWRVFVeG5CX1lvWXJDRG9tcXVTQ3kzZk4ybERQWHlrbGtKTmxxQUpQN3o5ZlZjZFI3d0ZjbWUxTnptbUt4V3NtUDVQclHSAb8BQVVfeXFMUHZDZ282T0p0VmQwWUNYcU1jTHhiMVVCem1sbE1SVG90SE9VOWJfYWlEQm5pXzhaclRMcmlGN3luTTBjTWZ4MmYwQTJDeFAxVUFvSk5oOFlBUXJmd05qOGNuX2tHeDdqSVJUNzRyMWpsMUcyWmFXRFhkLTcySjZrUUNlY3hadmxaNl9oOTFoeFc5MktOWmplVTV5ZmY2OU9Lb3BzOGdjckwtdTE5d21wVV9xdlF2NkRRY1ZSWllkTms?oc=5",
-      "tanggal": "2026-12-26T03:40:21.000Z",
-      "sumber": "GenPI.co"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Ekonomi",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [
-        "sit"
-      ],
-      "judul": "Perkuat Ekonomi Rakyat, Nasim Khan Buka Akses Digital dan Permodalan bagi UMKM Situbondo",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNOTlVVEVJRXU2UXV2Tlc1eU1WVk13a3RXdEdMRndsZjNYRzRRUENoNDhsWUtrOGpLT0hwemtYVmQwMnZXQkI1OUMwTVRPaHpyakxZLVNFSENhdjI0WnY5Rnd4M0lvYmFCcEJ4TEpvcVN2Z2xKLXVSWFBKaHFFU01XYm5Bb0hjS1hzdEU5MGc4d2pTcXozY3ZLTTdfN0c4MDZ4OERsMGdEdXF0eXlDYklkNQ?oc=5",
-      "tanggal": "2026-12-26T03:39:00.000Z",
-      "sumber": "Beritalima.com"
     }
   ]
 };

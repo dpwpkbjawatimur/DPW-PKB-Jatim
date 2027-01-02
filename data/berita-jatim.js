@@ -1,33 +1,11 @@
 // Ditulis otomatis oleh scripts/update-berita-jatim.mjs.
 window.BERITA_JATIM = {
-  "diperbarui": "2027-01-02T03:39:19.591Z",
+  "diperbarui": "2027-01-02T04:40:12.348Z",
   "metode": "Google News RSS + Google Trends (Jawa Timur) otomatis",
   "tren": [
     {
-      "kata": "leeds vs everton",
-      "volume": "5000+",
-      "tanggal": "2027-01-01T19:10:00.000Z",
-      "berita": [
-        {
-          "judul": "Leeds cruise past Everton to go fourth in Premier League",
-          "url": "https://www.bbc.com/sport/football/live/cr0jjne4v6nxt",
-          "sumber": "BBC"
-        },
-        {
-          "judul": "‘Late calls to be made’ admits Daniel Farke ahead of Everton clash",
-          "url": "https://www.leedsunited.com/en/news/late-calls-to-be-made-admits-daniel-farke-ahead-of-everton-clash",
-          "sumber": "Leeds United | Official Website"
-        },
-        {
-          "judul": "Leeds 3-1 Everton: Dominic Calvert-Lewin shines and Jordan Pickford has difficult night as Daniel Farke's side move fourth",
-          "url": "https://www.skysports.com/football/news/13626788/leeds-3-1-everton-dominic-calvert-lewin-shines-and-jordan-pickford-has-difficult-night-as-daniel-farkes-move-fourth",
-          "sumber": "Sky Sports"
-        }
-      ]
-    },
-    {
       "kata": "park bo young",
-      "volume": "200+",
+      "volume": "500+",
       "tanggal": "2027-01-02T02:20:00.000Z",
       "berita": [
         {
@@ -36,14 +14,14 @@ window.BERITA_JATIM = {
           "sumber": "Soompi"
         },
         {
-          "judul": "Park Bo-young, Gong Myung Reportedly Become 2027's First Celebrity Couple With Four-Year Age Gap",
-          "url": "https://www.sportschosun.com/en/celebrity/2027-01-02/202701020100006080000303",
-          "sumber": "스포츠조선"
+          "judul": "Park Bo-young Dating Gong Myung, First Rumor With Kim Hee-won Revisited",
+          "url": "https://www.chosun.com/english/kpop-culture-en/2027/01/02/A3LVAY6JHRDWLBBR343SNTEILI/",
+          "sumber": "조선일보"
         },
         {
-          "judul": "[Official] Actors Park Bo-young and Gong Myung Face First Dating Report of 2027",
-          "url": "https://www.starnewskorea.com/en/star/2027/01/02/2027010211040377711",
-          "sumber": "스타뉴스"
+          "judul": "‘Four-Year Age Gap, with Park Bo-young Older’ Park Bo-young and Gong Myung at Center of Dating Rumors... ‘Together on Christmas Eve, Too’",
+          "url": "https://en.fnnews.com/news/202701021136164263",
+          "sumber": "파이낸셜뉴스"
         }
       ]
     },
@@ -75,19 +53,19 @@ window.BERITA_JATIM = {
       "tanggal": "2027-01-02T00:30:00.000Z",
       "berita": [
         {
+          "judul": "New US-Israeli attacks target Iran’s top leaders and suspected chemical weapons sites: Live updates",
+          "url": "https://www.cnn.com/2027/01/01/world/live-news/us-iran-strikes",
+          "sumber": "CNN"
+        },
+        {
           "judul": "Iran war live: Trump says Iran’s supreme leader may be dead after US strike",
           "url": "https://www.aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran",
           "sumber": "Al Jazeera"
         },
         {
-          "judul": "Middle East crisis live: Trump says US conducted major strikes on Iran",
+          "judul": "Middle East crisis live: Iran’s supreme leader Mojtaba Khamenei reportedly targeted; Trump says US conducting major strikes",
           "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
           "sumber": "The Guardian"
-        },
-        {
-          "judul": "US and Israel launch major airstrikes at Iranian leaders, weapons sites; Iran fires ballistic missile salvos at Israel",
-          "url": "https://www.timesofisrael.com/liveblog-january-2-2027/",
-          "sumber": "The Times of Israel"
         }
       ]
     },
@@ -114,6 +92,28 @@ window.BERITA_JATIM = {
       ]
     },
     {
+      "kata": "subuh",
+      "volume": "200+",
+      "tanggal": "2027-01-01T20:40:00.000Z",
+      "berita": [
+        {
+          "judul": "Jadwal Sholat di Bandung Hari Ini, Sabtu 2 Januari 2027",
+          "url": "https://www.detik.com/jabar/jabar-gaskeun/d-8822755/jadwal-sholat-di-bandung-hari-ini-sabtu-2-januari-2027",
+          "sumber": "detikcom"
+        },
+        {
+          "judul": "JADWAL SALAT UNTUK DENPASAR DAN SEKITARNYA JUMAT (1/1/2027)",
+          "url": "https://radarbali.jawapos.com/bali/2701010001/jadwal-salat-untuk-denpasar-dan-sekitarnya-jumat-112027",
+          "sumber": "Radar Bali"
+        },
+        {
+          "judul": "Catat! Jadwal Sholat Wilayah Palembang dan Sekitarnya, 2 Januari 2027 - palpres.disway.id",
+          "url": "https://palpres.disway.id/keagamaan/read/786507/catat-jadwal-sholat-wilayah-palembang-dan-sekitarnya-2-januari-2027",
+          "sumber": "PALPRES.COM"
+        }
+      ]
+    },
+    {
       "kata": "subuh surabaya",
       "volume": "200+",
       "tanggal": "2027-01-01T20:40:00.000Z",
@@ -130,36 +130,36 @@ window.BERITA_JATIM = {
           "sumber": "Goal.com"
         },
         {
+          "judul": "FOTO: Tiga Gol dan Tiga Poin Antar Leeds ke Papan Atas",
+          "url": "https://www.cnnindonesia.com/olahraga/20270102101323-144-1445382/foto-tiga-gol-dan-tiga-poin-antar-leeds-ke-papan-atas",
+          "sumber": "CNN Indonesia"
+        },
+        {
           "judul": "Hasil Leeds Vs Everton 3-1: Calvert-Lewin Gemilang, The Whites Salip Liverpool",
           "url": "https://bola.kompas.com/read/2027/01/02/05292158/hasil-leeds-vs-everton-3-1-calvert-lewin-gemilang-the-whites-salip-liverpool",
           "sumber": "Kompas.com"
-        },
-        {
-          "judul": "Everton Kebobolan Tiga Gol Buruk, David Moyes Yakin Bisa Bangkit dari Periode Sulit",
-          "url": "https://mediaindonesia.com/sepak-bola/973634/everton-kebobolan-tiga-gol-buruk-david-moyes-yakin-bisa-bangkit-dari-periode-sulit",
-          "sumber": "Media Indonesia"
         }
       ]
     },
     {
-      "kata": "video",
-      "volume": "200+",
-      "tanggal": "2027-01-01T19:00:00.000Z",
+      "kata": "wellington phoenix vs newcastle jets",
+      "volume": "100+",
+      "tanggal": "2027-01-02T04:20:00.000Z",
       "berita": [
         {
-          "judul": "Bisnis Jasa Pembuatan Konten Video untuk UMKM, Peluang Usaha Digital yang Makin Dibutuhkan pada 2027",
-          "url": "https://sidakpost.id/bisnis-jasa-pembuatan-konten-video-untuk-umkm-peluang-usaha-digital-yang-makin-dibutuhkan-pada-2027/",
-          "sumber": "Sidakpost.id"
+          "judul": "Live: Newcastle Jets v Wellington Phoenix - A-League Women",
+          "url": "https://www.stuff.co.nz/sport/361075582/midfielder-marks-100th-game-double-seal-phoenix-comeback-win",
+          "sumber": "Stuff"
         },
         {
-          "judul": "Tren Konten Video Pendek dan Live Shopping yang Wajib Diadaptasi Pelaku UMKM Tahun 2027",
-          "url": "https://potensibisnis.pikiran-rakyat.com/tips-trik/pr-6910641098/tren-konten-video-pendek-dan-live-shopping-yang-wajib-diadaptasi-pelaku-umkm-tahun-2027",
-          "sumber": "Potensi Bisnis"
+          "judul": "Jale celebrates milestone with match-winning brace",
+          "url": "https://www.themercury.com.au/sport/football/jale-celebrates-milestone-with-matchwinning-brace/video/cf1803806acac3d9c30c09a3b5abff4f",
+          "sumber": "The Mercury"
         },
         {
-          "judul": "Live Commerce Berbasis Storytelling Dorong Omzet UMKM",
-          "url": "https://rri.co.id/padang/ekonomi/umkm/3016622/live-commerce-berbasis-storytelling-dorong-omzet-umkm",
-          "sumber": "RRI.co.id"
+          "judul": "Jets women seeking New Year’s victory at home",
+          "url": "https://www.nbnnews.com.au/2026/12/31/jets-women-seeking-new-years-victory-at-home/",
+          "sumber": "NBN News"
         }
       ]
     },
@@ -169,19 +169,19 @@ window.BERITA_JATIM = {
       "tanggal": "2027-01-02T02:50:00.000Z",
       "berita": [
         {
-          "judul": "Taiwan’s Lai calls for peace with China as Xi urges reunification",
-          "url": "https://apnews.com/article/taiwan-president-new-year-speech-china-fa20009cd3acf4046fdb10996effae67",
-          "sumber": "AP News"
+          "judul": "New blood or blockbusters? Experts differ over Hong Kong film fund review",
+          "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3380025/new-blood-or-blockbusters-experts-differ-over-hong-kong-film-fund-review",
+          "sumber": "South China Morning Post"
         },
         {
-          "judul": "Taiwan Cites Hong Kong as Warning Against Relying on China's Promises",
-          "url": "https://clashreport.com/world/articles/taiwan-cites-hong-kong-as-warning-against-relying-on-china-s-promises-0bz2lfeaeiuv",
-          "sumber": "ClashReport"
+          "judul": "Traffic accident in Japan’s Niigata leaves three Hong Kong tourists dead, one seriously injured",
+          "url": "https://hongkongfp.com/2026/12/31/traffic-accident-in-japans-niigata-leaves-three-hong-kong-tourists-dead-one-seriously-injured/",
+          "sumber": "Hong Kong Free Press HKFP"
         },
         {
-          "judul": "Opposition call for protest after Lai New Year speech",
-          "url": "https://www.taipeitimes.com/News/taiwan/archives/2027/01/02/2003870500",
-          "sumber": "Taipei Times"
+          "judul": "Niigata 3-car crash on icy road: 3 HKers killed, 1 seriously injured",
+          "url": "https://news.tvb.com/sc/1214762-Niigata3carcrashonicyroad3HKerskilled1seriouslyinjured",
+          "sumber": "TVB"
         }
       ]
     },
@@ -196,8 +196,8 @@ window.BERITA_JATIM = {
           "sumber": "ANTARA News"
         },
         {
-          "judul": "Jadwal Liga Inggris Hari Ini: Man United Tantang Brighton, Arsenal Jamu Ipswich",
-          "url": "https://bola.kompas.com/read/2027/01/02/06061418/jadwal-liga-inggris-hari-ini-man-united-tantang-brighton-arsenal-jamu-ipswich",
+          "judul": "Fokus Liga Inggris Pekan ke-19: Man United, Arsenal, dan Liverpool",
+          "url": "https://bola.kompas.com/read/2027/01/02/09254818/fokus-liga-inggris-pekan-ke-19-man-united-arsenal-dan-liverpool",
           "sumber": "Kompas.com"
         },
         {
@@ -2547,6 +2547,32 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
+      "topik": "Transportasi & infrastruktur",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "SURYAKABAR.com",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdWF5STVDRDkxb0t6bWs2d184aEg2SFQtY1FwUFFkR3VxTVZFWXFaUmFXZ2VZckVmTktyREM4MmJyVkstRGNscU5PcldJOHc2VUFheTZ5NC1BbzFmYWhvSDEya2Jzb19hTERocjBQRDV5YmtqSk1xQXZBLUwzck5DbUxRS0JVZ2gxM3VFcldSUG1HYi1tdTB4VWdScXRiY1F1X1g3UUh4VnlOOU9mNjQ5SU45dHAxdTlWUmg0?oc=5"
+        },
+        {
+          "sumber": "kabarbisnis.com",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOb2hYcGE3NzZnb0UxTVhEVHRKUGFqbXBzUUZDemVYNmU0Y3pDQVNBT1V0bWlCYnpLYmF1dUhYWmtMU3N2TVdWN1RQR3ZRR3dVY1Z3THQycTEtLVJmVDNweV9NazRBeTBxUEk0TVlmSVhkRG5LTEo5bkZQM2o3Vm04V0hhZm5SUU5vRHppUjBwY2VEVHVvTlRTQnhVM2ZXdlNEaC04M0VDbFR4Qk4zbzZXYllSTzctem8tSDE0?oc=5"
+        },
+        {
+          "sumber": "ANTARA News",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9jYi1QMVNyYlNvZlNrZ0FlSllhMUhuMnpHQ3Nnb0ZKMzR4M2FqNmpYRmtGaDdiUC1qXzdGdEt2dWFGS2EyTVJnVXZWYTZ5UlpaOTRuandNVmdZTWxqaTlPUFFKUGxCRGZlMnJ3bEt3SFg2aHltXzdrckRNX1HSAX9BVV95cUxPNTV2UjkzTlFKZXpTZEJxdHZJcE9jeVFZbzMyTmhCaWk0Y01pdW9mOEJQTlpINmUxVXB4d2VVRms0X2N4ZFRxenRRUjI3ck5UR1ZiVVRVLXhUTTJqMk9ucEU0RC1ORHgyMmtQVnZUcUMzQ3FDUGs1Q2Q5MG14V1Vj?oc=5"
+        }
+      ],
+      "dpc": [
+        "sby"
+      ],
+      "judul": "PLN UIT JBM Fokus Lonjakan Listrik Kawasan Wisata dan Madura di Libur Nataru - Suara Merdeka Surabaya",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNd1BNNU9nVlZlSE8wVG9RaEt1S1hQODFyU0hiVnYzYllsTUZYeWx3SjA5OGROaVVsLVFnN21MNE94ckUzYWtONHVtaWtRanh3QnBKMFREYk1JQ3RWZWJMajEwODZGTGdVc2M0Z001UFc4cFZyZFBRamU0S3NHLW1NY2xOanR2RnhrVktZUGNfN2FDT3ZKTS02UklxaVBJdnU0dDdtUTYyajRWMzBTZHgxNlR4NTU4aG5pM2FUa0o2MUJrM3VUMWxqYWxpZ9IB0AFBVV95cUxPZ1BwUWgxYTdWSldVUVBhTmNjR2pYZGFXRUxocUZKUm95dXIwLUNVazJvZHc5Nm13SGdSVl9IOVNUSnZodmZuLXhiblJuRlVrYzJaVDFKQ1NmZ1prQ2g1cURwYzVIaUlEcmZaNHpaMHVGVkNTODJIZWlWM2RJYnRObHZpMXNDU1ExVkdNRXNOdjBGcUJ3S2tUZGxqamhZQmlSVTZRRk1VLXByY1RtN3ZOdWhqbW1VUVR0eHNKSlJxemJZY1BFOUxTNHkxZnZFcjNx?oc=5",
+      "tanggal": "2026-12-30T13:00:00.000Z",
+      "sumber": "Suara Merdeka Surabaya",
+      "hot": false
+    },
+    {
       "topik": "Hukum & kriminal",
       "ringkasan": "",
       "lain": [
@@ -2774,6 +2800,33 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNVTNHU3BnQ2liMXJkMGdsMjEyTmpaQlVNUVc4SHRUelZEdEVuTzNDRkt4d09TSER4a2R4UmNTVUJ5X2RDUTBXeW93NWFmM21aWUdZbkdfRkRhemtnMlRNVFBsTTRuT3VPTFVUVDAwVlMwc09xLTh4b2FYRnUxeTRUV0J1NTNGNTM0X182Sm03ZGVtdkNsZmJPM1VHUEJGVENma2ZILTFiR3cwT1JYeDM3bFNNSy1CNHltREpGcHhIUy0zcmM?oc=5",
       "tanggal": "2026-12-29T17:29:00.000Z",
       "sumber": "InfoPublik",
+      "hot": false
+    },
+    {
+      "topik": "Ekonomi",
+      "ringkasan": "",
+      "lain": [
+        {
+          "sumber": "Suara Surabaya",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQeGlmMVlSWVFhLXpkYks0YWp4cF9qTmkwckhJTUlSTVZOSHpFZ0YwRFdiUDZEazFnTEtNVUtRVGRZLVkyVllzOHg3UHc1SjNXLVVSQnBSNzNoNWNPdTBpV1ctODA5ZkpfaE0ybF8xbHZPR3E1Y21xMDR6M1NmTnFKQTRkYTNlN1BKcFo5ODJlaDEzSU9HSWtNakcxZnF1S2ZPNGdrQ04wS3d5aV9EM0t3MXdtQUh1V2NzVXUyZm5paWdnQzZNdkRpTVFhb3lIWDJVVVE?oc=5"
+        },
+        {
+          "sumber": "HARIAN DISWAY",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNNHp6XzJGXzZTOUlXblhKRVFYQTViRlctVTBtRWNXRy1od2ZfeVlHQTdEWWhKS1ZoRDJHT09XaUxhUnhpRTlrZ0pMZ2lVSGF2NGVXcXhBdGVoUzdvY3lXTVJrRkFtNFBjS3hEYWhlaU8tbDVKZm5weG8wU01lZi1KNnVFVmFraWJqZ2dKNGxGWmJGbWg3YWNzeVNvYkx3ZHdCVGZKZkNLRUcwazV6ZUM1WFBOWG12Y0o1aG9ucmNyNjhObDJaWEVSZDktcUEtT3MxRzBqYWo0V07SAdcBQVVfeXFMUHBTVFlXMXdGQkVFVF9pVHpIN2NfU1BCVDdOSUtrV0FFenJXank0MmwxV2M4X3IzTldhUXpjU2VvZEVkbzlKZ0tCalpHdkpJNmhpNEtBVzBzLVZ4YkYtNDBYcjN6eDR0ekVZQ0Y3OHRnWGtqdnp3TUhCZXNPUkFxdjU0SURfc0VfV0VpRjVrYTB5TEplZTlpX1l5US0xUEJrczM2cklkS2s1bXFJSWtoX0V2cHNlaEJUSmcybUJaZDVqRXJVcFF3ZmFtMW1udjhhQm5zT1pQNUE?oc=5"
+        },
+        {
+          "sumber": "Antara News jatim",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQaERhT0E3QUxOMzU2Zy1NYzQ0cXV1Z0xLeWdDdVpaNkRNWm1LaUxpLVI3ZXhBbkdqXzVpMzlvTkRVZmZQR2poLTR4Z19TejBSb056ODRaQjY3X1pkSXQ5RWJuVHIyb3pFREFaYVJJMzR6VWlTTzgwdm9ZdU9uODVxU1RKM1lTTFNBeHhEelY2NVZsRm5CS1BJMmNKQmI1aTZZQU9xc2FtMDRQdEl4RXJsRHhfT09LWk4wOHpvOWsxWdIBxAFBVV95cUxNZDV4Q0hxc00tUWl3RDFjUktjQXhHYy1rQW5uT2JMellRSUUzQ3ZkdFFpZEFQUHhoeE4tMGFaOHk3YzFXNm9lelJIVlhNNVZ1OElsQzhtOTVjem5xRXl4OFZDdDZWVVVVRHFxMXdwcnU3VTB6MS1MdFRsNlE2eDBXU2pXbUpjaVMyNVJUYkhsQ1VjWU0ybDc1ZkpxREkxR2JQSUxiSmhVQ05NaE5qeWJKNC16U2ZfNkFQNzJUZVg0dG10Z29x?oc=5"
+        }
+      ],
+      "dpc": [
+        "kdr-k",
+        "kdr"
+      ],
+      "judul": "Gubernur Khofifah Bersama Kepala Badan Reforma Agraria Nasional Serahkan 2.087 Sertipikat Tanah di Kediri, Dorong Reforma Agraria Jadi Pengungkit Ekonomi dan Kesejahteraan Masyarakat",
+      "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxOaU9lRVVYS1VxLVFHNEotYThSSnpjbWp6NzlLNG9qRldxVV9xaWp3Z0FHcXd1UTExM2hTa2NpSTRGaDZTamJLQzBDb3BuX3lwMjYyOVdLS01mdGo5NUxUWFZQU0F6NGI0NjlJaVRDdVc1WFpBZlFfNWZid1doNDRnVDNoOWh0aWZZWmxMSXl2NE9zN0p0bjdUcVlQOG5yX1VQWDdnNml3bGpFY3o3djFTTDE2ZlQyaTl2aFliZEJ3MWlkbGF3bGhiUUVmZm1HcDdqVjM2dUFNNTdjNS1SbUp4RjltR2NpclBHaEZfS2ZucEJXalF4bzZieXJGSF94clRXeXJUR0ZSTkZWa0lYYmhTX2V4WTA1R2Itajg1SFlBcURGTjJYWUMtdW92ZTVaazNkMnVKN0hqaUxVN3VFLThhUw?oc=5",
+      "tanggal": "2026-12-29T08:00:00.000Z",
+      "sumber": "Pemerintah Provinsi Jawa Timur",
       "hot": false
     },
     {
@@ -3094,30 +3147,6 @@ window.BERITA_JATIM = {
       "hot": false
     },
     {
-      "topik": "Hukum & kriminal",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "ANTARA News",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZ3FNM05qUWRiOTBGbjJxeklWME9KamZFRnVleGk3RlBUSHhOUWN6UUFHT0NmazZBS05YM2lRU3IzWkJKQmVIa1hhRjNHOE1YRXdNUWlNcC04emloRnY2QWNtT1FoRFJYZ2w3X2VKVkkwSG4tQnZUWkROQmNFZEcyNWZhamhVWTVkbkNSdXlBalZ6TDDSAZYBQVVfeXFMTlJpUmhTamxEb1FBcVdZT3Z0Mlc0ejJkdVlkRkdUZUhSUXNXY1dwblFkM0pSbWFBeVM4UFY3OHp2ZVpUcWlodm9IZzdyQ3Y4S0ExX3ZFOVkyV2p4YUpfTmFVc1VRMDlZRlpaeC1UWGVVMEtXa3hkR3ZDQ3k3MGtzdkgwUGp0SjhjSHpLd2xnQnNRS3EyNVhn?oc=5"
-        },
-        {
-          "sumber": "iNews.ID",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNdHoyZkNvaG5RbVVEUkFoMDhRbXZJZlBBYVJPR3A5RmVxV280YkFPcGhLWEJJMTFUWVMtanktYWtTNFhiVU1EOWYzTzA0Ym9OMUdWa1l4cWxYcHRtMURpbE9TcnFNOFdzZ2pQS1F6cHI2ODgtaDh1NWxZS3QwQkl1WWZsRzdBdklBbEVrQlFYYldkYVJZUlVVNGtoZ256ZzVTX3BBeE5kVElzQktVTXNZM2gtM29xNmhoTFEydGgzdTdtZzROUGh3ZlBMMNIBygFBVV95cUxNV24yWU5BX0lDSy1YOEtSUElTaDFJNGVwaWxZRVhjMWQyZVNDWDJMQTNRRTVLRjY0UWM0RGVHem9iSjYzT3I1VGR3Z2ZPYTZFUE1CenVIUTV4MnRUejFNSXJuOTl3T2plZWM1aW8xejNmUTlHWlJJS01iZTNVUGlveUl6RGZnUVdhWFg4cEVnODk0Q1hGVG83Z01PRXRTblBLb0pkQTNnblpxOVRYdVVGY2FkY2V1cnB5QnR0ME9rYXZUZVFtb0Z5S0pR?oc=5"
-        },
-        {
-          "sumber": "Tribratanews",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOOHB1S2hZUER5N2g2THhrdFR6YXc1Sy1SeVkzUGRqaW9IbjNyY3dGRkl6U01uRGs2SmRWT2lnYnh1UGJ1dnh6YlVCUm9qdVB1S2dVeFVxejNKdlo4LWN4OEx6ZFhaZnZ1UHhEQmgzWTNvS0g3ZEM4bVphaS1xNm1BVGhyaHNneENyV1Jocm9Qb0d0NE5HcnBtNHJGYVlWQzVfeWtKZEZTNEc4Y2pwUzNPdkVpbUh3NzY5OUxvV3ZR?oc=5"
-        }
-      ],
-      "dpc": [],
-      "judul": "Kapolda: Situasi Natal di Jawa Timur terkendali",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPam5ObmJ5TVkxSjRmNERIcVM5Y1dFTVpZUkUxN1JoLW1xSUR3WUUzZDFDWkowX3drWXBpbmdBT1UxdDNTUFVKY2N5cjFxcHJiNXpvRHlzSHluQXRIUXVISmxpWEdzWTREM1dXeGp4aU5ZcC1qTUtyd2V1cC1yUEQwbUVRY21ULUEyQ1RadFEzT2Z3VGlW0gGaAUFVX3lxTE5zbjEwdzZUN2k2Q0Z0dzFVVWl1WkJTMUpVbXRtaFBoVkp3Y2lhVFF4R1cwTUNmUlY1SWZFUTVNT25KV1NHdjNPMEh0YmJyS2VneWtueTN4NmN6WUhjeXEwTTQxY256UERab2UzMUs0aFEyZEt6alVmTnc5MVgwU0ZPVFo1R05VSDNYQTA3YnpuaDNQTHJ5WXpsbFE?oc=5",
-      "tanggal": "2026-12-26T04:20:12.000Z",
-      "sumber": "Antara News jatim",
-      "hot": false
-    },
-    {
       "topik": "Bencana & cuaca",
       "ringkasan": "",
       "lain": [
@@ -3268,7 +3297,7 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNbGF5SDF4MUdvYkF5SV9iSEVtMkZyWjNkZDVva0hSY0xmUFo5Z3N3N3ltUU1VczJzSEVRajc3Rkt6d0dfYnpBQW1EcVIzWUtZZEQxR1RiRXc3bU5aNldjYjVCRkRMLUdTaTRDTUdlLXRTZ1VhaklwdlV4alRKaWxSYlVGVkQxeVVmREdLbEVYX3FYUVZ1Wk9SQjJCWF9aR2JmeDY2Y05RQUNMc2J0d1JXT1duSHY4QnpSMXhEbVduQWg0UHNua2g4emt6YzhYUQ?oc=5",
       "tanggal": "2026-12-31T09:56:47.000Z",
       "sumber": "20detik",
-      "hot": true
+      "hot": false
     },
     {
       "topik": "Umum",
@@ -3418,28 +3447,6 @@ window.BERITA_JATIM = {
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNUGdxU0N1Z2dadXdtMldMR0RoTFkyLTRkVkhCMHNZNDlFZ3h3QWRkeFRKM2UzRWxmQl9vbWloTDRCLWNPXzFOSkZ2Z01yYkxhMzRiVzlvdFhfTHlBVVpTQXFfSWZ4bUlVcGs5VlRJUzR2RjNhTWhzVXV6WW1RbEEtOWUzM01URmJKMG4wV20zcmZhWUZqb2hreUR4bDZhOUtVcWZF0gGoAUFVX3lxTE9SSTM4Ynlma2FuQV84R2hxdEVpaGY1TnVzenoyUmFOVUZsTkR5UXNxOFBNd05UTENpMXZDalRaSUI2WXlDZFNzaTBKV2F5M3hFNFpfazdRbGx0X0hxTEFWTkpGQ1BfNDI5dFRxQ3ZiQWdOcGtKSzgyMXJlZURSQ3I0N1AxR2tiUEtxelhTYkRCQ3Q4V3FuVG9CUzNraEZ1YkQzM0hzS0ROdw?oc=5",
       "tanggal": "2026-12-30T13:37:00.000Z",
       "sumber": "realita.co",
-      "hot": false
-    },
-    {
-      "topik": "Transportasi & infrastruktur",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "SURYAKABAR.com",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdWF5STVDRDkxb0t6bWs2d184aEg2SFQtY1FwUFFkR3VxTVZFWXFaUmFXZ2VZckVmTktyREM4MmJyVkstRGNscU5PcldJOHc2VUFheTZ5NC1BbzFmYWhvSDEya2Jzb19hTERocjBQRDV5YmtqSk1xQXZBLUwzck5DbUxRS0JVZ2gxM3VFcldSUG1HYi1tdTB4VWdScXRiY1F1X1g3UUh4VnlOOU9mNjQ5SU45dHAxdTlWUmg0?oc=5"
-        },
-        {
-          "sumber": "kabarbisnis.com",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOb2hYcGE3NzZnb0UxTVhEVHRKUGFqbXBzUUZDemVYNmU0Y3pDQVNBT1V0bWlCYnpLYmF1dUhYWmtMU3N2TVdWN1RQR3ZRR3dVY1Z3THQycTEtLVJmVDNweV9NazRBeTBxUEk0TVlmSVhkRG5LTEo5bkZQM2o3Vm04V0hhZm5SUU5vRHppUjBwY2VEVHVvTlRTQnhVM2ZXdlNEaC04M0VDbFR4Qk4zbzZXYllSTzctem8tSDE0?oc=5"
-        }
-      ],
-      "dpc": [
-        "sby"
-      ],
-      "judul": "PLN UIT JBM Fokus Lonjakan Listrik Kawasan Wisata dan Madura di Libur Nataru - Suara Merdeka Surabaya",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNd1BNNU9nVlZlSE8wVG9RaEt1S1hQODFyU0hiVnYzYllsTUZYeWx3SjA5OGROaVVsLVFnN21MNE94ckUzYWtONHVtaWtRanh3QnBKMFREYk1JQ3RWZWJMajEwODZGTGdVc2M0Z001UFc4cFZyZFBRamU0S3NHLW1NY2xOanR2RnhrVktZUGNfN2FDT3ZKTS02UklxaVBJdnU0dDdtUTYyajRWMzBTZHgxNlR4NTU4aG5pM2FUa0o2MUJrM3VUMWxqYWxpZ9IB0AFBVV95cUxPZ1BwUWgxYTdWSldVUVBhTmNjR2pYZGFXRUxocUZKUm95dXIwLUNVazJvZHc5Nm13SGdSVl9IOVNUSnZodmZuLXhiblJuRlVrYzJaVDFKQ1NmZ1prQ2g1cURwYzVIaUlEcmZaNHpaMHVGVkNTODJIZWlWM2RJYnRObHZpMXNDU1ExVkdNRXNOdjBGcUJ3S2tUZGxqamhZQmlSVTZRRk1VLXByY1RtN3ZOdWhqbW1VUVR0eHNKSlJxemJZY1BFOUxTNHkxZnZFcjNx?oc=5",
-      "tanggal": "2026-12-30T13:00:00.000Z",
-      "sumber": "Suara Merdeka Surabaya",
       "hot": false
     },
     {
