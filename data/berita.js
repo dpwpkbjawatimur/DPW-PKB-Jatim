@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2027-01-02T07:45:26.018Z",
+  "diperbarui": "2027-01-02T08:36:14.232Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
@@ -40,6 +40,17 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQMDZBcXRCQ0h3SDFaRFZYbF9UWEdSd2RiNVNSTkI2RWRtTTY2dDktdGxKVnVpMWdvd2xOMnhIX2JKb1FHUWUxWE9ucE8xeFoxYlkyVld1eWtFNklkdzhIT3kzellPaUtXdXZMVm56b3EzRktzMTlrVGZyVWJmZXExSEg5UmYxSXE2eGZ5QXlUdVh5dndQTndRN3pfMTA2Yjd2djNuTjJsTdIBrAFBVV95cUxQTmMyaHFVb0IyMVB3M1ZNNFVJTXhiekQ1UWFGUlJ1UHRwWVU4ckJ4MVBuVVQtZUxSWFlLTTdTRUhHV1FfcTdJY1J2NVFOMWZtb0d0U25Xc3BzYW4tTWpRNWx4WWtTekpWLS10eHJsc0htVEVGMzdCTUxFeWhSdlIxa2tQc2dBS3JheHJFT1lIQ0JXaVJVNFZua2E1anpRUS1LVndqYW0zcEJGOHFY?oc=5",
       "tanggal": "2027-01-02T01:59:51.000Z",
       "sumber": "detikNews"
+    },
+    {
+      "cakupan": "Luar Jatim",
+      "topik": "Politik",
+      "ringkasan": "",
+      "lain": [],
+      "dpc": [],
+      "judul": "Berita Harian Pkb-meluncurkan-gerakan-kawal-reforma-agraria Terbaru Hari Ini Page 1",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9rMUkyal8zdVcxWmFleWFZa3VDU09HNHR2Mm0wZmFfNnVPM1I5M0hBbEZva0hEcVNFNy1Ld0kwbU1KQTlKbUZBN2syckx3Q2ppcHNLaXhiMzlhWlBjamE2ODRLdFpFX0tja1dPT3NOMWlPN0t6eWxFaUxjUQ?oc=5",
+      "tanggal": "2027-01-02T00:54:47.000Z",
+      "sumber": "Kompas.com"
     },
     {
       "cakupan": "Jatim",
@@ -1234,6 +1245,10 @@ window.BERITA = {
         {
           "sumber": "Jakartanews.id",
           "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOMzJISXhyRjNuYlRHRGlzbXZ1eXB4WDJEZDI1YkN5ZjdjMVpQZnFmOTIzTFN1R29FVzlOU1VGNDlnWjFybFctWHZ2UE03aFlJeVRMV1FvVVNWQllRZWFLYXpGeVp5R2V6cE1IUFpkNmp6N0VldGtDcGIwUmNCcFNyOHNmOE9HcXdITDVxSFRkMnFXNlVtM2ZDY2VTdGpjU20tRmtITk1LU29nX3RmaEZXc29jQTNjV2xfSHdSeFgzNVJwN0MxT1RLVdIByAFBVV95cUxOMzJISXhyRjNuYlRHRGlzbXZ1eXB4WDJEZDI1YkN5ZjdjMVpQZnFmOTIzTFN1R29FVzlOU1VGNDlnWjFybFctWHZ2UE03aFlJeVRMV1FvVVNWQllRZWFLYXpGeVp5R2V6cE1IUFpkNmp6N0VldGtDcGIwUmNCcFNyOHNmOE9HcXdITDVxSFRkMnFXNlVtM2ZDY2VTdGpjU20tRmtITk1LU29nX3RmaEZXc29jQTNjV2xfSHdSeFgzNVJwN0MxT1RLVQ?oc=5"
+        },
+        {
+          "sumber": "RRI.co.id",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPb0Y0YXlEcWdDUHJBdWxQM0R5MVRTbmlMa21vaURPeHZvYUxfSUYxNy1NczZGS3I4dHpWell4Sm5aLTAxSjNlZTNYb2lhLThaZmctUkExRkhxdzJ4UXFySE5rbmNwdTdaR2ktb2gzLWliNmRISjFlN2hnY2p4S1BNNEtjekhaeUdUSnBRT19tWGZLUkVFbGxmb0U1VEdBNXFlcUxHWjAtQWpSMzdra3c?oc=5"
         }
       ],
       "dpc": [],
@@ -2126,7 +2141,12 @@ window.BERITA = {
       "cakupan": "Jatim",
       "topik": "Politik",
       "ringkasan": "",
-      "lain": [],
+      "lain": [
+        {
+          "sumber": "Ketik.com",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQVXJhOWYyVEV5azF1MzU1RzVYdlhLTlBiVTVtLWdCSzF3T3JDMVRnckVuamV0U1RBQ0kyNzlxei1QbU5WTElEUV9Ia3BCRzI5b1BmX2NOZjhJcmFfQjlrWmpKdWZDVFIxRVVIanEzeG9XaGM2T3Z5QXEwQThFd1F2OUU2eDRZMDUwS0NZSzE1eUhsX3lzX25ndnhrMFJqRXI4NEN6bFJONEJwRVRZcUVzZHNvNHdyNW9EWTNJdjF4Q2duV056R3fSAcsBQVVfeXFMUFMwb3ZydWZvMVRYR3VoOHRoaVI2OGRpVkE1QnI2ZWRKSE1CY3JXNzZCN1p3UGdhd1hHSzU5OE5ULU5ZV3dKR2k5dFFZdk8tdEFFMmZ2TWQ5bFdaQXo3TUtndmRDTGpuUnNmcnBoa1BSczI5Z3d4aWEteURnbS1GbkVzeVpCa0xET3didW05VklVblV4NUJkMDJXOVVEYnp5Vk1nSUtzTXFUTXIwLUFyU0RubXZKNDJCVklmTExvMmFFcDJ6dU9IQUNlMUk?oc=5"
+        }
+      ],
       "dpc": [
         "tgl"
       ],
@@ -2178,35 +2198,6 @@ window.BERITA = {
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPUnNUSWFfbDV4aEVWcVRzOVNhcDZEd2dabU4xaTBsdE5rSWI4bGh3OEh2eTFKbzFBSHhRUkdISzRIM1BXaExmMXVaSlVoUzlWVVdHU2RkMkMtckNjM0x6M3FXM3J0VlpPMGFvZ05wTXF6SkZnQjJmb3M5czIwRzZsWjRZT1QxaDU4bXYzV1dkWXR4am1lNW43VGpVX1JZM25PMGIySlQtcjZZMFVfREtTcEhiTGQyMkhtUjdvYkFVeHlqUGFQQzRR0gHHAUFVX3lxTFBqYTFFUEtRQjB5dzJtemk5WUVDdVBhQ2owRjcyRWhsRjBMTVpWLUxHNHFnN24wc1VoM2RoaVBmRFhodWRfSDNIMi1DYzQybTdNaVpSWk51Szlxb2lKMmtuVmtrODBpcDgwWnhRcmUtbHFTNzVMOHFCZkFlbXFpY0V2Y1ZkOUhzazZNRlhaclJqSEJ1MVA5bi1ldzctWjUwTUZRbkg4ejk0TG9mMUNkSDEwM2ZKN0FqZTNqaENZUXRnUFJrcW9ldzA?oc=5",
       "tanggal": "2026-12-26T11:29:00.000Z",
       "sumber": "digtara.com"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Ekonomi",
-      "ringkasan": "",
-      "lain": [
-        {
-          "sumber": "Ketik.com",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUkxQTWU1SEpTS1I1M0MyOHhWeC1MR0FXbDIwZm5HOGdwSVRxM05OYzUybHd1VWJ1VGtUVEx0TU1HYWt1MkstcXBrNjV1cGEwRHVPSUdJTHhsazdvNmJzSVQyaDFYRFQzWmVSRkVONXRkaUJYVDVmWFdSSldyaU1mYkxRbURNS2NvTG8xcEFwQmhqSjRGakI4djdFN2hWWEdvUFJBc1lUTFpfLTBNcFHSAZwBQVVfeXFMT205ZTJ3dnplVEszcEdPbFl6S0U4SVljQlZjUy1FNkFxY196NHlYMGF2M1lZb0E1bXIwZEtVbENka2JNRzFRbVhieWVwNGpaOVdfNGhueFZfRnpCc044Z2VUd2NRZVhicGhPNHpXLXViWFM5RkUzYXRPWDlvZXFrR3Y0RUZ3T0E2OFE4cHF4a1AzRUg5WkhQS3Vsd3pC?oc=5"
-        }
-      ],
-      "dpc": [
-        "sit"
-      ],
-      "judul": "HM Nasim Khan dan BTN Suntikan Motivasi kepada UMKM di Asembagus Situbondo",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbTllMnd2emVUSzNwR09sWXpLRThJWWNCVmNTLUU2QXFjX3o0eVgwYXYzWVlvQTVtcjBkS1VsQ2RrYk1HMVFtWGJ5ZXA0alo5V180aG54Vl9GekJzTjhnZVR3Y1FlWGJwaE80elctdWJYUzlGRTNhdE9YOW9lcWtHdjRFRndPQTY4UThwcXhrUDNFSDlaSFBLdWx3ekLSAZwBQVVfeXFMT205ZTJ3dnplVEszcEdPbFl6S0U4SVljQlZjUy1FNkFxY196NHlYMGF2M1lZb0E1bXIwZEtVbENka2JNRzFRbVhieWVwNGpaOVdfNGhueFZfRnpCc044Z2VUd2NRZVhicGhPNHpXLXViWFM5RkUzYXRPWDlvZXFrR3Y0RUZ3T0E2OFE4cHF4a1AzRUg5WkhQS3Vsd3pC?oc=5",
-      "tanggal": "2026-12-26T08:23:00.000Z",
-      "sumber": "Ketik"
-    },
-    {
-      "cakupan": "Luar Jatim",
-      "topik": "Politik",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [],
-      "judul": "Kukuhkan DPAC se-Kabupaten Bangka, PKB Bidik Tambahan Kursi dan Pulihkan Kepercayaan Publik",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNcTNHUVdHRzhxTHFwYXJHQ00weWVKNWJzN2U5X1hDRGV1ZGEzT0wtOE5MRG04WlN1VmNOM0F6WWpWNkRUODdlRElOaWlVRmhyYU92NEJLSlB0MU9oeHdVZ1hQRi1DYWR4dHI1NEZZNHg4NkNZNFE0NGZyS0ZaVlBaaFRYNnBEUTYyRi1sTXREWlFSQzVWd3RYdzZYOVY1ZEFURlkxLVdYLUZ2N190NkJRVEZlZkpNOGR5OXBTQy1XaDZXT19jeWx0ay1kZXN5NWs?oc=5",
-      "tanggal": "2026-12-26T08:02:28.000Z",
-      "sumber": "Bangkapos.com"
     }
   ]
 };
