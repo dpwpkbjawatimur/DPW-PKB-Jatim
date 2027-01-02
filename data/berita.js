@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita.mjs. Ringkasan boleh diisi manual, akan dipertahankan.
 window.BERITA = {
-  "diperbarui": "2027-01-01T23:59:02.012Z",
+  "diperbarui": "2027-01-02T00:52:50.460Z",
   "metode": "Google News RSS otomatis",
   "items": [
     {
@@ -2223,19 +2223,6 @@ window.BERITA = {
       "judul": "Libur Nataru, Arzeti Bilbina Minta Layanan JKN di Luar Domisili dan UGD Tetap Optimal",
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNclZLOENiWk0yQ2Jtc3EzZ3lSTk53M202b2JsamlfTWgwcjVaelhiVGxfcl9JdGo2T3dJdHl3b19NeEFRX3RDMVNHaTRUNU1zdm51UkU2ZUtsVmptVDRPRzhudnEtVVJ3bUcwQnhKYUFZY1dCZ2pjSGtyVG1aQ01aNHJNY2pLVWZqOFQ5Tl9lN05ndTU4T2JEazRqOHhmWEJUMmp6aVFvT2t5VERPRlQ0b1hWSkJUa2s0Y0RfT1ZfOA?oc=5",
       "tanggal": "2026-12-26T02:06:15.000Z",
-      "sumber": "FPKB DPR RI"
-    },
-    {
-      "cakupan": "Jatim",
-      "topik": "Ekonomi",
-      "ringkasan": "",
-      "lain": [],
-      "dpc": [
-        "sit"
-      ],
-      "judul": "Nasim Khan Dorong UMKM Situbondo Manfaatkan Literasi Digital dan Kemitraan BUMN",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNbHh1UnZScEZ2T3BSLWVmblpiOV84R19La3pkWU9XSlJnMDROek5CSV9kczlqY3RyLUpHV0hSNVJrLWtSLUxORGlRMDlVbVRjQjByQ3JoZ3lwa1V2Y2NtQllIZDF4TlBFbk5YVTNyeXplbFRkWks0Skd6eWZPb3NaNV9mX1B4N3FSd0F1WDlGSHlZRjV4aVlUbUdIT19qXzhmcEl4NXB2cURDckIyeUZYclhKRUFoLVZC?oc=5",
-      "tanggal": "2026-12-26T00:05:55.000Z",
       "sumber": "FPKB DPR RI"
     }
   ]

@@ -1,6 +1,6 @@
 // Ditulis otomatis oleh scripts/update-berita-jatim.mjs.
 window.BERITA_JATIM = {
-  "diperbarui": "2027-01-01T23:59:16.403Z",
+  "diperbarui": "2027-01-02T00:53:01.704Z",
   "metode": "Google News RSS + Google Trends (Jawa Timur) otomatis",
   "tren": [
     {
@@ -19,9 +19,9 @@ window.BERITA_JATIM = {
           "sumber": "CNN Indonesia"
         },
         {
-          "judul": "Prediksi Skor Al-Nassr vs Al-Hilal: Ronaldo dan Watkins Jadi Ancaman di Derby Riyadh - Suara Merdeka",
-          "url": "https://www.suaramerdeka.com/bola/0418115163/prediksi-skor-al-nassr-vs-al-hilal-ronaldo-dan-watkins-jadi-ancaman-di-derby-riyadh?page=5",
-          "sumber": "Suara Merdeka"
+          "judul": "Al Nassr Vs Al Hilal: Ronaldo dkk. Kalah 0-1",
+          "url": "https://sport.detik.com/sepakbola/bola-dunia/d-8823629/al-nassr-vs-al-hilal-ronaldo-dkk-kalah-0-1",
+          "sumber": "detikSport"
         }
       ]
     },
@@ -31,7 +31,7 @@ window.BERITA_JATIM = {
       "tanggal": "2027-01-01T19:10:00.000Z",
       "berita": [
         {
-          "judul": "Premier League: Leeds flying as Calvert-Lewin adds third against Everton",
+          "judul": "Leeds cruise past Everton to go fourth in Premier League",
           "url": "https://www.bbc.com/sport/football/live/cr0jjne4v6nxt",
           "sumber": "BBC"
         },
@@ -49,25 +49,9 @@ window.BERITA_JATIM = {
     },
     {
       "kata": "subuh surabaya",
-      "volume": "1000+",
+      "volume": "200+",
       "tanggal": "2027-01-01T20:40:00.000Z",
-      "berita": [
-        {
-          "judul": "Jadwal Sholat di Bandung Hari Ini, Sabtu 2 Januari 2027",
-          "url": "https://www.detik.com/jabar/jabar-gaskeun/d-8822755/jadwal-sholat-di-bandung-hari-ini-sabtu-2-januari-2027",
-          "sumber": "detikcom"
-        },
-        {
-          "judul": "JADWAL SALAT UNTUK DENPASAR DAN SEKITARNYA JUMAT (1/1/2027)",
-          "url": "https://radarbali.jawapos.com/bali/2701010001/jadwal-salat-untuk-denpasar-dan-sekitarnya-jumat-112027",
-          "sumber": "Radar Bali"
-        },
-        {
-          "judul": "Catat! Jadwal Sholat Wilayah Palembang dan Sekitarnya, 2 Januari 2027 - palpres.disway.id",
-          "url": "https://palpres.disway.id/keagamaan/read/786507/catat-jadwal-sholat-wilayah-palembang-dan-sekitarnya-2-januari-2027",
-          "sumber": "PALPRES.COM"
-        }
-      ]
+      "berita": []
     },
     {
       "kata": "leeds",
@@ -75,19 +59,19 @@ window.BERITA_JATIM = {
       "tanggal": "2027-01-01T19:30:00.000Z",
       "berita": [
         {
+          "judul": "Leeds United terus memimpikan Liga Champions setelah kalahkan Everton yang terpuruk",
+          "url": "https://www.goal.com/id/berita/leeds-united-terus-memimpikan-liga-champions-setelah-kalahkan-everton-yang-terpuruk/blt3a74f48a042d930b",
+          "sumber": "Goal.com"
+        },
+        {
           "judul": "Hasil Leeds Vs Everton 3-1: Calvert-Lewin Gemilang, The Whites Salip Liverpool",
           "url": "https://bola.kompas.com/read/2027/01/02/05292158/hasil-leeds-vs-everton-3-1-calvert-lewin-gemilang-the-whites-salip-liverpool",
           "sumber": "Kompas.com"
         },
         {
-          "judul": "Redknapp Soroti Insiden Branthwaite dan Hackett Kritik VAR",
-          "url": "https://www.limapagi.id/redknapp-hackett-kritik-insiden-everton",
-          "sumber": "Limapagi"
-        },
-        {
-          "judul": "Prediksi Leeds United vs Everton: The Whites Bidik Empat Besar, The Toffees Terancam Terpuruk",
-          "url": "https://radarjogja.jawapos.com/mainbola/2701010018/prediksi-leeds-united-vs-everton-the-whites-bidik-empat-besar-the-toffees-terancam-terpuruk",
-          "sumber": "Radar Jogja"
+          "judul": "Klasemen Liga Inggris: Leeds Ramaikan Persaingan Papan Atas",
+          "url": "https://www.cnnindonesia.com/olahraga/20270102072551-142-1445342/klasemen-liga-inggris-leeds-ramaikan-persaingan-papan-atas",
+          "sumber": "CNN Indonesia"
         }
       ]
     },
@@ -97,19 +81,19 @@ window.BERITA_JATIM = {
       "tanggal": "2027-01-01T19:00:00.000Z",
       "berita": [
         {
-          "judul": "Bocoran iPhone Edisi Anniversary ke-20: Desain, Spesifikasi, dan Harga",
-          "url": "https://style.kontan.co.id/news/bocoran-iphone-edisi-anniversary-ke-20-desain-spesifikasi-dan-harga",
-          "sumber": "kontan.co.id"
+          "judul": "Leafs' Gavin McKenna and Easton Cowan spark controversy in viral anthem video",
+          "url": "https://sports.yahoo.com/nhl/articles/leafs-gavin-mckenna-easton-cowan-235307571.html",
+          "sumber": "Yahoo Sports"
         },
         {
-          "judul": "iPhone 20 Pro titanium mungkin sedikit lebih kecil dari iPhone 18 Pro",
-          "url": "https://www.antaranews.com/berita/5943698/iphone-20-pro-titanium-mungkin-sedikit-lebih-kecil-dari-iphone-18-pro",
-          "sumber": "ANTARA News"
+          "judul": "Tempat Nonton Pekan Ke-18 La Liga 2026/27: Derbi Catalunya jadi Sorotan",
+          "url": "https://www.vidio.com/blog/pekan-ke-18-la-liga-2026-27/",
+          "sumber": "Vidio"
         },
         {
-          "judul": "iPhone 20 bakal Dibekali Layar OLED Samsung, Warna Foto dan Video Lebih Hidup?",
-          "url": "https://www.liputan6.com/tekno/read/8362143/iphone-20-bakal-dibekali-layar-oled-samsung-warna-foto-dan-video-lebih-hidup",
-          "sumber": "Liputan6.com"
+          "judul": "Flick Sampaikan Kabar Gembira, Waspadai Penguasaan Bola Espanyol",
+          "url": "https://www.goal.com/id/berita/flick-sampaikan-kabar-gembira-waspadai-penguasaan-bola-espanyol/blta2f5f046c895d230",
+          "sumber": "Goal.com"
         }
       ]
     },
@@ -146,36 +130,36 @@ window.BERITA_JATIM = {
           "sumber": "Kompas.com"
         },
         {
-          "judul": "Harga BBM Hari Ini 1 Januari 2027, Cek Harga Pertalite dan Pertamax",
-          "url": "https://www.kompas.tv/info-publik/710906/harga-bbm-hari-ini-1-januari-2027-cek-harga-pertalite-dan-pertamax?page=all",
-          "sumber": "Kompas.tv"
-        },
-        {
           "judul": "Pemerintah Kaji Harga BBM Subsidi 2027, Bahlil Bilang Begini",
           "url": "https://industri.kontan.co.id/news/pemerintah-kaji-harga-bbm-subsidi-2027-bahlil-bilang-begini",
           "sumber": "kontan.co.id"
+        },
+        {
+          "judul": "Harga BBM Hari Ini 1 Januari 2027, Cek Harga Pertalite dan Pertamax",
+          "url": "https://www.kompas.tv/info-publik/710906/harga-bbm-hari-ini-1-januari-2027-cek-harga-pertalite-dan-pertamax?page=all",
+          "sumber": "Kompas.tv"
         }
       ]
     },
     {
-      "kata": "mahfud md",
-      "volume": "200+",
-      "tanggal": "2027-01-01T14:10:00.000Z",
+      "kata": "saudi pro league",
+      "volume": "100+",
+      "tanggal": "2027-01-01T18:30:00.000Z",
       "berita": [
         {
-          "judul": "Mahfud Kritik Otokrasi Elektoral dan Praktik Hukum Indonesia",
-          "url": "https://peradaban.id/mahfud-kritik-otokrasi-elektoral",
-          "sumber": "Peradaban.id"
+          "judul": "Watch Al Nassr FC vs Al Hilal live today: Who is broadcasting the match on TV and via live stream?",
+          "url": "https://www.goal.com/en-ca/news/live-stream-online-tv-where-to-watch-al-nassr-fc-v-al-hilal/blt144bac4673596e3c",
+          "sumber": "Goal.com"
         },
         {
-          "judul": "Mahfud MD Kritik Otokrasi Elektoral Indonesia dalam Dua Tahun Terakhir",
-          "url": "https://wow.tribunnews.com/news/424053/mahfud-md-kritik-otokrasi-elektoral-indonesia-dalam-dua-tahun-terakhir",
-          "sumber": "TribunWow.com"
+          "judul": "Preview: Al-Nassr vs Al-Hilal - prediction, team news, lineups",
+          "url": "https://www.sportsmole.co.uk/football/al-nassr/preview/al-nassr-vs-al-hilal-prediction-team-news-lineups_612115.html",
+          "sumber": "Sports Mole"
         },
         {
-          "judul": "Mahfud Soroti Otokrasi Elektoral dan Lemahnya Partisipasi Publik",
-          "url": "https://beritajejaring.co.id/mahfud-soroti-otokrasi-elektoral-indonesia",
-          "sumber": "BeritaJejaring.co.id"
+          "judul": "Watkins Brings Seven Derby Goals to His First Riyadh Meeting",
+          "url": "https://jadwallive.com/en/news/23952",
+          "sumber": "jadwallive.com"
         }
       ]
     },
@@ -212,14 +196,14 @@ window.BERITA_JATIM = {
           "sumber": "BBC"
         },
         {
-          "judul": "Luke Humphries flies through Andrew Gilding challenge to reach semi-finals",
-          "url": "https://www.eastkilbridetoday.co.uk/sport/national/26860015.luke-humphries-flies-andrew-gilding-challenge-reach-semi-finals/",
-          "sumber": "www.eastkilbridetoday.co.uk"
+          "judul": "Did Andrew Gilding beat Luke Humphries? No, Humphries won their world darts quarter-final 5-1",
+          "url": "https://www.nacionale.com/en/articles/andrew-gilding-luke-humphries-result-world-darts-championship-quarter-final",
+          "sumber": "Nacionale"
         },
         {
-          "judul": "Luke Littler vs Luke Humphries Preview & Prediction | 2026-27 PDC World Darts Championship | Semi-Final",
-          "url": "https://www.thestatszone.com/luke-littler-vs-luke-humphries-preview-prediction-2026-27-pdc-world-darts-championship-semi-final-259745",
-          "sumber": "The Stats Zone"
+          "judul": "PDC world darts quarter-finals: Smith surges past Anderson and joins Joyce in last four – live",
+          "url": "https://www.theguardian.com/sport/live/2027/jan/01/pdc-world-darts-quarter-finals-live-luke-littler-gary-anderson-ross-smith-luke-humphries?page=with:block-6b37c9858f0848269f6e72a1",
+          "sumber": "The Guardian"
         }
       ]
     }
